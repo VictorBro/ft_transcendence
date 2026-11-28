@@ -50,13 +50,13 @@ This README is the entry point for the evaluation. The detail behind each sectio
 
 All five members are **Developers**: everyone implements features, reviews code, tests their work and documents it. On top of that, each holds a specialised role, with a second holder so no area stalls when one person is unavailable.
 
-| Member      | Role                            | Responsibilities                                                                                                         |
-| ----------- | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| **Bastian** | Product Owner, second Tech Lead | Product vision, backlog, feature priorities, validates completed work, talks to evaluators. Backs up technical decisions |
-| **Victor**  | Technical Lead / Architect      | Architecture, stack decisions, code quality, reviews critical changes                                                    |
-| **Endrit**  | Project Manager / Scrum Master  | Meetings and planning, progress and deadlines, team communication, risks and blockers                                    |
-| **Anaïs**   | second Product Owner            | Shares backlog ownership and feature validation, covers the PO role                                                      |
-| **Luca**    | second Project Manager          | Shares coordination and tracking, covers the PM role                                                                     |
+| Member      | Login    | Role                            | Responsibilities                                                                                                         |
+| ----------- | -------- | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| **Bastian** | baschni  | Product Owner, second Tech Lead | Product vision, backlog, feature priorities, validates completed work, talks to evaluators. Backs up technical decisions |
+| **Victor**  | vbronov  | Technical Lead / Architect      | Architecture, stack decisions, code quality, reviews critical changes                                                    |
+| **Endrit**  | eahmeti  | Project Manager / Scrum Master  | Meetings and planning, progress and deadlines, team communication, risks and blockers                                    |
+| **Anaïs**   | avarrett | second Product Owner            | Shares backlog ownership and feature validation, covers the PO role                                                      |
+| **Luca**    | lumattei | second Project Manager          | Shares coordination and tracking, covers the PM role                                                                     |
 
 ## Project Management
 
@@ -69,7 +69,7 @@ All five members are **Developers**: everyone implements features, reviews code,
 
 - **How a change reaches `main`:** nobody pushes to `main`. Every change is a pull request that needs the CI checks to pass and one teammate's approval. CODEOWNERS asks the right person for a review, and a new commit dismisses an old approval. Pull requests are squash-merged, so each commit on `main` is one reviewed pull request. Commit messages and pull request titles follow Conventional Commits, and git hooks and CI check them ([CONTRIBUTING.md](CONTRIBUTING.md)).
 - **Tools:** GitHub Issues and Milestones for planning, pull requests and reviews for every change, GitHub Actions for the checks, the build and the deploy, and GitHub Pages for the project site.
-- **Communication:** a team group chat on our phones for day-to-day questions, and working together in person at 42. Decisions about the code are written down where they are made: in the issue, in the pull request review, or in `docs/`.
+- **Communication:** a WhatsApp group of the five of us for day-to-day questions, and working together in person at 42. Decisions about the code are written down where they are made: in the issue, in the pull request review, or in `docs/`.
 
 ---
 
@@ -77,12 +77,12 @@ All five members are **Developers**: everyone implements features, reviews code,
 
 ### Prerequisites
 
-- Docker and Docker Compose
+- Docker Engine 29 and the Docker Compose plugin v5: we run Engine 29.5.3 and Compose 5.8.1 (the dev container installs the current stable Docker CLI and Compose)
 - `make`
 - VS Code with the Dev Containers extension
 - On Windows: WSL2, with the repository on the WSL2 filesystem
 
-`make` runs inside the development container, which brings Node and pnpm at the versions pinned in `.nvmrc` and `package.json`. On the host, most targets refuse to run and say so.
+`make` runs inside the development container, which brings Node 24.22.3 (`.nvmrc`) and pnpm 11.28.11 (`packageManager` in `package.json`). On the host, most targets refuse to run and say so.
 
 ### Run it
 
@@ -171,22 +171,22 @@ erDiagram
     User         ||--o{ Message          : "sends"
 ```
 
-| Table              | One row is…                                        | Key fields and types                                                                                                                                                 |
-| ------------------ | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `User`             | An account                                         | `id` uuid, `email` and `displayName` unique, `passwordHash`, `avatarUrl?`, `locale` (interface language), `timeZone`, `activeLang?`, `totpSecret?`, `lastActiveDay?` |
-| `RecoveryCode`     | One 2FA recovery code of a user                    | `userId` → User, `codeHash`, `usedAt?`                                                                                                                               |
-| `UserLevel`        | One course of a user: a language being learnt      | `userId` → User, `lang`, `level?` (A1 to C2, empty before placement), `dailyGoal` int, `streak`, `bestStreak`, `xp`, `challengesDone`                                |
-| `QuestionBank`     | One placement question                             | `sourceId?` unique, `lang`, `level`, `topic`, `category` (vocabulary, grammar, reading), `question`, `options` string[], `answer`, `timeLimitS`                      |
-| `UserSeenQuestion` | A question a user was already asked                | `userId` → User, `questionId` → QuestionBank                                                                                                                         |
-| `Lesson`           | One lesson of the planned course                   | `id` string (`fr-greetings-and-goodbyes`), `lang`, `level`, `position`, `kind`, `title`, `summary`, `brief` json, `content` json?, `ready` boolean                   |
-| `LessonResult`     | The best result of a course on a lesson            | key (`userLevelId`, `lessonId`), `score` int, `day`, `finishedAt`                                                                                                    |
-| `LessonAttempt`    | One run through a lesson, kept by the server       | `userLevelId`, `lessonId`, `secret` bytes, `page` int, `deadline?`, `answers` json, `completedAt?`, `results` json?                                                  |
-| `UserAchievement`  | An achievement a course earned                     | key (`userLevelId`, `code`), `day`, `earnedAt`                                                                                                                       |
-| `Friendship`       | A friend request or a friendship between two users | key `pairKey` (the two ids, smaller first), `requesterId`, `addresseeId`, `status` (pending, accepted)                                                               |
-| `Conversation`     | The private message thread of two users            | key `pairKey`, `userAId`, `userBId`, `lastMessageAt`                                                                                                                 |
-| `Message`          | One private message                                | `pairKey` → Conversation, `senderId` → User, `text`, `createdAt`, `readAt?`                                                                                          |
+| Table              | One row is…                                        | Key fields and types                                                                                                                                                                                                                                                     |
+| ------------------ | -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `User`             | An account                                         | `id` String (uuid), `email` String unique, `displayName` String unique, `passwordHash` String, `avatarUrl?` String, `locale` Locale (enum, interface language), `timeZone` String, `activeLang?` Language (enum), `totpSecret?` String, `lastActiveDay?` DateTime (date) |
+| `RecoveryCode`     | One 2FA recovery code of a user                    | `userId` String (uuid) → User, `codeHash` String unique, `usedAt?` DateTime                                                                                                                                                                                              |
+| `UserLevel`        | One course of a user: a language being learnt      | `userId` String (uuid) → User, `lang` Language (enum), `level?` Level (enum, A1 to C2, empty before placement), `dailyGoal` Int, `streak` Int, `bestStreak` Int, `xp` Int, `challengesDone` Int                                                                          |
+| `QuestionBank`     | One placement question                             | `sourceId?` String unique, `lang` Language (enum), `level` Level (enum), `topic` Topic (enum), `category` QuestionCategory (enum: vocabulary, grammar, reading), `question` String, `options` String[], `answer` String, `timeLimitS` Int                                |
+| `UserSeenQuestion` | A question a user was already asked                | `userId` String (uuid) → User, `questionId` String (uuid) → QuestionBank                                                                                                                                                                                                 |
+| `Lesson`           | One lesson of the planned course                   | `id` String (`fr-greetings-and-goodbyes`), `lang` Language (enum), `level` Level (enum), `position` Int, `kind` LessonKind (enum), `title` String, `summary` String, `brief` Json, `content?` Json, `ready` Boolean                                                      |
+| `LessonResult`     | The best result of a course on a lesson            | key (`userLevelId` String (uuid), `lessonId` String), `score` Int, `day` DateTime (date), `finishedAt` DateTime                                                                                                                                                          |
+| `LessonAttempt`    | One run through a lesson, kept by the server       | `userLevelId` String (uuid), `lessonId` String, `secret` Bytes, `page` Int, `deadline?` DateTime, `answers` Json, `completedAt?` DateTime, `results?` Json                                                                                                               |
+| `UserAchievement`  | An achievement a course earned                     | key (`userLevelId` String (uuid), `code` String), `day` DateTime (date), `earnedAt` DateTime                                                                                                                                                                             |
+| `Friendship`       | A friend request or a friendship between two users | key `pairKey` String (the two ids, smaller first), `requesterId` String (uuid), `addresseeId` String (uuid), `status` FriendshipStatus (enum: pending, accepted)                                                                                                         |
+| `Conversation`     | The private message thread of two users            | key `pairKey` String, `userAId` String (uuid), `userBId` String (uuid), `lastMessageAt` DateTime                                                                                                                                                                         |
+| `Message`          | One private message                                | `pairKey` String → Conversation, `senderId` String (uuid) → User, `text` String (up to 1,000 characters), `createdAt` DateTime, `readAt?` DateTime                                                                                                                       |
 
-`?` marks a column that can be empty. Deleting an account deletes its rows everywhere: every relation to `User` and to `UserLevel` cascades. A lesson that has results cannot be deleted.
+`?` marks a column that can be empty. `(uuid)` is a `String` stored as a PostgreSQL `uuid`, `(date)` a `DateTime` stored as a date with no time. Each enum lists its values in the schema. Deleting an account deletes its rows everywhere: every relation to `User` and to `UserLevel` cascades. A lesson that has results cannot be deleted.
 
 ---
 
