@@ -538,16 +538,29 @@ seed: ## Load development data into the database
 	docker run --rm --network $(NETWORK) $(DB_ENV) $(TOOLING_IMAGE) \
 	  pnpm --filter @ft/api run db:seed
 
+# Prisma 7's Studio listens on 127.0.0.1 only, hard-coded (no --hostname), so a
+# published port cannot reach it inside its container: Docker forwards to the
+# container's own address, not its loopback. This relay listens on 5556 and
+# passes each connection to Studio's 5555. It also starts prisma directly
+# (`pnpm exec` reports the child's 130 as its own 1) and hands it Ctrl+C and
+# docker stop, which node, as PID 1, would otherwise ignore.
+STUDIO_RELAY := const net = require("net"); \
+  net.createServer((c) => { const s = net.connect(5555, "127.0.0.1"); \
+    c.pipe(s).pipe(c); c.on("error", () => s.destroy()); s.on("error", () => c.destroy()); \
+  }).listen(5556); \
+  const p = require("child_process").spawn("./node_modules/.bin/prisma", \
+    ["studio", "--port", "5555", "--browser", "none"], { stdio: "inherit" }); \
+  for (const sig of ["SIGINT", "SIGTERM"]) process.on(sig, () => p.kill(sig)); \
+  p.on("exit", (code) => process.exit(code ?? 130));
+
 studio: ## Prisma Studio (restart it after make/reset-db: db gets a new container)
 	@$(MAKE) --no-print-directory tooling-image
 	@printf '\n  Prisma Studio: http://127.0.0.1:%s\n\n' '$(STUDIO_PORT)'
 	@# Loopback only: Studio gives unauthenticated access to the whole database.
-	@# Run prisma directly; `pnpm exec` reports the child's 130 as its own 1.
 	@# 130 means SIGINT, i.e. Ctrl+C, which is how you stop a server.
 	@set +e; \
-	docker run --rm -it --network $(NETWORK) -p 127.0.0.1:$(STUDIO_PORT):5555 \
-	  $(DB_ENV) --workdir /app/apps/api $(TOOLING_IMAGE) \
-	  ./node_modules/.bin/prisma studio --port 5555 --browser none; \
+	docker run --rm -it --network $(NETWORK) -p 127.0.0.1:$(STUDIO_PORT):5556 \
+	  $(DB_ENV) --workdir /app/apps/api $(TOOLING_IMAGE) node -e '$(STUDIO_RELAY)'; \
 	status=$$?; \
 	case $$status in 0|130) exit 0 ;; *) exit $$status ;; esac
 
