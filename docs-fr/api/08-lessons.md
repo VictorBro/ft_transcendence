@@ -979,7 +979,7 @@ façon dont un stream répond en HTTP :
 - **`countMessage(user)`** compte le message dans les limites de débit. Il est appelé après `open`, donc une 404 ou
   une 409 ne consomme rien.
 - **`answer(system, body, signal)`** appelle `llm.streamText` avec `purpose: 'lesson-discussion'`, les tours
-  précédents puis le nouveau message, et `maxOutputTokens: 1000`.
+  précédents puis le nouveau message, et `maxOutputTokens: 10000`.
 
 Il est **sans état** (stateless) : rien du chat n'est enregistré. Le navigateur envoie les tours précédents
 (`history`) avec chaque message. Le provider LLM est injecté par son token `LLM_PROVIDER`, car `LlmProvider` est une

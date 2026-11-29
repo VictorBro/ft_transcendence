@@ -950,7 +950,7 @@ stream answers over HTTP:
 - **`countMessage(user)`** counts the message against the rate limits. It is called after `open`, so a 404 or 409
   uses up nothing.
 - **`answer(system, body, signal)`** calls `llm.streamText` with `purpose: 'lesson-discussion'`, the earlier turns
-  then the new message, and `maxOutputTokens: 1000`.
+  then the new message, and `maxOutputTokens: 10000`.
 
 It is **stateless**: nothing of the chat is stored. The browser sends the earlier turns (`history`) with each
 message. The LLM provider is injected by its token `LLM_PROVIDER`, because `LlmProvider` is an interface and does

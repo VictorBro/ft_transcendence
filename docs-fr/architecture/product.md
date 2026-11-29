@@ -432,7 +432,7 @@ sequenceDiagram
         A-->>W: 429 { retryAfter } + Retry-After
     end
     A-->>W: 200 text/event-stream
-    A->>G: streamGenerateContent?alt=sse<br/>prompt système + tours, 1 000 tokens max
+    A->>G: streamGenerateContent?alt=sse<br/>prompt système + tours, 10 000 tokens max
     loop chaque morceau
         G-->>A: texte
         A-->>W: event: delta { text }
@@ -448,7 +448,7 @@ sequenceDiagram
 3. **Les limites de la discussion**, comptées dans Redis avant tout appel au LLM : par apprenant 5 par minute et 150
    par jour, et 10 par minute pour tout le monde ensemble, toutes modifiables dans `.env`. Au-dessus d'une limite : 429, avec
    `retryAfter`.
-4. **Des réponses plafonnées** : 1 000 tokens de sortie, un message de 500 caractères, les 10 derniers tours.
+4. **Des réponses plafonnées** : 10 000 tokens de sortie, un message de 500 caractères, les 10 derniers tours.
 5. **Des dépenses visibles** : `ft_llm_requests_total`, `ft_llm_tokens_total` et
    `ft_llm_discussion_limited_total` sur le dashboard Learning, et l'alerte `LlmErrorRateHigh`
    ([operations/monitoring.md](../operations/monitoring.md)). Aucune table n'enregistre les appels au LLM.
