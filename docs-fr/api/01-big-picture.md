@@ -524,7 +524,7 @@ flowchart LR
     dto --> swagger["Docs Swagger<br/>/api/docs"]
 ```
 
-`class-validator` et `class-transformer` sont aussi dans `package.json`, mais aucun fichier de `src` ne les importe. Comme le dit `app.setup.ts` : _"Zod, not class-validator: @ft/shared owns the rules and the browser applies the same ones."_ (Zod, pas class-validator : @ft/shared possède les règles et le navigateur applique les mêmes.)
+Les librairies de validation habituelles de Nest, `class-validator` et `class-transformer`, ne sont pas installées. Comme le dit `app.setup.ts` : _"Zod, not class-validator: @ft/shared owns the rules and the browser applies the same ones."_ (Zod, pas class-validator : @ft/shared possède les règles et le navigateur applique les mêmes.)
 
 ---
 
@@ -616,7 +616,6 @@ Lance un script depuis la racine du repo avec `pnpm --filter @ft/api <script>`, 
 | `@prometheus-io/client`                                         | Les métriques Prometheus                                                                            |
 | `reflect-metadata`                                              | Lit les métadonnées des décorateurs (section 6.5)                                                   |
 | `rxjs`                                                          | Une librairie pour des flux d'événements. Nest en a besoin en interne ; notre code ne l'importe pas |
-| `class-validator`, `class-transformer`                          | Listés mais pas importés par notre code (section 7)                                                 |
 
 **Dépendances de dev principales** (seulement pour builder et tester) : `@nestjs/cli` (la commande `nest`), `typescript`, `prisma` (la CLI), `vitest` + `@vitest/coverage-v8` (tests et couverture), `vite`, `unplugin-swc` + `@swc/core` (compiler le TypeScript avec les métadonnées de décorateurs dans les tests), `@nestjs/testing` (construire un module de test), `supertest` (envoyer des requêtes HTTP dans les tests e2e), `socket.io-client` (se connecter à la gateway dans les tests), `tsx`, `eslint`, `prettier`, les packages `@types/*`, et les configs partagées `@ft/eslint-config` et `@ft/tsconfig`.
 

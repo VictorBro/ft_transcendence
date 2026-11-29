@@ -524,7 +524,7 @@ flowchart LR
     dto --> swagger["Swagger docs<br/>/api/docs"]
 ```
 
-`class-validator` and `class-transformer` are in `package.json` too, but no file in `src` imports them. As `app.setup.ts` says: *"Zod, not class-validator: @ft/shared owns the rules and the browser applies the same ones."*
+The usual Nest validation libraries, `class-validator` and `class-transformer`, are not installed. As `app.setup.ts` says: *"Zod, not class-validator: @ft/shared owns the rules and the browser applies the same ones."*
 
 ---
 
@@ -616,7 +616,6 @@ Run a script from the repo root with `pnpm --filter @ft/api <script>`, or from `
 | `@prometheus-io/client` | Prometheus metrics |
 | `reflect-metadata` | Reads decorator metadata (section 6.5) |
 | `rxjs` | A library for streams of events. Nest needs it inside; our code does not import it |
-| `class-validator`, `class-transformer` | Listed but not imported by our code (section 7) |
 
 **Main dev dependencies** (only for building and testing): `@nestjs/cli` (the `nest` command), `typescript`, `prisma` (the CLI), `vitest` + `@vitest/coverage-v8` (tests and coverage), `vite`, `unplugin-swc` + `@swc/core` (compile TypeScript with decorator metadata inside tests), `@nestjs/testing` (build a test module), `supertest` (send HTTP requests in e2e tests), `socket.io-client` (connect to the gateway in tests), `tsx`, `eslint`, `prettier`, the `@types/*` packages, and the shared configs `@ft/eslint-config` and `@ft/tsconfig`.
 
