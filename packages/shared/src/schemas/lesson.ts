@@ -445,7 +445,8 @@ export type FinishResult = z.infer<typeof FinishResultSchema>;
  * - message: the learner's new message, in characters;
  * - historyTurns: how many earlier turns the browser sends back, the oldest dropped first;
  * - turnText: one earlier turn of the tutor's, in characters. A tutor's answer is capped
- *   at 1,000 tokens, a few thousand characters, so this holds one with room to spare.
+ *   at 10,000 tokens, tens of thousands of characters: the browser sends back the
+ *   start of a longer one, so the history's cost stays bounded.
  *   An earlier turn of the learner's was a message once, so it keeps `message`.
  */
 export const DISCUSSION_LIMITS = { message: 500, historyTurns: 10, turnText: 6000 } as const;

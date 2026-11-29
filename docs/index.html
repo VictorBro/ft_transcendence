@@ -265,7 +265,7 @@ footer{font-size:12px;color:var(--text-muted);margin-top:8px;line-height:1.6}
 <li><b>Ask.</b> <code>POST /api/courses/:lang/lessons/:id/discussion</code> with <code>{ attemptId, message, history }</code>: at most 500 characters and the last 10 turns. The server stores nothing.</li>
 <li><b>Checks first, as JSON errors.</b> A ready lesson, the attempt's cursor on its discussion page (else 409 <code>attempt.stale</code>), then the limits in Redis: 5 a minute and 150 a day per learner, 10 a minute for everyone (else 429 with <code>retryAfter</code>).</li>
 <li><b>Then a stream.</b> <code>text/event-stream</code>: <code>delta { text }</code> per piece, then <code>done</code>, or <code>error { code }</code> with an <code>llm.*</code> code; a heartbeat every 15 s.</li>
-<li><b>The tutor</b> knows the lesson's teaching fields and the learner's wrong practice answers, never the exam. Gemini through <code>streamText</code>, <code>LLM_MODEL</code> or <code>gemini-3.6-flash</code>, at most 1,000 output tokens; the fixture in CI.</li>
+<li><b>The tutor</b> knows the lesson's teaching fields and the learner's wrong practice answers, never the exam. Gemini through <code>streamText</code>, <code>LLM_MODEL</code> or <code>gemini-3.6-flash</code>, at most 10,000 output tokens; the fixture in CI.</li>
 </ol>
 </div>
 <p class="note">Counted on Grafana's Learning dashboard: tutor answers by outcome and messages refused by a limit. Lesson starts and completions are <code>ft_lesson_attempts_total</code>.</p>
