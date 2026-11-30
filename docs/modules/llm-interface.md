@@ -49,7 +49,7 @@ The API key of the LLM is a credential, so the second rule has a row below.
 | Stopping a stream | A **Stop** button replaces **Send** while the answer comes. It cancels the request. The API sees the connection close and aborts the Gemini call, so Google stops writing (and billing) an answer nobody reads. The same happens when the learner closes the page. | [discussion.tsx](../../apps/web/components/lesson/discussion.tsx), [event-stream.ts](../../apps/api/src/lessons/event-stream.ts) (`signal`), [gemini.provider.ts](../../apps/api/src/llm/gemini.provider.ts) |
 | Error handling | Every failure becomes an `LlmError` with one of seven fixed reasons: `unreachable`, `rate_limited`, `http_error`, `blocked`, `incomplete`, `invalid`, `disabled`. Each call times out after 90 seconds. The tutor route turns the reason into an error code (`llm.unavailable`, `llm.rateLimited`, `llm.quotaExhausted` for a `429` that names the quota of the day, `llm.blocked`, `llm.incomplete`, `llm.disabled`), and the page shows a sentence in the learner's language with a **Try again** button. If the answer breaks halfway, the words already shown stay on screen, dimmed and ending with "…". For placement questions, an error that may pass on a second try gets one retry; after that the cell waits 10 minutes. | [llm.provider.ts](../../apps/api/src/llm/llm.provider.ts) (`LlmFailure`, `LlmError`), [discussion.controller.ts](../../apps/api/src/lessons/discussion.controller.ts) (`ERROR_CODE`, `errorCode`), [errors.ts](../../packages/shared/src/schemas/errors.ts), [discussion.tsx](../../apps/web/components/lesson/discussion.tsx), [question-stock.service.ts](../../apps/api/src/question-generation/question-stock.service.ts) (`generate`) |
 | Rate limiting | Three limits on tutor messages, counted in Redis before any LLM call: 5 a minute and 150 a day per learner, and 10 a minute for everyone together. Each one can be changed in `.env`. Over a limit, the API answers `429` with the number of seconds to wait, and the page shows a countdown. A message refused for another reason (for example `409`) uses up nothing. | [discussion-limits.ts](../../apps/api/src/lessons/discussion-limits.ts), [discussion.controller.ts](../../apps/api/src/lessons/discussion.controller.ts), [.env.example](../../.env.example) |
-| Limits on size, which also limit cost | A message has at most 500 characters, the browser sends back at most the last 10 turns, and an answer has at most 1,000 output tokens (a token is a small piece of a word). The same Zod schema checks the message in the browser and in the API. | [lesson.ts](../../packages/shared/src/schemas/lesson.ts) (`DISCUSSION_LIMITS`, `LessonDiscussionSchema`), [discussion.service.ts](../../apps/api/src/lessons/discussion.service.ts) (`MAX_OUTPUT_TOKENS`) |
+| Limits on size, which also limit cost | A message has at most 500 characters, the browser sends back at most the last 10 turns, and an answer has at most 10,000 output tokens (a token is a small piece of a word). The same Zod schema checks the message in the browser and in the API. | [lesson.ts](../../packages/shared/src/schemas/lesson.ts) (`DISCUSSION_LIMITS`, `LessonDiscussionSchema`), [discussion.service.ts](../../apps/api/src/lessons/discussion.service.ts) (`MAX_OUTPUT_TOKENS`) |
 | (General rule) The key is kept out of git | `LLM_API_KEY` is set only in `.env`, which git ignores, and it is empty in the committed `.env.example`. The API sends it to Google in the `x-goog-api-key` header, never in the URL. With `LLM_PROVIDER=gemini` and no key, the API refuses to start. | [.env.example](../../.env.example), [llm.factory.ts](../../apps/api/src/llm/llm.factory.ts), [gemini.provider.ts](../../apps/api/src/llm/gemini.provider.ts) |
 | (General rule) It works live at the defence | The default provider, `fixture`, needs no key and no network: the tutor streams a fixed answer, and special words in a message cause each failure on purpose. With a Gemini key in `.env`, the same page talks to the real model. | [fixture.provider.ts](../../apps/api/src/llm/fixture.provider.ts), [README.md](../../README.md) |
 
@@ -90,7 +90,7 @@ sequenceDiagram
         A-->>W: 429 { retryAfter } and Retry-After header
     end
     A-->>W: 200 text/event-stream
-    A->>G: streamGenerateContent?alt=sse<br/>system prompt + turns, 1,000 tokens max
+    A->>G: streamGenerateContent?alt=sse<br/>system prompt + turns, 10,000 tokens max
     loop each piece
         G-->>A: text
         A-->>W: event: delta { "text": "…" }
@@ -132,7 +132,7 @@ sequenceDiagram
 6. **Gemini writes.** `GeminiProvider.stream` reads Gemini's own SSE body, joins events cut
    across network packets, and passes on each piece of text. It asks for no "thinking" before
    the answer (`thinkingBudget: 0`), because the thinking is billed and counts against the
-   1,000-token limit ([gemini.provider.ts](../../apps/api/src/llm/gemini.provider.ts)).
+   10,000-token limit ([gemini.provider.ts](../../apps/api/src/llm/gemini.provider.ts)).
 7. **The end.** A normal end sends `done`. A failure sends `error` with a code, after any pieces
    already sent. An error that is not an `LlmError` is a bug, and sends the code `unknown`.
 8. **The page draws the Markdown.** Gemini answers in Markdown. `TutorAnswer` renders it with
@@ -150,7 +150,7 @@ sequenceDiagram
 | Gemini answers `429`: the key is over its quota of the minute, or Google does not say which | `rate_limited` | `llm.rateLimited` | "The tutor is busy. Try again in a minute." |
 | Gemini answers `429`: the key is over its quota of the day | `rate_limited`, with `quota.scope` `day` | `llm.quotaExhausted` | "The tutor has used up today's quota. It's back tomorrow." |
 | Gemini's safety filters refuse the prompt or stop the answer | `blocked` | `llm.blocked` | "The tutor cannot answer this message. Try asking it another way." |
-| The answer stops early (for example at 1,000 tokens) or is empty | `incomplete` | `llm.incomplete` | "The answer stopped before the end. Ask again." |
+| The answer stops early (for example at 10,000 tokens) or is empty | `incomplete` | `llm.incomplete` | "The answer stopped before the end. Ask again." |
 | `LLM_PROVIDER=disabled` | `disabled` | `llm.disabled` | "The tutor is turned off on this server." |
 | Over the learner's limit (before the stream) | none, a `429` | `llm.tooManyMessages` | "Too many questions. Try again in N s.", or "You have asked the tutor a lot today. Come back tomorrow." |
 | Over the global limit (before the stream) | none, a `429` | `llm.rateLimited` | "The tutor is busy. Try again in N s." |
@@ -218,7 +218,7 @@ and [metrics.ts](../../apps/api/src/metrics/metrics.ts).
 | [apps/api/src/llm/fixture.provider.ts](../../apps/api/src/llm/fixture.provider.ts) | The provider without network: the fixed answer and the failure words |
 | [apps/api/src/llm/disabled.provider.ts](../../apps/api/src/llm/disabled.provider.ts) | The provider that fails every call with `disabled` |
 | [apps/api/src/lessons/discussion.controller.ts](../../apps/api/src/lessons/discussion.controller.ts) | `POST /api/courses/:lang/lessons/:id/discussion`: the `429`, the events, the error codes (`errorCode`) |
-| [apps/api/src/lessons/discussion.service.ts](../../apps/api/src/lessons/discussion.service.ts) | The checks before the stream, the limits, the call to `streamText` with 1,000 tokens max |
+| [apps/api/src/lessons/discussion.service.ts](../../apps/api/src/lessons/discussion.service.ts) | The checks before the stream, the limits, the call to `streamText` with 10,000 tokens max |
 | [apps/api/src/lessons/discussion-limits.ts](../../apps/api/src/lessons/discussion-limits.ts) | The three Redis windows and how they are read from `.env` |
 | [apps/api/src/lessons/discussion-prompt.ts](../../apps/api/src/lessons/discussion-prompt.ts) | The tutor's system prompt: rules, practice mistakes, the parts of the lesson that teach |
 | [apps/api/src/lessons/event-stream.ts](../../apps/api/src/lessons/event-stream.ts) | Turns an Express response into an SSE stream: headers, events, heartbeat, abort signal |

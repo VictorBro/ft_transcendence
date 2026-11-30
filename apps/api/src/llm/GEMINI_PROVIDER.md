@@ -190,8 +190,10 @@ Exemple de réponse réussie, simplifiée :
 ```ts
 export class GeminiProvider implements LlmProvider {
   private readonly logger = new Logger(GeminiProvider.name);
+  readonly info: TutorInfo;
 
   constructor(private readonly options: { apiKey: string; model: string }) {
+    this.info = { provider: "gemini", model: options.model };
     for (const purpose of PURPOSES) {
       for (const outcome of OUTCOMES) {
         llmRequests.inc({ provider: "gemini", model: options.model, purpose, outcome }, 0);
@@ -227,6 +229,10 @@ constructor(options: { apiKey: string; model: string }) {
 ```
 
 `{ apiKey: string; model: string }` est un **type écrit sur place** (sans lui donner de nom). La classe ne lit jamais le `.env` elle-même : elle reçoit tout de l'extérieur. C'est ce qui la rend facile à tester (`new GeminiProvider({ apiKey: 'test', model: 'x' })`).
+
+### Le champ `info`
+
+`info` fait partie du contrat `LlmProvider`. C'est ce que `GET /api/tutor` montre : le fournisseur (`'gemini'`) et le modèle, **jamais la clé**. Le constructeur le remplit une fois, avec le modèle reçu de la factory.
 
 ### Le corps du constructeur : tous les compteurs à 0
 
@@ -618,6 +624,8 @@ function httpError(status: number, body: string): LlmError {
 
 - un `QuotaFailure`, dont les `violations` nomment chaque quota dépassé par un `quotaId`, par exemple `GenerateRequestsPerDayPerProjectPerModel-FreeTier` (le 429 d'une clé gratuite le 2026-11-27, après ses 20 requêtes du jour) ;
 - un `RetryInfo`, dont le `retryDelay` dit combien de secondes attendre, en texte : `"48933s"` (environ 13,6 heures : le quota du jour se remet à zéro à minuit, heure du Pacifique).
+
+Pour lire ce corps, le fichier déclare deux types juste au-dessus de `quotaRefusal` : `GoogleError` (`{ error?: { details?: unknown } }`) et `GoogleErrorDetail` (un élément de `details`, avec `@type`, `violations` et `retryDelay`, tous `unknown`). Comme pour `GeminiReply`, tout est optionnel, parce que ce JSON vient de l'extérieur.
 
 Elle renvoie `{ scope, retryAfterS }` : `scope` vaut `'day'` si un `quotaId` contient `PerDay`, sinon `'minute'` ; `retryAfterS` est le délai arrondi au-dessus (`"21.5s"` donne 22), ou `null` sans `RetryInfo` ou au-delà de deux jours (`MAX_RETRY_AFTER_S` : un délai plus long vient d'un corps cassé, et donnerait une date que JavaScript ne sait pas écrire). Un corps qui n'est pas du JSON donne `{ scope: 'minute', retryAfterS: null }` ; un corps sans `QuotaFailure` donne `scope: 'minute'`, avec le `retryDelay` s'il y en a un : la supposition la plus douce. Elle ne lance jamais d'erreur : chaque champ est lu comme `unknown` et vérifié (`Array.isArray` pour une liste, `typeof` pour un texte), parce qu'elle tourne pendant qu'une erreur se construit, et une `TypeError` à cet endroit cacherait le refus de Google. `String(...)` ne suffirait pas : il lance une erreur sur un objet comme `{"toString": 1}`, et le JSON peut en contenir un.
 

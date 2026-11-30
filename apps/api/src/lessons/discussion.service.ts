@@ -11,7 +11,7 @@ import { countMessage, readDiscussionLimits, type Refusal } from './discussion-l
 import { discussionPrompt, practiceMistakes } from './discussion-prompt';
 
 /** The longest tutor answer we pay for, in tokens. */
-const MAX_OUTPUT_TOKENS = 1000;
+const MAX_OUTPUT_TOKENS = 10_000;
 
 /**
  * The lesson discussion (#150): the learner asks the tutor about a lesson,

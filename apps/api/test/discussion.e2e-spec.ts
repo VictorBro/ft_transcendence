@@ -273,7 +273,7 @@ describe('lesson discussion (e2e)', () => {
       expect(sent.system).toContain('tutor of one French lesson, level A1');
       expect(sent.system).toContain('on se voit');
       expect(sent.messages).toEqual([...history, { role: 'user', text: 'Et « avant » ?' }]);
-      expect(sent.maxOutputTokens).toBe(1000);
+      expect(sent.maxOutputTokens).toBe(10_000);
       streamText.mockRestore();
     });
 
