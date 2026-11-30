@@ -386,7 +386,7 @@ l'explique.
 - **Chaque release peut être retrouvée, et on peut revenir aux récentes.** Chaque commit de `main` a une
   image `main-<shortsha>`. Fixer `IMAGE_TAG` dessus dans le `.env` du serveur, à la main, bloque le serveur
   sur cette version ou le fait revenir en arrière. Avec le fichier compose actuel, ça marche jusqu'au
-  merge du monitoring de #129 ; les tags plus anciens demandent le fichier compose de ce commit
+  merge du monitoring (#130) ; les tags plus anciens demandent le fichier compose de ce commit
   ([`deployment.md`](../operations/deployment.md) « Redéployer »). Le schéma de la base ne revient
   pas en arrière : les migrations vont seulement vers l'avant.
 - **Les mêmes images tournent sur les deux types de processeur.** Un seul nom d'image sert les machines `amd64` et

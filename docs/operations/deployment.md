@@ -356,7 +356,7 @@ starts.
 
 `IMAGE_TAG` defaults to `latest`, which follows `main`. Pin it to a `main-<sha>` tag in `.env`
 to hold or roll back a release. With `compose.deploy.monitoring.yml` in place, the oldest tag
-that works is the #129 merge, the first to publish the monitoring images. To go further back,
+that works is the #130 merge, the first to publish the monitoring images. To go further back,
 copy that commit's compose file to the server and take the overlay off first
 (`git show <sha>:compose.deploy.yml`), or the pull fails on the monitoring images.
 
@@ -570,9 +570,9 @@ finds the same data, and `/grafana` answers 503. `deploy.sh` keeps deploying the
 Without the overlay the api still opens its metrics port on the compose network, and nothing
 scrapes it. That is harmless: no port is published.
 
-**Before the overlay.** From #129 (2026-10-18), monitoring sat in `compose.deploy.yml` itself,
+**Before the overlay.** From #130 (2026-10-18), monitoring sat in `compose.deploy.yml` itself,
 always on, and this section was a one-time procedure for the server of the time. The only way to
-run without monitoring was the compose file from before #129, which lacks every later change, the
+run without monitoring was the compose file from before #130, which lacks every later change, the
 log caps included. That procedure also checked first that the three new GHCR packages were
 public, since a new package can start private and a server has no registry login. The primary has
 pulled them since, with no login.

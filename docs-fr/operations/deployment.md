@@ -360,7 +360,7 @@ démarre.
 
 `IMAGE_TAG` vaut `latest` par défaut, qui suit `main`. Fixe-le sur un tag `main-<sha>` dans `.env`
 pour garder une release ou revenir en arrière. Avec `compose.deploy.monitoring.yml` en place, le plus ancien tag
-qui marche est le merge de #129, le premier à publier les images de monitoring. Pour remonter plus loin,
+qui marche est le merge de #130, le premier à publier les images de monitoring. Pour remonter plus loin,
 copie le fichier compose de ce commit sur le serveur et retire d'abord l'overlay
 (`git show <sha>:compose.deploy.yml`), sinon le pull échoue sur les images de monitoring.
 
@@ -573,9 +573,9 @@ retrouve les mêmes données, et `/grafana` répond 503. `deploy.sh` continue de
 Sans l'overlay, l'api ouvre toujours son port de métriques sur le réseau compose, et rien ne le
 scrape. Ce n'est pas un problème : aucun port n'est publié.
 
-**Avant l'overlay.** À partir de #129 (2026-10-18), le monitoring était dans `compose.deploy.yml` lui-même,
+**Avant l'overlay.** À partir de #130 (2026-10-18), le monitoring était dans `compose.deploy.yml` lui-même,
 toujours allumé, et cette section était une procédure à faire une seule fois pour le serveur de l'époque. La seule
-façon de tourner sans monitoring était alors le fichier compose d'avant #129, à qui manque chaque changement
+façon de tourner sans monitoring était alors le fichier compose d'avant #130, à qui manque chaque changement
 fait depuis, les limites de logs comprises. Cette procédure vérifiait aussi d'abord que les trois nouveaux
 paquets GHCR étaient publics, puisqu'un nouveau paquet peut démarrer en privé et qu'un serveur n'a pas de login
 au registry. Le principal les tire depuis, sans login.
