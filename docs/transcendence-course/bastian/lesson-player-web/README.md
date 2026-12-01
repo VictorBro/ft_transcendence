@@ -85,8 +85,9 @@ what comes back. If someone changes the JavaScript, they can change what they se
 | [e2e/tests/lesson.spec.ts](../../../../e2e/tests/lesson.spec.ts), [e2e/tests/lesson-regressions.spec.ts](../../../../e2e/tests/lesson-regressions.spec.ts) | The Playwright tests. | mine |
 
 **Not mine, used here:** the API routes `courses/:lang/lessons/:id/attempt` (Anaïs, #190);
-`apiFind` and `clientGet`/`clientPost` (part 7, API client); `Discussion` (Luca, #205); `Countdown`
-(Endrit, #203); `FinishXp` and `loadXp` (Anaïs, #199).
+`apiFind` (Anaïs, #104, built on my `fetchJson`); `Discussion` (Luca, #205); `Countdown` (Endrit,
+#203); `FinishXp` and `loadXp` (Anaïs, #199). `clientGet` and `clientPost` are mine from #57, see
+[api-client/](../api-client/README.md).
 
 Some commits of #192 are signed `Heinz Ruehman`: that is one of my Git identities
 ([code-ownership.md](../../../code-ownership.md), "Les personnes").
