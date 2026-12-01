@@ -57,7 +57,7 @@ the team's plan from #77, I made the code enforce it.
 | [packages/shared/src/schemas/lesson.ts](../../../../packages/shared/src/schemas/lesson.ts) | All the lesson schemas and constants. | **created by me** (#103), renames in #114. Most of the file is still mine (see the list below). |
 | [packages/shared/src/schemas/lesson.test.ts](../../../../packages/shared/src/schemas/lesson.test.ts) | Its unit tests (65 today). | **created by me** (#103, #114); tests added later by Endrit (#128), Anaïs (#180), Luca (#196, #201, #227). |
 | [apps/api/src/lessons/outline-files.spec.ts](../../../../apps/api/src/lessons/outline-files.spec.ts) | Checks every outline file. | **mine** (#103), except the last test "no working title used twice" (**Victor**, #122). |
-| [apps/api/src/lessons/lesson-files.spec.ts](../../../../apps/api/src/lessons/lesson-files.spec.ts) | Checks every written lesson against its outline. | **created by me** (#103), then **mostly rewritten by Endrit** (#142) around his `validateLesson`. Still mine: the file frame, `read()`, the title clash idea; and the "first entries, with no gap" test (#171, see ready-flag-and-french-a1/ (part 9)). Not mine: the `validateLesson` checks (Endrit, #142) and the tu/vous test (Endrit, #208). |
+| [apps/api/src/lessons/lesson-files.spec.ts](../../../../apps/api/src/lessons/lesson-files.spec.ts) | Checks every written lesson against its outline. | **created by me** (#103), then **mostly rewritten by Endrit** (#142) around his `validateLesson`. Still mine: the file frame, `read()`, the title clash idea; and the "first entries, with no gap" test (#171, see [ready-flag-and-french-a1/](../ready-flag-and-french-a1/README.md)). Not mine: the `validateLesson` checks (Endrit, #142) and the tu/vous test (Endrit, #208). |
 | [packages/shared/src/schemas/errors.ts](../../../../packages/shared/src/schemas/errors.ts) | The error codes. | many authors; mine (#103): `course.notPlaced` and `lesson.notFound` (and `lesson.invalidScore`, removed by Anaïs in #190). |
 | [packages/shared/src/schemas/index.ts](../../../../packages/shared/src/schemas/index.ts) | Exports all schemas. | many authors; mine (#103): `export * from './lesson'`. |
 | [apps/web/messages/en.json](../../../../apps/web/messages/en.json) (and `fr.json`, `de.json`) | The texts of the error codes. | many authors; mine (#103): the `course.notPlaced` and `lesson.notFound` messages. |
@@ -375,7 +375,7 @@ same cause.
 `lesson-files.spec.ts` started (#103) as the same kind of check for my draft files. Endrit rewrote it
 in #142 to call his `validateLesson` on each brief and lesson file. What it checks today is described
 in the file header; the test that is mine there ("the lessons with files are its first entries, with
-no gap", #171) belongs to ready-flag-and-french-a1/ (part 9).
+no gap", #171) belongs to [ready-flag-and-french-a1/](../ready-flag-and-french-a1/README.md).
 
 ### 3.9 #114: the rename
 
@@ -384,7 +384,7 @@ title, a summary and a brief, not exercises, so the name promised too much. #114
 `LessonDraftFileSchema` and `LessonDraftEntrySchema` (the file's array to `drafts`), next to the
 existing `LessonDraftSchema`, and updated the data model page. These schemas were removed later by
 Endrit in #142, when the real lesson files came from the prototype. The commitlint change in #114 is in
-dev-tooling/ (part 10).
+[dev-tooling/](../dev-tooling/README.md).
 
 ---
 
