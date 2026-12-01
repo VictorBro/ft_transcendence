@@ -145,7 +145,7 @@ export function skipsFeedbackWhenRight(page: PlanPage): boolean {
   a green flash. Showing the feedback would only repeat the answers. This is true for boards and items
   with one answer. A page with several answers per item (a gender table) keeps its feedback.
 - `typeSkipsFeedbackWhenRight(type)` (added in #192): the browser has only the page view, never the
-  item, so it asks by type. `player.tsx` uses it (see the `lesson-player-web/` part).
+  item, so it asks by type. `player.tsx` uses it (see [lesson-player-web](../lesson-player-web/README.md)).
 - `requiredReveals(page)`: what must be turned or shown before Continue (the cards of a flashcard item,
   the dialogue lines after the first). **Note:** on main today only `plan.test.ts` calls it. The
   browser holds Continue inside the flashcard and dialogue components itself.

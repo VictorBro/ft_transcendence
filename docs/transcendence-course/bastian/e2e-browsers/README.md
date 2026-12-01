@@ -460,8 +460,8 @@ everything of the Safari app. We say so in the limits.
 A: Mostly the tests, not the pages: each engine's words for a cancelled request, `settle()` that does
 not rely only on `networkidle`, waiting for redirects before the next page, a new tab for a second
 visit, waiting for the viewport tag on WebKit, and pacing signups. In the app, I fixed the drag on
-the lesson board for Firefox (it never starts a drag from a `<button>`), see the
-`lesson-player-web/` part.
+the lesson board for Firefox (it never starts a drag from a `<button>`), see
+[lesson-player-web](../lesson-player-web/README.md#38-b2-the-matching-board-and-the-firefox-drag-fix-boardtsx).
 
 **Q: Why not just ignore all failed requests on Firefox?**
 A: Then a real bug, like a request answering 500, would pass. The regex accepts four exact messages
