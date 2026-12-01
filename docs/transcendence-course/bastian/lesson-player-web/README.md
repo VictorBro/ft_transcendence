@@ -10,7 +10,7 @@
 > | [data-flow.md](data-flow.md) | How the player talks to the server: the lesson client, the tab memory, the drafts, a Check, a 409, the exam countdown. |
 >
 > The items of each kind (grammar, vocabulary, functions renderers, flashcards, gender page, matching
-> pairs, speech) are in the `lesson-kinds-web/` part (next). The shared core the server runs
+> pairs, speech) are in [lesson-kinds-web/](../lesson-kinds-web/README.md). The shared core the server runs
 > (plan, score, attempt, page views) is in [lesson-player-core/](../lesson-player-core/README.md).
 
 ---

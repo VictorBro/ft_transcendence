@@ -114,7 +114,7 @@ async function post(afterZero = false) {
 | --- | --- |
 | Not a practice page (presentation, exam, exam info, discussion) | The next page at once. The exam has **no feedback** until the results. |
 | Practice, some answer not fully right | The feedback on the page; the button becomes **Continue**. |
-| Practice, all right, and every item type skips its feedback | A green flash (700 ms, after the 400 ms slide of a matching board), then the next page. |
+| Practice, all right, and every item type skips its feedback | A green flash (700 ms, after the 1200 ms slide of a matching board, `MATCH_SLIDE_MS`), then the next page. |
 | Error 409, or any error after the countdown | `reread`: read the attempt, show the real page, and the message. |
 | Other error | The message under the page; the learner can press again. |
 
