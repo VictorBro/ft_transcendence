@@ -5,23 +5,27 @@ import { atLocalTime, daysBefore, pastScore, type Random, randomFrom, seedOf } f
 import type { DemoCourse } from './demo.data';
 
 /*
- * The day planner of the demo learners (#85): turns a course of demo.data.ts
- * into the days to replay, with when each finish happens and its score. Pure,
- * no database: it does not choose the lessons. The replay asks
+ * The day planner of the demo learners (#85). It turns one course of
+ * demo.data.ts into the list of days to replay: for each day, the level and
+ * goal changes, and when each finish happens with what score. It is pure (no
+ * database), so it does not choose the lessons. The replay asks
  * LessonsService.today for those, like a learner following the daily page.
  */
 
-/** Past days' finishes start at 19:00 local, one lesson's length apart. */
+/** On past days, the first finish is at 19:00 local time, the next ones a lesson's length apart. */
 const EVENING = 19 * 60;
-/** A year: far more than any profile needs, so reaching it is a profile bug. */
+/**
+ * A safety limit of one year: no profile needs that much, so hitting it means
+ * a profile is wrong.
+ */
 const MAX_DAYS = 365;
 
-/** A finish to replay: when, and with what score. The lesson is today's pick. */
+/** One finish to replay: when it happens and its score. The lesson is what today's page offers. */
 export type PlannedFinish = { at: Date; score: number };
 
 export type PlannedDay = {
   day: CourseDay;
-  /** setLevel calls, in order, before the day's finishes. */
+  /** The levels to set with setLevel, in this order, before the day's finishes. */
   switches: Level[];
   /** A setGoal at the day's local midnight, after the switches, before the finishes. */
   goal: { at: Date; dailyGoal: DailyGoal } | null;
@@ -29,21 +33,24 @@ export type PlannedDay = {
 };
 
 /**
- * One series of scores per learner and course, so an extra course never
- * shifts the scores of the French one.
+ * Gives each learner and course its own random series (seeded with
+ * "email/lang"), so adding an extra course never shifts the scores of the
+ * French one.
  */
 function randomOf(email: string, course: DemoCourse): Random {
   return randomFrom(seedOf(`${email}/${course.lang}`));
 }
 
 /**
- * How many days of `perDay` finishes it takes until every lesson of the level
- * has a result, picking the lessons the way the replay does: the daily plan's
- * proposed, then its extra. A failed lesson comes back first the next day, so
- * this depends on the scores, which come from the same series as the replay's.
+ * Counts how many days of `perDay` finishes it takes until every lesson of the
+ * level has a result. pastDays calls it for a course with `untilAllAttempted`.
+ * It picks the lessons the way the replay does: first the daily plan's
+ * proposed lessons, then its extra ones. A failed lesson comes back first the
+ * next day, so the count depends on the scores. They come from the same series
+ * as the replay's, so the count matches what the replay will do.
  *
- * Runs the real rules (plan, merge) on made-up days: they only compare days,
- * so the count is the same on the real ones.
+ * It runs the real rules (plan, merge) on made-up days. The rules only compare
+ * days with each other, so the count is the same on the real days.
  */
 export function daysToAttemptAll(
   lessons: RuleLesson[],
@@ -58,7 +65,8 @@ export function daysToAttemptAll(
 
   while (results.size < lessons.length) {
     // Failed lessons come back first, so a low pass rate can spend whole days
-    // on retries, and a pass rate of 0 never gets past the first ones.
+    // on retries, and a pass rate of 0 never gets past the first lessons. The
+    // MAX_DAYS limit stops that loop.
     if (days >= MAX_DAYS) {
       throw new Error(`demo: ${course.lang} ${course.level} never gets every lesson attempted`);
     }
@@ -77,7 +85,10 @@ export function daysToAttemptAll(
   return days;
 }
 
-/** The finishes on each past day, yesterday first, worked out for `untilAllAttempted`. */
+/**
+ * The number of finishes on each past day, yesterday first. A plain list from
+ * demo.data.ts is returned as it is; for `untilAllAttempted`, it is computed.
+ */
 function pastDays(email: string, course: DemoCourse, lessons: RuleLesson[]): number[] {
   if (Array.isArray(course.days)) {
     return course.days;
@@ -92,9 +103,9 @@ function pastDays(email: string, course: DemoCourse, lessons: RuleLesson[]): num
 }
 
 /**
- * Today's finishes, spread evenly between local midnight and `runNow`: the
- * first just after midnight, none at or after `runNow`, so none is in the
- * future and all fall on today.
+ * Places today's finishes evenly between local midnight and `runNow`, the
+ * moment the seed runs. The first comes a little after midnight and the last
+ * comes before `runNow`, so none is in the future and all fall on today.
  */
 function todayFinishes(
   today: CourseDay,
@@ -108,12 +119,14 @@ function todayFinishes(
 }
 
 /**
- * The days to replay for one course, oldest first, today last. Today is
- * localDay(runNow, timeZone). `lessons` is the level's, read only for
- * `untilAllAttempted`; an empty array is fine otherwise.
+ * Returns the days to replay for one course, oldest first and today last.
+ * replayCourse in demo.ts calls it once per course. Today is
+ * localDay(runNow, timeZone), the learner's local date when the seed runs.
+ * `lessons` holds the level's lessons and is only read for
+ * `untilAllAttempted`; otherwise an empty array is fine.
  *
- * A day with no finish and no switch is still listed: a missed day is part
- * of the story, and the replay just does nothing on it.
+ * A day with no finish and no switch is still in the list: a missed day is
+ * part of the learner's story, and the replay simply does nothing on it.
  */
 export function planCourse(
   email: string,
@@ -129,8 +142,8 @@ export function planCourse(
     ...course.switches.map((change) => change.daysAgo),
     ...course.goalChanges.map((change) => change.daysAgo),
   );
-  // A fresh series: daysToAttemptAll drew from its own, so the replay gets
-  // the very scores the count was worked out with.
+  // A new series from the same seed: daysToAttemptAll used up its own copy,
+  // so the replay gets exactly the scores the count was computed with.
   const random = randomOf(email, course);
 
   const days: PlannedDay[] = [];

@@ -1,10 +1,10 @@
 import type { DailyGoal, Language, Level } from '@ft/shared';
 
 /*
- * The six demo learners (#85), as data. Each is replayed through the real
- * services, so every streak and result below follows the rules. Every state
- * the pages check is on French A1, the demo level; the other courses are
- * extras.
+ * The six demo learners (#85), written as plain data. The seed replays each
+ * one through the real services, so every streak and result below follows
+ * the real rules. Every state we check on the pages is on French A1, the demo
+ * level; the other courses are extras.
  *
  *   anna   streak 3, today met (1 of 1), streak3 earned today
  *   ben    streak 10, "Reach today's goal to keep it", 1 of 3 today: 10
@@ -12,10 +12,10 @@ import type { DailyGoal, Language, Level } from '@ft/shared';
  *          survive a switch to A2 and back
  *   chloe  streak 0, best 7: she raised her goal to 30 two days ago and
  *          missed it; today 2 of 3, one failed
- *   david  streak 6 still alive, 0 today
- *   eva    French A1 complete, "Start A2"
- *   felix  no French; his English course has no level, so opening it lands
- *          on onboarding step 2 (#52)
+ *   david  streak 6 still alive, no lesson yet today
+ *   eva    French A1 complete, so the page shows "Start A2"
+ *   felix  no French; his English course has no level, so opening it takes
+ *          him to onboarding step 2 (#52)
  *
  * Between them (DEMO_FRIENDSHIPS, DEMO_MESSAGES), anna has two friends, a
  * request waiting on her, one she sent, and two unread messages from ben.
@@ -36,21 +36,23 @@ import type { DailyGoal, Language, Level } from '@ft/shared';
 export const SMALLEST_LEVEL = 12;
 
 /**
- * The finishes on the days before today, yesterday first: [3, 0, 3] is 3
- * yesterday, none the day before, 3 the day before that.
+ * How many lessons the learner finishes on each day before today, starting
+ * with yesterday: [3, 0, 3] means 3 yesterday, none the day before, and 3 the
+ * day before that.
  *
- * `untilAllAttempted` instead keeps going back, that many finishes a day,
- * until every lesson of the level has a result. How many days that takes
- * depends on the level's lessons and on which scores fail (a failed lesson is
- * offered again first), so the replay works it out.
+ * `{ untilAllAttempted: n }` works differently: it goes back day after day,
+ * with n finishes each day, until every lesson of the level has a result. The
+ * number of days depends on the level's lessons and on which scores fail (a
+ * failed lesson is offered again first), so the planner computes it at replay
+ * time (daysToAttemptAll in demo.planner.ts).
  */
 export type DemoDays = number[] | { untilAllAttempted: number };
 
 export type DemoCourse = {
   lang: Language;
-  /** Null: the course was started but never placed. */
+  /** Null means the course was created but no level was ever set. */
   level: Level | null;
-  /** Level changes, applied before that day's finishes, in this order. */
+  /** Level changes: on that day, a setLevel call for each, in this order, before the finishes. */
   switches: { daysAgo: number; level: Level }[];
   /** The daily goal the course is started with. */
   goal: DailyGoal;
@@ -60,15 +62,15 @@ export type DemoCourse = {
    * `untilAllAttempted`, which works its days out at `goal`.
    */
   goalChanges: { daysAgo: number; goal: DailyGoal }[];
-  /** The share of past finishes that pass. */
+  /** The share of past finishes that pass, between 0 and 1. */
   passRate: number;
   days: DemoDays;
-  /** Today's scores, fixed, so today's state never depends on chance. */
+  /** Today's scores, set by hand, so today's state never depends on chance. */
   todayScores: number[];
 };
 
 export type DemoProfile = {
-  /** demo-<name>@example.com, displayed as demo.<name>. */
+  /** The short name: the email is demo-<name>@example.com, the display name demo.<name>. */
   name: string;
   timeZone: string;
   /**
@@ -87,7 +89,7 @@ export function demoDisplayName(name: string): string {
   return `demo.${name}`;
 }
 
-/** n days of `count` finishes each. */
+/** A `days` list of `n` days with `count` finishes each: repeat(3, 1) is [1, 1, 1]. */
 const repeat = (n: number, count: number): number[] => Array<number>(n).fill(count);
 
 export const DEMO_PROFILES: DemoProfile[] = [
@@ -125,7 +127,8 @@ export const DEMO_PROFILES: DemoProfile[] = [
       {
         lang: 'fr',
         level: 'A1',
-        // Mid-streak, so A1 results come before and after the switch.
+        // The switch to A2 and back happens in the middle of the streak, so
+        // he has A1 results from both before and after it.
         switches: [
           { daysAgo: 6, level: 'A2' },
           { daysAgo: 6, level: 'A1' },
@@ -215,7 +218,7 @@ export const DEMO_PROFILES: DemoProfile[] = [
         switches: [],
         goal: 60,
         goalChanges: [],
-        // High enough that well over 80% pass: the level is complete.
+        // High enough that well over 80% pass, so the level ends up complete.
         passRate: 0.9,
         days: { untilAllAttempted: 6 },
         todayScores: [],

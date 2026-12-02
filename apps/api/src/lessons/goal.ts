@@ -20,9 +20,10 @@ export type GoalOutcome = {
 };
 
 /**
- * The day and lastGoalDay columns are @db.Date: Prisma gives them back as a Date at
- * midnight UTC. toISOString() gives "2026-10-12T00:00:00.000Z", but we only want the
- * day. That is the first 10 characters.
+ * Turns a date column into a CourseDay text like "2026-10-12". The day and
+ * lastGoalDay columns are @db.Date, so Prisma returns them as a Date at midnight
+ * UTC. toISOString() gives "2026-10-12T00:00:00.000Z", but we only want the day,
+ * which is the first 10 characters.
  */
 export function dayOf(date: Date): CourseDay {
   return date.toISOString().slice(0, 10);

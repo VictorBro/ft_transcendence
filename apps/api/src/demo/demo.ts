@@ -29,9 +29,10 @@ import { planCourse } from './demo.planner';
  * Their friendships and messages are rows (seedDemoSocial): nothing derives
  * from them.
  *
- * Runs in the seed, under tsx, so outside Nest: the services are built by
- * hand. This file is in src/, so a service that gains a dependency fails the
- * typecheck here, not the seed.
+ * This code runs in the seed, with tsx, so outside Nest: there is no
+ * dependency injection, and the services are built by hand. The file sits in
+ * src/ on purpose: if a service gets a new dependency, the typecheck fails
+ * here, instead of the seed failing when it runs.
  */
 
 /**
@@ -47,7 +48,10 @@ export type DemoServices = {
   lessons: LessonsService;
 };
 
-/** Who the replay signs up: the demo learners in the seed, replay-<stamp> in the e2e spec. */
+/**
+ * The account the replay signs up: a demo learner in the seed, or a
+ * replay-<stamp> account in the e2e spec.
+ */
 export type DemoIdentity = { email: string; displayName: string; password: string };
 
 /** One learner to build: who signs up, and the story they replay. */
@@ -73,9 +77,9 @@ function levelLessons(prisma: PrismaService, course: DemoCourse): Promise<RuleLe
  * goal change, then the lessons today's page proposes (then its extra), as
  * many as the plan finishes that day.
  *
- * One read of today a day is enough: a lesson finished today leaves the
- * queue and the others keep their order, so the first N ids are the ones a
- * learner reloading the page after each finish would have taken.
+ * Reading today's page once per day is enough. A lesson finished today
+ * leaves the queue and the others keep their order, so the first N ids are
+ * the ones a learner would have taken by reloading the page after each finish.
  */
 async function replayCourse(
   services: DemoServices,
@@ -99,7 +103,8 @@ async function replayCourse(
     if (day.goal !== null) {
       await courses.setGoal(user, lang, { dailyGoal: day.goal.dailyGoal }, day.goal.at);
     }
-    // No finish, no read: a course without a level would answer 409.
+    // No finish on this day, so no read of today: for a course without a
+    // level, today would answer 409.
     if (day.finishes.length === 0) {
       continue;
     }
@@ -116,9 +121,9 @@ async function replayCourse(
 }
 
 /**
- * Builds one learner: signs up, sets the time zone, replays each course in
- * the profile's order. Returns the user's id. Deletes nothing: the caller
- * clears the old ones.
+ * Builds one learner: it signs up, sets the time zone, then replays each
+ * course in the profile's order. Returns the user's id. Deletes nothing: the
+ * caller clears the old ones.
  */
 export async function replayLearner(
   services: DemoServices,
@@ -132,8 +137,8 @@ export async function replayLearner(
     // A seeded learner never opens a socket: stamped, it shows in Recently active.
     data: { timeZone: profile.timeZone, lastActiveDay: activeDay(runNow) },
   });
-  // Read again: the SessionUser from signUp still says UTC, and finish takes
-  // the day from the user it is given.
+  // Read the user again: the SessionUser returned by signUp still has the UTC
+  // time zone, and finish computes the day from the user it receives.
   const user = await services.auth.findById(created.id);
   if (user === null) {
     throw new Error(`${identity.email} disappeared right after its signup`);
@@ -238,11 +243,11 @@ export async function seedDemoSocial(
 }
 
 /**
- * Deletes the demo learners and builds them again, so their today is always
- * the run's and their lessons the catalogue's. The cascade takes their
- * courses and results, their friendships and requests, and their whole
- * conversations, the other side's messages included. A teammate signed in as
- * one is signed out: new ids.
+ * Called by prisma/seed.ts. Deletes the demo learners and builds them again,
+ * so their "today" is always the day of the run and their lessons always
+ * match the catalogue. The cascade takes their courses and results, their
+ * friendships and requests, and their whole conversations, the other side's
+ * messages included. A teammate signed in as one is signed out: new ids.
  *
  * Throws only if the delete does: a learner that fails is skipped
  * (buildLearners), and so are the friendships and messages.

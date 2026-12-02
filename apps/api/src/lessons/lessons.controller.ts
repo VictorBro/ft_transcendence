@@ -23,37 +23,40 @@ import { CurrentUser } from '../auth/auth.decorators';
 import { LangParam } from '../validation.pipe';
 
 /*
- * The controller is the waiter: it takes the order (the HTTP request), passes
- * it to the kitchen (LessonsService), and brings back what the service gives.
- * It does no work itself, so each route is one line.
+ * Think of the controller as a waiter. It takes the order (the HTTP request),
+ * passes it to the kitchen (LessonsService), and brings back what the service
+ * returns. It does no work itself, so each route is a single line.
  *
- * The @… are labels for Nest:
- *   @Get('…')            → which URL the method answers
+ * The @… decorators are labels that Nest reads:
+ *   @Get('…')            → the URL this method answers
  *   @Api…                → only for Swagger (/api/docs): what the route does
- *                          and what it can answer
- *   @CurrentUser()       → the logged in user, with its id and timeZone
- *   @Param('lang', …)    → the :lang of the URL, checked by LangParam
+ *                          and which answers it can give
+ *   @CurrentUser()       → the logged in user, with their id and timeZone
+ *   @Param('lang', …)    → the :lang part of the URL, checked by LangParam
  *   @Query()             → what comes after the ? in the URL
  *
  * The attempt routes (#145) are in AttemptsController, under the same prefix.
  *
- * `new Date()` is made here, once per request, and not in the service: the
- * service gets the time as a parameter, so a test can give it any date.
+ * `new Date()` is created here, once per request, and not in the service.
+ * The service receives the time as a parameter, so a test can pass any date.
  *
- * @ApiParam once, on the class: it counts for every route. `Language` is a
- * type only, so Swagger cannot see it and would drop the lang parameter
- * without it.
+ * @ApiParam is written once, on the class, and it applies to every route.
+ * Without it Swagger would drop the lang parameter, because `Language` is
+ * only a TypeScript type and Swagger cannot see types.
  */
 @ApiTags('lessons')
 @ApiParam({ name: 'lang', enum: [...LEARNABLE_LANGUAGES] })
-// Every route of this class starts with /courses/:lang, where :lang is a hole
-// in the URL: /courses/fr/today gives lang = 'fr'.
+// Every route of this class starts with /courses/:lang. :lang is a slot in
+// the URL that Nest fills in: /courses/fr/today gives lang = 'fr'.
 @Controller('courses/:lang')
 export class LessonsController {
-  // Nest gives the service here by itself (dependency injection).
+  // Nest creates the service and passes it in by itself (dependency injection).
   constructor(private readonly lessons: LessonsService) {}
 
-  /** GET /courses/:lang/today: 404 without a course, 409 before placement. */
+  /**
+   * GET /courses/:lang/today: today's lessons, streak and progress.
+   * 404 when there is no course, 409 before the placement test.
+   */
   @Get('today')
   @ApiOperation({ summary: "Today's lessons, streak and progress" })
   @ApiOkResponse({ type: TodayDto })
@@ -65,9 +68,11 @@ export class LessonsController {
   }
 
   /**
-   * GET /courses/:lang/lessons?q=…&sort=…&page=…: 404 without a course, 409 before placement.
-   * LessonQueryDto checks the params first, so sort=foo or page=0 never give a 400.
-   * Not called `lessons`: that name is already the service, in the constructor.
+   * GET /courses/:lang/lessons?q=…&sort=…&page=…: one page of the lesson search.
+   * 404 when there is no course, 409 before the placement test.
+   * LessonQueryDto checks the params first and fixes bad values, so sort=foo or
+   * page=0 never give a 400. The method is not called `lessons`, because that
+   * name is already taken by the service in the constructor.
    */
   @Get('lessons')
   @ApiOperation({ summary: "Search the level's lessons: filters, text, sort, groups and pages" })
@@ -84,8 +89,9 @@ export class LessonsController {
   }
 
   /**
-   * GET /courses/:lang/lessons/:id: no 409 here, a course without a level can
-   * still open a lesson. 404 when there is no course, or no such lesson in it.
+   * GET /courses/:lang/lessons/:id: the card of one lesson. There is no 409
+   * here, because a course without a level can still open a lesson.
+   * 404 when there is no course, or no such lesson in it.
    */
   @Get('lessons/:id')
   @ApiOperation({ summary: 'One lesson card, also before placement' })

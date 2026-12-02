@@ -3,14 +3,17 @@ import { type CourseDay, LESSON_PASS_MARK } from '@ft/shared';
 import { previousDay } from '../lessons/roadmap.rules';
 
 /*
- * The time and chance of the demo learners (#85). Pure: the replay injects
- * the run instant, and every score comes from a generator seeded by the
- * learner's email, so two seeds on the same day write the same scores, days,
- * streaks and results. Not the same XP: the daily challenge hashes the
- * course's id, a new uuid on each seed.
+ * Time and randomness for the demo learners (#85). Everything here is pure:
+ * the replay passes in the moment the seed runs, and every score comes from a
+ * random generator seeded with the learner's email. So two seeds run on the
+ * same day write the same scores, days, streaks and results. Not the same XP:
+ * the daily challenge hashes the course's id, a new uuid on each seed.
  */
 
-/** The day `count` days before `day`. 0 is `day` itself. */
+/**
+ * Returns the day that is `count` days before `day`; with 0 it returns `day`
+ * itself. The planner uses it to turn "N days ago" into a date.
+ */
 export function daysBefore(day: CourseDay, count: number): CourseDay {
   let result = day;
   for (let i = 0; i < count; i++) {
@@ -20,9 +23,12 @@ export function daysBefore(day: CourseDay, count: number): CourseDay {
 }
 
 /**
- * How far `timeZone` is ahead of UTC at `at`, in milliseconds: the zone's
- * wall clock read as if it were UTC, minus the real instant. Negative west of
- * Greenwich. h23, so midnight reads 00 and not 24.
+ * How far the clock in `timeZone` is ahead of UTC at the instant `at`, in
+ * milliseconds. It reads the date and time shown in the zone, treats that
+ * reading as if it were UTC, and subtracts the real instant (rounded down to
+ * the second, since the reading has no milliseconds). The result is negative
+ * west of Greenwich. hourCycle h23 makes midnight read 00 and not 24. Only
+ * atLocalTime uses it.
  */
 function offsetAt(at: Date, timeZone: string): number {
   const parts = new Intl.DateTimeFormat('en', {
@@ -49,14 +55,17 @@ function offsetAt(at: Date, timeZone: string): number {
 }
 
 /**
- * The instant it is `minutes` past midnight on `day` in `timeZone`, e.g.
- * 19 * 60 for 19:00. The wall time is first read as UTC, then moved back by
- * the zone's offset. The offset is measured a second time at the result: on
- * a day the clocks change, the offset at the UTC guess can be the other one.
+ * Returns the real instant when the clock in `timeZone` shows `minutes` past
+ * midnight on `day`, e.g. 19 * 60 for 19:00. The planner calls it for local
+ * midnight and for the evening finishes of past days. It first reads the
+ * local time as if it were UTC, then moves it back by the zone's offset. It
+ * then measures the offset a second time at that first result, because on a
+ * day the clocks change, the offset at the UTC guess can be the wrong one.
  *
- * A wall time the clocks skip (02:30 on a spring-forward night) has no
- * instant; this then gives one an hour off. The replay only asks for midnight
- * and the evening, which exist in every zone of the profiles.
+ * A local time that the clocks skip (02:30 on a spring-forward night) has no
+ * real instant, and this then returns one an hour off. That is fine here: the
+ * replay only asks for midnight and the evening, which exist in every time
+ * zone of the profiles.
  */
 export function atLocalTime(day: CourseDay, minutes: number, timeZone: string): Date {
   const [year, month, date] = day.split('-').map(Number);
@@ -65,7 +74,11 @@ export function atLocalTime(day: CourseDay, minutes: number, timeZone: string): 
   return new Date(wall - offsetAt(new Date(first), timeZone));
 }
 
-/** A 32-bit seed from a text: FNV-1a, so each email gets its own run of scores. */
+/**
+ * Turns a text into a 32-bit number with the FNV-1a hash, to seed the random
+ * generator. The planner passes the learner's email and the course language
+ * ("email/lang"), so each learner and each course gets its own run of scores.
+ */
 export function seedOf(text: string): number {
   let hash = 0x811c9dc5;
   for (let i = 0; i < text.length; i++) {
@@ -75,7 +88,11 @@ export function seedOf(text: string): number {
   return hash >>> 0;
 }
 
-/** A number in [0, 1), the same series for the same seed: mulberry32. */
+/**
+ * A function that returns a new number in [0, 1) each time it is called.
+ * randomFrom builds one with the mulberry32 algorithm, so the same seed always
+ * gives the same series of numbers.
+ */
 export type Random = () => number;
 
 export function randomFrom(seed: number): Random {
@@ -90,9 +107,11 @@ export function randomFrom(seed: number): Random {
 }
 
 /**
- * A past finish's score: a pass (LESSON_PASS_MARK to 100) with probability
- * `passRate`, else a fail (0 to just under the mark). Always two draws, so a
- * change of pass rate does not shift the series of every later score.
+ * Draws the score of one finish on a past day: a pass (LESSON_PASS_MARK to
+ * 100) with probability `passRate`, otherwise a fail (0 to just under the
+ * mark). It always takes two numbers from `random`, one for pass or fail and
+ * one for the score, so changing the pass rate does not shift the series of
+ * every later score. The planner and daysToAttemptAll call it.
  */
 export function pastScore(random: Random, passRate: number): number {
   const passes = random() < passRate;
