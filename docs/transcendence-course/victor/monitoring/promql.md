@@ -177,12 +177,13 @@ The rule `ApiLatencyHigh` is the same query with `[5m]`, plus `> 1` (one second)
 | `annotations` | `summary`, `description` | Text. `summary` is the Discord line; `description` says what to check first. |
 
 ```mermaid
+%%{init: {"state": {"wrappingWidth": 400}}}%%
 stateDiagram-v2
     [*] --> Inactive
     Inactive --> Pending: expr returns a series
     Pending --> Inactive: expr empty again
     Pending --> Firing: still true after for
-    Firing --> Inactive: expr empty, sent as RESOLVED
+    Firing --> Inactive: expr empty,<br/>sent as RESOLVED
 ```
 
 Annotations can use the series' labels: `TargetDown`'s summary is

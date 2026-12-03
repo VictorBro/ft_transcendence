@@ -39,15 +39,16 @@
 ### 1. The picture
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 400}}}%%
 flowchart LR
     subgraph NET["internal network ft"]
-        C["caddy: publishes 80 and 443"] -->|"/grafana"| G["grafana, with login"]
+        C["caddy<br/>publishes 80 and 443"] -->|"/grafana"| G["grafana, with login"]
         G -->|"PromQL queries"| P["prometheus :9090"]
         G -->|"alerts, silences"| AM["alertmanager :9093"]
         P -.->|"scrape every 30 s"| API["api :9464 /metrics"]
         P -.->|"scrape"| CM["caddy :2020"]
-        P -.->|"scrape"| EX["node, postgres, redis, blackbox exporters"]
-        P -->|"rules every 30 s, firing alerts"| AM
+        P -.->|"scrape"| EX["node, postgres, redis,<br/>blackbox exporters"]
+        P -->|"rules every 30 s,<br/>firing alerts"| AM
     end
     B["Browser"] -->|"HTTPS"| C
     AM -->|"HTTPS webhook, outbound"| D["Discord"]

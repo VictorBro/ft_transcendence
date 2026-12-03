@@ -25,22 +25,23 @@ questions an evaluator may ask.
 Each box names the part that explains it.
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 400}}}%%
 flowchart LR
   subgraph API["NestJS on api:3001: framework"]
     AU["auth-and-2fa"]
     UM["user-management"]
     CH["chat"]
-    GW["websockets: gateway on /ws"]
+    GW["websockets<br/>gateway on /ws"]
   end
-  B["Browser"] -->|"HTTPS"| C["Caddy: mandatory, cloud-deploy"]
-  C -->|"pages"| W["Next.js on web:3000: framework"]
+  B["Browser"] -->|"HTTPS"| C["Caddy<br/>mandatory, cloud-deploy"]
+  C -->|"pages"| W["Next.js on web:3000<br/>framework"]
   C -->|"/api"| API
   C -->|"/ws"| GW
   W -->|"http://api:3001"| API
-  C -->|"/grafana"| MON["Grafana, Prometheus, Alertmanager: monitoring"]
+  C -->|"/grafana"| MON["Grafana, Prometheus,<br/>Alertmanager<br/>monitoring"]
   MON -->|"scrapes :9464"| API
-  API --> DB[("Postgres and Redis: orm")]
-  CI["ci-cd: hooks, workflows, images"] -->|"ghcr.io"| SRV["cloud-deploy: the server pulls"]
+  API --> DB[("Postgres and Redis<br/>orm")]
+  CI["ci-cd<br/>hooks, workflows, images"] -->|"ghcr.io"| SRV["cloud-deploy<br/>the server pulls"]
 ```
 
 ## Know by heart

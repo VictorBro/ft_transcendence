@@ -132,12 +132,13 @@ by path, adds the headers, compresses (`encode zstd gzip`) and logs (`log`). `/a
 their prefix, the WebSocket upgrade passes through `reverse_proxy`, `/grafana/metrics` gets `404`.
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 400}}}%%
 flowchart LR
-    B["Browser"] -- "HTTPS 443, TCP or HTTP/3 on UDP" --> C["caddy: TLS, headers, routing"]
+    B["Browser"] -- "HTTPS 443, TCP<br/>or HTTP/3 on UDP" --> C["caddy<br/>TLS, headers, routing"]
     B -. "HTTP 80" .-> C
     C -. "308 to https://" .-> B
     C -- "/api, /ws" --> A["api :3001"]
-    C -- "/grafana (503 without monitoring)" --> G["grafana :3000"]
+    C -- "/grafana<br/>(503 without monitoring)" --> G["grafana :3000"]
     C -- "everything else" --> W["web :3000"]
 ```
 

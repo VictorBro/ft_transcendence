@@ -36,17 +36,18 @@
 ## How it works
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 400}}}%%
 flowchart TD
-    A["Laptop: git commit, git push"] -- "hooks: pre-commit, commit-msg, pre-push" --> B["Side branch on GitHub"]
-    B -- "push" --> I1["images: 6 images x 2 arch, Trivy, tag branch-shortsha"]
+    A["Laptop: git commit, git push"] -- "hooks: pre-commit,<br/>commit-msg, pre-push" --> B["Side branch on GitHub"]
+    B -- "push" --> I1["images: 6 images x 2 arch, Trivy,<br/>tag branch-shortsha"]
     B -- "pull request" --> W["ci, e2e, hygiene (+ devcontainer)"]
     W --> G["gate job: playwright (production stack)"]
-    G -- "19 required checks + 1 approval" --> M["Squash merge to main"]
+    G -- "19 required checks<br/>+ 1 approval" --> M["Squash merge to main"]
     I1 -.->|"4 required: build api/web"| M
     M --> R["ci, e2e, hygiene run again on main"]
-    M --> I2["images: native amd64 + arm64 builds, merged into one tag: main-shortsha + latest"]
+    M --> I2["images: native amd64 + arm64 builds,<br/>merged into one tag: main-shortsha + latest"]
     I2 --> T["Server: ft-deploy.timer, every 5 min"]
-    T --> D["deploy.sh: pull, check labels, migrate, up -d, prune"]
+    T --> D["deploy.sh: pull, check labels,<br/>migrate, up -d, prune"]
     D --> L["Live site"]
 ```
 

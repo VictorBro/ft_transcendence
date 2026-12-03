@@ -39,12 +39,13 @@ Production stack (`make`): [compose.yml](../../../../compose.yml) + [compose.pro
 routes in [infra/caddy/Caddyfile](../../../../infra/caddy/Caddyfile).
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 400}}}%%
 flowchart LR
-    browser["Browser"] -->|"HTTPS :443 (HTTP :80 redirects)"| caddy["caddy<br/>TLS + routing"]
+    browser["Browser"] -->|"HTTPS :443<br/>(HTTP :80 redirects)"| caddy["caddy<br/>TLS + routing"]
     caddy -->|"/api, /ws"| api["api: NestJS :3001"]
     caddy -->|"/grafana"| grafana["grafana :3000"]
     caddy -->|"everything else"| web["web: Next.js :3000"]
-    web -->|"server render: http://api:3001"| api
+    web -->|"server render<br/>http://api:3001"| api
     api --> db[("db: Postgres 18 :5432")]
     api --> redis[("redis :6379")]
     prometheus["prometheus :9090"] -.->|"scrape :9464"| api
