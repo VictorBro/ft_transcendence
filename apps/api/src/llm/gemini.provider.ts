@@ -14,28 +14,16 @@ import {
   StructuredRequest,
 } from './llm.provider';
 
+// ============================================================================
+//  CONFIG & SHARED TYPES
+// ============================================================================
+
 // The base address of the Gemini API. The model name and ":generateContent" are added per call.
 const API = 'https://generativelanguage.googleapis.com/v1beta/models';
 // How long we wait for Gemini before giving up: 90 seconds. "90_000" is just 90000,
 // the "_" only makes the number easier to read. A free key waited 73 to 83 s for
 // its first word on 2026-11-18, where 2 to 40 s was usual before.
 const TIMEOUT_MS = 90_000;
-// How long a key check waits. It asks for one word, which usually comes in a second or
-// two, but a busy free key can take far longer (see TIMEOUT_MS). 30 s covers a slow day,
-// and the button never spins for the 90 s of a tutor's answer.
-const CHECK_TIMEOUT_MS = 30_000;
-// What a key check sends: the smallest real generation, so Google applies the same key,
-// model and quotas as for a tutor's answer. 16 tokens leave room for "OK". The thinking
-// setting is the tutor's (streamBody): a model that refuses to turn its thinking off
-// fails every tutor answer, so the check must fail on it too.
-const CHECK_BODY = {
-  contents: [{ role: 'user', parts: [{ text: 'Reply with the word OK.' }] }],
-  generationConfig: { maxOutputTokens: 16, thinkingConfig: { thinkingBudget: 0 } },
-};
-// The longest wait quotaRefusal accepts from a 429: two days, in seconds. Google's longest
-// quota is the day's, so a longer retryDelay is a broken body, and it would push retryAt
-// past the dates JavaScript can write.
-const MAX_RETRY_AFTER_S = 2 * 24 * 60 * 60;
 // How a call can end, as the metrics count it: "ok", or the reason of its LlmError.
 // Exclude<...> takes 'disabled' out of the reasons: only the fixture uses it.
 const OUTCOMES: ('ok' | Exclude<LlmFailure, 'disabled'>)[] = [
@@ -47,9 +35,6 @@ const OUTCOMES: ('ok' | Exclude<LlmFailure, 'disabled'>)[] = [
   'incomplete',
   'invalid',
 ];
-// The finish reasons that mean Gemini's filters stopped the answer itself: asking
-// the same thing again meets the same filter, so they are "blocked", not "incomplete".
-const FILTERED = new Set(['SAFETY', 'PROHIBITED_CONTENT', 'BLOCKLIST', 'SPII', 'RECITATION']);
 // The token counts Gemini reports, as the metrics name them.
 const TOKEN_TYPES = ['prompt', 'output', 'total'] as const;
 // Every purpose a call can have: one per question category, and the lesson discussion.
@@ -88,278 +73,13 @@ interface GeminiReply {
   };
 }
 
-/**
- * The real LLM provider: it calls Google's Gemini API over HTTP.
- *
- * It has no @Injectable(): Nest does not build it. llm.factory.ts calls
- * "new GeminiProvider({ apiKey, model })" itself, after checking the settings.
- *
- * Every failure is thrown as an LlmError, with "retryable" saying if a second try
- * could work, and "reason" saying what went wrong, for the metrics.
- */
-export class GeminiProvider implements LlmProvider {
-  // Nest's logger. Passing the class name puts "[GeminiProvider]" in front of each line.
-  private readonly logger = new Logger(GeminiProvider.name);
-  // What GET /api/tutor shows: the provider and the model, never the key.
-  readonly info: TutorInfo;
-
-  // "private readonly options" in the parameter list declares a field and fills it,
-  // in one step. The factory gives the key and the model; this class never reads the .env.
-  constructor(private readonly options: { apiKey: string; model: string }) {
-    this.info = { provider: 'gemini', model: options.model };
-    // Every purpose, outcome and token type starts at 0. A counter that appears at 1
-    // hides its first call from Prometheus' rate(), so the first failures would not
-    // count, nor the first call's tokens.
-    for (const purpose of PURPOSES) {
-      for (const outcome of OUTCOMES) {
-        llmRequests.inc({ provider: 'gemini', model: options.model, purpose, outcome }, 0);
-      }
-      for (const type of TOKEN_TYPES) {
-        llmTokens.inc({ provider: 'gemini', model: options.model, purpose, type }, 0);
-      }
-    }
-  }
-
-  /**
-   * Sends one request to Gemini and returns the reply, checked by request.schema.
-   * This part only measures the call for the metrics (src/metrics/metrics.ts):
-   * how long it took and how it ended. send() does the work.
-   */
-  async generateStructured<S extends z.ZodType>(
-    request: StructuredRequest<S>,
-  ): Promise<z.output<S>> {
-    const labels = { provider: 'gemini', model: this.options.model, purpose: request.purpose };
-    // startTimer starts a clock; calling stop() records the time since then.
-    const stop = llmRequestDuration.startTimer(labels);
-    try {
-      const reply = await this.send(request);
-      llmRequests.inc({ ...labels, outcome: 'ok' });
-      return reply;
-    } catch (error) {
-      // send() only throws LlmErrors, each with its reason.
-      if (error instanceof LlmError) llmRequests.inc({ ...labels, outcome: error.reason });
-      throw error;
-    } finally {
-      // "finally" runs either way, so failures are timed too.
-      stop();
-    }
-  }
-
-  /**
-   * The call itself. Steps:
-   * 1. Send the HTTP request (fetch). No answer, or the connection drops: retryable error.
-   * 2. Read the body as text. A status that is not 2xx: error, retryable or not by status.
-   * 3. Parse Gemini's JSON, log the token usage and the time it took, count the tokens.
-   * 4. Get the answer text out of it (replyText), then parse and check it (parseReply).
-   */
-  private async send<S extends z.ZodType>(request: StructuredRequest<S>): Promise<z.output<S>> {
-    const { apiKey, model } = this.options;
-    // Start time, to log how many milliseconds the call took.
-    const started = Date.now();
-    // fetch sends the HTTP request. "await" waits for the status and headers.
-    // - The key goes in a header, not in the URL, so it does not end up in logs of URLs.
-    // - The body is our request turned into a JSON string.
-    // - The signal cancels the call after TIMEOUT_MS.
-    // - .catch(unreachable): fetch rejects when there is no HTTP answer at all
-    //   (no network, DNS error, timeout). unreachable turns that into an LlmError.
-    const response = await fetch(`${API}/${model}:generateContent`, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
-      body: JSON.stringify(requestBody(request)),
-      signal: AbortSignal.timeout(TIMEOUT_MS),
-    }).catch(unreachable);
-    // Read the body as plain text, not with response.json(): if it is an error page,
-    // we can still put its text in the error message.
-    const body = await response.text().catch(unreachable);
-    // response.ok is true for a status from 200 to 299. Anything else is an error,
-    // which httpError builds from the status and the body.
-    if (!response.ok) throw httpError(response.status, body);
-
-    // parseJson returns "unknown" (we do not know the shape yet).
-    // "as GeminiReply" tells TypeScript to treat it as GeminiReply. It checks nothing,
-    // which is why every field of GeminiReply is optional.
-    const reply = parseJson(body, 'response') as GeminiReply;
-    // Counted before the reply is checked: one that fails the check was still billed.
-    this.record(request.purpose, reply.usageMetadata, started);
-    return parseReply(request.schema, replyText(reply));
-  }
-
-  /**
-   * Sends the conversation to Gemini and gives back its answer piece by piece.
-   * Like generateStructured, this part only measures the call; stream() does the work.
-   *
-   * "async *" makes an async generator: what stream() yields, this one yields too
-   * ("yield*" passes on every piece), so the caller reads the answer through it.
-   * The call counts as "ok" only once the whole answer has gone through.
-   *
-   * Two endings count no outcome, only the time: the learner leaving (an AbortError,
-   * not an LlmError), and a caller that stops reading early. Neither is Gemini's
-   * success or failure.
-   */
-  async *streamText(request: StreamRequest): AsyncIterable<string> {
-    const labels = { provider: 'gemini', model: this.options.model, purpose: request.purpose };
-    const stop = llmRequestDuration.startTimer(labels);
-    try {
-      yield* this.stream(request);
-      llmRequests.inc({ ...labels, outcome: 'ok' });
-    } catch (error) {
-      if (error instanceof LlmError) llmRequests.inc({ ...labels, outcome: error.reason });
-      throw error;
-    } finally {
-      stop();
-    }
-  }
-
-  /**
-   * Asks the model for one word (CHECK_BODY), through the same generateContent as
-   * generateStructured, with the tutor's thinking setting. A real request is the only
-   * way to meet the key, the model and the quotas as a learner's question does: Google
-   * applies its quotas to generations only, so a key over today's quota still reads
-   * its model's description without trouble. The price is one request of the key's
-   * quota per check, and a few tokens.
-   *
-   * It never throws: a failure is a status, so the route always has a verdict to show.
-   * Google's body goes to the log only, never into the answer: a 403 can name the
-   * Cloud project. The key stays in the header, as for a tutor's answer.
-   *
-   * It counts nothing in ft_llm_requests_total nor ft_llm_tokens_total: checks would
-   * dilute the error rate of the learners' calls. TutorService counts them in
-   * ft_llm_checks_total.
-   */
-  async check(): Promise<LlmCheck> {
-    const { apiKey, model } = this.options;
-    const started = Date.now();
-    try {
-      const response = await fetch(`${API}/${model}:generateContent`, {
-        method: 'POST',
-        headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
-        body: JSON.stringify(CHECK_BODY),
-        signal: AbortSignal.timeout(CHECK_TIMEOUT_MS),
-      });
-      const body = await response.text();
-      const verdict = checkVerdict(response.status, body, Date.now());
-      // 500 characters: enough for Google's reason, short enough for one log line.
-      if (verdict.status !== 'ok') {
-        this.logger.warn(`key check on ${model}: Gemini ${response.status}: ${body.slice(0, 500)}`);
-      }
-      return { ...verdict, latencyMs: Date.now() - started, httpStatus: response.status };
-    } catch (error) {
-      // No HTTP answer (network, DNS, the timeout), or the body was cut while read.
-      const reason = error instanceof Error ? error.message : String(error);
-      this.logger.warn(`key check on ${model}: unreachable: ${reason}`);
-      return {
-        status: 'unreachable',
-        latencyMs: Date.now() - started,
-        httpStatus: null,
-        retryAt: null,
-      };
-    }
-  }
-
-  /**
-   * The streamed call itself. Steps:
-   * 1. Send the HTTP request to streamGenerateContent with alt=sse: Google then keeps
-   *    the response open and writes the answer in Server-Sent Events, a few words each.
-   * 2. A status that is not 2xx: read the body and throw, as send() does.
-   * 3. Read the events one by one (sseData). Each is a small GeminiReply: hand its text
-   *    on at once, and check it the way replyText checks a whole reply.
-   * 4. At the end, the answer must have finished with "STOP" and held some text.
-   */
-  private async *stream(request: StreamRequest): AsyncIterable<string> {
-    const { apiKey, model } = this.options;
-    const started = Date.now();
-    // Two reasons to cancel, whichever comes first: the learner left (request.signal),
-    // or the whole answer took longer than TIMEOUT_MS.
-    const signal = AbortSignal.any([request.signal, AbortSignal.timeout(TIMEOUT_MS)]);
-    // What a failed read becomes. If the learner left, the error stays as it is: it is
-    // not Gemini's failure. Anything else (network, timeout, a cut connection) is unreachable.
-    const lost = (error: Error): never => {
-      if (request.signal.aborted) throw error;
-      return unreachable(error);
-    };
-
-    const response = await fetch(`${API}/${model}:streamGenerateContent?alt=sse`, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
-      body: JSON.stringify(streamBody(request)),
-      signal,
-    }).catch(lost);
-    // An error status comes with a normal body (no events): read it whole for the message.
-    if (!response.ok || !response.body) {
-      const body = await response.text().catch(lost);
-      throw httpError(response.status, body);
-    }
-
-    let finished = false;
-    let wrote = false;
-    // Gemini repeats the token counts on its events; the last one has the final numbers.
-    let usage: GeminiReply['usageMetadata'];
-    try {
-      for await (const data of sseData(response.body, lost)) {
-        const reply = parseJson(data, 'response') as GeminiReply;
-        usage = reply.usageMetadata ?? usage;
-        // Refused before any text: the first event says so, and no answer follows.
-        const blocked = reply.promptFeedback?.blockReason;
-        if (blocked) throw new LlmError(`Gemini blocked the prompt: ${blocked}`, false, 'blocked');
-
-        const candidate = reply.candidates?.[0];
-        const text = answerText(candidate);
-        if (text) {
-          wrote = true;
-          yield text;
-        }
-        // Only the last event has a finishReason. Anything but "STOP" means the answer
-        // was cut, after the pieces already sent: by a filter (SAFETY...), or for
-        // another reason (MAX_TOKENS...).
-        const reason = candidate?.finishReason;
-        if (reason && reason !== 'STOP') {
-          const failure = FILTERED.has(reason) ? 'blocked' : 'incomplete';
-          throw new LlmError(`Gemini stopped early: ${reason}`, false, failure);
-        }
-        if (reason === 'STOP') finished = true;
-      }
-    } finally {
-      // Whatever the ending, even the learner leaving: the tokens used so far were billed.
-      this.record(request.purpose, usage, started);
-    }
-    // The events stopped without a "STOP": Google closed the response before the end.
-    if (!finished)
-      throw new LlmError('Gemini stopped early: no finish reason', false, 'incomplete');
-    if (!wrote) throw new LlmError('Gemini sent an empty answer', false, 'incomplete');
-  }
-
-  /**
-   * Logs the token usage and the time of one call, and adds the tokens to the metrics.
-   * Shared by both calls, so they log and count the same way.
-   */
-  private record(purpose: LlmPurpose, usage: GeminiReply['usageMetadata'], started: number): void {
-    const { model } = this.options;
-    // "usage?.x" gives undefined if usage is missing, instead of crashing.
-    // "?? '?'" prints "?" when the number is missing. No thoughts count is 0, not unknown.
-    const thinking = usage ? (usage.thoughtsTokenCount ?? 0) : '?';
-    this.logger.log(
-      `${purpose} on ${model}: ${usage?.promptTokenCount ?? '?'} in, ` +
-        `${usage?.candidatesTokenCount ?? '?'} out, ${thinking} thinking, ` +
-        `${usage?.totalTokenCount ?? '?'} total tokens, ` +
-        `${Date.now() - started} ms`,
-    );
-    // A number Gemini left out is skipped, not counted as 0.
-    const tokens = {
-      prompt: usage?.promptTokenCount,
-      output: usage?.candidatesTokenCount,
-      total: usage?.totalTokenCount,
-    };
-    for (const [type, count] of Object.entries(tokens)) {
-      if (count !== undefined) {
-        llmTokens.inc({ provider: 'gemini', model, purpose, type }, count);
-      }
-    }
-  }
-}
-
 // The functions below are private helpers of this file, except quotaRefusal, exported
 // so its spec can feed it Google's bodies. They are outside the class because they do
 // not need "this".
+
+// ============================================================================
+//  STRUCTURED OUTPUT: REQUEST AND REPLY
+// ============================================================================
 
 /**
  * Builds the JSON body Gemini expects, from our request.
@@ -389,6 +109,83 @@ function requestBody({ system, user, schema }: StructuredRequest<z.ZodType>) {
 }
 
 /**
+ * Gets the answer text out of Gemini's reply, or throws if there is no usable answer.
+ * A blocked prompt or a truncated reply would come back the same on a retry,
+ * so both errors are not retryable.
+ */
+function replyText(reply: GeminiReply): string {
+  // Gemini refused to answer our prompt at all (safety filters).
+  const blocked = reply.promptFeedback?.blockReason;
+  if (blocked) throw new LlmError(`Gemini blocked the prompt: ${blocked}`, false, 'blocked');
+
+  // We ask for one answer, so we read the first candidate. "?.[0]" gives undefined
+  // if the list is missing.
+  const candidate = reply.candidates?.[0];
+  // Anything but "STOP" means the answer is not complete: "MAX_TOKENS" (too long, cut),
+  // "SAFETY" (stopped by filters), etc. No candidate at all also lands here,
+  // because undefined is not "STOP".
+  if (candidate?.finishReason !== 'STOP') {
+    const reason = candidate ? (candidate.finishReason ?? 'no finish reason') : 'no candidate';
+    throw new LlmError(`Gemini stopped early: ${reason}`, false, 'incomplete');
+  }
+  return answerText(candidate);
+}
+
+/**
+ * The text the model wrote in one candidate, without its reasoning.
+ * The answer can come in several parts: drop the reasoning parts ("thought"),
+ * keep the text of the others, and glue them together.
+ * A part without text gives undefined, and join() writes undefined as "".
+ * No candidate gives "": a streamed event may carry only the token counts.
+ */
+function answerText(candidate: NonNullable<GeminiReply['candidates']>[number] | undefined): string {
+  return (candidate?.content?.parts ?? [])
+    .filter((part) => !part.thought)
+    .map((part) => part.text)
+    .join('');
+}
+
+/**
+ * Turns the answer text into checked data: JSON.parse, then the Zod schema.
+ * safeParse does not throw: it returns { success: true, data } or { success: false, error }.
+ * If the data does not match the schema (wrong count, answer missing from options...),
+ * we throw a retryable LlmError: the model writes something different on every call,
+ * so the next try may be fine.
+ * z.prettifyError turns Zod's error into a readable message for the logs.
+ */
+function parseReply<S extends z.ZodType>(schema: S, text: string): z.output<S> {
+  const result = schema.safeParse(parseJson(text, 'reply'));
+  if (!result.success) throw new LlmError(z.prettifyError(result.error), true, 'invalid');
+  return result.data;
+}
+
+/**
+ * JSON.parse that throws an LlmError instead of a plain SyntaxError.
+ * "what" says which text failed, for the error message:
+ * - 'response': Gemini's whole HTTP body, or one event of a streamed one.
+ * - 'reply': the answer text the model wrote.
+ * Retryable in both cases. A 200 that is not JSON is usually an error page from a
+ * proxy on the way, so it is as worth retrying as a bad reply from the model.
+ * It returns "unknown": the caller must check or cast the value before using it.
+ * text.slice(0, 200) keeps the log short.
+ */
+function parseJson(text: string, what: 'response' | 'reply'): unknown {
+  try {
+    return JSON.parse(text);
+  } catch {
+    throw new LlmError(`Gemini ${what} is not JSON: ${text.slice(0, 200)}`, true, 'invalid');
+  }
+}
+
+// ============================================================================
+//  STREAMING: LESSON TUTOR
+// ============================================================================
+
+// The finish reasons that mean Gemini's filters stopped the answer itself: asking
+// the same thing again meets the same filter, so they are "blocked", not "incomplete".
+const FILTERED = new Set(['SAFETY', 'PROHIBITED_CONTENT', 'BLOCKLIST', 'SPII', 'RECITATION']);
+
+/**
  * Builds the JSON body of a streamed call, from our request.
  * - contents: the whole conversation, oldest first. Gemini names the model's turns
  *   "model", where we say "assistant".
@@ -409,6 +206,85 @@ function streamBody({ system, messages, maxOutputTokens }: StreamRequest) {
     generationConfig: { maxOutputTokens, thinkingConfig: { thinkingBudget: 0 } },
   };
 }
+
+/**
+ * Reads a Server-Sent Events body and yields the data of each event, as text.
+ *
+ * The body arrives in network packets, and a packet is not an event: one packet can
+ * hold an event and a half, the other half coming in the next one. So the text is
+ * kept in "buffer", and only complete events leave it. An event ends with an empty
+ * line ("\n\n"); what follows the last one waits for the next packet.
+ *
+ * - TextDecoderStream turns the bytes into text. It keeps a character cut between
+ *   two packets ("é" is two bytes in UTF-8) until its second byte comes.
+ * - "\r\n" becomes "\n": SSE allows both line endings, and only "\n" is searched for.
+ *   It runs on the whole buffer, so a "\r" at the end of one packet and its "\n" at
+ *   the start of the next are joined first.
+ * - lost turns a failed read (the connection dropped, the timeout) into the right error.
+ * - "finally" cancels the body when the reader stops early, on a failure or when the
+ *   caller leaves: the connection to Google closes instead of staying open for nothing.
+ *
+ * Text after the last empty line, when the body ends, is dropped: the SSE standard
+ * says an event without its empty line is not finished.
+ */
+async function* sseData(
+  body: ReadableStream<Uint8Array>,
+  lost: (error: Error) => never,
+): AsyncIterable<string> {
+  const reader = body.pipeThrough(new TextDecoderStream()).getReader();
+  let buffer = '';
+  try {
+    for (;;) {
+      const { done, value } = await reader.read().catch(lost);
+      if (done) return;
+      buffer = (buffer + value).replace(/\r\n/g, '\n');
+      let end = buffer.indexOf('\n\n');
+      while (end !== -1) {
+        const data = eventData(buffer.slice(0, end));
+        buffer = buffer.slice(end + 2);
+        if (data !== undefined) yield data;
+        end = buffer.indexOf('\n\n');
+      }
+    }
+  } finally {
+    // cancel() rejects on a body that already failed; there is nothing left to close then.
+    await reader.cancel().catch(() => undefined);
+  }
+}
+
+/**
+ * The data of one event: its "data:" lines, without "data:" and its one optional
+ * space, joined by "\n" as the standard says. Undefined for an event with no data,
+ * such as a comment line (": ...") that only keeps the connection alive.
+ */
+function eventData(event: string): string | undefined {
+  const lines = event
+    .split('\n')
+    .filter((line) => line.startsWith('data:'))
+    .map((line) => line.slice(5).replace(/^ /, ''));
+  return lines.length > 0 ? lines.join('\n') : undefined;
+}
+
+// ============================================================================
+//  GOOGLE ERRORS AND KEY CHECK
+// ============================================================================
+
+// How long a key check waits. It asks for one word, which usually comes in a second or
+// two, but a busy free key can take far longer (see TIMEOUT_MS). 30 s covers a slow day,
+// and the button never spins for the 90 s of a tutor's answer.
+const CHECK_TIMEOUT_MS = 30_000;
+// What a key check sends: the smallest real generation, so Google applies the same key,
+// model and quotas as for a tutor's answer. 16 tokens leave room for "OK". The thinking
+// setting is the tutor's (streamBody): a model that refuses to turn its thinking off
+// fails every tutor answer, so the check must fail on it too.
+const CHECK_BODY = {
+  contents: [{ role: 'user', parts: [{ text: 'Reply with the word OK.' }] }],
+  generationConfig: { maxOutputTokens: 16, thinkingConfig: { thinkingBudget: 0 } },
+};
+// The longest wait quotaRefusal accepts from a 429: two days, in seconds. Google's longest
+// quota is the day's, so a longer retryDelay is a broken body, and it would push retryAt
+// past the dates JavaScript can write.
+const MAX_RETRY_AFTER_S = 2 * 24 * 60 * 60;
 
 /**
  * Called when we got no HTTP answer: no network, DNS error, or the timeout fired.
@@ -576,129 +452,283 @@ function isGeminiReply(body: string): boolean {
   }
 }
 
-/**
- * Gets the answer text out of Gemini's reply, or throws if there is no usable answer.
- * A blocked prompt or a truncated reply would come back the same on a retry,
- * so both errors are not retryable.
- */
-function replyText(reply: GeminiReply): string {
-  // Gemini refused to answer our prompt at all (safety filters).
-  const blocked = reply.promptFeedback?.blockReason;
-  if (blocked) throw new LlmError(`Gemini blocked the prompt: ${blocked}`, false, 'blocked');
-
-  // We ask for one answer, so we read the first candidate. "?.[0]" gives undefined
-  // if the list is missing.
-  const candidate = reply.candidates?.[0];
-  // Anything but "STOP" means the answer is not complete: "MAX_TOKENS" (too long, cut),
-  // "SAFETY" (stopped by filters), etc. No candidate at all also lands here,
-  // because undefined is not "STOP".
-  if (candidate?.finishReason !== 'STOP') {
-    const reason = candidate ? (candidate.finishReason ?? 'no finish reason') : 'no candidate';
-    throw new LlmError(`Gemini stopped early: ${reason}`, false, 'incomplete');
-  }
-  return answerText(candidate);
-}
+// ============================================================================
+//  PROVIDER
+// ============================================================================
 
 /**
- * The text the model wrote in one candidate, without its reasoning.
- * The answer can come in several parts: drop the reasoning parts ("thought"),
- * keep the text of the others, and glue them together.
- * A part without text gives undefined, and join() writes undefined as "".
- * No candidate gives "": a streamed event may carry only the token counts.
- */
-function answerText(candidate: NonNullable<GeminiReply['candidates']>[number] | undefined): string {
-  return (candidate?.content?.parts ?? [])
-    .filter((part) => !part.thought)
-    .map((part) => part.text)
-    .join('');
-}
-
-/**
- * Turns the answer text into checked data: JSON.parse, then the Zod schema.
- * safeParse does not throw: it returns { success: true, data } or { success: false, error }.
- * If the data does not match the schema (wrong count, answer missing from options...),
- * we throw a retryable LlmError: the model writes something different on every call,
- * so the next try may be fine.
- * z.prettifyError turns Zod's error into a readable message for the logs.
- */
-function parseReply<S extends z.ZodType>(schema: S, text: string): z.output<S> {
-  const result = schema.safeParse(parseJson(text, 'reply'));
-  if (!result.success) throw new LlmError(z.prettifyError(result.error), true, 'invalid');
-  return result.data;
-}
-
-/**
- * JSON.parse that throws an LlmError instead of a plain SyntaxError.
- * "what" says which text failed, for the error message:
- * - 'response': Gemini's whole HTTP body, or one event of a streamed one.
- * - 'reply': the answer text the model wrote.
- * Retryable in both cases. A 200 that is not JSON is usually an error page from a
- * proxy on the way, so it is as worth retrying as a bad reply from the model.
- * It returns "unknown": the caller must check or cast the value before using it.
- * text.slice(0, 200) keeps the log short.
- */
-function parseJson(text: string, what: 'response' | 'reply'): unknown {
-  try {
-    return JSON.parse(text);
-  } catch {
-    throw new LlmError(`Gemini ${what} is not JSON: ${text.slice(0, 200)}`, true, 'invalid');
-  }
-}
-
-/**
- * Reads a Server-Sent Events body and yields the data of each event, as text.
+ * The real LLM provider: it calls Google's Gemini API over HTTP.
  *
- * The body arrives in network packets, and a packet is not an event: one packet can
- * hold an event and a half, the other half coming in the next one. So the text is
- * kept in "buffer", and only complete events leave it. An event ends with an empty
- * line ("\n\n"); what follows the last one waits for the next packet.
+ * It has no @Injectable(): Nest does not build it. llm.factory.ts calls
+ * "new GeminiProvider({ apiKey, model })" itself, after checking the settings.
  *
- * - TextDecoderStream turns the bytes into text. It keeps a character cut between
- *   two packets ("é" is two bytes in UTF-8) until its second byte comes.
- * - "\r\n" becomes "\n": SSE allows both line endings, and only "\n" is searched for.
- *   It runs on the whole buffer, so a "\r" at the end of one packet and its "\n" at
- *   the start of the next are joined first.
- * - lost turns a failed read (the connection dropped, the timeout) into the right error.
- * - "finally" cancels the body when the reader stops early, on a failure or when the
- *   caller leaves: the connection to Google closes instead of staying open for nothing.
- *
- * Text after the last empty line, when the body ends, is dropped: the SSE standard
- * says an event without its empty line is not finished.
+ * Every failure is thrown as an LlmError, with "retryable" saying if a second try
+ * could work, and "reason" saying what went wrong, for the metrics.
  */
-async function* sseData(
-  body: ReadableStream<Uint8Array>,
-  lost: (error: Error) => never,
-): AsyncIterable<string> {
-  const reader = body.pipeThrough(new TextDecoderStream()).getReader();
-  let buffer = '';
-  try {
-    for (;;) {
-      const { done, value } = await reader.read().catch(lost);
-      if (done) return;
-      buffer = (buffer + value).replace(/\r\n/g, '\n');
-      let end = buffer.indexOf('\n\n');
-      while (end !== -1) {
-        const data = eventData(buffer.slice(0, end));
-        buffer = buffer.slice(end + 2);
-        if (data !== undefined) yield data;
-        end = buffer.indexOf('\n\n');
+export class GeminiProvider implements LlmProvider {
+  // Nest's logger. Passing the class name puts "[GeminiProvider]" in front of each line.
+  private readonly logger = new Logger(GeminiProvider.name);
+  // What GET /api/tutor shows: the provider and the model, never the key.
+  readonly info: TutorInfo;
+
+  // "private readonly options" in the parameter list declares a field and fills it,
+  // in one step. The factory gives the key and the model; this class never reads the .env.
+  constructor(private readonly options: { apiKey: string; model: string }) {
+    this.info = { provider: 'gemini', model: options.model };
+    // Every purpose, outcome and token type starts at 0. A counter that appears at 1
+    // hides its first call from Prometheus' rate(), so the first failures would not
+    // count, nor the first call's tokens.
+    for (const purpose of PURPOSES) {
+      for (const outcome of OUTCOMES) {
+        llmRequests.inc({ provider: 'gemini', model: options.model, purpose, outcome }, 0);
+      }
+      for (const type of TOKEN_TYPES) {
+        llmTokens.inc({ provider: 'gemini', model: options.model, purpose, type }, 0);
       }
     }
-  } finally {
-    // cancel() rejects on a body that already failed; there is nothing left to close then.
-    await reader.cancel().catch(() => undefined);
   }
-}
 
-/**
- * The data of one event: its "data:" lines, without "data:" and its one optional
- * space, joined by "\n" as the standard says. Undefined for an event with no data,
- * such as a comment line (": ...") that only keeps the connection alive.
- */
-function eventData(event: string): string | undefined {
-  const lines = event
-    .split('\n')
-    .filter((line) => line.startsWith('data:'))
-    .map((line) => line.slice(5).replace(/^ /, ''));
-  return lines.length > 0 ? lines.join('\n') : undefined;
+  // --- Structured output ---
+
+  /**
+   * Sends one request to Gemini and returns the reply, checked by request.schema.
+   * This part only measures the call for the metrics (src/metrics/metrics.ts):
+   * how long it took and how it ended. send() does the work.
+   */
+  async generateStructured<S extends z.ZodType>(
+    request: StructuredRequest<S>,
+  ): Promise<z.output<S>> {
+    const labels = { provider: 'gemini', model: this.options.model, purpose: request.purpose };
+    // startTimer starts a clock; calling stop() records the time since then.
+    const stop = llmRequestDuration.startTimer(labels);
+    try {
+      const reply = await this.send(request);
+      llmRequests.inc({ ...labels, outcome: 'ok' });
+      return reply;
+    } catch (error) {
+      // send() only throws LlmErrors, each with its reason.
+      if (error instanceof LlmError) llmRequests.inc({ ...labels, outcome: error.reason });
+      throw error;
+    } finally {
+      // "finally" runs either way, so failures are timed too.
+      stop();
+    }
+  }
+
+  /**
+   * The call itself. Steps:
+   * 1. Send the HTTP request (fetch). No answer, or the connection drops: retryable error.
+   * 2. Read the body as text. A status that is not 2xx: error, retryable or not by status.
+   * 3. Parse Gemini's JSON, log the token usage and the time it took, count the tokens.
+   * 4. Get the answer text out of it (replyText), then parse and check it (parseReply).
+   */
+  private async send<S extends z.ZodType>(request: StructuredRequest<S>): Promise<z.output<S>> {
+    const { apiKey, model } = this.options;
+    // Start time, to log how many milliseconds the call took.
+    const started = Date.now();
+    // fetch sends the HTTP request. "await" waits for the status and headers.
+    // - The key goes in a header, not in the URL, so it does not end up in logs of URLs.
+    // - The body is our request turned into a JSON string.
+    // - The signal cancels the call after TIMEOUT_MS.
+    // - .catch(unreachable): fetch rejects when there is no HTTP answer at all
+    //   (no network, DNS error, timeout). unreachable turns that into an LlmError.
+    const response = await fetch(`${API}/${model}:generateContent`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
+      body: JSON.stringify(requestBody(request)),
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    }).catch(unreachable);
+    // Read the body as plain text, not with response.json(): if it is an error page,
+    // we can still put its text in the error message.
+    const body = await response.text().catch(unreachable);
+    // response.ok is true for a status from 200 to 299. Anything else is an error,
+    // which httpError builds from the status and the body.
+    if (!response.ok) throw httpError(response.status, body);
+
+    // parseJson returns "unknown" (we do not know the shape yet).
+    // "as GeminiReply" tells TypeScript to treat it as GeminiReply. It checks nothing,
+    // which is why every field of GeminiReply is optional.
+    const reply = parseJson(body, 'response') as GeminiReply;
+    // Counted before the reply is checked: one that fails the check was still billed.
+    this.record(request.purpose, reply.usageMetadata, started);
+    return parseReply(request.schema, replyText(reply));
+  }
+
+  // --- Streaming ---
+
+  /**
+   * Sends the conversation to Gemini and gives back its answer piece by piece.
+   * Like generateStructured, this part only measures the call; stream() does the work.
+   *
+   * "async *" makes an async generator: what stream() yields, this one yields too
+   * ("yield*" passes on every piece), so the caller reads the answer through it.
+   * The call counts as "ok" only once the whole answer has gone through.
+   *
+   * Two endings count no outcome, only the time: the learner leaving (an AbortError,
+   * not an LlmError), and a caller that stops reading early. Neither is Gemini's
+   * success or failure.
+   */
+  async *streamText(request: StreamRequest): AsyncIterable<string> {
+    const labels = { provider: 'gemini', model: this.options.model, purpose: request.purpose };
+    const stop = llmRequestDuration.startTimer(labels);
+    try {
+      yield* this.stream(request);
+      llmRequests.inc({ ...labels, outcome: 'ok' });
+    } catch (error) {
+      if (error instanceof LlmError) llmRequests.inc({ ...labels, outcome: error.reason });
+      throw error;
+    } finally {
+      stop();
+    }
+  }
+
+  /**
+   * The streamed call itself. Steps:
+   * 1. Send the HTTP request to streamGenerateContent with alt=sse: Google then keeps
+   *    the response open and writes the answer in Server-Sent Events, a few words each.
+   * 2. A status that is not 2xx: read the body and throw, as send() does.
+   * 3. Read the events one by one (sseData). Each is a small GeminiReply: hand its text
+   *    on at once, and check it the way replyText checks a whole reply.
+   * 4. At the end, the answer must have finished with "STOP" and held some text.
+   */
+  private async *stream(request: StreamRequest): AsyncIterable<string> {
+    const { apiKey, model } = this.options;
+    const started = Date.now();
+    // Two reasons to cancel, whichever comes first: the learner left (request.signal),
+    // or the whole answer took longer than TIMEOUT_MS.
+    const signal = AbortSignal.any([request.signal, AbortSignal.timeout(TIMEOUT_MS)]);
+    // What a failed read becomes. If the learner left, the error stays as it is: it is
+    // not Gemini's failure. Anything else (network, timeout, a cut connection) is unreachable.
+    const lost = (error: Error): never => {
+      if (request.signal.aborted) throw error;
+      return unreachable(error);
+    };
+
+    const response = await fetch(`${API}/${model}:streamGenerateContent?alt=sse`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
+      body: JSON.stringify(streamBody(request)),
+      signal,
+    }).catch(lost);
+    // An error status comes with a normal body (no events): read it whole for the message.
+    if (!response.ok || !response.body) {
+      const body = await response.text().catch(lost);
+      throw httpError(response.status, body);
+    }
+
+    let finished = false;
+    let wrote = false;
+    // Gemini repeats the token counts on its events; the last one has the final numbers.
+    let usage: GeminiReply['usageMetadata'];
+    try {
+      for await (const data of sseData(response.body, lost)) {
+        const reply = parseJson(data, 'response') as GeminiReply;
+        usage = reply.usageMetadata ?? usage;
+        // Refused before any text: the first event says so, and no answer follows.
+        const blocked = reply.promptFeedback?.blockReason;
+        if (blocked) throw new LlmError(`Gemini blocked the prompt: ${blocked}`, false, 'blocked');
+
+        const candidate = reply.candidates?.[0];
+        const text = answerText(candidate);
+        if (text) {
+          wrote = true;
+          yield text;
+        }
+        // Only the last event has a finishReason. Anything but "STOP" means the answer
+        // was cut, after the pieces already sent: by a filter (SAFETY...), or for
+        // another reason (MAX_TOKENS...).
+        const reason = candidate?.finishReason;
+        if (reason && reason !== 'STOP') {
+          const failure = FILTERED.has(reason) ? 'blocked' : 'incomplete';
+          throw new LlmError(`Gemini stopped early: ${reason}`, false, failure);
+        }
+        if (reason === 'STOP') finished = true;
+      }
+    } finally {
+      // Whatever the ending, even the learner leaving: the tokens used so far were billed.
+      this.record(request.purpose, usage, started);
+    }
+    // The events stopped without a "STOP": Google closed the response before the end.
+    if (!finished)
+      throw new LlmError('Gemini stopped early: no finish reason', false, 'incomplete');
+    if (!wrote) throw new LlmError('Gemini sent an empty answer', false, 'incomplete');
+  }
+
+  // --- Key check ---
+
+  /**
+   * Asks the model for one word (CHECK_BODY), through the same generateContent as
+   * generateStructured, with the tutor's thinking setting. A real request is the only
+   * way to meet the key, the model and the quotas as a learner's question does: Google
+   * applies its quotas to generations only, so a key over today's quota still reads
+   * its model's description without trouble. The price is one request of the key's
+   * quota per check, and a few tokens.
+   *
+   * It never throws: a failure is a status, so the route always has a verdict to show.
+   * Google's body goes to the log only, never into the answer: a 403 can name the
+   * Cloud project. The key stays in the header, as for a tutor's answer.
+   *
+   * It counts nothing in ft_llm_requests_total nor ft_llm_tokens_total: checks would
+   * dilute the error rate of the learners' calls. TutorService counts them in
+   * ft_llm_checks_total.
+   */
+  async check(): Promise<LlmCheck> {
+    const { apiKey, model } = this.options;
+    const started = Date.now();
+    try {
+      const response = await fetch(`${API}/${model}:generateContent`, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
+        body: JSON.stringify(CHECK_BODY),
+        signal: AbortSignal.timeout(CHECK_TIMEOUT_MS),
+      });
+      const body = await response.text();
+      const verdict = checkVerdict(response.status, body, Date.now());
+      // 500 characters: enough for Google's reason, short enough for one log line.
+      if (verdict.status !== 'ok') {
+        this.logger.warn(`key check on ${model}: Gemini ${response.status}: ${body.slice(0, 500)}`);
+      }
+      return { ...verdict, latencyMs: Date.now() - started, httpStatus: response.status };
+    } catch (error) {
+      // No HTTP answer (network, DNS, the timeout), or the body was cut while read.
+      const reason = error instanceof Error ? error.message : String(error);
+      this.logger.warn(`key check on ${model}: unreachable: ${reason}`);
+      return {
+        status: 'unreachable',
+        latencyMs: Date.now() - started,
+        httpStatus: null,
+        retryAt: null,
+      };
+    }
+  }
+
+  // --- Metrics ---
+
+  /**
+   * Logs the token usage and the time of one call, and adds the tokens to the metrics.
+   * Shared by both calls, so they log and count the same way.
+   */
+  private record(purpose: LlmPurpose, usage: GeminiReply['usageMetadata'], started: number): void {
+    const { model } = this.options;
+    // "usage?.x" gives undefined if usage is missing, instead of crashing.
+    // "?? '?'" prints "?" when the number is missing. No thoughts count is 0, not unknown.
+    const thinking = usage ? (usage.thoughtsTokenCount ?? 0) : '?';
+    this.logger.log(
+      `${purpose} on ${model}: ${usage?.promptTokenCount ?? '?'} in, ` +
+        `${usage?.candidatesTokenCount ?? '?'} out, ${thinking} thinking, ` +
+        `${usage?.totalTokenCount ?? '?'} total tokens, ` +
+        `${Date.now() - started} ms`,
+    );
+    // A number Gemini left out is skipped, not counted as 0.
+    const tokens = {
+      prompt: usage?.promptTokenCount,
+      output: usage?.candidatesTokenCount,
+      total: usage?.totalTokenCount,
+    };
+    for (const [type, count] of Object.entries(tokens)) {
+      if (count !== undefined) {
+        llmTokens.inc({ provider: 'gemini', model, purpose, type }, count);
+      }
+    }
+  }
 }
