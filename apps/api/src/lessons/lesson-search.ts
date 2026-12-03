@@ -21,7 +21,7 @@ import {
  */
 export type LessonSearchResult = { items: LessonCard[]; total: number; page: number };
 
-/** A function that tells which of two lessons comes first. See "How sorting works" below. */
+/** A function that tells which of two lessons comes first. */
 type Compare = (a: LessonCard, b: LessonCard) => number;
 
 // ============================================================================
@@ -52,7 +52,6 @@ export function bareVowels(text: string): string {
  * is typed, everything passes.
  */
 function matchesText(card: LessonCard, words: string[], lang: Language): boolean {
-  // The user typed nothing: every lesson matches.
   if (words.length === 0) return true;
 
   const haystacks = [foldText(card.title), foldText(card.summary)];
@@ -72,33 +71,15 @@ function matchesText(card: LessonCard, words: string[], lang: Language): boolean
  * single filter (OR between them).
  */
 function matchesFilters(card: LessonCard, query: LessonQuery): boolean {
-  // The 2 rules above, written once. <T> lets it work for statuses and kinds alike.
   const anyOf = <T>(values: T[], value: T) => values.length === 0 || values.includes(value);
   return (
     anyOf(query.status, rowStatus(card)) &&
     anyOf(query.kind, card.kind) &&
-    // Topic and theme are ONE filter, an OR between the two lists (#223):
-    // grammar lessons have a topic and no theme, the others a theme and no
-    // topic, so with an AND between them, Pronouns + Travel would always
-    // give 0. Pronouns + Travel keeps the grammar lessons on pronouns and
-    // the lessons on travel. Both lists empty → every lesson passes.
     (query.topic.length + query.theme.length === 0 ||
       (card.topic !== null && query.topic.includes(card.topic)) ||
       (card.theme !== null && query.theme.includes(card.theme)))
   );
 }
-
-/*
- * How sorting works. `.sort(compare)` takes two lessons, a and b, gives
- * them to compare(a, b), and looks at the answer:
- *   below 0 → a goes first
- *   above 0 → b goes first
- *   0       → a tie: they are equal for this rule, the next rule decides
- *
- * Trick for numbers: a - b gives the smallest first.
- *   a = 3, b = 5 → 3 - 5 = -2, below 0, so 3 goes first.
- * And b - a, or -1 * (a - b), gives the biggest first.
- */
 
 /** The order of the statuses when grouping: failed, todo, done, then soon. */
 const STATUS_ORDER: Record<LessonRowStatus, number> = { failed: 0, todo: 1, done: 2, soon: 3 };
@@ -143,7 +124,6 @@ function ascending(a: number | string, b: number | string): number {
 const GROUPS: Record<LessonQuery['group'], Compare> = {
   none: () => 0,
   status: (a, b) => STATUS_ORDER[rowStatus(a)] - STATUS_ORDER[rowStatus(b)],
-  // y before x, to flip it: the newest day first.
   day: (a, b) => soonLast(a, b) || nullsLast(groupDay(a), groupDay(b), (x, y) => ascending(y, x)),
   kind: (a, b) => LESSON_KINDS.indexOf(a.kind) - LESSON_KINDS.indexOf(b.kind),
 };
@@ -199,8 +179,6 @@ export function filterCounts(
 }
 
 /**
- * The search of the all lessons page, in 3 steps. It keeps the cards that pass the filters and the
- * text, sorts them, then cuts one page of 20. A page past the end gives the last page. It returns
  * `items`, `total` and `page`.
  */
 export function searchLessons(
@@ -208,17 +186,13 @@ export function searchLessons(
   query: LessonQuery,
   lang: Language,
 ): LessonSearchResult {
-  // Step 1 and 2: keep, then sort.
   const words = typedWords(query.q);
   const matches = cards
     .filter((card) => matchesFilters(card, query) && matchesText(card, words, lang))
     .sort(compareFor(query));
 
-  // Step 3: cut. 45 lessons / 20 = 2.25, rounded up to 3 pages.
-  // Math.max(1, ...) because 0 lessons still make 1 (empty) page.
   const lastPage = Math.max(1, Math.ceil(matches.length / LESSONS_PAGE_SIZE));
   const page = Math.min(query.page, lastPage);
-  // Pages start at 1, but lists start at 0: page 1 starts at 0, page 2 at 20.
   const start = (page - 1) * LESSONS_PAGE_SIZE;
 
   return { items: matches.slice(start, start + LESSONS_PAGE_SIZE), total: matches.length, page };
