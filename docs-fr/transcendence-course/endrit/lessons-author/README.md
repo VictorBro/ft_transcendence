@@ -1,6 +1,7 @@
 # Module annexe · `lessons:author` : écrire les leçons avec un modèle (PR #178)
 
 > Fichiers de ce dossier :
+> - [workflow.md](workflow.md) : le workflow résumé en une page.
 > - **README.md** (ce fichier) : le rôle, les fichiers, les diagrammes, un exemple réel, les questions d'oral.
 > - [concepts.md](concepts.md) : les notions techniques expliquées simplement
 >   (`child_process`, prompts versionnés, backoff exponentiel, quota, 429).

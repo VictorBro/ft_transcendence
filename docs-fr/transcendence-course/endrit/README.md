@@ -2,7 +2,7 @@
 
 Un dossier par module où j'ai travaillé. Chaque dossier contient des diagrammes mermaid (fichiers, chemin d'exécution, décisions), un exemple concret pas à pas et une section « Questions possibles à l'oral ».
 
-La liste complète des fichiers que j'ai touchés est dans [docs/code-ownership.md](../../code-ownership.md). Mon parcours en chiffres est dans [ma-trace.md](ma-trace.md).
+La liste complète des fichiers que j'ai touchés est dans [docs/code-ownership.md](../../../docs/code-ownership.md). Mon parcours en chiffres est dans [ma-trace.md](ma-trace.md).
 
 ## Ordre de lecture conseillé
 
@@ -35,7 +35,7 @@ La liste complète des fichiers que j'ai touchés est dans [docs/code-ownership.
 - **startup-checks/** : [README](startup-checks/README.md)
 - **seed/** : [README](seed/README.md)
 - **llm-question-generation/** : [README](llm-question-generation/README.md) · [providers](llm-question-generation/providers.md) · [prompt](llm-question-generation/prompt.md)
-- **lessons-author/** : [README](lessons-author/README.md) · [CONCEPTS](lessons-author/concepts.md)
+- **lessons-author/** : [WORKFLOW (résumé)](lessons-author/workflow.md) · [README](lessons-author/README.md) · [CONCEPTS](lessons-author/concepts.md)
 - **demo/** : [README](demo/README.md) · [CONCEPTS](demo/concepts.md)
 - **presence/** : [README](presence/README.md)
 - **reading-lesson/** : [README](reading-lesson/README.md)

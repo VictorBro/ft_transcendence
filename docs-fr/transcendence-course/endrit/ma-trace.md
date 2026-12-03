@@ -3,7 +3,7 @@
 > Résumé tiré d'une ancienne analyse `CODE_OWNERSHIP.md` de `origin/main` au 2026-11-05 (ce fichier n'est pas dans le repo).
 > Les chiffres de la section 1 se refont avec les commandes du tableau. Les pourcentages par fichier des sections suivantes
 > viennent de l'ancienne analyse : ce sont des ordres de grandeur, que l'on ne peut pas refaire ici.
-> La liste à jour des fichiers touchés est [docs/code-ownership.md](../../code-ownership.md) :
+> La liste à jour des fichiers touchés est [docs/code-ownership.md](../../../docs/code-ownership.md) :
 > depuis, 11 PR de plus sont à mon nom (#195, #202, #203, #206, #208, #214, #215, #218, #219, #220, #222), soit 29.
 > `code-ownership.md` a été calculé après la fusion de #222 : il compte 29 PR, et liste les 5 fichiers de #222.
 > Identités Git : `VYAntares <endroahm@hotmail.com>` et `EA <endroahm@hotmail.com>` (même personne).
@@ -16,7 +16,7 @@ Seulement des chiffres que l'on peut refaire :
 | ------------------------------------------------------- | -----: | ------------------------------------------------------------------------------------------------------------------- |
 | PR fusionnées sur `main` que j'ai ouvertes, jusqu'à #215 |     29 | `gh pr list --repo VictorBro/ft_transcendence --author VYAntares --state merged --base main --limit 300 --search 'merged:<2026-11-27' --json number --jq length` |
 | Période (première et dernière de ces PR)                | 2026-08-22 → 2026-11-26 | la même commande avec `--json number,mergedAt`                                                     |
-| Fichiers touchés (créés ou modifiés, même d'une ligne)  |    704 | [docs/code-ownership.md](../../code-ownership.md), « En un coup d'œil », avec sa méthode de calcul |
+| Fichiers touchés (créés ou modifiés, même d'une ligne)  |    704 | [docs/code-ownership.md](../../../docs/code-ownership.md), « En un coup d'œil », avec sa méthode de calcul |
 | … dont code (`apps`, `packages`, `e2e`)                 |    267 | idem                                                                                                                |
 
 Les parts en lignes de l'ancienne analyse (total, par zone) ne sont plus données ici : personne ne peut les refaire sans ce fichier.
@@ -25,7 +25,7 @@ Mon rôle en une phrase : **je porte le domaine des leçons**, de la base de don
 
 ## 2. Mes zones du repo
 
-La liste des fichiers que j'ai touchés, dossier par dossier, est dans [docs/code-ownership.md](../../code-ownership.md). Les zones où je suis le plus présent : les schémas et validateurs de leçons de `packages/shared/src/lessons/` (portés du prototype de Bastian, `bastian-schnitzler/lesson_prototype@928484d`, dans #142, puis étendus dans #162), l'outillage de génération de contenu, et le backend des leçons, de l'objectif quotidien et de la démo.
+La liste des fichiers que j'ai touchés, dossier par dossier, est dans [docs/code-ownership.md](../../../docs/code-ownership.md). Les zones où je suis le plus présent : les schémas et validateurs de leçons de `packages/shared/src/lessons/` (portés du prototype de Bastian, `bastian-schnitzler/lesson_prototype@928484d`, dans #142, puis étendus dans #162), l'outillage de génération de contenu, et le backend des leçons, de l'objectif quotidien et de la démo.
 
 ## 3. Les modules backend où j'ai travaillé (`apps/api`)
 
