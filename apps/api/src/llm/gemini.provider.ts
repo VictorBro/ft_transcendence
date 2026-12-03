@@ -78,7 +78,7 @@ interface GeminiReply {
 // not need "this".
 
 // ============================================================================
-//  STRUCTURED OUTPUT: REQUEST AND REPLY
+//  STRUCTURED OUTPUT: REQUEST AND REPLY (Endrit, Victor)
 // ============================================================================
 
 /**
@@ -178,7 +178,7 @@ function parseJson(text: string, what: 'response' | 'reply'): unknown {
 }
 
 // ============================================================================
-//  STREAMING: LESSON TUTOR
+//  STREAMING: LESSON TUTOR (Luca)
 // ============================================================================
 
 // The finish reasons that mean Gemini's filters stopped the answer itself: asking
@@ -266,7 +266,7 @@ function eventData(event: string): string | undefined {
 }
 
 // ============================================================================
-//  GOOGLE ERRORS AND KEY CHECK
+//  GOOGLE ERRORS AND KEY CHECK (Victor)
 // ============================================================================
 
 // How long a key check waits. It asks for one word, which usually comes in a second or
@@ -488,7 +488,7 @@ export class GeminiProvider implements LlmProvider {
     }
   }
 
-  // --- Structured output ---
+  // --- Structured output --- Endrit, Victor
 
   /**
    * Sends one request to Gemini and returns the reply, checked by request.schema.
@@ -554,7 +554,7 @@ export class GeminiProvider implements LlmProvider {
     return parseReply(request.schema, replyText(reply));
   }
 
-  // --- Streaming ---
+  // --- Streaming --- Luca
 
   /**
    * Sends the conversation to Gemini and gives back its answer piece by piece.
@@ -654,7 +654,7 @@ export class GeminiProvider implements LlmProvider {
     if (!wrote) throw new LlmError('Gemini sent an empty answer', false, 'incomplete');
   }
 
-  // --- Key check ---
+  // --- Key check --- Victor
 
   /**
    * Asks the model for one word (CHECK_BODY), through the same generateContent as
@@ -702,7 +702,7 @@ export class GeminiProvider implements LlmProvider {
     }
   }
 
-  // --- Metrics ---
+  // --- Metrics --- Victor
 
   /**
    * Logs the token usage and the time of one call, and adds the tokens to the metrics.
