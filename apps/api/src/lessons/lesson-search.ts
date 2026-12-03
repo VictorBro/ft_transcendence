@@ -25,21 +25,9 @@ export type LessonSearchResult = { items: LessonCard[]; total: number; page: num
 type Compare = (a: LessonCard, b: LessonCard) => number;
 
 /**
- * The search on the all lessons page. It works in 3 steps:
- *
- *   1. Keep: throw away every lesson that does not match the filters
- *      (status, kind, topic, theme) or the text the user typed.
- *   2. Sort: put the lessons that are left in the order the user chose.
- *   3. Cut: give back only one page of LESSONS_PAGE_SIZE lessons.
- *
- * Example with 45 matching lessons and 20 lessons a page:
- *   page 1 → lessons 1 to 20
- *   page 2 → lessons 21 to 40
- *   page 3 → lessons 41 to 45
- *
- * If the user asks for a page that does not exist (page 99), they get the
- * last page instead of an empty one. With no match at all, the last page
- * is page 1, so they get page 1 with an empty list.
+ * The search of the all lessons page, in 3 steps. It keeps the cards that pass the filters and the
+ * text, sorts them, then cuts one page of 20. A page past the end gives the last page. It returns
+ * `items`, `total` and `page`.
  */
 export function searchLessons(
   cards: LessonCard[],
@@ -63,18 +51,9 @@ export function searchLessons(
 }
 
 /**
- * Does this lesson pass all the filters? It must pass every one of them.
- * There are 3: status, kind, and topic-or-theme (one filter, see below).
- *
- * Each filter is a list the user picked, and it follows 2 rules:
- *   - An empty list means "no filter": every lesson passes.
- *     Nothing picked in status → all statuses are fine.
- *   - Otherwise the lesson passes if it has ANY of the values in the list.
- *     status = [done, failed] → a done lesson passes, a failed one too,
- *     a todo one does not.
- *
- * The status is the row's (rowStatus): a lesson not ready is soon, never
- * todo, so Not started only lists lessons that can be played.
+ * Does the card pass status, kind and topic/theme? Empty filter = everything passes. Otherwise, one
+ * of the checked values is enough (OR). Between the filters, it is an AND. Topic and theme are one
+ * single filter (OR between them).
  */
 function matchesFilters(card: LessonCard, query: LessonQuery): boolean {
   // The 2 rules above, written once. <T> lets it work for statuses and kinds alike.
@@ -94,16 +73,9 @@ function matchesFilters(card: LessonCard, query: LessonQuery): boolean {
 }
 
 /**
- * The number beside each box: how many lessons the list would have if this
- * box were the only one checked in its block, the text and the other blocks
- * staying as they are (#223). Topic and theme are one block, as in
- * matchesFilters. A box at 0 is greyed out by the page.
- *
- * Example: Grammar is checked in Kind. Vocabulary's number is the lessons
- * with kind = [vocabulary] and the same status, topic, theme and text.
- *
- * It uses the same matchesFilters and matchesText as the list, so a number
- * can never disagree with the list the box gives.
+ * The number shown next to each box. We act as if this box were the only one checked in its block,
+ * without touching the rest. It reuses `matchesFilters` and `matchesText`, so it always agrees with
+ * the list. A box at 0 is greyed out.
  */
 export function filterCounts(
   cards: LessonCard[],
@@ -129,8 +101,8 @@ export function filterCounts(
 }
 
 /**
- * "Coeur  testeur" → ["coeur", "testeur"]. Split on any run of spaces, and
- * the filter drops the empty word a leading space would leave.
+ * Splits the search into normalized words (lowercase, no accents) and removes the empty words.
+ * "Coeur  testeur" → ["coeur", "testeur"].
  */
 function typedWords(q: string): string[] {
   return foldText(q)
@@ -139,39 +111,17 @@ function typedWords(q: string): string[] {
 }
 
 /**
- * German only: people often type "ae", "oe", "ue" when they have no
- * ä, ö, ü on their keyboard. But foldText turns "Mädchen" into "madchen",
- * so "maedchen" would never find it. bareVowels removes the e:
- *   "maedchen" → "madchen"
- *
- * matchesText tries it two ways, on each typed word:
- * - On the word only: "sturmboeen" → "sturmboen", found in "Sturmböen"
- *   (folded "sturmboen"). Done on both sides, the lesson would become
- *   "sturmbon", which does not contain "sturmboen".
- * - On both sides: German has real "ue" too, and one word can hold a real
- *   one and a typed one. "steuererklaerung" → "steurerklarung" is not in
- *   "steuererklarung", but on both sides both become "steurerklarung".
- *
- * Not in French: there "coeur" would become "cour", another word.
+ * German only. It removes the "e" of "ae/oe/ue" so that "maedchen" finds "Mädchen" (normalized to
+ * "madchen"). It is not used in French, where "coeur" would become "cour".
  */
 export function bareVowels(text: string): string {
   return text.replace(/([aou])e/g, '$1');
 }
 
 /**
- * Does the lesson contain what the user typed?
- *
- * Like looking for needles in a haystack: the needles are the words the user
- * typed, the haystacks are the lesson's title and summary. foldText makes
- * both lowercase and removes the accents, so "elephant" finds "Éléphant".
- * A part of a word is enough: "boiss" finds "boisson".
- *
- * Every word must be found, in any order, each in the title or the summary:
- * "coeur testeur" finds "Le cœur du testeur", and "cour" never finds it.
- *
- * In German, bareVowels is tried too. The plain match is still tried first:
- * bareVowels on a part of a word can lose it. "erfeuer" is in "dauerfeuer",
- * but bareVowels gives "erfeur", in neither "dauerfeuer" nor "daurfeur".
+ * Each typed word must be in the title or in the summary, in any order. A piece of a word is
+ * enough, and accents and capitals are ignored. In German, it also tries `bareVowels`. If nothing
+ * is typed, everything passes.
  */
 function matchesText(card: LessonCard, words: string[], lang: Language): boolean {
   // The user typed nothing: every lesson matches.
@@ -203,33 +153,23 @@ function matchesText(card: LessonCard, words: string[], lang: Language): boolean
 /** The order of the statuses when grouping: failed, todo, done, then soon. */
 const STATUS_ORDER: Record<LessonRowStatus, number> = { failed: 0, todo: 1, done: 2, soon: 3 };
 
-/** Lessons not ready go after every ready one: false is 0, true is 1. */
+/**
+ * Puts the lessons not written yet (`ready: false`) after all the others.
+ */
 const soonLast: Compare = (a, b) => Number(!a.ready) - Number(!b.ready);
 
 /**
- * What a row shows and sorts on: nothing for a lesson not ready, whatever its
- * result, since its row hides the score and the day.
+ * Give the day, the score or the finish date of the card, or `null` if the lesson is not ready. So
+ * we sort on what the row really shows.
  */
 const groupDay = (card: LessonCard) => (card.ready ? card.day : null);
 const shownScore = (card: LessonCard) => (card.ready ? card.score : null);
 const shownFinishedAt = (card: LessonCard) => (card.ready ? card.finishedAt : null);
 
 /**
- * Compares two values that can be null, and always puts null at the end.
- *
- * null means the lesson was never started: no score, no day, no finish
- * date. Those lessons always go last, in the small to big order and in
- * the big to small order too. So we deal with null first:
- *   both null → 0  (a tie)
- *   a is null → 1  (a goes after b)
- *   b is null → -1 (b goes after a)
- *   no null   → compare(a, b) decides
- *
- * Example, scores from big to small: [90, 55, 40, null].
- * If we flipped the whole answer instead, null would jump to the front:
- * [null, 90, 55, 40]. That is why the flip happens only inside compare.
- *
- * <T> lets it work for numbers (score) and for text (day, finishedAt).
+ * Compares two values that can be `null` and always puts `null` (never started) at the end, in both
+ * sort directions. The direction is flipped only inside the comparison, so the `null`s never come
+ * back to the top.
  */
 function nullsLast<T>(a: T | null, b: T | null, compare: (a: T, b: T) => number): number {
   if (a === null || b === null) {
@@ -239,23 +179,16 @@ function nullsLast<T>(a: T | null, b: T | null, compare: (a: T, b: T) => number)
 }
 
 /**
- * Smallest first, for numbers and for text. a - b only works for numbers,
- * text needs < and >. Dates like "2026-10-12" sort correctly as text,
- * because the year comes first, then the month, then the day, always with
- * the same number of digits.
+ * Smallest to biggest, for numbers and for text. Dates like "2026-10-12" sort correctly as text.
  */
 function ascending(a: number | string, b: number | string): number {
   return a < b ? -1 : a > b ? 1 : 0;
 }
 
 /**
- * How to put lessons into groups, one rule per choice of `group`.
- * The order of the groups never changes, even when the user picks
- * big to small (`dir`).
- *   none   → no groups: always a tie, so only the sort decides
- *   status → failed, then todo, then done, then soon (rowStatus)
- *   day    → the newest day first, then never started, then not ready
- *   kind   → the order of LESSON_KINDS
+ * One grouping rule per choice. `none` = no groups. `status` = failed, todo, done, soon. `day` =
+ * the newest day first. `kind` = the order of `LESSON_KINDS`. The order of the groups does not
+ * change with `dir`.
  */
 const GROUPS: Record<LessonQuery['group'], Compare> = {
   none: () => 0,
@@ -266,19 +199,9 @@ const GROUPS: Record<LessonQuery['group'], Compare> = {
 };
 
 /**
- * Builds the compare function that `.sort()` uses. It has 3 rules, tried
- * one after the other, like a phone book sorts by city, then by last
- * name, then by first name:
- *   1. the group (its order never changes)
- *   2. the sort the user chose, small to big or big to small
- *   3. the position, small to big, if the lessons are still tied
- *
- * The rules are joined with ||. A tie gives 0, and 0 counts as false,
- * so || moves on to the next rule. Any other answer stops there.
- *
- * `sign` is 1 for small to big (asc) and -1 for big to small (desc).
- * Multiplying by -1 flips the order. It goes inside nullsLast, so lessons
- * never started stay last both ways.
+ * Builds the sort function from 3 rules joined with `||`. First the group, then the chosen sort
+ * (position, score or finishedAt, multiplied by the direction), then the position when there is a
+ * tie.
  */
 function compareFor(query: LessonQuery): Compare {
   const sign = query.dir === 'asc' ? 1 : -1;
