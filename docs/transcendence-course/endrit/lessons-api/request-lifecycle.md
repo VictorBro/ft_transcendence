@@ -1,153 +1,153 @@
-# Cycle de vie d'une requête dans notre API NestJS
+# Lifecycle of a request in our NestJS API
 
-Ce document relie trois modules :
+This document ties three modules together:
 
-- [le throttler](../throttler/README.md) (`IdentityThrottlerGuard`) : **qui** compte-t-on pour la limite de requêtes ;
-- [les codes d'erreur](../error-codes/README.md) (`CodeValidationPipe`, `LangParam`, `ErrorCodeFilter`) : **comment** une erreur devient un code ;
-- [l'API des leçons](README.md) : un exemple de route « métier ».
+- [the throttler](../throttler/README.md) (`IdentityThrottlerGuard`): **who** we count for the request limit;
+- [the error codes](../error-codes/README.md) (`CodeValidationPipe`, `LangParam`, `ErrorCodeFilter`): **how** an error becomes a code;
+- [the lessons API](README.md): an example of a "business" route.
 
-## 1. Les étapes, dans l'ordre
+## 1. The steps, in order
 
-NestJS fait passer chaque requête HTTP par une chaîne d'étapes. L'ordre est fixe :
+NestJS sends every HTTP request through a chain of steps. The order is fixed:
 
-1. **Middlewares** (Express) : du code qui voit la requête brute, avant Nest.
-2. **Guards** (vigiles) : « as-tu le droit de passer ? » Ils renvoient `true` ou lancent une exception.
-3. **Interceptors** : du code autour du handler (avant/après). Nous n'en avons pas de global ; seul l'upload d'avatar utilise `FileInterceptor`.
-4. **Pipes** (douane) : vérifient et transforment les paramètres (`@Param`, `@Query`, `@Body`).
-5. **Handler** : la méthode du controller, qui appelle le service.
-6. **Exception filters** (service après-vente) : si une étape lance une exception, elle saute directement ici. Le filtre fabrique la réponse d'erreur.
+1. **Middlewares** (Express): code that sees the raw request, before Nest.
+2. **Guards** (bouncers): "are you allowed through?" They return `true` or throw an exception.
+3. **Interceptors**: code around the handler (before/after). We have no global one; only the avatar upload uses `FileInterceptor`.
+4. **Pipes** (customs): check and transform the parameters (`@Param`, `@Query`, `@Body`).
+5. **Handler**: the controller method, which calls the service.
+6. **Exception filters** (customer service): if a step throws an exception, it jumps straight here. The filter builds the error response.
 
-## 2. Où chaque pièce est branchée dans notre projet
+## 2. Where each piece is plugged in in our project
 
-| Pièce | Type Nest | Branchée où | Portée |
+| Piece | Nest type | Plugged in where | Scope |
 |---|---|---|---|
-| `httpMetrics` | middleware | `app.use(httpMetrics)` dans [app.setup.ts](../../../../apps/api/src/app.setup.ts) | toutes les requêtes |
-| `express-session` (+ Redis) | middleware | `app.use(sessionMiddleware)` dans [app.setup.ts](../../../../apps/api/src/app.setup.ts) | toutes |
-| parseur JSON (body-parser, limite 100 kB) | middleware | ajouté par Nest lui-même au démarrage (`app.init()`) | toutes |
-| `IdentityThrottlerGuard` | guard global | `{ provide: APP_GUARD, useClass: IdentityThrottlerGuard }` dans [app.module.ts](../../../../apps/api/src/app.module.ts) | toutes les routes |
-| `AuthGuard` | guard global | `{ provide: APP_GUARD, useClass: AuthGuard }` dans [auth.module.ts](../../../../apps/api/src/auth/auth.module.ts) | toutes, sauf `@Public()` |
-| `CodeValidationPipe` | pipe global | `app.useGlobalPipes(new CodeValidationPipe())` dans [app.setup.ts](../../../../apps/api/src/app.setup.ts) | tout paramètre typé par un DTO Zod (`@Body`, `@Query`) |
-| `LangParam` | pipe de paramètre | `@Param('lang', LangParam)` dans les controllers | le `:lang` des URL |
-| `ErrorCodeFilter` | filtre global | `app.useGlobalFilters(new ErrorCodeFilter(...))` dans [app.setup.ts](../../../../apps/api/src/app.setup.ts) | toutes les exceptions |
-| `AvatarTooLargeFilter` | filtre local | `@UseFilters(...)` dans `users.controller.ts` | upload d'avatar seulement (passe avant le filtre global) |
+| `httpMetrics` | middleware | `app.use(httpMetrics)` in [app.setup.ts](../../../../apps/api/src/app.setup.ts) | every request |
+| `express-session` (+ Redis) | middleware | `app.use(sessionMiddleware)` in [app.setup.ts](../../../../apps/api/src/app.setup.ts) | all |
+| JSON parser (body-parser, 100 kB limit) | middleware | added by Nest itself at startup (`app.init()`) | all |
+| `IdentityThrottlerGuard` | global guard | `{ provide: APP_GUARD, useClass: IdentityThrottlerGuard }` in [app.module.ts](../../../../apps/api/src/app.module.ts) | every route |
+| `AuthGuard` | global guard | `{ provide: APP_GUARD, useClass: AuthGuard }` in [auth.module.ts](../../../../apps/api/src/auth/auth.module.ts) | all, except `@Public()` |
+| `CodeValidationPipe` | global pipe | `app.useGlobalPipes(new CodeValidationPipe())` in [app.setup.ts](../../../../apps/api/src/app.setup.ts) | any parameter typed by a Zod DTO (`@Body`, `@Query`) |
+| `LangParam` | parameter pipe | `@Param('lang', LangParam)` in the controllers | the `:lang` in URLs |
+| `ErrorCodeFilter` | global filter | `app.useGlobalFilters(new ErrorCodeFilter(...))` in [app.setup.ts](../../../../apps/api/src/app.setup.ts) | every exception |
+| `AvatarTooLargeFilter` | local filter | `@UseFilters(...)` in `users.controller.ts` | avatar upload only (runs before the global filter) |
 
-`configureApp()` est appelée par [main.ts](../../../../apps/api/src/main.ts) **et** par les tests e2e. Les tests passent donc par exactement la même chaîne que la production.
+`configureApp()` is called by [main.ts](../../../../apps/api/src/main.ts) **and** by the e2e tests. So the tests go through exactly the same chain as production.
 
-## 3. Le diagramme de séquence global
+## 3. The overall sequence diagram
 
 ```mermaid
 sequenceDiagram
   autonumber
-  participant C as Client (navigateur via Caddy, ou Next.js)
+  participant C as Client (browser via Caddy, or Next.js)
   participant M as Middlewares (httpMetrics, session, body-parser)
-  participant N as Routeur Nest
+  participant N as Nest router
   participant T as IdentityThrottlerGuard
   participant A as AuthGuard
   participant P as Pipes (CodeValidationPipe, LangParam)
-  participant H as Controller puis Service
+  participant H as Controller then Service
   participant D as Prisma / PostgreSQL
   participant F as ErrorCodeFilter
 
-  C->>M: requête HTTP
-  M->>M: chrono démarré, session chargée depuis Redis
-  alt corps JSON illisible ou plus de 100 kB
-    M-->>F: erreur du parseur (400 ou 413)
+  C->>M: HTTP request
+  M->>M: timer started, session loaded from Redis
+  alt unreadable JSON body or over 100 kB
+    M-->>F: parser error (400 or 413)
   end
-  M->>N: route connue ?
-  alt route inconnue
-    N-->>F: NotFoundException (phrase anglaise de Nest)
+  M->>N: known route?
+  alt unknown route
+    N-->>F: NotFoundException (Nest's English sentence)
   end
   N->>T: canActivate
-  T->>T: clé = user:id, ou ip:adresse
-  alt quota dépassé
+  T->>T: key = user:id, or ip:address
+  alt quota exceeded
     T-->>F: ThrottlerException 429 server.rateLimited
   end
   T->>A: canActivate
-  alt pas de session valide
+  alt no valid session
     A-->>F: UnauthorizedException 401 auth.sessionRequired
   end
-  A->>P: request.user rempli
-  alt paramètre ou corps invalide
-    P-->>F: BadRequestException 400 avec liste de codes
+  A->>P: request.user filled in
+  alt invalid parameter or body
+    P-->>F: BadRequestException 400 with a list of codes
   end
-  P->>H: paramètres propres et typés
-  H->>D: requêtes avec select explicite
-  D-->>H: lignes
-  alt erreur métier
-    H-->>F: NotFoundException ou ConflictException avec un code
-  else bug (exception non prévue)
-    H-->>F: Error quelconque
+  P->>H: clean, typed parameters
+  H->>D: queries with explicit select
+  D-->>H: rows
+  alt business error
+    H-->>F: NotFoundException or ConflictException with a code
+  else bug (unexpected exception)
+    H-->>F: any Error
   end
   H-->>C: 200 JSON
-  F->>F: message déjà un code ? sinon le remplacer
-  F-->>C: JSON statusCode + message (toujours un code ERROR_CODES)
-  M->>M: à la fermeture, httpMetrics note le statut final
+  F->>F: message already a code? otherwise replace it
+  F-->>C: JSON statusCode + message (always an ERROR_CODES code)
+  M->>M: on close, httpMetrics records the final status
 ```
 
-> « Routeur Nest » : la partie de Nest qui associe une URL à une méthode de controller (aucun fichier à nous).
+> "Nest router": the part of Nest that maps a URL to a controller method (none of our files).
 
-## 4. Les décisions, en un seul schéma
+## 4. The decisions, in a single diagram
 
 ```mermaid
 flowchart TD
-  IN["Requête HTTP"] --> BP{"Corps lisible et sous 100 kB ?"}
-  BP -->|"non, JSON cassé"| E400R["400 request.invalid (filtre)"]
-  BP -->|"non, trop gros"| E413["413 request.tooLarge (filtre)"]
-  BP -->|"oui"| RT{"Route connue ?"}
-  RT -->|"non"| E404U["404 server.unexpected (filtre)"]
-  RT -->|"oui"| TH{"Quota du throttler OK ?"}
-  TH -->|"non"| E429["429 server.rateLimited"]
-  TH -->|"oui"| AU{"Route publique ou session valide ?"}
-  AU -->|"non"| E401["401 auth.sessionRequired"]
-  AU -->|"oui"| PI{"Pipes OK ?"}
-  PI -->|"non"| E400P["400 liste de codes, ex. course.unknownLanguage"]
-  PI -->|"oui"| HD{"Le service réussit ?"}
-  HD -->|"erreur prévue"| EBIZ["404, 409... avec un code métier"]
-  HD -->|"crash"| E500["500 server.unexpected + log de la stack"]
-  HD -->|"oui"| OK["200 + JSON validé par Zod"]
+  IN["HTTP request"] --> BP{"Body readable and under 100 kB?"}
+  BP -->|"no, broken JSON"| E400R["400 request.invalid (filter)"]
+  BP -->|"no, too large"| E413["413 request.tooLarge (filter)"]
+  BP -->|"yes"| RT{"Known route?"}
+  RT -->|"no"| E404U["404 server.unexpected (filter)"]
+  RT -->|"yes"| TH{"Throttler quota OK?"}
+  TH -->|"no"| E429["429 server.rateLimited"]
+  TH -->|"yes"| AU{"Public route or valid session?"}
+  AU -->|"no"| E401["401 auth.sessionRequired"]
+  AU -->|"yes"| PI{"Pipes OK?"}
+  PI -->|"no"| E400P["400 list of codes, e.g. course.unknownLanguage"]
+  PI -->|"yes"| HD{"Does the service succeed?"}
+  HD -->|"expected error"| EBIZ["404, 409... with a business code"]
+  HD -->|"crash"| E500["500 server.unexpected + stack trace logged"]
+  HD -->|"yes"| OK["200 + JSON validated by Zod"]
 ```
 
-## 5. Ordre des deux guards globaux
+## 5. Order of the two global guards
 
-Les deux guards sont globaux (`APP_GUARD`). Nest les exécute dans l'ordre où il les enregistre. Il scanne d'abord le module racine (`AppModule`, où est déclaré `IdentityThrottlerGuard`), puis les modules importés (`AuthModule`, où est déclaré `AuthGuard`). Donc **le throttler passe avant l'authentification**.
+Both guards are global (`APP_GUARD`). Nest runs them in the order it registers them. It first scans the root module (`AppModule`, where `IdentityThrottlerGuard` is declared), then the imported modules (`AuthModule`, where `AuthGuard` is declared). So **the throttler runs before authentication**.
 
-Conséquence : un anonyme qui inonde une route privée est compté sur son adresse IP et reçoit `429` après 100 requêtes (la limite par défaut), avant même le `401`.
+Consequence: an anonymous user flooding a private route is counted by IP address and gets `429` after 100 requests (the default limit), even before the `401`.
 
-> Point à vérifier : cet ordre est déduit du fonctionnement de Nest (`scanner.js`), aucun test du projet ne le fixe explicitement.
+> To check: this order is deduced from how Nest works (`scanner.js`); no test in the project pins it explicitly.
 
-## 6. Exemple : une requête qui traverse tout
+## 6. Example: a request that goes through everything
 
-`GET /api/courses/xx/today`, avec une session valide.
+`GET /api/courses/xx/today`, with a valid session.
 
-1. `httpMetrics` démarre le chrono. `express-session` charge la session.
-2. Pas de corps (GET) : le parseur ne fait rien.
-3. Le routeur trouve `LessonsController.today` (la route existe, `:lang` vaut `xx`).
-4. `IdentityThrottlerGuard` : clé `user:<id>`, sous la limite → passe.
-5. `AuthGuard` : la session a un `userId`, l'utilisateur existe → passe.
-6. `LangParam` : `LanguageSchema` refuse `xx`. Le message Zod de cette règle est `course.unknownLanguage`. `CodeValidationPipe` lance `BadRequestException(['course.unknownLanguage'])`.
-7. Le controller n'est **jamais** appelé. La base n'est pas touchée.
-8. `ErrorCodeFilter` : le message est un tableau de codes valides → il laisse Nest répondre normalement.
+1. `httpMetrics` starts the timer. `express-session` loads the session.
+2. No body (GET): the parser does nothing.
+3. The router finds `LessonsController.today` (the route exists, `:lang` is `xx`).
+4. `IdentityThrottlerGuard`: key `user:<id>`, under the limit → passes.
+5. `AuthGuard`: the session has a `userId`, the user exists → passes.
+6. `LangParam`: `LanguageSchema` rejects `xx`. The Zod message for this rule is `course.unknownLanguage`. `CodeValidationPipe` throws `BadRequestException(['course.unknownLanguage'])`.
+7. The controller is **never** called. The database is not touched.
+8. `ErrorCodeFilter`: the message is an array of valid codes → it lets Nest respond normally.
 
 ```json
 { "statusCode": 400, "message": ["course.unknownLanguage"], "error": "Bad Request" }
 ```
 
-9. Le front lit `message[0]` (`readCode`) et affiche la traduction de `Errors.course.unknownLanguage` dans la langue de l'utilisateur.
+9. The front end reads `message[0]` (`readCode`) and shows the translation of `Errors.course.unknownLanguage` in the user's language.
 
-## 7. Questions possibles à l'oral
+## 7. Possible questions at the oral defence
 
-**Q : Dans quel ordre passent middleware, guard, pipe et filtre ?**
+**Q: In what order do middleware, guard, pipe and filter run?**
 
-R : Middleware → guard → (interceptor) → pipe → handler. Le filtre d'exception n'intervient que si une exception est lancée, à n'importe quelle étape.
+A: Middleware → guard → (interceptor) → pipe → handler. The exception filter only comes in if an exception is thrown, at any step.
 
-**Q : Pourquoi `httpMetrics` est un middleware et pas un interceptor ?**
+**Q: Why is `httpMetrics` a middleware and not an interceptor?**
 
-R : Un interceptor tourne après les guards. Il ne verrait jamais les 401, les 429, les routes inconnues ou les erreurs du parseur. Le middleware voit tout.
+A: An interceptor runs after the guards. It would never see the 401s, the 429s, unknown routes or parser errors. The middleware sees everything.
 
-**Q : Pourquoi `configureApp` est une fonction séparée de `main.ts` ?**
+**Q: Why is `configureApp` a function separate from `main.ts`?**
 
-R : Pour que les tests e2e construisent l'app avec exactement les mêmes pipes, filtres et middlewares que la production.
+A: So that the e2e tests build the app with exactly the same pipes, filters and middlewares as production.
 
-**Q : Une erreur dans un pipe atteint-elle le controller ?**
+**Q: Does an error in a pipe reach the controller?**
 
-R : Non. L'exception saute directement au filtre. Le controller et la base ne sont pas touchés.
+A: No. The exception jumps straight to the filter. The controller and the database are not touched.
