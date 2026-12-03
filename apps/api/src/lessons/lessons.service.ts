@@ -53,12 +53,7 @@ import { filterCounts, searchLessons } from './lesson-search';
  */
 
 /**
- * A user's course in one language (UserLevel):
- *   id          → to find the course's results
- *   level       → A1, A2…, or null before placement (the 409)
- *   dailyGoal   → 10, 30 or 60 minutes a day
- *   streak, bestStreak, lastGoalDay → for the streak of days
- *   xp, lastChallengeDay, lastChallengeCode, challengesDone → for the rank, the challenge and achievements (#95)
+ * The columns read for a course (level, goal, streak, XP, challenge).
  */
 const COURSE_SELECT = {
   id: true,
@@ -74,10 +69,7 @@ const COURSE_SELECT = {
 } as const;
 
 /**
- * What a user did on a lesson (LessonResult): which lesson, which score,
- * which day, at what time. Plus the lesson itself, in the same query: the
- * rules need its level, and its card is shown even when it comes from an
- * older level. It goes through LESSON_SELECT, so still no `brief`.
+ * The columns read for a result (score, day, finish date, plus the lesson).
  */
 const RESULT_SELECT = {
   lessonId: true,
@@ -88,19 +80,13 @@ const RESULT_SELECT = {
 } as const;
 
 /**
- * To write toRuleResult(row), TypeScript must know what `row` is.
- * Prisma can work out the exact type of a row from the select.
- * In plain words: "the type of what Prisma gives back when I read LessonResult with RESULT_SELECT".
- * This is where the `as const` above helps: without it, Prisma would not know the exact fields.
- * LessonRow, the same for Lesson, is in course-lookup.ts with LESSON_SELECT.
+ * The type of a result read with this `select`.
  */
 type ResultRow = Prisma.LessonResultGetPayload<{ select: typeof RESULT_SELECT }>;
 
 /**
- * Turns a result row from Prisma into what the rules (roadmap.rules.ts) expect.
- * Two things change on the way:
- *   level → the row has no level of its own, so we take the one of its lesson
- *   day   → a Date from the database, made into a "2026-10-12" text by dayOf
+ * Turns a Prisma result row into a `RuleResult` for the rules. It takes the level from the lesson
+ * and turns the date into a "2026-10-12" text.
  */
 function toRuleResult(row: ResultRow): RuleResult {
   return {
@@ -113,14 +99,8 @@ function toRuleResult(row: ResultRow): RuleResult {
 }
 
 /**
- * Builds a lesson card, the object the front shows in the lesson lists.
- * It glues 2 things together:
- *   the lesson → the same for everyone: title, summary, kind…
- *   the result → the user's own: did they do it, with what score, which day
- *
- * No result means the lesson was never started: status is 'todo', and
- * score, day and finishedAt are null. `result?.` reads the field only if
- * there is a result, and `?? null` turns the missing value into null.
+ * Glues the lesson (the same for everyone) and the user's result into one card. Without a result:
+ * `status: 'todo'`, and `score`, `day`, `finishedAt` are `null`.
  */
 function toCard(lesson: LessonRow, result?: RuleResult): LessonCard {
   return {
@@ -133,21 +113,15 @@ function toCard(lesson: LessonRow, result?: RuleResult): LessonCard {
 }
 
 /**
- * A phone book of results: give a lesson id, get the user's result on it.
- * A lesson never started has none: get gives undefined, and toCard makes it
- * a 'todo' card.
+ * A `Map` lesson id → the user's result. A lesson never started is not in it.
  */
 function resultsById(results: RuleResult[]): Map<LessonId, RuleResult> {
   return new Map(results.map((result) => [result.lessonId, result]));
 }
 
 /**
- * A phone book of cards: give a lesson id, get its card back.
- *
- * plan() only gives lesson ids, and the front wants cards, so today looks
- * each id up here. A lesson given twice (a lesson of the level that has a
- * result) is set twice under the same id. It is the same card, so the second
- * set just replaces the first.
+ * A `Map` lesson id → card. `today` uses it to turn the ids from `plan()` into cards. A duplicate
+ * just replaces the same card.
  */
 function cardsById(
   lessons: LessonRow[],
@@ -157,14 +131,9 @@ function cardsById(
 }
 
 /**
- * Records a finished lesson, inside the caller's transaction: the course is
- * already locked and the lesson already checked. The last page of an attempt
- * calls it with the attempt's score; LessonsService.finish (the demo) too.
- *   1. the result: the best score stays, the day and time move to this finish
- *   2. the goal: meetGoal meets the day if this finish reached it
- *   3. the rewards: award adds the XP, the challenge and the achievements (#95),
- *      from what meetGoal returned, never from the row lockCourse loaded
- * `best` is for the results page: the score kept after the merge.
+ * Records a finished lesson inside a transaction. It keeps the best score and updates the day,
+ * checks the day's goal (`meetGoal`), then gives the XP, the challenge and the achievements
+ * (`award`). A lesson done again on the same day counts only once.
  */
 export async function applyFinish(
   tx: Prisma.TransactionClient,
@@ -225,12 +194,8 @@ export class LessonsService {
   constructor(private readonly prisma: PrismaService) {}
 
   /**
-   * Reads the user's course in one language, or null if they never started it.
-   * A user has one course per language, so userId and lang together point to
-   * exactly one row: that is the `userId_lang` key.
-   *
-   * It throws nothing: checkCourse (course-lookup.ts) decides the error, the
-   * same way for every route of a course, #82 included.
+   * Reads the user's course in one language (`userId_lang` key), or `null`. It throws no error:
+   * `checkCourse` decides.
    */
   private findCourse(userId: string, lang: Language) {
     return this.prisma.userLevel.findUnique({
@@ -240,8 +205,9 @@ export class LessonsService {
   }
 
   /**
-   * What today and lessons both need before they can work: the course, its
-   * level, the lessons of that level, all the course's results, and today's day.
+   * The common base of `today` and `lessons`. It checks the course (409 without a level) and reads,
+   * in parallel, the lessons of the level and all the results. It works out the course day, which
+   * never goes back, for example after a flight west.
    */
   private async load(userId: string, lang: Language, timeZone: string, now: Date) {
     // No level yet means no placement: we cannot know which lessons to show,
@@ -278,9 +244,8 @@ export class LessonsService {
   }
 
   /**
-   * GET /courses/:lang/lessons: one page of the level's lessons, filtered,
-   * sorted and cut by searchLessons. Only the current level's lessons: the
-   * cards are taken in the order of `lessons`, so older levels never show up.
+   * `GET /api/courses/:lang/lessons`. It builds the cards of the level, runs `searchLessons` and
+   * `filterCounts`, then returns a page checked by `LessonPageSchema`.
    */
   async lessons(userId: string, lang: Language, timeZone: string, now: Date, query: LessonQuery) {
     const { lessons, results: rows, day } = await this.load(userId, lang, timeZone, now);
@@ -298,10 +263,8 @@ export class LessonsService {
   }
 
   /**
-   * GET /courses/:lang/lessons/:id: the card of one lesson.
-   * checkCourse without `placed`: no 409, so a course without a level can still
-   * open a lesson. findLesson searches this language only, so the id of a
-   * lesson in another language gives a 404, like a missing or malformed one.
+   * `GET /api/courses/:lang/lessons/:id`. It checks the course, without the 409, so it works before
+   * placement. Then `findLesson`, then the user's result. It returns a checked card.
    */
   async lesson(userId: string, lang: Language, id: string) {
     // The course first, on its own: findLesson throws too, and without a
@@ -320,13 +283,9 @@ export class LessonsService {
   }
 
   /**
-   * GET /courses/:lang/today: what to do today. The lessons done, proposed
-   * and extra (plan gives ids, cardsById turns them into cards), the daily
-   * target, the streak of days, and the progress in the level. Proposed,
-   * extra and progress read the level's ready lessons only.
-   *
-   * `results: rows`: load gives Prisma rows. The rules need RuleResults, so
-   * the name `results` is kept for those. Each row is turned into one once.
+   * `GET /api/courses/:lang/today`. It returns the lessons done, proposed and extra (as cards), the
+   * goal, the streak, the progress in the level, the next level, the XP and the rank, today's
+   * challenge and the achievements earned today.
    */
   async today(userId: string, lang: Language, timeZone: string, now: Date) {
     const {
@@ -378,13 +337,8 @@ export class LessonsService {
   }
 
   /**
-   * GET /courses/:lang/achievements: all sixteen, in catalogue order, with the
-   * bar of each and the day it was earned on (null until then). Codes only:
-   * the page translates them.
-   *
-   * The language's lessons are read once, then cut per level for levelProgress.
-   * The bar is the current state; an earned achievement keeps its day even if a
-   * level later gains a lesson and its bar drops.
+   * `GET /api/courses/:lang/achievements`. The 16 achievements in catalogue order, each with its
+   * progress, the day it was earned (or `null`) and the level's progress if it is tied to a level.
    */
   async achievements(userId: string, lang: Language) {
     const course = checkCourse(await this.findCourse(userId, lang), { placed: true });
@@ -445,9 +399,8 @@ export class LessonsService {
   }
 
   /**
-   * Finishes a lesson with a given score, for the demo replay of #85 only
-   * (the seed, when DEMO_PASSWORD is set): no route calls it. One transaction under the course
-   * lock, then applyFinish.
+   * Only for the demo (the seed): no route calls it. It locks the course, finds the ready lesson
+   * and calls `applyFinish`, all in one transaction.
    */
   finish(user: SessionUser, lang: Language, id: LessonId, score: number, now: Date) {
     return this.prisma.$transaction(async (tx) => {
@@ -459,9 +412,8 @@ export class LessonsService {
 }
 
 /**
- * Today's challenge. Done today, it is the code stored when it was done, so
- * a level change or a newly ready kind later that day does not move it.
- * Undone, it is derived from the ready kinds of the level, as award reads them.
+ * Today's challenge. If it is already done today, it is the stored code, which no longer moves.
+ * Otherwise, it is worked out from the kinds of the level's ready lessons.
  */
 function challengeOfToday(
   course: { id: string; lastChallengeDay: Date | null; lastChallengeCode: string | null },
