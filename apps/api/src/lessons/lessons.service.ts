@@ -39,19 +39,6 @@ import { award } from './gamification';
 import { type AchievementStats, challengeFor, progress, rankOf } from './gamification.rules';
 import { filterCounts, searchLessons } from './lesson-search';
 
-/*
- * The 3 selects are shopping lists for Prisma: "from this table, bring me
- * only these columns". Without a select, Prisma brings every column, and
- * Lesson has a `brief` column (the whole lesson content) that these routes
- * must never send. A column we never ask for cannot leak by mistake.
- *
- * Written once, so every query asks for the same fields. LESSON_SELECT lives
- * in course-lookup.ts, because #82 reads lessons with it too.
- *
- * `as const` tells TypeScript the values are exactly `true`, not any boolean.
- * That is how Prisma knows exactly which fields come back (see ResultRow below).
- */
-
 /**
  * The columns read for a course (level, goal, streak, XP, challenge).
  */
@@ -179,16 +166,6 @@ export async function applyFinish(
   });
 }
 
-/*
- * Every answer is parsed with its shared schema before it leaves
- * (LessonCardSchema, LessonPageSchema, TodaySchema). One bad card fails the
- * whole reply with a 500, and that is on purpose:
- *   - the seed already checks every lesson with the same rules, and the
- *     finish route checks every score, so a card that fails here is corrupt
- *     data, a bug to see in the log, not something to hide;
- *   - dropping the bad card quietly would make `total` lie about `items`;
- *   - the strict card schema is what makes sure a `brief` never leaves.
- */
 @Injectable()
 export class LessonsService {
   constructor(private readonly prisma: PrismaService) {}
@@ -210,16 +187,9 @@ export class LessonsService {
    * never goes back, for example after a flight west.
    */
   private async load(userId: string, lang: Language, timeZone: string, now: Date) {
-    // No level yet means no placement: we cannot know which lessons to show,
-    // so `placed` asks checkCourse for the 409. After it, TypeScript knows the
-    // level is not null.
     const course = checkCourse(await this.findCourse(userId, lang), { placed: true });
     const level = course.level;
 
-    // The 2 queries do not need each other, so they run at the same time.
-    // The results are NOT filtered by level: after a level change at noon,
-    // the lessons of the old level finished this morning must stay in today's done.
-    // Every lesson of the level, ready or not: the list shows them all.
     const [lessons, results] = await Promise.all([
       this.prisma.lesson.findMany({
         where: { lang, level },
@@ -232,8 +202,6 @@ export class LessonsService {
       }),
     ]);
 
-    // Today in the user's time zone, but never before the newest day we know
-    // of: flying west could otherwise send the user back to a day already done.
     const day = courseDay(
       now,
       timeZone,
@@ -267,12 +235,7 @@ export class LessonsService {
    * placement. Then `findLesson`, then the user's result. It returns a checked card.
    */
   async lesson(userId: string, lang: Language, id: string) {
-    // The course first, on its own: findLesson throws too, and without a
-    // course the answer must be course.notFound, not lesson.notFound.
     const course = checkCourse(await this.findCourse(userId, lang));
-
-    // The lesson before its result: a malformed or missing id stops here, so
-    // the result is only looked for on a lesson that exists.
     const lesson = await findLesson(this.prisma, lang, id);
     const row = await this.prisma.lessonResult.findFirst({
       where: { lessonId: lesson.id, userLevelId: course.id },
@@ -298,9 +261,6 @@ export class LessonsService {
 
     const goal = DailyGoalSchema.parse(course.dailyGoal);
     const results = rows.map(toRuleResult);
-    // The lessons of the results first, even from an older level: after a
-    // level change at noon, a lesson done this morning is still in done.
-    // Then the lessons of the current level, done or not.
     const cards = cardsById([...rows.map((row) => row.lesson), ...lessons], resultsById(results));
     const toCards = (ids: LessonId[]) => ids.map((id) => cards.get(id)!);
     const { done, proposed, extra } = plan(lessons, results, day, goal);
