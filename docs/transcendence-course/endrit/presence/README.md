@@ -1,118 +1,118 @@
-# Statut en ligne : le point vert des amis
+# Online status: the friends' green dot
 
-> PR concernée : **#195** (« feat: #157 online status », squash `477b3d4`). Les 10 commits d'origine de la PR sont de moi (`VYAntares`). Deux d'entre eux répondent aux relectures de Victor et de Bastian.
-> **Fichiers à moi (créés dans #195)** : [presence.service.ts](../../../../apps/api/src/presence/presence.service.ts) et son [test](../../../../apps/api/src/presence/presence.service.spec.ts), [presence.module.ts](../../../../apps/api/src/presence/presence.module.ts), [friend-ids.ts](../../../../apps/api/src/friends/friend-ids.ts) (la fonction `friendIds`), [presence-dot.tsx](../../../../apps/web/components/presence-dot.tsx) (le composant `PresenceDot`), [lib/presence.ts](../../../../apps/web/lib/presence.ts) et son [test](../../../../apps/web/lib/presence.test.ts).
-> **Pas à moi** : la connexion temps réel (WebSocket) est de **Victor** (VictorBro), PR **#181** : [socket.gateway.ts](../../../../apps/api/src/gateway/socket.gateway.ts), [sockets.service.ts](../../../../apps/api/src/gateway/sockets.service.ts), [tab-socket.ts](../../../../apps/web/components/tab-socket.ts), les événements de [socket.ts](../../../../packages/shared/src/events/socket.ts). Les amis aussi sont à lui (#189, #193) : [friends.service.ts](../../../../apps/api/src/friends/friends.service.ts), [user-row.tsx](../../../../apps/web/components/user-row.tsx), les pages `/friends` et `/users/[id]`. **Moi, j'ai ajouté la présence dans ces fichiers.**
-> **Après moi** : dans sa PR **#200** (messages privés), Victor a ajouté `areFriends` dans `friend-ids.ts`, `AvatarWithDot` dans `presence-dot.tsx`, et les messages non lus dans `arrived()`. Puis, pour le badge des demandes d'ami, `pendingRequests` dans `friend-ids.ts` et l'envoi de `friend:pending` dans `arrived()`, juste avant les messages non lus. Ces parties sont à lui.
+> PR: **#195** ("feat: #157 online status", squash `477b3d4`). All 10 original commits of the PR are mine (`VYAntares`). Two of them answer reviews from Victor and Bastian.
+> **My files (created in #195)**: [presence.service.ts](../../../../apps/api/src/presence/presence.service.ts) and its [test](../../../../apps/api/src/presence/presence.service.spec.ts), [presence.module.ts](../../../../apps/api/src/presence/presence.module.ts), [friend-ids.ts](../../../../apps/api/src/friends/friend-ids.ts) (the `friendIds` function), [presence-dot.tsx](../../../../apps/web/components/presence-dot.tsx) (the `PresenceDot` component), [lib/presence.ts](../../../../apps/web/lib/presence.ts) and its [test](../../../../apps/web/lib/presence.test.ts).
+> **Not mine**: the real-time connection (WebSocket) is **Victor's** (VictorBro), PR **#181**: [socket.gateway.ts](../../../../apps/api/src/gateway/socket.gateway.ts), [sockets.service.ts](../../../../apps/api/src/gateway/sockets.service.ts), [tab-socket.ts](../../../../apps/web/components/tab-socket.ts), the events in [socket.ts](../../../../packages/shared/src/events/socket.ts). Friends are his too (#189, #193): [friends.service.ts](../../../../apps/api/src/friends/friends.service.ts), [user-row.tsx](../../../../apps/web/components/user-row.tsx), the `/friends` and `/users/[id]` pages. **I added presence into those files.**
+> **After me**: in his PR **#200** (private messages), Victor added `areFriends` in `friend-ids.ts`, `AvatarWithDot` in `presence-dot.tsx`, and unread messages in `arrived()`. Then, for the friend-request badge, `pendingRequests` in `friend-ids.ts` and sending `friend:pending` in `arrived()`, just before the unread messages. Those parts are his.
 
-## 1. À quoi ça sert
+## 1. What it's for
 
-### Le besoin
+### The need
 
-Sur la page de mes amis, je veux savoir **qui est là en ce moment**. Un point **vert** : il est en ligne. Un point **gris** : il ne l'est pas. Et le point change **tout seul**, sans recharger la page (ticket #157).
+On my friends page, I want to know **who is here right now**. A **green** dot: they're online. A **grey** dot: they're not. And the dot changes **on its own**, without reloading the page (ticket #157).
 
-### Ce qui rend ça moins simple qu'il n'y paraît
+### What makes it less simple than it looks
 
-- Une personne peut ouvrir **plusieurs onglets**. Elle est en ligne tant qu'il en reste **un**.
-- **Recharger** une page ferme la connexion, puis en ouvre une nouvelle. Les amis ne doivent pas voir le point clignoter.
-- **Seuls les amis** voient le point. Quelqu'un qui m'a juste envoyé une demande ne le voit pas. La politique de confidentialité le dit (mise à jour dans #195).
-- Si le serveur plante, personne ne doit rester « en ligne » pour toujours.
+- A person can open **several tabs**. They're online as long as **one** is left.
+- **Reloading** a page closes the connection, then opens a new one. Friends must not see the dot flicker.
+- **Only friends** see the dot. Someone who has just sent me a request doesn't see it. The privacy policy says so (updated in #195).
+- If the server crashes, nobody should stay "online" forever.
 
-### L'idée en une image
+### The idea in one picture
 
-Imagine une salle avec un **compteur à l'entrée** pour chaque personne. Chaque onglet ouvert, c'est **un passage** : +1. Chaque onglet fermé : −1.
+Picture a room with a **counter at the door** for each person. Each open tab is **one entry**: +1. Each closed tab: −1.
 
-- Le compteur passe de 0 à 1 ? La personne **arrive**. On prévient ses amis.
-- Il revient à 0 ? La personne **est partie**. On prévient ses amis.
-- Mais avant de retirer 1, on **attend 10 secondes**. Si elle revient vite (un rechargement), personne ne remarque rien.
+- The counter goes from 0 to 1? The person **arrives**. We tell their friends.
+- It goes back to 0? The person **has left**. We tell their friends.
+- But before taking 1 off, we **wait 10 seconds**. If they come back quickly (a reload), nobody notices anything.
 
-Ce compteur est rangé dans **Redis**. Il n'y a que deux états : `online` et `offline`. J'ai enlevé l'état `away` (« absent ») : rien dans l'application ne permettait de le reconnaître.
+This counter is stored in **Redis**. There are only two states: `online` and `offline`. I removed the `away` state: nothing in the app could detect it.
 
-### Mots techniques
+### Technical terms
 
-| Mot | Explication simple |
+| Term | Simple explanation |
 |---|---|
-| **WebSocket** | Une ligne de téléphone qui reste ouverte entre le navigateur et le serveur. Le serveur peut parler **quand il veut**, sans qu'on lui demande. |
-| **Socket** | Une de ces lignes ouvertes. Chez nous : **une par onglet**. |
-| **socket.io** | La bibliothèque qu'on utilise pour ces lignes. Elle envoie des messages avec un nom, comme `presence:update`. |
-| **Gateway** (passerelle) | La partie du serveur qui reçoit les sockets. Ici `SocketGateway`, écrite par Victor. |
-| **Room** (salle) | Un groupe de sockets. La room `user:<id>` contient **tous les onglets** d'une personne. Écrire à la room, c'est écrire à tous ses onglets. |
-| **Redis** | Une petite base de données très rapide, qui garde des paires « nom → valeur ». On y range déjà les sessions. |
-| **`INCR` / `DECR`** | Ordres Redis : « ajoute 1 » / « retire 1 », et donne-moi le nouveau total. Une clé qui n'existe pas vaut 0. |
-| **Délai de grâce** | Les 10 secondes d'attente avant de dire « parti ». Dans le code : `PRESENCE_GRACE_MS = 10_000` (en millisecondes). |
-| **Snapshot** (instantané) | Une photo de l'état à un moment. À chaque connexion, le serveur envoie au nouvel onglet l'état de **tous** ses amis. |
-| **Rendu serveur** | Next.js prépare la page sur le serveur avant de l'envoyer. Le point a donc déjà une couleur avant que le socket existe. |
-| **Hydratation** | Le moment où React « reprend la main » sur la page dans le navigateur. Il doit voir la même chose que le serveur, sinon il se plaint. |
+| **WebSocket** | A phone line that stays open between the browser and the server. The server can talk **whenever it wants**, without being asked. |
+| **Socket** | One of those open lines. In our app: **one per tab**. |
+| **socket.io** | The library we use for these lines. It sends messages with a name, such as `presence:update`. |
+| **Gateway** | The part of the server that receives the sockets. Here `SocketGateway`, written by Victor. |
+| **Room** | A group of sockets. The `user:<id>` room holds **all the tabs** of one person. Writing to the room means writing to all their tabs. |
+| **Redis** | A small, very fast database that keeps "name → value" pairs. We already store sessions in it. |
+| **`INCR` / `DECR`** | Redis commands: "add 1" / "subtract 1", and give me the new total. A key that doesn't exist counts as 0. |
+| **Grace period** | The 10 seconds of waiting before saying "left". In the code: `PRESENCE_GRACE_MS = 10_000` (in milliseconds). |
+| **Snapshot** | A picture of the state at one moment. On each connection, the server sends the new tab the state of **all** its friends. |
+| **Server rendering** | Next.js prepares the page on the server before sending it. So the dot already has a colour before the socket exists. |
+| **Hydration** | The moment React "takes over" the page in the browser. It must see the same thing as the server, otherwise it complains. |
 
-## 2. Les fichiers
+## 2. The files
 
-| Fichier | Rôle, en une phrase | Auteur |
+| File | Role, in one sentence | Author |
 |---|---|---|
-| [presence.service.ts](../../../../apps/api/src/presence/presence.service.ts) | Le compteur dans Redis : +1, −1 après 10 s, « qui est en ligne ? », remise à zéro au démarrage. | moi (#195) |
-| [presence.module.ts](../../../../apps/api/src/presence/presence.module.ts) | Rend `PresenceService` utilisable par les autres modules Nest. | moi (#195) |
-| [presence.service.spec.ts](../../../../apps/api/src/presence/presence.service.spec.ts) | 11 tests du compteur, avec un faux Redis et une fausse horloge. | moi (#195) |
-| [friend-ids.ts](../../../../apps/api/src/friends/friend-ids.ts) | `friendIds` : la liste des amis **acceptés** d'une personne. | moi (#195), `areFriends` par Victor (#200), `pendingRequests` par Victor (badge des demandes) |
-| [socket.gateway.ts](../../../../apps/api/src/gateway/socket.gateway.ts) | La passerelle. J'y ai ajouté : quand un onglet s'ouvre ou se ferme, prévenir les amis. | Victor (#181), présence par moi |
-| [socket.gateway.spec.ts](../../../../apps/api/src/gateway/socket.gateway.spec.ts) | J'y ai ajouté 6 tests de présence. | Victor (#181), moi |
-| [gateway.module.ts](../../../../apps/api/src/gateway/gateway.module.ts) | J'y ai ajouté l'import de `PresenceModule`. | Victor (#181), moi |
-| [sockets.service.ts](../../../../apps/api/src/gateway/sockets.service.ts) | `toUser` : envoie un message à tous les onglets d'une personne. Je l'utilise tel quel. | Victor (#181) |
-| [friends.service.ts](../../../../apps/api/src/friends/friends.service.ts) | J'ai ajouté `online` à chaque ami dans `GET /api/friends`. | Victor (#189), moi |
-| [friends.module.ts](../../../../apps/api/src/friends/friends.module.ts) | J'y ai ajouté l'import de `PresenceModule`. | Victor (#189), moi |
-| [redis.service.ts](../../../../apps/api/src/redis/redis.service.ts) | La connexion Redis unique. J'ai juste mis le commentaire à jour. | Victor, commentaire par moi |
-| [socket.ts](../../../../packages/shared/src/events/socket.ts) | Les messages partagés entre serveur et navigateur. J'ai réduit les états à `online` / `offline`. | Victor (#181), moi |
-| [friend.ts](../../../../packages/shared/src/schemas/friend.ts) | J'ai ajouté `FriendSchema` : un utilisateur + `online`. | Victor (#189), moi |
-| [lib/presence.ts](../../../../apps/web/lib/presence.ts) | Le carnet de l'onglet : « tel ami est en ligne ou non ». | moi (#195) |
-| [lib/presence.test.ts](../../../../apps/web/lib/presence.test.ts) | 6 tests du carnet. | moi (#195) |
-| [tab-socket.ts](../../../../apps/web/components/tab-socket.ts) | Le socket unique de l'onglet. J'y ai branché le carnet et le hook `useFriendOnline`. | Victor (#181), moi |
-| [presence-dot.tsx](../../../../apps/web/components/presence-dot.tsx) | `PresenceDot` : le point vert ou gris. | moi (#195), `AvatarWithDot` par Victor (#200) |
-| [user-row.tsx](../../../../apps/web/components/user-row.tsx) | Une ligne de liste. J'ai ajouté la prop `online` : sans elle, pas de point. | Victor (#189), moi |
-| [friends/page.tsx](<../../../../apps/web/app/[locale]/(main)/friends/page.tsx>) | Donne `online` aux lignes de la liste d'amis, et à elles seules. | Victor (#189), moi |
-| [users/[id]/page.tsx](<../../../../apps/web/app/[locale]/(main)/users/[id]/page.tsx>) | Le profil : un point à côté du nom, si c'est un ami. | Victor (#193), moi |
-| [friends.e2e-spec.ts](../../../../apps/api/test/friends.e2e-spec.ts) | J'ai ajouté un test : un ami est prévenu, un simple demandeur non. | Victor (#189), moi |
-| [e2e/tests/friends.spec.ts](../../../../e2e/tests/friends.spec.ts) | J'ai ajouté un test dans un vrai navigateur : le point devient gris, puis vert. | Victor (#189), moi |
+| [presence.service.ts](../../../../apps/api/src/presence/presence.service.ts) | The counter in Redis: +1, −1 after 10 s, "who is online?", reset at startup. | me (#195) |
+| [presence.module.ts](../../../../apps/api/src/presence/presence.module.ts) | Makes `PresenceService` usable by the other Nest modules. | me (#195) |
+| [presence.service.spec.ts](../../../../apps/api/src/presence/presence.service.spec.ts) | 11 tests of the counter, with a fake Redis and a fake clock. | me (#195) |
+| [friend-ids.ts](../../../../apps/api/src/friends/friend-ids.ts) | `friendIds`: the list of a person's **accepted** friends. | me (#195), `areFriends` by Victor (#200), `pendingRequests` by Victor (request badge) |
+| [socket.gateway.ts](../../../../apps/api/src/gateway/socket.gateway.ts) | The gateway. I added: when a tab opens or closes, tell the friends. | Victor (#181), presence by me |
+| [socket.gateway.spec.ts](../../../../apps/api/src/gateway/socket.gateway.spec.ts) | I added 6 presence tests to it. | Victor (#181), me |
+| [gateway.module.ts](../../../../apps/api/src/gateway/gateway.module.ts) | I added the `PresenceModule` import to it. | Victor (#181), me |
+| [sockets.service.ts](../../../../apps/api/src/gateway/sockets.service.ts) | `toUser`: sends a message to all of a person's tabs. I use it as is. | Victor (#181) |
+| [friends.service.ts](../../../../apps/api/src/friends/friends.service.ts) | I added `online` to each friend in `GET /api/friends`. | Victor (#189), me |
+| [friends.module.ts](../../../../apps/api/src/friends/friends.module.ts) | I added the `PresenceModule` import to it. | Victor (#189), me |
+| [redis.service.ts](../../../../apps/api/src/redis/redis.service.ts) | The single Redis connection. I only updated the comment. | Victor, comment by me |
+| [socket.ts](../../../../packages/shared/src/events/socket.ts) | The messages shared between server and browser. I reduced the states to `online` / `offline`. | Victor (#181), me |
+| [friend.ts](../../../../packages/shared/src/schemas/friend.ts) | I added `FriendSchema`: a user + `online`. | Victor (#189), me |
+| [lib/presence.ts](../../../../apps/web/lib/presence.ts) | The tab's notebook: "this friend is online or not". | me (#195) |
+| [lib/presence.test.ts](../../../../apps/web/lib/presence.test.ts) | 6 tests of the notebook. | me (#195) |
+| [tab-socket.ts](../../../../apps/web/components/tab-socket.ts) | The tab's single socket. I plugged the notebook and the `useFriendOnline` hook into it. | Victor (#181), me |
+| [presence-dot.tsx](../../../../apps/web/components/presence-dot.tsx) | `PresenceDot`: the green or grey dot. | me (#195), `AvatarWithDot` by Victor (#200) |
+| [user-row.tsx](../../../../apps/web/components/user-row.tsx) | One row of a list. I added the `online` prop: without it, no dot. | Victor (#189), me |
+| [friends/page.tsx](<../../../../apps/web/app/[locale]/(main)/friends/page.tsx>) | Gives `online` to the rows of the friends list, and only to them. | Victor (#189), me |
+| [users/[id]/page.tsx](<../../../../apps/web/app/[locale]/(main)/users/[id]/page.tsx>) | The profile: a dot next to the name, if it's a friend. | Victor (#193), me |
+| [friends.e2e-spec.ts](../../../../apps/api/test/friends.e2e-spec.ts) | I added a test: a friend is told, a mere requester is not. | Victor (#189), me |
+| [e2e/tests/friends.spec.ts](../../../../e2e/tests/friends.spec.ts) | I added a test in a real browser: the dot turns grey, then green. | Victor (#189), me |
 
-### Diagramme des fichiers et dépendances
+### Diagram of files and dependencies
 
 ```mermaid
 flowchart LR
-  subgraph API["Serveur (apps/api)"]
-    GW["socket.gateway.ts - Victor + moi"]
-    PS["presence.service.ts - moi"]
-    FI["friend-ids.ts - moi"]
+  subgraph API["Server (apps/api)"]
+    GW["socket.gateway.ts - Victor + me"]
+    PS["presence.service.ts - me"]
+    FI["friend-ids.ts - me"]
     SS["sockets.service.ts (toUser) - Victor"]
     FS["friends.service.ts (GET /api/friends)"]
   end
-  subgraph WEB["Navigateur (apps/web)"]
-    TS["tab-socket.ts - Victor + moi"]
-    MAP["lib/presence.ts (carnet) - moi"]
-    DOT["presence-dot.tsx (point) - moi"]
-    PAGES["pages /friends et /users/[id]"]
+  subgraph WEB["Browser (apps/web)"]
+    TS["tab-socket.ts - Victor + me"]
+    MAP["lib/presence.ts (notebook) - me"]
+    DOT["presence-dot.tsx (dot) - me"]
+    PAGES["/friends and /users/[id] pages"]
   end
-  REDIS[("Redis : presence:userId")]
-  PG[("PostgreSQL : amitiés")]
+  REDIS[("Redis: presence:userId")]
+  PG[("PostgreSQL: friendships")]
 
   GW -->|"+1 / -1"| PS
   PS --> REDIS
-  GW -->|"qui sont ses amis ?"| FI
+  GW -->|"who are their friends?"| FI
   FI --> PG
-  GW -->|"prévenir"| SS
-  FS -->|"qui est en ligne ?"| PS
-  SS -.->|"WebSocket : presence:update"| TS
+  GW -->|"notify"| SS
+  FS -->|"who is online?"| PS
+  SS -.->|"WebSocket: presence:update"| TS
   TS --> MAP
-  DOT -->|"lit"| MAP
+  DOT -->|"reads"| MAP
   PAGES --> DOT
-  PAGES -.->|"couleur de départ"| FS
+  PAGES -.->|"starting colour"| FS
 ```
 
-## 3. Le code, morceau par morceau
+## 3. The code, piece by piece
 
-> Les extraits sont raccourcis : `// ...` marque ce qui est coupé, et les commentaires en français sont des explications ajoutées ici. Le code exact est dans le fichier lié.
+> The excerpts are shortened: `// ...` marks what is cut, and the explanatory comments were added here. The exact code is in the linked file.
 
-### 3.1 Le compteur : une clé par personne
+### 3.1 The counter: one key per person
 
-**Ce qui se passe.** Pour chaque personne, Redis garde un nombre : combien d'onglets elle a ouverts. La clé s'appelle `presence:` suivi de son id. Le délai d'attente vaut 10 secondes.
+**What happens.** For each person, Redis keeps a number: how many tabs they have open. The key is `presence:` followed by their id. The waiting time is 10 seconds.
 
-**Pourquoi 10 secondes ?** C'est assez long pour qu'une page rechargée rouvre sa connexion avant que les amis voient un départ.
+**Why 10 seconds?** It's long enough for a reloaded page to reopen its connection before friends see a departure.
 
 ```ts
 export const PRESENCE_GRACE_MS = 10_000;
@@ -120,15 +120,15 @@ export const PRESENCE_GRACE_MS = 10_000;
 const presenceKey = (userId: string): string => `presence:${userId}`;
 ```
 
-La même valeur est recopiée à la main dans le test navigateur. Ce test ne peut pas importer le code du serveur. Les deux commentaires disent : « changez les deux ensemble ».
+The same value is copied by hand into the browser test. That test can't import the server code. Both comments say: "change both together".
 
-**Pourquoi Redis et pas une simple variable dans le serveur ?** Le commentaire du code le dit : le compte doit tenir même avec plusieurs serveurs. Une variable n'existe que dans un seul serveur. Redis est partagé.
+**Why Redis and not a plain variable in the server?** The code comment says it: the count must hold even with several servers. A variable only exists in one server. Redis is shared.
 
-**Qui fait quoi ?** Ce service **répond à des questions** : « c'est son premier onglet ? », « il est parti ? ». Il ne prévient personne. Prévenir les amis, c'est le travail de la passerelle.
+**Who does what?** This service **answers questions**: "is it their first tab?", "have they left?". It doesn't notify anyone. Notifying friends is the gateway's job.
 
-### 3.2 Un onglet s'ouvre : `connected`
+### 3.2 A tab opens: `connected`
 
-**Ce qui se passe.** On ajoute 1. Si le total vaut 1, c'est le **premier** onglet : la personne vient d'arriver. Si le total vaut 2 ou plus, elle était déjà là : on ne dit rien.
+**What happens.** We add 1. If the total is 1, it's the **first** tab: the person has just arrived. If the total is 2 or more, they were already here: we say nothing.
 
 ```ts
 async connected(userId: string): Promise<boolean> {
@@ -137,17 +137,17 @@ async connected(userId: string): Promise<boolean> {
 }
 ```
 
-Redis exécute les ordres **un par un**. Deux onglets ouverts en même temps donnent donc 1 puis 2. Jamais 1 et 1.
+Redis runs commands **one at a time**. So two tabs opened at the same moment give 1 then 2. Never 1 and 1.
 
-### 3.3 Un onglet se ferme : `disconnected` (le cœur du module)
+### 3.3 A tab closes: `disconnected` (the heart of the module)
 
-**Ce qui se passe, dans l'ordre :**
+**What happens, in order:**
 
-1. On **attend 10 secondes**.
-2. **Ensuite** seulement, on retire 1.
-3. Si le total tombe à 0, la personne est partie : on répond `true`.
+1. We **wait 10 seconds**.
+2. **Only then** do we subtract 1.
+3. If the total drops to 0, the person has left: we return `true`.
 
-Pendant les 10 secondes, l'onglet fermé **compte encore**. Pour tout le monde, la personne est toujours en ligne.
+During the 10 seconds, the closed tab **still counts**. For everyone, the person is still online.
 
 ```ts
 async disconnected(userId: string): Promise<boolean> {
@@ -158,21 +158,21 @@ async disconnected(userId: string): Promise<boolean> {
 }
 ```
 
-Deux détails :
+Two details:
 
-- Si le total passe **sous zéro**, on le remet à 0. Sinon, le prochain onglet ne ferait jamais « 1 », et l'arrivée ne serait jamais annoncée.
-- `.unref()` veut dire : « cette attente ne doit pas empêcher le serveur de s'éteindre ».
+- If the total goes **below zero**, we reset it to 0. Otherwise the next tab would never make "1", and the arrival would never be announced.
+- `.unref()` means: "this wait must not keep the server from shutting down".
 
-**Pourquoi attendre avant de retirer 1, et pas après ?** Ma première version retirait 1 tout de suite, puis attendait. Victor a demandé de changer en relecture. Prenons un rechargement :
+**Why wait before subtracting 1, and not after?** My first version subtracted 1 right away, then waited. Victor asked for the change in review. Take a reload:
 
-- **Avec l'ancienne façon** : fermeture → total 0. Nouvel onglet → total 1 → « il arrive ! ». Les amis reçoivent un deuxième « en ligne » inutile.
-- **Avec la nouvelle façon** : fermeture → total encore 1 pendant l'attente. Nouvel onglet → total 2 → rien à dire. Après 10 s, −1 → total 1 → rien à dire. Les amis n'ont rien vu.
+- **The old way**: close → total 0. New tab → total 1 → "they're here!". Friends get a second, useless "online".
+- **The new way**: close → total still 1 during the wait. New tab → total 2 → nothing to say. After 10 s, −1 → total 1 → nothing to say. Friends saw nothing.
 
-Autre avantage : chaque fermeture retire son 1 exactement 10 s après **elle-même**. Le passage à 0 arrive donc 10 s après la **dernière** fermeture. Une vieille fermeture ne peut pas annoncer un départ à la place d'une plus récente.
+Another advantage: each close subtracts its 1 exactly 10 s after **itself**. So the drop to 0 happens 10 s after the **last** close. An old close can't announce a departure in place of a more recent one.
 
-### 3.4 « Qui est en ligne ? » : `isOnline`
+### 3.4 "Who is online?": `isOnline`
 
-**Ce qui se passe.** On donne une liste d'amis. Le service lit tous leurs compteurs **en une seule fois**. Il garde ceux dont le total est plus grand que 0.
+**What happens.** We pass a list of friends. The service reads all their counters **in one go**. It keeps those whose total is greater than 0.
 
 ```ts
 async isOnline(ids: string[]): Promise<Set<string>> {
@@ -182,15 +182,15 @@ async isOnline(ids: string[]): Promise<Set<string>> {
 }
 ```
 
-- `mGet` lit plusieurs clés d'un coup. Une seule question à Redis, même pour 50 amis.
-- Une clé absente revient vide, ce qui vaut 0 : pas en ligne.
-- Liste vide : on ne demande rien, car Redis refuse un `mGet` sans clé.
+- `mGet` reads several keys at once. A single question to Redis, even for 50 friends.
+- A missing key comes back empty, which counts as 0: not online.
+- Empty list: we don't ask anything, because Redis rejects an `mGet` with no key.
 
-### 3.5 Au démarrage : tout remettre à zéro
+### 3.5 At startup: reset everything to zero
 
-**Le problème.** Si le serveur plante, les « −1 » en attente n'arrivent jamais. Redis, lui, garde les compteurs. Quelqu'un resterait en ligne pour toujours.
+**The problem.** If the server crashes, the pending "−1"s never happen. Redis, though, keeps the counters. Someone would stay online forever.
 
-**La solution.** Au démarrage, on efface toutes les clés `presence:*`. Aucun onglet ne survit à un redémarrage : tout le monde repart de 0, et chaque onglet qui se reconnecte refait +1.
+**The solution.** At startup, we delete all `presence:*` keys. No tab survives a restart: everyone starts again from 0, and each tab that reconnects does +1 again.
 
 ```ts
 async onApplicationBootstrap(): Promise<void> {
@@ -200,13 +200,13 @@ async onApplicationBootstrap(): Promise<void> {
 }
 ```
 
-- `onApplicationBootstrap` : une méthode que Nest appelle **une fois**, au démarrage.
-- `scanIterator` parcourt les clés **par petits paquets**. Redis n'est pas bloqué pendant ce temps. Les sessions ne sont pas touchées.
-- Limite écrite dans le code : « Assumes one API instance ». Avec deux serveurs, celui qui redémarre effacerait aussi les compteurs de l'autre.
+- `onApplicationBootstrap`: a method Nest calls **once**, at startup.
+- `scanIterator` goes through the keys **in small batches**. Redis isn't blocked meanwhile. Sessions aren't touched.
+- A limit written in the code: "Assumes one API instance". With two servers, the one restarting would also wipe the other's counters.
 
-### 3.6 Qui sont mes amis ? `friendIds`
+### 3.6 Who are my friends? `friendIds`
 
-**Ce qui se passe.** On cherche dans la base toutes les amitiés **acceptées** où je suis d'un côté. On renvoie l'id de **l'autre** personne.
+**What happens.** We look in the database for all **accepted** friendships where I'm on one side. We return the id of **the other** person.
 
 ```ts
 export async function friendIds(prisma: PrismaService, me: string): Promise<string[]> {
@@ -218,16 +218,16 @@ export async function friendIds(prisma: PrismaService, me: string): Promise<stri
 }
 ```
 
-- `status: 'accepted'` est la ligne qui **protège la vie privée**. Une demande en attente n'est pas une amitié : la personne ne reçoit rien.
-- **Pourquoi une fonction, et pas une méthode du service des amis ?** Le module des amis importe déjà la passerelle. Si la passerelle importait le module des amis, chacun dépendrait de l'autre : un **import circulaire**, que Nest refuse. Une petite fonction évite ce nœud.
+- `status: 'accepted'` is the line that **protects privacy**. A pending request is not a friendship: that person gets nothing.
+- **Why a function, and not a method of the friends service?** The friends module already imports the gateway. If the gateway imported the friends module, each would depend on the other: a **circular import**, which Nest rejects. A small function avoids that knot.
 
-### 3.7 Dans la passerelle : brancher la présence
+### 3.7 In the gateway: plugging in presence
 
-**Ce qui se passe.** Nest appelle `handleConnection` quand un onglet se connecte, et `handleDisconnect` quand il se déconnecte. Ces méthodes sont à Victor. J'y ai ajouté **une ligne** chacune.
+**What happens.** Nest calls `handleConnection` when a tab connects, and `handleDisconnect` when it disconnects. These methods are Victor's. I added **one line** to each.
 
 ```ts
 handleConnection(socket: AppSocket): void {
-  // ... (Victor : compteur de monitoring, contrôle des messages)
+  // ... (Victor: monitoring counter, message checks)
   void this.arrived(socket);
 }
 
@@ -237,16 +237,16 @@ handleDisconnect(socket: AppSocket): void {
 }
 ```
 
-`void` veut dire : « lance ce travail, mais ne l'attends pas ». Les erreurs sont attrapées à l'intérieur de `arrived` et `left`. Sinon, une erreur que personne n'attend ferait tomber le serveur.
+`void` means: "start this work, but don't wait for it". Errors are caught inside `arrived` and `left`. Otherwise, an error nobody is waiting for would bring the server down.
 
-`socket.data.userId` a été rempli par Victor quand il a vérifié la session, au début de la connexion.
+`socket.data.userId` was filled in by Victor when he checked the session, at the start of the connection.
 
-### 3.8 Quelqu'un arrive : `arrived`
+### 3.8 Someone arrives: `arrived`
 
-**Ce qui se passe, en deux temps :**
+**What happens, in two steps:**
 
-1. **Prévenir les amis**, si c'est le premier onglet.
-2. **Envoyer la photo** au nouvel onglet : l'état de chacun de ses amis. Pourquoi ? La page a été préparée par le serveur un peu avant. Un ami a pu arriver ou partir entre-temps.
+1. **Tell the friends**, if it's the first tab.
+2. **Send the snapshot** to the new tab: the state of each of their friends. Why? The page was prepared by the server a little earlier. A friend may have arrived or left in the meantime.
 
 ```ts
 const [first, friends] = await Promise.all([
@@ -262,12 +262,12 @@ for (const friend of friends) {
 }
 ```
 
-- `Promise.all` lance les deux questions **en même temps** : le +1 dans Redis et la liste d'amis dans la base.
-- `socket.emit` envoie **à ce seul onglet**. Les autres ne reçoivent pas la photo.
+- `Promise.all` starts both questions **at the same time**: the +1 in Redis and the friends list in the database.
+- `socket.emit` sends **to this tab only**. The others don't get the snapshot.
 
-### 3.9 Quelqu'un part : `left` et `tellFriends`
+### 3.9 Someone leaves: `left` and `tellFriends`
 
-**Ce qui se passe.** On attend la réponse de `disconnected` (donc 10 s). S'il reste un onglet, on s'arrête là, sans même chercher les amis. Sinon, on relit la liste d'amis et on leur dit « hors ligne ».
+**What happens.** We wait for the answer from `disconnected` (so 10 s). If a tab is left, we stop there, without even looking up the friends. Otherwise, we reread the friends list and tell them "offline".
 
 ```ts
 private async left(userId: string): Promise<void> {
@@ -284,35 +284,35 @@ private tellFriends(friends: string[], userId: string, status: PresenceStatus): 
 }
 ```
 
-- **Pourquoi relire les amis au départ ?** Entre l'arrivée et le départ, une amitié a pu commencer ou finir. On prévient les amis **d'aujourd'hui**.
-- `toUser` (de Victor) écrit à la room `user:<ami>` : tous les onglets de cet ami, et **personne d'autre**.
+- **Why reread the friends on leaving?** Between arrival and departure, a friendship may have started or ended. We tell **today's** friends.
+- `toUser` (Victor's) writes to the `user:<friend>` room: all of that friend's tabs, and **nobody else**.
 
-Le message envoyé est petit : qui, quel état, et quand.
+The message sent is small: who, which state, and when.
 
 ```ts
 { userId, status, at: new Date().toISOString() }
 ```
 
-Le format partagé n'accepte que deux états :
+The shared format accepts only two states:
 
 ```ts
 export const PresenceStatusSchema = z.enum(['online', 'offline']);
 ```
 
-### 3.10 La couleur de départ : `online` dans `GET /api/friends`
+### 3.10 The starting colour: `online` in `GET /api/friends`
 
-**Ce qui se passe.** Quand la page `/friends` est préparée, le serveur demande la liste d'amis. J'ai ajouté une étape : demander à `isOnline` qui est en ligne, et coller `online: true` ou `false` sur chaque ami.
+**What happens.** When the `/friends` page is prepared, the server asks for the friends list. I added a step: ask `isOnline` who is online, and attach `online: true` or `false` to each friend.
 
 ```ts
 const online = await this.presence.isOnline(friends.map((friend) => friend.id));
 lists.friends = friends.map((friend) => ({ ...friend, online: online.has(friend.id) }));
 ```
 
-Seule la liste des **amis** reçoit `online`. Les demandes reçues et envoyées ne l'ont pas.
+Only the **friends** list gets `online`. Received and sent requests don't.
 
-### 3.11 Dans le navigateur : le carnet de l'onglet
+### 3.11 In the browser: the tab's notebook
 
-**Ce qui se passe.** Chaque onglet tient un **carnet** : « Bob → en ligne, Zoé → hors ligne ». C'est une `Map` (un dictionnaire id → oui/non). Quand un message `presence:update` arrive, on met le carnet à jour. Les points qui lisent le carnet sont prévenus et se redessinent.
+**What happens.** Each tab keeps a **notebook**: "Bob → online, Zoé → offline". It's a `Map` (an id → yes/no dictionary). When a `presence:update` message arrives, we update the notebook. The dots that read the notebook are notified and redraw.
 
 ```ts
 apply(update) {
@@ -323,13 +323,13 @@ apply(update) {
 },
 ```
 
-- On ne prévient les points **que si ça change**. La photo envoyée à la connexion répète souvent ce que l'onglet sait déjà.
-- Pour un ami dont l'onglet n'a **rien entendu**, le carnet répond « je ne sais pas » (`undefined`). Le point garde alors la couleur de départ.
-- Le carnet vit **aussi longtemps que l'onglet**, pas aussi longtemps qu'une page. Si on revient en arrière avec le bouton Retour, la page montre le dernier état connu.
+- We notify the dots **only if something changes**. The snapshot sent on connection often repeats what the tab already knows.
+- For a friend the tab has **heard nothing** about, the notebook answers "I don't know" (`undefined`). The dot then keeps its starting colour.
+- The notebook lives **as long as the tab**, not as long as a page. If you go back with the Back button, the page shows the last known state.
 
-### 3.12 Qui remplit le carnet : `tab-socket.ts`
+### 3.12 Who fills the notebook: `tab-socket.ts`
 
-**Ce qui se passe.** Les « oreilles » du carnet sont posées **avec le socket**, une seule fois. Comme ça, aucun message n'est perdu, même si aucun point n'est à l'écran.
+**What happens.** The notebook's "ears" are attached **with the socket**, once. That way no message is lost, even if no dot is on screen.
 
 ```ts
 created.on('connect', () => {
@@ -342,19 +342,19 @@ created.on(SERVER_EVENTS.FRIEND_REMOVED, ({ userId }) => presence.forget(userId)
 created.on(SERVER_EVENTS.FRIEND_ACCEPTED, ({ userId }) => presence.forget(userId));
 ```
 
-| Quand… | Le carnet… | Pourquoi |
+| When… | The notebook… | Why |
 |---|---|---|
-| l'onglet se (re)connecte | s'efface | Une photo complète va arriver. L'ancien contenu peut être faux. |
-| un `presence:update` arrive | se met à jour | Un ami arrive ou part. |
-| un ami est retiré | l'oublie | Ce n'est plus un ami. |
-| une demande est acceptée | l'oublie | S'il est déjà en ligne, aucun message ne viendra. La page se rafraîchit et donne sa couleur de départ. |
-| je me déconnecte du site | s'efface | Le prochain utilisateur de l'onglet ne voit pas mes amis. |
+| the tab (re)connects | clears itself | A full snapshot is on its way. The old content may be wrong. |
+| a `presence:update` arrives | updates itself | A friend arrives or leaves. |
+| a friend is removed | forgets them | They're no longer a friend. |
+| a request is accepted | forgets them | If they're already online, no message will come. The page refreshes and gives its starting colour. |
+| I log out of the site | clears itself | The next user of the tab doesn't see my friends. |
 
-Les deux règles « s'efface à la connexion » et « oublie sur demande acceptée » viennent de la relecture de Bastian.
+The two rules "clear on connection" and "forget on accepted request" come from Bastian's review.
 
-### 3.13 Le point : `useFriendOnline` et `PresenceDot`
+### 3.13 The dot: `useFriendOnline` and `PresenceDot`
 
-**Ce qui se passe.** Le point demande au carnet : « tu sais quelque chose sur cet ami ? ». Oui : il prend cette valeur. Non : il garde la couleur de départ, celle de la page.
+**What happens.** The dot asks the notebook: "do you know anything about this friend?". Yes: it takes that value. No: it keeps the starting colour, the page's one.
 
 ```ts
 export function useFriendOnline(userId: string, rendered: boolean): boolean {
@@ -367,10 +367,10 @@ export function useFriendOnline(userId: string, rendered: boolean): boolean {
 }
 ```
 
-- `useSyncExternalStore` est un outil React pour lire des données rangées **hors de React**, comme notre carnet.
-- Le dernier argument dit : « sur le serveur, je ne sais rien ». Le serveur et la première image dans le navigateur montrent donc la même couleur. React ne se plaint pas.
+- `useSyncExternalStore` is a React tool for reading data stored **outside React**, like our notebook.
+- The last argument says: "on the server, I know nothing". So the server and the first frame in the browser show the same colour. React doesn't complain.
 
-Le point lui-même :
+The dot itself:
 
 ```tsx
 <span
@@ -380,250 +380,250 @@ Le point lui-même :
 />
 ```
 
-- `aria-label` : un lecteur d'écran dit « En ligne » ou « Hors ligne ». Une personne aveugle ne voit pas la couleur.
-- `shrink-0` : à côté d'un nom très long, le point reste rond.
+- `aria-label`: a screen reader says "Online" or "Offline". A blind person can't see the colour.
+- `shrink-0`: next to a very long name, the dot stays round.
 
-### 3.14 Seuls les amis ont un point
+### 3.14 Only friends get a dot
 
-Dans `UserRow`, la prop `online` est **facultative**. Pas de prop, pas de point. La page `/friends` ne la donne qu'aux lignes de la liste d'amis :
+In `UserRow`, the `online` prop is **optional**. No prop, no dot. The `/friends` page only gives it to the rows of the friends list:
 
 ```tsx
 <UserRow key={user.id} user={user} online={user.online}>
 ```
 
-Sur un profil, on cherche la personne dans ma liste d'amis. Si elle n'y est pas, pas de point :
+On a profile, we look for the person in my friends list. If they're not in it, no dot:
 
 ```tsx
 const friend = lists.friends.find((user) => user.id === profile.id);
 ```
 
-## 4. Le chemin d'exécution
+## 4. The execution path
 
-### 4.1 Alice ouvre un onglet, le point devient vert chez Bob
+### 4.1 Alice opens a tab, the dot turns green for Bob
 
 ```mermaid
 sequenceDiagram
   autonumber
-  participant A as Onglet d'Alice
-  participant GW as Passerelle (Victor + moi)
+  participant A as Alice's tab
+  participant GW as Gateway (Victor + me)
   participant PS as PresenceService
   participant R as Redis
   participant DB as PostgreSQL
-  participant B as Onglet de Bob
+  participant B as Bob's tab
 
-  A->>GW: ouvre le socket (avec le cookie de session)
-  GW->>GW: Victor vérifie la session, met le socket dans la room user:alice
+  A->>GW: opens the socket (with the session cookie)
+  GW->>GW: Victor checks the session, puts the socket in the user:alice room
   GW->>PS: connected(alice)
   PS->>R: INCR presence:alice
   R-->>PS: 1
-  PS-->>GW: true, premier onglet
+  PS-->>GW: true, first tab
   GW->>DB: friendIds(alice)
   DB-->>GW: [bob]
   GW->>B: presence:update, alice online (room user:bob)
-  B->>B: le carnet note alice = en ligne, le point devient vert
+  B->>B: the notebook records alice = online, the dot turns green
   GW->>PS: isOnline([bob])
   PS->>R: MGET presence:bob
-  GW->>A: la photo : état de Bob (à cet onglet seulement)
+  GW->>A: the snapshot: Bob's state (to this tab only)
 ```
 
-Le +1 et la liste d'amis partent en même temps (`Promise.all`) ; le dessin les montre l'un après l'autre pour rester lisible.
+The +1 and the friends list go out at the same time (`Promise.all`); the drawing shows them one after the other to stay readable.
 
-### 4.2 Deuxième onglet, puis fermetures
+### 4.2 Second tab, then closes
 
 ```mermaid
 sequenceDiagram
   autonumber
-  participant A1 as Onglet 1 d'Alice
-  participant A2 as Onglet 2 d'Alice
-  participant GW as Passerelle
+  participant A1 as Alice's tab 1
+  participant A2 as Alice's tab 2
+  participant GW as Gateway
   participant PS as PresenceService
   participant R as Redis
-  participant B as Onglets de Bob
+  participant B as Bob's tabs
 
   Note over R: presence:alice = 1
-  A2->>GW: ouvre un socket
+  A2->>GW: opens a socket
   GW->>PS: connected(alice)
   PS->>R: INCR
   R-->>PS: 2
-  PS-->>GW: false, personne n'est prévenu
-  A1->>GW: ferme
+  PS-->>GW: false, nobody is told
+  A1->>GW: closes
   GW->>PS: disconnected(alice)
-  PS->>PS: attend 10 s, le compteur reste à 2
+  PS->>PS: waits 10 s, the counter stays at 2
   PS->>R: DECR
   R-->>PS: 1
-  PS-->>GW: false, rien à dire
-  A2->>GW: ferme (dernier onglet)
+  PS-->>GW: false, nothing to say
+  A2->>GW: closes (last tab)
   GW->>PS: disconnected(alice)
-  PS->>PS: attend 10 s, Alice reste en ligne pour tous
+  PS->>PS: waits 10 s, Alice stays online for everyone
   PS->>R: DECR
   R-->>PS: 0
   PS-->>GW: true
-  GW->>GW: relit les amis d'Alice
+  GW->>GW: rereads Alice's friends
   GW->>B: presence:update, alice offline
-  B->>B: point gris
+  B->>B: grey dot
 ```
 
-### 4.3 Décision : faut-il prévenir les amis ?
+### 4.3 Decision: should we tell the friends?
 
 ```mermaid
 flowchart TD
-  E{"Que se passe-t-il ?"}
-  E -->|"un onglet s'ouvre"| I["+1 dans Redis"]
-  I --> I1{"Total = 1 ?"}
-  I1 -->|"oui"| ON["Dire online à chaque ami"]
-  I1 -->|"non"| NO1["Ne rien dire"]
-  ON --> SNAP["Envoyer la photo des amis à cet onglet"]
+  E{"What is happening?"}
+  E -->|"a tab opens"| I["+1 in Redis"]
+  I --> I1{"Total = 1?"}
+  I1 -->|"yes"| ON["Say online to each friend"]
+  I1 -->|"no"| NO1["Say nothing"]
+  ON --> SNAP["Send the friends snapshot to this tab"]
   NO1 --> SNAP
-  E -->|"un onglet se ferme"| W["Attendre 10 s"]
-  W --> D["-1 dans Redis"]
-  D --> Z{"Total à 0 ?"}
-  Z -->|"oui"| OFF["Relire les amis, leur dire offline"]
-  Z -->|"non, un onglet reste ou est revenu"| NO2["Ne rien dire"]
+  E -->|"a tab closes"| W["Wait 10 s"]
+  W --> D["-1 in Redis"]
+  D --> Z{"Total at 0?"}
+  Z -->|"yes"| OFF["Reread the friends, tell them offline"]
+  Z -->|"no, a tab is left or came back"| NO2["Say nothing"]
 ```
 
-### 4.4 Décision : quelle couleur pour le point ?
+### 4.4 Decision: which colour for the dot?
 
 ```mermaid
 flowchart TD
-  S["Le point s'affiche"] --> Q{"Le carnet de l'onglet connaît cet ami ?"}
-  Q -->|"oui"| H["Couleur du carnet"]
-  Q -->|"non (rien entendu, ou effacé)"| R["Couleur de départ, donnée par la page"]
-  H --> C{"En ligne ?"}
+  S["The dot is displayed"] --> Q{"Does the tab's notebook know this friend?"}
+  Q -->|"yes"| H["Notebook colour"]
+  Q -->|"no (heard nothing, or cleared)"| R["Starting colour, given by the page"]
+  H --> C{"Online?"}
   R --> C
-  C -->|"oui"| G["Vert, En ligne"]
-  C -->|"non"| Y["Gris, Hors ligne"]
+  C -->|"yes"| G["Green, Online"]
+  C -->|"no"| Y["Grey, Offline"]
 ```
 
-## 5. Que se passe-t-il concrètement : un exemple pas à pas
+## 5. What actually happens: a step-by-step example
 
-Alice et Bob sont amis. Karim a seulement envoyé une demande à Alice. J'écris `alice`, `bob`, `karim` pour lire facilement ; en vrai, ce sont des UUID. Bob regarde sa page `/fr/friends`.
+Alice and Bob are friends. Karim has only sent Alice a request. I write `alice`, `bob`, `karim` to keep it readable; in reality they're UUIDs. Bob is looking at his `/fr/friends` page.
 
-**À 0 s, Alice ouvre l'application.**
+**At 0 s, Alice opens the app.**
 
-1. Redis : `presence:alice` passe de rien à **1**. C'est son premier onglet.
-2. Ses amis acceptés : `['bob']`. Karim n'y est pas, sa demande est en attente.
-3. Bob reçoit `{ userId: 'alice', status: 'online', at: '<date>' }`. Le point d'Alice devient **vert**.
-4. Karim ne reçoit **rien**.
-5. L'onglet d'Alice reçoit la photo : l'état de Bob.
+1. Redis: `presence:alice` goes from nothing to **1**. It's her first tab.
+2. Her accepted friends: `['bob']`. Karim isn't there, his request is pending.
+3. Bob receives `{ userId: 'alice', status: 'online', at: '<date>' }`. Alice's dot turns **green**.
+4. Karim receives **nothing**.
+5. Alice's tab receives the snapshot: Bob's state.
 
-**À 30 s, Alice ouvre un deuxième onglet.** Le compteur passe à **2**. Bob ne reçoit rien. Le nouvel onglet reçoit quand même sa photo.
+**At 30 s, Alice opens a second tab.** The counter goes to **2**. Bob receives nothing. The new tab still gets its snapshot.
 
-**À 60 s, Alice recharge ce deuxième onglet.**
+**At 60 s, Alice reloads that second tab.**
 
-- L'ancien socket se ferme. L'attente de 10 s commence. Le compteur reste à **2**.
-- Une demi-seconde après, le nouveau socket s'ouvre : **3**. Pas de nouvel « en ligne ».
-- À 70 s, −1 : **2**. Rien à dire. Bob n'a rien vu.
+- The old socket closes. The 10 s wait starts. The counter stays at **2**.
+- Half a second later, the new socket opens: **3**. No new "online".
+- At 70 s, −1: **2**. Nothing to say. Bob saw nothing.
 
-**À 120 s, Alice ferme ses deux onglets.**
+**At 120 s, Alice closes both tabs.**
 
-- Deux attentes de 10 s commencent. Pendant ce temps, si Bob recharge sa page, Alice est encore marquée **en ligne**. C'est voulu : la page et les messages disent la même chose.
-- Vers 130 s : −1 → **1**, rien. Puis −1 → **0** : Alice est partie.
-- On relit ses amis : `['bob']`. Bob reçoit `offline`. Le point devient **gris**.
+- Two 10 s waits start. Meanwhile, if Bob reloads his page, Alice is still marked **online**. That's intended: the page and the messages say the same thing.
+- Around 130 s: −1 → **1**, nothing. Then −1 → **0**: Alice has left.
+- We reread her friends: `['bob']`. Bob receives `offline`. The dot turns **grey**.
 
-**Et si le serveur plante à 125 s ?** Les −1 n'arrivent jamais. Redis garde `presence:alice`. Au redémarrage, toutes les clés `presence:*` sont effacées. Tout le monde repart de 0.
+**And if the server crashes at 125 s?** The −1s never happen. Redis keeps `presence:alice`. On restart, all `presence:*` keys are deleted. Everyone starts again from 0.
 
-## 6. Les tests
+## 6. The tests
 
-| Fichier | Ce qu'il vérifie, en clair |
+| File | What it checks, in plain words |
 |---|---|
-| [presence.service.spec.ts](../../../../apps/api/src/presence/presence.service.spec.ts) | 11 tests. Redis est remplacé par une `Map`, et l'horloge par une fausse horloge qu'on avance à la main. Ils vérifient : seul le premier onglet dit « arrivé » ; pas de départ tant qu'un onglet reste ; le départ arrive à 10 s pile, pas avant ; pendant l'attente, la personne compte encore comme en ligne ; un rechargement ne donne ni départ ni deuxième arrivée ; le départ suit la **dernière** fermeture ; un total négatif revient à 0 ; le démarrage efface les compteurs mais pas les sessions. |
-| [socket.gateway.spec.ts](../../../../apps/api/src/gateway/socket.gateway.spec.ts) (partie `SocketGateway presence`) | 6 tests : les amis sont prévenus au premier onglet, pas au deuxième ; la photo va au nouvel onglet seulement ; les amis sont prévenus quand le dernier onglet est resté fermé ; rien n'est fait si un onglet est revenu ; une panne de Redis est notée dans les logs sans faire tomber le serveur. |
-| [friends.service.spec.ts](../../../../apps/api/src/friends/friends.service.spec.ts) | Chaque ami reçoit `online`, et on ne pose la question qu'une fois, pour les amis seulement. |
-| [socket.test.ts](../../../../packages/shared/src/events/socket.test.ts) | L'état `away` est refusé. |
-| [presence.test.ts](../../../../apps/web/lib/presence.test.ts) | 6 tests du carnet : vide au départ, garde le dernier état, ne prévient que si ça change, sait oublier et s'effacer. |
-| [friends.e2e-spec.ts](../../../../apps/api/test/friends.e2e-spec.ts) | Vrai serveur, vrais sockets : l'ami est prévenu ; celui qui a juste envoyé une demande ne l'est pas. |
-| [e2e/tests/friends.spec.ts](../../../../e2e/tests/friends.spec.ts) | Deux vrais navigateurs : on ferme le seul onglet de l'ami, son point devient « Offline » ; on le rouvre, il redevient « Online ». Sans recharger la page qui regarde. |
+| [presence.service.spec.ts](../../../../apps/api/src/presence/presence.service.spec.ts) | 11 tests. Redis is replaced by a `Map`, and the clock by a fake clock moved forward by hand. They check: only the first tab says "arrived"; no departure while a tab is left; the departure comes at exactly 10 s, not before; during the wait, the person still counts as online; a reload gives neither a departure nor a second arrival; the departure follows the **last** close; a negative total goes back to 0; startup wipes the counters but not the sessions. |
+| [socket.gateway.spec.ts](../../../../apps/api/src/gateway/socket.gateway.spec.ts) (the `SocketGateway presence` part) | 6 tests: friends are told on the first tab, not the second; the snapshot goes to the new tab only; friends are told when the last tab has stayed closed; nothing is done if a tab came back; a Redis failure is logged without bringing the server down. |
+| [friends.service.spec.ts](../../../../apps/api/src/friends/friends.service.spec.ts) | Each friend gets `online`, and the question is asked only once, for friends only. |
+| [socket.test.ts](../../../../packages/shared/src/events/socket.test.ts) | The `away` state is rejected. |
+| [presence.test.ts](../../../../apps/web/lib/presence.test.ts) | 6 tests of the notebook: empty at first, keeps the last state, notifies only on change, can forget and clear itself. |
+| [friends.e2e-spec.ts](../../../../apps/api/test/friends.e2e-spec.ts) | Real server, real sockets: the friend is told; someone who only sent a request is not. |
+| [e2e/tests/friends.spec.ts](../../../../e2e/tests/friends.spec.ts) | Two real browsers: we close the friend's only tab, their dot becomes "Offline"; we reopen it, it becomes "Online" again. Without reloading the watching page. |
 
-**Commandes :**
+**Commands:**
 
 ```bash
-# Tests du serveur liés à la présence (lancés : 3 fichiers, 62 tests, tout passe)
+# Server tests related to presence (run: 3 files, 62 tests, all pass)
 pnpm --filter @ft/api exec vitest run src/presence src/gateway/socket.gateway.spec.ts src/friends
 
-# Test du carnet côté navigateur (lancé : 6 tests, tout passe)
+# Browser-side notebook test (run: 6 tests, all pass)
 pnpm --filter @ft/web exec vitest run lib/presence.test.ts
 
-# Tous les tests unitaires du projet
+# All the project's unit tests
 make test
 
-# Tests e2e du serveur : il faut PostgreSQL et Redis lancés
-# (`make ci` les démarre, applique les migrations, puis lance cette commande)
+# Server e2e tests: PostgreSQL and Redis must be running
+# (`make ci` starts them, applies the migrations, then runs this command)
 pnpm --filter @ft/api run test:e2e
 
-# Tests dans de vrais navigateurs (démarre l'application si besoin)
+# Tests in real browsers (starts the app if needed)
 make test-e2e
 ```
 
-## 7. Les concepts à savoir expliquer
+## 7. The concepts I should be able to explain
 
-- **Un compteur, pas un oui/non.** Avec un simple oui/non, fermer un onglet sur deux dirait « parti ». Le compteur dit vrai : en ligne tant que le total est au-dessus de 0.
-- **On ne parle qu'aux changements.** On prévient les amis seulement quand le total passe de 0 à 1, ou revient à 0. Un troisième onglet ne change rien pour eux.
-- **Attendre avant de retirer 1.** Pendant les 10 s, l'onglet fermé compte encore. Un rechargement fait monter le total au lieu de le faire passer par 0. Pas de clignotement.
-- **La photo à la connexion.** La page est préparée un peu avant l'ouverture du socket. La photo comble ce petit trou.
-- **Couleur de départ, puis couleur entendue.** Le point commence avec la valeur de la page, puis suit ce que l'onglet entend. Serveur et navigateur affichent donc d'abord la même chose.
-- **Les rooms.** Écrire à `user:<id>`, c'est écrire à tous les onglets de cette personne, et à elle seule. Jamais à tout le monde.
-- **La vie privée par construction.** On ne vérifie pas après coup qui a le droit. On n'envoie simplement l'information qu'aux amis acceptés.
-- **Le ménage au démarrage.** Un plantage laisse des compteurs faux. On les efface au démarrage. Hypothèse : un seul serveur.
-- **Éviter que deux modules dépendent l'un de l'autre.** D'où `friendIds` en simple fonction.
+- **A counter, not a yes/no.** With a plain yes/no, closing one tab out of two would say "left". The counter tells the truth: online as long as the total is above 0.
+- **We only speak on changes.** We tell friends only when the total goes from 0 to 1, or back to 0. A third tab changes nothing for them.
+- **Wait before subtracting 1.** During the 10 s, the closed tab still counts. A reload makes the total go up instead of passing through 0. No flicker.
+- **The snapshot on connection.** The page is prepared a little before the socket opens. The snapshot fills that small gap.
+- **Starting colour, then heard colour.** The dot starts with the page's value, then follows what the tab hears. So server and browser first show the same thing.
+- **Rooms.** Writing to `user:<id>` means writing to all of that person's tabs, and only theirs. Never to everyone.
+- **Privacy by construction.** We don't check afterwards who is allowed. We simply send the information only to accepted friends.
+- **Cleanup at startup.** A crash leaves wrong counters. We wipe them at startup. Assumption: a single server.
+- **Avoid two modules depending on each other.** Hence `friendIds` as a plain function.
 
-## 8. Questions possibles à l'oral
+## 8. Possible questions at the oral
 
-**Q : Qu'est-ce qui est à toi, qu'est-ce qui est à Victor ?**
+**Q: What's yours, and what's Victor's?**
 
-R : Victor a fait la connexion temps réel (#181) : la passerelle, les rooms, `toUser`, le socket de l'onglet. Moi, dans #195, j'ai fait le compteur (`PresenceService`), `friendIds`, le carnet de l'onglet et le point. Et j'ai branché tout ça dans ses fichiers. Plus tard, dans #200, il a ajouté les messages non lus et `AvatarWithDot`.
+A: Victor built the real-time connection (#181): the gateway, the rooms, `toUser`, the tab's socket. In #195, I built the counter (`PresenceService`), `friendIds`, the tab's notebook and the dot. And I plugged all of that into his files. Later, in #200, he added unread messages and `AvatarWithDot`.
 
-**Q : Pourquoi Redis, et pas une variable dans le serveur ?**
+**Q: Why Redis, and not a variable in the server?**
 
-R : Redis est déjà là pour les sessions. Et le compte reste juste même avec plusieurs serveurs, car Redis est partagé. Une variable n'existerait que dans un serveur.
+A: Redis is already there for sessions. And the count stays correct even with several servers, because Redis is shared. A variable would only exist in one server.
 
-**Q : Pourquoi un compteur et pas juste « en ligne : oui/non » ?**
+**Q: Why a counter and not just "online: yes/no"?**
 
-R : À cause des onglets multiples. Fermer un onglet sur deux mettrait « non » alors que l'autre est ouvert.
+A: Because of multiple tabs. Closing one tab out of two would set "no" while the other is still open.
 
-**Q : Pourquoi 10 secondes d'attente ?**
+**Q: Why a 10-second wait?**
 
-R : Pour les rechargements. La page ferme sa connexion puis en rouvre une. Sans attente, les amis verraient gris puis vert.
+A: For reloads. The page closes its connection then opens a new one. Without the wait, friends would see grey then green.
 
-**Q : Pourquoi attendre **avant** de retirer 1 ? C'est un choix important.**
+**Q: Why wait **before** subtracting 1? That's an important choice.**
 
-R : Ma première version (commit `d5d409d`) retirait 1 tout de suite, puis attendait et relisait. Victor a demandé le changement en relecture (commit `f4f825b`). Avec l'ancienne façon, un rechargement faisait 1 → 0 → 1 : les amis recevaient un deuxième « en ligne ». Et une vieille fermeture pouvait répondre à la place d'une plus récente. Maintenant, l'onglet fermé compte pendant 10 s, et le départ tombe 10 s après la dernière fermeture, une seule fois.
+A: My first version (commit `d5d409d`) subtracted 1 right away, then waited and reread. Victor asked for the change in review (commit `f4f825b`). The old way, a reload went 1 → 0 → 1: friends got a second "online". And an old close could answer in place of a more recent one. Now, the closed tab counts for 10 s, and the departure lands 10 s after the last close, only once.
 
-**Q : Et si le serveur plante ? Quelqu'un reste en ligne pour toujours ?**
+**Q: And if the server crashes? Does someone stay online forever?**
 
-R : Non. Au démarrage, on efface toutes les clés `presence:*`. Aucun onglet ne survit à un redémarrage, donc tout le monde repart de 0.
+A: No. At startup, we delete all `presence:*` keys. No tab survives a restart, so everyone starts again from 0.
 
-**Q : Comment es-tu sûr que seuls les amis voient le statut ?**
+**Q: How are you sure only friends see the status?**
 
-R : Les messages ne partent que vers `friendIds`, qui ne garde que les amitiés acceptées. Dans la liste REST, seuls les amis ont `online`. Et un test e2e vérifie qu'un simple demandeur ne reçoit rien.
+A: Messages only go to `friendIds`, which keeps only accepted friendships. In the REST list, only friends have `online`. And an e2e test checks that a mere requester receives nothing.
 
-**Q : À quoi sert la photo envoyée à la connexion ?**
+**Q: What is the snapshot sent on connection for?**
 
-R : La page est préparée par le serveur juste avant l'ouverture du socket. Entre les deux, un ami a pu arriver ou partir. La photo remet tout à jour.
+A: The page is prepared by the server just before the socket opens. In between, a friend may have arrived or left. The snapshot brings everything up to date.
 
-**Q : Pourquoi le carnet est dans `tab-socket.ts` et pas dans le composant du point ?**
+**Q: Why is the notebook in `tab-socket.ts` and not in the dot component?**
 
-R : Pour ne rien rater. Il écoute dès que le socket existe, même quand aucun point n'est à l'écran. Et une page retrouvée avec le bouton Retour montre le dernier état.
+A: So nothing is missed. It listens as soon as the socket exists, even when no dot is on screen. And a page reached with the Back button shows the last state.
 
-**Q : Pourquoi le point part de la valeur de la page ?**
+**Q: Why does the dot start from the page's value?**
 
-R : Le serveur ne connaît pas le carnet de l'onglet. Si le navigateur affichait autre chose au premier coup, React verrait une différence. Donc on part de la même valeur des deux côtés, puis le carnet prend le relais.
+A: The server doesn't know the tab's notebook. If the browser showed something else on the first render, React would see a mismatch. So we start from the same value on both sides, then the notebook takes over.
 
-**Q : Pourquoi oublier un ami quand une demande est acceptée ?**
+**Q: Why forget a friend when a request is accepted?**
 
-R : Remarque de Bastian. Si le nouvel ami est déjà en ligne, aucun message ne viendra, car rien ne change pour lui. Il faut donc partir de la page rafraîchie, qui contient la bonne valeur.
+A: Bastian's remark. If the new friend is already online, no message will come, because nothing changes for them. So we have to start from the refreshed page, which holds the right value.
 
-**Q : Pourquoi `friendIds` est une fonction, et pas dans le service des amis ?**
+**Q: Why is `friendIds` a function, and not in the friends service?**
 
-R : Le module des amis importe la passerelle. Si la passerelle importait le module des amis, les deux dépendraient l'un de l'autre. Une fonction évite ce cercle.
+A: The friends module imports the gateway. If the gateway imported the friends module, the two would depend on each other. A function avoids that loop.
 
-**Q : Pourquoi relire les amis au départ ?**
+**Q: Why reread the friends on leaving?**
 
-R : Une amitié a pu commencer ou finir pendant que la personne était connectée. On prévient les amis actuels.
+A: A friendship may have started or ended while the person was connected. We tell the current friends.
 
-**Q : Pourquoi pas d'état « absent » ?**
+**Q: Why no "away" state?**
 
-R : Rien dans l'application ne permettait de le reconnaître. Je l'ai retiré, et un test vérifie qu'il est refusé.
+A: Nothing in the app could detect it. I removed it, and a test checks that it's rejected.
 
-**Q : Que se passe-t-il si Redis tombe ?**
+**Q: What happens if Redis goes down?**
 
-R : L'erreur est attrapée et écrite dans les logs. Le serveur continue de tourner. Un test le vérifie.
+A: The error is caught and written to the logs. The server keeps running. A test checks it.

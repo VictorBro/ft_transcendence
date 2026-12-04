@@ -1,21 +1,21 @@
-# Concepts techniques de `lessons:author`, expliqués simplement
+# Technical concepts behind `lessons:author`, explained simply
 
-Retour au [README](README.md).
+Back to the [README](README.md).
 
 ---
 
-## 1. `child_process` : lancer un autre programme depuis Node
+## 1. `child_process`: running another program from Node
 
-**Un processus**, c'est un programme qui tourne. Notre script Node est un processus. Il peut lancer **un autre** programme : on l'appelle le **processus enfant** (child process). Le module Node `node:child_process` sert à ça.
+**A process** is a running program. Our Node script is a process. It can start **another** program: that's called the **child process**. The Node module `node:child_process` is for that.
 
-Chaque processus a trois « tuyaux » standard :
-- **stdin** (entrée standard) : ce qu'on lui écrit, comme si on tapait au clavier ;
-- **stdout** (sortie standard) : ce qu'il affiche normalement ;
-- **stderr** (sortie d'erreur) : ses messages d'erreur.
+Each process has three standard "pipes":
+- **stdin** (standard input): what we write to it, as if typing on the keyboard;
+- **stdout** (standard output): what it normally prints;
+- **stderr** (standard error): its error messages.
 
-**Analogie :** on passe un message à quelqu'un dans une autre pièce par un tube (stdin), il répond par un autre tube (stdout), et râle par un troisième (stderr).
+**Analogy:** you pass a message to someone in another room through a tube (stdin), they answer through another tube (stdout), and complain through a third (stderr).
 
-Dans [providers/claude.ts](../../../../apps/api/scripts/lessons/providers/claude.ts) :
+In [providers/claude.ts](../../../../apps/api/scripts/lessons/providers/claude.ts):
 
 ```ts
 const child = spawn(bin, args, { cwd: WORK_DIR, stdio: ['pipe', 'pipe', 'pipe'] });
@@ -25,121 +25,121 @@ child.stderr.on('data', (d) => (stderr += d));
 child.on('error', (e) => settle(() => reject(e)));
 child.on('close', (code) =>
   settle(() => {
-    // [...] JSON.parse(stdout), puis resolve ou reject
+    // [...] JSON.parse(stdout), then resolve or reject
   }),
 );
 child.stdin.end(prompt);
 ```
 
-(`// [...]` marque les lignes coupées.) Les données de stdout arrivent morceau par morceau et sont accumulées dans `stdout`. `stdin.end(prompt)` écrit le prompt puis ferme stdin.
+(`// [...]` marks the lines cut.) The stdout data arrives chunk by chunk and is accumulated in `stdout`. `stdin.end(prompt)` writes the prompt and then closes stdin.
 
-- **`spawn`** lance le programme **sans attendre** sa fin (asynchrone). On reçoit les données au fur et à mesure (événements `data`), puis l'événement `close` à la fin.
-- **`spawnSync`** (utilisé dans `findClaude`) attend la fin. Il sert juste à tester si `claude --version` marche.
-- **`stdio: ['pipe','pipe','pipe']`** : les trois tuyaux sont reliés à notre script.
-- **`stdin.end(prompt)`** : écrit le prompt et **ferme** l'entrée. `claude -p` sait alors que le message est complet.
-- **Pourquoi stdin et pas un argument ?** Un prompt peut être très long ; la ligne de commande a une taille limite et le texte n'a pas besoin d'être échappé.
-- **`cwd: WORK_DIR`** : le dossier de travail de l'enfant est un dossier temporaire, hors du dépôt.
-- Le tout est enveloppé dans une **`Promise`** : `resolve` quand la sortie est un JSON correct, `reject` sinon. Le drapeau `settled` empêche de répondre deux fois (par exemple timeout puis `close`).
-- **Timeout** : un `setTimeout` envoie `SIGTERM` (« arrête-toi poliment »), puis `SIGKILL` (« arrêt forcé ») 5 s plus tard. `.unref()` évite que ce minuteur garde Node en vie pour rien.
-
----
-
-## 2. Le mode headless de Claude Code
-
-`claude -p` (« print ») : Claude Code répond **une fois** sans interface, puis s'arrête. `--output-format json` : la sortie est un objet JSON avec, entre autres, `result` (le texte), `session_id`, `usage` (jetons), `total_cost_usd`, `is_error`. `--resume <id>` reprend une conversation existante : c'est ce qui permet au modèle de **corriger** sa leçon au lieu de la réécrire.
-
-**Jeton (token)** : un petit morceau de texte (environ un bout de mot). Les modèles comptent leur travail en jetons. Le rapport distingue jetons d'entrée, de sortie, et lus depuis le **cache** (texte déjà vu, moins cher : c'est le prompt système, identique pour toutes les leçons d'un type).
+- **`spawn`** starts the program **without waiting** for it to finish (asynchronous). We receive the data as it comes (`data` events), then the `close` event at the end.
+- **`spawnSync`** (used in `findClaude`) waits for it to finish. It's only used to test whether `claude --version` works.
+- **`stdio: ['pipe','pipe','pipe']`**: the three pipes are connected to our script.
+- **`stdin.end(prompt)`**: writes the prompt and **closes** the input. `claude -p` then knows the message is complete.
+- **Why stdin and not an argument?** A prompt can be very long; the command line has a size limit, and the text doesn't need to be escaped.
+- **`cwd: WORK_DIR`**: the child's working folder is a temporary folder, outside the repo.
+- The whole thing is wrapped in a **`Promise`**: `resolve` when the output is valid JSON, `reject` otherwise. The `settled` flag prevents answering twice (for example timeout then `close`).
+- **Timeout**: a `setTimeout` sends `SIGTERM` ("please stop"), then `SIGKILL` ("forced stop") 5 s later. `.unref()` stops this timer from keeping Node alive for nothing.
 
 ---
 
-## 3. Pourquoi versionner les prompts (`PROMPT_VERSION`)
+## 2. Claude Code's headless mode
 
-Un **prompt**, c'est le texte d'instructions qu'on donne au modèle. Quand on le modifie, les leçons produites changent aussi. Sans version, on ne saurait plus **quelle** consigne a produit **quelle** leçon.
+`claude -p` ("print"): Claude Code answers **once** without an interface, then exits. `--output-format json`: the output is a JSON object with, among other things, `result` (the text), `session_id`, `usage` (tokens), `total_cost_usd`, `is_error`. `--resume <id>` resumes an existing conversation: that's what lets the model **correct** its lesson instead of rewriting it.
 
-Dans [prompt.ts](../../../../apps/api/scripts/lessons/prompt.ts) :
+**Token**: a small piece of text (roughly part of a word). Models count their work in tokens. The report separates input tokens, output tokens, and tokens read from the **cache** (text already seen, cheaper: it's the system prompt, identical for all lessons of a kind).
+
+---
+
+## 3. Why version the prompts (`PROMPT_VERSION`)
+
+A **prompt** is the text of instructions given to the model. When we change it, the lessons it produces change too. Without a version, we would no longer know **which** instructions produced **which** lesson.
+
+In [prompt.ts](../../../../apps/api/scripts/lessons/prompt.ts):
 
 ```ts
 /** Raise it when the prompt changes: every file records the version it was written with. */
 export const PROMPT_VERSION = 'author-4';
 ```
 
-`complete.ts` recopie cette valeur dans `provenance.promptVersion` de chaque fichier.
+`complete.ts` copies this value into each file's `provenance.promptVersion`.
 
-Ça sert à :
-- **tracer** : on voit dans le fichier quel prompt l'a écrit (dans le dépôt, des leçons en `author-2` et d'autres en `author-3` ; la version actuelle, `author-4` (#208), n'a encore écrit aucun fichier) ;
-- **refaire de façon ciblée** : si `author-2` produisait un défaut, on retrouve exactement les leçons concernées ;
-- **comparer** : la qualité ou le nombre d'essais avant/après un changement de prompt.
+It's used to:
+- **trace**: the file shows which prompt wrote it (in the repo, some lessons are `author-2` and others `author-3`; the current version, `author-4` (#208), hasn't written any file yet);
+- **redo in a targeted way**: if `author-2` produced a defect, we find exactly the lessons concerned;
+- **compare**: quality or number of attempts before/after a prompt change.
 
-C'est la même idée qu'un numéro de version de schéma de base de données : on note **avec quoi** une donnée a été produite. `lessons:check --write` (utilisé par la skill) enregistre aussi `PROMPT_VERSION`, avec `model: 'claude-code'` par défaut (option `--model` pour en mettre un autre).
+It's the same idea as a database schema version number: we record **what** a piece of data was produced with. `lessons:check --write` (used by the skill) also records `PROMPT_VERSION`, with `model: 'claude-code'` by default (`--model` option to set another one).
 
-Les trois prompts :
-- **`systemPrompt(kind)`** : les règles d'un type (code source des schémas et validateurs, une leçon exemple qui passe, le format de réponse, ce que les validateurs ne peuvent pas voir). Identique pour toutes les leçons d'un type.
-- **`lessonPrompt(...)`** : ce qui change par leçon (l'entrée d'outline, 5 voisines de chaque côté, les titres déjà pris).
-- **`issuesPrompt(issues, editProblems)`** : les messages suivants, la liste des problèmes et des edits qui n'ont pas pu s'appliquer.
+The three prompts:
+- **`systemPrompt(kind)`**: the rules for a kind (source code of the schemas and validators, an example lesson that passes, the reply format, what the validators can't see). Identical for all lessons of a kind.
+- **`lessonPrompt(...)`**: what changes per lesson (the outline entry, 5 neighbours on each side, the titles already taken).
+- **`issuesPrompt(issues, editProblems)`**: the following messages, the list of problems and of edits that couldn't be applied.
 
 ---
 
 ## 4. Rate limit, quota, HTTP 429
 
-- **HTTP 429 « Too Many Requests »** : le serveur dit « tu vas trop vite, reviens plus tard ». C'est temporaire. Chez nous : `RateLimitError`.
-- **Quota / usage limit** : l'abonnement a consommé son crédit pour la période. Réessayer dans 2 minutes ne sert à rien. Chez nous : `QuotaError`.
+- **HTTP 429 "Too Many Requests"**: the server says "you're going too fast, come back later". It's temporary. In our code: `RateLimitError`.
+- **Quota / usage limit**: the subscription has used up its credit for the period. Retrying in 2 minutes is pointless. In our code: `QuotaError`.
 
-La fonction `refusal(status, message)` dans [providers/chat.ts](../../../../apps/api/scripts/lessons/providers/chat.ts) classe un refus. L'ordre compte : on teste d'abord « rate limit » (car un message de rate limit contient aussi « limit reached »), puis les mots du quota, puis le statut 429. Les expressions sont **étroites exprès** : un crash qui parle d'une « memory limit » ne doit pas arrêter tout le lancement.
+The `refusal(status, message)` function in [providers/chat.ts](../../../../apps/api/scripts/lessons/providers/chat.ts) classifies a refusal. The order matters: we first test "rate limit" (because a rate limit message also contains "limit reached"), then the quota words, then the 429 status. The patterns are **narrow on purpose**: a crash that mentions a "memory limit" must not stop the whole run.
 
 ---
 
-## 5. Backoff exponentiel
+## 5. Exponential backoff
 
-**Backoff** = « reculer » : après un refus, on attend avant de réessayer. **Exponentiel** = chaque attente est **plus longue** que la précédente (souvent le double).
+**Backoff** = "backing off": after a refusal, we wait before retrying. **Exponential** = each wait is **longer** than the previous one (often double).
 
 ```ts
 /** The pauses before each retry: 30 s, 1 min, 2 min, then the run stops. */
 export const RETRY_DELAYS_MS = [30_000, 60_000, 120_000];
 ```
 
-`retryRateLimits(call)` :
-1. essaie ; si `RateLimitError`, affiche un message, attend 30 s ;
-2. réessaie ; si encore, attend 1 min ;
-3. réessaie ; si encore, attend 2 min ;
-4. dernier essai ; si encore rate limit, **la limite n'est pas courte** : on la transforme en `QuotaError` et le lancement s'arrête.
+`retryRateLimits(call)`:
+1. tries; if `RateLimitError`, prints a message, waits 30 s;
+2. retries; if again, waits 1 min;
+3. retries; if again, waits 2 min;
+4. last attempt; if still rate limited, **the limit isn't short**: we turn it into a `QuotaError` and the run stops.
 
-Toute autre erreur est relancée tout de suite (pas de réessai).
+Any other error is rethrown right away (no retry).
 
-**Pourquoi doubler ?** Si le serveur est surchargé, réessayer vite aggrave la surcharge. Attendre de plus en plus longtemps laisse le temps au serveur de se libérer, avec peu d'essais au total. Ici les délais sont une **liste fixe** (pas de hasard ajouté, ce qu'on appelle « jitter »).
+**Why double?** If the server is overloaded, retrying quickly makes the overload worse. Waiting longer and longer gives the server time to free up, with few attempts in total. Here the delays are a **fixed list** (no added randomness, which is called "jitter").
 
-**Analogie :** quelqu'un ne répond pas au téléphone. Tu rappelles dans 30 s, puis 1 min, puis 2 min. Après ça, tu te dis qu'il est absent pour la journée (quota) et tu arrêtes.
+**Analogy:** someone doesn't answer the phone. You call back in 30 s, then 1 min, then 2 min. After that, you figure they're away for the day (quota) and you stop.
 
 ---
 
-## 6. Les « edits » : corriger sans tout renvoyer
+## 6. "Edits": correcting without sending everything back
 
-Au lieu de renvoyer toute la leçon pour 3 fautes, le modèle peut envoyer :
+Instead of sending back the whole lesson for 3 mistakes, the model can send:
 
 ```json
 {"edits":[{"file":"brief","path":"targets.3.examForms","value":["un livre"]},
           {"file":"content","path":"steps.2.pages.0.items.1","delete":true}]}
 ```
 
-- Le **chemin** est celui des problèmes : des clés séparées par des points, les nombres sont des indices de liste.
-- Les remplacements (`value`) s'appliquent d'abord, dans l'ordre. Les suppressions ensuite, **de l'indice le plus grand au plus petit** : supprimer 1 puis 3 enlève bien ces deux-là (sinon, après avoir supprimé 1, l'ancien 4 deviendrait 3).
-- Rien n'est deviné : un chemin faux revient au modèle comme problème.
+- The **path** is the same as in the problems: keys separated by dots, numbers are list indices.
+- The replacements (`value`) are applied first, in order. The deletions come next, **from the highest index to the lowest**: deleting 1 then 3 does remove those two (otherwise, after deleting 1, the old 4 would become 3).
+- Nothing is guessed: a wrong path comes back to the model as a problem.
 
-Avantage : moins de jetons, réponse plus rapide, moins de risque de casser ce qui était bon.
-
----
-
-## 7. Le pool de concurrence
-
-`pool(items, concurrency, work, stopped)` dans [author.ts](../../../../apps/api/scripts/lessons/author.ts) crée `concurrency` « workers ». Chaque worker fait : « tant qu'il reste des leçons et qu'on n'a pas demandé l'arrêt, prends la suivante et traite-la ». `Promise.all` attend qu'ils aient tous fini. Ça renvoie le nombre de leçons **jamais commencées** (pour le résumé).
-
-Ce n'est pas du multithread : Node a un seul fil d'exécution, mais pendant qu'une leçon **attend** `claude` (entrée/sortie), l'autre peut avancer.
+Benefit: fewer tokens, faster reply, less risk of breaking what was already right.
 
 ---
 
-## 8. Provenance et hash
+## 7. The concurrency pool
 
-`sha256(value)` dans [json.ts](../../../../apps/api/scripts/lessons/json.ts) hache `canonicalJson(value)` :
-- **`canonicalJson`** trie les clés : le même objet donne toujours le même texte ;
-- **sha256** transforme ce texte en empreinte unique de 64 caractères.
+`pool(items, concurrency, work, stopped)` in [author.ts](../../../../apps/api/scripts/lessons/author.ts) creates `concurrency` "workers". Each worker does: "as long as there are lessons left and no stop has been requested, take the next one and process it". `Promise.all` waits for them all to finish. It returns the number of lessons **never started** (for the summary).
 
-Le brief garde l'empreinte de l'entrée d'outline ; le contenu garde celle de l'outline **et** du brief. Si l'outline change plus tard, on peut voir que la leçon a été écrite pour une autre version.
+This isn't multithreading: Node has a single thread of execution, but while one lesson is **waiting** for `claude` (input/output), the other can move forward.
+
+---
+
+## 8. Provenance and hash
+
+`sha256(value)` in [json.ts](../../../../apps/api/scripts/lessons/json.ts) hashes `canonicalJson(value)`:
+- **`canonicalJson`** sorts the keys: the same object always gives the same text;
+- **sha256** turns that text into a unique 64-character fingerprint.
+
+The brief keeps the fingerprint of the outline entry; the content keeps that of the outline **and** the brief. If the outline changes later, you can see that the lesson was written for another version.

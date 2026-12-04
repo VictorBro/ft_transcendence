@@ -1,283 +1,282 @@
-# Module : le seed de la base (`apps/api/prisma/seed.ts`)
+# Module: the database seed (`apps/api/prisma/seed.ts`)
 
-> Fichier principal : [apps/api/prisma/seed.ts](../../../../apps/api/prisma/seed.ts).
-> Tests : [apps/api/test/seed.e2e-spec.ts](../../../../apps/api/test/seed.e2e-spec.ts).
-> Schéma : [apps/api/prisma/schema.prisma](../../../../apps/api/prisma/schema.prisma).
-> Guides voisins : [docs/content/item-bank.md](../../../content/item-bank.md) (écrire des questions),
-> [docs/content/lessons.md](../../../content/lessons.md) (écrire des leçons).
-
----
-
-## 1. À quoi sert le seed, en mots simples
-
-**Seed** veut dire « graine ». Seeder une base, c'est la **remplir avec les données de départ** dont l'application a besoin pour fonctionner.
-
-Dans notre projet, deux choses sont écrites par des humains, **dans des fichiers JSON** du dossier [`content/`](../../../../content/), et pas dans la base :
-
-- les **questions du test de placement** (`content/items/*.json`, 270 questions) → table `QuestionBank` ;
-- les **leçons** (`content/outlines/*.json` + `content/briefs/*.json` + `content/lessons/*.json`) → table `Lesson`.
-
-Le script `seed.ts` lit ces fichiers, les **vérifie**, puis les **copie** dans PostgreSQL. En plus, quand `DEMO_PASSWORD` est rempli, il crée des **apprenants de démo** (#143).
-
-### L'analogie : la bibliothèque et le catalogue officiel
-
-- Les fichiers `content/` sont le **catalogue officiel**, rangé dans Git, relu en PR.
-- La base de données est la **bibliothèque** elle-même.
-- Le seed est le **bibliothécaire** qui, chaque matin, compare les rayons au catalogue :
-  - un livre du catalogue absent des rayons → il l'**ajoute** ;
-  - un livre présent mais avec une nouvelle édition → il le **met à jour** (même place, même cote) ;
-  - un livre déjà à jour → il ne touche à rien.
-- La **cote** du livre, c'est l'identifiant stable : `sourceId` (ex. `fr-gram-0001`) pour une question, `id` (ex. `fr-greetings-and-goodbyes`) pour une leçon.
-- Si le catalogue contient **deux livres avec la même cote**, le bibliothécaire **refuse de commencer** : il ne range rien du tout, et il dit quels deux fichiers se contredisent.
-- Il range tout **d'un coup** (transaction) : jamais une bibliothèque à moitié rangée.
-
-Le bibliothécaire peut passer **autant de fois qu'on veut** : le résultat est le même. C'est l'**idempotence** (voir §7.1).
+> Main file: [apps/api/prisma/seed.ts](../../../../apps/api/prisma/seed.ts).
+> Tests: [apps/api/test/seed.e2e-spec.ts](../../../../apps/api/test/seed.e2e-spec.ts).
+> Schema: [apps/api/prisma/schema.prisma](../../../../apps/api/prisma/schema.prisma).
+> Related guides: [docs/content/item-bank.md](../../../content/item-bank.md) (writing questions), [docs/content/lessons.md](../../../content/lessons.md) (writing lessons).
 
 ---
 
-## 2. Qui a écrit quoi (historique `git log`)
+## 1. What the seed is for, in simple words
 
-| PR | Auteur (git) | Ce qui a été fait |
+A **seed** is what you plant to grow something. Seeding a database means **filling it with the starting data** the application needs to work.
+
+In our project, two things are written by humans, **in JSON files** in the [`content/`](../../../../content/) folder, and not in the database:
+
+- the **placement test questions** (`content/items/*.json`, 270 questions) → `QuestionBank` table;
+- the **lessons** (`content/outlines/*.json` + `content/briefs/*.json` + `content/lessons/*.json`) → `Lesson` table.
+
+The `seed.ts` script reads these files, **checks** them, then **copies** them into PostgreSQL. On top of that, when `DEMO_PASSWORD` is set, it creates **demo learners** (#143).
+
+### The analogy: the library and the official catalogue
+
+- The `content/` files are the **official catalogue**, stored in Git, reviewed in PRs.
+- The database is the **library** itself.
+- The seed is the **librarian** who, every morning, compares the shelves with the catalogue:
+  - a book in the catalogue missing from the shelves → they **add** it;
+  - a book that is there but has a new edition → they **update** it (same place, same shelf mark);
+  - a book already up to date → they touch nothing.
+- The book's **shelf mark** is the stable identifier: `sourceId` (e.g. `fr-gram-0001`) for a question, `id` (e.g. `fr-greetings-and-goodbyes`) for a lesson.
+- If the catalogue contains **two books with the same shelf mark**, the librarian **refuses to start**: they shelve nothing at all, and they say which two files contradict each other.
+- They shelve everything **in one go** (transaction): never a half-sorted library.
+
+The librarian can come by **as many times as you like**: the result is the same. This is **idempotence** (see §7.1).
+
+---
+
+## 2. Who wrote what (`git log` history)
+
+| PR | Author (git) | What was done |
 |---|---|---|
-| #58 | EA | Création de `seed.ts` : `seedQuestionBank`, `findItemsDir` (ancêtre de `findContentDir`), détection des `sourceId` en double **avant** la transaction, `upsert` sur `sourceId`, `$transaction`. Création de `seed.e2e-spec.ts`. Dans la même PR, un commit de VictorBro ajoute `make db-ready` (seed à chaque démarrage), le nombre renvoyé par `seedQuestionBank`, le message d'erreur qui liste les deux chemins, et les tests « with every column mapped » et « loads all 270 authored items ». |
-| #123 | luca-mattei | Tables `Lesson` et `LessonResult` (migration `add_lessons`), première version de `seedLessons` (depuis des « drafts »), `findItemsDir` généralisé en `findContentDir(kind)`. |
-| #140 | EA | Les leçons sont seedées **depuis les outlines** (`content/outlines/<lang>-<level>.json`) : `LessonOutlineFileSchema`, `workingTitle` → `title`, `intent` → `summary`, `brief: {}`. |
-| #142 | EA | Migration `add_lesson_content` (colonne `content JSONB`). Le seed lit `briefs/` et `lessons/`, valide chaque leçon avec `lessons.validateLesson`, refuse les fichiers « orphelins ». |
-| #143 | EA | Apprenants de démo, seulement si `NODE_ENV=development` **et** `DEMO_PASSWORD` rempli (`demoSkipReason`, `demoPassword`). Depuis : `DEMO_PASSWORD` seul décide, un serveur compris. |
-| #171 | bastian-schnitzler | Colonne `ready` (migration `add_lesson_ready`) mise à jour par le seed à chaque passage. |
-| #190 | ninisse | Quand le brief ou le contenu d'une leçon change, le seed supprime les **tentatives non finies** de cette leçon, dans la même transaction. |
+| #58 | EA | Created `seed.ts`: `seedQuestionBank`, `findItemsDir` (ancestor of `findContentDir`), detection of duplicate `sourceId`s **before** the transaction, `upsert` on `sourceId`, `$transaction`. Created `seed.e2e-spec.ts`. In the same PR, a commit by VictorBro adds `make db-ready` (seed on every start), the count returned by `seedQuestionBank`, the error message that lists both paths, and the tests "with every column mapped" and "loads all 270 authored items". |
+| #123 | luca-mattei | `Lesson` and `LessonResult` tables (`add_lessons` migration), first version of `seedLessons` (from "drafts"), `findItemsDir` generalised into `findContentDir(kind)`. |
+| #140 | EA | Lessons are seeded **from the outlines** (`content/outlines/<lang>-<level>.json`): `LessonOutlineFileSchema`, `workingTitle` → `title`, `intent` → `summary`, `brief: {}`. |
+| #142 | EA | `add_lesson_content` migration (`content JSONB` column). The seed reads `briefs/` and `lessons/`, validates each lesson with `lessons.validateLesson`, rejects "orphan" files. |
+| #143 | EA | Demo learners, only if `NODE_ENV=development` **and** `DEMO_PASSWORD` is set (`demoSkipReason`, `demoPassword`). Since then: `DEMO_PASSWORD` alone decides, servers included. |
+| #171 | bastian-schnitzler | `ready` column (`add_lesson_ready` migration) updated by the seed on every run. |
+| #190 | ninisse | When a lesson's brief or content changes, the seed deletes the **unfinished attempts** on that lesson, in the same transaction. |
 
 ---
 
-## 3. Les fichiers et leur rôle
+## 3. The files and their role
 
-| Fichier | Rôle |
+| File | Role |
 |---|---|
-| [prisma/seed.ts](../../../../apps/api/prisma/seed.ts) | Le script. Exporte `findContentDir`, `seedQuestionBank`, `seedLessons`, `demoSkipReason`, `demoPassword`. Se lance seulement s'il est le point d'entrée (`require.main === module`). |
-| [prisma/schema.prisma](../../../../apps/api/prisma/schema.prisma) | Les modèles `QuestionBank` (avec `sourceId @unique`) et `Lesson` (avec `content Json?` et `ready`). |
-| [migrations/20260913184446_question_bank_source_id_unique](../../../../apps/api/prisma/migrations/20260913184446_question_bank_source_id_unique/migration.sql) | `CREATE UNIQUE INDEX "QuestionBank_sourceId_key"` : permet `upsert where: { sourceId }`. |
-| [migrations/20261007134739_add_lessons](../../../../apps/api/prisma/migrations/20261007134739_add_lessons/migration.sql) | Crée `Lesson`, `LessonResult`, les enums `LessonKind` et `Theme`. |
+| [prisma/seed.ts](../../../../apps/api/prisma/seed.ts) | The script. Exports `findContentDir`, `seedQuestionBank`, `seedLessons`, `demoSkipReason`, `demoPassword`. Only runs if it is the entry point (`require.main === module`). |
+| [prisma/schema.prisma](../../../../apps/api/prisma/schema.prisma) | The `QuestionBank` (with `sourceId @unique`) and `Lesson` (with `content Json?` and `ready`) models. |
+| [migrations/20260913184446_question_bank_source_id_unique](../../../../apps/api/prisma/migrations/20260913184446_question_bank_source_id_unique/migration.sql) | `CREATE UNIQUE INDEX "QuestionBank_sourceId_key"`: makes `upsert where: { sourceId }` possible. |
+| [migrations/20261007134739_add_lessons](../../../../apps/api/prisma/migrations/20261007134739_add_lessons/migration.sql) | Creates `Lesson`, `LessonResult`, the `LessonKind` and `Theme` enums. |
 | [migrations/20261024122424_add_lesson_content](../../../../apps/api/prisma/migrations/20261024122424_add_lesson_content/migration.sql) | `ALTER TABLE "Lesson" ADD COLUMN     "content" JSONB;` (nullable). |
 | [migrations/20261028175100_add_lesson_ready](../../../../apps/api/prisma/migrations/20261028175100_add_lesson_ready/migration.sql) | `ready BOOLEAN NOT NULL DEFAULT false`. |
-| [packages/shared/src/schemas/item.ts](../../../../packages/shared/src/schemas/item.ts) | `ItemFileSchema` : valide un fichier de questions (format du `sourceId`, 4 options, réponse dans les options, `readText` seulement en lecture…). |
-| [packages/shared/src/schemas/lesson.ts](../../../../packages/shared/src/schemas/lesson.ts) | `LessonOutlineFileSchema` : valide un fichier d'outline. |
-| [packages/shared/src/lessons/validateLesson.ts](../../../../packages/shared/src/lessons/validateLesson.ts) | `validateLesson(brief, content, context)` : valide une leçon écrite. |
-| [src/prisma/prisma.service.ts](../../../../apps/api/src/prisma/prisma.service.ts) | Le client Prisma. Le seed l'utilise hors de Nest. Vérifie `DATABASE_URL`. |
-| [src/demo/demo.ts](../../../../apps/api/src/demo/demo.ts) | `seedDemo` : les apprenants de démo, importé **seulement** quand `DEMO_PASSWORD` est rempli. |
-| [test/seed.e2e-spec.ts](../../../../apps/api/test/seed.e2e-spec.ts) | Tests sur une **vraie** base Postgres. |
-| [test/fixtures/seed-valid, seed-invalid, seed-duplicate](../../../../apps/api/test/fixtures/) | Petits dossiers de faux fichiers pour les tests. |
+| [packages/shared/src/schemas/item.ts](../../../../packages/shared/src/schemas/item.ts) | `ItemFileSchema`: validates a question file (`sourceId` format, 4 options, answer among the options, `readText` only for reading…). |
+| [packages/shared/src/schemas/lesson.ts](../../../../packages/shared/src/schemas/lesson.ts) | `LessonOutlineFileSchema`: validates an outline file. |
+| [packages/shared/src/lessons/validateLesson.ts](../../../../packages/shared/src/lessons/validateLesson.ts) | `validateLesson(brief, content, context)`: validates a written lesson. |
+| [src/prisma/prisma.service.ts](../../../../apps/api/src/prisma/prisma.service.ts) | The Prisma client. The seed uses it outside Nest. Checks `DATABASE_URL`. |
+| [src/demo/demo.ts](../../../../apps/api/src/demo/demo.ts) | `seedDemo`: the demo learners, imported **only** when `DEMO_PASSWORD` is set. |
+| [test/seed.e2e-spec.ts](../../../../apps/api/test/seed.e2e-spec.ts) | Tests on a **real** Postgres database. |
+| [test/fixtures/seed-valid, seed-invalid, seed-duplicate](../../../../apps/api/test/fixtures/) | Small folders of fake files for the tests. |
 
 ---
 
-## 4. Comment le seed est lancé
+## 4. How the seed is run
 
 ```mermaid
 flowchart TD
   Dev["make dev / make run / make reset-db"] --> Ready["make db-ready"]
   Ready --> Mig["make migrate : prisma migrate deploy"]
   Ready --> Seed["make seed"]
-  Seed --> Tool["docker run de l'image tooling (apps/api/Dockerfile, target build)"]
+  Seed --> Tool["docker run of the tooling image (apps/api/Dockerfile, target build)"]
   Tool --> Script["pnpm --filter @ft/api run db:seed"]
-  Deploy["Prod : docker compose --profile migrate (compose.deploy.yml)"] --> Both["prisma migrate deploy puis db:seed"]
+  Deploy["Prod: docker compose --profile migrate (compose.deploy.yml)"] --> Both["prisma migrate deploy then db:seed"]
   Both --> Script
-  Local["À la main : pnpm --filter @ft/api db:seed"] --> Script
+  Local["By hand: pnpm --filter @ft/api db:seed"] --> Script
   Script --> Tsx["tsx prisma/seed.ts"]
 ```
 
-- Le script npm, dans [apps/api/package.json](../../../../apps/api/package.json) : `"db:seed": "tsx prisma/seed.ts"`. `tsx` exécute du TypeScript directement, sans compiler avant.
-- Dans le [Makefile](../../../../Makefile), la cible `db-ready` fait `migrate` **puis** `seed`. Le commentaire dit : « chaque chemin qui démarre une base passe par ici, pour qu'aucun environnement ne soit migré avec une banque de questions vide. Les deux moitiés sont idempotentes. »
-- En production, le service `migrate` de [compose.deploy.yml](../../../../compose.deploy.yml) lance `prisma migrate deploy && ... db:seed` **à chaque déploiement**. C'est sans danger **parce que** le seed est idempotent (« Both upsert on the authored ids, so running the seed on every deploy is safe »).
-- Ordre important : **migrer d'abord**, seeder ensuite. Le seed a besoin que les tables et colonnes (ex. `content`, `ready`) existent.
+- The npm script, in [apps/api/package.json](../../../../apps/api/package.json): `"db:seed": "tsx prisma/seed.ts"`. `tsx` runs TypeScript directly, without compiling first.
+- In the [Makefile](../../../../Makefile), the `db-ready` target runs `migrate` **then** `seed`. The comment says: "Every path that brings a database up goes through here, so no environment ends up migrated but with an empty question bank. Both halves are idempotent."
+- In production, the `migrate` service in [compose.deploy.yml](../../../../compose.deploy.yml) runs `prisma migrate deploy && ... db:seed` **on every deploy**. This is safe **because** the seed is idempotent ("Both upsert on the authored ids, so running the seed on every deploy is safe").
+- The order matters: **migrate first**, seed afterwards. The seed needs the tables and columns (e.g. `content`, `ready`) to exist.
 
 ---
 
-## 5. Le chemin d'exécution complet (diagramme de séquence)
+## 5. The full execution path (sequence diagram)
 
 ```mermaid
 sequenceDiagram
   autonumber
   participant M as make seed / compose
   participant S as seed.ts (main)
-  participant FS as Fichiers content/
-  participant Z as Schémas Zod (@ft/shared)
+  participant FS as content/ files
+  participant Z as Zod schemas (@ft/shared)
   participant DB as PostgreSQL (Prisma)
 
   M->>S: tsx prisma/seed.ts
-  S->>S: demoSkipReason(env) puis demoPassword si besoin
-  Note over S: un mauvais DEMO_PASSWORD fait échouer avant toute écriture
-  S->>S: new PrismaService() (vérifie DATABASE_URL)
+  S->>S: demoSkipReason(env) then demoPassword if needed
+  Note over S: a bad DEMO_PASSWORD fails before any write
+  S->>S: new PrismaService() (checks DATABASE_URL)
   S->>S: findContentDir('items')
 
   rect rgb(235, 245, 255)
   Note over S,DB: 1. seedQuestionBank
-  loop chaque fichier .json de content/items
+  loop each .json file in content/items
     S->>FS: readFile
     S->>Z: ItemFileSchema.safeParse
-    alt invalide
-      S-->>M: throw Invalid config in fichier.json, exit 1
+    alt invalid
+      S-->>M: throw Invalid config in file.json, exit 1
     end
-    S->>S: sourceId déjà vu ? alors throw Duplicate sourceId
-    S->>S: prépare un upsert (pas encore exécuté)
+    S->>S: sourceId already seen? then throw Duplicate sourceId
+    S->>S: prepares an upsert (not run yet)
   end
   S->>DB: $transaction([270 upserts])
-  DB-->>S: ok (tout ou rien)
+  DB-->>S: ok (all or nothing)
   end
 
   rect rgb(235, 255, 240)
   Note over S,DB: 2. seedLessons(content/)
   S->>FS: outlines/*.json, briefs/, lessons/
-  S->>Z: LessonOutlineFileSchema puis validateLesson
-  S->>S: refuse ids en double et fichiers orphelins
-  S->>DB: lesson.findMany (état actuel)
-  S->>S: refuse si une leçon en base a disparu des fichiers
-  S->>S: garde seulement les lignes nouvelles ou changées
-  S->>DB: $transaction(upserts + deleteMany des tentatives non finies)
+  S->>Z: LessonOutlineFileSchema then validateLesson
+  S->>S: rejects duplicate ids and orphan files
+  S->>DB: lesson.findMany (current state)
+  S->>S: rejects if a lesson in the database is gone from the files
+  S->>S: keeps only new or changed rows
+  S->>DB: $transaction(upserts + deleteMany of unfinished attempts)
   end
 
-  alt DEMO_PASSWORD rempli
-    S->>DB: seedDemo (import dynamique de src/demo/demo)
-  else sinon
+  alt DEMO_PASSWORD set
+    S->>DB: seedDemo (dynamic import of src/demo/demo)
+  else otherwise
     S->>S: log demo learners skipped
   end
   S->>DB: $disconnect
 ```
 
-Les étapes sont enchaînées avec `.then(...)`. Une erreur dans cette chaîne va dans `.catch` : `console.error` puis `process.exit(1)`. Sauf l'échec d'un apprenant de démo : `seedDemo` le note dans le log et passe au suivant (`buildLearners`), donc il ne bloque jamais un déploiement. Les erreurs d'avant la chaîne (`demoPassword`, `new PrismaService()` sans `DATABASE_URL`, le premier `findContentDir('items')`) sont lancées tout de suite et arrêtent aussi Node avec le code 1. Le code de sortie 1 fait échouer `make` ou le déploiement.
+The steps are chained with `.then(...)`. An error in this chain goes to `.catch`: `console.error` then `process.exit(1)`. Except the failure of a demo learner: `seedDemo` logs it and moves on to the next one (`buildLearners`), so it never blocks a deploy. Errors from before the chain (`demoPassword`, `new PrismaService()` without `DATABASE_URL`, the first `findContentDir('items')`) are thrown immediately and also stop Node with code 1. Exit code 1 makes `make` or the deploy fail.
 
 ---
 
-## 6. Les décisions (flowcharts)
+## 6. The decisions (flowcharts)
 
-### 6.1 `seedQuestionBank` : lecture → vérif doublons → transaction → upsert
+### 6.1 `seedQuestionBank`: read → check duplicates → transaction → upsert
 
 ```mermaid
 flowchart TD
-  A["seedQuestionBank(dir, prisma)"] --> B["readdir : garde les .json"]
-  B --> C["Fichier suivant"]
-  C --> D{"JSON.parse OK ?"}
-  D -->|"non"| E1["throw Invalid JSON in fichier"]
-  D -->|"oui"| F{"ItemFileSchema.safeParse OK ?"}
-  F -->|"non"| E2["throw Invalid config in fichier : raison Zod"]
-  F -->|"oui"| G["Item suivant du fichier"]
-  G --> H{"sourceId déjà dans la Map seenSourceIds ?"}
-  H -->|"oui"| E3["throw Duplicate sourceId dans fichierA et fichierB"]
-  H -->|"non"| I["Map.set(sourceId, nom du fichier)"]
+  A["seedQuestionBank(dir, prisma)"] --> B["readdir: keeps the .json files"]
+  B --> C["Next file"]
+  C --> D{"JSON.parse OK?"}
+  D -->|"no"| E1["throw Invalid JSON in file"]
+  D -->|"yes"| F{"ItemFileSchema.safeParse OK?"}
+  F -->|"no"| E2["throw Invalid config in file: Zod reason"]
+  F -->|"yes"| G["Next item in the file"]
+  G --> H{"sourceId already in the seenSourceIds Map?"}
+  H -->|"yes"| E3["throw Duplicate sourceId in fileA and fileB"]
+  H -->|"no"| I["Map.set(sourceId, file name)"]
   I --> J["operations.push(prisma.questionBank.upsert(...))"]
-  J --> K{"Encore des items ?"}
-  K -->|"oui"| G
-  K -->|"non"| L{"Encore des fichiers ?"}
-  L -->|"oui"| C
-  L -->|"non"| M["await prisma.$transaction(operations)"]
-  M --> N{"Une requête échoue ?"}
-  N -->|"oui"| O["ROLLBACK : rien n'est écrit"]
-  N -->|"non"| P["COMMIT : return operations.length"]
+  J --> K{"More items?"}
+  K -->|"yes"| G
+  K -->|"no"| L{"More files?"}
+  L -->|"yes"| C
+  L -->|"no"| M["await prisma.$transaction(operations)"]
+  M --> N{"Does a query fail?"}
+  N -->|"yes"| O["ROLLBACK: nothing is written"]
+  N -->|"no"| P["COMMIT: return operations.length"]
 ```
 
-Point clé : `prisma.questionBank.upsert(...)` **sans `await`** ne lance pas la requête. Prisma renvoie une requête « en attente ». On les met dans un tableau, et c'est `$transaction` qui les exécute toutes. Donc **toutes les vérifications (JSON, Zod, doublons) ont lieu avant la première écriture**.
+Key point: `prisma.questionBank.upsert(...)` **without `await`** does not run the query. Prisma returns a "pending" query. We put them in an array, and `$transaction` is what runs them all. So **all the checks (JSON, Zod, duplicates) happen before the first write**.
 
-### 6.2 `seedLessons` : outlines + fichiers → lignes → diff → transaction
+### 6.2 `seedLessons`: outlines + files → rows → diff → transaction
 
 ```mermaid
 flowchart TD
-  A["seedLessons(contentDir, prisma)"] --> B["Lit outlines/*.json"]
-  B --> C{"LessonOutlineFileSchema OK ?"}
-  C -->|"non"| X1["throw Invalid outline file"]
-  C -->|"oui"| D{"id déjà vu dans un autre fichier ?"}
-  D -->|"oui"| X2["throw Duplicate lesson id"]
-  D -->|"non"| E["Ligne par défaut : title = workingTitle, summary = intent, brief vide, content null, ready false, position = index + 1"]
-  E --> F["Liste briefs/ et lessons/"]
-  F --> G{"Un fichier sans entrée d'outline, ou un content sans brief ?"}
-  G -->|"oui"| X3["throw Lesson files that no outline entry plans"]
-  G -->|"non"| H["Pour chaque brief : validateLesson(brief, content, contexte)"]
-  H --> I{"valide ?"}
-  I -->|"non"| X4["throw Invalid lesson id avec la liste des problèmes"]
-  I -->|"oui"| J["Ligne : title, summary, brief, content des fichiers, ready true"]
-  J --> K["lesson.findMany : état actuel en base"]
-  K --> L{"Une leçon en base absente des fichiers (hors ids lang-test-) ?"}
-  L -->|"oui"| X5["throw A shipped lesson is edited or moved, never deleted"]
-  L -->|"non"| M["writes = lignes nouvelles ou différentes (isDeepStrictEqual)"]
-  M --> N["edited = lignes dont brief ou content a changé"]
-  N --> O["$transaction : upsert de chaque write + deleteMany des LessonAttempt non finies des edited"]
-  O --> P["return writes.length (0 au 2e passage)"]
+  A["seedLessons(contentDir, prisma)"] --> B["Reads outlines/*.json"]
+  B --> C{"LessonOutlineFileSchema OK?"}
+  C -->|"no"| X1["throw Invalid outline file"]
+  C -->|"yes"| D{"id already seen in another file?"}
+  D -->|"yes"| X2["throw Duplicate lesson id"]
+  D -->|"no"| E["Default row: title = workingTitle, summary = intent, empty brief, content null, ready false, position = index + 1"]
+  E --> F["Lists briefs/ and lessons/"]
+  F --> G{"A file with no outline entry, or a content with no brief?"}
+  G -->|"yes"| X3["throw Lesson files that no outline entry plans"]
+  G -->|"no"| H["For each brief: validateLesson(brief, content, context)"]
+  H --> I{"valid?"}
+  I -->|"no"| X4["throw Invalid lesson id with the list of problems"]
+  I -->|"yes"| J["Row: title, summary, brief, content from the files, ready true"]
+  J --> K["lesson.findMany: current state in the database"]
+  K --> L{"A lesson in the database missing from the files (except lang-test- ids)?"}
+  L -->|"yes"| X5["throw A shipped lesson is edited or moved, never deleted"]
+  L -->|"no"| M["writes = new or different rows (isDeepStrictEqual)"]
+  M --> N["edited = rows whose brief or content changed"]
+  N --> O["$transaction: upsert of each write + deleteMany of the unfinished LessonAttempts of the edited ones"]
+  O --> P["return writes.length (0 on the 2nd run)"]
 ```
 
 ---
 
-## 7. Les concepts à savoir expliquer
+## 7. The concepts to be able to explain
 
 ### 7.1 Idempotence
 
-**Idempotent** : lancer l'opération 1 fois ou 10 fois donne **le même état final**.
+**Idempotent**: running the operation once or 10 times gives **the same final state**.
 
-Comment le seed y arrive :
+How the seed achieves it:
 
-- **`upsert`** = « update or insert ». On cherche la ligne par une clé unique :
-  - elle existe → `update` avec les valeurs des fichiers ;
-  - elle n'existe pas → `create`.
-- La clé est un identifiant **stable écrit par un humain** : `sourceId` pour les questions, `id` pour les leçons. Jamais l'`id` UUID généré par la base (il change à chaque `create`).
-- Donc relancer le seed ne crée **pas** de doublons, et une question **garde son `id`**. C'est crucial : `UserSeenQuestion` pointe vers `QuestionBank.id`. Si l'id changeait, l'historique « déjà vu » des apprenants serait perdu.
+- **`upsert`** = "update or insert". We look up the row by a unique key:
+  - it exists → `update` with the values from the files;
+  - it does not exist → `create`.
+- The key is a **stable identifier written by a human**: `sourceId` for questions, `id` for lessons. Never the UUID `id` generated by the database (it changes on every `create`).
+- So running the seed again does **not** create duplicates, and a question **keeps its `id`**. This is crucial: `UserSeenQuestion` points to `QuestionBank.id`. If the id changed, the learners' "already seen" history would be lost.
 
-Les tests le prouvent : *« running it twice leaves the same row count and id (idempotent upsert) »* et *« re-seeding after editing the JSON updates the row and keeps its id »*.
+The tests prove it: *"running it twice leaves the same row count and id (idempotent upsert)"* and *"re-seeding after editing the JSON updates the row and keeps its id"*.
 
-Petite différence entre les deux fonctions :
+A small difference between the two functions:
 
 | | `seedQuestionBank` | `seedLessons` |
 |---|---|---|
-| Que fait un 2e passage ? | Refait les 270 `upsert` (mêmes valeurs) | **N'écrit rien** : compare d'abord, n'écrit que ce qui a changé |
-| Valeur renvoyée | toujours le nombre d'items (270) | le nombre de lignes **écrites** (0 au 2e passage) |
-| `updatedAt` | bougé par Prisma à chaque `update` | inchangé si rien n'a changé (test *« writes nothing on a second run »*) |
+| What does a 2nd run do? | Redoes the 270 `upsert`s (same values) | **Writes nothing**: compares first, only writes what changed |
+| Return value | always the number of items (270) | the number of rows **written** (0 on the 2nd run) |
+| `updatedAt` | bumped by Prisma on every `update` | unchanged if nothing changed (test *"writes nothing on a second run"*) |
 
-### 7.2 Transaction Prisma
+### 7.2 Prisma transaction
 
-Une **transaction** = un groupe de requêtes SQL exécuté en **tout ou rien**. Si une seule échoue, la base revient à l'état d'avant (**rollback**). Sinon tout est validé ensemble (**commit**).
+A **transaction** = a group of SQL queries run as **all or nothing**. If a single one fails, the database goes back to its previous state (**rollback**). Otherwise everything is committed together (**commit**).
 
 ```ts
-await prisma.$transaction(operations); // operations = tableau de requêtes Prisma
+await prisma.$transaction(operations); // operations = array of Prisma queries
 ```
 
-C'est la forme « tableau » de `$transaction` : Prisma ouvre une transaction, exécute les requêtes dans l'ordre, et commit à la fin.
+This is the "array" form of `$transaction`: Prisma opens a transaction, runs the queries in order, and commits at the end.
 
-Pourquoi c'est important ici : sans transaction, une erreur à la question 150 laisserait 149 questions mises à jour et 120 anciennes. Une base **à moitié seedée**, difficile à comprendre.
+Why it matters here: without a transaction, an error at question 150 would leave 149 questions updated and 120 old ones. A **half-seeded** database, hard to make sense of.
 
-Pour les leçons, la transaction regroupe aussi les `upsert` **et** la suppression des tentatives non finies : on ne peut pas avoir une leçon modifiée avec une tentative qui pointe dans l'ancien contenu.
+For lessons, the transaction also groups the `upsert`s **and** the deletion of unfinished attempts: you cannot end up with a modified lesson and an attempt that points into the old content.
 
-### 7.3 Pourquoi refuser les doublons de `sourceId` **avant** la transaction
+### 7.3 Why reject duplicate `sourceId`s **before** the transaction
 
-On pourrait croire que l'index unique `QuestionBank_sourceId_key` suffit. **Non** :
+You might think the unique index `QuestionBank_sourceId_key` is enough. **It isn't**:
 
-- avec `upsert`, deux items avec le même `sourceId` ne provoquent **pas** d'erreur SQL ;
-- le 1er fait un `create`, le 2e fait un `update` **par-dessus** ;
-- résultat : une question **écrase silencieusement** l'autre, et le seed dit « OK ».
+- with `upsert`, two items with the same `sourceId` do **not** cause an SQL error;
+- the 1st does a `create`, the 2nd does an `update` **on top of it**;
+- result: one question **silently overwrites** the other, and the seed says "OK".
 
-D'où la `Map seenSourceIds` (sourceId → nom du fichier) : au 2e passage du même `sourceId`, on lance une erreur qui **nomme les deux fichiers**. Exemple réel du test (dossier `seed-duplicate`) :
+Hence the `Map seenSourceIds` (sourceId → file name): the 2nd time the same `sourceId` shows up, we throw an error that **names both files**. Real example from the test (`seed-duplicate` folder):
 
 ```text
 Duplicate sourceId "en-gram-9002" in en-grammar-a.json and en-grammar-b.json
 ```
 
-Et comme tout ça se passe **pendant la préparation**, avant `$transaction`, **rien** n'est écrit. Le test vérifie que la ligne `en-gram-9002` n'existe pas après l'échec.
+And since all of this happens **during preparation**, before `$transaction`, **nothing** is written. The test checks that the `en-gram-9002` row does not exist after the failure.
 
-À noter : `ItemFileSchema` refuse déjà les doublons **dans un même fichier**. La `Map` du seed attrape les doublons **entre deux fichiers**, que le schéma d'un seul fichier ne peut pas voir.
+Note: `ItemFileSchema` already rejects duplicates **within a single file**. The seed's `Map` catches duplicates **across two files**, which the schema of a single file cannot see.
 
-Même idée pour les leçons : `Duplicate lesson id "..." in fichierA and fichierB`.
+Same idea for lessons: `Duplicate lesson id "..." in fileA and fileB`.
 
-### 7.4 `findContentDir` : trouver `content/` d'où qu'on lance
+### 7.4 `findContentDir`: finding `content/` wherever you run from
 
 ```ts
 export function findContentDir(kind: 'items' | 'lessons' | 'outlines'): string
 ```
 
-Le script peut être lancé depuis la **racine** du dépôt ou depuis **`apps/api`** (c'est le cas avec `pnpm --filter @ft/api`, qui se place dans `apps/api`). La fonction essaie :
+The script can be run from the repo **root** or from **`apps/api`** (that is the case with `pnpm --filter @ft/api`, which moves into `apps/api`). The function tries:
 
-1. `<dossier courant>/content/<kind>` ;
-2. `<dossier courant>/../../content/<kind>` ;
-3. sinon : erreur qui donne les **deux chemins essayés** et dit d'où lancer.
+1. `<current folder>/content/<kind>`;
+2. `<current folder>/../../content/<kind>`;
+3. otherwise: an error that gives the **two paths tried** and says where to run from.
 
-`seedLessons` reçoit `dirname(findContentDir('outlines'))`, c'est-à-dire le dossier `content/` lui-même, car il lit trois sous-dossiers (`outlines`, `briefs`, `lessons`).
+`seedLessons` receives `dirname(findContentDir('outlines'))`, that is the `content/` folder itself, because it reads three subfolders (`outlines`, `briefs`, `lessons`).
 
-### 7.5 Valider avant d'écrire (Zod)
+### 7.5 Validate before writing (Zod)
 
-Chaque fichier passe par un **schéma Zod** de `@ft/shared` avant d'être utilisé. Le **même** schéma sert dans la CI et au seed : une erreur est vue par celui qui écrit le contenu, pas par celui qui déploie. Le message d'erreur **nomme le fichier** (test : *« fails loudly, naming the file and the reason »*).
+Every file goes through a **Zod schema** from `@ft/shared` before it is used. The **same** schema is used in CI and in the seed: an error is seen by whoever writes the content, not by whoever deploys. The error message **names the file** (test: *"fails loudly, naming the file and the reason"*).
 
 ### 7.6 `require.main === module`
 
@@ -285,33 +284,33 @@ Chaque fichier passe par un **schéma Zod** de `@ft/shared` avant d'être utilis
 if (require.main === module) { ... }
 ```
 
-Vrai seulement si `seed.ts` est **le fichier lancé** (`tsx prisma/seed.ts`). Faux si un autre fichier l'**importe**. Les tests importent `seedQuestionBank` et `seedLessons` sans déclencher le seed de la vraie base.
+True only if `seed.ts` is **the file being run** (`tsx prisma/seed.ts`). False if another file **imports** it. The tests import `seedQuestionBank` and `seedLessons` without triggering the seed of the real database.
 
-### 7.7 La migration `add_lesson_content` et `Prisma.DbNull`
+### 7.7 The `add_lesson_content` migration and `Prisma.DbNull`
 
 ```sql
 -- AlterTable
 ALTER TABLE "Lesson" ADD COLUMN     "content" JSONB;
 ```
 
-- `JSONB` : du JSON stocké en binaire par Postgres. Une leçon a un contenu riche (exercices, textes) : une colonne JSON évite des dizaines de tables.
-- **Nullable** (pas de `NOT NULL`) : une leçon **pas encore écrite** n'a pas de contenu, et une leçon de **vocabulaire** n'a jamais de fichier `lessons/<id>.json` (son contenu est construit depuis son brief). Côté Prisma : `content Json?`.
-- Pour écrire un vrai `NULL` SQL dans une colonne `Json?`, Prisma exige `Prisma.DbNull` (il distingue le `NULL` SQL de la valeur JSON `null`). Le seed garde `null` pour **comparer** avec la base, et ne le transforme en `Prisma.DbNull` qu'au moment d'écrire. Sinon chaque passage verrait une différence et réécrirait tout.
+- `JSONB`: JSON stored in binary by Postgres. A lesson has rich content (exercises, texts): a JSON column avoids dozens of tables.
+- **Nullable** (no `NOT NULL`): a lesson **not written yet** has no content, and a **vocabulary** lesson never has a `lessons/<id>.json` file (its content is built from its brief). On the Prisma side: `content Json?`.
+- To write a real SQL `NULL` into a `Json?` column, Prisma requires `Prisma.DbNull` (it tells SQL `NULL` apart from the JSON value `null`). The seed keeps `null` to **compare** with the database, and only turns it into `Prisma.DbNull` at write time. Otherwise every run would see a difference and rewrite everything.
 
-### 7.8 Les règles de sécurité de `seedLessons`
+### 7.8 The safety rules of `seedLessons`
 
-- **Aucune suppression** : une leçon en base mais absente des fichiers fait **échouer** le seed (« A shipped lesson is edited or moved, never deleted »). Les résultats des apprenants (`LessonResult`, en `onDelete: Restrict`) ne peuvent donc pas disparaître.
-- Exception : les ids `<lang>-test-...` laissés par un test interrompu sont ignorés.
-- **`position`** = rang dans le fichier d'outline (1, 2, 3…). Réordonner le fichier réordonne les leçons **sans changer leur `id`**, donc les résultats restent attachés.
-- **`ready`** est recalculé à chaque passage, depuis les fichiers seuls : ajouter les fichiers d'une leçon et reseeder la rend disponible ; les retirer la rend indisponible. Pas de migration.
+- **No deletion**: a lesson in the database but missing from the files makes the seed **fail** ("A shipped lesson is edited or moved, never deleted"). So the learners' results (`LessonResult`, with `onDelete: Restrict`) cannot disappear.
+- Exception: `<lang>-test-...` ids left behind by an interrupted test are ignored.
+- **`position`** = rank in the outline file (1, 2, 3…). Reordering the file reorders the lessons **without changing their `id`**, so the results stay attached.
+- **`ready`** is recomputed on every run, from the files alone: adding a lesson's files and reseeding makes it available; removing them makes it unavailable. No migration.
 
 ---
 
-## 8. Que se passe-t-il concrètement : un exemple pas à pas
+## 8. What actually happens: a step-by-step example
 
-### 8.1 Une question
+### 8.1 A question
 
-Extrait réel de [content/items/fr-grammar.json](../../../../content/items/fr-grammar.json) (premier item seulement) :
+Real excerpt from [content/items/fr-grammar.json](../../../../content/items/fr-grammar.json) (first item only):
 
 ```json
 {
@@ -331,10 +330,10 @@ Extrait réel de [content/items/fr-grammar.json](../../../../content/items/fr-gr
 }
 ```
 
-1. `readFile` puis `JSON.parse`.
-2. `ItemFileSchema.safeParse` : `sourceId` respecte `fr-gram-XXXX`, il commence bien par la langue et la catégorie du fichier, 4 options différentes, `"suis"` est dans les options, pas de `readText` (ce n'est pas de la lecture). OK.
-3. `seenSourceIds` ne contient pas `fr-gram-0001` → on l'ajoute avec la valeur `"fr-grammar.json"`.
-4. On prépare :
+1. `readFile` then `JSON.parse`.
+2. `ItemFileSchema.safeParse`: `sourceId` follows `fr-gram-XXXX`, it does start with the file's language and category, 4 different options, `"suis"` is among the options, no `readText` (it is not reading). OK.
+3. `seenSourceIds` does not contain `fr-gram-0001` → we add it with the value `"fr-grammar.json"`.
+4. We prepare:
 
    ```ts
    prisma.questionBank.upsert({
@@ -342,19 +341,19 @@ Extrait réel de [content/items/fr-grammar.json](../../../../content/items/fr-gr
      create: { sourceId: 'fr-gram-0001', lang: 'fr', category: 'grammar', level: 'A1',
                topic: 'verbs_morphology', readText: null, question: 'Je ___ étudiante à Lyon.',
                options: ['suis', 'es', 'est', 'être'], answer: 'suis', timeLimitS: 30 },
-     update: { /* les mêmes champs, sans sourceId */ },
+     update: { /* the same fields, without sourceId */ },
    })
    ```
 
-   `lang` et `category` viennent du **fichier**, le reste de l'**item**. `readText ?? null` : absent → `NULL` en base.
-5. Après les 9 fichiers : `$transaction` des 270 upserts.
-   - **1er seed** (base vide) : 270 `INSERT`. Log : `seeded 270 questions from /.../content/items`.
-   - **2e seed** : 270 `UPDATE` avec les mêmes valeurs. Mêmes `id`, toujours 270 lignes.
-   - Quelqu'un corrige la phrase en `"Je ___ étudiante à Paris."` et reseede : la ligne `fr-gram-0001` est mise à jour, **même `id`**, et l'historique `UserSeenQuestion` reste valide.
+   `lang` and `category` come from the **file**, the rest from the **item**. `readText ?? null`: missing → `NULL` in the database.
+5. After the 9 files: `$transaction` of the 270 upserts.
+   - **1st seed** (empty database): 270 `INSERT`s. Log: `seeded 270 questions from /.../content/items`.
+   - **2nd seed**: 270 `UPDATE`s with the same values. Same `id`s, still 270 rows.
+   - Someone fixes the sentence to `"Je ___ étudiante à Paris."` and reseeds: the `fr-gram-0001` row is updated, **same `id`**, and the `UserSeenQuestion` history stays valid.
 
-### 8.2 Une leçon
+### 8.2 A lesson
 
-Extrait réel de [content/outlines/fr-a1.json](../../../../content/outlines/fr-a1.json) (première entrée seulement) :
+Real excerpt from [content/outlines/fr-a1.json](../../../../content/outlines/fr-a1.json) (first entry only):
 
 ```json
 {
@@ -372,133 +371,133 @@ Extrait réel de [content/outlines/fr-a1.json](../../../../content/outlines/fr-a
 }
 ```
 
-1. Ligne par défaut : `id`, `lang: 'fr'`, `level: 'A1'`, `position: 1` (1re entrée), `kind: 'functions'`, `theme: 'relations'`, `topic: null`, `title: "Saluer et dire au revoir"`, `summary: <intent>`, `brief: {}`, `content: null`, `ready: false`.
-2. Si `content/briefs/fr-greetings-and-goodbyes.json` existe (et `lessons/...json` pour ce type) : `validateLesson` les vérifie, puis `title`, `summary`, `brief`, `content` viennent des fichiers et `ready: true`.
-3. Comparaison avec la base : si la ligne est identique (`isDeepStrictEqual`, qui ignore l'ordre des clés, car `jsonb` ne le garde pas), elle n'est **pas** écrite.
-4. Si le **brief** ou le **contenu** a changé : `upsert` de la leçon **et** `deleteMany` des `LessonAttempt` de cette leçon avec `completedAt: null`, dans la même transaction. Les tentatives finies et les résultats restent.
+1. Default row: `id`, `lang: 'fr'`, `level: 'A1'`, `position: 1` (1st entry), `kind: 'functions'`, `theme: 'relations'`, `topic: null`, `title: "Saluer et dire au revoir"`, `summary: <intent>`, `brief: {}`, `content: null`, `ready: false`.
+2. If `content/briefs/fr-greetings-and-goodbyes.json` exists (and `lessons/...json` for this kind): `validateLesson` checks them, then `title`, `summary`, `brief`, `content` come from the files and `ready: true`.
+3. Comparison with the database: if the row is identical (`isDeepStrictEqual`, which ignores key order, since `jsonb` does not keep it), it is **not** written.
+4. If the **brief** or the **content** changed: `upsert` of the lesson **and** `deleteMany` of that lesson's `LessonAttempt`s with `completedAt: null`, in the same transaction. Finished attempts and results stay.
 
 ---
 
-## 9. Le schéma Prisma concerné
+## 9. The relevant Prisma schema
 
 ```mermaid
 erDiagram
-  QuestionBank ||--o{ UserSeenQuestion : "vue par"
-  User ||--o{ UserSeenQuestion : "a vu"
-  Lesson ||--o{ LessonResult : "résultats (Restrict)"
-  Lesson ||--o{ LessonAttempt : "tentatives"
+  QuestionBank ||--o{ UserSeenQuestion : "seen by"
+  User ||--o{ UserSeenQuestion : "has seen"
+  Lesson ||--o{ LessonResult : "results (Restrict)"
+  Lesson ||--o{ LessonAttempt : "attempts"
   QuestionBank {
     uuid id PK
-    string sourceId UK "null si générée par le LLM"
+    string sourceId UK "null if generated by the LLM"
     Language lang
     Level level
     Topic topic
     QuestionCategory category
-    string readText "null sauf reading"
+    string readText "null except reading"
     string question
     string_array options
     string answer
     int timeLimitS
   }
   Lesson {
-    string id PK "ex fr-greetings-and-goodbyes"
+    string id PK "e.g. fr-greetings-and-goodbyes"
     Language lang
     Level level
     int position
     LessonKind kind
-    Topic topic "grammar seulement"
-    Theme theme "autres types"
+    Topic topic "grammar only"
+    Theme theme "other kinds"
     string title
     string summary
     json brief
-    json content "nullable, migration add_lesson_content"
-    boolean ready "migration add_lesson_ready"
+    json content "nullable, add_lesson_content migration"
+    boolean ready "add_lesson_ready migration"
   }
 ```
 
-- `sourceId String? @unique` : **optionnel** car les questions **générées par le LLM** n'en ont pas (`null`). En Postgres, plusieurs `NULL` ne violent pas un index unique : seuls les `sourceId` écrits doivent être uniques. Lien avec le module [../llm-question-generation/](../llm-question-generation/README.md) : le seed ne touche **jamais** aux questions générées, puisqu'il travaille par `sourceId`.
-- `Lesson.id` est un **texte choisi par un humain**, pas un UUID : c'est lui la clé de l'`upsert`.
+- `sourceId String? @unique`: **optional** because questions **generated by the LLM** don't have one (`null`). In Postgres, several `NULL`s do not violate a unique index: only the written `sourceId`s have to be unique. Link with the [../llm-question-generation/](../llm-question-generation/README.md) module: the seed **never** touches generated questions, since it works by `sourceId`.
+- `Lesson.id` is a **text chosen by a human**, not a UUID: it is the `upsert` key.
 
 ---
 
-## 10. Les tests (`seed.e2e-spec.ts`)
+## 10. The tests (`seed.e2e-spec.ts`)
 
-Ce sont des tests **e2e** : ils tournent sur une **vraie** base Postgres. Le commentaire du fichier explique pourquoi : les critères de l'issue #43 portent sur **ce qui reste dans `QuestionBank` après deux lancements**, ce qu'un faux client Prisma ne peut pas montrer. Lancer : `pnpm --filter @ft/api test:e2e`. Le fichier a 38 tests ; voici les principaux.
+These are **e2e** tests: they run on a **real** Postgres database. The file's comment explains why: the criteria of issue #43 are about **what is left in `QuestionBank` after two runs**, which a fake Prisma client cannot show. To run: `pnpm --filter @ft/api test:e2e`. The file has 38 tests; here are the main ones.
 
-| Test | Ce qu'il prouve |
+| Test | What it proves |
 |---|---|
-| loads every item from the fixture directory, with every column mapped | Chaque champ arrive dans la bonne colonne (pas seulement le bon nombre de lignes). |
+| loads every item from the fixture directory, with every column mapped | Each field lands in the right column (not just the right number of rows). |
 | running it twice leaves the same row count and id (idempotent upsert) | Idempotence. |
-| re-seeding after editing the JSON updates the row and keeps its id | `update` et non `create` ; l'`id` ne change pas. |
-| fails loudly, naming the file and the reason, on a malformed item file | Message clair : nom du fichier + raison Zod. |
-| fails before writing when two files share a sourceId | Doublon détecté, les deux fichiers nommés, **rien** écrit. |
-| loads all 270 authored items from the real content directory | Les vrais fichiers passent ; couvre `findContentDir`. |
-| writes nothing on a second run, so updatedAt stays the same | Leçons : rien n'est réécrit sans changement. |
-| fails on an entry removed from the outlines, names it, and writes nothing | Pas de suppression silencieuse. |
-| deletes the unfinished attempts on a lesson whose brief changes, and keeps the rest | La règle de #190. |
-| makes a lesson not ready when its files are removed, and ready again when they are back | Le flag `ready`. |
-| demoSkipReason / demoPassword | Les démos dès que `DEMO_PASSWORD` est rempli, quel que soit `NODE_ENV` (un serveur aussi), avec un mot de passe valide. |
+| re-seeding after editing the JSON updates the row and keeps its id | `update` and not `create`; the `id` does not change. |
+| fails loudly, naming the file and the reason, on a malformed item file | Clear message: file name + Zod reason. |
+| fails before writing when two files share a sourceId | Duplicate detected, both files named, **nothing** written. |
+| loads all 270 authored items from the real content directory | The real files pass; covers `findContentDir`. |
+| writes nothing on a second run, so updatedAt stays the same | Lessons: nothing is rewritten without a change. |
+| fails on an entry removed from the outlines, names it, and writes nothing | No silent deletion. |
+| deletes the unfinished attempts on a lesson whose brief changes, and keeps the rest | The #190 rule. |
+| makes a lesson not ready when its files are removed, and ready again when they are back | The `ready` flag. |
+| demoSkipReason / demoPassword | Demos as soon as `DEMO_PASSWORD` is set, whatever `NODE_ENV` is (a server too), with a valid password. |
 
 ---
 
-## 11. Questions possibles à l'oral
+## 11. Possible questions at the oral defence
 
-**Q : C'est quoi le seed ?**
+**Q: What is the seed?**
 
-R : Un script qui remplit la base avec les données de départ écrites dans `content/` : les 270 questions du placement et les leçons. Il les valide, puis les copie dans Postgres.
+A: A script that fills the database with the starting data written in `content/`: the 270 placement questions and the lessons. It validates them, then copies them into Postgres.
 
-**Q : Pourquoi les questions sont dans des fichiers JSON et pas directement en base ?**
+**Q: Why are the questions in JSON files and not directly in the database?**
 
-R : Elles sont versionnées dans Git, relues en PR, validées par la CI. La base est reconstruite depuis les fichiers. Les fichiers sont la source de vérité.
+A: They are versioned in Git, reviewed in PRs, validated by CI. The database is rebuilt from the files. The files are the source of truth.
 
-**Q : Que veut dire idempotent ? Comment ton seed l'est ?**
+**Q: What does idempotent mean? How is your seed idempotent?**
 
-R : Le lancer plusieurs fois donne le même état. On fait des `upsert` sur une clé stable écrite à la main (`sourceId`, `id` de leçon) : la ligne est créée la 1re fois, mise à jour ensuite.
+A: Running it several times gives the same state. We do `upsert`s on a stable, hand-written key (`sourceId`, lesson `id`): the row is created the 1st time, updated after that.
 
-**Q : Pourquoi c'est important d'être idempotent ?**
+**Q: Why does being idempotent matter?**
 
-R : Le seed tourne à chaque `make dev`, `make run` et à chaque déploiement. S'il créait des doublons, la base grossirait à chaque déploiement.
+A: The seed runs on every `make dev`, `make run` and on every deploy. If it created duplicates, the database would grow with every deploy.
 
-**Q : Pourquoi garder le même `id` à la mise à jour ?**
+**Q: Why keep the same `id` on update?**
 
-R : `UserSeenQuestion` pointe vers `QuestionBank.id`. Si l'id changeait, on perdrait l'historique « déjà vu » des apprenants.
+A: `UserSeenQuestion` points to `QuestionBank.id`. If the id changed, we would lose the learners' "already seen" history.
 
-**Q : Pourquoi une transaction ?**
+**Q: Why a transaction?**
 
-R : Tout ou rien. Si une écriture échoue, aucune n'est gardée : jamais de base à moitié seedée.
+A: All or nothing. If one write fails, none is kept: never a half-seeded database.
 
-**Q : L'index unique sur `sourceId` ne suffit pas pour les doublons ?**
+**Q: Isn't the unique index on `sourceId` enough for duplicates?**
 
-R : Non : avec `upsert`, le 2e item ferait juste un `update` sur le 1er, sans erreur. Une question en écraserait une autre en silence. La `Map` détecte le doublon et nomme les deux fichiers.
+A: No: with `upsert`, the 2nd item would just do an `update` on the 1st, with no error. One question would silently overwrite another. The `Map` detects the duplicate and names both files.
 
-**Q : Pourquoi vérifier avant la transaction et pas pendant ?**
+**Q: Why check before the transaction and not during it?**
 
-R : Pour ne rien écrire du tout en cas de problème, et donner un message clair (les deux noms de fichiers) au lieu d'une erreur SQL.
+A: To write nothing at all if there is a problem, and to give a clear message (both file names) instead of an SQL error.
 
-**Q : Comment le seed est lancé ?**
+**Q: How is the seed run?**
 
-R : `pnpm --filter @ft/api db:seed` (= `tsx prisma/seed.ts`). Via `make seed` / `make db-ready` en dev, et via le service `migrate` de `compose.deploy.yml` en prod, **après** `prisma migrate deploy`.
+A: `pnpm --filter @ft/api db:seed` (= `tsx prisma/seed.ts`). Through `make seed` / `make db-ready` in dev, and through the `migrate` service of `compose.deploy.yml` in prod, **after** `prisma migrate deploy`.
 
-**Q : Pourquoi `findContentDir` essaie deux chemins ?**
+**Q: Why does `findContentDir` try two paths?**
 
-R : Le script peut être lancé depuis la racine ou depuis `apps/api`. Il essaie `content/` puis `../../content/`, et sinon donne une erreur qui liste les deux chemins.
+A: The script can be run from the root or from `apps/api`. It tries `content/` then `../../content/`, and otherwise gives an error that lists both paths.
 
-**Q : À quoi sert la migration `add_lesson_content` ?**
+**Q: What is the `add_lesson_content` migration for?**
 
-R : Elle ajoute la colonne `content JSONB`, nullable, où le seed stocke le contenu d'une leçon écrite. Nullable car une leçon pas encore écrite, ou de vocabulaire, n'en a pas.
+A: It adds the `content JSONB` column, nullable, where the seed stores the content of a written lesson. Nullable because a lesson not written yet, or a vocabulary lesson, has none.
 
-**Q : Que se passe-t-il si on supprime une leçon d'un fichier ?**
+**Q: What happens if you remove a lesson from a file?**
 
-R : Le seed refuse et n'écrit rien : une leçon livrée se modifie ou se déplace, jamais ne se supprime, sinon on perdrait les résultats des apprenants.
+A: The seed refuses and writes nothing: a shipped lesson is edited or moved, never deleted, otherwise we would lose the learners' results.
 
-**Q : Le seed touche-t-il aux questions générées par le LLM ?**
+**Q: Does the seed touch the questions generated by the LLM?**
 
-R : Non. Il travaille par `sourceId`, et les questions générées ont `sourceId = null`.
+A: No. It works by `sourceId`, and generated questions have `sourceId = null`.
 
-**Q : Pourquoi `require.main === module` ?**
+**Q: Why `require.main === module`?**
 
-R : Pour que le seed ne s'exécute que si on lance le fichier. Les tests l'importent sans seeder la vraie base.
+A: So that the seed only runs when you run the file. The tests import it without seeding the real database.
 
-**Q : Les apprenants de démo sont-ils créés en production ?**
+**Q: Are the demo learners created in production?**
 
-R : Oui, sur un serveur dont le `.env` a `DEMO_PASSWORD` : `demoSkipReason` ne regarde que ce mot de passe (plus `NODE_ENV`), et le service `migrate` du déploiement le passe au seed. Sans lui, le seed saute cette étape.
+A: Yes, on a server whose `.env` has `DEMO_PASSWORD`: `demoSkipReason` only looks at that password (no longer `NODE_ENV`), and the deploy's `migrate` service passes it to the seed. Without it, the seed skips that step.
