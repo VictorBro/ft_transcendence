@@ -6,6 +6,10 @@ import { Prisma, PrismaClient } from '../src/generated/prisma/client';
 import { ItemFileSchema, LessonOutlineFileSchema, lessons, PasswordSchema } from '@ft/shared';
 import { PrismaService } from '../src/prisma/prisma.service';
 
+// ============================================================================
+//  CONFIG
+// ============================================================================
+
 /**
  * Each seed write is one batch transaction of thousands of upserts. Prisma's
  * defaults (2 s to start one, 5 s to run it) are sized for a request, not for
@@ -14,6 +18,10 @@ import { PrismaService } from '../src/prisma/prisma.service';
  * "Unable to start a transaction in the given time" (Nov 2026).
  */
 export const SEED_TRANSACTION = { maxWait: 60_000, timeout: 600_000 } as const;
+
+// ============================================================================
+//  UTILS
+// ============================================================================
 
 export function findContentDir(kind: 'items' | 'lessons' | 'outlines'): string {
   const candidateFromRoot = resolve(process.cwd(), 'content', kind);
@@ -31,6 +39,26 @@ export function findContentDir(kind: 'items' | 'lessons' | 'outlines'): string {
       'Run db:seed from the repo root or from apps/api.',
   );
 }
+
+async function readJson(path: string, name: string): Promise<unknown> {
+  try {
+    return JSON.parse(await readFile(path, 'utf-8'));
+  } catch (err) {
+    throw new Error(`Invalid JSON in ${name}`, { cause: err });
+  }
+}
+
+/** The `.json` files of a folder, without the extension: `fr-greetings.json` → `fr-greetings`. */
+async function jsonIds(dir: string): Promise<string[]> {
+  if (!existsSync(dir)) return [];
+  return (await readdir(dir))
+    .filter((name) => name.endsWith('.json'))
+    .map((name) => name.slice(0, -'.json'.length));
+}
+
+// ============================================================================
+//  QUESTION BANK
+// ============================================================================
 
 /** Returns how many questions were written, so a silent no-op is visible. */
 export async function seedQuestionBank(dir: string, prisma: PrismaClient): Promise<number> {
@@ -92,21 +120,9 @@ export async function seedQuestionBank(dir: string, prisma: PrismaClient): Promi
   return operations.length;
 }
 
-async function readJson(path: string, name: string): Promise<unknown> {
-  try {
-    return JSON.parse(await readFile(path, 'utf-8'));
-  } catch (err) {
-    throw new Error(`Invalid JSON in ${name}`, { cause: err });
-  }
-}
-
-/** The `.json` files of a folder, without the extension: `fr-greetings.json` → `fr-greetings`. */
-async function jsonIds(dir: string): Promise<string[]> {
-  if (!existsSync(dir)) return [];
-  return (await readdir(dir))
-    .filter((name) => name.endsWith('.json'))
-    .map((name) => name.slice(0, -'.json'.length));
-}
+// ============================================================================
+//  LESSONS
+// ============================================================================
 
 /**
  * A lesson row as compared with the database: content is null here, and
@@ -117,24 +133,12 @@ type LessonRow = Omit<Prisma.LessonCreateInput, 'content'> & {
 };
 
 /**
- * Seeds one Lesson row per outline entry, from a content folder:
+ * Copies the lessons of content/ into the Lesson table, one row per outline entry.
  *
- *   outlines/<lang>-<level>.json   the entries: id, kind, place, working title
- *   briefs/<id>.json               the lesson's brief, once written
- *   lessons/<id>.json              its content, for every kind but vocabulary
- *
- * An entry without files gets its working title and intent, an empty brief,
- * no content, and ready false. An entry with files must pass validateLesson,
- * and then takes its title, summary, brief and content from them, and ready
- * true. A file that no entry plans, or an invalid lesson, stops the seed
- * before anything is written.
- *
- * ready is set on every run, from the files alone: a lesson becomes ready by
- * adding its files and reseeding, and stops being ready when they are
- * removed. No migration, and no row deleted.
- *
- * Returns how many lessons were written: new or changed rows only, so a second
- * run returns 0 and leaves every updatedAt as it was.
+ * - outlines/<lang>-<level>.json plans the lessons, briefs/<id>.json and lessons/<id>.json write
+ *   them. A written lesson is ready, a planned one is not.
+ * - A bad file, or a lesson gone from the outlines, stops the seed before any write.
+ * - Only new or changed rows are written. Returns their count: 0 on a second run.
  */
 export async function seedLessons(contentDir: string, prisma: PrismaClient): Promise<number> {
   const outlinesDir = join(contentDir, 'outlines');
@@ -142,6 +146,7 @@ export async function seedLessons(contentDir: string, prisma: PrismaClient): Pro
   const lessonsDir = join(contentDir, 'lessons');
   const outlineFiles = (await readdir(outlinesDir)).filter((name) => name.endsWith('.json'));
 
+  // 1. Read the outlines: each entry becomes a row, not ready yet, placed by its order in the file.
   const rows = new Map<string, LessonRow>();
   const contexts = new Map<string, lessons.OutlineContext>();
   const fileOfId = new Map<string, string>();
@@ -180,7 +185,7 @@ export async function seedLessons(contentDir: string, prisma: PrismaClient): Pro
     });
   }
 
-  // Every lesson file belongs to an outline entry, and a content file to a brief.
+  // 2. Find the strays: a brief or content that no entry plans, or content without a brief.
   const briefIds = await jsonIds(briefsDir);
   const contentIds = new Set(await jsonIds(lessonsDir));
   const strays = [
@@ -194,6 +199,8 @@ export async function seedLessons(contentDir: string, prisma: PrismaClient): Pro
     throw new Error(`Lesson files that no outline entry plans: ${strays.join(', ')}`);
   }
 
+  // 3. Apply the written lessons: once validated, a brief and its content give the row its title,
+  //    summary, brief and content, and make it ready.
   for (const id of briefIds) {
     const brief = await readJson(join(briefsDir, `${id}.json`), `briefs/${id}.json`);
     const content = contentIds.has(id)
@@ -213,11 +220,8 @@ export async function seedLessons(contentDir: string, prisma: PrismaClient): Pro
     });
   }
 
+  // 4. Forbid removals: a lesson in the database but in no outline stops the seed (test ids aside).
   const existing = await prisma.lesson.findMany();
-
-  // `<lang>-test-` ids are spec fixtures (#81, #82, #95). One left behind by an
-  // interrupted run must not count as a deleted lesson, or every later seed
-  // fails until someone removes it.
   const removed = existing
     .filter((lesson) => !rows.has(lesson.id) && !lesson.id.startsWith(`${lesson.lang}-test-`))
     .map((lesson) => lesson.id);
@@ -228,19 +232,18 @@ export async function seedLessons(contentDir: string, prisma: PrismaClient): Pro
     );
   }
 
+  // 5. Keep only the new or changed rows, so a second run writes nothing.
   const existingById = new Map(existing.map((lesson) => [lesson.id, lesson]));
   const writes = [...rows.values()].filter((row) => {
     const current = existingById.get(row.id);
     if (current === undefined) return true;
-    // isDeepStrictEqual ignores key order, which jsonb does not keep.
     const { id: _id, updatedAt: _updatedAt, ...currentFields } = current;
     const { id: _rowId, ...rowFields } = row;
     return !isDeepStrictEqual(currentFields, rowFields);
   });
 
-  // An unfinished attempt was planned from the old brief and content: its
-  // cursor, answers and refs would point into another lesson. It goes in the
-  // same write. Finished attempts stay, and so do the results.
+  // 6. Write in one transaction: the changed rows, and the deletion of the unfinished attempts of
+  //    every lesson whose brief or content changed, since they point into the old exercises.
   const edited = writes
     .filter((row) => {
       const current = existingById.get(row.id);
@@ -273,6 +276,10 @@ export async function seedLessons(contentDir: string, prisma: PrismaClient): Pro
   return writes.length;
 }
 
+// ============================================================================
+//  DEMO
+// ============================================================================
+
 /**
  * Null when the demo learners should be seeded, else why not. DEMO_PASSWORD
  * alone decides, in a checkout (`make seed`) and on a server (the migrate
@@ -296,6 +303,10 @@ export function demoPassword(env: NodeJS.ProcessEnv): string {
   }
   return password;
 }
+
+// ============================================================================
+//  MAIN
+// ============================================================================
 
 // Runs only when this file is the entry point, so a test importing
 // seedQuestionBank does not seed the real database.
