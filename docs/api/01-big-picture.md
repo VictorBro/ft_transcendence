@@ -138,6 +138,7 @@ The code in [apps/api/src](../../apps/api/src) is split into **modules** (sectio
 | [question-generation/](../../apps/api/src/question-generation) | `QuestionGenerationModule` | Writes new placement questions with the LLM when the stock runs low | none (used by placement) |
 | [placement/](../../apps/api/src/placement) | `PlacementModule` | The placement exam that finds your level | `/api/placement`, `/api/placement/answers` |
 | [lessons/](../../apps/api/src/lessons) | `LessonsModule` | Today's lesson, the lesson list, one lesson, achievements, attempts (answering pages), XP, the AI tutor discussion | `/api/courses/:lang/today`, `.../lessons`, `.../lessons/:id`, `.../achievements`, `.../lessons/:id/attempt`, `.../attempt/pages/:index`, `.../lessons/:id/discussion` |
+| [tutor/](../../apps/api/src/tutor) | `TutorModule` | What the AI tutor runs on (provider and model), and a test of the server's LLM key | `GET /api/tutor`, `POST /api/tutor/check` |
 | [gateway/](../../apps/api/src/gateway) | `GatewayModule` | The socket.io server on `/ws`; `SocketsService` lets other modules push events to a user | WebSocket `/ws` |
 | [presence/](../../apps/api/src/presence) | `PresenceModule` | Who is online right now (kept in Redis) | none |
 | [friends/](../../apps/api/src/friends) | `FriendsModule` | Friend list, send, accept, refuse requests, remove a friend | `/api/friends`, `/api/friends/requests/:userId`, `.../accept`, `/api/friends/:userId` |
@@ -523,7 +524,7 @@ flowchart LR
     dto --> swagger["Swagger docs<br/>/api/docs"]
 ```
 
-`class-validator` and `class-transformer` are in `package.json` too, but no file in `src` imports them. As `app.setup.ts` says: *"Zod, not class-validator: @ft/shared owns the rules and the browser applies the same ones."*
+The usual Nest validation libraries, `class-validator` and `class-transformer`, are not installed. As `app.setup.ts` says: *"Zod, not class-validator: @ft/shared owns the rules and the browser applies the same ones."*
 
 ---
 
@@ -615,7 +616,6 @@ Run a script from the repo root with `pnpm --filter @ft/api <script>`, or from `
 | `@prometheus-io/client` | Prometheus metrics |
 | `reflect-metadata` | Reads decorator metadata (section 6.5) |
 | `rxjs` | A library for streams of events. Nest needs it inside; our code does not import it |
-| `class-validator`, `class-transformer` | Listed but not imported by our code (section 7) |
 
 **Main dev dependencies** (only for building and testing): `@nestjs/cli` (the `nest` command), `typescript`, `prisma` (the CLI), `vitest` + `@vitest/coverage-v8` (tests and coverage), `vite`, `unplugin-swc` + `@swc/core` (compile TypeScript with decorator metadata inside tests), `@nestjs/testing` (build a test module), `supertest` (send HTTP requests in e2e tests), `socket.io-client` (connect to the gateway in tests), `tsx`, `eslint`, `prettier`, the `@types/*` packages, and the shared configs `@ft/eslint-config` and `@ft/tsconfig`.
 

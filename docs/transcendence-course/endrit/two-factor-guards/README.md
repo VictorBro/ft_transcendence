@@ -1,125 +1,125 @@
-# 2FA : les garde-fous
+# 2FA: the guards
 
-> PR concernées : **#218** (« fix(web): #217 check the 2FA turn-off password in the browser », squash `5cb61e7`) et **#219** (« fix: #216 refuse 2FA setup and enable while 2FA is on », squash `46834f9`). Tous les commits de ces deux PR sont à moi (`VYAntares`).
-> **Mes changements** : les vérifications « 2FA déjà activée » dans [two-factor.service.ts](../../../../apps/api/src/auth/two-factor.service.ts) et leurs tests unitaires ; deux lignes de documentation dans [auth.controller.ts](../../../../apps/api/src/auth/auth.controller.ts) ; le code d'erreur `twoFactor.alreadyEnabled` dans [errors.ts](../../../../packages/shared/src/schemas/errors.ts) et ses traductions ; trois tests dans [two-factor.e2e-spec.ts](../../../../apps/api/test/two-factor.e2e-spec.ts) ; les états « chargement » et « échec » et la vérification du mot de passe dans [two-factor-panel.tsx](../../../../apps/web/app/[locale]/(main)/settings/2fa/two-factor-panel.tsx) ; deux tests dans [e2e/tests/auth.spec.ts](../../../../e2e/tests/auth.spec.ts).
-> **Pas à moi** : la 2FA elle-même. **Victor** l'a construite dans sa PR **#5** : les codes de l'appli, le QR code, les codes de récupération, la connexion en deux étapes, ces fichiers et leurs premiers tests. `auth.controller.ts` a aussi été retouché par Luca, Bastian et Anaïs. `errors.ts` a été créé par Luca (#26). Moi, je n'ai écrit que les **correctifs** décrits ici.
-> Le module 2FA en entier : [docs/modules/two-factor-auth.md](../../../../docs/modules/two-factor-auth.md). Les codes d'erreur : [../error-codes/README.md](../error-codes/README.md). La limite d'essais par adresse IP : [../throttler/README.md](../throttler/README.md).
+> PRs involved: **#218** ("fix(web): #217 check the 2FA turn-off password in the browser", squash `5cb61e7`) and **#219** ("fix: #216 refuse 2FA setup and enable while 2FA is on", squash `46834f9`). All the commits in these two PRs are mine (`VYAntares`).
+> **My changes**: the "2FA already on" checks in [two-factor.service.ts](../../../../apps/api/src/auth/two-factor.service.ts) and their unit tests; two lines of documentation in [auth.controller.ts](../../../../apps/api/src/auth/auth.controller.ts); the `twoFactor.alreadyEnabled` error code in [errors.ts](../../../../packages/shared/src/schemas/errors.ts) and its translations; three tests in [two-factor.e2e-spec.ts](../../../../apps/api/test/two-factor.e2e-spec.ts); the "loading" and "failed" states and the password check in [two-factor-panel.tsx](../../../../apps/web/app/[locale]/(main)/settings/2fa/two-factor-panel.tsx); two tests in [e2e/tests/auth.spec.ts](../../../../e2e/tests/auth.spec.ts).
+> **Not mine**: the 2FA itself. **Victor** built it in his PR **#5**: the app codes, the QR code, the recovery codes, the two-step sign-in, these files and their first tests. `auth.controller.ts` was also touched by Luca, Bastian and Anaïs. `errors.ts` was created by Luca (#26). I only wrote the **fixes** described here.
+> The whole 2FA module: [docs/modules/two-factor-auth.md](../../../../docs/modules/two-factor-auth.md). The error codes: [../error-codes/README.md](../error-codes/README.md). The limit on attempts per IP address: [../throttler/README.md](../throttler/README.md).
 
-## 1. À quoi ça sert
+## 1. What it is for
 
-### 1.1 D'abord, comment marche la 2FA (le travail de Victor)
+### 1.1 First, how 2FA works (Victor's work)
 
-La **2FA** (authentification à deux facteurs) ajoute une deuxième preuve au mot de passe. Cette preuve est un code à 6 chiffres. Une appli sur le téléphone (Google Authenticator, par exemple) affiche ce code. Il change toutes les 30 secondes.
+**2FA** (two-factor authentication) adds a second proof on top of the password. This proof is a 6-digit code. An app on the phone (Google Authenticator, for example) shows this code. It changes every 30 seconds.
 
-Comment le serveur connaît le bon code ? Au départ, le serveur et l'appli partagent un **secret** (une longue suite de lettres). Ensuite, chacun calcule le code avec ce secret et l'heure. Ils trouvent le même résultat. C'est le **TOTP**.
+How does the server know the right code? At the start, the server and the app share a **secret** (a long string of letters). After that, each side computes the code from this secret and the time. They get the same result. That is **TOTP**.
 
-La 2FA vit en quatre étapes :
+2FA goes through four steps:
 
-1. **Configurer** (`POST /api/auth/2fa/setup`). Le serveur crée un secret et le range. Il renvoie un QR code. L'utilisateur le scanne avec son appli. À ce moment, la 2FA **n'est pas encore demandée** à la connexion.
-2. **Activer** (`POST /api/auth/2fa/enable`). L'utilisateur tape un code de l'appli. S'il est bon, ça prouve que l'appli est bien configurée. La 2FA devient obligatoire. Le serveur donne **10 codes de récupération** (pour le jour où on perd son téléphone). On ne les voit qu'une fois.
-3. **Se connecter**. Mot de passe d'abord. Puis un code de l'appli, ou un code de récupération.
-4. **Désactiver** (`DELETE /api/auth/2fa`). Le **mot de passe** est redemandé. Puis le secret et les codes de récupération sont effacés.
+1. **Set up** (`POST /api/auth/2fa/setup`). The server creates a secret and stores it. It returns a QR code. The user scans it with their app. At this point, 2FA **is not yet required** at sign-in.
+2. **Turn on** (`POST /api/auth/2fa/enable`). The user types a code from the app. If it's right, that proves the app is set up correctly. 2FA becomes required. The server gives **10 recovery codes** (for the day you lose your phone). You only see them once.
+3. **Sign in**. Password first. Then a code from the app, or a recovery code.
+4. **Turn off** (`DELETE /api/auth/2fa`). The **password** is asked for again. Then the secret and the recovery codes are erased.
 
-En base, deux champs de l'utilisateur comptent :
+In the database, two fields of the user matter:
 
-- `totpSecret` : le secret (vide si pas de 2FA).
-- `totpEnabledAt` : la date d'activation. Vide = la 2FA n'est pas activée.
+- `totpSecret`: the secret (empty if there is no 2FA).
+- `totpEnabledAt`: the date it was turned on. Empty = 2FA is not on.
 
-**La règle importante :** retirer la 2FA doit coûter le mot de passe. Une session ouverte seule (un ordinateur laissé allumé) ne doit pas suffire.
+**The important rule:** removing 2FA must cost the password. An open session alone (a computer left on) must not be enough.
 
-### 1.2 Le bug #216 (le grave)
+### 1.2 Bug #216 (the serious one)
 
-**Ce qui se passait.** L'étape « Configurer » ne demande qu'une session. Et elle **remettait la date d'activation à vide**. Donc cliquer « Configurer » sur un compte déjà protégé **désactivait la 2FA**, sans mot de passe.
+**What was happening.** The "Set up" step only requires a session. And it **reset the turn-on date to empty**. So clicking "Set up" on an account that was already protected **turned 2FA off**, with no password.
 
-Imaginons quelqu'un devant l'ordinateur d'Alice, resté connecté :
+Picture someone at Alice's computer, still signed in:
 
-1. Il lance « Configurer » : la 2FA d'Alice est coupée.
-2. Il scanne le nouveau QR avec **son** téléphone et lance « Activer ».
-3. La 2FA est maintenant liée à **son** téléphone. Et l'activation remplace les codes de récupération d'Alice.
-4. Alice ne peut plus se connecter. Elle est enfermée dehors de son propre compte.
+1. They start "Set up": Alice's 2FA is turned off.
+2. They scan the new QR with **their** phone and start "Turn on".
+3. 2FA is now tied to **their** phone. And turning it on replaces Alice's recovery codes.
+4. Alice can no longer sign in. She is locked out of her own account.
 
-**Deuxième partie, dans la page des réglages.** Pendant le chargement du statut, la page affichait « 2FA désactivée » et le bouton « Configurer ». Pareil si le chargement échouait. Sur un compte protégé, un clic sur ce bouton faisait le point 1 ci-dessus.
+**Second part, in the settings page.** While the status was loading, the page showed "2FA off" and the "Set up" button. Same thing if loading failed. On a protected account, a click on that button did step 1 above.
 
-**Mes correctifs (#219) :**
+**My fixes (#219):**
 
-- **Configurer** est refusé si la 2FA est déjà activée. Réponse : erreur 409 `twoFactor.alreadyEnabled`.
-- **Activer** est refusé aussi si la 2FA est déjà activée. Les codes de récupération ne peuvent plus être remplacés avec une session seule.
-- **L'activation n'allume que le secret qu'on vient de vérifier.** Si deux demandes se croisent, rien d'inattendu n'est activé.
-- **La page des réglages** affiche « Vérification… » pendant le chargement, et « Impossible de vérifier » + « Réessayer » en cas d'échec. Jamais « Configurer » tant qu'on ne sait pas.
+- **Set up** is refused if 2FA is already on. Response: a 409 error `twoFactor.alreadyEnabled`.
+- **Turn on** is refused too if 2FA is already on. The recovery codes can no longer be replaced with just a session.
+- **Turning on only enables the secret that was just checked.** If two requests cross, nothing unexpected gets turned on.
+- **The settings page** shows "Checking…" while loading, and "Could not check" + "Try again" on failure. Never "Set up" as long as we don't know.
 
-**Pour changer de téléphone**, le chemin est maintenant : désactiver (avec le mot de passe), puis configurer et activer de nouveau.
+**To change phones**, the path is now: turn off (with the password), then set up and turn on again.
 
-### 1.3 Le bug #217 (le petit)
+### 1.3 Bug #217 (the small one)
 
-Le formulaire « Désactiver » envoyait le mot de passe sans le vérifier, même vide. C'était le seul formulaire de la 2FA vérifié seulement par le serveur.
+The "Turn off" form sent the password without checking it, even when empty. It was the only 2FA form checked only by the server.
 
-**Mon correctif (#218).** Le navigateur vérifie le mot de passe **avec la même règle que le serveur**, avant d'envoyer. Mot de passe vide : le message « Saisis ton mot de passe » s'affiche, et rien n'est envoyé.
+**My fix (#218).** The browser checks the password **with the same rule as the server**, before sending. Empty password: the message "Enter your password" is shown, and nothing is sent.
 
-### Mots techniques
+### Technical terms
 
-| Mot | Explication simple |
+| Term | Simple explanation |
 |---|---|
-| **TOTP** | Un code à usage unique calculé avec un secret partagé et l'heure. Ici : 6 chiffres, nouveau toutes les 30 secondes. Le code d'avant et celui d'après sont aussi acceptés, pour ne pas rater un code tapé pile au changement. |
-| **Secret** | Une suite aléatoire de lettres et de chiffres, partagée entre le serveur et l'appli. C'est elle qui est dans le QR code. |
-| **Codes de récupération** | 10 codes de secours, chacun utilisable une seule fois. Le serveur ne garde qu'une empreinte (un **hachage**) de chacun, pas le code lui-même. |
-| **Session** | Le « bracelet » que le serveur donne après la connexion. Le navigateur le montre à chaque requête (dans un cookie). |
-| **Code HTTP 409** (Conflict) | « Ta demande ne va pas avec l'état actuel. » Ici : « la 2FA est déjà activée ». |
-| **Condition de course** | Deux demandes arrivent presque en même temps. Le résultat dépend de celle qui passe en premier. Comme deux personnes qui prennent la dernière place d'un bus. |
-| **Vérifier puis agir** (TOCTOU) | Le piège classique : on vérifie, puis on agit, et entre les deux quelqu'un a changé la situation. |
-| **Prisma** | La bibliothèque qui parle à la base de données. |
-| **Zod / schéma** | Une liste de règles pour un formulaire (« le mot de passe ne doit pas être vide »). Le même schéma sert au navigateur et au serveur. |
+| **TOTP** | A one-time code computed from a shared secret and the time. Here: 6 digits, a new one every 30 seconds. The previous code and the next one are also accepted, so a code typed right at the switch isn't missed. |
+| **Secret** | A random string of letters and digits, shared between the server and the app. It is what the QR code contains. |
+| **Recovery codes** | 10 backup codes, each usable only once. The server only keeps a fingerprint (a **hash**) of each one, not the code itself. |
+| **Session** | The "wristband" the server gives you after sign-in. The browser shows it with every request (in a cookie). |
+| **HTTP code 409** (Conflict) | "Your request doesn't fit the current state." Here: "2FA is already on". |
+| **Race condition** | Two requests arrive almost at the same time. The result depends on which one goes first. Like two people grabbing the last seat on a bus. |
+| **Check then act** (TOCTOU) | The classic trap: you check, then you act, and in between someone changed the situation. |
+| **Prisma** | The library that talks to the database. |
+| **Zod / schema** | A list of rules for a form ("the password must not be empty"). The same schema is used by the browser and the server. |
 
-## 2. Les fichiers
+## 2. The files
 
-| Fichier | Rôle | Auteur |
+| File | Role | Author |
 |---|---|---|
-| [two-factor.service.ts](../../../../apps/api/src/auth/two-factor.service.ts) | Toute la logique de la 2FA côté serveur. | Victor (#5), Luca ; **moi** : les garde-fous dans `beginEnrolment`, `confirmEnrolment` et `enable` (#219) |
-| [two-factor.service.spec.ts](../../../../apps/api/src/auth/two-factor.service.spec.ts) | Tests unitaires du service, avec une fausse base. | Victor (#5) ; **moi** : les tests des garde-fous (#219) |
-| [auth.controller.ts](../../../../apps/api/src/auth/auth.controller.ts) | Les routes `/api/auth/2fa/...`. | Victor, Luca, Bastian, Anaïs ; **moi** : deux lignes de documentation (#219) |
-| [two-factor.e2e-spec.ts](../../../../apps/api/test/two-factor.e2e-spec.ts) | Tests de l'API avec une vraie base. | Victor (#5) ; **moi** : 3 tests (#219) |
-| [errors.ts](../../../../packages/shared/src/schemas/errors.ts) | La liste des codes d'erreur, partagée entre l'API et le site. | Luca (#26), équipe ; **moi** : `twoFactor.alreadyEnabled` (#219) |
-| [two-factor.ts](../../../../packages/shared/src/schemas/two-factor.ts) | Les règles des formulaires 2FA (dont `DisableTwoFactorSchema`). | Victor, Luca (pas modifié par moi) |
-| [two-factor-panel.tsx](../../../../apps/web/app/[locale]/(main)/settings/2fa/two-factor-panel.tsx) | La page des réglages 2FA. | Victor (#5), Luca, Bastian ; **moi** : vérification du mot de passe (#218), états chargement / échec et réaction au 409 (#219) |
-| [auth-client.ts](../../../../apps/web/lib/auth-client.ts) | Les appels du navigateur vers l'API. | Victor (pas modifié par moi) |
-| `apps/web/messages/en.json`, `fr.json`, `de.json` | Les nouveaux textes (erreur « déjà activée », « Vérification… », « Réessayer »). | équipe ; **moi** (#219) |
-| [e2e/tests/auth.spec.ts](../../../../e2e/tests/auth.spec.ts) | Tests dans un vrai navigateur. | Victor, Luca, Anaïs, Bastian ; **moi** : 2 tests (#218, #219) |
+| [two-factor.service.ts](../../../../apps/api/src/auth/two-factor.service.ts) | All the server-side 2FA logic. | Victor (#5), Luca; **me**: the guards in `beginEnrolment`, `confirmEnrolment` and `enable` (#219) |
+| [two-factor.service.spec.ts](../../../../apps/api/src/auth/two-factor.service.spec.ts) | Unit tests for the service, with a fake database. | Victor (#5); **me**: the tests for the guards (#219) |
+| [auth.controller.ts](../../../../apps/api/src/auth/auth.controller.ts) | The `/api/auth/2fa/...` routes. | Victor, Luca, Bastian, Anaïs; **me**: two lines of documentation (#219) |
+| [two-factor.e2e-spec.ts](../../../../apps/api/test/two-factor.e2e-spec.ts) | API tests with a real database. | Victor (#5); **me**: 3 tests (#219) |
+| [errors.ts](../../../../packages/shared/src/schemas/errors.ts) | The list of error codes, shared between the API and the site. | Luca (#26), team; **me**: `twoFactor.alreadyEnabled` (#219) |
+| [two-factor.ts](../../../../packages/shared/src/schemas/two-factor.ts) | The rules for the 2FA forms (including `DisableTwoFactorSchema`). | Victor, Luca (not changed by me) |
+| [two-factor-panel.tsx](../../../../apps/web/app/[locale]/(main)/settings/2fa/two-factor-panel.tsx) | The 2FA settings page. | Victor (#5), Luca, Bastian; **me**: password check (#218), loading / failed states and handling the 409 (#219) |
+| [auth-client.ts](../../../../apps/web/lib/auth-client.ts) | The browser's calls to the API. | Victor (not changed by me) |
+| `apps/web/messages/en.json`, `fr.json`, `de.json` | The new texts ("already on" error, "Checking…", "Try again"). | team; **me** (#219) |
+| [e2e/tests/auth.spec.ts](../../../../e2e/tests/auth.spec.ts) | Tests in a real browser. | Victor, Luca, Anaïs, Bastian; **me**: 2 tests (#218, #219) |
 
-### Diagramme des fichiers et dépendances
+### Diagram of the files and dependencies
 
 ```mermaid
 flowchart LR
   subgraph web["Site (apps/web)"]
-    PANEL["two-factor-panel.tsx (page des réglages)"]
-    AC["auth-client.ts (appels à l'API)"]
+    PANEL["two-factor-panel.tsx (settings page)"]
+    AC["auth-client.ts (API calls)"]
   end
-  subgraph shared["Partagé (packages/shared)"]
-    TF["two-factor.ts (règles des formulaires)"]
-    ERR["errors.ts (codes d'erreur)"]
+  subgraph shared["Shared (packages/shared)"]
+    TF["two-factor.ts (form rules)"]
+    ERR["errors.ts (error codes)"]
   end
   subgraph api["API (apps/api)"]
-    CTRL["auth.controller.ts (routes /2fa)"]
-    SVC["two-factor.service.ts (logique)"]
-    DB["Base : totpSecret, totpEnabledAt, codes de récupération"]
+    CTRL["auth.controller.ts (/2fa routes)"]
+    SVC["two-factor.service.ts (logic)"]
+    DB["Database: totpSecret, totpEnabledAt, recovery codes"]
   end
 
   PANEL --> AC
-  PANEL -->|"vérifie le mot de passe"| TF
-  AC -->|"requêtes HTTP"| CTRL
+  PANEL -->|"checks the password"| TF
+  AC -->|"HTTP requests"| CTRL
   CTRL --> SVC
   SVC --> DB
-  SVC -.->|"erreur twoFactor.alreadyEnabled"| ERR
-  PANEL -.->|"reconnaît le code"| ERR
+  SVC -.->|"twoFactor.alreadyEnabled error"| ERR
+  PANEL -.->|"recognizes the code"| ERR
 ```
 
-## 3. Le code, morceau par morceau
+## 3. The code, piece by piece
 
-> Les extraits sont raccourcis : `// ...` marque ce qui est coupé, et les commentaires en français sont des explications ajoutées ici. Le code exact est dans le fichier lié.
+> The excerpts are shortened: `// ...` marks what was cut, and the explanatory comments were added here. The exact code is in the linked file.
 
-### 3.1 Configurer : refuser si la 2FA est déjà activée
+### 3.1 Set up: refuse if 2FA is already on
 
-**En mots simples.** Avant, le serveur écrivait le nouveau secret **et** vidait la date d'activation. Maintenant, il écrit le nouveau secret **seulement si** la date d'activation est vide. Et il ne touche plus jamais à cette date ici.
+**In simple words.** Before, the server wrote the new secret **and** emptied the turn-on date. Now, it writes the new secret **only if** the turn-on date is empty. And it never touches that date here any more.
 
-La base répond combien de lignes elle a modifiées. Zéro ligne = la 2FA était activée. Alors on répond 409, sans donner de secret.
+The database answers how many rows it changed. Zero rows = 2FA was on. So we answer 409, without giving out a secret.
 
 ```ts
 async beginEnrolment(userId: string, email: string) {
@@ -131,23 +131,23 @@ async beginEnrolment(userId: string, email: string) {
   if (count === 0) {
     throw new ConflictException('twoFactor.alreadyEnabled');
   }
-  // ... fabrique le QR code et le renvoie
+  // ... builds the QR code and returns it
 }
 ```
 
-**Pourquoi la condition est dans la requête elle-même ?** On aurait pu lire d'abord (« la 2FA est-elle activée ? »), puis écrire. Mais entre la lecture et l'écriture, une autre demande peut activer la 2FA. Ici, la base vérifie et écrit **d'un seul coup**. Personne ne peut se glisser entre les deux.
+**Why is the condition in the query itself?** We could have read first ("is 2FA on?"), then written. But between the read and the write, another request can turn 2FA on. Here, the database checks and writes **in one go**. Nobody can slip in between the two.
 
-(`updateMany` au lieu de `update` : avec Prisma, c'est la façon d'écrire « modifie si cette condition est vraie » et de savoir combien de lignes ont changé.)
+(`updateMany` instead of `update`: with Prisma, it's the way to write "change this if the condition is true" and find out how many rows changed.)
 
-### 3.2 Activer : refuser si la 2FA est déjà activée
+### 3.2 Turn on: refuse if 2FA is already on
 
-**En mots simples.** On lit l'utilisateur. On vérifie dans cet ordre :
+**In simple words.** We read the user. We check, in this order:
 
-1. Déjà activée ? → 409. (Même avec un bon code : sinon, on remplacerait les codes de récupération du propriétaire.)
-2. Pas encore configurée ? → 400 `twoFactor.setupFirst`.
-3. Mauvais code ? → 401 `twoFactor.invalidCode`.
+1. Already on? → 409. (Even with a right code: otherwise, we would replace the owner's recovery codes.)
+2. Not set up yet? → 400 `twoFactor.setupFirst`.
+3. Wrong code? → 401 `twoFactor.invalidCode`.
 
-Si tout va bien, on active, puis on crée les codes de récupération.
+If all is well, we turn it on, then create the recovery codes.
 
 ```ts
 async confirmEnrolment(userId: string, code: string): Promise<string[]> {
@@ -170,16 +170,16 @@ async confirmEnrolment(userId: string, code: string): Promise<string[]> {
 }
 ```
 
-J'ai ajouté le premier `if`, et je passe à `enable` **le secret qui a servi à vérifier le code**.
+I added the first `if`, and I pass to `enable` **the secret that was used to check the code**.
 
-### 3.3 L'activation n'allume que le secret vérifié
+### 3.3 Turning on only enables the checked secret
 
-**En mots simples.** Ici aussi on lit, puis on écrit. Entre les deux, deux choses peuvent arriver :
+**In simple words.** Here too we read, then write. In between, two things can happen:
 
-- **Un autre onglet relance « Configurer ».** Il range un nouveau secret. Si on activait quand même, la 2FA serait liée à un secret que l'utilisateur n'a jamais scanné. Il serait bloqué.
-- **L'utilisateur clique deux fois sur « Activer ».** Deux demandes partent. La première active. La seconde ne doit pas créer un deuxième jeu de codes, qui effacerait le premier déjà affiché.
+- **Another tab starts "Set up" again.** It stores a new secret. If we turned it on anyway, 2FA would be tied to a secret the user never scanned. They would be locked out.
+- **The user clicks "Turn on" twice.** Two requests go out. The first one turns it on. The second must not create a second set of codes, which would wipe out the first set already shown.
 
-La solution : n'écrire **que si** le secret est encore celui qu'on a vérifié **et** que la 2FA n'est pas déjà activée. Si zéro ligne change, on relit juste pour choisir le bon message d'erreur.
+The solution: write **only if** the secret is still the one we checked **and** 2FA is not already on. If zero rows change, we read again just to pick the right error message.
 
 ```ts
 private async enable(userId: string, checkedSecret: string): Promise<void> {
@@ -190,21 +190,21 @@ private async enable(userId: string, checkedSecret: string): Promise<void> {
   if (count > 0) {
     return;
   }
-  const now = await this.prisma.user.findUnique({ /* ... lit totpEnabledAt */ });
+  const now = await this.prisma.user.findUnique({ /* ... reads totpEnabledAt */ });
   throw now?.totpEnabledAt != null
     ? new ConflictException('twoFactor.alreadyEnabled')
     : new BadRequestException('twoFactor.setupFirst');
 }
 ```
 
-- Double clic → la 2FA est activée par l'autre demande → 409.
-- Secret changé → la 2FA n'est pas activée → 400 « configure d'abord ».
+- Double click → 2FA was turned on by the other request → 409.
+- Secret changed → 2FA is not on → 400 "set up first".
 
-Dans les deux cas, l'erreur part **avant** la création des codes de récupération. J'ai aussi rendu cette fonction **privée** : seul le service peut l'appeler.
+In both cases, the error goes out **before** the recovery codes are created. I also made this function **private**: only the service can call it.
 
-### 3.4 Le nouveau code d'erreur
+### 3.4 The new error code
 
-**En mots simples.** L'API n'envoie pas de phrase, elle envoie un code. Le site le traduit dans la langue de l'utilisateur. J'ai ajouté le code à la liste partagée, et sa traduction en anglais, français et allemand.
+**In simple words.** The API doesn't send a sentence, it sends a code. The site translates it into the user's language. I added the code to the shared list, and its translation in English, French and German.
 
 ```ts
   'twoFactor.invalidCode',
@@ -212,15 +212,15 @@ Dans les deux cas, l'erreur part **avant** la création des codes de récupérat
   'twoFactor.alreadyEnabled',
 ```
 
-En français : « L'authentification à deux facteurs est déjà activée. Pour changer d'application, désactive-la d'abord. »
+In English: "Two factor authentication is already on. To change your authenticator, turn it off first."
 
-Dans le controller, j'ai seulement ajouté la documentation de la réponse 409 (`@ApiConflictResponse`) sur `2fa/setup` et `2fa/enable`.
+In the controller, I only added the documentation of the 409 response (`@ApiConflictResponse`) on `2fa/setup` and `2fa/enable`.
 
-### 3.5 La page des réglages : « je ne sais pas » n'est pas « désactivée »
+### 3.5 The settings page: "I don't know" is not "off"
 
-**En mots simples.** Avant, la page avait un seul « vide » pour trois situations : « je charge », « le chargement a échoué » et, par accident, « désactivée ». Dans les trois cas, elle montrait « Configurer ».
+**In simple words.** Before, the page had a single "empty" value for three situations: "loading", "loading failed" and, by accident, "off". In all three cases, it showed "Set up".
 
-Maintenant, le statut a trois formes bien séparées : le vrai statut, `'loading'` (je charge), `'failed'` (échec). La page vérifie d'abord les deux derniers cas.
+Now, the status has three clearly separate forms: the real status, `'loading'`, `'failed'`. The page checks the last two cases first.
 
 ```tsx
 type Status = TwoFactorStatus | 'loading' | 'failed';
@@ -231,15 +231,15 @@ if (status === 'loading') {
   return <p role="status">{t('loading')}</p>;
 }
 if (status === 'failed') {
-  // ... message d'erreur et bouton Réessayer
+  // ... error message and Try again button
 }
 if (status.enabled) {
-  // ... formulaire Désactiver
+  // ... Turn off form
 }
-// ... sinon : "désactivée" et bouton Configurer
+// ... otherwise: "off" and the Set up button
 ```
 
-**Et si le serveur répond 409 ?** Par exemple, la 2FA a été activée dans un autre onglet. La page ferme le formulaire de configuration et recharge le vrai statut.
+**And if the server answers 409?** For example, 2FA was turned on in another tab. The page closes the setup form and reloads the real status.
 
 ```tsx
 async function staleOnConflict(result: ApiResult<unknown>) {
@@ -250,9 +250,9 @@ async function staleOnConflict(result: ApiResult<unknown>) {
 }
 ```
 
-### 3.6 #218 : vérifier le mot de passe avant de l'envoyer
+### 3.6 #218: checking the password before sending it
 
-**En mots simples.** Avant d'envoyer, on passe le mot de passe dans la même règle que le serveur (`DisableTwoFactorSchema` : pas vide, 128 caractères au plus). Si la règle n'est pas respectée, on affiche le message traduit et on s'arrête là. Le formulaire « Activer » faisait déjà pareil avec le code.
+**In simple words.** Before sending, we run the password through the same rule as the server (`DisableTwoFactorSchema`: not empty, at most 128 characters). If the rule isn't met, we show the translated message and stop there. The "Turn on" form already did the same with the code.
 
 ```tsx
 const parsed = DisableTwoFactorSchema.safeParse({ password });
@@ -263,218 +263,218 @@ if (!parsed.success) {
 const result = await disableTwoFactor(parsed.data.password);
 ```
 
-Le serveur vérifie toujours de son côté : on ne fait jamais confiance au navigateur. Le navigateur évite juste une requête inutile, et répond tout de suite.
+The server still checks on its side: we never trust the browser. The browser just avoids a useless request, and answers right away.
 
-## 4. Le chemin d'exécution
+## 4. The execution path
 
-### 4.1 L'attaque de #216, aujourd'hui
+### 4.1 The #216 attack, today
 
 ```mermaid
 sequenceDiagram
   autonumber
-  participant A as Intrus (session d'Alice)
+  participant A as Intruder (Alice's session)
   participant API as API (controller + service)
-  participant DB as Base de données
+  participant DB as Database
 
-  Note over DB: Alice a la 2FA activée (totpEnabledAt rempli)
+  Note over DB: Alice has 2FA on (totpEnabledAt set)
   A->>API: POST /api/auth/2fa/setup
-  API->>DB: écris un nouveau secret SI totpEnabledAt est vide
-  DB-->>API: 0 ligne modifiée
-  API-->>A: 409 twoFactor.alreadyEnabled, pas de secret
-  A->>API: POST /api/auth/2fa/enable avec un code
-  API->>DB: lis l'utilisateur
-  DB-->>API: totpEnabledAt rempli
+  API->>DB: write a new secret IF totpEnabledAt is empty
+  DB-->>API: 0 rows changed
+  API-->>A: 409 twoFactor.alreadyEnabled, no secret
+  A->>API: POST /api/auth/2fa/enable with a code
+  API->>DB: read the user
+  DB-->>API: totpEnabledAt set
   API-->>A: 409 twoFactor.alreadyEnabled
-  Note over A,DB: La 2FA et les codes de récupération d'Alice n'ont pas bougé
+  Note over A,DB: Alice's 2FA and recovery codes have not changed
 ```
 
-Avant #219 : l'étape « setup » vidait `totpEnabledAt` (2FA coupée), puis « enable » activait le secret de l'intrus et remplaçait les codes d'Alice.
+Before #219: the "setup" step emptied `totpEnabledAt` (2FA turned off), then "enable" turned on the intruder's secret and replaced Alice's codes.
 
-### 4.2 Configurer (POST /2fa/setup)
+### 4.2 Set up (POST /2fa/setup)
 
 ```mermaid
 flowchart TD
-  A["POST /api/auth/2fa/setup"] --> G{"Connecté ?"}
-  G -->|"non"| E401["401 auth.sessionRequired"]
-  G -->|"oui"| U["Écrire le secret SI la 2FA n'est pas activée"]
-  U --> C{"Une ligne modifiée ?"}
-  C -->|"non, déjà activée"| E409["409 twoFactor.alreadyEnabled"]
-  C -->|"oui"| OK["200 : secret et QR code"]
+  A["POST /api/auth/2fa/setup"] --> G{"Signed in?"}
+  G -->|"no"| E401["401 auth.sessionRequired"]
+  G -->|"yes"| U["Write the secret IF 2FA is not on"]
+  U --> C{"One row changed?"}
+  C -->|"no, already on"| E409["409 twoFactor.alreadyEnabled"]
+  C -->|"yes"| OK["200: secret and QR code"]
 ```
 
-### 4.3 Activer (POST /2fa/enable)
+### 4.3 Turn on (POST /2fa/enable)
 
 ```mermaid
 flowchart TD
-  A["POST /api/auth/2fa/enable avec un code"] --> TH{"Plus de 5 essais par minute depuis cette adresse ?"}
-  TH -->|"oui"| E429["429 server.rateLimited"]
-  TH -->|"non"| EN{"2FA déjà activée ?"}
-  EN -->|"oui"| E409a["409 twoFactor.alreadyEnabled"]
-  EN -->|"non"| SF{"Secret présent ?"}
-  SF -->|"non"| E400a["400 twoFactor.setupFirst"]
-  SF -->|"oui"| VC{"Code correct ?"}
-  VC -->|"non"| E401["401 twoFactor.invalidCode"]
-  VC -->|"oui"| UM["Activer SI le secret est le même et la 2FA pas activée"]
-  UM --> CNT{"Une ligne modifiée ?"}
-  CNT -->|"oui"| RC["200 : 10 codes de récupération"]
-  CNT -->|"non"| W{"Activée entre-temps ?"}
-  W -->|"oui (double clic)"| E409b["409 twoFactor.alreadyEnabled"]
-  W -->|"non (secret changé)"| E400b["400 twoFactor.setupFirst"]
+  A["POST /api/auth/2fa/enable with a code"] --> TH{"More than 20 attempts per minute from this address?"}
+  TH -->|"yes"| E429["429 server.rateLimited"]
+  TH -->|"no"| EN{"2FA already on?"}
+  EN -->|"yes"| E409a["409 twoFactor.alreadyEnabled"]
+  EN -->|"no"| SF{"Secret present?"}
+  SF -->|"no"| E400a["400 twoFactor.setupFirst"]
+  SF -->|"yes"| VC{"Code correct?"}
+  VC -->|"no"| E401["401 twoFactor.invalidCode"]
+  VC -->|"yes"| UM["Turn on IF the secret is the same and 2FA not on"]
+  UM --> CNT{"One row changed?"}
+  CNT -->|"yes"| RC["200: 10 recovery codes"]
+  CNT -->|"no"| W{"Turned on in the meantime?"}
+  W -->|"yes (double click)"| E409b["409 twoFactor.alreadyEnabled"]
+  W -->|"no (secret changed)"| E400b["400 twoFactor.setupFirst"]
 ```
 
-### 4.4 Ce qu'affiche la page des réglages
+### 4.4 What the settings page shows
 
 ```mermaid
 flowchart TD
-  A["Page des réglages 2FA"] --> RC{"Codes de récupération à montrer ?"}
-  RC -->|"oui"| SHOW["Les 10 codes, une seule fois"]
-  RC -->|"non"| SU{"Configuration en cours ?"}
-  SU -->|"oui"| QR["QR code, champ du code, Activer"]
-  SU -->|"non"| L{"Statut ?"}
-  L -->|"loading"| LD["Vérification..."]
-  L -->|"failed"| ER["Impossible de vérifier + Réessayer (pas de Configurer)"]
-  L -->|"activée"| OFF["Mot de passe + Désactiver"]
-  L -->|"désactivée"| ON["Bouton Configurer"]
+  A["2FA settings page"] --> RC{"Recovery codes to show?"}
+  RC -->|"yes"| SHOW["The 10 codes, only once"]
+  RC -->|"no"| SU{"Setup in progress?"}
+  SU -->|"yes"| QR["QR code, code field, Turn on"]
+  SU -->|"no"| L{"Status?"}
+  L -->|"loading"| LD["Checking..."]
+  L -->|"failed"| ER["Could not check + Try again (no Set up)"]
+  L -->|"on"| OFF["Password + Turn off"]
+  L -->|"off"| ON["Set up button"]
 ```
 
-### 4.5 Le formulaire « Désactiver » (#218)
+### 4.5 The "Turn off" form (#218)
 
 ```mermaid
 flowchart TD
-  A["Clic sur Désactiver"] --> P{"Mot de passe valide selon la règle partagée ?"}
-  P -->|"non (vide)"| MSG["Saisis ton mot de passe, rien n'est envoyé"]
-  P -->|"oui"| DEL["DELETE /api/auth/2fa"]
-  DEL --> PW{"Mot de passe correct ?"}
-  PW -->|"non"| E401["401 auth.incorrectPassword"]
-  PW -->|"oui"| D["2FA effacée, la page recharge le statut"]
+  A["Click on Turn off"] --> P{"Password valid under the shared rule?"}
+  P -->|"no (empty)"| MSG["Enter your password, nothing is sent"]
+  P -->|"yes"| DEL["DELETE /api/auth/2fa"]
+  DEL --> PW{"Password correct?"}
+  PW -->|"no"| E401["401 auth.incorrectPassword"]
+  PW -->|"yes"| D["2FA erased, the page reloads the status"]
 ```
 
-## 5. Un exemple concret pas à pas
+## 5. A concrete example, step by step
 
-**Alice** a activé sa 2FA le 20 novembre. Elle a 10 codes de récupération. Elle quitte un ordinateur partagé sans se déconnecter.
+**Alice** turned on her 2FA on November 20. She has 10 recovery codes. She leaves a shared computer without signing out.
 
-1. Quelqu'un ouvre `/fr/settings/2fa`. La page affiche d'abord « Vérification de l'authentification à deux facteurs… ». Pas de bouton « Configurer ».
-2. Le statut arrive : 2FA activée, 10 codes restants. La page montre le champ mot de passe et « Désactiver ».
-3. Il clique « Désactiver » sans mot de passe. La page affiche « Saisis ton mot de passe ». Rien n'est envoyé (#218).
-4. Il essaie l'API directement : `POST /api/auth/2fa/setup`. La base ne modifie rien, car la 2FA est activée. Réponse : **409** `twoFactor.alreadyEnabled`. Le secret d'Alice n'a pas changé.
-5. Il essaie `POST /api/auth/2fa/enable` avec un code. Réponse : **409**. Les codes de récupération d'Alice sont intacts.
-6. Le lendemain, Alice se connecte normalement, avec son mot de passe puis le code de son appli.
+1. Someone opens `/fr/settings/2fa`. The page first shows "Vérification de l'authentification à deux facteurs…" (Checking two factor authentication…). No "Set up" button.
+2. The status arrives: 2FA on, 10 codes left. The page shows the password field and "Turn off".
+3. They click "Turn off" with no password. The page shows "Saisis ton mot de passe" (Enter your password). Nothing is sent (#218).
+4. They try the API directly: `POST /api/auth/2fa/setup`. The database changes nothing, because 2FA is on. Response: **409** `twoFactor.alreadyEnabled`. Alice's secret hasn't changed.
+5. They try `POST /api/auth/2fa/enable` with a code. Response: **409**. Alice's recovery codes are intact.
+6. The next day, Alice signs in normally, with her password and then the code from her app.
 
-**Bob change de téléphone.**
+**Bob changes phones.**
 
-1. Il tape son mot de passe et clique « Désactiver ». La 2FA est effacée.
-2. Il clique « Configurer ». La 2FA n'est pas activée, donc le nouveau secret est écrit. Il reçoit un QR code.
-3. Il scanne avec son nouveau téléphone, tape le code, clique « Activer ». Le secret est bien celui qu'il a scanné. La 2FA est activée, il reçoit 10 nouveaux codes.
+1. He types his password and clicks "Turn off". 2FA is erased.
+2. He clicks "Set up". 2FA is not on, so the new secret is written. He gets a QR code.
+3. He scans it with his new phone, types the code, clicks "Turn on". The secret is indeed the one he scanned. 2FA is on, and he gets 10 new codes.
 
-**Bob double-clique sur « Activer ».** Les deux demandes vérifient le code. La première active la 2FA et crée les codes. La seconde ne modifie rien (la 2FA est déjà activée) : elle reçoit un 409. Un seul jeu de codes existe.
+**Bob double-clicks "Turn on".** Both requests check the code. The first turns 2FA on and creates the codes. The second changes nothing (2FA is already on): it gets a 409. Only one set of codes exists.
 
-## 6. Les tests
+## 6. The tests
 
-### 6.1 Tests unitaires : [two-factor.service.spec.ts](../../../../apps/api/src/auth/two-factor.service.spec.ts)
+### 6.1 Unit tests: [two-factor.service.spec.ts](../../../../apps/api/src/auth/two-factor.service.spec.ts)
 
-La base est remplacée par une **fausse base** : on choisit ce qu'elle répond (par exemple « 0 ligne modifiée »). Ça permet de jouer les courses, difficiles à provoquer pour de vrai.
+The database is replaced by a **fake database**: we choose what it answers (for example "0 rows changed"). This lets us play out the races, which are hard to trigger for real.
 
-| Test | Ce qu'il prouve |
+| Test | What it proves |
 |---|---|
-| `stores a secret without enabling anything` | Configurer écrit le secret **seulement si** la 2FA n'est pas activée, et ne touche pas à la date. |
-| `refuses setup once 2FA is on, and returns no secret (#216)` | 0 ligne modifiée → erreur 409. |
-| `refuses to confirm once 2FA is on, and keeps the recovery codes (#216)` | Même avec un vrai code : 409, et les codes de récupération ne sont pas touchés. |
-| `enables the secret the code was checked against, and issues recovery codes` | L'activation vise le secret vérifié ; 10 codes différents sont créés. |
-| `turns nothing on when another setup replaced the secret after the check` | Secret changé entre-temps → 400, pas de nouveaux codes. |
-| `issues one set of codes when two confirmations race` | Double activation → 409 pour la seconde, pas de deuxième jeu de codes. |
+| `stores a secret without enabling anything` | Setup writes the secret **only if** 2FA is not on, and doesn't touch the date. |
+| `refuses setup once 2FA is on, and returns no secret (#216)` | 0 rows changed → 409 error. |
+| `refuses to confirm once 2FA is on, and keeps the recovery codes (#216)` | Even with a real code: 409, and the recovery codes are not touched. |
+| `enables the secret the code was checked against, and issues recovery codes` | Turning on targets the checked secret; 10 different codes are created. |
+| `turns nothing on when another setup replaced the secret after the check` | Secret changed in the meantime → 400, no new codes. |
+| `issues one set of codes when two confirmations race` | Double turn-on → 409 for the second one, no second set of codes. |
 
-### 6.2 Tests de l'API : [two-factor.e2e-spec.ts](../../../../apps/api/test/two-factor.e2e-spec.ts)
+### 6.2 API tests: [two-factor.e2e-spec.ts](../../../../apps/api/test/two-factor.e2e-spec.ts)
 
-Toute l'API démarre, avec une vraie base de données. Mes trois tests :
+The whole API starts, with a real database. My three tests:
 
-| Test | Ce qu'il prouve |
+| Test | What it proves |
 |---|---|
-| `refuses setup while 2FA is on, and the factor stays on` | 409, pas de secret renvoyé, la 2FA est toujours activée, l'ancienne appli marche encore. |
-| `refuses enable while 2FA is on, and the recovery codes still work` | 409, pas de nouveaux codes, un ancien code de récupération marche encore. |
-| `sets up a new authenticator once 2FA was turned off` | Après la désactivation avec le mot de passe : on peut configurer et activer une nouvelle appli. |
+| `refuses setup while 2FA is on, and the factor stays on` | 409, no secret returned, 2FA is still on, the old app still works. |
+| `refuses enable while 2FA is on, and the recovery codes still work` | 409, no new codes, an old recovery code still works. |
+| `sets up a new authenticator once 2FA was turned off` | After turning off with the password: a new app can be set up and turned on. |
 
-### 6.3 Tests dans le navigateur : [e2e/tests/auth.spec.ts](../../../../e2e/tests/auth.spec.ts)
+### 6.3 Browser tests: [e2e/tests/auth.spec.ts](../../../../e2e/tests/auth.spec.ts)
 
-| Test | Ce qu'il prouve |
+| Test | What it proves |
 |---|---|
-| `checks the turn-off password in the browser before sending it` (#218) | Avec la 2FA activée, « Désactiver » sans mot de passe affiche « Enter your password », et **aucune** requête n'est envoyée. |
-| `offers no setup when the 2FA status cannot be read` (#219) | Le test fait échouer le chargement du statut : la page affiche l'erreur et **aucun** bouton « Configurer ». Après « Réessayer », le vrai statut s'affiche. |
+| `checks the turn-off password in the browser before sending it` (#218) | With 2FA on, "Turn off" with no password shows "Enter your password", and **no** request is sent. |
+| `offers no setup when the 2FA status cannot be read` (#219) | The test makes the status load fail: the page shows the error and **no** "Set up" button. After "Try again", the real status is shown. |
 
-### 6.4 Commandes
+### 6.4 Commands
 
 ```bash
-# Tests unitaires (pas besoin de base de données)
+# Unit tests (no database needed)
 pnpm --filter @ft/api exec vitest run src/auth/two-factor.service.spec.ts
-make test                                   # tous les tests unitaires
+make test                                   # all unit tests
 
-# Tests de l'API : il faut Postgres et Redis
+# API tests: Postgres and Redis are needed
 make stores-up
 pnpm --filter @ft/api exec prisma migrate deploy
 pnpm --filter @ft/api run test:e2e
 
-# Tests dans le navigateur
-make test-e2e                               # démarre l'application puis lance Playwright
-pnpm --filter @ft/e2e run test:e2e tests/auth.spec.ts   # un seul fichier, application déjà lancée
+# Browser tests
+make test-e2e                               # starts the application then runs Playwright
+pnpm --filter @ft/e2e run test:e2e tests/auth.spec.ts   # a single file, application already running
 ```
 
-## 7. Les concepts à savoir expliquer
+## 7. The concepts I need to be able to explain
 
-- **Le TOTP** : un secret partagé plus l'heure donnent le même code des deux côtés.
-- **Les étapes de la 2FA** : configurer (pas encore obligatoire), activer (un code prouve que l'appli marche), se connecter en deux temps, désactiver (avec le mot de passe).
-- **Pourquoi « pas encore obligatoire » après configurer** : un QR mal scanné ne doit pas bloquer le compte.
-- **La règle de sécurité** : retirer ou remplacer la 2FA coûte le mot de passe, pas seulement une session.
-- **Vérifier et écrire d'un seul coup** : la condition dans la requête, puis on regarde combien de lignes ont changé. Personne ne peut se glisser entre les deux.
-- **« Écris seulement si rien n'a changé »** : l'activation vise le secret exact qu'on a vérifié.
-- **Les codes HTTP** : 409 (contredit l'état), 400 (étape manquante), 401 (mauvais code ou mot de passe), 429 (trop d'essais).
-- **« Je ne sais pas » n'est pas « non »** : des états clairs « chargement » et « échec ».
-- **La même règle des deux côtés** : le navigateur pour le confort, le serveur pour la sécurité.
+- **TOTP**: a shared secret plus the time give the same code on both sides.
+- **The 2FA steps**: set up (not required yet), turn on (a code proves the app works), sign in in two steps, turn off (with the password).
+- **Why "not required yet" after setup**: a badly scanned QR must not lock the account.
+- **The security rule**: removing or replacing 2FA costs the password, not just a session.
+- **Checking and writing in one go**: the condition in the query, then we look at how many rows changed. Nobody can slip in between the two.
+- **"Write only if nothing changed"**: turning on targets the exact secret we checked.
+- **HTTP codes**: 409 (contradicts the state), 400 (missing step), 401 (wrong code or password), 429 (too many attempts).
+- **"I don't know" is not "no"**: clear "loading" and "failed" states.
+- **The same rule on both sides**: the browser for comfort, the server for security.
 
-## 8. Questions possibles à l'oral
+## 8. Possible questions at the oral defence
 
-**Q : Qui a fait la 2FA ?**
+**Q: Who built the 2FA?**
 
-R : Victor, dans la PR #5. Moi, j'ai corrigé deux bugs : #216 (configurer et activer acceptés alors que la 2FA est activée) et #217 (mot de passe de désactivation pas vérifié dans le navigateur).
+A: Victor, in PR #5. I fixed two bugs: #216 (setup and turn-on accepted while 2FA is on) and #217 (turn-off password not checked in the browser).
 
-**Q : Quel était le risque de #216 ?**
+**Q: What was the risk with #216?**
 
-R : « Configurer » ne demande qu'une session, et il coupait la 2FA. Quelqu'un devant un ordinateur resté connecté pouvait couper la 2FA, mettre son propre téléphone, et remplacer les codes de récupération. Le vrai propriétaire était bloqué dehors.
+A: "Set up" only requires a session, and it turned 2FA off. Someone at a computer left signed in could turn 2FA off, put their own phone in, and replace the recovery codes. The real owner was locked out.
 
-**Q : Pourquoi la condition dans la requête, et pas un `if` après une lecture ?**
+**Q: Why the condition in the query, and not an `if` after a read?**
 
-R : Entre la lecture et l'écriture, une autre demande peut changer l'état. Dans la requête, la base vérifie et écrit d'un seul coup.
+A: Between the read and the write, another request can change the state. In the query, the database checks and writes in one go.
 
-**Q : Pourquoi 409 et pas 403 ?**
+**Q: Why 409 and not 403?**
 
-R : L'utilisateur a le droit de gérer sa 2FA. Le problème n'est pas un droit, c'est l'état : elle est déjà activée. C'est le sens de 409. Le message dit quoi faire : la désactiver d'abord.
+A: The user has the right to manage their 2FA. The problem isn't a permission, it's the state: it's already on. That's what 409 means. The message says what to do: turn it off first.
 
-**Q : Pourquoi `enable` reçoit le secret vérifié ?**
+**Q: Why does `enable` receive the checked secret?**
 
-R : Un autre onglet peut ranger un nouveau secret juste après la vérification. Sans ça, on activerait un secret que l'utilisateur n'a pas scanné.
+A: Another tab can store a new secret right after the check. Without that, we would turn on a secret the user didn't scan.
 
-**Q : Et un double clic sur « Activer » ?**
+**Q: And a double click on "Turn on"?**
 
-R : La première demande active. La seconde ne modifie rien et reçoit un 409, avant de créer des codes. Il n'y a qu'un seul jeu de codes.
+A: The first request turns it on. The second changes nothing and gets a 409, before creating any codes. There is only one set of codes.
 
-**Q : Comment change-t-on de téléphone maintenant ?**
+**Q: How do you change phones now?**
 
-R : On désactive avec le mot de passe, puis on configure et on active de nouveau. Un test vérifie ce chemin.
+A: You turn it off with the password, then set up and turn on again. A test checks this path.
 
-**Q : Pourquoi corriger aussi la page, si l'API refuse déjà ?**
+**Q: Why also fix the page, if the API already refuses?**
 
-R : Afficher « désactivée » alors qu'on ne sait pas, c'est faux. Avant le correctif de l'API, ce bouton coupait vraiment la 2FA. Maintenant, la page ne propose « Configurer » que si elle sait que la 2FA est désactivée.
+A: Showing "off" when we don't know is wrong. Before the API fix, that button really turned 2FA off. Now, the page only offers "Set up" if it knows 2FA is off.
 
-**Q : Si le navigateur vérifie le mot de passe, faut-il encore vérifier sur le serveur ?**
+**Q: If the browser checks the password, does the server still need to check it?**
 
-R : Oui. On peut contourner le navigateur (avec curl, par exemple). Le serveur applique la même règle. Le navigateur évite juste une requête inutile.
+A: Yes. You can bypass the browser (with curl, for example). The server applies the same rule. The browser just avoids a useless request.
 
-**Q : Pourquoi la même règle des deux côtés ?**
+**Q: Why the same rule on both sides?**
 
-R : Elle est dans le paquet partagé. Les deux côtés ont exactement les mêmes règles et les mêmes codes d'erreur. Ils ne peuvent pas être en désaccord.
+A: It's in the shared package. Both sides have exactly the same rules and the same error codes. They can't disagree.
 
-**Q : Un intrus peut-il deviner des codes sur « Activer » ?**
+**Q: Can an intruder guess codes on "Turn on"?**
 
-R : La route est limitée à 5 essais par minute par adresse IP, puis 429. Et si la 2FA est activée, elle répond 409 sans même regarder le code.
+A: The route is limited to 20 attempts per minute per IP address (`LOGIN_LIMIT_PER_MINUTE`), then 429. And if 2FA is on, it answers 409 without even looking at the code.
 
-**Q : Comment as-tu testé les courses ?**
+**Q: How did you test the races?**
 
-R : Avec une fausse base. Je lui fais répondre « 0 ligne modifiée », puis soit « pas activée » (secret changé), soit « activée » (double clic). Je vérifie l'erreur, et qu'aucun code de récupération n'est créé.
+A: With a fake database. I make it answer "0 rows changed", then either "not on" (secret changed) or "on" (double click). I check the error, and that no recovery code is created.

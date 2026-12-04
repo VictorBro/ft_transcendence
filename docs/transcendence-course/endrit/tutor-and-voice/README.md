@@ -1,72 +1,72 @@
-# Le tuteur en Markdown et la voix « Écouter » : `tutor-answer.tsx` et `lib/voice.ts`
+# The tutor in Markdown and the "Listen" voice: `tutor-answer.tsx` and `lib/voice.ts`
 
-> PR concernée : **#214** « fix(web): #213 render the tutor's Markdown and pick a natural Listen voice » (squash `6c67ad2`). Les 3 commits d'origine (`refs/pr/214`) sont à mon nom (VYAntares).
-> **À moi** (créés dans #214) : [tutor-answer.tsx](../../../../apps/web/components/lesson/tutor-answer.tsx), [tutor-answer.test.tsx](../../../../apps/web/components/lesson/tutor-answer.test.tsx), [lib/voice.ts](../../../../apps/web/lib/voice.ts), [lib/voice.test.ts](../../../../apps/web/lib/voice.test.ts), et les deux dépendances `react-markdown` et `remark-gfm` dans [apps/web/package.json](../../../../apps/web/package.json).
-> **Pas à moi, retouché par moi** : [discussion.tsx](../../../../apps/web/components/lesson/discussion.tsx), la fenêtre du tuteur de **Luca** (luca-mattei, #201 pour le flux de réponse, #205 pour la fenêtre) ; [speech.tsx](../../../../apps/web/components/lesson/speech.tsx), la lecture à voix haute de **Bastian** (bastian-schnitzler, #197). J'y ai changé une quinzaine de lignes chacun.
-> Le lecteur de leçon en entier (en anglais) : [docs/web/07-lesson-player.md](../../../web/07-lesson-player.md). Ma leçon de lecture : [../reading-lesson/README.md](../reading-lesson/README.md).
+> PR concerned: **#214** "fix(web): #213 render the tutor's Markdown and pick a natural Listen voice" (squash `6c67ad2`). The 3 original commits (`refs/pr/214`) are under my name (VYAntares).
+> **Mine** (created in #214): [tutor-answer.tsx](../../../../apps/web/components/lesson/tutor-answer.tsx), [tutor-answer.test.tsx](../../../../apps/web/components/lesson/tutor-answer.test.tsx), [lib/voice.ts](../../../../apps/web/lib/voice.ts), [lib/voice.test.ts](../../../../apps/web/lib/voice.test.ts), and the two dependencies `react-markdown` and `remark-gfm` in [apps/web/package.json](../../../../apps/web/package.json).
+> **Not mine, touched by me**: [discussion.tsx](../../../../apps/web/components/lesson/discussion.tsx), **Luca**'s tutor window (luca-mattei, #201 for the answer stream, #205 for the window); [speech.tsx](../../../../apps/web/components/lesson/speech.tsx), **Bastian**'s read-aloud (bastian-schnitzler, #197). I changed about fifteen lines in each.
+> The whole lesson player (in English): [docs/web/07-lesson-player.md](../../../web/07-lesson-player.md). My reading lesson: [../reading-lesson/README.md](../reading-lesson/README.md).
 
-## 1. À quoi ça sert
+## 1. What it's for
 
-L'issue #213 avait deux problèmes, tous les deux dans le lecteur de leçon.
+Issue #213 had two problems, both in the lesson player.
 
-**Problème 1 : le tuteur affichait des étoiles et des dièses.** Pendant une leçon, l'apprenant peut poser des questions à un tuteur (une IA, par exemple Gemini). Le tuteur répond en **Markdown** : `**gras**`, `### titre`, `* liste`. La fenêtre de Luca affichait ce texte tel quel. L'apprenant voyait donc les `*` et les `#`.
+**Problem 1: the tutor showed asterisks and hash signs.** During a lesson, the learner can ask questions to a tutor (an AI, Gemini for example). The tutor answers in **Markdown**: `**bold**`, `### heading`, `* list`. Luca's window showed this text as is. So the learner saw the `*` and the `#`.
 
-**Ma solution** : `TutorAnswer` transforme ce Markdown en vrai HTML (gras, listes, tableaux…). Le texte vient d'une IA, donc on ne lui fait pas confiance : pas de HTML brut, pas d'images, pas de liens `javascript:`.
+**My solution**: `TutorAnswer` turns this Markdown into real HTML (bold, lists, tables...). The text comes from an AI, so we don't trust it: no raw HTML, no images, no `javascript:` links.
 
-**Problème 2 : la voix « Écouter » sonnait comme un robot.** Les boutons haut-parleur lisent un mot à voix haute avec la voix du navigateur. Le code prenait **la première voix** de la langue. Souvent, c'était une voix robotique. Et elle lisait aussi les `___` des textes à trous, et les `*`.
+**Problem 2: the "Listen" voice sounded like a robot.** The speaker buttons read a word aloud with the browser's voice. The code took **the first voice** for the language. Often, that was a robotic voice. And it also read the `___` of fill-in-the-blank texts, and the `*`.
 
-**Ma solution** : `pickVoice` **classe** les voix et prend la meilleure. `spokenText` nettoie le texte avant de le lire. Et la voix parle un peu plus lentement (0,85).
+**My solution**: `pickVoice` **ranks** the voices and takes the best one. `spokenText` cleans the text before reading it. And the voice speaks a bit more slowly (0.85).
 
-### Mots techniques
+### Technical terms
 
-| Mot | Explication simple |
+| Term | Simple explanation |
 |---|---|
-| **Markdown** | Une façon d'écrire du texte mis en forme avec des signes simples : `**gras**`, `# titre`, `* élément de liste`. |
-| **GFM** (GitHub Flavored Markdown) | Une version de Markdown avec en plus les tableaux (`| a | b |`), le texte barré (`~~mot~~`) et les notes de bas de page. |
-| **`react-markdown`** | Une bibliothèque qui lit du Markdown et renvoie des composants React. |
-| **`remark-gfm`** | Un « plugin » (module en plus) de `react-markdown` qui ajoute GFM. |
-| **XSS** | Une attaque : glisser du code (`<script>…`) dans une page pour qu'il tourne chez la victime. |
-| **Client component** | Un composant qui tourne aussi dans le navigateur. `discussion.tsx` en est un (`'use client'`), donc `TutorAnswer`, qu'il utilise, aussi. |
-| **`speechSynthesis`** | L'outil de **synthèse vocale** du navigateur : il lit un texte à voix haute. `getVoices()` donne la liste des voix installées. |
-| **Voix « naturelle »** | Une voix de bonne qualité, souvent faite par réseau de neurones (« Neural », « Natural », « Enhanced »…). Le contraire d'une voix robotique. |
-| **Voix locale / en ligne** | Locale : installée sur l'appareil (`localService: true`). En ligne : calculée par un serveur (Google, Microsoft) ; souvent plus naturelle. |
-| **Hook** | Une fonction React en `use…` qui donne un pouvoir au composant. Ici `useSyncExternalStore` : suivre une valeur qui vit **hors de React** (la liste des voix). |
-| **Expression régulière (regex)** | Un motif pour chercher du texte. `/\b(google|natural)\b/i` = le mot « google » ou « natural », majuscules ou non. |
+| **Markdown** | A way of writing formatted text with simple signs: `**bold**`, `# heading`, `* list item`. |
+| **GFM** (GitHub Flavored Markdown) | A version of Markdown that adds tables (`| a | b |`), strikethrough text (`~~word~~`) and footnotes. |
+| **`react-markdown`** | A library that reads Markdown and returns React components. |
+| **`remark-gfm`** | A "plugin" (add-on module) for `react-markdown` that adds GFM. |
+| **XSS** | An attack: slipping code (`<script>…`) into a page so that it runs on the victim's side. |
+| **Client component** | A component that also runs in the browser. `discussion.tsx` is one (`'use client'`), so `TutorAnswer`, which it uses, is too. |
+| **`speechSynthesis`** | The browser's **speech synthesis** tool: it reads a text aloud. `getVoices()` gives the list of installed voices. |
+| **"Natural" voice** | A good-quality voice, often made with a neural network ("Neural", "Natural", "Enhanced"...). The opposite of a robotic voice. |
+| **Local / online voice** | Local: installed on the device (`localService: true`). Online: computed by a server (Google, Microsoft); often more natural. |
+| **Hook** | A React function named `use…` that gives the component a capability. Here `useSyncExternalStore`: following a value that lives **outside React** (the list of voices). |
+| **Regular expression (regex)** | A pattern for searching text. `/\b(google|natural)\b/i` = the word "google" or "natural", in any case. |
 
-## 2. Les fichiers
+## 2. The files
 
-| Fichier | Rôle | Auteur |
+| File | Role | Author |
 |---|---|---|
-| [tutor-answer.tsx](../../../../apps/web/components/lesson/tutor-answer.tsx) | `TutorAnswer` : affiche une réponse du tuteur en Markdown, de façon sûre | moi (#214) |
-| [tutor-answer.test.tsx](../../../../apps/web/components/lesson/tutor-answer.test.tsx) | 6 tests : Markdown, tableaux, liens, HTML brut, images, réponse coupée | moi (#214) |
-| [lib/voice.ts](../../../../apps/web/lib/voice.ts) | `pickVoice` (choisir la voix), `spokenText` (nettoyer le texte), `SPEECH_RATE` (0,85) | moi (#214) |
-| [lib/voice.test.ts](../../../../apps/web/lib/voice.test.ts) | 19 tests sur le choix de voix et le nettoyage | moi (#214) |
-| [discussion.tsx](../../../../apps/web/components/lesson/discussion.tsx) | La fenêtre du tuteur. J'ai remplacé `{turn.text}` par `<TutorAnswer>` pour les réponses du tuteur. | Luca (#205), retouché par moi |
-| [speech.tsx](../../../../apps/web/components/lesson/speech.tsx) | `useSpeech`, `ListenButton`, `stopSpeech`. J'ai branché `pickVoice`, `spokenText` et `SPEECH_RATE`. | Bastian (#197), retouché par moi |
-| [apps/web/package.json](../../../../apps/web/package.json) | Ajout de `react-markdown` `10.1.0` et `remark-gfm` `4.0.1`, versions exactes | moi (#214) |
+| [tutor-answer.tsx](../../../../apps/web/components/lesson/tutor-answer.tsx) | `TutorAnswer`: shows a tutor answer in Markdown, safely. Since then, the file also has `TutorThinking`, the three dots while the tutor prepares its answer | me (#214); `TutorThinking`: Victor |
+| [tutor-answer.test.tsx](../../../../apps/web/components/lesson/tutor-answer.test.tsx) | 7 tests: Markdown, tables, links, raw HTML, images, cut-off answer (my 6), and the three dots of `TutorThinking` | me (#214); the 7th: Victor |
+| [lib/voice.ts](../../../../apps/web/lib/voice.ts) | `pickVoice` (choose the voice), `spokenText` (clean the text), `SPEECH_RATE` (0.85) | me (#214) |
+| [lib/voice.test.ts](../../../../apps/web/lib/voice.test.ts) | 19 tests on voice choice and cleaning | me (#214) |
+| [discussion.tsx](../../../../apps/web/components/lesson/discussion.tsx) | The tutor window. I replaced `{turn.text}` with `<TutorAnswer>` for the tutor's answers. | Luca (#205), touched by me |
+| [speech.tsx](../../../../apps/web/components/lesson/speech.tsx) | `useSpeech`, `ListenButton`, `stopSpeech`. I plugged in `pickVoice`, `spokenText` and `SPEECH_RATE`. | Bastian (#197), touched by me |
+| [apps/web/package.json](../../../../apps/web/package.json) | Added `react-markdown` `10.1.0` and `remark-gfm` `4.0.1`, exact versions | me (#214) |
 
-### Diagramme des fichiers et dépendances
+### Diagram of files and dependencies
 
 ```mermaid
 flowchart LR
-  subgraph LUCA["Tuteur (Luca)"]
+  subgraph LUCA["Tutor (Luca)"]
     DISC["discussion.tsx (Discussion)"]
-    CLIENT["lib/discussion-client.ts (flux de la réponse)"]
+    CLIENT["lib/discussion-client.ts (answer stream)"]
   end
-  subgraph BASTIAN["Voix (Bastian)"]
+  subgraph BASTIAN["Voice (Bastian)"]
     SPEECH["speech.tsx (useSpeech, ListenButton)"]
     USERS["flashcards, matching-pairs, gender-page, kinds..."]
   end
-  subgraph MOI["Mes fichiers (#214)"]
+  subgraph MOI["My files (#214)"]
     TA["tutor-answer.tsx (TutorAnswer)"]
     VOICE["lib/voice.ts (pickVoice, spokenText)"]
   end
   RM["react-markdown 10.1.0"]
   GFM["remark-gfm 4.0.1"]
-  BROWSER["navigateur : speechSynthesis"]
+  BROWSER["browser: speechSynthesis"]
 
   DISC --> CLIENT
-  DISC -->|"réponses du tuteur"| TA
+  DISC -->|"tutor answers"| TA
   TA --> RM
   TA --> GFM
   USERS --> SPEECH
@@ -74,13 +74,13 @@ flowchart LR
   SPEECH --> BROWSER
 ```
 
-## 3. Le code, morceau par morceau
+## 3. The code, piece by piece
 
-> Les extraits sont raccourcis : `// ...` marque ce qui est coupé, et les commentaires en français sont des explications ajoutées ici. Le code exact est dans le fichier lié.
+> The excerpts are shortened: `// ...` marks what is cut, and the comments are explanations added here. The exact code is in the linked file.
 
-### 3.1 Où le tuteur affiche sa réponse (`discussion.tsx`, Luca)
+### 3.1 Where the tutor shows its answer (`discussion.tsx`, Luca)
 
-**En mots simples.** La fenêtre de Luca affiche la conversation : les messages de l'apprenant, puis les réponses du tuteur. La réponse arrive **petit à petit** (en flux), et chaque nouveau morceau est ajouté au texte. Mon changement : les messages de l'apprenant restent du texte simple, ceux du tuteur passent par `TutorAnswer`.
+**In simple words.** Luca's window shows the conversation: the learner's messages, then the tutor's answers. The answer arrives **bit by bit** (streamed), and each new chunk is appended to the text. My change: the learner's messages stay plain text, the tutor's go through `TutorAnswer`.
 
 ```tsx
 {turn.role === 'user' ? (
@@ -90,17 +90,17 @@ flowchart LR
 )}
 ```
 
-`cut` est vrai quand la réponse a été coupée par une erreur (par exemple le réseau). J'ai aussi retiré `whitespace-pre-wrap` pour le tuteur : ce style garde les retours à la ligne du texte. Avec le Markdown, les paragraphes viennent déjà du Markdown, donc chaque ligne aurait été doublée.
+`cut` is true when the answer was cut off by an error (the network, for example). I also removed `whitespace-pre-wrap` for the tutor: this style keeps the text's line breaks. With Markdown, the paragraphs already come from the Markdown, so every line would have been doubled.
 
-**Pourquoi seulement le tuteur ?** L'apprenant tape du texte normal. S'il écrit `2 * 3 * 4`, il veut voir les étoiles.
+**Why only the tutor?** The learner types normal text. If they write `2 * 3 * 4`, they want to see the asterisks.
 
-### 3.2 Afficher du Markdown sans danger (`TutorAnswer`)
+### 3.2 Showing Markdown safely (`TutorAnswer`)
 
-**En mots simples.** `react-markdown` lit le texte Markdown et fabrique des éléments React. On lui donne trois choses :
+**In simple words.** `react-markdown` reads the Markdown text and builds React elements. We give it three things:
 
-1. le plugin `remarkGfm`, pour les tableaux et le texte barré ;
-2. une liste `components` : pour chaque balise, notre propre version stylée ;
-3. une interdiction : pas d'images.
+1. the `remarkGfm` plugin, for tables and strikethrough;
+2. a `components` list: for each tag, our own styled version;
+3. a ban: no images.
 
 ```tsx
 <Markdown
@@ -113,209 +113,209 @@ flowchart LR
 </Markdown>
 ```
 
-**Pourquoi c'est sûr ?** Le texte vient d'une IA. Une IA peut écrire n'importe quoi, même du `<script>`. Trois protections :
+**Why is it safe?** The text comes from an AI. An AI can write anything, even `<script>`. Three protections:
 
-- **Pas de HTML brut.** Sans le plugin `rehype-raw` (qu'on n'a pas mis), `react-markdown` affiche une balise HTML comme du **texte**. `<script>` s'affiche en lettres, il ne tourne jamais.
-- **Pas de lien `javascript:`.** Par défaut, `react-markdown` retire ces liens (son option `urlTransform`).
-- **Pas d'images.** Une image se chargerait depuis n'importe quelle adresse choisie par l'IA. On la retire.
+- **No raw HTML.** Without the `rehype-raw` plugin (which we didn't add), `react-markdown` shows an HTML tag as **text**. `<script>` is shown as letters, it never runs.
+- **No `javascript:` link.** By default, `react-markdown` removes these links (its `urlTransform` option).
+- **No images.** An image would load from any address the AI chose. We remove it.
 
-**Pourquoi `react-markdown` et pas notre petit Markdown maison ?** Nos leçons ont déjà un mini-Markdown (`RichText`). Mais il ne connaît que les paragraphes, les listes, le gras et les formes. Une IA écrit aussi des titres, des tableaux, du code… Une vraie bibliothèque les gère.
+**Why `react-markdown` and not our own small Markdown?** Our lessons already have a mini-Markdown (`RichText`). But it only knows paragraphs, lists, bold and shapes. An AI also writes headings, tables, code... A real library handles them.
 
-### 3.3 Nos versions des balises (`components`)
+### 3.3 Our versions of the tags (`components`)
 
-**En mots simples.** Pour chaque balise, on dit comment la dessiner. Quelques exemples :
+**In simple words.** For each tag, we say how to draw it. A few examples:
 
 ```tsx
 const components: Components = {
   strong: ({ children }) => <strong className="font-semibold text-slate-100">{children}</strong>,
-  // Un tableau large défile seul sur téléphone, pas toute la page.
+  // A wide table scrolls on its own on a phone, not the whole page.
   table: ({ children }) => (
     <div className="overflow-x-auto">
       <table className="border-collapse text-left">{children}</table>
     </div>
   ),
-  // Un titre de réponse est un petit titre, pas un titre de page.
+  // A heading in an answer is a small heading, not a page heading.
   h1: ({ children }) => <p className={`${heading} text-lg`}>{children}</p>,
   // ...
 };
 ```
 
-Deux choix à connaître :
+Two choices to know about:
 
-- **Les titres deviennent des `<p>` en gras.** La page a déjà ses vrais titres (`<h1>`, `<h2>`). Un `# Titre` du tuteur ne doit pas casser le plan de la page (important pour un lecteur d'écran).
-- **Les liens.** Un lien normal s'ouvre dans un nouvel onglet, avec `rel="noopener noreferrer nofollow"` (l'autre site ne peut pas contrôler notre onglet). Un lien de note de bas de page (`#…`) reste sur la page.
+- **Headings become bold `<p>`s.** The page already has its real headings (`<h1>`, `<h2>`). A `# Heading` from the tutor must not break the page outline (important for a screen reader).
+- **Links.** A normal link opens in a new tab, with `rel="noopener noreferrer nofollow"` (the other site can't control our tab). A footnote link (`#…`) stays on the page.
 
-### 3.4 La réponse coupée
+### 3.4 The cut-off answer
 
-**En mots simples.** Si la réponse s'arrête à cause d'une erreur, on veut qu'elle ait l'air coupée. On ajoute « … » à la fin du **dernier bloc**, pas sur une ligne à part. C'est fait en CSS :
+**In simple words.** If the answer stops because of an error, we want it to look cut off. We add "…" at the end of the **last block**, not on a separate line. It's done in CSS:
 
 ```tsx
 cut ? "[&>:last-child]:after:content-['…']" : ''
 ```
 
-Cela veut dire : « après le dernier enfant, écris … ».
+This means: "after the last child, write …".
 
-### 3.5 Choisir la voix (`pickVoice`)
+### 3.5 Choosing the voice (`pickVoice`)
 
-**En mots simples.** Le navigateur donne une liste de voix. On garde celles de la bonne langue. Puis on les **classe** selon 5 critères, dans cet ordre :
+**In simple words.** The browser gives a list of voices. We keep the ones for the right language. Then we **rank** them on 5 criteria, in this order:
 
-1. **La bonne région** : `fr-FR` pour le français, `de-DE` pour l'allemand, `en-GB` puis `en-US` pour l'anglais.
-2. **Une voix naturelle** : son nom contient « Google », « Natural », « Neural », « Enhanced », « Premium » ou « Online ».
-3. **Une voix de femme** : on la reconnaît à son nom (« Amélie », « Anna », « Kate », « Female »…). Un nom d'homme compte en moins.
-4. **Une voix en ligne** plutôt que locale.
-5. **La voix par défaut** du système.
+1. **The right region**: `fr-FR` for French, `de-DE` for German, `en-GB` then `en-US` for English.
+2. **A natural voice**: its name contains "Google", "Natural", "Neural", "Enhanced", "Premium" or "Online".
+3. **A female voice**: recognised by its name ("Amélie", "Anna", "Kate", "Female"...). A male name counts against it.
+4. **An online voice** rather than a local one.
+5. **The system's default voice.**
 
-C'est comme classer des élèves : d'abord par note de maths ; à égalité, par note de français ; etc. Le premier critère où deux voix diffèrent décide.
+It's like ranking students: first by maths grade; if tied, by French grade; and so on. The first criterion where two voices differ decides.
 
 ```ts
 function rank(voice: VoiceInfo, lang: Language): number[] {
   // ...
   return [
-    region === -1 ? 0 : regions.length - region,               // 1. région
-    NATURAL.test(voice.name) ? 1 : 0,                          // 2. naturelle
-    FEMALE.test(voice.name) ? 1 : MALE.test(voice.name) ? -1 : 0, // 3. femme
-    voice.localService ? 0 : 1,                                // 4. en ligne
-    voice.default ? 1 : 0,                                     // 5. par défaut
+    region === -1 ? 0 : regions.length - region,               // 1. region
+    NATURAL.test(voice.name) ? 1 : 0,                          // 2. natural
+    FEMALE.test(voice.name) ? 1 : MALE.test(voice.name) ? -1 : 0, // 3. female
+    voice.localService ? 0 : 1,                                // 4. online
+    voice.default ? 1 : 0,                                     // 5. default
   ];
 }
 ```
 
-`pickVoice` parcourt les voix et garde la meilleure. À égalité parfaite, il garde la première de la liste. S'il n'y a aucune voix de la langue, il renvoie `null`.
+`pickVoice` goes through the voices and keeps the best one. On a perfect tie, it keeps the first one in the list. If there is no voice for the language, it returns `null`.
 
-**Pourquoi le genre se lit dans le nom ?** L'API du navigateur ne dit rien du genre d'une voix. Le nom est la seule information.
+**Why is gender read from the name?** The browser API says nothing about a voice's gender. The name is the only information.
 
-**Pourquoi « naturelle » passe avant « femme » ?** Une voix d'homme de bonne qualité sonne mieux qu'une voix de femme robotique. Un test le vérifie : « Markus (Premium) » gagne contre « Anna ».
+**Why does "natural" come before "female"?** A good-quality male voice sounds better than a robotic female voice. A test checks it: "Markus (Premium)" wins against "Anna".
 
-### 3.6 Nettoyer le texte avant de le lire (`spokenText`)
+### 3.6 Cleaning the text before reading it (`spokenText`)
 
-**En mots simples.** Une voix lit tout ce qu'elle voit. Elle dirait « tiret bas tiret bas » pour un trou, ou « étoile ». Donc avant de lire :
+**In simple words.** A voice reads everything it sees. It would say "underscore underscore" for a blank, or "asterisk". So before reading:
 
-- un trou (`___`) devient une petite pause (une virgule) ;
-- `tu / vous` devient `tu, vous` ;
-- les signes de Markdown (`* # _ ~ |`…) sont retirés.
+- a blank (`___`) becomes a short pause (a comma);
+- `tu / vous` becomes `tu, vous`;
+- Markdown signs (`* # _ ~ |`...) are removed.
 
 ```ts
 export function spokenText(text: string): string {
   return text
-    .replace(/_{2,}|…{2,}|\.{4,}/g, ', ')     // un trou → une pause
+    .replace(/_{2,}|…{2,}|\.{4,}/g, ', ')     // a blank → a pause
     .replace(/\s*\/\s*/g, ', ')                // a / b → a, b
-    .replace(/[_*#`~|<>{}[\]\\^=+]/g, ' ')     // les signes partent
-    // ... puis on range les espaces et les virgules
+    .replace(/[_*#`~|<>{}[\]\\^=+]/g, ' ')     // the signs go
+    // ... then we tidy up the spaces and commas
 }
 
-export const SPEECH_RATE = 0.85; // plus lent que 1 : on entend chaque son
+export const SPEECH_RATE = 0.85; // slower than 1: you hear each sound
 ```
 
-### 3.7 Le branchement dans `speech.tsx` (Bastian)
+### 3.7 The wiring in `speech.tsx` (Bastian)
 
-**En mots simples.** Bastian avait déjà écrit `useSpeech` : il trouve une voix et renvoie une fonction « parle ». Il utilise `useSyncExternalStore` : React écoute l'événement `voiceschanged` du navigateur. C'est utile car Chrome remplit la liste des voix **en retard**. Sur le serveur, il n'y a pas de voix : la valeur est `null`, et le bouton Écouter n'est pas affiché.
+**In simple words.** Bastian had already written `useSpeech`: it finds a voice and returns a "speak" function. It uses `useSyncExternalStore`: React listens to the browser's `voiceschanged` event. This is useful because Chrome fills the voice list **late**. On the server, there are no voices: the value is `null`, and the Listen button isn't shown.
 
-Mon changement tient en trois points :
+My change comes down to three points:
 
 ```tsx
 function voiceFor(lang: Language): SpeechSynthesisVoice | null {
   const voices = synth()?.getVoices() ?? [];
-  return pickVoice(voices, lang);            // avant : la première voix de la langue
+  return pickVoice(voices, lang);            // before: the first voice for the language
 }
 // ...
-const said = spokenText(text);               // le texte nettoyé
-if (!s || !voice || !said) return;           // rien à dire : on ne parle pas
+const said = spokenText(text);               // the cleaned text
+if (!s || !voice || !said) return;           // nothing to say: we don't speak
 // ...
-utterance.rate = SPEECH_RATE;                // 0,85
+utterance.rate = SPEECH_RATE;                // 0.85
 ```
 
-Tous les boutons Écouter (cartes, tableau des paires, page des genres…) passent par `useSpeech`. Ils profitent donc tous du changement, sans être modifiés.
+All the Listen buttons (cards, pairs table, genders page...) go through `useSpeech`. So they all benefit from the change, without being modified.
 
-## 4. Le chemin d'exécution
+## 4. The execution path
 
-### 4.1 Séquence : une réponse du tuteur
+### 4.1 Sequence: a tutor answer
 
 ```mermaid
 sequenceDiagram
   autonumber
-  participant U as Apprenant
+  participant U as Learner
   participant D as Discussion (Luca)
-  participant API as API (tuteur IA)
-  participant TA as TutorAnswer (moi)
+  participant API as API (AI tutor)
+  participant TA as TutorAnswer (me)
   participant RM as react-markdown + remark-gfm
 
-  U->>D: pose une question
-  D->>API: envoie la question et l'historique
-  loop chaque morceau du flux
-    API-->>D: un morceau de texte
-    D->>D: answer += morceau
-    D->>TA: TutorAnswer(text = réponse jusqu'ici)
-    TA->>RM: lit le Markdown
-    RM-->>TA: éléments React (nos components, sans img)
-    TA-->>U: affiche la réponse mise en forme
+  U->>D: asks a question
+  D->>API: sends the question and the history
+  loop each chunk of the stream
+    API-->>D: a chunk of text
+    D->>D: answer += chunk
+    D->>TA: TutorAnswer(text = answer so far)
+    TA->>RM: reads the Markdown
+    RM-->>TA: React elements (our components, no img)
+    TA-->>U: shows the formatted answer
   end
-  alt erreur en route
+  alt error along the way
     D->>TA: cut = true
-    TA-->>U: la réponse finit par …
+    TA-->>U: the answer ends with …
   end
 ```
 
-### 4.2 Séquence : un clic sur Écouter
+### 4.2 Sequence: a click on Listen
 
 ```mermaid
 sequenceDiagram
   autonumber
-  participant U as Apprenant
+  participant U as Learner
   participant LB as ListenButton (Bastian)
   participant US as useSpeech (Bastian)
-  participant V as lib/voice.ts (moi)
-  participant S as speechSynthesis (navigateur)
+  participant V as lib/voice.ts (me)
+  participant S as speechSynthesis (browser)
 
-  S-->>US: voiceschanged (la liste est prête)
-  US->>V: pickVoice(voix, "fr")
-  V-->>US: la meilleure voix (ou null : pas de bouton)
-  U->>LB: clic
+  S-->>US: voiceschanged (the list is ready)
+  US->>V: pickVoice(voices, "fr")
+  V-->>US: the best voice (or null: no button)
+  U->>LB: click
   LB->>US: speak("Je ___ français.")
   US->>V: spokenText(...)
   V-->>US: "Je, français."
-  US->>S: cancel() puis speak(texte, voix, rate 0.85)
-  S-->>U: la phrase lue à voix haute
+  US->>S: cancel() then speak(text, voice, rate 0.85)
+  S-->>U: the sentence read aloud
 ```
 
-### 4.3 Décision : quelle voix gagne ?
+### 4.3 Decision: which voice wins?
 
 ```mermaid
 flowchart TD
-  A["Toutes les voix du navigateur"] --> B{"Parle la langue du cours ?"}
-  B -->|"non"| X["Écartée"]
-  B -->|"oui"| C["Comparer, critère après critère"]
-  C --> C1["1. Région principale (fr-FR, de-DE, en-GB puis en-US)"]
-  C1 -->|"égalité"| C2["2. Nom naturel (Google, Neural, Enhanced...)"]
-  C2 -->|"égalité"| C3["3. Nom de femme (+1), nom d'homme (-1)"]
-  C3 -->|"égalité"| C4["4. En ligne plutôt que locale"]
-  C4 -->|"égalité"| C5["5. Voix par défaut"]
-  C5 -->|"égalité"| C6["La première de la liste"]
-  X --> N{"Il reste une voix ?"}
+  A["All the browser's voices"] --> B{"Speaks the course language?"}
+  B -->|"no"| X["Discarded"]
+  B -->|"yes"| C["Compare, criterion after criterion"]
+  C --> C1["1. Main region (fr-FR, de-DE, en-GB then en-US)"]
+  C1 -->|"tie"| C2["2. Natural name (Google, Neural, Enhanced...)"]
+  C2 -->|"tie"| C3["3. Female name (+1), male name (-1)"]
+  C3 -->|"tie"| C4["4. Online rather than local"]
+  C4 -->|"tie"| C5["5. Default voice"]
+  C5 -->|"tie"| C6["The first in the list"]
+  X --> N{"Any voice left?"}
   C6 --> N
-  N -->|"non"| NULL["null : pas de bouton Écouter"]
-  N -->|"oui"| WIN["La voix la mieux classée"]
+  N -->|"no"| NULL["null: no Listen button"]
+  N -->|"yes"| WIN["The best-ranked voice"]
 ```
 
-### 4.4 Décision : que devient chaque morceau de Markdown ?
+### 4.4 Decision: what happens to each piece of Markdown?
 
 ```mermaid
 flowchart TD
-  M["Texte du tuteur"] --> T{"Qu'est-ce que c'est ?"}
-  T -->|"gras, liste, code, citation"| S["Notre balise stylée"]
-  T -->|"tableau ou texte barré (GFM)"| G["table dans une boîte qui défile, del"]
-  T -->|"titre # à ######"| P["p en gras (pas un vrai titre)"]
-  T -->|"lien vers #note"| L1["reste sur la page"]
-  T -->|"autre lien"| L2["nouvel onglet, noopener"]
-  T -->|"lien javascript:"| J["adresse retirée"]
-  T -->|"image"| I["retirée"]
-  T -->|"HTML brut (script...)"| H["affiché comme du texte"]
+  M["Tutor text"] --> T{"What is it?"}
+  T -->|"bold, list, code, quote"| S["Our styled tag"]
+  T -->|"table or strikethrough (GFM)"| G["table in a scrolling box, del"]
+  T -->|"heading # to ######"| P["bold p (not a real heading)"]
+  T -->|"link to #note"| L1["stays on the page"]
+  T -->|"other link"| L2["new tab, noopener"]
+  T -->|"javascript: link"| J["address removed"]
+  T -->|"image"| I["removed"]
+  T -->|"raw HTML (script...)"| H["shown as text"]
 ```
 
-## 5. Un exemple concret pas à pas
+## 5. A concrete step-by-step example
 
-### 5.1 Une réponse du tuteur
+### 5.1 A tutor answer
 
-Le tuteur répond (exemple du test) :
+The tutor answers (example from the test):
 
 ```text
 ### Your mistakes
@@ -326,107 +326,107 @@ You wrote **je suis allé** but *elle*:
 * with the subject
 ```
 
-1. `react-markdown` lit le texte. `### Your mistakes` est un titre de niveau 3.
-2. Notre `h3` le dessine en `<p class="font-semibold text-slate-100">Your mistakes</p>`.
-3. `**je suis allé**` devient `<strong class="font-semibold text-slate-100">je suis allé</strong>`.
-4. `*elle*` devient `<em class="italic">elle</em>`.
-5. Les deux `*` en début de ligne deviennent une liste `<ul>` à puces.
-6. Résultat : plus aucun `*` ni `#` à l'écran.
+1. `react-markdown` reads the text. `### Your mistakes` is a level 3 heading.
+2. Our `h3` draws it as `<p class="font-semibold text-slate-100">Your mistakes</p>`.
+3. `**je suis allé**` becomes `<strong class="font-semibold text-slate-100">je suis allé</strong>`.
+4. `*elle*` becomes `<em class="italic">elle</em>`.
+5. The two `*` at the start of the line become a bulleted `<ul>` list.
+6. Result: no more `*` or `#` on screen.
 
-Si le tuteur écrit `<script>alert(1)</script>`, l'apprenant voit ce texte en lettres. Rien ne s'exécute.
+If the tutor writes `<script>alert(1)</script>`, the learner sees this text as letters. Nothing runs.
 
-### 5.2 Le choix d'une voix
+### 5.2 Choosing a voice
 
-Disons que le navigateur propose ces voix pour une leçon de français :
+Say the browser offers these voices for a French lesson:
 
-| Voix | `lang` | Locale ? | Classement `[région, naturelle, femme, en ligne, défaut]` |
+| Voice | `lang` | Local? | Ranking `[region, natural, female, online, default]` |
 |---|---|---|---|
-| Amélie | `fr-CA` | oui | `[0, 0, 1, 0, 0]` |
-| Thomas | `fr-FR` | oui | `[1, 0, -1, 0, 0]` |
-| Google français | `fr-FR` | non (en ligne) | `[1, 1, 0, 1, 0]` |
+| Amélie | `fr-CA` | yes | `[0, 0, 1, 0, 0]` |
+| Thomas | `fr-FR` | yes | `[1, 0, -1, 0, 0]` |
+| Google français | `fr-FR` | no (online) | `[1, 1, 0, 1, 0]` |
 
-1. Critère 1 (région) : Thomas et Google français ont `1` (`fr-FR`). Amélie a `0` (`fr-CA`) : elle perd.
-2. Critère 2 (naturelle) : « Google » est dans le nom → `1`. Thomas a `0`.
-3. **Google français gagne.** On n'a pas besoin des critères suivants.
+1. Criterion 1 (region): Thomas and Google français have `1` (`fr-FR`). Amélie has `0` (`fr-CA`): she loses.
+2. Criterion 2 (natural): "Google" is in the name → `1`. Thomas has `0`.
+3. **Google français wins.** We don't need the next criteria.
 
-Puis l'apprenant clique Écouter sur « Je ___ français. ». `spokenText` donne « Je, français. ». La voix le lit à la vitesse 0,85.
+Then the learner clicks Listen on "Je ___ français.". `spokenText` gives "Je, français.". The voice reads it at speed 0.85.
 
-## 6. Les tests
+## 6. The tests
 
-| Fichier | Ce qu'il vérifie |
+| File | What it checks |
 |---|---|
-| [tutor-answer.test.tsx](../../../../apps/web/components/lesson/tutor-answer.test.tsx) (6 tests) | Le Markdown est rendu (gras, italique, listes, titre), sans `*` ni `#` qui restent. Les tableaux et le texte barré (GFM). Un lien normal s'ouvre dans un nouvel onglet, une note reste sur la page. Le HTML brut reste du texte. Pas d'image, pas de `javascript:`. La réponse coupée finit par « … ». |
-| [lib/voice.test.ts](../../../../apps/web/lib/voice.test.ts) (19 tests) | `pickVoice` : `null` sans voix de la langue ; la région principale d'abord ; `en-GB` avant `en-US` ; une autre région si besoin ; `fr`, `fr-FR`, `fr_FR` acceptés ; naturelle avant basique ; femme parmi les naturelles ; naturelle d'homme avant basique de femme ; en ligne puis défaut ; sinon la première. `spokenText` : phrase normale inchangée, trou → pause, Markdown retiré, `/` → virgule, texte vide si rien à dire. |
+| [tutor-answer.test.tsx](../../../../apps/web/components/lesson/tutor-answer.test.tsx) (7 tests) | The Markdown is rendered (bold, italics, lists, heading), with no `*` or `#` left over. Tables and strikethrough (GFM). A normal link opens in a new tab, a footnote stays on the page. Raw HTML stays text. No image, no `javascript:`. The cut-off answer ends with "…". The 7th, added after me: `TutorThinking` draws three dots, hidden from screen readers, animated only if the system allows animations. |
+| [lib/voice.test.ts](../../../../apps/web/lib/voice.test.ts) (19 tests) | `pickVoice`: `null` with no voice for the language; the main region first; `en-GB` before `en-US`; another region if needed; `fr`, `fr-FR`, `fr_FR` accepted; natural before basic; female among the natural ones; natural male before basic female; online then default; otherwise the first. `spokenText`: normal sentence unchanged, blank → pause, Markdown removed, `/` → comma, empty text if there's nothing to say. |
 
-Les tests de composants utilisent `renderToStaticMarkup` : ils transforment le composant en HTML, sans navigateur. C'est suffisant ici, car `TutorAnswer` n'a ni état ni effet. `pickVoice` est testé avec de fausses voix (un simple objet `lang`, `name`, `localService`, `default`) : pas besoin d'un vrai navigateur.
+The component tests use `renderToStaticMarkup`: they turn the component into HTML, without a browser. That's enough here, because `TutorAnswer` has neither state nor effects. `pickVoice` is tested with fake voices (a plain object with `lang`, `name`, `localService`, `default`): no need for a real browser.
 
-Commandes, depuis la racine :
+Commands, from the root:
 
 ```bash
-pnpm --filter @ft/web test   # tous les tests de apps/web
-make test                    # tous les tests unitaires du dépôt
+pnpm --filter @ft/web test   # all the tests in apps/web
+make test                    # all the repo's unit tests
 ```
 
-Pour lancer seulement les miens : `cd apps/web && pnpm exec vitest run lib/voice.test.ts components/lesson/tutor-answer.test.tsx`.
+To run only mine: `cd apps/web && pnpm exec vitest run lib/voice.test.ts components/lesson/tutor-answer.test.tsx`.
 
-## 7. Les concepts à savoir expliquer
+## 7. The concepts to be able to explain
 
-1. **Ne pas faire confiance au texte d'une IA.** On l'affiche comme des données, jamais comme du code : pas de HTML brut, pas d'images, pas de `javascript:`.
-2. **Markdown → React, pas Markdown → HTML brut.** `react-markdown` crée des éléments React. React échappe le texte. On n'utilise jamais `dangerouslySetInnerHTML`.
-3. **Un plugin pour GFM.** Sans `remark-gfm`, un tableau restait du texte brut.
-4. **Garder le plan de la page.** Les titres du tuteur deviennent des paragraphes en gras.
-5. **Classer plutôt que filtrer.** On compare les voix sur une liste de critères, dans l'ordre. On a toujours une voix si la langue en a une.
-6. **Deviner avec ce qu'on a.** Le navigateur ne donne pas le genre : on le lit dans le nom.
-7. **Un seul point de passage.** Tous les boutons Écouter passent par `useSpeech` : un changement à un endroit, effet partout.
-8. **Le texte écrit n'est pas le texte dit.** On nettoie les signes avant de lire.
-9. **Versions exactes des dépendances** (`10.1.0`, pas `^10.1.0`) : tout le monde installe la même chose.
+1. **Don't trust an AI's text.** We show it as data, never as code: no raw HTML, no images, no `javascript:`.
+2. **Markdown → React, not Markdown → raw HTML.** `react-markdown` creates React elements. React escapes the text. We never use `dangerouslySetInnerHTML`.
+3. **A plugin for GFM.** Without `remark-gfm`, a table stayed raw text.
+4. **Keep the page outline.** The tutor's headings become bold paragraphs.
+5. **Rank rather than filter.** We compare the voices on a list of criteria, in order. We always get a voice if the language has one.
+6. **Guess with what you have.** The browser doesn't give the gender: we read it from the name.
+7. **A single point of passage.** All the Listen buttons go through `useSpeech`: one change in one place, effect everywhere.
+8. **The written text is not the spoken text.** We clean out the signs before reading.
+9. **Exact dependency versions** (`10.1.0`, not `^10.1.0`): everyone installs the same thing.
 
-## 8. Questions possibles à l'oral
+## 8. Possible oral questions
 
-**Q : Pourquoi afficher le Markdown du tuteur ?**
+**Q: Why render the tutor's Markdown?**
 
-R : Une vraie IA répond en Markdown. Sans ça, l'apprenant voyait des `**` et des `###` au lieu du gras et des titres.
+A: A real AI answers in Markdown. Without it, the learner saw `**` and `###` instead of bold and headings.
 
-**Q : Afficher du texte d'une IA, ce n'est pas dangereux (XSS) ?**
+**Q: Isn't showing text from an AI dangerous (XSS)?**
 
-R : On s'en protège. `react-markdown` sans `rehype-raw` affiche le HTML comme du texte. Il retire les liens `javascript:`. Et on interdit les images. Un test vérifie qu'un `<script>` reste du texte.
+A: We protect against it. `react-markdown` without `rehype-raw` shows HTML as text. It removes `javascript:` links. And we ban images. A test checks that a `<script>` stays text.
 
-**Q : Pourquoi `react-markdown` et pas `marked` + `dangerouslySetInnerHTML` ?**
+**Q: Why `react-markdown` and not `marked` + `dangerouslySetInnerHTML`?**
 
-R : `marked` produit une chaîne HTML. Il faudrait l'injecter telle quelle, et donc la nettoyer nous-mêmes. `react-markdown` produit des éléments React : le texte est toujours échappé, et on choisit nous-mêmes chaque balise.  *(Comparaison générale, la PR ne parle pas de `marked`.)*
+A: `marked` produces an HTML string. We would have to inject it as is, and so sanitise it ourselves. `react-markdown` produces React elements: the text is always escaped, and we choose each tag ourselves. *(General comparison, the PR doesn't mention `marked`.)*
 
-**Q : Pourquoi pas votre mini-Markdown `RichText` des leçons ?**
+**Q: Why not your lessons' `RichText` mini-Markdown?**
 
-R : Il ne connaît que paragraphes, listes, gras et formes. Une IA écrit aussi des titres, des tableaux, du code, du barré.
+A: It only knows paragraphs, lists, bold and shapes. An AI also writes headings, tables, code, strikethrough.
 
-**Q : Pourquoi interdire les images ?**
+**Q: Why ban images?**
 
-R : Une image se charge depuis l'adresse choisie par l'IA. Ce serait une requête vers n'importe quel site, depuis le navigateur de l'apprenant.
+A: An image loads from the address the AI chose. That would be a request to any site, from the learner's browser.
 
-**Q : Pourquoi les messages de l'apprenant restent du texte simple ?**
+**Q: Why do the learner's messages stay plain text?**
 
-R : Il tape du texte normal. S'il écrit des étoiles, il veut les voir.
+A: They type normal text. If they write asterisks, they want to see them.
 
-**Q : Comment choisis-tu la voix ?**
+**Q: How do you choose the voice?**
 
-R : On garde les voix de la langue, puis on les classe : bonne région, voix naturelle, voix de femme, en ligne, par défaut. Le premier critère où deux voix diffèrent décide.
+A: We keep the voices for the language, then rank them: right region, natural voice, female voice, online, default. The first criterion where two voices differ decides.
 
-**Q : Comment sais-tu qu'une voix est féminine ?**
+**Q: How do you know a voice is female?**
 
-R : Par son nom, avec une liste de prénoms et de mots (« Female », « Amélie », « Anna »…). Le navigateur ne donne pas cette information.
+A: From its name, with a list of first names and words ("Female", "Amélie", "Anna"...). The browser doesn't give this information.
 
-**Q : Pourquoi « naturelle » passe avant « femme » ?**
+**Q: Why does "natural" come before "female"?**
 
-R : Une bonne voix d'homme sonne mieux qu'une voix de femme robotique. Le but premier est une voix agréable à écouter.
+A: A good male voice sounds better than a robotic female voice. The main goal is a voice that's pleasant to listen to.
 
-**Q : Et s'il n'y a aucune voix pour la langue ?**
+**Q: And if there's no voice for the language?**
 
-R : `pickVoice` renvoie `null`. Le bouton Écouter n'est pas affiché, et la leçon continue normalement.
+A: `pickVoice` returns `null`. The Listen button isn't shown, and the lesson carries on normally.
 
-**Q : Pourquoi ralentir à 0,85 ?**
+**Q: Why slow down to 0.85?**
 
-R : L'apprenant découvre la langue. Un peu plus lent, il entend mieux chaque son.
+A: The learner is discovering the language. A bit slower, they hear each sound better.
 
-**Q : Qu'as-tu changé chez Luca et chez Bastian ?**
+**Q: What did you change in Luca's and Bastian's code?**
 
-R : Chez Luca : les réponses du tuteur passent par `TutorAnswer`, et j'ai retiré `whitespace-pre-wrap` pour elles. Chez Bastian : `voiceFor` appelle `pickVoice`, et `speak` nettoie le texte et règle la vitesse. Le reste de leurs fichiers est à eux.
+A: In Luca's: the tutor's answers go through `TutorAnswer`, and I removed `whitespace-pre-wrap` for them. In Bastian's: `voiceFor` calls `pickVoice`, and `speak` cleans the text and sets the speed. The rest of their files is theirs.

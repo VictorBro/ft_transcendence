@@ -1,60 +1,60 @@
-# Codes d'erreur : le socle (`error-code.filter.ts`, `validation.pipe.ts`)
+# Error codes: the foundation (`error-code.filter.ts`, `validation.pipe.ts`)
 
-> PR concernée : **#126** (« send an error code in every error message », ticket #108).
-> Pour voir où ces pièces se placent dans le trajet d'une requête : [../lessons-api/request-lifecycle.md](../lessons-api/request-lifecycle.md).
+> PR involved: **#126** ("send an error code in every error message", ticket #108).
+> To see where these pieces sit in the path of a request: [../lessons-api/request-lifecycle.md](../lessons-api/request-lifecycle.md).
 
-## 1. À quoi ça sert
+## 1. What it is for
 
-**Le problème.** L'API ne connaît pas la langue de l'utilisateur. Seul le navigateur la connaît. Si l'API renvoie une phrase anglaise (`"Validation failed"`, `"Cannot GET /api/foo"`, `"Internal server error"`), un apprenant français voit de l'anglais, ou le message générique « Une erreur est survenue ».
+**The problem.** The API does not know the user's language. Only the browser knows it. If the API sends back an English sentence (`"Validation failed"`, `"Cannot GET /api/foo"`, `"Internal server error"`), a French learner sees English, or the generic message « Une erreur est survenue ».
 
-**La règle (le « contrat »).** Dans toute réponse d'erreur de l'API, le champ `message` contient **un code** de la liste `ERROR_CODES`, jamais une phrase. Exemples : `course.notFound`, `request.invalid`, `server.rateLimited`. Le front traduit ce code dans la langue de l'utilisateur (en, fr, de).
+**The rule (the "contract").** In every error response from the API, the `message` field holds **a code** from the `ERROR_CODES` list, never a sentence. Examples: `course.notFound`, `request.invalid`, `server.rateLimited`. The front end translates that code into the user's language (en, fr, de).
 
-**Les deux pièces que j'ai écrites pour tenir ce contrat :**
+**The two pieces I wrote to keep this contract:**
 
-| Pièce | Type Nest | Ce qu'elle fait |
+| Piece | Nest type | What it does |
 |---|---|---|
-| `CodeValidationPipe` | **pipe** (douane des paramètres) | Quand un corps ou un paramètre ne respecte pas son schéma Zod, elle met les **codes** dans `message` (au lieu de `"Validation failed"`). |
-| `ErrorCodeFilter` | **filtre d'exception** (service après-vente) | Dernier filet : toute erreur dont `message` n'est pas un code est réécrite avec un code de secours. |
+| `CodeValidationPipe` | **pipe** (customs for parameters) | When a body or a parameter does not match its Zod schema, it puts the **codes** in `message` (instead of `"Validation failed"`). |
+| `ErrorCodeFilter` | **exception filter** (after-sales service) | Last safety net: any error whose `message` is not a code is rewritten with a fallback code. |
 
-### Mots techniques
+### Technical terms
 
-| Mot | Explication simple |
+| Term | Simple explanation |
 |---|---|
-| **Pipe** | Une fonction que Nest appelle **avant** le controller sur un paramètre. Elle valide (et peut transformer). Si elle lance une exception, le controller n'est jamais appelé. |
-| **Filtre d'exception** | Une classe que Nest appelle quand une exception n'est pas attrapée. Elle décide de la réponse HTTP envoyée. `@Catch()` sans argument = elle attrape **tout**. |
-| **`HttpException`** | L'exception de Nest qui porte un statut HTTP (`NotFoundException` = 404, `ConflictException` = 409…). |
-| **`BaseExceptionFilter`** | Le filtre par défaut de Nest. Le nôtre en hérite et appelle `super.catch(...)` pour garder le format standard `{ statusCode, message }`. |
-| **Zod** | Bibliothèque de schémas. Chaque règle a un message ; chez nous ce message **est** un code (`.min(3, 'displayName.tooShort')`). |
-| **`nestjs-zod`** | Fait le lien entre Zod et Nest : `createZodDto` (DTO depuis un schéma) et `createZodValidationPipe` (fabrique de pipe). |
-| **body-parser** | Le middleware Express qui lit le JSON du corps. Sa limite par défaut est 100 kB. |
+| **Pipe** | A function Nest calls on a parameter **before** the controller. It validates (and can transform). If it throws an exception, the controller is never called. |
+| **Exception filter** | A class Nest calls when an exception is not caught. It decides which HTTP response is sent. `@Catch()` with no argument = it catches **everything**. |
+| **`HttpException`** | Nest's exception that carries an HTTP status (`NotFoundException` = 404, `ConflictException` = 409…). |
+| **`BaseExceptionFilter`** | Nest's default filter. Ours extends it and calls `super.catch(...)` to keep the standard `{ statusCode, message }` format. |
+| **Zod** | A schema library. Each rule has a message; in our code that message **is** a code (`.min(3, 'displayName.tooShort')`). |
+| **`nestjs-zod`** | Connects Zod and Nest: `createZodDto` (a DTO from a schema) and `createZodValidationPipe` (a pipe factory). |
+| **body-parser** | The Express middleware that reads the JSON body. Its default limit is 100 kB. |
 
-## 2. Les fichiers
+## 2. The files
 
-| Fichier | Rôle | Auteur |
+| File | Role | Author |
 |---|---|---|
-| [error-code.filter.ts](../../../../apps/api/src/error-code.filter.ts) | `ErrorCodeFilter` + fonctions `messageOf`, `isCoded`, `statusOf`, `fallbackCode`. | moi (#126) |
-| [validation.pipe.ts](../../../../apps/api/src/validation.pipe.ts) | `CodeValidationPipe` (#126), `LangParam`. `LangParam` a été créé par ninisse dans `courses.controller.ts` (#60) ; je l'ai passé sur `CodeValidationPipe` (#126), puis déplacé ici pour le partager (#128). `UserIdParam` a été ajouté ensuite par VictorBro (#189, amis, ticket #155). | moi + VictorBro |
-| [app.setup.ts](../../../../apps/api/src/app.setup.ts) | **Branche** le pipe et le filtre pour toute l'app : `app.useGlobalPipes(new CodeValidationPipe())` et `app.useGlobalFilters(new ErrorCodeFilter(app.getHttpAdapter()))`. | équipe |
-| [app.module.ts](../../../../apps/api/src/app.module.ts) | `ThrottlerModule.forRoot({ …, errorMessage: 'server.rateLimited' })` : le throttler envoie lui aussi un code (#126). | équipe |
-| [main.ts](../../../../apps/api/src/main.ts) | Crée l'app et appelle `configureApp(app)` (dans `app.setup.ts`). | équipe |
-| [packages/shared/src/schemas/errors.ts](../../../../packages/shared/src/schemas/errors.ts) | `ERROR_CODES` (la liste), le type `ErrorCode`, `isErrorCode()`. **Le contrat partagé** entre API et front. | équipe |
-| [packages/shared/src/schemas/language.ts](../../../../packages/shared/src/schemas/language.ts) | `LanguageSchema = z.enum(LEARNABLE_LANGUAGES, 'course.unknownLanguage')` : utilisé par `LangParam`. | moi (créé dans ma PR #32, fusionnée dans #29 ; le code d'erreur en #126) |
-| [apps/web/lib/api-client.ts](../../../../apps/web/lib/api-client.ts) | `readCode(body)` : lit `message` (ou `message[0]` si c'est un tableau). Sans corps JSON → `server.unexpected`. Réseau coupé → `network.unreachable`. | front |
-| [apps/web/lib/error-message.ts](../../../../apps/web/lib/error-message.ts) | `useErrorMessage()` : transforme un code en phrase traduite (`Errors.<code>`). Code inconnu → `unknown`. | front |
-| [apps/web/messages/fr.json](../../../../apps/web/messages/fr.json) (et `en.json`, `de.json`) | Les traductions, section `Errors`. | équipe |
-| [apps/web/lib/messages.test.ts](../../../../apps/web/lib/messages.test.ts) | Vérifie que `Errors` contient **exactement** les clés de `ERROR_CODES`, dans les 3 langues. | équipe |
-| [apps/api/test/error-codes.e2e-spec.ts](../../../../apps/api/test/error-codes.e2e-spec.ts) | Test e2e : une requête par source d'erreur, et vérifie que `message` est un code. | moi (#126, en grande partie) |
+| [error-code.filter.ts](../../../../apps/api/src/error-code.filter.ts) | `ErrorCodeFilter` + the functions `messageOf`, `isCoded`, `statusOf`, `fallbackCode`. | me (#126) |
+| [validation.pipe.ts](../../../../apps/api/src/validation.pipe.ts) | `CodeValidationPipe` (#126), `LangParam`. `LangParam` was created by ninisse in `courses.controller.ts` (#60); I switched it to `CodeValidationPipe` (#126), then moved it here to share it (#128). `UserIdParam` was added later by VictorBro (#189, friends, ticket #155). | me + VictorBro |
+| [app.setup.ts](../../../../apps/api/src/app.setup.ts) | **Wires** the pipe and the filter for the whole app: `app.useGlobalPipes(new CodeValidationPipe())` and `app.useGlobalFilters(new ErrorCodeFilter(app.getHttpAdapter()))`. | team |
+| [app.module.ts](../../../../apps/api/src/app.module.ts) | `ThrottlerModule.forRoot({ …, errorMessage: 'server.rateLimited' })`: the throttler sends a code too (#126). | team |
+| [main.ts](../../../../apps/api/src/main.ts) | Creates the app and calls `configureApp(app)` (in `app.setup.ts`). | team |
+| [packages/shared/src/schemas/errors.ts](../../../../packages/shared/src/schemas/errors.ts) | `ERROR_CODES` (the list), the `ErrorCode` type, `isErrorCode()`. **The shared contract** between the API and the front end. | team |
+| [packages/shared/src/schemas/language.ts](../../../../packages/shared/src/schemas/language.ts) | `LanguageSchema = z.enum(LEARNABLE_LANGUAGES, 'course.unknownLanguage')`: used by `LangParam`. | me (created in my PR #32, merged into #29; the error code in #126) |
+| [apps/web/lib/api-client.ts](../../../../apps/web/lib/api-client.ts) | `readCode(body)`: reads `message` (or `message[0]` if it is an array). No JSON body → `server.unexpected`. Network down → `network.unreachable`. | front end |
+| [apps/web/lib/error-message.ts](../../../../apps/web/lib/error-message.ts) | `useErrorMessage()`: turns a code into a translated sentence (`Errors.<code>`). Unknown code → `unknown`. | front end |
+| [apps/web/messages/fr.json](../../../../apps/web/messages/fr.json) (and `en.json`, `de.json`) | The translations, `Errors` section. | team |
+| [apps/web/lib/messages.test.ts](../../../../apps/web/lib/messages.test.ts) | Checks that `Errors` holds **exactly** the keys of `ERROR_CODES`, in all 3 languages. | team |
+| [apps/api/test/error-codes.e2e-spec.ts](../../../../apps/api/test/error-codes.e2e-spec.ts) | E2e test: one request per error source, and checks that `message` is a code. | me (#126, for the most part) |
 
-Où `LangParam` est utilisé : `lessons.controller.ts`, `attempts.controller.ts`, `courses.controller.ts`, `discussion.controller.ts`. (`UserIdParam` : `users.controller.ts`, `friends.controller.ts`, `messages.controller.ts`.)
+Where `LangParam` is used: `lessons.controller.ts`, `attempts.controller.ts`, `courses.controller.ts`, `discussion.controller.ts`. (`UserIdParam`: `users.controller.ts`, `friends.controller.ts`, `messages.controller.ts`.)
 
-### Diagramme des fichiers et dépendances
+### Diagram of files and dependencies
 
 ```mermaid
 flowchart LR
   subgraph shared["packages/shared"]
     EC["schemas/errors.ts (ERROR_CODES, isErrorCode)"]
     LS["schemas/language.ts (LanguageSchema)"]
-    US["schemas/user.ts, course.ts... (règles Zod avec codes)"]
+    US["schemas/user.ts, course.ts... (Zod rules with codes)"]
   end
   subgraph api["apps/api/src"]
     MAIN["main.ts"]
@@ -79,34 +79,34 @@ flowchart LR
   PIPE --> LS
   FILTER --> EC
   US --> EC
-  CLIENT -->|"lit message"| MSG
+  CLIENT -->|"reads message"| MSG
   MSG --> EC
   MSG --> JSON
   MTEST --> EC
   MTEST --> JSON
 ```
 
-## 3. Le contrat `ERROR_CODES`
+## 3. The `ERROR_CODES` contract
 
-- Défini une seule fois : `packages/shared/src/schemas/errors.ts`, un tableau `as const`.
-- `type ErrorCode = (typeof ERROR_CODES)[number]` : TypeScript connaît la liste exacte.
-- `isErrorCode(value)` : vrai si `value` est dans la liste.
-- Les schémas Zod partagés utilisent ces codes comme messages. Le **même** schéma tourne dans le navigateur (validation du formulaire) et dans l'API (validation du corps).
-- Le WebSocket aussi : `packages/shared/src/events/socket.ts` a `code: z.enum(ERROR_CODES)`.
-- Sécurité anti-oubli : `messages.test.ts` échoue si un code n'a pas ses 3 traductions.
+- Defined only once: `packages/shared/src/schemas/errors.ts`, an `as const` array.
+- `type ErrorCode = (typeof ERROR_CODES)[number]`: TypeScript knows the exact list.
+- `isErrorCode(value)`: true if `value` is in the list.
+- The shared Zod schemas use these codes as messages. The **same** schema runs in the browser (form validation) and in the API (body validation).
+- The WebSocket too: `packages/shared/src/events/socket.ts` has `code: z.enum(ERROR_CODES)`.
+- Safeguard against forgetting: `messages.test.ts` fails if a code does not have its 3 translations.
 
-Codes liés à ce socle :
+Codes tied to this foundation:
 
-| Code | Statut | Qui l'envoie | Traduction fr |
+| Code | Status | Who sends it | fr translation |
 |---|---|---|---|
-| `request.invalid` | 400 | le filtre (JSON cassé) ou le pipe (règle sans code) | « La requête est illisible » |
-| `request.tooLarge` | 413 | le filtre (corps > 100 kB) | « La requête est trop volumineuse » |
-| `server.unexpected` | 404, 500, autre | le filtre (route inconnue, crash) | « Le serveur a répondu HTTP {status} » |
-| `server.rateLimited` | 429 | le throttler | « Trop de tentatives. Nouvel essai possible dans une minute » |
+| `request.invalid` | 400 | the filter (broken JSON) or the pipe (rule without a code) | « La requête est illisible » |
+| `request.tooLarge` | 413 | the filter (body > 100 kB) | « La requête est trop volumineuse » |
+| `server.unexpected` | 404, 500, other | the filter (unknown route, crash) | « Le serveur a répondu HTTP {status} » |
+| `server.rateLimited` | 429 | the throttler | « Trop de tentatives. Nouvel essai possible dans une minute » |
 | `course.unknownLanguage` | 400 | `LangParam` | « Cette langue n'est pas proposée » |
 | `auth.sessionRequired` | 401 | `AuthGuard` | « Connexion requise pour continuer » |
 
-## 4. `CodeValidationPipe` en détail
+## 4. `CodeValidationPipe` in detail
 
 ```ts
 export const CodeValidationPipe = createZodValidationPipe({
@@ -133,26 +133,26 @@ export const CodeValidationPipe = createZodValidationPipe({
 });
 ```
 
-En mots simples :
+In simple words:
 
-1. `createZodValidationPipe` (de `nestjs-zod`) fabrique une **classe** de pipe. On change une seule chose : l'exception lancée en cas d'échec.
-2. Zod renvoie une liste de problèmes (`issues`). Chaque problème a un `message`.
-3. Si ce message est un code connu, on le garde. Sinon (par exemple le corps n'est pas un objet, un champ a un mauvais type), Zod a mis une phrase anglaise par défaut : on la remplace par `request.invalid`.
-4. `new Set(...)` enlève les doublons : trois champs mal typés donnent **un** `request.invalid`, pas trois.
-5. `BadRequestException([...])` → statut 400, et `message` est le tableau de codes.
+1. `createZodValidationPipe` (from `nestjs-zod`) builds a pipe **class**. We change only one thing: the exception thrown on failure.
+2. Zod returns a list of problems (`issues`). Each problem has a `message`.
+3. If that message is a known code, we keep it. Otherwise (for example the body is not an object, or a field has the wrong type), Zod put a default English sentence there: we replace it with `request.invalid`.
+4. `new Set(...)` removes duplicates: three mistyped fields give **one** `request.invalid`, not three.
+5. `BadRequestException([...])` → status 400, and `message` is the array of codes.
 
-Résultat :
+Result:
 
 ```json
 { "statusCode": 400, "message": ["email.invalid", "password.tooShort"], "error": "Bad Request" }
 ```
 
-**Deux usages :**
+**Two uses:**
 
-- **Global** : `app.useGlobalPipes(new CodeValidationPipe())`. Il valide tout paramètre dont le type est un DTO créé avec `createZodDto` (corps, query). Ex. : `LessonQueryDto` sur `GET lessons`.
-- **Par paramètre** : `LangParam = new CodeValidationPipe(LanguageSchema)`. Une seule instance, partagée. Utilisée ainsi : `@Param('lang', LangParam) lang: Language`. `/api/courses/klingon/...` → `400 ["course.unknownLanguage"]`, et le service ne reçoit jamais `'klingon'`.
+- **Global**: `app.useGlobalPipes(new CodeValidationPipe())`. It validates any parameter whose type is a DTO created with `createZodDto` (body, query). Example: `LessonQueryDto` on `GET lessons`.
+- **Per parameter**: `LangParam = new CodeValidationPipe(LanguageSchema)`. A single shared instance. Used like this: `@Param('lang', LangParam) lang: Language`. `/api/courses/klingon/...` → `400 ["course.unknownLanguage"]`, and the service never receives `'klingon'`.
 
-## 5. `ErrorCodeFilter` en détail
+## 5. `ErrorCodeFilter` in detail
 
 ```ts
 // No argument: catches every exception, not only one class of them.
@@ -180,50 +180,50 @@ export class ErrorCodeFilter extends BaseExceptionFilter {
 }
 ```
 
-Les fonctions d'aide :
+The helper functions:
 
-| Fonction | Rôle |
+| Function | Role |
 |---|---|
-| `messageOf(response)` | La réponse d'une `HttpException` est soit une chaîne, soit un objet `{ message, … }`. On récupère `message`. |
-| `isCoded(message)` | Vrai si c'est **un** code valide, ou un tableau **non vide** dont **tous** les éléments sont des codes. |
-| `statusOf(exception)` | `HttpException` → son statut. Erreur de body-parser (`http-errors`) → son `statusCode` (ex. 413). Sinon → 500. |
-| `fallbackCode(status)` | 400 → `request.invalid` ; 413 → `request.tooLarge` ; tout le reste → `server.unexpected`. |
+| `messageOf(response)` | The response of an `HttpException` is either a string or an object `{ message, … }`. We get `message`. |
+| `isCoded(message)` | True if it is **one** valid code, or a **non-empty** array whose elements are **all** codes. |
+| `statusOf(exception)` | `HttpException` → its status. body-parser error (`http-errors`) → its `statusCode` (e.g. 413). Otherwise → 500. |
+| `fallbackCode(status)` | 400 → `request.invalid`; 413 → `request.tooLarge`; everything else → `server.unexpected`. |
 
-Ce que le filtre attrape (ce qui ne passe jamais par notre code) :
+What the filter catches (things that never go through our code):
 
-- **JSON cassé** : Nest transforme l'erreur du parseur en `BadRequestException` avec une phrase anglaise → 400 `request.invalid`.
-- **Corps > 100 kB** : body-parser lance une erreur `http-errors` avec `statusCode: 413` (ce n'est **pas** une `HttpException`) → 413 `request.tooLarge`.
-- **Route inconnue** : Nest lance `NotFoundException("Cannot GET /api/…")` → 404 `server.unexpected`.
-- **Crash** (`throw new Error('boom')` dans un handler) → 500 `server.unexpected`, et la stack est loggée sous le nom `ExceptionsHandler` (comme Nest le fait).
+- **Broken JSON**: Nest turns the parser error into a `BadRequestException` with an English sentence → 400 `request.invalid`.
+- **Body > 100 kB**: body-parser throws an `http-errors` error with `statusCode: 413` (it is **not** an `HttpException`) → 413 `request.tooLarge`.
+- **Unknown route**: Nest throws `NotFoundException("Cannot GET /api/…")` → 404 `server.unexpected`.
+- **Crash** (`throw new Error('boom')` in a handler) → 500 `server.unexpected`, and the stack is logged under the name `ExceptionsHandler` (as Nest does).
 
-Un filtre posé sur une route (`@UseFilters(AvatarTooLargeFilter)` dans `users.controller.ts`) passe **avant** le filtre global, donc il garde sa propre réponse.
+A filter set on a route (`@UseFilters(AvatarTooLargeFilter)` in `users.controller.ts`) runs **before** the global filter, so it keeps its own response.
 
-### Diagramme de décision du filtre
+### Filter decision diagram
 
 ```mermaid
 flowchart TD
-  E["Exception attrapée (n'importe laquelle)"] --> H{"C'est une HttpException ?"}
-  H -->|"oui"| C{"Son message est un code, ou une liste de codes ?"}
-  C -->|"oui"| PASS["super.catch : Nest répond tel quel"]
-  C -->|"non"| ST1["statut = exception.getStatus()"]
-  H -->|"non"| SC{"A un statusCode numérique ? (http-errors)"}
-  SC -->|"oui"| ST2["statut = statusCode (ex. 413)"]
-  SC -->|"non"| ST3["statut = 500"]
-  ST1 --> LOG{"statut >= 500 ?"}
+  E["Exception caught (any kind)"] --> H{"Is it an HttpException?"}
+  H -->|"yes"| C{"Is its message a code, or a list of codes?"}
+  C -->|"yes"| PASS["super.catch: Nest replies as is"]
+  C -->|"no"| ST1["status = exception.getStatus()"]
+  H -->|"no"| SC{"Has a numeric statusCode? (http-errors)"}
+  SC -->|"yes"| ST2["status = statusCode (e.g. 413)"]
+  SC -->|"no"| ST3["status = 500"]
+  ST1 --> LOG{"status >= 500?"}
   ST2 --> LOG
   ST3 --> LOG
-  LOG -->|"oui"| L["logger.error(exception) : la stack est gardée"]
-  LOG -->|"non"| FB
-  L --> FB{"Quel statut ?"}
+  LOG -->|"yes"| L["logger.error(exception): the stack is kept"]
+  LOG -->|"no"| FB
+  L --> FB{"Which status?"}
   FB -->|"400"| R400["message = request.invalid"]
   FB -->|"413"| R413["message = request.tooLarge"]
-  FB -->|"autre (404, 500...)"| RX["message = server.unexpected"]
-  R400 --> OUT["super.catch(new HttpException(code, statut))"]
+  FB -->|"other (404, 500...)"| RX["message = server.unexpected"]
+  R400 --> OUT["super.catch(new HttpException(code, status))"]
   R413 --> OUT
   RX --> OUT
 ```
 
-### Diagramme de séquence : un corps JSON cassé
+### Sequence diagram: a broken JSON body
 
 ```mermaid
 sequenceDiagram
@@ -234,135 +234,135 @@ sequenceDiagram
   participant F as ErrorCodeFilter
   participant B as BaseExceptionFilter (super)
 
-  C->>BP: POST /api/auth/login, corps qui n est pas du JSON
-  BP-->>N: erreur de parsing (phrase anglaise)
-  N->>F: BadRequestException, message en anglais
-  F->>F: isCoded(message) ? non
+  C->>BP: POST /api/auth/login, body that is not JSON
+  BP-->>N: parsing error (English sentence)
+  N->>F: BadRequestException, message in English
+  F->>F: isCoded(message)? no
   F->>F: statusOf = 400, fallbackCode(400) = request.invalid
   F->>B: super.catch(new HttpException(request.invalid, 400))
   B-->>C: 400 JSON statusCode 400, message request.invalid
 ```
 
-### Diagramme de séquence : un paramètre invalide (pipe), puis le front
+### Sequence diagram: an invalid parameter (pipe), then the front end
 
 ```mermaid
 sequenceDiagram
   autonumber
-  participant U as Utilisateur
-  participant W as Front (api-client.ts, error-message.ts)
+  participant U as User
+  participant W as Front end (api-client.ts, error-message.ts)
   participant G as Guards (throttler, auth)
   participant P as LangParam (CodeValidationPipe)
   participant CT as LessonsController
   participant F as ErrorCodeFilter
 
-  U->>W: action qui appelle l API avec lang = klingon
+  U->>W: action that calls the API with lang = klingon
   W->>G: GET /api/courses/klingon/today
   G->>P: session OK, quota OK
-  P->>P: LanguageSchema.safeParse(klingon) échoue
-  P->>P: issue.message = course.unknownLanguage (code connu)
+  P->>P: LanguageSchema.safeParse(klingon) fails
+  P->>P: issue.message = course.unknownLanguage (known code)
   P-->>F: BadRequestException([course.unknownLanguage])
-  Note over CT: jamais appelé
-  F->>F: isCoded = oui, on ne touche à rien
+  Note over CT: never called
+  F->>F: isCoded = yes, nothing is changed
   F-->>W: 400, message = [course.unknownLanguage]
-  W->>W: readCode prend message[0]
-  W->>W: t(course.unknownLanguage) en français
+  W->>W: readCode takes message[0]
+  W->>W: t(course.unknownLanguage) in French
   W-->>U: « Cette langue n'est pas proposée »
 ```
 
-## 6. Que se passe-t-il concrètement ?
+## 6. What actually happens?
 
-### Cas 1 : un handler plante
+### Case 1: a handler crashes
 
-Dans le test e2e, une route de test fait `throw new Error('boom')`.
+In the e2e test, a test route does `throw new Error('boom')`.
 
-1. La requête passe les guards (le test utilise un agent avec session, sinon `AuthGuard` répondrait 401 avant).
-2. Le handler lance `Error('boom')`. Ce n'est pas une `HttpException`.
-3. `ErrorCodeFilter.catch` : premier `if` faux.
-4. `statusOf` : pas de `statusCode` → 500.
-5. `500 >= 500` → `logger.error(exception)` : la stack « boom » part dans les logs.
+1. The request passes the guards (the test uses an agent with a session, otherwise `AuthGuard` would answer 401 first).
+2. The handler throws `Error('boom')`. It is not an `HttpException`.
+3. `ErrorCodeFilter.catch`: the first `if` is false.
+4. `statusOf`: no `statusCode` → 500.
+5. `500 >= 500` → `logger.error(exception)`: the "boom" stack goes to the logs.
 6. `fallbackCode(500)` → `server.unexpected`.
-7. `super.catch(new HttpException('server.unexpected', 500))` → réponse :
+7. `super.catch(new HttpException('server.unexpected', 500))` → response:
 
 ```json
 { "statusCode": 500, "message": "server.unexpected" }
 ```
 
-8. Le front affiche « Le serveur a répondu HTTP 500 » (il lit le statut dans la réponse).
+8. The front end shows « Le serveur a répondu HTTP 500 » (it reads the status from the response).
 
-### Cas 2 : un corps trop gros
+### Case 2: a body that is too large
 
-`POST /api/auth/login` avec un email de 200 000 caractères.
+`POST /api/auth/login` with a 200,000-character email.
 
-1. body-parser lit le corps et s'arrête à 100 kB : il lance une erreur `http-errors` avec `statusCode: 413`.
-2. Le filtre : pas une `HttpException` → `statusOf` lit `statusCode` = 413.
-3. 413 < 500 → pas de log (c'est l'erreur du client, pas un bug).
+1. body-parser reads the body and stops at 100 kB: it throws an `http-errors` error with `statusCode: 413`.
+2. The filter: not an `HttpException` → `statusOf` reads `statusCode` = 413.
+3. 413 < 500 → no log (it is the client's mistake, not a bug).
 4. `fallbackCode(413)` → `request.tooLarge`.
 
 ```json
 { "statusCode": 413, "message": "request.tooLarge" }
 ```
 
-## 7. Le test e2e (`error-codes.e2e-spec.ts`)
+## 7. The e2e test (`error-codes.e2e-spec.ts`)
 
-Il démarre la vraie app avec `configureApp(app)` (comme `main.ts`) et ajoute un `CrashController` de test. Un cas par source d'erreur :
+It starts the real app with `configureApp(app)` (like `main.ts`) and adds a test `CrashController`. One case per error source:
 
-| Cas | Statut | `message` attendu |
+| Case | Status | Expected `message` |
 |---|---|---|
-| Corps d'inscription invalide | 400 | tableau contenant `email.invalid`, seulement des codes |
+| Invalid sign-up body | 400 | array containing `email.invalid`, only codes |
 | `PATCH /api/courses/klingon` | 400 | `["course.unknownLanguage"]` |
-| `GET /api/courses` sans session | 401 | `auth.sessionRequired` |
-| Corps `{not json` | 400 | `request.invalid` |
-| Corps JSON `[1]` (pas un objet) | 400 | `["request.invalid"]` (vient du **pipe**, d'où le tableau) |
-| Corps > 100 kB | 413 | `request.tooLarge` |
-| Route inconnue | 404 | `server.unexpected` |
-| Crash | 500 | `server.unexpected` + `Logger.error` appelé avec `boom` |
-| 6ᵉ login en une minute depuis la même IP | 429 | `server.rateLimited` |
-| 21ᵉ inscription en une minute depuis la même IP | 429 | `server.rateLimited` |
+| `GET /api/courses` without a session | 401 | `auth.sessionRequired` |
+| Body `{not json` | 400 | `request.invalid` |
+| JSON body `[1]` (not an object) | 400 | `["request.invalid"]` (comes from the **pipe**, hence the array) |
+| Body > 100 kB | 413 | `request.tooLarge` |
+| Unknown route | 404 | `server.unexpected` |
+| Crash | 500 | `server.unexpected` + `Logger.error` called with `boom` |
+| 21st login in one minute from the same IP | 429 | `server.rateLimited` |
+| 21st sign-up in one minute from the same IP | 429 | `server.rateLimited` |
 
-Astuce du test : chaque cas de login ou d'inscription utilise sa propre adresse `X-Forwarded-For` (`198.51.100.x`, plage réservée à la documentation) pour ne pas consommer le quota des autres cas. Les cas avec session passent par un même `agent`, qui a une seule adresse.
+Test trick: each login or sign-up case uses its own `X-Forwarded-For` address (`198.51.100.x`, a range reserved for documentation) so it does not use up the quota of the other cases. The cases with a session go through one shared `agent`, which has a single address.
 
-## 8. Questions possibles à l'oral
+## 8. Possible oral questions
 
-**Q : Pourquoi renvoyer des codes et pas des phrases ?**
+**Q: Why send codes and not sentences?**
 
-R : L'API ne connaît pas la langue du lecteur. Le navigateur, si. Le code est traduit côté front dans `messages/{en,fr,de}.json`.
+A: The API does not know the reader's language. The browser does. The code is translated on the front end in `messages/{en,fr,de}.json`.
 
-**Q : Différence entre un pipe et un filtre ?**
+**Q: What is the difference between a pipe and a filter?**
 
-R : Le pipe agit **avant** le controller, sur les paramètres : il valide et peut refuser. Le filtre agit **après** une exception : il fabrique la réponse d'erreur.
+A: The pipe acts **before** the controller, on the parameters: it validates and can refuse. The filter acts **after** an exception: it builds the error response.
 
-**Q : Pourquoi un filtre en plus du pipe ?**
+**Q: Why a filter on top of the pipe?**
 
-R : Certaines erreurs ne passent jamais par notre code : JSON cassé, corps trop gros (body-parser), route inconnue (routeur Nest), crash imprévu. Le filtre est le dernier filet.
+A: Some errors never go through our code: broken JSON, a body that is too large (body-parser), an unknown route (Nest router), an unexpected crash. The filter is the last safety net.
 
-**Q : Pourquoi `@Catch()` sans argument ?**
+**Q: Why `@Catch()` with no argument?**
 
-R : Pour attraper **toutes** les exceptions, pas seulement une classe.
+A: To catch **all** exceptions, not only one class.
 
-**Q : Pourquoi hériter de `BaseExceptionFilter` ?**
+**Q: Why extend `BaseExceptionFilter`?**
 
-R : Pour garder le format de réponse standard de Nest (`{ statusCode, message }`) et sa gestion des cas spéciaux. On ne change que le message.
+A: To keep Nest's standard response format (`{ statusCode, message }`) and its handling of special cases. We only change the message.
 
-**Q : Pourquoi logger seulement les 500 ?**
+**Q: Why log only the 500s?**
 
-R : Un 500 est un bug : on veut la stack. Un 4xx est une erreur du client : pas besoin de remplir les logs.
+A: A 500 is a bug: we want the stack. A 4xx is the client's mistake: no need to fill the logs.
 
-**Q : Pourquoi le `Set` dans le pipe ?**
+**Q: Why the `Set` in the pipe?**
 
-R : Pour ne pas répéter le même code. Trois champs mal typés donnent un seul `request.invalid`.
+A: To avoid repeating the same code. Three mistyped fields give a single `request.invalid`.
 
-**Q : Que fait `isCoded` avec `["email.invalid", "Some sentence"]` ?**
+**Q: What does `isCoded` do with `["email.invalid", "Some sentence"]`?**
 
-R : Il renvoie faux : **tous** les éléments doivent être des codes, car le front peut lire n'importe lequel (il lit le premier). Le filtre remplace alors par le code de secours.
+A: It returns false: **all** the elements must be codes, because the front end could read any of them (it reads the first one). The filter then replaces it with the fallback code.
 
-**Q : Où sont branchés le pipe et le filtre ?**
+**Q: Where are the pipe and the filter wired in?**
 
-R : Dans `configureApp()` (`app.setup.ts`) : `useGlobalPipes` et `useGlobalFilters`. `main.ts` et les tests e2e appellent tous les deux `configureApp`.
+A: In `configureApp()` (`app.setup.ts`): `useGlobalPipes` and `useGlobalFilters`. `main.ts` and the e2e tests both call `configureApp`.
 
-**Q : Comment éviter qu'un code n'ait pas de traduction ?**
+**Q: How do you make sure no code is missing a translation?**
 
-R : `apps/web/lib/messages.test.ts` compare les clés `Errors` des 3 fichiers de langue avec `ERROR_CODES`. S'il en manque une, le test échoue.
+A: `apps/web/lib/messages.test.ts` compares the `Errors` keys of the 3 language files with `ERROR_CODES`. If one is missing, the test fails.
 
-**Q : Que se passe-t-il si le front reçoit un code inconnu ?**
+**Q: What happens if the front end receives an unknown code?**
 
-R : `useErrorMessage` utilise `unknown` : « Une erreur est survenue. Réessaie. » Jamais de texte anglais brut.
+A: `useErrorMessage` uses `unknown`: « Une erreur est survenue. Réessaie. » Never raw English text.

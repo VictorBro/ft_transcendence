@@ -1,100 +1,97 @@
-# Le menu du header et les cartes du cours
+# The header menu and the course cards
 
-> PR concernée : **#220** (« fix(web): header menu, course cards and phone layouts », squash `8586314`). Les deux commits de la PR sont à moi (`VYAntares`).
-> **Créés par moi** : [header-menu.tsx](../../../../apps/web/components/header-menu.tsx), [menu-icon.tsx](../../../../apps/web/components/menu-icon.tsx), [scroll-lock.ts](../../../../apps/web/components/scroll-lock.ts), [course-menu.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/course-menu.tsx), [course-menu-slot.ts](../../../../apps/web/lib/course-menu-slot.ts), [e2e/support/menu.ts](../../../../e2e/support/menu.ts).
-> **Pas à moi** (je les ai seulement modifiés) : `header-nav.tsx` (créé par Victor, #27), `session-nav.tsx` (Victor, #5, puis Luca et Anaïs), `shell.tsx` et `(dashboard)/layout.tsx` (Victor, dans sa #21 fusionnée dans ma #20 ; le layout a été déplacé sous `[locale]` par Luca, #26), `dashboard-nav.tsx` et la page du cours `learn/[lang]/page.tsx` (Victor, #64, puis Luca, Bastian, Anaïs), `course-switcher.tsx` (Victor), `language-switcher.tsx` (Luca), `log-out-button.tsx` (Victor), `connection-status.tsx` (Victor, #181). Les tests e2e touchés ont été écrits par d'autres : j'y ai seulement ajouté l'ouverture du menu.
-> Après moi, Luca a retouché `header-nav.tsx` et `shell.tsx` (#225, le lien du logo). Les extraits ci-dessous sont le code **actuel**.
+> PR involved: **#220** ("fix(web): header menu, course cards and phone layouts", squash `8586314`). Both commits of the PR are mine (`VYAntares`). **Created by me**: [header-menu.tsx](../../../../apps/web/components/header-menu.tsx), [menu-icon.tsx](../../../../apps/web/components/menu-icon.tsx), [scroll-lock.ts](../../../../apps/web/components/scroll-lock.ts), [course-menu.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/course-menu.tsx), [course-menu-slot.ts](../../../../apps/web/lib/course-menu-slot.ts), [e2e/support/menu.ts](../../../../e2e/support/menu.ts). **Not mine** (I only modified them): `header-nav.tsx` (created by Victor, #27), `session-nav.tsx` (Victor, #5, then Luca and Anaïs), `shell.tsx` and `(dashboard)/layout.tsx` (Victor, in his #21 merged into my #20; the layout was moved under `[locale]` by Luca, #26), `dashboard-nav.tsx` and the course page `learn/[lang]/page.tsx` (Victor, #64, then Luca, Bastian, Anaïs), `course-switcher.tsx` (Victor), `language-switcher.tsx` (Luca), `log-out-button.tsx` (Victor), `connection-status.tsx` (Victor, #181). The e2e tests I touched were written by others: I only added opening the menu to them. After me, Luca reworked `header-nav.tsx` and `shell.tsx` (#225, the logo link). Then Victor added the friend request badge: `HeaderMenu` receives `requests`, its button shows `MenuBadge`, and the "Friends" row of the menu has its own badge. The snippets below are the **current** code.
 
-## 1. À quoi ça sert
+## 1. What it is for
 
-**Le problème.** Sur un téléphone, le header (la barre du haut) d'un utilisateur connecté était trop chargé. Il y avait le logo, le choix du cours, le choix de la langue, le profil, Amis, Messages, Se déconnecter. En allemand, les mots sont longs, et ça débordait.
+**The problem.** On a phone, the header (the bar at the top) of a signed-in user was too crowded. It had the logo, the course picker, the language picker, the profile, Friends, Messages, Sign out. In German, the words are long, and it overflowed.
 
-Deuxième problème, sur la page d'un cours. La colonne de droite (réglages, rang, défi, statistiques, test de niveau) passait **sous toutes les leçons** sur téléphone. Il fallait descendre tout en bas pour la voir.
+Second problem, on a course page. The right-hand column (settings, rank, challenge, statistics, level test) went **below all the lessons** on a phone. You had to scroll all the way down to see it.
 
-**Ma solution, en trois pièces :**
+**My solution, in three pieces:**
 
-1. **Le menu du compte (`HeaderMenu`).** Tous ces éléments vont derrière **un seul bouton** ☰. Sur tous les écrans. Le bouton montre aussi le nombre de messages non lus.
-2. **Le menu « Mon cours » (`CourseMenu`).** Sur un écran étroit, les cartes du cours vont derrière un bouton « Mon cours ». Ce bouton prend la place du logo. Sur un grand écran, rien ne change : les cartes restent en colonne à droite.
-3. **Le blocage du défilement (`useScrollLock`).** Quand un menu est ouvert, la page derrière ne bouge plus.
+1. **The account menu (`HeaderMenu`).** All these items go behind **a single** ☰ **button**. On every screen. The button also shows the number of unread messages (and, since then, of pending friend requests).
+2. **The "My course" menu (`CourseMenu`).** On a narrow screen, the course cards go behind a "My course" button. This button takes the place of the logo. On a large screen, nothing changes: the cards stay in a column on the right.
+3. **The scroll lock (`useScrollLock`).** When a menu is open, the page behind it no longer moves.
 
-Un **visiteur** (pas connecté) garde l'ancien header. Il n'a que trois éléments : Langue, Se connecter, Créer un compte. Ils tiennent sur une ligne. Et cacher « Se connecter » serait une mauvaise idée.
+A **visitor** (not signed in) keeps the old header. They only have three items: Language, Sign in, Create account. They fit on one line. And hiding "Sign in" would be a bad idea.
 
-La même PR a aussi découpé la colonne du cours en **cartes séparées**, et corrigé deux pages sur téléphone (le profil, et une ligne d'ami).
+The same PR also split the course column into **separate cards**, and fixed two pages on phones (the profile, and a friend row).
 
-### Mots techniques
+### Technical words
 
-| Mot | Explication simple |
+| Word | Simple explanation |
 |---|---|
-| **Header** | La barre en haut de chaque page. |
-| **Composant serveur** | Un morceau de page fabriqué **sur le serveur**. Il peut lire le cookie de session, donc savoir qui est connecté. Il ne peut pas réagir à un clic. |
-| **Composant client** | Un morceau de page qui tourne **aussi dans le navigateur**. Il peut réagir à un clic et se souvenir d'un état (ouvert / fermé). Il commence par `'use client'`. |
-| **État** (`useState`) | Une petite mémoire du composant. Quand elle change, React redessine. |
-| **`useEffect`** | « Fais ceci après l'affichage. » La fonction qu'il renvoie sert à **ranger** (retirer un écouteur, remettre un style). |
-| **Écouteur d'événement** | Un bout de code qui attend un événement (un clic, une touche) pour réagir. |
-| **Hydratation** | Le moment où React, dans le navigateur, branche les clics sur la page reçue du serveur. Avant, un clic ne fait rien. Comme une télé branchée mais pas encore allumée. |
-| **Portail** | Afficher un élément **ailleurs** dans la page que là où il est écrit. |
-| **Breakpoint** (`sm`, `lg`) | Une largeur d'écran où le style change. `sm` = 640 px, `lg` = 1024 px. `max-lg:` veut dire « en dessous de 1024 px ». |
-| **`pathname`** | Le chemin de la page, sans la langue. Par exemple `/learn/fr`. |
+| **Header** | The bar at the top of every page. |
+| **Server component** | A piece of the page built **on the server**. It can read the session cookie, so it knows who is signed in. It cannot react to a click. |
+| **Client component** | A piece of the page that **also runs in the browser**. It can react to a click and remember a state (open / closed). It starts with `'use client'`. |
+| **State** (`useState`) | A small memory of the component. When it changes, React redraws. |
+| **`useEffect`** | "Do this after rendering." The function it returns is used to **clean up** (remove a listener, reset a style). |
+| **Event listener** | A piece of code that waits for an event (a click, a key) to react to it. |
+| **Hydration** | The moment when React, in the browser, wires the clicks onto the page received from the server. Before that, a click does nothing. Like a TV that is plugged in but not switched on yet. |
+| **Portal** | Rendering an element **somewhere else** in the page than where it is written. |
+| **Breakpoint** (`sm`, `lg`) | A screen width where the style changes. `sm` = 640 px, `lg` = 1024 px. `max-lg:` means "below 1024 px". |
+| **`pathname`** | The path of the page, without the locale. For example `/learn/fr`. |
 
-## 2. Les fichiers
+## 2. The files
 
-| Fichier | Rôle | Auteur |
+| File | Role | Author |
 |---|---|---|
-| [header-menu.tsx](../../../../apps/web/components/header-menu.tsx) | Le bouton ☰, le fond sombre et le panneau du menu du compte. | moi (#220) |
-| [menu-icon.tsx](../../../../apps/web/components/menu-icon.tsx) | Les petites icônes des lignes du menu, et le style commun d'une ligne (`MENU_ROW`). | moi (#220) |
-| [scroll-lock.ts](../../../../apps/web/components/scroll-lock.ts) | `useScrollLock` : bloque le défilement de la page quand un menu est ouvert. | moi (#220) |
-| [course-menu.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/course-menu.tsx) | `CourseMenu` : les cartes du cours, pliées derrière « Mon cours » sur écran étroit. | moi (#220) |
-| [course-menu-slot.ts](../../../../apps/web/lib/course-menu-slot.ts) | Le nom de la case du header où va le bouton « Mon cours ». | moi (#220) |
-| [e2e/support/menu.ts](../../../../e2e/support/menu.ts) | `openMenu` : une aide pour que les tests ouvrent le menu. | moi (#220) |
-| [header-nav.tsx](../../../../apps/web/components/header-nav.tsx) | La droite du header (pages hors cours). J'ai ajouté : connecté → menu, visiteur → une ligne. | Victor (#27), Luca ; moi |
-| [dashboard-nav.tsx](../../../../apps/web/components/dashboard-nav.tsx) | Pareil pour les pages de cours, avec le choix du cours en plus. | Victor (#64), Luca ; moi |
-| [session-nav.tsx](../../../../apps/web/components/session-nav.tsx) | Les liens du compte. J'en ai fait des lignes de menu avec icônes. | Victor (#5), Luca, Anaïs ; moi |
-| [shell.tsx](../../../../apps/web/components/shell.tsx) | Le cadre de toutes les pages. J'ai mis le header au-dessus de la page (`z-50`) et caché le logo quand « Mon cours » est là. | Victor (#21), Luca ; moi |
-| [(dashboard)/layout.tsx](../../../../apps/web/app/[locale]/(dashboard)/layout.tsx) | Le cadre des pages de cours. J'ai ajouté la case pour « Mon cours ». | Victor (#21), Luca (#26) ; moi |
-| [learn/[lang]/page.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/page.tsx) | La page d'un cours. J'ai mis les cartes dans `CourseMenu`. | Victor (#64), Luca, Bastian, Anaïs ; moi |
-| [course-switcher.tsx](../../../../apps/web/components/course-switcher.tsx), [language-switcher.tsx](../../../../apps/web/components/language-switcher.tsx), [log-out-button.tsx](../../../../apps/web/components/log-out-button.tsx) | Les deux listes déroulantes et le bouton de déconnexion. J'ai ajouté une icône et un style « dans le menu ». | Victor, Luca ; moi |
-| [connection-status.tsx](../../../../apps/web/components/connection-status.tsx) | La pastille « Reconnexion… ». J'ai ajouté une classe pour qu'elle reste visible. | Victor (#181) ; moi |
-| `messages/en.json`, `fr.json`, `de.json` | Nouveaux textes : « Menu », « Mon cours », « Ton rang ». | équipe ; moi |
+| [header-menu.tsx](../../../../apps/web/components/header-menu.tsx) | The ☰ button, the dark backdrop and the account menu panel. | me (#220) |
+| [menu-icon.tsx](../../../../apps/web/components/menu-icon.tsx) | The small icons of the menu rows, and the shared style of a row (`MENU_ROW`). | me (#220) |
+| [scroll-lock.ts](../../../../apps/web/components/scroll-lock.ts) | `useScrollLock`: locks page scrolling when a menu is open. | me (#220) |
+| [course-menu.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/course-menu.tsx) | `CourseMenu`: the course cards, folded behind "My course" on a narrow screen. | me (#220) |
+| [course-menu-slot.ts](../../../../apps/web/lib/course-menu-slot.ts) | The name of the header slot where the "My course" button goes. | me (#220) |
+| [e2e/support/menu.ts](../../../../e2e/support/menu.ts) | `openMenu`: a helper so that the tests can open the menu. | me (#220) |
+| [header-nav.tsx](../../../../apps/web/components/header-nav.tsx) | The right side of the header (pages outside a course). I added: signed in → menu, visitor → one line. | Victor (#27), Luca; me |
+| [dashboard-nav.tsx](../../../../apps/web/components/dashboard-nav.tsx) | Same for the course pages, with the course picker as well. | Victor (#64), Luca; me |
+| [session-nav.tsx](../../../../apps/web/components/session-nav.tsx) | The account links. I turned them into menu rows with icons. | Victor (#5), Luca, Anaïs; me |
+| [shell.tsx](../../../../apps/web/components/shell.tsx) | The frame of every page. I put the header above the page (`z-50`) and hid the logo when "My course" is there. | Victor (#21), Luca; me |
+| [(dashboard)/layout.tsx](../../../../apps/web/app/[locale]/(dashboard)/layout.tsx) | The frame of the course pages. I added the slot for "My course". | Victor (#21), Luca (#26); me |
+| [learn/[lang]/page.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/page.tsx) | The page of a course. I put the cards in `CourseMenu`. | Victor (#64), Luca, Bastian, Anaïs; me |
+| [course-switcher.tsx](../../../../apps/web/components/course-switcher.tsx), [language-switcher.tsx](../../../../apps/web/components/language-switcher.tsx), [log-out-button.tsx](../../../../apps/web/components/log-out-button.tsx) | The two dropdowns and the sign-out button. I added an icon and an "in the menu" style. | Victor, Luca; me |
+| [connection-status.tsx](../../../../apps/web/components/connection-status.tsx) | The "Reconnecting…" pill. I added a class so that it stays visible. | Victor (#181); me |
+| `messages/en.json`, `fr.json`, `de.json` | New strings: "Menu", "My course", "Your rank". | team; me |
 
-### Diagramme des fichiers et dépendances
+### Diagram of the files and dependencies
 
 ```mermaid
 flowchart LR
   DL["(dashboard)/layout.tsx"]
-  ML["(main) et (messages) layout.tsx"]
-  SHELL["shell.tsx (cadre, logo)"]
+  ML["(main) and (messages) layout.tsx"]
+  SHELL["shell.tsx (frame, logo)"]
   DN["dashboard-nav.tsx"]
   HN["header-nav.tsx"]
-  HM["header-menu.tsx (menu du compte)"]
-  SN["session-nav.tsx (liens du compte)"]
-  MI["menu-icon.tsx (icônes, style de ligne)"]
-  SL["scroll-lock.ts (bloque le défilement)"]
-  SLOT["course-menu-slot.ts (nom de la case)"]
-  PAGE["learn/[lang]/page.tsx (page du cours)"]
-  CM["course-menu.tsx (menu Mon cours)"]
+  HM["header-menu.tsx (account menu)"]
+  SN["session-nav.tsx (account links)"]
+  MI["menu-icon.tsx (icons, row style)"]
+  SL["scroll-lock.ts (locks scrolling)"]
+  SLOT["course-menu-slot.ts (slot name)"]
+  PAGE["learn/[lang]/page.tsx (course page)"]
+  CM["course-menu.tsx (My course menu)"]
 
   DL --> SHELL
   ML --> SHELL
   DL --> DN
   ML --> HN
-  DL -->|"crée la case"| SLOT
-  DN -->|"si connecté"| HM
-  HN -->|"si connecté"| HM
-  HM -->|"contient"| SN
+  DL -->|"creates the slot"| SLOT
+  DN -->|"if signed in"| HM
+  HN -->|"if signed in"| HM
+  HM -->|"contains"| SN
   SN --> MI
   HM --> SL
   PAGE --> CM
   CM --> SL
-  CM -->|"met son bouton dans la case"| SLOT
+  CM -->|"puts its button in the slot"| SLOT
 ```
 
-## 3. Le code, morceau par morceau
+## 3. The code, piece by piece
 
-> Les extraits sont raccourcis : `// ...` marque ce qui est coupé, et les commentaires en français sont des explications ajoutées ici. Le code exact est dans le fichier lié.
+> The snippets are shortened: `// ...` marks what is cut, and the comments that are not in the real code (such as `// in session-nav.tsx:`) are explanations added here. The exact code is in the linked file.
 
-### 3.1 Connecté ou pas ?
+### 3.1 Signed in or not?
 
-**En mots simples.** Le serveur regarde qui est connecté. Visiteur : on garde une simple ligne. Connecté : on met les mêmes éléments dans le menu.
+**In simple words.** The server looks at who is signed in. Visitor: we keep a simple line. Signed in: we put the same items in the menu.
 
 ```tsx
 export async function HeaderNav() {
@@ -106,21 +103,23 @@ export async function HeaderNav() {
     </>
   );
 
-  return user === null ? (
-    <div className="flex ...">{items}</div>
-  ) : (
-    <HeaderMenu>{items}</HeaderMenu>
-  );
+  if (user === null) {
+    return <div className="flex ...">{items}</div>;
+  }
+  // Signed in only, so a visitor costs no extra call.
+  return <HeaderMenu requests={await friendPending()}>{items}</HeaderMenu>;
 }
 ```
 
-`DashboardNav` fait la même chose pour les pages de cours, avec en plus le choix du cours.
+`requests` (added after me, for the friend request badge): the number of pending requests, read by the server for the first render. After that, the tab keeps it up to date with the `friend:pending` event.
 
-### 3.2 Ouvert ou fermé ?
+`DashboardNav` does the same for the course pages, with the course picker as well.
 
-**En mots simples.** Le menu ne retient pas « ouvert : oui / non ». Il retient **sur quelle page** on l'a ouvert. Il est ouvert seulement si on est encore sur cette page. Donc quand on clique un lien et qu'on change de page, il se ferme **tout seul**.
+### 3.2 Open or closed?
 
-Pourquoi c'est utile : le header ne disparaît pas quand on change de page. Sans cette astuce, le menu resterait ouvert sur la nouvelle page.
+**In simple words.** The menu does not remember "open: yes / no". It remembers **which page** it was opened on. It is open only if we are still on that page. So when you click a link and change page, it closes **by itself**.
+
+Why this is useful: the header does not go away when you change page. Without this trick, the menu would stay open on the new page.
 
 ```tsx
 const pathname = usePathname();
@@ -131,9 +130,9 @@ useScrollLock(open);
 onClick={() => setOpenOn(open ? null : pathname)}
 ```
 
-### 3.3 Fermer quand on clique ailleurs, ou avec Échap
+### 3.3 Closing on a click elsewhere, or with Escape
 
-**En mots simples.** Quand le menu est ouvert, on écoute les appuis sur toute la page. Si l'appui est en dehors du bouton et du panneau, on ferme. La touche Échap ferme aussi, et remet le curseur du clavier sur le bouton. Quand le menu se ferme, on retire l'écouteur.
+**In simple words.** When the menu is open, we listen to presses on the whole page. If the press is outside the button and the panel, we close. The Escape key also closes, and puts the keyboard focus back on the button. When the menu closes, we remove the listener.
 
 ```tsx
 useEffect(() => {
@@ -147,23 +146,23 @@ useEffect(() => {
 }, [open]);
 ```
 
-`pointerdown` = « on appuie », avec une souris, un doigt ou un stylet.
+`pointerdown` = "a press", with a mouse, a finger or a stylus.
 
-### 3.4 Le bouton, le fond sombre et le panneau
+### 3.4 The button, the dark backdrop and the panel
 
-**En mots simples.** Il y a trois choses à l'écran :
+**In simple words.** There are three things on screen:
 
-- **Le fond sombre** couvre toute la page. Mais il est rangé *dans* le header, juste derrière lui. Résultat : la page est assombrie, le logo et le bouton restent bien visibles. Pour ça, j'ai mis le header sur un calque au-dessus de la page (`relative z-50` dans `shell.tsx`).
-- **Le bouton** ☰ porte le badge rouge des messages non lus. Un lecteur d'écran l'entend comme « Menu 1 message non lu ».
-- **Le panneau** contient les liens. Fermé, il est **invisible** mais toujours là.
+- **The dark backdrop** covers the whole page. But it lives *inside* the header, just behind it. Result: the page is dimmed, while the logo and the button stay clearly visible. For that, I put the header on a layer above the page (`relative z-50` in `shell.tsx`).
+- **The** ☰ **button** carries the red badge for unread messages and, since then, for pending friend requests, as a single number (`MenuBadge`). A screen reader hears it as "Menu 1 unread message", or "Menu 1 friend request and 1 unread message".
+- **The panel** holds the links. When closed, it is **invisible** but still there.
 
 ```tsx
 <div aria-hidden className={`fixed inset-0 -z-10 bg-slate-950/75 ... ${open ? 'opacity-100' : 'pointer-events-none opacity-0'}`} />
 
 <button aria-expanded={open} /* ... */>
   <span className="sr-only">{t('menu')}</span>
-  {/* ... icône ☰ ou ✕ */}
-  <UnreadTotalBadge />
+  {/* ... ☰ or ✕ icon */}
+  <MenuBadge requests={requests} />
 </button>
 
 <div data-header-menu className={`${open ? '' : 'invisible'} absolute top-full ...`}>
@@ -171,31 +170,34 @@ useEffect(() => {
 </div>
 ```
 
-**Pourquoi « invisible » et pas « caché » ?** La pastille « Reconnexion… » est rangée dans ce panneau. Avec « caché » (`display: none`), tout le contenu disparaît, pastille comprise. Avec « invisible », un enfant a le droit de se rendre visible. La pastille le fait.
+**Why "invisible" and not "hidden"?** The "Reconnecting…" pill lives in this panel. With "hidden" (`display: none`), all the content disappears, pill included. With "invisible", a child is allowed to make itself visible. The pill does that.
 
-**`data-header-menu`** est une étiquette sur le panneau. Les listes déroulantes (cours, langue) la détectent et prennent un style « ligne de menu » (icône, hauteur confortable).
+**`data-header-menu`** is a label on the panel. The dropdowns (course, language) detect it and switch to a "menu row" style (icon, comfortable height).
 
-### 3.5 Les lignes du menu
+### 3.5 The menu rows
 
-**En mots simples.** Chaque ligne a une icône dans une case de même taille. Donc tous les textes commencent au même endroit. Une ligne fait au moins 44 px de haut : assez pour un doigt.
+**In simple words.** Each row has an icon in a box of the same size. So all the texts start at the same place. A row is at least 44 px high: enough for a finger.
 
 ```tsx
 export const MENU_ROW = 'flex min-h-11 w-full ... items-center gap-3 rounded-lg px-3 ...';
-// dans session-nav.tsx :
+// in session-nav.tsx:
 <Link href="/friends" className={MENU_ROW}>
   <MenuIcon name="friends" />
   {friends('title')}
+  <span className="ml-auto flex">
+    <FriendPendingBadge rendered={requests} />
+  </span>
 </Link>
 ```
 
-### 3.6 Bloquer le défilement
+### 3.6 Locking the scroll
 
-**En mots simples.** Quand un menu s'ouvre, on interdit à la page de défiler. Sinon, un glissement du doigt sur le fond sombre ferait bouger la page derrière.
+**In simple words.** When a menu opens, we stop the page from scrolling. Otherwise, a finger swipe on the dark backdrop would move the page behind it.
 
-Deux détails :
+Two details:
 
-- **La barre de défilement.** Sur ordinateur, la cacher élargit la page d'environ 15 px. Tout sauterait sur le côté. Donc on mesure sa largeur et on la remet en marge à droite. Sur téléphone, elle ne prend pas de place : rien à faire.
-- **Le compteur.** Deux menus peuvent être ouverts un court instant (on passe de « Mon cours » au ☰). Chaque menu ouvert ajoute 1. Chaque menu fermé enlève 1. On ne débloque qu'à 0. Comme la dernière personne qui quitte la pièce éteint la lumière.
+- **The scrollbar.** On a computer, hiding it widens the page by about 15 px. Everything would jump sideways. So we measure its width and put it back as a right padding. On a phone, it takes no space: nothing to do.
+- **The counter.** Two menus can be open for a brief moment (you go from "My course" to ☰). Each open menu adds 1. Each closed menu removes 1. We only unlock at 0. Like the last person to leave the room turns off the light.
 
 ```ts
 let holders = 0;
@@ -221,12 +223,12 @@ export function useScrollLock(locked: boolean): void {
 }
 ```
 
-### 3.7 « Mon cours » : un bouton écrit dans la page, affiché dans le header
+### 3.7 "My course": a button written in the page, shown in the header
 
-**En mots simples.** Le bouton « Mon cours » dépend de la page du cours. Mais il doit apparaître dans le header, qui vient d'un autre fichier (le layout). Solution en deux temps :
+**In simple words.** The "My course" button depends on the course page. But it has to appear in the header, which comes from another file (the layout). A two-step solution:
 
-1. Le layout prépare une **case vide** dans le header, à côté du logo.
-2. La page du cours, une fois chargée dans le navigateur, trouve cette case et y **téléporte** son bouton (c'est le portail).
+1. The layout prepares an **empty slot** in the header, next to the logo.
+2. The course page, once loaded in the browser, finds this slot and **teleports** its button into it (that is the portal).
 
 ```tsx
 // (dashboard)/layout.tsx
@@ -243,24 +245,24 @@ useEffect(() => {
 {slot === null ? null : createPortal(<button data-course-menu-button /* ... */>{t('myCourse')}</button>, slot)}
 ```
 
-- `className="contents"` : la case ne prend aucune place. Le bouton se range comme s'il était directement dans le header.
-- On cherche la case dans un `useEffect`, car la page HTML n'existe que dans le navigateur, pas sur le serveur.
+- `className="contents"`: the slot takes no space. The button is laid out as if it were directly in the header.
+- We look for the slot in a `useEffect`, because the HTML page only exists in the browser, not on the server.
 
-**Pourquoi le nom de la case est dans son propre fichier (`course-menu-slot.ts`) ?** Le layout tourne sur le serveur. S'il importait ce nom depuis `course-menu.tsx` (un fichier `'use client'`), il ne recevrait pas le texte `'course-menu-slot'`, mais une sorte de « renvoi » vers le navigateur. L'`id` serait faux. Un petit fichier neutre règle le problème.
+**Why is the slot name in its own file (`course-menu-slot.ts`)?** The layout runs on the server. If it imported this name from `course-menu.tsx` (a `'use client'` file), it would not get the text `'course-menu-slot'`, but a kind of "reference" to the browser. The `id` would be wrong. A small neutral file solves the problem.
 
-### 3.8 Le logo laisse sa place
+### 3.8 The logo makes room
 
-**En mots simples.** Sur un écran étroit, si le bouton « Mon cours » existe dans la page, le logo se cache. C'est une règle CSS, sans JavaScript. Tant que le bouton n'est pas arrivé, le logo reste : le header n'est jamais vide.
+**In simple words.** On a narrow screen, if the "My course" button exists in the page, the logo hides. It is a CSS rule, no JavaScript. Until the button has arrived, the logo stays: the header is never empty.
 
 ```tsx
 <Link href={href} className="... max-lg:[:root:has([data-course-menu-button])_&]:hidden">
 ```
 
-`:has(...)` veut dire « si la page contient… ».
+`:has(...)` means "if the page contains…".
 
-### 3.9 Le panneau des cartes
+### 3.9 The cards panel
 
-**En mots simples.** C'est le même bloc de cartes sur tous les écrans. Sur grand écran : une colonne normale à droite. Sur écran étroit : caché quand c'est fermé. Ouvert, il flotte sous le header, avec son propre défilement s'il est trop long.
+**In simple words.** It is the same block of cards on every screen. On a large screen: a normal column on the right. On a narrow screen: hidden when closed. When open, it floats below the header, with its own scrolling if it is too long.
 
 ```tsx
 <aside className={`${className} ${open ? '' : 'max-lg:hidden'} max-lg:fixed max-lg:top-16 max-lg:overflow-y-auto ...`}>
@@ -268,168 +270,168 @@ useEffect(() => {
 </aside>
 ```
 
-Dans la page du cours, l'ancien `<aside>` est devenu `<CourseMenu>`, avec cinq cartes : les réglages du cours, le rang, le défi du jour, les statistiques, et le lien vers le test de niveau. Le rang et le défi étaient avant en haut de la page, au-dessus des leçons.
+In the course page, the old `<aside>` became `<CourseMenu>`, with five cards: the course settings, the rank, the daily challenge, the statistics, and the link to the level test. The rank and the challenge used to be at the top of the page, above the lessons.
 
-## 4. Le chemin d'exécution
+## 4. The execution path
 
-### 4.1 Ouvrir le menu, puis suivre un lien
+### 4.1 Opening the menu, then following a link
 
 ```mermaid
 sequenceDiagram
   autonumber
-  participant U as Utilisateur
-  participant S as Serveur Next.js
-  participant HM as HeaderMenu (navigateur)
+  participant U as User
+  participant S as Next.js server
+  participant HM as HeaderMenu (browser)
   participant SL as useScrollLock
 
-  U->>S: ouvre /fr/friends
-  S->>S: currentUser() trouve l'utilisateur
-  S-->>HM: page avec le bouton Menu et le panneau invisible
-  HM->>HM: hydratation, openOn = null, donc fermé
-  U->>HM: clic sur Menu
-  HM->>HM: openOn = "/friends", donc ouvert
-  HM->>SL: verrou demandé
-  SL->>SL: compteur 0 vers 1, la page ne défile plus
-  U->>HM: clic sur Messages dans le panneau
-  HM->>HM: la page devient /chat, différente de openOn, donc fermé
-  HM->>SL: verrou rendu
-  SL->>SL: compteur 1 vers 0, la page défile de nouveau
+  U->>S: opens /fr/friends
+  S->>S: currentUser() finds the user
+  S-->>HM: page with the Menu button and the invisible panel
+  HM->>HM: hydration, openOn = null, so closed
+  U->>HM: click on Menu
+  HM->>HM: openOn = "/friends", so open
+  HM->>SL: lock requested
+  SL->>SL: counter 0 to 1, the page no longer scrolls
+  U->>HM: click on Messages in the panel
+  HM->>HM: the page becomes /chat, different from openOn, so closed
+  HM->>SL: lock released
+  SL->>SL: counter 1 to 0, the page scrolls again
 ```
 
-### 4.2 Quand le menu se ferme
+### 4.2 When the menu closes
 
 ```mermaid
 flowchart TD
-  A["Menu ouvert"] --> E{"Que fait l'utilisateur ?"}
-  E -->|"reclique sur le bouton"| F["Fermé"]
-  E -->|"appuie dans le panneau"| K["Reste ouvert"]
-  E -->|"appuie ailleurs (fond sombre compris)"| F
-  E -->|"touche Échap"| F2["Fermé, curseur clavier sur le bouton"]
-  E -->|"change de page"| F
+  A["Menu open"] --> E{"What does the user do?"}
+  E -->|"clicks the button again"| F["Closed"]
+  E -->|"presses inside the panel"| K["Stays open"]
+  E -->|"presses elsewhere (dark backdrop included)"| F
+  E -->|"Escape key"| F2["Closed, keyboard focus on the button"]
+  E -->|"changes page"| F
 ```
 
-### 4.3 Le verrou de défilement
+### 4.3 The scroll lock
 
 ```mermaid
 flowchart TD
-  A["Un menu s'ouvre"] --> H{"Compteur à 0 ?"}
-  H -->|"oui"| M["Bloquer la page et compenser la barre de défilement"]
-  H -->|"non, un autre menu bloque déjà"| INC
-  M --> INC["Compteur + 1"]
-  INC --> C["Un menu se ferme : compteur - 1"]
-  C --> Z{"Compteur à 0 ?"}
-  Z -->|"oui"| R["Débloquer la page"]
-  Z -->|"non"| W["Laisser bloqué"]
+  A["A menu opens"] --> H{"Counter at 0?"}
+  H -->|"yes"| M["Lock the page and make up for the scrollbar"]
+  H -->|"no, another menu already locks"| INC
+  M --> INC["Counter + 1"]
+  INC --> C["A menu closes: counter - 1"]
+  C --> Z{"Counter at 0?"}
+  Z -->|"yes"| R["Unlock the page"]
+  Z -->|"no"| W["Leave locked"]
 ```
 
-### 4.4 Ce que montre le header
+### 4.4 What the header shows
 
 ```mermaid
 flowchart TD
-  A["Le serveur prépare le header"] --> U{"Quelqu'un est connecté ?"}
-  U -->|"non"| V["Une ligne : Langue, Se connecter, Créer un compte"]
-  U -->|"oui"| M["Le bouton Menu"]
-  M --> P{"Page d'un cours et écran étroit ?"}
-  P -->|"oui"| CB["Bouton Mon cours à la place du logo"]
-  P -->|"non"| WM["Le logo"]
+  A["The server prepares the header"] --> U{"Is someone signed in?"}
+  U -->|"no"| V["One line: Language, Sign in, Create account"]
+  U -->|"yes"| M["The Menu button"]
+  M --> P{"Course page and narrow screen?"}
+  P -->|"yes"| CB["My course button in place of the logo"]
+  P -->|"no"| WM["The logo"]
 ```
 
-## 5. Un exemple concret pas à pas
+## 5. A concrete example, step by step
 
-**Alice est connectée, sur un téléphone de 360 px de large, en français. Elle a 1 message non lu.**
+**Alice is signed in, on a phone 360 px wide, in French. She has 1 unread message.**
 
-1. Elle ouvre `/fr/learn/fr`. Le serveur voit qu'elle est connectée. Il met le bouton ☰ dans le header, avec un badge rouge « 1 ».
-2. Dans le navigateur, la page du cours trouve la case du header et y met le bouton « Mon cours ». Le logo se cache.
-3. Elle touche « Mon cours ». Le menu retient `/learn/fr`. Il est ouvert. Le compteur du verrou passe à 1. La barre de défilement ne prend pas de place sur téléphone, donc rien à compenser.
-4. Les cinq cartes apparaissent sous le header, sur un fond sombre. Elle glisse le doigt : la page derrière ne bouge pas.
-5. Elle touche ☰. C'est en dehors du panneau « Mon cours », donc celui-ci se ferme. Le menu du compte s'ouvre. Le verrou reste en place.
-6. Elle voit : Cours, Langue, son nom avec son avatar, Amis, Messages avec le « 1 », puis Se déconnecter.
-7. Elle touche « Messages ». La page devient `/chat`. Ce n'est plus `/learn/fr`, donc le menu se ferme tout seul. Le compteur revient à 0 : la page défile de nouveau.
+1. She opens `/fr/learn/fr`. The server sees that she is signed in. It puts the ☰ button in the header, with a red "1" badge.
+2. In the browser, the course page finds the header slot and puts the "My course" button in it. The logo hides.
+3. She taps "My course". The menu remembers `/learn/fr`. It is open. The lock counter goes to 1. The scrollbar takes no space on a phone, so there is nothing to make up for.
+4. The five cards appear below the header, on a dark backdrop. She swipes: the page behind does not move.
+5. She taps ☰. That is outside the "My course" panel, so that one closes. The account menu opens. The lock stays in place.
+6. She sees: Course, Language, her name with her avatar, Friends, Messages with the "1", then Sign out.
+7. She taps "Messages". The page becomes `/chat`. It is no longer `/learn/fr`, so the menu closes by itself. The counter goes back to 0: the page scrolls again.
 
-**Bob, sur ordinateur.** Sa barre de défilement fait 15 px. Il ouvre ☰ : la page est bloquée, et 15 px de marge sont ajoutés à droite. Rien ne saute. Il appuie sur Échap : le menu se ferme, et le curseur du clavier revient sur ☰.
+**Bob, on a computer.** His scrollbar is 15 px wide. He opens ☰: the page is locked, and 15 px of padding are added on the right. Nothing jumps. He presses Escape: the menu closes, and the keyboard focus goes back to ☰.
 
-## 6. Les tests
+## 6. The tests
 
-Il n'y a **pas de test unitaire** pour ces menus. Ils sont testés dans un vrai navigateur avec **Playwright** (un robot qui clique dans la page). Comme les liens du compte sont maintenant cachés derrière ☰, j'ai ajouté « ouvrir le menu » dans les tests existants.
+There is **no unit test** for these menus. They are tested in a real browser with **Playwright** (a robot that clicks in the page). Since the account links are now hidden behind ☰, I added "open the menu" to the existing tests.
 
-| Fichier | Ce qui est vérifié |
+| File | What is checked |
 |---|---|
-| [e2e/support/menu.ts](../../../../e2e/support/menu.ts) | `openMenu` clique le bouton jusqu'à ce qu'il dise « ouvert ». Il réessaie, car un clic avant l'hydratation ne fait rien. |
-| [e2e/tests/messages.spec.ts](../../../../e2e/tests/messages.spec.ts) | Le nombre de non-lus arrive en direct **sur le bouton** (« Menu 1 unread message »). En allemand sur téléphone, le header tient dans l'écran, menu fermé **et** ouvert. Suivre le lien ferme le menu. |
-| [e2e/tests/auth.spec.ts](../../../../e2e/tests/auth.spec.ts) | Se déconnecter, et voir son nom dans le menu. |
-| [e2e/tests/course.spec.ts](../../../../e2e/tests/course.spec.ts), [onboarding.spec.ts](../../../../e2e/tests/onboarding.spec.ts) | Changer de cours et ajouter une langue depuis le menu. |
-| [e2e/tests/locale.spec.ts](../../../../e2e/tests/locale.spec.ts), [time-zone.spec.ts](../../../../e2e/tests/time-zone.spec.ts) | Changer de langue ou de cours depuis le menu. Après le changement, le menu s'est fermé : le test lit la valeur d'une liste devenue invisible (`includeHidden: true`). |
-| [e2e/tests/restart.spec.ts](../../../../e2e/tests/restart.spec.ts) | Après un redémarrage de l'API, le bouton « Menu » est revenu. |
+| [e2e/support/menu.ts](../../../../e2e/support/menu.ts) | `openMenu` clicks the button until it says "open". It retries, because a click before hydration does nothing. |
+| [e2e/tests/messages.spec.ts](../../../../e2e/tests/messages.spec.ts) | The unread count arrives live **on the button** ("Menu 1 unread message"). In German on a phone, the header fits on the screen, with the menu closed **and** open. Following the link closes the menu. |
+| [e2e/tests/auth.spec.ts](../../../../e2e/tests/auth.spec.ts) | Signing out, and seeing your name in the menu. |
+| [e2e/tests/course.spec.ts](../../../../e2e/tests/course.spec.ts), [onboarding.spec.ts](../../../../e2e/tests/onboarding.spec.ts) | Switching course and adding a language from the menu. |
+| [e2e/tests/locale.spec.ts](../../../../e2e/tests/locale.spec.ts), [time-zone.spec.ts](../../../../e2e/tests/time-zone.spec.ts) | Switching language or course from the menu. After the switch, the menu has closed: the test reads the value of a dropdown that has become invisible (`includeHidden: true`). |
+| [e2e/tests/restart.spec.ts](../../../../e2e/tests/restart.spec.ts) | After an API restart, the "Menu" button is back. |
 
-**Commandes** (depuis la racine du dépôt) :
+**Commands** (from the root of the repo):
 
 ```bash
-make test-e2e                      # démarre l'application si besoin, puis tous les tests Playwright
-make playwright                    # si l'application tourne déjà (make up)
-pnpm --filter @ft/e2e run test:e2e tests/messages.spec.ts   # un seul fichier
+make test-e2e                      # the app on the fixture tutor, then all the Playwright tests
+make playwright                    # if the app is already running on the fixture tutor
+pnpm --filter @ft/e2e run test:e2e tests/messages.spec.ts   # a single file
 ```
 
-## 7. Les concepts à savoir expliquer
+## 7. The concepts to be able to explain
 
-- **Serveur qui choisit, navigateur qui réagit.** Le serveur sait qui est connecté. Le menu, dans le navigateur, gère les clics.
-- **Retenir la page plutôt que « ouvert / fermé ».** Le menu se ferme tout seul quand la page change.
-- **Écouter seulement quand c'est utile**, et retirer l'écouteur en fermant.
-- **Le portail** : écrire un bouton à un endroit, l'afficher à un autre.
-- **« Invisible » n'est pas « caché »** : dans un parent invisible, un enfant peut rester visible.
-- **Le compteur du verrou** : seul le dernier menu fermé débloque la page.
-- **Compenser la barre de défilement** pour que la page ne saute pas.
-- **Accessibilité** : le bouton dit s'il est ouvert, il a un nom lu à voix haute, Échap rend le curseur au bouton, les lignes sont assez grandes pour un doigt.
+- **The server chooses, the browser reacts.** The server knows who is signed in. The menu, in the browser, handles the clicks.
+- **Remember the page rather than "open / closed".** The menu closes by itself when the page changes.
+- **Listen only when it is useful**, and remove the listener on close.
+- **The portal**: write a button in one place, show it in another.
+- **"Invisible" is not "hidden"**: inside an invisible parent, a child can stay visible.
+- **The lock counter**: only the last menu to close unlocks the page.
+- **Make up for the scrollbar** so that the page does not jump.
+- **Accessibility**: the button says whether it is open, it has a name read aloud, Escape gives the focus back to the button, the rows are big enough for a finger.
 
-## 8. Questions possibles à l'oral
+## 8. Possible questions at the oral defence
 
-**Q : Pourquoi un menu sur tous les écrans, pas seulement sur téléphone ?**
+**Q: Why a menu on every screen, not only on phones?**
 
-R : Mon premier commit le faisait seulement sur téléphone. Le second l'a mis partout. Un seul header à maintenir et à tester, et de la place pour ajouter des liens.
+A: My first commit did it only on phones. The second one put it everywhere. A single header to maintain and test, and room to add links.
 
-**Q : Pourquoi le visiteur n'a pas de menu ?**
+**Q: Why doesn't the visitor have a menu?**
 
-R : Il n'a que trois éléments, ils tiennent sur une ligne. Les cacher cacherait « Se connecter », son lien le plus important.
+A: They only have three items, which fit on one line. Hiding them would hide "Sign in", their most important link.
 
-**Q : Pourquoi retenir la page et pas juste « ouvert » ?**
+**Q: Why remember the page and not just "open"?**
 
-R : Le header reste en place quand on change de page. Avec un simple « ouvert », le menu resterait ouvert sur la page suivante. En retenant la page, il se ferme tout seul.
+A: The header stays in place when you change page. With a plain "open", the menu would stay open on the next page. By remembering the page, it closes by itself.
 
-**Q : Comment le menu se ferme-t-il ?**
+**Q: How does the menu close?**
 
-R : Reclic sur le bouton, appui en dehors du menu, touche Échap, ou changement de page.
+A: Clicking the button again, pressing outside the menu, the Escape key, or changing page.
 
-**Q : Pourquoi le panneau fermé est « invisible » et pas « caché » ?**
+**Q: Why is the closed panel "invisible" and not "hidden"?**
 
-R : La pastille « Reconnexion… » est dedans. Avec « caché », elle disparaîtrait aussi. Avec « invisible », elle peut rester visible.
+A: The "Reconnecting…" pill is inside it. With "hidden", it would disappear too. With "invisible", it can stay visible.
 
-**Q : À quoi sert le compteur du verrou ?**
+**Q: What is the lock counter for?**
 
-R : Les deux menus partagent le même verrou. Quand on passe de l'un à l'autre, les deux le tiennent un instant. Sans compteur, le premier fermé débloquerait la page alors que l'autre est ouvert.
+A: The two menus share the same lock. When you go from one to the other, both hold it for a moment. Without a counter, the first one to close would unlock the page while the other is open.
 
-**Q : Pourquoi une marge à droite quand on bloque la page ?**
+**Q: Why a right padding when locking the page?**
 
-R : Sur ordinateur, bloquer la page cache la barre de défilement. La page s'élargit et tout saute. La marge remplace la barre.
+A: On a computer, locking the page hides the scrollbar. The page gets wider and everything jumps. The padding replaces the bar.
 
-**Q : Pourquoi un portail pour « Mon cours » ?**
+**Q: Why a portal for "My course"?**
 
-R : Le bouton appartient à la page du cours, mais il doit s'afficher dans le header, qui vient du layout. Le portail l'affiche là-bas en le gardant relié à sa page.
+A: The button belongs to the course page, but it has to be shown in the header, which comes from the layout. The portal shows it over there while keeping it tied to its page.
 
-**Q : Pourquoi le nom de la case dans un fichier à part ?**
+**Q: Why is the slot name in a separate file?**
 
-R : Le layout tourne sur le serveur. Importé depuis un fichier `'use client'`, il recevrait un renvoi vers le navigateur et pas le texte. L'`id` serait faux.
+A: The layout runs on the server. Imported from a `'use client'` file, it would get a reference to the browser and not the text. The `id` would be wrong.
 
-**Q : Comment le logo disparaît-il ?**
+**Q: How does the logo disappear?**
 
-R : Une règle CSS : sur écran étroit, si la page contient le bouton « Mon cours », le logo est caché. Avant que le bouton arrive, le logo reste.
+A: A CSS rule: on a narrow screen, if the page contains the "My course" button, the logo is hidden. Before the button arrives, the logo stays.
 
-**Q : Pourquoi pas de test unitaire ?**
+**Q: Why no unit test?**
 
-R : Le comportement dépend du vrai navigateur : la mise en page, la visibilité, l'hydratation, la navigation. Playwright le teste dans un vrai navigateur, y compris « le header tient sur un téléphone ».
+A: The behaviour depends on the real browser: layout, visibility, hydration, navigation. Playwright tests it in a real browser, including "the header fits on a phone".
 
-**Q : Pourquoi `openMenu` réessaie ?**
+**Q: Why does `openMenu` retry?**
 
-R : Le bouton arrive du serveur. Si le robot clique avant l'hydratation, rien ne se passe. Il reclique jusqu'à voir le menu ouvert.
+A: The button comes from the server. If the robot clicks before hydration, nothing happens. It clicks again until it sees the menu open.
 
-**Q : Tous ces fichiers sont à toi ?**
+**Q: Are all these files yours?**
 
-R : Non. J'ai créé les six fichiers du menu (menu, icônes, verrou, « Mon cours », la case, l'aide de test). Le cadre, le header, les liens du compte, le layout et la page du cours ont été créés par Victor, et retouchés par Luca, Bastian et Anaïs. Je les ai modifiés pour brancher le menu.
+A: No. I created the six menu files (menu, icons, lock, "My course", the slot, the test helper). The frame, the header, the account links, the layout and the course page were created by Victor, and reworked by Luca, Bastian and Anaïs. I modified them to plug in the menu.

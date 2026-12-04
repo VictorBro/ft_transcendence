@@ -1,291 +1,287 @@
-# Module : génération de questions par LLM (`llm/` + `question-generation/`)
+# Module: question generation with an LLM (`llm/` + `question-generation/`)
 
-> Dossiers du code : [`apps/api/src/llm/`](../../../../apps/api/src/llm/) et
-> [`apps/api/src/question-generation/`](../../../../apps/api/src/question-generation/).
+> Code folders: [`apps/api/src/llm/`](../../../../apps/api/src/llm/) and [`apps/api/src/question-generation/`](../../../../apps/api/src/question-generation/).
 >
-> Ce dossier contient trois fichiers :
+> This folder contains three files:
 >
-> - **ce README** : la vue d'ensemble, le chemin complet, les concepts, les questions d'oral ;
-> - [providers.md](providers.md) : l'abstraction `LlmProvider` (interface, Gemini, Fixture, factory, token) ;
-> - [prompt.md](prompt.md) : le prompt envoyé au LLM, un exemple réel, la validation et l'insertion.
+> - **this README**: the overview, the full path, the concepts, the oral questions;
+> - [providers.md](providers.md): the `LlmProvider` abstraction (interface, Gemini, Fixture, factory, token);
+> - [prompt.md](prompt.md): the prompt sent to the LLM, a real example, validation and insertion.
 >
-> Les deux longues docs « ligne par ligne » existent déjà, à côté du code :
-> [GEMINI_PROVIDER.md](../../../../apps/api/src/llm/GEMINI_PROVIDER.md) et
-> [QUESTION_GENERATION.md](../../../../apps/api/src/question-generation/QUESTION_GENERATION.md).
-> Ce cours-ci est la version « pour l'oral » : plus courte, avec des schémas.
+> The two long "line by line" docs already exist, next to the code: [GEMINI_PROVIDER.md](../../../../apps/api/src/llm/GEMINI_PROVIDER.md) and [QUESTION_GENERATION.md](../../../../apps/api/src/question-generation/QUESTION_GENERATION.md). This course is the "for the oral" version: shorter, with diagrams.
 
 ---
 
-## 1. À quoi sert le module, en mots simples
+## 1. What the module is for, in simple words
 
-Le test de placement pose des questions à choix multiple (QCM). Ces questions sont rangées dans la table `QuestionBank` de la base de données.
+The placement test asks multiple-choice questions (MCQ). These questions are stored in the `QuestionBank` table of the database.
 
-Une question appartient à une **cellule** : une langue + un niveau + une catégorie. Exemple : `fr / B1 / grammar`. Il y a 3 catégories : `grammar`, `vocabulary`, `reading`.
+A question belongs to a **cell**: a language + a level + a category. Example: `fr / B1 / grammar`. There are 3 categories: `grammar`, `vocabulary`, `reading`.
 
-Le problème : un apprenant qui refait le test finit par avoir **tout vu** dans une cellule. Les questions écrites à la main (le « seed », voir [../seed/](../seed/README.md)) ne suffisent pas.
+The problem: a learner who retakes the test ends up having **seen everything** in a cell. The hand-written questions (the "seed", see [../seed/](../seed/README.md)) are not enough.
 
-La solution : quand un apprenant n'a presque plus de questions **non vues** dans une cellule (3 ou moins), l'API demande à un **LLM** (un modèle de langage, ici Gemini de Google) d'écrire un nouveau lot de questions. L'API vérifie ce lot, enlève les doublons, puis l'enregistre.
+The solution: when a learner has almost no **unseen** questions left in a cell (3 or fewer), the API asks an **LLM** (a language model, here Google's Gemini) to write a new batch of questions. The API checks the batch, removes duplicates, then saves it.
 
-### L'analogie : le rayon d'un magasin
+### The analogy: a shop shelf
 
-- La **banque de questions** est un rayon de magasin. Chaque cellule est une étagère.
-- L'**apprenant** est un client qui prend des produits sur l'étagère.
-- `QuestionStockService` est le **gestionnaire de stock** : quand une étagère est presque vide, il passe commande. Il ne sert pas les clients, il remplit seulement.
-- Le **LLM** est le **fournisseur**. Le gestionnaire ne parle pas directement au fournisseur : il passe par un **bon de commande standard** (l'interface `LlmProvider`).
-- Il y a deux fournisseurs possibles :
-  - **Gemini** : le vrai fournisseur, qui livre (et qui coûte de l'argent) ;
-  - **Fixture** : un fournisseur « fermé », qui refuse toutes les commandes. On l'utilise quand on n'a pas de clé API (en développement, en CI).
-- Si la livraison n'arrive pas, le magasin **ressort un ancien produit** : la question que l'apprenant a vue il y a le plus longtemps (table `UserSeenQuestion`). C'est le **repli**.
-- Si le fournisseur échoue, le gestionnaire **attend 10 minutes** avant de recommander (le « cooldown »), pour ne pas payer et spammer pour rien.
+- The **question bank** is a shop aisle. Each cell is a shelf.
+- The **learner** is a customer taking products from the shelf.
+- `QuestionStockService` is the **stock manager**: when a shelf is almost empty, it places an order. It does not serve customers, it only restocks.
+- The **LLM** is the **supplier**. The manager does not talk to the supplier directly: it goes through a **standard order form** (the `LlmProvider` interface).
+- There are two possible suppliers:
+  - **Gemini**: the real supplier, which delivers (and costs money);
+  - **Fixture**: a "closed" supplier, which refuses every order. We use it when we have no API key (in development, in CI).
+- If the delivery does not arrive, the shop **brings an old product back out**: the question the learner saw the longest time ago (table `UserSeenQuestion`). This is the **fallback**.
+- If the supplier fails, the manager **waits 10 minutes** before ordering again (the "cooldown"), so as not to pay and spam for nothing.
 
 ---
 
-## 2. Qui a écrit quoi (historique `git log`)
+## 2. Who wrote what (`git log` history)
 
-Ce que `git log` montre sur ces deux dossiers :
+What `git log` shows on these two folders:
 
-| PR | Auteur (git) | Ce qui a été fait |
+| PR | Author (git) | What was done |
 |---|---|---|
-| #69 | EA | Première version : `LlmProvider` + token `LLM_PROVIDER` (fichier `llm.interface.ts`), `FixtureProvider` qui renvoyait des fausses questions, `GeminiProvider`, un gros `QuestionGenerationService` (dossier `questions-generation/` avec un **s**) qui faisait tout : décider, appeler le LLM, réessayer, insérer, **et** servir la question avec le repli sur `UserSeenQuestion`. Script `scripts/try-generation.ts` (la commande `generation:try` du `package.json` arrive seulement avec #104). |
-| #104 | ninisse (la PR), VictorBro (les commits LLM dedans) | **Grosse refonte**. La PR est d'Anaïs (`ninisse`), mais ses changements LLM viennent de commits de Victor, comme le dit [llm-interface.md](../../../modules/llm-interface.md#who-built-it). `llm.interface.ts` devient `llm.provider.ts` avec `StructuredRequest` (schéma Zod) et `LlmError` (champ `retryable`). Ajout de `llm.factory.ts`. `FixtureProvider` ne renvoie plus de fausses questions : il échoue. Le service est découpé : `question-stock.service.ts` (remplir) + `question-batch.ts` (fonctions pures) + `prompts/question-batch.prompt.ts`. Servir la question et le repli passent dans `PlacementQuestionService`. |
-| #111 | EA | Modèle par défaut : `gemini-3.6-flash`. |
-| #121 | EA | Commentaires pédagogiques dans tout le code + les docs `GEMINI_PROVIDER.md` et `QUESTION_GENERATION.md`. Pas de changement de logique visible (le diff ne touche que des commentaires). |
-| #130 | VictorBro | Monitoring (Prometheus) : champ `reason` dans `LlmError` (type `LlmFailure`), compteurs de requêtes / tokens / durée dans Gemini, `showProvider` dans la factory, `counted` et `failureReason` dans le service de stock. |
-| #201 | luca-mattei | Le tuteur des leçons : `streamText` dans l'interface, dans Gemini et dans le Fixture (qui répond un texte fixe), le nouveau `DisabledProvider` (`LLM_PROVIDER=disabled`), et le timeout Gemini passé de 60 à 90 s. |
+| #69 | EA | First version: `LlmProvider` + `LLM_PROVIDER` token (file `llm.interface.ts`), `FixtureProvider` that returned fake questions, `GeminiProvider`, a big `QuestionGenerationService` (folder `questions-generation/` with an **s**) that did everything: decide, call the LLM, retry, insert, **and** serve the question with the fallback on `UserSeenQuestion`. Script `scripts/try-generation.ts` (the `generation:try` command in `package.json` only arrives with #104). |
+| #104 | ninisse (the PR), VictorBro (the LLM commits in it) | **Big refactor**. The PR is Anaïs's (`ninisse`), but its LLM changes come from Victor's commits, as [llm-interface.md](../../../modules/llm-interface.md#who-built-it) says. `llm.interface.ts` becomes `llm.provider.ts` with `StructuredRequest` (Zod schema) and `LlmError` (`retryable` field). `llm.factory.ts` added. `FixtureProvider` no longer returns fake questions: it fails. The service is split: `question-stock.service.ts` (restock) + `question-batch.ts` (pure functions) + `prompts/question-batch.prompt.ts`. Serving the question and the fallback move to `PlacementQuestionService`. |
+| #111 | EA | Default model: `gemini-3.6-flash`. |
+| #121 | EA | Teaching comments throughout the code + the `GEMINI_PROVIDER.md` and `QUESTION_GENERATION.md` docs. No visible logic change (the diff only touches comments). |
+| #130 | VictorBro | Monitoring (Prometheus): `reason` field in `LlmError` (type `LlmFailure`), request / token / duration counters in Gemini, `showProvider` in the factory, `counted` and `failureReason` in the stock service. |
+| #201 | luca-mattei | The lesson tutor: `streamText` in the interface, in Gemini and in the Fixture (which answers a fixed text), the new `DisabledProvider` (`LLM_PROVIDER=disabled`), and the Gemini timeout raised from 60 to 90 s. |
 
-**À savoir dire à l'oral** : « J'ai posé l'abstraction provider, le token d'injection, Gemini, la génération et le repli dans la PR #69. Ensuite l'équipe a refactoré : la validation est passée dans le provider, le service a été séparé en "remplir" et "servir", et on a ajouté des métriques. » Le détail avant / après est dans [QUESTION_GENERATION.md §9](../../../../apps/api/src/question-generation/QUESTION_GENERATION.md) et [GEMINI_PROVIDER.md §13](../../../../apps/api/src/llm/GEMINI_PROVIDER.md).
-
----
-
-## 3. Les fichiers et leur rôle
-
-### `llm/` : parler à un LLM, n'importe lequel
-
-| Fichier | Rôle |
-|---|---|
-| [llm.provider.ts](../../../../apps/api/src/llm/llm.provider.ts) | Le **contrat**. Le token `LLM_PROVIDER` (un `Symbol`), l'interface `LlmProvider` (deux méthodes : `generateStructured` pour les questions, `streamText` pour le tuteur des leçons), le type `StructuredRequest` (purpose, system, user, schema), la classe d'erreur `LlmError` (`retryable`, `reason`). |
-| [llm.factory.ts](../../../../apps/api/src/llm/llm.factory.ts) | `createLlmProvider` : lit `LLM_PROVIDER`, `LLM_API_KEY`, `LLM_MODEL` et construit **le bon** provider. Plante au démarrage si la config est fausse. |
-| [llm.module.ts](../../../../apps/api/src/llm/llm.module.ts) | Le module NestJS. Enregistre le token `LLM_PROVIDER` avec `useFactory` et l'**exporte**. |
-| [gemini.provider.ts](../../../../apps/api/src/llm/gemini.provider.ts) | Le vrai provider : un appel HTTP `fetch` à l'API Gemini, timeout 90 s, lecture de la réponse, validation Zod, erreurs `LlmError`, métriques. |
-| [fixture.provider.ts](../../../../apps/api/src/llm/fixture.provider.ts) | Le provider « sans clé » : `generateStructured` **échoue toujours** (`LlmError`, `retryable: false`, `reason: 'disabled'`). `streamText` (le tuteur) renvoie un texte fixe. Aucun réseau, aucun coût. |
-| [disabled.provider.ts](../../../../apps/api/src/llm/disabled.provider.ts) | `LLM_PROVIDER=disabled` : aucun LLM, même pas le tuteur fixe. Les deux méthodes échouent tout de suite avec `reason: 'disabled'` (#201). |
-| `*.spec.ts` | Les tests unitaires (Vitest) de chaque fichier. |
-
-### `question-generation/` : remplir la banque
-
-| Fichier | Rôle |
-|---|---|
-| [question-generation.module.ts](../../../../apps/api/src/question-generation/question-generation.module.ts) | Importe `LlmModule`, fournit et exporte `QuestionStockService`. |
-| [question-stock.service.ts](../../../../apps/api/src/question-generation/question-stock.service.ts) | **Le cœur.** `restock` (faut-il commander ?), `fill` (générer, dédoublonner, insérer), `generate` (appel LLM + 1 retry si `retryable`). Seuil `RESTOCK_AT = 3`, pause `COOLDOWN_MS = 10 min`. |
-| [question-batch.ts](../../../../apps/api/src/question-generation/question-batch.ts) | Fonctions **pures** (sans base, sans LLM) : le type `Cell`, `freshItems` (enlève les doublons), `toRows` (prépare les lignes à insérer), la table `TIME_LIMIT_S`. |
-| [prompts/question-batch.prompt.ts](../../../../apps/api/src/question-generation/prompts/question-batch.prompt.ts) | `buildQuestionBatchPrompt(cell)` : construit le texte `system` + `user` envoyé au LLM. Voir [prompt.md](prompt.md). |
-
-### Les fichiers voisins utiles
-
-| Fichier | Pourquoi il compte |
-|---|---|
-| [packages/shared/src/schemas/item.ts](../../../../packages/shared/src/schemas/item.ts) | `generatedBatchSchema(category)` : le schéma Zod qui **valide** la réponse du LLM. Les constantes `TOPICS`, `VOCABULARY_BATCH_SIZE = 10`, `READING_BATCH_SIZE = 5`, `OPTIONS_PER_ITEM = 4`. |
-| [placement-question.service.ts](../../../../apps/api/src/placement/placement-question.service.ts) | **L'appelant.** Tire une question, déclenche `restock` en arrière-plan, et fait le **repli** sur `UserSeenQuestion`. |
-| [placement.module.ts](../../../../apps/api/src/placement/placement.module.ts) | Importe `QuestionGenerationModule`. |
-| [placement.controller.ts](../../../../apps/api/src/placement/placement.controller.ts) | Les routes HTTP du test de placement. |
-| [scripts/try-generation.ts](../../../../apps/api/scripts/try-generation.ts) | Script manuel (`pnpm --filter @ft/api generation:try b1 grammar`) : lance un vrai restock hors HTTP, pour tester Gemini. |
-| [.env.example](../../../../.env.example) | Les variables `LLM_PROVIDER`, `LLM_API_KEY`, `LLM_MODEL`. |
+**What to say at the oral**: "I laid down the provider abstraction, the injection token, Gemini, the generation and the fallback in PR #69. Then the team refactored: validation moved into the provider, the service was split into "restock" and "serve", and metrics were added." The before / after detail is in [QUESTION_GENERATION.md §9](../../../../apps/api/src/question-generation/QUESTION_GENERATION.md) and [GEMINI_PROVIDER.md §13](../../../../apps/api/src/llm/GEMINI_PROVIDER.md).
 
 ---
 
-## 4. Qui appelle le module, et quelles routes HTTP le déclenchent
+## 3. The files and their role
 
-Le câblage des modules NestJS :
+### `llm/`: talking to an LLM, any LLM
+
+| File | Role |
+|---|---|
+| [llm.provider.ts](../../../../apps/api/src/llm/llm.provider.ts) | The **contract**. The `LLM_PROVIDER` token (a `Symbol`), the `LlmProvider` interface (`generateStructured` for questions, `streamText` for the lesson tutor, and since then `info` and `check`, the key test on `/profile`), the `StructuredRequest` type (purpose, system, user, schema), the `LlmError` error class (`retryable`, `reason`, and `quota` for a 429: minute or day). |
+| [llm.factory.ts](../../../../apps/api/src/llm/llm.factory.ts) | `createLlmProvider`: reads `LLM_PROVIDER`, `LLM_API_KEY`, `LLM_MODEL` and builds **the right** provider. Crashes at startup if the config is wrong. |
+| [llm.module.ts](../../../../apps/api/src/llm/llm.module.ts) | The NestJS module. Registers the `LLM_PROVIDER` token with `useFactory` and **exports** it. |
+| [gemini.provider.ts](../../../../apps/api/src/llm/gemini.provider.ts) | The real provider: a `fetch` HTTP call to the Gemini API, 90 s timeout, reading the reply, Zod validation, `LlmError` errors, metrics. |
+| [fixture.provider.ts](../../../../apps/api/src/llm/fixture.provider.ts) | The "no key" provider: `generateStructured` **always fails** (`LlmError`, `retryable: false`, `reason: 'disabled'`). `streamText` (the tutor) returns a fixed text. No network, no cost. |
+| [disabled.provider.ts](../../../../apps/api/src/llm/disabled.provider.ts) | `LLM_PROVIDER=disabled`: no LLM, not even the fixed tutor. `generateStructured` and `streamText` fail straight away with `reason: 'disabled'` (#201); `check` answers the `disabled` status. |
+| `*.spec.ts` | The unit tests (Vitest) for each file. |
+
+### `question-generation/`: filling the bank
+
+| File | Role |
+|---|---|
+| [question-generation.module.ts](../../../../apps/api/src/question-generation/question-generation.module.ts) | Imports `LlmModule`, provides and exports `QuestionStockService`. |
+| [question-stock.service.ts](../../../../apps/api/src/question-generation/question-stock.service.ts) | **The core.** `restock` (should we order?), `fill` (generate, deduplicate, insert), `generate` (LLM call + 1 retry if `retryable`). Threshold `RESTOCK_AT = 3`, pause `COOLDOWN_MS = 10 min`. |
+| [question-batch.ts](../../../../apps/api/src/question-generation/question-batch.ts) | **Pure** functions (no database, no LLM): the `Cell` type, `freshItems` (removes duplicates), `toRows` (prepares the rows to insert), the `TIME_LIMIT_S` table. |
+| [prompts/question-batch.prompt.ts](../../../../apps/api/src/question-generation/prompts/question-batch.prompt.ts) | `buildQuestionBatchPrompt(cell)`: builds the `system` + `user` text sent to the LLM. See [prompt.md](prompt.md). |
+
+### Useful neighbouring files
+
+| File | Why it matters |
+|---|---|
+| [packages/shared/src/schemas/item.ts](../../../../packages/shared/src/schemas/item.ts) | `generatedBatchSchema(category)`: the Zod schema that **validates** the LLM's reply. The constants `TOPICS`, `VOCABULARY_BATCH_SIZE = 10`, `READING_BATCH_SIZE = 5`, `OPTIONS_PER_ITEM = 4`. |
+| [placement-question.service.ts](../../../../apps/api/src/placement/placement-question.service.ts) | **The caller.** Draws a question, triggers `restock` in the background, and does the **fallback** on `UserSeenQuestion`. |
+| [placement.module.ts](../../../../apps/api/src/placement/placement.module.ts) | Imports `QuestionGenerationModule`. |
+| [placement.controller.ts](../../../../apps/api/src/placement/placement.controller.ts) | The HTTP routes of the placement test. |
+| [scripts/try-generation.ts](../../../../apps/api/scripts/try-generation.ts) | Manual script (`pnpm --filter @ft/api generation:try b1 grammar`): runs a real restock outside HTTP, to test Gemini. |
+| [.env.example](../../../../.env.example) | The `LLM_PROVIDER`, `LLM_API_KEY`, `LLM_MODEL` variables. |
+
+---
+
+## 4. Who calls the module, and which HTTP routes trigger it
+
+The wiring of the NestJS modules:
 
 ```mermaid
 flowchart LR
   App["AppModule"] --> Placement["PlacementModule"]
   Placement --> QG["QuestionGenerationModule"]
   QG --> Llm["LlmModule"]
-  Llm -->|"exporte le token"| Token["LLM_PROVIDER"]
-  QG -->|"exporte"| Stock["QuestionStockService"]
-  Placement -->|"injecte"| PQS["PlacementQuestionService"]
-  PQS -->|"appelle restock()"| Stock
+  Llm -->|"exports the token"| Token["LLM_PROVIDER"]
+  QG -->|"exports"| Stock["QuestionStockService"]
+  Placement -->|"injects"| PQS["PlacementQuestionService"]
+  PQS -->|"calls restock()"| Stock
   Stock -->|"@Inject(LLM_PROVIDER)"| Token
 ```
 
-**Un seul appelant dans l'API** : `PlacementQuestionService.getNewQuestion`. Il appelle `this.stock.restock(...)` une fois par catégorie, **à chaque question tirée**. (Le script `try-generation.ts` l'appelle aussi, mais à la main, hors HTTP.) Le token `LLM_PROVIDER` a un autre client, hors de ce module : `DiscussionService`, le tuteur des leçons (#201), qui appelle `streamText`.
+**A single caller in the API**: `PlacementQuestionService.getNewQuestion`. It calls `this.stock.restock(...)` once per category, **on every question drawn**. (The `try-generation.ts` script calls it too, but by hand, outside HTTP.) The `LLM_PROVIDER` token has another client, outside this module: `DiscussionService`, the lesson tutor (#201), which calls `streamText`.
 
-Les routes qui tirent une nouvelle question (préfixe global `api`, voir `API_PREFIX` dans [app.setup.ts](../../../../apps/api/src/app.setup.ts)) :
+The routes that draw a new question (global prefix `api`, see `API_PREFIX` in [app.setup.ts](../../../../apps/api/src/app.setup.ts)):
 
-| Route | Méthode du contrôleur | Déclenche un tirage ? |
+| Route | Controller method | Triggers a draw? |
 |---|---|---|
-| `POST /api/placement` | `startPlacement` | **Oui** : la 1re question. |
-| `POST /api/placement/answers` | `submitAnswer` | **Oui** : la question suivante (si le test n'est pas fini). Aussi quand la question a expiré (timeout). |
-| `GET /api/placement` | `getPlacement` | **Non** : lecture seule, il relit la question en cours. |
-| `DELETE /api/placement` | `quitPlacement` | Non. |
+| `POST /api/placement` | `startPlacement` | **Yes**: the 1st question. |
+| `POST /api/placement/answers` | `submitAnswer` | **Yes**: the next question (if the test is not over). Also when the question has expired (timeout). |
+| `GET /api/placement` | `getPlacement` | **No**: read only, it reads the current question again. |
+| `DELETE /api/placement` | `quitPlacement` | No. |
 
-Donc : **aucune route ne s'appelle "generate"**. La génération est un **effet de bord** d'un tirage de question, et elle tourne **en arrière-plan**.
+So: **no route is called "generate"**. Generation is a **side effect** of drawing a question, and it runs **in the background**.
 
 ---
 
-## 5. Le chemin d'exécution complet (diagramme de séquence)
+## 5. The full execution path (sequence diagram)
 
-Scénario : un apprenant répond à une question. L'API tire la suivante. Dans la cellule `fr / B1 / grammar`, il ne lui reste que 2 questions non vues.
+Scenario: a learner answers a question. The API draws the next one. In the `fr / B1 / grammar` cell, they only have 2 unseen questions left.
 
 ```mermaid
 sequenceDiagram
   autonumber
-  actor U as Apprenant (navigateur)
+  actor U as Learner (browser)
   participant C as PlacementController
   participant PS as PlacementService
   participant PQ as PlacementQuestionService
   participant DB as PostgreSQL (Prisma)
   participant ST as QuestionStockService
-  participant L as LlmProvider (Gemini ou Fixture)
+  participant L as LlmProvider (Gemini or Fixture)
 
   U->>C: POST /api/placement/answers
   C->>PS: submitAnswer(userId, dto)
   PS->>PQ: getNewPlacementQuestion(userId, session)
-  loop pour chaque catégorie encore ouverte
-    PQ->>DB: questionBank.findMany (non vues, max 100)
-    DB-->>PQ: 2 questions non vues
-    PQ-)ST: void restock(cell, 2) sans await
+  loop for each category still open
+    PQ->>DB: questionBank.findMany (unseen, max 100)
+    DB-->>PQ: 2 unseen questions
+    PQ-)ST: void restock(cell, 2) without await
   end
-  alt il reste au moins une question non vue
-    PQ->>PQ: tire au hasard (écrites avant générées)
-  else plus rien de non vu
-    PQ->>DB: userSeenQuestion.findFirst (la plus ancienne vue)
-    alt trouvée
-      DB-->>PQ: ancienne question (repli)
-    else rien du tout
+  alt at least one unseen question left
+    PQ->>PQ: draws at random (written before generated)
+  else nothing unseen left
+    PQ->>DB: userSeenQuestion.findFirst (the oldest seen)
+    alt found
+      DB-->>PQ: old question (fallback)
+    else nothing at all
       PQ-->>C: 404 placement.poolExhausted
     end
   end
-  PQ->>DB: userSeenQuestion.upsert (marque vue, updatedAt = maintenant)
-  PQ-->>U: la question suivante (réponse HTTP)
+  PQ->>DB: userSeenQuestion.upsert (marks seen, updatedAt = now)
+  PQ-->>U: the next question (HTTP response)
 
-  Note over ST,L: En arrière-plan, après la réponse HTTP
-  ST->>ST: unseen au plus 3, pas déjà en cours, pas en pause ?
+  Note over ST,L: In the background, after the HTTP response
+  ST->>ST: unseen at most 3, not already running, not paused?
   ST->>L: generateStructured(request)
-  alt succès
-    L-->>ST: items validés par Zod
-  else LlmError retryable (réseau, 429, 5xx, JSON invalide)
+  alt success
+    L-->>ST: items validated by Zod
+  else retryable LlmError (network, per-minute 429, 5xx, invalid JSON)
     L-->>ST: LlmError retryable true
-    ST->>L: 2e et dernier essai
-    L-->>ST: items, ou une erreur
-  else LlmError non retryable (Fixture, prompt bloqué, 400)
+    ST->>L: 2nd and last attempt
+    L-->>ST: items, or an error
+  else non-retryable LlmError (Fixture, blocked prompt, 400, daily 429)
     L-->>ST: LlmError retryable false
   end
-  alt items reçus
-    ST->>DB: questionBank.findMany (question, readText de la cellule)
-    ST->>ST: freshItems puis toRows
+  alt items received
+    ST->>DB: questionBank.findMany (question, readText of the cell)
+    ST->>ST: freshItems then toRows
     ST->>DB: questionBank.createMany
-    Note over ST: si 0 inséré, pause de 10 min
-  else erreur
-    Note over ST: log warn, pause de 10 min, status failed
+    Note over ST: if 0 inserted, 10 min pause
+  else error
+    Note over ST: log warn, 10 min pause, status failed
   end
 ```
 
-Point clé : **le tirage n'attend pas la génération**. L'apprenant reçoit sa question tout de suite (ou une ancienne en repli). Les nouvelles questions serviront aux tirages **suivants**. Un appel Gemini peut prendre des dizaines de secondes (timeout à 90 s) : on ne fait pas attendre un humain pour ça.
+Key point: **drawing does not wait for generation**. The learner gets their question right away (or an old one as a fallback). The new questions will be used for the **next** draws. A Gemini call can take tens of seconds (timeout at 90 s): we do not make a human wait for that.
 
 ---
 
-## 6. Les décisions (flowchart)
+## 6. The decisions (flowchart)
 
-### 6.1 `restock` : faut-il commander ?
+### 6.1 `restock`: should we order?
 
-Code : `restock` et `fill` dans [question-stock.service.ts](../../../../apps/api/src/question-generation/question-stock.service.ts).
+Code: `restock` and `fill` in [question-stock.service.ts](../../../../apps/api/src/question-generation/question-stock.service.ts).
 
 ```mermaid
 flowchart TD
-  Start["restock(cell, unseen)"] --> Q1{"unseen > 3 ?"}
-  Q1 -->|"oui"| Stocked["status stocked : rien à faire"]
-  Q1 -->|"non"| Q2{"inFlight a déjà cette cellule ?"}
-  Q2 -->|"oui"| Busy["status busy : un autre restock tourne"]
-  Q2 -->|"non"| Q3{"Date.now() avant coolingUntil ?"}
-  Q3 -->|"oui"| Cooling["status cooling : on attend"]
-  Q3 -->|"non"| Fill["fill() : on lance la commande"]
-  Fill --> Gen["generate() : appel LLM"]
-  Gen --> Ok1{"réussi ?"}
-  Ok1 -->|"oui"| Dedup["freshItems : enlève les doublons"]
-  Ok1 -->|"non"| Retry{"LlmError et retryable ?"}
-  Retry -->|"oui"| Gen2["2e essai, le dernier"]
-  Retry -->|"non"| Failed["status failed + pause 10 min"]
-  Gen2 --> Ok2{"réussi ?"}
-  Ok2 -->|"oui"| Dedup
-  Ok2 -->|"non"| Failed
+  Start["restock(cell, unseen)"] --> Q1{"unseen > 3?"}
+  Q1 -->|"yes"| Stocked["status stocked: nothing to do"]
+  Q1 -->|"no"| Q2{"inFlight already has this cell?"}
+  Q2 -->|"yes"| Busy["status busy: another restock is running"]
+  Q2 -->|"no"| Q3{"Date.now() before coolingUntil?"}
+  Q3 -->|"yes"| Cooling["status cooling: we wait"]
+  Q3 -->|"no"| Fill["fill(): we place the order"]
+  Fill --> Gen["generate(): LLM call"]
+  Gen --> Ok1{"succeeded?"}
+  Ok1 -->|"yes"| Dedup["freshItems: removes duplicates"]
+  Ok1 -->|"no"| Retry{"LlmError and retryable?"}
+  Retry -->|"yes"| Gen2["2nd attempt, the last"]
+  Retry -->|"no"| Failed["status failed + 10 min pause"]
+  Gen2 --> Ok2{"succeeded?"}
+  Ok2 -->|"yes"| Dedup
+  Ok2 -->|"no"| Failed
   Dedup --> Insert["createMany(toRows(...))"]
-  Insert --> Count{"count == 0 ?"}
-  Count -->|"oui"| Empty["status filled, 0 inséré + pause 10 min"]
-  Count -->|"non"| Filled["status filled, N insérés"]
+  Insert --> Count{"count == 0?"}
+  Count -->|"yes"| Empty["status filled, 0 inserted + 10 min pause"]
+  Count -->|"no"| Filled["status filled, N inserted"]
 ```
 
-### 6.2 Le tirage côté placement (où vit le repli)
+### 6.2 The draw on the placement side (where the fallback lives)
 
-Code : `getNewQuestion` dans [placement-question.service.ts](../../../../apps/api/src/placement/placement-question.service.ts).
+Code: `getNewQuestion` in [placement-question.service.ts](../../../../apps/api/src/placement/placement-question.service.ts).
 
 ```mermaid
 flowchart TD
-  A["getNewQuestion(userId, session)"] --> B["Pour chaque catégorie ouverte : findMany non vues (max 100)"]
-  B --> C["void restock(cell, nombre trouvé)"]
-  C --> D{"Au moins une question non vue ?"}
-  D -->|"oui"| E{"Des questions écrites (sourceId non null) ?"}
-  E -->|"oui"| F["Tire parmi les écrites"]
-  E -->|"non"| G["Tire parmi les générées"]
-  D -->|"non"| H["Repli : userSeenQuestion.findFirst, updatedAt le plus ancien, hors questions de la session"]
-  H --> I{"Trouvée ?"}
-  I -->|"oui"| J["Sert l'ancienne question (métrique seen_fallback)"]
-  I -->|"non"| K["404 placement.poolExhausted"]
+  A["getNewQuestion(userId, session)"] --> B["For each open category: findMany unseen (max 100)"]
+  B --> C["void restock(cell, number found)"]
+  C --> D{"At least one unseen question?"}
+  D -->|"yes"| E{"Written questions (sourceId not null)?"}
+  E -->|"yes"| F["Draws among the written ones"]
+  E -->|"no"| G["Draws among the generated ones"]
+  D -->|"no"| H["Fallback: userSeenQuestion.findFirst, oldest updatedAt, excluding the session's questions"]
+  H --> I{"Found?"}
+  I -->|"yes"| J["Serves the old question (seen_fallback metric)"]
+  I -->|"no"| K["404 placement.poolExhausted"]
 ```
 
-Pourquoi le repli « tourne » : servir une question fait un `upsert` sur `UserSeenQuestion` qui remet `updatedAt` à maintenant. La prochaine fois, la plus ancienne sera donc **une autre**.
+Why the fallback "rotates": serving a question does an `upsert` on `UserSeenQuestion` that resets `updatedAt` to now. So next time, the oldest one will be **a different one**.
 
 ---
 
-## 7. Que se passe-t-il concrètement : un exemple pas à pas
+## 7. What actually happens: a step-by-step example
 
-Situation : Léa passe le test en français. Elle est au niveau B1. Avec `LLM_PROVIDER=gemini`.
+Situation: Léa is taking the test in French. She is at level B1. With `LLM_PROVIDER=gemini`.
 
-1. Léa envoie `POST /api/placement/answers` avec `{ questionId, choice: "soit" }`.
-2. `PlacementService.submitAnswer` prend un verrou Redis, vérifie la réponse, ajuste le niveau. Le test n'est pas fini : il faut une nouvelle question.
-3. `PlacementQuestionService.getNewQuestion` cherche, pour `grammar`, les questions B1 en français que Léa n'a **jamais vues** (`userSeenQuestions: { none: { userId } }`). Il en trouve **2**.
-4. Il appelle `void this.stock.restock({ lang: 'fr', level: 'B1', category: 'grammar' }, 2)`. Le mot `void` veut dire : « je lance, je n'attends pas ».
-5. Il tire une des 2 questions et la renvoie à Léa. **La réponse HTTP part.**
-6. En parallèle, `restock` voit `2 <= 3`, la clé `"fr:B1:grammar"` n'est pas dans `inFlight`, pas de pause en cours. Il lance `fill` et range la promesse dans `inFlight`.
-7. `generate` construit la requête :
-   - `purpose: "question-batch:grammar"` (pour les logs et les métriques) ;
-   - `schema: generatedBatchSchema('grammar')` (13 items, un par topic) ;
-   - `system` et `user` venant de `buildQuestionBatchPrompt` (voir [prompt.md](prompt.md)). Le `user` vaut exactement : `Write 13 B1 grammar questions in "fr", one per topic.`
-8. `GeminiProvider` envoie un `POST` à `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent`, avec la clé dans le header `x-goog-api-key`.
-9. Gemini répond avec du JSON. Le provider vérifie `finishReason === "STOP"`, recolle le texte, fait `JSON.parse`, puis `schema.safeParse`. Tout est bon : il renvoie `{ items: [13 questions] }`.
-10. `fill` lit les questions déjà présentes dans `fr/B1/grammar` et appelle `freshItems`. Disons que 1 question était déjà là (même texte, aux espaces et majuscules près) : il en reste 12.
-11. `toRows` ajoute à chaque item `lang: 'fr'`, `level: 'B1'`, `category: 'grammar'`, `sourceId: null`, `timeLimitS: 60` (B1 grammaire dans `TIME_LIMIT_S`).
-12. `createMany` insère 12 lignes. Log : `restocked fr:B1:grammar: 12 of 13 questions were new`.
-13. `.finally` retire la clé de `inFlight`. Au prochain tirage, Léa a 12 nouvelles questions.
+1. Léa sends `POST /api/placement/answers` with `{ questionId, choice: "soit" }`.
+2. `PlacementService.submitAnswer` takes a Redis lock, checks the answer, adjusts the level. The test is not over: a new question is needed.
+3. `PlacementQuestionService.getNewQuestion` looks, for `grammar`, for the B1 French questions that Léa has **never seen** (`userSeenQuestions: { none: { userId } }`). It finds **2**.
+4. It calls `void this.stock.restock({ lang: 'fr', level: 'B1', category: 'grammar' }, 2)`. The word `void` means: "I start it, I don't wait".
+5. It draws one of the 2 questions and returns it to Léa. **The HTTP response goes out.**
+6. In parallel, `restock` sees `2 <= 3`, the key `"fr:B1:grammar"` is not in `inFlight`, no pause in progress. It starts `fill` and stores the promise in `inFlight`.
+7. `generate` builds the request:
+   - `purpose: "question-batch:grammar"` (for logs and metrics);
+   - `schema: generatedBatchSchema('grammar')` (13 items, one per topic);
+   - `system` and `user` coming from `buildQuestionBatchPrompt` (see [prompt.md](prompt.md)). The `user` is exactly: `Write 13 B1 grammar questions in "fr", one per topic.`
+8. `GeminiProvider` sends a `POST` to `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent`, with the key in the `x-goog-api-key` header.
+9. Gemini replies with JSON. The provider checks `finishReason === "STOP"`, joins the text back together, runs `JSON.parse`, then `schema.safeParse`. All good: it returns `{ items: [13 questions] }`.
+10. `fill` reads the questions already in `fr/B1/grammar` and calls `freshItems`. Say 1 question was already there (same text, ignoring spaces and case): 12 are left.
+11. `toRows` adds to each item `lang: 'fr'`, `level: 'B1'`, `category: 'grammar'`, `sourceId: null`, `timeLimitS: 60` (B1 grammar in `TIME_LIMIT_S`).
+12. `createMany` inserts 12 rows. Log: `restocked fr:B1:grammar: 12 of 13 questions were new`.
+13. `.finally` removes the key from `inFlight`. On the next draw, Léa has 12 new questions.
 
-Même scénario avec `LLM_PROVIDER=fixture` : à l'étape 8, `FixtureProvider` lance `LlmError('LLM_PROVIDER=fixture writes no questions', false, 'disabled')`. Pas de retry (`retryable: false`). `fill` attrape l'erreur, met la cellule en pause 10 minutes, renvoie `failed`. Quand Léa aura tout vu, le **repli** lui ressortira sa question la plus ancienne.
+Same scenario with `LLM_PROVIDER=fixture`: at step 8, `FixtureProvider` throws `LlmError('LLM_PROVIDER=fixture writes no questions', false, 'disabled')`. No retry (`retryable: false`). `fill` catches the error, pauses the cell for 10 minutes, returns `failed`. When Léa has seen everything, the **fallback** will bring back her oldest question.
 
-Le détail du prompt, de la réponse et des lignes insérées est dans [prompt.md](prompt.md).
+The detail of the prompt, the reply and the inserted rows is in [prompt.md](prompt.md).
 
 ---
 
-## 8. Les concepts à savoir expliquer
+## 8. The concepts I need to be able to explain
 
-### 8.1 Injection de dépendances (DI) NestJS par token
+### 8.1 NestJS dependency injection (DI) by token
 
-**Injection de dépendances** : une classe ne crée pas elle-même les objets dont elle a besoin. Elle les **demande** dans son constructeur, et NestJS les lui **donne**.
+**Dependency injection**: a class does not create the objects it needs itself. It **asks** for them in its constructor, and NestJS **gives** them to it.
 
-D'habitude, on demande par **classe** : `constructor(private prisma: PrismaService)`. NestJS utilise le type de la classe comme « nom ».
+Usually, you ask by **class**: `constructor(private prisma: PrismaService)`. NestJS uses the class type as the "name".
 
-Mais `LlmProvider` est une **interface**. En TypeScript, une interface **disparaît à la compilation** : en JavaScript, il n'en reste rien. NestJS ne peut donc pas s'en servir comme nom.
+But `LlmProvider` is an **interface**. In TypeScript, an interface **disappears at compile time**: nothing is left of it in JavaScript. So NestJS cannot use it as a name.
 
-Solution : un **token**, c'est-à-dire un nom qui existe à l'exécution. Ici un `Symbol` :
+Solution: a **token**, that is, a name that exists at runtime. Here a `Symbol`:
 
 ```ts
 // llm.provider.ts
 export const LLM_PROVIDER = Symbol('LLM_PROVIDER');
 ```
 
-Le module dit « sous ce nom, voici l'objet » :
+The module says "under this name, here is the object":
 
 ```ts
-// llm.module.ts (commentaires retirés)
+// llm.module.ts (comments removed)
 @Module({
   providers: [
     {
@@ -304,7 +300,7 @@ Le module dit « sous ce nom, voici l'objet » :
 export class LlmModule {}
 ```
 
-Le service dit « donne-moi l'objet rangé sous ce nom » :
+The service says "give me the object stored under this name":
 
 ```ts
 // question-stock.service.ts
@@ -314,128 +310,129 @@ constructor(
 ) {}
 ```
 
-`useFactory` : une fonction que Nest appelle **une seule fois, au démarrage**. Ce qu'elle renvoie est l'objet partagé (un **singleton** : une seule instance pour toute l'API). `Symbol` plutôt qu'une chaîne `'LLM_PROVIDER'` : un `Symbol` est unique, aucun risque de collision avec un autre provider qui aurait le même texte.
+`useFactory`: a function that Nest calls **only once, at startup**. What it returns is the shared object (a **singleton**: a single instance for the whole API). `Symbol` rather than a `'LLM_PROVIDER'` string: a `Symbol` is unique, no risk of collision with another provider that would have the same text.
 
-### 8.2 Pourquoi une interface provider
+### 8.2 Why a provider interface
 
-- **Le code métier ne connaît pas Gemini.** `QuestionStockService` appelle juste `generateStructured`. Changer de fournisseur (OpenAI, Mistral…) = écrire une classe de plus et ajouter un `case` dans la factory. Le service ne bouge pas.
-- **Tests sans réseau et sans coût.** En CI on tourne avec `fixture`. Dans les tests unitaires, on passe un faux objet qui respecte l'interface.
-- **Le compilateur vérifie.** `class GeminiProvider implements LlmProvider` : s'il manque la méthode, ça ne compile pas.
+- **The business code does not know about Gemini.** `QuestionStockService` just calls `generateStructured`. Changing supplier (OpenAI, Mistral…) = writing one more class and adding a `case` in the factory. The service does not move.
+- **Tests without network and without cost.** In CI we run with `fixture`. In unit tests, we pass a fake object that follows the interface.
+- **The compiler checks.** `class GeminiProvider implements LlmProvider`: if the method is missing, it does not compile.
 
-C'est le **pattern Strategy** (plusieurs implémentations interchangeables d'un même contrat) combiné à une **factory** (une fonction qui choisit laquelle construire). Détails et classDiagram : [providers.md](providers.md).
+This is the **Strategy pattern** (several interchangeable implementations of the same contract) combined with a **factory** (a function that chooses which one to build). Details and classDiagram: [providers.md](providers.md).
 
-### 8.3 Les variables d'environnement : quel provider, quand
+### 8.3 Environment variables: which provider, when
 
-| `LLM_PROVIDER` | `LLM_API_KEY` | Résultat au démarrage |
+| `LLM_PROVIDER` | `LLM_API_KEY` | Result at startup |
 |---|---|---|
-| absent ou `fixture` | ignorée | `FixtureProvider` (défaut dans `createLlmProvider` **et** dans `compose.yml`) |
-| `gemini` | remplie | `GeminiProvider`, modèle `LLM_MODEL` ou `gemini-3.6-flash` par défaut |
-| `gemini` | vide | **L'API refuse de démarrer** : `LLM_PROVIDER=gemini needs LLM_API_KEY` |
-| `disabled` | ignorée | `DisabledProvider` : aucun appel LLM, tout échoue avec `reason: 'disabled'` |
-| autre chose (`gpt`…) | — | **L'API refuse de démarrer** : `LLM_PROVIDER must be "fixture", "gemini" or "disabled"` |
+| missing or `fixture` | ignored | `FixtureProvider` (default in `createLlmProvider` **and** in `compose.yml`) |
+| `gemini` | set | `GeminiProvider`, model `LLM_MODEL` or `gemini-3.6-flash` by default |
+| `gemini` | empty | **The API refuses to start**: `LLM_PROVIDER=gemini needs LLM_API_KEY` |
+| `disabled` | ignored | `DisabledProvider`: no LLM call, everything fails with `reason: 'disabled'` |
+| anything else (`gpt`…) | — | **The API refuses to start**: `LLM_PROVIDER must be "fixture", "gemini" or "disabled"` |
 
-En déploiement, [compose.deploy.yml](../../../../compose.deploy.yml) **exige** `LLM_PROVIDER` (`${LLM_PROVIDER:?...}`) : on doit choisir explicitement. Pourquoi planter au démarrage ? Sinon l'erreur n'apparaîtrait qu'au premier restock, pendant qu'un apprenant utilise l'app.
+In deployment, [compose.deploy.yml](../../../../compose.deploy.yml) **requires** `LLM_PROVIDER` (`${LLM_PROVIDER:?...}`): you have to choose explicitly. Why crash at startup? Otherwise the error would only show up at the first restock, while a learner is using the app.
 
-### 8.4 Retry, cooldown, `inFlight` : les garde-fous
+### 8.4 Retry, cooldown, `inFlight`: the safeguards
 
-- **Retry (un seul).** Seulement si l'erreur est une `LlmError` avec `retryable: true`. C'est le **provider** qui décide, car c'est lui qui sait : un 429 ou un 503 peut passer au 2e essai, une clé invalide (401) ou un prompt bloqué non.
-- **Cooldown de 10 min.** Après un échec, ou un lot sans rien de nouveau. Sans ça, un LLM en panne serait appelé **à chaque question tirée** de chaque apprenant : coût et logs inutiles.
-- **`inFlight` (une `Map` cellule → promesse).** Empêche deux restocks de la même cellule en même temps, même si 50 apprenants tirent au même moment. C'est sûr parce que JavaScript exécute une chose à la fois : entre `inFlight.has` et `inFlight.set` il n'y a pas d'`await`.
-- **`restock` ne rejette jamais.** `fill` attrape toutes les erreurs. C'est obligatoire : la promesse n'est pas attendue (`void`), et une promesse rejetée sans `catch` (« unhandled rejection ») peut faire planter le processus Node.
-- **Limite connue** : ces `Map` sont en mémoire, donc par processus. Avec plusieurs serveurs API, chacun aurait les siennes (il faudrait un verrou Redis). Le projet tourne avec une seule instance.
+- **Retry (only one).** Only if the error is an `LlmError` with `retryable: true`. The **provider** decides, because it is the one that knows: a per-minute 429 or a 503 may go through on the 2nd attempt, an invalid key (401), a blocked prompt or a daily-quota 429 (refused for hours) will not.
+- **10 min cooldown.** After a failure, or a batch with nothing new. Without it, a broken LLM would be called **on every question drawn** by every learner: wasted cost and logs.
+- **`inFlight` (a `Map` cell → promise).** Prevents two restocks of the same cell at the same time, even if 50 learners draw at the same moment. It is safe because JavaScript runs one thing at a time: between `inFlight.has` and `inFlight.set` there is no `await`.
+- **`restock` never rejects.** `fill` catches every error. This is required: the promise is not awaited (`void`), and a rejected promise without a `catch` ("unhandled rejection") can crash the Node process.
+- **Known limit**: these `Map`s are in memory, so per process. With several API servers, each would have its own (you would need a Redis lock). The project runs with a single instance.
 
-### 8.5 La validation : ne jamais faire confiance au LLM
+### 8.5 Validation: never trust the LLM
 
-Un LLM peut renvoyer n'importe quoi. Trois barrières :
+An LLM can return anything. Three barriers:
 
-1. **`responseJsonSchema`** envoyé à Gemini : il contraint la forme du JSON (champs, types, tailles).
-2. **`schema.safeParse`** (Zod) dans le provider : revérifie tout, y compris ce que JSON Schema ne sait pas dire (`.refine` : la réponse est bien dans les options, 4 options différentes, un item par topic, passages de lecture distincts).
-3. **Le serveur fixe lui-même** `level`, `timeLimitS` et `sourceId: null`. Le modèle ne choisit jamais le niveau : une question ne peut pas être rangée au mauvais niveau.
+1. **`responseJsonSchema`** sent to Gemini: it constrains the shape of the JSON (fields, types, sizes).
+2. **`schema.safeParse`** (Zod) in the provider: rechecks everything, including what JSON Schema cannot express (`.refine`: the answer is really among the options, 4 different options, one item per topic, distinct reading passages).
+3. **The server itself sets** `level`, `timeLimitS` and `sourceId: null`. The model never chooses the level: a question cannot be filed under the wrong level.
 
-Et `sourceId: null` marque une question **générée, non relue par un humain**. Le placement sert toujours les questions écrites **avant** les générées.
+And `sourceId: null` marks a question as **generated, not reviewed by a human**. Placement always serves written questions **before** generated ones.
 
-### 8.6 Idempotence (ici, au sens large)
+### 8.6 Idempotence (here, in the broad sense)
 
-**Idempotent** : faire l'opération deux fois donne le même résultat qu'une fois. Le restock n'est **pas** strictement idempotent (deux restocks peuvent ajouter des questions différentes). Mais il est **protégé contre les doublons** : `freshItems` compare le texte normalisé (`trim`, minuscules, espaces compressés) de `readText + question` avec ce qui est déjà en base **et** avec les autres items du même lot. Le seed, lui, est vraiment idempotent : voir [../seed/README.md](../seed/README.md).
+**Idempotent**: doing the operation twice gives the same result as doing it once. Restock is **not** strictly idempotent (two restocks can add different questions). But it is **protected against duplicates**: `freshItems` compares the normalised text (`trim`, lowercase, collapsed spaces) of `readText + question` with what is already in the database **and** with the other items of the same batch. The seed, on the other hand, is truly idempotent: see [../seed/README.md](../seed/README.md).
 
-### 8.7 Pas de transaction ici, pourquoi c'est acceptable
+### 8.7 No transaction here, and why that is acceptable
 
-L'insertion est **un seul** `createMany` : une seule requête SQL, donc atomique à elle seule. Il n'y a pas plusieurs écritures à garder ensemble. (Petite fenêtre : entre le `findMany` de dédoublonnage et le `createMany`, une autre écriture pourrait passer ; `inFlight` l'évite pour la même cellule dans le même processus.)
+The insertion is **a single** `createMany`: a single SQL query, so atomic on its own. There are not several writes to keep together. (Small window: between the deduplication `findMany` and the `createMany`, another write could get in; `inFlight` prevents that for the same cell in the same process.)
 
 ---
 
-## 9. Les tests
+## 9. The tests
 
-| Fichier | Ce qu'il vérifie |
+| File | What it checks |
 |---|---|
-| [llm.factory.spec.ts](../../../../apps/api/src/llm/llm.factory.spec.ts) | Le bon provider selon les variables, les erreurs de config. |
-| [llm.module.spec.ts](../../../../apps/api/src/llm/llm.module.spec.ts) | Le token `LLM_PROVIDER` est bien fourni par le module. |
-| [gemini.provider.spec.ts](../../../../apps/api/src/llm/gemini.provider.spec.ts) | `fetch` simulé : corps envoyé, header de clé, erreurs HTTP, blocage, réponse coupée, JSON invalide. |
-| [gemini.provider.stream.spec.ts](../../../../apps/api/src/llm/gemini.provider.stream.spec.ts) | `streamText` avec un faux `fetch` (le tuteur, #201). |
-| [fixture.provider.spec.ts](../../../../apps/api/src/llm/fixture.provider.spec.ts) | `generateStructured` rejette toujours, non retryable ; `streamText` envoie le texte fixe, ou échoue sur `#blocked`, `#timeout`, `#fail-midstream`. |
-| [disabled.provider.spec.ts](../../../../apps/api/src/llm/disabled.provider.spec.ts) | Les deux méthodes échouent avec `disabled`. |
-| [question-stock.service.spec.ts](../../../../apps/api/src/question-generation/question-stock.service.spec.ts) | stocked / busy / cooling / filled / failed, le retry, la pause. |
-| [question-batch.spec.ts](../../../../apps/api/src/question-generation/question-batch.spec.ts) | `freshItems` et `toRows`. |
-| [question-batch.prompt.spec.ts](../../../../apps/api/src/question-generation/prompts/question-batch.prompt.spec.ts) | Le contenu du prompt selon la cellule. |
+| [llm.factory.spec.ts](../../../../apps/api/src/llm/llm.factory.spec.ts) | The right provider depending on the variables, the config errors. |
+| [llm.module.spec.ts](../../../../apps/api/src/llm/llm.module.spec.ts) | The `LLM_PROVIDER` token is indeed provided by the module. |
+| [gemini.provider.spec.ts](../../../../apps/api/src/llm/gemini.provider.spec.ts) | Mocked `fetch`: body sent, key header, HTTP errors, blocking, cut-off reply, invalid JSON. |
+| [gemini.provider.stream.spec.ts](../../../../apps/api/src/llm/gemini.provider.stream.spec.ts) | `streamText` with a fake `fetch` (the tutor, #201). |
+| [gemini.provider.check.spec.ts](../../../../apps/api/src/llm/gemini.provider.check.spec.ts) | `check`, the key test (added later): a one-word `POST`, the key in the header, the status for each Google reply. |
+| [fixture.provider.spec.ts](../../../../apps/api/src/llm/fixture.provider.spec.ts) | `generateStructured` always rejects, not retryable; `check` answers `fixture` without a call; `streamText` sends the fixed text, or fails on `#blocked`, `#timeout`, `#quota-day`, `#fail-midstream`. |
+| [disabled.provider.spec.ts](../../../../apps/api/src/llm/disabled.provider.spec.ts) | `generateStructured` and `streamText` fail with `disabled`; `check` answers the `disabled` status. |
+| [question-stock.service.spec.ts](../../../../apps/api/src/question-generation/question-stock.service.spec.ts) | stocked / busy / cooling / filled / failed, the retry, the pause. |
+| [question-batch.spec.ts](../../../../apps/api/src/question-generation/question-batch.spec.ts) | `freshItems` and `toRows`. |
+| [question-batch.prompt.spec.ts](../../../../apps/api/src/question-generation/prompts/question-batch.prompt.spec.ts) | The content of the prompt depending on the cell. |
 
-Lancer : `pnpm --filter @ft/api test`.
+Run: `pnpm --filter @ft/api test`.
 
 ---
 
-## 10. Questions possibles à l'oral
+## 10. Possible questions at the oral defence
 
-**Q : À quoi sert ce module, en une phrase ?**
+**Q: What is this module for, in one sentence?**
 
-R : Quand un apprenant n'a plus que 3 questions non vues ou moins dans une cellule, il demande au LLM un nouveau lot, le valide, enlève les doublons et l'enregistre dans `QuestionBank`.
+A: When a learner has only 3 or fewer unseen questions left in a cell, it asks the LLM for a new batch, validates it, removes duplicates and saves it in `QuestionBank`.
 
-**Q : Pourquoi un token `LLM_PROVIDER` et pas juste la classe ?**
+**Q: Why an `LLM_PROVIDER` token and not just the class?**
 
-R : `LlmProvider` est une interface. Les interfaces disparaissent à la compilation, Nest ne peut pas les utiliser comme clé. Le `Symbol` est une vraie valeur à l'exécution.
+A: `LlmProvider` is an interface. Interfaces disappear at compile time, Nest cannot use them as a key. The `Symbol` is a real value at runtime.
 
-**Q : Comment l'API choisit entre Gemini et Fixture ?**
+**Q: How does the API choose between Gemini and Fixture?**
 
-R : Au démarrage, `useFactory` appelle `createLlmProvider` avec `LLM_PROVIDER`. `fixture` par défaut. `gemini` exige `LLM_API_KEY`, sinon l'API ne démarre pas. `disabled` coupe tout LLM.
+A: At startup, `useFactory` calls `createLlmProvider` with `LLM_PROVIDER`. `fixture` by default. `gemini` requires `LLM_API_KEY`, otherwise the API does not start. `disabled` turns off any LLM.
 
-**Q : Pourquoi le Fixture ne renvoie pas de fausses questions ?**
+**Q: Why doesn't the Fixture return fake questions?**
 
-R : Au début (#69) il en renvoyait. Mais une fausse question insérée en base est servie aux apprenants comme une vraie. Maintenant il échoue, et le repli prend le relais.
+A: At first (#69) it did. But a fake question inserted into the database is served to learners as a real one. Now it fails, and the fallback takes over.
 
-**Q : L'apprenant attend-il la réponse de Gemini ?**
+**Q: Does the learner wait for Gemini's reply?**
 
-R : Non. `restock` est appelé avec `void`, sans `await`. Il reçoit sa question tout de suite ; les nouvelles serviront aux tirages suivants.
+A: No. `restock` is called with `void`, without `await`. They get their question right away; the new ones will be used for the next draws.
 
-**Q : Que se passe-t-il si Gemini est en panne ?**
+**Q: What happens if Gemini is down?**
 
-R : `LlmError` retryable → un 2e essai. S'il échoue aussi : log, pause de 10 min pour cette cellule, statut `failed`. L'apprenant n'est pas bloqué : on lui sert sa plus ancienne question vue.
+A: Retryable `LlmError` → a 2nd attempt. If that fails too: log, 10 min pause for this cell, `failed` status. The learner is not blocked: we serve them their oldest seen question.
 
-**Q : Pourquoi ne réessayer qu'une fois, et pas toujours ?**
+**Q: Why retry only once, and not forever?**
 
-R : Chaque appel coûte des tokens. Un prompt bloqué ou une clé invalide donnera le même résultat à chaque fois. Le provider marque `retryable` uniquement les erreurs passagères (réseau, 408, 429, 5xx, JSON invalide).
+A: Each call costs tokens. A blocked prompt or an invalid key will give the same result every time. The provider marks as `retryable` only transient errors (network, 408, per-minute 429, 5xx, invalid JSON).
 
-**Q : Comment éviter que 50 apprenants déclenchent 50 appels ?**
+**Q: How do you avoid 50 learners triggering 50 calls?**
 
-R : La `Map inFlight`. Le service est un singleton, donc la `Map` est partagée. Si la cellule y est déjà : statut `busy`.
+A: The `inFlight` `Map`. The service is a singleton, so the `Map` is shared. If the cell is already in it: `busy` status.
 
-**Q : Qu'est-ce que le repli sur `UserSeenQuestion` ?**
+**Q: What is the fallback on `UserSeenQuestion`?**
 
-R : S'il n'y a plus aucune question non vue, on sert celle que l'apprenant a vue il y a le plus longtemps (`orderBy: { updatedAt: 'asc' }`), hors questions de la session en cours. Servir remet `updatedAt` à maintenant, donc les replis tournent.
+A: If there is no unseen question left at all, we serve the one the learner saw the longest time ago (`orderBy: { updatedAt: 'asc' }`), excluding the questions of the current session. Serving resets `updatedAt` to now, so the fallbacks rotate.
 
-**Q : Comment tu vérifies que le LLM n'a pas écrit n'importe quoi ?**
+**Q: How do you check that the LLM did not write nonsense?**
 
-R : Gemini reçoit un JSON Schema. Puis Zod revérifie : nombre d'items, 4 options différentes, réponse présente dans les options, un item par topic en grammaire. Le niveau et le temps sont fixés par le serveur.
+A: Gemini receives a JSON Schema. Then Zod rechecks: number of items, 4 different options, answer present in the options, one item per topic in grammar. The level and the time are set by the server.
 
-**Q : Comment tu reconnais un doublon ?**
+**Q: How do you recognise a duplicate?**
 
-R : `itemKey` = passage + question, normalisés (espaces, majuscules). Un `Set` des clés déjà en base ; on garde seulement les items dont la clé est nouvelle.
+A: `itemKey` = passage + question, normalised (spaces, case). A `Set` of the keys already in the database; we keep only the items whose key is new.
 
-**Q : Qu'est-ce qui change si on veut ajouter OpenAI ?**
+**Q: What changes if we want to add OpenAI?**
 
-R : Une classe `OpenAiProvider implements LlmProvider`, un `case 'openai'` dans la factory. Rien dans `QuestionStockService` ni dans le placement.
+A: An `OpenAiProvider implements LlmProvider` class, a `case 'openai'` in the factory. Nothing in `QuestionStockService` or in placement.
 
-**Q : Quelle est la limite de ce design ?**
+**Q: What is the limit of this design?**
 
-R : `inFlight` et `coolingUntil` sont en mémoire, donc valables pour une seule instance de l'API. Avec plusieurs instances, il faudrait un verrou partagé (Redis).
+A: `inFlight` and `coolingUntil` are in memory, so only valid for a single instance of the API. With several instances, you would need a shared lock (Redis).
 
-**Q : Quelle route HTTP lance la génération ?**
+**Q: Which HTTP route starts generation?**
 
-R : Aucune directement. `POST /api/placement` et `POST /api/placement/answers` tirent une question, et chaque tirage appelle `restock` en arrière-plan. `GET /api/placement` est en lecture seule et ne tire rien.
+A: None directly. `POST /api/placement` and `POST /api/placement/answers` draw a question, and each draw calls `restock` in the background. `GET /api/placement` is read only and draws nothing.

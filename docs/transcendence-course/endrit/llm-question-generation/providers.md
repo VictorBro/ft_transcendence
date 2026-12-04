@@ -1,26 +1,21 @@
-# L'abstraction `LlmProvider` : interface, Gemini, Fixture, factory, token
+# The `LlmProvider` abstraction: interface, Gemini, Fixture, factory, token
 
-> Retour au [README du module](README.md).
-> Code : [llm.provider.ts](../../../../apps/api/src/llm/llm.provider.ts),
-> [llm.factory.ts](../../../../apps/api/src/llm/llm.factory.ts),
-> [llm.module.ts](../../../../apps/api/src/llm/llm.module.ts),
-> [gemini.provider.ts](../../../../apps/api/src/llm/gemini.provider.ts),
-> [fixture.provider.ts](../../../../apps/api/src/llm/fixture.provider.ts),
-> [disabled.provider.ts](../../../../apps/api/src/llm/disabled.provider.ts).
+> Back to the [module README](README.md).
+> Code: [llm.provider.ts](../../../../apps/api/src/llm/llm.provider.ts), [llm.factory.ts](../../../../apps/api/src/llm/llm.factory.ts), [llm.module.ts](../../../../apps/api/src/llm/llm.module.ts), [gemini.provider.ts](../../../../apps/api/src/llm/gemini.provider.ts), [fixture.provider.ts](../../../../apps/api/src/llm/fixture.provider.ts), [disabled.provider.ts](../../../../apps/api/src/llm/disabled.provider.ts).
 
 ---
 
-## 1. L'idée en une image
+## 1. The idea in one picture
 
-Une **prise électrique** : l'appareil (le service de stock) a une prise standard. Peu importe ce qui est derrière le mur (Gemini, Fixture, un futur OpenAI), tant que ça respecte la forme de la prise.
+A **power socket**: the appliance (the stock service) has a standard plug. It does not matter what is behind the wall (Gemini, Fixture, a future OpenAI), as long as it fits the shape of the socket.
 
-- La **forme de la prise** = l'interface `LlmProvider`.
-- L'**électricien** qui branche le bon câble au démarrage = la factory `createLlmProvider`.
-- L'**étiquette** sur la prise = le token `LLM_PROVIDER`.
+- The **shape of the socket** = the `LlmProvider` interface.
+- The **electrician** who connects the right cable at startup = the `createLlmProvider` factory.
+- The **label** on the socket = the `LLM_PROVIDER` token.
 
 ---
 
-## 2. Le diagramme de classes
+## 2. The class diagram
 
 ```mermaid
 classDiagram
@@ -32,8 +27,10 @@ classDiagram
 
   class LlmProvider {
     <<interface>>
+    +info TutorInfo
     +generateStructured(request) Promise
     +streamText(request) AsyncIterable
+    +check() Promise
   }
 
   class StructuredRequest {
@@ -46,25 +43,29 @@ classDiagram
 
   class GeminiProvider {
     -logger Logger
-    -options apiKey et model
+    -options apiKey and model
     +generateStructured(request) Promise
     +streamText(request) AsyncIterable
+    +check() Promise
     -send(request) Promise
   }
 
   class FixtureProvider {
     +generateStructured() Promise never
     +streamText(request) AsyncIterable
+    +check() Promise
   }
 
   class DisabledProvider {
     +generateStructured() Promise never
     +streamText() AsyncIterable
+    +check() Promise
   }
 
   class LlmError {
     +retryable boolean
     +reason LlmFailure
+    +quota QuotaRefusal
   }
 
   class Error
@@ -92,131 +93,135 @@ classDiagram
   LlmProvider <|.. GeminiProvider : implements
   LlmProvider <|.. FixtureProvider : implements
   LlmProvider <|.. DisabledProvider : implements
-  LlmProvider ..> StructuredRequest : reçoit
+  LlmProvider ..> StructuredRequest : receives
   Error <|-- LlmError : extends
-  GeminiProvider ..> LlmError : lance
-  FixtureProvider ..> LlmError : lance (generateStructured)
-  DisabledProvider ..> LlmError : lance toujours
-  createLlmProvider ..> GeminiProvider : new si gemini
-  createLlmProvider ..> FixtureProvider : new si fixture
-  createLlmProvider ..> DisabledProvider : new si disabled
-  LlmModule ..> createLlmProvider : useFactory appelle
-  LlmModule --> LLM_PROVIDER : enregistre et exporte
+  GeminiProvider ..> LlmError : throws
+  FixtureProvider ..> LlmError : throws (generateStructured)
+  DisabledProvider ..> LlmError : throws (generateStructured, streamText)
+  createLlmProvider ..> GeminiProvider : new if gemini
+  createLlmProvider ..> FixtureProvider : new if fixture
+  createLlmProvider ..> DisabledProvider : new if disabled
+  LlmModule ..> createLlmProvider : useFactory calls
+  LlmModule --> LLM_PROVIDER : registers and exports
   QuestionStockService --> LLM_PROVIDER : Inject
 ```
 
-Lecture :
+How to read it:
 
-- `<|..` = « implémente » (une classe respecte une interface).
-- `<|--` = « hérite de » (`LlmError extends Error`).
-- `..>` = « utilise / crée ».
-- `GeminiProvider`, `FixtureProvider` et `DisabledProvider` **n'ont pas** `@Injectable()` : Nest ne les construit pas lui-même. C'est la factory qui fait `new`. Nest ne voit que le résultat, rangé sous le token.
+- `<|..` = "implements" (a class follows an interface).
+- `<|--` = "inherits from" (`LlmError extends Error`).
+- `..>` = "uses / creates".
+- `GeminiProvider`, `FixtureProvider` and `DisabledProvider` **do not have** `@Injectable()`: Nest does not build them itself. The factory does the `new`. Nest only sees the result, stored under the token.
 
 ---
 
-## 3. Le contrat, mot à mot
+## 3. The contract, word by word
 
 ```ts
-// llm.provider.ts (commentaires retirés)
+// llm.provider.ts (comments removed)
 export interface LlmProvider {
   generateStructured<S extends z.ZodType>(request: StructuredRequest<S>): Promise<z.output<S>>;
   streamText(request: StreamRequest): AsyncIterable<string>;
+  readonly info: TutorInfo;
+  check(): Promise<LlmCheck>;
 }
 ```
 
-`streamText` (ajouté en #201) sert au tuteur des leçons : il renvoie la réponse morceau par morceau. Les questions de placement n'utilisent que `generateStructured`.
+`streamText` (added in #201) is used by the lesson tutor: it returns the reply piece by piece. Placement questions only use `generateStructured`.
 
-- `<S extends z.ZodType>` : un **générique**. `S` est le type du schéma Zod passé dans la requête.
-- `Promise<z.output<S>>` : la réponse arrivera plus tard (`await`) et aura **la forme décrite par le schéma**. Si on passe le schéma de grammaire, TypeScript sait que le résultat a `items`.
-- Résultat : **pas de cast** (`as T`) dans l'appelant. Dans la PR #69, la signature était `generateStructured<T>(prompt): Promise<T>` : l'appelant choisissait `T` sans aucune vérification.
+`info` and `check` (added later, for the "AI tutor" section of `/profile`): `info` says which provider and which model are running, never the key; `check` tests the key with the smallest real request (for Gemini, a one-word reply), so it spends one request from the key's quota. It never throws: every outcome is a status (`ok`, `invalid_key`, `quota`, `quota_day`…). The Fixture answers `fixture` and the `DisabledProvider` `disabled`, without any call.
 
-`StructuredRequest` :
+- `<S extends z.ZodType>`: a **generic**. `S` is the type of the Zod schema passed in the request.
+- `Promise<z.output<S>>`: the reply will arrive later (`await`) and will have **the shape described by the schema**. If you pass the grammar schema, TypeScript knows the result has `items`.
+- Result: **no cast** (`as T`) in the caller. In PR #69, the signature was `generateStructured<T>(prompt): Promise<T>`: the caller picked `T` without any check.
 
-| Champ | Rôle | Exemple |
+`StructuredRequest`:
+
+| Field | Role | Example |
 |---|---|---|
-| `purpose` | Étiquette pour les logs et les métriques. Type `` `question-batch:${QuestionCategory}` `` (ou `'lesson-discussion'` pour le tuteur) : une faute de frappe ne compile pas. | `"question-batch:grammar"` |
-| `system` | Les règles et le rôle du modèle. | `"You are an expert CEFR language exam designer..."` |
-| `user` | La demande précise. | `"Write 13 B1 grammar questions in \"fr\", one per topic."` |
-| `schema` | Le schéma Zod qui décrit **et** vérifie la réponse. | `generatedBatchSchema('grammar')` |
+| `purpose` | Label for logs and metrics. Type `` `question-batch:${QuestionCategory}` `` (or `'lesson-discussion'` for the tutor): a typo does not compile. | `"question-batch:grammar"` |
+| `system` | The rules and the model's role. | `"You are an expert CEFR language exam designer..."` |
+| `user` | The precise request. | `"Write 13 B1 grammar questions in \"fr\", one per topic."` |
+| `schema` | The Zod schema that describes **and** checks the reply. | `generatedBatchSchema('grammar')` |
 
 ---
 
-## 4. La factory : quel provider, quand
+## 4. The factory: which provider, when
 
 ```mermaid
 flowchart TD
-  Boot["Démarrage de l'API : Nest appelle useFactory"] --> Read["ConfigService lit LLM_PROVIDER, LLM_API_KEY, LLM_MODEL"]
-  Read --> P{"LLM_PROVIDER ?"}
-  P -->|"absent ou fixture"| Fx["new FixtureProvider()"]
-  P -->|"gemini"| K{"LLM_API_KEY rempli ?"}
-  K -->|"non"| Err1["throw : LLM_PROVIDER=gemini needs LLM_API_KEY (l'API ne démarre pas)"]
-  K -->|"oui"| M["model = LLM_MODEL ou gemini-3.6-flash"]
+  Boot["API startup: Nest calls useFactory"] --> Read["ConfigService reads LLM_PROVIDER, LLM_API_KEY, LLM_MODEL"]
+  Read --> P{"LLM_PROVIDER?"}
+  P -->|"missing or fixture"| Fx["new FixtureProvider()"]
+  P -->|"gemini"| K{"LLM_API_KEY set?"}
+  K -->|"no"| Err1["throw: LLM_PROVIDER=gemini needs LLM_API_KEY (the API does not start)"]
+  K -->|"yes"| M["model = LLM_MODEL or gemini-3.6-flash"]
   M --> Gm["new GeminiProvider({ apiKey, model })"]
   P -->|"disabled"| Ds["new DisabledProvider()"]
-  P -->|"autre valeur"| Err2["throw : must be fixture, gemini or disabled (l'API ne démarre pas)"]
-  Fx --> Metric["showProvider : métrique ft_llm_provider_info"]
+  P -->|"other value"| Err2["throw: must be fixture, gemini or disabled (the API does not start)"]
+  Fx --> Metric["showProvider: ft_llm_provider_info metric"]
   Gm --> Metric
   Ds --> Metric
-  Metric --> Tok["Objet rangé sous le token LLM_PROVIDER"]
+  Metric --> Tok["Object stored under the LLM_PROVIDER token"]
 ```
 
-Où sont les valeurs :
+Where the values are:
 
-| Endroit | `LLM_PROVIDER` | Commentaire |
+| Place | `LLM_PROVIDER` | Comment |
 |---|---|---|
-| [.env.example](../../../../.env.example) | `fixture` | Clé vide exprès : une vraie clé commitée serait une fuite. |
-| [compose.yml](../../../../compose.yml) (dev) | `${LLM_PROVIDER:-fixture}` | Défaut `fixture`. |
-| [compose.deploy.yml](../../../../compose.deploy.yml) (prod) | `${LLM_PROVIDER:?set LLM_PROVIDER to fixture, gemini or disabled}` | Obligatoire : docker compose refuse de lancer sans. |
-| [llm.factory.ts](../../../../apps/api/src/llm/llm.factory.ts) | `LLM_PROVIDER = 'fixture'` (défaut du paramètre) | Dernier filet de sécurité. |
+| [.env.example](../../../../.env.example) | empty | Empty on purpose: `compose.yml` turns it into `fixture` locally, and a server has to choose. The key is empty too: a real committed key would be a leak. |
+| [compose.yml](../../../../compose.yml) (dev) | `${LLM_PROVIDER:-fixture}` | Default `fixture`. |
+| [compose.deploy.yml](../../../../compose.deploy.yml) (prod) | `${LLM_PROVIDER:?set LLM_PROVIDER to fixture, gemini or disabled}` | Required: docker compose refuses to start without it. |
+| [llm.factory.ts](../../../../apps/api/src/llm/llm.factory.ts) | `LLM_PROVIDER = 'fixture'` (parameter default) | Last safety net. |
 
-**Pourquoi un échec au démarrage ?** « Fail fast » : une mauvaise config doit casser tout de suite, avec un message clair, et pas plus tard au premier restock pendant qu'un apprenant utilise l'app.
+**Why fail at startup?** "Fail fast": a bad config must break right away, with a clear message, and not later at the first restock while a learner is using the app.
 
-**Différence avec #69** : avant, `GeminiProvider` lisait le `ConfigService` **à chaque appel** et découvrait la clé manquante au premier appel. Maintenant la factory vérifie une fois, et Gemini reçoit juste `{ apiKey, model }`.
+**Difference from #69**: before, `GeminiProvider` read the `ConfigService` **on every call** and discovered the missing key at the first call. Now the factory checks once, and Gemini just receives `{ apiKey, model }`.
 
 ---
 
-## 5. `GeminiProvider` : le trajet d'un appel
+## 5. `GeminiProvider`: the path of a call
 
 ```mermaid
 sequenceDiagram
   participant S as QuestionStockService
   participant G as GeminiProvider
-  participant API as API Gemini (Google)
-  participant Z as Schéma Zod
+  participant API as Gemini API (Google)
+  participant Z as Zod schema
 
   S->>G: generateStructured(request)
-  G->>G: startTimer (métrique de durée)
+  G->>G: startTimer (duration metric)
   G->>API: POST models/gemini-3.6-flash:generateContent, header x-goog-api-key, timeout 90 s
-  alt pas de réponse HTTP (réseau, DNS, timeout)
+  alt no HTTP response (network, DNS, timeout)
     G-->>S: LlmError unreachable, retryable
-  else statut hors 2xx
-    G-->>S: LlmError rate_limited si 429 sinon http_error, retryable si 408, 429 ou 5xx
+  else status outside 2xx
+    G-->>S: LlmError rate_limited if 429 otherwise http_error, retryable if 408, per-minute 429 or 5xx
   else 200
-    API-->>G: JSON avec candidates, usageMetadata
-    G->>G: log des tokens + compteurs
+    API-->>G: JSON with candidates, usageMetadata
+    G->>G: token log + counters
     alt promptFeedback.blockReason
-      G-->>S: LlmError blocked, non retryable
-    else finishReason différent de STOP
-      G-->>S: LlmError incomplete, non retryable
+      G-->>S: LlmError blocked, not retryable
+    else finishReason other than STOP
+      G-->>S: LlmError incomplete, not retryable
     else STOP
-      G->>G: colle les parts sans les thought, JSON.parse
+      G->>G: joins the parts without the thought ones, JSON.parse
       G->>Z: schema.safeParse(json)
-      alt valide
-        Z-->>G: data typée
+      alt valid
+        Z-->>G: typed data
         G-->>S: items
-      else invalide
+      else invalid
         G-->>S: LlmError invalid, retryable
       end
     end
   end
 ```
 
-Le corps envoyé (fonction `requestBody`) :
+The body sent (`requestBody` function):
 
 ```json
 {
-  "systemInstruction": { "parts": [{ "text": "<le texte system>" }] },
-  "contents": [{ "role": "user", "parts": [{ "text": "<le texte user>" }] }],
+  "systemInstruction": { "parts": [{ "text": "<the system text>" }] },
+  "contents": [{ "role": "user", "parts": [{ "text": "<the user text>" }] }],
   "generationConfig": {
     "responseMimeType": "application/json",
     "responseJsonSchema": "<z.toJSONSchema(schema)>"
@@ -224,25 +229,25 @@ Le corps envoyé (fonction `requestBody`) :
 }
 ```
 
-Attention : les règles écrites avec `.refine()` (réponse dans les options, options différentes, un item par topic) **ne passent pas** dans le JSON Schema. Gemini ne les voit pas. Elles sont vérifiées après, par `safeParse`. C'est pour ça qu'une erreur `invalid` est **retryable** : le modèle écrit autre chose à chaque appel.
+Careful: the rules written with `.refine()` (answer among the options, different options, one item per topic) **do not make it** into the JSON Schema. Gemini does not see them. They are checked afterwards, by `safeParse`. That is why an `invalid` error is **retryable**: the model writes something different on each call.
 
-### Tableau des erreurs (`LlmFailure`)
+### Error table (`LlmFailure`)
 
-| `reason` | Quand | `retryable` |
+| `reason` | When | `retryable` |
 |---|---|---|
-| `unreachable` | Pas de réponse HTTP : réseau, DNS, timeout 90 s | oui |
-| `rate_limited` | HTTP 429 | oui |
-| `http_error` | Autre statut hors 2xx. 408 et 5xx : oui. 400, 401, 403, 404 : non | dépend |
-| `blocked` | Gemini refuse le prompt (filtres de sécurité) | non |
-| `incomplete` | `finishReason` n'est pas `STOP` (ex. `MAX_TOKENS`) | non |
-| `invalid` | La réponse n'est pas du JSON, ou ne passe pas le schéma Zod | oui |
-| `disabled` | Le Fixture (pour les questions) ou le `DisabledProvider` : aucun LLM derrière | non |
+| `unreachable` | No HTTP response: network, DNS, 90 s timeout | yes |
+| `rate_limited` | HTTP 429, per-minute or daily quota (`LlmError.quota` says which) | yes for the minute, no for the day |
+| `http_error` | Any other status outside 2xx. 408 and 5xx: yes. 400, 401, 403, 404: no | depends |
+| `blocked` | Gemini refuses the prompt (safety filters) | no |
+| `incomplete` | `finishReason` is not `STOP` (e.g. `MAX_TOKENS`) | no |
+| `invalid` | The reply is not JSON, or does not pass the Zod schema | yes |
+| `disabled` | The Fixture (for questions) or the `DisabledProvider`: no LLM behind it | no |
 
-`reason` est une **liste fixe** de mots (et pas le message libre) parce que Prometheus compte les échecs par `reason` : il faut un petit nombre de valeurs possibles. Ajouté en #130.
+`reason` is a **fixed list** of words (and not the free-form message) because Prometheus counts failures by `reason`: there must be a small number of possible values. Added in #130.
 
 ---
 
-## 6. `FixtureProvider` : pourquoi il échoue toujours
+## 6. `FixtureProvider`: why it always fails
 
 ```ts
 async generateStructured(): Promise<never> {
@@ -250,33 +255,33 @@ async generateStructured(): Promise<never> {
 }
 ```
 
-- `Promise<never>` : cette promesse n'a **jamais** de valeur, elle est toujours rejetée. `never` est compatible avec n'importe quel type, donc le contrat est respecté.
-- Il ignore la requête : une méthode avec moins de paramètres respecte quand même l'interface.
-- `retryable: false` : réessayer échouerait pareil.
-- `reason: 'disabled'` : le service de stock compte ces échecs à part (`llm_disabled`), pour que l'alerte « restocks en échec » ne sonne pas sur une stack sans clé, où c'est normal.
+- `Promise<never>`: this promise **never** has a value, it is always rejected. `never` is compatible with any type, so the contract is respected.
+- It ignores the request: a method with fewer parameters still follows the interface.
+- `retryable: false`: retrying would fail the same way.
+- `reason: 'disabled'`: the stock service counts these failures separately (`llm_disabled`), so that the "failing restocks" alert does not go off on a stack without a key, where this is normal.
 
-**Pourquoi pas de fausses questions (comme en #69) ?** Une fausse question insérée dans `QuestionBank` serait servie à un vrai apprenant comme une vraie. Mieux vaut échouer proprement : le placement ressort alors la question la plus ancienne vue (le repli).
+**Why no fake questions (as in #69)?** A fake question inserted into `QuestionBank` would be served to a real learner as a real one. Better to fail cleanly: placement then brings back the oldest seen question (the fallback).
 
 ---
 
-## 7. Questions d'oral sur cette partie
+## 7. Oral questions on this part
 
-**Q : Quelle différence entre `provide` / `useFactory` / `inject` ?**
+**Q: What is the difference between `provide` / `useFactory` / `inject`?**
 
-R : `provide` = le nom (le token). `useFactory` = la fonction qui fabrique l'objet. `inject` = ce que Nest doit passer à cette fonction (ici `ConfigService`).
+A: `provide` = the name (the token). `useFactory` = the function that builds the object. `inject` = what Nest must pass to that function (here `ConfigService`).
 
-**Q : Pourquoi `exports: [LLM_PROVIDER]` ?**
+**Q: Why `exports: [LLM_PROVIDER]`?**
 
-R : Sans ça, seul `LlmModule` pourrait l'utiliser. `QuestionGenerationModule` importe `LlmModule` et peut alors injecter le token.
+A: Without it, only `LlmModule` could use it. `QuestionGenerationModule` imports `LlmModule` and can then inject the token.
 
-**Q : Pourquoi `GeminiProvider` n'a pas `@Injectable()` ?**
+**Q: Why doesn't `GeminiProvider` have `@Injectable()`?**
 
-R : Nest ne le construit pas. La factory fait `new GeminiProvider(...)` après avoir vérifié la config. `@Injectable()` ne sert qu'aux classes que Nest instancie lui-même.
+A: Nest does not build it. The factory does `new GeminiProvider(...)` after checking the config. `@Injectable()` is only for classes that Nest instantiates itself.
 
-**Q : Pourquoi la clé dans un header et pas dans l'URL ?**
+**Q: Why the key in a header and not in the URL?**
 
-R : Les URL finissent souvent dans des logs (proxy, serveur). Un header est moins exposé.
+A: URLs often end up in logs (proxy, server). A header is less exposed.
 
-**Q : Qui décide si on réessaie, le service ou le provider ?**
+**Q: Who decides whether to retry, the service or the provider?**
 
-R : Le provider met `retryable`, parce que lui seul connaît HTTP et Gemini. Le service applique juste la règle « un 2e essai si `retryable` ».
+A: The provider sets `retryable`, because only it knows about HTTP and Gemini. The service just applies the rule "a 2nd attempt if `retryable`".

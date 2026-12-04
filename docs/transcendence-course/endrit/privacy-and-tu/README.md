@@ -1,136 +1,136 @@
-# Dire la vérité dans la politique de confidentialité, et tutoyer l'apprenant
+# Telling the truth in the privacy policy, and addressing the learner with tu
 
-> PR concernées : **#206** « fix: #204 the privacy policy says what the platform does, on a free Gemini key » (squash `32fe3a8`), **#125** « fix(web): #106 address French learners with tu » (squash `b5b0734`), **#208** « fix(shared): consistently address French learners with tu » (squash `843e160`).
-> Fichiers à moi : les changements de ces trois PR. #206 : le texte de [en.ts](../../../../apps/web/lib/legal-content/en.ts), [fr.ts](../../../../apps/web/lib/legal-content/fr.ts), [de.ts](../../../../apps/web/lib/legal-content/de.ts), le bloc `x-logging` de [compose.yml](../../../../compose.yml) et [compose.deploy.yml](../../../../compose.deploy.yml), les commentaires de [.env.example](../../../../.env.example), [infra/deploy/.env.example](../../../../infra/deploy/.env.example) et le [README.md](../../../../README.md). #125 : [fr.json](../../../../apps/web/messages/fr.json) et deux lignes de [i18n.spec.ts](../../../../e2e/tests/i18n.spec.ts). #208 : [prompt.ts](../../../../apps/api/scripts/lessons/prompt.ts), le test de [lesson-files.spec.ts](../../../../apps/api/src/lessons/lesson-files.spec.ts), [lessonCopy.ts](../../../../packages/shared/src/lessons/domain/lessonCopy.ts), [lessonCopy.test.ts](../../../../packages/shared/src/lessons/domain/lessonCopy.test.ts), [copy.ts](../../../../packages/shared/src/lessons/player/copy.ts), et 192 fichiers de `content/briefs` et `content/lessons`.
-> **Pas à moi** : les pages légales elles-mêmes sont **de Luca et de Victor**. Luca a créé `legal-content/` (#26), [legal.ts](../../../../apps/web/lib/legal.ts) et son test. VictorBro les a beaucoup modifiés ensuite (#27, #64, #189, #193, #200). Le paragraphe sur Gemini pour la discussion avec le tuteur a été ajouté par **Luca** (#205). Moi, j'ai corrigé le texte pour qu'il dise ce que le code fait vraiment. Dans #125, VictorBro est co-auteur (il a fusionné `main` dans ma branche).
+> PRs involved: **#206** "fix: #204 the privacy policy says what the platform does, on a free Gemini key" (squash `32fe3a8`), **#125** "fix(web): #106 address French learners with tu" (squash `b5b0734`), **#208** "fix(shared): consistently address French learners with tu" (squash `843e160`).
+> My files: the changes from these three PRs. #206: the text of [en.ts](../../../../apps/web/lib/legal-content/en.ts), [fr.ts](../../../../apps/web/lib/legal-content/fr.ts), [de.ts](../../../../apps/web/lib/legal-content/de.ts), the `x-logging` block in [compose.yml](../../../../compose.yml) and [compose.deploy.yml](../../../../compose.deploy.yml), the comments in [.env.example](../../../../.env.example), in `infra/deploy/.env.example` (deleted since then: a single `.env.example`, at the root, serves both the checkout and the server) and the [README.md](../../../../README.md). #125: [fr.json](../../../../apps/web/messages/fr.json) and two lines of [i18n.spec.ts](../../../../e2e/tests/i18n.spec.ts). #208: [prompt.ts](../../../../apps/api/scripts/lessons/prompt.ts), the test in [lesson-files.spec.ts](../../../../apps/api/src/lessons/lesson-files.spec.ts), [lessonCopy.ts](../../../../packages/shared/src/lessons/domain/lessonCopy.ts), [lessonCopy.test.ts](../../../../packages/shared/src/lessons/domain/lessonCopy.test.ts), [copy.ts](../../../../packages/shared/src/lessons/player/copy.ts), and 192 files in `content/briefs` and `content/lessons`.
+> **Not mine**: the legal pages themselves are **Luca's and Victor's**. Luca created `legal-content/` (#26), [legal.ts](../../../../apps/web/lib/legal.ts) and its test. VictorBro changed them a lot afterwards (#27, #64, #189, #193, #200). The paragraph about Gemini for the tutor discussion was added by **Luca** (#205). What I did was fix the text so it says what the code really does. In #125, VictorBro is a co-author (he merged `main` into my branch).
 
-## 1. À quoi ça sert
+## 1. What it is for
 
-### 1.1 #206 : la politique de confidentialité doit dire la vérité
+### 1.1 #206: the privacy policy has to tell the truth
 
-**Le contexte.** La **politique de confidentialité** est la page `/privacy`. Elle dit quelles données on garde, pourquoi, combien de temps, et à qui on les envoie. Le sujet du projet l'exige. Le **RGPD** (la loi européenne sur les données personnelles) demande aussi que ce texte soit **honnête**.
+**The context.** The **privacy policy** is the `/privacy` page. It says what data we keep, why, for how long, and who we send it to. The project subject requires it. The **GDPR** (the European law on personal data) also requires this text to be **honest**.
 
-**Ce qui était faux.** Le texte avait été écrit tôt, pour la plateforme qu'on imaginait. Pas pour celle qu'on a construite. Il promettait par exemple :
+**What was wrong.** The text had been written early, for the platform we imagined. Not for the one we built. For example, it promised:
 
-- « Nous choisissons des fournisseurs qui n'entraînent pas leurs modèles sur vos messages. » Faux : on utilise une **clé Gemini gratuite**. Sur la version gratuite, Google **peut** utiliser les messages pour entraîner ses modèles, et des personnes chez Google **peuvent** les lire.
-- Une recherche dans un « corpus » de documents (RAG). On n'en a pas.
-- Des sessions en direct entre deux apprenants. On n'en a pas.
-- Un bouton pour exporter ou supprimer son compte. Il n'existe pas encore.
-- Des e-mails pour annoncer les changements. La plateforme n'envoie aucun e-mail.
-- Des journaux gardés 30 jours. En réalité, Docker les gardait **pour toujours**.
-- Des sauvegardes effacées en 90 jours. Il n'y a pas de sauvegarde.
+- "We choose providers that do not train their models on your messages." False: we use a **free Gemini key**. On the free tier, Google **may** use the messages to train its models, and people at Google **may** read them.
+- A search over a "corpus" of documents (RAG). We don't have one.
+- Live sessions between two learners. We don't have them.
+- A button to export or delete your account. It doesn't exist yet.
+- Emails to announce changes. The platform sends no email.
+- Logs kept for 30 days. In reality, Docker kept them **forever**.
+- Backups deleted within 90 days. There are no backups.
 
-**Ce que j'ai changé.**
+**What I changed.**
 
-1. La section 4 dit maintenant **exactement** ce qui part chez Google quand on parle au tuteur, et que la clé est gratuite.
-2. Le reste du texte correspond au code (fuseau horaire et photo de profil collectés, stockage local du navigateur pour les brouillons de leçon, pas d'e-mail, pas de sauvegarde…).
-3. Les journaux des conteneurs sont maintenant **limités et tournants**, pour que la section 5 soit vraie.
-4. Les fichiers `.env.example` et le README préviennent : passer à une clé payante ou à un autre fournisseur, c'est **changer la politique d'abord**.
+1. Section 4 now says **exactly** what goes to Google when you talk to the tutor, and that the key is free.
+2. The rest of the text matches the code (time zone and profile picture collected, browser local storage for lesson drafts, no email, no backups…).
+3. Container logs are now **capped and rotated**, so that section 5 is true.
+4. The `.env.example` (there were two at the time, one for the server) and the README warn that switching to a paid key or another provider means **changing the policy first**.
 
-Le tout en anglais, français et allemand, avec la date `lastUpdated: '2026-11-20'`.
+All of it in English, French and German, with the date `lastUpdated: '2026-11-20'`.
 
-### 1.2 #125 : tutoyer l'apprenant dans l'interface
+### 1.2 #125: addressing the learner with tu in the interface
 
-**Ce qui n'allait pas.** L'interface allemande dit « du » (tu). L'interface française disait « vous ». Les deux langues ne parlaient pas sur le même ton. Une appli d'apprentissage, c'est plutôt un ton proche, comme un prof particulier.
+**What was wrong.** The German interface says "du" (tu). The French interface said "vous". The two languages did not speak in the same tone. A learning app usually takes a close tone, like a private tutor.
 
-**Ce que j'ai changé.** Tous les textes de `fr.json` qui parlent à l'apprenant passent au « tu » : pronoms, « ton / ta / tes », impératifs (« Choisis »), verbes conjugués. Les pages légales et la banque de questions ne changent pas.
+**What I changed.** Every text in `fr.json` that talks to the learner switches to "tu": pronouns, "ton / ta / tes", imperatives ("Choisis"), conjugated verbs. The legal pages and the question bank don't change.
 
-### 1.3 #208 : tutoyer aussi dans les leçons
+### 1.3 #208: using tu in the lessons too
 
-**Ce qui n'allait pas.** Après #125, l'interface disait « tu ». Mais les **leçons** disaient encore « vous » : « Votre examen final », « Rappelez-vous chaque mot… », « Choisissez le mot… ». L'apprenant passait du « tu » au « vous » en entrant dans une leçon.
+**What was wrong.** After #125, the interface said "tu". But the **lessons** still said "vous": "Votre examen final", "Rappelez-vous chaque mot…", "Choisissez le mot…". The learner went from "tu" to "vous" when entering a lesson.
 
-**Ce que j'ai changé.**
+**What I changed.**
 
-1. Les textes fixes ajoutés à chaque leçon (`lessonCopy.ts`, `copy.ts`) passent au « tu ».
-2. L'aide en français dans toutes les leçons passe au « tu » : consignes, explications, indices, notes.
-3. Le prompt qui fait écrire les leçons par Claude demande maintenant le « tu ». Ainsi, les prochaines leçons ne ramènent pas le « vous ».
-4. Deux tests échouent si un « vous » de politesse revient.
+1. The fixed texts added to every lesson (`lessonCopy.ts`, `copy.ts`) switch to "tu".
+2. The French help in all lessons switches to "tu": instructions, explanations, hints, notes.
+3. The prompt that has Claude write the lessons now asks for "tu". That way, future lessons don't bring "vous" back.
+4. Two tests fail if a polite "vous" comes back.
 
-**Le « vous » qu'on garde.** Quand la leçon **enseigne** le vous, il reste : les conjugaisons (« nous, vous, ils »), « s'il vous plaît », le vous de politesse, un vous pluriel (« Vous allez vous revoir bientôt »), et les traductions des phrases enseignées.
+**The "vous" we keep.** When the lesson **teaches** vous, it stays: conjugations ("nous, vous, ils"), "s'il vous plaît", polite vous, a plural vous ("Vous allez vous revoir bientôt"), and the translations of the sentences being taught.
 
-### Mots techniques
+### Technical terms
 
-| Mot | Explication simple |
+| Term | Simple explanation |
 |---|---|
-| **RGPD** | La loi européenne sur les données personnelles. Elle demande de dire honnêtement ce qu'on collecte et à qui on l'envoie. |
-| **Politique de confidentialité** | La page `/privacy`. Le contrat d'honnêteté entre le site et l'utilisateur sur ses données. |
-| **Gemini** | Le modèle de langage (IA) de Google. Chez nous, il répond aux questions de l'apprenant avant l'examen d'une leçon. |
-| **Clé gratuite / payante** | Pour utiliser Gemini, il faut une clé. Sur la gratuite, Google peut entraîner ses modèles sur les messages. Sur la payante, non. |
-| **Entraîner un modèle** | Lui faire apprendre à partir de textes. Si nos messages servent à ça, ils sortent de notre contrôle. |
-| **Prompt** | Le texte qu'on envoie au modèle : les consignes, plus le contenu. |
-| **Journal (log)** | Le fichier où un programme écrit ce qu'il fait. Celui de Caddy contient l'adresse IP de chaque visiteur : c'est une donnée personnelle. |
-| **Rotation des logs** | Quand un fichier de log est plein, on en commence un nouveau et on efface le plus vieux. Comme un carnet à 3 pages qu'on recycle. |
-| **Ancre YAML (`&logging`, `*logging`)** | Écrire un bloc une fois (`&`) et le réutiliser ailleurs (`*`) dans le même fichier. |
-| **i18n** | « Internationalisation » : afficher le site en plusieurs langues. Les textes sont dans `messages/en.json`, `fr.json`, `de.json`. |
-| **Registre** | Le ton : tutoyer (« tu ») ou vouvoyer (« vous »). |
-| **Expression régulière (regex)** | Un motif pour chercher du texte. `/ez$/` = « qui finit par ez ». |
+| **GDPR** | The European law on personal data. It requires saying honestly what we collect and who we send it to. |
+| **Privacy policy** | The `/privacy` page. The honesty contract between the site and the user about their data. |
+| **Gemini** | Google's language model (AI). In our app, it answers the learner's questions before a lesson's exam. |
+| **Free / paid key** | To use Gemini, you need a key. On the free one, Google can train its models on the messages. On the paid one, it can't. |
+| **Training a model** | Making it learn from texts. If our messages are used for that, they leave our control. |
+| **Prompt** | The text we send to the model: the instructions, plus the content. |
+| **Log** | The file where a program writes what it does. Caddy's log contains the IP address of every visitor: that is personal data. |
+| **Log rotation** | When a log file is full, a new one is started and the oldest is deleted. Like a 3-page notebook that gets recycled. |
+| **YAML anchor (`&logging`, `*logging`)** | Writing a block once (`&`) and reusing it elsewhere (`*`) in the same file. |
+| **i18n** | "Internationalization": showing the site in several languages. The texts are in `messages/en.json`, `fr.json`, `de.json`. |
+| **Register** | The tone: tu (informal "you") or vous (formal "you"). |
+| **Regular expression (regex)** | A pattern to search text. `/ez$/` = "ending in ez". |
 
-## 2. Les fichiers
+## 2. The files
 
-| Fichier | Rôle | Auteur |
+| File | Role | Author |
 |---|---|---|
-| [apps/web/lib/legal-content/en.ts](../../../../apps/web/lib/legal-content/en.ts), [fr.ts](../../../../apps/web/lib/legal-content/fr.ts), [de.ts](../../../../apps/web/lib/legal-content/de.ts) | Le texte de la politique et des conditions, dans chaque langue. | **Luca** (création #26), **VictorBro**, Luca (#205) ; moi (#195, #206) |
-| [apps/web/lib/legal-content/index.ts](../../../../apps/web/lib/legal-content/index.ts) | Choisit le texte selon la langue. | Luca, VictorBro |
-| [apps/web/lib/legal.ts](../../../../apps/web/lib/legal.ts), [legal.test.ts](../../../../apps/web/lib/legal.test.ts) | Le type `LegalDocument` et ses tests (longueur, sections). | Luca |
-| [compose.yml](../../../../compose.yml), [compose.deploy.yml](../../../../compose.deploy.yml) | Le bloc `x-logging` : logs limités à 3 fichiers de 10 Mo par conteneur. | moi (#206) pour ce bloc |
-| [.env.example](../../../../.env.example), [infra/deploy/.env.example](../../../../infra/deploy/.env.example), [README.md](../../../../README.md) | Préviennent que la clé est gratuite et ce que ça implique. | moi (#206) pour ces lignes |
-| [apps/web/messages/fr.json](../../../../apps/web/messages/fr.json) | Tous les textes français de l'interface. | équipe ; moi (#125) pour le « tu » |
-| [e2e/tests/i18n.spec.ts](../../../../e2e/tests/i18n.spec.ts) | Test navigateur des langues. J'ai changé le titre attendu en français. | Luca, VictorBro ; moi (#125) |
-| [packages/shared/src/lessons/domain/lessonCopy.ts](../../../../packages/shared/src/lessons/domain/lessonCopy.ts) | Les consignes fixes des leçons (cartes mémoire, dictée, examen…). | moi (#142, #162, #208) |
-| [packages/shared/src/lessons/player/copy.ts](../../../../packages/shared/src/lessons/player/copy.ts) | Les textes fixes du lecteur (« Ton examen final »). | moi (#208) pour cette ligne |
-| [packages/shared/src/lessons/domain/lessonCopy.test.ts](../../../../packages/shared/src/lessons/domain/lessonCopy.test.ts) | Échoue sur tout « vous » dans les textes fixes. | moi (#208) |
-| [apps/api/src/lessons/lesson-files.spec.ts](../../../../apps/api/src/lessons/lesson-files.spec.ts) | Vérifie les fichiers de `content/`. Mon test : pas de « votre / vos » ni d'impératif en « -ez » dans les consignes. | Bastian, moi |
-| [apps/api/scripts/lessons/prompt.ts](../../../../apps/api/scripts/lessons/prompt.ts) | Le prompt qui fait écrire les leçons. Demande le « tu ». `PROMPT_VERSION = 'author-4'`. | moi (#178, #183, #208) |
-| `content/briefs/*.json` (82 fichiers), `content/lessons/*.json` (110 fichiers) | Les leçons. Seules les valeurs `fr` changent. | moi (#208) pour ces changements |
-| [docs/architecture/product.md](../../../../docs/architecture/product.md) | Section 5 : la décision « clé gratuite » (#204). | modifiée dans #206 (le fichier s’appelait alors `docs/PRODUCT_ARCHITECTURE.md`) |
+| [apps/web/lib/legal-content/en.ts](../../../../apps/web/lib/legal-content/en.ts), [fr.ts](../../../../apps/web/lib/legal-content/fr.ts), [de.ts](../../../../apps/web/lib/legal-content/de.ts) | The text of the policy and the terms, in each language. | **Luca** (created in #26), **VictorBro**, Luca (#205); me (#195, #206) |
+| [apps/web/lib/legal-content/index.ts](../../../../apps/web/lib/legal-content/index.ts) | Picks the text for the language. | Luca, VictorBro |
+| [apps/web/lib/legal.ts](../../../../apps/web/lib/legal.ts), [legal.test.ts](../../../../apps/web/lib/legal.test.ts) | The `LegalDocument` type and its tests (length, sections). | Luca |
+| [compose.yml](../../../../compose.yml), [compose.deploy.yml](../../../../compose.deploy.yml), [compose.deploy.monitoring.yml](../../../../compose.deploy.monitoring.yml) | The `x-logging` block: logs capped at 3 files of 10 MB per container. | me (#206) for this block; the copy in `compose.deploy.monitoring.yml` comes from Victor, when the server monitoring became an overlay |
+| [.env.example](../../../../.env.example), [README.md](../../../../README.md) | Warn that the key is free and what that implies. (`infra/deploy/.env.example` said so too, until it was merged into `.env.example`.) | me (#206) for these lines |
+| [apps/web/messages/fr.json](../../../../apps/web/messages/fr.json) | All the French texts of the interface. | team; me (#125) for the "tu" |
+| [e2e/tests/i18n.spec.ts](../../../../e2e/tests/i18n.spec.ts) | Browser test for the languages. I changed the expected French headline. | Luca, VictorBro; me (#125) |
+| [packages/shared/src/lessons/domain/lessonCopy.ts](../../../../packages/shared/src/lessons/domain/lessonCopy.ts) | The fixed lesson instructions (flashcards, dictation, exam…). | me (#142, #162, #208) |
+| [packages/shared/src/lessons/player/copy.ts](../../../../packages/shared/src/lessons/player/copy.ts) | The fixed texts of the player ("Ton examen final"). | me (#208) for this line |
+| [packages/shared/src/lessons/domain/lessonCopy.test.ts](../../../../packages/shared/src/lessons/domain/lessonCopy.test.ts) | Fails on any "vous" in the fixed texts. | me (#208) |
+| [apps/api/src/lessons/lesson-files.spec.ts](../../../../apps/api/src/lessons/lesson-files.spec.ts) | Checks the files in `content/`. My test: no "votre / vos" and no "-ez" imperative in the instructions. | Bastian, me |
+| [apps/api/scripts/lessons/prompt.ts](../../../../apps/api/scripts/lessons/prompt.ts) | The prompt that has the lessons written. Asks for "tu". `PROMPT_VERSION = 'author-4'`. | me (#178, #183, #208) |
+| `content/briefs/*.json` (82 files), `content/lessons/*.json` (110 files) | The lessons. Only the `fr` values change. | me (#208) for these changes |
+| [docs/architecture/product.md](../../../../docs/architecture/product.md) | Section 5: the "free key" decision (#204). | changed in #206 (the file was then called `docs/PRODUCT_ARCHITECTURE.md`) |
 
-### Diagramme des fichiers et dépendances
+### Diagram of the files and dependencies
 
 ```mermaid
 flowchart LR
-  subgraph P206["#206 : dire la vérité"]
+  subgraph P206["#206: telling the truth"]
     LC["legal-content en, fr, de"]
-    PAGE["pages /privacy et /terms"]
-    COMP["compose.yml et compose.deploy.yml (x-logging)"]
+    PAGE["/privacy and /terms pages"]
+    COMP["compose.yml and compose.deploy.yml (x-logging)"]
     ENV[".env.example, README"]
     LC --> PAGE
-    COMP -.->|"rend vraie la section 5"| LC
-    ENV -.->|"renvoie à la section 4"| LC
+    COMP -.->|"makes section 5 true"| LC
+    ENV -.->|"points to section 4"| LC
   end
-  subgraph P125["#125 : tu dans l'interface"]
+  subgraph P125["#125: tu in the interface"]
     FRJ["messages/fr.json"]
     I18N["e2e/tests/i18n.spec.ts"]
-    I18N -->|"vérifie le titre"| FRJ
+    I18N -->|"checks the headline"| FRJ
   end
-  subgraph P208["#208 : tu dans les leçons"]
-    COPY["lessonCopy.ts et copy.ts"]
+  subgraph P208["#208: tu in the lessons"]
+    COPY["lessonCopy.ts and copy.ts"]
     CT["lessonCopy.test.ts"]
-    CONTENT["content/briefs et lessons"]
+    CONTENT["content/briefs and lessons"]
     LF["lesson-files.spec.ts"]
     PR["scripts/lessons/prompt.ts"]
     CT --> COPY
     LF --> CONTENT
-    PR -->|"écrit les prochaines"| CONTENT
+    PR -->|"writes the next ones"| CONTENT
   end
-  FRJ -.->|"même ton"| COPY
+  FRJ -.->|"same tone"| COPY
 ```
 
-## 3. Le code, morceau par morceau
+## 3. The code, piece by piece
 
-> Les extraits sont raccourcis : `// ...` marque ce qui est coupé, et les commentaires en français sont des explications ajoutées ici. Le code exact est dans le fichier lié.
+> The excerpts are shortened: `// ...` marks what was cut, and the explanatory comments were added here. The exact code is in the linked file.
 
-### 3.1 #206 : ce qui part chez Google, en clair
+### 3.1 #206: what goes to Google, spelled out
 
-**Ce qui se passe.** Avant l'examen d'une leçon, l'apprenant peut poser des questions à un tuteur. Chaque message part chez Google Gemini avec le contexte de la leçon. J'ai écrit **la liste exacte** de ce contexte, en la vérifiant dans le code qui construit le prompt ([discussion-prompt.ts](../../../../apps/api/src/lessons/discussion-prompt.ts)).
+**What happens.** Before a lesson's exam, the learner can ask a tutor questions. Each message goes to Google Gemini along with the lesson context. I wrote **the exact list** of that context, checking it against the code that builds the prompt ([discussion-prompt.ts](../../../../apps/api/src/lessons/discussion-prompt.ts)).
 
-Le texte actuel de la section 4 (en français) :
+The current text of section 4 (in French):
 
 ```ts
 "Avant chaque examen, le tuteur de la discussion d'une leçon fonctionne avec Google Gemini. Chaque message que vous lui envoyez part chez Google avec le texte de la leçon, la langue et le niveau de la leçon, votre langue d'interface, vos réponses fausses dans ses exercices d'entraînement (l'exercice, ce que vous avez répondu et la bonne réponse) et les messages précédents de la même discussion, mais aucun identifiant de votre compte : ni adresse e-mail, ni nom d'affichage, ni numéro de compte.",
 "Ce projet utilise le niveau gratuit de l'API Gemini, et aucun fournisseur qui exclut l'entraînement. Sur le niveau gratuit, Google peut utiliser ces messages et les réponses pour améliorer ses produits, dont ses modèles, et des personnes chez Google peuvent les lire. N'écrivez rien de personnel au tuteur. Passer à un niveau payant ou à un autre fournisseur est une modification de cette politique, faite ici avant de prendre effet.",
 ```
 
-Et le code qui fait la liste des fautes envoyées, pour comparer :
+And the code that builds the list of mistakes sent, for comparison:
 
 ```ts
 export interface Mistake {
@@ -140,23 +140,23 @@ export interface Mistake {
 }
 ```
 
-L'exercice (`prompt`), ce que l'apprenant a répondu (`yours`), la bonne réponse (`answer`). C'est exactement ce que dit la politique.
+The exercise (`prompt`), what the learner answered (`yours`), the right answer (`answer`). That is exactly what the policy says.
 
-**Avant #206**, la même section disait :
+**Before #206**, the same section said:
 
 ```ts
 'Where a third-party model provider is used, prompts leave our infrastructure and are processed under that provider terms. We select providers that contractually exclude customer prompts from model training. // ...',
 ```
 
-« Nous choisissons des fournisseurs qui excluent l'entraînement. » C'était le contraire de la réalité.
+"We select providers that exclude training." It was the opposite of reality.
 
-**Remarque.** La politique française dit « vous ». #125 ne touche pas aux pages légales : elles restent au vouvoiement, comme un texte officiel.
+**Note.** The French policy says "vous". #125 doesn't touch the legal pages: they stay formal, like an official text.
 
-### 3.2 #206 : des journaux qui ne gardent pas tout pour toujours
+### 3.2 #206: logs that don't keep everything forever
 
-**Ce qui se passe.** Chaque conteneur écrit ses journaux via Docker. Par défaut, Docker les garde **sans limite**. Le journal de Caddy contient l'adresse IP de chaque visiteur. La politique disait « journaux supprimés après 30 jours » : c'était faux.
+**What happens.** Each container writes its logs through Docker. By default, Docker keeps them **with no limit**. Caddy's log contains the IP address of every visitor. The policy said "logs deleted after 30 days": that was false.
 
-**La correction.** Un bloc écrit une fois en haut du fichier, et réutilisé sur chaque service. Au maximum 3 fichiers de 10 Mo par conteneur ; quand c'est plein, le plus vieux est effacé.
+**The fix.** A block written once at the top of the file, and reused on every service. At most 3 files of 10 MB per container; when they are full, the oldest is deleted.
 
 ```yaml
 x-logging: &logging
@@ -171,15 +171,15 @@ services:
     # ...
 ```
 
-- `&logging` donne un nom au bloc. `*logging` le recopie.
-- C'est sur les 12 services de `compose.yml` et les 13 de `compose.deploy.yml` (qui a en plus `migrate`).
-- Il y a **deux copies** du bloc : une ancre YAML ne passe pas d'un fichier à l'autre.
+- `&logging` gives the block a name. `*logging` copies it in.
+- It is on the 12 services of `compose.yml`, and on the 13 of a server: 6 in `compose.deploy.yml` (which also has `migrate`) and 7 in the `compose.deploy.monitoring.yml` overlay (the monitoring).
+- There are **three copies** of the block, one per file: a YAML anchor doesn't carry over from one file to another.
 
-La politique dit maintenant : journaux « limités en taille et supprimés par rotation, les plus anciens d'abord, jamais archivés ».
+The policy now says logs are "capped in size and deleted by rotation, oldest first, never archived".
 
-### 3.3 #206 : prévenir les développeurs
+### 3.3 #206: warning the developers
 
-**Ce qui se passe.** Quelqu'un pourrait un jour mettre une clé payante, ou changer de fournisseur, sans penser à la politique. Alors j'ai écrit l'avertissement **là où on met la clé**.
+**What happens.** Someone could one day put in a paid key, or switch providers, without thinking about the policy. So I wrote the warning **where the key goes**.
 
 ```sh
 # Gemini API key, sent in a request header. The project runs on a free key:
@@ -188,9 +188,9 @@ La politique dit maintenant : journaux « limités en taille et supprimés par r
 # section 5). With gemini the api refuses to
 ```
 
-### 3.4 #125 : le « tu » dans l'interface
+### 3.4 #125: "tu" in the interface
 
-**Ce qui se passe.** On change les textes de `fr.json`, un par un. La clé (le nom du texte) ne change pas. Seule la phrase change. Le code de l'interface n'a donc rien à modifier.
+**What happens.** The texts in `fr.json` are changed one by one. The key (the name of the text) doesn't change. Only the sentence changes. So the interface code has nothing to change.
 
 ```json
 "headline": "Apprends une langue avec un tuteur qui s'adapte à toi !",
@@ -200,19 +200,19 @@ La politique dit maintenant : journaux « limités en taille et supprimés par r
 "A1": "Tu te débrouilles avec des phrases simples.",
 ```
 
-Avant : « Apprenez une langue avec un tuteur qui s'adapte à vous ! », « Que voulez-vous apprendre ? », « Vous vous débrouillez… ».
+Before: "Apprenez une langue avec un tuteur qui s'adapte à vous !", "Que voulez-vous apprendre ?", "Vous vous débrouillez…".
 
-**Le « vous » qui reste.** `"alreadyFriends": "Vous êtes déjà amis"`. Ici « vous » veut dire « vous deux » : c'est un pluriel, pas de la politesse.
+**The "vous" that stays.** `"alreadyFriends": "Vous êtes déjà amis"`. Here "vous" means "you two": it is a plural, not politeness.
 
-Le test navigateur cherchait l'ancien titre. Il a donc fallu le changer :
+The browser test looked for the old headline. So it had to be changed:
 
 ```ts
 name: "Apprends une langue avec un tuteur qui s'adapte à toi",
 ```
 
-### 3.5 #208 : les textes fixes des leçons
+### 3.5 #208: the fixed lesson texts
 
-**Ce qui se passe.** Certaines phrases sont ajoutées par le code à **toutes** les leçons : les consignes des cartes mémoire, de la dictée, le titre de l'examen. Elles sont dans `lessonCopy.ts` et `copy.ts`, en trois langues. Je change seulement le français.
+**What happens.** Some sentences are added by the code to **every** lesson: the flashcard and dictation instructions, the exam title. They are in `lessonCopy.ts` and `copy.ts`, in three languages. I only change the French.
 
 ```ts
 L(
@@ -226,13 +226,13 @@ L(
 examIntro: L('Your final exam', 'Ton examen final', 'Deine Abschlussprüfung'),
 ```
 
-Avant : « Rappelez-vous chaque mot, puis retournez la carte… » et « Votre examen final ».
+Before: "Rappelez-vous chaque mot, puis retournez la carte…" and "Votre examen final".
 
-### 3.6 #208 : un test pour que le « vous » ne revienne pas (textes fixes)
+### 3.6 #208: a test so that "vous" doesn't come back (fixed texts)
 
-**Ce qui se passe.** Le test prend **tous** les textes français fixes. Il découpe chaque texte en mots. Il cherche « vous », « votre », « vos », et les verbes en « -ez ». Il y a deux exceptions : « chez » et « assez », qui finissent par « ez » sans être des verbes.
+**What happens.** The test takes **all** the fixed French texts. It splits each text into words. It looks for "vous", "votre", "vos", and verbs ending in "-ez". There are two exceptions: "chez" and "assez", which end in "ez" without being verbs.
 
-**Pourquoi c'est sûr ici.** Ces textes fixes n'enseignent jamais le français. Ils n'ont donc **aucune** raison de dire « vous ».
+**Why it's safe here.** These fixed texts never teach French. So they have **no** reason to say "vous".
 
 ```ts
 const formal = (fr: string) =>
@@ -242,14 +242,14 @@ const formal = (fr: string) =>
   );
 ```
 
-`/\p{L}+/gu` veut dire « une suite de lettres » : c'est la façon de couper en mots, accents compris.
+`/\p{L}+/gu` means "a run of letters": it is how the text is split into words, accents included.
 
-### 3.7 #208 : un test sur les leçons de `content/`
+### 3.7 #208: a test on the lessons in `content/`
 
-**Ce qui se passe.** Les leçons, elles, **enseignent** parfois le vous. Une étiquette peut dire « Le pluriel : nous, vous, ils, elles ». On ne peut donc pas interdire le mot « vous ». On cherche seulement les signes sûrs d'un vouvoiement :
+**What happens.** The lessons, on the other hand, sometimes **teach** vous. A label can say "Le pluriel : nous, vous, ils, elles". So we can't ban the word "vous". We only look for sure signs of formal address:
 
-- « votre » ou « vos » dans une étiquette ou une consigne ;
-- une consigne qui **commence** par un impératif en « -ez » (« Choisissez… », « Lisez… »).
+- "votre" or "vos" in a label or an instruction;
+- an instruction that **starts** with an "-ez" imperative ("Choisissez…", "Lisez…").
 
 ```ts
 const possessive = (fr: string) => /\b(votre|vos)\b/i.test(fr);
@@ -258,26 +258,26 @@ const imperative = (fr: string) =>
   fr.split(/(?<=[.?!;:])\s+/).some((sentence) => /ez$/i.test(sentence.split(/[\s-]/)[0]));
 ```
 
-- `imperative` coupe la consigne en phrases (après `.`, `?`, `!`, `;`, `:`), prend le premier mot de chaque phrase, et regarde s'il finit par « ez ».
-- On coupe aussi sur le tiret : « Rappelez-vous » donne « Rappelez ».
+- `imperative` splits the instruction into sentences (after `.`, `?`, `!`, `;`, `:`), takes the first word of each sentence, and checks whether it ends in "ez".
+- It also splits on the hyphen: "Rappelez-vous" gives "Rappelez".
 
-Le test ne regarde que les **étiquettes et consignes**. Les explications, elles, ont été corrigées à la main, car on ne peut pas les vérifier aussi simplement sans attraper le vous enseigné.
+The test only looks at **labels and instructions**. The explanations were fixed by hand, because they can't be checked this simply without catching the vous that is being taught.
 
-### 3.8 #208 : les leçons elles-mêmes
+### 3.8 #208: the lessons themselves
 
-**Ce qui se passe.** Dans chaque fichier, seule la valeur `"fr"` change. Même dans les leçons d'allemand ou d'anglais : elles ont une aide en français pour les francophones.
+**What happens.** In each file, only the `"fr"` value changes. Even in the German or English lessons: they have French help for French speakers.
 
-Exemple dans `content/briefs/de-extended-family.json` :
+Example in `content/briefs/de-extended-family.json`:
 
 ```json
 "fr": "Der Onkel est le frère de ton père ou de ta mère.",
 ```
 
-Avant : « …le frère de votre père ou de votre mère. »
+Before: "…le frère de votre père ou de votre mère."
 
-### 3.9 #208 : le prompt de l'auteur de leçons
+### 3.9 #208: the lesson author's prompt
 
-**Ce qui se passe.** Les leçons sont écrites par Claude, avec un prompt. Si le prompt ne dit rien, les prochaines leçons pourraient revenir au « vous ». J'ai ajouté une règle, et changé la version du prompt (chaque leçon note la version avec laquelle elle a été écrite).
+**What happens.** The lessons are written by Claude, with a prompt. If the prompt says nothing, future lessons could go back to "vous". I added a rule, and bumped the prompt version (each lesson records the version it was written with).
 
 ```ts
 export const PROMPT_VERSION = 'author-4';
@@ -285,153 +285,153 @@ export const PROMPT_VERSION = 'author-4';
 - The French help around the exercises (instructions, explanations, hints, notes) addresses the learner with tu, as the interface does: "Choisis le mot", "ton nom", never "Choisissez" or "votre nom". Vous stays only where the lesson teaches it.
 ```
 
-## 4. Le chemin d'exécution
+## 4. The execution path
 
-### 4.1 Séquence : un message au tuteur, et ce qui part chez Google
+### 4.1 Sequence: a message to the tutor, and what goes to Google
 
 ```mermaid
 sequenceDiagram
   autonumber
-  participant L as Apprenant (navigateur)
+  participant L as Learner (browser)
   participant A as API
-  participant D as Base
-  participant G as Google Gemini (clé gratuite)
+  participant D as Database
+  participant G as Google Gemini (free key)
 
-  L->>A: un message au tuteur
-  A->>D: lire la leçon et les réponses de l'apprenant
-  A->>A: construire le prompt
-  Note over A: leçon, langue, niveau, langue d'interface, fautes d'entraînement, messages d'avant
-  Note over A: jamais e-mail, nom, ni numéro de compte
+  L->>A: a message to the tutor
+  A->>D: read the lesson and the learner's answers
+  A->>A: build the prompt
+  Note over A: lesson, language, level, interface language, practice mistakes, earlier messages
+  Note over A: never email, name, or account number
   A->>G: prompt + message
-  Note over G: peut servir à entraîner, peut être lu par des humains
-  G-->>A: la réponse
-  A-->>L: la réponse (le serveur ne garde ni le message ni la réponse, seulement un compteur pour les limites)
+  Note over G: may be used for training, may be read by humans
+  G-->>A: the answer
+  A-->>L: the answer (the server keeps neither the message nor the answer, only a counter for the limits)
 ```
 
-C'est ce chemin que la section 4 de la politique décrit maintenant, mot pour mot.
+This is the path that section 4 of the policy now describes, word for word.
 
-### 4.2 Décision : quand on change le fournisseur ou la clé
+### 4.2 Decision: when the provider or the key changes
 
 ```mermaid
 flowchart TD
-  A["On veut changer de clé ou de fournisseur"] --> B{"Le nouveau fournisseur entraîne sur les messages ?"}
-  B -->|"oui ou on ne sait pas"| C["Garder la section 4 qui le dit"]
-  B -->|"non (clé payante)"| D["Réécrire la section 4"]
-  C --> E["Mettre à jour en, fr, de et lastUpdated"]
+  A["We want to change the key or the provider"] --> B{"Does the new provider train on the messages?"}
+  B -->|"yes or we don't know"| C["Keep the section 4 that says so"]
+  B -->|"no (paid key)"| D["Rewrite section 4"]
+  C --> E["Update en, fr, de and lastUpdated"]
   D --> E
-  E --> F["Dans la même PR que la clé, avant la mise en service"]
+  E --> F["In the same PR as the key, before it goes live"]
 ```
 
-### 4.3 Décision : « tu » ou « vous » dans un texte français
+### 4.3 Decision: "tu" or "vous" in a French text
 
 ```mermaid
 flowchart TD
-  A["Un texte français"] --> B{"Page légale ?"}
-  B -->|"oui"| V["vous (texte officiel)"]
-  B -->|"non"| C{"La leçon enseigne ce vous ?"}
-  C -->|"oui : conjugaison, s'il vous plaît, politesse"| V2["vous reste"]
-  C -->|"non"| D{"Vous pluriel (plusieurs personnes) ?"}
-  D -->|"oui : Vous êtes déjà amis"| V3["vous reste"]
-  D -->|"non"| T["tu"]
+  A["A French text"] --> B{"Legal page?"}
+  B -->|"yes"| V["vous (official text)"]
+  B -->|"no"| C{"Does the lesson teach this vous?"}
+  C -->|"yes: conjugation, s'il vous plaît, politeness"| V2["vous stays"]
+  C -->|"no"| D{"Plural vous (several people)?"}
+  D -->|"yes: Vous êtes déjà amis"| V3["vous stays"]
+  D -->|"no"| T["tu"]
 ```
 
-## 5. Un exemple concret pas à pas
+## 5. A concrete example, step by step
 
-**Exemple 1 : ce que Google reçoit (#206).**
+**Example 1: what Google receives (#206).**
 
-Un apprenant francophone fait une leçon d'allemand. À l'entraînement, il s'est trompé sur un mot. Avant l'examen, il demande au tuteur « Pourquoi c'est der Onkel ? ».
+A French-speaking learner is doing a German lesson. During practice, they got a word wrong. Before the exam, they ask the tutor "Pourquoi c'est der Onkel ?".
 
-1. L'API construit le prompt : « tuteur d'une leçon d'allemand, niveau A1 », « réponds en français » (sa langue d'interface).
-2. Elle ajoute sa faute : l'exercice, sa réponse, la bonne réponse.
-3. Elle ajoute le contenu de la leçon (les mots, leurs traductions, les exemples).
-4. Elle ajoute sa question et les messages d'avant.
-5. Tout ça part chez Google. Son e-mail, son nom et son numéro de compte, non.
-6. La politique le dit, et dit aussi : clé gratuite, Google peut s'en servir, ne rien écrire de personnel.
+1. The API builds the prompt: "tutor for a German lesson, level A1", "answer in French" (their interface language).
+2. It adds their mistake: the exercise, their answer, the right answer.
+3. It adds the lesson content (the words, their translations, the examples).
+4. It adds their question and the earlier messages.
+5. All of that goes to Google. Their email, name and account number do not.
+6. The policy says so, and also says: free key, Google can use it, don't write anything personal.
 
-**Exemple 2 : la même consigne, avant et après (#208).**
+**Example 2: the same instruction, before and after (#208).**
 
-Dans `content/lessons/fr-verb-etre-present.json`, une page de consignes :
+In `content/lessons/fr-verb-etre-present.json`, an instructions page:
 
-| Langue | Avant | Après |
+| Language | Before | After |
 |---|---|---|
-| `en` | Choose the word that completes the sentence. | (inchangé) |
+| `en` | Choose the word that completes the sentence. | (unchanged) |
 | `fr` | Choisissez le mot qui complète la phrase. | Choisis le mot qui complète la phrase. |
-| `de` | Wähle das Wort, das den Satz ergänzt. | (inchangé) |
+| `de` | Wähle das Wort, das den Satz ergänzt. | (unchanged) |
 
-Si quelqu'un remettait « Choisissez… », le test de `lesson-files.spec.ts` trouverait « Choisissez » en début de phrase, qui finit par « ez », et afficherait : `fr-verb-etre-present: Choisissez le mot qui complète la phrase.`
+If someone put "Choisissez…" back, the test in `lesson-files.spec.ts` would find "Choisissez" at the start of a sentence, ending in "ez", and print: `fr-verb-etre-present: Choisissez le mot qui complète la phrase.`
 
-**Exemple 3 : le « vous » qui reste.** Dans `content/lessons/en-greetings.json` : « Vous allez vous revoir bientôt, alors on dit See you later ! ». Ici « vous » désigne les deux personnes du dialogue : c'est un pluriel, il reste.
+**Example 3: the "vous" that stays.** In `content/lessons/en-greetings.json`: "Vous allez vous revoir bientôt, alors on dit See you later !". Here "vous" refers to the two people in the dialogue: it is a plural, so it stays.
 
-## 6. Les tests
+## 6. The tests
 
-| Fichier | Ce qu'il vérifie | Commande |
+| File | What it checks | Command |
 |---|---|---|
-| [lessonCopy.test.ts](../../../../packages/shared/src/lessons/domain/lessonCopy.test.ts) | Plus de 60 textes fixes, aucun « vous / votre / vos » ni verbe en « -ez ». Et trois exemples précis (« Ton examen final »…). | `pnpm --filter @ft/shared test` |
-| [lesson-files.spec.ts](../../../../apps/api/src/lessons/lesson-files.spec.ts) | Pas de « votre / vos » ni d'impératif en « -ez » dans les étiquettes et consignes des leçons. | `pnpm --filter @ft/api test` |
-| [i18n.spec.ts](../../../../e2e/tests/i18n.spec.ts) | Le site en français affiche « Apprends une langue avec un tuteur qui s'adapte à toi ». | `make test-e2e` (le site doit pouvoir démarrer) |
-| [legal.test.ts](../../../../apps/web/lib/legal.test.ts) (de Luca) | Chaque document légal est assez long, a des sections non vides avec des ancres uniques, et une date fixe. | `pnpm --filter @ft/web test` |
-| [legal.spec.ts](../../../../e2e/tests/legal.spec.ts) | `/privacy` et `/terms` répondent 200 et contiennent du vrai texte. | `make test-e2e` |
+| [lessonCopy.test.ts](../../../../packages/shared/src/lessons/domain/lessonCopy.test.ts) | More than 60 fixed texts, no "vous / votre / vos" and no "-ez" verb. Plus three specific examples ("Ton examen final"…). | `pnpm --filter @ft/shared test` |
+| [lesson-files.spec.ts](../../../../apps/api/src/lessons/lesson-files.spec.ts) | No "votre / vos" and no "-ez" imperative in the lessons' labels and instructions. | `pnpm --filter @ft/api test` |
+| [i18n.spec.ts](../../../../e2e/tests/i18n.spec.ts) | The site in French shows "Apprends une langue avec un tuteur qui s'adapte à toi". | `make test-e2e` (the site must be able to start) |
+| [legal.test.ts](../../../../apps/web/lib/legal.test.ts) (Luca's) | Each legal document is long enough, has non-empty sections with unique anchors, and a fixed date. | `pnpm --filter @ft/web test` |
+| [legal.spec.ts](../../../../e2e/tests/legal.spec.ts) | `/privacy` and `/terms` answer 200 and contain real text. | `make test-e2e` |
 
-`make test` lance tous les tests unitaires du projet d'un coup.
+`make test` runs all the project's unit tests at once.
 
-**Ce qu'aucun test ne vérifie** : que le **sens** de la politique correspond au code. Ça, je l'ai fait en relisant le code (le prompt du tuteur, les tables, les cookies, la config Docker). Les tests vérifient seulement que la page existe et a assez de texte.
+**What no test checks**: that the **meaning** of the policy matches the code. I did that by rereading the code (the tutor prompt, the tables, the cookies, the Docker config). The tests only check that the page exists and has enough text.
 
-## 7. Les concepts à savoir expliquer
+## 7. The concepts I need to be able to explain
 
-1. **L'honnêteté de la politique.** Une politique de confidentialité fausse est pire que pas de politique : elle trompe l'utilisateur. Le RGPD demande de dire à qui on envoie les données. Ici, Google, sur une clé gratuite.
-2. **Minimiser ce qu'on envoie.** Le prompt est construit avec une liste de ce qui **entre**, pas de ce qui reste dehors. Un nouveau champ ne part pas chez Google par accident. Aucun identifiant du compte n'y est.
-3. **Gratuit ou payant.** Sur la clé gratuite, Google peut entraîner et faire lire par des humains. C'est un choix de coût. Il est écrit dans la politique, et le changer oblige à réécrire la politique d'abord.
-4. **La rotation des logs.** Les IP sont des données personnelles. Les garder sans limite contredisait la politique. 3 fichiers de 10 Mo par conteneur, le plus vieux effacé.
-5. **i18n par clés.** Le code affiche une clé (`HomePage.headline`). Chaque langue donne sa phrase. Changer le ton, c'est changer les phrases, pas le code.
-6. **Le registre.** Un seul ton dans toute l'appli : « tu » en français, « du » en allemand. Le « vous » reste seulement là où il est enseigné, pluriel, ou dans un texte officiel.
-7. **Bloquer le retour d'un bug.** Corriger ne suffit pas : on ajoute un test qui échoue si le « vous » revient, et une règle dans le prompt pour les futures leçons.
+1. **An honest policy.** A false privacy policy is worse than no policy: it misleads the user. The GDPR requires saying who the data is sent to. Here, Google, on a free key.
+2. **Minimizing what is sent.** The prompt is built from a list of what goes **in**, not of what stays out. A new field doesn't go to Google by accident. No account identifier is in it.
+3. **Free or paid.** On the free key, Google can train on the messages and have humans read them. It's a cost choice. It is written in the policy, and changing it forces rewriting the policy first.
+4. **Log rotation.** IP addresses are personal data. Keeping them with no limit contradicted the policy. 3 files of 10 MB per container, the oldest deleted.
+5. **Key-based i18n.** The code displays a key (`HomePage.headline`). Each language provides its sentence. Changing the tone means changing the sentences, not the code.
+6. **Register.** A single tone across the whole app: "tu" in French, "du" in German. "Vous" stays only where it is taught, plural, or in an official text.
+7. **Blocking a bug from coming back.** Fixing is not enough: we add a test that fails if "vous" comes back, and a rule in the prompt for future lessons.
 
-## 8. Questions possibles à l'oral
+## 8. Possible questions at the oral defence
 
-**Q : Qu'est-ce qui était faux dans la politique de confidentialité ?**
+**Q: What was wrong in the privacy policy?**
 
-R : Elle promettait un fournisseur qui n'entraîne pas sur les messages, alors que la clé Gemini est gratuite. Elle parlait aussi de choses qui n'existent pas : RAG, sessions en direct, bouton d'export, e-mails, sauvegardes, logs de 30 jours.
+A: It promised a provider that doesn't train on the messages, while the Gemini key is free. It also talked about things that don't exist: RAG, live sessions, an export button, emails, backups, 30-day logs.
 
-**Q : Qu'est-ce qui part exactement chez Google ?**
+**Q: What exactly goes to Google?**
 
-R : Le message, les messages d'avant, le contenu de la leçon, sa langue et son niveau, la langue d'interface, et les fautes d'entraînement (exercice, réponse donnée, bonne réponse). Jamais l'e-mail, le nom ou le numéro de compte.
+A: The message, the earlier messages, the lesson content, its language and level, the interface language, and the practice mistakes (exercise, answer given, right answer). Never the email, the name or the account number.
 
-**Q : Pourquoi une clé gratuite et pas payante ?**
+**Q: Why a free key and not a paid one?**
 
-R : C’est la décision prise pour le projet (#204), écrite dans `docs/architecture/product.md` section 5. Une clé payante coûterait quelques dizaines d’euros pour tout le projet, mais ce n’est pas le point important. Le point important : une clé gratuite est acceptable **si on le dit**. Passer à une clé payante, c'est changer la politique dans la même PR.
+A: That's the decision made for the project (#204), written in `docs/architecture/product.md` section 5. A paid key would cost a few dozen euros for the whole project, but that's not the important point. The important point: a free key is acceptable **if we say so**. Switching to a paid key means changing the policy in the same PR.
 
-**Q : Pourquoi toucher à Docker dans une PR sur la politique ?**
+**Q: Why touch Docker in a PR about the policy?**
 
-R : La politique dit que les logs avec des IP sont limités et effacés par rotation. Sans le bloc `x-logging`, Docker les gardait pour toujours. Soit on change le texte, soit on change le système : j'ai rendu le système vrai.
+A: The policy says the logs with IP addresses are capped and deleted by rotation. Without the `x-logging` block, Docker kept them forever. Either you change the text, or you change the system: I made the system true.
 
-**Q : Pourquoi deux copies du bloc `x-logging` ?**
+**Q: Why three copies of the `x-logging` block?**
 
-R : Une ancre YAML ne marche que dans son propre fichier. `compose.yml` et `compose.deploy.yml` ont donc chacun la leur.
+A: A YAML anchor only works inside its own file. So `compose.yml`, `compose.deploy.yml` and `compose.deploy.monitoring.yml` each have their own. (In #206, there were two: the server monitoring was still in `compose.deploy.yml`.)
 
-**Q : Les pages légales, c'est toi qui les as écrites ?**
+**Q: Did you write the legal pages?**
 
-R : Non. Luca les a créées (#26), VictorBro les a beaucoup modifiées, et Luca a ajouté le paragraphe Gemini pour la discussion (#205). Moi, j'ai corrigé le contenu pour qu'il corresponde au code (#206).
+A: No. Luca created them (#26), VictorBro changed them a lot, and Luca added the Gemini paragraph for the discussion (#205). I fixed the content so it matches the code (#206).
 
-**Q : Pourquoi « tu » et pas « vous » ?**
+**Q: Why "tu" and not "vous"?**
 
-R : L'allemand disait déjà « du ». Une appli d'apprentissage parle comme un prof particulier, sur un ton proche. Et il faut **un seul** ton partout.
+A: German already said "du". A learning app talks like a private tutor, in a close tone. And there has to be **a single** tone everywhere.
 
-**Q : Pourquoi la politique de confidentialité dit encore « vous » ?**
+**Q: Why does the privacy policy still say "vous"?**
 
-R : C’est un texte officiel. #125 ne touche pas aux pages légales : son message de commit le dit (« Legal pages and the question bank stay unchanged »).
+A: It's an official text. #125 doesn't touch the legal pages: its commit message says so ("Legal pages and the question bank stay unchanged").
 
-**Q : Pourquoi ne pas simplement interdire le mot « vous » dans toutes les leçons ?**
+**Q: Why not just ban the word "vous" in all lessons?**
 
-R : Parce que les leçons l'enseignent : « nous, vous, ils », « s'il vous plaît », le vous de politesse. Le test des leçons cherche seulement les signes sûrs : « votre », « vos », ou une consigne qui commence par un verbe en « -ez ».
+A: Because the lessons teach it: "nous, vous, ils", "s'il vous plaît", polite vous. The lessons test only looks for sure signs: "votre", "vos", or an instruction that starts with an "-ez" verb.
 
-**Q : Et dans les textes fixes, pourquoi le test est plus strict ?**
+**Q: And in the fixed texts, why is the test stricter?**
 
-R : Ces textes n'enseignent jamais le français. Ils n'ont aucune raison de dire « vous ». Donc on interdit tout, sauf « chez » et « assez ».
+A: These texts never teach French. They have no reason to say "vous". So everything is banned, except "chez" and "assez".
 
-**Q : Comment tu empêches les prochaines leçons de revenir au « vous » ?**
+**Q: How do you stop future lessons from going back to "vous"?**
 
-R : Le prompt de l'auteur de leçons demande le « tu », et sa version passe à `author-4`. Et si une leçon arrive quand même avec « Choisissez… », `lesson-files.spec.ts` échoue.
+A: The lesson author's prompt asks for "tu", and its version goes to `author-4`. And if a lesson still arrives with "Choisissez…", `lesson-files.spec.ts` fails.
 
-**Q : Pourquoi changer des leçons d'allemand et d'anglais pour le « tu » français ?**
+**Q: Why change German and English lessons for the French "tu"?**
 
-R : Elles ont une aide en français pour les apprenants francophones. Seules les valeurs `"fr"` changent.
+A: They have French help for French-speaking learners. Only the `"fr"` values change.

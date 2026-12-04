@@ -1,68 +1,67 @@
-# API des leçons (`apps/api/src/lessons/`)
+# Lessons API (`apps/api/src/lessons/`)
 
-> PR concernées : **#128** (today, liste, détail, recherche) et **#178** (outil `lessons:author`, dont deux tests vivent dans ce dossier).
-> Pour le chemin complet d'une requête (throttler, pipe, filtre), lis aussi [request-lifecycle.md](request-lifecycle.md).
+> PRs involved: **#128** (today, list, detail, search) and **#178** (the `lessons:author` tool, two of whose tests live in this folder). For the full path of a request (throttler, pipe, filter), also read [request-lifecycle.md](request-lifecycle.md).
 
-## 1. À quoi sert ce module
+## 1. What this module is for
 
-Un apprenant a **un cours par langue** (table `UserLevel`). Chaque cours a un **niveau** (A1 … C2), fixé par le test de placement.
+A learner has **one course per language** (the `UserLevel` table). Each course has a **level** (A1 … C2), set by the placement test.
 
-Ce module répond à trois questions du front :
+This module answers three questions from the front end:
 
-1. **« Qu'est-ce que je fais aujourd'hui ? »** → `GET /api/courses/:lang/today`
-2. **« Montre-moi toutes les leçons de mon niveau, avec recherche, filtres, tri et pages »** → `GET /api/courses/:lang/lessons`
-3. **« Montre-moi une seule leçon »** → `GET /api/courses/:lang/lessons/:id`
+1. **"What do I do today?"** → `GET /api/courses/:lang/today`
+2. **"Show me all the lessons of my level, with search, filters, sorting and pages"** → `GET /api/courses/:lang/lessons`
+3. **"Show me a single lesson"** → `GET /api/courses/:lang/lessons/:id`
 
-Deux règles importantes :
+Two important rules:
 
-- **Le `brief` ne sort jamais de la base.** Le `brief` est une colonne de `Lesson` qui contient tout le contenu de la leçon. Ces routes ne doivent pas l'envoyer. Chaque requête Prisma a donc un **`select` explicite** (la liste exacte des colonnes à lire).
-- **Les erreurs sont des codes, pas des phrases.** Pas de cours → `404 course.notFound`. Cours sans niveau (avant le placement) → `409 course.notPlaced`.
+- **The `brief` never leaves the database.** The `brief` is a column of `Lesson` that holds the whole content of the lesson. These routes must not send it. So every Prisma query has an **explicit `select`** (the exact list of columns to read).
+- **Errors are codes, not sentences.** No course → `404 course.notFound`. Course without a level (before placement) → `409 course.notPlaced`.
 
-### Mots techniques utilisés ici
+### Technical words used here
 
-| Mot | Explication simple |
+| Word | Simple explanation |
 |---|---|
-| **Controller** | La classe qui reçoit la requête HTTP. Elle dit « telle URL appelle telle méthode ». Ici elle ne calcule rien : elle passe la main au service. |
-| **Service** | La classe qui fait le vrai travail (lire la base, calculer). Nest la crée et la donne au controller (injection de dépendances). |
-| **Module** | La boîte Nest qui déclare « ces controllers + ces services vont ensemble ». |
-| **DTO** (Data Transfer Object) | La forme des données qui entrent ou sortent. Ici, une classe fabriquée à partir d'un schéma Zod de `@ft/shared`. |
-| **Pipe** | Un contrôleur de douane : il vérifie (et peut transformer) un paramètre **avant** que la méthode du controller le reçoive. |
-| **Guard** | Un vigile : il décide si la requête a le droit de passer (session valide ? trop de requêtes ?). |
-| **Filtre d'exception** | Le service après-vente : il attrape une erreur et fabrique la réponse JSON d'erreur. |
-| **Prisma** | L'ORM : il traduit `prisma.lesson.findMany(...)` en SQL pour PostgreSQL. |
-| **`select`** | La « liste de courses » donnée à Prisma : « lis seulement ces colonnes ». Une colonne non demandée ne peut pas fuiter. |
-| **Zod** | Une bibliothèque de schémas : elle vérifie qu'un objet a la bonne forme (`.parse()` lance une erreur sinon). |
+| **Controller** | The class that receives the HTTP request. It says "this URL calls this method". Here it computes nothing: it hands over to the service. |
+| **Service** | The class that does the real work (reading the database, computing). Nest creates it and gives it to the controller (dependency injection). |
+| **Module** | The Nest box that declares "these controllers + these services go together". |
+| **DTO** (Data Transfer Object) | The shape of the data coming in or going out. Here, a class built from a Zod schema in `@ft/shared`. |
+| **Pipe** | A customs officer: it checks (and can transform) a parameter **before** the controller method receives it. |
+| **Guard** | A bouncer: it decides whether the request may go through (valid session? too many requests?). |
+| **Exception filter** | The after-sales service: it catches an error and builds the JSON error response. |
+| **Prisma** | The ORM: it translates `prisma.lesson.findMany(...)` into SQL for PostgreSQL. |
+| **`select`** | The "shopping list" given to Prisma: "read only these columns". A column that was not asked for cannot leak. |
+| **Zod** | A schema library: it checks that an object has the right shape (`.parse()` throws an error otherwise). |
 
-## 2. Les fichiers
+## 2. The files
 
-### Ce que j'ai écrit (ou co-écrit)
+### What I wrote (or co-wrote)
 
-| Fichier | Rôle |
+| File | Role |
 |---|---|
-| [lessons.controller.ts](../../../../apps/api/src/lessons/lessons.controller.ts) | Les routes `today`, `lessons`, `lessons/:id`. Chaque méthode fait une ligne : elle appelle le service. Elle crée `new Date()` une fois par requête, pour que le service reçoive l'heure en paramètre (plus facile à tester). |
-| [lessons.service.ts](../../../../apps/api/src/lessons/lessons.service.ts) | `LessonsService` : lit le cours, les leçons du niveau, les résultats, et construit les réponses. Définit `COURSE_SELECT` et `RESULT_SELECT`. Chaque réponse est validée par son schéma partagé (`TodaySchema`, `LessonPageSchema`, `LessonCardSchema`) avant de partir. |
-| [lesson-search.ts](../../../../apps/api/src/lessons/lesson-search.ts) | `searchLessons` (garder → trier → couper en pages) et `bareVowels` (astuce allemande `ae`/`oe`/`ue`). Fonctions pures, sans base de données. |
-| [course-lookup.ts](../../../../apps/api/src/lessons/course-lookup.ts) | `checkCourse` (404 / 409), `findLesson` (404 `lesson.notFound`), et `LESSON_SELECT` (les colonnes d'une carte de leçon, sans `brief`). Fonctions simples, réutilisées par d'autres fichiers. |
-| [lessons.dto.ts](../../../../apps/api/src/lessons/lessons.dto.ts) | Les DTO créés avec `createZodDto(...)`. `LessonQueryDto` valide les paramètres `?q=…&sort=…`. Les autres documentent les réponses dans Swagger (`/api/docs`). |
-| [lessons.module.ts](../../../../apps/api/src/lessons/lessons.module.ts) | Importe `GatewayModule` et `LlmModule`. Déclare `LessonsController`, `AttemptsController`, `DiscussionController`, `LessonsService`, `AttemptsService`, `DiscussionService`. Exporte `LessonsService`. |
-| [lesson-search.spec.ts](../../../../apps/api/src/lessons/lesson-search.spec.ts) | Tests unitaires de la recherche : texte, accents, allemand, filtres, tri, groupes, pages. |
-| [course-lookup.spec.ts](../../../../apps/api/src/lessons/course-lookup.spec.ts) | Tests de `checkCourse` et `findLesson` (avec un faux client Prisma). |
-| [lesson-complete.spec.ts](../../../../apps/api/src/lessons/lesson-complete.spec.ts), [lesson-edits.spec.ts](../../../../apps/api/src/lessons/lesson-edits.spec.ts) | (#178) Ils testent l'outil `scripts/lessons/` (`lessons:author`), pas les routes HTTP. Ils sont rangés ici car ils parlent de leçons. |
-| [lessons.e2e-spec.ts](../../../../apps/api/test/lessons.e2e-spec.ts) | Test de bout en bout : vraie app Nest, vraie base, requêtes HTTP avec Supertest. Vérifie 401, 400, 404, 409, 200, et que le `brief` n'apparaît jamais (un marqueur `brief-secret-marker` est cherché dans les réponses). |
+| [lessons.controller.ts](../../../../apps/api/src/lessons/lessons.controller.ts) | The `today`, `lessons`, `lessons/:id` routes. Each method is one line: it calls the service. It creates `new Date()` once per request, so that the service receives the time as a parameter (easier to test). |
+| [lessons.service.ts](../../../../apps/api/src/lessons/lessons.service.ts) | `LessonsService`: reads the course, the lessons of the level, the results, and builds the responses. Defines `COURSE_SELECT` and `RESULT_SELECT`. Each response is validated by its shared schema (`TodaySchema`, `LessonPageSchema`, `LessonCardSchema`) before it goes out. |
+| [lesson-search.ts](../../../../apps/api/src/lessons/lesson-search.ts) | `searchLessons` (keep → sort → cut into pages) and `bareVowels` (the German `ae`/`oe`/`ue` trick). Pure functions, no database. |
+| [course-lookup.ts](../../../../apps/api/src/lessons/course-lookup.ts) | `checkCourse` (404 / 409), `findLesson` (404 `lesson.notFound`), and `LESSON_SELECT` (the columns of a lesson card, without `brief`). Plain functions, reused by other files. |
+| [lessons.dto.ts](../../../../apps/api/src/lessons/lessons.dto.ts) | The DTOs created with `createZodDto(...)`. `LessonQueryDto` validates the `?q=…&sort=…` parameters. The others document the responses in Swagger (`/api/docs`). |
+| [lessons.module.ts](../../../../apps/api/src/lessons/lessons.module.ts) | Imports `GatewayModule` and `LlmModule`. Declares `LessonsController`, `AttemptsController`, `DiscussionController`, `LessonsService`, `AttemptsService`, `DiscussionService`. Exports `LessonsService`. |
+| [lesson-search.spec.ts](../../../../apps/api/src/lessons/lesson-search.spec.ts) | Unit tests for the search: text, accents, German, filters, sorting, groups, pages. |
+| [course-lookup.spec.ts](../../../../apps/api/src/lessons/course-lookup.spec.ts) | Tests for `checkCourse` and `findLesson` (with a fake Prisma client). |
+| [lesson-complete.spec.ts](../../../../apps/api/src/lessons/lesson-complete.spec.ts), [lesson-edits.spec.ts](../../../../apps/api/src/lessons/lesson-edits.spec.ts) | (#178) They test the `scripts/lessons/` tool (`lessons:author`), not the HTTP routes. They live here because they are about lessons. |
+| [lessons.e2e-spec.ts](../../../../apps/api/test/lessons.e2e-spec.ts) | End-to-end test: real Nest app, real database, HTTP requests with Supertest. Checks 401, 400, 404, 409, 200, and that the `brief` never shows up (a `brief-secret-marker` marker is searched for in the responses). |
 
-### Les voisins (pas écrits par moi)
+### The neighbours (not written by me)
 
-| Fichier | Auteur / PR | Lien avec mon code |
+| File | Author / PR | Link with my code |
 |---|---|---|
-| [roadmap.rules.ts](../../../../apps/api/src/lessons/roadmap.rules.ts) | ninisse (#120, ticket #80) | `plan`, `levelProgress`, `courseDay`, `statusOf`… : les règles que `today` appelle. |
-| [goal.ts](../../../../apps/api/src/lessons/goal.ts) et `applyFinish` dans `lessons.service.ts` | luca-mattei (#141) ; `applyFinish` sorti en fonction par ninisse (#190) | La fin de leçon et l'objectif quotidien. Ils réutilisent `checkCourse` et `findLesson`. |
-| [gamification.ts](../../../../apps/api/src/lessons/gamification.ts), [gamification.rules.ts](../../../../apps/api/src/lessons/gamification.rules.ts), route `GET achievements` | ninisse (#132 et #180, tickets #94 et #95) | XP, rang, défi, succès. Ajoutés ensuite dans `today` (`xp`, `challenge`, `earnedToday`). |
-| [attempts.controller.ts](../../../../apps/api/src/lessons/attempts.controller.ts) | ninisse (#190, ticket #145) | Le lecteur de leçon (tentatives), sous le même préfixe `courses/:lang`. |
-| Champ `ready` et option `readyOnly` | bastian-schnitzler (#171, ticket #84) | Une leçon pas encore prête est listée mais jamais proposée. |
-| `ready` dans `LESSON_SELECT` et sur les cartes, statut `soon` (filtre, groupes, tri) | luca-mattei (#196, ticket #87) | La liste montre aussi les leçons pas encore écrites. |
-| [discussion.controller.ts](../../../../apps/api/src/lessons/discussion.controller.ts), `discussion.service.ts` | luca-mattei (#201) | Le tuteur des leçons (questions au LLM avec `streamText`), sous le même préfixe `courses/:lang`. |
+| [roadmap.rules.ts](../../../../apps/api/src/lessons/roadmap.rules.ts) | ninisse (#120, ticket #80) | `plan`, `levelProgress`, `courseDay`, `statusOf`…: the rules that `today` calls. |
+| [goal.ts](../../../../apps/api/src/lessons/goal.ts) and `applyFinish` in `lessons.service.ts` | luca-mattei (#141); `applyFinish` pulled out into a function by ninisse (#190) | Finishing a lesson and the daily goal. They reuse `checkCourse` and `findLesson`. |
+| [gamification.ts](../../../../apps/api/src/lessons/gamification.ts), [gamification.rules.ts](../../../../apps/api/src/lessons/gamification.rules.ts), `GET achievements` route | ninisse (#132 and #180, tickets #94 and #95) | XP, rank, challenge, achievements. Added to `today` later (`xp`, `challenge`, `earnedToday`). |
+| [attempts.controller.ts](../../../../apps/api/src/lessons/attempts.controller.ts) | ninisse (#190, ticket #145) | The lesson player (attempts), under the same `courses/:lang` prefix. |
+| `ready` field and `readyOnly` option | bastian-schnitzler (#171, ticket #84) | A lesson that is not ready yet is listed but never proposed. |
+| `ready` in `LESSON_SELECT` and on the cards, `soon` status (filter, groups, sorting) | luca-mattei (#196, ticket #87) | The list also shows the lessons not written yet. |
+| [discussion.controller.ts](../../../../apps/api/src/lessons/discussion.controller.ts), `discussion.service.ts` | luca-mattei (#201) | The lesson tutor (questions to the LLM with `streamText`), under the same `courses/:lang` prefix. |
 
-### Diagramme des fichiers et de leurs dépendances
+### Diagram of the files and their dependencies
 
 ```mermaid
 flowchart LR
@@ -83,9 +82,9 @@ flowchart LR
       SVC["lessons.service.ts"]
       LOOK["course-lookup.ts"]
       SEARCH["lesson-search.ts"]
-      RULES["roadmap.rules.ts (voisin)"]
-      GOAL["goal.ts (voisin)"]
-      GAMI["gamification*.ts (voisin)"]
+      RULES["roadmap.rules.ts (neighbour)"]
+      GOAL["goal.ts (neighbour)"]
+      GAMI["gamification*.ts (neighbour)"]
     end
   end
 
@@ -106,29 +105,29 @@ flowchart LR
   SVC --> SCH
   SEARCH --> SCH
   LOOK --> SCH
-  LOOK -.->|"codes d'erreur"| ERR
+  LOOK -.->|"error codes"| ERR
 ```
 
-## 3. Les routes HTTP
+## 3. The HTTP routes
 
-Le préfixe global est `api` (posé dans [app.setup.ts](../../../../apps/api/src/app.setup.ts)), donc l'URL réelle commence par `/api`. `:lang` vaut `en`, `fr` ou `de` (`LEARNABLE_LANGUAGES`). Toutes les routes demandent une session (cookie `ft.sid`).
+The global prefix is `api` (set in [app.setup.ts](../../../../apps/api/src/app.setup.ts)), so the real URL starts with `/api`. `:lang` is `en`, `fr` or `de` (`LEARNABLE_LANGUAGES`). All routes require a session (`ft.sid` cookie).
 
-### Erreurs communes aux trois routes
+### Errors shared by the three routes
 
-| Statut | `message` | Quand |
+| Status | `message` | When |
 |---|---|---|
-| 401 | `"auth.sessionRequired"` | Pas de session (le `AuthGuard` global refuse). |
-| 400 | `["course.unknownLanguage"]` | `:lang` n'est pas `en`/`fr`/`de` (le pipe `LangParam` refuse). C'est un **tableau**, car le pipe renvoie toujours une liste de codes. |
-| 404 | `"course.notFound"` | L'utilisateur n'a pas de cours dans cette langue. |
-| 429 | `"server.rateLimited"` | Plus de 100 requêtes par minute sur cette route pour ce compte (le défaut de `RATE_LIMIT_PER_MINUTE`, voir [../throttler/README.md](../throttler/README.md)). |
+| 401 | `"auth.sessionRequired"` | No session (the global `AuthGuard` refuses). |
+| 400 | `["course.unknownLanguage"]` | `:lang` is not `en`/`fr`/`de` (the `LangParam` pipe refuses). It is an **array**, because the pipe always returns a list of codes. |
+| 404 | `"course.notFound"` | The user has no course in this language. |
+| 429 | `"server.rateLimited"` | More than 100 requests per minute on this route for this account (the default of `RATE_LIMIT_PER_MINUTE`, see [../throttler/README.md](../throttler/README.md)). |
 
 ### `GET /api/courses/:lang/today`
 
-- **Paramètres** : `lang` (chemin).
-- **Réponses** : `200` (`TodaySchema`), `401`, `400`, `404`, **`409 course.notPlaced`** (cours sans niveau).
-- **Contenu** : le jour du cours, l'objectif (`target`), les leçons faites (`done`), proposées (`proposed`) et en plus (`extra`), la série de jours (`streak`), la progression dans le niveau, le niveau suivant, puis l'XP, le défi et les succès du jour (ajoutés par la gamification, #180, ticket #95).
+- **Parameters**: `lang` (path).
+- **Responses**: `200` (`TodaySchema`), `401`, `400`, `404`, **`409 course.notPlaced`** (course without a level).
+- **Content**: the course day, the goal (`target`), the lessons done (`done`), proposed (`proposed`) and extra (`extra`), the day streak (`streak`), the progress in the level, the next level, then the XP, the challenge and the day's achievements (added by gamification, #180, ticket #95).
 
-Exemple (raccourci) :
+Example (shortened):
 
 ```json
 {
@@ -155,27 +154,27 @@ Exemple (raccourci) :
 }
 ```
 
-> Les valeurs sont inventées pour l'exemple. La **forme** est celle de `TodaySchema` ([packages/shared/src/schemas/lesson.ts](../../../../packages/shared/src/schemas/lesson.ts)).
+> The values are made up for the example. The **shape** is the one of `TodaySchema` ([packages/shared/src/schemas/lesson.ts](../../../../packages/shared/src/schemas/lesson.ts)).
 
 ### `GET /api/courses/:lang/lessons`
 
-- **Paramètres** : `lang` (chemin) + paramètres de recherche (query string), tous facultatifs :
+- **Parameters**: `lang` (path) + search parameters (query string), all optional:
 
-| Paramètre | Valeurs | Défaut | Si la valeur est fausse |
+| Parameter | Values | Default | If the value is wrong |
 |---|---|---|---|
-| `q` | texte libre (coupé à 100 caractères) | `''` | `''` |
-| `status` | liste `todo,done,failed,soon` (`soon` = leçon pas encore prête) | `[]` (pas de filtre) | valeurs inconnues ignorées |
-| `kind` | liste `grammar,vocabulary,functions,reading` | `[]` | ignorées |
-| `topic`, `theme` | listes | `[]` | ignorées |
+| `q` | free text (cut at 100 characters) | `''` | `''` |
+| `status` | list `todo,done,failed,soon` (`soon` = lesson not ready yet) | `[]` (no filter) | unknown values ignored |
+| `kind` | list `grammar,vocabulary,functions,reading` | `[]` | ignored |
+| `topic`, `theme` | lists | `[]` | ignored |
 | `sort` | `position`, `score`, `finishedAt` | `position` | `position` |
 | `dir` | `asc`, `desc` | `asc` | `asc` |
 | `group` | `none`, `status`, `day`, `kind` | `none` | `none` |
-| `page` | entier ≥ 1 (chiffres seulement) | `1` | `1` |
+| `page` | integer ≥ 1 (digits only) | `1` | `1` |
 
-  Chaque champ de `LessonQuerySchema` a un `.catch(...)` : **une URL mal écrite ne donne jamais 400**, elle retombe sur la valeur par défaut.
-- **Réponses** : `200` (`LessonPageSchema`), `401`, `400` (langue), `404`, **`409 course.notPlaced`**.
+  Each field of `LessonQuerySchema` has a `.catch(...)`: **a badly written URL never gives 400**, it falls back to the default value.
+- **Responses**: `200` (`LessonPageSchema`), `401`, `400` (language), `404`, **`409 course.notPlaced`**.
 
-Exemple pour `GET /api/courses/fr/lessons?q=coeur&page=1` :
+Example for `GET /api/courses/fr/lessons?q=coeur&page=1`:
 
 ```json
 {
@@ -195,15 +194,15 @@ Exemple pour `GET /api/courses/fr/lessons?q=coeur&page=1` :
 }
 ```
 
-> `id`, `theme` et `title` sont inventés. `levelTotal` = toutes les leçons du niveau, `total` = celles qui passent les filtres, `pageSize` = `LESSONS_PAGE_SIZE` = 20.
+> `id`, `theme` and `title` are made up. `levelTotal` = all the lessons of the level, `total` = those that pass the filters, `pageSize` = `LESSONS_PAGE_SIZE` = 20.
 
 ### `GET /api/courses/:lang/lessons/:id`
 
-- **Paramètres** : `lang`, `id` (ex. `fr-verb-etre-present`).
-- **Pas de 409 ici** : on peut ouvrir une leçon même avant le placement.
-- **Réponses** : `200` (`LessonCardSchema`), `401`, `400` (langue), `404 course.notFound` (pas de cours), `404 lesson.notFound` (id inconnu, mal formé, ou leçon d'une autre langue).
+- **Parameters**: `lang`, `id` (e.g. `fr-verb-etre-present`).
+- **No 409 here**: you can open a lesson even before placement.
+- **Responses**: `200` (`LessonCardSchema`), `401`, `400` (language), `404 course.notFound` (no course), `404 lesson.notFound` (unknown id, malformed id, or a lesson from another language).
 
-Exemple (tiré du test e2e, avant placement) :
+Example (taken from the e2e test, before placement):
 
 ```json
 {
@@ -214,17 +213,17 @@ Exemple (tiré du test e2e, avant placement) :
 }
 ```
 
-> La route `GET /api/courses/:lang/achievements` est dans le même controller, mais elle vient de la gamification (#180, ticket #95), pas de moi.
+> The `GET /api/courses/:lang/achievements` route is in the same controller, but it comes from gamification (#180, ticket #95), not from me.
 
-## 4. Diagrammes
+## 4. Diagrams
 
-### 4.1 Chemin complet d'une requête `GET /api/courses/fr/lessons?q=coeur`
+### 4.1 Full path of a `GET /api/courses/fr/lessons?q=coeur` request
 
 ```mermaid
 sequenceDiagram
   autonumber
-  participant C as Client (navigateur ou Next.js)
-  participant MW as Middlewares Express (httpMetrics, session)
+  participant C as Client (browser or Next.js)
+  participant MW as Express middlewares (httpMetrics, session)
   participant TG as IdentityThrottlerGuard (global)
   participant AG as AuthGuard (global)
   participant P as Pipes (LangParam, CodeValidationPipe)
@@ -236,103 +235,103 @@ sequenceDiagram
   participant F as ErrorCodeFilter (global)
 
   C->>MW: GET /api/courses/fr/lessons?q=coeur (cookie ft.sid)
-  MW->>MW: démarre le chrono, charge la session depuis Redis
-  MW->>TG: requête
-  TG->>TG: clé = user:id, compte les requêtes de cette route
-  alt plus de 100 en 1 minute
+  MW->>MW: starts the timer, loads the session from Redis
+  MW->>TG: request
+  TG->>TG: key = user:id, counts the requests on this route
+  alt more than 100 in 1 minute
     TG-->>F: ThrottlerException 429 server.rateLimited
   end
   TG->>AG: ok
-  AG->>DB: relit l'utilisateur (findById)
-  alt pas de session ou utilisateur supprimé
+  AG->>DB: reloads the user (findById)
+  alt no session or user deleted
     AG-->>F: UnauthorizedException 401 auth.sessionRequired
   end
-  AG->>P: request.user = utilisateur
-  P->>P: LangParam vérifie lang = fr
-  alt langue inconnue
+  AG->>P: request.user = user
+  P->>P: LangParam checks lang = fr
+  alt unknown language
     P-->>F: BadRequestException 400 course.unknownLanguage
   end
-  P->>P: LessonQueryDto lit q, sort, page... (valeurs par défaut si fausses)
+  P->>P: LessonQueryDto reads q, sort, page... (default values if wrong)
   P->>CT: listLessons(user, fr, query)
   CT->>S: lessons(user.id, fr, timeZone, now, query)
   S->>DB: userLevel.findUnique select COURSE_SELECT
-  DB-->>S: cours ou null
-  S->>L: checkCourse(cours, placed: true)
-  alt pas de cours
+  DB-->>S: course or null
+  S->>L: checkCourse(course, placed: true)
+  alt no course
     L-->>F: NotFoundException 404 course.notFound
-  else cours sans niveau
+  else course without a level
     L-->>F: ConflictException 409 course.notPlaced
   end
-  par en parallèle (Promise.all)
-    S->>DB: lesson.findMany where lang, level select LESSON_SELECT (avec ready)
+  par in parallel (Promise.all)
+    S->>DB: lesson.findMany where lang, level select LESSON_SELECT (with ready)
   and
     S->>DB: lessonResult.findMany select RESULT_SELECT
   end
-  DB-->>S: leçons du niveau + résultats (jamais de brief)
-  S->>S: toCard pour chaque leçon (statut, score, jour)
-  S->>SR: searchLessons(cartes, query, fr)
+  DB-->>S: lessons of the level + results (never a brief)
+  S->>S: toCard for each lesson (status, score, day)
+  S->>SR: searchLessons(cards, query, fr)
   SR-->>S: items, total, page
   S->>S: LessonPageSchema.parse(...)
-  S-->>CT: page de leçons
+  S-->>CT: page of lessons
   CT-->>C: 200 JSON
-  F-->>C: en cas d'erreur, JSON statusCode + message (un code)
+  F-->>C: on error, JSON statusCode + message (a code)
 ```
 
-### 4.2 Les décisions (quel statut sort ?)
+### 4.2 The decisions (which status comes out?)
 
 ```mermaid
 flowchart TD
-  A["Requête GET /api/courses/:lang/..."] --> T{"Moins de 100 requêtes par minute sur cette route ?"}
-  T -->|"non"| R429["429 server.rateLimited"]
-  T -->|"oui"| S{"Session valide ?"}
-  S -->|"non"| R401["401 auth.sessionRequired"]
-  S -->|"oui"| LG{"lang dans en, fr, de ?"}
-  LG -->|"non"| R400["400 course.unknownLanguage"]
-  LG -->|"oui"| C{"Cours trouvé (userId + lang) ?"}
-  C -->|"non"| R404C["404 course.notFound"]
-  C -->|"oui"| W{"Quelle route ?"}
-  W -->|"today ou lessons"| N{"Le cours a un niveau ?"}
-  N -->|"non (pas de placement)"| R409["409 course.notPlaced"]
-  N -->|"oui"| OK1["200 Today ou LessonPage"]
-  W -->|"lessons/:id"| F{"id bien formé ?"}
-  F -->|"non"| R404L["404 lesson.notFound (sans requête SQL)"]
-  F -->|"oui"| D{"Leçon trouvée dans cette langue ?"}
-  D -->|"non"| R404L2["404 lesson.notFound"]
-  D -->|"oui"| OK2["200 LessonCard"]
+  A["Request GET /api/courses/:lang/..."] --> T{"Fewer than 100 requests per minute on this route?"}
+  T -->|"no"| R429["429 server.rateLimited"]
+  T -->|"yes"| S{"Valid session?"}
+  S -->|"no"| R401["401 auth.sessionRequired"]
+  S -->|"yes"| LG{"lang in en, fr, de?"}
+  LG -->|"no"| R400["400 course.unknownLanguage"]
+  LG -->|"yes"| C{"Course found (userId + lang)?"}
+  C -->|"no"| R404C["404 course.notFound"]
+  C -->|"yes"| W{"Which route?"}
+  W -->|"today or lessons"| N{"Does the course have a level?"}
+  N -->|"no (no placement)"| R409["409 course.notPlaced"]
+  N -->|"yes"| OK1["200 Today or LessonPage"]
+  W -->|"lessons/:id"| F{"id well formed?"}
+  F -->|"no"| R404L["404 lesson.notFound (no SQL query)"]
+  F -->|"yes"| D{"Lesson found in this language?"}
+  D -->|"no"| R404L2["404 lesson.notFound"]
+  D -->|"yes"| OK2["200 LessonCard"]
 ```
 
-### 4.3 La recherche `searchLessons` (garder, trier, couper)
+### 4.3 The `searchLessons` search (keep, sort, cut)
 
 ```mermaid
 flowchart LR
-  IN["Cartes du niveau + query"] --> FOLD["foldText(q) puis découpe en mots"]
-  FOLD --> KEEP{"Pour chaque carte : filtres ET texte ?"}
-  KEEP -->|"non"| DROP["Carte jetée"]
-  KEEP -->|"oui"| SORT["Tri : groupe, puis sort/dir, puis position"]
-  SORT --> CUT["Page = min(page demandée, dernière page)"]
+  IN["Cards of the level + query"] --> FOLD["foldText(q) then split into words"]
+  FOLD --> KEEP{"For each card: filters AND text?"}
+  KEEP -->|"no"| DROP["Card dropped"]
+  KEEP -->|"yes"| SORT["Sort: group, then sort/dir, then position"]
+  SORT --> CUT["Page = min(requested page, last page)"]
   CUT --> OUT["items (20 max), total, page"]
 ```
 
-Pour le texte, chaque mot tapé doit se trouver dans le titre **ou** le résumé (après `foldText`). En allemand seulement, on essaie aussi `bareVowels`.
+For the text, every typed word must be found in the title **or** the summary (after `foldText`). In German only, we also try `bareVowels`.
 
 ```mermaid
 flowchart TD
-  W["Mot tapé (déjà plié par foldText)"] --> P1{"Contenu tel quel dans titre ou résumé plié ?"}
-  P1 -->|"oui"| YES["Le mot est trouvé"]
-  P1 -->|"non"| DE{"Langue = de ?"}
-  DE -->|"non"| NO["Pas trouvé : carte jetée"]
-  DE -->|"oui"| P2{"bareVowels(mot) dans le texte plié ?"}
-  P2 -->|"oui"| YES
-  P2 -->|"non"| P3{"bareVowels(mot) dans bareVowels(texte) ?"}
-  P3 -->|"oui"| YES
-  P3 -->|"non"| NO
+  W["Typed word (already folded by foldText)"] --> P1{"Contained as is in the folded title or summary?"}
+  P1 -->|"yes"| YES["The word is found"]
+  P1 -->|"no"| DE{"Language = de?"}
+  DE -->|"no"| NO["Not found: card dropped"]
+  DE -->|"yes"| P2{"bareVowels(word) in the folded text?"}
+  P2 -->|"yes"| YES
+  P2 -->|"no"| P3{"bareVowels(word) in bareVowels(text)?"}
+  P3 -->|"yes"| YES
+  P3 -->|"no"| NO
 ```
 
-## 5. Les points clés du code, expliqués
+## 5. The key points of the code, explained
 
-### 5.1 Le `select` explicite (pourquoi le brief ne sort jamais)
+### 5.1 The explicit `select` (why the brief never leaves)
 
-Sans `select`, Prisma lit **toutes** les colonnes. La table `Lesson` a une colonne `brief` (le contenu complet). On donne donc toujours une liste :
+Without `select`, Prisma reads **all** the columns. The `Lesson` table has a `brief` column (the full content). So we always give a list:
 
 ```ts
 // course-lookup.ts
@@ -349,28 +348,28 @@ export const LESSON_SELECT = {
 } as const;
 ```
 
-- `as const` dit à TypeScript que les valeurs sont exactement `true`. Grâce à ça, `Prisma.LessonGetPayload<{ select: typeof LESSON_SELECT }>` calcule le type exact de la ligne (`LessonRow`).
-- `COURSE_SELECT` et `RESULT_SELECT` (dans le service) font pareil pour `UserLevel` et `LessonResult`. `RESULT_SELECT` lit aussi la leçon liée… mais via `LESSON_SELECT`, donc toujours sans `brief`.
-- **Deuxième ceinture de sécurité** : `LessonCardSchema` est un `z.strictObject`. Si un champ en trop (comme `brief`) arrivait, `.parse()` échouerait (500) au lieu de l'envoyer.
-- Le test e2e met un marqueur `brief-secret-marker` dans un brief et vérifie qu'il n'apparaît dans aucune réponse.
+- `as const` tells TypeScript that the values are exactly `true`. Thanks to that, `Prisma.LessonGetPayload<{ select: typeof LESSON_SELECT }>` computes the exact type of the row (`LessonRow`).
+- `COURSE_SELECT` and `RESULT_SELECT` (in the service) do the same for `UserLevel` and `LessonResult`. `RESULT_SELECT` also reads the linked lesson… but through `LESSON_SELECT`, so still without `brief`.
+- **Second safety belt**: `LessonCardSchema` is a `z.strictObject`. If an extra field (like `brief`) came in, `.parse()` would fail (500) instead of sending it.
+- The e2e test puts a `brief-secret-marker` marker in a brief and checks that it shows up in no response.
 
-### 5.2 `checkCourse` et `findLesson` (course-lookup.ts)
+### 5.2 `checkCourse` and `findLesson` (course-lookup.ts)
 
-- Ce sont des **fonctions simples**, pas un service. Raison : la fin de leçon (#141) les appelle à l'intérieur d'une transaction, avec son `tx`. Une fonction qui reçoit le client Prisma en paramètre marche avec `this.prisma` et avec `tx`.
-- `checkCourse(row, { placed: true })` : `null` → 404 `course.notFound`. `level === null` → 409 `course.notPlaced`. Les **surcharges TypeScript** (les deux premières signatures) disent : avec `placed: true`, le `level` renvoyé n'est jamais `null`.
-- `findLesson(db, lang, id)` : vérifie d'abord le format de l'id avec `LessonIdSchema.safeParse`. Mal formé → 404 **sans requête SQL**. Sinon `findFirst({ where: { id, lang }, select: LESSON_SELECT })`. Pas trouvé → 404 `lesson.notFound`.
-- **Ordre** : on appelle `checkCourse` avant `findLesson`. Sans cours, la réponse doit être `course.notFound`, pas `lesson.notFound`.
-- **Pourquoi 404 et pas 400 pour un id mal formé ?** Le front affiche un 404 comme « pas là », un 400 comme une erreur.
+- They are **plain functions**, not a service. Reason: finishing a lesson (#141) calls them inside a transaction, with its `tx`. A function that receives the Prisma client as a parameter works with `this.prisma` and with `tx`.
+- `checkCourse(row, { placed: true })`: `null` → 404 `course.notFound`. `level === null` → 409 `course.notPlaced`. The **TypeScript overloads** (the first two signatures) say: with `placed: true`, the returned `level` is never `null`.
+- `findLesson(db, lang, id)`: first checks the id format with `LessonIdSchema.safeParse`. Malformed → 404 **without an SQL query**. Otherwise `findFirst({ where: { id, lang }, select: LESSON_SELECT })`. Not found → 404 `lesson.notFound`.
+- **Order**: we call `checkCourse` before `findLesson`. Without a course, the response must be `course.notFound`, not `lesson.notFound`.
+- **Why 404 and not 400 for a malformed id?** The front end shows a 404 as "not there", a 400 as an error.
 
-### 5.3 404 ou 409 ?
+### 5.3 404 or 409?
 
-- **404 Not Found** : la ressource n'existe pas (pas de cours dans cette langue).
-- **409 Conflict** : la ressource existe, mais son **état** empêche l'action (le cours existe, mais n'a pas encore de niveau). Sans niveau, on ne sait pas quelles leçons montrer.
-- `lessons/:id` n'exige pas de niveau : on peut ouvrir une leçon isolée avant le placement.
+- **404 Not Found**: the resource does not exist (no course in this language).
+- **409 Conflict**: the resource exists, but its **state** prevents the action (the course exists, but has no level yet). Without a level, we don't know which lessons to show.
+- `lessons/:id` does not require a level: you can open a single lesson before placement.
 
-### 5.4 La recherche insensible aux accents
+### 5.4 Accent-insensitive search
 
-`foldText` vient de `@ft/shared` ([lesson.ts](../../../../packages/shared/src/schemas/lesson.ts)) :
+`foldText` comes from `@ft/shared` ([lesson.ts](../../../../packages/shared/src/schemas/lesson.ts)):
 
 ```ts
 export function foldText(s: string): string {
@@ -383,115 +382,115 @@ export function foldText(s: string): string {
 }
 ```
 
-`FOLDED_LETTERS` = `{ ß: 'ss', œ: 'oe', æ: 'ae' }`, et `FOLDED_LETTER` est la regex `[ßœæ]` construite à partir de ses clés. `normalize('NFD')` fait de « é » un « e » suivi d'un accent séparé, puis `replace(/\p{M}/gu, '')` supprime ces accents.
+`FOLDED_LETTERS` = `{ ß: 'ss', œ: 'oe', æ: 'ae' }`, and `FOLDED_LETTER` is the regex `[ßœæ]` built from its keys. `normalize('NFD')` turns "é" into an "e" followed by a separate accent, then `replace(/\p{M}/gu, '')` removes those accents.
 
-- **NFD** (normalisation Unicode « décomposée ») coupe une lettre accentuée en lettre de base + signe diacritique. `\p{M}` = « tous les signes diacritiques ». On les retire.
-- `ß`, `œ`, `æ` ne se décomposent pas : on les remplace à la main.
-- Résultat : `"Éléphant"` → `"elephant"`, `"Mädchen"` → `"madchen"`, `"cœur"` → `"coeur"`.
+- **NFD** ("decomposed" Unicode normalization) splits an accented letter into the base letter + a diacritic mark. `\p{M}` = "all diacritic marks". We remove them.
+- `ß`, `œ`, `æ` do not decompose: we replace them by hand.
+- Result: `"Éléphant"` → `"elephant"`, `"Mädchen"` → `"madchen"`, `"cœur"` → `"coeur"`.
 
-`bareVowels` (allemand seulement) : `text.replace(/([aou])e/g, '$1')`. Quelqu'un sans clavier allemand tape `maedchen` pour `Mädchen`. `bareVowels("maedchen")` = `"madchen"` → trouvé. Pas en français : `coeur` deviendrait `cour`, un autre mot.
+`bareVowels` (German only): `text.replace(/([aou])e/g, '$1')`. Someone without a German keyboard types `maedchen` for `Mädchen`. `bareVowels("maedchen")` = `"madchen"` → found. Not in French: `coeur` would become `cour`, a different word.
 
-### 5.5 Tri et pages
+### 5.5 Sorting and pages
 
-- Trois règles enchaînées avec `||` : le **groupe**, puis le **tri** choisi, puis la **position**. `0` (égalité) vaut `false`, donc `||` passe à la règle suivante.
-- `nullsLast` : une leçon jamais commencée (score `null`) est toujours à la fin, en ordre croissant **et** décroissant.
-- Page trop grande (`page=99`) → on renvoie la dernière page. Zéro résultat → page 1 vide.
-- `.sort()` est appelé sur le tableau renvoyé par `.filter()` (une copie) : l'entrée n'est pas modifiée (un test le vérifie).
+- Three rules chained with `||`: the **group**, then the chosen **sort**, then the **position**. `0` (a tie) counts as `false`, so `||` moves on to the next rule.
+- `nullsLast`: a lesson never started (score `null`) is always at the end, in ascending **and** descending order.
+- Page too big (`page=99`) → we return the last page. Zero results → empty page 1.
+- `.sort()` is called on the array returned by `.filter()` (a copy): the input is not modified (a test checks this).
 
-### 5.6 Pourquoi `new Date()` dans le controller ?
+### 5.6 Why `new Date()` in the controller?
 
-Le service reçoit l'heure en paramètre. Un test peut donc lui donner n'importe quelle date. Le jour du cours est calculé dans le **fuseau horaire de l'utilisateur** (`user.timeZone`), et jamais avant le dernier jour connu (`latestDay`) : quelqu'un qui voyage vers l'ouest ne revient pas à un jour déjà fini.
+The service receives the time as a parameter. So a test can give it any date. The course day is computed in the **user's time zone** (`user.timeZone`), and never before the last known day (`latestDay`): someone travelling west does not go back to a day that is already over.
 
 ### 5.7 `Promise.all`
 
-Dans `load()`, la lecture des leçons et celle des résultats ne dépendent pas l'une de l'autre. `Promise.all` les lance **en même temps** : moins d'attente.
+In `load()`, reading the lessons and reading the results do not depend on each other. `Promise.all` runs them **at the same time**: less waiting.
 
-## 6. Que se passe-t-il concrètement ?
+## 6. What actually happens?
 
-Scénario : Alice est connectée, elle a un cours de français au niveau A1. Le front appelle :
+Scenario: Alice is logged in, she has a French course at level A1. The front end calls:
 
 ```
 GET /api/courses/fr/lessons?q=Coeur&sort=score&page=0
 Cookie: ft.sid=...
 ```
 
-1. **Middlewares Express.** `httpMetrics` démarre un chrono (pour Prometheus). `express-session` lit le cookie `ft.sid` et charge la session depuis Redis : `req.session.userId = "alice-id"`.
-2. **`IdentityThrottlerGuard`.** Alice a un `userId`, donc la clé est `user:alice-id` (pas son IP). C'est sa 3ᵉ requête de la minute sur cette route : limite 100, ça passe.
-3. **`AuthGuard`.** La route n'est pas `@Public()`. Il relit Alice en base (`findById`). Elle existe : `request.user = { id, timeZone: "Europe/Paris", … }`.
-4. **Pipes.** `LangParam` vérifie `"fr"` avec `LanguageSchema` : OK. Le pipe global `CodeValidationPipe` valide `@Query()` avec `LessonQueryDto` : `q` devient `"Coeur"`, `sort` = `"score"`, `page=0` est invalide (minimum 1) → `.catch(1)` le remplace par `1`. Pas de 400.
-5. **Controller.** `listLessons` appelle `this.lessons.lessons("alice-id", "fr", "Europe/Paris", new Date(), query)`.
+1. **Express middlewares.** `httpMetrics` starts a timer (for Prometheus). `express-session` reads the `ft.sid` cookie and loads the session from Redis: `req.session.userId = "alice-id"`.
+2. **`IdentityThrottlerGuard`.** Alice has a `userId`, so the key is `user:alice-id` (not her IP). It is her 3rd request of the minute on this route: limit 100, it goes through.
+3. **`AuthGuard`.** The route is not `@Public()`. It reloads Alice from the database (`findById`). She exists: `request.user = { id, timeZone: "Europe/Paris", … }`.
+4. **Pipes.** `LangParam` checks `"fr"` with `LanguageSchema`: OK. The global `CodeValidationPipe` validates `@Query()` with `LessonQueryDto`: `q` becomes `"Coeur"`, `sort` = `"score"`, `page=0` is invalid (minimum 1) → `.catch(1)` replaces it with `1`. No 400.
+5. **Controller.** `listLessons` calls `this.lessons.lessons("alice-id", "fr", "Europe/Paris", new Date(), query)`.
 6. **Service, `load()`.**
    - `userLevel.findUnique({ where: { userId_lang }, select: COURSE_SELECT })` → `{ id: "c1", level: "A1", … }`.
-   - `checkCourse(..., { placed: true })` : il y a un cours et un niveau → on continue.
-   - En parallèle : les 120 leçons `fr` A1 (avec `LESSON_SELECT`, qui contient `ready`) et tous les résultats du cours (`RESULT_SELECT`).
-   - Calcul du jour du cours dans le fuseau d'Alice.
-7. **Cartes.** Chaque leçon devient une carte : avec un résultat, statut `done` (score ≥ 70) ou `failed`. Sans résultat, `todo` avec `score/day/finishedAt` à `null`.
-8. **`searchLessons`.** `foldText("Coeur")` = `"coeur"`. On garde les cartes dont le titre ou le résumé plié contient `"coeur"` (ex. « Le cœur » → `"le coeur"`). Tri par score croissant, `null` à la fin, égalités départagées par la position. Page 1 : les 20 premières.
-9. **Validation de sortie.** `LessonPageSchema.parse(...)`. Chaque carte est un objet strict : pas de `brief` possible.
-10. **Réponse.** `200` avec `{ day, levelTotal: 120, items, total, page: 1, pageSize: 20 }`. `httpMetrics` arrête le chrono quand la réponse est fermée.
+   - `checkCourse(..., { placed: true })`: there is a course and a level → we continue.
+   - In parallel: the 120 `fr` A1 lessons (with `LESSON_SELECT`, which contains `ready`) and all the results of the course (`RESULT_SELECT`).
+   - The course day is computed in Alice's time zone.
+7. **Cards.** Each lesson becomes a card: with a result, status `done` (score ≥ 70) or `failed`. Without a result, `todo` with `score/day/finishedAt` set to `null`.
+8. **`searchLessons`.** `foldText("Coeur")` = `"coeur"`. We keep the cards whose folded title or summary contains `"coeur"` (e.g. "Le cœur" → `"le coeur"`). Sorted by ascending score, `null` at the end, ties broken by position. Page 1: the first 20.
+9. **Output validation.** `LessonPageSchema.parse(...)`. Each card is a strict object: no `brief` possible.
+10. **Response.** `200` with `{ day, levelTotal: 120, items, total, page: 1, pageSize: 20 }`. `httpMetrics` stops the timer when the response is closed.
 
-Variante : Bob a un cours de français, mais n'a pas fait le placement. Étape 6 : `level === null` → `checkCourse` lance `ConflictException('course.notPlaced')`. Le filtre global voit un code valide et laisse Nest répondre :
+Variant: Bob has a French course, but has not taken the placement test. Step 6: `level === null` → `checkCourse` throws `ConflictException('course.notPlaced')`. The global filter sees a valid code and lets Nest respond:
 
 ```json
 { "statusCode": 409, "message": "course.notPlaced", "error": "Conflict" }
 ```
 
-## 7. Les tests
+## 7. The tests
 
-| Test | Ce qu'il prouve |
+| Test | What it proves |
 |---|---|
-| `lesson-search.spec.ts` | `CAFE` trouve « Au café » ; `coeur` trouve « Le cœur » mais jamais « La cour » ; `maedchen` trouve « Das Mädchen » en allemand seulement ; tous les mots doivent être trouvés ; filtres combinés ; tri avec `null` à la fin ; `page=99` → dernière page. |
-| `course-lookup.spec.ts` | 404 / 409 de `checkCourse` ; `findLesson` cherche dans la bonne langue avec `LESSON_SELECT` ; un id mal formé ne touche pas la base (`findFirst` jamais appelé). |
-| `lessons.e2e-spec.ts` | 401 anonyme ; 400 pour `klingon` ; 404 sans cours allemand ; 409 avant placement ; une leçon s'ouvre quand même avant placement ; recherche, filtres, tri, pages par HTTP ; on ne voit jamais les résultats des autres ; après passage en A2, seules les leçons A2 sont listées ; **jamais de brief** ; Swagger documente les routes. |
+| `lesson-search.spec.ts` | `CAFE` finds "Au café"; `coeur` finds "Le cœur" but never "La cour"; `maedchen` finds "Das Mädchen" in German only; all the words must be found; combined filters; sorting with `null` at the end; `page=99` → last page. |
+| `course-lookup.spec.ts` | 404 / 409 from `checkCourse`; `findLesson` searches in the right language with `LESSON_SELECT`; a malformed id does not touch the database (`findFirst` never called). |
+| `lessons.e2e-spec.ts` | 401 when anonymous; 400 for `klingon`; 404 without a German course; 409 before placement; a lesson still opens before placement; search, filters, sorting, pages over HTTP; you never see other people's results; after moving to A2, only the A2 lessons are listed; **never a brief**; Swagger documents the routes. |
 
-Commandes (scripts de `apps/api/package.json`) : `pnpm --filter @ft/api test` pour les tests unitaires, `pnpm --filter @ft/api test:e2e` pour les e2e (base de données nécessaire).
+Commands (scripts from `apps/api/package.json`): `pnpm --filter @ft/api test` for the unit tests, `pnpm --filter @ft/api test:e2e` for the e2e tests (database required).
 
-## 8. Questions possibles à l'oral
+## 8. Possible questions at the oral defence
 
-**Q : Pourquoi un `select` sur chaque requête Prisma ?**
+**Q: Why a `select` on every Prisma query?**
 
-R : Sans `select`, Prisma lit toutes les colonnes, dont `brief` (le contenu complet de la leçon). Avec une liste explicite, une colonne non demandée ne peut pas fuiter. En plus, `LessonCardSchema` est strict : un champ en trop ferait échouer la réponse.
+A: Without `select`, Prisma reads all the columns, including `brief` (the full content of the lesson). With an explicit list, a column that was not asked for cannot leak. On top of that, `LessonCardSchema` is strict: an extra field would make the response fail.
 
-**Q : Quelle différence entre 404 et 409 ici ?**
+**Q: What is the difference between 404 and 409 here?**
 
-R : 404 = pas de cours dans cette langue. 409 = le cours existe mais n'a pas de niveau (placement pas fait), donc on ne sait pas quelles leçons montrer.
+A: 404 = no course in this language. 409 = the course exists but has no level (placement not done), so we don't know which lessons to show.
 
-**Q : Pourquoi `lessons/:id` ne renvoie jamais 409 ?**
+**Q: Why does `lessons/:id` never return 409?**
 
-R : Une leçon isolée peut être ouverte avant le placement. On appelle `checkCourse` sans `placed: true`.
+A: A single lesson can be opened before placement. We call `checkCourse` without `placed: true`.
 
-**Q : Comment marche la recherche sans accents ?**
+**Q: How does the accent-free search work?**
 
-R : `foldText` met en minuscules, remplace `ß/œ/æ`, puis normalise en NFD (la lettre et l'accent sont séparés) et supprime les accents avec `\p{M}`. On plie le texte tapé et le titre/résumé de la même façon, puis on fait un `includes`.
+A: `foldText` lowercases, replaces `ß/œ/æ`, then normalizes to NFD (the letter and the accent are split) and removes the accents with `\p{M}`. We fold the typed text and the title/summary the same way, then do an `includes`.
 
-**Q : C'est quoi `bareVowels` et pourquoi seulement en allemand ?**
+**Q: What is `bareVowels` and why only in German?**
 
-R : Elle enlève le `e` après `a/o/u` : `maedchen` → `madchen`, pour trouver `Mädchen`. En français, `coeur` deviendrait `cour`, un autre mot.
+A: It removes the `e` after `a/o/u`: `maedchen` → `madchen`, to find `Mädchen`. In French, `coeur` would become `cour`, a different word.
 
-**Q : Pourquoi la recherche se fait en JavaScript et pas en SQL ?**
+**Q: Why is the search done in JavaScript and not in SQL?**
 
-R : Un niveau a au plus 320 leçons, déjà chargées pour calculer les statuts. Filtrer en mémoire permet d'utiliser exactement le même `foldText` que le reste du projet. *(C'est mon interprétation du code : il charge toutes les leçons du niveau puis appelle `searchLessons`.)*
+A: A level has at most 320 lessons, already loaded to compute the statuses. Filtering in memory lets us use exactly the same `foldText` as the rest of the project. *(This is my reading of the code: it loads all the lessons of the level then calls `searchLessons`.)*
 
-**Q : Que se passe-t-il avec `?page=0&sort=foo` ?**
+**Q: What happens with `?page=0&sort=foo`?**
 
-R : Rien de grave : chaque champ de `LessonQuerySchema` a un `.catch(...)`. `page` retombe à 1, `sort` à `position`. Jamais de 400.
+A: Nothing bad: each field of `LessonQuerySchema` has a `.catch(...)`. `page` falls back to 1, `sort` to `position`. Never a 400.
 
-**Q : Pourquoi `checkCourse` et `findLesson` sont des fonctions et pas des méthodes de service ?**
+**Q: Why are `checkCourse` and `findLesson` functions and not service methods?**
 
-R : La fin de leçon les appelle dans une transaction avec `tx`. Une fonction qui reçoit le client Prisma en paramètre marche avec les deux.
+A: Finishing a lesson calls them in a transaction with `tx`. A function that receives the Prisma client as a parameter works with both.
 
-**Q : Pourquoi `checkCourse` avant `findLesson` ?**
+**Q: Why `checkCourse` before `findLesson`?**
 
-R : Sans cours, la bonne réponse est `course.notFound`. Si on cherchait la leçon d'abord, on pourrait répondre `lesson.notFound`.
+A: Without a course, the right response is `course.notFound`. If we looked up the lesson first, we could respond `lesson.notFound`.
 
-**Q : Le controller fait quoi exactement ?**
+**Q: What exactly does the controller do?**
 
-R : Il lie une URL à une méthode, récupère l'utilisateur (`@CurrentUser`), la langue validée (`LangParam`) et les paramètres (`LessonQueryDto`), puis appelle le service. Il ne contient pas de logique.
+A: It binds a URL to a method, gets the user (`@CurrentUser`), the validated language (`LangParam`) and the parameters (`LessonQueryDto`), then calls the service. It contains no logic.
 
-**Q : Pourquoi valider la réponse avec Zod avant de l'envoyer ?**
+**Q: Why validate the response with Zod before sending it?**
 
-R : Pour garantir que le front reçoit exactement la forme promise. Une carte invalide = donnée corrompue = 500 visible dans les logs, plutôt qu'une réponse fausse cachée.
+A: To guarantee that the front end gets exactly the promised shape. An invalid card = corrupted data = a 500 visible in the logs, rather than a wrong response hidden away.
 
-**Q : Qu'est-ce que tu n'as pas écrit dans ce dossier ?**
+**Q: What did you not write in this folder?**
 
-R : Les règles de la feuille de route (`roadmap.rules.ts`), la fin de leçon et l'objectif (`goal.ts`, `applyFinish`, #141), la gamification (#132, #180), les tentatives (`attempts.*`, #190), le statut `soon` et `ready` sur les cartes (#196) et le tuteur (`discussion.*`, #201).
+A: The roadmap rules (`roadmap.rules.ts`), finishing a lesson and the goal (`goal.ts`, `applyFinish`, #141), gamification (#132, #180), attempts (`attempts.*`, #190), the `soon` status and `ready` on the cards (#196) and the tutor (`discussion.*`, #201).
