@@ -12,9 +12,9 @@ Keep the browser's developer tools open on the Console tab for the whole defence
 | 2 | [Framework](modules/framework.md#how-to-show-it-at-the-defence) | a new account | Victor | 5 min |
 | 3 | [ORM](modules/orm.md#how-to-show-it-at-the-defence) | a new account, then `make studio` | Victor, Anaïs | 5 min |
 | 4 | [Server-Side Rendering](modules/ssr.md#how-to-show-it-at-the-defence) | a new account | Bastian | 5 min |
-| 5 | [LLM interface](modules/llm-interface.md#how-to-show-it-at-the-defence), steps 1 to 13 | a new account | Luca, Endrit | 5 min |
+| 5 | [LLM interface](modules/llm-interface.md#how-to-show-it-at-the-defence), Part A (steps 1 to 10), on the fixture | a new account | Luca, Endrit | 5 min |
 | 6 | [Advanced search](modules/advanced-search.md#how-to-show-it-at-the-defence), in a private window | a new account | Luca, Endrit | 5 min |
-| 7 | [LLM interface](modules/llm-interface.md#how-to-show-it-at-the-defence), step 14 to the end | the account of row 5 | Luca, Endrit | 5 min |
+| 7 | [LLM interface](modules/llm-interface.md#how-to-show-it-at-the-defence), Part B (step 11 to the end): switch to Gemini, `make run` again, then the real model | the account of row 5 | Luca, Endrit | 10 min |
 | 8 | [Internationalization](modules/i18n.md#how-to-show-it-at-the-defence) | a new account | Luca | 5 min |
 | 9 | [Gamification](modules/gamification.md#how-to-show-it-at-the-defence) | a new account, then a demo learner | Anaïs | 5 min |
 | 10 | [2FA](modules/two-factor-auth.md#how-to-show-it-at-the-defence) | a new account | Victor | 5 min |
@@ -26,7 +26,7 @@ Keep the browser's developer tools open on the Console tab for the whole defence
 | 16 | [CI/CD](modules/custom-ci-cd.md#how-to-show-it-at-the-defence) | GitHub, a demo pull request | Victor | 10 min |
 | 17 | [Cloud deployment](modules/custom-cloud-deploy.md#how-to-show-it-at-the-defence) | the live site, then `ssh` | Victor | 5 min |
 
-The times are guesses until the rehearsal measures them. Row 6 fills the one-minute wait of the LLM rate limit. Rows 11 to 13 each create their own two users: the rehearsal says whether one pair can serve all three. Who shows a module is the person who built most of it, from the "Who built it" section of its file; the evaluators may still ask anyone to explain or change any part.
+The times are guesses until the rehearsal measures them. Row 6 fills the one-minute wait of the LLM rate limit. Row 7 has 10 minutes because it starts with a restart on Gemini. Rows 11 to 13 each create their own two users: the rehearsal says whether one pair can serve all three. Who shows a module is the person who built most of it, from the "Who built it" section of its file. Row 4 is the exception: Victor built most of SSR, but Bastian shows it to share the load; the evaluators may still ask anyone to explain or change any part.
 
 ## The mandatory checks
 
@@ -43,7 +43,7 @@ A missing one rejects the project ([subject/summary.md](subject/summary.md)).
 
 - [ ] Confirm with staff that gamification counts in a learning app ([modules/README.md](modules/README.md#gamification-outside-a-game)).
 - [ ] On the defence machine: a fresh clone, `make` green, the local certificate trusted, `HTTPS_PORT` set if port 443 is not free.
-- [ ] In `.env`: `DEMO_PASSWORD` set before `make`, for the demo learners; `LLM_PROVIDER=gemini` and a working `LLM_API_KEY`, with quota left for the day.
+- [ ] In `.env`: `DEMO_PASSWORD` set before `make`, for the demo learners; `LLM_PROVIDER=fixture` (the default), because Part A of the LLM demo needs the fixture. A working Gemini key at hand for row 7, with quota left for the day.
 - [ ] The live site is up and its certificate is valid; whoever shows row 17 can `ssh` to the server.
 - [ ] Whoever shows row 16 can push a branch and open a pull request; delete the demo branch afterwards.
 - [ ] Each member has read their own folder in [transcendence-course/](transcendence-course/README.md).
