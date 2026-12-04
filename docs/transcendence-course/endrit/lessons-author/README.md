@@ -1,42 +1,42 @@
-# Module annexe · `lessons:author` : écrire les leçons avec un modèle (PR #178)
+# Side module · `lessons:author`: writing the lessons with a model (PR #178)
 
-> Fichiers de ce dossier :
-> - **README.md** (ce fichier) : le rôle, les fichiers, les diagrammes, un exemple réel, les questions d'oral.
-> - [concepts.md](concepts.md) : les notions techniques expliquées simplement
->   (`child_process`, prompts versionnés, backoff exponentiel, quota, 429).
-
----
-
-## 1. À quoi sert ce module ?
-
-Notre application propose des **leçons** (vocabulaire, grammaire, « functions » = situations de communication, lecture). Chaque leçon est un **fichier JSON** dans `content/`. Il y en a des centaines : on ne peut pas toutes les écrire à la main.
-
-`lessons:author` est un **outil en ligne de commande** (un script, pas une route de l'API). Il demande à un modèle d'IA (Claude, via le programme `claude` installé sur la machine) d'écrire les leçons, **vérifie** chaque leçon avec nos validateurs, et **renvoie les erreurs** au modèle jusqu'à ce que la leçon soit valide.
-
-**Analogie : un élève et un correcteur automatique.**
-- L'élève (le modèle) rend une copie (le brouillon de leçon).
-- Le correcteur (nos validateurs zod de `packages/shared/src/lessons`) rend la liste des fautes.
-- L'élève corrige **sur la même copie**, dans la même conversation.
-- Au bout de 4 essais maximum, soit la copie est acceptée et rangée dans le classeur (`content/`), soit elle part dans le bac « à revoir » (`failed/`).
-
-Points clés à retenir pour l'oral :
-- **Rien n'est généré au runtime ni au déploiement.** Les leçons sont écrites une fois, puis committées dans le dépôt (`docs/content/lessons.md` §7).
-- **Pas de clé API.** Le script lance le binaire `claude` en mode non interactif (`claude -p`) sur l'abonnement Claude Code du membre de l'équipe.
-- **Les règles ne sont pas recopiées dans le prompt « à la main »** : le prompt système contient le **code source** des schémas et validateurs. Une règle qui change arrive donc automatiquement au prochain lancement.
-- **Un fichier existant n'est jamais écrasé.** Pour refaire une leçon, on supprime ses fichiers.
+> Files in this folder:
+> - [workflow.md](workflow.md): the workflow summed up on one page.
+> - **README.md** (this file): the role, the files, the diagrams, a real example, the oral questions.
+> - [concepts.md](concepts.md): the technical notions explained simply (`child_process`, versioned prompts, exponential backoff, quota, 429).
 
 ---
 
-## 2. Entrée et sorties
+## 1. What is this module for?
 
-| Quoi | Où | Rôle |
+Our app offers **lessons** (vocabulary, grammar, "functions" = communication situations, reading). Each lesson is a **JSON file** in `content/`. There are hundreds of them: we can't write them all by hand.
+
+`lessons:author` is a **command-line tool** (a script, not an API route). It asks an AI model (Claude, through the `claude` program installed on the machine) to write the lessons, **checks** each lesson with our validators, and **sends the errors back** to the model until the lesson is valid.
+
+**Analogy: a student and an automatic marker.**
+- The student (the model) hands in a paper (the lesson draft).
+- The marker (our zod validators in `packages/shared/src/lessons`) hands back the list of mistakes.
+- The student corrects **the same paper**, in the same conversation.
+- After at most 4 attempts, either the paper is accepted and filed in the binder (`content/`), or it goes into the "to review" tray (`failed/`).
+
+Key points to remember for the oral:
+- **Nothing is generated at runtime or at deployment.** The lessons are written once, then committed to the repo (`docs/content/lessons.md` §7).
+- **No API key.** The script runs the `claude` binary in non-interactive mode (`claude -p`) on the team member's Claude Code subscription.
+- **The rules aren't copied into the prompt "by hand"**: the system prompt contains the **source code** of the schemas and validators. So a rule that changes arrives automatically on the next run.
+- **An existing file is never overwritten.** To redo a lesson, you delete its files.
+
+---
+
+## 2. Input and outputs
+
+| What | Where | Role |
 |---|---|---|
-| **Entrée** : le plan (outline) | `content/outlines/<lang>-<level>.json` (ex. [fr-a2.json](../../../../content/outlines/fr-a2.json)) | La liste ordonnée des leçons à écrire : `id`, `kind`, `theme`/`topic`, `workingTitle`, `intent` |
-| **Sortie** : le brief | `content/briefs/<id>.json` | Le plan détaillé de la leçon. Pour le vocabulaire, c'est **le seul** fichier : l'app construit la leçon jouable à partir de lui |
-| **Sortie** : le contenu | `content/lessons/<id>.json` | La leçon jouable (pages, exercices). Pour grammaire, functions, lecture |
-| Fichiers de travail (pas committés) | `$TMPDIR/ft-lessons-author/` (`WORK_DIR`) | Prompts système par type, brouillons ratés (`failed/<id>.json`), rapports `report-<date>.json` |
+| **Input**: the outline | `content/outlines/<lang>-<level>.json` (e.g. [fr-a2.json](../../../../content/outlines/fr-a2.json)) | The ordered list of lessons to write: `id`, `kind`, `theme`/`topic`, `workingTitle`, `intent` |
+| **Output**: the brief | `content/briefs/<id>.json` | The detailed plan of the lesson. For vocabulary, it's **the only** file: the app builds the playable lesson from it |
+| **Output**: the content | `content/lessons/<id>.json` | The playable lesson (pages, exercises). For grammar, functions, reading |
+| Working files (not committed) | `$TMPDIR/ft-lessons-author/` (`WORK_DIR`) | System prompts per kind, failed drafts (`failed/<id>.json`), `report-<date>.json` reports |
 
-Chaque fichier écrit porte une **provenance** : quel outil, quel modèle, **quelle version du prompt**, quand, et un hash (empreinte sha256) de l'entrée de l'outline. Exemple réel dans [fr-re-verbs-present.json](../../../../content/briefs/fr-re-verbs-present.json) :
+Each file written carries a **provenance**: which tool, which model, **which prompt version**, when, and a hash (sha256 fingerprint) of the outline entry. Real example in [fr-re-verbs-present.json](../../../../content/briefs/fr-re-verbs-present.json):
 
 ```json
 "provenance": {
@@ -48,93 +48,93 @@ Chaque fichier écrit porte une **provenance** : quel outil, quel modèle, **que
 }
 ```
 
-Aujourd'hui dans le dépôt : 144 briefs portent `author-2` et 72 portent `author-3`. La version actuelle de `PROMPT_VERSION` est `author-4` (depuis #208, qui demande le « tu » dans l'aide en français) : aucun fichier ne la porte encore. #208 a corrigé les fichiers existants à la main, sans changer leur provenance.
+In the repo today: 144 briefs carry `author-2` and 72 carry `author-3`. The current value of `PROMPT_VERSION` is `author-4` (since #208, which asks for "tu" in the French help text): no file carries it yet. #208 fixed the existing files by hand, without changing their provenance.
 
 ---
 
-## 3. Les commandes (scripts `package.json`)
+## 3. The commands (`package.json` scripts)
 
-Dans [apps/api/package.json](../../../../apps/api/package.json) :
+In [apps/api/package.json](../../../../apps/api/package.json):
 
 ```json
 "lessons:author": "pnpm --filter @ft/shared run build && tsx scripts/lessons/author.ts",
 "lessons:check":  "pnpm --filter @ft/shared run build && tsx scripts/lessons/check.ts"
 ```
 
-- `pnpm --filter @ft/shared run build` : on **compile d'abord le paquet partagé**, car les validateurs viennent de `@ft/shared`.
-- `tsx` : exécute un fichier TypeScript directement, sans étape de compilation séparée.
-- Les scripts tournent depuis `apps/api` (c'est pnpm qui s'y place). C'est pour ça que `files.ts` remonte de deux dossiers pour trouver `content/`.
+- `pnpm --filter @ft/shared run build`: we **build the shared package first**, because the validators come from `@ft/shared`.
+- `tsx`: runs a TypeScript file directly, without a separate compile step.
+- The scripts run from `apps/api` (pnpm moves there). That's why `files.ts` goes up two folders to find `content/`.
 
-### `lessons:author` (mode automatique)
+### `lessons:author` (automatic mode)
 
 ```bash
-pnpm --filter @ft/api lessons:author fr a1                    # les 12 prochaines leçons sans fichiers
-pnpm --filter @ft/api lessons:author fr a1 --max 3            # seulement 3
+pnpm --filter @ft/api lessons:author fr a1                    # the next 12 lessons without files
+pnpm --filter @ft/api lessons:author fr a1 --max 3            # only 3
 pnpm --filter @ft/api lessons:author fr a1 --only fr-subject-pronouns --model opus
 ```
 
-| Option | Défaut | Sens |
+| Option | Default | Meaning |
 |---|---|---|
-| `--only <id,id…>` | — | seulement ces leçons |
-| `--max <n>` | 12 | leçons par lancement |
-| `--concurrency <n>` | 2 | leçons écrites en parallèle |
-| `--model` | `sonnet` | `sonnet`, `opus`, `haiku` ou un id complet |
-| `--effort` | celui du modèle | `low` … `max` |
-| `--attempts <n>` | 4 | réponses par leçon, la première comprise |
-| `--timeout <min>` | 15 | temps max d'une réponse |
-| `--claude-bin <path>` | trouvé tout seul | chemin du binaire `claude` |
+| `--only <id,id…>` | — | only these lessons |
+| `--max <n>` | 12 | lessons per run |
+| `--concurrency <n>` | 2 | lessons written in parallel |
+| `--model` | `sonnet` | `sonnet`, `opus`, `haiku` or a full id |
+| `--effort` | the model's | `low` … `max` |
+| `--attempts <n>` | 4 | replies per lesson, the first included |
+| `--timeout <min>` | 15 | max time for one reply |
+| `--claude-bin <path>` | found automatically | path to the `claude` binary |
 
-Les options sont lues avec `parseArgs` de Node en mode `strict` : une option inconnue est une **erreur**, pas ignorée.
+The options are read with Node's `parseArgs` in `strict` mode: an unknown option is an **error**, not ignored.
 
-### `lessons:check` (vérifier une leçon)
+### `lessons:check` (checking a lesson)
 
 ```bash
-pnpm --filter @ft/api lessons:check <id> --rules                     # affiche le prompt que lessons:author enverrait
-pnpm --filter @ft/api lessons:check <id> --draft draft.json          # vérifie un brouillon, liste les problèmes
-pnpm --filter @ft/api lessons:check <id> --draft draft.json --write  # et l'écrit dans content/ s'il passe
-pnpm --filter @ft/api lessons:check <id>                             # vérifie les fichiers déjà committés
+pnpm --filter @ft/api lessons:check <id> --rules                     # prints the prompt lessons:author would send
+pnpm --filter @ft/api lessons:check <id> --draft draft.json          # checks a draft, lists the problems
+pnpm --filter @ft/api lessons:check <id> --draft draft.json --write  # and writes it to content/ if it passes
+pnpm --filter @ft/api lessons:check <id>                             # checks the files already committed
 ```
 
-C'est **le même contrôle** (`checkDraft`) que `lessons:author`, mais à la main. Il sert à la skill `author-lessons` et à quelqu'un qui écrit avec n'importe quel autre modèle (on colle le résultat de `--rules` dans ce modèle). Code de sortie 1 s'il reste un problème.
+It's **the same check** (`checkDraft`) as `lessons:author`, but by hand. It's used by the `author-lessons` skill and by anyone writing with any other model (you paste the output of `--rules` into that model). Exit code 1 if a problem remains.
 
-Détail : `--draft` est lu depuis le dossier où on a **tapé** la commande (`INIT_CWD`, variable mise par pnpm), pas depuis `apps/api`.
+Detail: `--draft` is read from the folder where you **typed** the command (`INIT_CWD`, a variable set by pnpm), not from `apps/api`.
 
-### La skill `author-lessons` (mode interactif)
+### The `author-lessons` skill (interactive mode)
 
-[.claude/skills/author-lessons/SKILL.md](../../../../.claude/skills/author-lessons/SKILL.md) : une **skill** est une fiche d'instructions pour une session Claude Code. On tape `/author-lessons fr a2` dans Claude Code. La session écrit elle-même chaque brouillon dans son dossier temporaire, lance `lessons:check --draft`, corrige (4 tours max), relit une fois pour les erreurs grossières, puis lance `--write`.
+[.claude/skills/author-lessons/SKILL.md](../../../../.claude/skills/author-lessons/SKILL.md): a **skill** is an instruction sheet for a Claude Code session. You type `/author-lessons fr a2` in Claude Code. The session writes each draft itself in its temporary folder, runs `lessons:check --draft`, corrects (4 rounds max), rereads once for gross errors, then runs `--write`.
 
-| | Skill `/author-lessons` | `lessons:author` |
+| | `/author-lessons` skill | `lessons:author` |
 |---|---|---|
-| Qui écrit | la session Claude Code | `claude -p` lancé par notre script, coupé du dépôt |
-| Qui vérifie | `lessons:check` | `checkDraft` directement |
-| Relecture humaine-like | la session relit chaque leçon | non : relire quelques leçons avant la PR |
-| Échecs | listés à la fin | `$TMPDIR/ft-lessons-author/failed/` |
+| Who writes | the Claude Code session | `claude -p` started by our script, cut off from the repo |
+| Who checks | `lessons:check` | `checkDraft` directly |
+| Human-like review | the session rereads each lesson | no: reread a few lessons before the PR |
+| Failures | listed at the end | `$TMPDIR/ft-lessons-author/failed/` |
 
 ---
 
-## 4. Les fichiers et leur rôle
+## 4. The files and their role
 
-Tout est dans [apps/api/scripts/lessons/](../../../../apps/api/scripts/lessons/) (et pas dans `scripts/lessons/` à la racine).
+Everything is in [apps/api/scripts/lessons/](../../../../apps/api/scripts/lessons/) (and not in `scripts/lessons/` at the root).
 
-| Fichier | Rôle en une phrase |
+| File | Role in one sentence |
 |---|---|
-| [author.ts](../../../../apps/api/scripts/lessons/author.ts) | Le point d'entrée : lit les options, choisit les leçons (`pickLessons`), lance la boucle par leçon (`authorLesson`) dans un **pool** de 2 en parallèle, affiche le résumé |
-| [prompt.ts](../../../../apps/api/scripts/lessons/prompt.ts) | Construit les textes envoyés au modèle : `systemPrompt(kind)`, `lessonPrompt(...)`, `issuesPrompt(...)`, et `PROMPT_VERSION = 'author-4'` |
-| [providers/chat.ts](../../../../apps/api/scripts/lessons/providers/chat.ts) | Le **contrat** d'un fournisseur de modèle (`Provider`, `Chat`, `Reply`), les erreurs `QuotaError` / `RateLimitError`, `refusal()` qui classe un refus, `retryRateLimits()` qui réessaie |
-| [providers/claude.ts](../../../../apps/api/scripts/lessons/providers/claude.ts) | L'implémentation Claude : trouve le binaire (`findClaude`), le lance avec `spawn` (`runClaude`), reprend la conversation avec `--resume` |
-| [reply.ts](../../../../apps/api/scripts/lessons/reply.ts) | Lit la réponse du modèle : extrait le premier objet JSON (`parseReply`) et l'applique au brouillon (`applyReply`) |
-| [edits.ts](../../../../apps/api/scripts/lessons/edits.ts) | Applique des **modifications ciblées** (`{"edits":[…]}`) au lieu de renvoyer toute la leçon |
-| [check-draft.ts](../../../../apps/api/scripts/lessons/check-draft.ts) | Le contrôle partagé : `complete()` puis `validateLesson`, puis vérifie que le titre n'est pas déjà pris |
-| [complete.ts](../../../../apps/api/scripts/lessons/complete.ts) | Ajoute ce que le modèle n'a pas à écrire : l'enveloppe (id, lang, level…), la provenance, le barème, les durées |
-| [times.ts](../../../../apps/api/scripts/lessons/times.ts) | Calcule **toutes les durées** avec les formules de `@ft/shared`, pour qu'elles soient toujours justes |
-| [check.ts](../../../../apps/api/scripts/lessons/check.ts) | La commande `lessons:check` |
-| [files.ts](../../../../apps/api/scripts/lessons/files.ts) | Lit l'outline, sait quels fichiers existent (`filesOf`), lit les titres pris, écrit les leçons formatées par prettier, écrit dans `WORK_DIR` |
-| [json.ts](../../../../apps/api/scripts/lessons/json.ts) | Petits outils JSON : `isObject`, `canonicalJson`, `sha256` (pour la provenance) |
-| [report.ts](../../../../apps/api/scripts/lessons/report.ts) | Affiche une ligne par leçon, le résumé final, et sauve un rapport JSON |
-| [SKILL.md](../../../../.claude/skills/author-lessons/SKILL.md) | La skill `/author-lessons` pour une session Claude Code |
-| [validateLesson.ts](../../../../packages/shared/src/lessons/validateLesson.ts) | (dans `@ft/shared`) Le validateur final que tout le monde utilise, aussi les tests et le seed |
+| [author.ts](../../../../apps/api/scripts/lessons/author.ts) | The entry point: reads the options, picks the lessons (`pickLessons`), runs the per-lesson loop (`authorLesson`) in a **pool** of 2 in parallel, prints the summary |
+| [prompt.ts](../../../../apps/api/scripts/lessons/prompt.ts) | Builds the texts sent to the model: `systemPrompt(kind)`, `lessonPrompt(...)`, `issuesPrompt(...)`, and `PROMPT_VERSION = 'author-4'` |
+| [providers/chat.ts](../../../../apps/api/scripts/lessons/providers/chat.ts) | The **contract** for a model provider (`Provider`, `Chat`, `Reply`), the `QuotaError` / `RateLimitError` errors, `refusal()` which classifies a refusal, `retryRateLimits()` which retries |
+| [providers/claude.ts](../../../../apps/api/scripts/lessons/providers/claude.ts) | The Claude implementation: finds the binary (`findClaude`), runs it with `spawn` (`runClaude`), resumes the conversation with `--resume` |
+| [reply.ts](../../../../apps/api/scripts/lessons/reply.ts) | Reads the model's reply: extracts the first JSON object (`parseReply`) and applies it to the draft (`applyReply`) |
+| [edits.ts](../../../../apps/api/scripts/lessons/edits.ts) | Applies **targeted edits** (`{"edits":[…]}`) instead of sending back the whole lesson |
+| [check-draft.ts](../../../../apps/api/scripts/lessons/check-draft.ts) | The shared check: `complete()` then `validateLesson`, then checks that the title isn't already taken |
+| [complete.ts](../../../../apps/api/scripts/lessons/complete.ts) | Adds what the model doesn't have to write: the envelope (id, lang, level...), the provenance, the scoring, the durations |
+| [times.ts](../../../../apps/api/scripts/lessons/times.ts) | Computes **all the durations** with the formulas from `@ft/shared`, so they are always right |
+| [check.ts](../../../../apps/api/scripts/lessons/check.ts) | The `lessons:check` command |
+| [files.ts](../../../../apps/api/scripts/lessons/files.ts) | Reads the outline, knows which files exist (`filesOf`), reads the taken titles, writes the lessons formatted by prettier, writes to `WORK_DIR` |
+| [json.ts](../../../../apps/api/scripts/lessons/json.ts) | Small JSON helpers: `isObject`, `canonicalJson`, `sha256` (for the provenance) |
+| [report.ts](../../../../apps/api/scripts/lessons/report.ts) | Prints one line per lesson, the final summary, and saves a JSON report |
+| [SKILL.md](../../../../.claude/skills/author-lessons/SKILL.md) | The `/author-lessons` skill for a Claude Code session |
+| [validateLesson.ts](../../../../packages/shared/src/lessons/validateLesson.ts) | (in `@ft/shared`) The final validator everyone uses, including the tests and the seed |
 
-### Diagramme des dépendances entre fichiers
+### File dependency diagram
 
 ```mermaid
 flowchart LR
@@ -153,9 +153,9 @@ flowchart LR
   json["json.ts"]
   report["report.ts"]
   shared["@ft/shared (validateLesson, schemas)"]
-  bin["binaire claude (processus enfant)"]
+  bin["claude binary (child process)"]
 
-  skill -->|"lance"| check
+  skill -->|"runs"| check
   author --> prompt
   author --> chat
   author --> claude
@@ -176,7 +176,7 @@ flowchart LR
   complete --> times
   complete --> json
   times --> shared
-  prompt -->|"lit le code source"| shared
+  prompt -->|"reads the source code"| shared
   files --> shared
   report --> files
   report --> chat
@@ -184,56 +184,56 @@ flowchart LR
 
 ---
 
-## 5. Le chemin d'exécution complet
+## 5. The full execution path
 
-### 5.1 Diagramme de séquence
+### 5.1 Sequence diagram
 
 ```mermaid
 sequenceDiagram
   autonumber
-  actor Dev as Développeur
+  actor Dev as Developer
   participant A as author.ts
   participant F as files.ts
   participant P as prompt.ts
   participant C as providers/claude.ts
-  participant K as processus claude -p
-  participant R as reply.ts et edits.ts
-  participant V as check-draft.ts et validateLesson
+  participant K as claude -p process
+  participant R as reply.ts and edits.ts
+  participant V as check-draft.ts and validateLesson
   participant Rep as report.ts
 
   Dev->>A: pnpm --filter @ft/api lessons:author fr a2 --max 2
-  A->>A: readOptions() avec parseArgs strict
+  A->>A: readOptions() with strict parseArgs
   A->>F: readOutline(fr, A2)
-  F-->>A: outline validée par LessonOutlineFileSchema
-  A->>A: pickLessons() : entrées sans fichiers, dans l'ordre, sans trou
+  F-->>A: outline validated by LessonOutlineFileSchema
+  A->>A: pickLessons(): entries without files, in order, no gap
   A->>C: claudeProvider(options)
-  C->>P: systemPrompt(kind) pour les 4 types
+  C->>P: systemPrompt(kind) for the 4 kinds
   C->>F: writeWork(kind.system.md)
   A->>F: readUsedTitles(fr)
-  loop pool : 2 leçons en parallèle
+  loop pool: 2 lessons in parallel
     A->>C: startChat(kind)
-    A->>P: lessonPrompt(entrée, 5 voisines de chaque côté, titres pris)
-    loop au plus 4 essais, tant que pas de stop
+    A->>P: lessonPrompt(entry, 5 neighbours on each side, taken titles)
+    loop at most 4 attempts, as long as there is no stop
       A->>C: chat.send(prompt)
       C->>K: spawn claude -p --output-format json --system-prompt-file ... [--resume session]
       C->>K: stdin.end(prompt)
-      K-->>C: stdout : un JSON avec result, session_id, usage
-      C-->>A: Reply (texte + jetons + coût)
-      A->>R: applyReply(brouillon, texte)
-      alt réponse illisible
+      K-->>C: stdout: a JSON with result, session_id, usage
+      C-->>A: Reply (text + tokens + cost)
+      A->>R: applyReply(draft, text)
+      alt unreadable reply
         R-->>A: error
-        A->>P: issuesPrompt([erreur])
-      else lisible
-        R-->>A: brouillon mis à jour (+ editProblems)
-        A->>V: checkDraft(brouillon, ctx, titres pris)
-        V->>V: complete() : enveloppe, provenance, barème, durées
+        A->>P: issuesPrompt([error])
+      else readable
+        R-->>A: updated draft (+ editProblems)
+        A->>V: checkDraft(draft, ctx, taken titles)
+        V->>V: complete(): envelope, provenance, scoring, durations
         V->>V: validateLesson(brief, content)
-        V->>V: titre déjà pris ?
-        alt aucun problème
+        V->>V: title already taken?
+        alt no problem
           V-->>A: files
-          A->>F: writeLesson(id) dans content/briefs et content/lessons
-          Note over A: leçon écrite tout de suite, sortie de la boucle
-        else problèmes
+          A->>F: writeLesson(id) to content/briefs and content/lessons
+          Note over A: lesson written right away, out of the loop
+        else problems
           V-->>A: issues
           A->>P: issuesPrompt(issues, editProblems)
         end
@@ -241,146 +241,146 @@ sequenceDiagram
     end
     A->>Rep: printProgress(run)
   end
-  A->>Rep: printSummary() puis saveReport()
-  Rep-->>Dev: résumé + chemin du rapport JSON
+  A->>Rep: printSummary() then saveReport()
+  Rep-->>Dev: summary + path to the JSON report
 ```
 
-### 5.2 Les décisions : réessai, quota, rate limit, abandon
+### 5.2 The decisions: retry, quota, rate limit, giving up
 
 ```mermaid
 flowchart TD
-  S["chat.send(prompt)"] --> RUN["runClaude : spawn du processus claude"]
-  RUN --> T{"Plus de 15 min ?"}
-  T -->|"oui"| KILL["SIGTERM puis SIGKILL après 5 s"] --> ERR["Error : timeout"]
-  T -->|"non"| J{"stdout est du JSON ?"}
-  J -->|"non"| CLS["refusal(texte)"]
-  J -->|"oui"| ISERR{"is_error ?"}
-  ISERR -->|"non"| OK["Reply renvoyée à authorLesson"]
-  ISERR -->|"oui"| CLS
-  CLS --> RL{"texte : rate limit ou too many requests ?"}
-  RL -->|"oui"| RLE["RateLimitError"]
-  RL -->|"non"| Q{"texte : usage limit, limit reached ou quota ?"}
-  Q -->|"oui"| QE["QuotaError"]
-  Q -->|"non"| H{"statut HTTP 429 ?"}
-  H -->|"oui"| RLE
-  H -->|"non"| ERR2["Error ordinaire"]
+  S["chat.send(prompt)"] --> RUN["runClaude: spawn the claude process"]
+  RUN --> T{"More than 15 min?"}
+  T -->|"yes"| KILL["SIGTERM then SIGKILL after 5 s"] --> ERR["Error: timeout"]
+  T -->|"no"| J{"Is stdout JSON?"}
+  J -->|"no"| CLS["refusal(text)"]
+  J -->|"yes"| ISERR{"is_error?"}
+  ISERR -->|"no"| OK["Reply returned to authorLesson"]
+  ISERR -->|"yes"| CLS
+  CLS --> RL{"text: rate limit or too many requests?"}
+  RL -->|"yes"| RLE["RateLimitError"]
+  RL -->|"no"| Q{"text: usage limit, limit reached or quota?"}
+  Q -->|"yes"| QE["QuotaError"]
+  Q -->|"no"| H{"HTTP status 429?"}
+  H -->|"yes"| RLE
+  H -->|"no"| ERR2["Ordinary Error"]
 
-  RLE --> W{"Pauses restantes (30 s, 1 min, 2 min) ?"}
-  W -->|"oui"| PAUSE["attendre puis renvoyer le même prompt"] --> RUN
-  W -->|"non, 4e échec"| QE
+  RLE --> W{"Pauses left (30 s, 1 min, 2 min)?"}
+  W -->|"yes"| PAUSE["wait then resend the same prompt"] --> RUN
+  W -->|"no, 4th failure"| QE
 
-  QE --> STOP["s.stop = message : plus aucune nouvelle leçon, chaque leçon en cours s'arrête"]
+  QE --> STOP["s.stop = message: no more new lessons, each lesson in progress stops"]
   STOP --> QOUT["outcome = quota"]
-  ERR --> EOUT["outcome = error : cette leçon seulement"]
+  ERR --> EOUT["outcome = error: this lesson only"]
   ERR2 --> EOUT
 
-  OK --> CHK{"checkDraft sans problème ?"}
-  CHK -->|"oui"| WRITE["writeLesson : outcome = written"]
-  CHK -->|"non"| ATT{"essais < 4 ?"}
-  ATT -->|"oui"| ISS["issuesPrompt, même conversation"] --> S
-  ATT -->|"non"| FAIL["outcome = failed : brouillon et problèmes dans failed/id.json"]
+  OK --> CHK{"checkDraft without problems?"}
+  CHK -->|"yes"| WRITE["writeLesson: outcome = written"]
+  CHK -->|"no"| ATT{"attempts < 4?"}
+  ATT -->|"yes"| ISS["issuesPrompt, same conversation"] --> S
+  ATT -->|"no"| FAIL["outcome = failed: draft and problems in failed/id.json"]
 ```
 
-À retenir :
-- **RateLimitError** = refus **court** (HTTP 429). On attend et on renvoie **le même** prompt dans **la même** session (rien n'a été ajouté à la conversation).
-- **QuotaError** = refus **qui dure** (la limite d'usage de l'abonnement). La leçon suivante serait refusée aussi, donc **tout le lancement s'arrête proprement** au lieu de faire échouer toutes les leçons restantes.
-- Une **erreur ordinaire** (crash, timeout, réponse d'erreur) fait échouer **une seule leçon**.
-- Le code de sortie du processus est **1** si une leçon n'est pas écrite, si des leçons n'ont pas démarré, ou si un quota a arrêté le lancement.
+To remember:
+- **RateLimitError** = a **short** refusal (HTTP 429). We wait and resend **the same** prompt in **the same** session (nothing was added to the conversation).
+- **QuotaError** = a refusal **that lasts** (the subscription's usage limit). The next lesson would be refused too, so **the whole run stops cleanly** instead of failing all the remaining lessons.
+- An **ordinary error** (crash, timeout, error reply) fails **a single lesson**.
+- The process exit code is **1** if a lesson isn't written, if some lessons didn't start, or if a quota stopped the run.
 
 ---
 
-## 6. Que se passe-t-il concrètement ? Exemple pas à pas
+## 6. What actually happens? Step-by-step example
 
-Commande : `pnpm --filter @ft/api lessons:author fr a2 --max 2`
+Command: `pnpm --filter @ft/api lessons:author fr a2 --max 2`
 
-1. **pnpm** se place dans `apps/api`, compile `@ft/shared`, puis lance `tsx scripts/lessons/author.ts fr a2 --max 2`.
-2. **`readOptions`** valide `fr` (avec `LanguageSchema`) et `a2` → `A2` (avec `LevelSchema`). Défauts : 2 en parallèle, 4 essais, `sonnet`, 15 min.
-3. **`readOutline('fr', 'A2')`** lit `content/outlines/fr-a2.json` et le valide avec zod.
-4. **`pickLessons`** garde les entrées **sans aucun fichier**, dans l'ordre. Aujourd'hui, les 12 premières de fr A2 existent, donc il prend la 13e et la 14e : `fr-adverb-position-past` (grammaire) et `fr-life-events` (vocabulaire). Si on avait demandé `--only fr-life-events` seul, le script aurait **refusé** : la 13e resterait sans fichiers avant la 14e (un « trou »), or les leçons d'un niveau doivent être les premières de l'outline (#84).
-5. **`claudeProvider`** trouve le binaire `claude` (dans le `PATH`, sinon celui de l'extension VS Code), et écrit 4 fichiers `vocabulary.system.md`, `grammar.system.md`… dans `$TMPDIR/ft-lessons-author/`. Chaque fichier contient le **code source** des schémas et validateurs du type, plus **une leçon complète qui passe**, plus le format de réponse.
-6. Le **pool** lance les 2 leçons en même temps.
-7. Pour `fr-adverb-position-past`, **`lessonPrompt`** écrit : l'entrée de l'outline en JSON, les 5 leçons avant et après (pour ne pas les répéter), et tous les titres déjà pris en français.
-8. **Essai 1.** `runClaude` lance `claude -p --output-format json --model sonnet --tools "" --setting-sources "" --strict-mcp-config --system-prompt-file …/grammar.system.md`, écrit le prompt sur son **stdin**, et lit son **stdout**. Le modèle répond par un objet `{"brief":{…},"content":{…}}` sur une ligne. Le JSON de sortie de `claude` donne aussi un `session_id`, gardé pour la suite.
-9. **`applyReply`** extrait le premier objet JSON (même s'il est dans un bloc de code ou suivi de texte) et remplace le brouillon.
-10. **`checkDraft`** : `complete()` ajoute `schemaVersion`, `id`, `lang`, `level`, `provenance` (avec `promptVersion: "author-4"`), le barème (35 % pratique, 65 % examen), et calcule `estimatedMinutes` et les `timeLimitS` des pages d'examen. Puis `validateLesson` répond, par exemple, 3 problèmes du type `brief.blocks.1.exercises.0: …`.
-11. **`issuesPrompt`** liste ces 3 problèmes et propose de répondre seulement avec `{"edits":[…]}`.
-12. **Essai 2.** Même commande, plus `--resume <session_id>` : le modèle **voit sa réponse précédente** et corrige. Il répond `{"edits":[{"file":"brief","path":"blocks.1.exercises.0.items.2","value":…}]}`. `applyEdits` applique les remplacements dans l'ordre, puis les suppressions de l'index le plus grand au plus petit.
-13. **`checkDraft`** ne trouve plus rien. Le titre est enregistré dans `usedTitles` (sans `await` entre la vérification et l'enregistrement, pour que deux leçons en parallèle ne prennent pas le même titre), puis **`writeLesson`** écrit `content/briefs/fr-adverb-position-past.json` et `content/lessons/fr-adverb-position-past.json`, formatés par prettier.
-14. **`printProgress`** affiche par exemple : `✓ [1/2] fr-adverb-position-past  grammar  2 attempts  5 min 10 s  out 9.3k tok`
-15. Quand les 2 leçons sont finies, **`printSummary`** affiche : écrites / ratées / non faites, temps total et par type, jetons, « équivalent API en dollars » (pas facturé sur un abonnement, c'est une mesure du quota consommé), et une estimation du temps pour le reste du niveau. **`saveReport`** écrit `report-<date>.json` dans `WORK_DIR`.
-16. Le développeur relit quelques leçons, lance les tests (`lesson-files.spec.ts`), et ouvre une PR avec les nouveaux fichiers de `content/`.
+1. **pnpm** moves into `apps/api`, builds `@ft/shared`, then runs `tsx scripts/lessons/author.ts fr a2 --max 2`.
+2. **`readOptions`** validates `fr` (with `LanguageSchema`) and `a2` → `A2` (with `LevelSchema`). Defaults: 2 in parallel, 4 attempts, `sonnet`, 15 min.
+3. **`readOutline('fr', 'A2')`** reads `content/outlines/fr-a2.json` and validates it with zod.
+4. **`pickLessons`** keeps the entries **without any file**, in order. Today, the first 12 of fr A2 exist, so it takes the 13th and the 14th: `fr-adverb-position-past` (grammar) and `fr-life-events` (vocabulary). If we had asked for `--only fr-life-events` alone, the script would have **refused**: the 13th would stay without files before the 14th (a "gap"), and a level's lessons must be the first ones in the outline (#84).
+5. **`claudeProvider`** finds the `claude` binary (in the `PATH`, otherwise the one from the VS Code extension), and writes 4 files `vocabulary.system.md`, `grammar.system.md`... in `$TMPDIR/ft-lessons-author/`. Each file contains the **source code** of the kind's schemas and validators, plus **one complete lesson that passes**, plus the reply format.
+6. The **pool** starts the 2 lessons at the same time.
+7. For `fr-adverb-position-past`, **`lessonPrompt`** writes: the outline entry as JSON, the 5 lessons before and after (so as not to repeat them), and all the titles already taken in French.
+8. **Attempt 1.** `runClaude` runs `claude -p --output-format json --model sonnet --tools "" --setting-sources "" --strict-mcp-config --system-prompt-file …/grammar.system.md`, writes the prompt to its **stdin**, and reads its **stdout**. The model replies with a `{"brief":{…},"content":{…}}` object on one line. The `claude` output JSON also gives a `session_id`, kept for later.
+9. **`applyReply`** extracts the first JSON object (even if it's in a code block or followed by text) and replaces the draft.
+10. **`checkDraft`**: `complete()` adds `schemaVersion`, `id`, `lang`, `level`, `provenance` (with `promptVersion: "author-4"`), the scoring (35% practice, 65% exam), and computes `estimatedMinutes` and the `timeLimitS` of the exam pages. Then `validateLesson` answers with, for example, 3 problems like `brief.blocks.1.exercises.0: …`.
+11. **`issuesPrompt`** lists these 3 problems and suggests replying only with `{"edits":[…]}`.
+12. **Attempt 2.** Same command, plus `--resume <session_id>`: the model **sees its previous reply** and corrects it. It replies `{"edits":[{"file":"brief","path":"blocks.1.exercises.0.items.2","value":…}]}`. `applyEdits` applies the replacements in order, then the deletions from the highest index to the lowest.
+13. **`checkDraft`** finds nothing more. The title is recorded in `usedTitles` (with no `await` between the check and the recording, so that two lessons in parallel can't take the same title), then **`writeLesson`** writes `content/briefs/fr-adverb-position-past.json` and `content/lessons/fr-adverb-position-past.json`, formatted by prettier.
+14. **`printProgress`** prints for example: `✓ [1/2] fr-adverb-position-past  grammar  2 attempts  5 min 10 s  out 9.3k tok`
+15. When the 2 lessons are done, **`printSummary`** prints: written / failed / not done, total time and time per kind, tokens, "API equivalent in dollars" (not billed on a subscription, it's a measure of the quota used), and an estimate of the time for the rest of the level. **`saveReport`** writes `report-<date>.json` to `WORK_DIR`.
+16. The developer rereads a few lessons, runs the tests (`lesson-files.spec.ts`), and opens a PR with the new files in `content/`.
 
-(Les durées et le nombre de problèmes de cet exemple sont illustratifs ; le déroulé, lui, suit exactement le code.)
-
----
-
-## 7. Détails importants du code
-
-- **Une conversation par leçon** (`startChat`). Le premier message envoie la leçon, les suivants envoient seulement les problèmes. Le modèle **corrige sa propre leçon** au lieu de recommencer.
-- **Le prompt système est le même pour toutes les leçons d'un type** : il est écrit une fois dans un fichier, et Claude Code le **met en cache** à partir de la 2e leçon (moins de jetons).
-- **Le modèle est isolé** : `--tools ""` (aucun outil), `--setting-sources ""` (pas de réglages ni de CLAUDE.md), `--strict-mcp-config` (aucun serveur MCP), notre prompt système à la place de celui de Claude Code, et le processus tourne dans `WORK_DIR` (ses sessions ne polluent pas la liste de sessions du membre).
-- **Le modèle n'écrit pas ce que le code sait calculer** (`complete.ts`, `times.ts`) : les durées sont recalculées avec les formules de `@ft/shared`, donc une leçon complétée est toujours d'accord avec son validateur.
-- **Ce que les validateurs ne voient pas** (une seule bonne réponse par trou, accords, etc.) est écrit en toutes lettres dans le prompt système, section « What the checks cannot see ».
-- **Sécurité des edits** : les clés `__proto__`, `constructor`, `prototype` sont refusées (pollution de prototype). Un chemin qui n'existe pas n'est **jamais deviné** : il est renvoyé au modèle comme problème.
-- **Une leçon est écrite dès qu'elle passe** : si on coupe le script, on ne perd que les leçons en cours. Le lancement suivant reprend là où on s'est arrêté (il saute les leçons qui ont des fichiers).
-- **Une leçon « partial »** (un seul de ses deux fichiers) est laissée telle quelle, avec un avertissement.
+(The durations and the number of problems in this example are illustrative; the sequence of steps follows the code exactly.)
 
 ---
 
-## 8. Questions possibles à l'oral
+## 7. Important code details
 
-**Q : Pourquoi ne pas générer les leçons à la volée quand l'utilisateur les demande ?**
+- **One conversation per lesson** (`startChat`). The first message sends the lesson, the following ones send only the problems. The model **corrects its own lesson** instead of starting over.
+- **The system prompt is the same for all lessons of a kind**: it is written once to a file, and Claude Code **caches** it from the 2nd lesson on (fewer tokens).
+- **The model is isolated**: `--tools ""` (no tools), `--setting-sources ""` (no settings or CLAUDE.md), `--strict-mcp-config` (no MCP server), our system prompt instead of Claude Code's, and the process runs in `WORK_DIR` (its sessions don't clutter the member's session list).
+- **The model doesn't write what the code can compute** (`complete.ts`, `times.ts`): the durations are recomputed with the formulas from `@ft/shared`, so a completed lesson always agrees with its validator.
+- **What the validators can't see** (a single right answer per blank, agreements, etc.) is spelled out in the system prompt, in the "What the checks cannot see" section.
+- **Edit safety**: the keys `__proto__`, `constructor`, `prototype` are refused (prototype pollution). A path that doesn't exist is **never guessed**: it is sent back to the model as a problem.
+- **A lesson is written as soon as it passes**: if you stop the script, you only lose the lessons in progress. The next run picks up where it stopped (it skips the lessons that have files).
+- **A "partial" lesson** (only one of its two files) is left as is, with a warning.
 
-R : Parce qu'on veut un contenu **vérifié et stable** : chaque leçon passe les validateurs, est relue, puis committée. Pas de coût ni d'attente au runtime, et le jury voit toujours la même leçon.
+---
 
-**Q : Comment ton script parle-t-il au modèle ?**
+## 8. Possible oral questions
 
-R : Il lance le programme `claude` comme **processus enfant** avec `spawn`, écrit le prompt sur son entrée standard (stdin), et lit sa sortie standard (stdout) au format JSON.
+**Q: Why not generate the lessons on the fly when the user asks for them?**
 
-**Q : Comment le modèle se souvient-il de sa réponse précédente ?**
+A: Because we want **checked and stable** content: each lesson passes the validators, is reread, then committed. No cost or waiting at runtime, and the jury always sees the same lesson.
 
-R : `claude` renvoie un `session_id`. Les appels suivants ajoutent `--resume <session_id>`.
+**Q: How does your script talk to the model?**
 
-**Q : Que se passe-t-il si le modèle répond n'importe quoi ?**
+A: It runs the `claude` program as a **child process** with `spawn`, writes the prompt to its standard input (stdin), and reads its standard output (stdout) in JSON format.
 
-R : `parseReply` cherche le premier objet JSON. S'il n'y en a pas, c'est un problème renvoyé au modèle (« your reply is not one JSON object »). Ça compte comme un essai.
+**Q: How does the model remember its previous reply?**
 
-**Q : Combien d'essais ?**
+A: `claude` returns a `session_id`. The following calls add `--resume <session_id>`.
 
-R : 4 par défaut (`--attempts`). Après, le dernier brouillon et ses problèmes vont dans `$TMPDIR/ft-lessons-author/failed/<id>.json`.
+**Q: What happens if the model replies with nonsense?**
 
-**Q : Différence entre `QuotaError` et `RateLimitError` ?**
+A: `parseReply` looks for the first JSON object. If there isn't one, it's a problem sent back to the model ("your reply is not one JSON object"). It counts as an attempt.
 
-R : Rate limit = refus court (429) : on réessaie après 30 s, 1 min, 2 min. Quota = limite d'usage de l'abonnement : on arrête tout le lancement. Un rate limit qui dure après les 3 pauses devient un quota.
+**Q: How many attempts?**
 
-**Q : Pourquoi `PROMPT_VERSION` ?**
+A: 4 by default (`--attempts`). After that, the last draft and its problems go to `$TMPDIR/ft-lessons-author/failed/<id>.json`.
 
-R : Chaque fichier enregistre la version du prompt qui l'a écrit. Si une série de leçons a un défaut, on sait quel prompt l'a produit et lesquelles refaire.
+**Q: Difference between `QuotaError` and `RateLimitError`?**
 
-**Q : Pourquoi mettre le code source des validateurs dans le prompt ?**
+A: Rate limit = short refusal (429): we retry after 30 s, 1 min, 2 min. Quota = the subscription's usage limit: we stop the whole run. A rate limit that lasts beyond the 3 pauses becomes a quota.
 
-R : C'est la **vérité** : pas de résumé qui pourrait être faux ou en retard. Si une règle change, le prochain lancement l'envoie automatiquement.
+**Q: Why `PROMPT_VERSION`?**
 
-**Q : Comment évites-tu deux leçons avec le même titre ?**
+A: Each file records the version of the prompt that wrote it. If a batch of lessons has a defect, we know which prompt produced it and which ones to redo.
 
-R : `readUsedTitles` lit tous les titres de la langue, « pliés » (`foldText` : sans casse ni accents). `checkDraft` refuse un titre déjà pris. En parallèle, le titre est réservé sans `await` entre le test et l'enregistrement, donc sans course possible (Node exécute ce bout d'un seul trait).
+**Q: Why put the validators' source code in the prompt?**
 
-**Q : Pourquoi le modèle n'écrit-il pas les durées ?**
+A: It's the **truth**: no summary that could be wrong or out of date. If a rule changes, the next run sends it automatically.
 
-R : Parce que le validateur les recalcule à la seconde près avec des formules. Le code les calcule avec les **mêmes** formules (`times.ts`), donc elles sont toujours justes.
+**Q: How do you avoid two lessons with the same title?**
 
-**Q : C'est quoi `lessons:check` ?**
+A: `readUsedTitles` reads all the titles for the language, "folded" (`foldText`: ignoring case and accents). `checkDraft` refuses a title already taken. In parallel, the title is reserved with no `await` between the test and the recording, so no race is possible (Node runs that bit in one go).
 
-R : Le même contrôle, à la main, pour une leçon : afficher les règles (`--rules`), vérifier un brouillon (`--draft`), l'écrire s'il passe (`--write`). C'est l'outil de la skill `/author-lessons`.
+**Q: Why doesn't the model write the durations?**
 
-**Q : Pourquoi `--tools ""` ?**
+A: Because the validator recomputes them to the second with formulas. The code computes them with the **same** formulas (`times.ts`), so they are always right.
 
-R : Le modèle n'a besoin que de répondre du texte. Sans outils, il ne peut ni lire ni modifier le dépôt : c'est plus sûr et plus reproductible.
+**Q: What is `lessons:check`?**
 
-**Q : Que se passe-t-il si `claude` reste bloqué ?**
+A: The same check, by hand, for one lesson: print the rules (`--rules`), check a draft (`--draft`), write it if it passes (`--write`). It's the tool behind the `/author-lessons` skill.
 
-R : Après 15 min, on envoie `SIGTERM`, puis `SIGKILL` 5 s plus tard s'il ne s'arrête pas. La leçon passe en `error`.
+**Q: Why `--tools ""`?**
 
-**Q : Comment le parallélisme est-il géré ?**
+A: The model only needs to reply with text. Without tools, it can neither read nor modify the repo: that's safer and more reproducible.
 
-R : Une petite fonction `pool` lance N « workers » (2 par défaut) qui prennent la leçon suivante dans une file. Avant d'en prendre une, chacun vérifie qu'aucun quota n'a demandé l'arrêt.
+**Q: What happens if `claude` hangs?**
+
+A: After 15 min, we send `SIGTERM`, then `SIGKILL` 5 s later if it doesn't stop. The lesson goes to `error`.
+
+**Q: How is the parallelism handled?**
+
+A: A small `pool` function starts N "workers" (2 by default) that take the next lesson from a queue. Before taking one, each checks that no quota has asked for a stop.

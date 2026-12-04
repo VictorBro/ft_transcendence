@@ -1,82 +1,82 @@
-# La leçon de lecture dans le navigateur : `kinds/reading.tsx`
+# The reading lesson in the browser: `kinds/reading.tsx`
 
-> PR concernée : **#203** « feat(web): #148 the reading lesson » (squash `0778fce`). Les 12 commits d'origine de la PR (`refs/pr/203`) sont tous à mon nom (VYAntares).
-> **À moi** (créés dans #203) : [reading.tsx](../../../../apps/web/components/lesson/kinds/reading.tsx), [reading.test.tsx](../../../../apps/web/components/lesson/kinds/reading.test.tsx), [reading-start.tsx](../../../../apps/web/components/lesson/kinds/reading-start.tsx), [lib/reading.ts](../../../../apps/web/lib/reading.ts), [lib/reading.test.ts](../../../../apps/web/lib/reading.test.ts), [countdown.tsx](../../../../apps/web/components/lesson/countdown.tsx), [lib/clock.ts](../../../../apps/web/lib/clock.ts).
-> **Pas à moi, retouché par moi dans #203** : le lecteur de leçon de **Bastian** (bastian-schnitzler, #192 et #197) : [player.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/player.tsx), [exam-timer.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/exam-timer.tsx), [controls.tsx](../../../../apps/web/components/lesson/controls.tsx), [kinds/index.ts](../../../../apps/web/components/lesson/kinds/index.ts), [lesson.css](../../../../apps/web/app/lesson.css) ; et le cœur partagé du lecteur, aussi de Bastian (#174) : [player/kinds/reading.ts](../../../../packages/shared/src/lessons/player/kinds/reading.ts), [kind.ts](../../../../packages/shared/src/lessons/player/kinds/kind.ts), [view.ts](../../../../packages/shared/src/lessons/player/view.ts).
-> **Expliqué ailleurs** : le schéma et la validation des leçons de lecture (`schemas/reading.ts`, `validation/reading.ts`, `domain/readingLesson.ts`, à moi, #142) : [../shared-lessons/schemas.md](../shared-lessons/schemas.md), [../shared-lessons/validation.md](../shared-lessons/validation.md), [../shared-lessons/domain.md](../shared-lessons/domain.md). Les tests Playwright de #203 : [../e2e-roadmap/README.md](../e2e-roadmap/README.md). Le lecteur en entier (en anglais) : [docs/web/07-lesson-player.md](../../../web/07-lesson-player.md).
+> PR involved: **#203** "feat(web): #148 the reading lesson" (squash `0778fce`). The 12 original commits of the PR (`refs/pr/203`) are all under my name (VYAntares).
+> **Mine** (created in #203): [reading.tsx](../../../../apps/web/components/lesson/kinds/reading.tsx), [reading.test.tsx](../../../../apps/web/components/lesson/kinds/reading.test.tsx), [reading-start.tsx](../../../../apps/web/components/lesson/kinds/reading-start.tsx), [lib/reading.ts](../../../../apps/web/lib/reading.ts), [lib/reading.test.ts](../../../../apps/web/lib/reading.test.ts), [countdown.tsx](../../../../apps/web/components/lesson/countdown.tsx), [lib/clock.ts](../../../../apps/web/lib/clock.ts).
+> **Not mine, touched by me in #203**: **Bastian**'s lesson player (bastian-schnitzler, #192 and #197): [player.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/player.tsx), [exam-timer.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/exam-timer.tsx), [controls.tsx](../../../../apps/web/components/lesson/controls.tsx), [kinds/index.ts](../../../../apps/web/components/lesson/kinds/index.ts), [lesson.css](../../../../apps/web/app/lesson.css); and the player's shared core, also by Bastian (#174): [player/kinds/reading.ts](../../../../packages/shared/src/lessons/player/kinds/reading.ts), [kind.ts](../../../../packages/shared/src/lessons/player/kinds/kind.ts), [view.ts](../../../../packages/shared/src/lessons/player/view.ts).
+> **Explained elsewhere**: the schema and validation of reading lessons (`schemas/reading.ts`, `validation/reading.ts`, `domain/readingLesson.ts`, mine, #142): [../shared-lessons/schemas.md](../shared-lessons/schemas.md), [../shared-lessons/validation.md](../shared-lessons/validation.md), [../shared-lessons/domain.md](../shared-lessons/domain.md). The Playwright tests of #203: [../e2e-roadmap/README.md](../e2e-roadmap/README.md). The whole player (in English): [docs/web/07-lesson-player.md](../../../web/07-lesson-player.md).
 
-## 1. À quoi ça sert
+## 1. What it is for
 
-On a 4 types de leçons : vocabulaire, grammaire, fonctions, lecture. Bastian a écrit le **lecteur de leçon** : la page qui joue une leçon, page après page. Il savait jouer les trois premiers types. La lecture, non : une leçon de lecture ne pouvait pas démarrer.
+We have 4 types of lessons: vocabulary, grammar, functions, reading. Bastian wrote the **lesson player**: the page that plays a lesson, page after page. It could play the first three types. Not reading: a reading lesson could not start.
 
-**#203 ajoute la lecture.** Une leçon de lecture a 5 étapes :
+**#203 adds reading.** A reading lesson has 5 steps:
 
-| Étape | Ce que voit l'apprenant |
+| Step | What the learner sees |
 |---|---|
-| `flashcards` | des cartes à retourner : le sens devant, le mot clé derrière |
-| `matching` | relier chaque mot clé à son sens |
-| `skim` (survol) | le texte avec un compte à rebours, puis une question **de mémoire** |
-| `detail` / `structure` | le texte **à côté** des questions (QCM, vrai/faux, remettre des phrases dans l'ordre) |
-| `exam` | l'examen chronométré, sur un **deuxième** texte |
+| `flashcards` | cards to flip: the meaning on the front, the key word on the back |
+| `matching` | match each key word to its meaning |
+| `skim` | the text with a countdown, then a question **from memory** |
+| `detail` / `structure` | the text **next to** the questions (multiple choice, true/false, putting sentences back in order) |
+| `exam` | the timed exam, on a **second** text |
 
-La partie difficile, c'est le **survol**. Le texte reste affiché quelques secondes (45 dans l'exemple). Puis il disparaît, et la question s'ouvre. On répond de mémoire. Et si on recharge la page, on ne doit pas récupérer du temps, ni revoir le texte.
+The hard part is the **skim**. The text stays on screen for a few seconds (45 in the example). Then it disappears, and the question opens. You answer from memory. And if you reload the page, you must not get time back, or see the text again.
 
-**L'idée qui rend ça simple** : le lecteur de Bastian ne demande jamais « quel type de leçon est-ce ? ». Il a un **annuaire** : pour chaque type de bloc, le composant qui sait le dessiner. Moi, j'ai écrit les composants de la lecture, et je les ai ajoutés à l'annuaire. Je n'ai presque rien changé dans son code.
+**The idea that makes it simple**: Bastian's player never asks "what type of lesson is this?". It has a **directory**: for each type of block, the component that knows how to draw it. I wrote the reading components and added them to the directory. I changed almost nothing in his code.
 
-### Mots techniques
+### Technical words
 
-| Mot | Explication simple |
+| Word | Simple explanation |
 |---|---|
-| **Composant React** | Une fonction qui reçoit des données et renvoie un morceau de page. |
-| **Client component** (`'use client'`) | Un composant qui tourne aussi dans le navigateur. Il peut donc réagir aux clics et avoir un état. |
-| **Hydratation** | Le serveur envoie d'abord une page HTML « figée ». Ensuite React se branche dessus dans le navigateur et la rend vivante. Comme une maquette qu'on branche sur le courant. |
-| **Hook** | Une fonction React en `use…` qui donne un pouvoir au composant. `useState` : une valeur qui change. `useEffect` : du code lancé après l'affichage, dans le navigateur. `useRef` : une petite boîte qui garde une valeur sans redessiner. |
-| **Item** | Un bloc d'une page (un texte, une question…). |
-| **Renderer** | Le composant qui dessine un type d'item. |
-| **`hold`** | Une fonction donnée par le lecteur : « bloque le bouton Vérifier ». |
-| **`keep`** | Une fonction donnée par le lecteur : « garde cette petite valeur dans le navigateur ». |
-| **`localStorage`** | Un petit carnet du navigateur, clé → texte, qui survit au rechargement. |
-| **Lecteur d'écran** | Un logiciel qui lit la page à voix haute pour les personnes aveugles. Les attributs `role` et `aria-…` lui donnent des informations. |
+| **React component** | A function that receives data and returns a piece of the page. |
+| **Client component** (`'use client'`) | A component that also runs in the browser. So it can react to clicks and have state. |
+| **Hydration** | The server first sends a "frozen" HTML page. Then React hooks into it in the browser and brings it to life. Like a model you plug into the mains. |
+| **Hook** | A React function named `use…` that gives the component a power. `useState`: a value that changes. `useEffect`: code run after rendering, in the browser. `useRef`: a small box that keeps a value without redrawing. |
+| **Item** | A block of a page (a text, a question…). |
+| **Renderer** | The component that draws one type of item. |
+| **`hold`** | A function given by the player: "block the Check button". |
+| **`keep`** | A function given by the player: "keep this small value in the browser". |
+| **`localStorage`** | A small notebook in the browser, key → text, that survives a reload. |
+| **Screen reader** | Software that reads the page aloud for blind people. The `role` and `aria-…` attributes give it information. |
 
-## 2. Les fichiers
+## 2. The files
 
-| Fichier | Rôle | Auteur |
+| File | Role | Author |
 |---|---|---|
-| [kinds/reading.tsx](../../../../apps/web/components/lesson/kinds/reading.tsx) | Les 7 composants de la lecture (`readingRenderers`) | moi (#203) |
-| [kinds/reading-start.tsx](../../../../apps/web/components/lesson/kinds/reading-start.tsx) | `KeyWords` : la ligne « 5 mots clés » de la page de présentation | moi (#203) |
-| [lib/reading.ts](../../../../apps/web/lib/reading.ts) | La logique sans affichage : trouver les mots clés dans le texte, calculer le compte à rebours | moi (#203) |
-| [countdown.tsx](../../../../apps/web/components/lesson/countdown.tsx) | `Countdown` : la boîte du minuteur, pour le survol **et** l'examen | moi (#203) |
-| [lib/clock.ts](../../../../apps/web/lib/clock.ts) | `clock(45)` → `0:45` | moi (#203) |
-| [lib/reading.test.ts](../../../../apps/web/lib/reading.test.ts), [kinds/reading.test.tsx](../../../../apps/web/components/lesson/kinds/reading.test.tsx) | Les tests | moi (#203) |
-| [kinds/index.ts](../../../../apps/web/components/lesson/kinds/index.ts) | L'annuaire des types de leçon. J'y ai ajouté la ligne `reading`. | Bastian (#192) |
-| [controls.tsx](../../../../apps/web/components/lesson/controls.tsx) | Les boutons de réponse. J'ai ajouté `useOrderFocus` et l'option `labelledBy`. | Bastian (#192) |
-| [exam-timer.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/exam-timer.tsx) | Le minuteur de l'examen. Il utilise maintenant ma boîte `Countdown`. | Bastian (#192) |
-| [player.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/player.tsx) | Le lecteur. Une seule ligne changée (`reading_keyword_matching` dans `SLIDING_ITEMS`). | Bastian (#192, #197) |
-| [lib/lesson-client.ts](../../../../apps/web/lib/lesson-client.ts) | `loadKept` / `saveKept` : ce qu'il y a derrière `keep`. Je l'utilise seulement. | Bastian (#192) |
-| [lesson.css](../../../../apps/web/app/lesson.css) | Les styles. J'ai ajouté le bloc « Reading (#148) » à la fin. | Bastian (#192) |
-| [player/kinds/reading.ts](../../../../packages/shared/src/lessons/player/kinds/reading.ts) | La lecture dans le cœur partagé. J'ai changé `start` (le nombre de mots clés). | Bastian (#174) |
-| [kind.ts](../../../../packages/shared/src/lessons/player/kinds/kind.ts), [view.ts](../../../../packages/shared/src/lessons/player/view.ts) | Les formes de données envoyées au navigateur. J'ai changé des commentaires seulement. | Bastian (#174) |
+| [kinds/reading.tsx](../../../../apps/web/components/lesson/kinds/reading.tsx) | The 7 reading components (`readingRenderers`) | me (#203) |
+| [kinds/reading-start.tsx](../../../../apps/web/components/lesson/kinds/reading-start.tsx) | `KeyWords`: the "5 key words" line on the intro page | me (#203) |
+| [lib/reading.ts](../../../../apps/web/lib/reading.ts) | The logic with no display: find the key words in the text, compute the countdown | me (#203) |
+| [countdown.tsx](../../../../apps/web/components/lesson/countdown.tsx) | `Countdown`: the timer box, for the skim **and** the exam | me (#203) |
+| [lib/clock.ts](../../../../apps/web/lib/clock.ts) | `clock(45)` → `0:45` | me (#203) |
+| [lib/reading.test.ts](../../../../apps/web/lib/reading.test.ts), [kinds/reading.test.tsx](../../../../apps/web/components/lesson/kinds/reading.test.tsx) | The tests | me (#203) |
+| [kinds/index.ts](../../../../apps/web/components/lesson/kinds/index.ts) | The directory of lesson types. I added the `reading` line. | Bastian (#192) |
+| [controls.tsx](../../../../apps/web/components/lesson/controls.tsx) | The answer buttons. I added `useOrderFocus` and the `labelledBy` option. | Bastian (#192) |
+| [exam-timer.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/exam-timer.tsx) | The exam timer. It now uses my `Countdown` box. | Bastian (#192) |
+| [player.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/player.tsx) | The player. A single line changed (`reading_keyword_matching` in `SLIDING_ITEMS`). | Bastian (#192, #197) |
+| [lib/lesson-client.ts](../../../../apps/web/lib/lesson-client.ts) | `loadKept` / `saveKept`: what is behind `keep`. I only use it. | Bastian (#192) |
+| [lesson.css](../../../../apps/web/app/lesson.css) | The styles. I added the "Reading (#148)" block at the end. | Bastian (#192) |
+| [player/kinds/reading.ts](../../../../packages/shared/src/lessons/player/kinds/reading.ts) | Reading in the shared core. I changed `start` (the number of key words). | Bastian (#174) |
+| [kind.ts](../../../../packages/shared/src/lessons/player/kinds/kind.ts), [view.ts](../../../../packages/shared/src/lessons/player/view.ts) | The data shapes sent to the browser. I only changed comments. | Bastian (#174) |
 
-### Diagramme des fichiers et dépendances
+### Diagram of the files and dependencies
 
 ```mermaid
 flowchart LR
-  subgraph BASTIAN["Lecteur de Bastian"]
+  subgraph BASTIAN["Bastian's player"]
     PLAYER["player.tsx (hold, keep)"]
-    REG["kinds/index.ts (annuaire)"]
+    REG["kinds/index.ts (directory)"]
     EXAM["exam-timer.tsx"]
     CTRL["controls.tsx"]
     LC["lesson-client.ts (localStorage)"]
-    SHARED["cœur partagé : kinds/reading.ts, view.ts"]
+    SHARED["shared core: kinds/reading.ts, view.ts"]
   end
-  subgraph MOI["Mes fichiers (#203)"]
+  subgraph MOI["My files (#203)"]
     READ["kinds/reading.tsx"]
     START["reading-start.tsx (KeyWords)"]
     LIB["lib/reading.ts"]
     CD["countdown.tsx"]
     CLK["lib/clock.ts"]
   end
-  PLAYER -->|"cherche le composant"| REG
+  PLAYER -->|"looks up the component"| REG
   REG --> READ
   REG --> START
   READ --> LIB
@@ -85,18 +85,18 @@ flowchart LR
   EXAM --> CD
   CD --> CLK
   PLAYER -->|"keep"| LC
-  SHARED -->|"pages et nombre de mots clés"| PLAYER
+  SHARED -->|"pages and number of key words"| PLAYER
 ```
 
-## 3. Le code, morceau par morceau
+## 3. The code, piece by piece
 
-> Les extraits sont raccourcis : `// ...` marque ce qui est coupé, et les commentaires en français sont des explications ajoutées ici. Le code exact est dans le fichier lié.
+> The excerpts are shortened: `// ...` marks what is cut, and the comments are explanations added here. The exact code is in the linked file.
 
-### 3.1 Se brancher sur le lecteur de Bastian
+### 3.1 Plugging into Bastian's player
 
-**En mots simples.** Le lecteur reçoit une page. Pour chaque bloc, il regarde son type (`reading_document`, `reading_choice`…) et cherche le composant dans l'annuaire. J'ai ajouté mes composants dans cet annuaire.
+**In simple words.** The player receives a page. For each block, it looks at its type (`reading_document`, `reading_choice`…) and looks up the component in the directory. I added my components to that directory.
 
-Le lecteur de Bastian ([player.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/player.tsx)) :
+Bastian's player ([player.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/player.tsx)):
 
 ```tsx
 const Renderer = ITEM_RENDERERS[item.type] as React.ComponentType<ItemProps> | undefined;
@@ -104,13 +104,13 @@ const Renderer = ITEM_RENDERERS[item.type] as React.ComponentType<ItemProps> | u
 return <Renderer item={item} {...props} />;
 ```
 
-Ma ligne dans l'annuaire ([kinds/index.ts](../../../../apps/web/components/lesson/kinds/index.ts)) :
+My line in the directory ([kinds/index.ts](../../../../apps/web/components/lesson/kinds/index.ts)):
 
 ```ts
 { kind: 'reading', renderers: readingRenderers, startFields: [KeyWords] },
 ```
 
-Et la liste de mes composants ([reading.tsx](../../../../apps/web/components/lesson/kinds/reading.tsx)) :
+And the list of my components ([reading.tsx](../../../../apps/web/components/lesson/kinds/reading.tsx)):
 
 ```tsx
 export const readingRenderers: ItemRenderers = {
@@ -122,82 +122,82 @@ export const readingRenderers: ItemRenderers = {
 };
 ```
 
-Avec cette ligne, `playable('reading')` devient vrai : la leçon peut démarrer. Le serveur, lui, savait déjà jouer la lecture (le cœur partagé). Il n'a pas changé.
+With this line, `playable('reading')` becomes true: the lesson can start. The server already knew how to play reading (the shared core). It did not change.
 
-### 3.2 La page de présentation : seulement « 5 mots clés »
+### 3.2 The intro page: only "5 key words"
 
-**En mots simples.** Avant de commencer, la leçon a une page de présentation. Pour la lecture, j'affiche le nombre de mots clés. Rien d'autre.
+**In simple words.** Before starting, the lesson has an intro page. For reading, I show the number of key words. Nothing else.
 
-**Pourquoi rien d'autre ?** Au début, j'affichais aussi la « situation » de la leçon. Puis j'ai vu qu'elle **donnait la réponse** de la question de survol. Exemple : dans `fr-reading-a-travel-blog`, la situation dit que Camille écrit « pour raconter ses trois jours à Marseille ». Et la bonne réponse du survol est « Pour raconter ses trois jours à Marseille ». Je l'ai donc retirée (commit `42b7510a`). Le genre (SMS, blog…) n'est pas montré non plus, pour la même raison.
+**Why nothing else?** At first, I also showed the lesson's "situation". Then I saw that it **gave away the answer** to the skim question. Example: in `fr-reading-a-travel-blog`, the situation says that Camille is writing "pour raconter ses trois jours à Marseille". And the correct skim answer is "Pour raconter ses trois jours à Marseille". So I removed it (commit `42b7510a`). The genre (text message, blog…) is not shown either, for the same reason.
 
-Dans le cœur partagé ([player/kinds/reading.ts](../../../../packages/shared/src/lessons/player/kinds/reading.ts)) :
+In the shared core ([player/kinds/reading.ts](../../../../packages/shared/src/lessons/player/kinds/reading.ts)):
 
 ```ts
 start: (brief) => ({ words: brief.keywords.length }),
 ```
 
-### 3.3 Surligner les mots clés : `markKeywords`
+### 3.3 Highlighting the key words: `markKeywords`
 
-**En mots simples.** Le texte arrive en paragraphes, avec la liste des mots clés. Il faut les surligner. `markKeywords` découpe un paragraphe en morceaux : « texte normal » ou « mot clé ». Trois règles :
+**In simple words.** The text arrives in paragraphs, with the list of key words. They have to be highlighted. `markKeywords` splits a paragraph into pieces: "normal text" or "key word". Three rules:
 
-1. Toutes les fois où le mot apparaît (« avant » deux fois → deux surlignages).
-2. Le plus long d'abord : « on se voit » gagne contre « on ».
-3. Mot entier seulement : « avant » n'est pas surligné dans « aup**avant** ».
+1. Every time the word appears ("avant" twice → two highlights).
+2. Longest first: "on se voit" wins over "on".
+3. Whole words only: "avant" is not highlighted in "aup**avant**".
 
 ```ts
-const WORD_CHAR = /[\p{L}\p{N}]/u; // une lettre (é, ß, ü…) ou un chiffre
+const WORD_CHAR = /[\p{L}\p{N}]/u; // a letter (é, ß, ü…) or a digit
 
 export function markKeywords(paragraph: string, highlights: readonly string[]): Segment[] {
   const marks = [...new Set(highlights.filter((h) => h.trim() !== ''))].sort(
-    (a, b) => b.length - a.length,   // le plus long d'abord
+    (a, b) => b.length - a.length,   // longest first
   );
-  // ... pour chaque mot : chaque position trouvée avec indexOf,
-  // gardée seulement si c'est un mot entier et si elle ne chevauche pas une autre
+  // ... for each word: every position found with indexOf,
+  // kept only if it is a whole word and does not overlap another one
 }
 ```
 
-La recherche respecte les majuscules : « Après » ne surligne pas « après-midi ». Le composant `DocumentText` met ensuite chaque mot clé dans une balise `<mark>`. On n'injecte jamais de HTML brut : React traite le texte comme du texte.
+The search is case-sensitive: "Après" does not highlight "après-midi". The `DocumentText` component then puts each key word in a `<mark>` tag. We never inject raw HTML: React treats the text as text.
 
-### 3.4 Le compte à rebours du survol : une heure de fin
+### 3.4 The skim countdown: a deadline
 
-**En mots simples.** On ne compte pas « il reste 45 secondes ». On note **l'heure de fin** : « le survol finit à 14 h 05 min 30 s ». À chaque instant, temps restant = heure de fin − maintenant. Comme un minuteur de cuisine réglé sur une heure précise : si on sort de la pièce et qu'on revient, il n'a pas pris de retard.
+**In simple words.** We do not count "45 seconds left". We write down the **end time**: "the skim ends at 14:05:30". At any moment, time left = end time − now. Like a kitchen timer set to a precise time: if you leave the room and come back, it has not fallen behind.
 
-Pourquoi ? Deux raisons :
-- Un onglet caché ralentit ses minuteurs. Avec une heure de fin, l'affichage se recale tout seul.
-- Après un rechargement, on retrouve la même heure de fin. Le temps ne repart pas de zéro.
+Why? Two reasons:
+- A hidden tab slows down its timers. With a deadline, the display catches up on its own.
+- After a reload, we find the same deadline. The time does not start again from zero.
 
-Le survol a deux phases : `reading` (on lit, avec une heure de fin) et `question` (le texte est rangé).
+The skim has two phases: `reading` (you read, with a deadline) and `question` (the text is put away).
 
 ```ts
 export type SkimState = { phase: 'reading'; deadline: number } | { phase: 'question' };
 ```
 
-Cet état est gardé dans le navigateur, avec `keep`, sous la forme d'un petit texte : `"reading:1045000"` ou `"question"`. Au chargement, `readSkim` relit ce texte :
+This state is kept in the browser, with `keep`, as a short string: `"reading:1045000"` or `"question"`. On load, `readSkim` reads this string back:
 
 ```ts
 export function readSkim(kept: string | null, now: number, seconds: number): SkimState {
   if (kept === 'question') return { phase: 'question' };
-  // ... sinon on relit l'heure de fin, ou on en crée une : now + seconds * 1000
-  // Une heure de fin trop lointaine n'a pas été écrite par nous : on recommence.
+  // ... otherwise we read the deadline back, or create one: now + seconds * 1000
+  // A deadline too far away was not written by us: we start over.
   return deadline <= now ? { phase: 'question' } : { phase: 'reading', deadline };
 }
 ```
 
-Le serveur ne garde pas cette heure de fin (c'est écrit dans #203). C'est le minuteur **de ce navigateur**. Le minuteur de l'**examen**, lui, vient du serveur.
+The server does not keep this deadline (this is stated in #203). It is **this browser's** timer. The **exam** timer, on the other hand, comes from the server.
 
-### 3.5 Le composant du survol : `SkimDocument`
+### 3.5 The skim component: `SkimDocument`
 
-**En mots simples.** Ce composant fait quatre choses :
+**In simple words.** This component does four things:
 
-1. **Il attend l'hydratation.** Le serveur ne connaît ni l'heure du navigateur, ni son `localStorage`. Donc au début, l'état vaut `null`, et on n'affiche pas le texte.
-2. **Il lance le minuteur.** Toutes les 250 ms, il relit l'heure. À zéro, il range le texte.
-3. **Il bloque le bouton Vérifier** tant qu'on lit (`hold`).
-4. **Il déplace le focus** sur la question quand le texte disparaît.
+1. **It waits for hydration.** The server knows neither the browser's time nor its `localStorage`. So at first the state is `null`, and the text is not shown.
+2. **It starts the timer.** Every 250 ms, it reads the time again. At zero, it puts the text away.
+3. **It blocks the Check button** while you are reading (`hold`).
+4. **It moves the focus** to the question when the text disappears.
 
 ```tsx
-const [state, setState] = useState<SkimState | null>(null); // null avant l'hydratation
+const [state, setState] = useState<SkimState | null>(null); // null before hydration
 
-// 1. Après l'hydratation : on relit l'état gardé, ou on en crée un.
+// 1. After hydration: we read the kept state back, or create one.
 useEffect(() => {
   const at = Date.now();
   const kept = readSkim(keep.load(SKIM_KEY), at, seconds);
@@ -206,40 +206,40 @@ useEffect(() => {
   // ...
 }, [keep, seconds]);
 
-// 2. Le minuteur : toutes les 250 ms.
+// 2. The timer: every 250 ms.
 const tick = () => {
   // ...
   if (secondsLeft(deadline, at) === 0) timeUp();
 };
 
-// 3. Vérifier bloqué tant qu'on lit.
+// 3. Check blocked while reading.
 hold('skim', reading && feedback === null ? { kind: 'block' } : null);
 ```
 
-Quand le temps est fini, ou quand l'apprenant clique « J'ai fini de lire », la fonction `open` fait le changement :
+When the time is up, or when the learner clicks "I've finished reading", the `open` function makes the switch:
 
 ```tsx
 function open(byHand: boolean) {
   const next: SkimState = { phase: 'question' };
-  keep.save(SKIM_KEY, skimValue(next)); // un rechargement ne remontrera pas le texte
-  // ... décide si le focus doit aller sur la question
+  keep.save(SKIM_KEY, skimValue(next)); // a reload will not show the text again
+  // ... decides whether the focus should go to the question
   setState(next);
 }
 ```
 
-**Le focus.** Le focus, c'est « l'élément actif » de la page, celui qui reçoit le clavier. Si le bouton cliqué disparaît, le focus tombe tout en haut de la page. Un utilisateur au clavier serait perdu. Donc on le met sur le titre « Réponds de mémoire ». Avec le minuteur, on le fait seulement si le focus était dans la leçon : s'il est dans un menu, on ne le vole pas.
+**The focus.** The focus is "the active element" of the page, the one that receives the keyboard. If the clicked button disappears, the focus falls to the very top of the page. A keyboard user would be lost. So we put it on the "Answer from memory" heading. With the timer, we only do this if the focus was inside the lesson: if it is in a menu, we do not steal it.
 
-**`useEffectEvent`** (un hook de React 19) : il permet au minuteur d'appeler `open` sans redémarrer le minuteur à chaque nouvel affichage.
+**`useEffectEvent`** (a React 19 hook): it lets the timer call `open` without restarting the timer on every new render.
 
-Selon l'état, la page affiche quatre choses différentes : voir le diagramme 4.2.
+Depending on the state, the page shows four different things: see diagram 4.2.
 
-**Pourquoi rien avant l'hydratation ?** Sinon, après un rechargement alors que le survol est fini, le serveur aurait montré tout le texte un instant. C'est une remarque de Victor en revue (commit `c2007535`).
+**Why nothing before hydration?** Otherwise, after a reload once the skim is over, the server would have shown the whole text for a moment. This was a remark from Victor in review (commit `c2007535`).
 
-### 3.6 Cacher la question pendant la lecture : une règle CSS
+### 3.6 Hiding the question while reading: a CSS rule
 
-**En mots simples.** Le texte et la question sont deux blocs séparés. Le lecteur les dessine l'un après l'autre. Ils ne se parlent pas. Comment cacher la question tant que le texte est ouvert ?
+**In simple words.** The text and the question are two separate blocks. The player draws them one after the other. They do not talk to each other. How do you hide the question while the text is open?
 
-Avec le CSS. Le texte porte une étiquette `data-skim="reading"` pendant la lecture. La règle dit : « si la page contient cette étiquette, cache la question ».
+With CSS. The text carries a `data-skim="reading"` label while reading. The rule says: "if the page contains this label, hide the question".
 
 ```css
 .lesson-items:has([data-skim='reading']) .reading-skim-question {
@@ -247,13 +247,13 @@ Avec le CSS. Le texte porte une étiquette `data-skim="reading"` pendant la lect
 }
 ```
 
-`:has()` veut dire « un parent qui contient… ». Quand le texte change d'étiquette (`data-skim="question"`), la question apparaît. Pas besoin de toucher au lecteur de Bastian.
+`:has()` means "a parent that contains…". When the text changes its label (`data-skim="question"`), the question appears. No need to touch Bastian's player.
 
-### 3.7 Les questions et la correction
+### 3.7 The questions and the feedback
 
-**En mots simples.** Chaque question réutilise le contrôle à choix de Bastian (`ChoiceControl`). Après « Vérifier », une note (`ReadingNote`) dit « Correct », ou « Incorrect » avec : la bonne réponse en vert, la réponse de l'apprenant barrée en rouge, et l'explication.
+**In simple words.** Each question reuses Bastian's choice control (`ChoiceControl`). After "Check", a note (`ReadingNote`) says "Correct", or "Incorrect" with: the correct answer in green, the learner's answer struck through in red, and the explanation.
 
-Pour un lecteur d'écran, les couleurs ne disent rien. Donc on ajoute un texte invisible « Bonne réponse : » et « Ta réponse : » :
+For a screen reader, colours say nothing. So we add invisible text "Correct answer:" and "Your answer:":
 
 ```tsx
 <p className="font-semibold text-green-400">
@@ -262,24 +262,24 @@ Pour un lecteur d'écran, les couleurs ne disent rien. Donc on ajoute un texte i
 </p>
 ```
 
-`sr-only` = « seulement pour le lecteur d'écran » (caché à l'écran).
+`sr-only` = "only for the screen reader" (hidden on screen).
 
-### 3.8 Remettre des phrases dans l'ordre
+### 3.8 Putting sentences back in order
 
-**En mots simples.** On clique une phrase : elle passe de « Éléments à placer » à « Ton ordre », ou l'inverse. Le bouton cliqué disparaît donc, et le focus serait perdu. J'ai écrit le hook `useOrderFocus` dans [controls.tsx](../../../../apps/web/components/lesson/controls.tsx) : après le clic, il met le focus sur la phrase voisine. Bastian l'utilise aussi maintenant pour son ordre des mots (`OrderControl`).
+**In simple words.** You click a sentence: it moves from "Pieces to place" to "Your order", or the other way round. So the clicked button disappears, and the focus would be lost. I wrote the `useOrderFocus` hook in [controls.tsx](../../../../apps/web/components/lesson/controls.tsx): after the click, it puts the focus on the neighbouring sentence. Bastian now also uses it for his word order (`OrderControl`).
 
 ```ts
-// Avant le changement : on note d'où vient la pièce.
+// Before the change: we note where the piece comes from.
 focus.moved('placed', n);
-// Après l'affichage : focus sur la pièce à la même place, sinon la dernière.
+// After rendering: focus on the piece at the same position, otherwise the last one.
 (same[Math.min(move.index, same.length - 1)] ?? other.at(-1))?.focus();
 ```
 
-### 3.9 Une seule boîte de minuteur : `Countdown`
+### 3.9 A single timer box: `Countdown`
 
-**En mots simples.** L'examen avait déjà un minuteur (Bastian). Le survol en avait besoin d'un aussi. Plutôt que de copier, j'ai sorti la boîte dans `Countdown`. Les deux l'utilisent. La boîte devient rouge dans les 10 dernières secondes.
+**In simple words.** The exam already had a timer (Bastian). The skim needed one too. Rather than copying, I pulled the box out into `Countdown`. Both use it. The box turns red in the last 10 seconds.
 
-J'en ai profité pour corriger le lecteur d'écran : avant, il lisait « Time left » sans le temps. Maintenant, il lit « Time left: 0:45 ».
+I used the occasion to fix the screen reader: before, it read "Time left" without the time. Now it reads "Time left: 0:45".
 
 ```tsx
 <span role="timer" aria-label={`${label}: ${clock(seconds)}`}>
@@ -287,22 +287,22 @@ J'en ai profité pour corriger le lecteur d'écran : avant, il lisait « Time le
 </span>
 ```
 
-Et l'examen n'a plus qu'une ligne :
+And the exam is down to one line:
 
 ```tsx
 return <Countdown label={t('timeLeft')} seconds={seconds} total={limitS} testId="time-left" />;
 ```
 
-### 3.10 Le texte à côté des questions
+### 3.10 The text next to the questions
 
-**En mots simples.** Sur un écran assez large, le texte est à gauche et les questions à droite. Le texte reste collé en haut quand on fait défiler. Sur un téléphone, tout est empilé.
+**In simple words.** On a wide enough screen, the text is on the left and the questions on the right. The text stays stuck at the top when you scroll. On a phone, everything is stacked.
 
-On utilise une **container query** : une règle CSS qui regarde la largeur d'un bloc (ici la carte de la leçon), pas la largeur de l'écran.
+We use a **container query**: a CSS rule that looks at the width of a block (here the lesson card), not the width of the screen.
 
 ```css
 @container reading-task (min-width: 634px) {
   .lesson-items > .reading-doc-slot.is-side {
-    position: sticky;  /* reste collé en haut */
+    position: sticky;  /* stays stuck at the top */
     float: left;
     width: calc(53% - 16px);
     /* ... */
@@ -310,171 +310,171 @@ On utilise une **container query** : une règle CSS qui regarde la largeur d'un 
 }
 ```
 
-**Pourquoi 634 px ?** Les maquettes passent « côte à côte » à 700 px. La carte a 66 px de marges et de bords : 700 − 66 = 634.
+**Why 634 px?** The mockups switch to "side by side" at 700 px. The card has 66 px of margins and borders: 700 − 66 = 634.
 
-## 4. Le chemin d'exécution
+## 4. The execution path
 
-### 4.1 Séquence : la page de survol
+### 4.1 Sequence: the skim page
 
 ```mermaid
 sequenceDiagram
   autonumber
   participant API as API
-  participant P as Lecteur (Bastian)
-  participant SD as SkimDocument (moi)
+  participant P as Player (Bastian)
+  participant SD as SkimDocument (me)
   participant LS as localStorage (keep)
   participant CSS as lesson.css
 
-  API-->>P: page skim : le texte (45 s) + la question
-  P->>SD: dessine le texte
-  SD-->>CSS: HTML vide, étiquette data-skim=reading
-  CSS->>CSS: question cachée
-  Note over SD: hydratation
-  SD->>LS: relire reading:skim
-  LS-->>SD: rien (première visite)
-  SD->>SD: heure de fin = maintenant + 45 s
-  SD->>LS: garder "reading:heure de fin"
-  SD->>P: hold : Vérifier bloqué
-  loop toutes les 250 ms
-    SD->>SD: temps restant = heure de fin - maintenant
+  API-->>P: skim page: the text (45 s) + the question
+  P->>SD: draws the text
+  SD-->>CSS: empty HTML, label data-skim=reading
+  CSS->>CSS: question hidden
+  Note over SD: hydration
+  SD->>LS: read reading:skim back
+  LS-->>SD: nothing (first visit)
+  SD->>SD: deadline = now + 45 s
+  SD->>LS: keep "reading:deadline"
+  SD->>P: hold: Check blocked
+  loop every 250 ms
+    SD->>SD: time left = deadline - now
   end
-  alt clic sur J'ai fini de lire
+  alt click on I've finished reading
     SD->>SD: open(true)
-  else temps à zéro
+  else time at zero
     SD->>SD: open(false)
   end
-  SD->>LS: garder "question"
-  SD-->>CSS: étiquette data-skim=question
-  CSS->>CSS: la question apparaît
-  SD->>P: Vérifier débloqué
-  P->>API: Vérifier
-  API-->>P: correction
-  P->>SD: le texte revient au-dessus de la note
+  SD->>LS: keep "question"
+  SD-->>CSS: label data-skim=question
+  CSS->>CSS: the question appears
+  SD->>P: Check unblocked
+  P->>API: Check
+  API-->>P: feedback
+  P->>SD: the text comes back above the note
 ```
 
-### 4.2 Décision : que dessine `SkimDocument` ?
+### 4.2 Decision: what does `SkimDocument` draw?
 
 ```mermaid
 flowchart TD
-  A["SkimDocument"] --> B{"Avant l'hydratation ?"}
-  B -->|"oui"| E["Rien du texte. Question cachée, Vérifier bloqué."]
-  B -->|"non"| C{"Page déjà vérifiée ?"}
-  C -->|"oui"| F["Le texte revient, au-dessus de la note"]
-  C -->|"non"| D{"Phase question ?"}
-  D -->|"oui"| G["Texte rangé : la question s'affiche"]
-  D -->|"non"| H["Minuteur + bouton J'ai fini de lire + texte"]
+  A["SkimDocument"] --> B{"Before hydration?"}
+  B -->|"yes"| E["None of the text. Question hidden, Check blocked."]
+  B -->|"no"| C{"Page already checked?"}
+  C -->|"yes"| F["The text comes back, above the note"]
+  C -->|"no"| D{"Question phase?"}
+  D -->|"yes"| G["Text put away: the question shows"]
+  D -->|"no"| H["Timer + I've finished reading button + text"]
 ```
 
-### 4.3 Décision : après un rechargement (`readSkim`)
+### 4.3 Decision: after a reload (`readSkim`)
 
 ```mermaid
 flowchart TD
-  K["Valeur gardée dans le navigateur"] --> Q{"C'est 'question' ?"}
-  Q -->|"oui"| Q1["Phase question : le texte ne revient pas"]
-  Q -->|"non"| M{"Une heure de fin valide ?"}
-  M -->|"non (rien, ou bizarre)"| N["Nouvelle heure de fin : maintenant + secondes"]
-  M -->|"oui"| P{"Déjà passée ?"}
-  P -->|"oui"| Q1
-  P -->|"non"| R["Phase reading : on continue le même compte à rebours"]
+  K["Value kept in the browser"] --> Q{"Is it 'question'?"}
+  Q -->|"yes"| Q1["Question phase: the text does not come back"]
+  Q -->|"no"| M{"A valid deadline?"}
+  M -->|"no (nothing, or odd)"| N["New deadline: now + seconds"]
+  M -->|"yes"| P{"Already past?"}
+  P -->|"yes"| Q1
+  P -->|"no"| R["Reading phase: the same countdown carries on"]
   N --> R
 ```
 
-## 5. Un exemple concret pas à pas
+## 5. A concrete example, step by step
 
-La leçon exemple **`fr-reading-a-text-message`** (« Lire un SMS ») : [brief](../../../../packages/shared/test/fixtures/samples/briefs/fr-reading-a-text-message.json) et [contenu](../../../../packages/shared/test/fixtures/samples/lessons/fr-reading-a-text-message.json). C'est elle que joue le test.
+The sample lesson **`fr-reading-a-text-message`** ("Reading a text message"): [brief](../../../../packages/shared/test/fixtures/samples/briefs/fr-reading-a-text-message.json) and [content](../../../../packages/shared/test/fixtures/samples/lessons/fr-reading-a-text-message.json). This is the one the test plays.
 
-**Présentation.** 5 mots clés : `samedi`, `on se voit`, `la gare`, `avant`, `après`. La page affiche « 5 mots clés ». Rien sur Léa, rien sur « SMS ».
+**Intro.** 5 key words: `samedi`, `on se voit`, `la gare`, `avant`, `après`. The page shows "5 key words". Nothing about Léa, nothing about "text message".
 
-**Le survol.** Le texte est un SMS de Léa (`Jeudi 18:42`). Un paragraphe : « Samedi soir, on mange chez moi avec Paul. On fait des crêpes ! Mais avant, on se voit à 15 h au café de la gare ? Après le café, on va au cinéma à 17 h. » Durée : **45 s**.
+**The skim.** The text is a text message from Léa (`Jeudi 18:42`). One paragraph: "Samedi soir, on mange chez moi avec Paul. On fait des crêpes ! Mais avant, on se voit à 15 h au café de la gare ? Après le café, on va au cinéma à 17 h." Duration: **45 s**.
 
-1. Le serveur envoie la page sans le texte. La question « Pourquoi Léa écrit-elle à Tom ? » est là, mais cachée par le CSS.
-2. Hydratation. Disons qu'il est `1 000 000` ms (valeur des tests). Heure de fin : `1 045 000`. Le navigateur garde `"reading:1045000"`.
-3. Le minuteur affiche `0:45`. Le lecteur d'écran lit « Time to skim: 0:45 ».
-4. Les mots clés sont surlignés 6 fois : `samedi`, `avant` (deux fois), `on se voit`, `la gare`, `Après`. « Samedi soir » n'est pas surligné : majuscule.
-5. L'apprenant recharge à `1 035 000`. On relit `"reading:1045000"`. Il reste **10 s**, pas 45. La boîte est rouge.
-6. À `1 045 000`, le temps est à zéro. Le texte disparaît, le navigateur garde `"question"`, le focus va sur « Réponds de mémoire », Vérifier se débloque.
-7. Il recharge encore : la valeur est `"question"`. Le texte ne revient pas.
-8. Il répond, clique Vérifier. Le texte revient au-dessus, avec la note « Correct ».
+1. The server sends the page without the text. The question "Pourquoi Léa écrit-elle à Tom ?" is there, but hidden by the CSS.
+2. Hydration. Say it is `1 000 000` ms (the value in the tests). Deadline: `1 045 000`. The browser keeps `"reading:1045000"`.
+3. The timer shows `0:45`. The screen reader reads "Time to skim: 0:45".
+4. The key words are highlighted 6 times: `samedi`, `avant` (twice), `on se voit`, `la gare`, `Après`. "Samedi soir" is not highlighted: capital letter.
+5. The learner reloads at `1 035 000`. We read `"reading:1045000"` back. **10 s** are left, not 45. The box is red.
+6. At `1 045 000`, the time is at zero. The text disappears, the browser keeps `"question"`, the focus goes to "Answer from memory", Check is unblocked.
+7. They reload again: the value is `"question"`. The text does not come back.
+8. They answer and click Check. The text comes back above, with the "Correct" note.
 
-**Ensuite.** Les questions de détail à côté du même texte, puis l'ordre des phrases, puis l'examen sur un deuxième SMS (de Paul, `Vendredi 9:15`), sans mots surlignés.
+**Next.** The detail questions next to the same text, then the sentence order, then the exam on a second text message (from Paul, `Vendredi 9:15`), with no highlighted words.
 
-## 6. Les tests
+## 6. The tests
 
-| Fichier | Ce qu'il vérifie |
+| File | What it checks |
 |---|---|
-| [lib/reading.test.ts](../../../../apps/web/lib/reading.test.ts) (12 tests) | Les règles de `markKeywords` (toutes les fois, le plus long d'abord, mot entier). Le compte à rebours : nouveau, gardé après rechargement, fini, valeur bizarre → on recommence. Et `clock`. |
-| [kinds/reading.test.tsx](../../../../apps/web/components/lesson/kinds/reading.test.tsx) (11 tests) | Joue toute la leçon « Lire un SMS » sur le vrai cœur partagé, tout juste (Score 100) puis tout faux (Score 0). Vérifie le HTML de chaque page : « 5 key words » sans la situation, le survol vide avant l'hydratation, le minuteur `0:45`, les 6 surlignages, les notes « Correct answer » / « Your answer », le texte d'examen seulement à l'examen. |
-| [player/outline.test.ts](../../../../packages/shared/src/lessons/player/outline.test.ts) (Bastian, retouché par moi) | La présentation donne le nombre de mots clés, et jamais la situation ni le genre. |
-| Tests Playwright | Voir [../e2e-roadmap/README.md](../e2e-roadmap/README.md). |
+| [lib/reading.test.ts](../../../../apps/web/lib/reading.test.ts) (12 tests) | The `markKeywords` rules (every occurrence, longest first, whole word). The countdown: new, kept after a reload, over, odd value → start over. And `clock`. |
+| [kinds/reading.test.tsx](../../../../apps/web/components/lesson/kinds/reading.test.tsx) (11 tests) | Plays the whole "Reading a text message" lesson on the real shared core, all right (Score 100) then all wrong (Score 0). Checks the HTML of each page: "5 key words" without the situation, the skim empty before hydration, the `0:45` timer, the 6 highlights, the "Correct answer" / "Your answer" notes, the exam text only at the exam. |
+| [player/outline.test.ts](../../../../packages/shared/src/lessons/player/outline.test.ts) (Bastian, touched by me) | The intro gives the number of key words, and never the situation or the genre. |
+| Playwright tests | See [../e2e-roadmap/README.md](../e2e-roadmap/README.md). |
 
-Le test de composant transforme les composants en HTML avec `renderToStaticMarkup`, sans navigateur. **Limite** : pas d'effets, pas de CSS. Il ne voit donc que le survol « avant hydratation ». C'est pour ça que j'exporte `SkimOpen` (le survol ouvert) pour le tester à part, et que Playwright vérifie le vrai comportement.
+The component test turns the components into HTML with `renderToStaticMarkup`, with no browser. **Limit**: no effects, no CSS. So it only sees the "before hydration" skim. That is why I export `SkimOpen` (the open skim) to test it separately, and why Playwright checks the real behaviour.
 
-Commandes, depuis la racine :
+Commands, from the root:
 
 ```bash
-pnpm --filter @ft/web test     # tous les tests de apps/web
-pnpm --filter @ft/shared test  # dont outline.test.ts
-make test                      # tous les tests unitaires du dépôt
+pnpm --filter @ft/web test     # all the tests of apps/web
+pnpm --filter @ft/shared test  # including outline.test.ts
+make test                      # all the unit tests of the repo
 ```
 
-Pour lancer seulement les miens : `cd apps/web && pnpm exec vitest run lib/reading.test.ts components/lesson/kinds/reading.test.tsx`.
+To run only mine: `cd apps/web && pnpm exec vitest run lib/reading.test.ts components/lesson/kinds/reading.test.tsx`.
 
-Pour que Vitest lise les tests `.tsx`, #203 a ajouté `components/**/*.test.tsx` dans [vitest.config.mts](../../../../apps/web/vitest.config.mts).
+For Vitest to read the `.tsx` tests, #203 added `components/**/*.test.tsx` to [vitest.config.mts](../../../../apps/web/vitest.config.mts).
 
-## 7. Les concepts à savoir expliquer
+## 7. The concepts I need to be able to explain
 
-1. **L'annuaire de composants.** Le lecteur cherche un composant par type de bloc. Ajouter la lecture = ajouter des composants, sans modifier le lecteur.
-2. **Serveur d'abord, puis hydratation.** Ce qui dépend du navigateur (heure, `localStorage`, focus) se fait après l'hydratation, dans un `useEffect`.
-3. **Une heure de fin, pas un compteur.** Résiste aux onglets cachés et aux rechargements.
-4. **Ne pas croire le stockage aveuglément.** Une valeur bizarre → on recommence.
-5. **Deux blocs reliés par le CSS.** `:has()` cache la question tant que le texte est ouvert.
-6. **`hold`.** Un bloc peut bloquer le bouton Vérifier du lecteur.
-7. **Logique séparée de l'affichage.** `lib/reading.ts` n'utilise pas React : facile à tester.
-8. **Accessibilité.** Minuteur lu avec le temps, texte caché « Bonne réponse », focus déplacé quand un bouton disparaît.
-9. **Ne pas donner la réponse.** La présentation ne montre ni la situation ni le genre.
+1. **The component directory.** The player looks up a component by block type. Adding reading = adding components, without changing the player.
+2. **Server first, then hydration.** Whatever depends on the browser (time, `localStorage`, focus) happens after hydration, in a `useEffect`.
+3. **A deadline, not a counter.** Survives hidden tabs and reloads.
+4. **Do not trust storage blindly.** An odd value → start over.
+5. **Two blocks linked by CSS.** `:has()` hides the question while the text is open.
+6. **`hold`.** A block can block the player's Check button.
+7. **Logic separate from display.** `lib/reading.ts` does not use React: easy to test.
+8. **Accessibility.** Timer read out with the time, hidden "Correct answer" text, focus moved when a button disappears.
+9. **Do not give away the answer.** The intro shows neither the situation nor the genre.
 
-## 8. Questions possibles à l'oral
+## 8. Possible questions at the oral defence
 
-**Q : Qu'as-tu changé dans le lecteur de Bastian ?**
+**Q: What did you change in Bastian's player?**
 
-R : Presque rien. Une ligne dans l'annuaire, une ligne dans `player.tsx`, l'examen qui utilise ma boîte `Countdown`, et `useOrderFocus` dans `controls.tsx`. Le reste est dans mes fichiers.
+A: Almost nothing. One line in the directory, one line in `player.tsx`, the exam using my `Countdown` box, and `useOrderFocus` in `controls.tsx`. The rest is in my files.
 
-**Q : Pourquoi une heure de fin et pas « secondes restantes » ?**
+**Q: Why a deadline and not "seconds left"?**
 
-R : Un onglet caché ralentit les minuteurs, et un rechargement remettrait le compteur à zéro. Avec une heure de fin, on recalcule le temps restant à chaque fois.
+A: A hidden tab slows down timers, and a reload would reset the counter. With a deadline, we recompute the time left every time.
 
-**Q : Pourquoi le minuteur du survol n'est pas sur le serveur, comme celui de l'examen ?**
+**Q: Why is the skim timer not on the server, like the exam one?**
 
-R : #203 l'a choisi ainsi : le serveur ne garde pas d'heure de fin pour le survol. C'est une page d'entraînement : l'important est que le texte disparaisse avant la question. Le garder dans le navigateur suffit, sans changer l'API. *(Raison déduite du code, la PR ne la détaille pas.)*
+A: #203 chose it that way: the server does not keep a deadline for the skim. It is a practice page: what matters is that the text disappears before the question. Keeping it in the browser is enough, without changing the API. *(Reason inferred from the code, the PR does not spell it out.)*
 
-**Q : Que se passe-t-il si on recharge pendant le survol ? Et après ?**
+**Q: What happens if you reload during the skim? And after?**
 
-R : Pendant : on retrouve la même heure de fin, le temps continue de baisser. Après : la valeur gardée est « question », le texte ne revient pas.
+A: During: you get the same deadline back, the time keeps going down. After: the kept value is "question", the text does not come back.
 
-**Q : Pourquoi ne rien afficher avant l'hydratation ?**
+**Q: Why show nothing before hydration?**
 
-R : Le serveur ne sait pas si le survol est fini. S'il dessinait le texte, on le verrait un instant après un rechargement.
+A: The server does not know whether the skim is over. If it drew the text, you would see it for a moment after a reload.
 
-**Q : Comment la question est cachée ? Pourquoi pas un état React partagé ?**
+**Q: How is the question hidden? Why not shared React state?**
 
-R : Par une règle CSS avec `:has()`. Les deux blocs sont dessinés séparément par le lecteur. Un état partagé demandait de modifier le lecteur. Le CSS suffit, et marche même avant l'hydratation.
+A: With a CSS rule using `:has()`. The two blocks are drawn separately by the player. Shared state would have meant changing the player. CSS is enough, and works even before hydration.
 
-**Q : Qu'est-ce qui empêche de cliquer Vérifier sans avoir lu ?**
+**Q: What stops you from clicking Check without reading?**
 
-R : `hold('skim', { kind: 'block' })` : le lecteur désactive Vérifier tant que le texte est ouvert.
+A: `hold('skim', { kind: 'block' })`: the player disables Check while the text is open.
 
-**Q : Pourquoi ne pas montrer la situation sur la page de présentation ?**
+**Q: Why not show the situation on the intro page?**
 
-R : Elle donnait la réponse du survol. Exemple : « pour raconter ses trois jours à Marseille ».
+A: It gave away the skim answer. Example: "pour raconter ses trois jours à Marseille".
 
-**Q : Comment surlignes-tu les mots clés ?**
+**Q: How do you highlight the key words?**
 
-R : Toutes les fois où ils apparaissent, le plus long d'abord, mots entiers seulement, sans chevauchement. React affiche le texte comme du texte : pas d'injection HTML possible.
+A: Every time they appear, longest first, whole words only, with no overlap. React displays the text as text: no HTML injection possible.
 
-**Q : Comment testes-tu des composants sans navigateur ?**
+**Q: How do you test components without a browser?**
 
-R : Je les transforme en HTML et je joue toute la leçon sur le vrai cœur partagé. Limite : pas d'effets ni de CSS. Le vrai comportement est vérifié par Playwright.
+A: I turn them into HTML and play the whole lesson on the real shared core. Limit: no effects and no CSS. The real behaviour is checked by Playwright.
 
-**Q : Qu'as-tu fait pour l'accessibilité ?**
+**Q: What did you do for accessibility?**
 
-R : Le minuteur est lu avec le temps. La note a un texte caché « Bonne réponse ». Chaque groupe de choix est nommé par sa question. Le focus est déplacé quand un bouton disparaît. Plusieurs points viennent de la revue de Victor.
+A: The timer is read out with the time. The note has hidden "Correct answer" text. Each choice group is named by its question. The focus is moved when a button disappears. Several points came from Victor's review.

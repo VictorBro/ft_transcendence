@@ -128,7 +128,7 @@ export function Discussion({
         setTurns((current) => [
           ...current,
           { role: 'user', text: parsed.data.message },
-          // The API takes no longer turn; an answer never comes near it.
+          // The API takes no longer turn: a longer answer goes back cut.
           { role: 'assistant', text: answer.slice(0, DISCUSSION_LIMITS.turnText) },
         ]);
       return;

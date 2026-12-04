@@ -11,13 +11,10 @@ import {
 
 import { Cell } from '../question-batch';
 
-// This file only builds text: the "system" and "user" messages sent to the LLM to
-// write one batch of questions. Nothing here calls the LLM or the database.
-
-// The big shared part of the system message: what each CEFR level (A1 to C2) looks
-// like, how to judge difficulty, how to write wrong options, and what to avoid.
-// It is a template string (between backticks), so it can span many lines.
-// Same text for every language and level: the examples are English illustrations the model adapts, never copies.
+/**
+ * The shared part of the system message: what each CEFR level looks like, how to judge
+ * difficulty, how to write wrong options, what to avoid. Same text for every language and level.
+ */
 const CEFR_LEVEL_REFERENCE = `CEFR LEVEL REFERENCE: USE THIS AS THE PRIMARY DIFFICULTY CALIBRATION
 The CEFR describes a learner's overall ability to use a language. For these test questions, translate that ability into observable linguistic difficulty: which words, structures, sentence patterns and inferences a candidate must handle to answer correctly.
 The examples below are in English and only illustrate the difficulty of each level. Do NOT copy or translate them. Build original items using the equivalent structures of the target language; if a structure does not exist in that language, test the closest structure of comparable difficulty.
@@ -109,15 +106,8 @@ ANTI-PATTERNS. DO NOT:
 The goal is to measure language proficiency, not general knowledge.`;
 
 /**
- * The parts of the prompt that change with the category. For each one it returns:
- * - count: how many questions to write (grammar: one per topic, 13;
- *   vocabulary: VOCABULARY_BATCH_SIZE; reading: READING_BATCH_SIZE).
- * - rules: extra rules for this category, added to the RULES list.
- * - calibration: how to judge difficulty for this category, added after the CEFR text.
- * - user: the short request sent as the "user" message.
- * The numbers here must match generatedBatchSchema in @ft/shared, which checks the reply:
- * both read the same constants, so they cannot disagree.
- * The parameter "{ lang, level, category }: Cell" opens the cell into three variables.
+ * The parts of the prompt that change with the category: count (how many questions), rules,
+ * calibration (how to judge difficulty) and user (the request).
  */
 function categoryBrief({ lang, level, category }: Cell) {
   switch (category) {
@@ -162,26 +152,15 @@ Calibrate the passage and the question separately.
 }
 
 /**
- * Builds the two messages for one batch: "system" (all the rules) and "user" (the request).
- * QuestionStockService spreads them into the LLM request with "...buildQuestionBatchPrompt(cell)".
- *
- * The format comes from the response schema, so the prompt only carries the content rules.
- * (The JSON shape is sent to Gemini separately, as responseJsonSchema.)
- *
- * The system message is, in order: the task, RULES, the CEFR reference, the category
- * calibration, and a check list the model must run silently before each question.
+ * Builds the two messages of one batch: "system" (the task, the rules, the CEFR reference, the
+ * calibration, a silent check list) and "user" (the request). The JSON shape is sent apart.
  */
 export function buildQuestionBatchPrompt(cell: Cell): { system: string; user: string } {
   const { lang, level, category } = cell;
   const { count, rules, calibration, user } = categoryBrief(cell);
-  // The levels just below and just above, to tell the model "harder than A2, easier than B2".
-  // LEVELS[-1] (below A1) and LEVELS[6] (above C2) give undefined, hence "Level | undefined".
   const index = LEVELS.indexOf(level);
   const lower: Level | undefined = LEVELS[index - 1];
   const upper: Level | undefined = LEVELS[index + 1];
-
-  // "${lower ? `...` : ''}" adds the sentence only when that level exists:
-  // no "harder than ..." for A1, no "nothing above ..." for C2.
 
   const system = `You are an expert CEFR language exam designer.
 Write ${count} multiple-choice placement questions for category "${category}", in language "${lang}", at CEFR level ${level}.
