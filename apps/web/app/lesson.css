@@ -13,7 +13,7 @@ header:has(+ main .lesson-view) > div {
   min-width: 0;
   margin: -12px;
   padding: 12px;
-  color: #e2e8f0;
+  color: var(--ink);
   overflow-wrap: anywhere;
 }
 .lesson-layout {
@@ -33,16 +33,16 @@ header:has(+ main .lesson-view) > div {
 }
 .lesson-sidebar {
   padding: 22px 20px 16px;
-  border: 1px solid #1e293b;
+  border: 1px solid var(--hairline);
   border-radius: 20px;
-  background: #0f172a;
+  background: var(--surface);
   max-height: calc(100dvh - 32px);
   overflow-y: auto;
   scrollbar-width: thin;
 }
 .lesson-nav-kicker {
   margin-bottom: 2px;
-  color: #94a3b8;
+  color: var(--ink-2);
   font-size: 14px;
 }
 .lesson-nav-title {
@@ -52,7 +52,7 @@ header:has(+ main .lesson-view) > div {
 }
 .lesson-nav-note {
   margin-top: 16px;
-  color: #94a3b8;
+  color: var(--ink-2);
   font-size: 14px;
   line-height: 1.5;
 }
@@ -80,10 +80,10 @@ header:has(+ main .lesson-view) > div {
   bottom: 2px;
   left: 14px;
   width: 2px;
-  background: #1e293b;
+  background: var(--fill-3);
 }
 .lesson-timeline-point.is-done::before {
-  background: var(--point-color);
+  background: var(--success);
   opacity: 0.5;
 }
 .lesson-marker {
@@ -94,43 +94,47 @@ header:has(+ main .lesson-view) > div {
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  border: 2px solid var(--point-color);
+  border: 0;
   border-radius: 50%;
-  background: #0f172a;
-  color: var(--point-color);
-  font-size: 14px;
-  font-weight: 700;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1.5px var(--ink-3);
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 600;
 }
-.is-done > .lesson-marker,
-.is-current > .lesson-marker {
-  background: var(--point-color);
-  color: #020617;
+/* One state, one colour: done is green, the current step the accent. */
+.is-done > .lesson-marker {
+  background: var(--success);
+  box-shadow: none;
+  color: var(--on-accent);
 }
 .is-current > .lesson-marker {
-  box-shadow: 0 0 0 5px color-mix(in srgb, var(--point-color) 20%, transparent);
+  background: var(--accent);
+  box-shadow: 0 0 0 5px var(--accent-soft);
+  color: var(--on-accent);
 }
 .lesson-point-title {
   display: block;
-  color: #94a3b8;
+  color: var(--ink-2);
 }
 .is-current .lesson-point-title {
-  color: #f1f5f9;
+  color: var(--ink);
   font-weight: 650;
 }
 .lesson-point-state {
   display: block;
   margin-top: 2px;
-  color: #94a3b8;
+  color: var(--ink-2);
   font-size: 14px;
 }
 .is-current .lesson-point-state {
-  color: var(--point-color);
+  color: var(--accent);
 }
 .lesson-mobile-navigation {
   display: none;
 }
 .lesson-player-header {
-  border-bottom: 1px solid #1e293b;
+  border-bottom: 1px solid var(--hairline);
   padding-bottom: 20px;
   margin-bottom: 28px;
 }
@@ -149,7 +153,7 @@ header:has(+ main .lesson-view) > div {
   min-width: 80px;
 }
 .lesson-session-meters [role='progressbar'] > div {
-  background: #635bff;
+  background: var(--accent);
 }
 .lesson-progress-percent {
   font-size: 16px;
@@ -158,10 +162,10 @@ header:has(+ main .lesson-view) > div {
   display: flex;
   flex-direction: column;
   gap: 24px;
-  border: 1px solid #1e293b;
+  border: 1px solid var(--hairline);
   border-radius: 12px;
   padding: 32px;
-  background: #0f172a;
+  background: var(--surface);
   font-size: 18px;
   line-height: 1.55;
 }
@@ -178,7 +182,7 @@ header:has(+ main .lesson-view) > div {
 }
 .lesson-task-label {
   margin: 12px 0 16px;
-  color: #94a3b8;
+  color: var(--ink-2);
   font-size: 16px;
 }
 .lesson-task-heading {
@@ -199,7 +203,7 @@ header:has(+ main .lesson-view) > div {
   overflow-wrap: normal;
 }
 .lesson-task .lesson-item + .lesson-item {
-  border-top: 1px solid #334155;
+  border-top: 1px solid var(--ring);
   padding-top: 24px;
 }
 .lesson-exam-card {
@@ -207,16 +211,16 @@ header:has(+ main .lesson-view) > div {
   align-items: flex-start;
   gap: 16px;
   padding: 14px 18px;
-  border: 1px solid #334155;
-  border-left: 3px solid #67e8f9;
-  border-radius: 10px;
-  background: #020617;
+  border: 1px solid var(--ring);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-row);
+  background: var(--surface);
 }
 .lesson-exam-card-number {
   flex: 0 0 auto;
   min-width: 24px;
   padding-top: 8px;
-  color: #67e8f9;
+  color: var(--accent);
   font-size: 18px;
   font-weight: 700;
 }
@@ -228,9 +232,9 @@ header:has(+ main .lesson-view) > div {
   margin-top: 8px;
 }
 .lesson-main-button {
-  min-height: 52px;
-  padding: 12px 24px;
-  font-size: 16px;
+  min-height: 40px;
+  padding: 8px 18px;
+  font-size: 15px;
 }
 .lesson-choice-options [role='radio'] {
   display: flex;
@@ -240,12 +244,12 @@ header:has(+ main .lesson-view) > div {
 }
 .lesson-task [role='radio'] {
   min-height: 52px;
-  border-radius: 8px;
+  border-radius: var(--radius-row);
   padding: 12px 18px;
 }
 .lesson-countdown {
   min-width: 160px;
-  background: #020617;
+  background: var(--surface);
 }
 .lesson-new-verbs {
   margin: 8px 0;
@@ -264,45 +268,56 @@ header:has(+ main .lesson-view) > div {
   margin: 0 auto;
   padding-bottom: 28px;
 }
+/* A glass pill, like every secondary action. */
 .lesson-back-link {
   display: inline-flex;
-  min-height: 44px;
+  height: 32px;
   align-items: center;
   margin-bottom: 22px;
-  color: #94a3b8;
-  font-size: 16px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: var(--glass-strong);
+  box-shadow: var(--e-control);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+  transition: filter 150ms var(--ease-verso);
 }
 .lesson-back-link:hover {
-  color: #f1f5f9;
+  filter: brightness(0.96);
 }
 .lesson-start-card {
   display: flex;
   flex-direction: column;
   gap: 28px;
   padding: 32px;
-  border: 1px solid #1e293b;
-  border-radius: 12px;
-  background: #0f172a;
-  font-size: 18px;
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  box-shadow: var(--e-raised);
+  font-size: 16px;
   line-height: 1.5;
 }
 .lesson-start-card h1 {
-  font-size: 32px;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
 }
 .lesson-outline-section {
   display: flex;
   align-items: flex-start;
   gap: 22px;
   padding: 12px 14px;
-  border: 1px solid #1e293b;
-  border-left: 3px solid var(--point-color);
-  border-radius: 8px;
+  border-radius: var(--radius-row);
+}
+.lesson-outline-section + .lesson-outline-section {
+  border-top: 0.5px solid var(--hairline);
 }
 .lesson-section-letter {
   min-width: 18px;
   padding-top: 2px;
-  color: var(--point-color);
-  font-weight: 700;
+  color: var(--ink-3);
+  font-weight: 500;
 }
 .lesson-outline-number {
   display: flex;
@@ -312,21 +327,24 @@ header:has(+ main .lesson-view) > div {
   align-items: center;
   justify-content: center;
   margin-top: 2px;
-  border: 2px solid var(--point-color);
+  border: 0;
   border-radius: 50%;
-  color: var(--point-color);
-  font-size: 13px;
-  font-weight: 650;
+  box-shadow: inset 0 0 0 1.5px var(--ink-3);
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 600;
 }
 .lesson-time-chip {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  border: 1px solid #334155;
-  border-radius: 10px;
-  padding: 3px 12px;
-  background: #020617;
-  font-size: 14px;
+  gap: 5px;
+  height: 22px;
+  border-radius: 999px;
+  padding: 0 8px;
+  background: var(--fill-2);
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 500;
   white-space: nowrap;
 }
 .lesson-start-actions > div {
@@ -335,9 +353,9 @@ header:has(+ main .lesson-view) > div {
 .lesson-start-actions button,
 .lesson-start-actions a {
   justify-content: center;
-  min-height: 52px;
+  min-height: 40px;
   flex: 1;
-  padding: 12px 24px;
+  padding: 8px 18px;
 }
 .lesson-start-actions > div:not(.flex-wrap) > button {
   width: 100%;
@@ -359,15 +377,15 @@ header:has(+ main .lesson-view) > div {
   justify-content: space-between;
   gap: 16px;
   padding: 12px 15px;
-  border: 1px solid #334155;
+  border: 1px solid var(--ring);
   border-radius: 12px;
-  background-color: #1e1b4b;
-  color: #cbd5e1;
+  background-color: var(--accent-soft);
+  color: var(--ink-2);
   font-size: 15px;
   line-height: 1.45;
 }
 .lesson-result-choice > span:last-child {
-  color: #94a3b8;
+  color: var(--ink-2);
   font-size: 14px;
 }
 .lesson-result-choice.is-nested {
@@ -379,77 +397,77 @@ header:has(+ main .lesson-view) > div {
   margin-top: 16px;
 }
 .lesson-result-choice[aria-current='true'] {
-  outline: 2px solid #f1f5f9;
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
   box-shadow: none;
-  color: #f1f5f9;
+  color: var(--ink);
   font-weight: 650;
 }
 .lesson-result-choice:hover {
-  border-color: #818cf8;
+  border-color: var(--accent);
 }
 .lesson-results-banner {
   display: flex;
   flex-direction: column;
   gap: 16px;
-  border: 1px solid #334155;
-  border-radius: 14px;
+  border: 1px solid var(--ring);
+  border-radius: var(--radius-card);
   padding: 32px;
-  background-color: #1e1b4b;
+  background-color: var(--accent-soft);
 }
 .lesson-result-choice.score-excellent,
 .lesson-results-banner.score-excellent {
-  background: #14532d;
+  background: var(--success-soft);
 }
 .lesson-result-choice.score-passed,
 .lesson-results-banner.score-passed {
-  background: repeating-linear-gradient(135deg, #1e1b4b 0 15px, #312e81 15px 30px);
+  background: var(--accent-soft);
 }
 .lesson-result-choice.score-partial,
 .lesson-results-banner.score-partial {
-  background: repeating-linear-gradient(135deg, #4c1d95 0 15px, #7f1d1d 15px 30px);
+  background: var(--warning-soft);
 }
 .lesson-result-choice.score-low,
 .lesson-results-banner.score-low {
-  background: #7f1d1d;
+  background: var(--danger-soft);
 }
 .lesson-result-choice.score-excellent {
-  border-color: #22c55e;
-  color: #f0fdf4;
+  border-color: var(--success);
+  color: var(--ink);
 }
 .lesson-result-choice.score-excellent > span:last-child {
-  color: #bbf7d0;
+  color: var(--ink-2);
 }
 .lesson-result-choice.score-low {
-  border-color: #f87171;
-  color: #fef2f2;
+  border-color: var(--danger);
+  color: var(--ink);
 }
 .lesson-result-choice.score-low > span:last-child {
-  color: #fecaca;
+  color: var(--danger);
 }
 .lesson-result-choice.score-passed,
 .lesson-result-choice.score-partial {
-  border-color: #a78bfa;
-  color: #faf5ff;
+  border-color: var(--warning);
+  color: var(--ink);
 }
 .lesson-result-choice.score-passed > span:last-child,
 .lesson-result-choice.score-partial > span:last-child {
-  color: #f3e8ff;
+  color: var(--ink-2);
 }
 .lesson-finish-summary {
-  border-bottom: 1px solid #1e293b;
+  border-bottom: 1px solid var(--hairline);
   padding-bottom: 20px;
   font-size: 16px;
   line-height: 1.6;
 }
 .lesson-result-rows {
-  border: 1px solid #334155;
+  border: 1px solid var(--ring);
   border-left-width: 4px;
-  border-radius: 14px;
+  border-radius: var(--radius-card);
   padding: 0 20px;
 }
 .lesson-result-row {
-  border-bottom: 1px solid #1e293b;
+  border-bottom: 1px solid var(--hairline);
   padding: 20px 0;
   font-size: 18px;
 }
@@ -532,7 +550,7 @@ header:has(+ main .lesson-view) > div {
   }
   .lesson-session-meters {
     grid-row: 3;
-    border-bottom: 1px solid #1e293b;
+    border-bottom: 1px solid var(--hairline);
     padding-bottom: 12px;
   }
   .lesson-task {
@@ -554,13 +572,17 @@ header:has(+ main .lesson-view) > div {
     position: absolute;
     inset: 50% calc(4px + (100% - 8px) / var(--strip-count) / 2) auto;
     height: 3px;
-    background: linear-gradient(to right, #635bff var(--strip-fill), #1e293b var(--strip-fill));
+    background: linear-gradient(
+      to right,
+      var(--accent) var(--strip-fill),
+      var(--fill-3) var(--strip-fill)
+    );
   }
   .lesson-point-strip .lesson-marker {
     width: min(26px, 100%);
     height: auto;
     aspect-ratio: 1;
-    background: #020617;
+    background: var(--surface);
     font-size: 12px;
     cursor: pointer;
   }
@@ -570,9 +592,11 @@ header:has(+ main .lesson-view) > div {
     width: 100%;
     min-width: 0;
   }
-  .lesson-point-strip .is-done .lesson-marker,
+  .lesson-point-strip .is-done .lesson-marker {
+    background: var(--success);
+  }
   .lesson-point-strip .is-current .lesson-marker {
-    background: var(--point-color);
+    background: var(--accent);
   }
   .lesson-point-strip button::after {
     content: '';
@@ -586,10 +610,10 @@ header:has(+ main .lesson-view) > div {
     left: 0;
     right: 0;
     padding: 12px 16px;
-    border: 1px solid #334155;
-    border-radius: 8px;
-    background: #0f172a;
-    box-shadow: 0 8px 20px #020617;
+    border: 1px solid var(--ring);
+    border-radius: var(--radius-row);
+    background: var(--surface);
+    box-shadow: var(--e-float);
     font-size: 15px;
   }
   .lesson-session-meters [role='progressbar'] {
@@ -678,10 +702,10 @@ header:has(+ main .lesson-view) > div {
   height: 100%;
   min-height: 80px;
   padding: 14px 16px;
-  border: 1px solid #334155;
-  border-radius: 8px;
-  background: #020617;
-  color: #f1f5f9;
+  border: 1px solid var(--ring);
+  border-radius: var(--radius-row);
+  background: var(--surface);
+  color: var(--ink);
   text-align: left;
   cursor: pointer;
 }
@@ -704,30 +728,30 @@ header:has(+ main .lesson-view) > div {
 }
 .lesson-match-button:hover,
 .lesson-match-button:focus-visible {
-  border-color: #818cf8;
+  border-color: var(--accent);
 }
 .lesson-match-button.is-paired {
-  outline: 2px solid #f1f5f9;
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
   box-shadow: none;
 }
 .lesson-match-button[aria-pressed='true'] {
-  border-color: #635bff;
-  background: #1e1b4b;
+  border-color: var(--accent);
+  background: var(--accent-soft);
 }
 .lesson-match-button:disabled {
   cursor: default;
 }
 .lesson-match-button[data-outcome='fully_correct'] {
-  border-color: #22c55e;
-  background: rgb(34 197 94 / 10%);
-  box-shadow: inset 0 0 0 1px #22c55e;
+  border-color: var(--success);
+  background: var(--success-soft);
+  box-shadow: inset 0 0 0 1px var(--success);
 }
 .lesson-match-button[data-outcome='incorrect'],
 .lesson-match-button[data-outcome='unanswered'] {
-  border-color: #ef4444;
-  background: rgb(239 68 68 / 10%);
-  box-shadow: inset 0 0 0 1px #ef4444;
+  border-color: var(--danger);
+  background: var(--danger-soft);
+  box-shadow: inset 0 0 0 1px var(--danger);
 }
 .lesson-pair-badge {
   display: inline-grid;
@@ -736,7 +760,7 @@ header:has(+ main .lesson-view) > div {
   min-width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: #635bff;
+  background: var(--accent);
   color: white;
   font-size: 13px;
   font-weight: 700;
@@ -752,7 +776,7 @@ header:has(+ main .lesson-view) > div {
 }
 .lesson-match-curves path {
   fill: none;
-  stroke: #635bff;
+  stroke: var(--accent);
   stroke-width: 2.5;
   stroke-linecap: round;
 }
@@ -761,10 +785,10 @@ header:has(+ main .lesson-view) > div {
   opacity: 0.8;
 }
 .lesson-match-curves .is-correct {
-  stroke: #22c55e;
+  stroke: var(--success);
 }
 .lesson-match-curves .is-incorrect {
-  stroke: #ef4444;
+  stroke: var(--danger);
   stroke-dasharray: 7 6;
 }
 @container (min-width: 560px) {
@@ -796,10 +820,10 @@ header:has(+ main .lesson-view) > div {
   place-items: center;
   width: 42px;
   height: 42px;
-  border: 1px solid #334155;
+  border: 1px solid var(--ring);
   border-radius: 50%;
-  background: #020617;
-  color: #f1f5f9;
+  background: var(--surface);
+  color: var(--ink);
 }
 .lesson-listen.is-small {
   width: 32px;
@@ -815,7 +839,7 @@ header:has(+ main .lesson-view) > div {
 }
 .lesson-listen:hover,
 .lesson-listen:focus-visible {
-  border-color: #818cf8;
+  border-color: var(--accent);
 }
 .lesson-matching-column > li.has-listen {
   position: relative;
@@ -848,14 +872,14 @@ header:has(+ main .lesson-view) > div {
   display: flex;
   min-height: 196px;
   align-items: center;
-  border: 1px solid #334155;
+  border: 1px solid var(--ring);
   border-radius: 12px;
-  background: #020617;
+  background: var(--surface);
   padding: 24px 56px 24px 26px;
 }
 .lesson-flashcard[data-face='back'] {
   align-items: flex-start;
-  border-color: #635bff;
+  border-color: var(--accent);
 }
 .lesson-flashcard-turn {
   position: absolute;
@@ -870,15 +894,15 @@ header:has(+ main .lesson-view) > div {
   width: 40px;
   height: 40px;
   padding: 10px;
-  border: 1px solid #334155;
+  border: 1px solid var(--ring);
   border-radius: 50%;
-  background: #0f172a;
+  background: var(--surface);
 }
 .lesson-flashcard[data-face='back'] .lesson-flashcard-turn svg {
-  border-color: #635bff;
+  border-color: var(--accent);
 }
 .lesson-flashcard-turn:focus-visible {
-  outline: 2px solid #f1f5f9;
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
 }
 .lesson-flashcard-face {
@@ -898,7 +922,7 @@ header:has(+ main .lesson-view) > div {
   line-height: 1.25;
 }
 .lesson-flashcard[data-face='back'] .lesson-flashcard-word {
-  color: #c7d2fe;
+  color: var(--accent);
 }
 .lesson-flashcard-example {
   display: flex;
@@ -913,41 +937,41 @@ header:has(+ main .lesson-view) > div {
   flex-direction: column;
   gap: 12px;
   padding: 12px 14px;
-  border: 1px solid #1e293b;
-  border-radius: 8px;
-  background: #020617;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-row);
+  background: var(--surface);
 }
 .lesson-gender-row.is-right {
-  border-color: #15803d;
+  border-color: var(--success);
 }
 .lesson-gender-row.is-wrong {
-  border-color: #b91c1c;
+  border-color: var(--danger);
 }
 .lesson-task .lesson-pill {
   min-height: 44px;
   padding: 6px 14px;
-  border: 1px solid #334155;
+  border: 1px solid var(--ring);
   border-radius: 999px;
-  background: #020617;
-  color: #f1f5f9;
+  background: var(--surface);
+  color: var(--ink);
   font-size: 18px;
 }
 .lesson-pill:not(:disabled):hover {
-  border-color: #818cf8;
+  border-color: var(--accent);
 }
 .lesson-pill.is-chosen {
-  border: 2px solid #635bff;
-  background: #1e1b4b;
+  border: 2px solid var(--accent);
+  background: var(--accent-soft);
 }
 .lesson-pill.is-correct {
-  border: 2px solid #22c55e;
-  background: #1e1b4b;
-  color: #4ade80;
+  border: 2px solid var(--success);
+  background: var(--accent-soft);
+  color: var(--success);
 }
 .lesson-pill.is-incorrect {
-  border: 2px solid #ef4444;
-  background: #1e1b4b;
-  color: #f87171;
+  border: 2px solid var(--danger);
+  background: var(--accent-soft);
+  color: var(--danger);
 }
 
 /* The typed gaps' four words, centred above the sentence. */
@@ -968,13 +992,13 @@ header:has(+ main .lesson-view) > div {
   justify-content: center;
   gap: 4px 10px;
   padding: 16px;
-  border: 1px solid #1e293b;
-  border-radius: 6px;
-  background: #131c2f;
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-row);
+  background: var(--sunken);
   text-align: center;
 }
 .lesson-reference-card.is-right {
-  border: 2px solid #22c55e;
+  border: 2px solid var(--success);
 }
 
 /* The translation exam: the word and its badge, then the field. */
@@ -986,16 +1010,16 @@ header:has(+ main .lesson-view) > div {
 }
 .lesson-article-badge {
   padding: 0 9px;
-  border: 1px solid #334155;
+  border: 1px solid var(--ring);
   border-radius: 999px;
-  color: #94a3b8;
+  color: var(--ink-2);
   font-size: 13px;
   line-height: 22px;
 }
 .lesson-article-badge.is-missing {
-  border-color: #ef4444;
-  background: rgb(239 68 68 / 15%);
-  color: #fecaca;
+  border-color: var(--danger);
+  background: var(--danger-soft);
+  color: var(--danger);
 }
 @media (max-width: 600px) {
   .lesson-exam-word {
@@ -1034,7 +1058,7 @@ header:has(+ main .lesson-view) > div {
 /* Functions (#149). */
 .lesson-flashcard-explanation {
   margin-top: -14px;
-  color: #94a3b8;
+  color: var(--ink-2);
   font-size: 17px;
 }
 .lesson-situation {
@@ -1042,10 +1066,9 @@ header:has(+ main .lesson-view) > div {
 }
 /* A role over its line: LE SERVEUR. */
 .lesson-role {
-  color: #94a3b8;
-  font-size: 13px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 500;
 }
 /* The dialogue: one role on the left, the other on the right. */
 .lesson-dialogue {
@@ -1059,14 +1082,14 @@ header:has(+ main .lesson-view) > div {
   flex-direction: column;
   gap: 10px;
   width: min(100%, 80%);
-  border: 1px solid #334155;
+  border: 1px solid var(--ring);
   border-radius: 12px;
-  background: #020617;
+  background: var(--surface);
   padding: 22px 64px 22px 20px;
 }
 .lesson-dialogue-line.is-other {
   align-self: flex-end;
-  background: #0f172a;
+  background: var(--surface);
 }
 /* A turnable line: the whole card turns, its speaker only speaks. */
 .lesson-dialogue-line:has(> .lesson-flashcard-turn) > :not(.lesson-flashcard-turn) {
@@ -1077,7 +1100,7 @@ header:has(+ main .lesson-view) > div {
   pointer-events: auto;
 }
 .lesson-dialogue-line .lesson-flashcard-turn[aria-pressed='true'] svg {
-  border-color: #635bff;
+  border-color: var(--accent);
 }
 /* The listening reply: a speaker beside each reply. */
 .lesson-reply {
@@ -1109,15 +1132,15 @@ header:has(+ main .lesson-view) > div {
 /* The lesson's expressions inside a model dialogue line (#149). */
 .lesson-expression-mark {
   font-weight: 700;
-  color: rgb(199 210 254);
+  color: var(--accent);
 }
 
 /* Reading (#148), after the reading mockups of the lesson prototype. */
 .reading-document {
   padding: 20px 24px;
-  border: 1px solid #334155;
+  border: 1px solid var(--ring);
   border-radius: 12px;
-  background: #020617;
+  background: var(--surface);
   line-height: 1.6;
   overflow-wrap: anywhere;
 }
@@ -1132,7 +1155,7 @@ header:has(+ main .lesson-view) > div {
   flex-wrap: wrap;
   gap: 4px 16px;
   margin-bottom: 12px;
-  color: #94a3b8;
+  color: var(--ink-2);
   font-size: 16px;
 }
 /* A line break inside a paragraph starts a new line: a menu, a timetable. */
@@ -1146,9 +1169,9 @@ header:has(+ main .lesson-view) > div {
 /* A key word in the text. */
 .reading-keyword {
   padding: 0 0.1em;
-  border-bottom: 2px solid #635bff;
+  border-bottom: 2px solid var(--accent);
   border-radius: 3px;
-  background: rgb(99 91 255 / 25%);
+  background: var(--accent-soft);
   color: inherit;
 }
 /* The skim page: the countdown on the left, I've finished reading on the right. */
@@ -1171,11 +1194,11 @@ header:has(+ main .lesson-view) > div {
 }
 .reading-question-prompt {
   font-weight: 600;
-  color: #e2e8f0;
+  color: var(--ink);
 }
 /* A rule between the questions, as on the screens. */
 .lesson-items > .reading-questions ~ .reading-questions {
-  border-top: 1px solid #1e293b;
+  border-top: 1px solid var(--hairline);
   padding-top: 20px;
 }
 /* The exam numbers its questions: 1. Quel jour est le match ? */
@@ -1185,23 +1208,23 @@ header:has(+ main .lesson-view) > div {
 .lesson-view[data-page-role='exam'] .reading-question-prompt::before {
   counter-increment: reading-question;
   content: counter(reading-question) '. ';
-  color: #94a3b8;
+  color: var(--ink-2);
 }
 /* The correction under a checked question. */
 .reading-note {
   display: flex;
   flex-direction: column;
   gap: 4px;
-  border-left: 4px solid #ef4444;
+  border-left: 4px solid var(--danger);
   padding: 12px 16px;
-  background: #020617;
+  background: var(--surface);
 }
 .reading-note.is-right {
-  border-left-color: #22c55e;
+  border-left-color: var(--success);
 }
 /* The side document takes the focus, so a keyboard can scroll it. */
 .reading-doc-slot.is-side:focus-visible {
-  outline: 2px solid #f1f5f9;
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
   border-radius: 12px;
 }

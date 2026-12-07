@@ -48,11 +48,14 @@ export default async function MessagesPage({
       <div className="flex flex-col gap-2">
         {/* A phone shows the list or the thread, never both. */}
         {other === undefined ? null : (
-          <Link href="/chat" className="self-start text-sm underline underline-offset-4 lg:hidden">
+          <Link
+            href="/chat"
+            className="self-start text-sm font-medium text-accent underline-offset-4 hover:underline lg:hidden"
+          >
             {t('allMessages')}
           </Link>
         )}
-        <h1 className="text-2xl font-semibold tracking-tight">{t('title')}</h1>
+        <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">{t('title')}</h1>
       </div>
 
       <div className="flex min-h-0 flex-1 flex-col gap-6 lg:flex-row">
@@ -68,7 +71,7 @@ export default async function MessagesPage({
         </div>
 
         {other === undefined || page === null ? (
-          <p className="flex flex-1 items-center justify-center rounded-2xl border border-dashed border-slate-800 p-6 text-slate-400 max-lg:hidden">
+          <p className="flex flex-1 items-center justify-center rounded-card border border-dashed border-ring p-6 text-slate-400 max-lg:hidden">
             {t('choose')}
           </p>
         ) : (

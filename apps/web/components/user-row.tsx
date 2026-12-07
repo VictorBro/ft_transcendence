@@ -38,7 +38,7 @@ export function UserRow({
         <Link
           href={`/users/${user.id}`}
           prefetch={false}
-          className="max-w-full self-start truncate underline underline-offset-4"
+          className="max-w-full self-start truncate font-[550] underline-offset-4 hover:underline"
         >
           {user.displayName}
         </Link>

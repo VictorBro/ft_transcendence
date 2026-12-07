@@ -13,8 +13,8 @@ export default async function SignUpPage() {
   const t = await getTranslations('SignUpPage');
 
   return (
-    <div className="mx-auto flex w-full max-w-sm flex-col gap-8">
-      <h1 className="text-2xl font-semibold tracking-tight">{t('heading')}</h1>
+    <div className="mx-auto flex w-full max-w-[420px] flex-col gap-6 rounded-window bg-surface p-6 shadow-raised sm:p-8">
+      <h1 className="text-2xl leading-[1.2] font-[650] tracking-[-0.022em]">{t('heading')}</h1>
       <SignUpForm />
     </div>
   );

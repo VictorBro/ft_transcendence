@@ -46,7 +46,7 @@ export default async function FriendsPage({
   return (
     <div className="mx-auto flex w-full max-w-md flex-col gap-10">
       <section className="flex flex-col gap-4">
-        <h1 className="text-2xl font-semibold tracking-tight">{t('title')}</h1>
+        <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">{t('title')}</h1>
         {/* Keyed, so the field follows the URL, e.g. after the menu's Friends link. */}
         <FriendSearch key={query} query={query} />
         {found === null ? null : found.length === 0 ? (

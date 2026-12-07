@@ -42,7 +42,7 @@ export function GoalPicker({ lang, dailyGoal }: { lang: Language; dailyGoal: Dai
         <select
           value={value}
           onChange={onChange}
-          className="w-36 shrink-0 cursor-pointer rounded-md border border-slate-800 bg-slate-900 py-1.5 pr-7 pl-2 text-slate-300 transition-colors hover:text-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500"
+          className="w-36 shrink-0 cursor-pointer h-control-md rounded-full bg-fill-2 pr-7 pl-3 font-medium text-ink transition-colors hover:bg-fill-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         >
           {DAILY_GOALS.map((goal) => (
             <option key={goal} value={goal}>

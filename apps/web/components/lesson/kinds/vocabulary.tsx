@@ -185,7 +185,7 @@ function ExamWord({
           autoCapitalize="off"
           spellCheck={false}
           onChange={(e) => set({ text: e.target.value })}
-          className={`min-h-11 w-full min-w-0 rounded-md border bg-slate-950 px-3 py-2 text-slate-100 outline-none focus-visible:ring-2 focus-visible:ring-slate-100 ${
+          className={`min-h-11 w-full min-w-0 rounded-md border bg-slate-950 px-3 py-2 text-slate-100 outline-none focus-visible:ring-1 focus-visible:ring-accent ${
             missing && nudged ? 'border-red-500' : 'border-slate-700'
           }`}
         />

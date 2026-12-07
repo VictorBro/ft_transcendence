@@ -20,13 +20,15 @@ export default async function HomePage() {
           on nothing but logo. */}
       <section className="flex flex-col-reverse items-center gap-8 lg:flex-row lg:justify-between lg:gap-12">
         <div className="flex flex-col gap-4">
-          <h1 className="max-w-3xl text-4xl font-bold tracking-tight text-balance sm:text-5xl lg:mt-16 lg:text-6xl">
+          <h1 className="max-w-3xl text-[44px] leading-[1.02] font-bold tracking-[-0.04em] text-balance sm:text-[56px] lg:mt-16 lg:text-[66px]">
             {t('headline')}
           </h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-300">{t('intro')}</p>
+          <p className="mt-4 max-w-2xl text-lg leading-normal tracking-[-0.005em] text-ink-2">
+            {t('intro')}
+          </p>
           <Link
             href={user ? '/learn' : '/signup'}
-            className="mt-4 flex w-fit items-center rounded-full bg-indigo-700 px-12 py-4 text-base font-semibold text-white shadow-sm transition-colors hover:bg-indigo-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-700 active:bg-indigo-900 sm:px-20"
+            className="press mt-4 flex h-control-lg w-fit items-center rounded-full bg-accent px-[18px] text-[15px] font-medium text-on-accent shadow-filled focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent active:bg-accent-press"
           >
             {user ? t('continueLearning') : t('startNow')}
           </Link>

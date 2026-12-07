@@ -51,7 +51,9 @@ export function ResultScreen({
     <div className="mx-auto flex w-full max-w-2xl flex-col gap-10 py-6 wrap-break-word">
       <section className="flex flex-col gap-6">
         <div className="flex items-center justify-between gap-4">
-          <h1 className="text-2xl font-semibold tracking-tight">{t('resultHeading')}</h1>
+          <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">
+            {t('resultHeading')}
+          </h1>
           {/* "Continue" only for a run answered on this page; a report that
               came with the page load leads back. */}
           <Link href={exit} className={`${PRIMARY_BUTTON} shrink-0 sm:px-8`}>
@@ -67,9 +69,7 @@ export function ResultScreen({
           <LevelSummary mastered={masteredBelow(level)}>
             <div className="flex items-end justify-between gap-4">
               <p className="flex flex-col gap-1">
-                <span className="text-xs font-semibold tracking-widest text-slate-500 uppercase">
-                  {course('level')}
-                </span>
+                <span className="text-[13px] font-medium text-ink-2">{course('level')}</span>
                 <span className="text-5xl font-bold">{level}</span>
               </p>
               <p className="text-sm text-slate-400">
@@ -78,7 +78,7 @@ export function ResultScreen({
             </div>
           </LevelSummary>
         ) : (
-          <p className="rounded-2xl border border-slate-800 bg-slate-900 p-4 text-slate-200 sm:p-6">
+          <p className="rounded-card bg-surface shadow-raised p-4 text-slate-200 sm:p-6">
             {level === null ? t('allTimedOutNoLevel') : t('allTimedOut', { level })}
           </p>
         )}

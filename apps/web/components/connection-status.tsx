@@ -41,7 +41,7 @@ export function ConnectionStatus() {
     >
       {status === 'reconnecting' ? (
         // Opaque, since it floats over the page.
-        <span className="rounded-full border border-amber-500/40 bg-slate-900 px-4 py-1.5 text-sm text-amber-300 shadow-lg">
+        <span className="rounded-full bg-glass-strong px-4 py-1.5 text-sm text-warning shadow-float backdrop-blur-[22px] backdrop-saturate-[1.8]">
           {t('reconnecting')}
         </span>
       ) : null}

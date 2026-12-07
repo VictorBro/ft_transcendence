@@ -217,7 +217,7 @@ export function TextControl({
         autoCapitalize="off"
         spellCheck={false}
         onChange={(e) => onChange(e.target.value === '' ? undefined : { text: e.target.value })}
-        className={`min-h-11 min-w-0 rounded-md border px-3 py-2 ${marked ? 'text-transparent' : 'text-slate-100'} outline-none focus-visible:ring-2 focus-visible:ring-slate-100 disabled:opacity-90 ${outcomeTone(
+        className={`min-h-11 min-w-0 rounded-md border px-3 py-2 ${marked ? 'text-transparent' : 'text-slate-100'} outline-none focus-visible:ring-1 focus-visible:ring-accent disabled:opacity-90 ${outcomeTone(
           feedback?.outcome,
         )} w-full`}
       />
@@ -433,10 +433,7 @@ export function OrderControl({
     <div ref={focus.root} className="flex flex-col gap-3">
       <PromptLine unit={unit} lang={lang} />
       <div className="flex flex-col gap-1">
-        <span
-          id={lineId}
-          className="text-xs font-semibold tracking-widest text-slate-500 uppercase"
-        >
+        <span id={lineId} className="text-[13px] font-medium text-ink-2">
           {t('yourSentence')}
         </span>
         <ol
@@ -466,9 +463,7 @@ export function OrderControl({
         </ol>
       </div>
       <div className="flex flex-col gap-1">
-        <span className="text-xs font-semibold tracking-widest text-slate-500 uppercase">
-          {t('wordBank')}
-        </span>
+        <span className="text-[13px] font-medium text-ink-2">{t('wordBank')}</span>
         <div
           className="flex flex-wrap gap-2"
           role="group"
@@ -485,7 +480,7 @@ export function OrderControl({
                 focus.moved('bank', n);
                 set([...placed, token.ref]);
               }}
-              className="min-h-10 rounded-md border border-slate-700 bg-slate-900 px-3 py-1 text-slate-100 transition-colors hover:bg-slate-800 disabled:cursor-default disabled:opacity-60"
+              className="min-h-10 rounded-md bg-surface px-3 py-1 text-ink shadow-control transition-colors hover:bg-fill-1 disabled:cursor-default disabled:opacity-60"
             >
               {token.text}
             </button>

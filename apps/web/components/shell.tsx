@@ -40,9 +40,10 @@ export interface ShellProps {
 export function Shell({ brand, nav, fill = false, footer, children }: ShellProps) {
   return (
     <div className={`flex min-h-dvh flex-col ${fill ? 'lg:h-dvh' : ''}`}>
-      <header className="border-b border-slate-800">
+      {/* The bar floats in glass, inset from the edges, like the toolbar pill. */}
+      <header className="px-2 pt-2 sm:px-4 sm:pt-3">
         <div
-          className={`${CONTAINER} relative z-50 flex flex-wrap items-center justify-between gap-x-4 gap-y-3 py-2.5`}
+          className={`${CONTAINER} glass relative z-50 flex flex-wrap items-center justify-between gap-x-4 gap-y-3 rounded-window py-2 sm:px-4`}
         >
           {brand}
           {nav}
@@ -84,9 +85,46 @@ export function Wordmark({ href = '/' }: { href?: '/' | '/learn' }) {
     // Below lg the course page's My course button takes its place.
     <Link
       href={href}
-      className="text-base font-semibold tracking-tight text-slate-100 max-lg:[:root:has([data-course-menu-button])_&]:hidden"
+      className="flex items-center gap-2 text-lg leading-none font-[650] tracking-[-0.045em] text-ink max-lg:[:root:has([data-course-menu-button])_&]:hidden"
     >
+      <VersoMark />
       {t('productName')}
     </Link>
+  );
+}
+
+/**
+ * The Verso symbol from docs-fr/design/assets: two stacked cards, the front one
+ * carrying a check. Drawn with the palette's variables so it turns over with
+ * the theme. Decorative: the product name beside it is the link's text.
+ */
+function VersoMark() {
+  return (
+    <svg aria-hidden viewBox="0 0 64 64" className="size-6 shrink-0">
+      <defs>
+        <mask id="verso-mark-cut">
+          <rect width="64" height="64" fill="#fff" />
+          <rect x="1" y="17" width="46" height="46" rx="15" fill="#000" />
+        </mask>
+      </defs>
+      <rect
+        x="20"
+        y="4"
+        width="40"
+        height="40"
+        rx="12"
+        fill="var(--accent)"
+        mask="url(#verso-mark-cut)"
+      />
+      <rect x="4" y="20" width="40" height="40" rx="12" fill="var(--ink)" />
+      <path
+        d="M15.5 33.5 24 46.5l8.5-13"
+        fill="none"
+        stroke="var(--bg)"
+        strokeWidth="5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
   );
 }

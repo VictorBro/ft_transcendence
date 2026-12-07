@@ -54,7 +54,10 @@ export function ConversationList({
       <p className="text-sm text-slate-400">
         {t.rich('noConversations', {
           friends: (chunks) => (
-            <Link href="/friends" className="underline underline-offset-4">
+            <Link
+              href="/friends"
+              className="font-medium text-accent underline-offset-4 hover:underline"
+            >
               {chunks}
             </Link>
           ),

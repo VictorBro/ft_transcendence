@@ -32,10 +32,10 @@ export function ProgressBar({ value, max, label, className, ...props }: Progress
       aria-valuemin={0}
       aria-valuemax={Math.max(max, 0)}
       aria-valuenow={shown}
-      className={cn('h-2 w-full overflow-hidden rounded-full bg-slate-800', className)}
+      className={cn('h-1.5 w-full overflow-hidden rounded-full bg-fill-3', className)}
     >
       <div
-        className="h-full rounded-full bg-indigo-500 transition-[width]"
+        className="h-full rounded-full bg-accent transition-[width]"
         style={{ width: `${percent}%` }}
       />
     </div>

@@ -47,7 +47,7 @@ export default async function LessonPage({ params }: { params: Params }) {
               <p>
                 {languages(course)} / {card.level}
               </p>
-              <span className="rounded-full border border-slate-700 px-3 py-1 text-sm">
+              <span className="inline-flex h-[22px] items-center rounded-full bg-fill-2 px-2 text-xs font-medium text-ink-2">
                 {kinds(card.kind)}
               </span>
             </div>
@@ -85,7 +85,7 @@ export default async function LessonPage({ params }: { params: Params }) {
                     {
                       '--point-color':
                         section.points.length === 0
-                          ? '#86efac'
+                          ? 'var(--success)'
                           : SECTION_COLORS[n % SECTION_COLORS.length],
                     } as CSSProperties
                   }

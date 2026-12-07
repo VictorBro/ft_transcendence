@@ -282,7 +282,7 @@ export function Discussion({
             rows={2}
             maxLength={DISCUSSION_LIMITS.message}
             placeholder={t('yourQuestion')}
-            className="resize-y rounded-md border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-slate-100 outline-none focus-visible:ring-2 focus-visible:ring-slate-100 disabled:opacity-60"
+            className="resize-y field rounded-row px-3 py-2 text-[15px] text-ink outline-none placeholder:text-ink-3 disabled:opacity-60"
           />
         </label>
         {/*

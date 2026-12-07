@@ -16,7 +16,7 @@ import { useFriendPending, useUnreadTotal } from './tab-socket';
 function CountBadge({ count, label }: { count: number; label: string }) {
   return (
     // inline-flex, so the underline of a link around it does not run through it.
-    <span className="inline-flex h-5 min-w-5 shrink-0 items-center justify-center rounded-full bg-red-500 px-1.5 text-xs font-semibold text-white">
+    <span className="inline-flex h-[18px] min-w-[18px] shrink-0 items-center justify-center rounded-full bg-danger px-[5px] text-[11px] font-semibold text-white">
       <span aria-hidden>{badgeText(count)}</span>
       <span className="sr-only">{label}</span>
     </span>

@@ -23,11 +23,11 @@ export default async function LocaleNotFound() {
   return (
     <Shell brand={<Wordmark href={home} />} footer={<LegalFooter />}>
       <div className="flex flex-col items-center gap-4 py-24 text-center">
-        <h1 className="text-3xl font-semibold tracking-tight">{t('heading')}</h1>
+        <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">{t('heading')}</h1>
         <p className="max-w-md text-slate-400">{t('intro')}</p>
         <Link
           href={home}
-          className="mt-2 rounded-full bg-indigo-700 px-6 py-2 text-sm font-semibold text-white transition-colors hover:bg-indigo-800"
+          className="mt-2 press inline-flex h-10 items-center justify-center rounded-full bg-accent px-[18px] text-[15px] font-medium text-on-accent shadow-filled active:bg-accent-press"
         >
           {t('goHome')}
         </Link>

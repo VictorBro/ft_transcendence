@@ -67,7 +67,7 @@ export function CourseMenu({ className, children }: { className: string; childre
               aria-expanded={open}
               aria-controls={panelId}
               onClick={() => setOpenOn(open ? null : pathname)}
-              className="flex h-9 cursor-pointer items-center gap-2 rounded-lg border border-slate-800 bg-slate-900 px-3 text-sm font-medium text-slate-200 transition-colors hover:border-slate-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 lg:hidden"
+              className="press glass-control flex h-control-lg cursor-pointer items-center gap-2.5 rounded-full pr-3 pl-3.5 text-sm font-medium text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:hidden"
             >
               <svg
                 aria-hidden
@@ -97,12 +97,12 @@ export function CourseMenu({ className, children }: { className: string; childre
             slot,
           )}
 
-      {open ? <div aria-hidden className="fixed inset-0 z-40 bg-slate-950/75 lg:hidden" /> : null}
+      {open ? <div aria-hidden className="fixed inset-0 z-40 bg-black/20 lg:hidden" /> : null}
 
       <aside
         ref={panel}
         id={panelId}
-        className={`${className} ${open ? '' : 'max-lg:hidden'} max-lg:fixed max-lg:top-16 max-lg:z-50 max-lg:mx-0 max-lg:my-0 max-lg:max-h-[calc(100dvh-5rem)] max-lg:overflow-y-auto max-lg:rounded-2xl max-lg:border max-lg:border-slate-800 max-lg:bg-slate-950 max-lg:p-3 max-lg:shadow-2xl max-lg:shadow-black/50 max-sm:inset-x-4 sm:max-lg:left-6 sm:max-lg:w-[26rem]`}
+        className={`${className} ${open ? '' : 'max-lg:hidden'} max-lg:fixed max-lg:top-16 max-lg:z-50 max-lg:mx-0 max-lg:my-0 max-lg:max-h-[calc(100dvh-5rem)] max-lg:overflow-y-auto max-lg:rounded-window max-lg:bg-glass-strong max-lg:p-3 max-lg:shadow-float max-lg:backdrop-blur-[22px] max-lg:backdrop-saturate-[1.8] max-sm:inset-x-4 sm:max-lg:left-6 sm:max-lg:w-[26rem]`}
       >
         {children}
       </aside>

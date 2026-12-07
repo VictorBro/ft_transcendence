@@ -45,7 +45,7 @@ export function QuestionScreen({
       {question.readText === undefined ? null : (
         <blockquote
           lang={lang}
-          className="rounded-2xl border border-slate-800 bg-slate-900 p-4 leading-relaxed text-slate-200 hyphens-auto"
+          className="rounded-card bg-surface shadow-raised p-4 leading-relaxed text-slate-200 hyphens-auto"
         >
           {question.readText}
         </blockquote>
@@ -80,7 +80,7 @@ export function QuestionScreen({
 /** Decorative: the count is a ceiling that shrinks as the exam settles, not a total. */
 function ProgressBar({ answered, total }: { answered: number; total: number }) {
   return (
-    <div className="h-2 flex-1 rounded-full bg-slate-800" aria-hidden>
+    <div className="h-1.5 flex-1 rounded-full bg-fill-3" aria-hidden>
       <div
         className="h-full rounded-full bg-indigo-500 transition-all"
         style={{ width: `${total === 0 ? 0 : (answered / total) * 100}%` }}
@@ -173,7 +173,7 @@ function QuitButton({ onQuit }: { onQuit: () => void }) {
       <button
         type="button"
         onClick={() => dialog.current?.showModal()}
-        className="inline-flex min-h-11 items-center self-start text-sm text-slate-400 underline underline-offset-4 transition-colors hover:text-slate-100"
+        className="inline-flex min-h-11 items-center self-start text-sm font-medium text-accent underline-offset-4 hover:underline"
       >
         {t('quitButton')}
       </button>
@@ -181,7 +181,7 @@ function QuitButton({ onQuit }: { onQuit: () => void }) {
       <dialog
         ref={dialog}
         aria-label={t('quitButton')}
-        className="m-auto w-[min(24rem,calc(100%-2rem))] rounded-2xl border border-slate-800 bg-slate-900 p-6 text-slate-100 backdrop:bg-slate-950/70"
+        className="m-auto w-[min(24rem,calc(100%-2rem))] rounded-window bg-glass-strong p-5 text-ink shadow-float backdrop-blur-[22px] backdrop-saturate-[1.8]"
       >
         <form method="dialog" className="flex flex-col gap-6">
           <p>{t('quitConfirm')}</p>
@@ -190,7 +190,7 @@ function QuitButton({ onQuit }: { onQuit: () => void }) {
             <button
               type="button"
               onClick={quit}
-              className="rounded-md bg-red-500 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-red-400"
+              className="press inline-flex min-h-10 cursor-pointer items-center justify-center rounded-full bg-danger px-[18px] py-2 text-[15px] font-medium text-white shadow-filled"
             >
               {t('quitConfirmYes')}
             </button>

@@ -78,8 +78,8 @@ export default async function LocaleLayout({
     // hydrates, which otherwise logs a mismatch an evaluator would read as a
     // console gate failure. This covers that one element, not its children, so
     // a real mismatch anywhere inside still reports.
-    <html lang={locale} suppressHydrationWarning className="dark">
-      <body className="bg-slate-950 font-sans text-slate-100 antialiased">
+    <html lang={locale} suppressHydrationWarning>
+      <body className="bg-bg font-sans text-ink antialiased">
         <NextIntlClientProvider locale={locale} messages={messages}>
           {children}
         </NextIntlClientProvider>

@@ -700,7 +700,7 @@ function PlayerHeader({
           aria-valuemin={0}
           aria-valuemax={100}
           aria-valuenow={percent}
-          className="h-2 flex-1 rounded-full bg-slate-800"
+          className="h-1.5 flex-1 rounded-full bg-fill-3"
         >
           <div
             className="h-full rounded-full bg-indigo-500 transition-all"
@@ -711,7 +711,7 @@ function PlayerHeader({
         {showScore ? (
           <p className="flex shrink-0 flex-wrap items-baseline justify-end gap-x-2 text-sm">
             {exam ? (
-              <span className="rounded-full border border-amber-400/60 px-2 py-0.5 text-xs font-medium text-amber-200">
+              <span className="inline-flex h-[22px] items-center rounded-full bg-warning-soft px-2 text-xs font-medium text-warning">
                 {t('exam')}
               </span>
             ) : null}

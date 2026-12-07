@@ -28,7 +28,7 @@ export function PresenceDot({ userId, online }: { userId: string; online: boolea
     <span
       role="img"
       aria-label={t(live ? 'online' : 'offline')}
-      className={`size-3 shrink-0 rounded-full ring-2 ring-slate-950 ${live ? 'bg-green-500' : 'bg-slate-500'}`}
+      className={`size-3 shrink-0 rounded-full ring-2 ring-surface ${live ? 'bg-success' : 'bg-ink-3'}`}
     />
   );
 }

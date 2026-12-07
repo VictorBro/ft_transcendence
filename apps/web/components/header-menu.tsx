@@ -63,7 +63,7 @@ export function HeaderMenu({
     <>
       <div
         aria-hidden
-        className={`fixed inset-0 -z-10 bg-slate-950/75 transition-opacity duration-200 ${open ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
+        className={`fixed inset-0 -z-10 bg-black/10 transition-opacity duration-200 ${open ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
       />
 
       <button
@@ -73,7 +73,7 @@ export function HeaderMenu({
         aria-controls={panelId}
         onClick={() => setOpenOn(open ? null : pathname)}
         onKeyDown={onKeyDown}
-        className="relative flex size-9 cursor-pointer items-center justify-center rounded-lg border border-slate-800 bg-slate-900 text-slate-300 transition-colors hover:border-slate-700 hover:text-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500"
+        className="press glass-control relative flex size-control-lg cursor-pointer items-center justify-center rounded-full text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
       >
         <span className="sr-only">{t('menu')}</span>
         <svg
@@ -97,7 +97,7 @@ export function HeaderMenu({
         id={panelId}
         data-header-menu
         onKeyDown={onKeyDown}
-        className={`${open ? '' : 'invisible'} absolute top-full right-4 left-4 mt-2 flex flex-col gap-1 rounded-2xl border border-slate-800 bg-slate-900 p-2 shadow-2xl shadow-black/50 sm:right-6 sm:left-auto sm:w-80`}
+        className={`${open ? '' : 'invisible'} absolute top-full right-4 left-4 mt-2 flex flex-col gap-0.5 rounded-[18px] bg-glass-strong p-1.5 shadow-float backdrop-blur-[22px] backdrop-saturate-[1.8] sm:right-6 sm:left-auto sm:w-80`}
       >
         {children}
       </div>

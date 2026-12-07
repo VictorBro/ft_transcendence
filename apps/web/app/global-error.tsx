@@ -18,10 +18,12 @@ import './globals.css';
  */
 export default function GlobalError({ reset }: { error: Error; reset: () => void }) {
   return (
-    <html lang="en" className="dark">
-      <body className="bg-slate-950 font-sans text-slate-100 antialiased">
+    <html lang="en">
+      <body className="bg-bg font-sans text-ink antialiased">
         <div className="mx-auto flex min-h-dvh w-full max-w-6xl flex-col items-center justify-center gap-4 px-6 text-center">
-          <h1 className="text-3xl font-semibold tracking-tight">Something went wrong</h1>
+          <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">
+            Something went wrong
+          </h1>
           <p className="max-w-md text-slate-400">
             We could not reach the service. You are still signed in, and this is usually over in a
             moment.
@@ -29,7 +31,7 @@ export default function GlobalError({ reset }: { error: Error; reset: () => void
           <button
             type="button"
             onClick={reset}
-            className="mt-2 rounded-full bg-indigo-700 px-6 py-2 text-sm font-semibold text-white transition-colors hover:bg-indigo-800"
+            className="mt-2 press inline-flex h-10 items-center justify-center rounded-full bg-accent px-[18px] text-[15px] font-medium text-on-accent shadow-filled active:bg-accent-press"
           >
             Try again
           </button>

@@ -74,10 +74,12 @@ export default async function LessonsPage({
     >
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-6">
         <div className="flex flex-wrap items-baseline justify-between gap-3">
-          <h1 className="text-3xl font-semibold">{t('heading', { level: course.level })}</h1>
+          <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">
+            {t('heading', { level: course.level })}
+          </h1>
           <Link
             href={`/learn/${course.lang}`}
-            className="inline-flex min-h-11 items-center text-sm text-slate-400 underline underline-offset-4 transition-colors hover:text-slate-100"
+            className="inline-flex min-h-11 items-center text-sm font-medium text-accent underline-offset-4 hover:underline"
           >
             {t('changeLevel')}
           </Link>
@@ -93,7 +95,7 @@ export default async function LessonsPage({
             <LessonToolbar query={shown} total={page.total} />
             <ActiveFilters lang={course.lang} query={shown} />
             {page.total === 0 ? (
-              <div className="flex flex-col items-start gap-2 rounded-2xl border border-dashed border-slate-800 p-6">
+              <div className="flex flex-col items-start gap-2 rounded-card border border-dashed border-ring p-6">
                 <p className="font-medium text-slate-100">{t('empty')}</p>
                 <p className="text-sm text-slate-400">{t('emptyHint')}</p>
               </div>

@@ -72,14 +72,16 @@ export default async function CoursePage({ params }: { params: Promise<{ lang: s
       <RefreshOn events={[SERVER_EVENTS.COURSE_UPDATED]} />
       <div className="relative -mx-3 -my-3 flex min-w-0 flex-1 flex-col gap-6 px-3 py-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:overflow-y-auto">
         <div className="flex flex-col gap-2">
-          <h1 className="text-3xl font-semibold">{languageName(course.lang)}</h1>
+          <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">
+            {languageName(course.lang)}
+          </h1>
           {/* The streak is the course's, so it shows on a level with nothing to play too. */}
           <StreakLine streak={today.streak} />
         </div>
         <NewToday codes={today.earnedToday} lang={course.lang} />
 
         {empty ? (
-          <p className="rounded-2xl border border-dashed border-slate-800 p-6 text-slate-400">
+          <p className="rounded-card border border-dashed border-ring p-6 text-slate-400">
             {t('noReadyLessons')}
           </p>
         ) : (
@@ -98,7 +100,7 @@ export default async function CoursePage({ params }: { params: Promise<{ lang: s
             <Link
               href={`/learn/${course.lang}/lessons`}
               prefetch={false}
-              className="inline-flex min-h-11 items-center self-start text-sm text-slate-300 underline underline-offset-4 transition-colors hover:text-slate-100"
+              className="inline-flex min-h-11 items-center self-start text-sm font-medium text-accent underline-offset-4 hover:underline"
             >
               {t('seeAll', { count: progress.total + progress.comingSoon, level: course.level })}
             </Link>
@@ -111,10 +113,8 @@ export default async function CoursePage({ params }: { params: Promise<{ lang: s
         a screen too short for them scrolls the column instead. Below lg they
         fold behind the header's My course button. */}
       <CourseMenu className="relative -mx-3 -my-3 flex w-auto shrink-0 flex-col gap-3 px-3 py-3 [scrollbar-width:none] lg:w-101 lg:overflow-y-auto [&::-webkit-scrollbar]:hidden">
-        <section className="flex flex-col gap-2 rounded-2xl border border-slate-800 bg-slate-900 p-5 lg:flex-1 lg:justify-center">
-          <h2 className="text-xs font-semibold tracking-widest text-slate-500 uppercase">
-            {t('thisCourse')}
-          </h2>
+        <section className="flex flex-col gap-2 rounded-card bg-surface shadow-raised p-5 lg:flex-1 lg:justify-center">
+          <h2 className="text-[13px] font-medium text-ink-2">{t('thisCourse')}</h2>
 
           {/* Both are course settings, so the level changes here, next to the goal. */}
           <DirectLevelPicker lang={course.lang} level={course.level} />
@@ -125,12 +125,9 @@ export default async function CoursePage({ params }: { params: Promise<{ lang: s
           nothing to play too. */}
         <section
           aria-labelledby="rank-heading"
-          className="flex flex-col gap-2 rounded-2xl border border-slate-800 bg-slate-900 p-5 lg:flex-1 lg:justify-center lg:[&_[data-slot=rank]>a]:min-h-0 lg:[&_[data-slot=rank]>a]:pt-1"
+          className="flex flex-col gap-2 rounded-card bg-surface shadow-raised p-5 lg:flex-1 lg:justify-center lg:[&_[data-slot=rank]>a]:min-h-0 lg:[&_[data-slot=rank]>a]:pt-1"
         >
-          <h2
-            id="rank-heading"
-            className="text-xs font-semibold tracking-widest text-slate-500 uppercase"
-          >
+          <h2 id="rank-heading" className="text-[13px] font-medium text-ink-2">
             {t('rankTitle')}
           </h2>
           <RankLine xp={today.xp} lang={course.lang} />
@@ -140,7 +137,7 @@ export default async function CoursePage({ params }: { params: Promise<{ lang: s
         {empty ? null : <ChallengeCard challenge={today.challenge} lang={course.lang} />}
 
         {/* One stat per row, its number in bold, behind an icon that tells them apart. */}
-        <ul className="flex flex-col divide-y divide-slate-800 rounded-2xl border border-slate-800 bg-slate-900 px-5 py-1 text-sm text-slate-400 lg:flex-[1.6]">
+        <ul className="flex flex-col divide-y divide-slate-800 rounded-card bg-surface shadow-raised px-5 py-1 text-sm text-slate-400 lg:flex-[1.6]">
           {empty ? null : (
             <>
               <StatRow icon="attempted">
@@ -173,7 +170,7 @@ export default async function CoursePage({ params }: { params: Promise<{ lang: s
         {/* The whole card is the link. */}
         <Link
           href={`/learn/${course.lang}/placement`}
-          className="group flex items-center justify-between gap-4 rounded-2xl border border-slate-800 bg-slate-900 px-5 py-4 text-sm text-slate-300 transition-colors hover:border-slate-700 hover:bg-slate-800/60 hover:text-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500"
+          className="group flex items-center justify-between gap-4 rounded-card bg-surface shadow-raised px-5 py-4 text-sm text-slate-300 transition-colors hover:border-slate-700 hover:bg-slate-800/60 hover:text-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
         >
           {t('takePlacement')}
           <svg

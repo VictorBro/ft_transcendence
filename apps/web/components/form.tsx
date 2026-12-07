@@ -11,7 +11,7 @@ type FieldProps = InputHTMLAttributes<HTMLInputElement> & {
 };
 
 const INPUT =
-  'rounded-md border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-slate-100 outline-none focus-visible:ring-2 focus-visible:ring-slate-100';
+  'field h-10 rounded-row px-3 text-[15px] text-ink outline-none placeholder:text-ink-3';
 
 /**
  * The label is tied to the input by a generated id rather than by wrapping,
@@ -31,12 +31,12 @@ function Labelled({
 }) {
   return (
     <div className="flex flex-col gap-2">
-      <label htmlFor={id} className="text-sm font-medium">
+      <label htmlFor={id} className="text-[13px] font-medium">
         {label}
       </label>
       {children}
       {hint ? (
-        <p id={`${id}-hint`} className="text-xs text-slate-400">
+        <p id={`${id}-hint`} className="text-xs text-ink-2">
           {hint}
         </p>
       ) : null}
@@ -135,7 +135,7 @@ export function PasswordField({ label, hint, ...input }: PasswordFieldProps) {
             // The focus stays in the field, so typing goes on after a click.
             onMouseDown={(event) => event.preventDefault()}
             onClick={toggle}
-            className="absolute inset-y-0 right-0 flex w-11 cursor-pointer items-center justify-center rounded-r-md text-slate-400 transition-colors hover:text-slate-100 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-slate-100 disabled:cursor-not-allowed disabled:opacity-60"
+            className="absolute inset-y-0 right-0 flex w-11 cursor-pointer items-center justify-center rounded-r-row text-slate-400 transition-colors hover:text-slate-100 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent disabled:cursor-not-allowed disabled:opacity-60"
           >
             <span className="sr-only">{t('showPassword')}</span>
             <EyeIcon crossed={shown} />
@@ -189,13 +189,13 @@ export function FormError({ message }: { message: string | null }) {
  * light fill too.
  */
 const BUTTON =
-  'inline-flex min-h-11 cursor-pointer items-center justify-center rounded-md border px-4 py-2 text-center text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-100 disabled:cursor-not-allowed disabled:opacity-60';
-export const PRIMARY_BUTTON = `${BUTTON} border-transparent bg-slate-100 text-slate-900 hover:bg-white disabled:bg-slate-100`;
-const OUTLINE = `${BUTTON} border-slate-700 text-slate-200 disabled:bg-transparent`;
-export const SECONDARY_BUTTON = `${OUTLINE} hover:bg-slate-800`;
+  'press inline-flex min-h-10 cursor-pointer items-center justify-center gap-1.5 rounded-full px-[18px] py-2 text-center text-[15px] font-medium tracking-[-0.005em] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:cursor-not-allowed disabled:opacity-38';
+export const PRIMARY_BUTTON = `${BUTTON} bg-accent text-on-accent shadow-filled active:bg-accent-press`;
+const OUTLINE = `${BUTTON} glass-control text-ink`;
+export const SECONDARY_BUTTON = `${OUTLINE} active:bg-fill-3`;
 /** Outlined too, tinted on hover by where they lead: a fresh start, or a correction. */
-export const GO_BUTTON = `${OUTLINE} hover:border-green-500/60 hover:bg-green-500/10 hover:text-green-300`;
-export const WARN_BUTTON = `${OUTLINE} hover:border-red-500/60 hover:bg-red-500/10 hover:text-red-300`;
+export const GO_BUTTON = `${OUTLINE} hover:text-success`;
+export const WARN_BUTTON = `${OUTLINE} text-danger`;
 
 export function SubmitButton({
   pending,

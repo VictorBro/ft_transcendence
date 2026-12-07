@@ -87,7 +87,9 @@ export function ResultsReview({
         </nav>
       </aside>
       <article className="lesson-main flex flex-col gap-6">
-        <h1 className="text-2xl font-semibold">{t('resultsHeading')}</h1>
+        <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">
+          {t('resultsHeading')}
+        </h1>
         {summary}
         {children.map((panel, index) => {
           const part = results.steps[index];

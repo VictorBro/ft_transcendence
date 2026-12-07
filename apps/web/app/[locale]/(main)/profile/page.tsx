@@ -25,10 +25,15 @@ export default async function ProfilePage() {
     <div className="mx-auto flex w-full max-w-md flex-col gap-10">
       <section className="flex items-start justify-between gap-4 max-sm:flex-col-reverse max-sm:items-center max-sm:text-center">
         <div className="flex min-w-0 flex-col gap-2 wrap-break-word max-sm:max-w-full">
-          <h1 className="text-2xl font-semibold tracking-tight">{user.displayName}</h1>
+          <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">
+            {user.displayName}
+          </h1>
           <p className="text-sm text-slate-300">{user.email}</p>
           <p className="text-sm text-slate-400">{t('joined', { date: joinedDate })}</p>
-          <Link href="/profile/edit" className="text-sm underline underline-offset-4">
+          <Link
+            href="/profile/edit"
+            className="text-sm font-medium text-accent underline-offset-4 hover:underline"
+          >
             {t('editProfile')}
           </Link>
         </div>
@@ -38,7 +43,10 @@ export default async function ProfilePage() {
       <section className="flex flex-col gap-3 border-t border-slate-800 pt-8">
         <h2 className="text-lg font-medium">{t('security')}</h2>
         <p className="text-sm text-slate-300">{t('twoFactorPrompt')}</p>
-        <Link href="/settings/2fa" className="text-sm underline underline-offset-4">
+        <Link
+          href="/settings/2fa"
+          className="text-sm font-medium text-accent underline-offset-4 hover:underline"
+        >
           {t('twoFactorAuthentication')}
         </Link>
       </section>

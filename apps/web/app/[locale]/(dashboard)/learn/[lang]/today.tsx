@@ -7,8 +7,9 @@ import { PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/form';
 import { lessonPath } from '@/lib/lessons';
 import { StartLevel } from './start-level';
 
-const HEADING = 'text-xs font-semibold tracking-widest text-slate-500 uppercase';
-const BADGE = 'rounded-full border border-slate-700 px-2 py-0.5 text-xs font-medium text-slate-300';
+const HEADING = 'text-[13px] font-medium text-ink-2';
+const BADGE =
+  'inline-flex h-[22px] items-center rounded-full bg-fill-2 px-2 text-xs font-medium text-ink-2';
 
 /** The streak sentence above the Today card. ICU plurals, one line in every state. */
 export async function StreakLine({ streak }: { streak: Today['streak'] }) {
@@ -170,7 +171,7 @@ export async function TodayCard({
   return (
     <section
       aria-labelledby="today-heading"
-      className="flex flex-col gap-5 rounded-2xl border border-slate-800 bg-slate-900 p-6"
+      className="flex flex-col gap-5 rounded-card bg-surface shadow-raised p-6"
     >
       <div className="flex flex-col gap-3">
         <h2 id="today-heading" className={HEADING}>
@@ -257,7 +258,7 @@ export async function LevelComplete({
   return (
     <section
       aria-labelledby="level-complete-heading"
-      className="flex flex-col gap-4 rounded-2xl border border-green-500/40 bg-green-500/5 p-6"
+      className="flex flex-col gap-4 rounded-card bg-success-soft p-6"
     >
       <h2 id="level-complete-heading" className="text-lg font-semibold text-slate-100">
         {levelAfter === null
@@ -275,7 +276,7 @@ export async function LevelComplete({
           <StartLevel lang={lang} level={levelAfter} />
           <Link
             href={`/learn/${lang}/placement`}
-            className="inline-flex min-h-11 items-center text-sm text-slate-300 underline underline-offset-4 transition-colors hover:text-slate-100"
+            className="inline-flex min-h-11 items-center text-sm font-medium text-accent underline-offset-4 hover:underline"
           >
             {t('takePlacement')}
           </Link>

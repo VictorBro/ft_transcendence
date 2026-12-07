@@ -31,7 +31,9 @@ export function StartScreen({
 
   return (
     <form onSubmit={onSubmit} className="mx-auto flex w-full max-w-md flex-col gap-6 py-6">
-      <h1 className="text-2xl font-semibold tracking-tight">{t('startHeading')}</h1>
+      <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">
+        {t('startHeading')}
+      </h1>
       <p className="text-sm text-slate-300">
         {t('startDescription', { language: languageName(lang) })}
       </p>
@@ -46,7 +48,7 @@ export function StartScreen({
         <SubmitButton pending={pending}>{t('startButton')}</SubmitButton>
         <Link
           href={exit}
-          className="inline-flex min-h-11 items-center self-center text-sm text-slate-300 underline underline-offset-4"
+          className="inline-flex min-h-11 items-center self-center text-sm font-medium text-accent underline-offset-4 hover:underline"
         >
           {t('back')}
         </Link>

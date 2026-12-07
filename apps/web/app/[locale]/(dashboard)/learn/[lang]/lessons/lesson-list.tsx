@@ -25,12 +25,12 @@ import { lessonPath } from '@/lib/lessons';
 import { FoldDetails } from './fold-details';
 
 // The course home's look (today.tsx) and the form fields' (components/form.tsx).
-const HEADING = 'text-xs font-semibold tracking-widest text-slate-500 uppercase';
-const CARD = 'rounded-2xl border border-slate-800 bg-slate-900';
+const HEADING = 'text-[13px] font-medium text-ink-2';
+const CARD = 'rounded-card bg-surface shadow-raised';
 const FIELD =
-  'min-h-11 rounded-md border border-slate-700 bg-slate-900 px-3 text-sm text-slate-100 outline-none focus-visible:ring-2 focus-visible:ring-slate-100';
+  'h-control-md cursor-pointer rounded-full bg-fill-2 pr-7 pl-3 text-sm font-medium text-ink outline-none transition-colors hover:bg-fill-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent';
 const TEXT_LINK =
-  'inline-flex min-h-11 items-center text-sm text-slate-400 underline underline-offset-4 transition-colors hover:text-slate-100';
+  'inline-flex min-h-11 items-center text-sm font-medium text-accent underline-offset-4 hover:underline';
 
 /** The dot of each status: shape and label say it too, so colour is never alone. */
 const STATUS_DOT: Record<LessonRowStatus, string> = {
@@ -96,7 +96,7 @@ function Choices({
               value={option.value}
               defaultChecked={isChecked}
               disabled={option.count === 0 && !isChecked}
-              className="size-4 shrink-0 accent-slate-100"
+              className="size-4 shrink-0 accent-accent"
             />
             {option.status === undefined ? null : <Dot status={option.status} />}
             {option.label}{' '}
@@ -267,7 +267,7 @@ export async function LessonToolbar({ query, total }: { query: LessonQuery; tota
   return (
     <div className="flex flex-col gap-3">
       <div className="flex flex-wrap items-center gap-3">
-        <label className="flex min-w-0 flex-[1_1_12rem] items-center gap-2 rounded-md border border-slate-700 bg-slate-900 px-3 focus-within:ring-2 focus-within:ring-slate-100">
+        <label className="flex min-w-0 flex-[1_1_12rem] items-center gap-2 rounded-full bg-fill-2 px-3 focus-within:bg-surface focus-within:shadow-[inset_0_0_0_1px_var(--accent),0_0_0_4px_var(--accent-soft)]">
           <svg
             aria-hidden="true"
             viewBox="0 0 24 24"
@@ -368,7 +368,7 @@ export async function ActiveFilters({ lang, query }: { lang: Language; query: Le
           <Link
             href={chip.href}
             aria-label={t('removeFilter', { label: chip.label })}
-            className="inline-flex min-h-8 items-center gap-1.5 rounded-full border border-slate-700 py-1 pr-2 pl-3 text-xs font-medium text-slate-300 transition-colors hover:bg-slate-800"
+            className="inline-flex h-control-sm items-center gap-1.5 rounded-full bg-fill-2 pr-2 pl-3 text-xs font-medium text-ink transition-colors hover:bg-fill-3"
           >
             {chip.label}
             <svg
@@ -459,7 +459,7 @@ async function LessonRow({ card, lang }: { card: LessonCard; lang: Language }) {
         <Link
           href={lessonPath(lang, card.id)}
           prefetch={false}
-          className={`${row} transition-colors outline-none hover:bg-slate-800/50 focus-visible:bg-slate-800/50 focus-visible:ring-2 focus-visible:ring-slate-100 focus-visible:ring-inset`}
+          className={`${row} transition-colors outline-none hover:bg-slate-800/50 focus-visible:bg-slate-800/50 focus-visible:ring-1 focus-visible:ring-accent focus-visible:ring-inset`}
         >
           {content}
         </Link>
@@ -554,7 +554,7 @@ export async function LessonPager({
               <span
                 key={number}
                 aria-current="page"
-                className={`${box} bg-slate-100 font-semibold text-slate-900`}
+                className={`${box} bg-accent font-semibold text-on-accent`}
               >
                 {number}
               </span>

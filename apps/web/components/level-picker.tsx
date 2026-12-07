@@ -29,7 +29,7 @@ export function LevelPicker({
           {MASTERY_OPTIONS.map((option) => (
             <label
               key={option ?? BEGINNER}
-              className="cursor-pointer rounded-md border border-slate-700 py-3 text-center text-sm has-checked:border-slate-100 has-checked:bg-slate-100 has-checked:text-slate-900 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-slate-100"
+              className="cursor-pointer rounded-row bg-surface py-3 text-center text-sm font-medium shadow-control transition-colors has-checked:bg-accent-soft has-checked:text-accent has-checked:shadow-[inset_0_0_0_1px_var(--accent)] has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent"
             >
               <input
                 type="radio"
@@ -68,7 +68,7 @@ export function LevelSummary({
   return (
     <div
       role="status"
-      className="flex flex-col gap-4 rounded-2xl border border-slate-800 bg-slate-900 p-4 sm:p-6"
+      className="flex flex-col gap-4 rounded-card bg-surface shadow-raised p-4 sm:p-6"
     >
       {children}
       <LevelLadder mastered={mastered} target={target} />
@@ -98,11 +98,7 @@ function LevelLadder({ mastered, target }: { mastered: Level | null; target: Lev
             </span>
             <span
               className={`h-1.5 w-full rounded-full ${
-                isCurrent
-                  ? 'bg-slate-100'
-                  : isTarget
-                    ? 'bg-linear-to-r from-violet-500 to-blue-500'
-                    : 'bg-slate-800'
+                isCurrent ? 'bg-ink' : isTarget ? 'bg-accent' : 'bg-slate-800'
               }`}
             />
             <span

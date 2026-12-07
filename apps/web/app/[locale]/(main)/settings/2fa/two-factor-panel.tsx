@@ -131,7 +131,7 @@ export function TwoFactorPanel() {
         <button
           type="button"
           onClick={() => setRecoveryCodes(null)}
-          className="self-start rounded-md bg-slate-100 px-4 py-2 text-sm font-medium text-slate-900"
+          className="press inline-flex min-h-10 cursor-pointer items-center self-start rounded-full bg-accent px-[18px] py-2 text-[15px] font-medium text-on-accent shadow-filled active:bg-accent-press disabled:opacity-38"
         >
           {t('savedThem')}
         </button>
@@ -181,7 +181,7 @@ export function TwoFactorPanel() {
         <button
           type="button"
           onClick={() => void retry()}
-          className="self-start rounded-md bg-slate-100 px-4 py-2 text-sm font-medium text-slate-900"
+          className="press inline-flex min-h-10 cursor-pointer items-center self-start rounded-full bg-accent px-[18px] py-2 text-[15px] font-medium text-on-accent shadow-filled active:bg-accent-press disabled:opacity-38"
         >
           {t('retry')}
         </button>
@@ -215,7 +215,7 @@ export function TwoFactorPanel() {
         type="button"
         onClick={() => void startSetup()}
         disabled={pending}
-        className="self-start rounded-md bg-slate-100 px-4 py-2 text-sm font-medium text-slate-900 disabled:opacity-60"
+        className="press inline-flex min-h-10 cursor-pointer items-center self-start rounded-full bg-accent px-[18px] py-2 text-[15px] font-medium text-on-accent shadow-filled active:bg-accent-press disabled:opacity-38 disabled:opacity-60"
       >
         {pending ? t('working') : t('setUp')}
       </button>

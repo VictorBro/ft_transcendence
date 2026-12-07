@@ -28,7 +28,7 @@ export function ConfirmDialog({
     <dialog
       ref={ref}
       aria-label={label}
-      className="m-auto w-[min(26rem,calc(100%-2rem))] rounded-2xl border border-slate-800 bg-slate-900 p-6 text-slate-100 backdrop:bg-slate-950/70"
+      className="m-auto w-[min(26rem,calc(100%-2rem))] rounded-window bg-glass-strong p-5 text-ink shadow-float backdrop-blur-[22px] backdrop-saturate-[1.8]"
     >
       <form method="dialog" className="flex flex-col gap-6">
         <p>{children}</p>
@@ -37,7 +37,7 @@ export function ConfirmDialog({
           <button
             type="button"
             onClick={onYes}
-            className="rounded-md bg-red-500 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-red-400"
+            className="press inline-flex min-h-10 cursor-pointer items-center justify-center rounded-full bg-danger px-[18px] py-2 text-[15px] font-medium text-white shadow-filled"
           >
             {yes}
           </button>
