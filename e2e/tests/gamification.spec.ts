@@ -233,9 +233,9 @@ test.describe('rank, challenge and achievements', () => {
     try {
       const page = await context.newPage();
       await page.goto(`/en/learn/${ONBOARDED_COURSE.lang}`);
-      await expect(
-        page.getByText(`Rank ${today.xp.rank} · ${today.xp.total} of ${today.xp.nextRankAt} XP`),
-      ).toBeVisible();
+      await expect(page.getByRole('region', { name: 'Your rank' })).toContainText(
+        `Rank ${today.xp.rank}, ${today.xp.total} / ${today.xp.nextRankAt} XP`,
+      );
       await expect(page.getByRole('link', { name: 'Achievements and rules' })).toHaveAttribute(
         'href',
         `/en/learn/${ONBOARDED_COURSE.lang}/achievements`,

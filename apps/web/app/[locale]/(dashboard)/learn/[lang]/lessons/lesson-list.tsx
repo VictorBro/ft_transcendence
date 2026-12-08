@@ -116,9 +116,10 @@ export async function FilterChips({ query, counts }: { query: LessonQuery; count
   const kinds = await getTranslations('LessonKinds');
 
   return (
+    // Relative: the legends are sr-only, so absolute, and must stay inside the row it scrolls.
     <div
       data-carousel
-      className="-mx-3 flex items-center gap-2 overflow-x-auto px-3 py-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0"
+      className="relative -mx-3 flex items-center gap-2 overflow-x-auto px-3 py-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0"
     >
       <fieldset className="flex shrink-0 gap-2 sm:flex-wrap">
         <legend className="sr-only">{t('status')}</legend>
