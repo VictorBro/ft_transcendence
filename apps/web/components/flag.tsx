@@ -39,7 +39,7 @@ export function Flag({ lang, className }: { lang: Language; className?: string }
       height="16"
       aria-hidden
       // A ring, not an SVG stroke: a stroke would thicken with the flag.
-      className={`shrink-0 rounded-xs ring-1 ring-white/50 ${className ?? ''}`}
+      className={`shrink-0 rounded-[3px] shadow-[inset_0_0_0_0.5px_rgba(0,0,0,0.15)] ${className ?? ''}`}
     >
       {FLAGS[lang]}
     </svg>

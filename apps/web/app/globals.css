@@ -1,11 +1,238 @@
 @import 'tailwindcss';
 @import './lesson.css';
 
-/* Tailwind 4 resolves `dark:` through prefers-color-scheme unless told
-   otherwise. The layouts put `dark` on <html> to pin the app to one palette,
-   so the variant has to follow that class or the two disagree: body stays
-   dark while every `dark:` utility switches off on a light OS. */
-@custom-variant dark (&:where(.dark, .dark *));
+/* Verso, the theme drawn in docs-fr/design (styles.css there is the source of
+   every value below). Light by default, dark when the system asks for it: the
+   two palettes swap through the same variables, so nothing else has to know.
+   `dark:` follows the same rule, and a `.dark` subtree is dark on any system. */
+@custom-variant dark {
+  @media (prefers-color-scheme: dark) {
+    @slot;
+  }
+  &:where(.dark, .dark *) {
+    @slot;
+  }
+}
+
+@font-face {
+  font-family: 'Geist';
+  src: url('./fonts/geist-latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Geist';
+  src: url('./fonts/geist-latin-ext.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('./fonts/geist-mono-latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* Fonts under the SIL Open Font License, see fonts/OFL.txt. */
+
+:root {
+  /* Neutrals: warm greys, never blue-grey. */
+  --bg: #ffffff;
+  --canvas: #f6f5f3;
+  --surface: #ffffff;
+  --sunken: #f1f0ee;
+  --fill-1: rgba(20, 16, 12, 0.035);
+  --fill-2: rgba(20, 16, 12, 0.06);
+  --fill-3: rgba(20, 16, 12, 0.1);
+  --ink: #0b0b0c;
+  --ink-2: rgba(60, 60, 67, 0.64);
+  --ink-3: rgba(60, 60, 67, 0.4);
+  --hairline: rgba(0, 0, 0, 0.08);
+  --ring: rgba(0, 0, 0, 0.14);
+
+  /* One action colour, three meanings. */
+  --accent: #2b5cff;
+  --accent-press: #1f49e0;
+  --accent-soft: rgba(43, 92, 255, 0.1);
+  --on-accent: #ffffff;
+  --success: #17a058;
+  --success-soft: rgba(23, 160, 88, 0.12);
+  --warning: #e88a00;
+  --warning-soft: rgba(232, 138, 0, 0.13);
+  --danger: #ef3e36;
+  --danger-soft: rgba(239, 62, 54, 0.1);
+
+  /* Glass: only for what floats above content. */
+  --glass: rgba(246, 245, 243, 0.68);
+  --glass-strong: rgba(255, 255, 255, 0.82);
+  --glass-blur: 22px;
+  --rim: rgba(255, 255, 255, 0.7);
+
+  /* Elevation: a half-pixel ring and a soft shadow, never a 1px grey border. */
+  --e-raised: 0 0 0 0.5px var(--ring), 0 1px 3px rgba(0, 0, 0, 0.06);
+  --e-float: 0 0 0 0.5px var(--ring), 0 8px 28px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.05);
+  --e-glass:
+    0 0 0 0.5px var(--ring), inset 0 1px 0 var(--rim), inset 0 -1px 0 rgba(0, 0, 0, 0.02),
+    0 6px 24px rgba(0, 0, 0, 0.08);
+  /* The filled button's own lift, and the glass button's. */
+  --e-filled:
+    0 0 0 0.5px rgba(0, 0, 0, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    0 1px 3px rgba(0, 0, 0, 0.1);
+  --e-control: 0 0 0 0.5px var(--ring), inset 0 1px 0 var(--rim), 0 1px 3px rgba(0, 0, 0, 0.06);
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b0b0c;
+    --canvas: #111113;
+    --surface: #1a1a1d;
+    --sunken: #141416;
+    --fill-1: rgba(255, 255, 255, 0.04);
+    --fill-2: rgba(255, 255, 255, 0.07);
+    --fill-3: rgba(255, 255, 255, 0.12);
+    --ink: #f5f5f7;
+    --ink-2: rgba(235, 235, 245, 0.62);
+    --ink-3: rgba(235, 235, 245, 0.36);
+    --hairline: rgba(255, 255, 255, 0.08);
+    --ring: rgba(255, 255, 255, 0.14);
+    --accent: #4d78ff;
+    --accent-press: #3a66f2;
+    --accent-soft: rgba(77, 120, 255, 0.18);
+    --success: #2fc173;
+    --success-soft: rgba(47, 193, 115, 0.16);
+    --warning: #ffa31a;
+    --warning-soft: rgba(255, 163, 26, 0.16);
+    --danger: #ff4d45;
+    --danger-soft: rgba(255, 77, 69, 0.16);
+    --glass: rgba(34, 34, 37, 0.62);
+    --glass-strong: rgba(44, 44, 48, 0.8);
+    --rim: rgba(255, 255, 255, 0.1);
+    --e-raised: 0 0 0 0.5px var(--ring), 0 1px 3px rgba(0, 0, 0, 0.4);
+    --e-float: 0 0 0 0.5px var(--ring), 0 10px 32px rgba(0, 0, 0, 0.5);
+    --e-glass: 0 0 0 0.5px var(--ring), inset 0 1px 0 var(--rim), 0 8px 28px rgba(0, 0, 0, 0.45);
+
+    color-scheme: dark;
+  }
+}
+
+/*
+  The tokens as Tailwind theme values, `inline` so a utility reads the variable
+  itself and follows the palette wherever it is used: bg-surface, text-ink-2,
+  rounded-card, shadow-raised, h-control-md...
+
+  The app was written against Tailwind's slate, indigo, green, red and amber.
+  Rather than rewrite several hundred class names, each of those scales is
+  pointed at the Verso role it was standing for, read from the dark palette the
+  app used to be pinned to: slate-950 was the page, 900 a card, 800 a fill or
+  a divider, 700 an outline, 400 and 300 secondary text, 100 the text itself.
+  Indigo is the one action colour, green success, red danger, amber the streak
+  and the warnings. New code should use the Verso names directly.
+*/
+@theme inline {
+  --font-sans: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-bg: var(--bg);
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-fill-1: var(--fill-1);
+  --color-fill-2: var(--fill-2);
+  --color-fill-3: var(--fill-3);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-hairline: var(--hairline);
+  --color-ring: var(--ring);
+  --color-accent: var(--accent);
+  --color-accent-press: var(--accent-press);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-glass: var(--glass);
+  --color-glass-strong: var(--glass-strong);
+
+  --color-slate-50: var(--ink);
+  --color-slate-100: var(--ink);
+  --color-slate-200: var(--ink);
+  --color-slate-300: var(--ink-2);
+  --color-slate-400: var(--ink-2);
+  --color-slate-500: var(--ink-3);
+  --color-slate-600: var(--ink-3);
+  --color-slate-700: var(--ring);
+  --color-slate-800: var(--fill-3);
+  --color-slate-900: var(--surface);
+  --color-slate-950: var(--bg);
+
+  --color-indigo-50: var(--accent-soft);
+  --color-indigo-100: var(--accent);
+  --color-indigo-200: var(--accent);
+  --color-indigo-300: var(--accent);
+  --color-indigo-400: var(--accent);
+  --color-indigo-500: var(--accent);
+  --color-indigo-600: var(--accent);
+  --color-indigo-700: var(--accent);
+  --color-indigo-800: var(--accent-press);
+  --color-indigo-900: var(--accent-soft);
+  --color-indigo-950: var(--accent-soft);
+  --color-cyan-300: var(--accent);
+
+  --color-green-200: var(--success);
+  --color-green-300: var(--success);
+  --color-green-400: var(--success);
+  --color-green-500: var(--success);
+  --color-emerald-300: var(--success);
+
+  --color-red-200: var(--danger);
+  --color-red-300: var(--danger);
+  --color-red-400: var(--danger);
+  --color-red-500: var(--danger);
+
+  --color-amber-200: var(--warning);
+  --color-amber-300: var(--warning);
+  --color-amber-400: var(--warning);
+  --color-amber-500: var(--warning);
+
+  /* Radii are concentric: a child's radius is its parent's minus the gap. */
+  --radius-window: 28px;
+  --radius-panel: 20px;
+  --radius-card: 20px;
+  --radius-row: 12px;
+  --radius-chip: 8px;
+  /* Cards were 2xl, rows and fields md: they take the card and row radii. */
+  --radius-2xl: 20px;
+  --radius-xl: 12px;
+  --radius-md: 12px;
+
+  --shadow-raised: var(--e-raised);
+  --shadow-float: var(--e-float);
+  --shadow-glass: var(--e-glass);
+  --shadow-filled: var(--e-filled);
+  --shadow-control: var(--e-control);
+
+  /* Three control heights, never another. */
+  --spacing-control-sm: 28px;
+  --spacing-control-md: 32px;
+  --spacing-control-lg: 40px;
+
+  --ease-verso: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
 
 /* Tailwind 4 is CSS-first: there is no tailwind.config.js. Source detection is
    declared explicitly so class scanning does not depend on the working
@@ -54,20 +281,164 @@
   }
 }
 
-@layer base {
-  :root {
-    /* The app is pinned to the dark palette by the `dark` class on <html>, so
-       the browser has to paint form controls and scrollbars dark too. Leaving
-       this as `light dark` would follow the OS and desync from the page. */
-    color-scheme: dark;
-  }
+/* The notch, the home indicator and the rounded corners, once: the header,
+   the tab bar, dialogs and toasts pad themselves with these. Zero in a
+   browser tab, real values only with viewport-fit=cover. */
+:root {
+  --sat: env(safe-area-inset-top, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+  --sal: env(safe-area-inset-left, 0px);
+  --sar: env(safe-area-inset-right, 0px);
+}
 
+/* The app is a fixed frame with one scroller inside (components/shell.tsx):
+   the document itself never scrolls. html carries the page colour, so a strip
+   nothing covers still matches. */
+html,
+body {
+  height: 100%;
+}
+html {
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* iOS 26, installed to the home screen with viewport-fit=cover and the
+   black-translucent status bar, gives the document a viewport short of the
+   screen by the status bar's height and draws a black band at the bottom
+   (WebKit bug 301108, not fixed). It gives the full height once the page is
+   at least as tall as the screen: html grows by the status bar, only when
+   installed, capped at 100lvh for an opaque status bar (WebKit 316008). */
+@media (display-mode: standalone) {
+  html {
+    min-height: min(100lvh, calc(100% + env(safe-area-inset-top, 0px)));
+  }
+}
+
+/* On a phone or a touch screen the scrollbars go, as in a native app. */
+@media (max-width: 820px), (hover: none) and (pointer: coarse) {
+  * {
+    scrollbar-width: none;
+  }
+  *::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
+@layer base {
+  /* color-scheme is set with the palette above, so form controls and
+     scrollbars always match the page. */
   html {
     scroll-behavior: smooth;
   }
 
   body {
+    font-size: 15px;
+    line-height: 1.5;
     text-rendering: optimizeLegibility;
+    font-feature-settings:
+      'ss01' on,
+      'cv11' on;
+  }
+
+  ::selection {
+    background: var(--accent-soft);
+  }
+
+  /* Native checkboxes, radios and ranges take the action colour. */
+  input,
+  progress {
+    accent-color: var(--accent);
+  }
+
+  /* A dialog's backdrop dims what it covers, in both palettes. */
+  dialog::backdrop {
+    background: rgba(0, 0, 0, 0.32);
+    backdrop-filter: blur(2px);
+  }
+
+  /* A modal stays clear of the notch, the home indicator and the rounded
+     corners, and a long one scrolls inside itself, as in landscape. */
+  dialog:modal {
+    max-width: calc(100% - 32px - var(--sal) - var(--sar));
+    max-height: calc(100dvh - 32px - var(--sat) - var(--sab));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+
+/* Glass floats above content: the header, menus, dialogs, toasts. It blurs what
+   it covers and carries a light rim on its top edge. */
+@utility glass {
+  background: var(--glass);
+  backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
+  box-shadow: var(--e-glass);
+}
+
+@utility glass-strong {
+  background: var(--glass-strong);
+  backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
+  box-shadow: var(--e-glass);
+}
+
+/* Every secondary action is a glass pill. */
+@utility glass-control {
+  background: var(--glass-strong);
+  backdrop-filter: blur(16px) saturate(1.8);
+  -webkit-backdrop-filter: blur(16px) saturate(1.8);
+  box-shadow: var(--e-control);
+}
+
+/* A text field: a row, so radius 12, a faint fill and a half-pixel ring. The
+   focus is a 1px accent ring and a soft halo. */
+@utility field {
+  background: var(--fill-1);
+  box-shadow: inset 0 0 0 0.5px var(--ring);
+  transition:
+    box-shadow 150ms var(--ease-verso),
+    background-color 150ms var(--ease-verso);
+
+  &:focus-visible,
+  &:focus-within {
+    background: var(--surface);
+    box-shadow:
+      inset 0 0 0 1px var(--accent),
+      0 0 0 4px var(--accent-soft);
+  }
+
+  &[aria-invalid='true'] {
+    background: var(--surface);
+    box-shadow:
+      inset 0 0 0 1px var(--danger),
+      0 0 0 4px var(--danger-soft);
+  }
+}
+
+/* Hover dims a button by 4 % (brightens it in the dark), a press shrinks it. */
+@utility press {
+  transition:
+    filter 150ms var(--ease-verso),
+    transform 150ms var(--ease-verso),
+    background-color 150ms var(--ease-verso);
+
+  &:hover:not(:disabled) {
+    filter: brightness(0.96);
+  }
+
+  &:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    &:hover:not(:disabled) {
+      filter: brightness(1.12);
+    }
   }
 }
 

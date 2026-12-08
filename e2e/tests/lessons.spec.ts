@@ -1,5 +1,6 @@
 import type { Page } from '@playwright/test';
 
+import { inPathOrder } from '../support/lesson-blocks';
 import { finishThroughApi } from '../support/lesson-play';
 import {
   enrol,
@@ -22,6 +23,7 @@ interface Card {
   summary: string;
   kind: string;
   ready: boolean;
+  status: string;
 }
 
 interface LessonPage {
@@ -62,6 +64,27 @@ const slowNavigations = (page: Page, ms: number) =>
       await route.continue();
     },
   );
+
+/**
+ * One box of the phone's Filters sheet, which holds the topics and themes
+ * (the statuses and kinds are chips on the page): the first of the fold with
+ * lessons (or the nth), by its value and its label. Opens the fold, which
+ * starts closed.
+ */
+const sheetBox = async (page: Page, fold: 'Topics' | 'Themes', nth = 0) => {
+  const sheet = page.locator('#filters');
+  const summary = sheet.locator('summary', { hasText: fold });
+  if ((await summary.locator('xpath=..').getAttribute('open')) === null) await summary.click();
+  const first = sheet
+    .getByRole('group', { name: fold })
+    .getByRole('checkbox', { disabled: false })
+    .nth(nth);
+  const value = (await first.getAttribute('value'))!;
+  const label = (await first.evaluate((box) => (box as HTMLInputElement).labels![0]!.innerText))
+    .replace(/\s*\d+$/, '')
+    .trim();
+  return { box: sheet.locator(`input[value="${value}"]`), value, label };
+};
 
 test.describe('the all lessons page', () => {
   test('a direct load renders exactly the view in its URL', async ({ freshLearner: page }) => {
@@ -139,7 +162,7 @@ test.describe('the all lessons page', () => {
     await onboarded.goto(list('?sort=foo&page=0'));
 
     await expect(onboarded.getByRole('combobox', { name: 'Sort' })).toHaveValue('position');
-    expect(await rowIds(onboarded)).toEqual(expected.items.map((card) => card.id));
+    expect(await rowIds(onboarded)).toEqual(inPathOrder(expected.items).map((card) => card.id));
   });
 
   test('groups put a header wherever the group changes', async ({ onboarded }) => {
@@ -168,7 +191,9 @@ test.describe('the all lessons page', () => {
     await onboarded.getByRole('checkbox', { name: 'Grammar' }).check();
 
     await expect(onboarded).toHaveURL(/\/lessons\?kind=grammar$/);
-    await expect.poll(() => rowIds(onboarded)).toEqual(expected.items.map((card) => card.id));
+    await expect
+      .poll(() => rowIds(onboarded))
+      .toEqual(inPathOrder(expected.items).map((card) => card.id));
 
     await onboarded.getByRole('link', { name: 'Remove Grammar' }).click();
 
@@ -267,39 +292,46 @@ test.describe('the all lessons page', () => {
   test('Back while a change is on its way puts the boxes back on the view', async ({
     onboarded,
   }) => {
-    // On a phone, Back is how the sheet is often closed.
+    // On a phone, where the chips are swiped and Back is close at hand.
     await onboarded.setViewportSize({ width: 390, height: 844 });
-    await onboarded.goto(list());
-    await onboarded.getByRole('link', { name: 'Filters' }).click();
+    // A view to go back to: the chips live on the page, so no sheet entry
+    // stands between the list and the page before it.
+    await onboarded.goto(list('?kind=vocabulary'));
+    const vocabulary = onboarded.getByRole('checkbox', { name: 'Vocabulary' });
+    await vocabulary.uncheck();
+    await expect(onboarded).toHaveURL(/\/lessons$/);
     await slowNavigations(onboarded, 1_500);
     const grammar = onboarded.getByRole('checkbox', { name: 'Grammar' });
     await grammar.check();
 
-    // Back drops the Grammar push, onto the same unfiltered view.
+    // Back drops the Grammar push, onto the view before: the boxes follow it.
     await onboarded.goBack();
 
-    await expect(onboarded).toHaveURL(/\/lessons$/);
-    await onboarded.getByRole('link', { name: 'Filters' }).click();
+    await expect(onboarded).toHaveURL(/\/lessons\?kind=vocabulary$/);
+    await expect(vocabulary).toBeChecked();
     await expect(grammar).not.toBeChecked();
     await onboarded.getByRole('checkbox', { name: 'Reading' }).check();
-    await expect(onboarded).toHaveURL(/\/lessons\?kind=reading#filters$/);
+    await expect(onboarded).toHaveURL(/\/lessons\?kind=vocabulary%2Creading$/);
   });
 
   test('Back onto the view shown keeps what the form applied to it', async ({ onboarded }) => {
     await onboarded.setViewportSize({ width: 390, height: 844 });
     await onboarded.goto(list());
     await onboarded.getByRole('link', { name: 'Filters' }).click();
-    await onboarded.getByRole('checkbox', { name: 'Grammar' }).check();
-    await expect(onboarded).toHaveURL(/\/lessons\?kind=grammar#filters$/);
+    const topic = await sheetBox(onboarded, 'Topics');
+    await topic.box.check();
+    await expect(onboarded).toHaveURL(new RegExp(`/lessons\\?topic=${topic.value}#filters$`));
     await onboarded.getByRole('combobox', { name: 'Sort' }).selectOption('score');
-    await expect(onboarded).toHaveURL(/\/lessons\?kind=grammar&sort=score#filters$/);
+    await expect(onboarded).toHaveURL(
+      new RegExp(`/lessons\\?topic=${topic.value}&sort=score#filters$`),
+    );
     await onboarded.getByRole('link', { name: 'Close' }).click();
 
     // Back puts the fields on the view shown: the one the form itself applied.
     await onboarded.goBack();
 
     await expect(onboarded.locator('#filters')).toBeVisible();
-    await expect(onboarded.getByRole('checkbox', { name: 'Grammar' })).toBeChecked();
+    await expect(topic.box).toBeChecked();
     await expect(onboarded.getByRole('combobox', { name: 'Sort' })).toHaveValue('score');
   });
 
@@ -426,28 +458,34 @@ test.describe('the all lessons page', () => {
     await expect(onboarded.getByRole('searchbox', { name: 'Search' })).toHaveValue('nombres');
   });
 
-  test('on a phone, the filters open as a sheet and close again', async ({ onboarded }) => {
+  test('on a phone, the chips show and the topics open as a sheet', async ({ onboarded }) => {
     await onboarded.setViewportSize({ width: 390, height: 844 });
     await onboarded.goto(list());
-    const grammar = onboarded.getByRole('checkbox', { name: 'Grammar' });
+    const sheet = onboarded.locator('#filters');
 
-    await expect(grammar).toBeHidden();
+    // The statuses and kinds are on the page, the topics and themes behind Filters.
+    await expect(onboarded.getByRole('checkbox', { name: 'Grammar' })).toBeVisible();
+    await expect(sheet).toBeHidden();
     await onboarded.getByRole('link', { name: 'Filters' }).click();
-    await expect(grammar).toBeVisible();
+    const topic = await sheetBox(onboarded, 'Topics');
+    await expect(topic.box).toBeVisible();
     await onboarded.getByRole('button', { name: 'Show the lessons' }).click();
-    await expect(grammar).toBeHidden();
+    await expect(sheet).toBeHidden();
   });
 
   test('on a phone, Back onto the open sheet shows its view', async ({ onboarded }) => {
     await onboarded.setViewportSize({ width: 390, height: 844 });
     await onboarded.goto(list());
     const sheet = onboarded.locator('#filters');
-    const grammar = onboarded.getByRole('checkbox', { name: 'Grammar' });
     await onboarded.getByRole('link', { name: 'Filters' }).click();
-    await grammar.check();
-    await expect(onboarded).toHaveURL(/\/lessons\?kind=grammar#filters$/);
-    await onboarded.getByRole('checkbox', { name: /^Not started \d+$/ }).check();
-    await expect(onboarded).toHaveURL(/\/lessons\?status=todo&kind=grammar#filters$/);
+    const first = await sheetBox(onboarded, 'Topics');
+    await first.box.check();
+    await expect(onboarded).toHaveURL(new RegExp(`/lessons\\?topic=${first.value}#filters$`));
+    const second = await sheetBox(onboarded, 'Topics', 1);
+    await second.box.check();
+    await expect(onboarded).toHaveURL(
+      new RegExp(`/lessons\\?topic=${first.value}%2C${second.value}#filters$`),
+    );
 
     await onboarded.goBack();
     await onboarded.goBack();
@@ -455,8 +493,8 @@ test.describe('the all lessons page', () => {
     // The entry the Filters link made: the sheet open over the unfiltered list.
     await expect(onboarded).toHaveURL(/\/lessons#filters$/);
     await expect(sheet).toBeVisible();
-    await expect(grammar).not.toBeChecked();
-    await expect(onboarded.getByRole('link', { name: 'Remove Grammar' })).toBeHidden();
+    await expect(first.box).not.toBeChecked();
+    await expect(onboarded.getByRole('link', { name: `Remove ${first.label}` })).toBeHidden();
     await onboarded.goBack();
     await expect(sheet).toBeHidden();
     await onboarded.goForward();
@@ -467,17 +505,18 @@ test.describe('the all lessons page', () => {
     await onboarded.setViewportSize({ width: 390, height: 844 });
     await onboarded.goto(list());
     await onboarded.getByRole('link', { name: 'Filters' }).click();
-    await onboarded.getByRole('checkbox', { name: 'Grammar' }).check();
-    await expect(onboarded).toHaveURL(/\/lessons\?kind=grammar#filters$/);
+    const topic = await sheetBox(onboarded, 'Topics');
+    await topic.box.check();
+    await expect(onboarded).toHaveURL(new RegExp(`/lessons\\?topic=${topic.value}#filters$`));
     await onboarded.getByRole('button', { name: 'Show the lessons' }).click();
-    await onboarded.getByRole('link', { name: 'Remove Grammar' }).click();
+    await onboarded.getByRole('link', { name: `Remove ${topic.label}` }).click();
     await expect(onboarded).toHaveURL(/\/lessons$/);
 
     await onboarded.goBack();
 
-    // The entry Show the lessons made: the sheet closed over the Grammar list.
-    await expect(onboarded).toHaveURL(/\/lessons\?kind=grammar#?$/);
-    await expect(onboarded.getByRole('link', { name: 'Remove Grammar' })).toBeVisible();
+    // The entry Show the lessons made: the sheet closed over the topic's list.
+    await expect(onboarded).toHaveURL(new RegExp(`/lessons\\?topic=${topic.value}#?$`));
+    await expect(onboarded.getByRole('link', { name: `Remove ${topic.label}` })).toBeVisible();
     await expect(onboarded.locator('#filters')).toBeHidden();
   });
 
@@ -488,14 +527,15 @@ test.describe('the all lessons page', () => {
     await onboarded.goto(list());
     await onboarded.getByRole('link', { name: 'Filters' }).click();
     await slowNavigations(onboarded, 800);
-    await onboarded.getByRole('checkbox', { name: 'Grammar' }).check();
+    const topic = await sheetBox(onboarded, 'Topics');
+    await topic.box.check();
 
     await onboarded.getByRole('button', { name: 'Show the lessons' }).click();
 
     // The change was sent from the open sheet: landing, it must not reopen it.
     // "#?": on a loaded runner it can land before the click, and nothing is sent again.
-    await expect(onboarded).toHaveURL(/\/lessons\?kind=grammar#?$/);
-    await expect(onboarded.getByRole('link', { name: 'Remove Grammar' })).toBeVisible();
+    await expect(onboarded).toHaveURL(new RegExp(`/lessons\\?topic=${topic.value}#?$`));
+    await expect(onboarded.getByRole('link', { name: `Remove ${topic.label}` })).toBeVisible();
     await onboarded.reload();
     await expect(onboarded.locator('#filters')).toBeHidden();
   });
@@ -508,14 +548,15 @@ test.describe('the all lessons page', () => {
     const sheet = onboarded.locator('#filters');
     await onboarded.getByRole('link', { name: 'Filters' }).click();
     await slowNavigations(onboarded, 800);
-    await onboarded.getByRole('checkbox', { name: 'Grammar' }).check();
+    const topic = await sheetBox(onboarded, 'Topics');
+    await topic.box.check();
 
     await sheet.getByRole('link', { name: 'Close' }).click();
 
     // Landing with the open sheet's hash, the URL would say open over a closed
     // sheet, and Filters would set a fragment it already has.
-    await expect(onboarded).toHaveURL(/\/lessons\?kind=grammar#?$/);
-    await expect(onboarded.getByRole('link', { name: 'Remove Grammar' })).toBeVisible();
+    await expect(onboarded).toHaveURL(new RegExp(`/lessons\\?topic=${topic.value}#?$`));
+    await expect(onboarded.getByRole('link', { name: `Remove ${topic.label}` })).toBeVisible();
     await expect(sheet).toBeHidden();
     await onboarded.getByRole('link', { name: /^Filters/ }).click();
     await expect(sheet).toBeVisible();
@@ -555,15 +596,15 @@ test.describe('the all lessons page', () => {
       viewport: { width: 390, height: 844 },
     });
     const page = await context.newPage();
-    const grammar = page.getByRole('checkbox', { name: 'Grammar' });
 
     await page.goto(list());
     await page.getByRole('link', { name: 'Filters' }).click();
-    await grammar.check();
+    const topic = await sheetBox(page, 'Topics');
+    await topic.box.check();
     await page.getByRole('button', { name: 'Show the lessons' }).click();
 
-    await expect(page).toHaveURL(/kind=grammar/);
-    await expect(grammar).toBeHidden();
+    await expect(page).toHaveURL(new RegExp(`topic=${topic.value}`));
+    await expect(topic.box).toBeHidden();
     await context.close();
   });
 
@@ -623,7 +664,7 @@ test.describe('the all lessons page', () => {
 
     await expect(page).toHaveURL(/kind=grammar/);
     await expect(page).toHaveURL(/dir=desc/);
-    expect(await rowIds(page)).toEqual(expected.items.map((card) => card.id));
+    expect(await rowIds(page)).toEqual(inPathOrder(expected.items).map((card) => card.id));
 
     if (expected.total > expected.pageSize) {
       await page
@@ -682,7 +723,7 @@ test.describe('the all lessons page', () => {
     for (const locale of ['en', 'fr', 'de']) {
       await onboarded.goto(list(params, locale, lang));
       await expect(onboarded.locator(`[data-lesson="${found!.card.id}"]`)).toBeVisible();
-      expect(await rowIds(onboarded)).toEqual(expected.items.map((card) => card.id));
+      expect(await rowIds(onboarded)).toEqual(inPathOrder(expected.items).map((card) => card.id));
     }
   });
 

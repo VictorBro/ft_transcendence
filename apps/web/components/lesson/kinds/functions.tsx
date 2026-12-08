@@ -298,7 +298,7 @@ function ListeningChoice({
                   type="button"
                   aria-pressed={open}
                   onClick={() => setOpen((o) => !o)}
-                  className="min-h-11 rounded-lg border border-slate-700 bg-slate-950 px-4 py-2 text-base text-slate-100 hover:bg-slate-900"
+                  className="press glass-control min-h-10 rounded-full px-[18px] py-2 text-[15px] font-medium text-ink"
                 >
                   {placement('showText')}
                 </button>
@@ -378,7 +378,7 @@ function ListenLine({ text, lang }: { text: string; lang: Language }) {
       type="button"
       onClick={() => speak(text)}
       data-listen
-      className="min-h-11 rounded-lg border border-slate-700 bg-slate-950 px-4 py-2 text-base text-slate-100 hover:bg-slate-900"
+      className="press glass-control min-h-10 rounded-full px-[18px] py-2 text-[15px] font-medium text-ink"
     >
       {t('listen')}
     </button>

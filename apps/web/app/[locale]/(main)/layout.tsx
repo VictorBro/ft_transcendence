@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 
 import { HeaderNav } from '@/components/header-nav';
 import { LegalFooter } from '@/components/legal-footer';
+import { SessionTabs } from '@/components/session-tabs';
 import { Shell, Wordmark } from '@/components/shell';
 import { currentUser } from '@/lib/session';
 
@@ -21,6 +22,8 @@ export default async function MainLayout({ children }: { children: ReactNode }) 
     <Shell
       brand={<Wordmark href={user === null ? '/' : '/learn'} />}
       nav={<HeaderNav />}
+      tabs={user === null ? undefined : <SessionTabs variant="top" />}
+      tabbar={user === null ? undefined : <SessionTabs variant="bottom" />}
       footer={<LegalFooter />}
     >
       {children}

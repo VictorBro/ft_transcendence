@@ -23,11 +23,17 @@ export async function SessionNav() {
 
   if (user === null) {
     return (
-      <nav aria-label={t('accountNav')} className="flex items-center gap-4 text-sm">
-        <Link href="/login" className="underline underline-offset-4">
+      <nav aria-label={t('accountNav')} className="flex items-center gap-3 text-sm">
+        <Link
+          href="/login"
+          className="px-1.5 font-medium text-ink underline-offset-4 hover:underline"
+        >
           {t('signIn')}
         </Link>
-        <Link href="/signup" className="underline underline-offset-4">
+        <Link
+          href="/signup"
+          className="press inline-flex h-control-md items-center rounded-full bg-accent px-3.5 font-medium text-on-accent shadow-filled active:bg-accent-press"
+        >
           {t('createAccount')}
         </Link>
       </nav>
@@ -44,7 +50,7 @@ export async function SessionNav() {
       <ConnectionStatus />
       <nav
         aria-label={t('accountNav')}
-        className="mt-1 flex min-w-0 flex-col gap-0.5 border-t border-slate-800 pt-2"
+        className="mt-1.5 flex min-w-0 flex-col gap-0.5 border-t-[0.5px] border-ring pt-1.5"
       >
         <Link href="/profile" className={MENU_ROW}>
           <Avatar src={user.avatarUrl} name={user.displayName} size={24} />
@@ -67,7 +73,7 @@ export async function SessionNav() {
             <UnreadTotalBadge />
           </span>
         </Link>
-        <div aria-hidden className="my-1 border-t border-slate-800" />
+        <div aria-hidden className="mx-2.5 my-1.5 border-t-[0.5px] border-ring" />
         <LogOutButton />
       </nav>
     </>

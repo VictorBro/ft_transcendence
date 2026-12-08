@@ -22,10 +22,40 @@ import '../globals.css';
  * the legal documents are not in it. See lib/legal-content.
  */
 
+/**
+ * Full screen on an iPhone takes three things together: viewport-fit=cover,
+ * the black-translucent status bar (appleWebApp below), and the safe-area
+ * insets on whatever touches an edge (--sat and friends in globals.css).
+ * No interactive-widget key: WebKit logs an error for any viewport key it
+ * does not know, and the console gate fails on it.
+ */
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
+  viewportFit: 'cover',
+  colorScheme: 'light dark',
+  // The page background (--bg) of each palette.
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
+    { media: '(prefers-color-scheme: dark)', color: '#0b0b0c' },
+  ],
 };
+
+/**
+ * iOS zooms into a field whose text is under 16px when it takes the focus.
+ * maximum-scale=1 stops that, on iOS only, where pinching still zooms; set
+ * before the first paint. It waits for the viewport tag if it runs first.
+ */
+const IOS_NO_FOCUS_ZOOM = `(function () {
+  var ios = /iP(hone|od|ad)/.test(navigator.platform) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (!ios) return;
+  function cap() {
+    var vp = document.querySelector('meta[name="viewport"]');
+    if (vp && vp.content.indexOf('maximum-scale') < 0) vp.content += ', maximum-scale=1';
+    return vp !== null;
+  }
+  if (!cap()) document.addEventListener('DOMContentLoaded', cap);
+})();`;
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -51,6 +81,24 @@ export async function generateMetadata({
     },
     description: t('description'),
     applicationName: productName,
+    // Installed from Safari's Share menu: its own name, full screen under the status bar.
+    appleWebApp: {
+      capable: true,
+      statusBarStyle: 'black-translucent',
+      title: productName,
+    },
+    formatDetection: { telephone: false },
+    icons: {
+      icon: [
+        { url: '/icon.svg', type: 'image/svg+xml' },
+        { url: '/icons/favicon-32.png', sizes: '32x32', type: 'image/png' },
+      ],
+      apple: [{ url: '/icons/apple-touch-icon.png', sizes: '180x180' }],
+    },
+    other: {
+      // appleWebApp.capable writes the standard name; older iOS reads only this one.
+      'apple-mobile-web-app-capable': 'yes',
+    },
   };
 }
 
@@ -78,8 +126,11 @@ export default async function LocaleLayout({
     // hydrates, which otherwise logs a mismatch an evaluator would read as a
     // console gate failure. This covers that one element, not its children, so
     // a real mismatch anywhere inside still reports.
-    <html lang={locale} suppressHydrationWarning className="dark">
-      <body className="bg-slate-950 font-sans text-slate-100 antialiased">
+    <html lang={locale} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: IOS_NO_FOCUS_ZOOM }} />
+      </head>
+      <body className="bg-bg font-sans text-ink antialiased">
         <NextIntlClientProvider locale={locale} messages={messages}>
           {children}
         </NextIntlClientProvider>

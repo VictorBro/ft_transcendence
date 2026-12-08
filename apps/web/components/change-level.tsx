@@ -21,7 +21,7 @@ export function ChangeLevel({
   level,
   label,
   onSaved,
-  className = 'inline-flex min-h-11 items-center self-start text-sm text-slate-300 underline underline-offset-4 transition-colors hover:text-slate-100',
+  className = 'inline-flex min-h-11 items-center self-start text-sm font-medium text-accent underline-offset-4 hover:underline',
 }: {
   lang: Language;
   level: Level;
@@ -67,7 +67,7 @@ export function ChangeLevel({
         ref={dialog}
         aria-label={label}
         onClose={() => setOpen(false)}
-        className="m-auto w-[min(36rem,calc(100%-2rem))] rounded-2xl border border-slate-800 bg-slate-900 p-6 text-slate-100 backdrop:bg-slate-950/70"
+        className="m-auto w-[min(36rem,calc(100%-2rem))] rounded-window bg-glass-strong p-5 text-ink shadow-float backdrop-blur-[22px] backdrop-saturate-[1.8]"
       >
         {/* Mounted per opening: a closed dialog leaves no second picker in the
             page, and each opening starts over from the course as it is. */}

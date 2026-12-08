@@ -269,7 +269,7 @@ export function SkimOpen({
         <button
           type="button"
           onClick={onFinish}
-          className="min-h-11 rounded-md border border-slate-700 bg-slate-900 px-5 py-2 text-slate-100 transition-colors hover:bg-slate-800"
+          className="press glass-control min-h-10 rounded-full px-5 py-2 text-ink"
         >
           {t('finishedReading')}
         </button>

@@ -72,8 +72,8 @@ describe('Field', () => {
     const id = labelId(out);
 
     expect(out).toBe(
-      `<div class="flex flex-col gap-2"><label for="${id}" class="text-sm font-medium">Email</label>` +
-        `<input id="${id}" class="rounded-md border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-slate-100 outline-none focus-visible:ring-2 focus-visible:ring-slate-100" type="email" name="email"/></div>`,
+      `<div class="flex flex-col gap-2"><label for="${id}" class="text-[13px] font-medium">Email</label>` +
+        `<input id="${id}" class="field h-10 rounded-row px-3 text-[15px] text-ink outline-none placeholder:text-ink-3" type="email" name="email"/></div>`,
     );
   });
 });

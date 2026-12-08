@@ -98,7 +98,7 @@ export function ProfileForm({ user }: { user: SessionUser }) {
       <div className="flex flex-col gap-2">
         <div className="flex items-center gap-4">
           <Avatar src={user.avatarUrl} name={user.displayName} size={64} />
-          <label className="cursor-pointer text-sm underline underline-offset-4">
+          <label className="cursor-pointer text-sm font-medium text-accent underline-offset-4 hover:underline">
             {avatarPending === 'upload'
               ? t('uploading')
               : user.avatarUrl
@@ -116,7 +116,7 @@ export function ProfileForm({ user }: { user: SessionUser }) {
             <button
               type="button"
               onClick={onRemoveAvatar}
-              className="text-sm underline underline-offset-4"
+              className="text-sm font-medium text-accent underline-offset-4 hover:underline"
               disabled={avatarPending !== null}
             >
               {avatarPending === 'remove' ? t('removing') : t('removeAvatar')}

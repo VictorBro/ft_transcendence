@@ -3,6 +3,7 @@ import {
   expect,
   type Browser,
   type BrowserContext,
+  type Locator,
   type Page,
   type TestInfo,
 } from '@playwright/test';
@@ -300,19 +301,28 @@ export const test = base.extend<
   },
 });
 
+/** One level of the course page's Level radio group, A1 to C2. */
+export const levelChoice = (page: Page, level: string): Locator =>
+  page.getByRole('radiogroup', { name: 'Level' }).getByRole('radio', { name: level, exact: true });
+
+/** One goal of the course page's Daily goal radio group, by its minutes. */
+export const goalChoice = (page: Page, minutes: number | string): Locator =>
+  page
+    .getByRole('radiogroup', { name: 'Daily goal' })
+    .getByRole('radio', { name: `${minutes} min`, exact: true });
+
 /**
- * Picks a level in the course page's Level select, up to its Save button. A
- * pick made before React has hydrated the select is lost, which WebKit hits on
+ * Picks a level in the course page's Level radios, up to its Save button. A
+ * pick made before React has hydrated the radios is lost, which WebKit hits on
  * a fresh load, and picking the same value again fires no change. So it picks
  * another level first and retries until the button shows.
  */
 export const pickLevel = async (page: Page, level: string): Promise<void> => {
-  const select = page.getByRole('combobox', { name: 'Level' });
   const save = page.getByRole('button', { name: 'Save' });
 
   await expect(async () => {
-    await select.selectOption(level === 'A1' ? 'A2' : 'A1');
-    await select.selectOption(level);
+    await levelChoice(page, level === 'A1' ? 'A2' : 'A1').check();
+    await levelChoice(page, level).check();
     await expect(save).toBeVisible({ timeout: 1_000 });
   }).toPass({ timeout: 10_000 });
 };

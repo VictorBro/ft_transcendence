@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { LessonOutline } from '@/components/lesson/types';
 
-import { lessonPoints } from './lesson-navigation';
+import { lessonPoints, lessonSegments } from './lesson-navigation';
 
 const text = (en: string) => ({ en, fr: en, de: en });
 const outline: LessonOutline = {
@@ -47,5 +47,22 @@ describe('lesson timeline', () => {
     expect(points[0]!.color).toBe(points[1]!.color);
     expect(points[2]!.color).not.toBe(points[0]!.color);
     expect(points[2]!.title).toEqual(outline.sections[1]!.points[0]!.title);
+  });
+});
+
+describe('lesson segments', () => {
+  it('puts every page in one section, the discussion and the exam in the last', () => {
+    expect(
+      lessonSegments(outline).map(({ letter, exam, pages }) => ({ letter, exam, pages })),
+    ).toEqual([
+      { letter: 'A', exam: false, pages: [0, 1, 2] },
+      { letter: 'B', exam: false, pages: [3] },
+      { letter: 'C', exam: true, pages: [4, 5, 6] },
+    ]);
+  });
+
+  it('leaves out a section with no page', () => {
+    const noExam = { ...outline, pages: outline.pages.slice(0, 4) };
+    expect(lessonSegments(noExam).map(({ letter }) => letter)).toEqual(['A', 'B']);
   });
 });

@@ -151,7 +151,7 @@ export function ChatThread({
   return (
     <section
       aria-labelledby={headingId}
-      className="flex min-h-96 min-w-0 flex-1 flex-col rounded-2xl border border-slate-800 lg:min-h-0"
+      className="flex min-h-96 min-w-0 flex-1 flex-col rounded-card bg-surface shadow-raised lg:min-h-0"
     >
       <header className="flex items-center gap-3 border-b border-slate-800 px-4 py-3">
         <AvatarWithDot user={user} online={online} size={32} />
@@ -159,7 +159,7 @@ export function ChatThread({
           <Link
             href={`/users/${user.id}`}
             prefetch={false}
-            className="underline underline-offset-4"
+            className="font-medium text-accent underline-offset-4 hover:underline"
           >
             {user.displayName}
           </Link>
@@ -233,7 +233,7 @@ function MessageItem({
       className={`flex max-w-[80%] flex-col gap-1 ${mine ? 'items-end self-end' : 'items-start'}`}
     >
       <p
-        className={`max-w-full rounded-2xl px-4 py-2 whitespace-pre-wrap wrap-break-word ${mine ? 'bg-slate-100 text-slate-900' : 'bg-slate-800 text-slate-100'}`}
+        className={`max-w-full rounded-2xl px-4 py-2 whitespace-pre-wrap wrap-break-word ${mine ? 'bg-accent text-on-accent' : 'bg-fill-2 text-ink'}`}
       >
         {/* The side tells the eye who wrote it; this tells a screen reader. */}
         <span className="sr-only">{mine ? t('you') : name}: </span>
@@ -321,7 +321,7 @@ function Composer({ userId }: { userId: string }) {
           onKeyDown={onKeyDown}
           placeholder={t('messageLabel')}
           aria-describedby={errorId}
-          className="min-w-0 flex-1 resize-none rounded-md border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-slate-100 outline-none focus-visible:ring-2 focus-visible:ring-slate-100"
+          className="min-w-0 flex-1 resize-none field rounded-row px-3 py-2 text-[15px] text-ink outline-none placeholder:text-ink-3"
         />
         <button type="submit" disabled={sending} className={PRIMARY_BUTTON}>
           {t('send')}

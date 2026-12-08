@@ -7,7 +7,15 @@ import {
   watchConsole,
 } from '../support/console-guard';
 import { liveConnection } from '../support/live';
-import { expect, pickLevel, placeCourse, SECOND_COURSE, test } from '../support/session';
+import {
+  expect,
+  goalChoice,
+  levelChoice,
+  pickLevel,
+  placeCourse,
+  SECOND_COURSE,
+  test,
+} from '../support/session';
 
 const course = `/en/learn/${SECOND_COURSE.lang}`;
 
@@ -36,9 +44,9 @@ test.describe('live course updates', () => {
     const { other, violations } = await openOtherTab(onboarded);
     try {
       await onboarded.goto(course);
-      await onboarded.getByRole('combobox', { name: 'Daily goal' }).selectOption('60');
+      await goalChoice(onboarded, '60').check();
 
-      await expect(other.getByRole('combobox', { name: 'Daily goal' })).toHaveValue('60');
+      await expect(goalChoice(other, '60')).toBeChecked();
       await settle(other);
       expect(violations, `the other tab logged:\n${formatViolations(violations)}\n`).toEqual([]);
     } finally {
@@ -50,14 +58,13 @@ test.describe('live course updates', () => {
     await placeCourse(onboarded, SECOND_COURSE);
     const { other, violations } = await openOtherTab(onboarded);
     try {
-      const otherLevel = other.getByRole('combobox', { name: 'Level' });
-      await expect(otherLevel).toHaveValue(SECOND_COURSE.level);
+      await expect(levelChoice(other, SECOND_COURSE.level)).toBeChecked();
 
       await onboarded.goto(course);
       await pickLevel(onboarded, 'B2');
       await onboarded.getByRole('button', { name: 'Save' }).click();
 
-      await expect(otherLevel).toHaveValue('B2');
+      await expect(levelChoice(other, 'B2')).toBeChecked();
       await settle(other);
       expect(violations, `the other tab logged:\n${formatViolations(violations)}\n`).toEqual([]);
     } finally {

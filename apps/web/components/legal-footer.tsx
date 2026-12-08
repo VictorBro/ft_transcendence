@@ -14,13 +14,13 @@ export function LegalFooter() {
   const t = useTranslations('Footer');
 
   const link = (href: string) => (chunks: ReactNode) => (
-    <Link href={href} className="underline underline-offset-4 hover:text-slate-300">
+    <Link href={href} className="underline-offset-4 hover:text-ink-2 hover:underline">
       {chunks}
     </Link>
   );
 
   return (
-    <footer className="shrink-0 px-6 pt-2 pb-3 text-center text-[11px] text-slate-500">
+    <footer className="shrink-0 px-6 pt-2 pb-3 text-center text-xs text-ink-3">
       <nav aria-label={t('legalNav')}>
         {t.rich('legalSentence', { privacy: link('/privacy'), terms: link('/terms') })}
       </nav>

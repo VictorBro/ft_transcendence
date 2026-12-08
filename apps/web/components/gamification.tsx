@@ -1,14 +1,6 @@
 import type { ReactNode } from 'react';
 import { getTranslations } from 'next-intl/server';
-import {
-  CHALLENGE_XP,
-  LESSON_KINDS,
-  type AchievementCode,
-  type Challenge,
-  type FinishResult,
-  type Language,
-  type Xp,
-} from '@ft/shared';
+import { type AchievementCode, type FinishResult, type Language, type Xp } from '@ft/shared';
 import { ProgressBar } from '@ft/ui';
 
 import { Link } from '@/i18n/navigation';
@@ -21,7 +13,7 @@ import { xpBreakdown, type XpSource } from '@/lib/xp-breakdown';
  * JavaScript shows it too.
  */
 
-const HEADING = 'text-xs font-semibold tracking-widest text-slate-500 uppercase';
+const HEADING = 'text-[13px] font-medium text-ink-2';
 
 /** The label of each row of the XP card, by its source. */
 const XP_LABEL = {
@@ -30,7 +22,7 @@ const XP_LABEL = {
   challenge: 'xpChallengeLabel',
 } as const satisfies Record<XpSource, string>;
 const TEXT_LINK =
-  'inline-flex min-h-11 items-center self-start text-sm text-slate-300 underline underline-offset-4 transition-colors hover:text-slate-100';
+  'inline-flex min-h-11 items-center self-start text-sm font-medium text-accent underline-offset-4 hover:underline';
 
 /** An achievement's title, its numbers from the shared constants. */
 export async function achievementTitle(code: AchievementCode): Promise<string> {
@@ -82,49 +74,6 @@ export async function RankLine({ xp, lang }: { xp: Xp; lang: Language }) {
   );
 }
 
-/**
- * The day's challenge. A kind challenge links to the lessons of that kind,
- * grouped by status: a passed lesson stays in the list, since redoing it
- * meets the challenge too.
- */
-export async function ChallengeCard({ challenge, lang }: { challenge: Challenge; lang: Language }) {
-  const t = await getTranslations('Gamification');
-  const rule = t(`challenges.${challenge.code}.rule`);
-  const isKind = (LESSON_KINDS as readonly string[]).includes(challenge.code);
-
-  return (
-    <section
-      aria-labelledby="challenge-heading"
-      data-done={challenge.done}
-      className="flex flex-col gap-2 rounded-2xl border border-slate-800 bg-slate-900 p-5 lg:flex-1 lg:justify-center"
-    >
-      <h2 id="challenge-heading" className={HEADING}>
-        {t('challengeHeading')}
-      </h2>
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-        {challenge.done ? <DoneMark /> : null}
-        {isKind ? (
-          <Link
-            href={`/learn/${lang}/lessons?kind=${challenge.code}&group=status`}
-            prefetch={false}
-            className="font-medium text-slate-100 underline underline-offset-4 hover:text-white"
-          >
-            {rule}
-          </Link>
-        ) : (
-          <span className="font-medium text-slate-100">{rule}</span>
-        )}
-        <span className="text-sm font-semibold text-indigo-300">
-          {t('challengeXp', { xp: CHALLENGE_XP })}
-        </span>
-        {challenge.done ? (
-          <span className="text-sm font-semibold text-green-300">{t('challengeDone')}</span>
-        ) : null}
-      </div>
-    </section>
-  );
-}
-
 /** The achievements earned today, each linking to the achievements page. None, no section. */
 export async function NewToday({ codes, lang }: { codes: AchievementCode[]; lang: Language }) {
   if (codes.length === 0) {
@@ -134,7 +83,7 @@ export async function NewToday({ codes, lang }: { codes: AchievementCode[]; lang
   const titles = await Promise.all(codes.map((code) => achievementTitle(code)));
 
   return (
-    <section aria-labelledby="new-today-heading" className="flex flex-col gap-3">
+    <section aria-labelledby="new-today-heading" className="flex flex-wrap items-center gap-2">
       <h2 id="new-today-heading" className={HEADING}>
         {t('newToday')}
       </h2>
@@ -144,7 +93,7 @@ export async function NewToday({ codes, lang }: { codes: AchievementCode[]; lang
             <Link
               href={achievementsPath(lang)}
               prefetch={false}
-              className="inline-flex min-h-11 items-center gap-2 rounded-full border border-green-500/40 bg-green-500/5 px-4 text-sm font-medium text-green-200 hover:border-green-400"
+              className="press glass-control inline-flex min-h-9 items-center gap-2 rounded-full px-3.5 text-sm font-medium text-success"
             >
               <DoneMark className="size-5" />
               {titles[n]}
@@ -184,7 +133,7 @@ export async function FinishXp({
     <section
       data-slot="xp"
       aria-labelledby="xp-heading"
-      className="mb-4 flex flex-col gap-4 rounded-2xl border border-indigo-500/40 bg-indigo-500/5 p-5"
+      className="mb-4 flex flex-col gap-4 rounded-card bg-accent-soft p-5"
     >
       <div className="flex flex-wrap items-start justify-between gap-x-8 gap-y-3">
         <h2 id="xp-heading" className="text-4xl font-bold tracking-tight text-indigo-300">
@@ -207,14 +156,14 @@ export async function FinishXp({
 
       {titles.length > 0 ? (
         <div className="flex flex-col gap-2 border-t border-indigo-500/20 pt-4">
-          <h3 className="text-xs font-semibold tracking-widest text-slate-400 uppercase">
+          <h3 className="text-[13px] font-medium text-ink-2">
             {t('newAchievements', { count: titles.length })}
           </h3>
           <ul className="flex flex-wrap gap-2">
             {titles.map((title) => (
               <li
                 key={title}
-                className="inline-flex items-center gap-2 rounded-full border border-green-500/40 bg-green-500/10 py-1 pr-3 pl-1 text-sm font-medium text-green-200"
+                className="inline-flex items-center gap-2 rounded-full bg-success-soft py-1 pr-3 pl-1 text-sm font-medium text-success"
               >
                 <DoneMark className="size-5" />
                 {title}

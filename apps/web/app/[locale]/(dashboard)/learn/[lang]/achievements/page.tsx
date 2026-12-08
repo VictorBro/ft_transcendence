@@ -25,7 +25,7 @@ import { findCourse, requireCourses } from '@/lib/courses';
 /** Reads the session, the courses and the achievements on every request. */
 export const dynamic = 'force-dynamic';
 
-const HEADING = 'text-xs font-semibold tracking-widest text-slate-500 uppercase';
+const HEADING = 'text-[13px] font-medium text-ink-2';
 
 export async function generateMetadata({
   params,
@@ -72,11 +72,11 @@ export default async function AchievementsPage({ params }: { params: Promise<{ l
         <div className="flex flex-col gap-2">
           <Link
             href={`/learn/${course.lang}`}
-            className="inline-flex min-h-11 items-center self-start text-sm text-slate-400 underline underline-offset-4 hover:text-slate-100"
+            className="inline-flex min-h-11 items-center self-start text-sm font-medium text-accent underline-offset-4 hover:underline"
           >
             {lesson('backToCourse')}
           </Link>
-          <h1 className="text-3xl font-semibold">{t('title')}</h1>
+          <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">{t('title')}</h1>
           <p className="text-slate-400">{t('summary', { earned, total: list.items.length })}</p>
           <ProgressBar
             value={earned}
@@ -97,10 +97,7 @@ export default async function AchievementsPage({ params }: { params: Promise<{ l
               className="flex flex-col gap-3"
             >
               <div className="flex items-baseline justify-between gap-3">
-                <h2
-                  id={`group-${group}`}
-                  className="text-xs font-semibold tracking-widest text-slate-500 uppercase"
-                >
+                <h2 id={`group-${group}`} className="text-[13px] font-medium text-ink-2">
                   {t(`groups.${group}`)}
                 </h2>
                 <span className="text-sm text-slate-500">
@@ -158,10 +155,8 @@ async function AchievementCard({ item }: { item: Achievement }) {
     <li
       data-achievement={item.code}
       data-earned={item.day !== null}
-      className={`flex flex-col gap-2 rounded-2xl border p-4 ${
-        item.day === null
-          ? 'border-slate-800 bg-slate-900/50'
-          : 'border-green-500/40 bg-green-500/5'
+      className={`flex flex-col gap-2 rounded-card p-4 ${
+        item.day === null ? 'bg-surface shadow-raised' : 'bg-success-soft'
       }`}
     >
       <div className="flex items-start gap-3">
@@ -240,7 +235,7 @@ async function HowItWorks() {
       aria-labelledby="how-heading"
       // Its own scroller on a wide screen: focusable, so Safari's keyboard reaches the end of the rules.
       tabIndex={0}
-      className="flex flex-col gap-6 rounded-2xl border border-slate-800 bg-slate-900 p-6 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-400 lg:min-h-0 lg:overflow-y-auto"
+      className="flex flex-col gap-6 rounded-card bg-surface shadow-raised p-6 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:min-h-0 lg:overflow-y-auto"
     >
       <h2 id="how-heading" className="text-lg font-semibold text-slate-100">
         {t('howItWorks')}

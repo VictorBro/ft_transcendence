@@ -76,7 +76,9 @@ export function ChooseLevel({ course }: { course: Course }) {
       <div className="flex items-center gap-4">
         <Flag lang={course.lang} className="h-13 w-auto rounded-sm" />
         <div className="flex flex-col">
-          <h1 className="text-2xl font-semibold tracking-tight">{t(`language.${course.lang}`)}</h1>
+          <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">
+            {t(`language.${course.lang}`)}
+          </h1>
           <p className="text-sm text-slate-400">
             {t('dailyGoalSummary', { minutes: course.dailyGoal })}
           </p>
@@ -104,7 +106,7 @@ export function ChooseLevel({ course }: { course: Course }) {
             type="button"
             onClick={() => setPicking(true)}
             aria-expanded={picking}
-            className="inline-flex min-h-11 items-center self-center text-sm text-slate-300 underline underline-offset-4"
+            className="inline-flex min-h-11 items-center self-center text-sm font-medium text-accent underline-offset-4 hover:underline"
           >
             {t('setLevelMyself')}
           </button>
@@ -128,7 +130,7 @@ export function ChooseLevel({ course }: { course: Course }) {
             <button
               type="button"
               onClick={() => setPicking(false)}
-              className="inline-flex min-h-11 items-center self-center text-sm text-slate-300 underline underline-offset-4"
+              className="inline-flex min-h-11 items-center self-center text-sm font-medium text-accent underline-offset-4 hover:underline"
             >
               {t('back')}
             </button>

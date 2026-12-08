@@ -21,11 +21,36 @@ import { ItemCard } from '../units';
  * The host finds them by item type in the registry.
  */
 
+/**
+ * The new words: the teaching text's sentences, then each word as a card
+ * with its speaker and its translations, rather than a list to read. A text
+ * with no words of its own keeps its list.
+ */
 function Introduction({ item, lang }: ItemProps<'vocabulary_introduction'>) {
   const locale = useLocale();
+  const tiles = item.words.length > 0;
   return (
     <ItemCard>
-      <RichText source={pick(item.text, locale)} lang={lang} />
+      <RichText source={pick(item.text, locale)} lang={lang} paragraphsOnly={tiles} />
+      {tiles ? (
+        <ul className="lesson-word-tiles">
+          {item.words.map((word) => (
+            <li key={word.text} className="lesson-word-tile">
+              <ListenButton text={word.text} lang={lang} />
+              <span className="min-w-0">
+                <span lang={lang} className="lesson-word-tile-text">
+                  {word.text}
+                </span>
+                {word.translations.length > 0 ? (
+                  <span className="lesson-word-tile-translation">
+                    {word.translations.join(', ')}
+                  </span>
+                ) : null}
+              </span>
+            </li>
+          ))}
+        </ul>
+      ) : null}
     </ItemCard>
   );
 }
@@ -185,7 +210,7 @@ function ExamWord({
           autoCapitalize="off"
           spellCheck={false}
           onChange={(e) => set({ text: e.target.value })}
-          className={`min-h-11 w-full min-w-0 rounded-md border bg-slate-950 px-3 py-2 text-slate-100 outline-none focus-visible:ring-2 focus-visible:ring-slate-100 ${
+          className={`min-h-11 w-full min-w-0 rounded-md border bg-slate-950 px-3 py-2 text-slate-100 outline-none focus-visible:ring-1 focus-visible:ring-accent ${
             missing && nudged ? 'border-red-500' : 'border-slate-700'
           }`}
         />

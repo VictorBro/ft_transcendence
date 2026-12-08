@@ -240,7 +240,7 @@ test('matching curves stay editable and have compact phone pair markers', async 
   });
 });
 
-test('practice choices stack and corrections stay beside typed answers', async ({
+test('practice choices sit side by side and corrections stay beside typed answers', async ({
   freshLearner,
 }) => {
   test.setTimeout(120_000);
@@ -263,8 +263,9 @@ test('practice choices stack and corrections stay beside typed answers', async (
   const radios = learner.getByRole('radio');
   const first = await radios.nth(0).boundingBox();
   const second = await radios.nth(1).boundingBox();
-  expect(Math.abs(first!.x - second!.x)).toBeLessThan(2);
-  expect(second!.y).toBeGreaterThanOrEqual(first!.y + first!.height);
+  // Side by side, on one row: a page of several gaps fits the screen.
+  expect(Math.abs(first!.y - second!.y)).toBeLessThan(2);
+  expect(second!.x).toBeGreaterThanOrEqual(first!.x + first!.width);
   await answerPage(learner, plan.pages[choice]!, () => false);
   await learner.getByRole('button', { name: 'Check', exact: true }).click();
   await expect(learner.locator('[data-state="checked"]')).toBeVisible();

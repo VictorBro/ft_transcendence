@@ -65,7 +65,9 @@ export function ChooseCourse({
   return (
     <form onSubmit={onSubmit} className="flex flex-col gap-8" noValidate>
       <div className="flex flex-col gap-2">
-        <h1 className="text-2xl font-semibold tracking-tight">{t('chooseCourseHeading')}</h1>
+        <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">
+          {t('chooseCourseHeading')}
+        </h1>
         <p className="text-sm text-slate-300">
           {locked ? t('noNewLanguage') : t('chooseCourseIntro')}
         </p>
@@ -77,7 +79,7 @@ export function ChooseCourse({
           {LEARNABLE_LANGUAGES.map((option) => (
             <label
               key={option}
-              className="flex cursor-pointer items-center justify-center gap-2 rounded-md border border-slate-700 px-4 py-2 text-sm has-checked:border-slate-100 has-checked:bg-slate-100 has-checked:text-slate-900 has-disabled:cursor-not-allowed has-disabled:opacity-40"
+              className="flex cursor-pointer items-center justify-center gap-2 h-control-lg rounded-full bg-surface px-4 text-sm font-medium shadow-control transition-colors has-checked:bg-accent-soft has-checked:text-accent has-checked:shadow-[inset_0_0_0_1px_var(--accent)] has-disabled:cursor-not-allowed has-disabled:opacity-40"
             >
               <input
                 type="radio"
@@ -101,7 +103,7 @@ export function ChooseCourse({
           {DAILY_GOALS.map((option) => (
             <label
               key={option}
-              className="cursor-pointer rounded-md border border-slate-700 px-4 py-2 text-center text-sm has-checked:border-slate-100 has-checked:bg-slate-100 has-checked:text-slate-900 has-disabled:cursor-not-allowed has-disabled:opacity-40"
+              className="cursor-pointer rounded-full bg-surface px-4 py-2 text-center text-sm font-medium shadow-control transition-colors has-checked:bg-accent-soft has-checked:text-accent has-checked:shadow-[inset_0_0_0_1px_var(--accent)] has-disabled:cursor-not-allowed has-disabled:opacity-40"
             >
               <input
                 type="radio"
@@ -132,7 +134,7 @@ export function ChooseCourse({
         {locked && activeLang !== null ? (
           <Link
             href={`/learn/${activeLang}`}
-            className="self-center text-sm underline underline-offset-4"
+            className="self-center text-sm font-medium text-accent underline-offset-4 hover:underline"
           >
             {t('backToCourse', {
               language: t(`languageInSentence.${activeLang}`),

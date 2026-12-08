@@ -1,7 +1,6 @@
 import type { Page } from '@playwright/test';
 
-import { enrol, expect, placeCourse, test } from '../support/session';
-import { openMenu } from '../support/menu';
+import { enrol, expect, levelChoice, placeCourse, test } from '../support/session';
 
 // `freshLearner` wherever a test starts a course: the shared `signedIn` account
 // is every other spec's learner with none, so tests that only look use it.
@@ -114,8 +113,8 @@ test.describe('onboarding', () => {
     await atLevelStep(freshLearner);
     await setLevel(freshLearner, 'B1');
 
-    await expect(freshLearner.getByText('This course')).toBeVisible();
-    await expect(freshLearner.getByRole('combobox', { name: 'Level' })).toHaveValue('B2');
+    await expect(freshLearner.getByRole('complementary', { name: 'This course' })).toBeVisible();
+    await expect(levelChoice(freshLearner, 'B2')).toBeChecked();
   });
 
   /** Landing on the picker with nothing chosen must not offer to start. */
@@ -135,7 +134,7 @@ test.describe('onboarding', () => {
     await atLevelStep(freshLearner);
     await setLevel(freshLearner, 'A0');
 
-    await expect(freshLearner.getByRole('combobox', { name: 'Level' })).toHaveValue('A1');
+    await expect(levelChoice(freshLearner, 'A1')).toBeChecked();
   });
 
   /** What a course page sends for a language the learner does not study yet. */
@@ -174,8 +173,6 @@ test.describe('onboarding', () => {
   // The onboarded account studies French, placed, and never English.
   test('the switcher can add a language', async ({ onboarded }) => {
     await onboarded.goto('/en/learn/fr');
-
-    await openMenu(onboarded);
 
     await onboarded.getByRole('combobox', { name: 'Course' }).selectOption('__add');
 

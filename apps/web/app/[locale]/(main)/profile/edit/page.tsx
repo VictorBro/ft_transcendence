@@ -23,10 +23,15 @@ export default async function EditProfilePage() {
   return (
     <div className="mx-auto flex w-full max-w-md flex-col gap-10">
       <div className="flex flex-col gap-2">
-        <Link href="/profile" className="text-sm underline underline-offset-4">
+        <Link
+          href="/profile"
+          className="text-sm font-medium text-accent underline-offset-4 hover:underline"
+        >
           {t('backToProfile')}
         </Link>
-        <h1 className="text-2xl font-semibold tracking-tight">{t('editProfile')}</h1>
+        <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">
+          {t('editProfile')}
+        </h1>
       </div>
       <ProfileForm user={user} />
     </div>

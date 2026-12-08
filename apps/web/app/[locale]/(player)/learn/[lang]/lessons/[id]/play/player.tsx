@@ -8,7 +8,6 @@ import { FormError, PRIMARY_BUTTON } from '@/components/form';
 import { ConfirmDialog } from '@/components/lesson/confirm-dialog';
 import { Discussion } from '@/components/lesson/discussion';
 import { ITEM_RENDERERS } from '@/components/lesson/kinds';
-import { LessonNavigation } from '@/components/lesson/navigation';
 import type {
   Answer,
   Hold,
@@ -35,7 +34,9 @@ import {
   saveKept,
 } from '@/lib/lesson-client';
 import { recordPlayerOrigin, playerHasLessonOrigin } from '@/lib/lesson-history';
+import { lessonSegments } from '@/lib/lesson-navigation';
 import { pick } from '@/lib/localized';
+import { Icon } from '@/components/icons';
 import { ExamTimer } from './exam-timer';
 
 type AttemptView = lessons.player.AttemptView;
@@ -113,6 +114,8 @@ export function LessonPlayer({
   // The first press met a nudge: the items show their notes, the next press sends.
   const [nudged, setNudged] = useState(false);
   const top = useRef<HTMLDivElement>(null);
+  // The page's main button: Enter presses it from anywhere but a field of its own.
+  const mainButton = useRef<HTMLButtonElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
   // Set when the player moves to another page, so the new page's heading takes the focus.
   const moved = useRef(false);
@@ -256,6 +259,21 @@ export function LessonPlayer({
   // What a page read aloud stops with it: on Continue, and on the way to the results.
   const pageIndex = view.current?.index;
   useEffect(() => () => stopSpeech(), [pageIndex]);
+
+  // How many choices the digit keys reach on this page (0: none), for their keycaps and hint.
+  const [choiceKeys, setChoiceKeys] = useState(0);
+  const [listenKeys, setListenKeys] = useState(false);
+  useEffect(() => {
+    const targets = digitTargets();
+    setChoiceKeys(targets.length);
+    setListenKeys(targets[0]?.getAttribute('role') !== 'radio');
+  }, [view]);
+
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => playerKey(event, mainButton.current);
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
 
   // The items' notes for a reload, kept with this attempt's drafts.
   const keep = useMemo(
@@ -401,6 +419,13 @@ export function LessonPlayer({
   // A step lends the button to an item (Next line) before anything else.
   const step = pageHolds.find((h) => h.kind === 'step' && h.onStep);
   const holdMessage = pageHolds.find((h) => h.message && (h.kind !== 'nudge' || nudged))?.message;
+  const rightCount = checked
+    ? [...checked.feedback.values()].filter((f) => f.outcome === 'fully_correct').length
+    : 0;
+  const allRight = checked !== null && rightCount === checked.feedback.size;
+  const tally = checked
+    ? t('checkedTally', { right: rightCount, total: checked.feedback.size })
+    : '';
 
   const button = (() => {
     if (checked) return { label: t('continue'), onClick: next };
@@ -426,10 +451,15 @@ export function LessonPlayer({
       data-page-role={page.role}
       // open, checked (the feedback shows, Continue next) or flash (on its own to the next page).
       data-state={flash ? 'flash' : checked ? 'checked' : 'open'}
+      // Checked: every answer right, or not. The action bar takes its colour.
+      data-outcome={checked ? (allRight ? 'right' : 'wrong') : undefined}
+      // Full screen, so its foot sticks: lesson.css keys on it.
+      data-player=""
+      data-choice-keys={choiceKeys > 0 ? '' : undefined}
       className="lesson-view"
+      style={{ '--flash-delay': `${flashDelay}ms` } as React.CSSProperties}
     >
       <div className="lesson-layout">
-        <LessonNavigation key={page.index} outline={outline} index={page.index} />
         <div className="lesson-main">
           <PlayerHeader
             outline={outline}
@@ -535,18 +565,51 @@ export function LessonPlayer({
             <div className="lesson-task-footer flex flex-col gap-3">
               <FormError message={error} />
               {page.role === 'discussion' ? (
-                <p className="self-end text-sm text-slate-400">{t('tutorOffDuringExam')}</p>
+                <p className="self-end text-sm text-ink/70">{t('tutorOffDuringExam')}</p>
               ) : null}
-              <div className="flex flex-wrap items-center justify-end gap-x-6 gap-y-3">
+              <div className="lesson-action-row">
+                {checked ? (
+                  // For the eye: the sr-only status below already reads the tally out.
+                  <p aria-hidden className="lesson-verdict">
+                    <span className="lesson-verdict-icon">
+                      <Icon
+                        name={allRight ? 'check' : 'close'}
+                        className="size-5"
+                        strokeWidth={2.6}
+                      />
+                    </span>
+                    {allRight ? t('allRight') : tally}
+                  </p>
+                ) : null}
+                {!checked && choiceKeys > 1 ? (
+                  <p aria-hidden className="lesson-key-hint">
+                    <kbd>1</kbd>–<kbd>{Math.min(9, choiceKeys)}</kbd>{' '}
+                    {t(listenKeys ? 'keyListen' : 'keyChoose')}
+                  </p>
+                ) : null}
                 {/* Read out as it changes: "Line 3 of 8", "Flip every card to continue." */}
                 <p
-                  className="text-slate-400 empty:hidden"
+                  className="text-ink/70 empty:hidden"
                   role="status"
                   data-hold-message={holdMessage ? '' : undefined}
                 >
                   {holdMessage ?? ''}
                 </p>
+                <kbd aria-hidden className="lesson-key">
+                  <svg
+                    viewBox="0 0 16 16"
+                    className="size-3.5"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <path d="M13 3v5a2 2 0 0 1-2 2H3M6 7l-3 3 3 3" />
+                  </svg>
+                </kbd>
                 <button
+                  ref={mainButton}
                   type="button"
                   // The second click of a double-click would land on the next
                   // page's Check (or Next) and send it blank: only single
@@ -571,27 +634,8 @@ export function LessonPlayer({
         </div>
       </div>
 
-      {flash ? (
-        <div
-          aria-hidden
-          className="pointer-events-none fixed inset-0 z-20 animate-lesson-flash bg-green-500/25"
-          style={
-            flashDelay
-              ? { animationDelay: `${flashDelay}ms`, animationFillMode: 'both' }
-              : undefined
-          }
-        />
-      ) : null}
       <p role="status" className="sr-only">
-        {flash
-          ? t('allRight')
-          : checked
-            ? t('checkedTally', {
-                right: [...checked.feedback.values()].filter((f) => f.outcome === 'fully_correct')
-                  .length,
-                total: checked.feedback.size,
-              })
-            : ''}
+        {flash ? t('allRight') : checked ? tally : ''}
       </p>
     </div>
   );
@@ -611,10 +655,55 @@ function Item({ item, ...props }: Omit<ItemProps, 'item'> & { item: ItemView }) 
   return <Renderer item={item} {...props} />;
 }
 
+/** Where a key press belongs to the control under it, not to the player. */
+const OWN_KEYS = 'textarea, select, a[href], summary, dialog, [contenteditable="true"]';
+
 /**
- * ✕ (Leave the lesson), the progress bar and the header score. The bar
- * follows the outline's page seconds and only shows the way: there is no
- * Previous. During the exam the ✕ asks first, and the score stays still.
+ * The player's keys. Enter presses the main button (Check, Continue, Next)
+ * from the page or from a choice, and from a typed answer too, where the
+ * field is no form's own. 1 to 9 pick the choices of a page with one set of
+ * them. Any other control keeps its keys: a button its Enter, a list its
+ * arrows, the tutor's box its Enter.
+ */
+function playerKey(event: KeyboardEvent, main: HTMLButtonElement | null) {
+  if (event.defaultPrevented || event.isComposing || event.altKey || event.ctrlKey || event.metaKey)
+    return;
+  const target = event.target instanceof HTMLElement ? event.target : null;
+  if (target?.closest(OWN_KEYS)) return;
+  const field = target instanceof HTMLInputElement;
+  if (field && (target.form !== null || !['text', 'search', ''].includes(target.type))) return;
+  const button = target?.closest('button');
+  const choice = button?.getAttribute('role') === 'radio';
+  if (event.key === 'Enter') {
+    if ((button && !choice) || !main || main.disabled) return;
+    event.preventDefault();
+    main.click();
+    return;
+  }
+  if (field || !/^[1-9]$/.test(event.key)) return;
+  const option = digitTargets()[Number(event.key) - 1];
+  if (!option || option.matches(':disabled, [aria-disabled="true"]')) return;
+  event.preventDefault();
+  option.click();
+  if (option.getAttribute('role') === 'radio') option.focus();
+}
+
+/**
+ * What the digit keys press on the page: the choices of its one question,
+ * or else the listen buttons of its word tiles.
+ */
+function digitTargets(): HTMLElement[] {
+  const groups = document.querySelectorAll('.lesson-items [role="radiogroup"]');
+  if (groups.length === 1) return [...groups[0]!.querySelectorAll<HTMLElement>('[role="radio"]')];
+  if (groups.length > 1) return [];
+  return [...document.querySelectorAll<HTMLElement>('.lesson-word-tile button')];
+}
+
+/**
+ * ✕ (Leave the lesson), the lesson's title and step, the progress bar cut
+ * into the outline's sections (A, B, C, then the exam), each as long as its
+ * pages' seconds, and the header score. The bar only shows the way: there
+ * is no Previous. During the exam the ✕ asks first, and the score stays still.
  */
 function PlayerHeader({
   outline,
@@ -632,6 +721,7 @@ function PlayerHeader({
   showScore: boolean;
 }) {
   const t = useTranslations('Lesson');
+  const locale = useLocale();
   const router = useRouter();
   const dialog = useRef<HTMLDialogElement>(null);
   useEffect(() => recordPlayerOrigin(pagePath), [pagePath]);
@@ -644,89 +734,93 @@ function PlayerHeader({
   const total = outline.pages.reduce((sum, p) => sum + p.seconds, 0);
   const done = outline.pages.slice(0, index).reduce((sum, p) => sum + p.seconds, 0);
   const percent = total === 0 ? 0 : Math.round((done / total) * 100);
+  const segments = lessonSegments(outline);
+  const current = segments.find((segment) => segment.pages.includes(index));
 
-  const close = (
-    <svg
-      viewBox="0 0 16 16"
-      className="size-4"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      aria-hidden
-    >
-      <path d="M3.5 3.5l9 9M12.5 3.5l-9 9" strokeLinecap="round" />
-    </svg>
-  );
+  const close = <Icon name="close" className="size-[18px]" strokeWidth={2.2} />;
   const closeClass =
-    'inline-flex size-11 shrink-0 items-center justify-center rounded-md text-slate-400 transition-colors hover:bg-slate-800 hover:text-slate-100';
+    'press inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-fill-2 text-ink transition-colors hover:bg-fill-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent';
 
   return (
     <div className="lesson-player-header">
-      <p lang={outline.lessonId.split('-')[0]} className="lesson-session-title">
-        {outline.title}
-      </p>
-      <div className="lesson-session-meters">
-        {exam ? (
-          <>
-            <button
-              type="button"
-              aria-label={t('leave')}
-              onClick={() => dialog.current?.showModal()}
-              className={closeClass}
-            >
-              {close}
-            </button>
-            <ConfirmDialog
-              ref={dialog}
-              label={t('leave')}
-              no={t('leaveNo')}
-              yes={t('leaveYes')}
-              onYes={() => {
-                dialog.current?.close();
-                leave();
-              }}
-            >
-              {t('leaveConfirm')}
-            </ConfirmDialog>
-          </>
-        ) : (
-          <button type="button" onClick={leave} aria-label={t('leave')} className={closeClass}>
+      {exam ? (
+        <>
+          <button
+            type="button"
+            aria-label={t('leave')}
+            onClick={() => dialog.current?.showModal()}
+            className={closeClass}
+          >
             {close}
           </button>
-        )}
+          <ConfirmDialog
+            ref={dialog}
+            label={t('leave')}
+            no={t('leaveNo')}
+            yes={t('leaveYes')}
+            onYes={() => {
+              dialog.current?.close();
+              leave();
+            }}
+          >
+            {t('leaveConfirm')}
+          </ConfirmDialog>
+        </>
+      ) : (
+        <button type="button" onClick={leave} aria-label={t('leave')} className={closeClass}>
+          {close}
+        </button>
+      )}
+      <div className="lesson-session-meters">
+        <p className="lesson-session-line">
+          <span lang={outline.lessonId.split('-')[0]} className="lesson-session-title">
+            {outline.title}
+          </span>
+          {current ? (
+            <span className="lesson-session-step">
+              {current.letter} · {current.exam ? t('finalExam') : pick(current.title, locale)}
+            </span>
+          ) : null}
+          <span className="lesson-progress-percent tabular-nums">
+            {t('stepOf', { current: index + 1, total: outline.pages.length })}
+          </span>
+        </p>
         <div
           role="progressbar"
           aria-label={t('progress')}
           aria-valuemin={0}
           aria-valuemax={100}
           aria-valuenow={percent}
-          className="h-2 flex-1 rounded-full bg-slate-800"
+          className="lesson-progress"
         >
-          <div
-            className="h-full rounded-full bg-indigo-500 transition-all"
-            style={{ width: `${percent}%` }}
-          />
-        </div>
-        <span className="lesson-progress-percent text-slate-400">{percent}%</span>
-        {showScore ? (
-          <p className="flex shrink-0 flex-wrap items-baseline justify-end gap-x-2 text-sm">
-            {exam ? (
-              <span className="rounded-full border border-amber-400/60 px-2 py-0.5 text-xs font-medium text-amber-200">
-                {t('exam')}
+          {segments.map((segment) => {
+            const span = segment.pages.reduce((sum, n) => sum + outline.pages[n]!.seconds, 0);
+            const past = segment.pages
+              .filter((n) => n < index)
+              .reduce((sum, n) => sum + outline.pages[n]!.seconds, 0);
+            return (
+              <span key={segment.letter} style={{ flexGrow: Math.max(1, span) }}>
+                <span style={{ width: `${span === 0 ? 0 : (100 * past) / span}%` }} />
               </span>
-            ) : null}
-            <span data-testid="header-score" className="font-semibold tabular-nums text-slate-100">
-              {t('tally', {
-                earned:
-                  practice.possible === 0
-                    ? 0
-                    : Math.round((10 * practiceWeight * practice.earned) / practice.possible) / 10,
-                possible: 100,
-              })}
-            </span>
-          </p>
-        ) : null}
+            );
+          })}
+        </div>
       </div>
+      {showScore ? (
+        <p className="lesson-score">
+          <Icon name="star" className="size-4 text-warning" />
+          {exam ? <span className="lesson-score-exam">{t('exam')}</span> : null}
+          <span data-testid="header-score" className="font-semibold tabular-nums text-ink">
+            {t('tally', {
+              earned:
+                practice.possible === 0
+                  ? 0
+                  : Math.round((10 * practiceWeight * practice.earned) / practice.possible) / 10,
+              possible: 100,
+            })}
+          </span>
+        </p>
+      ) : null}
     </div>
   );
 }

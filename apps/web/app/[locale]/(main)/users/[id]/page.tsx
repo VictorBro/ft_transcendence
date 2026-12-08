@@ -74,7 +74,7 @@ export default async function UserPage({ params }: { params: Promise<{ id: strin
         <div className="flex items-start justify-between gap-4 max-sm:flex-col-reverse max-sm:items-center">
           {/* The dot sits beside the heading, not in it, so the heading stays the name alone. */}
           <div className="flex min-w-0 items-center gap-3 max-sm:max-w-full">
-            <h1 className="min-w-0 text-2xl font-semibold tracking-tight wrap-break-word">
+            <h1 className="min-w-0 text-[34px] leading-[1.1] font-bold tracking-[-0.03em] wrap-break-word">
               {profile.displayName}
             </h1>
             {friend === undefined ? null : (
@@ -136,7 +136,10 @@ async function ProfileAction({
   if (relation === 'self') {
     const profile = await getTranslations('ProfilePage');
     return (
-      <Link href="/profile/edit" className="text-sm underline underline-offset-4">
+      <Link
+        href="/profile/edit"
+        className="text-sm font-medium text-accent underline-offset-4 hover:underline"
+      >
         {profile('editProfile')}
       </Link>
     );

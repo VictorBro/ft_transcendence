@@ -8,7 +8,7 @@ export async function LegalArticle({ doc }: { doc: LegalDocument }) {
   return (
     <article className="flex flex-col gap-10 mx-auto max-w-prose">
       <header className="flex flex-col gap-4">
-        <h1 className="text-3xl font-semibold tracking-tight">{doc.title}</h1>
+        <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">{doc.title}</h1>
         <p className="max-w-prose text-base leading-relaxed text-slate-300">{doc.intro}</p>
         <p className="text-sm text-slate-400">
           {t('lastUpdated')} <time dateTime={doc.lastUpdated}>{doc.lastUpdated}</time>

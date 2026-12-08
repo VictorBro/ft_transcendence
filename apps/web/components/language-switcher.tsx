@@ -30,7 +30,7 @@ export function LanguageSwitcher() {
         value={locale}
         // replace, not push: back should not undo a language change.
         onChange={(event) => router.replace(pathname, { locale: event.target.value })}
-        className="cursor-pointer rounded-md border border-slate-800 bg-slate-900 py-1 pr-7 pl-2 in-data-header-menu:w-36 in-data-header-menu:py-1.5 text-slate-300 transition-colors hover:text-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500"
+        className="cursor-pointer h-control-md rounded-full bg-fill-2 pr-7 pl-3 font-medium in-data-header-menu:w-36 text-ink transition-colors hover:bg-fill-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
       >
         {SUPPORTED_LOCALES.map((option) => (
           <option key={option} value={option}>

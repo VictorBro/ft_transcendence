@@ -118,7 +118,7 @@ export function LoginForm() {
       <SubmitButton pending={pending}>{t('signIn')}</SubmitButton>
       <p className="text-sm text-slate-300">
         {t('noAccountYet')}{' '}
-        <Link href="/signup" className="underline underline-offset-4">
+        <Link href="/signup" className="font-medium text-accent underline-offset-4 hover:underline">
           {t('createOne')}
         </Link>
         .

@@ -15,6 +15,7 @@ import {
   playLesson,
   playToLastPage,
 } from '../support/lesson-play';
+import { inPathOrder } from '../support/lesson-blocks';
 import { liveConnection } from '../support/live';
 import { expect, ONBOARDED_COURSE, placeCourse, test } from '../support/session';
 
@@ -60,6 +61,7 @@ interface Card {
   id: string;
   title: string;
   ready: boolean;
+  status: string;
   score: number | null;
 }
 
@@ -103,7 +105,8 @@ const readCard = async (page: Page, id: string): Promise<Card> => {
  * a page error, so every visit in a guarded case goes through here.
  */
 async function visit(page: Page, url: string): Promise<void> {
-  const live = liveConnection(page);
+  // The player is full screen, with no header and so no socket: nothing to wait for.
+  const live = new URL(url, 'https://x').pathname.endsWith('/play') ? null : liveConnection(page);
   await page.goto(url);
   await live;
   await settle(page);
@@ -121,7 +124,42 @@ async function playToResults(page: Page, id: string, share = 1): Promise<void> {
   await playLesson(page, lessonPlan(id), { share });
   await expect(page.getByRole('heading', { name: 'Your results' })).toBeVisible();
   // The results replace the player in the same tab: let their requests finish first.
+  // The player has no header, so the results mount the header's links and
+  // prefetch them; settle() alone returns at once there (the document's
+  // networkidle was reached long before), and WebKit reports a prefetch the
+  // next goto cancels as a page error.
+  await networkQuiet(page);
   await settle(page);
+}
+
+/**
+ * Resolves once no request has started or ended for QUIET_MS, or after
+ * MAX_MS whatever is still open: a client-side navigation's own requests.
+ */
+async function networkQuiet(page: Page, QUIET_MS = 500, MAX_MS = 5_000): Promise<void> {
+  const open = new Set<unknown>();
+  let last = Date.now();
+  const started = (request: unknown) => {
+    open.add(request);
+    last = Date.now();
+  };
+  const ended = (request: unknown) => {
+    open.delete(request);
+    last = Date.now();
+  };
+  page.on('request', started);
+  page.on('requestfinished', ended);
+  page.on('requestfailed', ended);
+  const deadline = Date.now() + MAX_MS;
+  try {
+    while (Date.now() < deadline && (open.size > 0 || Date.now() - last < QUIET_MS)) {
+      await new Promise((resolve) => setTimeout(resolve, 50));
+    }
+  } finally {
+    page.off('request', started);
+    page.off('requestfinished', ended);
+    page.off('requestfailed', ended);
+  }
 }
 
 const expectSilent = (violations: ConsoleViolation[]) =>
@@ -156,7 +194,7 @@ test.describe('the roadmap and lesson loop', () => {
 
     // From the course page: its Start opens the lesson page.
     await visit(page, course);
-    await expect(page.getByText('Reach your daily goal to start a streak.')).toBeVisible();
+    await expect(page.getByText('No streak yet')).toBeAttached();
     await todayCard(page).getByRole('link', { name: 'Start' }).click();
     await expect(page).toHaveURL(new RegExp(`${lessonPath(proposed!.id)}$`));
     await expect(page.getByRole('heading', { level: 1, name: proposed!.title })).toBeVisible();
@@ -174,7 +212,7 @@ test.describe('the roadmap and lesson loop', () => {
 
     await visit(page, course);
     await expect(todayCard(page).getByText('Daily goal reached')).toBeVisible();
-    await expect(page.getByText('1 day streak, today included.')).toBeVisible();
+    await expect(page.getByText('1 day streak')).toBeAttached();
     expectSilent(violations);
   });
 
@@ -191,24 +229,30 @@ test.describe('the roadmap and lesson loop', () => {
 
     await visit(page, course);
     const card = todayCard(page);
-    await expect(card.getByText('30 min goal: 1 of 3 lessons')).toBeVisible();
-    await expect(card.getByRole('listitem').filter({ hasText: proposed!.title })).toHaveText(
-      /Not passed yet, best \d+%\. Counts for today\./,
+    const ring = card.getByRole('progressbar', { name: 'Daily goal' });
+    await expect(ring).toHaveAttribute('aria-valuenow', '1');
+    await expect(ring).toHaveAttribute('aria-valuemax', '3');
+    await expect(card.getByRole('listitem').filter({ hasText: proposed!.title })).toContainText(
+      /Not passed yet, \d+%/,
     );
-    await expect(page.getByText('Reach your daily goal to start a streak.')).toBeVisible();
+    await expect(page.getByText('No streak yet')).toBeAttached();
     expectSilent(violations);
   });
 
   // The count only: a streak read at goal 60 could cross midnight.
-  test('goal 60: the course page proposes six lessons', async ({ freshLearner: page }) => {
+  test('goal 60: the course page aims at six lessons', async ({ freshLearner: page }) => {
     const violations = watchConsole(page);
     await placeCourse(page, { lang: LANG, level: LEVEL, dailyGoal: 60 });
 
     await visit(page, course);
 
+    // Six to do: the next one in the card, the three after it as cards below.
     const card = todayCard(page);
-    await expect(card.getByText('60 min goal: 0 of 6 lessons')).toBeVisible();
-    await expect(card.getByRole('link', { name: 'Start' })).toHaveCount(6);
+    const ring = card.getByRole('progressbar', { name: 'Daily goal' });
+    await expect(ring).toHaveAttribute('aria-valuenow', '0');
+    await expect(ring).toHaveAttribute('aria-valuemax', '6');
+    await expect(card.getByRole('link', { name: 'Start' })).toHaveCount(1);
+    await expect(page.getByRole('region', { name: 'Then' }).getByRole('listitem')).toHaveCount(3);
     expectSilent(violations);
   });
 
@@ -248,7 +292,7 @@ test.describe('the roadmap and lesson loop', () => {
 
     await visit(page, course);
     await expect(todayCard(page).getByText('Daily goal reached')).toBeVisible();
-    await expect(page.getByText('1 day streak, today included.')).toBeVisible();
+    await expect(page.getByText('1 day streak')).toBeAttached();
     expectSilent(violations);
   });
 
@@ -306,9 +350,10 @@ test.describe('the roadmap and lesson loop', () => {
     const pager = page.getByRole('navigation', { name: 'Pages' });
     await expect(pager.locator('[aria-current="page"]')).toHaveText('2');
     await expect(page.locator('[data-lesson]')).toHaveCount(second.items.length);
+    // The page in its blocks: what to do first, then passed, then coming soon.
     await expect(page.locator('[data-lesson]').first()).toHaveAttribute(
       'data-lesson',
-      second.items[0]!.id,
+      inPathOrder(second.items)[0]!.id,
     );
     expectSilent(violations);
 

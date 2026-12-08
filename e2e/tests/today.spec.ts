@@ -1,7 +1,15 @@
 import type { Page } from '@playwright/test';
 
 import { finishThroughApi } from '../support/lesson-play';
-import { expect, ONBOARDED_COURSE, pickLevel, placeCourse, test } from '../support/session';
+import {
+  expect,
+  goalChoice,
+  levelChoice,
+  ONBOARDED_COURSE,
+  pickLevel,
+  placeCourse,
+  test,
+} from '../support/session';
 
 /**
  * The course home as the daily goal page (#86). The numbers come from the API
@@ -52,40 +60,50 @@ test.describe('the daily goal page', () => {
     const card = onboarded.getByRole('region', { name: 'Today' });
 
     if (today.streak.current === 0) {
-      await expect(onboarded.getByText('Reach your daily goal to start a streak.')).toBeVisible();
+      await expect(onboarded.getByText('No streak yet')).toBeAttached();
     }
-    await expect(
-      card.getByText(`${ONBOARDED_COURSE.dailyGoal} min goal: ${done} of ${today.target} lessons`),
-    ).toBeVisible();
-    await expect(card.getByRole('progressbar', { name: 'Daily goal' })).toHaveAttribute(
-      'aria-valuenow',
-      String(done),
-    );
+    // The ring is the goal: lessons done over the target.
+    const ring = card.getByRole('progressbar', { name: 'Daily goal' });
+    await expect(ring).toHaveAttribute('aria-valuenow', String(done));
+    await expect(ring).toHaveAttribute('aria-valuemax', String(today.target));
     await expect(card.getByText('Next up', { exact: true })).toBeVisible();
 
     const start = card.getByRole('link', { name: 'Start' });
-    await expect(start).toHaveCount(today.proposed.length);
-    await expect(start.first()).toHaveAttribute(
+    await expect(start).toHaveCount(1);
+    await expect(start).toHaveAttribute(
       'href',
       `/en/learn/${ONBOARDED_COURSE.lang}/lessons/${today.proposed[0]!.id}`,
     );
 
-    const more = onboarded.getByRole('region', { name: 'More lessons' });
-    await expect(more.getByRole('link', { name: 'Open' })).toHaveCount(today.extra.length);
+    // The rest of the goal, then lessons past it: three cards at most.
+    const then = onboarded.getByRole('region', { name: 'Then' });
+    const upcoming = [...today.proposed.slice(1), ...today.extra].slice(0, 3);
+    await expect(then.getByRole('listitem')).toHaveCount(upcoming.length);
+    for (const lesson of upcoming) {
+      await expect(
+        then.locator(`a[href="/en/learn/${ONBOARDED_COURSE.lang}/lessons/${lesson.id}"]`),
+      ).toHaveCount(1);
+    }
+    await expect(then.getByRole('link', { name: 'All lessons' })).toHaveAttribute(
+      'href',
+      `/en/learn/${ONBOARDED_COURSE.lang}/lessons`,
+    );
 
-    const { total, comingSoon } = today.progress;
-    await expect(
-      onboarded.getByRole('link', {
-        name: `See all ${total + comingSoon} ${ONBOARDED_COURSE.level} lessons`,
-      }),
-    ).toHaveAttribute('href', `/en/learn/${ONBOARDED_COURSE.lang}/lessons`);
-    const { attempted, passed, needed } = today.progress;
-    await expect(onboarded.getByText(`Attempted ${attempted} of ${total}`)).toBeVisible();
-    await expect(
-      onboarded.getByText(`Passed ${passed} of ${total}, ${needed} needed`),
-    ).toBeVisible();
+    const { total, attempted, passed, needed, comingSoon } = today.progress;
+    const stats = onboarded.getByRole('list', { name: 'Level in numbers' });
+    await expect(stats.getByRole('listitem').filter({ hasText: 'Attempted' })).toContainText(
+      `${attempted}/${total}`,
+    );
+    await expect(stats.getByRole('listitem').filter({ hasText: 'Passed' })).toContainText(
+      `${passed}/${needed}`,
+    );
+    const level = onboarded.getByRole('region', { name: `Level ${ONBOARDED_COURSE.level}` });
+    await expect(level).toContainText(`Passed ${passed}`);
     if (comingSoon > 0) {
-      await expect(onboarded.getByText(`${comingSoon} coming soon`)).toBeVisible();
+      await expect(stats.getByRole('listitem').filter({ hasText: 'Coming soon' })).toContainText(
+        String(comingSoon),
+      );
+      await expect(level).toContainText(`Coming soon ${comingSoon}`);
     }
   });
 
@@ -124,19 +142,22 @@ test.describe('the daily goal page', () => {
     await finishThroughApi(page.request, lang, lesson!.id, { share: 0 });
     await page.goto(home(lang));
     const card = page.getByRole('region', { name: 'Today' });
+    const ring = card.getByRole('progressbar', { name: 'Daily goal' });
     await expect(card.getByText('Daily goal reached')).toBeVisible();
-    await expect(card.getByText('Not passed yet, best 0%. Counts for today.')).toBeVisible();
+    await expect(
+      card.getByRole('list', { name: 'Done today' }).getByRole('listitem'),
+    ).toContainText(['Not passed yet, 0%']);
     await expect(card.getByRole('link', { name: 'Start' })).toHaveCount(0);
-    await expect(page.getByText('1 day streak, today included.')).toBeVisible();
+    await expect(page.getByText('1 day streak')).toBeAttached();
 
     // Raised after it was met: one done of three, two proposed, and today still counts.
-    await page.getByRole('combobox', { name: 'Daily goal' }).selectOption('30');
-    await expect(card.getByText('30 min goal: 1 of 3 lessons')).toBeVisible();
-    await expect(card.getByRole('link', { name: 'Start' })).toHaveCount(2);
-    await expect(page.getByText('1 day streak, today included.')).toBeVisible();
+    await goalChoice(page, '30').check();
+    await expect(ring).toHaveAttribute('aria-valuemax', '3');
+    await expect(ring).toHaveAttribute('aria-valuenow', '1');
+    await expect(card.getByRole('link', { name: 'Start' })).toHaveCount(1);
+    await expect(page.getByText('1 day streak')).toBeAttached();
 
     // A2 proposes A2 lessons, and the A1 lesson done today stays in done, badged.
-    const level = page.getByRole('combobox', { name: 'Level' });
     const save = page.getByRole('button', { name: 'Save' });
     await pickLevel(page, 'A2');
     await save.click();
@@ -154,7 +175,12 @@ test.describe('the daily goal page', () => {
     await pickLevel(page, 'A1');
     await save.click();
     await expect(save).toHaveCount(0);
-    await expect(level).toHaveValue('A1');
-    await expect(page.getByText(/^Attempted 1 of \d+$/)).toBeVisible();
+    await expect(levelChoice(page, 'A1')).toBeChecked();
+    await expect(
+      page
+        .getByRole('list', { name: 'Level in numbers' })
+        .getByRole('listitem')
+        .filter({ hasText: 'Attempted' }),
+    ).toContainText(/^1\/\d+/);
   });
 });

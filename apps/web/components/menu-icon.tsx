@@ -55,4 +55,4 @@ export function MenuIcon({
 
 /** One row of the header menu: full width, a comfortable tap height. */
 export const MENU_ROW =
-  'flex min-h-11 w-full min-w-0 cursor-pointer items-center gap-3 rounded-lg px-3 text-left text-sm text-slate-200 transition-colors hover:bg-slate-800 hover:text-white focus-visible:outline-2 focus-visible:outline-indigo-500 disabled:opacity-60';
+  'flex min-h-9 w-full min-w-0 cursor-pointer items-center gap-2.5 rounded-row px-2.5 text-left text-sm text-ink transition-colors hover:bg-fill-2 focus-visible:outline-2 focus-visible:outline-accent disabled:opacity-60';

@@ -4,9 +4,9 @@ import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 
 /**
- * The frame every page renders in. The route groups differ in four ways
- * and no more: what sits left of the account nav, what the footer is, whether
- * the shell is pinned to the viewport, and the page itself. All four are props,
+ * The frame every page renders in. The route groups differ in a few ways
+ * and no more: what sits left of the account nav, the tabs, what the footer
+ * is, whether the page is pinned to the screen, and the page itself. All are props,
  * so the header markup, the gutter and the max width live here once.
  *
  * Deliberately free of data fetching: `nav` is passed in rather than rendering
@@ -19,15 +19,23 @@ import { Link } from '@/i18n/navigation';
  * markup down to <html>.
  */
 
-const CONTAINER = 'mx-auto w-full max-w-6xl px-4 sm:px-6';
+/**
+ * The one box the header pill and the page share: the pill is drawn edge to
+ * edge in it, and the page content starts and ends on the pill's edges.
+ */
+const CONTAINER = 'mx-auto w-full max-w-[74rem] px-3 sm:px-4';
 
 export interface ShellProps {
   /** Left of the account nav: the wordmark, leading home or into the app. */
   brand: ReactNode;
   /** Right of it. Omitted where there is no session to report. */
   nav?: ReactNode;
+  /** The app's tabs in the header, from `lg`. */
+  tabs?: ReactNode;
+  /** The same tabs as a bar at the bottom of the screen, below `lg`. */
+  tabbar?: ReactNode;
   /**
-   * Pins the shell to the viewport height instead of letting it grow. Use it
+   * Pins the page to the screen's height instead of letting it grow. Use it
    * for app screens whose panes scroll internally; leave it off for documents
    * that run past the fold and want the footer scrolled to. Only from `lg`:
    * below it the panes stack, and pinning would crush them into a phone screen.
@@ -37,37 +45,56 @@ export interface ShellProps {
   children: ReactNode;
 }
 
-export function Shell({ brand, nav, fill = false, footer, children }: ShellProps) {
+/**
+ * An app shell, as an installed app on a phone wants it: the frame is fixed to
+ * the screen and one box inside it scrolls, never the body. The header floats
+ * in glass at the top of that box, so the page scrolls under it; on a phone
+ * the tabs float at the bottom, above the home indicator. Every edge keeps
+ * clear of the notch, the status bar and the home indicator through the
+ * --sat/--sab/--sal/--sar insets (globals.css).
+ */
+export function Shell({ brand, nav, tabs, tabbar, fill = false, footer, children }: ShellProps) {
   return (
-    <div className={`flex min-h-dvh flex-col ${fill ? 'lg:h-dvh' : ''}`}>
-      <header className="border-b border-slate-800">
-        <div
-          className={`${CONTAINER} relative z-50 flex flex-wrap items-center justify-between gap-x-4 gap-y-3 py-2.5`}
-        >
-          {brand}
-          {nav}
-        </div>
-      </header>
-
-      {/*
-        `min-h-0` is what makes `fill` work, from `lg` where the frame is
-        pinned. A flex child defaults to min-height:auto, which refuses to
-        shrink below its content, so a tall page pushes the footer off the
-        screen and the panes' lg:overflow-y-auto never gets a box to scroll in.
-        Setting it here means a page can size itself to the pane with h-full and
-        own its own scrolling. `flex flex-col` is for the pages that fill this
-        box with a single pane and centre inside it. A pane that scrolls also
-        needs `relative`: an sr-only label is absolutely positioned, and with
-        no positioned ancestor it escapes the pane and makes the whole page
-        scroll, header and footer included.
-      */}
-      <main
-        className={`${CONTAINER} flex-1 ${fill ? 'flex min-h-0 flex-col pt-5 pb-4' : 'py-8 sm:py-12'}`}
+    <div data-shell className="fixed inset-0 flex flex-col pr-[var(--sar)] pl-[var(--sal)]">
+      <div
+        data-scroll-root
+        className={`relative flex min-h-0 flex-1 flex-col overflow-y-auto overscroll-y-contain pb-[var(--sab)] ${
+          tabbar ? 'max-lg:pb-[calc(var(--sab)+88px)]' : ''
+        } ${fill ? 'lg:overflow-hidden' : ''}`}
       >
-        {children}
-      </main>
+        {/* The bar floats in glass, inset from the edges, like the toolbar pill. */}
+        {/* Only the pill is painted: the header box around it stays transparent. */}
+        <header
+          className={`${CONTAINER} pointer-events-none sticky top-0 z-50 shrink-0 pt-[calc(8px+var(--sat))] sm:pt-[calc(12px+var(--sat))]`}
+        >
+          <div className="glass pointer-events-auto relative flex flex-wrap items-center justify-between gap-x-4 gap-y-3 rounded-window py-2 pr-2 pl-4 sm:pl-5">
+            {brand}
+            {tabs}
+            {nav}
+          </div>
+        </header>
 
-      {footer}
+        {/*
+          `min-h-0` is what makes `fill` work, from `lg` where the page is
+          pinned. A flex child defaults to min-height:auto, which refuses to
+          shrink below its content, so a tall page pushes the footer off the
+          screen and the panes' lg:overflow-y-auto never gets a box to scroll in.
+          Setting it here means a page can size itself to the pane with h-full and
+          own its own scrolling. `flex flex-col` is for the pages that fill this
+          box with a single pane and centre inside it. A pane that scrolls also
+          needs `relative`: an sr-only label is absolutely positioned, and with
+          no positioned ancestor it escapes the pane and makes the whole page
+          scroll, header and footer included.
+        */}
+        <main
+          className={`${CONTAINER} flex-1 ${fill ? 'flex flex-col pt-5 pb-4 lg:min-h-0' : 'py-8 sm:py-12'}`}
+        >
+          {children}
+        </main>
+
+        {footer}
+      </div>
+      {tabbar}
     </div>
   );
 }
@@ -81,12 +108,49 @@ export function Wordmark({ href = '/' }: { href?: '/' | '/learn' }) {
   const t = useTranslations('Layout');
 
   return (
-    // Below lg the course page's My course button takes its place.
+    // On a phone the mark alone, so the course pill and the avatar fit beside it.
     <Link
       href={href}
-      className="text-base font-semibold tracking-tight text-slate-100 max-lg:[:root:has([data-course-menu-button])_&]:hidden"
+      className="flex min-h-11 items-center gap-2 text-lg leading-none font-[650] tracking-[-0.045em] text-ink"
     >
-      {t('productName')}
+      <VersoMark />
+      <span className="max-sm:sr-only">{t('productName')}</span>
     </Link>
+  );
+}
+
+/**
+ * The Verso symbol from docs-fr/design/assets: two stacked cards, the front one
+ * carrying a check. Drawn with the palette's variables so it turns over with
+ * the theme. Decorative: the product name beside it is the link's text.
+ */
+function VersoMark() {
+  return (
+    <svg aria-hidden viewBox="0 0 64 64" className="size-6 shrink-0">
+      <defs>
+        <mask id="verso-mark-cut">
+          <rect width="64" height="64" fill="#fff" />
+          <rect x="1" y="17" width="46" height="46" rx="15" fill="#000" />
+        </mask>
+      </defs>
+      <rect
+        x="20"
+        y="4"
+        width="40"
+        height="40"
+        rx="12"
+        fill="var(--accent)"
+        mask="url(#verso-mark-cut)"
+      />
+      <rect x="4" y="20" width="40" height="40" rx="12" fill="var(--ink)" />
+      <path
+        d="M15.5 33.5 24 46.5l8.5-13"
+        fill="none"
+        stroke="var(--bg)"
+        strokeWidth="5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
   );
 }

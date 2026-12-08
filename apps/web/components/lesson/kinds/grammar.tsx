@@ -19,55 +19,64 @@ function Explanation({ item, lang }: ItemProps<'grammar_explanation'>) {
   const locale = useLocale();
   return (
     <ItemCard>
-      <h2 className="text-xl font-semibold">{pick(item.heading, locale)}</h2>
-      <RichText source={pick(item.text, locale)} lang={lang} />
-      {item.formTable.length > 0 ? (
-        <div className="overflow-x-auto">
-          <table className="w-full table-fixed border-collapse text-left">
-            <thead>
-              <tr className="border-b border-slate-700 text-base text-slate-400">
-                <th scope="col" className="w-1/4 py-3 pr-4 font-semibold">
-                  {t('subject')}
-                </th>
-                <th scope="col" className="w-1/5 py-3 pr-4 font-semibold">
-                  {t('form')}
-                </th>
-                <th scope="col" className="py-3 font-semibold">
-                  {t('example')}
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {item.formTable.map((row, n) => (
-                <tr key={n} className="border-b border-slate-800 last:border-0">
-                  <td className="py-2 pr-4 text-slate-400">{row.subject}</td>
-                  <td lang={lang} className="py-2 pr-4 font-semibold text-indigo-200">
-                    {row.form}
-                  </td>
-                  <td lang={lang} className="py-2 text-slate-300">
-                    {row.example}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+      {/* The rule beside its forms and examples, where the screen is wide enough. */}
+      <div className="lesson-explanation">
+        <div className="flex flex-col gap-3">
+          <h2 className="text-xl font-semibold">{pick(item.heading, locale)}</h2>
+          <RichText source={pick(item.text, locale)} lang={lang} />
         </div>
-      ) : null}
-      {item.examples.length > 0 ? (
-        <div className="flex flex-col gap-2">
-          <h3 className="text-lg font-semibold text-slate-200">{t('examples')}</h3>
-          <ul className="flex list-disc flex-col gap-2 pl-5">
-            {item.examples.map((example, n) => (
-              <li key={n}>
-                <span lang={lang} className="font-semibold text-slate-100">
-                  {example.text}
-                </span>
-                <span className="text-slate-400"> – {example.translation}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-      ) : null}
+        {item.formTable.length > 0 || item.examples.length > 0 ? (
+          <div className="flex flex-col gap-4">
+            {item.formTable.length > 0 ? (
+              <div className="overflow-x-auto">
+                <table className="w-full table-fixed border-collapse text-left">
+                  <thead>
+                    <tr className="border-b border-slate-700 text-base text-slate-400">
+                      <th scope="col" className="w-1/4 py-3 pr-4 font-semibold">
+                        {t('subject')}
+                      </th>
+                      <th scope="col" className="w-1/5 py-3 pr-4 font-semibold">
+                        {t('form')}
+                      </th>
+                      <th scope="col" className="py-3 font-semibold">
+                        {t('example')}
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {item.formTable.map((row, n) => (
+                      <tr key={n} className="border-b border-slate-800 last:border-0">
+                        <td className="py-1.5 pr-4 text-slate-400">{row.subject}</td>
+                        <td lang={lang} className="py-1.5 pr-4 font-semibold text-indigo-200">
+                          {row.form}
+                        </td>
+                        <td lang={lang} className="py-1.5 text-slate-300">
+                          {row.example}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ) : null}
+            {item.examples.length > 0 ? (
+              <div className="flex flex-col gap-2">
+                <h3 className="text-lg font-semibold text-slate-200">{t('examples')}</h3>
+                <ul className="flex list-disc flex-col gap-2 pl-5">
+                  {item.examples.map((example, n) => (
+                    <li key={n}>
+                      <span lang={lang} className="font-semibold text-slate-100">
+                        {example.text}
+                      </span>
+                      <span className="text-slate-400"> – {example.translation}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
+          </div>
+        ) : null}
+      </div>
     </ItemCard>
   );
 }
