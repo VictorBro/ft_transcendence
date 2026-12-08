@@ -4,12 +4,13 @@ import { useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode 
 import { useTranslations } from 'next-intl';
 
 import { usePathname } from '@/i18n/navigation';
+import { Avatar } from './avatar';
 import { useScrollLock } from './scroll-lock';
 import { MenuBadge } from './unread-badge';
 
 /**
- * The signed-in header's switchers and links, folded behind one button so the
- * header is the wordmark and that button on every screen. Open, the panel lies
+ * The signed-in header's switchers and links, folded behind the avatar so the
+ * header stays the wordmark, the tabs and that button on every screen. Open, the panel lies
  * over the page under the header, right-aligned with the button, and a dark
  * backdrop covers the page behind it.
  *
@@ -24,9 +25,12 @@ import { MenuBadge } from './unread-badge';
  */
 export function HeaderMenu({
   children,
+  user,
   requests,
 }: {
   children: ReactNode;
+  /** Who is signed in, for the avatar the button shows. */
+  user: { avatarUrl: string | null; displayName: string };
   /** Friend requests waiting, as the server rendered them. */
   requests: number | undefined;
 }) {
@@ -73,21 +77,12 @@ export function HeaderMenu({
         aria-controls={panelId}
         onClick={() => setOpenOn(open ? null : pathname)}
         onKeyDown={onKeyDown}
-        className="press glass-control relative flex size-control-lg cursor-pointer items-center justify-center rounded-full text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+        className="press relative flex size-control-lg shrink-0 cursor-pointer items-center justify-center rounded-full text-ink shadow-control focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent aria-expanded:ring-2 aria-expanded:ring-accent"
       >
+        {/* The account's face, as an app shows it; the button's name is Menu. */}
         <span className="sr-only">{t('menu')}</span>
-        <svg
-          aria-hidden
-          viewBox="0 0 24 24"
-          className="size-5"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth={2}
-          strokeLinecap="round"
-        >
-          {open ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
-        </svg>
-        <span className="absolute -top-2 -right-2 flex">
+        <Avatar src={user.avatarUrl} name={user.displayName} size={40} />
+        <span className="absolute -top-1.5 -right-1.5 flex">
           <MenuBadge requests={requests} />
         </span>
       </button>
@@ -97,7 +92,7 @@ export function HeaderMenu({
         id={panelId}
         data-header-menu
         onKeyDown={onKeyDown}
-        className={`${open ? '' : 'invisible'} absolute top-full right-4 left-4 mt-2 flex flex-col gap-0.5 rounded-[18px] bg-glass-strong p-1.5 shadow-float backdrop-blur-[22px] backdrop-saturate-[1.8] sm:right-6 sm:left-auto sm:w-80`}
+        className={`${open ? '' : 'invisible'} absolute top-full right-4 left-4 mt-2 flex max-h-[calc(100dvh-96px-var(--sat)-var(--sab))] flex-col gap-0.5 overflow-y-auto overscroll-contain rounded-[18px] bg-glass-strong p-1.5 shadow-float backdrop-blur-[22px] backdrop-saturate-[1.8] [@media(max-height:520px)]:max-h-[55dvh] sm:right-6 sm:left-auto sm:w-80`}
       >
         {children}
       </div>

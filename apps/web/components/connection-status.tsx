@@ -37,7 +37,7 @@ export function ConnectionStatus() {
     // `visible`, since it sits inside the header menu, which is invisible when closed.
     <div
       aria-live="polite"
-      className="pointer-events-none visible fixed inset-x-0 bottom-4 z-50 flex justify-center px-4"
+      className="pointer-events-none visible fixed inset-x-0 bottom-[calc(16px+var(--sab))] z-50 max-lg:bottom-[calc(90px+var(--sab))] flex justify-center px-4"
     >
       {status === 'reconnecting' ? (
         // Opaque, since it floats over the page.

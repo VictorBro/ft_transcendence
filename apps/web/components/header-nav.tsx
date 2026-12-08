@@ -9,8 +9,8 @@ import { currentUser } from '@/lib/session';
  * prop rather than rendered inside it, because SessionNav reads cookies and
  * Shell also serves error.tsx, a client component that cannot.
  *
- * Signed in, it folds into HeaderMenu. A visitor's three items fit one row,
- * and folding them would hide Sign in.
+ * Signed in, it is the avatar, which opens the account menu. A visitor's
+ * three items fit one row, and folding them would hide Sign in.
  */
 export async function HeaderNav() {
   const user = await currentUser();
@@ -25,5 +25,12 @@ export async function HeaderNav() {
     return <div className="flex min-w-0 flex-wrap items-center gap-x-4 gap-y-2">{items}</div>;
   }
   // Signed in only, so a visitor costs no extra call.
-  return <HeaderMenu requests={await friendPending()}>{items}</HeaderMenu>;
+  return (
+    <HeaderMenu
+      user={{ avatarUrl: user.avatarUrl, displayName: user.displayName }}
+      requests={await friendPending()}
+    >
+      {items}
+    </HeaderMenu>
+  );
 }
