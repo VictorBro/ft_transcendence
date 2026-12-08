@@ -210,7 +210,7 @@ export async function UpNext({ today, lang }: { today: Today; lang: Language }) 
       {lessons.length === 0 ? null : (
         <ol
           data-carousel
-          className="-mx-3 flex snap-x snap-mandatory scroll-px-3 gap-3 overflow-x-auto px-3 py-1 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0"
+          className="relative -mx-3 flex snap-x snap-mandatory scroll-px-3 gap-3 overflow-x-auto px-3 py-1 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0"
         >
           {lessons.map((lesson) => (
             <li
