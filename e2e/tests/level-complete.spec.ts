@@ -1,7 +1,7 @@
 import type { Page } from '@playwright/test';
 
 import { finishThroughApi } from '../support/lesson-play';
-import { expect, ONBOARDED_COURSE, placeCourse, test } from '../support/session';
+import { expect, levelChoice, ONBOARDED_COURSE, placeCourse, test } from '../support/session';
 
 /**
  * The level complete card of the course home (#86), apart from today.spec.ts:
@@ -69,6 +69,6 @@ test('the level complete card starts the next level', async ({
   ).toBeVisible();
   await page.getByRole('button', { name: 'Start A2' }).click();
 
-  await expect(page.getByRole('combobox', { name: 'Level' })).toHaveValue('A2');
+  await expect(levelChoice(page, 'A2')).toBeChecked();
   await expect(page.getByRole('button', { name: 'Start A2' })).toHaveCount(0);
 });

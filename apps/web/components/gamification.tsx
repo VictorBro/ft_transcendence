@@ -1,14 +1,6 @@
 import type { ReactNode } from 'react';
 import { getTranslations } from 'next-intl/server';
-import {
-  CHALLENGE_XP,
-  LESSON_KINDS,
-  type AchievementCode,
-  type Challenge,
-  type FinishResult,
-  type Language,
-  type Xp,
-} from '@ft/shared';
+import { type AchievementCode, type FinishResult, type Language, type Xp } from '@ft/shared';
 import { ProgressBar } from '@ft/ui';
 
 import { Link } from '@/i18n/navigation';
@@ -79,49 +71,6 @@ export async function RankLine({ xp, lang }: { xp: Xp; lang: Language }) {
         {t('rules')}
       </Link>
     </div>
-  );
-}
-
-/**
- * The day's challenge. A kind challenge links to the lessons of that kind,
- * grouped by status: a passed lesson stays in the list, since redoing it
- * meets the challenge too.
- */
-export async function ChallengeCard({ challenge, lang }: { challenge: Challenge; lang: Language }) {
-  const t = await getTranslations('Gamification');
-  const rule = t(`challenges.${challenge.code}.rule`);
-  const isKind = (LESSON_KINDS as readonly string[]).includes(challenge.code);
-
-  return (
-    <section
-      aria-labelledby="challenge-heading"
-      data-done={challenge.done}
-      className="flex flex-col gap-2 rounded-card bg-surface shadow-raised p-5 lg:flex-1 lg:justify-center"
-    >
-      <h2 id="challenge-heading" className={HEADING}>
-        {t('challengeHeading')}
-      </h2>
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-        {challenge.done ? <DoneMark /> : null}
-        {isKind ? (
-          <Link
-            href={`/learn/${lang}/lessons?kind=${challenge.code}&group=status`}
-            prefetch={false}
-            className="font-medium text-accent underline-offset-4 hover:underline"
-          >
-            {rule}
-          </Link>
-        ) : (
-          <span className="font-medium text-slate-100">{rule}</span>
-        )}
-        <span className="text-sm font-semibold text-indigo-300">
-          {t('challengeXp', { xp: CHALLENGE_XP })}
-        </span>
-        {challenge.done ? (
-          <span className="text-sm font-semibold text-green-300">{t('challengeDone')}</span>
-        ) : null}
-      </div>
-    </section>
   );
 }
 

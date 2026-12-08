@@ -7,11 +7,12 @@ import { CourseSchema, DAILY_GOALS, type DailyGoal, type Language } from '@ft/sh
 import { clientPatch } from '@/lib/api-client';
 import { useCourseSave } from '@/lib/use-course-save';
 import { FormError } from '@/components/form';
+import { Segmented } from './segmented';
 
 /**
  * Saves on change: three values and no other field, so a button adds a click.
- * The pick shows at once and the select stays enabled while it saves, so the
- * focus stays on it. A refused save falls back to the stored goal, unless a
+ * The pick shows at once and the radios stay enabled while it saves, so the
+ * focus stays on them. A refused save falls back to the stored goal, unless a
  * newer pick came after it: that one is what the learner sees.
  */
 export function GoalPicker({ lang, dailyGoal }: { lang: Language; dailyGoal: DailyGoal }) {
@@ -22,9 +23,7 @@ export function GoalPicker({ lang, dailyGoal }: { lang: Language; dailyGoal: Dai
 
   useEffect(() => setValue(dailyGoal), [dailyGoal]);
 
-  async function onChange(event: React.ChangeEvent<HTMLSelectElement>) {
-    const next = Number(event.target.value) as DailyGoal;
-
+  async function onChange(next: DailyGoal) {
     setValue(next);
     const pick = ++latest.current;
     const saved = await save(() =>
@@ -37,20 +36,14 @@ export function GoalPicker({ lang, dailyGoal }: { lang: Language; dailyGoal: Dai
 
   return (
     <div className="flex flex-col gap-2">
-      <label className="flex items-center gap-2 text-sm text-slate-400">
-        <span className="flex-1">{t('dailyGoal')}</span>
-        <select
-          value={value}
-          onChange={onChange}
-          className="w-36 shrink-0 cursor-pointer h-control-md rounded-full bg-fill-2 pr-7 pl-3 font-medium text-ink transition-colors hover:bg-fill-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-        >
-          {DAILY_GOALS.map((goal) => (
-            <option key={goal} value={goal}>
-              {t('minutesPerDay', { minutes: goal })}
-            </option>
-          ))}
-        </select>
-      </label>
+      <Segmented
+        label={t('dailyGoal')}
+        name="daily-goal"
+        options={DAILY_GOALS.map(String)}
+        value={String(value)}
+        onChange={(next) => onChange(Number(next) as DailyGoal)}
+        optionLabel={(goal) => t('minutesPerDay', { minutes: Number(goal) })}
+      />
       <FormError message={error} />
     </div>
   );
