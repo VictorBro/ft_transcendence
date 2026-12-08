@@ -386,7 +386,7 @@ it.
 - **Any release can be found, and recent ones rolled back.** Every `main` commit has a
   `main-<shortsha>` image. Pinning `IMAGE_TAG` to it in the server's `.env` holds or
   rolls back the server, by hand. With the current compose file this works back to the
-  #129 monitoring merge; older tags need that commit's compose file
+  monitoring merge (#130); older tags need that commit's compose file
   ([`deployment.md`](../operations/deployment.md) "Redeploying"). The database schema does
   not roll back: migrations only go forward.
 - **The same images run on both processor types.** One image name serves `amd64` and

@@ -4,6 +4,7 @@ import {
   type Browser,
   type BrowserContext,
   type Page,
+  type TestInfo,
 } from '@playwright/test';
 
 import {
@@ -177,6 +178,41 @@ const pageFor = async (
 };
 
 /**
+ * GET /api/courses calls a test on the onboarded account may make: its own,
+ * and one per render of a dashboard page, which reads the courses for the nav.
+ * Measured at 6 at most over a full Chromium run; the rest is margin.
+ */
+const COURSES_READS_PER_TEST = 20;
+
+/**
+ * Waits for the next rate-limit window when the onboarded account has too few
+ * reads of its courses left for one more test.
+ *
+ * The API allows 100 requests a minute per account and per route, and the
+ * account is worker-scoped: every test the worker runs draws on the same
+ * budget. GET /api/courses runs out first, since the web server reads it on
+ * every render of a dashboard page, prefetches included. A 429 there fails
+ * the render, and the page shows its error screen with no way for the test
+ * to send the call again. The API says what is left on each answer, renders
+ * included, so this reads it rather than counting.
+ */
+const waitForCoursesBudget = async (page: Page, testInfo: TestInfo): Promise<void> => {
+  const response = await page.request.get('/api/courses');
+  const headers = response.headers();
+  const seconds =
+    response.status() === 429
+      ? Number(headers['retry-after'] ?? 60)
+      : Number(headers['x-ratelimit-remaining']) < COURSES_READS_PER_TEST
+        ? Number(headers['x-ratelimit-reset'])
+        : 0;
+  if (!(seconds > 0)) return;
+  // One second over, so the window has turned when the test starts.
+  const waitMs = (seconds + 1) * 1000;
+  testInfo.setTimeout(testInfo.timeout + waitMs);
+  await new Promise((resolve) => setTimeout(resolve, waitMs));
+};
+
+/**
  * The accounts are worker-scoped: created once, reused by every test that
  * worker runs. The pages are plain pages in a fresh context restored from one,
  * so tests stay isolated from each other while sharing the one signup. A fresh
@@ -224,8 +260,11 @@ export const test = base.extend<
     await pageFor(browser, account, use);
   },
 
-  onboarded: async ({ browser, onboardedAccount }, use) => {
-    await pageFor(browser, onboardedAccount, use);
+  onboarded: async ({ browser, onboardedAccount }, use, testInfo) => {
+    await pageFor(browser, onboardedAccount, async (page) => {
+      await waitForCoursesBudget(page, testInfo);
+      await use(page);
+    });
   },
 
   /**
