@@ -2,13 +2,14 @@ import {
   courseLevel,
   enrol,
   expect,
+  goalChoice,
+  levelChoice,
   ONBOARDED_COURSE,
   pickLevel,
   placeCourse,
   SECOND_COURSE,
   test,
 } from '../support/session';
-import { openMenu } from '../support/menu';
 
 /**
  * The course home only renders a placed course, so everything here runs as
@@ -54,23 +55,18 @@ test.describe('course home', () => {
     await onboarded.goto(`/en/learn/${ONBOARDED_COURSE.lang}`);
 
     await expect(onboarded.getByRole('heading', { name: 'French' })).toBeVisible();
-    await expect(onboarded.getByRole('combobox', { name: 'Level' })).toHaveValue(
-      ONBOARDED_COURSE.level,
-    );
+    await expect(levelChoice(onboarded, ONBOARDED_COURSE.level)).toBeChecked();
     await expect(onboarded.getByRole('link', { name: 'Take the placement test' })).toBeVisible();
 
-    await expect(onboarded.getByRole('combobox', { name: 'Daily goal' })).toHaveValue(
-      String(ONBOARDED_COURSE.dailyGoal),
-    );
-    await openMenu(onboarded);
+    await expect(goalChoice(onboarded, ONBOARDED_COURSE.dailyGoal)).toBeChecked();
     await expect(onboarded.getByRole('combobox', { name: 'Course' })).toHaveValue(
       ONBOARDED_COURSE.lang,
     );
   });
 
   /**
-   * Surviving a new visit is what separates a PATCH from a select that just
-   * moved: the select shows the pick at once, before the save. The visit is in
+   * Surviving a new visit is what separates a PATCH from a radio that just
+   * moved: the radio shows the pick at once, before the save. The visit is in
    * a second tab, since a reload during the save's router.refresh() is aborted
    * by Firefox (NS_BINDING_ABORTED, #176).
    */
@@ -78,8 +74,8 @@ test.describe('course home', () => {
     await placeCourse(onboarded, SECOND_COURSE);
     await onboarded.goto(`/en/learn/${SECOND_COURSE.lang}`);
 
-    await onboarded.getByRole('combobox', { name: 'Daily goal' }).selectOption('60');
-    await expect(onboarded.getByRole('combobox', { name: 'Daily goal' })).toHaveValue('60');
+    await goalChoice(onboarded, '60').check();
+    await expect(goalChoice(onboarded, '60')).toBeChecked();
     await expect
       .poll(async () => {
         const { courses } = await (await onboarded.request.get('/api/courses')).json();
@@ -91,7 +87,7 @@ test.describe('course home', () => {
     const next = await onboarded.context().newPage();
     try {
       await next.goto(`/en/learn/${SECOND_COURSE.lang}`);
-      await expect(next.getByRole('combobox', { name: 'Daily goal' })).toHaveValue('60');
+      await expect(goalChoice(next, '60')).toBeChecked();
     } finally {
       await next.close();
     }
@@ -99,25 +95,25 @@ test.describe('course home', () => {
 
   /**
    * No exam needed: the level is a course setting next to the goal. It saves
-   * with a button, since every arrow key on a closed select fires `change`.
+   * with a button, since every arrow key in a radio group picks the next one.
    * SECOND_COURSE, since every test that uses it places it anew.
    */
   test('the level can be changed from the course page', async ({ onboarded }) => {
     await placeCourse(onboarded, SECOND_COURSE);
     await onboarded.goto(`/en/learn/${SECOND_COURSE.lang}`);
-    const level = onboarded.getByRole('combobox', { name: 'Level' });
+    const current = levelChoice(onboarded, SECOND_COURSE.level);
     const save = onboarded.getByRole('button', { name: 'Save' });
 
-    await expect(level).toHaveValue(SECOND_COURSE.level);
+    await expect(current).toBeChecked();
     await expect(onboarded.getByRole('button', { name: 'Change level' })).toHaveCount(0);
     await expect(save).toHaveCount(0);
 
     // Browsing with the keyboard writes nothing and keeps the focus.
-    await level.focus();
-    await onboarded.keyboard.press('ArrowDown');
-    await onboarded.keyboard.press('ArrowDown');
-    await expect(level).toHaveValue('B1');
-    await expect(level).toBeFocused();
+    await current.focus();
+    await onboarded.keyboard.press('ArrowRight');
+    await onboarded.keyboard.press('ArrowRight');
+    await expect(levelChoice(onboarded, 'B1')).toBeChecked();
+    await expect(levelChoice(onboarded, 'B1')).toBeFocused();
     expect(await courseLevel(onboarded, SECOND_COURSE.lang)).toBe(SECOND_COURSE.level);
 
     await pickLevel(onboarded, 'B2');
@@ -135,7 +131,7 @@ test.describe('course home', () => {
     const next = await onboarded.context().newPage();
     try {
       await next.goto(`/en/learn/${SECOND_COURSE.lang}`);
-      await expect(next.getByRole('combobox', { name: 'Level' })).toHaveValue('B2');
+      await expect(levelChoice(next, 'B2')).toBeChecked();
     } finally {
       await next.close();
     }
@@ -155,7 +151,7 @@ test.describe('course home', () => {
     await onboarded.getByRole('button', { name: 'Save' }).click();
 
     await expect(onboarded.getByText('The server answered HTTP 500')).toBeVisible();
-    await expect(onboarded.getByRole('combobox', { name: 'Level' })).toHaveValue('B1');
+    await expect(levelChoice(onboarded, 'B1')).toBeChecked();
     await expect(onboarded.getByRole('button', { name: 'Save' })).toBeVisible();
     expect(attempts).toBe(1);
     expect(await courseLevel(onboarded, SECOND_COURSE.lang)).toBe(SECOND_COURSE.level);
@@ -197,13 +193,11 @@ test.describe('course home', () => {
       await second.goto('/en/learn/de');
 
       await expect(second.getByRole('heading', { name: 'German' })).toBeVisible();
-      await openMenu(second);
       await expect(second.getByRole('combobox', { name: 'Course' })).toHaveValue('de');
 
       // The first tab is untouched by the second opening a different course.
       await onboarded.reload();
       await expect(onboarded.getByRole('heading', { name: 'French' })).toBeVisible();
-      await openMenu(onboarded);
       await expect(onboarded.getByRole('combobox', { name: 'Course' })).toHaveValue('fr');
     } finally {
       await second.close();
@@ -213,8 +207,6 @@ test.describe('course home', () => {
   test('the switcher moves between courses', async ({ onboarded }) => {
     await placeCourse(onboarded, SECOND_COURSE);
     await onboarded.goto('/en/learn/fr');
-
-    await openMenu(onboarded);
 
     await onboarded.getByRole('combobox', { name: 'Course' }).selectOption('de');
 

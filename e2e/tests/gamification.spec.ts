@@ -105,7 +105,8 @@ test.describe('rank, challenge and achievements', () => {
 
     // The course page: the XP, the bar from the rank's start, and New today.
     await page.goto(home);
-    await expect(page.getByText(`Rank 1 · ${finish.xpGained} of 100 XP`)).toBeVisible();
+    const rank = page.getByRole('region', { name: 'Your rank' });
+    await expect(rank).toContainText(`Rank 1, ${finish.xpGained} / 100 XP`);
     await expect(
       page.getByRole('progressbar', { name: 'Progress to the next rank' }),
     ).toHaveAttribute('aria-valuenow', String(finish.xpGained));
@@ -188,9 +189,9 @@ test.describe('rank, challenge and achievements', () => {
 
     // Rank 2 once the total reaches 100: the bar starts again from 100.
     expect(after.xp.total).toBeGreaterThanOrEqual(100);
-    await expect(
-      page.getByText(`Rank ${after.xp.rank} · ${after.xp.total} of ${after.xp.nextRankAt} XP`),
-    ).toBeVisible();
+    await expect(page.getByRole('region', { name: 'Your rank' })).toContainText(
+      `Rank ${after.xp.rank}, ${after.xp.total} / ${after.xp.nextRankAt} XP`,
+    );
     expect(after.xp.rank).toBeGreaterThanOrEqual(2);
     await expect(
       page.getByRole('progressbar', { name: 'Progress to the next rank' }),

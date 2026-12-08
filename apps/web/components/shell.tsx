@@ -82,7 +82,7 @@ export function Shell({ brand, nav, tabs, tabbar, fill = false, footer, children
           scroll, header and footer included.
         */}
         <main
-          className={`${CONTAINER} flex-1 ${fill ? 'flex min-h-0 flex-col pt-5 pb-4' : 'py-8 sm:py-12'}`}
+          className={`${CONTAINER} flex-1 ${fill ? 'flex flex-col pt-5 pb-4 lg:min-h-0' : 'py-8 sm:py-12'}`}
         >
           {children}
         </main>

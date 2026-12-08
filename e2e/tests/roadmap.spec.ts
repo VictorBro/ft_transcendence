@@ -156,7 +156,7 @@ test.describe('the roadmap and lesson loop', () => {
 
     // From the course page: its Start opens the lesson page.
     await visit(page, course);
-    await expect(page.getByText('Reach your daily goal to start a streak.')).toBeVisible();
+    await expect(page.getByText('No streak yet')).toBeAttached();
     await todayCard(page).getByRole('link', { name: 'Start' }).click();
     await expect(page).toHaveURL(new RegExp(`${lessonPath(proposed!.id)}$`));
     await expect(page.getByRole('heading', { level: 1, name: proposed!.title })).toBeVisible();
@@ -174,7 +174,7 @@ test.describe('the roadmap and lesson loop', () => {
 
     await visit(page, course);
     await expect(todayCard(page).getByText('Daily goal reached')).toBeVisible();
-    await expect(page.getByText('1 day streak, today included.')).toBeVisible();
+    await expect(page.getByText('1 day streak')).toBeAttached();
     expectSilent(violations);
   });
 
@@ -191,24 +191,30 @@ test.describe('the roadmap and lesson loop', () => {
 
     await visit(page, course);
     const card = todayCard(page);
-    await expect(card.getByText('30 min goal: 1 of 3 lessons')).toBeVisible();
-    await expect(card.getByRole('listitem').filter({ hasText: proposed!.title })).toHaveText(
-      /Not passed yet, best \d+%\. Counts for today\./,
+    const ring = card.getByRole('progressbar', { name: 'Daily goal' });
+    await expect(ring).toHaveAttribute('aria-valuenow', '1');
+    await expect(ring).toHaveAttribute('aria-valuemax', '3');
+    await expect(card.getByRole('listitem').filter({ hasText: proposed!.title })).toContainText(
+      /Not passed yet, \d+%/,
     );
-    await expect(page.getByText('Reach your daily goal to start a streak.')).toBeVisible();
+    await expect(page.getByText('No streak yet')).toBeAttached();
     expectSilent(violations);
   });
 
   // The count only: a streak read at goal 60 could cross midnight.
-  test('goal 60: the course page proposes six lessons', async ({ freshLearner: page }) => {
+  test('goal 60: the course page aims at six lessons', async ({ freshLearner: page }) => {
     const violations = watchConsole(page);
     await placeCourse(page, { lang: LANG, level: LEVEL, dailyGoal: 60 });
 
     await visit(page, course);
 
+    // Six to do: the next one in the card, the three after it as cards below.
     const card = todayCard(page);
-    await expect(card.getByText('60 min goal: 0 of 6 lessons')).toBeVisible();
-    await expect(card.getByRole('link', { name: 'Start' })).toHaveCount(6);
+    const ring = card.getByRole('progressbar', { name: 'Daily goal' });
+    await expect(ring).toHaveAttribute('aria-valuenow', '0');
+    await expect(ring).toHaveAttribute('aria-valuemax', '6');
+    await expect(card.getByRole('link', { name: 'Start' })).toHaveCount(1);
+    await expect(page.getByRole('region', { name: 'Then' }).getByRole('listitem')).toHaveCount(3);
     expectSilent(violations);
   });
 
@@ -248,7 +254,7 @@ test.describe('the roadmap and lesson loop', () => {
 
     await visit(page, course);
     await expect(todayCard(page).getByText('Daily goal reached')).toBeVisible();
-    await expect(page.getByText('1 day streak, today included.')).toBeVisible();
+    await expect(page.getByText('1 day streak')).toBeAttached();
     expectSilent(violations);
   });
 

@@ -4,7 +4,7 @@ import { promisify } from 'node:util';
 
 import { formatViolations, settle, watchConsole } from '../support/console-guard';
 import { liveConnection } from '../support/live';
-import { expect, placeCourse, SECOND_COURSE, test } from '../support/session';
+import { expect, goalChoice, placeCourse, SECOND_COURSE, test } from '../support/session';
 
 /**
  * A real API restart under an open page. It takes the API from every test
@@ -54,7 +54,7 @@ test(
       data: { dailyGoal: 60 },
     });
     expect(saved.status()).toBe(200);
-    await expect(onboarded.getByRole('combobox', { name: 'Daily goal' })).toHaveValue('60');
+    await expect(goalChoice(onboarded, '60')).toBeChecked();
 
     await settle(onboarded);
     expect(violations, `the restart logged:\n${formatViolations(violations)}\n`).toEqual([]);

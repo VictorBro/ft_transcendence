@@ -49,6 +49,9 @@ export async function expectFitsTheScreen(page: Page, route: string): Promise<vo
       .filter((element) => {
         const { overflowX } = getComputedStyle(element);
         return (
+          // A row of cards made to be swiped, as on the course page below sm:
+          // its overflow is the point, and a swipe or Tab reaches every card.
+          !element.hasAttribute('data-carousel') &&
           (overflowX === 'auto' || overflowX === 'scroll') &&
           element.scrollWidth > element.clientWidth + 1
         );
