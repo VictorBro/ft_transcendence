@@ -15,6 +15,7 @@ import {
   playLesson,
   playToLastPage,
 } from '../support/lesson-play';
+import { inPathOrder } from '../support/lesson-blocks';
 import { liveConnection } from '../support/live';
 import { expect, ONBOARDED_COURSE, placeCourse, test } from '../support/session';
 
@@ -60,6 +61,7 @@ interface Card {
   id: string;
   title: string;
   ready: boolean;
+  status: string;
   score: number | null;
 }
 
@@ -312,9 +314,10 @@ test.describe('the roadmap and lesson loop', () => {
     const pager = page.getByRole('navigation', { name: 'Pages' });
     await expect(pager.locator('[aria-current="page"]')).toHaveText('2');
     await expect(page.locator('[data-lesson]')).toHaveCount(second.items.length);
+    // The page in its blocks: what to do first, then passed, then coming soon.
     await expect(page.locator('[data-lesson]').first()).toHaveAttribute(
       'data-lesson',
-      second.items[0]!.id,
+      inPathOrder(second.items)[0]!.id,
     );
     expectSilent(violations);
 

@@ -71,6 +71,24 @@ export function groupRows(
   return runs;
 }
 
+/** The default view's three blocks: what to do now, what is done, what is not written yet. */
+export type PathBlock = 'now' | 'done' | 'soon';
+
+/**
+ * The rows of the default view (no group, lesson order) in three blocks, each
+ * in lesson order: still to do or to redo first, then passed, then coming
+ * soon. A block with no row is left out.
+ */
+export function pathBlocks(cards: LessonCard[]): { key: PathBlock; cards: LessonCard[] }[] {
+  const block = (card: LessonCard): PathBlock => {
+    const status = rowStatus(card);
+    return status === 'soon' ? 'soon' : status === 'done' ? 'done' : 'now';
+  };
+  return (['now', 'done', 'soon'] as const)
+    .map((key) => ({ key, cards: cards.filter((card) => block(card) === key) }))
+    .filter((run) => run.cards.length > 0);
+}
+
 /** The calendar day before, in UTC like every course day: 2026-03-01 gives 2026-02-28. */
 export function previousDay(day: CourseDay): CourseDay {
   const date = new Date(`${day}T00:00:00Z`);

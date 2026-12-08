@@ -1,7 +1,14 @@
 import { describe, expect, it } from 'vitest';
 import { LessonQuerySchema, type LessonCard } from '@ft/shared';
 
-import { groupKey, groupRows, lessonQueryParams, lessonsHref, previousDay } from './lesson-list';
+import {
+  groupKey,
+  groupRows,
+  lessonQueryParams,
+  lessonsHref,
+  pathBlocks,
+  previousDay,
+} from './lesson-list';
 
 const card = (position: number, overrides: Partial<LessonCard> = {}): LessonCard => ({
   id: `fr-lesson-${position}`,
@@ -84,6 +91,28 @@ describe('groupRows', () => {
   it('gives one run for none, and none for no rows', () => {
     expect(groupRows([card(1), card(2)], 'none')).toHaveLength(1);
     expect(groupRows([], 'status')).toEqual([]);
+  });
+});
+
+describe('pathBlocks', () => {
+  it('puts to do and to redo first, then passed, then coming soon, each in order', () => {
+    const rows = [
+      done(1, '2026-10-12'),
+      card(2, { status: 'failed', score: 40, day: '2026-10-12' }),
+      card(3),
+      done(4, '2026-10-13'),
+      card(5, { ready: false }),
+    ];
+    expect(pathBlocks(rows).map((run) => [run.key, run.cards.map((c) => c.position)])).toEqual([
+      ['now', [2, 3]],
+      ['done', [1, 4]],
+      ['soon', [5]],
+    ]);
+  });
+
+  it('leaves out a block with no row', () => {
+    expect(pathBlocks([done(1, '2026-10-12')]).map((run) => run.key)).toEqual(['done']);
+    expect(pathBlocks([])).toEqual([]);
   });
 });
 
