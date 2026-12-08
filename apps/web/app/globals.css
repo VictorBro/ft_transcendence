@@ -291,6 +291,44 @@
   --sar: env(safe-area-inset-right, 0px);
 }
 
+/* The app is a fixed frame with one scroller inside (components/shell.tsx):
+   the document itself never scrolls. html carries the page colour, so a strip
+   nothing covers still matches. */
+html,
+body {
+  height: 100%;
+}
+html {
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* iOS 26, installed to the home screen with viewport-fit=cover and the
+   black-translucent status bar, gives the document a viewport short of the
+   screen by the status bar's height and draws a black band at the bottom
+   (WebKit bug 301108, not fixed). It gives the full height once the page is
+   at least as tall as the screen: html grows by the status bar, only when
+   installed, capped at 100lvh for an opaque status bar (WebKit 316008). */
+@media (display-mode: standalone) {
+  html {
+    min-height: min(100lvh, calc(100% + env(safe-area-inset-top, 0px)));
+  }
+}
+
+/* On a phone or a touch screen the scrollbars go, as in a native app. */
+@media (max-width: 820px), (hover: none) and (pointer: coarse) {
+  * {
+    scrollbar-width: none;
+  }
+  *::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
 @layer base {
   /* color-scheme is set with the palette above, so form controls and
      scrollbars always match the page. */
@@ -321,6 +359,15 @@
   dialog::backdrop {
     background: rgba(0, 0, 0, 0.32);
     backdrop-filter: blur(2px);
+  }
+
+  /* A modal stays clear of the notch, the home indicator and the rounded
+     corners, and a long one scrolls inside itself, as in landscape. */
+  dialog:modal {
+    max-width: calc(100% - 32px - var(--sal) - var(--sar));
+    max-height: calc(100dvh - 32px - var(--sat) - var(--sab));
+    overflow-y: auto;
+    overscroll-behavior: contain;
   }
 }
 
