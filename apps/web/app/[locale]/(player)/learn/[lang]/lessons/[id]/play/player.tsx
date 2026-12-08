@@ -36,6 +36,7 @@ import {
 } from '@/lib/lesson-client';
 import { recordPlayerOrigin, playerHasLessonOrigin } from '@/lib/lesson-history';
 import { pick } from '@/lib/localized';
+import { Icon } from '@/components/icons';
 import { ExamTimer } from './exam-timer';
 
 type AttemptView = lessons.player.AttemptView;
@@ -426,6 +427,8 @@ export function LessonPlayer({
       data-page-role={page.role}
       // open, checked (the feedback shows, Continue next) or flash (on its own to the next page).
       data-state={flash ? 'flash' : checked ? 'checked' : 'open'}
+      // Full screen, so its foot sticks: lesson.css keys on it.
+      data-player=""
       className="lesson-view"
     >
       <div className="lesson-layout">
@@ -535,12 +538,12 @@ export function LessonPlayer({
             <div className="lesson-task-footer flex flex-col gap-3">
               <FormError message={error} />
               {page.role === 'discussion' ? (
-                <p className="self-end text-sm text-slate-400">{t('tutorOffDuringExam')}</p>
+                <p className="self-end text-sm text-ink/70">{t('tutorOffDuringExam')}</p>
               ) : null}
               <div className="flex flex-wrap items-center justify-end gap-x-6 gap-y-3">
                 {/* Read out as it changes: "Line 3 of 8", "Flip every card to continue." */}
                 <p
-                  className="text-slate-400 empty:hidden"
+                  className="text-ink/70 empty:hidden"
                   role="status"
                   data-hold-message={holdMessage ? '' : undefined}
                 >
@@ -645,20 +648,9 @@ function PlayerHeader({
   const done = outline.pages.slice(0, index).reduce((sum, p) => sum + p.seconds, 0);
   const percent = total === 0 ? 0 : Math.round((done / total) * 100);
 
-  const close = (
-    <svg
-      viewBox="0 0 16 16"
-      className="size-4"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      aria-hidden
-    >
-      <path d="M3.5 3.5l9 9M12.5 3.5l-9 9" strokeLinecap="round" />
-    </svg>
-  );
+  const close = <Icon name="close" className="size-[18px]" strokeWidth={2.2} />;
   const closeClass =
-    'inline-flex size-11 shrink-0 items-center justify-center rounded-md text-slate-400 transition-colors hover:bg-slate-800 hover:text-slate-100';
+    'press inline-flex size-11 shrink-0 items-center justify-center rounded-full bg-fill-2 text-ink transition-colors hover:bg-fill-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent';
 
   return (
     <div className="lesson-player-header">
@@ -700,14 +692,14 @@ function PlayerHeader({
           aria-valuemin={0}
           aria-valuemax={100}
           aria-valuenow={percent}
-          className="h-1.5 flex-1 rounded-full bg-fill-3"
+          className="h-2 flex-1 rounded-full bg-fill-2"
         >
           <div
-            className="h-full rounded-full bg-indigo-500 transition-all"
+            className="h-full rounded-full bg-accent transition-all"
             style={{ width: `${percent}%` }}
           />
         </div>
-        <span className="lesson-progress-percent text-slate-400">{percent}%</span>
+        <span className="lesson-progress-percent text-ink/70 tabular-nums">{percent}%</span>
         {showScore ? (
           <p className="flex shrink-0 flex-wrap items-baseline justify-end gap-x-2 text-sm">
             {exam ? (
@@ -715,7 +707,7 @@ function PlayerHeader({
                 {t('exam')}
               </span>
             ) : null}
-            <span data-testid="header-score" className="font-semibold tabular-nums text-slate-100">
+            <span data-testid="header-score" className="font-semibold tabular-nums text-ink">
               {t('tally', {
                 earned:
                   practice.possible === 0
