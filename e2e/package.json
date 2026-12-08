@@ -11,7 +11,8 @@
     "browsers": "playwright install --with-deps chromium firefox webkit",
     "test:e2e": "pnpm --filter @ft/shared run build && playwright test",
     "test:e2e:restart": "pnpm --filter @ft/shared run build && E2E_RESTART=1 playwright test --project=chromium",
-    "report": "playwright show-report"
+    "report": "playwright show-report",
+    "icons": "node scripts/pwa-icons.mjs"
   },
   "devDependencies": {
     "@ft/eslint-config": "workspace:*",
