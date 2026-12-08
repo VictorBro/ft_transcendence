@@ -101,11 +101,11 @@ export async function TodayCard({
         value={Math.min(done, today.target)}
         max={today.target}
         label={t('goalBar')}
-        size="size-28 sm:size-37"
+        size="size-24 sm:size-37"
         stroke={8.5}
         color={today.met ? 'text-success' : 'text-accent'}
       >
-        <span className="text-[28px] leading-none font-bold tracking-[-0.03em] tabular-nums sm:text-[34px]">
+        <span className="text-2xl leading-none font-bold tracking-[-0.03em] tabular-nums sm:text-[34px]">
           {done}
           <span className="text-ink/40">/{today.target}</span>
         </span>
@@ -210,10 +210,13 @@ export async function UpNext({ today, lang }: { today: Today; lang: Language }) 
       {lessons.length === 0 ? null : (
         <ol
           data-carousel
-          className="-mx-3 flex snap-x snap-mandatory gap-3 overflow-x-auto px-3 py-1 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0"
+          className="-mx-3 flex snap-x snap-mandatory scroll-px-3 gap-3 overflow-x-auto px-3 py-1 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0"
         >
           {lessons.map((lesson) => (
-            <li key={lesson.id} className="flex w-[72%] shrink-0 snap-start sm:w-auto">
+            <li
+              key={lesson.id}
+              className="flex w-[62%] max-w-60 shrink-0 snap-start sm:w-auto sm:max-w-none"
+            >
               <Link
                 href={lessonPath(lang, lesson.id)}
                 prefetch={false}
