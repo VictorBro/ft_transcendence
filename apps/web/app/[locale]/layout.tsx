@@ -25,14 +25,14 @@ import '../globals.css';
 /**
  * Full screen on an iPhone takes three things together: viewport-fit=cover,
  * the black-translucent status bar (appleWebApp below), and the safe-area
- * insets on whatever touches an edge (--sat and friends in globals.css). On
- * Android the keyboard resizes the page rather than covering it.
+ * insets on whatever touches an edge (--sat and friends in globals.css).
+ * No interactive-widget key: WebKit logs an error for any viewport key it
+ * does not know, and the console gate fails on it.
  */
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
-  interactiveWidget: 'resizes-content',
   colorScheme: 'light dark',
   // The page background (--bg) of each palette.
   themeColor: [

@@ -83,7 +83,7 @@ export async function NewToday({ codes, lang }: { codes: AchievementCode[]; lang
   const titles = await Promise.all(codes.map((code) => achievementTitle(code)));
 
   return (
-    <section aria-labelledby="new-today-heading" className="flex flex-col gap-3">
+    <section aria-labelledby="new-today-heading" className="flex flex-wrap items-center gap-2">
       <h2 id="new-today-heading" className={HEADING}>
         {t('newToday')}
       </h2>
@@ -93,7 +93,7 @@ export async function NewToday({ codes, lang }: { codes: AchievementCode[]; lang
             <Link
               href={achievementsPath(lang)}
               prefetch={false}
-              className="press glass-control inline-flex min-h-10 items-center gap-2 rounded-full px-4 text-sm font-medium text-success"
+              className="press glass-control inline-flex min-h-9 items-center gap-2 rounded-full px-3.5 text-sm font-medium text-success"
             >
               <DoneMark className="size-5" />
               {titles[n]}

@@ -371,7 +371,7 @@ export function ChoiceControl({
         aria-label={labelledBy ? undefined : t('pick')}
         aria-labelledby={labelledBy}
         onKeyDown={radioArrows}
-        className="lesson-choice-options flex flex-col gap-3"
+        className="lesson-choice-options"
       >
         {unit.options.map((option, index) => {
           const chosen = picked === option.ref;

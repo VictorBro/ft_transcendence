@@ -1,16 +1,11 @@
 /* Lesson surfaces and proportions follow the supplied prototype mockups. */
-main:has(.lesson-view) {
-  max-width: 1320px;
-  /* Grows with the lesson, below the header, rather than fitting the screen. */
+/* The results scroll as a whole in the shell's scroller, which the course
+   pages leave to their own panes from lg. The lesson page fits the screen. */
+main:has(.lesson-view:not(.lesson-start)) {
   min-height: auto;
 }
-/* A lesson page scrolls as a whole in the shell's scroller, which the course
-   pages leave to their own panes from lg. */
-[data-scroll-root]:has(> main .lesson-view) {
+[data-scroll-root]:has(> main .lesson-view:not(.lesson-start)) {
   overflow-y: auto;
-}
-header:has(+ main .lesson-view) > div {
-  max-width: 1320px;
 }
 .lesson-view {
   position: relative;
@@ -137,41 +132,121 @@ header:has(+ main .lesson-view) > div {
 .lesson-mobile-navigation {
   display: none;
 }
+/* The player's top bar: ✕, the title and step over the bar cut into
+   sections, the score. */
 .lesson-player-header {
-  border-bottom: 1px solid var(--hairline);
-  padding-bottom: 20px;
-  margin-bottom: 28px;
-}
-.lesson-session-title {
-  margin-bottom: 12px;
-  font-size: 20px;
-  font-weight: 650;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 56px;
 }
 .lesson-session-meters {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 12px 18px;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
 }
-.lesson-session-meters [role='progressbar'] {
-  min-width: 80px;
+.lesson-session-line {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  min-width: 0;
+  color: var(--ink-2);
+  font-size: 13px;
+  line-height: 1.3;
 }
-.lesson-session-meters [role='progressbar'] > div {
-  background: var(--accent);
+.lesson-session-title {
+  overflow: hidden;
+  min-width: 0;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.lesson-session-step {
+  flex-shrink: 0;
+  color: var(--ink);
+  font-weight: 550;
+}
+.lesson-session-step::before {
+  content: '·';
+  margin-right: 8px;
+  color: var(--ink-2);
+  font-weight: 400;
 }
 .lesson-progress-percent {
-  font-size: 16px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.lesson-progress {
+  display: flex;
+  gap: 4px;
+  height: 8px;
+}
+.lesson-progress > span {
+  flex-basis: 0;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--fill-2);
+}
+.lesson-progress > span > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--accent);
+  transition: width 300ms var(--ease-verso);
+}
+.lesson-score {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 8px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: var(--fill-2);
+  font-size: 14px;
+}
+.lesson-score-exam {
+  color: var(--warning);
+  font-size: 12px;
+  font-weight: 600;
+}
+/* The player, full screen: the top bar, the stage, the action bar. The
+   stage centres its one task between them; a task taller than the screen
+   scrolls under the action bar, which stays. */
+.lesson-view[data-player] {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
+.lesson-view[data-player] > .lesson-layout {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  padding: 0;
+}
+.lesson-view[data-player] .lesson-main {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
 }
 .lesson-task {
   display: flex;
+  flex: 1 1 auto;
   flex-direction: column;
-  gap: 24px;
-  border: 1px solid var(--hairline);
-  border-radius: 12px;
-  padding: 32px;
-  background: var(--surface);
+  gap: 22px;
+  width: min(100%, 1000px);
+  margin-inline: auto;
+  padding-top: 20px;
   font-size: 18px;
   line-height: 1.55;
+}
+.lesson-task > :first-child {
+  margin-top: auto;
 }
 .lesson-task-top {
   display: flex;
@@ -185,14 +260,18 @@ header:has(+ main .lesson-view) > div {
   min-width: 0;
 }
 .lesson-task-label {
-  margin: 12px 0 16px;
-  color: var(--ink-2);
-  font-size: 16px;
+  margin: 0 0 6px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 .lesson-task-heading {
-  font-size: 24px;
-  line-height: 1.35;
+  font-size: clamp(22px, 2.1vw, 28px);
+  line-height: 1.3;
   font-weight: 650;
+  letter-spacing: -0.02em;
 }
 .lesson-task .lesson-item {
   border: 0;
@@ -214,11 +293,10 @@ header:has(+ main .lesson-view) > div {
   display: flex;
   align-items: flex-start;
   gap: 16px;
-  padding: 14px 18px;
-  border: 1px solid var(--ring);
-  border-left: 3px solid var(--accent);
-  border-radius: var(--radius-row);
+  padding: 12px 18px;
+  border-radius: var(--radius-card);
   background: var(--surface);
+  box-shadow: var(--e-raised);
 }
 .lesson-exam-card-number {
   flex: 0 0 auto;
@@ -232,23 +310,93 @@ header:has(+ main .lesson-view) > div {
   flex: 1 1 auto;
   min-width: 0;
 }
-.lesson-task-footer {
-  margin-top: 8px;
-}
-/* The player's foot: Check, or Continue, stays in reach while the task
-   scrolls, above the home indicator. The fade lets the task pass under it. */
+/* The action bar: Check, or Continue, always in reach, above the home
+   indicator. Flat, on the page's own background, with a hairline on top,
+   both drawn across the whole screen (a border image paints outside the
+   box without making it wider). Checked, it turns green or red and says so. */
 .lesson-view[data-player] .lesson-task-footer {
+  --bar: var(--bg);
+  --bar-line: var(--hairline);
   position: sticky;
   bottom: 0;
   z-index: 10;
-  margin-inline: -12px;
-  padding: 16px 12px calc(16px + var(--sab));
-  background: linear-gradient(to top, var(--bg) 70%, transparent);
+  margin-top: auto;
+  padding: 14px 0 calc(14px + var(--sab));
+  border-image: linear-gradient(var(--bar-line) 0 1px, var(--bar) 1px) fill 0 / 0 / 0 100vmax;
+}
+.lesson-view[data-player][data-outcome='right'] .lesson-task-footer {
+  --bar: color-mix(in oklab, var(--success) 12%, var(--bg));
+  --bar-line: color-mix(in oklab, var(--success) 45%, var(--bg));
+}
+.lesson-view[data-player][data-outcome='wrong'] .lesson-task-footer {
+  --bar: color-mix(in oklab, var(--danger) 10%, var(--bg));
+  --bar-line: color-mix(in oklab, var(--danger) 40%, var(--bg));
+}
+.lesson-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px 20px;
+}
+.lesson-action-row > [role='status'] {
+  color: var(--ink-2);
+  font-size: 15px;
+}
+.lesson-verdict {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-right: auto;
+  color: color-mix(in oklab, var(--success) 70%, var(--ink));
+  font-size: 17px;
+  font-weight: 650;
+}
+.lesson-verdict-icon {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--success);
+  color: var(--bg);
+}
+.lesson-view[data-outcome='wrong'] .lesson-verdict {
+  color: color-mix(in oklab, var(--danger) 70%, var(--ink));
+}
+.lesson-view[data-outcome='wrong'] .lesson-verdict-icon {
+  background: var(--danger);
+}
+.lesson-view[data-state='flash'] .lesson-verdict-icon {
+  animation: lesson-pop 320ms var(--ease-verso) var(--flash-delay, 0ms) both;
+}
+@keyframes lesson-pop {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+}
+/* Enter presses the main button: said beside it, where there is a keyboard. */
+.lesson-key {
+  display: inline-grid;
+  width: 28px;
+  height: 24px;
+  place-items: center;
+  border-radius: 6px;
+  background: var(--fill-2);
+  box-shadow: inset 0 -1px 0 var(--ring);
+  color: var(--ink-2);
+}
+@media (hover: none), (max-width: 600px) {
+  .lesson-key {
+    display: none;
+  }
 }
 .lesson-main-button {
-  min-height: 40px;
-  padding: 8px 18px;
-  font-size: 15px;
+  min-height: 48px;
+  padding: 8px 28px;
+  font-size: 16px;
 }
 /* On a phone the button spans the screen, as tall as a choice. */
 @media (max-width: 600px) {
@@ -258,6 +406,13 @@ header:has(+ main .lesson-view) > div {
     font-size: 16px;
   }
 }
+/* The choices side by side, as many to a row as fit: a page of several
+   gaps stays on one screen. */
+.lesson-choice-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: 10px;
+}
 .lesson-choice-options [role='radio'] {
   display: flex;
   align-items: center;
@@ -265,9 +420,24 @@ header:has(+ main .lesson-view) > div {
   width: 100%;
 }
 .lesson-task [role='radio'] {
-  min-height: 52px;
+  min-height: 48px;
   border-radius: var(--radius-row);
-  padding: 12px 18px;
+  padding: 10px 16px;
+  line-height: 1.35;
+}
+.lesson-explanation {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+/* A grammar explanation: the rule on the left, its forms and examples on the right. */
+@media (min-width: 1100px) {
+  .lesson-explanation {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 40px;
+  }
 }
 .lesson-countdown {
   min-width: 160px;
@@ -284,77 +454,148 @@ header:has(+ main .lesson-view) > div {
 .lesson-new-verbs td {
   padding: 10px 14px;
 }
-.lesson-start {
-  width: 100%;
-  max-width: 1008px;
-  margin: 0 auto;
-  padding-bottom: 28px;
+/* The lesson page, on one screen: the card with the facts and Start, and
+   the route beside it. From lg it fits the shell's pinned page; each column
+   scrolls on its own only if a screen is too short for it. */
+.lesson-view.lesson-start {
+  display: grid;
+  flex: 1 1 auto;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 400px);
+  align-items: start;
+  gap: 20px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+}
+.lesson-start-card,
+.lesson-start-route {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  max-height: 100%;
+  border-radius: var(--radius-window, 28px);
+  background: var(--surface);
+  box-shadow: var(--e-raised);
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+.lesson-start-card {
+  gap: 22px;
+  padding: 28px 32px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.lesson-start-card h1 {
+  font-size: clamp(28px, 3vw, 42px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
 }
 /* A glass pill, like every secondary action. */
 .lesson-back-link {
   display: inline-flex;
   height: 32px;
   align-items: center;
-  margin-bottom: 22px;
-  padding: 0 14px;
+  gap: 2px;
+  padding: 0 12px 0 8px;
   border-radius: 999px;
-  background: var(--glass-strong);
-  box-shadow: var(--e-control);
+  background: var(--fill-2);
   color: var(--ink);
   font-size: 13px;
   font-weight: 500;
-  transition: filter 150ms var(--ease-verso);
+  transition: background 150ms var(--ease-verso);
 }
 .lesson-back-link:hover {
-  filter: brightness(0.96);
+  background: var(--fill-3);
 }
-.lesson-start-card {
+.lesson-start-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+  margin: 0;
+}
+.lesson-start-facts > div {
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: var(--sunken);
+}
+.lesson-start-facts dt {
+  color: var(--ink-2);
+  font-size: 13px;
+}
+.lesson-start-facts dd {
+  margin: 2px 0 0;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+.lesson-start-actions {
+  margin-top: 6px;
+}
+.lesson-start-actions button,
+.lesson-start-actions a {
+  justify-content: center;
+  min-height: 48px;
+  padding: 8px 26px;
+  font-size: 16px;
+}
+.lesson-start-route {
+  gap: 14px;
+  padding: 24px;
+}
+.lesson-route {
   display: flex;
   flex-direction: column;
-  gap: 28px;
-  padding: 32px;
-  border-radius: var(--radius-card);
-  background: var(--surface);
-  box-shadow: var(--e-raised);
-  font-size: 16px;
-  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
-.lesson-start-card h1 {
-  font-size: 34px;
-  font-weight: 700;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
-}
-.lesson-outline-section {
+.lesson-route > li {
+  position: relative;
   display: flex;
-  align-items: flex-start;
-  gap: 22px;
-  padding: 12px 14px;
-  border-radius: var(--radius-row);
+  gap: 14px;
+  padding-bottom: 18px;
 }
-.lesson-outline-section + .lesson-outline-section {
-  border-top: 0.5px solid var(--hairline);
+.lesson-route > li:last-child {
+  padding-bottom: 0;
 }
-.lesson-section-letter {
-  min-width: 18px;
-  padding-top: 2px;
-  color: var(--ink-3);
-  font-weight: 500;
+.lesson-route > li:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  top: 40px;
+  bottom: 4px;
+  left: 17px;
+  width: 2px;
+  border-radius: 2px;
+  background: var(--fill-2);
 }
-.lesson-outline-number {
-  display: flex;
-  width: 22px;
-  height: 22px;
+.lesson-route-letter {
+  display: grid;
+  width: 36px;
+  height: 36px;
   flex-shrink: 0;
-  align-items: center;
-  justify-content: center;
-  margin-top: 2px;
-  border: 0;
+  place-items: center;
   border-radius: 50%;
-  box-shadow: inset 0 0 0 1.5px var(--ink-3);
-  color: var(--ink-2);
-  font-size: 12px;
+  background: color-mix(in oklab, var(--point-color) 20%, transparent);
+  color: color-mix(in oklab, var(--point-color) 65%, var(--ink));
+  font-weight: 700;
+}
+.lesson-route h3 {
+  padding-top: 7px;
+  font-size: 15px;
   font-weight: 600;
+}
+.lesson-route-point {
+  display: inline-flex;
+  min-height: 26px;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 8px;
+  background: var(--fill-1);
+  color: var(--ink-2);
+  font-size: 13px;
+  line-height: 1.3;
 }
 .lesson-time-chip {
   display: inline-flex;
@@ -369,129 +610,247 @@ header:has(+ main .lesson-view) > div {
   font-weight: 500;
   white-space: nowrap;
 }
-.lesson-start-actions > div {
-  width: 100%;
+
+@media (max-width: 1023px) {
+  .lesson-view.lesson-start {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-start-card,
+  .lesson-start-route {
+    overflow: visible;
+  }
 }
-.lesson-start-actions button,
-.lesson-start-actions a {
+/* Results (artboard 7): the score ring and what it earned on top, the parts
+   as bars on the left, the selected part's answers on the right. */
+.lesson-layout.lesson-results {
+  grid-template-columns: minmax(260px, 320px) minmax(0, 1fr);
+  grid-template-areas: 'hero hero' 'parts review';
+  gap: 16px;
+}
+.lesson-results-hero {
+  grid-area: hero;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(0, 440px);
+  align-items: center;
+  gap: 20px 28px;
+  padding: 20px 24px;
+  border-radius: var(--radius-window);
+  background: var(--surface);
+  box-shadow: 0 0 0 0.5px var(--ring);
+  --tone: var(--accent);
+}
+.lesson-results-hero.score-excellent {
+  --tone: var(--success);
+}
+.lesson-results-hero.score-partial {
+  --tone: var(--warning);
+}
+.lesson-results-hero.score-low {
+  --tone: var(--danger);
+}
+.lesson-results-ring {
+  position: relative;
+  width: 132px;
+  height: 132px;
+}
+.lesson-results-ring svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+.lesson-results-ring circle {
+  fill: none;
+  stroke-width: 10;
+}
+.lesson-results-ring-track {
+  stroke: var(--fill-2);
+}
+.lesson-results-ring-value {
+  stroke: var(--tone);
+  stroke-linecap: round;
+}
+.lesson-results-ring > span {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: baseline;
   justify-content: center;
-  min-height: 40px;
-  flex: 1;
-  padding: 8px 18px;
+  padding-top: 44px;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
 }
-.lesson-start-actions > div:not(.flex-wrap) > button {
-  width: 100%;
+.lesson-results-ring small {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink-2);
+  letter-spacing: 0;
+}
+.lesson-results-caption,
+.lesson-results-section-title {
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 500;
+}
+.lesson-results-heading h1 {
+  margin-top: 2px;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+.lesson-results-title {
+  margin-top: 4px;
+  font-size: 17px;
+  font-weight: 600;
+}
+.lesson-final-score {
+  margin-top: 6px;
+  color: var(--tone);
+  font-size: 15px;
+  font-weight: 600;
+}
+.lesson-finish-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.lesson-finish-summary [data-slot='xp'] {
+  margin: 0;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 18px;
+}
+.lesson-finish-summary [data-slot='xp'] h2 {
+  font-size: 26px;
+  color: var(--accent);
+}
+.lesson-finish-summary [data-slot='xp'] > * + * {
+  padding-top: 12px;
+}
+.lesson-finish-summary [data-slot='xp'] dl {
+  font-size: 14px;
+}
+.lesson-finish-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 16px;
+  padding: 0 4px;
+}
+.lesson-finish-meta dl,
+.lesson-finish-meta dl > div {
+  display: flex;
+  gap: 6px 16px;
 }
 .lesson-results-sidebar {
+  grid-area: parts;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px 16px;
+  border: 0;
+  border-radius: var(--radius-window);
+  box-shadow: 0 0 0 0.5px var(--ring);
   position: sticky;
   top: 16px;
 }
-.lesson-final-score {
-  margin: 8px 0 24px;
-  font-size: 28px;
-  font-weight: 750;
-  line-height: 1.2;
-}
 .lesson-result-choice {
-  display: flex;
-  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 12px 15px;
-  border: 1px solid var(--ring);
+  gap: 6px 12px;
+  padding: 10px 12px;
   border-radius: 12px;
-  background-color: var(--accent-soft);
-  color: var(--ink-2);
-  font-size: 15px;
-  line-height: 1.45;
-}
-.lesson-result-choice > span:last-child {
-  color: var(--ink-2);
-  font-size: 14px;
-}
-.lesson-result-choice.is-nested {
-  margin-left: 16px;
-  padding: 8px 12px;
-  font-size: 14px;
-}
-.lesson-result-choice.is-practice-start {
-  margin-top: 16px;
-}
-.lesson-result-choice[aria-current='true'] {
-  outline: 2px solid var(--ink);
-  outline-offset: 2px;
-  box-shadow: none;
   color: var(--ink);
-  font-weight: 650;
+  font-size: 14px;
+  line-height: 1.35;
+  --tone: var(--accent);
+}
+.lesson-result-choice.score-excellent {
+  --tone: var(--success);
+}
+.lesson-result-choice.score-partial {
+  --tone: var(--warning);
+}
+.lesson-result-choice.score-low {
+  --tone: var(--danger);
 }
 .lesson-result-choice:hover {
-  border-color: var(--accent);
+  background: var(--fill-1);
+}
+.lesson-result-choice[aria-current='true'] {
+  background: var(--fill-2);
+  font-weight: 600;
+}
+.lesson-result-choice-score {
+  color: var(--ink-2);
+  font-size: 13px;
+}
+.lesson-result-bar {
+  grid-column: 1 / -1;
+  height: 6px;
+  border-radius: 99px;
+  background: var(--fill-2);
+  overflow: hidden;
+}
+.lesson-result-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--tone);
+}
+.lesson-result-choice.is-nested {
+  margin-left: 14px;
+}
+.lesson-result-choice.is-practice-start {
+  margin-top: 10px;
+  position: relative;
+}
+.lesson-result-choice.is-practice-start::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  left: 12px;
+  right: 12px;
+  border-top: 1px solid var(--hairline);
+}
+.lesson-results-review {
+  grid-area: review;
+  padding: 18px 20px;
+  border-radius: var(--radius-window);
+  background: var(--surface);
+  box-shadow: 0 0 0 0.5px var(--ring);
 }
 .lesson-results-banner {
   display: flex;
-  flex-direction: column;
+  align-items: baseline;
+  justify-content: space-between;
   gap: 16px;
-  border: 1px solid var(--ring);
-  border-radius: var(--radius-card);
-  padding: 32px;
-  background-color: var(--accent-soft);
+  margin-bottom: 12px;
 }
-.lesson-result-choice.score-excellent,
-.lesson-results-banner.score-excellent {
-  background: var(--success-soft);
+.lesson-results-banner h2 {
+  font-size: 20px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
 }
-.lesson-result-choice.score-passed,
-.lesson-results-banner.score-passed {
-  background: var(--accent-soft);
-}
-.lesson-result-choice.score-partial,
-.lesson-results-banner.score-partial {
-  background: var(--warning-soft);
-}
-.lesson-result-choice.score-low,
-.lesson-results-banner.score-low {
-  background: var(--danger-soft);
-}
-.lesson-result-choice.score-excellent {
-  border-color: var(--success);
-  color: var(--ink);
-}
-.lesson-result-choice.score-excellent > span:last-child {
+.lesson-results-banner p {
+  font-size: 20px;
+  font-weight: 700;
   color: var(--ink-2);
-}
-.lesson-result-choice.score-low {
-  border-color: var(--danger);
-  color: var(--ink);
-}
-.lesson-result-choice.score-low > span:last-child {
-  color: var(--danger);
-}
-.lesson-result-choice.score-passed,
-.lesson-result-choice.score-partial {
-  border-color: var(--warning);
-  color: var(--ink);
-}
-.lesson-result-choice.score-passed > span:last-child,
-.lesson-result-choice.score-partial > span:last-child {
-  color: var(--ink-2);
-}
-.lesson-finish-summary {
-  border-bottom: 1px solid var(--hairline);
-  padding-bottom: 20px;
-  font-size: 16px;
-  line-height: 1.6;
 }
 .lesson-result-rows {
-  border: 1px solid var(--ring);
-  border-left-width: 4px;
-  border-radius: var(--radius-card);
-  padding: 0 20px;
+  border-radius: 16px;
+  padding: 0 16px;
+  background: var(--fill-1);
 }
 .lesson-result-row {
   border-bottom: 1px solid var(--hairline);
-  padding: 20px 0;
-  font-size: 18px;
+  padding: 14px 0;
+  font-size: 16px;
 }
 .lesson-result-row:last-child {
   border-bottom: 0;
@@ -512,6 +871,52 @@ header:has(+ main .lesson-view) > div {
 }
 .lesson-results:has(.lesson-result-panel:target) .lesson-result-panel:not(:target) {
   display: none;
+}
+@media (min-width: 1024px) {
+  /* One screen: the review scrolls inside its card. */
+  .lesson-results-review {
+    max-height: calc(100dvh - 300px);
+    min-height: 280px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+  }
+}
+@media (max-width: 1100px) {
+  .lesson-results-hero {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .lesson-results-hero > .lesson-finish-summary {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 960px) {
+  .lesson-layout.lesson-results {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'hero' 'parts' 'review';
+  }
+  .lesson-result-choice.is-nested {
+    margin-left: 0;
+  }
+}
+@media (max-width: 600px) {
+  .lesson-results-hero {
+    padding: 16px;
+    gap: 14px 16px;
+  }
+  .lesson-results-ring {
+    width: 96px;
+    height: 96px;
+  }
+  .lesson-results-ring > span {
+    padding-top: 30px;
+    font-size: 26px;
+  }
+  .lesson-results-heading h1 {
+    font-size: 26px;
+  }
+  .lesson-results-review {
+    padding: 14px;
+  }
 }
 /* Pronoun-form typing: the pronoun beside its field, the correction and
    the note under the field (the prototype's form rows). */
@@ -554,29 +959,6 @@ header:has(+ main .lesson-view) > div {
   }
   .lesson-sidebar {
     display: none;
-  }
-  /* As the prototype on a phone: the title, the point strip under it, then
-     the percent and the score, then the task. */
-  .lesson-player-header {
-    display: contents;
-  }
-  .lesson-session-title {
-    grid-row: 1;
-    margin-bottom: -12px;
-  }
-  .lesson-mobile-navigation {
-    display: block;
-    position: relative;
-    grid-row: 2;
-    margin-bottom: -12px;
-  }
-  .lesson-session-meters {
-    grid-row: 3;
-    border-bottom: 1px solid var(--hairline);
-    padding-bottom: 12px;
-  }
-  .lesson-task {
-    grid-row: 4;
   }
   .lesson-point-strip {
     position: relative;
@@ -638,19 +1020,8 @@ header:has(+ main .lesson-view) > div {
     box-shadow: var(--e-float);
     font-size: 15px;
   }
-  .lesson-session-meters [role='progressbar'] {
-    display: none;
-  }
-  .lesson-session-meters {
-    justify-content: flex-start;
-  }
-  /* The ✕ goes to the end of the row, after the percent and the score. */
-  .lesson-session-meters > button {
-    order: 1;
-    margin-left: auto;
-  }
   .lesson-results-sidebar {
-    display: block;
+    display: flex;
     position: static;
     max-height: none;
   }
@@ -667,14 +1038,22 @@ header:has(+ main .lesson-view) > div {
   .lesson-task table td {
     padding-right: 8px;
   }
-  .lesson-task,
   .lesson-start-card,
-  .lesson-results-banner {
+  .lesson-start-route {
     padding: 20px;
   }
   .lesson-task {
     font-size: 17px;
-    gap: 22px;
+    gap: 18px;
+  }
+  .lesson-player-header {
+    gap: 12px;
+  }
+  .lesson-session-title {
+    display: none;
+  }
+  .lesson-session-step::before {
+    display: none;
   }
   .lesson-start-card h1 {
     font-size: 28px;
@@ -722,8 +1101,8 @@ header:has(+ main .lesson-view) > div {
   gap: 8px;
   width: 100%;
   height: 100%;
-  min-height: 80px;
-  padding: 14px 16px;
+  min-height: 60px;
+  padding: 12px 16px;
   border: 1px solid var(--ring);
   border-radius: var(--radius-row);
   background: var(--surface);
@@ -872,19 +1251,57 @@ header:has(+ main .lesson-view) > div {
   right: 14px;
   z-index: 2;
   display: flex;
-  height: 80px;
+  height: 60px;
   align-items: center;
 }
 .lesson-matching-column > li.has-listen > .lesson-match-button {
   padding-right: 60px;
 }
 
+/* The vocabulary introduction: one card per new word, its speaker first. */
+.lesson-word-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 10px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lesson-word-tile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 76px;
+  padding: 14px 16px;
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  box-shadow: var(--e-raised);
+}
+.lesson-word-tile .lesson-listen {
+  border: 0;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.lesson-word-tile-text {
+  display: block;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+.lesson-word-tile-translation {
+  display: block;
+  margin-top: 2px;
+  color: var(--ink-2);
+  font-size: 14px;
+}
+
 /* B3, the flashcards: two columns of cards, each turned with its corner
    button (or anywhere on the card). */
 .lesson-flashcards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
-  gap: 18px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: 12px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -892,12 +1309,12 @@ header:has(+ main .lesson-view) > div {
 .lesson-flashcard {
   position: relative;
   display: flex;
-  min-height: 196px;
+  min-height: 132px;
   align-items: center;
   border: 1px solid var(--ring);
-  border-radius: 12px;
+  border-radius: var(--radius-card);
   background: var(--surface);
-  padding: 24px 56px 24px 26px;
+  padding: 20px 56px 20px 22px;
 }
 .lesson-flashcard[data-face='back'] {
   align-items: flex-start;
@@ -931,7 +1348,7 @@ header:has(+ main .lesson-view) > div {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 14px;
   min-width: 0;
   pointer-events: none;
 }
@@ -1096,18 +1513,19 @@ header:has(+ main .lesson-view) > div {
 .lesson-dialogue {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 8px;
 }
 .lesson-dialogue-line {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 10px;
   width: min(100%, 80%);
+  gap: 4px;
   border: 1px solid var(--ring);
-  border-radius: 12px;
+  border-radius: 18px;
   background: var(--surface);
-  padding: 22px 64px 22px 20px;
+  padding: 10px 56px 10px 16px;
+  line-height: 1.4;
 }
 .lesson-dialogue-line.is-other {
   align-self: flex-end;
@@ -1257,6 +1675,8 @@ header:has(+ main .lesson-view) > div {
    has no box to query: an 834 px iPad keeps the document beside them. */
 .lesson-task:has(.reading-doc-slot.is-side) {
   container: reading-task / inline-size;
+  /* Wider than other tasks: the document and the questions share it. */
+  width: min(100%, 1240px);
 }
 @container reading-task (min-width: 634px) {
   .lesson-items:has(> .reading-doc-slot.is-side) {
@@ -1266,12 +1686,12 @@ header:has(+ main .lesson-view) > div {
     position: sticky;
     top: 16px;
     float: left;
-    width: calc(53% - 16px);
+    width: calc(46% - 16px);
     max-height: calc(100dvh - 32px);
     overflow: auto;
   }
   .lesson-items:has(> .reading-doc-slot.is-side) > :not(.reading-doc-slot) {
-    margin-left: calc(53% + 16px);
+    margin-left: calc(46% + 16px);
   }
   .lesson-items:has(> .reading-doc-slot.is-side)
     > :not(.reading-doc-slot)
@@ -1282,5 +1702,263 @@ header:has(+ main .lesson-view) > div {
 @media (max-width: 600px) {
   .reading-document {
     padding: 16px;
+  }
+}
+
+/* An exam page of several tasks (the dialogue's replies, the sentences to
+   order) puts them two to a row on a wide screen, each in its card, so the
+   page fits it. Not beside a reading document, which takes a column itself. */
+@media (min-width: 1100px) {
+  .lesson-view[data-page-role='exam']
+    .lesson-items:not(:has(.reading-doc-slot)):has(> .lesson-item:nth-child(3)) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 12px;
+  }
+  .lesson-view[data-page-role='exam']
+    .lesson-items:not(:has(.reading-doc-slot)):has(> .lesson-item:nth-child(3))
+    > .lesson-item {
+    gap: 12px;
+    padding: 16px 18px;
+    border-radius: var(--radius-card);
+    background: var(--surface);
+    box-shadow: var(--e-raised);
+  }
+  .lesson-view[data-page-role='exam']
+    .lesson-items:not(:has(.reading-doc-slot)):has(> .lesson-item:nth-child(3))
+    > .lesson-item
+    + .lesson-item {
+    border-top: 0;
+    padding-top: 16px;
+  }
+}
+/* A long dialogue of the exam reads in two columns on a wide screen, line
+   after line from left to right, as the two speakers take turns. */
+@media (min-width: 1100px) {
+  .lesson-view[data-page-role='exam'] .lesson-dialogue:has(> .lesson-dialogue-line:nth-child(5)) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 8px 12px;
+  }
+  .lesson-view[data-page-role='exam']
+    .lesson-dialogue:has(> .lesson-dialogue-line:nth-child(5))
+    > .lesson-dialogue-line {
+    width: auto;
+    align-self: stretch;
+  }
+}
+
+/* ---- Design pass (canvas artboards 3–6) ---- */
+/* The action bar's key hint: "1–4 to choose", left of the verdict space. */
+.lesson-key-hint {
+  margin-right: auto;
+  color: var(--ink-3, var(--ink-2));
+  font-size: 13px;
+}
+.lesson-key-hint kbd {
+  display: inline-block;
+  min-width: 20px;
+  margin: 0 2px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--fill-2);
+  box-shadow: inset 0 -1px 0 var(--ring);
+  color: var(--ink-2);
+  font:
+    500 11px/18px ui-monospace,
+    'Geist Mono',
+    monospace;
+  text-align: center;
+}
+@media (hover: none), (max-width: 600px) {
+  .lesson-key-hint {
+    display: none;
+  }
+}
+/* The digit keys' keycaps on the choices of a page's one question, and on its word tiles. */
+.lesson-view[data-choice-keys] .lesson-items .lesson-choice-options,
+.lesson-view[data-choice-keys] .lesson-word-tiles {
+  counter-reset: choice;
+}
+.lesson-view[data-choice-keys] .lesson-items .lesson-choice-options [role='radio']::before,
+.lesson-view[data-choice-keys] .lesson-word-tile::after {
+  counter-increment: choice;
+  content: counter(choice);
+  display: inline-grid;
+  flex: none;
+  width: 24px;
+  height: 22px;
+  place-items: center;
+  border-radius: 6px;
+  background: var(--fill-2);
+  box-shadow: inset 0 -1px 0 var(--ring);
+  color: var(--ink-2);
+  font:
+    500 12px/1 ui-monospace,
+    'Geist Mono',
+    monospace;
+}
+.lesson-view[data-choice-keys] .lesson-word-tile::after {
+  margin-left: auto;
+}
+.lesson-view[data-choice-keys]
+  .lesson-items
+  .lesson-choice-options
+  [role='radio'][aria-checked='true']::before {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: none;
+}
+@media (hover: none), (max-width: 600px) {
+  .lesson-view[data-choice-keys] .lesson-items .lesson-choice-options [role='radio']::before,
+  .lesson-view[data-choice-keys] .lesson-word-tile::after {
+    display: none;
+  }
+}
+/* One question on the page: big choices, two to a row (artboard 4). */
+.lesson-view[data-choice-keys]
+  .lesson-items:not(:has(.lesson-item ~ .lesson-item))
+  .lesson-choice-options {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.lesson-view[data-choice-keys]
+  .lesson-items:not(:has(.lesson-item ~ .lesson-item))
+  .lesson-choice-options
+  [role='radio'] {
+  min-height: 68px;
+  padding: 14px 20px;
+  border-radius: 18px;
+  font-size: 19px;
+}
+@media (max-width: 600px) {
+  .lesson-view[data-choice-keys]
+    .lesson-items:not(:has(.lesson-item ~ .lesson-item))
+    .lesson-choice-options {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lesson-view[data-choice-keys]
+    .lesson-items:not(:has(.lesson-item ~ .lesson-item))
+    .lesson-choice-options
+    [role='radio'] {
+    min-height: 56px;
+    font-size: 17px;
+  }
+}
+/* The dialogue as a chat (artboard 5): the first speaker on the left in grey,
+   the other on the right in the accent's soft tint. */
+.lesson-dialogue-line {
+  border: 0;
+  border-radius: 20px 20px 20px 6px;
+  background: var(--fill-2);
+}
+.lesson-dialogue-line.is-other {
+  border-radius: 20px 20px 6px 20px;
+  background: var(--accent-soft);
+}
+@media (max-width: 600px) {
+  .lesson-dialogue-line {
+    width: 92%;
+    padding: 12px 52px 12px 14px;
+  }
+  .lesson-dialogue-line.is-other {
+    width: 92%;
+    align-self: flex-end;
+  }
+}
+/* The reading text as a sheet of paper (artboard 6). */
+.reading-document {
+  padding: 28px 32px;
+  border: 0;
+  border-radius: 20px;
+  background: var(--sunken);
+  box-shadow: 0 0 0 0.5px var(--ring);
+  font-size: 17px;
+  line-height: 1.7;
+}
+.reading-title {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+@media (max-width: 600px) {
+  .reading-document {
+    padding: 18px;
+  }
+}
+/* The lesson page (artboard 2): the facts as small tiles, the route's note at its foot. */
+.lesson-start-facts {
+  grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
+}
+.lesson-route-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--fill-1);
+  color: var(--ink-2);
+  font-size: 13px;
+}
+/* The gender page: the nouns as a grid of small cards, one screen for ten of them. */
+.lesson-gender-rows {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: 10px;
+}
+.lesson-gender-rows .lesson-gender-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+}
+/* The results hero keeps the XP card short: its amounts on the left, the
+   achievement and rank on the right, the way out under both. */
+.lesson-results-hero {
+  grid-template-columns: auto minmax(0, 1fr) minmax(0, 600px);
+}
+@media (min-width: 1101px) {
+  .lesson-finish-summary [data-slot='xp'] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 10px 20px;
+  }
+  .lesson-finish-summary [data-slot='xp'] > * {
+    border-top: 0;
+    padding-top: 0;
+  }
+  .lesson-finish-summary [data-slot='xp'] > :first-child {
+    grid-row: span 2;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .lesson-finish-summary [data-slot='xp'] > :first-child dl {
+    width: 100%;
+    max-width: none;
+  }
+  .lesson-finish-summary [data-slot='xp'] > :last-child {
+    grid-column: 1 / -1;
+  }
+  .lesson-results-review {
+    max-height: calc(100dvh - 400px);
+  }
+}
+/* A grammar explanation: the table gets the wider column and a smaller type,
+   so its first column does not wrap word by word. */
+@media (min-width: 1100px) {
+  .lesson-explanation {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 32px;
+  }
+  .lesson-explanation table {
+    font-size: 15px;
+  }
+  .lesson-explanation table th,
+  .lesson-explanation table td {
+    padding-top: 5px;
+    padding-bottom: 5px;
   }
 }

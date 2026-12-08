@@ -19,7 +19,11 @@ import { Link } from '@/i18n/navigation';
  * markup down to <html>.
  */
 
-const CONTAINER = 'mx-auto w-full max-w-6xl px-4 sm:px-6';
+/**
+ * The one box the header pill and the page share: the pill is drawn edge to
+ * edge in it, and the page content starts and ends on the pill's edges.
+ */
+const CONTAINER = 'mx-auto w-full max-w-[74rem] px-3 sm:px-4';
 
 export interface ShellProps {
   /** Left of the account nav: the wordmark, leading home or into the app. */
@@ -59,10 +63,11 @@ export function Shell({ brand, nav, tabs, tabbar, fill = false, footer, children
         } ${fill ? 'lg:overflow-hidden' : ''}`}
       >
         {/* The bar floats in glass, inset from the edges, like the toolbar pill. */}
-        <header className="sticky top-0 z-50 shrink-0 px-2 pt-[calc(8px+var(--sat))] sm:px-4 sm:pt-[calc(12px+var(--sat))]">
-          <div
-            className={`${CONTAINER} glass relative flex flex-wrap items-center justify-between gap-x-4 gap-y-3 rounded-window py-2 sm:pr-2 sm:pl-5`}
-          >
+        {/* Only the pill is painted: the header box around it stays transparent. */}
+        <header
+          className={`${CONTAINER} pointer-events-none sticky top-0 z-50 shrink-0 pt-[calc(8px+var(--sat))] sm:pt-[calc(12px+var(--sat))]`}
+        >
+          <div className="glass pointer-events-auto relative flex flex-wrap items-center justify-between gap-x-4 gap-y-3 rounded-window py-2 pr-2 pl-4 sm:pl-5">
             {brand}
             {tabs}
             {nav}

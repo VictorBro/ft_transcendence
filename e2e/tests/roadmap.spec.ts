@@ -105,7 +105,8 @@ const readCard = async (page: Page, id: string): Promise<Card> => {
  * a page error, so every visit in a guarded case goes through here.
  */
 async function visit(page: Page, url: string): Promise<void> {
-  const live = liveConnection(page);
+  // The player is full screen, with no header and so no socket: nothing to wait for.
+  const live = new URL(url, 'https://x').pathname.endsWith('/play') ? null : liveConnection(page);
   await page.goto(url);
   await live;
   await settle(page);

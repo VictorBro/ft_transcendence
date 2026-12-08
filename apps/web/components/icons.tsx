@@ -25,6 +25,7 @@ const STROKED = {
   search: 'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4',
   retry: 'M19 12a7 7 0 1 1-2-4.9M19 4v4h-4',
   check: 'M5 12.5l4.5 4.5L19 7',
+  star: 'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4l-5.3 3 1.2-6-4.5-4.1 6-.7z',
 } as const;
 
 const FILLED = {

@@ -51,7 +51,7 @@ export function GenderPage({
           {t('gendersCorrect', { count: right, total: units.length })}
         </p>
       ) : null}
-      <ul className="flex flex-col gap-3">
+      <ul className="lesson-gender-rows">
         {units.map((unit) => {
           const note = feedback?.get(unit.ref);
           const value = answers[unit.ref];

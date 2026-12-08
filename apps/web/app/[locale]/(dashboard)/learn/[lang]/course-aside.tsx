@@ -27,7 +27,7 @@ export async function RankCard({ xp, lang }: { xp: Xp; lang: Language }) {
   const g = await getTranslations('Gamification');
 
   return (
-    <section aria-labelledby="rank-heading" className={`${CARD} flex items-center gap-4 p-5`}>
+    <section aria-labelledby="rank-heading" className={`${CARD} flex items-center gap-4 p-4`}>
       <ProgressRing
         value={xp.total - xp.rankStart}
         max={xp.nextRankAt - xp.rankStart}
@@ -60,7 +60,7 @@ export async function RankCard({ xp, lang }: { xp: Xp; lang: Language }) {
 }
 
 /**
- * The day's challenge, as the one dark card of the column. A kind challenge
+ * The day's challenge, its rule beside a soft tile: green once done. A kind challenge
  * is a link to the lessons of that kind, grouped by status: a passed lesson
  * stays in the list, since redoing it meets the challenge too.
  */
@@ -75,29 +75,31 @@ export async function ChallengeCard({ challenge, lang }: { challenge: Challenge;
     <>
       <span
         aria-hidden
-        className="flex size-11 shrink-0 items-center justify-center rounded-[14px] bg-bg/12"
+        className={`flex size-11 shrink-0 items-center justify-center rounded-[14px] ${
+          challenge.done ? 'bg-success-soft text-success' : 'bg-accent-soft text-accent'
+        }`}
       >
         <Icon name={challenge.done ? 'check' : icon} className="size-[22px]" />
       </span>
       <span className="min-w-0 flex-1">
-        <span className="flex items-center gap-1.5 text-xs font-medium text-bg/70">
+        <span className={`flex items-center gap-1.5 text-xs font-medium ${MUTED}`}>
           <span id="challenge-heading">{g('challengeHeading')}</span>
           {challenge.done ? (
-            <span className="rounded-full bg-bg/15 px-1.5 font-semibold text-bg">
+            <span className="rounded-full bg-success-soft px-1.5 font-semibold text-success">
               {g('challengeDone')}
             </span>
           ) : null}
         </span>
-        <span className="mt-0.5 block text-base font-semibold">
+        <span className="mt-0.5 block text-[15px] leading-snug font-semibold">
           {g(`challenges.${challenge.code}.rule`)}
         </span>
       </span>
-      <span className="shrink-0 rounded-full bg-accent px-2.5 py-1 text-[13px] font-semibold text-on-accent">
+      <span className="shrink-0 rounded-full bg-accent-soft px-2.5 py-1 text-[13px] font-semibold text-accent">
         {g('challengeXp', { xp: CHALLENGE_XP })}
       </span>
     </>
   );
-  const box = 'flex items-center gap-3.5 rounded-card bg-ink px-5 py-4.5 text-bg';
+  const box = `${CARD} flex items-center gap-3.5 p-4`;
 
   return (
     <section aria-labelledby="challenge-heading" data-done={challenge.done}>
@@ -130,18 +132,20 @@ function Tile({
   label: string;
 }) {
   return (
-    <li className={`${CARD} flex flex-col gap-2.5 p-4`}>
-      <span
-        aria-hidden
-        className={`flex size-8 items-center justify-center rounded-[10px] ${tile}`}
-      >
-        <Icon name={icon} className="size-[17px]" strokeWidth={1.9} />
-      </span>
-      <span className="text-[26px] leading-none font-bold tracking-[-0.03em] tabular-nums">
-        {value}
-        {unit === undefined ? null : (
-          <span className="text-sm font-medium text-ink/60">{unit}</span>
-        )}
+    <li className="flex flex-col gap-1.5 rounded-[14px] bg-fill-1 p-3">
+      <span className="flex items-center gap-2">
+        <span
+          aria-hidden
+          className={`flex size-7 shrink-0 items-center justify-center rounded-[9px] ${tile}`}
+        >
+          <Icon name={icon} className="size-[15px]" strokeWidth={1.9} />
+        </span>
+        <span className="text-[22px] leading-none font-bold tracking-[-0.03em] tabular-nums">
+          {value}
+          {unit === undefined ? null : (
+            <span className="text-sm font-medium text-ink/60">{unit}</span>
+          )}
+        </span>
       </span>
       <span className={`text-[13px] ${MUTED}`}>{label}</span>
     </li>
@@ -158,7 +162,7 @@ export async function StatTiles({ today }: { today: Today }) {
   const empty = progress.total === 0;
 
   return (
-    <ul aria-label={t('statsLabel')} className="grid grid-cols-2 gap-3">
+    <ul aria-label={t('statsLabel')} className={`${CARD} grid grid-cols-2 gap-1.5 p-2`}>
       {empty ? null : (
         <>
           <Tile
@@ -208,7 +212,7 @@ export async function PlacementLink({ lang }: { lang: Language }) {
   return (
     <Link
       href={`/learn/${lang}/placement`}
-      className={`${CARD} group flex min-h-14 items-center gap-3 px-5 py-4 transition-shadow hover:shadow-float ${FOCUS}`}
+      className={`${CARD} group flex min-h-13 items-center gap-3 px-4 py-3 transition-shadow hover:shadow-float ${FOCUS}`}
     >
       <Icon name="target" className="size-5 shrink-0 text-accent" />
       <span className="flex-1 text-[15px] font-medium">{t('takePlacement')}</span>

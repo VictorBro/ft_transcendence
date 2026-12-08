@@ -63,26 +63,25 @@ export default async function CoursePage({ params }: { params: Promise<{ lang: s
 
   // No ready lesson in the level: nothing to propose, so no goal to reach.
   const empty = today.progress.total === 0;
-  const chip = 'inline-flex h-8 items-center rounded-full bg-fill-2 px-3 text-[13px] font-medium';
 
   return (
     // One pane: from lg the shell leaves the scrolling to the page, below it the
     // shell scrolls. The column wraps under the main one when they do not fit.
-    <div className="relative flex flex-wrap items-start gap-6 [scrollbar-width:none] lg:-m-3 lg:h-[calc(100%+1.5rem)] lg:overflow-y-auto lg:p-3 [&::-webkit-scrollbar]:hidden">
+    <div className="relative flex flex-wrap items-start gap-5 [scrollbar-width:none] lg:-m-3 lg:h-[calc(100%+1.5rem)] lg:overflow-y-auto lg:p-3 [&::-webkit-scrollbar]:hidden">
       {/* Any course's change, not only this one's: the switcher lists them all. */}
       <RefreshOn events={[SERVER_EVENTS.COURSE_UPDATED]} />
 
-      <div className="flex min-w-0 flex-[999_1_600px] flex-col gap-6">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <h1 className="text-[34px] leading-[1.05] font-bold tracking-[-0.03em] sm:text-[40px]">
+      <div className="flex min-w-0 flex-[999_1_600px] flex-col gap-4">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+          <h1 className="text-[30px] leading-[1.05] font-bold tracking-[-0.035em] sm:text-[36px]">
             {languageName(course.lang)}
           </h1>
-          <div className="flex gap-2">
-            <span className={chip}>{t('levelChip', { level: course.level })}</span>
-            <span className={chip}>{t('goalChip', { minutes: course.dailyGoal })}</span>
-          </div>
+          <NewToday codes={today.earnedToday} lang={course.lang} />
+          <p className="ml-auto text-sm text-ink-2">
+            {t('levelChip', { level: course.level })} ·{' '}
+            {t('goalChip', { minutes: course.dailyGoal })}
+          </p>
         </div>
-        <NewToday codes={today.earnedToday} lang={course.lang} />
 
         {empty ? (
           <p className="rounded-card border border-dashed border-ring p-6 text-ink/70">
@@ -102,7 +101,7 @@ export default async function CoursePage({ params }: { params: Promise<{ lang: s
 
       <aside
         aria-label={t('thisCourse')}
-        className="flex min-w-0 flex-[1_1_300px] flex-col gap-3 lg:max-w-[360px]"
+        className="flex min-w-0 flex-[1_1_300px] flex-col gap-3 lg:max-w-[352px]"
       >
         <RankCard xp={today.xp} lang={course.lang} />
         {/* With nothing ready to play, no challenge can be done. */}
@@ -111,7 +110,7 @@ export default async function CoursePage({ params }: { params: Promise<{ lang: s
         {/* Both are course settings, so the level changes here, next to the goal. */}
         <section
           aria-label={t('settingsLabel')}
-          className="flex flex-col gap-4 rounded-card bg-surface p-5 shadow-raised"
+          className="flex flex-col gap-3 rounded-card bg-surface p-4 shadow-raised"
         >
           <DirectLevelPicker lang={course.lang} level={course.level} />
           <GoalPicker lang={course.lang} dailyGoal={course.dailyGoal} />

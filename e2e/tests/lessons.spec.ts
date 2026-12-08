@@ -294,18 +294,24 @@ test.describe('the all lessons page', () => {
   }) => {
     // On a phone, where the chips are swiped and Back is close at hand.
     await onboarded.setViewportSize({ width: 390, height: 844 });
-    await onboarded.goto(list());
+    // A view to go back to: the chips live on the page, so no sheet entry
+    // stands between the list and the page before it.
+    await onboarded.goto(list('?kind=vocabulary'));
+    const vocabulary = onboarded.getByRole('checkbox', { name: 'Vocabulary' });
+    await vocabulary.uncheck();
+    await expect(onboarded).toHaveURL(/\/lessons$/);
     await slowNavigations(onboarded, 1_500);
     const grammar = onboarded.getByRole('checkbox', { name: 'Grammar' });
     await grammar.check();
 
-    // Back drops the Grammar push, onto the same unfiltered view.
+    // Back drops the Grammar push, onto the view before: the boxes follow it.
     await onboarded.goBack();
 
-    await expect(onboarded).toHaveURL(/\/lessons$/);
+    await expect(onboarded).toHaveURL(/\/lessons\?kind=vocabulary$/);
+    await expect(vocabulary).toBeChecked();
     await expect(grammar).not.toBeChecked();
     await onboarded.getByRole('checkbox', { name: 'Reading' }).check();
-    await expect(onboarded).toHaveURL(/\/lessons\?kind=reading$/);
+    await expect(onboarded).toHaveURL(/\/lessons\?kind=vocabulary%2Creading$/);
   });
 
   test('Back onto the view shown keeps what the form applied to it', async ({ onboarded }) => {

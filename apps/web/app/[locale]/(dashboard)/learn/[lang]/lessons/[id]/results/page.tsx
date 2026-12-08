@@ -78,28 +78,30 @@ export default async function ResultsPage({ params }: { params: Params }) {
                 </>
               }
             />
-            <p>{t('goalProgress', { done: finish.doneCount, target: finish.target })}</p>
-            <p className="text-slate-400">{t('best', { score: finish.best })}</p>
-            <dl className="mt-2 flex flex-wrap gap-x-6 gap-y-1 text-slate-300">
-              <div className="flex gap-2">
-                <dt>{t('practice')}</dt>
-                <dd>
-                  {t('tally', {
-                    earned: points(results.practice.earned),
-                    possible: results.practice.possible,
-                  })}
-                </dd>
-              </div>
-              <div className="flex gap-2">
-                <dt>{t('exam')}</dt>
-                <dd>
-                  {t('tally', {
-                    earned: points(results.exam.earned),
-                    possible: results.exam.possible,
-                  })}
-                </dd>
-              </div>
-            </dl>
+            <div className="lesson-finish-meta">
+              <p>{t('goalProgress', { done: finish.doneCount, target: finish.target })}</p>
+              <p>{t('best', { score: finish.best })}</p>
+              <dl>
+                <div className="flex gap-2">
+                  <dt>{t('practice')}</dt>
+                  <dd>
+                    {t('tally', {
+                      earned: points(results.practice.earned),
+                      possible: results.practice.possible,
+                    })}
+                  </dd>
+                </div>
+                <div className="flex gap-2">
+                  <dt>{t('exam')}</dt>
+                  <dd>
+                    {t('tally', {
+                      earned: points(results.exam.earned),
+                      possible: results.exam.possible,
+                    })}
+                  </dd>
+                </div>
+              </dl>
+            </div>
           </section>
         }
       >

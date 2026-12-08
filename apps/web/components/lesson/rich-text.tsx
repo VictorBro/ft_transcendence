@@ -5,8 +5,19 @@ import { lessons, type Language } from '@ft/shared';
  * paragraphs, lists, **bold**, and `forms` in the course language, which
  * get its lang attribute. Server or client, no state.
  */
-export function RichText({ source, lang }: { source: string; lang: Language }) {
-  const { blocks } = lessons.parseRichText(source);
+export function RichText({
+  source,
+  lang,
+  paragraphsOnly = false,
+}: {
+  source: string;
+  lang: Language;
+  /** Leaves the lists out, for a page that shows their items its own way. */
+  paragraphsOnly?: boolean;
+}) {
+  const blocks = lessons
+    .parseRichText(source)
+    .blocks.filter((block) => !paragraphsOnly || block.kind === 'paragraph');
   return (
     <div className="flex flex-col gap-3 leading-relaxed text-slate-200">
       {blocks.map((block, n) =>

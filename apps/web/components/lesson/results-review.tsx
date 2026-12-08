@@ -47,50 +47,83 @@ export function ResultsReview({
   const step = results.steps[selected];
   const firstPractice = results.steps.findIndex((item) => item.role === 'practice' && item.scored);
   const exams = results.steps.flatMap((item, index) => (item.role === 'exam' ? [index] : []));
+  const percent = (earned: number, possible: number) =>
+    possible ? Math.round((100 * earned) / possible) : 0;
+  const link = (index: number, label: string, earned: number, possible: number, extra: string) => (
+    <a
+      key={index}
+      href={`#part-${index + 1}`}
+      aria-current={
+        (extra.includes('is-exam') ? step?.role === 'exam' : selected === index)
+          ? 'true'
+          : undefined
+      }
+      className={`lesson-result-choice ${extra} ${tone(earned, possible)}`}
+    >
+      <span className="lesson-result-choice-title">{label}</span>
+      <span className="lesson-result-choice-score tabular-nums">
+        {points(earned)} / {possible}
+      </span>
+      <span aria-hidden className="lesson-result-bar">
+        <span style={{ width: `${percent(earned, possible)}%` }} />
+      </span>
+    </a>
+  );
   const choice = (index: number, nested = false) => {
     const item = results.steps[index]!;
-    return (
-      <a
-        key={index}
-        href={`#part-${index + 1}`}
-        aria-current={selected === index ? 'true' : undefined}
-        className={`lesson-result-choice ${nested ? 'is-nested' : ''} ${index === firstPractice ? 'is-practice-start' : ''} ${tone(item.earned, item.possible)}`}
-      >
-        <span>{pick(item.title, locale)}</span>
-        <span className="shrink-0 tabular-nums">
-          {points(item.earned)} / {item.possible}
-        </span>
-      </a>
+    return link(
+      index,
+      pick(item.title, locale),
+      item.earned,
+      item.possible,
+      `${nested ? 'is-nested' : ''} ${index === firstPractice ? 'is-practice-start' : ''}`,
     );
   };
+  // The ring draws the score for the eye; the line under the heading says it.
+  const radius = 44;
+  const circumference = 2 * Math.PI * radius;
+  const share = Math.min(1, Math.max(0, results.score / 100));
 
   return (
     <div className="lesson-layout lesson-results">
+      <section className={`lesson-results-hero ${resultScoreTone(results.score)}`}>
+        <div aria-hidden className="lesson-results-ring">
+          <svg viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r={radius} className="lesson-results-ring-track" />
+            <circle
+              cx="50"
+              cy="50"
+              r={radius}
+              className="lesson-results-ring-value"
+              strokeDasharray={`${share * circumference} ${circumference}`}
+            />
+          </svg>
+          <span>
+            {Math.round(results.score)}
+            <small>/100</small>
+          </span>
+        </div>
+        <div className="lesson-results-heading">
+          <p className="lesson-results-caption">{caption}</p>
+          <h1>{t('resultsHeading')}</h1>
+          <p className="lesson-results-title">{title}</p>
+          <p className="lesson-final-score">
+            {t('resultsScore', { score: points(results.score) })}
+          </p>
+        </div>
+        {summary}
+      </section>
       <aside className="lesson-sidebar lesson-results-sidebar" aria-label={t('parts')}>
-        <p className="lesson-nav-kicker">{t('resultsHeading')}</p>
-        <p className="lesson-final-score">{t('resultsScore', { score: points(results.score) })}</p>
-        <nav aria-label={t('parts')} className="flex flex-col gap-2">
-          <a
-            href={`#part-${firstExam + 1}`}
-            className={`lesson-result-choice ${tone(results.exam.earned, results.exam.possible)}`}
-            aria-current={step?.role === 'exam' ? 'true' : undefined}
-          >
-            <span>{t('finalExam')}</span>
-            <span className="shrink-0">
-              {points(results.exam.earned)} / {results.exam.possible}
-            </span>
-          </a>
+        <h2 className="lesson-results-section-title">{t('parts')}</h2>
+        <nav aria-label={t('parts')} className="flex flex-col gap-1.5">
+          {link(firstExam, t('finalExam'), results.exam.earned, results.exam.possible, 'is-exam')}
           {exams.length > 1 ? exams.map((index) => choice(index, true)) : null}
           {results.steps.flatMap((item, index) =>
             item.role === 'practice' && item.scored ? [choice(index)] : [],
           )}
         </nav>
       </aside>
-      <article className="lesson-main flex flex-col gap-6">
-        <h1 className="text-[34px] leading-[1.1] font-bold tracking-[-0.03em]">
-          {t('resultsHeading')}
-        </h1>
-        {summary}
+      <article className="lesson-main lesson-results-review">
         {children.map((panel, index) => {
           const part = results.steps[index];
           return (
@@ -103,20 +136,18 @@ export function ResultsReview({
               {/* One banner per part, so it names the part on show with or
                   without JavaScript (a menu link shows its part by :target). */}
               <header
-                className={`lesson-results-banner mb-6 ${resultScoreTone(part?.possible ? (100 * part.earned) / part.possible : 0)}`}
+                className={`lesson-results-banner ${resultScoreTone(part?.possible ? (100 * part.earned) / part.possible : 0)}`}
               >
-                <p className="text-base text-slate-300">{caption}</p>
-                <h2 className="text-3xl font-semibold">
+                <h2>
                   {part?.role === 'exam' && exams.length === 1
                     ? t('finalExam')
                     : part
                       ? pick(part.title, locale)
                       : t('resultsHeading')}
                 </h2>
-                <p className="text-5xl font-bold tabular-nums">
+                <p className="tabular-nums">
                   {points(part?.earned ?? 0)} / {part?.possible ?? 0}
                 </p>
-                <p className="text-lg font-semibold">{title}</p>
               </header>
               {panel}
             </div>

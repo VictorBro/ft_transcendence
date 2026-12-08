@@ -2,7 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import { LESSON_MINUTES, type Language, type LessonCard, type Level, type Today } from '@ft/shared';
 
 import { Link } from '@/i18n/navigation';
-import { PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/form';
+import { PRIMARY_BUTTON } from '@/components/form';
 import { Icon, KindTile, MUTED } from '@/components/icons';
 import { ProgressRing } from '@/components/progress-ring';
 import { lessonPath } from '@/lib/lessons';
@@ -92,7 +92,7 @@ export async function TodayCard({
   return (
     <section
       aria-labelledby="today-heading"
-      className={`${CARD} flex flex-wrap items-center gap-6 p-5 sm:gap-8 sm:p-7`}
+      className={`${CARD} flex flex-wrap items-center gap-6 p-5`}
     >
       <h2 id="today-heading" className="sr-only">
         {t('today')}
@@ -101,11 +101,11 @@ export async function TodayCard({
         value={Math.min(done, today.target)}
         max={today.target}
         label={t('goalBar')}
-        size="size-24 sm:size-37"
+        size="size-24 sm:size-30"
         stroke={8.5}
         color={today.met ? 'text-success' : 'text-accent'}
       >
-        <span className="text-2xl leading-none font-bold tracking-[-0.03em] tabular-nums sm:text-[34px]">
+        <span className="text-2xl leading-none font-bold tracking-[-0.03em] tabular-nums sm:text-[30px]">
           {done}
           <span className="text-ink/40">/{today.target}</span>
         </span>
@@ -114,7 +114,7 @@ export async function TodayCard({
         </span>
       </ProgressRing>
 
-      <div className="flex min-w-0 flex-[1_1_280px] flex-col gap-4">
+      <div className="flex min-w-0 flex-[1_1_280px] flex-col gap-3">
         {next === undefined ? (
           <p className="flex items-center gap-2 text-lg font-semibold">
             <span className="flex size-8 items-center justify-center rounded-full bg-success-soft text-success">
@@ -138,33 +138,32 @@ export async function TodayCard({
                 ))}
               </span>
             </div>
-            <div className="flex items-center gap-4">
+            {/* The one next action, as in the design: a sunken row with its button inline. */}
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-3 rounded-[18px] bg-sunken p-3 pr-3 sm:flex-nowrap">
               <KindTile
                 kind={next.kind}
-                className="size-14 rounded-[16px] sm:size-16"
-                iconClassName="size-[30px]"
+                className="size-12 rounded-[14px]"
+                iconClassName="size-[26px]"
               />
-              <div className="min-w-0">
+              <div className="min-w-0 flex-1">
+                <p className={`text-[13px] ${MUTED}`}>
+                  <LessonMeta lesson={next} />
+                </p>
                 <p
                   lang={lang}
-                  className="text-lg leading-[1.2] font-semibold tracking-[-0.02em] sm:text-[22px]"
+                  className="mt-0.5 text-lg leading-[1.2] font-semibold tracking-[-0.02em] sm:text-xl"
                 >
                   {next.title}
                 </p>
-                <p className={`mt-1 text-sm ${MUTED}`}>
-                  <LessonMeta lesson={next} />
-                </p>
               </div>
-            </div>
-            <div className="flex flex-wrap gap-2.5">
-              {/* No prefetch: a lesson the learner only sees is not a lesson opened. */}
-              <Link href={lessonPath(lang, next.id)} prefetch={false} className={PRIMARY_BUTTON}>
-                <Icon name="play" className="size-4" />
-                {t('start')}
-              </Link>
-              <Link href={`/learn/${lang}/lessons`} prefetch={false} className={SECONDARY_BUTTON}>
-                {t('otherLesson')}
-              </Link>
+              {/* PRIMARY_BUTTON comes from a client module: passed whole, sized by its wrapper. */}
+              <div className="w-full shrink-0 sm:w-auto [&>a]:w-full [&>a]:whitespace-nowrap">
+                {/* No prefetch: a lesson the learner only sees is not a lesson opened. */}
+                <Link href={lessonPath(lang, next.id)} prefetch={false} className={PRIMARY_BUTTON}>
+                  {t('start')}
+                  <Icon name="arrowRight" className="size-4" strokeWidth={2} />
+                </Link>
+              </div>
             </div>
           </>
         )}
@@ -192,7 +191,7 @@ export async function UpNext({ today, lang }: { today: Today; lang: Language }) 
   const lessons = [...(today.met ? [] : today.proposed.slice(1)), ...today.extra].slice(0, 3);
 
   return (
-    <section aria-labelledby="then-heading" className="flex flex-col gap-3">
+    <section aria-labelledby="then-heading" className="flex flex-col gap-1">
       <div className="flex items-center justify-between gap-3">
         <h2 id="then-heading" className={HEADING}>
           {t('then')}
@@ -220,7 +219,7 @@ export async function UpNext({ today, lang }: { today: Today; lang: Language }) 
               <Link
                 href={lessonPath(lang, lesson.id)}
                 prefetch={false}
-                className={`${CARD} flex w-full flex-col gap-3.5 p-4.5 transition-[translate,box-shadow] hover:-translate-y-0.5 hover:shadow-float focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent`}
+                className={`${CARD} flex w-full flex-col gap-2.5 p-4 transition-[translate,box-shadow] hover:-translate-y-0.5 hover:shadow-float focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent`}
               >
                 <span className="flex items-center justify-between">
                   <KindTile kind={lesson.kind} />
@@ -269,10 +268,7 @@ export async function LevelBar({ today, level }: { today: Today; level: Level })
   );
 
   return (
-    <section
-      aria-labelledby="level-heading"
-      className={`${CARD} flex flex-col gap-3.5 px-5 py-5 sm:px-6`}
-    >
+    <section aria-labelledby="level-heading" className={`${CARD} flex flex-col gap-3 px-5 py-4`}>
       <div className="flex flex-wrap items-baseline justify-between gap-3">
         <h2 id="level-heading" className="text-[17px] font-semibold">
           {t('levelHeading', { level })}
@@ -293,7 +289,7 @@ export async function LevelBar({ today, level }: { today: Today; level: Level })
           style={{ gridTemplateColumns: `repeat(${Math.max(1, segments.length)}, minmax(0, 1fr))` }}
         >
           {segments.map((segment, n) => (
-            <span key={n} className={`h-5.5 rounded-[4px] ${segment}`} />
+            <span key={n} className={`h-3.5 rounded-[4px] ${segment}`} />
           ))}
         </div>
       ) : (
@@ -303,7 +299,7 @@ export async function LevelBar({ today, level }: { today: Today; level: Level })
             part.count > 0 ? (
               <span
                 key={part.key}
-                className={`h-5.5 min-w-1.5 rounded-[4px] ${part.segment}`}
+                className={`h-3.5 min-w-1.5 rounded-[4px] ${part.segment}`}
                 style={{ flexGrow: part.count }}
               />
             ) : null,
@@ -311,8 +307,9 @@ export async function LevelBar({ today, level }: { today: Today; level: Level })
         </div>
       )}
       <ul className="flex flex-wrap gap-x-4.5 gap-y-1 text-[13px] text-ink/80">
+        {/* Passed always shows, at 0 too: it is the count the level is won by. */}
         {parts.map((part) =>
-          part.count > 0 ? (
+          part.count > 0 || part.key === 'done' ? (
             <li key={part.key} className="flex items-center gap-1.5">
               <span aria-hidden className={`size-2 rounded-full ${part.dot}`} />
               {status(part.key)}{' '}
