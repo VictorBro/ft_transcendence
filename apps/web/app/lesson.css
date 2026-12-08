@@ -1,9 +1,13 @@
 /* Lesson surfaces and proportions follow the supplied prototype mockups. */
 main:has(.lesson-view) {
   max-width: 1320px;
+  /* Grows with the lesson, below the header, rather than fitting the screen. */
+  min-height: auto;
 }
-div:has(> main .lesson-view) {
-  height: auto;
+/* A lesson page scrolls as a whole in the shell's scroller, which the course
+   pages leave to their own panes from lg. */
+[data-scroll-root]:has(> main .lesson-view) {
+  overflow-y: auto;
 }
 header:has(+ main .lesson-view) > div {
   max-width: 1320px;
@@ -231,10 +235,28 @@ header:has(+ main .lesson-view) > div {
 .lesson-task-footer {
   margin-top: 8px;
 }
+/* The player's foot: Check, or Continue, stays in reach while the task
+   scrolls, above the home indicator. The fade lets the task pass under it. */
+.lesson-view[data-player] .lesson-task-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  margin-inline: -12px;
+  padding: 16px 12px calc(16px + var(--sab));
+  background: linear-gradient(to top, var(--bg) 70%, transparent);
+}
 .lesson-main-button {
   min-height: 40px;
   padding: 8px 18px;
   font-size: 15px;
+}
+/* On a phone the button spans the screen, as tall as a choice. */
+@media (max-width: 600px) {
+  .lesson-view[data-player] .lesson-main-button {
+    flex: 1 1 100%;
+    min-height: 52px;
+    font-size: 16px;
+  }
 }
 .lesson-choice-options [role='radio'] {
   display: flex;
