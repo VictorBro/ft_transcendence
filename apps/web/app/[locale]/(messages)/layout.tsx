@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 
 import { HeaderNav } from '@/components/header-nav';
 import { LegalFooter } from '@/components/legal-footer';
+import { SessionTabs } from '@/components/session-tabs';
 import { Shell, Wordmark } from '@/components/shell';
 
 /**
@@ -12,7 +13,14 @@ import { Shell, Wordmark } from '@/components/shell';
  */
 export default function MessagesLayout({ children }: { children: ReactNode }) {
   return (
-    <Shell brand={<Wordmark href="/learn" />} nav={<HeaderNav />} fill footer={<LegalFooter />}>
+    <Shell
+      brand={<Wordmark href="/learn" />}
+      nav={<HeaderNav />}
+      tabs={<SessionTabs variant="top" />}
+      tabbar={<SessionTabs variant="bottom" />}
+      fill
+      footer={<LegalFooter />}
+    >
       {children}
     </Shell>
   );

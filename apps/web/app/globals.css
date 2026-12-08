@@ -281,6 +281,16 @@
   }
 }
 
+/* The notch, the home indicator and the rounded corners, once: the header,
+   the tab bar, dialogs and toasts pad themselves with these. Zero in a
+   browser tab, real values only with viewport-fit=cover. */
+:root {
+  --sat: env(safe-area-inset-top, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+  --sal: env(safe-area-inset-left, 0px);
+  --sar: env(safe-area-inset-right, 0px);
+}
+
 @layer base {
   /* color-scheme is set with the palette above, so form controls and
      scrollbars always match the page. */

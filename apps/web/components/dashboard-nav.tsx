@@ -4,19 +4,19 @@ import { LanguageSwitcher } from './language-switcher';
 import { SessionNav } from './session-nav';
 import { loadCourses } from '@/lib/courses';
 import { friendPending } from '@/lib/friends';
+import { loadStreaks } from '@/lib/lessons';
 import { currentUser } from '@/lib/session';
 
 /**
- * HeaderNav plus the course switcher. Separate because HeaderNav also serves
- * (main), where this would fetch courses for anonymous visitors, and
- * (messages), where no course is open.
+ * HeaderNav plus the course pill and its streak. Separate because HeaderNav
+ * also serves (main), where this would fetch courses for anonymous visitors,
+ * and (messages), where no course is open.
  */
 export async function DashboardNav() {
   const [user, result] = await Promise.all([currentUser(), loadCourses()]);
   const courses = result.status === 'ok' ? result.data.courses : [];
   const items = (
     <>
-      {courses.length > 0 ? <CourseSwitcher courses={courses} /> : null}
       <LanguageSwitcher />
       <SessionNav />
     </>
@@ -25,5 +25,20 @@ export async function DashboardNav() {
   if (user === null) {
     return <div className="flex min-w-0 flex-wrap items-center gap-x-4 gap-y-2">{items}</div>;
   }
-  return <HeaderMenu requests={await friendPending()}>{items}</HeaderMenu>;
+  // Each placed course's day, memoised: the course page asks for its own too.
+  const [streaks, requests] = await Promise.all([
+    loadStreaks(courses.filter((course) => course.level !== null).map((course) => course.lang)),
+    friendPending(),
+  ]);
+  return (
+    <div className="flex min-w-0 items-center gap-2">
+      {courses.length > 0 ? <CourseSwitcher courses={courses} streaks={streaks} /> : null}
+      <HeaderMenu
+        user={{ avatarUrl: user.avatarUrl, displayName: user.displayName }}
+        requests={requests}
+      >
+        {items}
+      </HeaderMenu>
+    </div>
+  );
 }
