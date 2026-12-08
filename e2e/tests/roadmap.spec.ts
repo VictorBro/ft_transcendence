@@ -124,7 +124,42 @@ async function playToResults(page: Page, id: string, share = 1): Promise<void> {
   await playLesson(page, lessonPlan(id), { share });
   await expect(page.getByRole('heading', { name: 'Your results' })).toBeVisible();
   // The results replace the player in the same tab: let their requests finish first.
+  // The player has no header, so the results mount the header's links and
+  // prefetch them; settle() alone returns at once there (the document's
+  // networkidle was reached long before), and WebKit reports a prefetch the
+  // next goto cancels as a page error.
+  await networkQuiet(page);
   await settle(page);
+}
+
+/**
+ * Resolves once no request has started or ended for QUIET_MS, or after
+ * MAX_MS whatever is still open: a client-side navigation's own requests.
+ */
+async function networkQuiet(page: Page, QUIET_MS = 500, MAX_MS = 5_000): Promise<void> {
+  const open = new Set<unknown>();
+  let last = Date.now();
+  const started = (request: unknown) => {
+    open.add(request);
+    last = Date.now();
+  };
+  const ended = (request: unknown) => {
+    open.delete(request);
+    last = Date.now();
+  };
+  page.on('request', started);
+  page.on('requestfinished', ended);
+  page.on('requestfailed', ended);
+  const deadline = Date.now() + MAX_MS;
+  try {
+    while (Date.now() < deadline && (open.size > 0 || Date.now() - last < QUIET_MS)) {
+      await new Promise((resolve) => setTimeout(resolve, 50));
+    }
+  } finally {
+    page.off('request', started);
+    page.off('requestfinished', ended);
+    page.off('requestfailed', ended);
+  }
 }
 
 const expectSilent = (violations: ConsoleViolation[]) =>
