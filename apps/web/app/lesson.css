@@ -156,14 +156,22 @@ main:has(.lesson-view:not(.lesson-start)) {
   font-size: 13px;
   line-height: 1.3;
 }
-.lesson-session-title {
+/* A section's title can list every kind of exercise in it ("B · Association
+   · Dialogue à trous · Ordre des mots · Écoute"): the lesson's title gives
+   way first, then the section's, each cut with an ellipsis on one line, so
+   the step count and the score never get pushed off the screen. */
+.lesson-session-title,
+.lesson-session-step {
   overflow: hidden;
   min-width: 0;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+.lesson-session-title {
+  flex: 0 100 auto;
+}
 .lesson-session-step {
-  flex-shrink: 0;
+  flex: 0 1 auto;
   color: var(--ink);
   font-weight: 550;
 }
@@ -1046,14 +1054,52 @@ main:has(.lesson-view:not(.lesson-start)) {
     font-size: 17px;
     gap: 18px;
   }
+  /* Phones: two rows beside the ✕. The section over the bar, the score over
+     the step count, so neither row has more to hold than the screen has. */
   .lesson-player-header {
-    gap: 12px;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas:
+      'close step score'
+      'close bar count';
+    align-items: center;
+    gap: 6px 12px;
+  }
+  .lesson-player-header > :first-child {
+    grid-area: close;
+  }
+  .lesson-session-meters,
+  .lesson-session-line {
+    display: contents;
   }
   .lesson-session-title {
     display: none;
   }
+  .lesson-session-step {
+    grid-area: step;
+    font-size: 14px;
+  }
   .lesson-session-step::before {
     display: none;
+  }
+  .lesson-progress {
+    grid-area: bar;
+  }
+  .lesson-progress-percent {
+    grid-area: count;
+    justify-self: end;
+    color: var(--ink-2);
+    font-size: 12px;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+  .lesson-score {
+    grid-area: score;
+    justify-self: end;
+    height: 28px;
+    padding: 0 10px;
+    gap: 6px;
+    font-size: 13px;
   }
   .lesson-start-card h1 {
     font-size: 28px;
