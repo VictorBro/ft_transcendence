@@ -12,7 +12,7 @@ import remarkGfm from 'remark-gfm';
  * Styled as RichText, the lesson's own teaching texts.
  */
 
-const heading = 'font-semibold text-slate-100';
+const heading = 'font-semibold text-ink';
 
 const components: Components = {
   p: ({ children }) => <p>{children}</p>,
@@ -22,25 +22,26 @@ const components: Components = {
       {children}
     </ol>
   ),
-  strong: ({ children }) => <strong className="font-semibold text-slate-100">{children}</strong>,
+  strong: ({ children }) => <strong className="font-semibold text-ink">{children}</strong>,
   em: ({ children }) => <em className="italic">{children}</em>,
-  del: ({ children }) => <del className="text-slate-400 line-through">{children}</del>,
-  // A wide table scrolls on its own on a phone, not the whole page.
+  del: ({ children }) => <del className="text-ink-2 line-through">{children}</del>,
+  // A wide table scrolls on its own on a phone, not the whole page, and so
+  // takes the focus: the arrow keys scroll it too.
   table: ({ children }) => (
-    <div className="overflow-x-auto">
-      <table className="border-collapse text-left">{children}</table>
+    <div tabIndex={0} className="tutor-answer-scroll">
+      <table className="border-collapse text-left text-[15px]">{children}</table>
     </div>
   ),
   th: ({ children, style }) => (
     <th
       style={style}
-      className="border border-slate-700 bg-slate-800 px-3 py-1 font-semibold text-slate-100"
+      className="border border-hairline bg-fill-1 px-3 py-1.5 font-semibold text-ink"
     >
       {children}
     </th>
   ),
   td: ({ children, style }) => (
-    <td style={style} className="border border-slate-700 px-3 py-1">
+    <td style={style} className="border border-hairline px-3 py-1.5">
       {children}
     </td>
   ),
@@ -52,28 +53,36 @@ const components: Components = {
   h5: ({ children }) => <p className={heading}>{children}</p>,
   h6: ({ children }) => <p className={heading}>{children}</p>,
   code: ({ children }) => (
-    <code className="rounded bg-slate-800 px-1 font-semibold text-indigo-200">{children}</code>
+    <code className="rounded bg-fill-2 px-1 font-semibold text-accent">{children}</code>
   ),
   pre: ({ children }) => (
-    <pre className="overflow-x-auto rounded-md bg-slate-900 p-3 [&_code]:bg-transparent [&_code]:p-0">
+    <pre
+      tabIndex={0}
+      className="tutor-answer-scroll rounded-row bg-fill-1 p-3 [&_code]:bg-transparent [&_code]:p-0"
+    >
       {children}
     </pre>
   ),
   blockquote: ({ children }) => (
-    <blockquote className="border-l-2 border-slate-600 pl-3 text-slate-300">{children}</blockquote>
+    <blockquote className="border-l-2 border-ring pl-3 text-ink-2">{children}</blockquote>
   ),
   // A footnote link stays on the page; any other opens a new tab.
   a: ({ children, href }) =>
     href?.startsWith('#') ? (
-      <a href={href} className="underline">
+      <a href={href} className="text-accent underline">
         {children}
       </a>
     ) : (
-      <a href={href} target="_blank" rel="noopener noreferrer nofollow" className="underline">
+      <a
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer nofollow"
+        className="text-accent underline"
+      >
         {children}
       </a>
     ),
-  hr: () => <hr className="border-slate-700" />,
+  hr: () => <hr className="border-hairline" />,
 };
 
 /**
@@ -110,11 +119,11 @@ export function TutorThinking() {
     <li
       data-slot="tutor-thinking"
       aria-hidden="true"
-      className="flex items-center gap-1.5 self-start rounded-2xl bg-slate-800/60 px-4 py-3"
+      className="flex items-center gap-1.5 self-start py-2"
     >
-      <span className="size-2 rounded-full bg-slate-400 motion-safe:animate-bounce motion-safe:[animation-delay:-0.3s]" />
-      <span className="size-2 rounded-full bg-slate-400 motion-safe:animate-bounce motion-safe:[animation-delay:-0.15s]" />
-      <span className="size-2 rounded-full bg-slate-400 motion-safe:animate-bounce" />
+      <span className="size-2 rounded-full bg-ink-3 motion-safe:animate-bounce motion-safe:[animation-delay:-0.3s]" />
+      <span className="size-2 rounded-full bg-ink-3 motion-safe:animate-bounce motion-safe:[animation-delay:-0.15s]" />
+      <span className="size-2 rounded-full bg-ink-3 motion-safe:animate-bounce" />
     </li>
   );
 }

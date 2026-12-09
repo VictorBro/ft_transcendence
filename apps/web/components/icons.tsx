@@ -21,6 +21,7 @@ const STROKED = {
   chevronRight: 'M9 6l6 6-6 6',
   chevronDown: 'M6 9l6 6 6-6',
   arrowRight: 'M5 12h14M13 6l6 6-6 6',
+  arrowUp: 'M12 19V5M6 11l6-6 6 6',
   close: 'M6 6l12 12M18 6L6 18',
   search: 'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4',
   retry: 'M19 12a7 7 0 1 1-2-4.9M19 4v4h-4',
@@ -32,6 +33,7 @@ const FILLED = {
   flame:
     'M12 21c-3.9 0-7-2.8-7-6.5 0-2.6 1.6-4.4 3-5.8.4 1.6 1.3 2.6 2.5 3.1C10.2 8.6 12 5.5 14 3c.6 2.6 2.1 4.3 3.4 6 .9 1.2 1.6 2.6 1.6 4.5 0 4.1-3.1 7.5-7 7.5z',
   play: 'M7 4.5v15l12-7.5z',
+  stop: 'M9 7h6a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z',
 } as const;
 
 export type IconName = keyof typeof STROKED | keyof typeof FILLED;

@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import {
   DISCUSSION_LIMITS,
@@ -9,7 +9,8 @@ import {
   type LessonDiscussionInput,
 } from '@ft/shared';
 
-import { FormError, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/form';
+import { FormError, SECONDARY_BUTTON } from '@/components/form';
+import { Icon } from '@/components/icons';
 import { isThinking, sendDiscussion } from '@/lib/discussion-client';
 import { useErrorMessage } from '@/lib/error-message';
 
@@ -64,7 +65,52 @@ export function Discussion({
   // The running send: Stop aborts it, and so does the page going away.
   const running = useRef<AbortController | null>(null);
 
+  // The section, the box, and whether the page follows the newest message:
+  // it does until the learner scrolls up, and again at each message sent.
+  const section = useRef<HTMLElement>(null);
+  const box = useRef<HTMLTextAreaElement>(null);
+  const follow = useRef(true);
+  // What a screen reader hears once an answer is over: its text, whole, read
+  // off the page so the Markdown is gone. speak: an answer just ended, read it.
+  const [spoken, setSpoken] = useState('');
+  const speak = useRef(false);
+  // Stop reached by keyboard: when it goes, the focus goes back to the box.
+  const keyOnStop = useRef(false);
+
   useEffect(() => () => running.current?.abort(), []);
+
+  // The box docks above the player's action bar, which sticks to the bottom
+  // too: it sits as high as that bar is tall, measured, as its text may wrap.
+  useEffect(() => {
+    const root = section.current;
+    const bar = root?.closest('[data-player]')?.querySelector<HTMLElement>('.lesson-task-footer');
+    if (!root || !bar) return;
+    const observer = new ResizeObserver(() =>
+      root.style.setProperty('--tutor-dock-bottom', `${bar.offsetHeight}px`),
+    );
+    observer.observe(bar);
+    return () => observer.disconnect();
+  }, []);
+
+  // The learner scrolls up to read: the page stops following until the next message.
+  useEffect(() => {
+    const scroller = scrollerOf(section.current);
+    if (!scroller) return;
+    const target = scroller === document.scrollingElement ? window : scroller;
+    const onScroll = () => {
+      follow.current = scroller.scrollHeight - scroller.scrollTop - scroller.clientHeight < 64;
+    };
+    target.addEventListener('scroll', onScroll, { passive: true });
+    return () => target.removeEventListener('scroll', onScroll);
+  }, []);
+
+  // The box grows with its text, up to its max-height (lesson.css), then scrolls.
+  useLayoutEffect(() => {
+    const el = box.current;
+    if (!el) return;
+    el.style.height = 'auto';
+    el.style.height = `${el.scrollHeight}px`;
+  }, [draft]);
 
   useEffect(() => {
     if (waitUntil === null) return;
@@ -101,6 +147,9 @@ export function Discussion({
     }
     const controller = new AbortController();
     running.current = controller;
+    follow.current = true;
+    speak.current = false;
+    setSpoken('');
     setInvalid(null);
     if (fromBox) setDraft('');
     setAsking({ message: parsed.data.message, answer: '', error: null });
@@ -117,6 +166,8 @@ export function Discussion({
       controller.signal,
     );
     running.current = null;
+    // Whatever the end, words came: they are read out once (the effect below).
+    speak.current = answer !== '';
 
     // Done, or stopped: the answer so far joins the turns. Stopped before
     // any word, the message goes back to the box.
@@ -134,6 +185,7 @@ export function Discussion({
       return;
     }
     if (result.status === 409) {
+      speak.current = false;
       setAsking(null);
       onStale(result.code, result.status);
       return;
@@ -171,30 +223,39 @@ export function Discussion({
   // The index of an answer cut short by an error, or -1.
   const cut = asking?.error ? shown.length - 1 : -1;
 
-  return (
-    <section
-      data-slot="discussion"
-      aria-label={t('tutor')}
-      className="flex flex-col gap-4 rounded-2xl border border-dashed border-slate-700 p-4 sm:p-6"
-    >
-      <ul className="flex flex-wrap gap-2" aria-label={t('suggestions')}>
-        {prompts.map((prompt) => (
-          <li key={prompt}>
-            <button
-              type="button"
-              disabled={busy}
-              onClick={() => void ask(prompt, false)}
-              className={SECONDARY_BUTTON}
-            >
-              {prompt}
-            </button>
-          </li>
-        ))}
-      </ul>
+  // The suggestions start a discussion: once one is under way, the box carries it.
+  const empty = shown.length === 0;
+  // What grows as the discussion goes on: a turn, a piece of the answer, an error.
+  const growth = `${shown.length}:${asking?.answer.length ?? 0}:${asking?.error ?? ''}`;
 
-      {shown.length > 0 ? (
-        // Busy while the answer comes: a screen reader reads it once, whole.
-        <ol className="flex flex-col gap-3" aria-live="polite" aria-busy={streaming}>
+  // An answer over, done, stopped or cut: its text as the page shows it, once.
+  useEffect(() => {
+    if (!speak.current) return;
+    speak.current = false;
+    const answers = section.current?.querySelectorAll('[data-turn="assistant"]');
+    setSpoken(answers?.[answers.length - 1]?.textContent ?? '');
+  }, [turns, asking]);
+
+  // Stop gone while it had the keyboard's focus: the box takes it, not the page.
+  useLayoutEffect(() => {
+    if (streaming || !keyOnStop.current) return;
+    keyOnStop.current = false;
+    if (document.activeElement === document.body || document.activeElement === null)
+      box.current?.focus();
+  }, [streaming]);
+
+  // The newest message in sight while the answer comes, unless the learner scrolled up.
+  useEffect(() => {
+    const scroller = scrollerOf(section.current);
+    if (growth.startsWith('0:') || !follow.current || !scroller) return;
+    scroller.scrollTop = scroller.scrollHeight;
+  }, [growth]);
+
+  return (
+    <section ref={section} data-slot="discussion" aria-label={t('tutor')} className="tutor-chat">
+      {!empty ? (
+        // Not live: the region below reads each answer once, whole, not piece by piece.
+        <ol className="tutor-chat-log">
           {shown.map((turn, n) =>
             // The answer not started yet: the dots after the list stand in for it.
             turn.text === '' ? null : (
@@ -204,14 +265,15 @@ export function Discussion({
                 // The failed answer, last of the list: dimmed and trailing off,
                 // so it reads as cut short, not finished, above its error.
                 data-interrupted={n === cut || undefined}
-                // The learner's text as typed; the tutor's in Markdown, its
-                // paragraphs from it: no pre-wrap, or every line doubles.
+                // The learner's text as typed, in a bubble on the right; the
+                // tutor's in Markdown across the column, its paragraphs from
+                // it: no pre-wrap, or every line doubles.
                 className={
                   turn.role === 'user'
-                    ? 'self-end rounded-2xl bg-slate-800 px-4 py-2 whitespace-pre-wrap text-slate-100'
+                    ? 'max-w-[85%] self-end rounded-[20px] bg-fill-2 px-4 py-2.5 whitespace-pre-wrap text-ink'
                     : n === cut
-                      ? 'text-slate-400'
-                      : 'text-slate-200'
+                      ? 'text-ink-2'
+                      : 'text-ink'
                 }
               >
                 <span className="sr-only">{turn.role === 'user' ? t('you') : t('tutor')}: </span>
@@ -229,13 +291,13 @@ export function Discussion({
       ) : null}
 
       {/*
-        Always there, so a screen reader announces its text when it comes; outside
-        the list, which is aria-busy while the answer comes. aria-live, not
+        Always there, so a screen reader announces its text when it comes. It says
+        the tutor thinks, is emptied at the first word, and gets the answer once it
+        is over: said once a message, never once a piece. aria-live, not
         role="status": the 429 countdown keeps the region's one status role.
-        Emptied at the first word: said once a message, never once a piece.
       */}
-      <p aria-live="polite" className="sr-only" data-slot="tutor-thinking-status">
-        {thinking ? t('tutorThinking') : ''}
+      <p aria-live="polite" className="sr-only" data-slot="tutor-status">
+        {thinking ? t('tutorThinking') : spoken}
       </p>
 
       {asking?.error ? (
@@ -252,72 +314,119 @@ export function Discussion({
         </div>
       ) : null}
 
-      {waiting ? (
-        <p role="status" className="text-sm text-amber-200">
-          {waitText}
-        </p>
-      ) : null}
+      {/* Docked at the bottom, above the action bar: the suggestions, then the box. */}
+      <div className="tutor-chat-dock">
+        {waiting ? (
+          <p role="status" className="tutor-chat-wait">
+            {waitText}
+          </p>
+        ) : null}
 
-      <form
-        className="flex flex-col gap-2 sm:flex-row sm:items-end"
-        onSubmit={(event) => {
-          event.preventDefault();
-          if (!busy && draft.trim() !== '') void ask(draft, true);
-        }}
-      >
-        <label className="flex flex-1 flex-col gap-2">
-          <span className="sr-only">{t('yourQuestion')}</span>
-          <textarea
-            value={draft}
-            onChange={(event) => setDraft(event.target.value)}
-            onKeyDown={(event) => {
-              // Enter sends, Shift+Enter starts a new line; not while an input method composes.
-              if (event.key === 'Enter' && !event.shiftKey && !event.nativeEvent.isComposing) {
-                event.preventDefault();
-                event.currentTarget.form?.requestSubmit();
-              }
-            }}
-            // Open while the answer comes, so the focus stays here: only a 429 closes it.
-            disabled={waiting}
-            rows={2}
-            maxLength={DISCUSSION_LIMITS.message}
-            placeholder={t('yourQuestion')}
-            className="resize-y field rounded-row px-3 py-2 text-[15px] text-ink outline-none placeholder:text-ink-3 disabled:opacity-60"
-          />
-        </label>
-        {/*
-          Keyed apart: the same <button> turned into Send while the click on Stop
-          still runs (the abort answers at once), and the end of that click then
-          sent the form. A new element starts its own click, the old one is gone.
-        */}
-        {streaming ? (
-          <button
-            key="stop"
-            type="button"
-            // The second click of a double-click on Send lands here: only single clicks stop.
-            onClick={(event) => {
-              if (event.detail <= 1) running.current?.abort();
-            }}
-            className={SECONDARY_BUTTON}
-          >
-            {t('stop')}
-          </button>
-        ) : (
-          <button
-            key="send"
-            type="submit"
-            disabled={busy || draft.trim() === ''}
-            // The same the other way: a double-click on Stop must not send again.
-            onClick={(event) => {
-              if (event.detail > 1) event.preventDefault();
-            }}
-            className={PRIMARY_BUTTON}
-          >
-            {t('send')}
-          </button>
-        )}
-      </form>
-      <FormError message={invalid} />
+        {empty ? (
+          <ul className="tutor-chat-prompts" aria-label={t('suggestions')}>
+            {prompts.map((prompt) => (
+              <li key={prompt}>
+                <button
+                  type="button"
+                  disabled={busy}
+                  onClick={(event) => {
+                    // The suggestions go once one is sent: from the keyboard
+                    // (no pointer, detail 0), the focus moves on to the box.
+                    // Not on a tap, which would open a phone's keyboard.
+                    if (event.detail === 0) box.current?.focus();
+                    void ask(prompt, false);
+                  }}
+                  className="tutor-chat-prompt"
+                >
+                  {prompt}
+                </button>
+              </li>
+            ))}
+          </ul>
+        ) : null}
+
+        <form
+          className="tutor-composer field"
+          onSubmit={(event) => {
+            event.preventDefault();
+            if (!busy && draft.trim() !== '') void ask(draft, true);
+          }}
+        >
+          <label className="flex min-w-0 flex-1">
+            <span className="sr-only">{t('yourQuestion')}</span>
+            <textarea
+              ref={box}
+              value={draft}
+              onChange={(event) => setDraft(event.target.value)}
+              onKeyDown={(event) => {
+                // Enter sends, Shift+Enter starts a new line; not while an input method composes.
+                if (event.key === 'Enter' && !event.shiftKey && !event.nativeEvent.isComposing) {
+                  event.preventDefault();
+                  event.currentTarget.form?.requestSubmit();
+                }
+              }}
+              // Open while the answer comes, so the focus stays here: only a 429 closes it.
+              disabled={waiting}
+              rows={1}
+              maxLength={DISCUSSION_LIMITS.message}
+              placeholder={t('yourQuestion')}
+              className="tutor-composer-input"
+            />
+          </label>
+          {/*
+            Keyed apart: the same <button> turned into Send while the click on Stop
+            still runs (the abort answers at once), and the end of that click then
+            sent the form. A new element starts its own click, the old one is gone.
+            Round, an icon in it: the aria-label names it.
+          */}
+          {streaming ? (
+            <button
+              key="stop"
+              type="button"
+              aria-label={t('stop')}
+              title={t('stop')}
+              // The second click of a double-click on Send lands here: only single clicks stop.
+              onClick={(event) => {
+                if (event.detail <= 1) running.current?.abort();
+              }}
+              // Focused from the keyboard: the box gets the focus back when Stop goes.
+              onFocus={(event) => {
+                keyOnStop.current = event.currentTarget.matches(':focus-visible');
+              }}
+              onBlur={(event) => {
+                if (event.relatedTarget) keyOnStop.current = false;
+              }}
+              data-stop=""
+              className="tutor-composer-button"
+            >
+              <Icon name="stop" className="size-4" />
+            </button>
+          ) : (
+            <button
+              key="send"
+              type="submit"
+              aria-label={t('send')}
+              title={t('send')}
+              disabled={busy || draft.trim() === ''}
+              // The same the other way: a double-click on Stop must not send again.
+              onClick={(event) => {
+                if (event.detail > 1) event.preventDefault();
+                // Sent from the keyboard: Stop takes Send's place, so the focus goes to the box.
+                else if (event.detail === 0) box.current?.focus();
+              }}
+              className="tutor-composer-button"
+            >
+              <Icon name="arrowUp" className="size-4.5" strokeWidth={2.4} />
+            </button>
+          )}
+        </form>
+        <FormError message={invalid} />
+      </div>
     </section>
   );
+}
+
+/** What scrolls the page: the player's scroller, or else the document. */
+function scrollerOf(node: HTMLElement | null): Element | null {
+  return node?.closest('[data-scroll-root]') ?? document.scrollingElement;
 }

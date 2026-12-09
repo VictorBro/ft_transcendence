@@ -462,6 +462,173 @@ main:has(.lesson-view:not(.lesson-start)) {
 .lesson-new-verbs td {
   padding: 10px 14px;
 }
+/* The discussion page (discussion.tsx): a chat in one column, unframed.
+   The heading stays at the top, the conversation runs under it, and the
+   suggestions and the box dock at the bottom, just above the action bar,
+   which loses its hairline so the two read as one. */
+.lesson-view[data-page-role='discussion'] .lesson-task {
+  width: min(100%, 720px);
+}
+.lesson-view[data-page-role='discussion'] .lesson-task > :first-child {
+  margin-top: 0;
+}
+.lesson-view[data-page-role='discussion'] .lesson-items:empty {
+  display: none;
+}
+.lesson-view[data-player][data-page-role='discussion'] .lesson-task-footer {
+  --bar-line: var(--bg);
+  padding-top: 8px;
+}
+.tutor-chat {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+.tutor-chat-log {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-size: 17px;
+}
+/* Sticky above the action bar, as high as the bar is tall (set by
+   discussion.tsx); the text scrolling under it fades out on its way. */
+.tutor-chat-dock {
+  position: sticky;
+  bottom: var(--tutor-dock-bottom, 0px);
+  z-index: 9;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 16px;
+  background: linear-gradient(to bottom, transparent, var(--bg) 16px);
+}
+/* The suggestions: one light row, scrolled sideways on a phone, edge to edge. */
+.tutor-chat-prompts {
+  display: flex;
+  gap: 8px;
+  margin-inline: -16px;
+  padding-inline: 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.tutor-chat-prompt {
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--fill-1);
+  box-shadow: inset 0 0 0 0.5px var(--ring);
+  color: var(--ink-2);
+  font-size: 15px;
+  line-height: 1.3;
+  white-space: nowrap;
+  transition:
+    background-color 150ms var(--ease-verso),
+    color 150ms var(--ease-verso);
+}
+.tutor-chat-prompt:hover:not(:disabled) {
+  background: var(--fill-2);
+  color: var(--ink);
+}
+.tutor-chat-prompt:disabled {
+  opacity: 0.5;
+}
+@media (min-width: 640px) {
+  .tutor-chat-prompts {
+    flex-wrap: wrap;
+    margin-inline: 0;
+    padding-inline: 0;
+  }
+}
+/* The box: one rounded field, the text growing in it, the round button inside. */
+.tutor-composer {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 6px 6px 6px 16px;
+  border-radius: 24px;
+}
+/* 16px at least, or iOS zooms into the page on focus. */
+.tutor-composer-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-height: min(200px, 30dvh);
+  padding: 7px 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.4;
+  outline: none;
+  resize: none;
+}
+.tutor-composer-input::placeholder {
+  color: var(--ink-3);
+}
+.tutor-composer-input:disabled {
+  opacity: 0.6;
+}
+.tutor-composer-button {
+  display: grid;
+  flex: 0 0 auto;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  transition:
+    background-color 150ms var(--ease-verso),
+    opacity 150ms var(--ease-verso);
+}
+.tutor-composer-button:active:not(:disabled) {
+  background: var(--accent-press);
+}
+.tutor-composer-button:disabled {
+  background: var(--fill-3);
+  color: var(--ink-3);
+}
+.tutor-composer-button[data-stop] {
+  background: var(--ink);
+  color: var(--bg);
+}
+.tutor-chat-prompt:focus-visible,
+.tutor-composer-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+/* After a 429: a soft warning pill, its text in ink so it reads on light too. */
+.tutor-chat-wait {
+  align-self: flex-start;
+  padding: 6px 12px;
+  border-radius: var(--radius-row);
+  background: var(--warning-soft);
+  color: var(--ink);
+  font-size: 14px;
+}
+/* A wide table or code block of an answer scrolls inside itself, never the
+   page: a 390px phone keeps its width. Focusable, so it shows its focus. */
+.tutor-answer-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+.tutor-answer-scroll:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.tutor-answer-scroll td,
+.tutor-answer-scroll th {
+  overflow-wrap: normal;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tutor-chat-prompt,
+  .tutor-composer-button {
+    transition: none;
+  }
+}
 /* The lesson page, on one screen: the card with the facts and Start, and
    the route beside it. From lg it fits the shell's pinned page; each column
    scrolls on its own only if a screen is too short for it. */
