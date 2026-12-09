@@ -32,7 +32,7 @@ flowchart LR
     browser["Navigateur"]
 
     subgraph host["Machine hôte"]
-        subgraph net["Réseau Docker : ft_transcendence_ft"]
+        subgraph net["Réseau Docker : verso_ft"]
             caddy["caddy<br/><small>terminaison TLS<br/>CA interne</small>"]
             web["web<br/><small>Next.js 16 :3000<br/>build standalone</small>"]
             api["api<br/><small>NestJS 11 :3001<br/>préfixe global /api</small>"]
@@ -289,7 +289,7 @@ flowchart LR
     subgraph host["Machine hôte"]
         repo[("Copie du repo")]
 
-        subgraph net["Réseau Docker : ft_transcendence_ft"]
+        subgraph net["Réseau Docker : verso_ft"]
             caddy["caddy"]
             web["web (dev)<br/><small>next dev, hot reload</small>"]
             api["api (dev)<br/><small>nest start --watch</small>"]
@@ -375,12 +375,12 @@ donc ils atteignent aussi les containers de monitoring. Au quotidien :
 
 Aucun ne tourne comme partie de la stack. Swagger UI est servi par l'api elle-même.
 Prisma Studio et les commandes migrate et seed sont des containers jetables sur le
-même réseau, buildés depuis le stage `build` de l'api (`ft_transcendence/api-tooling`),
+même réseau, buildés depuis le stage `build` de l'api (`verso/api-tooling`),
 et RedisInsight est un container jetable de son image officielle.
 
 ```mermaid
 flowchart LR
-    subgraph net["ft_transcendence_ft"]
+    subgraph net["verso_ft"]
         db[("db")]
         redis[("redis")]
         api["api"]
@@ -407,7 +407,7 @@ navigateur de base de données, et il connaît déjà le schema.
 ### L'image tooling et le contenu qu'elle transporte
 
 Les containers migrate et seed exécutent le stage `build` du Dockerfile de l'api : en local
-sous le nom `ft_transcendence/api-tooling` (`make tooling-image`), sur un serveur sous le nom
+sous le nom `verso/api-tooling` (`make tooling-image`), sur un serveur sous le nom
 `ghcr.io/victorbro/ft_transcendence/tooling`, buildée et poussée par images.yml.
 Ce stage est un `COPY . .` du repo moins `Dockerfile.dockerignore` (pas de `docs`,
 `docs-fr`, `infra`, `.git`, pas de `*.md`), donc il transporte la CLI Prisma, les migrations, le

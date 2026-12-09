@@ -21,7 +21,7 @@ stays intact, and a name starting with `_` is not skipped.
 | [operations/](operations/deployment.md)                 | How do we run, deploy, monitor and update it?                                       |
 | [content/](content/lessons.md)                          | What are the lessons and placement questions, and how are they written and loaded?  |
 | [subject/](subject/summary.md)                          | What does the 42 subject require?                                                   |
-| [transcendence-course/](transcendence-course/README.md) | What did each team member build, explained in their own words for the defence? Only endrit/ is written so far. |
+| [verso-course/](verso-course/README.md) | What did each team member build, explained in their own words for the defence? Only endrit/ is written so far. |
 | [site/](site/milestone1-data-model.html)                | The pages and script behind the GitHub Pages site                                   |
 
 ## Every document
@@ -33,7 +33,7 @@ stays intact, and a name starting with `_` is not skipped.
 | [index.html](index.html)               | The home page of the GitHub Pages site: the product on one page, the milestones and their issues with live states from GitHub |
 | [defence.md](defence.md)               | The order of the defence: which module, which account, who shows it, the mandatory checks and what to prepare |
 | [backlog.md](backlog.md)               | Work we know we owe, not scheduled yet                                                                                        |
-| [code-ownership.md](code-ownership.md) | Who touched which file, and in which pull requests, in French: the starting point of each folder in transcendence-course/     |
+| [code-ownership.md](code-ownership.md) | Who touched which file, and in which pull requests, in French: the starting point of each folder in verso-course/     |
 
 ### api/
 
@@ -90,11 +90,11 @@ stays intact, and a name starting with `_` is not skipped.
 | [subject/summary.md](subject/summary.md)                     | A summary of the subject: the mandatory part, the modules, the README rules and the evaluation |
 | [subject/ft_transcendence.pdf](subject/ft_transcendence.pdf) | The subject itself, which stays the authority                                                  |
 
-### transcendence-course/
+### verso-course/
 
 | Document                                                         | What it covers                                                                                                                                                                                                                                                                                        |
 | ---------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [transcendence-course/README.md](transcendence-course/README.md) | How the folder works, and one folder per member: [victor/](transcendence-course/victor/README.md), [endrit/](transcendence-course/endrit/README.md), [anais/](transcendence-course/anais/README.md), [luca/](transcendence-course/luca/README.md), [bastian/](transcendence-course/bastian/README.md). Only endrit/ is written so far; victor/ lists the pages that already explain his code, and the other three say "Not written yet" |
+| [verso-course/README.md](verso-course/README.md) | How the folder works, and one folder per member: [victor/](verso-course/victor/README.md), [endrit/](verso-course/endrit/README.md), [anais/](verso-course/anais/README.md), [luca/](verso-course/luca/README.md), [bastian/](verso-course/bastian/README.md). Only endrit/ is written so far; victor/ lists the pages that already explain his code, and the other three say "Not written yet" |
 
 ### site/
 

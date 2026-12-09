@@ -241,7 +241,7 @@ x-logging: &logging
   have their own copy, and `scripts/check-monitoring-config.sh` checks that every deploy service
   has the caps.
 - `json-file` writes one file per container on the Docker host, not in the container. `make logs`
-  reads them. `docker inspect --format '{{.LogPath}}' ft_transcendence-caddy-1` prints the path:
+  reads them. `docker inspect --format '{{.LogPath}}' verso-caddy-1` prints the path:
   `<Docker root>/containers/<id>/<id>-json.log`. `docker info --format '{{.DockerRootDir}}'` prints
   the Docker root: `/var/lib/docker` on a rootful daemon. A rootless daemon, like on the 42
   machines, keeps it in your home, by default `~/.local/share/docker`.

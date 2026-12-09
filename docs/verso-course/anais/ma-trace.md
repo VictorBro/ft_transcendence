@@ -1,4 +1,4 @@
-# My trace in ft_transcendence — Anaïs (`avarrett`)
+# My trace in Verso — Anaïs (`avarrett`)
 
 > Git identity: `ninisse`. Every number below can be checked with the command next to it, or comes
 > from [docs/code-ownership.md](../../code-ownership.md), which explains its own method.

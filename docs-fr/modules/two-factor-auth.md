@@ -71,7 +71,7 @@ résume tout ça sous la forme `{ enabled, enrolmentPending, recoveryCodesRemain
 2. `POST /api/auth/2fa/setup` fabrique un nouveau secret de 20 octets et l'enregistre dans `totpSecret`, mais
    seulement si la 2FA est désactivée : la condition `totpEnabledAt: null` est dans la même écriture. Si la 2FA
    est activée, il répond `409` et n'envoie aucun secret. Sinon il renvoie le secret, le lien `otpauth://` et
-   l'image du QR. Le libellé du QR est l'email de l'utilisateur, l'émetteur est `ft_transcendence`.
+   l'image du QR. Le libellé du QR est l'email de l'utilisateur, l'émetteur est `Verso`.
 3. L'utilisateur scanne le QR code avec son app et tape le code qu'elle affiche.
 4. `POST /api/auth/2fa/enable` vérifie le code avec le secret stocké. Il répond `409` si la 2FA est
    déjà activée. Si le code est bon, il remplit `totpEnabledAt`, mais seulement si le secret est encore
@@ -178,14 +178,14 @@ pour une seule adresse, donc fais les étapes calmement : si la page dit
    `/en/settings/2fa` dit "Two factor authentication is off."
 4. Clique sur **Set up**. La page montre "Scan this code", un QR code, et en dessous "Cannot scan it?
    Enter this key by hand:" avec le secret.
-5. Scanne le QR code avec le téléphone. L'app montre `ft_transcendence` et l'email.
+5. Scanne le QR code avec le téléphone. L'app montre `Verso` et l'email.
 6. Pour montrer qu'un mauvais code est refusé : tape `000000` dans **Code from your app** et clique sur
    **Turn on**. La page dit "That code is not valid", et la 2FA reste désactivée.
 7. Tape le code de l'app et clique sur **Turn on**. La page montre "Save your recovery codes"
    et dix codes. Copie-en deux, puis clique sur **I have saved them**. La page dit maintenant "Two
    factor authentication is on. 10 recovery codes left."
 8. Pour montrer que seuls des hashes sont stockés, ouvre un shell sur la base de données avec `make shell SERVICE=db` et
-   lance `psql -U ft -d ft_transcendence -c 'select "codeHash", "usedAt" from "RecoveryCode";'`.
+   lance `psql -U ft -d verso -c 'select "codeHash", "usedAt" from "RecoveryCode";'`.
    Tu vois des hashes de 64 caractères, pas les codes que tu as copiés.
 9. Ouvre le menu du header et clique sur **Sign out**. Va sur `/en/login`, tape l'email et le mot de passe, et clique sur **Sign in**.
    Tu n'es pas encore connecté : la page demande "Enter the six digit code from your authenticator

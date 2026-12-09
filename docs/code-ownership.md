@@ -1,7 +1,7 @@
 # Qui a touché quoi
 
 Ce fichier dit, pour chaque personne, **quels fichiers elle a touchés** et dans quelles PR. Il sert de
-point de départ pour écrire son dossier dans [transcendence-course/](transcendence-course/README.md) :
+point de départ pour écrire son dossier dans [verso-course/](verso-course/README.md) :
 chaque dossier doit couvrir le code de cette liste.
 
 ## Comment c'est calculé
@@ -35,11 +35,11 @@ Pour refaire le calcul : `git fetch origin '+refs/pull/*/head:refs/pr/*'`, puis 
 
 | Personne | GitHub | Identités Git | Dossier |
 | --- | --- | --- | --- |
-| Victor | `VictorBro` | `VictorBro <vmb1111@…>` | [victor/](transcendence-course/victor/README.md) |
-| Endrit | `VYAntares` | `VYAntares`, `EA` (même email), `eahmeti` (login 42) | [endrit/](transcendence-course/endrit/README.md) |
-| Bastian | `bastian-schnitzler` | `bastian-schnitzler`, `Bastian Schnitzler`, `Bastian`, `baschni`, `Heinz Ruehman` (email `baschni@…` ou adresse `noreply` GitHub) | [bastian/](transcendence-course/bastian/README.md) |
-| Anaïs | `avarrett` | `ninisse <avarretta@…>` | [anais/](transcendence-course/anais/README.md) |
-| Luca | `luca-mattei` | `luca-mattei`, `lumattei`, `Luca Mattei` (email `luca@…` ou adresse `noreply` GitHub) | [luca/](transcendence-course/luca/README.md) |
+| Victor | `VictorBro` | `VictorBro <vmb1111@…>` | [victor/](verso-course/victor/README.md) |
+| Endrit | `VYAntares` | `VYAntares`, `EA` (même email), `eahmeti` (login 42) | [endrit/](verso-course/endrit/README.md) |
+| Bastian | `bastian-schnitzler` | `bastian-schnitzler`, `Bastian Schnitzler`, `Bastian`, `baschni`, `Heinz Ruehman` (email `baschni@…` ou adresse `noreply` GitHub) | [bastian/](verso-course/bastian/README.md) |
+| Anaïs | `avarrett` | `ninisse <avarretta@…>` | [anais/](verso-course/anais/README.md) |
+| Luca | `luca-mattei` | `luca-mattei`, `lumattei`, `Luca Mattei` (email `luca@…` ou adresse `noreply` GitHub) | [luca/](verso-course/luca/README.md) |
 
 ## En un coup d'œil
 
@@ -350,20 +350,20 @@ A aussi écrit des commits dans les PR des autres :
 - `docs/operations/` : `deployment.md` (Victor, Luca), `development.md` (Bastian, Victor), `monitoring.md` (Victor, Anaïs, Luca), `versions.md` (Victor, Bastian)
 - `docs/site/` : 4 fichiers (aussi : Bastian, Victor, Anaïs)
 - `docs/subject/` : `ft_transcendence.pdf` (Victor), `summary.md` (Victor)
-- `docs/transcendence-course/` : `README.md`
-- `docs/transcendence-course/anais/` : `README.md`
-- `docs/transcendence-course/bastian/` : `README.md`
-- `docs/transcendence-course/endrit/` : `README.md`, `ma-trace.md`
-- `docs/transcendence-course/endrit/demo/` : `README.md`, `concepts.md`
-- `docs/transcendence-course/endrit/error-codes/` : `README.md`
-- `docs/transcendence-course/endrit/lessons-api/` : `README.md`, `request-lifecycle.md`
-- `docs/transcendence-course/endrit/lessons-author/` : `README.md`, `concepts.md`
-- `docs/transcendence-course/endrit/llm-question-generation/` : `README.md`, `prompt.md`, `providers.md`
-- `docs/transcendence-course/endrit/seed/` : `README.md`
-- `docs/transcendence-course/endrit/shared-lessons/` : `README.md`, `domain.md`, `questions-oral.md`, `schemas.md`, `validation.md`
-- `docs/transcendence-course/endrit/throttler/` : `README.md`
-- `docs/transcendence-course/luca/` : `README.md`
-- `docs/transcendence-course/victor/` : `README.md`
+- `docs/verso-course/` : `README.md`
+- `docs/verso-course/anais/` : `README.md`
+- `docs/verso-course/bastian/` : `README.md`
+- `docs/verso-course/endrit/` : `README.md`, `ma-trace.md`
+- `docs/verso-course/endrit/demo/` : `README.md`, `concepts.md`
+- `docs/verso-course/endrit/error-codes/` : `README.md`
+- `docs/verso-course/endrit/lessons-api/` : `README.md`, `request-lifecycle.md`
+- `docs/verso-course/endrit/lessons-author/` : `README.md`, `concepts.md`
+- `docs/verso-course/endrit/llm-question-generation/` : `README.md`, `prompt.md`, `providers.md`
+- `docs/verso-course/endrit/seed/` : `README.md`
+- `docs/verso-course/endrit/shared-lessons/` : `README.md`, `domain.md`, `questions-oral.md`, `schemas.md`, `validation.md`
+- `docs/verso-course/endrit/throttler/` : `README.md`
+- `docs/verso-course/luca/` : `README.md`
+- `docs/verso-course/victor/` : `README.md`
 - `docs/web/` : `01-react-and-nextjs.md`, `02-routing-layouts-i18n.md`, `03-shell-components.md`, `04-talking-to-the-api.md`, `05-account-pages.md`, `06-learning-pages.md`, `07-lesson-player.md`, `08-chat.md`, `09-tests.md`, `README.md`
 
 #### Infra, CI et racine du repo

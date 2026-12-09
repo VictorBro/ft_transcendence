@@ -46,7 +46,7 @@ A missing one rejects the project ([subject/summary.md](subject/summary.md)).
 - [ ] In `.env`: `DEMO_PASSWORD` set before `make`, for the demo learners; `LLM_PROVIDER=fixture` (the default), because Part A of the LLM demo needs the fixture. A working Gemini key at hand for row 7, with quota left for the day.
 - [ ] The live site is up and its certificate is valid; whoever shows row 17 can `ssh` to the server.
 - [ ] Whoever shows row 16 can push a branch and open a pull request; delete the demo branch afterwards.
-- [ ] Each member has read their own folder in [transcendence-course/](transcendence-course/README.md).
+- [ ] Each member has read their own folder in [verso-course/](verso-course/README.md).
 
 ## Rehearsals
 

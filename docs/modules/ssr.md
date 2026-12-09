@@ -66,8 +66,8 @@ sequenceDiagram
    layout and the page share one call to `/api/auth/me`. `currentUser()` is for pages anyone
    can see; `requireUser()` is for pages that need a signed-in user.
 5. **The title is made on the server too.** `generateMetadata` reads the right catalogue and
-   returns the title. The root layout adds `| ft_transcendence` with a template, so the tab of
-   the all lessons page reads "All lessons | ft_transcendence". Some titles come from data:
+   returns the title. The root layout adds `| Verso` with a template, so the tab of
+   the all lessons page reads "All lessons | Verso". Some titles come from data:
    a profile page is titled with the person's display name
    ([`users/[id]/page.tsx`](<../../apps/web/app/[locale]/(main)/users/[id]/page.tsx>)), a lesson
    page with the lesson's title.
@@ -125,7 +125,7 @@ Some pages were built so that the server's HTML is enough on its own:
    **Confirm password**, then click **Create account**. You land on `/en/onboarding`.
 4. Under "Language to learn" pick **Français**, pick a "Daily goal", and click **Next**. Click
    **I already know my level**, pick **A0**, and click **Start learning**. You land on the
-   course page, `/en/learn/fr`. The tab reads "French course | ft_transcendence".
+   course page, `/en/learn/fr`. The tab reads "French course | Verso".
 5. **A signed-in page in the HTML.** Open `view-source:https://localhost/en/learn/fr/lessons`.
    Search for the title of one lesson row: it is there, with the link to its lesson page. The
    server rendered this list for this user.

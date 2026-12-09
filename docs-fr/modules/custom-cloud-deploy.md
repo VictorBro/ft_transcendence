@@ -341,7 +341,7 @@ hook `pre-push`.
   simple backend HTTP et fait confiance seulement aux plages privées, donc l'adresse du visiteur arrive quand même
   aux limites de requêtes de l'API et au blocage de Grafana. Un deuxième piège là-bas : un checkout
   du dépôt sur le même hôte partagerait le nom de projet compose et ses volumes,
-  base de données comprise. Donc chaque serveur décommente `COMPOSE_PROJECT_NAME=ft_transcendence_prod`
+  base de données comprise. Donc chaque serveur décommente `COMPOSE_PROJECT_NAME=verso_prod`
   dans la section serveur de `.env.example`, et nos deux hôtes partagent un seul `.env`, à part `SITE_DOMAIN`.
 - **Un monitoring qui doit rester privé sur un serveur public.** On arrive à Grafana seulement
   via Caddy sur `/grafana`, son chemin de métriques est refusé avec `404`, et le site de métriques

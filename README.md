@@ -1,6 +1,6 @@
 _This project has been created as part of the 42 curriculum by vbronov, eahmeti, baschni, avarrett, lumattei._
 
-# ft_transcendence
+# Verso
 
 ## Description
 
@@ -40,7 +40,7 @@ This README is the entry point for the evaluation. The detail behind each sectio
 | How the web app works, from React basics to each page | [docs/web/](docs/web/README.md): nine chapters                                                                                                                          |
 | How lessons and placement questions are written       | [docs/content/lessons.md](docs/content/lessons.md), [docs/content/item-bank.md](docs/content/item-bank.md)                                                              |
 | How to deploy, monitor and update it                  | [docs/operations/](docs/operations/deployment.md): deployment, monitoring, versions, development                                                                        |
-| What each member built, in their own words            | [docs/transcendence-course/](docs/transcendence-course/README.md): one folder per member, for the defence. All five are written                                         |
+| What each member built, in their own words            | [docs/verso-course/](docs/verso-course/README.md): one folder per member, for the defence. All five are written                                                         |
 | Who touched which file, and in which pull requests    | [docs/code-ownership.md](docs/code-ownership.md)                                                                                                                        |
 | What we know we still owe                             | [docs/backlog.md](docs/backlog.md)                                                                                                                                      |
 
@@ -280,7 +280,7 @@ The app runs under a real domain at <https://trans.vyantares.ch>, our primary de
 
 ## Individual Contributions
 
-What each member built, and a few problems they had to solve. The numbers are pull requests. Each member is to explain their own code in depth, for the defence, in [docs/transcendence-course/](docs/transcendence-course/README.md). All five folders are written (#250, #243, #245, #247, and #234 with its English version in #246). [docs/code-ownership.md](docs/code-ownership.md) (in French) lists the files each one touched up to #215.
+What each member built, and a few problems they had to solve. The numbers are pull requests. Each member is to explain their own code in depth, for the defence, in [docs/verso-course/](docs/verso-course/README.md). All five folders are written (#250, #243, #245, #247, and #234 with its English version in #246). [docs/code-ownership.md](docs/code-ownership.md) (in French) lists the files each one touched up to #215.
 
 ### Victor (`VictorBro`) — Technical Lead
 
@@ -336,7 +336,7 @@ What each member built, and a few problems they had to solve. The numbers are pu
 
 We used AI in four places. For the code, the content and the docs, a person or an automatic check stands between the AI's output and `main`. Inside the product, generated questions are checked before they are stored, and the tutor's answers are not checked.
 
-- **AI coding assistants, while writing the code.** Members used Claude Code and GitHub Copilot to draft code and tests, and to fix review comments. Copilot Autofix proposed some fixes in pull requests; commitlint skips its commits whose subject is not a Conventional Commit. Many commits carry a `Co-authored-by: Claude` trailer. **How it is checked:** every change goes through the same pull request flow as any other. Copilot reviews every pull request to `main` automatically (a rule of the branch ruleset), every review thread must be resolved, CI must pass, a teammate must approve, and the author must be able to explain the code ([docs/transcendence-course/](docs/transcendence-course/README.md)).
+- **AI coding assistants, while writing the code.** Members used Claude Code and GitHub Copilot to draft code and tests, and to fix review comments. Copilot Autofix proposed some fixes in pull requests; commitlint skips its commits whose subject is not a Conventional Commit. Many commits carry a `Co-authored-by: Claude` trailer. **How it is checked:** every change goes through the same pull request flow as any other. Copilot reviews every pull request to `main` automatically (a rule of the branch ruleset), every review thread must be resolved, CI must pass, a teammate must approve, and the author must be able to explain the code ([docs/verso-course/](docs/verso-course/README.md)).
 - **Claude Code, for the course content and the docs.**
   - The English and German outlines (12 of the 18 plans of a language and level) were researched and written with a Claude Code skill and workflow ([.claude/skills/outline-language/](.claude/skills/outline-language/SKILL.md)), added in #122. The French outlines came before it (#107, #121).
   - The 216 lessons were written by `lessons:author`, a script that runs Claude Code on each lesson ([.claude/skills/author-lessons/](.claude/skills/author-lessons/SKILL.md), [apps/api/scripts/lessons/](apps/api/scripts/lessons/)).

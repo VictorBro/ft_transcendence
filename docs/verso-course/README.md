@@ -1,4 +1,4 @@
-# Transcendence course
+# Verso course
 
 Each team member explains here what they built, in their own words, to get ready for the
 defence. One folder per person. Each person writes only in their own folder, in the language

@@ -66,8 +66,8 @@ sequenceDiagram
    layout et la page partagent un seul appel à `/api/auth/me`. `currentUser()` est pour les pages que tout le monde
    peut voir ; `requireUser()` est pour les pages qui ont besoin d'un utilisateur connecté.
 5. **Le titre est fait sur le serveur aussi.** `generateMetadata` lit le bon catalogue et
-   renvoie le titre. Le layout racine ajoute `| ft_transcendence` avec un modèle, donc l'onglet de
-   la page de toutes les leçons dit "All lessons | ft_transcendence". Certains titres viennent des données :
+   renvoie le titre. Le layout racine ajoute `| Verso` avec un modèle, donc l'onglet de
+   la page de toutes les leçons dit "All lessons | Verso". Certains titres viennent des données :
    une page de profil a pour titre le display name de la personne
    ([`users/[id]/page.tsx`](<../../apps/web/app/[locale]/(main)/users/[id]/page.tsx>)), une page de
    leçon le titre de la leçon.
@@ -125,7 +125,7 @@ Certaines pages ont été construites pour que le HTML du serveur suffise tout s
    **Confirm password**, puis clique sur **Create account**. Tu arrives sur `/en/onboarding`.
 4. Sous "Language to learn", choisis **Français**, choisis un "Daily goal", et clique sur **Next**. Clique sur
    **I already know my level**, choisis **A0**, et clique sur **Start learning**. Tu arrives sur la
-   page du cours, `/en/learn/fr`. L'onglet dit "French course | ft_transcendence".
+   page du cours, `/en/learn/fr`. L'onglet dit "French course | Verso".
 5. **Une page connectée dans le HTML.** Ouvre `view-source:https://localhost/en/learn/fr/lessons`.
    Cherche le titre d'une ligne de leçon : il est là, avec le lien vers sa page de leçon. Le
    serveur a fait le rendu de cette liste pour cet utilisateur.

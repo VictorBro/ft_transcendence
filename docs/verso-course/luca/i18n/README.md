@@ -232,7 +232,7 @@ Quatre étapes :
 
 **Pourquoi le layout racine est-il dans `[locale]` et pas au-dessus ?** Parce que `<html lang>` a besoin de la langue. Un layout placé dans `[locale]` la reçoit comme un simple paramètre (`params`). Un `app/layout.tsx` au-dessus ne la reçoit pas. Il n'y a donc **pas** de `app/layout.tsx` : c'est voulu.
 
-Le titre de l'onglet est traduit aussi. Dans le même fichier, `generateMetadata` lit `Layout.productName` et `Layout.description` avec `getTranslations({ locale, namespace: 'Layout' })`, et pose le modèle de titre `%s | ft_transcendence`.
+Le titre de l'onglet est traduit aussi. Dans le même fichier, `generateMetadata` lit `Layout.productName` et `Layout.description` avec `getTranslations({ locale, namespace: 'Layout' })`, et pose le modèle de titre `%s | Verso`.
 
 ### 3.5 Lire une traduction dans un composant
 
@@ -298,7 +298,7 @@ Trois formes de message (format ICU) :
 
 - Les **variables** et les **balises** étaient dans #26. Les **pluriels** sont arrivés après, avec les pages des autres (le premier : Bastian, #186).
 - Pourquoi des balises dans une seule phrase, au lieu de coller trois morceaux ? L'ordre des mots change d'une langue à l'autre. Avec une phrase entière, le traducteur place les liens où il veut.
-- Certains textes sont identiques dans les trois langues, par exemple `Layout.productName` (`ft_transcendence`). Ils viennent quand même du catalogue : la règle est « aucun texte en dur ».
+- Certains textes sont identiques dans les trois langues, par exemple `Layout.productName` (`Verso`). Ils viennent quand même du catalogue : la règle est « aucun texte en dur ».
 
 ### 3.8 `messages.test.ts` : aucune clé oubliée
 
@@ -431,7 +431,7 @@ Une visiteuse, navigateur réglé en français, jamais venue. Elle tape `https:/
 6. Next trouve `app/[locale]/(main)/login/page.tsx` avec `locale = 'fr'`.
 7. Le layout : `hasLocale(['en','fr','de'], 'fr')` est vrai. `setRequestLocale('fr')`. `getMessages()` appelle `request.ts`, qui importe `messages/fr.json`.
 8. La page appelle `getTranslations('LoginPage')`, puis `t('heading')` : `"Se connecter"`.
-9. Le HTML part avec `<html lang="fr">` et le titre de l'onglet `Se connecter | ft_transcendence`.
+9. Le HTML part avec `<html lang="fr">` et le titre de l'onglet `Se connecter | Verso`.
 10. Elle choisit **Deutsch** dans le menu. `usePathname()` vaut `/login`. `router.replace('/login', { locale: 'de' })` : l'adresse devient `/de/login`, le cookie `NEXT_LOCALE` vaut `de`.
 11. Plus tard elle tape `/login` sans langue. Le cookie dit `de` et passe avant `Accept-Language` : `307` vers `/de/login`.
 

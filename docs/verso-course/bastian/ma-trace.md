@@ -1,4 +1,4 @@
-# My trace in ft_transcendence: Bastian (`bastian-schnitzler`)
+# My trace in Verso: Bastian (`bastian-schnitzler`)
 
 > Every number below can be reproduced: the command is next to it, or it points to
 > [docs/code-ownership.md](../../code-ownership.md), which explains how it counts.

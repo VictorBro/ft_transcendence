@@ -865,7 +865,7 @@ La seule sortie de « On », c'est `DELETE /2fa`, qui demande le mot de passe.
 ### Constantes et fonctions utilitaires
 
 ```ts
-const ISSUER = 'ft_transcendence';
+const ISSUER = 'Verso';
 
 /**
  * One step either side of the current one, so a code typed as the interval
@@ -930,7 +930,7 @@ Un hash rapide sans sel est aussi **le même** à chaque fois, donc la base peut
 
 - Un secret aléatoire de 20 octets, écrit en base32 (le format qu'attendent les apps d'authentification).
 - `updateMany` avec `totpEnabledAt: null` dans le `WHERE` : la vérification « la 2FA n'est pas encore active » et l'écriture se font dans **une seule** requête SQL, donc aucune autre requête ne peut se glisser entre les deux (issue #216).
-- `otpauthUri` ressemble à `otpauth://totp/ft_transcendence:me@x.com?secret=...`. C'est ce que contient le QR code.
+- `otpauthUri` ressemble à `otpauth://totp/Verso:me@x.com?secret=...`. C'est ce que contient le QR code.
 - `qrDataUrl` dessine le QR sur le serveur et le renvoie comme une URL `data:image/gif;base64,...`, donc le navigateur n'a besoin d'aucune bibliothèque de QR code.
 
 ### status (GET /2fa)

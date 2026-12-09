@@ -37,7 +37,7 @@ avant chaque examen de leçon, et des fonctions sociales en direct par WebSocket
 ## 2. Organisation du repository
 
 ```
-ft_transcendence/
+verso/
 ├── .devcontainer/
 │   ├── devcontainer.json          # → ../compose.yml + ../compose.override.yml, service: workspace
 │   ├── initialize.sh              # host side, before every open: fits .env to the Docker daemon

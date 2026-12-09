@@ -316,7 +316,7 @@ Start `make studio` just before the row: it builds the tooling image first.
 7. **Health.** `https://localhost/api/health`: `database` and `redis` are `ok`, with `latencyMs`.
 8. **Optional, Redis.** `docker compose exec redis redis-cli --scan --pattern 'sess:*'` lists the new
    session. Or `make redis-ui` and open `http://127.0.0.1:5540`.
-9. **Optional, the real table.** `docker compose exec db psql -U ft -d ft_transcendence -c '\d "Message"'`
+9. **Optional, the real table.** `docker compose exec db psql -U ft -d verso -c '\d "Message"'`
    (compose's default user and database): the columns, the primary key, both indexes, both foreign keys.
 
 Ctrl+C stops Studio.

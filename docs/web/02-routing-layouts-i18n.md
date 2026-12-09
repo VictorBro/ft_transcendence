@@ -264,7 +264,7 @@ read the session cookie, and reading cookies makes a route dynamic.
 ```
 
 `template` means: when a page sets its own title, like `"Sign in"`, the tab shows
-`"Sign in | ft_transcendence"`. The product name is the same in all three files, but it still
+`"Sign in | Verso"`. The product name is the same in all three files, but it still
 comes from a translation file, because the project rules say no user-facing text may be
 written directly in the code.
 

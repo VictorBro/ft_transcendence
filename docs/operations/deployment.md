@@ -158,14 +158,16 @@ Optional:
 | `PROXY_NETWORK` | behind another reverse proxy only ([The primary, behind another reverse proxy](#the-primary-behind-another-reverse-proxy)) |
 | `DEMO_PASSWORD` | the six demo learners, rebuilt by each release's seed ([Demo learners](#demo-learners)). Pasted like the webhook, with `read -rs` |
 
-And on every server, uncomment `COMPOSE_PROJECT_NAME=ft_transcendence_prod`. Both of ours run as
-`ft_transcendence_prod`, so their `.env` files are the same file but for `SITE_DOMAIN`. On a host
+And on every server, uncomment `COMPOSE_PROJECT_NAME=verso_prod`. Both of ours run under one
+name, so their `.env` files are the same file but for `SITE_DOMAIN`. On a host
 that also has a checkout of this repo, it keeps the two stacks apart: the checkout runs as
-`ft_transcendence`, and the same name would share its volumes, database included. Never set it in
-a checkout: the Makefile assumes `ft_transcendence`. Compose prefixes each volume with it, so the
-database is in `ft_transcendence_prod_pg-data`.
+`verso`, and the same name would share its volumes, database included. Never set it in
+a checkout: the Makefile assumes `verso`. Compose prefixes each volume with it, so the
+database is in `verso_prod_pg-data`.
 
-The Oracle copy ran as `ft_transcendence` until 2026-11-27. A new name means new, empty volumes:
+Our two servers were set up before the project was named Verso: their `.env` keeps `COMPOSE_PROJECT_NAME=ft_transcendence_prod` and `POSTGRES_DB=ft_transcendence`, so their volumes (`ft_transcendence_prod_pg-data` and the rest) and their database did not move with the rename. Leave both values as they are: a new project name starts the stack on new, empty volumes. A checkout from before the rename ran as `ft_transcendence`, and now starts as `verso` on new, empty volumes. To keep its data, stop the old stack (`docker compose -p ft_transcendence down`), copy each volume before the first `make` (`docker volume create verso_pg-data && docker run --rm -v ft_transcendence_pg-data:/from -v verso_pg-data:/to alpine cp -a /from/. /to/`, and the same for the other volumes), and keep `POSTGRES_DB=ft_transcendence` in `.env`. Or seed again from zero. Anyone who reached the stack from another machine also renames the `/etc/hosts` entry to `verso.test`.
+
+The Oracle copy ran under the checkout's project name until 2026-11-27. A new name means new, empty volumes:
 its old ones were removed and the database seeded again from zero. Caddy's volume was copied into
 `ft_transcendence_prod_caddy-data` first, so Caddy kept its certificate and asked Let's Encrypt
 for none.
@@ -619,7 +621,7 @@ scp .env.example AntaresVps:ft_transcendence/.env
 **`.env`**: as in [Deploying](#5-deploying), with `SITE_DOMAIN` the host's name
 (`trans.vyantares.ch` here) and the two Grafana keys, since monitoring runs here. `ACME_EMAIL` is
 still required but unused: the front proxy requests the certificate. Set `PROXY_NETWORK` if the
-front proxy's network is not called `web`. Uncomment `COMPOSE_PROJECT_NAME=ft_transcendence_prod`,
+front proxy's network is not called `web`. Uncomment `COMPOSE_PROJECT_NAME=verso_prod`,
 as on every server. Here it matters most: the shared VPS has a checkout of this repo, and without it
 compose would take the checkout's project name, and its volumes with it, database included.
 

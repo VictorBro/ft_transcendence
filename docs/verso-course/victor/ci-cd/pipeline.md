@@ -70,7 +70,7 @@ The test container joins the runner's network, so `127.0.0.1` reaches the servic
           # is the container itself.
           docker run --rm \
             --network host \
-            -e DATABASE_URL="postgresql://ft:ft_local_dev@127.0.0.1:5432/ft_transcendence?schema=public" \
+            -e DATABASE_URL="postgresql://ft:ft_local_dev@127.0.0.1:5432/verso?schema=public" \
             -e REDIS_URL="redis://127.0.0.1:6379" \
             -e SESSION_SECRET="ci-only-session-secret-at-least-32-characters-long" \
 ```

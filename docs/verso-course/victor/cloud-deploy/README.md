@@ -209,7 +209,7 @@ and git-ignored. Required keys:
 | `LLM_PROVIDER` | `fixture`, `gemini` or `disabled` |
 | `GRAFANA_ADMIN_PASSWORD`, `GRAFANA_SECRET_KEY` | with monitoring only: `openssl rand -hex 24`, `-hex 32` |
 
-Every server also uncomments `COMPOSE_PROJECT_NAME=ft_transcendence_prod`: compose prefixes each
+Every server also uncomments `COMPOSE_PROJECT_NAME=verso_prod`: compose prefixes each
 volume with it, so a checkout on the same host never shares the server's database. Three guards
 keep a public value out of production:
 

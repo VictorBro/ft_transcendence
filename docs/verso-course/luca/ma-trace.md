@@ -1,4 +1,4 @@
-# Ma trace dans ft_transcendence — Luca (luca-mattei)
+# Ma trace dans Verso — Luca (luca-mattei)
 
 > Les chiffres de ce fichier se refont : la commande est à côté, ou le chiffre vient de
 > [docs/code-ownership.md](../../code-ownership.md), qui donne sa méthode de calcul.

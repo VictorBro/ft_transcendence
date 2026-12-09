@@ -1,4 +1,4 @@
-# My footprint in ft_transcendence — EA (VYAntares)
+# My footprint in Verso — EA (VYAntares)
 
 > Summary taken from an old `CODE_OWNERSHIP.md` analysis of `origin/main` as of 2026-11-05 (that file is not in the repo).
 > The numbers in section 1 can be recomputed with the commands in the table. The per-file percentages in the following sections come from the old analysis: they are orders of magnitude, which cannot be recomputed here.

@@ -851,7 +851,7 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: workspaceRoot,
   },
-  allowedDevOrigins: ['ft-transcendence.test', 'localhost'],
+  allowedDevOrigins: ['verso.test', 'localhost'],
   // @ft/ui ships TypeScript source, not a build, so Next compiles it.
   transpilePackages: ['@ft/ui'],
   reactStrictMode: true,

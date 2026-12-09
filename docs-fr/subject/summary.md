@@ -1,4 +1,4 @@
-# ft_transcendence : résumé du sujet
+# Résumé du sujet
 
 Condensé de `ft_transcendence.pdf` (sujet 42, version 21.2, 32 pages).
 C'est une référence de travail : le PDF reste la seule autorité.

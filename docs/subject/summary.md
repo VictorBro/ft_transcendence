@@ -1,4 +1,4 @@
-# ft_transcendence: Subject Summary
+# Subject Summary
 
 Condensed from `ft_transcendence.pdf` (42 subject, version 21.2, 32 pages).
 This is a working reference: the PDF remains the authority.

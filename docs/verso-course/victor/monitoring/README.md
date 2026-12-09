@@ -225,7 +225,7 @@ firing 1 to 2 minutes after the stop, and Discord gets it 1.5 to 2.5 minutes aft
   Prometheus (`http://prometheus:9090`, `timeInterval: 30s`, `manageAlerts: true` so the Alerting
   page lists the 25 rules) and Alertmanager (its alerts and silences).
 - **Dashboards**, in [dashboards.yml](../../../../infra/monitoring/grafana/provisioning/dashboards/dashboards.yml#L6-L11):
-  the JSON files, folder `ft_transcendence`, with `allowUiUpdates: false`: the repo is the source
+  the JSON files, folder `Verso`, with `allowUiUpdates: false`: the repo is the source
   of truth, and saving in the browser is refused. **Overview** (home page, 18 panels), **API**
   (17), **Learning** (22), **Infrastructure** (26). Each refreshes every 30 s, on the last 6 hours.
 - **The password.** `make env-file` writes 48 random hex characters into `GRAFANA_ADMIN_PASSWORD`
@@ -295,7 +295,7 @@ The OOM killer acts only when RAM and swap are both gone. A small server with a 
 2. `grep GRAFANA_ADMIN_PASSWORD .env`. Open `https://localhost/grafana`
    (`https://localhost:<HTTPS_PORT>/grafana` when `HTTPS_PORT` is not 443). Log in as `admin`.
 3. **Overview** (home): every "Is it up" stat is green, with traffic from the Playwright run.
-   **Dashboards**, folder `ft_transcendence`: **Learning** (question bank by level; demo learners
+   **Dashboards**, folder `Verso`: **Learning** (question bank by level; demo learners
    when `DEMO_PASSWORD` was set before `make`) and **API** (requests and latency by route).
 4. **Alerting**, Alert rules: the 25 rules, in the 6 groups of `alerts.yml`.
 5. What is closed, from a terminal:

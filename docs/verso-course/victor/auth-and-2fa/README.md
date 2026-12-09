@@ -195,7 +195,7 @@ appending would make the web container the right-most entry, one key for all ano
 **Setup** (`POST /api/auth/2fa/setup`). A new 20-byte secret goes to `User.totpSecret` through an
 `updateMany` whose `WHERE` has `totpEnabledAt: null` (`null` means off). If 2FA is on, nothing
 matches: `409 twoFactor.alreadyEnabled`. It returns `{ secret, otpauthUri, qrDataUrl }`, issuer
-`ft_transcendence`, the email as label. The server draws the QR (`qrcode-generator`) as a
+`Verso`, the email as label. The server draws the QR (`qrcode-generator`) as a
 `data:image/gif;base64,...` URL, an image inside a string. The page also shows the secret as text ([two-factor.service.ts](../../../../apps/api/src/auth/two-factor.service.ts#L83-L102)).
 
 **Enable** (`POST /api/auth/2fa/enable`, a 6-digit code). A code is valid in the current 30 s step
@@ -314,12 +314,12 @@ allow 20 tries a minute per IP: if the page says "Too many attempts. Try again i
 4. Optional: `docker compose exec redis redis-cli --scan --pattern 'sess:*'`, then
    `docker compose exec redis redis-cli TTL sess:<id>`: at most 604800 seconds (7 days).
 5. `/en/profile`, **Security**, **Two factor authentication**: "Two factor authentication is off."
-   **Set up**: "Scan this code", the QR, and the key as text. The app shows `ft_transcendence`.
+   **Set up**: "Scan this code", the QR, and the key as text. The app shows `Verso`.
 6. `000000` in **Code from your app**, **Turn on**: "That code is not valid". 2FA stays off.
 7. The app's code, **Turn on**: "Save your recovery codes", 10 codes. Copy two. **I have saved
    them**: "Two factor authentication is on. 10 recovery codes left."
 8. `make shell SERVICE=db`, then
-   `psql -U ft -d ft_transcendence -c 'select "codeHash", "usedAt" from "RecoveryCode";'`:
+   `psql -U ft -d verso -c 'select "codeHash", "usedAt" from "RecoveryCode";'`:
    64-character hashes, not the codes.
 9. Header menu, **Sign out**. Sign in at `/en/login`: "Enter the six digit code from your
    authenticator app, or one of your recovery codes." In a new tab, `/api/auth/me` is `401`.
