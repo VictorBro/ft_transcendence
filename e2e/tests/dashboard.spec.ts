@@ -46,9 +46,10 @@ test.describe('dashboard pages', () => {
   test('the wordmark in the course shell links to /learn', async ({ onboarded }) => {
     await onboarded.goto(home);
 
-    await expect(
-      onboarded.getByRole('link', { name: 'ft_transcendence', exact: true }),
-    ).toHaveAttribute('href', '/en/learn');
+    await expect(onboarded.getByRole('link', { name: 'Verso', exact: true })).toHaveAttribute(
+      'href',
+      '/en/learn',
+    );
   });
 
   // The account shell must not throw a signed-in user out to the marketing
@@ -65,16 +66,17 @@ test.describe('dashboard pages', () => {
     test(`the wordmark on ${path} links to /learn when signed in`, async ({ onboarded }) => {
       await onboarded.goto(path);
 
-      await expect(
-        onboarded.getByRole('link', { name: 'ft_transcendence', exact: true }),
-      ).toHaveAttribute('href', '/en/learn');
+      await expect(onboarded.getByRole('link', { name: 'Verso', exact: true })).toHaveAttribute(
+        'href',
+        '/en/learn',
+      );
     });
   }
 
   test('the wordmark links to the start page for a visitor', async ({ page }) => {
     await page.goto('/en/privacy');
 
-    await expect(page.getByRole('link', { name: 'ft_transcendence', exact: true })).toHaveAttribute(
+    await expect(page.getByRole('link', { name: 'Verso', exact: true })).toHaveAttribute(
       'href',
       '/en',
     );
@@ -85,7 +87,7 @@ test.describe('dashboard pages', () => {
     const response = await tab.goto('/en/this-route-does-not-exist');
     expect(response?.status()).toBe(404);
 
-    await expect(tab.getByRole('link', { name: 'ft_transcendence', exact: true })).toHaveAttribute(
+    await expect(tab.getByRole('link', { name: 'Verso', exact: true })).toHaveAttribute(
       'href',
       home,
     );

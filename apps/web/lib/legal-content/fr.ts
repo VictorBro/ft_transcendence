@@ -4,17 +4,17 @@ export const privacyPolicy: LegalDocument = {
   slug: 'privacy',
   title: 'Politique de confidentialité',
   description:
-    'Ce que ft_transcendence collecte pendant que vous apprenez une langue avec la plateforme, pourquoi nous le collectons, ce qui part chez Google Gemini, combien de temps nous le conservons, et comment le récupérer ou le faire supprimer.',
+    'Ce que Verso collecte pendant que vous apprenez une langue avec la plateforme, pourquoi nous le collectons, ce qui part chez Google Gemini, combien de temps nous le conservons, et comment le récupérer ou le faire supprimer.',
   lastUpdated: '2026-11-20',
   intro:
-    "ft_transcendence est une plateforme d'apprentissage des langues dotée d'un tuteur IA. Enseigner une langue implique de conserver vos réponses, votre niveau et votre progression, et le tuteur en envoie une partie à Google. Cette politique explique précisément ce que cela signifie en pratique, écrite pour être lue plutôt que survolée.",
+    "Verso est une plateforme d'apprentissage des langues dotée d'un tuteur IA. Enseigner une langue implique de conserver vos réponses, votre niveau et votre progression, et le tuteur en envoie une partie à Google. Cette politique explique précisément ce que cela signifie en pratique, écrite pour être lue plutôt que survolée.",
   sections: [
     {
       id: 'scope',
       heading: "1. Champ d'application",
       paragraphs: [
-        "Cette politique couvre l'application web ft_transcendence, son API, et la connexion en temps réel qui transporte les messages entre amis et montre qui est en ligne. Elle s'applique à toute personne créant un compte, ainsi qu'aux visiteurs qui ne font que lire des pages publiques comme celle-ci.",
-        "ft_transcendence est un projet académique réalisé par des étudiants. Ce n'est pas un produit commercial, il n'est adossé à aucune société, et ne doit pas être considéré comme un système d'enregistrement pour quoi que ce soit que vous ne pourriez pas vous permettre de perdre. Nous nous engageons malgré tout à respecter les pratiques décrites ici.",
+        "Cette politique couvre l'application web Verso, son API, et la connexion en temps réel qui transporte les messages entre amis et montre qui est en ligne. Elle s'applique à toute personne créant un compte, ainsi qu'aux visiteurs qui ne font que lire des pages publiques comme celle-ci.",
+        "Verso est un projet académique réalisé par des étudiants. Ce n'est pas un produit commercial, il n'est adossé à aucune société, et ne doit pas être considéré comme un système d'enregistrement pour quoi que ce soit que vous ne pourriez pas vous permettre de perdre. Nous nous engageons malgré tout à respecter les pratiques décrites ici.",
       ],
     },
     {
@@ -108,7 +108,7 @@ export const privacyPolicy: LegalDocument = {
       heading: '12. Contact',
       paragraphs: [
         `Questions relatives à la confidentialité et demandes concernant vos droits : ${PRIVACY_CONTACT_EMAIL}. Les signalements de sécurité doivent être envoyés à la même adresse avec SECURITY dans l'objet.`,
-        "ft_transcendence est un projet académique, il n'y a donc pas d'entité juridique distincte derrière ce projet ni de délégué à la protection des données désigné. Les demandes parviennent directement à l'équipe qui maintient le projet.",
+        "Verso est un projet académique, il n'y a donc pas d'entité juridique distincte derrière ce projet ni de délégué à la protection des données désigné. Les demandes parviennent directement à l'équipe qui maintient le projet.",
       ],
     },
   ],
@@ -118,10 +118,10 @@ export const termsOfService: LegalDocument = {
   slug: 'terms',
   title: "Conditions d'utilisation",
   description:
-    "Les règles d'utilisation de ft_transcendence : qui peut s'inscrire, ce qui constitue un usage acceptable, ce qu'est (et n'est pas) le tuteur IA, et comment les comptes prennent fin.",
+    "Les règles d'utilisation de Verso : qui peut s'inscrire, ce qui constitue un usage acceptable, ce qu'est (et n'est pas) le tuteur IA, et comment les comptes prennent fin.",
   lastUpdated: '2026-11-20',
   intro:
-    "Ces conditions constituent l'accord entre vous et les mainteneurs de ft_transcendence. Elles sont courtes parce que le service est petit, et précises parce qu'un tuteur IA et des messages entre apprenants créent tous deux des situations que des conditions génériques ne couvrent pas.",
+    "Ces conditions constituent l'accord entre vous et les mainteneurs de Verso. Elles sont courtes parce que le service est petit, et précises parce qu'un tuteur IA et des messages entre apprenants créent tous deux des situations que des conditions génériques ne couvrent pas.",
   sections: [
     {
       id: 'acceptance',
@@ -142,7 +142,7 @@ export const termsOfService: LegalDocument = {
       id: 'acceptable-use',
       heading: '3. Usage acceptable',
       paragraphs: [
-        "Utilisez ft_transcendence pour apprendre une langue et pour aider d'autres personnes à en apprendre une. C'est tout le périmètre visé.",
+        "Utilisez Verso pour apprendre une langue et pour aider d'autres personnes à en apprendre une. C'est tout le périmètre visé.",
         "Vous ne pouvez pas harceler, menacer, ou maltraiter d'autres apprenants ; publier du contenu sexuel impliquant des mineurs ou tout autre contenu illégal ; utiliser le tuteur IA pour générer des discours de haine, des logiciels malveillants, ou du contenu conçu pour tromper les gens ; scraper la plateforme ou automatiser des comptes ; tenter de contourner les limites de débit, les limites de messages du tuteur, ou l'authentification ; sonder l'infrastructure à la recherche de failles en dehors d'un signalement de sécurité de bonne foi ; ou revendre l'accès au service.",
         'Les limites de débit et les limites de messages du tuteur protègent une ressource partagée et réellement limitée : le tuteur de tous les apprenants fonctionne avec une seule clé Gemini au quota réduit. Les contourner prend de la capacité aux autres apprenants et est traité comme un abus plutôt que comme une curiosité technique.',
       ],
@@ -152,7 +152,7 @@ export const termsOfService: LegalDocument = {
       heading: '4. Contenu généré par IA',
       paragraphs: [
         "Le tuteur de la discussion d'une leçon répond avec un grand modèle de langage, Google Gemini, et le même modèle a écrit une partie des questions du test de placement. Les leçons ont été rédigées avec l'aide d'un modèle de langage et vérifiées avant publication ; les scores et les niveaux viennent de règles fixes, pas d'un modèle. Les modèles de langage se trompent avec assurance de façon régulière. Considérez tout ce que produit le tuteur comme du matériel d'entraînement venant d'un partenaire faillible, pas comme un enseignement faisant autorité.",
-        "Avant chaque examen, vous pouvez interroger le tuteur sur la leçon. Vos questions et le texte de la leçon sont envoyés à Google Gemini, comme l'explique la Politique de confidentialité, et ft_transcendence ne conserve pas la discussion. Le tuteur n'est pas disponible pendant l'examen.",
+        "Avant chaque examen, vous pouvez interroger le tuteur sur la leçon. Vos questions et le texte de la leçon sont envoyés à Google Gemini, comme l'explique la Politique de confidentialité, et Verso ne conserve pas la discussion. Le tuteur n'est pas disponible pendant l'examen.",
         "Les résultats du placement et des examens estiment votre niveau de compétence dans le seul but de choisir vos prochaines leçons. Ce ne sont pas des certifications, ils ne correspondent que de façon approximative à des cadres formels comme le CECR, et ils n'ont aucune valeur académique ou professionnelle. Ne les présentez pas comme une qualification.",
         "Ne vous fiez jamais au tuteur pour des traductions médicales, juridiques, financières, ou critiques pour la sécurité. Si une erreur de traduction pouvait blesser quelqu'un, faites appel à un traducteur humain qualifié.",
       ],

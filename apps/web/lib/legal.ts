@@ -15,8 +15,8 @@ export const LEGAL_MINIMUM_CHARACTERS = 1500;
  * per language is an address someone eventually mistypes, and because every
  * per-locale content file already imports this module for the types below.
  */
-export const PRIVACY_CONTACT_EMAIL = 'privacy@ft-transcendence.example';
-export const LEGAL_CONTACT_EMAIL = 'legal@ft-transcendence.example';
+export const PRIVACY_CONTACT_EMAIL = 'privacy@verso.example';
+export const LEGAL_CONTACT_EMAIL = 'legal@verso.example';
 
 export interface LegalSection {
   id: string;
