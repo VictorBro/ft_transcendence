@@ -88,6 +88,29 @@ export const llmChecks = new Counter({
   registers: [registry],
 });
 
+// The Listen buttons' voice (speech/). cache: from Redis; generated: a call to
+// the TTS model; shared: a call already running for the same text;
+// unavailable: no TTS on this server, or cooling down after a 429; failed: the
+// call gave no audio. The last two send the browser back to its own voice.
+export const SPEECH_RESULTS = ['cache', 'generated', 'shared', 'unavailable', 'failed'] as const;
+export type SpeechResult = (typeof SPEECH_RESULTS)[number];
+
+export const speechRequests = new Counter({
+  name: 'ft_speech_requests_total',
+  help: 'Listen button audio by result (cache, generated, shared, unavailable, failed)',
+  labelNames: ['result'] as const,
+  registers: [registry],
+});
+
+export const speechGenerationDuration = new Histogram({
+  name: 'ft_speech_generation_duration_seconds',
+  help: 'TTS call duration by outcome (ok, or the reason it failed)',
+  labelNames: ['model', 'outcome'] as const,
+  // Up to the 30 s timeout of speech/gemini-speech.ts.
+  buckets: [0.5, 1, 2, 3, 5, 8, 13, 20, 30],
+  registers: [registry],
+});
+
 export const RESTOCK_STATUSES = ['busy', 'cooling', 'filled', 'empty', 'failed'] as const;
 export type RestockStatus = (typeof RESTOCK_STATUSES)[number];
 
@@ -185,6 +208,7 @@ for (const category of QUESTION_CATEGORIES) {
   for (const reason of RESTOCK_FAILURE_REASONS)
     questionRestockFailures.inc({ category, reason }, 0);
 }
+for (const result of SPEECH_RESULTS) speechRequests.inc({ result }, 0);
 for (const limit of ['user_minute', 'user_day', 'global_minute']) {
   discussionLimited.inc({ limit }, 0);
 }

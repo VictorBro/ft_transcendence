@@ -38,4 +38,10 @@ export const RATE_LIMITS = {
    * address (the docker gateway), so 5 was a budget for the whole machine.
    */
   login: readLimit(process.env, 'LOGIN_LIMIT_PER_MINUTE', 20),
+  /**
+   * Listen button audio a minute per account (GET /api/speech). A lesson page
+   * warms the voice of every line it shows, a dozen at most, and the cache
+   * answers most of them: 60 leaves room for a quick learner.
+   */
+  speech: readLimit(process.env, 'SPEECH_LIMIT_PER_MINUTE', 60),
 } as const;
