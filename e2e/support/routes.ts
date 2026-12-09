@@ -80,6 +80,7 @@ export const PAGE_ROUTES: PageRoute[] = [
   { path: '/en/profile', name: 'profile', onboarded: true },
   { path: '/en/profile/edit', name: 'edit profile', onboarded: true },
   { path: '/en/settings/2fa', name: 'two-factor settings', onboarded: true },
+  { path: '/en/settings/appearance', name: 'appearance settings', onboarded: true },
 ];
 
 /** JSON endpoints, checked with the request context rather than a browser. */

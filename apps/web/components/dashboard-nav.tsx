@@ -1,6 +1,7 @@
 import { CourseSwitcher } from './course-switcher';
 import { HeaderMenu } from './header-menu';
 import { LanguageSwitcher } from './language-switcher';
+import { MenuSettings } from './menu-settings';
 import { SessionNav } from './session-nav';
 import { loadCourses } from '@/lib/courses';
 import { friendPending } from '@/lib/friends';
@@ -37,7 +38,8 @@ export async function DashboardNav() {
         user={{ avatarUrl: user.avatarUrl, displayName: user.displayName }}
         requests={requests}
       >
-        {items}
+        <MenuSettings />
+        <SessionNav />
       </HeaderMenu>
     </div>
   );

@@ -1,5 +1,6 @@
 import { HeaderMenu } from './header-menu';
 import { LanguageSwitcher } from './language-switcher';
+import { MenuSettings } from './menu-settings';
 import { SessionNav } from './session-nav';
 import { friendPending } from '@/lib/friends';
 import { currentUser } from '@/lib/session';
@@ -30,7 +31,8 @@ export async function HeaderNav() {
       user={{ avatarUrl: user.avatarUrl, displayName: user.displayName }}
       requests={await friendPending()}
     >
-      {items}
+      <MenuSettings />
+      <SessionNav />
     </HeaderMenu>
   );
 }

@@ -39,7 +39,10 @@ test.describe('locale sync', () => {
     const violations = watchConsole(page);
     const patched = page.waitForResponse((response) => isLocalePatch(response.request()));
     await openMenu(page);
-    await page.getByRole('combobox', { name: 'Language' }).selectOption('de');
+    await page
+      .getByRole('group', { name: 'Language', exact: true })
+      .getByText('Deutsch', { exact: true })
+      .click();
     await expect(page).toHaveURL(home('de'));
     expect((await patched).status()).toBe(200);
     expect(await storedLocale(page)).toBe('de');

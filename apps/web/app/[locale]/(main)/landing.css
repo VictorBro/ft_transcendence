@@ -120,7 +120,9 @@
 
 /* The dark panels of the mockup are the palette inverted: ink for ground and
    the page colour for text, so they turn light in the dark theme rather than
-   sinking into the canvas. Their accents are mixed toward the text colour. */
+   sinking into the canvas. The label is mixed toward the text colour; the
+   bubble keeps the plain accent fill, the one shade of every accent that holds
+   white text at 4.5:1 (lib/theme-contrast.test.ts measures both). */
 .landing-inverse {
   background: var(--ink);
   color: var(--bg);
@@ -129,13 +131,13 @@
   color: color-mix(in srgb, var(--bg) 66%, transparent);
 }
 .landing-inverse-3 {
-  color: color-mix(in srgb, var(--bg) 55%, transparent);
+  color: color-mix(in srgb, var(--bg) 60%, transparent);
 }
 .landing-inverse-fill {
   background: color-mix(in srgb, var(--bg) 10%, transparent);
 }
 .landing-inverse-accent {
-  background: color-mix(in oklab, var(--accent), var(--bg) 15%);
+  background: var(--accent);
   color: var(--on-accent);
 }
 .landing-inverse-label {
