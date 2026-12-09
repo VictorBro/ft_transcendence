@@ -9,7 +9,7 @@
 # Every value is `${VAR:-default}` so the stack also comes up with no .env file,
 # which is what CI does. Copy .env.example to .env to change any of them.
 
-name: ft_transcendence
+name: verso
 
 # Every service logs through Docker's json-file driver, which keeps a log
 # forever unless told otherwise. Caddy's access log holds each visitor's IP
@@ -40,7 +40,7 @@ services:
     environment:
       # Extra site address served with the same internal CA, for reaching the
       # stack from another device. See the Caddyfile header and .env.example.
-      CADDY_EXTRA_HOSTNAME: ${CADDY_EXTRA_HOSTNAME:-ft-transcendence.test}
+      CADDY_EXTRA_HOSTNAME: ${CADDY_EXTRA_HOSTNAME:-verso.test}
     ports:
       # Overridable for hosts that cannot bind ports below 1024 (rootless
       # Docker on a sudo-less school machine): .devcontainer/initialize.sh
@@ -115,7 +115,7 @@ services:
       # so the api always has the password the database was created with. Never
       # from .env or the shell: make exports a DATABASE_URL for the natively run
       # tests, whose host this network may not have.
-      DATABASE_URL: postgresql://${POSTGRES_USER:-ft}:${POSTGRES_PASSWORD:-ft_local_dev}@db:5432/${POSTGRES_DB:-ft_transcendence}?schema=public
+      DATABASE_URL: postgresql://${POSTGRES_USER:-ft}:${POSTGRES_PASSWORD:-ft_local_dev}@db:5432/${POSTGRES_DB:-verso}?schema=public
       REDIS_URL: ${REDIS_URL:-redis://redis:6379}
       SESSION_SECRET: ${SESSION_SECRET:-dev-only-session-secret-change-me-at-least-32-chars}
       LLM_PROVIDER: ${LLM_PROVIDER:-fixture}
@@ -144,7 +144,7 @@ services:
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-ft}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-ft_local_dev}
-      POSTGRES_DB: ${POSTGRES_DB:-ft_transcendence}
+      POSTGRES_DB: ${POSTGRES_DB:-verso}
     volumes:
       # Mounted one level above PGDATA on purpose. The Postgres 18 images moved
       # the data directory to /var/lib/postgresql/18/docker, so a volume at the
@@ -286,7 +286,7 @@ services:
     environment:
       # The app's role, a superuser, as the API already uses. A pg_monitor role
       # would need a step in migrate and a third secret.
-      DATA_SOURCE_URI: db:5432/${POSTGRES_DB:-ft_transcendence}?sslmode=disable
+      DATA_SOURCE_URI: db:5432/${POSTGRES_DB:-verso}?sslmode=disable
       DATA_SOURCE_USER: ${POSTGRES_USER:-ft}
       DATA_SOURCE_PASS: ${POSTGRES_PASSWORD:-ft_local_dev}
     networks:

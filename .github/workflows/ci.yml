@@ -105,11 +105,11 @@ jobs:
         env:
           POSTGRES_USER: ft
           POSTGRES_PASSWORD: ft_local_dev
-          POSTGRES_DB: ft_transcendence
+          POSTGRES_DB: verso
         ports:
           - 5432:5432
         options: >-
-          --health-cmd "pg_isready -U ft -d ft_transcendence"
+          --health-cmd "pg_isready -U ft -d verso"
           --health-interval 5s
           --health-timeout 5s
           --health-retries 10
@@ -160,7 +160,7 @@ jobs:
           # is the container itself.
           docker run --rm \
             --network host \
-            -e DATABASE_URL="postgresql://ft:ft_local_dev@127.0.0.1:5432/ft_transcendence?schema=public" \
+            -e DATABASE_URL="postgresql://ft:ft_local_dev@127.0.0.1:5432/verso?schema=public" \
             -e REDIS_URL="redis://127.0.0.1:6379" \
             -e SESSION_SECRET="ci-only-session-secret-at-least-32-characters-long" \
             -v "$PWD/coverage:/coverage" \

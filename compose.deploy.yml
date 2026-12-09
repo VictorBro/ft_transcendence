@@ -21,7 +21,7 @@
 # Everything else arrives from ghcr.io, which serves these packages publicly, so
 # the host needs no registry login.
 
-name: ft_transcendence
+name: verso
 
 # Every service logs through Docker's json-file driver, which keeps a log
 # forever unless told otherwise. Caddy's access log holds each visitor's IP
@@ -96,7 +96,7 @@ services:
       NODE_ENV: production
       PORT: 3001
       APP_VERSION: ${IMAGE_TAG:-latest}
-      DATABASE_URL: postgresql://${POSTGRES_USER:-ft}:${POSTGRES_PASSWORD:?set a real database password}@db:5432/${POSTGRES_DB:-ft_transcendence}?schema=public
+      DATABASE_URL: postgresql://${POSTGRES_USER:-ft}:${POSTGRES_PASSWORD:?set a real database password}@db:5432/${POSTGRES_DB:-verso}?schema=public
       REDIS_URL: redis://redis:6379
       # No fallback: inheriting a default would sign production cookies with a
       # secret that is public in this repo.
@@ -148,7 +148,7 @@ services:
       db:
         condition: service_healthy
     environment:
-      DATABASE_URL: postgresql://${POSTGRES_USER:-ft}:${POSTGRES_PASSWORD:?set a real database password}@db:5432/${POSTGRES_DB:-ft_transcendence}?schema=public
+      DATABASE_URL: postgresql://${POSTGRES_USER:-ft}:${POSTGRES_PASSWORD:?set a real database password}@db:5432/${POSTGRES_DB:-verso}?schema=public
       # Empty: no demo learners. Only this one-shot service gets it, never the
       # api (SEED_ONLY in scripts/check-env-example.sh).
       DEMO_PASSWORD: ${DEMO_PASSWORD:-}
@@ -162,7 +162,7 @@ services:
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-ft}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set a real database password}
-      POSTGRES_DB: ${POSTGRES_DB:-ft_transcendence}
+      POSTGRES_DB: ${POSTGRES_DB:-verso}
     volumes:
       # One level above PGDATA: Postgres 18 moved the data directory, so a
       # volume at /var/lib/postgresql/data would hold nothing.

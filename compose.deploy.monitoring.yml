@@ -117,7 +117,7 @@ services:
     logging: *logging
     image: ghcr.io/prometheus-community/postgres-exporter:v0.20.1
     environment:
-      DATA_SOURCE_URI: db:5432/${POSTGRES_DB:-ft_transcendence}?sslmode=disable
+      DATA_SOURCE_URI: db:5432/${POSTGRES_DB:-verso}?sslmode=disable
       DATA_SOURCE_USER: ${POSTGRES_USER:-ft}
       DATA_SOURCE_PASS: ${POSTGRES_PASSWORD:?set a real database password}
     networks:
