@@ -87,7 +87,6 @@
   /* Glass: only for what floats above content. */
   --glass: rgba(246, 245, 243, 0.68);
   --glass-strong: rgba(255, 255, 255, 0.82);
-  --glass-blur: 22px;
   --rim: rgba(255, 255, 255, 0.7);
 
   /* Elevation: a half-pixel ring and a soft shadow, never a 1px grey border. */
@@ -413,7 +412,6 @@
   z-index: 60;
   background: rgba(0, 0, 0, 0.18);
   backdrop-filter: blur(4px);
-  -webkit-backdrop-filter: blur(4px);
   opacity: 0;
   pointer-events: none;
   transition: opacity 200ms var(--ease-verso);
@@ -438,9 +436,8 @@
   overscroll-behavior: contain;
   border-radius: 26px;
   padding: 8px 8px 10px;
-  background: var(--glass-strong);
-  backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  backdrop-filter: blur(24px) saturate(1.8);
   box-shadow: var(--e-float);
   outline: none;
   opacity: 0;
@@ -735,18 +732,30 @@ html {
 }
 
 /* Glass floats above content: the header, menus, dialogs, toasts. It blurs what
-   it covers and carries a light rim on its top edge. */
+   it covers and carries a light rim on its top edge.
+
+   Every backdrop-filter in this file is written once, unprefixed, with literal
+   values. Lightning CSS adds the -webkit- copy itself, and given both it kept
+   only the prefixed one, which Chrome ignores; Safari in turn drops a
+   -webkit-backdrop-filter whose value holds a var(). Either way the glass
+   showed the page through it, sharp. */
 @utility glass {
   background: var(--glass);
-  backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
+  backdrop-filter: blur(22px) saturate(1.8);
   box-shadow: var(--e-glass);
 }
 
 @utility glass-strong {
   background: var(--glass-strong);
-  backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
+  backdrop-filter: blur(22px) saturate(1.8);
+  box-shadow: var(--e-glass);
+}
+
+/* The header bar: nearly opaque, so the page scrolling under it is a blur of
+   colour, never words to read through it. */
+@utility glass-bar {
+  background: color-mix(in srgb, var(--surface) 86%, transparent);
+  backdrop-filter: blur(24px) saturate(1.8);
   box-shadow: var(--e-glass);
 }
 
@@ -754,7 +763,6 @@ html {
 @utility glass-control {
   background: var(--glass-strong);
   backdrop-filter: blur(16px) saturate(1.8);
-  -webkit-backdrop-filter: blur(16px) saturate(1.8);
   box-shadow: var(--e-control);
 }
 

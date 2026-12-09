@@ -1,4 +1,5 @@
-import { getTranslations } from 'next-intl/server';
+import { getLocale, getTranslations } from 'next-intl/server';
+import { SUPPORTED_LOCALES, type Locale } from '@ft/shared';
 
 import { Link } from '@/i18n/navigation';
 import { friendPending } from '@/lib/friends';
@@ -22,19 +23,35 @@ export async function SessionNav() {
   const t = await getTranslations('SessionNav');
 
   if (user === null) {
+    const locale = (await getLocale()) as Locale;
+    const all = await Promise.all(
+      SUPPORTED_LOCALES.map(async (lang) => ({
+        lang,
+        t: await getTranslations({ locale: lang, namespace: 'SessionNav' }),
+      })),
+    );
+    const steady = (key: 'signIn' | 'createAccount') => (
+      <SteadyLabel
+        current={locale}
+        labels={all.map(({ lang, t: tl }) => ({ lang, text: tl(key) }))}
+      />
+    );
+
+    // On a phone the bar holds the mark, the languages and Sign in; creating
+    // an account is the hero's first button, and the sign-in page links to it.
     return (
-      <nav aria-label={t('accountNav')} className="flex items-center gap-3 text-sm">
+      <nav aria-label={t('accountNav')} className="flex items-center gap-2 text-sm sm:gap-3">
         <Link
           href="/login"
-          className="px-1.5 font-medium text-ink underline-offset-4 hover:underline"
+          className="inline-flex h-control-md items-center px-1.5 font-medium whitespace-nowrap text-ink underline-offset-4 hover:underline"
         >
-          {t('signIn')}
+          {steady('signIn')}
         </Link>
         <Link
           href="/signup"
-          className="press inline-flex h-control-md items-center rounded-full bg-accent px-3.5 font-medium text-on-accent shadow-filled active:bg-accent-press"
+          className="press inline-flex h-control-md items-center rounded-full bg-accent px-3.5 font-medium whitespace-nowrap text-on-accent shadow-filled active:bg-accent-press max-sm:hidden"
         >
-          {t('createAccount')}
+          {steady('createAccount')}
         </Link>
       </nav>
     );
@@ -77,5 +94,34 @@ export async function SessionNav() {
         <LogOutButton />
       </nav>
     </>
+  );
+}
+
+/**
+ * A label as wide as its longest translation: every one is laid in the same
+ * grid cell and only the current one shows. Switching the language then
+ * changes the words but not the width, so the bar's buttons stay put under
+ * the finger instead of sliding with each language's length.
+ */
+function SteadyLabel({
+  current,
+  labels,
+}: {
+  current: Locale;
+  labels: { lang: Locale; text: string }[];
+}) {
+  return (
+    <span className="grid justify-items-center">
+      {labels.map(({ lang, text }) => (
+        <span
+          key={lang}
+          lang={lang}
+          aria-hidden={lang === current ? undefined : true}
+          className={`col-start-1 row-start-1 ${lang === current ? '' : 'invisible'}`}
+        >
+          {text}
+        </span>
+      ))}
+    </span>
   );
 }

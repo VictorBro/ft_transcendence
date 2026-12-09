@@ -67,7 +67,7 @@ export function Shell({ brand, nav, tabs, tabbar, fill = false, footer, children
         <header
           className={`${CONTAINER} pointer-events-none sticky top-0 z-50 shrink-0 pt-[calc(8px+var(--sat))] sm:pt-[calc(12px+var(--sat))]`}
         >
-          <div className="glass pointer-events-auto relative flex flex-wrap items-center justify-between gap-x-4 gap-y-3 rounded-window py-2 pr-2 pl-4 sm:pl-5">
+          <div className="glass-bar pointer-events-auto relative flex items-center justify-between gap-3 rounded-window py-2 pr-2 pl-4 sm:gap-4 sm:pl-5">
             {brand}
             {tabs}
             {nav}

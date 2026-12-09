@@ -9,37 +9,7 @@
   background: var(--canvas);
 }
 
-/* Drifting squares, the drawn check and the bobbing cards. */
-@keyframes landing-up {
-  0%,
-  100% {
-    transform: translate(0, 0);
-  }
-  50% {
-    transform: translate(6px, -10px);
-  }
-}
-
-@keyframes landing-down {
-  0%,
-  100% {
-    transform: translate(0, 0);
-  }
-  50% {
-    transform: translate(-6px, 8px);
-  }
-}
-
-@keyframes landing-draw {
-  0% {
-    stroke-dashoffset: 60;
-  }
-  35%,
-  100% {
-    stroke-dashoffset: 0;
-  }
-}
-
+/* The bobbing cards. */
 @keyframes landing-float {
   0%,
   100% {
@@ -50,16 +20,6 @@
   }
 }
 
-.landing-up {
-  animation: landing-up 7s ease-in-out infinite;
-}
-.landing-down {
-  animation: landing-down 7s ease-in-out infinite;
-}
-.landing-draw {
-  stroke-dasharray: 60;
-  animation: landing-draw 3.5s ease-out infinite;
-}
 .landing-float-1 {
   animation: landing-float 6s ease-in-out infinite;
 }
@@ -71,9 +31,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .landing-up,
-  .landing-down,
-  .landing-draw,
   .landing-float-1,
   .landing-float-2,
   .landing-float-3 {
@@ -81,13 +38,40 @@
   }
 }
 
-/* The hero's illustration is drawn on a fixed 540 × 560 stage, its cards
+/* The hero is the first screen, exactly: the viewport less the header bar
+   above it (its pill, 60px, under an 8px or 12px gap and the notch) and the
+   main column's top padding (32px, 48px from sm). Side by side, from where
+   the two columns fit in a row, the whole section fills it; stacked below
+   that, the text alone fills the first screen and the illustration waits
+   under the fold. */
+.landing {
+  --first-screen: calc(100svh - var(--sat) - 100px);
+
+  @media (min-width: 640px) {
+    --first-screen: calc(100svh - var(--sat) - 120px);
+  }
+}
+
+@media (max-width: 1079.98px) {
+  .landing-hero-text {
+    min-height: var(--first-screen);
+  }
+}
+
+@media (min-width: 1080px) {
+  .landing-hero {
+    min-height: var(--first-screen);
+    padding-bottom: 0;
+  }
+}
+
+/* The hero's illustration is drawn on a fixed 540 × 430 stage, its cards
    placed in pixels as in the mockup. Below the width it needs, zoom shrinks
    the whole stage, text included, so nothing overlaps or runs off a phone.
    The steps keep 540 × zoom inside the screen less the page's gutters. */
 .landing-stage {
   width: 540px;
-  height: 560px;
+  height: 430px;
 }
 
 @media (max-width: 563px) {

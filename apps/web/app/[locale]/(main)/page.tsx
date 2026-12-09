@@ -39,8 +39,8 @@ export default async function HomePage() {
   return (
     <div className="landing flex flex-col">
       {/* Hero */}
-      <section className="flex flex-wrap items-center gap-12 pt-4 pb-14 sm:pt-10 lg:pb-[72px]">
-        <div className="flex min-w-0 flex-[1_1_480px] flex-col gap-7">
+      <section className="landing-hero flex flex-wrap content-center items-center gap-12 pb-14">
+        <div className="landing-hero-text flex min-w-0 flex-[1_1_480px] flex-col justify-center gap-7">
           <p className="m-0 inline-flex h-8 items-center gap-2 self-start rounded-full bg-surface pr-3.5 pl-1.5 text-[13px] font-medium shadow-[0_0_0_0.5px_var(--ring)]">
             <span className="rounded-full bg-accent-soft px-2 py-[3px] font-semibold text-accent-press">
               {t('badgeNew')}
@@ -88,32 +88,7 @@ export default async function HomePage() {
               correct: t('demo.correct'),
             }}
           >
-            <svg
-              aria-hidden
-              viewBox="0 0 64 64"
-              className="landing-up absolute top-5 right-2.5 size-[340px]"
-            >
-              <rect x="4" y="4" width="56" height="56" rx="17" fill="var(--accent)" />
-            </svg>
-            <svg
-              aria-hidden
-              viewBox="0 0 64 64"
-              className="landing-down absolute top-[150px] left-[60px] size-[360px]"
-            >
-              <rect x="1" y="1" width="62" height="62" rx="20" fill="var(--canvas)" />
-              <rect x="5" y="5" width="54" height="54" rx="16" fill="var(--ink)" />
-              <path
-                className="landing-draw"
-                d="M21 27l11 17 11-17"
-                fill="none"
-                stroke="var(--bg)"
-                strokeWidth="5"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-
-            <div className="landing-float-1 absolute top-10 left-0 flex w-[250px] items-center gap-3.5 rounded-card bg-surface p-[18px] shadow-float">
+            <div className="landing-float-1 absolute top-[70px] left-0 flex w-[250px] items-center gap-3.5 rounded-card bg-surface p-[18px] shadow-float">
               <div aria-hidden className="relative size-[60px] shrink-0">
                 <svg viewBox="0 0 120 120" className="size-[60px]">
                   <circle
@@ -148,7 +123,7 @@ export default async function HomePage() {
               </div>
             </div>
 
-            <div className="landing-float-3 absolute bottom-0 left-[30px] flex items-center gap-2.5 rounded-full bg-surface py-3 pr-4 pl-3 shadow-float">
+            <div className="landing-float-3 absolute top-[356px] left-[30px] flex items-center gap-2.5 rounded-full bg-surface py-3 pr-4 pl-3 shadow-float">
               <span className="grid size-9 place-items-center rounded-full bg-warning-soft">
                 <FlameIcon />
               </span>

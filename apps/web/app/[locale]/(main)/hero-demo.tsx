@@ -45,7 +45,7 @@ export function HeroDemo({ labels, children }: HeroDemoProps) {
       <div className="landing-stage relative">
         {children}
 
-        <div className="landing-float-2 absolute top-[300px] right-0 flex w-80 flex-col gap-3 rounded-card bg-surface p-[18px] shadow-float">
+        <div className="landing-float-2 absolute top-[150px] right-0 flex w-80 flex-col gap-3 rounded-card bg-surface p-[18px] shadow-float">
           <div className="flex items-center justify-between">
             <span className="text-xs font-semibold text-accent">{labels.answer}</span>
             <span className="rounded-full bg-success-soft px-[9px] py-[3px] text-xs font-semibold text-[color-mix(in_oklab,var(--success),var(--ink)_25%)]">
