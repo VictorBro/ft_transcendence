@@ -689,17 +689,28 @@ main:has(.lesson-view:not(.lesson-start)) {
   gap: 8px;
   margin: 0;
 }
+/* Each card spans two rows of the list's grid and takes them as its own
+   (subgrid): every label in a row of cards shares one track and every value
+   the next, so a label that wraps to two lines pushes all the values of its
+   row down together instead of only its own. */
 .lesson-start-facts > div {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  row-gap: 4px;
+  align-content: start;
   padding: 12px 14px;
   border-radius: 16px;
   background: var(--sunken);
 }
 .lesson-start-facts dt {
+  align-self: start;
   color: var(--ink-2);
   font-size: 13px;
 }
 .lesson-start-facts dd {
-  margin: 2px 0 0;
+  align-self: start;
+  margin: 0;
   font-size: 22px;
   font-weight: 700;
   letter-spacing: -0.02em;
