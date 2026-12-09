@@ -39,7 +39,7 @@ describe('two factor (e2e)', () => {
   };
   const codeNow = () =>
     new OTPAuth.TOTP({
-      issuer: 'ft_transcendence',
+      issuer: 'Verso',
       label: email,
       algorithm: 'SHA1',
       digits: 6,

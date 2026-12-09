@@ -326,7 +326,7 @@ test.describe('authentication in the browser', () => {
     // authenticator app would.
     const secret = (await page.locator('code').innerText()).trim();
     const totp = new TOTP({
-      issuer: 'ft_transcendence',
+      issuer: 'Verso',
       label: email,
       algorithm: 'SHA1',
       digits: 6,
@@ -367,7 +367,7 @@ test.describe('authentication in the browser', () => {
     await page.getByRole('button', { name: 'Set up' }).click();
     const secret = (await page.locator('code').innerText()).trim();
     const totp = new TOTP({
-      issuer: 'ft_transcendence',
+      issuer: 'Verso',
       label: fields.email,
       algorithm: 'SHA1',
       digits: 6,

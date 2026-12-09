@@ -9,7 +9,7 @@ const EMAIL = 'learner@example.com';
 
 function currentCode(secret: string): string {
   return new OTPAuth.TOTP({
-    issuer: 'ft_transcendence',
+    issuer: 'Verso',
     label: EMAIL,
     algorithm: 'SHA1',
     digits: 6,

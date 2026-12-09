@@ -264,7 +264,7 @@ describe('gateway (e2e)', () => {
 
       const setup = await agent.post('/api/auth/2fa/setup').expect(200);
       const code = new OTPAuth.TOTP({
-        issuer: 'ft_transcendence',
+        issuer: 'Verso',
         label: email2fa,
         algorithm: 'SHA1',
         digits: 6,
