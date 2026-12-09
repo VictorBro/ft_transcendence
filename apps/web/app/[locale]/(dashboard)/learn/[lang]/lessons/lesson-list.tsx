@@ -30,7 +30,7 @@ import { FoldDetails } from './fold-details';
 // The course home's look (today.tsx) and the form fields' (components/form.tsx).
 const HEADING = `text-[13px] font-medium ${MUTED}`;
 const FIELD =
-  'h-control-md cursor-pointer rounded-full bg-fill-2 pr-7 pl-3 text-sm font-medium text-ink outline-none transition-colors hover:bg-fill-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent';
+  'h-control-md cursor-pointer appearance-none rounded-full bg-fill-2 pr-9 pl-3.5 text-sm font-medium text-ink outline-none transition-colors hover:bg-fill-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent';
 const TEXT_LINK =
   'inline-flex min-h-11 items-center text-sm font-medium text-accent underline-offset-4 hover:underline';
 /** Warning and success as text on their soft fill: mixed with ink to read at 4.5:1. */
@@ -283,13 +283,23 @@ function Select({
       {/* The selects say enough on a phone, where the row is short of room. */}
       <span className="max-sm:sr-only">{label}</span>
       {/* Not keyed on its value: a new node would drop the focus. LiveForm moves its default. */}
-      <select name={name} defaultValue={value} className={`${FIELD} max-lg:min-h-11`}>
-        {options.map((option) => (
-          <option key={option.value} value={option.value}>
-            {option.label}
-          </option>
-        ))}
-      </select>
+      {/* The browser's own arrow is dropped (appearance-none): Chrome pins it
+        to the very edge, each browser elsewhere. Ours sits as far in from the
+        right as the text is from the left, centred on the pill's curve. */}
+      <span className="relative flex">
+        <select name={name} defaultValue={value} className={`${FIELD} max-lg:min-h-11`}>
+          {options.map((option) => (
+            <option key={option.value} value={option.value}>
+              {option.label}
+            </option>
+          ))}
+        </select>
+        <Icon
+          name="chevronDown"
+          className="pointer-events-none absolute top-1/2 right-3 size-4 -translate-y-1/2 text-ink-2"
+          strokeWidth={2.2}
+        />
+      </span>
     </label>
   );
 }
