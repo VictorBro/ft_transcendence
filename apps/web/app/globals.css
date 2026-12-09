@@ -912,3 +912,13 @@ html {
     scroll-padding-top: var(--shell-top);
   }
 }
+
+/* A pane that scrolls without showing a bar, in every browser: Firefox reads
+   scrollbar-width, Chrome and Safari the pseudo-element. */
+@utility scrollbar-none {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

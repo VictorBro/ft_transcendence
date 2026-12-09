@@ -68,7 +68,7 @@ export default async function AchievementsPage({ params }: { params: Promise<{ l
   return (
     <div className="flex h-full min-h-0 flex-col gap-6 lg:flex-row">
       <RefreshOn events={[SERVER_EVENTS.COURSE_UPDATED]} />
-      <div className="under-header relative -mx-3 -my-3 flex min-w-0 flex-1 flex-col gap-6 px-3 py-3 lg:overflow-y-auto">
+      <div className="under-header relative -mx-3 -my-3 flex min-w-0 flex-1 flex-col gap-6 px-3 py-3 scrollbar-none lg:overflow-y-auto">
         <div className="flex flex-col gap-2">
           <Link
             href={`/learn/${course.lang}`}
@@ -235,7 +235,7 @@ async function HowItWorks() {
       aria-labelledby="how-heading"
       // Its own scroller on a wide screen: focusable, so Safari's keyboard reaches the end of the rules.
       tabIndex={0}
-      className="flex flex-col gap-6 rounded-card bg-surface shadow-raised p-6 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:min-h-0 lg:overflow-y-auto"
+      className="flex flex-col gap-6 rounded-card bg-surface shadow-raised p-6 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:min-h-0 lg:overflow-y-auto scrollbar-none"
     >
       <h2 id="how-heading" className="text-lg font-semibold text-slate-100">
         {t('howItWorks')}
