@@ -102,7 +102,7 @@ export function PlacementExam({
   }
 
   return (
-    <div className="relative -mx-3 -my-3 flex min-w-0 flex-col px-3 py-3 scrollbar-none [&::-webkit-scrollbar]:hidden lg:h-full lg:overflow-y-auto">
+    <div className="under-header relative -mx-3 -my-3 flex min-w-0 flex-col px-3 py-3 scrollbar-none [&::-webkit-scrollbar]:hidden lg:h-[calc(100%-0.75rem+var(--shell-top))] lg:overflow-y-auto">
       {state === null ? (
         <StartScreen
           lang={lang}

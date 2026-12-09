@@ -68,7 +68,7 @@ export default async function AchievementsPage({ params }: { params: Promise<{ l
   return (
     <div className="flex h-full min-h-0 flex-col gap-6 lg:flex-row">
       <RefreshOn events={[SERVER_EVENTS.COURSE_UPDATED]} />
-      <div className="relative -mx-3 -my-3 flex min-w-0 flex-1 flex-col gap-6 px-3 py-3 lg:overflow-y-auto">
+      <div className="under-header relative -mx-3 -my-3 flex min-w-0 flex-1 flex-col gap-6 px-3 py-3 lg:overflow-y-auto">
         <div className="flex flex-col gap-2">
           <Link
             href={`/learn/${course.lang}`}

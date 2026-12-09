@@ -74,7 +74,7 @@ export default async function LessonsPage({
     // The dashboard shell is pinned to the viewport from lg: this pane owns the scroll, as on the course home.
     <div
       data-scroll-pane
-      className="relative -mx-3 -my-3 min-h-0 flex-1 px-3 py-3 scrollbar-none [&::-webkit-scrollbar]:hidden lg:overflow-y-auto"
+      className="under-header relative -mx-3 -my-3 min-h-0 flex-1 px-3 py-3 scrollbar-none [&::-webkit-scrollbar]:hidden lg:overflow-y-auto"
     >
       {/* One form around it all: the search, the chips, the folds and the toolbar. */}
       <LiveForm lang={course.lang} className="group mx-auto flex w-full max-w-6xl flex-col gap-5">

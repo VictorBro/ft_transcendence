@@ -67,7 +67,7 @@ export default async function CoursePage({ params }: { params: Promise<{ lang: s
   return (
     // One pane: from lg the shell leaves the scrolling to the page, below it the
     // shell scrolls. The column wraps under the main one when they do not fit.
-    <div className="relative flex flex-wrap items-start gap-5 [scrollbar-width:none] lg:-m-3 lg:h-[calc(100%+1.5rem)] lg:overflow-y-auto lg:p-3 [&::-webkit-scrollbar]:hidden">
+    <div className="under-header relative flex flex-wrap items-start gap-5 [scrollbar-width:none] lg:-m-3 lg:h-[calc(100%+0.75rem+var(--shell-top))] lg:overflow-y-auto lg:p-3 [&::-webkit-scrollbar]:hidden">
       {/* Any course's change, not only this one's: the switcher lists them all. */}
       <RefreshOn events={[SERVER_EVENTS.COURSE_UPDATED]} />
 

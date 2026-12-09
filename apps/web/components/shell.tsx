@@ -66,7 +66,8 @@ export function Shell({ brand, nav, tabs, tabbar, fill = false, footer, children
         {/* Only the pill is painted: the header box around it stays transparent. */}
         {/* Its corners nest: every control at its right end is 40px tall and
             round, 8px in from the edge, so the pill (56px, fully round) curves
-            around it at 20 + 8 = 28px. Keep anything new there at 40px. */}
+            around it at 20 + 8 = 28px. Keep anything new there at 40px: the
+            landing hero and --shell-top (globals.css) count on the 56px. */}
         <header
           className={`${CONTAINER} pointer-events-none sticky top-0 z-50 shrink-0 pt-[calc(8px+var(--sat))] sm:pt-[calc(12px+var(--sat))]`}
         >

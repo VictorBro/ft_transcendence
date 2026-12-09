@@ -890,3 +890,25 @@ html {
     font-size: max(16px, 1em);
   }
 }
+
+/*
+  From lg the course shell is pinned and each page scrolls in a pane of its
+  own. A pane that starts below the header cuts its content off sharp at the
+  bar's foot; this one reaches up behind the header instead, its padding
+  keeping the first line where it was, so what scrolls passes under the
+  frosted bar as it does on the landing page.
+
+  --shell-top is everything above main's content: the header's 12px gap and
+  the notch, its 56px pill, and main's 20px top padding (Shell, `fill`).
+  A pane with a set height adds it back (see learn/[lang]/page.tsx).
+*/
+@media (min-width: 64rem) {
+  [data-shell] {
+    --shell-top: calc(88px + var(--sat));
+  }
+  .under-header {
+    margin-top: calc(-1 * var(--shell-top));
+    padding-top: var(--shell-top);
+    scroll-padding-top: var(--shell-top);
+  }
+}
