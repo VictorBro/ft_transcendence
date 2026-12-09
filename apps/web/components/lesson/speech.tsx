@@ -1,14 +1,21 @@
 'use client';
 
-import { useCallback, useSyncExternalStore } from 'react';
+import { useCallback, useEffect, useSyncExternalStore } from 'react';
 import { useTranslations } from 'next-intl';
 import type { Language } from '@ft/shared';
 import { pickVoice, SPEECH_RATE, spokenText } from '@/lib/voice';
+import {
+  createServerVoice,
+  createSpeechInfo,
+  createSpeechWarmer,
+  speechUrl,
+} from '@/lib/speech-client';
 
 /*
- * Speech through the browser's speechSynthesis (#147). Nothing in a lesson
- * needs a voice: without one for the course language, the Listen buttons
- * are not rendered and the lesson plays on.
+ * Speech for the Listen buttons. The server's neural voice (GET /api/speech)
+ * when it has one; the browser's speechSynthesis (#147) otherwise, and
+ * whenever the server's audio fails. Nothing in a lesson needs a voice:
+ * with neither, the Listen buttons are not rendered and the lesson plays on.
  */
 
 const synth = () =>
@@ -28,9 +35,22 @@ function voiceFor(lang: Language): SpeechSynthesisVoice | null {
   return pickVoice(voices, lang);
 }
 
-/** Stops what is being read aloud, if anything. */
+// One of each per page: /api/speech/info is asked once, one audio plays at a time.
+const serverInfo = createSpeechInfo();
+const serverVoice = createServerVoice({ createAudio: (src) => new Audio(src) });
+const warm = createSpeechWarmer({ usable: serverVoice.usable });
+
+/** Stops what is being read aloud, if anything, by either voice. */
 export function stopSpeech() {
+  serverVoice.stop();
   synth()?.cancel();
+}
+
+/** Whether the server reads aloud: false on the server render and until /api/speech/info says yes. */
+function useServerVoice(): boolean {
+  const available = useSyncExternalStore(serverInfo.subscribe, serverInfo.available, () => false);
+  useEffect(() => serverInfo.ensure(), []);
+  return available;
 }
 
 /** Speaks a text of the course language; null while there is no voice for it. */
@@ -41,7 +61,8 @@ export function useSpeech(lang: Language): ((text: string) => void) | null {
     () => voiceFor(lang)?.voiceURI ?? null,
     () => null,
   );
-  const speak = useCallback(
+  const server = useServerVoice();
+  const speakHere = useCallback(
     (text: string) => {
       const s = synth();
       const voice = s?.getVoices().find((v) => v.voiceURI === uri);
@@ -56,7 +77,30 @@ export function useSpeech(lang: Language): ((text: string) => void) | null {
     },
     [uri],
   );
-  return uri ? speak : null;
+  const speak = useCallback(
+    (text: string) => {
+      const src = server ? speechUrl(lang, text) : null;
+      stopSpeech();
+      if (src) serverVoice.play(src, () => speakHere(text));
+      else speakHere(text);
+    },
+    [server, lang, speakHere],
+  );
+  return uri || server ? speak : null;
+}
+
+/**
+ * Speaks `text`; null while there is no voice for it. With the server's
+ * voice, its audio is asked for once on mount, so the click plays at once.
+ */
+export function useListen(lang: Language, text: string): (() => void) | null {
+  const speak = useSpeech(lang);
+  const server = useServerVoice();
+  useEffect(() => {
+    const src = server ? speechUrl(lang, text) : null;
+    if (src) warm(src);
+  }, [server, lang, text]);
+  return speak ? () => speak(text) : null;
 }
 
 /** The speaker button of the mockups: reads `text` aloud. Rendered only when a voice exists. */
@@ -70,8 +114,8 @@ export function ListenButton({
   size?: 'sm' | 'md';
 }) {
   const t = useTranslations('Lesson');
-  const speak = useSpeech(lang);
-  if (!speak) return null;
+  const listen = useListen(lang, text);
+  if (!listen) return null;
   return (
     <button
       type="button"
@@ -79,7 +123,7 @@ export function ListenButton({
       onClick={(event) => {
         // A speaker inside a clickable card speaks, and does nothing else.
         event.stopPropagation();
-        speak(text);
+        listen();
       }}
       className={`lesson-listen ${size === 'sm' ? 'is-small' : ''}`}
       data-listen
