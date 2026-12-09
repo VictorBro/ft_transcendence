@@ -33,6 +33,7 @@ ouvre son [index.html](index.html) depuis ton clone.
 | ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [index.html](index.html)                       | La version française de la page d'accueil du site GitHub Pages : le produit sur une page, les milestones et leurs issues avec leur état en direct depuis GitHub |
 | [defence.md](defence.md)                       | Le déroulé de la soutenance : quel module, quel compte, qui le montre, les vérifications obligatoires et ce qu'il faut préparer |
+| [comment-marchent-les-tests.md](comment-marchent-les-tests.md) | Où tournent les tests unitaires, Supertest et Playwright, qui les lance (Makefile, CI) et contre quelle pile Docker |
 | [backlog.md](backlog.md)                       | Le travail qu'on sait devoir faire, pas encore planifié                                                                                                         |
 | [code-ownership.md](../docs/code-ownership.md) | Qui a touché quel fichier, et dans quelles pull requests, en français : le point de départ de chaque dossier de transcendence-course/                           |
 
