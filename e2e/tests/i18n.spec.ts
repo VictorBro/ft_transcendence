@@ -55,7 +55,10 @@ test.describe('internationalisation', () => {
           name: "Apprends une langue avec un tuteur qui s'adapte à toi",
         }),
       ).toBeVisible();
-      await expect(page.getByRole('link', { name: 'Se connecter' })).toBeVisible();
+      // The header's: the page's closing call to action has one too.
+      await expect(
+        page.getByRole('banner').getByRole('link', { name: 'Se connecter' }),
+      ).toBeVisible();
     });
 
     test('the home page renders in German', async ({ page }) => {
@@ -67,7 +70,7 @@ test.describe('internationalisation', () => {
           name: 'Lerne eine Sprache mit einem Tutor, der sich dir anpasst',
         }),
       ).toBeVisible();
-      await expect(page.getByRole('link', { name: 'Anmelden' })).toBeVisible();
+      await expect(page.getByRole('banner').getByRole('link', { name: 'Anmelden' })).toBeVisible();
     });
 
     // Regression guard for the fallback in lib/legal-content/index.ts: before

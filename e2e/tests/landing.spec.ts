@@ -60,7 +60,13 @@ test.describe('post-auth landing', () => {
 
   test('the home page offers a signed out visitor a way to start', async ({ page }) => {
     await page.goto('/en');
-    await expect(page.getByRole('link', { name: 'Start now' })).toHaveAttribute(
+    // The hero and the closing call to action, each its own label.
+    const main = page.getByRole('main');
+    await expect(main.getByRole('link', { name: 'Start for free' })).toHaveAttribute(
+      'href',
+      '/en/signup',
+    );
+    await expect(main.getByRole('link', { name: 'Start now' })).toHaveAttribute(
       'href',
       '/en/signup',
     );
@@ -69,7 +75,12 @@ test.describe('post-auth landing', () => {
   test('the home page takes a signed-in learner back to their course', async ({ onboarded }) => {
     await onboarded.goto(`/en/learn/${ONBOARDED_COURSE.lang}`);
     await onboarded.goto('/en');
-    await onboarded.getByRole('link', { name: 'Continue learning' }).click();
+    // The hero and the closing call to action both offer it: the first will do.
+    await onboarded
+      .getByRole('main')
+      .getByRole('link', { name: 'Continue learning' })
+      .first()
+      .click();
 
     await expect(onboarded).toHaveURL(new RegExp(`/en/learn/${ONBOARDED_COURSE.lang}$`));
   });
