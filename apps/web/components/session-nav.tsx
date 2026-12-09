@@ -43,13 +43,13 @@ export async function SessionNav() {
       <nav aria-label={t('accountNav')} className="flex items-center gap-2 text-sm sm:gap-3">
         <Link
           href="/login"
-          className="inline-flex h-control-md items-center px-1.5 font-medium whitespace-nowrap text-ink underline-offset-4 hover:underline"
+          className="inline-flex h-control-lg items-center px-1.5 font-medium whitespace-nowrap text-ink underline-offset-4 hover:underline"
         >
           {steady('signIn')}
         </Link>
         <Link
           href="/signup"
-          className="press inline-flex h-control-md items-center rounded-full bg-accent px-3.5 font-medium whitespace-nowrap text-on-accent shadow-filled active:bg-accent-press max-sm:hidden"
+          className="press inline-flex h-control-lg items-center rounded-full bg-accent px-4 font-medium whitespace-nowrap text-on-accent shadow-filled active:bg-accent-press max-sm:hidden"
         >
           {steady('createAccount')}
         </Link>

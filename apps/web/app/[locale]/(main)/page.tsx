@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
-import { getTranslations } from 'next-intl/server';
+import { getLocale, getTranslations } from 'next-intl/server';
+import { SUPPORTED_LOCALES, type Locale } from '@ft/shared';
 
 import { Link } from '@/i18n/navigation';
 import { currentUser } from '@/lib/session';
@@ -30,9 +31,16 @@ const b = (chunks: ReactNode) => <b>{chunks}</b>;
 
 export default async function HomePage() {
   const user = await currentUser();
+  const locale = (await getLocale()) as Locale;
   const t = await getTranslations('HomePage');
   const kinds = await getTranslations('LessonKinds');
-  const layout = await getTranslations('Layout');
+  const copies = await Promise.all(
+    SUPPORTED_LOCALES.map(async (lang) => ({
+      lang,
+      t: await getTranslations({ locale: lang, namespace: 'HomePage' }),
+      layout: await getTranslations({ locale: lang, namespace: 'Layout' }),
+    })),
+  );
 
   const start = user ? '/learn' : '/signup';
 
@@ -40,44 +48,57 @@ export default async function HomePage() {
     <div className="landing flex flex-col">
       {/* Hero */}
       <section className="landing-hero flex flex-wrap content-center items-center gap-12 pb-14">
-        <div className="landing-hero-text flex min-w-0 flex-[1_1_480px] flex-col justify-center gap-7">
-          <p className="m-0 inline-flex h-8 items-center gap-2 self-start rounded-full bg-surface pr-3.5 pl-1.5 text-[13px] font-medium shadow-[0_0_0_0.5px_var(--ring)]">
-            <span className="rounded-full bg-accent-soft px-2 py-[3px] font-semibold text-accent-press">
-              {t('badgeNew')}
-            </span>
-            {t('badge')}
-          </p>
-          <h1 className="m-0 text-[44px] leading-[0.98] font-bold tracking-[-0.05em] text-balance sm:text-[60px] lg:text-[76px]">
-            {t.rich('headline', {
-              accent: (chunks) => <span className="text-accent">{chunks}</span>,
-            })}
-          </h1>
-          <p className={`${SUB} max-w-[520px] sm:text-xl`}>
-            {t('intro', { product: layout('productName') })}
-          </p>
-          <div className="flex flex-wrap items-center gap-3">
-            <Link
-              href={start}
-              className={`${BUTTON} landing-glow bg-accent text-on-accent active:bg-accent-press`}
+        {/* Every language's copy in one grid cell, the current one shown: the
+          cell is as tall as the longest, so the block centres on the same
+          height in all three and the headline never moves with the language. */}
+        <div className="landing-hero-text grid min-w-0 flex-[1_1_480px] content-center">
+          {copies.map(({ lang, t, layout }) => (
+            <div
+              key={lang}
+              lang={lang}
+              aria-hidden={lang === locale ? undefined : true}
+              inert={lang !== locale}
+              className={`col-start-1 row-start-1 flex flex-col gap-7 self-start ${lang === locale ? '' : 'invisible'}`}
             >
-              {user ? t('continueLearning') : t('startFree')}
-              <ArrowIcon />
-            </Link>
-            {/* The placement test is part of signing up, so it goes there too. */}
-            {user === null && (
-              <Link href="/signup" className={`${BUTTON} bg-surface text-ink shadow-control`}>
-                {t('findLevel')}
-              </Link>
-            )}
-          </div>
-          <div className="flex items-center gap-3.5 text-sm text-ink-2">
-            <span aria-hidden className="flex shrink-0">
-              <LangDot className="bg-accent text-on-accent">EN</LangDot>
-              <LangDot className="-ml-2 bg-ink text-bg">FR</LangDot>
-              <LangDot className="-ml-2 bg-warning text-[#0b0b0c]">DE</LangDot>
-            </span>
-            {t('languages')}
-          </div>
+              <p className="m-0 inline-flex h-8 items-center gap-2 self-start rounded-full bg-surface pr-3.5 pl-1.5 text-[13px] font-medium shadow-[0_0_0_0.5px_var(--ring)]">
+                <span className="rounded-full bg-accent-soft px-2 py-[3px] font-semibold text-accent-press">
+                  {t('badgeNew')}
+                </span>
+                {t('badge')}
+              </p>
+              <h1 className="m-0 text-[44px] leading-[0.98] font-bold tracking-[-0.05em] text-balance sm:text-[60px] lg:text-[76px]">
+                {t.rich('headline', {
+                  accent: (chunks) => <span className="text-accent">{chunks}</span>,
+                })}
+              </h1>
+              <p className={`${SUB} max-w-[520px] sm:text-xl`}>
+                {t('intro', { product: layout('productName') })}
+              </p>
+              <div className="flex flex-wrap items-center gap-3">
+                <Link
+                  href={start}
+                  className={`${BUTTON} landing-glow bg-accent text-on-accent active:bg-accent-press`}
+                >
+                  {user ? t('continueLearning') : t('startFree')}
+                  <ArrowIcon />
+                </Link>
+                {/* The placement test is part of signing up, so it goes there too. */}
+                {user === null && (
+                  <Link href="/signup" className={`${BUTTON} bg-surface text-ink shadow-control`}>
+                    {t('findLevel')}
+                  </Link>
+                )}
+              </div>
+              <div className="flex items-center gap-3.5 text-sm text-ink-2">
+                <span aria-hidden className="flex shrink-0">
+                  <LangDot className="bg-accent text-on-accent">EN</LangDot>
+                  <LangDot className="-ml-2 bg-ink text-bg">FR</LangDot>
+                  <LangDot className="-ml-2 bg-warning text-[#0b0b0c]">DE</LangDot>
+                </span>
+                {t('languages')}
+              </div>
+            </div>
+          ))}
         </div>
 
         <div className="min-w-0 flex-[1_1_520px]">

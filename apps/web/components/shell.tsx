@@ -64,10 +64,13 @@ export function Shell({ brand, nav, tabs, tabbar, fill = false, footer, children
       >
         {/* The bar floats in glass, inset from the edges, like the toolbar pill. */}
         {/* Only the pill is painted: the header box around it stays transparent. */}
+        {/* Its corners nest: every control at its right end is 40px tall and
+            round, 8px in from the edge, so the pill (56px, fully round) curves
+            around it at 20 + 8 = 28px. Keep anything new there at 40px. */}
         <header
           className={`${CONTAINER} pointer-events-none sticky top-0 z-50 shrink-0 pt-[calc(8px+var(--sat))] sm:pt-[calc(12px+var(--sat))]`}
         >
-          <div className="glass-bar pointer-events-auto relative flex items-center justify-between gap-3 rounded-window py-2 pr-2 pl-4 sm:gap-4 sm:pl-5">
+          <div className="glass-bar pointer-events-auto relative flex items-center justify-between gap-3 rounded-full p-2 pl-4 sm:gap-4 sm:pl-5">
             {brand}
             {tabs}
             {nav}
@@ -111,7 +114,7 @@ export function Wordmark({ href = '/' }: { href?: '/' | '/learn' }) {
     // On a phone the mark alone, so the course pill and the avatar fit beside it.
     <Link
       href={href}
-      className="flex min-h-11 items-center gap-2 text-lg leading-none font-[650] tracking-[-0.045em] text-ink"
+      className="flex min-h-control-lg items-center gap-2 text-lg leading-none font-[650] tracking-[-0.045em] text-ink"
     >
       <VersoMark />
       <span className="max-sm:sr-only">{t('productName')}</span>
