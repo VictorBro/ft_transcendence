@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useSyncExternalStore } from 'react';
 import { useTranslations } from 'next-intl';
 import type { Language } from '@ft/shared';
-import { pickVoice, SPEECH_RATE, spokenText } from '@/lib/voice';
+import { pickVoice, SERVER_VOICE_RATE, SPEECH_RATE, spokenText } from '@/lib/voice';
 import {
   createServerVoice,
   createSpeechInfo,
@@ -37,7 +37,15 @@ function voiceFor(lang: Language): SpeechSynthesisVoice | null {
 
 // One of each per page: /api/speech/info is asked once, one audio plays at a time.
 const serverInfo = createSpeechInfo();
-const serverVoice = createServerVoice({ createAudio: (src) => new Audio(src) });
+const serverVoice = createServerVoice({
+  createAudio: (src) => {
+    const audio = new Audio(src);
+    // Both: loading the source resets playbackRate to defaultPlaybackRate.
+    audio.defaultPlaybackRate = SERVER_VOICE_RATE;
+    audio.playbackRate = SERVER_VOICE_RATE;
+    return audio;
+  },
+});
 const warm = createSpeechWarmer({ usable: serverVoice.usable });
 
 /** Stops what is being read aloud, if anything, by either voice. */
