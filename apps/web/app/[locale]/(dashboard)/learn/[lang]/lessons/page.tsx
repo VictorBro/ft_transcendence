@@ -94,8 +94,12 @@ export default async function LessonsPage({
           <LessonSearch query={shown} />
         </div>
 
-        <FilterChips query={shown} counts={page.counts} />
-        <LessonFilters query={shown} counts={page.counts} />
+        {/* From lg one panel, a row per filter; on a phone the chips swipe and
+            the topics and themes wait in the Filters sheet. */}
+        <div className="flex flex-col gap-5 lg:gap-0 lg:rounded-card lg:bg-surface lg:shadow-raised">
+          <FilterChips query={shown} counts={page.counts} />
+          <LessonFilters query={shown} counts={page.counts} />
+        </div>
 
         <section aria-label={t('results')} className="flex min-w-0 flex-col gap-4">
           <LessonToolbar query={shown} total={page.total} />
