@@ -172,15 +172,15 @@
 
 /* The top of a lesson card: its kind's colour, faint, over the card. */
 @utility kind-band {
-  background: color-mix(in oklab, var(--kind) 16%, var(--surface));
+  background: color-mix(in oklab, var(--kind) 16%, var(--card));
 }
 
 /* A lesson to resume: its kind's colour at the left edge, fading into the card. */
 @utility kind-fade {
   background: linear-gradient(
     90deg,
-    color-mix(in oklab, var(--kind) 18%, var(--surface)) 0%,
-    var(--surface) 60%
+    color-mix(in oklab, var(--kind) 18%, var(--card)) 0%,
+    var(--card) 60%
   );
 }
 
@@ -192,6 +192,24 @@
 
   @variant dark {
     --glow: var(--accent-ink);
+  }
+}
+
+/*
+  The cards, panels and bars: the page's surface with a little of the theme's
+  own colour in it, so they read warm brown on the orange theme and take each
+  theme's hue on the others. More in the dark, where a hint does not show.
+  Set wherever the accent or the background can change, so a swatch or a
+  preview on the appearance page tints its own.
+*/
+:root,
+[data-accent],
+[data-bg] {
+  --tint: 5%;
+  --card: color-mix(in oklab, var(--glow) var(--tint), var(--surface));
+
+  @variant dark {
+    --tint: 11%;
   }
 }
 
@@ -481,7 +499,7 @@
   overscroll-behavior: contain;
   border-radius: 26px;
   padding: 8px 8px 10px;
-  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  background: color-mix(in srgb, var(--card) 92%, transparent);
   backdrop-filter: blur(24px) saturate(1.8);
   box-shadow: var(--e-float);
   outline: none;
@@ -536,7 +554,7 @@
 
   --color-bg: var(--bg);
   --color-canvas: var(--canvas);
-  --color-surface: var(--surface);
+  --color-surface: var(--card);
   --color-sunken: var(--sunken);
   --color-fill-1: var(--fill-1);
   --color-fill-2: var(--fill-2);
@@ -569,7 +587,7 @@
   --color-slate-600: var(--ink-3);
   --color-slate-700: var(--ring);
   --color-slate-800: var(--fill-3);
-  --color-slate-900: var(--surface);
+  --color-slate-900: var(--card);
   --color-slate-950: var(--bg);
 
   --color-indigo-50: var(--accent-soft);
@@ -800,7 +818,7 @@ html {
 /* The header bar: nearly opaque, so the page scrolling under it is a blur of
    colour, never words to read through it. */
 @utility glass-bar {
-  background: color-mix(in srgb, var(--surface) 86%, transparent);
+  background: color-mix(in srgb, var(--card) 86%, transparent);
   backdrop-filter: blur(24px) saturate(1.8);
   box-shadow: var(--e-glass);
 }
@@ -823,14 +841,14 @@ html {
 
   &:focus-visible,
   &:focus-within {
-    background: var(--surface);
+    background: var(--card);
     box-shadow:
       inset 0 0 0 1px var(--accent),
       0 0 0 4px var(--accent-soft);
   }
 
   &[aria-invalid='true'] {
-    background: var(--surface);
+    background: var(--card);
     box-shadow:
       inset 0 0 0 1px var(--danger),
       0 0 0 4px var(--danger-soft);

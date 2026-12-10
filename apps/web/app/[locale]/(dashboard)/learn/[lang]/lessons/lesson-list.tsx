@@ -39,9 +39,12 @@ const TEXT_LINK =
   'inline-flex min-h-11 items-center text-sm font-medium text-accent underline-offset-4 hover:underline';
 /** Success as text on its soft fill: mixed with ink to read at 4.5:1. */
 const SUCCESS_TEXT = 'text-[color-mix(in_oklab,var(--success)_60%,var(--ink))]';
-/** A field of the toolbar: a pill of the same height, with the accent's ring on focus. */
+/** A field of the toolbar: a rounded box of one height, with the accent's ring on focus. */
 const FIELD =
-  'h-11 rounded-full bg-surface shadow-raised transition-shadow focus-within:shadow-[inset_0_0_0_1px_var(--accent),0_0_0_4px_var(--accent-soft)]';
+  'h-[46px] rounded-[14px] bg-surface shadow-raised transition-shadow focus-within:shadow-[inset_0_0_0_1px_var(--accent),0_0_0_4px_var(--accent-soft)]';
+/** A choice of the filter panel: a row like the topics' and themes' buttons. */
+const RAIL_FIELD =
+  'min-h-11 w-full rounded-row bg-fill-2 transition-colors hover:bg-fill-3 focus-within:shadow-[inset_0_0_0_1px_var(--accent)]';
 
 /** The class that sets --kind, which bg-kind, text-kind and kind-band read (globals.css). */
 const KIND_CLASS: Record<LessonKind, string> = {
@@ -267,7 +270,7 @@ async function KindTiles({
           return (
             <label
               key={kind}
-              className={`${KIND_CLASS[kind]} relative flex min-h-24 cursor-pointer flex-col items-start gap-2.5 rounded-[16px] bg-fill-1 p-3 shadow-[inset_0_0_0_1px_var(--hairline)] transition-[background-color,box-shadow] select-none hover:bg-fill-2 has-checked:kind-band has-checked:shadow-[inset_0_0_0_1.5px_var(--kind)] has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent has-disabled:cursor-not-allowed has-disabled:opacity-45 has-disabled:hover:bg-fill-1`}
+              className={`${KIND_CLASS[kind]} relative flex min-h-16 cursor-pointer items-center gap-2.5 rounded-[16px] bg-fill-1 p-2.5 shadow-[inset_0_0_0_1px_var(--hairline)] transition-[background-color,box-shadow] select-none hover:bg-fill-2 has-checked:kind-band has-checked:shadow-[inset_0_0_0_1.5px_var(--kind)] has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent has-disabled:cursor-not-allowed has-disabled:opacity-45 has-disabled:hover:bg-fill-1`}
             >
               <input
                 type="checkbox"
@@ -277,10 +280,14 @@ async function KindTiles({
                 disabled={counts.kind[kind] === 0 && !isChecked}
                 className="absolute inset-0 m-0 cursor-pointer appearance-none rounded-[16px] opacity-0 disabled:cursor-not-allowed"
               />
-              <KindSquare kind={kind} className="size-9 rounded-[11px]" icon="size-5" />
-              <span className="text-[13.5px] leading-tight font-semibold">{kinds(kind)}</span>
-              <span className="text-xs text-ink/60 tabular-nums">
-                {t('kindOpen', { open: counts.kind[kind], total: totals[kind] })}
+              <KindSquare kind={kind} className="size-8 rounded-[10px]" icon="size-[18px]" />
+              <span className="flex min-w-0 flex-col gap-1">
+                <span className="text-[13px] leading-tight font-semibold hyphens-auto">
+                  {kinds(kind)}
+                </span>
+                <span className="text-xs text-ink/60 tabular-nums">
+                  {t('kindOpen', { open: counts.kind[kind], total: totals[kind] })}
+                </span>
               </span>
             </label>
           );
@@ -320,7 +327,7 @@ async function ProgressRadios({ query, counts }: { query: LessonQuery; counts: L
           return (
             <label
               key={option.value}
-              className="group/radio relative flex min-h-11 cursor-pointer items-center gap-3 rounded-row px-3 text-[14.5px] font-medium text-ink/75 transition-colors select-none hover:bg-fill-1 has-checked:bg-fill-2 has-checked:text-ink has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent has-disabled:cursor-not-allowed has-disabled:opacity-45 has-disabled:hover:bg-transparent"
+              className="group/radio relative flex min-h-10 cursor-pointer items-center gap-3 rounded-row px-3 text-[14.5px] font-medium text-ink/75 transition-colors select-none hover:bg-fill-1 has-checked:bg-fill-2 has-checked:text-ink has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent has-disabled:cursor-not-allowed has-disabled:opacity-45 has-disabled:hover:bg-transparent"
             >
               <input
                 type="radio"
@@ -365,7 +372,12 @@ export async function FilterRail({
   const t = await getTranslations('Lessons');
 
   return (
-    <div className="flex min-w-0 flex-col gap-5 lg:gap-6 lg:rounded-[22px] lg:bg-surface lg:p-5 lg:shadow-raised">
+    // From lg it stays put under the header while the lessons scroll by: sticky
+    // in the page's pane, 20px under the bar (--shell-top ends there). At most
+    // the window less the bar and what follows the lessons (the pager's foot
+    // and the footer), so it never runs under the bar at the end of the list:
+    // taller, on a short window, it scrolls inside, with no bar.
+    <div className="flex min-w-0 flex-col gap-5 lg:sticky lg:top-[var(--shell-top)] lg:max-h-[calc(100dvh-var(--shell-top)-5.5rem)] lg:gap-5 lg:overflow-y-auto lg:overscroll-contain lg:rounded-[22px] lg:bg-surface lg:p-5 lg:shadow-raised lg:scrollbar-none">
       <div className="flex items-center justify-between max-lg:hidden">
         <p className="text-base font-bold">{t('filters')}</p>
         <Link href={clearedHref(lang, query)} className={`${TEXT_LINK} lg:min-h-9`}>
@@ -468,7 +480,9 @@ function Fold({
           strokeWidth={2.2}
         />
       </summary>
-      <fieldset className="flex flex-wrap gap-2 pt-2 pb-1 lg:absolute lg:top-[calc(100%+6px)] lg:left-0 lg:z-30 lg:grid lg:max-h-[min(60vh,26rem)] lg:w-[min(34rem,calc(100vw-6rem))] lg:grid-cols-2 lg:gap-0.5 lg:overflow-y-auto lg:rounded-[18px] lg:bg-surface lg:p-1.5 lg:shadow-float">
+      {/* Open in the panel, under its button: a menu over the lessons would
+          be cut off by the panel, which scrolls on a short window. */}
+      <fieldset className="flex flex-wrap gap-2 pt-2 pb-1 lg:mt-1.5 lg:grid lg:max-h-64 lg:grid-cols-1 lg:gap-0.5 lg:overflow-y-auto lg:overscroll-contain lg:rounded-[14px] lg:bg-fill-1 lg:p-1">
         <legend className="sr-only">{title}</legend>
         <MenuChoices name={name} checked={checked} options={options} />
       </fieldset>
@@ -521,6 +535,13 @@ async function LessonFilters({ query, counts }: { query: LessonQuery; counts: Le
           checked={query.theme}
           options={options(THEMES, (x) => themes(x), counts.theme)}
         />
+        <Select
+          label={t('group')}
+          className={`${RAIL_FIELD} pr-9 pl-3.5 lg:text-[14.5px]`}
+          name="group"
+          value={query.group}
+          options={LESSON_GROUPS.map((group) => ({ value: group, label: t(`groups.${group}`) }))}
+        />
 
         {/* A submit, so the sheet applies its boxes without JavaScript; with it, LiveForm only closes the sheet.
             "?": a GET form keeps the page's #filters, which would leave the sheet open. */}
@@ -535,32 +556,31 @@ async function LessonFilters({ query, counts }: { query: LessonQuery; counts: Le
 }
 
 /**
- * A choice of the toolbar as one pill: its name, then its value, then a
- * chevron of ours (the browser's is dropped: each browser drew it
- * elsewhere). From sm each pill has a fixed width, wide enough for the
- * longest label in any language, so the row holds still when the language
- * changes; the select fills what is left and truncates past it.
+ * A choice as one box: its name, then its value, then a chevron of ours (the
+ * browser's is dropped: each browser drew it elsewhere). The toolbar's has a
+ * fixed width from sm, wide enough for the longest label in any language,
+ * so the row holds still when the language changes; the select fills what
+ * is left and truncates past it.
  */
 function Select({
   label,
   name,
   value,
   options,
-  width,
+  className,
 }: {
   label: string;
   name: string;
   value: string;
   options: { value: string; label: string }[];
-  /** The pill's width from sm, as a Tailwind class. */
-  width: string;
+  /** Its box: shape, fill and width. */
+  className: string;
 }) {
   return (
     <label
-      className={`${FIELD} relative flex min-w-0 cursor-pointer items-center gap-2 pr-9 pl-4 text-sm ${width}`}
+      className={`relative flex min-w-0 cursor-pointer items-center gap-2 text-sm ${className}`}
     >
-      {/* The selects say enough on a phone, where the row is short of room. */}
-      <span className="shrink-0 text-[13px] text-ink-2 max-sm:sr-only">{label}</span>
+      <span className="shrink-0 text-[13px] text-ink-2">{label}</span>
       {/* Not keyed on its value: a new node would drop the focus. LiveForm moves its default. */}
       <select
         name={name}
@@ -588,19 +608,19 @@ async function ViewToggle({ query }: { query: LessonQuery }) {
   const label = { grid: t('viewGrid'), list: t('viewList') } as const;
 
   return (
-    <fieldset className="flex h-11 shrink-0 gap-0.5 rounded-full bg-surface p-1 shadow-raised">
+    <fieldset className="flex h-[46px] shrink-0 gap-0.5 rounded-[14px] bg-surface p-1 shadow-raised">
       <legend className="sr-only">{t('view')}</legend>
       {LESSON_VIEWS.map((view) => (
         <label
           key={view}
-          className="relative grid w-11 cursor-pointer place-items-center rounded-full text-ink/60 transition-colors hover:text-ink has-checked:bg-fill-3 has-checked:text-ink has-focus-visible:outline-2 has-focus-visible:outline-offset-1 has-focus-visible:outline-accent"
+          className="relative grid w-11 cursor-pointer place-items-center rounded-[10px] text-ink/60 transition-colors hover:text-ink has-checked:bg-fill-3 has-checked:text-ink has-focus-visible:outline-2 has-focus-visible:outline-offset-1 has-focus-visible:outline-accent"
         >
           <input
             type="radio"
             name="view"
             value={view}
             defaultChecked={query.view === view}
-            className="absolute inset-0 m-0 cursor-pointer appearance-none rounded-full opacity-0"
+            className="absolute inset-0 m-0 cursor-pointer appearance-none rounded-[10px] opacity-0"
           />
           <Icon name={view} className="size-[18px]" />
           <span className="sr-only">{label[view]}</span>
@@ -611,8 +631,9 @@ async function ViewToggle({ query }: { query: LessonQuery }) {
 }
 
 /**
- * The search, one sort (its key and direction together), the group, the
- * view, and on a phone the Filters button.
+ * One row, as in the design: the search, one sort (its key and direction
+ * together) and the view; on a phone the Filters button too. The group is
+ * in the filter panel.
  */
 export async function LessonToolbar({ query }: { query: LessonQuery }) {
   const t = await getTranslations('Lessons');
@@ -626,7 +647,7 @@ export async function LessonToolbar({ query }: { query: LessonQuery }) {
 
   return (
     <div className="flex flex-wrap items-center gap-2.5">
-      <label className={`${FIELD} flex min-w-0 flex-[1_1_16rem] items-center gap-2.5 px-4`}>
+      <label className={`${FIELD} flex min-w-0 flex-[1_1_14rem] items-center gap-2.5 px-3.5`}>
         <Icon name="search" className="size-[18px] shrink-0 text-ink/60" strokeWidth={2} />
         <span className="sr-only">{t('search')}</span>
         <input
@@ -639,17 +660,10 @@ export async function LessonToolbar({ query }: { query: LessonQuery }) {
       </label>
       <Select
         label={t('sort')}
-        width="max-sm:flex-1 sm:w-[17.5rem]"
+        className={`${FIELD} pr-9 pl-3.5 max-sm:flex-1 sm:w-[16.5rem]`}
         name="order"
         value={`${query.sort}:${query.dir}`}
         options={orders}
-      />
-      <Select
-        label={t('group')}
-        width="max-sm:flex-1 sm:w-[12.5rem]"
-        name="group"
-        value={query.group}
-        options={LESSON_GROUPS.map((group) => ({ value: group, label: t(`groups.${group}`) }))}
       />
       <ViewToggle query={query} />
       <div className="lg:hidden">

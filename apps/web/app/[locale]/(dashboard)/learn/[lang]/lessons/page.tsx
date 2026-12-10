@@ -141,7 +141,7 @@ export default async function LessonsPage({
         />
         <ResumeLessons cards={resume.items.slice(0, RESUME_COUNT)} lang={course.lang} />
 
-        <div className="flex flex-col gap-6 lg:grid lg:grid-cols-[18.5rem_minmax(0,1fr)] lg:items-start lg:gap-7">
+        <div className="flex flex-col gap-6 lg:grid lg:grid-cols-[20rem_minmax(0,1fr)] lg:items-start lg:gap-7">
           <FilterRail lang={course.lang} query={shown} counts={page.counts} totals={totals} />
 
           <div className="flex min-w-0 flex-col gap-4">
