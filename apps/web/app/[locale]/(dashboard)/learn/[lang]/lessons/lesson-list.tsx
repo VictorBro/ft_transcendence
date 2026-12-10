@@ -372,12 +372,14 @@ export async function FilterRail({
   const t = await getTranslations('Lessons');
 
   return (
-    // From lg it stays put under the header while the lessons scroll by: sticky
-    // in the page's pane, 20px under the bar (--shell-top ends there). At most
-    // the window less the bar and what follows the lessons (the pager's foot
-    // and the footer), so it never runs under the bar at the end of the list:
-    // taller, on a short window, it scrolls inside, with no bar.
-    <div className="flex min-w-0 flex-col gap-5 lg:sticky lg:top-[var(--shell-top)] lg:max-h-[calc(100dvh-var(--shell-top)-5.5rem)] lg:gap-5 lg:overflow-y-auto lg:overscroll-contain lg:rounded-[22px] lg:bg-surface lg:p-5 lg:shadow-raised lg:scrollbar-none">
+    // From lg it stays put under the header while the lessons scroll by,
+    // sticky in the page's pane. The pane's top padding (--shell-top, the bar
+    // and 20px) already counts toward `top`, so 8px more leaves 28px under
+    // the bar: the gap between the panel and the lessons (gap-7). At most the
+    // window less the bar and what follows the lessons, so it never runs
+    // under the bar at the end of the list: taller, on a short window, it
+    // scrolls inside, with no bar.
+    <div className="flex min-w-0 flex-col gap-5 lg:sticky lg:top-2 lg:max-h-[calc(100dvh-var(--shell-top)-5.5rem)] lg:gap-5 lg:overflow-y-auto lg:overscroll-contain lg:rounded-[22px] lg:bg-surface lg:p-5 lg:shadow-raised lg:scrollbar-none">
       <div className="flex items-center justify-between max-lg:hidden">
         <p className="text-base font-bold">{t('filters')}</p>
         <Link href={clearedHref(lang, query)} className={`${TEXT_LINK} lg:min-h-9`}>
