@@ -66,6 +66,12 @@ const IOS_NO_FOCUS_ZOOM = `(function () {
   if (!cap()) document.addEventListener('DOMContentLoaded', cap);
 })();`;
 
+/** The public origin, which share previews need to resolve /og/… to a full URL. */
+const SITE_URL = 'https://trans.vyantares.ch';
+
+/** Open Graph wants a territory with the language. */
+const OG_LOCALES: Record<string, string> = { en: 'en_US', fr: 'fr_FR', de: 'de_DE' };
+
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
@@ -83,7 +89,45 @@ export async function generateMetadata({
   // hardcoded, not on every string differing between languages.
   const productName = t('productName');
 
+  // The link preview on WhatsApp, Messenger, LinkedIn, X, Discord, Slack,
+  // iMessage… in the language of the URL. Pages set no openGraph or twitter
+  // of their own, so they all inherit this card and its image.
+  const shareTitle = t('shareTitle');
+  const shareDescription = t('shareDescription');
+  const shareImage = {
+    url: `/og/og-${locale}.png`,
+    width: 1200,
+    height: 630,
+    alt: t('shareImageAlt'),
+    type: 'image/png',
+  };
+
   return {
+    // Turns the relative image and page URLs below into absolute ones, which
+    // the crawlers require.
+    metadataBase: new URL(SITE_URL),
+    alternates: {
+      canonical: `/${locale}`,
+      languages: { en: '/en', fr: '/fr', de: '/de', 'x-default': '/en' },
+    },
+    openGraph: {
+      type: 'website',
+      siteName: productName,
+      url: `/${locale}`,
+      title: shareTitle,
+      description: shareDescription,
+      locale: OG_LOCALES[locale],
+      alternateLocale: Object.entries(OG_LOCALES)
+        .filter(([code]) => code !== locale)
+        .map(([, ogLocale]) => ogLocale),
+      images: [shareImage],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: shareTitle,
+      description: shareDescription,
+      images: [shareImage],
+    },
     title: {
       default: productName,
       template: `%s | ${productName}`,
