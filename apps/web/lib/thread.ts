@@ -81,12 +81,65 @@ export function timeFormat(
     : { dateStyle: 'medium', timeStyle: 'short', timeZone };
 }
 
-// By name rather than undefined: next-intl would fill that in with the server's zone.
-function knownZone(timeZone: string): string {
+/**
+ * The stored zone, or this browser's when its ICU does not know it. By name
+ * rather than undefined: next-intl would fill that in with the server's zone.
+ */
+export function knownZone(timeZone: string): string {
   try {
     new Intl.DateTimeFormat('en', { timeZone });
     return timeZone;
   } catch {
     return new Intl.DateTimeFormat().resolvedOptions().timeZone;
   }
+}
+
+/** Two messages of one person closer than this sit in one group: one time, under the last. */
+export const GROUP_GAP_MS = 5 * 60 * 1000;
+
+/** One message as the thread lays it out: whose, and where it sits in its group. */
+export type ThreadItem = {
+  message: Message;
+  mine: boolean;
+  /** The last of its group: the time shows under it, its corner on the author's side is smaller. */
+  last: boolean;
+};
+
+/** A day of the thread, in the reader's time zone: YYYY-MM-DD and its messages, oldest first. */
+export type ThreadDay = { day: string; items: ThreadItem[] };
+
+/** The calendar day of an instant in a zone, as YYYY-MM-DD. */
+export function dayIn(at: string | Date, stored: string): string {
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: knownZone(stored),
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(new Date(at));
+}
+
+/**
+ * The thread cut into days, then into groups: the messages one person sent
+ * one after the other, each within GROUP_GAP_MS of the one before, on the
+ * same day. A day never splits a group across its pill.
+ */
+export function threadDays(messages: Message[], me: string, timeZone: string): ThreadDay[] {
+  const days: ThreadDay[] = [];
+  messages.forEach((message, index) => {
+    const day = dayIn(message.createdAt, timeZone);
+    const next = messages[index + 1];
+    const last =
+      next === undefined ||
+      next.senderId !== message.senderId ||
+      dayIn(next.createdAt, timeZone) !== day ||
+      Date.parse(next.createdAt) - Date.parse(message.createdAt) > GROUP_GAP_MS;
+    const item = { message, mine: message.senderId === me, last };
+    const current = days.at(-1);
+    if (current?.day === day) {
+      current.items.push(item);
+    } else {
+      days.push({ day, items: [item] });
+    }
+  });
+  return days;
 }

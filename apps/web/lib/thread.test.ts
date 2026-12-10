@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Message } from '@ft/shared';
 
-import { addEarlier, catchUp, mergeMessages, timeFormat } from './thread';
+import { addEarlier, catchUp, mergeMessages, threadDays, timeFormat } from './thread';
 
 const ME = '00000000-0000-4000-8000-000000000001';
 
@@ -128,5 +128,51 @@ describe('timeFormat', () => {
     const browser = new Intl.DateTimeFormat().resolvedOptions().timeZone;
 
     expect(timeFormat('2026-11-16T08:00:00.000Z', 'Not/A_Zone', now).timeZone).toBe(browser);
+  });
+});
+
+describe('threadDays', () => {
+  const OTHER = '00000000-0000-4000-8000-000000000002';
+  const at = (n: number, createdAt: string, senderId = ME): Message => ({
+    ...message(n, createdAt),
+    senderId,
+  });
+  const shape = (messages: Message[], zone = 'UTC') =>
+    threadDays(messages, ME, zone).map(({ day, items }) => ({
+      day,
+      items: items.map(
+        ({ message, mine, last }) => `${message.text}${mine ? ' me' : ''}${last ? ' |' : ''}`,
+      ),
+    }));
+
+  it('groups the messages one person sends one after the other', () => {
+    expect(
+      shape([
+        at(1, '2026-11-16T10:00:00.000Z'),
+        at(2, '2026-11-16T10:01:00.000Z'),
+        at(3, '2026-11-16T10:02:00.000Z', OTHER),
+        at(4, '2026-11-16T10:03:00.000Z'),
+      ]),
+    ).toEqual([
+      {
+        day: '2026-11-16',
+        items: ['message 1 me', 'message 2 me |', 'message 3 |', 'message 4 me |'],
+      },
+    ]);
+  });
+
+  it('starts a new group after a long pause', () => {
+    expect(
+      shape([at(1, '2026-11-16T10:00:00.000Z'), at(2, '2026-11-16T10:06:00.000Z')])[0]!.items,
+    ).toEqual(['message 1 me |', 'message 2 me |']);
+  });
+
+  it('cuts the days in the reader’s zone', () => {
+    const messages = [at(1, '2026-11-16T22:58:00.000Z'), at(2, '2026-11-16T23:01:00.000Z')];
+    expect(shape(messages).map(({ day }) => day)).toEqual(['2026-11-16']);
+    expect(shape(messages, 'Europe/Paris')).toEqual([
+      { day: '2026-11-16', items: ['message 1 me |'] },
+      { day: '2026-11-17', items: ['message 2 me |'] },
+    ]);
   });
 });
