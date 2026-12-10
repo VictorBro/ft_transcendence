@@ -29,16 +29,18 @@ describe('parsePreference', () => {
 });
 
 describe('parsePreferences', () => {
-  it('reads the three choices under their own keys', () => {
+  it('reads every choice under its own key', () => {
     const store: Record<string, string> = {
       'theme-mode': 'light',
       'theme-accent': 'pink',
       'theme-bg': 'night',
+      'theme-cards': 'tinted',
     };
     expect(parsePreferences((key) => store[key])).toEqual({
       mode: 'light',
       accent: 'pink',
       background: 'night',
+      cards: 'tinted',
     });
   });
 
@@ -53,12 +55,17 @@ describe('themeAttributes', () => {
   });
 
   it('sets one attribute per chosen value', () => {
-    expect(themeAttributes({ mode: 'dark', accent: 'blue', background: 'gradient' })).toEqual({
+    expect(
+      themeAttributes({ mode: 'dark', accent: 'blue', background: 'gradient', cards: 'plain' }),
+    ).toEqual({
       'data-theme': 'dark',
       'data-bg': 'gradient',
     });
-    expect(themeAttributes({ mode: 'system', accent: 'orange', background: 'plain' })).toEqual({
+    expect(
+      themeAttributes({ mode: 'system', accent: 'orange', background: 'plain', cards: 'tinted' }),
+    ).toEqual({
       'data-accent': 'orange',
+      'data-cards': 'tinted',
     });
   });
 });

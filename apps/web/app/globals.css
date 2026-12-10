@@ -196,20 +196,27 @@
 }
 
 /*
-  The cards, panels and bars: the page's surface with a little of the theme's
-  own colour in it, so they read warm brown on the orange theme and take each
-  theme's hue on the others. More in the dark, where a hint does not show.
-  Set wherever the accent or the background can change, so a swatch or a
-  preview on the appearance page tints its own.
+  The cards, panels and header bar (--card, which bg-surface reads): the
+  page's surface by default. Tinted, a choice of the appearance page
+  (data-cards), they take the accent: warm brown on orange, each accent's
+  hue on the others. In the dark the surface is first taken down a step, so
+  the tint reads deep rather than washed out. Set wherever the accent or the
+  background can change, so a swatch or a preview tints its own.
 */
 :root,
 [data-accent],
-[data-bg] {
-  --tint: 5%;
-  --card: color-mix(in oklab, var(--glow) var(--tint), var(--surface));
+[data-bg],
+[data-cards] {
+  --card: var(--surface);
+}
+
+[data-cards='tinted'],
+[data-cards='tinted'] [data-accent],
+[data-cards='tinted'] [data-bg] {
+  --card: color-mix(in oklab, var(--accent) 9%, var(--surface));
 
   @variant dark {
-    --tint: 11%;
+    --card: color-mix(in oklab, var(--accent) 17%, color-mix(in oklab, var(--surface) 72%, black));
   }
 }
 

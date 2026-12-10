@@ -10,6 +10,7 @@
  *   data-theme  light | dark       absent: follow prefers-color-scheme
  *   data-accent violet | green...  absent: Verso's blue
  *   data-bg     gradient | night... absent: Verso's warm grey
+ *   data-cards  tinted             absent: neutral cards
  *
  * This module is the parsing and the strings, shared by the root layout, the
  * pre-paint script and the client store (theme-client.ts).
@@ -33,10 +34,15 @@ export const BACKGROUNDS = [
 ] as const;
 export type Background = (typeof BACKGROUNDS)[number];
 
+/** The cards, panels and header bar: neutral, or tinted with the accent. */
+export const CARD_STYLES = ['plain', 'tinted'] as const;
+export type CardStyle = (typeof CARD_STYLES)[number];
+
 export interface ThemePreferences {
   mode: ThemeMode;
   accent: Accent;
   background: Background;
+  cards: CardStyle;
 }
 
 export type ThemeKind = keyof ThemePreferences;
@@ -45,12 +51,14 @@ export const DEFAULT_PREFERENCES: ThemePreferences = {
   mode: 'system',
   accent: 'blue',
   background: 'plain',
+  cards: 'plain',
 };
 
 const CHOICES: { [K in ThemeKind]: readonly ThemePreferences[K][] } = {
   mode: THEME_MODES,
   accent: ACCENTS,
   background: BACKGROUNDS,
+  cards: CARD_STYLES,
 };
 
 /** The localStorage key and the cookie name of each choice. */
@@ -58,6 +66,7 @@ export const THEME_KEYS: Record<ThemeKind, string> = {
   mode: 'theme-mode',
   accent: 'theme-accent',
   background: 'theme-bg',
+  cards: 'theme-cards',
 };
 
 /** The attribute on <html> each choice sets. */
@@ -65,6 +74,7 @@ export const THEME_ATTRIBUTES = {
   mode: 'data-theme',
   accent: 'data-accent',
   background: 'data-bg',
+  cards: 'data-cards',
 } as const satisfies Record<ThemeKind, string>;
 
 type ThemeAttribute = (typeof THEME_ATTRIBUTES)[ThemeKind];
@@ -78,7 +88,7 @@ export function parsePreference<K extends ThemeKind>(kind: K, value: unknown): T
   return choices.includes(value) ? (value as ThemePreferences[K]) : DEFAULT_PREFERENCES[kind];
 }
 
-/** All three choices, from whatever stores them: cookies, localStorage. */
+/** Every choice, from whatever stores them: cookies, localStorage. */
 export function parsePreferences(
   read: (key: string) => string | null | undefined,
 ): ThemePreferences {
@@ -86,6 +96,7 @@ export function parsePreferences(
     mode: parsePreference('mode', read(THEME_KEYS.mode)),
     accent: parsePreference('accent', read(THEME_KEYS.accent)),
     background: parsePreference('background', read(THEME_KEYS.background)),
+    cards: parsePreference('cards', read(THEME_KEYS.cards)),
   };
 }
 

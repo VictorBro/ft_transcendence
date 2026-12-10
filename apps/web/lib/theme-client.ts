@@ -32,6 +32,7 @@ export function readPreferences(root: ThemeTarget['root']): ThemePreferences {
     mode: parsePreference('mode', root.getAttribute(THEME_ATTRIBUTES.mode)),
     accent: parsePreference('accent', root.getAttribute(THEME_ATTRIBUTES.accent)),
     background: parsePreference('background', root.getAttribute(THEME_ATTRIBUTES.background)),
+    cards: parsePreference('cards', root.getAttribute(THEME_ATTRIBUTES.cards)),
   };
 }
 
@@ -125,7 +126,7 @@ let snapshot: { key: string; value: ThemePreferences } | null = null;
 
 function getSnapshot(): ThemePreferences {
   const value = readPreferences(document.documentElement);
-  const key = `${value.mode} ${value.accent} ${value.background}`;
+  const key = `${value.mode} ${value.accent} ${value.background} ${value.cards}`;
   if (snapshot?.key !== key) snapshot = { key, value };
   return snapshot.value;
 }

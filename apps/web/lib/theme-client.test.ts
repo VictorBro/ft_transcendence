@@ -63,6 +63,7 @@ describe('readPreferences', () => {
       mode: 'system',
       accent: 'graphite',
       background: 'plain',
+      cards: 'plain',
     });
   });
 });

@@ -6,10 +6,10 @@ import { useTranslations } from 'next-intl';
 import { MenuGlyph } from '@/components/menu-icon';
 import { ThemeModeSwitch } from '@/components/theme-mode-switch';
 import { setThemePreference, useThemePreferences } from '@/lib/theme-client';
-import { ACCENTS, BACKGROUNDS } from '@/lib/theme';
+import { ACCENTS, BACKGROUNDS, CARD_STYLES } from '@/lib/theme';
 
 /**
- * The three choices, each a group of native radios as SegmentedControl draws
+ * The choices, each a group of native radios as SegmentedControl draws
  * them: arrow keys move the choice, Tab enters and leaves the group, and a
  * screen reader announces each option by name. Every swatch and tile carries
  * its own data-accent or data-bg, so it previews that palette in the current
@@ -17,7 +17,7 @@ import { ACCENTS, BACKGROUNDS } from '@/lib/theme';
  */
 export function AppearancePanel() {
   const t = useTranslations('Appearance');
-  const { accent, background } = useThemePreferences();
+  const { accent, background, cards } = useThemePreferences();
 
   return (
     <div className="flex flex-col gap-8">
@@ -63,6 +63,29 @@ export function AppearancePanel() {
               </span>
             </span>
             <span className="text-[13px]">{t(`backgrounds.${option}`)}</span>
+          </>
+        )}
+      />
+
+      <Choices
+        legend={t('cards')}
+        options={CARD_STYLES}
+        value={cards}
+        onChange={(next) => setThemePreference('cards', next)}
+        className="grid-cols-2 sm:grid-cols-4"
+        render={(option) => (
+          <>
+            {/* Each tile previews its own style on the page's background and accent. */}
+            <span
+              data-cards={option}
+              className="relative flex h-20 w-full items-end overflow-hidden rounded-[14px] bg-bg p-2 shadow-[inset_0_0_0_0.5px_var(--ring)]"
+            >
+              <span className="relative flex w-full flex-col gap-1.5 rounded-[8px] bg-surface p-2 shadow-raised">
+                <span className="h-1.5 w-3/4 rounded-full bg-ink/70" />
+                <span className="h-1.5 w-1/3 rounded-full bg-accent" />
+              </span>
+            </span>
+            <span className="text-[13px]">{t(`cardStyles.${option}`)}</span>
           </>
         )}
       />
