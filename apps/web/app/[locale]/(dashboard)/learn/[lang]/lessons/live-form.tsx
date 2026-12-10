@@ -2,10 +2,20 @@
 
 import { useCallback, useEffect, useRef, useTransition, type ReactNode } from 'react';
 import { useSearchParams } from 'next/navigation';
-import { LessonQuerySchema, type Language } from '@ft/shared';
+import { LessonQuerySchema, type Language, type LessonQuery } from '@ft/shared';
 
 import { useRouter } from '@/i18n/navigation';
 import { lessonsHref } from '@/lib/lesson-list';
+
+/** What the selects show for a query: the sort and its direction are one select, order. */
+const selectValues = (query: LessonQuery) => ({
+  order: `${query.sort}:${query.dir}`,
+  group: query.group,
+});
+
+/** The progress radio a query checks: one status, or '' for every open lesson. */
+const progressOf = (query: LessonQuery) =>
+  query.status.length === 1 && query.status[0] !== 'soon' ? query.status[0] : '';
 
 /** Typing waits this long before the list follows; a box or a select applies at once. */
 const SEARCH_DELAY_MS = 250;
@@ -76,10 +86,11 @@ export function LiveForm({
     // React leaves a select's default where it was mounted, so reset would
     // put it back there: move the default to the shown value first.
     const query = LessonQuerySchema.parse(Object.fromEntries(new URLSearchParams(shown.current)));
-    for (const name of ['sort', 'dir', 'group'] as const) {
+    const values = selectValues(query);
+    for (const name of ['order', 'group'] as const) {
       const select = form.current?.elements.namedItem(name);
       if (!(select instanceof HTMLSelectElement)) continue;
-      for (const option of select.options) option.defaultSelected = option.value === query[name];
+      for (const option of select.options) option.defaultSelected = option.value === values[name];
     }
     form.current?.reset();
   }, []);
@@ -155,15 +166,21 @@ export function LiveForm({
           ) ?? [],
           (box) => box.value,
         );
+      // The progress radio, read the same way: '' is every open lesson.
+      const progress =
+        form.current.querySelector<HTMLInputElement>('input[type="radio"][name="status"]:checked')
+          ?.value ?? '';
+      const [sort, dir] = String(data.get('order') ?? '').split(':');
       const query = LessonQuerySchema.parse({
         q: data.get('q'),
-        status: checked('status'),
+        status: progress === '' ? [] : [progress],
         kind: checked('kind'),
         topic: checked('topic'),
         theme: checked('theme'),
-        sort: data.get('sort'),
-        dir: data.get('dir'),
+        sort,
+        dir,
         group: data.get('group'),
+        view: data.get('view'),
       });
       const href = lessonsHref(lang, query);
       const sending = href.split('?')[1] ?? '';
@@ -200,17 +217,21 @@ export function LiveForm({
     timer.current = undefined;
 
     const query = LessonQuerySchema.parse(Object.fromEntries(url.searchParams));
+    const values = selectValues(query);
     for (const field of Array.from(form.current.elements)) {
       if (field instanceof HTMLInputElement && field.type === 'checkbox') {
         const list: unknown = query[field.name as keyof typeof query];
         if (Array.isArray(list)) field.checked = list.includes(field.value);
+      } else if (field instanceof HTMLInputElement && field.type === 'radio') {
+        if (field.name === 'status') field.checked = field.value === progressOf(query);
+        if (field.name === 'view') field.checked = field.value === query.view;
       } else if (field instanceof HTMLInputElement && field.name === 'q') {
         field.value = query.q;
       } else if (
         field instanceof HTMLSelectElement &&
-        (field.name === 'sort' || field.name === 'dir' || field.name === 'group')
+        (field.name === 'order' || field.name === 'group')
       ) {
-        field.value = query[field.name];
+        field.value = values[field.name];
       }
     }
 

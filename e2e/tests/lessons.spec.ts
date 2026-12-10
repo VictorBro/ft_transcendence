@@ -36,6 +36,12 @@ interface LessonPage {
 }
 
 const LANG = ONBOARDED_COURSE.lang;
+const KIND_LABELS: Record<string, string> = {
+  grammar: 'Grammar',
+  vocabulary: 'Vocabulary',
+  functions: 'Everyday phrases',
+  reading: 'Reading',
+};
 const list = (params = '', locale = 'en', lang: string = LANG) =>
   `/${locale}/learn/${lang}/lessons${params}`;
 
@@ -44,6 +50,14 @@ const readPage = async (page: Page, params = '', lang: string = LANG): Promise<L
   expect(response.status()).toBe(200);
   return response.json();
 };
+
+/**
+ * The params the page sends the API: the lessons not written yet are out of
+ * the list (in the panel at its foot), so with no status it asks for every
+ * open one.
+ */
+const open = (params = '') =>
+  params === '' ? '?status=todo,failed,done' : `${params}&status=todo,failed,done`;
 
 const rows = (page: Page) => page.locator('[data-lesson]');
 const rowIds = (page: Page) =>
@@ -67,7 +81,7 @@ const slowNavigations = (page: Page, ms: number) =>
 
 /**
  * One box of the phone's Filters sheet, which holds the topics and themes
- * (the statuses and kinds are chips on the page): the first of the fold with
+ * (the kinds and the progress are on the page): the first of the fold with
  * lessons (or the nth), by its value and its label. Opens the fold, which
  * starts closed.
  */
@@ -102,30 +116,40 @@ test.describe('the all lessons page', () => {
 
     await page.goto(list(params));
 
-    await expect(page.getByRole('checkbox', { name: 'Not passed yet' })).toBeChecked();
+    await expect(page.getByRole('radio', { name: /^In progress \d+$/ })).toBeChecked();
     await expect(page.getByRole('checkbox', { name: 'Grammar' })).toBeChecked();
-    // The count is part of the box's name (#223): "Passed 3".
-    await expect(page.getByRole('checkbox', { name: /^Passed \d+$/ })).not.toBeChecked();
-    await expect(page.getByRole('combobox', { name: 'Sort' })).toHaveValue('finishedAt');
-    await expect(page.getByRole('combobox', { name: 'Direction' })).toHaveValue('desc');
+    // The count is part of the radio's name (#223): "Passed 3".
+    await expect(page.getByRole('radio', { name: /^Passed \d+$/ })).not.toBeChecked();
+    // The sort and its direction are one select.
+    await expect(page.getByRole('combobox', { name: 'Sort' })).toHaveValue('finishedAt:desc');
     expect(await rowIds(page)).toEqual(expected.items.map((card) => card.id));
   });
 
-  test('status=soon lists only Coming soon rows, and none is a link', async ({ onboarded }) => {
-    const expected = await readPage(onboarded, '?status=soon');
-    expect(expected.items.length).toBeGreaterThan(0);
+  test('the lessons not written yet are out of the list, counted in the panel at its foot', async ({
+    onboarded,
+  }) => {
+    const soon = await readPage(onboarded, '?status=soon');
+    expect(soon.total).toBeGreaterThan(0);
+    const expected = await readPage(onboarded, open());
 
+    // status=soon is no filter of the page any more: it shows the open lessons.
     await onboarded.goto(list('?status=soon'));
 
-    await expect(rows(onboarded)).toHaveCount(expected.items.length);
-    for (const row of await rows(onboarded).all()) {
-      await expect(row).toContainText('Coming soon');
-      await expect(row.getByRole('link')).toHaveCount(0);
+    expect(await rowIds(onboarded)).toEqual(inPathOrder(expected.items).map((card) => card.id));
+    await expect(rows(onboarded).filter({ hasText: 'Coming soon' })).toHaveCount(0);
+    const panel = onboarded.locator('details').filter({ hasText: 'coming soon' });
+    await expect(panel).toContainText(`${soon.total} lesson`);
+    await panel.getByText('See breakdown').click();
+    for (const [kind, label] of Object.entries(KIND_LABELS)) {
+      await expect(panel.getByRole('listitem').filter({ hasText: label })).toContainText(
+        String(soon.counts.kind[kind]),
+      );
     }
   });
 
   test('pages of 20 over the whole level, with a working pager', async ({ onboarded }) => {
-    const { levelTotal, pageSize } = await readPage(onboarded);
+    // Over the open lessons: those not written yet are out of the list.
+    const { total: levelTotal, pageSize } = await readPage(onboarded, open());
     const pages = Math.ceil(levelTotal / pageSize);
     expect(pages).toBeGreaterThan(1);
 
@@ -146,7 +170,7 @@ test.describe('the all lessons page', () => {
   });
 
   test('a ready row links to its lesson page', async ({ onboarded }) => {
-    const ready = (await readPage(onboarded)).items.find((card) => card.ready);
+    const ready = (await readPage(onboarded, open())).items.find((card) => card.ready);
     expect(ready, 'a ready lesson on page 1').toBeDefined();
 
     await onboarded.goto(list());
@@ -157,35 +181,29 @@ test.describe('the all lessons page', () => {
   });
 
   test('a hand-edited URL renders the default view', async ({ onboarded }) => {
-    const expected = await readPage(onboarded);
+    const expected = await readPage(onboarded, open());
 
     await onboarded.goto(list('?sort=foo&page=0'));
 
-    await expect(onboarded.getByRole('combobox', { name: 'Sort' })).toHaveValue('position');
+    await expect(onboarded.getByRole('combobox', { name: 'Sort' })).toHaveValue('position:asc');
     expect(await rowIds(onboarded)).toEqual(inPathOrder(expected.items).map((card) => card.id));
   });
 
   test('groups put a header wherever the group changes', async ({ onboarded }) => {
-    const { items } = await readPage(onboarded, '?group=kind');
+    const { items } = await readPage(onboarded, open('?group=kind'));
     const kinds = items.map((card) => card.kind).filter((kind, i, all) => all[i - 1] !== kind);
-    const labels: Record<string, string> = {
-      grammar: 'Grammar',
-      vocabulary: 'Vocabulary',
-      functions: 'Everyday phrases',
-      reading: 'Reading',
-    };
 
     await onboarded.goto(list('?group=kind'));
 
-    await expect(onboarded.getByRole('heading', { level: 2 })).toHaveText(
-      kinds.map((kind) => labels[kind]!),
-    );
+    await expect(
+      onboarded.getByRole('region', { name: 'Lessons' }).getByRole('heading', { level: 2 }),
+    ).toHaveText(kinds.map((kind) => KIND_LABELS[kind]!));
   });
 
   test('a box applies as soon as it is checked, and its chip takes it off', async ({
     onboarded,
   }) => {
-    const expected = await readPage(onboarded, '?kind=grammar');
+    const expected = await readPage(onboarded, open('?kind=grammar'));
 
     await onboarded.goto(list());
     await onboarded.getByRole('checkbox', { name: 'Grammar' }).check();
@@ -321,7 +339,7 @@ test.describe('the all lessons page', () => {
     const topic = await sheetBox(onboarded, 'Topics');
     await topic.box.check();
     await expect(onboarded).toHaveURL(new RegExp(`/lessons\\?topic=${topic.value}#filters$`));
-    await onboarded.getByRole('combobox', { name: 'Sort' }).selectOption('score');
+    await onboarded.getByRole('combobox', { name: 'Sort' }).selectOption('score:asc');
     await expect(onboarded).toHaveURL(
       new RegExp(`/lessons\\?topic=${topic.value}&sort=score#filters$`),
     );
@@ -332,21 +350,21 @@ test.describe('the all lessons page', () => {
 
     await expect(onboarded.locator('#filters')).toBeVisible();
     await expect(topic.box).toBeChecked();
-    await expect(onboarded.getByRole('combobox', { name: 'Sort' })).toHaveValue('score');
+    await expect(onboarded.getByRole('combobox', { name: 'Sort' })).toHaveValue('score:asc');
   });
 
   test('Back undoes one change, not all of them', async ({ onboarded }) => {
     await onboarded.goto(list());
     await onboarded.getByRole('checkbox', { name: 'Grammar' }).check();
     await expect(onboarded).toHaveURL(/\/lessons\?kind=grammar$/);
-    await onboarded.getByRole('checkbox', { name: /^Not started \d+$/ }).check();
+    await onboarded.getByRole('radio', { name: /^Not started \d+$/ }).check();
     await expect(onboarded).toHaveURL(/\/lessons\?status=todo&kind=grammar$/);
 
     await onboarded.goBack();
 
     await expect(onboarded).toHaveURL(/\/lessons\?kind=grammar$/);
     await expect(onboarded.getByRole('checkbox', { name: 'Grammar' })).toBeChecked();
-    await expect(onboarded.getByRole('checkbox', { name: /^Not started \d+$/ })).not.toBeChecked();
+    await expect(onboarded.getByRole('radio', { name: /^Not started \d+$/ })).not.toBeChecked();
   });
 
   test('a link taken while a search waits keeps the view it opened', async ({ onboarded }) => {
@@ -414,7 +432,7 @@ test.describe('the all lessons page', () => {
     await onboarded.goto(list());
     const sort = onboarded.getByRole('combobox', { name: 'Sort' });
     await sort.focus();
-    await sort.selectOption('score');
+    await sort.selectOption('score:asc');
 
     await expect(onboarded).toHaveURL(/\/lessons\?sort=score$/);
     await expect(sort).toBeFocused();
@@ -427,7 +445,7 @@ test.describe('the all lessons page', () => {
     await onboarded.getByRole('link', { name: 'Clear filters' }).click();
 
     await expect(onboarded).toHaveURL(/\/lessons$/);
-    await expect(onboarded.getByRole('combobox', { name: 'Sort' })).toHaveValue('position');
+    await expect(onboarded.getByRole('combobox', { name: 'Sort' })).toHaveValue('position:asc');
     await expect(onboarded.getByRole('combobox', { name: 'Group' })).toHaveValue('none');
   });
 
@@ -621,15 +639,18 @@ test.describe('the all lessons page', () => {
     const page = await context.newPage();
     const box = (block: string, value: string) =>
       page.locator(`input[name="${block}"][value="${value}"]`);
-    const expected = await readPage(page, '?kind=vocabulary');
+    const expected = await readPage(page, open('?kind=vocabulary'));
     expect(expected.counts.topic.pronouns).toBe(0);
 
     await page.goto(list('?kind=vocabulary'));
     for (const [block, counts] of Object.entries(expected.counts)) {
       for (const [value, count] of Object.entries(counts)) {
+        // Coming soon is no progress radio: those lessons are out of the list.
+        if (block === 'status' && value === 'soon') continue;
         // The label ends with its count: "Pronouns 0", never mistaken for "Pronouns 10".
+        // A kind's tile says it before the level's total: "Grammar 10 open · 68".
         await expect(page.locator('label').filter({ has: box(block, value) })).toHaveText(
-          new RegExp(`(^|\\D)${count}$`),
+          new RegExp(block === 'kind' ? `(^|\\D)${count} open` : `(^|\\D)${count}$`),
         );
         if (count === 0) {
           await expect(box(block, value)).toBeDisabled();
@@ -655,11 +676,11 @@ test.describe('the all lessons page', () => {
       javaScriptEnabled: false,
     });
     const page = await context.newPage();
-    const expected = await readPage(page, '?kind=grammar&sort=position&dir=desc');
+    const expected = await readPage(page, open('?kind=grammar&sort=position&dir=desc'));
 
     await page.goto(list());
     await page.getByRole('checkbox', { name: 'Grammar' }).check();
-    await page.getByRole('combobox', { name: 'Direction' }).selectOption('desc');
+    await page.getByRole('combobox', { name: 'Sort' }).selectOption('position:desc');
     await page.getByRole('button', { name: 'Apply' }).click();
 
     await expect(page).toHaveURL(/kind=grammar/);
@@ -683,7 +704,7 @@ test.describe('the all lessons page', () => {
     // The first accented title of the level, wherever it is.
     let accented: Card | undefined;
     for (let n = 1; accented === undefined; n += 1) {
-      const { items, total, pageSize } = await readPage(onboarded, `?page=${n}`);
+      const { items, total, pageSize } = await readPage(onboarded, open(`?page=${n}`));
       accented = items.find((card) => card.title.normalize('NFD') !== card.title);
       if (n * pageSize >= total) break;
     }
@@ -704,7 +725,7 @@ test.describe('the all lessons page', () => {
     // The first word of the level with an umlaut, wherever it is, as maedchen for Mädchen.
     let found: { card: Card; word: string } | undefined;
     for (let n = 1; found === undefined; n += 1) {
-      const { items, total, pageSize } = await readPage(onboarded, `?page=${n}`, lang);
+      const { items, total, pageSize } = await readPage(onboarded, open(`?page=${n}`), lang);
       for (const card of items) {
         const word = `${card.title} ${card.summary}`.match(/\p{L}*[äöü]\p{L}*/iu)?.[0];
         if (word !== undefined && found === undefined) found = { card, word };
@@ -718,7 +739,7 @@ test.describe('the all lessons page', () => {
       .replace(/ö/g, 'oe')
       .replace(/ü/g, 'ue');
     const params = `?q=${encodeURIComponent(typed)}`;
-    const expected = await readPage(onboarded, params, lang);
+    const expected = await readPage(onboarded, open(params), lang);
 
     for (const locale of ['en', 'fr', 'de']) {
       await onboarded.goto(list(params, locale, lang));

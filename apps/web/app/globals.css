@@ -139,6 +139,51 @@
   }
 }
 
+/* The four kinds of lesson, one colour each, on the all lessons page. Light
+   takes darker inks, so a kind's name in its colour still reads at 4.5:1 on
+   a card. A box with .kind-<kind> sets --kind, which bg-kind, text-kind and
+   kind-band read. */
+:root {
+  --kind-grammar: #c4501a;
+  --kind-vocabulary: #13804c;
+  --kind-functions: #996600;
+  --kind-reading: #6b645c;
+
+  @variant dark {
+    --kind-grammar: #f2804a;
+    --kind-vocabulary: #3fcf8a;
+    --kind-functions: #f4bb4a;
+    --kind-reading: #ddd7ce;
+  }
+}
+
+@utility kind-grammar {
+  --kind: var(--kind-grammar);
+}
+@utility kind-vocabulary {
+  --kind: var(--kind-vocabulary);
+}
+@utility kind-functions {
+  --kind: var(--kind-functions);
+}
+@utility kind-reading {
+  --kind: var(--kind-reading);
+}
+
+/* The top of a lesson card: its kind's colour, faint, over the card. */
+@utility kind-band {
+  background: color-mix(in oklab, var(--kind) 16%, var(--surface));
+}
+
+/* A lesson to resume: its kind's colour at the left edge, fading into the card. */
+@utility kind-fade {
+  background: linear-gradient(
+    90deg,
+    color-mix(in oklab, var(--kind) 18%, var(--surface)) 0%,
+    var(--surface) 60%
+  );
+}
+
 /* The glow follows the accent of the element that sets one, so a swatch on
    the appearance page shows its own; lighter in the dark, where it glows. */
 :root,
@@ -509,6 +554,7 @@
   --color-success-soft: var(--success-soft);
   --color-warning: var(--warning);
   --color-warning-soft: var(--warning-soft);
+  --color-kind: var(--kind);
   --color-danger: var(--danger);
   --color-danger-soft: var(--danger-soft);
   --color-glass: var(--glass);

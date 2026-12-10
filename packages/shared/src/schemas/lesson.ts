@@ -342,6 +342,8 @@ export type Today = z.infer<typeof TodaySchema>;
 export const LESSON_SORTS = ['position', 'score', 'finishedAt'] as const;
 export const SORT_DIRECTIONS = ['asc', 'desc'] as const;
 export const LESSON_GROUPS = ['none', 'status', 'day', 'kind'] as const;
+/** How the all lessons page lays the lessons out. The API reads it and ignores it. */
+export const LESSON_VIEWS = ['grid', 'list'] as const;
 export const LESSON_QUERY_MAX = 100;
 
 /**
@@ -387,6 +389,7 @@ export const LessonQuerySchema = z.object({
   sort: z.enum(LESSON_SORTS).catch('position'),
   dir: z.enum(SORT_DIRECTIONS).catch('asc'),
   group: z.enum(LESSON_GROUPS).catch('none'),
+  view: z.enum(LESSON_VIEWS).catch('grid'),
   // Digits only: Number() would read 0x10 as 16 and 1e2 as 100.
   page: z.string().regex(/^\d+$/).transform(Number).pipe(z.number().int().min(1)).catch(1),
 });

@@ -27,6 +27,12 @@ const STROKED = {
   retry: 'M19 12a7 7 0 1 1-2-4.9M19 4v4h-4',
   check: 'M5 12.5l4.5 4.5L19 7',
   star: 'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4l-5.3 3 1.2-6-4.5-4.1 6-.7z',
+  lock: 'M7.5 10.5h9a2.5 2.5 0 0 1 2.5 2.5v5a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 5 18v-5a2.5 2.5 0 0 1 2.5-2.5zM8 10.5V8a4 4 0 0 1 8 0v2.5',
+  grid: 'M5.5 4h4A1.5 1.5 0 0 1 11 5.5v4A1.5 1.5 0 0 1 9.5 11h-4A1.5 1.5 0 0 1 4 9.5v-4A1.5 1.5 0 0 1 5.5 4zM14.5 4h4A1.5 1.5 0 0 1 20 5.5v4a1.5 1.5 0 0 1-1.5 1.5h-4A1.5 1.5 0 0 1 13 9.5v-4A1.5 1.5 0 0 1 14.5 4zM5.5 13h4a1.5 1.5 0 0 1 1.5 1.5v4A1.5 1.5 0 0 1 9.5 20h-4A1.5 1.5 0 0 1 4 18.5v-4A1.5 1.5 0 0 1 5.5 13zM14.5 13h4a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-1.5 1.5h-4a1.5 1.5 0 0 1-1.5-1.5v-4a1.5 1.5 0 0 1 1.5-1.5z',
+  list: 'M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01',
+  bubbles:
+    'M14 8.5V6.5A2.5 2.5 0 0 0 11.5 4h-6A2.5 2.5 0 0 0 3 6.5v4A2.5 2.5 0 0 0 5.5 13H6v2.5L8.5 13M12.5 9h6a2.5 2.5 0 0 1 2.5 2.5v4a2.5 2.5 0 0 1-2.5 2.5H18v2.5L15 18h-2.5a2.5 2.5 0 0 1-2.5-2.5v-4A2.5 2.5 0 0 1 12.5 9z',
+  send: 'M12 19V5M6 11l6-6 6 6',
 } as const;
 
 const FILLED = {
@@ -100,6 +106,46 @@ export function KindTile({
     >
       <Icon name={kind} className={iconClassName} />
     </span>
+  );
+}
+
+/** The all lessons page's drawing of each kind, on the same grid and stroke. */
+const KIND_PATHS: Record<LessonKind, string[]> = {
+  grammar: [
+    'M6 6.5h3.2a2.3 2.3 0 1 1 4.6 0H17a1 1 0 0 1 1 1v3.2a2.3 2.3 0 1 0 0 4.6V19a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7.5a1 1 0 0 1 1-1z',
+  ],
+  vocabulary: [
+    'M6.2 8h7.6A2.2 2.2 0 0 1 16 10.2v7.6a2.2 2.2 0 0 1-2.2 2.2H6.2A2.2 2.2 0 0 1 4 17.8v-7.6A2.2 2.2 0 0 1 6.2 8z',
+    'M8 8V6.2A2.2 2.2 0 0 1 10.2 4h7.6A2.2 2.2 0 0 1 20 6.2v7.6a2.2 2.2 0 0 1-2.2 2.2H16',
+    'M7.5 12.5h5M7.5 15.8h3',
+  ],
+  functions: [
+    'M14 8.5V6.5A2.5 2.5 0 0 0 11.5 4h-6A2.5 2.5 0 0 0 3 6.5v4A2.5 2.5 0 0 0 5.5 13H6v2.5L8.5 13',
+    'M12.5 9h6A2.5 2.5 0 0 1 21 11.5v4a2.5 2.5 0 0 1-2.5 2.5H18v2.5L15 18h-2.5a2.5 2.5 0 0 1-2.5-2.5v-4A2.5 2.5 0 0 1 12.5 9z',
+  ],
+  reading: [
+    'M12 7C10 5.4 7 5 4 5.5V18c3-.5 6-.1 8 1.5 2-1.6 5-2 8-1.5V5.5C17 5 14 5.4 12 7z',
+    'M12 7v12.5',
+  ],
+};
+
+/** A kind of lesson as a drawing in currentColor. Decorative: its name is always beside it. */
+export function KindIcon({ kind, className = 'size-5' }: { kind: LessonKind; className?: string }) {
+  return (
+    <svg
+      aria-hidden
+      viewBox="0 0 24 24"
+      className={className}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1.8}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      {KIND_PATHS[kind].map((d) => (
+        <path key={d} d={d} />
+      ))}
+    </svg>
   );
 }
 
