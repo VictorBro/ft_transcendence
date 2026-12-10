@@ -2,7 +2,7 @@
 
 Une refonte complète de ft_transcendence, présentée en 32 planches : un nom (Verso), un logo, six principes, les fondations (rayons concentriques, couleur, typographie, surfaces), chaque composant, chaque page de l'application en desktop et en mobile, puis ce qui change page par page et comment le passer dans le code.
 
-Rien dans `apps/web` n'est modifié. Ce dossier est la cible ; les captures de l'application actuelle sont dans [../shots/](../shots/).
+Rien dans `apps/web` n'est modifié. Ce dossier est la cible.
 
 ## Lire
 
