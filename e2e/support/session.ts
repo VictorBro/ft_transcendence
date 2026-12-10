@@ -179,33 +179,41 @@ const pageFor = async (
 };
 
 /**
- * GET /api/courses calls a test on the onboarded account may make: its own,
- * and one per render of a dashboard page, which reads the courses for the nav.
- * Measured at 6 at most over a full Chromium run; the rest is margin.
+ * Calls a test on the onboarded account may make to each route the budget
+ * below watches. GET /api/courses: its own, and one per render of a dashboard
+ * page, which reads the courses for the nav (measured at 6 at most over a full
+ * Chromium run). GET /api/courses/:lang/lessons: one per render of the all
+ * lessons page and per readPage of lessons.spec.ts. The rest is margin.
  */
-const COURSES_READS_PER_TEST = 20;
+const READS_PER_TEST = 20;
 
 /**
  * Waits for the next rate-limit window when the onboarded account has too few
- * reads of its courses left for one more test.
+ * reads left for one more test, on any route it watches.
  *
  * The API allows 100 requests a minute per account and per route, and the
  * account is worker-scoped: every test the worker runs draws on the same
  * budget. GET /api/courses runs out first, since the web server reads it on
- * every render of a dashboard page, prefetches included. A 429 there fails
- * the render, and the page shows its error screen with no way for the test
- * to send the call again. The API says what is left on each answer, renders
- * included, so this reads it rather than counting.
+ * every render of a dashboard page, prefetches included; the lessons route
+ * next, when lessons.spec.ts holds the worker, every filter of it a render. A
+ * 429 there fails the render, and the page shows its error screen with no way
+ * for the test to send the call again. The API says what is left on each
+ * answer, renders included, so this reads it rather than counting.
  */
-const waitForCoursesBudget = async (page: Page, testInfo: TestInfo): Promise<void> => {
-  const response = await page.request.get('/api/courses');
-  const headers = response.headers();
-  const seconds =
-    response.status() === 429
-      ? Number(headers['retry-after'] ?? 60)
-      : Number(headers['x-ratelimit-remaining']) < COURSES_READS_PER_TEST
-        ? Number(headers['x-ratelimit-reset'])
-        : 0;
+const waitForReadBudget = async (page: Page, testInfo: TestInfo): Promise<void> => {
+  const routes = ['/api/courses', `/api/courses/${ONBOARDED_COURSE.lang}/lessons`];
+  const waits = await Promise.all(
+    routes.map(async (route) => {
+      const response = await page.request.get(route);
+      const headers = response.headers();
+      return response.status() === 429
+        ? Number(headers['retry-after'] ?? 60)
+        : Number(headers['x-ratelimit-remaining']) < READS_PER_TEST
+          ? Number(headers['x-ratelimit-reset'])
+          : 0;
+    }),
+  );
+  const seconds = Math.max(...waits.filter((wait) => wait > 0), 0);
   if (!(seconds > 0)) return;
   // One second over, so the window has turned when the test starts.
   const waitMs = (seconds + 1) * 1000;
@@ -263,7 +271,7 @@ export const test = base.extend<
 
   onboarded: async ({ browser, onboardedAccount }, use, testInfo) => {
     await pageFor(browser, onboardedAccount, async (page) => {
-      await waitForCoursesBudget(page, testInfo);
+      await waitForReadBudget(page, testInfo);
       await use(page);
     });
   },
