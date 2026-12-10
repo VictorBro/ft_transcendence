@@ -28,7 +28,7 @@ warn()    { printf '  %swarn%s  %s\n' "$Y" "$Z" "$1"; warnings=$((warnings + 1))
 fail()    { printf '  %sFAIL%s  %s\n' "$R" "$Z" "$1"; failures=$((failures + 1)); }
 hint()    { printf '        %s\n' "$1"; }
 
-printf '%sft_transcendence development environment%s\n' "$B" "$Z"
+printf '%sVerso development environment%s\n' "$B" "$Z"
 
 # --- environment -------------------------------------------------------------
 section 'Environment'

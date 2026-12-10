@@ -1,22 +1,33 @@
 import type { Metadata } from 'next';
 import { notFound, redirect } from 'next/navigation';
 import { getTranslations } from 'next-intl/server';
-import { LanguageSchema, LessonQuerySchema } from '@ft/shared';
+import {
+  LanguageSchema,
+  LESSON_KINDS,
+  LESSON_STATUSES,
+  LessonQuerySchema,
+  type LessonKind,
+} from '@ft/shared';
 
-import { Link } from '@/i18n/navigation';
 import { findCourse, requireCourses } from '@/lib/courses';
 import { loadLessonPage } from '@/lib/lessons';
-import { Icon } from '@/components/icons';
 import {
   ActiveFilters,
-  FilterChips,
-  LessonFilters,
+  ComingSoon,
+  FilterRail,
   LessonPager,
   LessonRows,
-  LessonSearch,
+  LessonsOverview,
   LessonToolbar,
+  NoLessons,
+  ResumeLessons,
 } from './lesson-list';
 import { LiveForm } from './live-form';
+
+/** The query with nothing set: what each part of the page starts from. */
+const DEFAULTS = LessonQuerySchema.parse({});
+/** The lessons to resume at the top: the last few, the rest are in the list. */
+const RESUME_COUNT = 3;
 
 /** Reads the session, the courses and the learner's results on every request. */
 export const dynamic = 'force-dynamic';
@@ -59,59 +70,96 @@ export default async function LessonsPage({
   }
 
   // Every field falls back to its default, so a hand-edited URL shows the
-  // default view, and the form shows what the API applies.
-  const query = LessonQuerySchema.parse(await searchParams);
-  const page = await loadLessonPage(course.lang, query);
-  if (page === 'signed-out') {
+  // default view, and the form shows what the API applies. The form sends
+  // the sort and its direction as one field, order: split it first.
+  const raw = await searchParams;
+  const [sort, dir] = typeof raw.order === 'string' ? raw.order.split(':') : [];
+  const parsedQuery = LessonQuerySchema.parse({
+    ...raw,
+    sort: sort ?? raw.sort,
+    dir: dir ?? raw.dir,
+  });
+  // The lessons not written yet are out of the list, in the panel at its
+  // foot: no status means every open one.
+  const status = parsedQuery.status.filter((value) => value !== 'soon');
+  const query = { ...parsedQuery, status };
+  const everyOpen = { ...DEFAULTS, status: [...LESSON_STATUSES] };
+
+  const [page, open, soon, resume] = await Promise.all([
+    loadLessonPage(course.lang, {
+      ...query,
+      status: status.length === 0 ? everyOpen.status : status,
+    }),
+    // The level before any filter: per status and per kind, its open lessons.
+    loadLessonPage(course.lang, everyOpen),
+    loadLessonPage(course.lang, { ...DEFAULTS, status: ['soon'] }),
+    // Started and not passed yet, the last finished first.
+    loadLessonPage(course.lang, {
+      ...DEFAULTS,
+      status: ['failed'],
+      sort: 'finishedAt',
+      dir: 'desc',
+    }),
+  ]);
+  if (
+    page === 'signed-out' ||
+    open === 'signed-out' ||
+    soon === 'signed-out' ||
+    resume === 'signed-out'
+  ) {
     redirect('/login');
   }
   // The page really shown: past the end, the API gives the last one.
   const shown = { ...query, page: page.page };
+  const totals = Object.fromEntries(
+    LESSON_KINDS.map((kind) => [kind, open.counts.kind[kind] + soon.counts.kind[kind]]),
+  ) as Record<LessonKind, number>;
   const t = await getTranslations('Lessons');
-  const languageName = await getTranslations('Languages');
 
   return (
     // The dashboard shell is pinned to the viewport from lg: this pane owns the scroll, as on the course home.
     <div
       data-scroll-pane
-      className="relative -mx-3 -my-3 min-h-0 flex-1 px-3 py-3 scrollbar-none [&::-webkit-scrollbar]:hidden lg:overflow-y-auto"
+      className="under-header relative -mx-3 -my-3 min-h-0 flex-1 px-3 py-3 scrollbar-none lg:overflow-y-auto"
     >
-      {/* One form around it all: the search, the chips, the folds and the toolbar. */}
-      <LiveForm lang={course.lang} className="group mx-auto flex w-full max-w-6xl flex-col gap-5">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div className="flex flex-col">
-            <Link
-              href={`/learn/${course.lang}`}
-              className="inline-flex min-h-11 items-center gap-1 self-start text-sm font-medium text-accent hover:text-accent-press lg:min-h-8"
-            >
-              <Icon name="arrowRight" className="size-4 rotate-180" strokeWidth={2} />
-              {languageName(course.lang)}
-            </Link>
-            <h1 className="text-[34px] leading-[1.05] font-bold tracking-[-0.03em] sm:text-[40px]">
-              {t('heading', { level: course.level })}
-            </h1>
+      {/* One form around it all: the filters, the search, the sort and the view. */}
+      <LiveForm
+        lang={course.lang}
+        className="group mx-auto flex w-full max-w-[82.5rem] flex-col gap-7 pb-6"
+      >
+        <LessonsOverview
+          lang={course.lang}
+          overview={{
+            level: course.level,
+            levelTotal: page.levelTotal,
+            open: open.total,
+            passed: open.counts.status.done,
+            soon: soon.total,
+            openByKind: open.counts.kind,
+            soonByKind: soon.counts.kind,
+          }}
+        />
+        <ResumeLessons cards={resume.items.slice(0, RESUME_COUNT)} lang={course.lang} />
+
+        <div className="flex flex-col gap-6 lg:grid lg:grid-cols-[20rem_minmax(0,1fr)] lg:items-start lg:gap-7">
+          <FilterRail lang={course.lang} query={shown} counts={page.counts} totals={totals} />
+
+          <div className="flex min-w-0 flex-col gap-4">
+            <LessonToolbar query={shown} />
+            <section aria-label={t('results')} className="flex min-w-0 flex-col gap-4">
+              <ActiveFilters lang={course.lang} query={shown} total={page.total} />
+              {page.total === 0 ? (
+                <NoLessons lang={course.lang} query={shown} />
+              ) : (
+                <>
+                  <LessonRows page={page} lang={course.lang} query={shown} />
+                  <LessonPager page={page} lang={course.lang} query={shown} />
+                </>
+              )}
+            </section>
+            <ComingSoon total={soon.total} byKind={soon.counts.kind} />
           </div>
-          <LessonSearch query={shown} />
         </div>
-
-        <FilterChips query={shown} counts={page.counts} />
-        <LessonFilters query={shown} counts={page.counts} />
-
-        <section aria-label={t('results')} className="flex min-w-0 flex-col gap-4">
-          <LessonToolbar query={shown} total={page.total} />
-          <ActiveFilters lang={course.lang} query={shown} />
-          {page.total === 0 ? (
-            <div className="flex flex-col items-start gap-2 rounded-card border border-dashed border-ring p-6">
-              <p className="font-medium">{t('empty')}</p>
-              <p className="text-sm text-ink/70">{t('emptyHint')}</p>
-            </div>
-          ) : (
-            <>
-              <LessonRows page={page} lang={course.lang} query={shown} />
-              <LessonPager page={page} lang={course.lang} query={shown} />
-            </>
-          )}
-        </section>
       </LiveForm>
     </div>
   );

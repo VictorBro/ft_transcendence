@@ -1,10 +1,12 @@
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
+import { cookies } from 'next/headers';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 
 import { routing } from '@/i18n/routing';
+import { parsePreferences, THEME_SCRIPT, themeAttributes, themeColors } from '@/lib/theme';
 
 import '../globals.css';
 
@@ -29,17 +31,24 @@ import '../globals.css';
  * No interactive-widget key: WebKit logs an error for any viewport key it
  * does not know, and the console gate fails on it.
  */
-export const viewport: Viewport = {
-  width: 'device-width',
-  initialScale: 1,
-  viewportFit: 'cover',
-  colorScheme: 'light dark',
-  // The page background (--bg) of each palette.
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
-    { media: '(prefers-color-scheme: dark)', color: '#0b0b0c' },
-  ],
-};
+export async function generateViewport(): Promise<Viewport> {
+  const preferences = await readThemePreferences();
+  return {
+    width: 'device-width',
+    initialScale: 1,
+    viewportFit: 'cover',
+    colorScheme: 'light dark',
+    // The page background (--bg) of the palette the reader chose, or of each
+    // system palette when they left it to the system.
+    themeColor: themeColors(preferences),
+  };
+}
+
+/** The appearance choices the browser sent as cookies (lib/theme.ts). */
+async function readThemePreferences() {
+  const store = await cookies();
+  return parsePreferences((key) => store.get(key)?.value);
+}
 
 /**
  * iOS zooms into a field whose text is under 16px when it takes the focus.
@@ -120,14 +129,19 @@ export default async function LocaleLayout({
 
   setRequestLocale(locale);
   const messages = await getMessages();
+  const theme = await readThemePreferences();
 
   return (
     // Extensions like Dark Reader stamp attributes on <html> before React
     // hydrates, which otherwise logs a mismatch an evaluator would read as a
     // console gate failure. This covers that one element, not its children, so
     // a real mismatch anywhere inside still reports.
-    <html lang={locale} suppressHydrationWarning>
+    // It covers the theme attributes too, which THEME_SCRIPT may correct
+    // from localStorage before React sees them.
+    <html lang={locale} suppressHydrationWarning {...themeAttributes(theme)}>
       <head>
+        {/* Before the body is parsed, so the first paint has the chosen theme. */}
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
         <script dangerouslySetInnerHTML={{ __html: IOS_NO_FOCUS_ZOOM }} />
       </head>
       <body className="bg-bg font-sans text-ink antialiased">

@@ -34,7 +34,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   padding: 22px 20px 16px;
   border: 1px solid var(--hairline);
   border-radius: 20px;
-  background: var(--surface);
+  background: var(--card);
   max-height: calc(100dvh - 32px);
   overflow-y: auto;
   scrollbar-width: thin;
@@ -95,7 +95,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   justify-content: center;
   border: 0;
   border-radius: 50%;
-  background: var(--surface);
+  background: var(--card);
   box-shadow: inset 0 0 0 1.5px var(--ink-3);
   color: var(--ink-2);
   font-size: 13px;
@@ -127,7 +127,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   font-size: 14px;
 }
 .is-current .lesson-point-state {
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 .lesson-mobile-navigation {
   display: none;
@@ -156,14 +156,22 @@ main:has(.lesson-view:not(.lesson-start)) {
   font-size: 13px;
   line-height: 1.3;
 }
-.lesson-session-title {
+/* A section's title can list every kind of exercise in it ("B · Association
+   · Dialogue à trous · Ordre des mots · Écoute"): the lesson's title gives
+   way first, then the section's, each cut with an ellipsis on one line, so
+   the step count and the score never get pushed off the screen. */
+.lesson-session-title,
+.lesson-session-step {
   overflow: hidden;
   min-width: 0;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+.lesson-session-title {
+  flex: 0 100 auto;
+}
 .lesson-session-step {
-  flex-shrink: 0;
+  flex: 0 1 auto;
   color: var(--ink);
   font-weight: 550;
 }
@@ -261,7 +269,7 @@ main:has(.lesson-view:not(.lesson-start)) {
 }
 .lesson-task-label {
   margin: 0 0 6px;
-  color: var(--accent);
+  color: var(--accent-ink);
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -295,14 +303,14 @@ main:has(.lesson-view:not(.lesson-start)) {
   gap: 16px;
   padding: 12px 18px;
   border-radius: var(--radius-card);
-  background: var(--surface);
+  background: var(--card);
   box-shadow: var(--e-raised);
 }
 .lesson-exam-card-number {
   flex: 0 0 auto;
   min-width: 24px;
   padding-top: 8px;
-  color: var(--accent);
+  color: var(--accent-ink);
   font-size: 18px;
   font-weight: 700;
 }
@@ -441,7 +449,7 @@ main:has(.lesson-view:not(.lesson-start)) {
 }
 .lesson-countdown {
   min-width: 160px;
-  background: var(--surface);
+  background: var(--card);
 }
 .lesson-new-verbs {
   margin: 8px 0;
@@ -453,6 +461,186 @@ main:has(.lesson-view:not(.lesson-start)) {
 .lesson-new-verbs th,
 .lesson-new-verbs td {
   padding: 10px 14px;
+}
+/* The discussion page (discussion.tsx): a chat in one column, unframed.
+   The heading stays at the top, the conversation runs under it, and the
+   suggestions and the box dock at the bottom, just above the action bar,
+   which loses its hairline so the two read as one. */
+.lesson-view[data-page-role='discussion'] .lesson-task {
+  width: min(100%, 720px);
+}
+.lesson-view[data-page-role='discussion'] .lesson-task > :first-child {
+  margin-top: 0;
+}
+.lesson-view[data-page-role='discussion'] .lesson-items:empty {
+  display: none;
+}
+.lesson-view[data-player][data-page-role='discussion'] .lesson-task-footer {
+  --bar-line: var(--bg);
+  padding-top: 8px;
+}
+.tutor-chat {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+.tutor-chat-log {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-size: 17px;
+}
+/* Sticky above the action bar, as high as the bar is tall (set by
+   discussion.tsx); the text scrolling under it fades out on its way. */
+.tutor-chat-dock {
+  position: sticky;
+  bottom: var(--tutor-dock-bottom, 0px);
+  z-index: 9;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 16px;
+  /* No band of its own: the chips and the box float on the chat, each frosted
+     so the messages scrolling behind blur instead of showing through. */
+  pointer-events: none;
+}
+.tutor-chat-dock > * {
+  pointer-events: auto;
+}
+.tutor-chat-prompt,
+.tutor-composer {
+  backdrop-filter: blur(20px) saturate(1.6);
+}
+/* The suggestions: one light row, scrolled sideways on a phone, edge to edge. */
+.tutor-chat-prompts {
+  display: flex;
+  gap: 8px;
+  margin-inline: -16px;
+  padding-inline: 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.tutor-chat-prompt {
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--card) 88%, transparent);
+  box-shadow: inset 0 0 0 0.5px var(--ring);
+  color: var(--ink-2);
+  font-size: 15px;
+  line-height: 1.3;
+  white-space: nowrap;
+  transition:
+    background-color 150ms var(--ease-verso),
+    color 150ms var(--ease-verso);
+}
+.tutor-chat-prompt:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--card) 90%, var(--ink));
+  color: var(--ink);
+}
+.tutor-chat-prompt:disabled {
+  opacity: 0.5;
+}
+@media (min-width: 640px) {
+  .tutor-chat-prompts {
+    flex-wrap: wrap;
+    margin-inline: 0;
+    padding-inline: 0;
+  }
+}
+/* The box: one rounded field, the text growing in it, the round button inside. */
+.tutor-composer {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 6px 6px 6px 16px;
+  border-radius: 24px;
+  background: color-mix(in srgb, var(--card) 88%, transparent);
+}
+.tutor-composer:focus-within {
+  background: var(--card);
+}
+/* 16px at least, or iOS zooms into the page on focus. */
+.tutor-composer-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-height: min(200px, 30dvh);
+  padding: 7px 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.4;
+  outline: none;
+  resize: none;
+}
+.tutor-composer-input::placeholder {
+  color: var(--ink-3);
+}
+.tutor-composer-input:disabled {
+  opacity: 0.6;
+}
+.tutor-composer-button {
+  display: grid;
+  flex: 0 0 auto;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  transition:
+    background-color 150ms var(--ease-verso),
+    opacity 150ms var(--ease-verso);
+}
+.tutor-composer-button:active:not(:disabled) {
+  background: var(--accent-press);
+}
+.tutor-composer-button:disabled {
+  background: var(--fill-3);
+  color: var(--ink-3);
+}
+.tutor-composer-button[data-stop] {
+  background: var(--ink);
+  color: var(--bg);
+}
+.tutor-chat-prompt:focus-visible,
+.tutor-composer-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+/* After a 429: a soft warning pill, its text in ink so it reads on light too. */
+.tutor-chat-wait {
+  align-self: flex-start;
+  padding: 6px 12px;
+  border-radius: var(--radius-row);
+  background: var(--warning-soft);
+  color: var(--ink);
+  font-size: 14px;
+}
+/* A wide table or code block of an answer scrolls inside itself, never the
+   page: a 390px phone keeps its width. Focusable, so it shows its focus. */
+.tutor-answer-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+.tutor-answer-scroll:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.tutor-answer-scroll td,
+.tutor-answer-scroll th {
+  overflow-wrap: normal;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tutor-chat-prompt,
+  .tutor-composer-button {
+    transition: none;
+  }
 }
 /* The lesson page, on one screen: the card with the facts and Start, and
    the route beside it. From lg it fits the shell's pinned page; each column
@@ -474,7 +662,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   min-height: 0;
   max-height: 100%;
   border-radius: var(--radius-window, 28px);
-  background: var(--surface);
+  background: var(--card);
   box-shadow: var(--e-raised);
   overflow-y: auto;
   scrollbar-width: none;
@@ -514,17 +702,28 @@ main:has(.lesson-view:not(.lesson-start)) {
   gap: 8px;
   margin: 0;
 }
+/* Each card spans two rows of the list's grid and takes them as its own
+   (subgrid): every label in a row of cards shares one track and every value
+   the next, so a label that wraps to two lines pushes all the values of its
+   row down together instead of only its own. */
 .lesson-start-facts > div {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  row-gap: 4px;
+  align-content: start;
   padding: 12px 14px;
   border-radius: 16px;
   background: var(--sunken);
 }
 .lesson-start-facts dt {
+  align-self: start;
   color: var(--ink-2);
   font-size: 13px;
 }
 .lesson-start-facts dd {
-  margin: 2px 0 0;
+  align-self: start;
+  margin: 0;
   font-size: 22px;
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -635,9 +834,9 @@ main:has(.lesson-view:not(.lesson-start)) {
   gap: 20px 28px;
   padding: 20px 24px;
   border-radius: var(--radius-window);
-  background: var(--surface);
+  background: var(--card);
   box-shadow: 0 0 0 0.5px var(--ring);
-  --tone: var(--accent);
+  --tone: var(--accent-ink);
 }
 .lesson-results-hero.score-excellent {
   --tone: var(--success);
@@ -727,7 +926,7 @@ main:has(.lesson-view:not(.lesson-start)) {
 }
 .lesson-finish-summary [data-slot='xp'] h2 {
   font-size: 26px;
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 .lesson-finish-summary [data-slot='xp'] > * + * {
   padding-top: 12px;
@@ -768,7 +967,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   color: var(--ink);
   font-size: 14px;
   line-height: 1.35;
-  --tone: var(--accent);
+  --tone: var(--accent-ink);
 }
 .lesson-result-choice.score-excellent {
   --tone: var(--success);
@@ -822,7 +1021,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   grid-area: review;
   padding: 18px 20px;
   border-radius: var(--radius-window);
-  background: var(--surface);
+  background: var(--card);
   box-shadow: 0 0 0 0.5px var(--ring);
 }
 .lesson-results-banner {
@@ -986,7 +1185,7 @@ main:has(.lesson-view:not(.lesson-start)) {
     width: min(26px, 100%);
     height: auto;
     aspect-ratio: 1;
-    background: var(--surface);
+    background: var(--card);
     font-size: 12px;
     cursor: pointer;
   }
@@ -1016,7 +1215,7 @@ main:has(.lesson-view:not(.lesson-start)) {
     padding: 12px 16px;
     border: 1px solid var(--ring);
     border-radius: var(--radius-row);
-    background: var(--surface);
+    background: var(--card);
     box-shadow: var(--e-float);
     font-size: 15px;
   }
@@ -1046,14 +1245,52 @@ main:has(.lesson-view:not(.lesson-start)) {
     font-size: 17px;
     gap: 18px;
   }
+  /* Phones: two rows beside the ✕. The section over the bar, the score over
+     the step count, so neither row has more to hold than the screen has. */
   .lesson-player-header {
-    gap: 12px;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas:
+      'close step score'
+      'close bar count';
+    align-items: center;
+    gap: 6px 12px;
+  }
+  .lesson-player-header > :first-child {
+    grid-area: close;
+  }
+  .lesson-session-meters,
+  .lesson-session-line {
+    display: contents;
   }
   .lesson-session-title {
     display: none;
   }
+  .lesson-session-step {
+    grid-area: step;
+    font-size: 14px;
+  }
   .lesson-session-step::before {
     display: none;
+  }
+  .lesson-progress {
+    grid-area: bar;
+  }
+  .lesson-progress-percent {
+    grid-area: count;
+    justify-self: end;
+    color: var(--ink-2);
+    font-size: 12px;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+  .lesson-score {
+    grid-area: score;
+    justify-self: end;
+    height: 28px;
+    padding: 0 10px;
+    gap: 6px;
+    font-size: 13px;
   }
   .lesson-start-card h1 {
     font-size: 28px;
@@ -1105,7 +1342,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   padding: 12px 16px;
   border: 1px solid var(--ring);
   border-radius: var(--radius-row);
-  background: var(--surface);
+  background: var(--card);
   color: var(--ink);
   text-align: left;
   cursor: pointer;
@@ -1223,7 +1460,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   height: 42px;
   border: 1px solid var(--ring);
   border-radius: 50%;
-  background: var(--surface);
+  background: var(--card);
   color: var(--ink);
 }
 .lesson-listen.is-small {
@@ -1274,13 +1511,13 @@ main:has(.lesson-view:not(.lesson-start)) {
   min-height: 76px;
   padding: 14px 16px;
   border-radius: var(--radius-card);
-  background: var(--surface);
+  background: var(--card);
   box-shadow: var(--e-raised);
 }
 .lesson-word-tile .lesson-listen {
   border: 0;
   background: var(--accent-soft);
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 .lesson-word-tile-text {
   display: block;
@@ -1313,7 +1550,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   align-items: center;
   border: 1px solid var(--ring);
   border-radius: var(--radius-card);
-  background: var(--surface);
+  background: var(--card);
   padding: 20px 56px 20px 22px;
 }
 .lesson-flashcard[data-face='back'] {
@@ -1335,7 +1572,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   padding: 10px;
   border: 1px solid var(--ring);
   border-radius: 50%;
-  background: var(--surface);
+  background: var(--card);
 }
 .lesson-flashcard[data-face='back'] .lesson-flashcard-turn svg {
   border-color: var(--accent);
@@ -1361,7 +1598,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   line-height: 1.25;
 }
 .lesson-flashcard[data-face='back'] .lesson-flashcard-word {
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 .lesson-flashcard-example {
   display: flex;
@@ -1378,7 +1615,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   padding: 12px 14px;
   border: 1px solid var(--hairline);
   border-radius: var(--radius-row);
-  background: var(--surface);
+  background: var(--card);
 }
 .lesson-gender-row.is-right {
   border-color: var(--success);
@@ -1391,7 +1628,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   padding: 6px 14px;
   border: 1px solid var(--ring);
   border-radius: 999px;
-  background: var(--surface);
+  background: var(--card);
   color: var(--ink);
   font-size: 18px;
 }
@@ -1523,13 +1760,13 @@ main:has(.lesson-view:not(.lesson-start)) {
   gap: 4px;
   border: 1px solid var(--ring);
   border-radius: 18px;
-  background: var(--surface);
+  background: var(--card);
   padding: 10px 56px 10px 16px;
   line-height: 1.4;
 }
 .lesson-dialogue-line.is-other {
   align-self: flex-end;
-  background: var(--surface);
+  background: var(--card);
 }
 /* A turnable line: the whole card turns, its speaker only speaks. */
 .lesson-dialogue-line:has(> .lesson-flashcard-turn) > :not(.lesson-flashcard-turn) {
@@ -1572,7 +1809,7 @@ main:has(.lesson-view:not(.lesson-start)) {
 /* The lesson's expressions inside a model dialogue line (#149). */
 .lesson-expression-mark {
   font-weight: 700;
-  color: var(--accent);
+  color: var(--accent-ink);
 }
 
 /* Reading (#148), after the reading mockups of the lesson prototype. */
@@ -1580,7 +1817,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   padding: 20px 24px;
   border: 1px solid var(--ring);
   border-radius: 12px;
-  background: var(--surface);
+  background: var(--card);
   line-height: 1.6;
   overflow-wrap: anywhere;
 }
@@ -1657,7 +1894,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   gap: 4px;
   border-left: 4px solid var(--danger);
   padding: 12px 16px;
-  background: var(--surface);
+  background: var(--card);
 }
 .reading-note.is-right {
   border-left-color: var(--success);
@@ -1722,7 +1959,7 @@ main:has(.lesson-view:not(.lesson-start)) {
     gap: 12px;
     padding: 16px 18px;
     border-radius: var(--radius-card);
-    background: var(--surface);
+    background: var(--card);
     box-shadow: var(--e-raised);
   }
   .lesson-view[data-page-role='exam']
@@ -1808,7 +2045,7 @@ main:has(.lesson-view:not(.lesson-start)) {
   .lesson-choice-options
   [role='radio'][aria-checked='true']::before {
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   box-shadow: none;
 }
 @media (hover: none), (max-width: 600px) {

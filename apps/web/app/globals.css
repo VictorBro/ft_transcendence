@@ -2,15 +2,19 @@
 @import './lesson.css';
 
 /* Verso, the theme drawn in docs-fr/design (styles.css there is the source of
-   every value below). Light by default, dark when the system asks for it: the
+   every value below). Light by default, dark when the system asks for it, and
+   either one when the reader picked it in the menu: <html data-theme="light">
+   or "dark" wins over the system, no attribute follows it (lib/theme.ts). The
    two palettes swap through the same variables, so nothing else has to know.
    `dark:` follows the same rule, and a `.dark` subtree is dark on any system. */
 @custom-variant dark {
-  @media (prefers-color-scheme: dark) {
+  &:where([data-theme='dark'], [data-theme='dark'] *, .dark, .dark *) {
     @slot;
   }
-  &:where(.dark, .dark *) {
-    @slot;
+  @media (prefers-color-scheme: dark) {
+    &:where(:not([data-theme='light'], [data-theme='light'] *)) {
+      @slot;
+    }
   }
 }
 
@@ -54,16 +58,25 @@
   --fill-2: rgba(20, 16, 12, 0.06);
   --fill-3: rgba(20, 16, 12, 0.1);
   --ink: #0b0b0c;
-  --ink-2: rgba(60, 60, 67, 0.64);
+  /* 0.78 rather than the design's 0.64: secondary text keeps 4.5:1 on every
+     background of the appearance page, the tinted canvases and the
+     gradient's glow included (lib/theme-contrast.test.ts). */
+  --ink-2: rgba(60, 60, 67, 0.78);
   --ink-3: rgba(60, 60, 67, 0.4);
   --hairline: rgba(0, 0, 0, 0.08);
   --ring: rgba(0, 0, 0, 0.14);
 
-  /* One action colour, three meanings. */
+  /* One action colour, three meanings. --accent fills (white text on it),
+     --accent-ink is the same colour as text, darker in light and lighter in
+     dark, where no single blue gives 4.5:1 both under white and on the page.
+     --glow tints the soft background of [data-bg='gradient']. Each
+     [data-accent] below overrides the four. */
   --accent: #2b5cff;
   --accent-press: #1f49e0;
   --accent-soft: rgba(43, 92, 255, 0.1);
+  --accent-ink: #1f49e0;
   --on-accent: #ffffff;
+  --glow-mix: 18%;
   --success: #17a058;
   --success-soft: rgba(23, 160, 88, 0.12);
   --warning: #e88a00;
@@ -74,7 +87,6 @@
   /* Glass: only for what floats above content. */
   --glass: rgba(246, 245, 243, 0.68);
   --glass-strong: rgba(255, 255, 255, 0.82);
-  --glass-blur: 22px;
   --rim: rgba(255, 255, 255, 0.7);
 
   /* Elevation: a half-pixel ring and a soft shadow, never a 1px grey border. */
@@ -90,10 +102,8 @@
   --e-control: 0 0 0 0.5px var(--ring), inset 0 1px 0 var(--rim), 0 1px 3px rgba(0, 0, 0, 0.06);
 
   color-scheme: light;
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
+  @variant dark {
     --bg: #0b0b0c;
     --canvas: #111113;
     --surface: #1a1a1d;
@@ -106,9 +116,12 @@
     --ink-3: rgba(235, 235, 245, 0.36);
     --hairline: rgba(255, 255, 255, 0.08);
     --ring: rgba(255, 255, 255, 0.14);
-    --accent: #4d78ff;
-    --accent-press: #3a66f2;
+    /* Darker than the design's #4d78ff, which held white at 3.9:1 only. */
+    --accent: #3460f0;
+    --accent-press: #2a52d8;
     --accent-soft: rgba(77, 120, 255, 0.18);
+    --accent-ink: #8aa6ff;
+    --glow-mix: 22%;
     --success: #2fc173;
     --success-soft: rgba(47, 193, 115, 0.16);
     --warning: #ffa31a;
@@ -123,6 +136,409 @@
     --e-glass: 0 0 0 0.5px var(--ring), inset 0 1px 0 var(--rim), 0 8px 28px rgba(0, 0, 0, 0.45);
 
     color-scheme: dark;
+  }
+}
+
+/* The four kinds of lesson, one colour each, on the all lessons page. Light
+   takes darker inks, so a kind's name in its colour still reads at 4.5:1 on
+   a card. A box with .kind-<kind> sets --kind, which bg-kind, text-kind and
+   kind-band read. */
+:root {
+  --kind-grammar: #c4501a;
+  --kind-vocabulary: #13804c;
+  --kind-functions: #996600;
+  --kind-reading: #6b645c;
+
+  @variant dark {
+    --kind-grammar: #f2804a;
+    --kind-vocabulary: #3fcf8a;
+    --kind-functions: #f4bb4a;
+    --kind-reading: #ddd7ce;
+  }
+}
+
+@utility kind-grammar {
+  --kind: var(--kind-grammar);
+}
+@utility kind-vocabulary {
+  --kind: var(--kind-vocabulary);
+}
+@utility kind-functions {
+  --kind: var(--kind-functions);
+}
+@utility kind-reading {
+  --kind: var(--kind-reading);
+}
+
+/* The top of a lesson card: its kind's colour, faint, over the card. */
+@utility kind-band {
+  background: color-mix(in oklab, var(--kind) 16%, var(--card));
+}
+
+/* A lesson to resume: its kind's colour at the left edge, fading into the card. */
+@utility kind-fade {
+  background: linear-gradient(
+    90deg,
+    color-mix(in oklab, var(--kind) 18%, var(--card)) 0%,
+    var(--card) 60%
+  );
+}
+
+/* The glow follows the accent of the element that sets one, so a swatch on
+   the appearance page shows its own; lighter in the dark, where it glows. */
+:root,
+[data-accent] {
+  --glow: var(--accent);
+
+  @variant dark {
+    --glow: var(--accent-ink);
+  }
+}
+
+/*
+  The cards, panels and header bar (--card, which bg-surface reads): the
+  page's surface by default. Tinted, a choice of the appearance page
+  (data-cards), they take the accent: warm brown on orange, each accent's
+  hue on the others. In the dark the surface is first taken down a step, so
+  the tint reads deep rather than washed out. Set wherever the accent or the
+  background can change, so a swatch or a preview tints its own.
+*/
+:root,
+[data-accent],
+[data-bg],
+[data-cards] {
+  --card: var(--surface);
+}
+
+[data-cards='tinted'],
+[data-cards='tinted'] [data-accent],
+[data-cards='tinted'] [data-bg] {
+  --card: color-mix(in oklab, var(--accent) 9%, var(--surface));
+
+  @variant dark {
+    --card: color-mix(in oklab, var(--accent) 17%, color-mix(in oklab, var(--surface) 72%, black));
+  }
+}
+
+/*
+  The accent colours of the appearance page, on <html data-accent> or on any
+  element (a swatch previews its own). Blue is Verso's and needs no attribute.
+  Each fill holds white text at 4.5:1 or more, each ink 4.5:1 on every
+  background below; lib/theme-contrast.test.ts measures all of them.
+*/
+[data-accent='violet'] {
+  --accent: #7c3aed;
+  --accent-press: #6d28d9;
+  --accent-soft: rgba(124, 58, 237, 0.1);
+  --accent-ink: #6d28d9;
+
+  @variant dark {
+    --accent: #7050f0;
+    --accent-press: #6040e0;
+    --accent-soft: rgba(139, 112, 255, 0.2);
+    --accent-ink: #a78bfa;
+  }
+}
+
+[data-accent='blue'] {
+  --accent: #2b5cff;
+  --accent-press: #1f49e0;
+  --accent-soft: rgba(43, 92, 255, 0.1);
+  --accent-ink: #1f49e0;
+
+  @variant dark {
+    --accent: #3460f0;
+    --accent-press: #2a52d8;
+    --accent-soft: rgba(77, 120, 255, 0.18);
+    --accent-ink: #8aa6ff;
+  }
+}
+
+[data-accent='green'] {
+  --accent: #15803d;
+  --accent-press: #116a33;
+  --accent-soft: rgba(21, 128, 61, 0.1);
+  --accent-ink: #116a33;
+
+  @variant dark {
+    --accent: #197a42;
+    --accent-press: #146a38;
+    --accent-soft: rgba(47, 193, 115, 0.16);
+    --accent-ink: #4ade80;
+  }
+}
+
+[data-accent='orange'] {
+  --accent: #c2410c;
+  --accent-press: #a8380a;
+  --accent-soft: rgba(194, 65, 12, 0.1);
+  --accent-ink: #a8380a;
+
+  @variant dark {
+    --accent: #b4490c;
+    --accent-press: #9c3f0a;
+    --accent-soft: rgba(251, 146, 60, 0.16);
+    --accent-ink: #fb923c;
+  }
+}
+
+[data-accent='pink'] {
+  --accent: #c81e6a;
+  --accent-press: #ad185b;
+  --accent-soft: rgba(200, 30, 106, 0.1);
+  --accent-ink: #ad185b;
+
+  @variant dark {
+    --accent: #c0256e;
+    --accent-press: #a81f60;
+    --accent-soft: rgba(244, 114, 182, 0.16);
+    --accent-ink: #f472b6;
+  }
+}
+
+[data-accent='graphite'] {
+  --accent: #3f3f46;
+  --accent-press: #27272a;
+  --accent-soft: rgba(63, 63, 70, 0.1);
+  --accent-ink: #3f3f46;
+
+  @variant dark {
+    --accent: #52525b;
+    --accent-press: #3f3f46;
+    --accent-soft: rgba(212, 212, 216, 0.12);
+    --accent-ink: #d4d4d8;
+  }
+}
+
+/*
+  The backgrounds of the appearance page, on <html data-bg> or on a preview.
+  Plain is Verso's warm grey, the default, which needs no attribute.
+  Gradient keeps it and adds the glow layer below; the others tint the page: a deep colour in the dark, its soft tint in the
+  light, where cards stay white. Glass takes the tint too.
+*/
+[data-bg='plain'],
+[data-bg='gradient'] {
+  --bg: #ffffff;
+  --canvas: #f6f5f3;
+  --sunken: #f1f0ee;
+  --glass: rgba(246, 245, 243, 0.68);
+
+  @variant dark {
+    --bg: #0b0b0c;
+    --canvas: #111113;
+    --surface: #1a1a1d;
+    --sunken: #141416;
+    --glass: rgba(34, 34, 37, 0.62);
+    --glass-strong: rgba(44, 44, 48, 0.8);
+  }
+}
+
+[data-bg='night'] {
+  --bg: #f3f5fa;
+  --canvas: #eaeef6;
+  --sunken: #e6eaf2;
+  --glass: color-mix(in srgb, var(--canvas) 68%, transparent);
+
+  @variant dark {
+    --bg: #0a0e17;
+    --canvas: #0f1420;
+    --surface: #171d2b;
+    --sunken: #0c111b;
+    --glass: color-mix(in srgb, var(--surface) 70%, transparent);
+    --glass-strong: color-mix(in srgb, var(--surface) 86%, transparent);
+  }
+}
+
+[data-bg='slate'] {
+  --bg: #f4f5f7;
+  --canvas: #eceef1;
+  --sunken: #e7e9ed;
+  --glass: color-mix(in srgb, var(--canvas) 68%, transparent);
+
+  @variant dark {
+    --bg: #0e1114;
+    --canvas: #14181c;
+    --surface: #1c2126;
+    --sunken: #111418;
+    --glass: color-mix(in srgb, var(--surface) 70%, transparent);
+    --glass-strong: color-mix(in srgb, var(--surface) 86%, transparent);
+  }
+}
+
+[data-bg='ink'] {
+  --bg: #f5f4fb;
+  --canvas: #edebf7;
+  --sunken: #e8e6f3;
+  --glass: color-mix(in srgb, var(--canvas) 68%, transparent);
+
+  @variant dark {
+    --bg: #0c0b16;
+    --canvas: #12101f;
+    --surface: #1b1830;
+    --sunken: #0f0d1b;
+    --glass: color-mix(in srgb, var(--surface) 70%, transparent);
+    --glass-strong: color-mix(in srgb, var(--surface) 86%, transparent);
+  }
+}
+
+[data-bg='forest'] {
+  --bg: #f3f7f4;
+  --canvas: #e9f1ec;
+  --sunken: #e4ece7;
+  --glass: color-mix(in srgb, var(--canvas) 68%, transparent);
+
+  @variant dark {
+    --bg: #08110d;
+    --canvas: #0d1813;
+    --surface: #15221b;
+    --sunken: #0b1510;
+    --glass: color-mix(in srgb, var(--surface) 70%, transparent);
+    --glass-strong: color-mix(in srgb, var(--surface) 86%, transparent);
+  }
+}
+
+[data-bg='plum'] {
+  --bg: #f9f3f7;
+  --canvas: #f3e9f0;
+  --sunken: #eee4eb;
+  --glass: color-mix(in srgb, var(--canvas) 68%, transparent);
+
+  @variant dark {
+    --bg: #130a12;
+    --canvas: #1a0f18;
+    --surface: #251722;
+    --sunken: #160c14;
+    --glass: color-mix(in srgb, var(--surface) 70%, transparent);
+    --glass-strong: color-mix(in srgb, var(--surface) 86%, transparent);
+  }
+}
+
+[data-bg='mocha'] {
+  --bg: #f9f6f2;
+  --canvas: #f2ebe3;
+  --sunken: #ede5dc;
+  --glass: color-mix(in srgb, var(--canvas) 68%, transparent);
+
+  @variant dark {
+    --bg: #130f0c;
+    --canvas: #1a1511;
+    --surface: #241d18;
+    --sunken: #16120e;
+    --glass: color-mix(in srgb, var(--surface) 70%, transparent);
+    --glass-strong: color-mix(in srgb, var(--surface) 86%, transparent);
+  }
+}
+
+/* The gradient background: three wide, blurred pools of the accent in the
+   corners, fading into the page. Behind everything (body's first box, and the
+   app frame is positioned after it), never in the way of a pointer. */
+.accent-glow,
+:root[data-bg='gradient'] body::before {
+  background:
+    radial-gradient(
+      48% 42% at 6% 0%,
+      color-mix(in srgb, var(--glow) var(--glow-mix), transparent),
+      transparent 72%
+    ),
+    radial-gradient(
+      40% 36% at 100% 18%,
+      color-mix(in srgb, var(--glow) calc(var(--glow-mix) * 0.7), transparent),
+      transparent 72%
+    ),
+    radial-gradient(
+      56% 44% at 78% 104%,
+      color-mix(in srgb, var(--glow) calc(var(--glow-mix) * 0.85), transparent),
+      transparent 72%
+    );
+}
+
+:root[data-bg='gradient'] body::before {
+  content: '';
+  position: fixed;
+  inset: -8%;
+  pointer-events: none;
+  filter: blur(48px);
+}
+
+/* A theme change repaints at once: no button fades between the palettes. */
+:root[data-theme-switching] *,
+:root[data-theme-switching] *::before,
+:root[data-theme-switching] *::after {
+  transition: none !important;
+}
+
+/*
+  The account menu (components/header-menu.tsx), portalled to <body>. A
+  backdrop dims and blurs the page, header included, and swallows the click
+  that closes it. The panel is a sheet at the bottom of a phone, in reach of
+  the thumb, and from `sm` a card hung under the avatar button at the place
+  the component measures (--menu-top, --menu-right). Closed, both stay
+  mounted but hidden; they fade and the panel rises, a fade alone for whoever
+  asks for less motion.
+*/
+.header-menu-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(4px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 200ms var(--ease-verso);
+
+  &[data-open='true'] {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+.header-menu-panel {
+  position: fixed;
+  right: calc(8px + var(--sar));
+  bottom: calc(8px + var(--sab));
+  left: calc(8px + var(--sal));
+  z-index: 61;
+  display: flex;
+  max-height: calc(100dvh - 24px - var(--sat) - var(--sab));
+  flex-direction: column;
+  gap: 2px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border-radius: 26px;
+  padding: 8px 8px 10px;
+  background: color-mix(in srgb, var(--card) 92%, transparent);
+  backdrop-filter: blur(24px) saturate(1.8);
+  box-shadow: var(--e-float);
+  outline: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(16px);
+  transition:
+    opacity 200ms var(--ease-verso),
+    transform 260ms var(--ease-verso),
+    visibility 0s linear 260ms;
+
+  &[data-open='true'] {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition-delay: 0s;
+  }
+
+  @media (min-width: 640px) {
+    top: var(--menu-top);
+    right: var(--menu-right);
+    bottom: auto;
+    left: auto;
+    width: 20rem;
+    max-height: calc(100dvh - var(--menu-top) - 16px - var(--sab));
+    border-radius: 18px;
+    padding: 6px;
+    transform: translateY(-6px);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transform: none;
   }
 }
 
@@ -145,7 +561,7 @@
 
   --color-bg: var(--bg);
   --color-canvas: var(--canvas);
-  --color-surface: var(--surface);
+  --color-surface: var(--card);
   --color-sunken: var(--sunken);
   --color-fill-1: var(--fill-1);
   --color-fill-2: var(--fill-2);
@@ -163,6 +579,7 @@
   --color-success-soft: var(--success-soft);
   --color-warning: var(--warning);
   --color-warning-soft: var(--warning-soft);
+  --color-kind: var(--kind);
   --color-danger: var(--danger);
   --color-danger-soft: var(--danger-soft);
   --color-glass: var(--glass);
@@ -177,7 +594,7 @@
   --color-slate-600: var(--ink-3);
   --color-slate-700: var(--ring);
   --color-slate-800: var(--fill-3);
-  --color-slate-900: var(--surface);
+  --color-slate-900: var(--card);
   --color-slate-950: var(--bg);
 
   --color-indigo-50: var(--accent-soft);
@@ -192,6 +609,20 @@
   --color-indigo-900: var(--accent-soft);
   --color-indigo-950: var(--accent-soft);
   --color-cyan-300: var(--accent);
+
+  /* As text, the accent is --accent-ink: Tailwind reads --text-color-* before
+     --color-* for text-*, so text-accent and the old text-indigo-* get the
+     shade that reads on the page while bg-accent keeps the fill. */
+  --color-accent-ink: var(--accent-ink);
+  --text-color-accent: var(--accent-ink);
+  --text-color-indigo-100: var(--accent-ink);
+  --text-color-indigo-200: var(--accent-ink);
+  --text-color-indigo-300: var(--accent-ink);
+  --text-color-indigo-400: var(--accent-ink);
+  --text-color-indigo-500: var(--accent-ink);
+  --text-color-indigo-600: var(--accent-ink);
+  --text-color-indigo-700: var(--accent-ink);
+  --text-color-cyan-300: var(--accent-ink);
 
   --color-green-200: var(--success);
   --color-green-300: var(--success);
@@ -372,18 +803,30 @@ html {
 }
 
 /* Glass floats above content: the header, menus, dialogs, toasts. It blurs what
-   it covers and carries a light rim on its top edge. */
+   it covers and carries a light rim on its top edge.
+
+   Every backdrop-filter in this file is written once, unprefixed, with literal
+   values. Lightning CSS adds the -webkit- copy itself, and given both it kept
+   only the prefixed one, which Chrome ignores; Safari in turn drops a
+   -webkit-backdrop-filter whose value holds a var(). Either way the glass
+   showed the page through it, sharp. */
 @utility glass {
   background: var(--glass);
-  backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
+  backdrop-filter: blur(22px) saturate(1.8);
   box-shadow: var(--e-glass);
 }
 
 @utility glass-strong {
   background: var(--glass-strong);
-  backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.8);
+  backdrop-filter: blur(22px) saturate(1.8);
+  box-shadow: var(--e-glass);
+}
+
+/* The header bar: nearly opaque, so the page scrolling under it is a blur of
+   colour, never words to read through it. */
+@utility glass-bar {
+  background: color-mix(in srgb, var(--card) 86%, transparent);
+  backdrop-filter: blur(24px) saturate(1.8);
   box-shadow: var(--e-glass);
 }
 
@@ -391,7 +834,6 @@ html {
 @utility glass-control {
   background: var(--glass-strong);
   backdrop-filter: blur(16px) saturate(1.8);
-  -webkit-backdrop-filter: blur(16px) saturate(1.8);
   box-shadow: var(--e-control);
 }
 
@@ -406,14 +848,14 @@ html {
 
   &:focus-visible,
   &:focus-within {
-    background: var(--surface);
+    background: var(--card);
     box-shadow:
       inset 0 0 0 1px var(--accent),
       0 0 0 4px var(--accent-soft);
   }
 
   &[aria-invalid='true'] {
-    background: var(--surface);
+    background: var(--card);
     box-shadow:
       inset 0 0 0 1px var(--danger),
       0 0 0 4px var(--danger-soft);
@@ -435,7 +877,7 @@ html {
     transform: scale(0.97);
   }
 
-  @media (prefers-color-scheme: dark) {
+  @variant dark {
     &:hover:not(:disabled) {
       filter: brightness(1.12);
     }
@@ -502,5 +944,52 @@ html {
 
   .animate-twinkle {
     animation: twinkle 900ms ease-in-out infinite;
+  }
+}
+
+/* No zoom when typing on a phone. iOS Safari zooms into any field whose text
+   is under 16px, and the body's 15px (or a text-[15px] on the field) is. The
+   rule stays outside the layers on purpose: an unlayered rule wins over
+   Tailwind's utilities, so a field's own small text cannot undo it, and 1em
+   keeps a field that inherits larger text, such as a lesson's answer, at its
+   size. Zoom itself stays allowed (no maximum-scale), for whoever needs it. */
+@media (max-width: 820px), (hover: none) and (pointer: coarse) {
+  input:not([type='checkbox'], [type='radio'], [type='range'], [type='color'], [type='file']),
+  textarea,
+  select,
+  [contenteditable]:not([contenteditable='false']) {
+    font-size: max(16px, 1em);
+  }
+}
+
+/*
+  From lg the course shell is pinned and each page scrolls in a pane of its
+  own. A pane that starts below the header cuts its content off sharp at the
+  bar's foot; this one reaches up behind the header instead, its padding
+  keeping the first line where it was, so what scrolls passes under the
+  frosted bar as it does on the landing page.
+
+  --shell-top is everything above main's content: the header's 12px gap and
+  the notch, its 56px pill, and main's 20px top padding (Shell, `fill`).
+  A pane with a set height adds it back (see learn/[lang]/page.tsx).
+*/
+@media (min-width: 64rem) {
+  [data-shell] {
+    --shell-top: calc(88px + var(--sat));
+  }
+  .under-header {
+    margin-top: calc(-1 * var(--shell-top));
+    padding-top: var(--shell-top);
+    scroll-padding-top: var(--shell-top);
+  }
+}
+
+/* A pane that scrolls without showing a bar, in every browser: Firefox reads
+   scrollbar-width, Chrome and Safari the pseudo-element. */
+@utility scrollbar-none {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
   }
 }

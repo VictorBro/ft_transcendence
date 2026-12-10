@@ -1396,10 +1396,10 @@ export const privacyPolicy: LegalDocument = {
   slug: 'privacy',
   title: 'Privacy Policy',
   description:
-    'What ft_transcendence collects while you learn a language with it, why we collect it, what reaches Google Gemini, how long we keep it, and how to get it back or deleted.',
+    'What Verso collects while you learn a language with it, why we collect it, what reaches Google Gemini, how long we keep it, and how to get it back or deleted.',
   lastUpdated: '2026-11-20',
   intro:
-    'ft_transcendence is a language learning platform with an AI tutor. ...',
+    'Verso is a language learning platform with an AI tutor. ...',
   sections: [
     {
       id: 'scope',

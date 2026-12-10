@@ -1,4 +1,4 @@
-# ft_transcendence
+# Verso
 #
 # `make` (= make all) is the ONE command everyone runs, constantly, and before
 # every commit: every check CI runs natively (format, lint, typecheck, unit
@@ -31,7 +31,7 @@ COMPOSE_PROD := docker compose -f compose.yml -f compose.prod.yml
 
 # `name:` in compose.yml. Docker derives resource names from it, so these must
 # track that value rather than the directory name.
-PROJECT   := ft_transcendence
+PROJECT   := verso
 NETWORK   := $(PROJECT)_ft
 PG_VOLUME := $(PROJECT)_pg-data
 
@@ -104,7 +104,7 @@ REDIS_PORT := $(if $(IN_CONTAINER),6379,$(REDIS_HOST_PORT))
 # DATABASE_URL below runs no sed on every recipe line.
 PG_USER     := $(or $(POSTGRES_USER),$(call env_get,POSTGRES_USER),ft)
 PG_PASSWORD := $(or $(POSTGRES_PASSWORD),$(call env_get,POSTGRES_PASSWORD),ft_local_dev)
-PG_DB       := $(or $(POSTGRES_DB),$(call env_get,POSTGRES_DB),ft_transcendence)
+PG_DB       := $(or $(POSTGRES_DB),$(call env_get,POSTGRES_DB),verso)
 pg_url       = postgresql://$(PG_USER):$(PG_PASSWORD)@$(1)/$(PG_DB)?schema=public
 
 # Exported so `pnpm test` and the Supertest suite see them without every recipe
@@ -209,7 +209,7 @@ run: env-file
 	@# certs runs last, not first: Caddy mints its internal CA on first boot, so
 	@# there is nothing to export until the stack is up.
 	@$(MAKE) --no-print-directory certs
-	@printf '\n  ft_transcendence is running:  $(PUBLIC_URL)\n'
+	@printf '\n  Verso is running:  $(PUBLIC_URL)\n'
 	@printf '  API docs:                     $(PUBLIC_URL)/api/docs\n'
 	@printf '  Grafana:                      $(PUBLIC_URL)/grafana  (admin, password: grep GRAFANA_ADMIN_PASSWORD .env)\n'
 	@printf '  Logs:                         make logs\n\n'
@@ -570,7 +570,7 @@ redis-ui: ## RedisInsight on the dev redis: sessions and placement runs, live
 	@# Nothing is kept between runs; the connection is configured from the env.
 	@set +e; \
 	docker run --rm -it --network $(NETWORK) -p 127.0.0.1:$(REDIS_UI_PORT):5540 \
-	  -e RI_REDIS_HOST=redis -e RI_REDIS_PORT=6379 -e RI_REDIS_ALIAS=ft_transcendence \
+	  -e RI_REDIS_HOST=redis -e RI_REDIS_PORT=6379 -e RI_REDIS_ALIAS=verso \
 	  -e RI_ACCEPT_TERMS_AND_CONDITIONS=true \
 	  redis/redisinsight:3.8.0; \
 	status=$$?; \
@@ -608,7 +608,7 @@ certs: ## Export Caddy's local root CA to ./certs
 	printf '  macOS (sudo): sudo security add-trusted-cert -d -r trustRoot -k /Library/Keychains/System.keychain %s/ft-local-root.crt\n' '$(CERTS_DIR)'; \
 	printf 'From another device (e.g. your laptop, stack on a school computer):\n'; \
 	printf '  add "<server-ip> %s" to /etc/hosts there, import the cert, open https://%s$(PUBLIC_PORT)\n' \
-	  "$${CADDY_EXTRA_HOSTNAME:-ft-transcendence.test}" "$${CADDY_EXTRA_HOSTNAME:-ft-transcendence.test}"
+	  "$${CADDY_EXTRA_HOSTNAME:-verso.test}" "$${CADDY_EXTRA_HOSTNAME:-verso.test}"
 
 # --- housekeeping ------------------------------------------------------------
 
@@ -622,7 +622,7 @@ clean: ## Remove containers, volumes and local build output
 	  .turbo $(CERTS_DIR)
 
 help: ## List every target
-	@printf 'ft_transcendence\n\n'
+	@printf 'Verso\n\n'
 	@printf '  make            all checks + run + e2e: what you run before every commit\n'
 	@printf '  make run        launch only (build, up, migrate, seed, certs), no checks\n\n'
 	@grep -hE '^[a-zA-Z0-9_-]+:.*?## ' $(MAKEFILE_LIST) \

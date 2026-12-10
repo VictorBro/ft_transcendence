@@ -488,7 +488,7 @@ export class GeminiProvider implements LlmProvider {
     }
   }
 
-  // --- Structured output --- Endrit, Victor
+  // --- Structured output ---
 
   /**
    * Sends one request to Gemini and returns the reply, checked by request.schema.

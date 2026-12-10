@@ -89,5 +89,11 @@ export function spokenText(text: string): string {
     .replace(/^[\s,]+|[\s,]+$/g, '');
 }
 
-/** Slower than the browser's 1: a learner hears every sound. */
-export const SPEECH_RATE = 0.85;
+/** A touch slower than the browser's 1: a learner hears every sound. */
+export const SPEECH_RATE = 0.95;
+
+/**
+ * The server's neural voice, played a little faster than it was recorded:
+ * at 1 it drags. Pitch is kept, as every browser does by default.
+ */
+export const SERVER_VOICE_RATE = 1.1;

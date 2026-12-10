@@ -190,7 +190,7 @@ project="${COMPOSE_PROJECT_NAME:-$(env_get COMPOSE_PROJECT_NAME)}"
   project="$(sed -n 's/^name:[[:space:]]*//p' compose.yml 2>/dev/null | head -n 1)"
 # Ports this stack already publishes. Without this a running stack makes its own
 # ports look taken, and every open would move them.
-published="$(docker ps --filter "label=com.docker.compose.project=${project:-ft_transcendence}" \
+published="$(docker ps --filter "label=com.docker.compose.project=${project:-verso}" \
   --format '{{.Ports}}' 2>/dev/null)"
 
 is_ours() {

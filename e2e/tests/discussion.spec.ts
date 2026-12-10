@@ -68,8 +68,9 @@ test.describe('the discussion page', () => {
     await expect(answers).toHaveCount(1);
     await expect(answers).toContainText(ANSWER);
     await expect(box).toBeEnabled();
-    // The answer came: no dots left.
+    // The answer came: no dots left, and a screen reader hears it once, whole.
     await expect(thinking).toHaveCount(0);
+    await expect(tutor.locator('[data-slot="tutor-status"]')).toContainText(ANSWER);
 
     // Stop while the answer is on its way. The request is held here, so no
     // word comes first, and the API never sees it: it uses up no limit.
@@ -97,11 +98,14 @@ test.describe('the discussion page', () => {
       await tutor.getByRole('button', { name: 'Send' }).click();
       await expect(answers).toHaveCount(n);
     }
-    await tutor.getByRole('button', { name: 'Give me another example' }).click();
+    // The suggestions only start a discussion: the box carries it on.
+    await expect(tutor.getByRole('button', { name: 'Explain my mistakes' })).toHaveCount(0);
+    await box.fill('Give me another example');
+    await tutor.getByRole('button', { name: 'Send' }).click();
     const wait = tutor.getByRole('status');
     await expect(wait).toHaveText(/^Too many questions\. Try again in \d+ s\.$/);
     await expect(box).toBeDisabled();
-    await expect(tutor.getByRole('button', { name: 'Explain my mistakes' })).toBeDisabled();
+    await expect(tutor.getByRole('button', { name: 'Send' })).toBeDisabled();
     // A countdown: the seconds go down.
     const seconds = async () => Number((await wait.innerText()).match(/\d+/)![0]);
     const first = await seconds();

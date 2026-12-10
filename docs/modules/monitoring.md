@@ -151,7 +151,7 @@ flowchart LR
    `HTTPS_PORT` is not 443) and log in as `admin`. There is no other account.
 4. The home page is the **Overview** dashboard: every "Is it up" stat is green, and
    there is traffic from the Playwright run. Open **Dashboards**, folder
-   `ft_transcendence`: show **Learning** (the seeded question bank by level and, when
+   `Verso`: show **Learning** (the seeded question bank by level and, when
    `DEMO_PASSWORD` was set in `.env` before `make`, the demo learners' courses,
    achievements and friendships) and **API** (requests and latency by route).
 5. Open **Alerting** and show the 25 rules, grouped as in `alerts.yml`.

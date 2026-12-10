@@ -22,7 +22,7 @@ describe('TutorAnswer', () => {
         '2. second',
       ].join('\n'),
     );
-    expect(out).toContain('<strong class="font-semibold text-slate-100">je suis allé</strong>');
+    expect(out).toContain('<strong class="font-semibold text-ink">je suis allé</strong>');
     expect(out).toContain('<em class="italic">elle</em>');
     expect(out).toMatch(/<ul [^>]*list-disc[^>]*>\s*<li>the participle agrees<\/li>/);
     expect(out).toMatch(/<ol [^>]*list-decimal/);
@@ -41,7 +41,8 @@ describe('TutorAnswer', () => {
         'Not ~~allé~~ but **allée**.',
       ].join('\n'),
     );
-    expect(out).toMatch(/<div class="overflow-x-auto"><table [^>]*>/);
+    // Scrolled inside itself on a phone, and by the arrow keys once focused.
+    expect(out).toMatch(/<div tabindex="0" class="tutor-answer-scroll"><table [^>]*>/);
     expect(out).toMatch(/<th [^>]*>Pronoun<\/th>/);
     expect(out).toMatch(/<td [^>]*>suis<\/td>/);
     expect(out).toContain('style="text-align:right"');
@@ -54,7 +55,7 @@ describe('TutorAnswer', () => {
     expect(out).toContain(
       'href="https://example.com" target="_blank" rel="noopener noreferrer nofollow"',
     );
-    expect(out).toMatch(/<a href="#user-content-fn-1" class="underline">/);
+    expect(out).toMatch(/<a href="#user-content-fn-1" class="text-accent underline">/);
   });
 
   it('shows raw HTML as text, never as markup', () => {

@@ -342,7 +342,7 @@ The first script runs in the `monitoring config` job of
   plain HTTP backend and trusts only the private ranges, so the visitor's address still
   reaches the API's rate limits and Grafana's lockout. A second trap there: a checkout
   of the repo on the same host would share the compose project name and its volumes,
-  database included. So every server uncomments `COMPOSE_PROJECT_NAME=ft_transcendence_prod`
+  database included. So every server uncomments `COMPOSE_PROJECT_NAME=verso_prod`
   from the server section of `.env.example`, and our two hosts share one `.env`,
   `SITE_DOMAIN` aside.
 - **Monitoring that must stay private on a public server.** Grafana is reached only

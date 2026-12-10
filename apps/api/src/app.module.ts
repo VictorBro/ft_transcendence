@@ -18,6 +18,7 @@ import { PlacementModule } from './placement/placement.module';
 import { LessonsModule } from './lessons/lessons.module';
 import { MessagesModule } from './messages/messages.module';
 import { TutorModule } from './tutor/tutor.module';
+import { SpeechModule } from './speech/speech.module';
 
 @Module({
   imports: [
@@ -41,6 +42,7 @@ import { TutorModule } from './tutor/tutor.module';
     PlacementModule,
     LessonsModule,
     TutorModule,
+    SpeechModule,
     GatewayModule,
     MetricsModule,
   ],

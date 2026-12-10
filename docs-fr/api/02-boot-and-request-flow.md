@@ -255,7 +255,7 @@ Les fonctionnalités temps réel (chat, présence) utilisent Socket.IO sur `/ws`
 
 ```ts
   const config = new DocumentBuilder()
-    .setTitle('ft_transcendence API')
+    .setTitle('Verso API')
     ...
     .setVersion(process.env.APP_VERSION ?? '0.0.0')
     // Registered under the name `cookie`, which is what the decorators reference.

@@ -4,7 +4,7 @@ import en from '@/messages/en.json';
 
 /**
  * The web app manifest, served at /manifest.webmanifest as
- * application/manifest+json: what an installed ft_transcendence is called,
+ * application/manifest+json: what an installed Verso is called,
  * where it opens and its icons (public/icons, from `pnpm icons` in e2e/).
  * Standalone, so it opens without the browser's bars. One manifest for every
  * locale: /learn sends the learner to their own.

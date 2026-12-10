@@ -32,7 +32,7 @@ flowchart LR
     browser["Browser"]
 
     subgraph host["Host machine"]
-        subgraph net["Docker network: ft_transcendence_ft"]
+        subgraph net["Docker network: verso_ft"]
             caddy["caddy<br/><small>TLS termination<br/>internal CA</small>"]
             web["web<br/><small>Next.js 16 :3000<br/>standalone build</small>"]
             api["api<br/><small>NestJS 11 :3001<br/>global prefix /api</small>"]
@@ -289,7 +289,7 @@ flowchart LR
     subgraph host["Host machine"]
         repo[("Repo checkout")]
 
-        subgraph net["Docker network: ft_transcendence_ft"]
+        subgraph net["Docker network: verso_ft"]
             caddy["caddy"]
             web["web (dev)<br/><small>next dev, hot reload</small>"]
             api["api (dev)<br/><small>nest start --watch</small>"]
@@ -375,12 +375,12 @@ so they reach the monitoring containers too. Day to day:
 
 None of them runs as part of the stack. Swagger UI is served by the api itself.
 Prisma Studio and the migrate and seed commands are throwaway containers on the
-same network, built from the api `build` stage (`ft_transcendence/api-tooling`),
+same network, built from the api `build` stage (`verso/api-tooling`),
 and RedisInsight is a throwaway container of its upstream image.
 
 ```mermaid
 flowchart LR
-    subgraph net["ft_transcendence_ft"]
+    subgraph net["verso_ft"]
         db[("db")]
         redis[("redis")]
         api["api"]
@@ -407,7 +407,7 @@ database browser, and it already knows the schema.
 ### The tooling image and the content it carries
 
 The migrate and seed containers run the api Dockerfile's `build` stage: locally
-as `ft_transcendence/api-tooling` (`make tooling-image`), on a server as
+as `verso/api-tooling` (`make tooling-image`), on a server as
 `ghcr.io/victorbro/ft_transcendence/tooling`, built and pushed by images.yml.
 That stage is `COPY . .` of the repo minus `Dockerfile.dockerignore` (no `docs`,
 `docs-fr`, `infra`, `.git`, no `*.md`), so it carries the Prisma CLI, the migrations, the

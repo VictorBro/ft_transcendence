@@ -31,10 +31,10 @@ It runs in its own Docker container, the `db` service in [compose.yml](../../com
 The API connects to it with this URL, which [compose.yml](../../compose.yml) gives the api container:
 
 ```
-DATABASE_URL=postgresql://ft:ft_local_dev@db:5432/ft_transcendence?schema=public
+DATABASE_URL=postgresql://ft:ft_local_dev@db:5432/verso?schema=public
 ```
 
-Read it as: user `ft`, password `ft_local_dev`, host `db`, port `5432`, database `ft_transcendence`.
+Read it as: user `ft`, password `ft_local_dev`, host `db`, port `5432`, database `verso`.
 
 Nobody writes it by hand, and `.env` has no `DATABASE_URL`: compose.yml builds it from `POSTGRES_USER`,
 `POSTGRES_PASSWORD` and `POSTGRES_DB`, the values the `db` service creates the database with, so the two
@@ -888,7 +888,7 @@ In practice you use the [Makefile](../../Makefile):
 - `make migrate` runs `prisma migrate deploy` inside a throwaway **tooling container**.
   Why a container? The production image has no Prisma CLI and no migration files (it only has the
   compiled `dist`), so the Makefile builds the `build` stage of
-  [apps/api/Dockerfile](../../apps/api/Dockerfile) as `ft_transcendence/api-tooling` and runs the command there,
+  [apps/api/Dockerfile](../../apps/api/Dockerfile) as `verso/api-tooling` and runs the command there,
   on the compose network so it can reach the `db` service.
 - `make db-ready` = `make migrate` then `make seed`. `make dev`, `make run` and `make reset-db` call it,
   so a fresh clone always gets tables and data. Both steps are safe to repeat.

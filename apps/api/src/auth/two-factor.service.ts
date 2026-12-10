@@ -17,7 +17,7 @@ import qrcode from 'qrcode-generator';
 
 import { PrismaService } from '../prisma/prisma.service';
 
-const ISSUER = 'ft_transcendence';
+const ISSUER = 'Verso';
 
 /**
  * One step either side of the current one, so a code typed as the interval

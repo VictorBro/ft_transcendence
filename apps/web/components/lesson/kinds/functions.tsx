@@ -4,12 +4,13 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { useLocale, useTranslations } from 'next-intl';
 import type { Language } from '@ft/shared';
 
+import { revealAboveFooter } from '@/lib/lesson-scroll';
 import { pick } from '@/lib/localized';
 import { MatchingBoard } from '../board';
 import { radioArrows, rovingTab, TextControl } from '../controls';
 import { Flashcards } from '../flashcards';
 import { GenderPage } from '../gender-page';
-import { ListenButton, useSpeech } from '../speech';
+import { ListenButton, useListen } from '../speech';
 import type { ItemProps, ItemRenderers, LessonOutline, UnitView } from '../types';
 import { ItemCard, Units } from '../units';
 import { TranslationExam, useGenderLabel } from './vocabulary';
@@ -74,15 +75,23 @@ function Marked({ text, highlights }: { text: string; highlights: string[] }) {
   return <>{out}</>;
 }
 
-/** Brings a line that Next line adds into view; not the first ones, which come with the page. */
+/**
+ * Brings a line that Next line adds into view, whole and above the action
+ * bar; not the first ones, which come with the page. It waits a frame: the
+ * bar's message changes with the same press and may change its height.
+ */
 function useNewestLine(shown: number) {
   const list = useRef<HTMLOListElement>(null);
   const before = useRef(shown);
   useEffect(() => {
-    if (shown > before.current) {
-      list.current?.lastElementChild?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-    }
+    const grew = shown > before.current;
     before.current = shown;
+    if (!grew) return;
+    const frame = requestAnimationFrame(() => {
+      const line = list.current?.lastElementChild;
+      if (line) revealAboveFooter(line);
+    });
+    return () => cancelAnimationFrame(frame);
   }, [shown]);
   return list;
 }
@@ -371,12 +380,12 @@ function ListeningChoice({
 /** The Listen button of the listening reply: a word, as on the screen. Not rendered with no voice. */
 function ListenLine({ text, lang }: { text: string; lang: Language }) {
   const t = useTranslations('Lesson');
-  const speak = useSpeech(lang);
-  if (!speak) return null;
+  const listen = useListen(lang, text);
+  if (!listen) return null;
   return (
     <button
       type="button"
-      onClick={() => speak(text)}
+      onClick={listen}
       data-listen
       className="press glass-control min-h-10 rounded-full px-[18px] py-2 text-[15px] font-medium text-ink"
     >

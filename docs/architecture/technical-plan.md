@@ -37,7 +37,7 @@ At defence, "which runtime owns what" must be a one-sentence answer. This rule i
 ## 2. Repository layout
 
 ```
-ft_transcendence/
+verso/
 ├── .devcontainer/
 │   ├── devcontainer.json          # → ../compose.yml + ../compose.override.yml, service: workspace
 │   ├── initialize.sh              # host side, before every open: fits .env to the Docker daemon

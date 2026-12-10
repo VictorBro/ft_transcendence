@@ -1,6 +1,7 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useSyncExternalStore } from 'react';
+import { createPortal } from 'react-dom';
 import { useTranslations } from 'next-intl';
 
 import { usePathname, useRouter } from '@/i18n/navigation';
@@ -31,13 +32,19 @@ export function ConnectionStatus() {
     previous.current = status;
   }, [status, router]);
 
-  return (
+  // Fixed to the screen, so out of the header: under it, the glass's
+  // backdrop-filter and the menu's transform would each become the box it is
+  // fixed to. A portal needs the document, hence nothing in the server render;
+  // the pill only ever shows once the socket has been lost anyway.
+  const browser = useSyncExternalStore(noSubscription, onClient, onServer);
+  if (!browser) return null;
+
+  return createPortal(
     // aria-live without role="status": announced when the pill appears, and the
     // course page keeps a single status role. Fixed, so the header never reflows.
-    // `visible`, since it sits inside the header menu, which is invisible when closed.
     <div
       aria-live="polite"
-      className="pointer-events-none visible fixed inset-x-0 bottom-[calc(16px+var(--sab))] z-50 max-lg:bottom-[calc(90px+var(--sab))] flex justify-center px-4"
+      className="pointer-events-none fixed inset-x-0 bottom-[calc(16px+var(--sab))] z-50 max-lg:bottom-[calc(90px+var(--sab))] flex justify-center px-4"
     >
       {status === 'reconnecting' ? (
         // Opaque, since it floats over the page.
@@ -45,6 +52,11 @@ export function ConnectionStatus() {
           {t('reconnecting')}
         </span>
       ) : null}
-    </div>
+    </div>,
+    document.body,
   );
 }
+
+const noSubscription = () => () => {};
+const onClient = () => true;
+const onServer = () => false;

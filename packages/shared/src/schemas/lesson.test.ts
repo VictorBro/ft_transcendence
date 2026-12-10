@@ -375,6 +375,7 @@ describe('LessonQuerySchema', () => {
     sort: 'position',
     dir: 'asc',
     group: 'none',
+    view: 'grid',
     page: 1,
   };
 
@@ -426,6 +427,7 @@ describe('LessonQuerySchema', () => {
       sort: 'score',
       dir: 'desc',
       group: 'day',
+      view: 'grid',
       page: 3,
     });
   });

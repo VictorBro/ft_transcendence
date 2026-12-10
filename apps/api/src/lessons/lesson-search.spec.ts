@@ -58,6 +58,7 @@ const query = (overrides: Partial<LessonQuery> = {}): LessonQuery => ({
   sort: 'position',
   dir: 'asc',
   group: 'none',
+  view: 'grid',
   page: 1,
   ...overrides,
 });

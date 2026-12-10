@@ -865,7 +865,7 @@ The only way out of "On" is `DELETE /2fa`, which asks for the password.
 ### Constants and helpers
 
 ```ts
-const ISSUER = 'ft_transcendence';
+const ISSUER = 'Verso';
 
 /**
  * One step either side of the current one, so a code typed as the interval
@@ -930,7 +930,7 @@ A fast hash with no salt is also the **same** every time, so the database can fi
 
 - A 20-byte random secret, written in base32 (the format authenticator apps expect).
 - `updateMany` with `totpEnabledAt: null` in the `WHERE`: the check "2FA is not on yet" and the write happen in **one** SQL statement, so no other request can sneak in between (issue #216).
-- `otpauthUri` looks like `otpauth://totp/ft_transcendence:me@x.com?secret=...`. It is what the QR code contains.
+- `otpauthUri` looks like `otpauth://totp/Verso:me@x.com?secret=...`. It is what the QR code contains.
 - `qrDataUrl` draws the QR on the server and returns it as a `data:image/gif;base64,...` URL, so the browser needs no QR library.
 
 ### status (GET /2fa)

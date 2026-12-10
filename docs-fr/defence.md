@@ -46,7 +46,7 @@ S'il en manque une, le projet est refusé ([subject/summary.md](subject/summary.
 - [ ] Dans `.env` : `DEMO_PASSWORD` rempli avant `make`, pour les apprenants de démo ; `LLM_PROVIDER=fixture` (la valeur par défaut), car la partie A de la démo LLM a besoin de la fixture. Une clé Gemini qui marche sous la main pour la ligne 7, avec assez de quota pour la journée.
 - [ ] Le site en ligne marche et son certificat est valide ; la personne de la ligne 17 peut se connecter au serveur en `ssh`.
 - [ ] La personne de la ligne 16 peut pousser une branche et ouvrir une pull request ; supprimer la branche de démo après.
-- [ ] Chaque membre a relu son propre dossier dans [transcendence-course/](../docs/transcendence-course/README.md).
+- [ ] Chaque membre a relu son propre dossier dans [verso-course/](../docs/verso-course/README.md).
 
 ## Répétitions
 

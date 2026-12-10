@@ -23,7 +23,7 @@ async function closedPort(): Promise<number> {
  * time.
  */
 describe('PrismaService', () => {
-  const databaseUrl = 'postgresql://ft:ft_local_dev@db:5432/ft_transcendence?schema=public';
+  const databaseUrl = 'postgresql://ft:ft_local_dev@db:5432/verso?schema=public';
   let service: PrismaService;
 
   // Set explicitly rather than inherited from the shell: the constructor now

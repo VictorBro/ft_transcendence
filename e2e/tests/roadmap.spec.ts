@@ -86,6 +86,12 @@ const readToday = async (page: Page): Promise<Today> => {
   return response.json();
 };
 
+/**
+ * What the all lessons page lists: its open lessons, those not written yet
+ * being out of the list, in the panel at its foot.
+ */
+const OPEN = 'status=todo,failed,done';
+
 const readList = async (page: Page, params = ''): Promise<LessonPage> => {
   const response = await page.request.get(`/api/courses/${LANG}/lessons${params}`);
   expect(response.status()).toBe(200);
@@ -174,7 +180,7 @@ const row = (page: Page, id: string) => page.locator(`[data-lesson="${id}"]`);
 /** The all lessons page of the unfiltered list that holds `id`, by the API. */
 async function listPageOf(page: Page, id: string): Promise<number> {
   for (let n = 1; ; n += 1) {
-    const { items, total, pageSize } = await readList(page, `?page=${n}`);
+    const { items, total, pageSize } = await readList(page, `?${OPEN}&page=${n}`);
     if (items.some((card) => card.id === id)) return n;
     if (n * pageSize >= total) throw new Error(`${id} is on no page of the list`);
   }
@@ -337,28 +343,30 @@ test.describe('the roadmap and lesson loop', () => {
 
     // Passed: the one lesson passed, and only it.
     await visit(page, list());
-    await page.getByRole('checkbox', { name: /^Passed \d+$/ }).check();
+    await page.getByRole('radio', { name: /^Passed \d+$/ }).check();
     await expect(page).toHaveURL(/\/lessons\?status=done$/);
     await expect(page.locator('[data-lesson]')).toHaveCount(1);
     await expect(row(page, SHORTEST)).toContainText('Passed');
     await settle(page);
 
-    // Page 2 of the unfiltered list, straight from its URL.
-    const second = await readList(page, '?page=2');
-    expect(second.items.length, 'a second page').toBeGreaterThan(0);
-    await visit(page, list('?page=2'));
-    const pager = page.getByRole('navigation', { name: 'Pages' });
-    await expect(pager.locator('[aria-current="page"]')).toHaveText('2');
-    await expect(page.locator('[data-lesson]')).toHaveCount(second.items.length);
-    // The page in its blocks: what to do first, then passed, then coming soon.
-    await expect(page.locator('[data-lesson]').first()).toHaveAttribute(
-      'data-lesson',
-      inPathOrder(second.items)[0]!.id,
-    );
+    // Page 2 of the unfiltered list, straight from its URL: once the level
+    // has over a page of lessons written, which none has yet.
+    const second = await readList(page, `?${OPEN}&page=2`);
+    if (second.total > second.pageSize) {
+      await visit(page, list('?page=2'));
+      const pager = page.getByRole('navigation', { name: 'Pages' });
+      await expect(pager.locator('[aria-current="page"]')).toHaveText('2');
+      await expect(page.locator('[data-lesson]')).toHaveCount(second.items.length);
+      // The page in its blocks: what to do first, then passed.
+      await expect(page.locator('[data-lesson]').first()).toHaveAttribute(
+        'data-lesson',
+        inPathOrder(second.items)[0]!.id,
+      );
+    }
     expectSilent(violations);
 
     // Without JavaScript, the list still renders, the passed lesson in it.
-    const first = await readList(page);
+    const first = await readList(page, `?${OPEN}`);
     const context = await browser.newContext({
       storageState: await page.context().storageState(),
       javaScriptEnabled: false,
@@ -373,17 +381,20 @@ test.describe('the roadmap and lesson loop', () => {
     }
   });
 
-  test('a lesson not ready is Coming soon in the list, and its URL is the 404 page', async ({
+  test('a lesson not ready is out of the list, counted as coming soon, and its URL is the 404 page', async ({
     onboarded: page,
   }) => {
     // The first lesson of the level without its files: #13 of French A1 today.
-    const soon = (await readList(page)).items.find((card) => !card.ready);
-    expect(soon, 'a Coming soon lesson on page 1').toBeDefined();
+    const soonList = await readList(page, '?status=soon');
+    const soon = soonList.items.find((card) => !card.ready);
+    expect(soon, 'a Coming soon lesson').toBeDefined();
     const violations = watchConsole(page);
 
     await visit(page, list());
-    await expect(row(page, soon!.id)).toContainText('Coming soon');
-    await expect(row(page, soon!.id).getByRole('link')).toHaveCount(0);
+    await expect(row(page, soon!.id)).toHaveCount(0);
+    await expect(page.locator('details').filter({ hasText: 'coming soon' })).toContainText(
+      `${soonList.total} lesson`,
+    );
 
     const response = await page.goto(lessonPath(soon!.id));
     expect(response?.status()).toBe(404);

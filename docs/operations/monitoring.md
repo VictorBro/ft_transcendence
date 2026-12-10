@@ -46,7 +46,7 @@ flowchart LR
     browser["Browser"]
     discord["Discord channel"]
 
-    subgraph net["Docker network: ft_transcendence_ft"]
+    subgraph net["Docker network: verso_ft"]
         caddy["caddy<br/><small>:443, metrics :2020</small>"]
         web["web<br/><small>:3000</small>"]
         api["api<br/><small>:3001, metrics :9464</small>"]
@@ -145,7 +145,7 @@ once: changing it later breaks whatever Grafana has encrypted.
 
 ### Finding your way
 
-- **Home** is the Overview dashboard. **Dashboards**, folder `ft_transcendence`, holds all four.
+- **Home** is the Overview dashboard. **Dashboards**, folder `Verso`, holds all four.
 - **Alerting** lists the 25 Prometheus rules with their state, the alerts Alertmanager holds, and
   its silences. Pick the Alertmanager data source at the top of the alerts and silences pages.
   A silence made there mutes Discord too.

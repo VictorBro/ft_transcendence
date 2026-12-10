@@ -99,7 +99,7 @@ export function configureApp(app: INestApplication): void {
   app.useWebSocketAdapter(new SessionIoAdapter(app, sessionMiddleware));
 
   const config = new DocumentBuilder()
-    .setTitle('ft_transcendence API')
+    .setTitle('Verso API')
     .setDescription(
       'AI-driven foreign language learning platform.\n\n' +
         'Errors carry an ERROR_CODES entry as `message`, never a sentence: the browser ' +

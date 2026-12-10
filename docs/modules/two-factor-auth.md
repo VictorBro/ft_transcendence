@@ -71,7 +71,7 @@ route sums this up as `{ enabled, enrolmentPending, recoveryCodesRemaining }`.
 2. `POST /api/auth/2fa/setup` makes a new 20-byte secret and saves it in `totpSecret`, but only
    if 2FA is off: the check `totpEnabledAt: null` is in the same write. If 2FA is on, it answers
    `409` and sends no secret. Otherwise it returns the secret, the `otpauth://` link and the QR
-   image. The QR label is the user's email, the issuer is `ft_transcendence`.
+   image. The QR label is the user's email, the issuer is `Verso`.
 3. The user scans the QR code with their app and types the code it shows.
 4. `POST /api/auth/2fa/enable` checks the code against the stored secret. It answers `409` if
    2FA is already on. If the code is right, it sets `totpEnabledAt`, but only if the secret is
@@ -179,14 +179,14 @@ address, so do the steps at a calm pace: if the page says
    `/en/settings/2fa` says "Two factor authentication is off."
 4. Click **Set up**. The page shows "Scan this code", a QR code, and under it "Cannot scan it?
    Enter this key by hand:" with the secret.
-5. Scan the QR code with the phone. The app shows `ft_transcendence` and the email.
+5. Scan the QR code with the phone. The app shows `Verso` and the email.
 6. To show that a wrong code is refused: type `000000` in **Code from your app** and click
    **Turn on**. The page says "That code is not valid", and 2FA stays off.
 7. Type the code from the app and click **Turn on**. The page shows "Save your recovery codes"
    and ten codes. Copy two of them, then click **I have saved them**. The page now says "Two
    factor authentication is on. 10 recovery codes left."
 8. To show that only hashes are stored, open a database shell with `make shell SERVICE=db` and
-   run `psql -U ft -d ft_transcendence -c 'select "codeHash", "usedAt" from "RecoveryCode";'`.
+   run `psql -U ft -d verso -c 'select "codeHash", "usedAt" from "RecoveryCode";'`.
    You see 64-character hashes, not the codes you copied.
 9. Open the menu in the header and click **Sign out**. Go to `/en/login`, type the email and password, and click **Sign in**.
    You are not signed in yet: the page asks "Enter the six digit code from your authenticator

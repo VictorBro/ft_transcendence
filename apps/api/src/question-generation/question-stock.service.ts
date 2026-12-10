@@ -116,7 +116,7 @@ export class QuestionStockService {
 
   /**
    * The entry, called on each placement draw. Stops if enough questions are left, if a restock
-   * of this cell is running, or if the cell is cooling down. Otherwise starts fill().
+   * of this cell is running, or if the cell is cooling down. Otherwise starts fill(). Never rejects.
    */
   async restock(cell: Cell, unseen: number): Promise<RestockOutcome> {
     if (unseen > RESTOCK_AT) return { status: 'stocked', inserted: 0 };

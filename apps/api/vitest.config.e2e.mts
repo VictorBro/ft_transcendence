@@ -30,6 +30,7 @@ export default defineConfig({
       RATE_LIMIT_PER_MINUTE: '',
       SIGNUP_LIMIT_PER_MINUTE: '',
       LOGIN_LIMIT_PER_MINUTE: '',
+      SPEECH_LIMIT_PER_MINUTE: '',
     },
     // A cold container boots the whole Nest graph before the first assertion.
     testTimeout: 30_000,

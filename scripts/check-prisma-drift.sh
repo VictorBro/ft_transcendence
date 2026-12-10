@@ -45,7 +45,7 @@ if [ -z "${DATABASE_URL:-}" ]; then
     db_port="${POSTGRES_HOST_PORT:-$(env_get POSTGRES_HOST_PORT)}"
     db_address="127.0.0.1:${db_port:-5432}"
   fi
-  DATABASE_URL="postgresql://$db_user:${db_password:-ft_local_dev}@$db_address/${db_name:-ft_transcendence}?schema=public"
+  DATABASE_URL="postgresql://$db_user:${db_password:-ft_local_dev}@$db_address/${db_name:-verso}?schema=public"
   # prisma.config.ts reads it, and some subcommands reject the empty fallback.
   export DATABASE_URL
 fi

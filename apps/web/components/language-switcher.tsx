@@ -1,43 +1,45 @@
 'use client';
 
 import { useLocale, useTranslations } from 'next-intl';
-import { SUPPORTED_LOCALES } from '@ft/shared';
+import { SUPPORTED_LOCALES, type Locale } from '@ft/shared';
 
 import { usePathname, useRouter } from '@/i18n/navigation';
-import { MenuIcon } from './menu-icon';
+import { Flag } from './flag';
+import { SegmentedControl } from './segmented-control';
 
 /**
- * A native <select>: keyboard support, screen reader announcement and the
- * mobile picker come free, and it shows the current language. A custom dropdown
- * would be markup and focus handling for the same result.
+ * The interface language as three segments, the current one raised: all three
+ * show at once, so the reader sees where they are and every other language is
+ * one tap away. Each is named in its own language. In the visitor's header bar
+ * the segments shrink to FR, EN, DE; in the account menu they take the flag
+ * and the full name.
  *
  * Nothing links to the other locales now. Crawlers still find them: the
  * next-intl middleware in proxy.ts sends one hreflang Link header per route.
  */
-export function LanguageSwitcher() {
+export function LanguageSwitcher({ variant = 'bar' }: { variant?: 'bar' | 'menu' }) {
   const pathname = usePathname();
   const router = useRouter();
-  const locale = useLocale();
+  const locale = useLocale() as Locale;
   const t = useTranslations('LanguageSwitcher');
+  const menu = variant === 'menu';
 
   return (
-    <label className="flex items-center text-sm text-slate-400 in-data-header-menu:min-h-11 in-data-header-menu:gap-3 in-data-header-menu:px-3">
-      <MenuIcon name="language" className="hidden in-data-header-menu:flex" />
-      <span className="sr-only in-data-header-menu:not-sr-only in-data-header-menu:flex-1 in-data-header-menu:text-slate-200 sm:not-sr-only sm:mr-2 in-data-header-menu:sm:mr-0">
-        {t('label')}
-      </span>
-      <select
-        value={locale}
-        // replace, not push: back should not undo a language change.
-        onChange={(event) => router.replace(pathname, { locale: event.target.value })}
-        className="cursor-pointer h-control-md rounded-full bg-fill-2 pr-7 pl-3 font-medium in-data-header-menu:w-36 text-ink transition-colors hover:bg-fill-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-      >
-        {SUPPORTED_LOCALES.map((option) => (
-          <option key={option} value={option}>
-            {t(option)}
-          </option>
-        ))}
-      </select>
-    </label>
+    <SegmentedControl
+      legend={t('label')}
+      showLegend={menu}
+      size={menu ? 'md' : 'sm'}
+      value={locale}
+      // replace, not push: back should not undo a language change.
+      onChange={(next) => router.replace(pathname, { locale: next })}
+      segments={SUPPORTED_LOCALES.map((option) => ({
+        value: option,
+        label: t(option),
+        lang: option,
+        ...(menu
+          ? { icon: <Flag lang={option} className="h-2.5 w-[15px]" /> }
+          : { short: option.toUpperCase() }),
+      }))}
+    />
   );
 }

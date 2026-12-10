@@ -4,17 +4,17 @@ export const privacyPolicy: LegalDocument = {
   slug: 'privacy',
   title: 'Datenschutzerklärung',
   description:
-    'Was ft_transcendence sammelt, während Sie damit eine Sprache lernen, warum wir es sammeln, was an Google Gemini geht, wie lange wir es aufbewahren, und wie Sie es zurückerhalten oder löschen lassen können.',
+    'Was Verso sammelt, während Sie damit eine Sprache lernen, warum wir es sammeln, was an Google Gemini geht, wie lange wir es aufbewahren, und wie Sie es zurückerhalten oder löschen lassen können.',
   lastUpdated: '2026-11-20',
   intro:
-    'ft_transcendence ist eine Plattform zum Sprachenlernen mit einem KI-Tutor. Eine Sprache zu unterrichten bedeutet, Ihre Antworten, Ihr Niveau und Ihren Fortschritt aufzubewahren, und der Tutor sendet einen Teil davon an Google. Diese Richtlinie erklärt genau, was das in der Praxis bedeutet, geschrieben, um gelesen und nicht nur überflogen zu werden.',
+    'Verso ist eine Plattform zum Sprachenlernen mit einem KI-Tutor. Eine Sprache zu unterrichten bedeutet, Ihre Antworten, Ihr Niveau und Ihren Fortschritt aufzubewahren, und der Tutor sendet einen Teil davon an Google. Diese Richtlinie erklärt genau, was das in der Praxis bedeutet, geschrieben, um gelesen und nicht nur überflogen zu werden.',
   sections: [
     {
       id: 'scope',
       heading: '1. Geltungsbereich',
       paragraphs: [
-        'Diese Richtlinie gilt für die ft_transcendence-Webanwendung, ihre API und die Echtzeitverbindung, die Nachrichten zwischen Freunden überträgt und zeigt, wer online ist. Sie gilt für jeden, der ein Konto erstellt, sowie für Besucher, die nur öffentliche Seiten wie diese lesen.',
-        'ft_transcendence ist ein akademisches Projekt von Studierenden. Es ist kein kommerzielles Produkt, steht nicht hinter einem Unternehmen, und sollte nicht als System zur dauerhaften Aufbewahrung von etwas betrachtet werden, dessen Verlust Sie sich nicht leisten können. Wir halten uns dennoch an die hier beschriebenen Praktiken.',
+        'Diese Richtlinie gilt für die Verso-Webanwendung, ihre API und die Echtzeitverbindung, die Nachrichten zwischen Freunden überträgt und zeigt, wer online ist. Sie gilt für jeden, der ein Konto erstellt, sowie für Besucher, die nur öffentliche Seiten wie diese lesen.',
+        'Verso ist ein akademisches Projekt von Studierenden. Es ist kein kommerzielles Produkt, steht nicht hinter einem Unternehmen, und sollte nicht als System zur dauerhaften Aufbewahrung von etwas betrachtet werden, dessen Verlust Sie sich nicht leisten können. Wir halten uns dennoch an die hier beschriebenen Praktiken.',
       ],
     },
     {
@@ -108,7 +108,7 @@ export const privacyPolicy: LegalDocument = {
       heading: '12. Kontakt',
       paragraphs: [
         `Fragen zum Datenschutz und Anfragen zu Ihren Rechten: ${PRIVACY_CONTACT_EMAIL}. Sicherheitsmeldungen gehen an dieselbe Adresse mit SECURITY in der Betreffzeile.`,
-        'ft_transcendence ist ein akademisches Projekt, daher gibt es keine eigenständige juristische Person dahinter und keinen bestellten Datenschutzbeauftragten. Anfragen erreichen das betreuende Team direkt.',
+        'Verso ist ein akademisches Projekt, daher gibt es keine eigenständige juristische Person dahinter und keinen bestellten Datenschutzbeauftragten. Anfragen erreichen das betreuende Team direkt.',
       ],
     },
   ],
@@ -118,10 +118,10 @@ export const termsOfService: LegalDocument = {
   slug: 'terms',
   title: 'Nutzungsbedingungen',
   description:
-    'Die Regeln für die Nutzung von ft_transcendence: wer sich anmelden darf, was als akzeptable Nutzung gilt, was der KI-Tutor ist und nicht ist, und wie Konten enden.',
+    'Die Regeln für die Nutzung von Verso: wer sich anmelden darf, was als akzeptable Nutzung gilt, was der KI-Tutor ist und nicht ist, und wie Konten enden.',
   lastUpdated: '2026-11-20',
   intro:
-    'Diese Bedingungen sind die Vereinbarung zwischen Ihnen und den Betreibern von ft_transcendence. Sie sind kurz, weil der Dienst klein ist, und spezifisch, weil sowohl ein KI-Tutor als auch Nachrichten zwischen Lernenden Situationen schaffen, die generische Bedingungen nicht abdecken.',
+    'Diese Bedingungen sind die Vereinbarung zwischen Ihnen und den Betreibern von Verso. Sie sind kurz, weil der Dienst klein ist, und spezifisch, weil sowohl ein KI-Tutor als auch Nachrichten zwischen Lernenden Situationen schaffen, die generische Bedingungen nicht abdecken.',
   sections: [
     {
       id: 'acceptance',
@@ -142,7 +142,7 @@ export const termsOfService: LegalDocument = {
       id: 'acceptable-use',
       heading: '3. Akzeptable Nutzung',
       paragraphs: [
-        'Nutzen Sie ft_transcendence, um eine Sprache zu lernen und anderen dabei zu helfen, eine zu lernen. Das ist der gesamte vorgesehene Umfang.',
+        'Nutzen Sie Verso, um eine Sprache zu lernen und anderen dabei zu helfen, eine zu lernen. Das ist der gesamte vorgesehene Umfang.',
         'Sie dürfen andere Lernende nicht belästigen, bedrohen, oder missbrauchen; sexuelle Inhalte mit Minderjährigen oder anderes rechtswidriges Material veröffentlichen; den KI-Tutor verwenden, um Hassrede, Schadsoftware, oder Inhalte zur Täuschung von Menschen zu erzeugen; die Plattform scrapen oder Konten automatisieren; versuchen, Ratenbegrenzungen, die Nachrichtenlimits des Tutors, oder die Authentifizierung zu umgehen; die Infrastruktur außerhalb einer gutgläubigen Sicherheitsmeldung auf Schwachstellen untersuchen; oder den Zugang zum Dienst weiterverkaufen.',
         'Ratenbegrenzungen und die Nachrichtenlimits des Tutors schützen eine gemeinsame und tatsächlich begrenzte Ressource: Der Tutor aller Lernenden läuft über einen einzigen Gemini-Schlüssel mit kleinem Kontingent. Sie zu umgehen, entzieht anderen Lernenden Kapazität und wird als Missbrauch behandelt, nicht als technische Spielerei.',
       ],
@@ -152,7 +152,7 @@ export const termsOfService: LegalDocument = {
       heading: '4. Von KI generierte Inhalte',
       paragraphs: [
         'Der Tutor des Lektionsgesprächs antwortet mit einem großen Sprachmodell, Google Gemini, und dasselbe Modell hat einen Teil der Fragen des Einstufungstests geschrieben. Die Lektionen wurden mit Hilfe eines Sprachmodells entworfen und vor der Veröffentlichung geprüft; Punktzahlen und Niveaus kommen aus festen Regeln, nicht aus einem Modell. Sprachmodelle liegen regelmäßig mit großer Überzeugung falsch. Betrachten Sie alles, was der Tutor produziert, als Übungsmaterial eines fehlbaren Partners, nicht als maßgebliche Anleitung.',
-        'Vor jeder Prüfung können Sie dem Tutor Fragen zur Lektion stellen. Ihre Fragen und der Text der Lektion werden an Google Gemini gesendet, wie in der Datenschutzerklärung beschrieben, und ft_transcendence speichert das Gespräch nicht. Während der Prüfung ist der Tutor nicht verfügbar.',
+        'Vor jeder Prüfung können Sie dem Tutor Fragen zur Lektion stellen. Ihre Fragen und der Text der Lektion werden an Google Gemini gesendet, wie in der Datenschutzerklärung beschrieben, und Verso speichert das Gespräch nicht. Während der Prüfung ist der Tutor nicht verfügbar.',
         'Einstufungs- und Prüfungsergebnisse schätzen Ihr Kompetenzniveau zu dem einzigen Zweck, Ihre nächsten Lektionen auszuwählen. Sie sind keine Zertifizierung, sie entsprechen nur lose formalen Rahmenwerken wie dem GER, und sie haben kein akademisches oder berufliches Gewicht. Präsentieren Sie sie nicht als Qualifikation.',
         'Verlassen Sie sich niemals auf den Tutor für medizinische, rechtliche, finanzielle, oder sicherheitskritische Übersetzungen. Wenn eine Fehlübersetzung jemandem schaden könnte, ziehen Sie einen qualifizierten menschlichen Übersetzer hinzu.',
       ],

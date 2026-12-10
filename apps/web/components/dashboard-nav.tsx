@@ -1,6 +1,7 @@
 import { CourseSwitcher } from './course-switcher';
 import { HeaderMenu } from './header-menu';
 import { LanguageSwitcher } from './language-switcher';
+import { MenuSettings } from './menu-settings';
 import { SessionNav } from './session-nav';
 import { loadCourses } from '@/lib/courses';
 import { friendPending } from '@/lib/friends';
@@ -23,7 +24,7 @@ export async function DashboardNav() {
   );
 
   if (user === null) {
-    return <div className="flex min-w-0 flex-wrap items-center gap-x-4 gap-y-2">{items}</div>;
+    return <div className="flex min-w-0 items-center gap-2 sm:gap-4">{items}</div>;
   }
   // Each placed course's day, memoised: the course page asks for its own too.
   const [streaks, requests] = await Promise.all([
@@ -37,7 +38,8 @@ export async function DashboardNav() {
         user={{ avatarUrl: user.avatarUrl, displayName: user.displayName }}
         requests={requests}
       >
-        {items}
+        <MenuSettings />
+        <SessionNav />
       </HeaderMenu>
     </div>
   );

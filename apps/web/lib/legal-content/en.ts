@@ -4,17 +4,17 @@ export const privacyPolicy: LegalDocument = {
   slug: 'privacy',
   title: 'Privacy Policy',
   description:
-    'What ft_transcendence collects while you learn a language with it, why we collect it, what reaches Google Gemini, how long we keep it, and how to get it back or deleted.',
+    'What Verso collects while you learn a language with it, why we collect it, what reaches Google Gemini, how long we keep it, and how to get it back or deleted.',
   lastUpdated: '2026-11-20',
   intro:
-    'ft_transcendence is a language learning platform with an AI tutor. Teaching a language means keeping your answers, your level and your progress, and the tutor sends some of that to Google. This policy explains exactly what that means in practice, written to be read rather than skimmed.',
+    'Verso is a language learning platform with an AI tutor. Teaching a language means keeping your answers, your level and your progress, and the tutor sends some of that to Google. This policy explains exactly what that means in practice, written to be read rather than skimmed.',
   sections: [
     {
       id: 'scope',
       heading: '1. Scope',
       paragraphs: [
-        'This policy covers the ft_transcendence web application, its API, and the real-time connection that carries messages between friends and shows who is online. It applies to everyone who creates an account, and to visitors who only read public pages such as this one.',
-        'ft_transcendence is an academic project built by students. It is not a commercial product, it is not backed by a company, and it should not be treated as a system of record for anything you cannot afford to lose. We still hold ourselves to the practices described here.',
+        'This policy covers the Verso web application, its API, and the real-time connection that carries messages between friends and shows who is online. It applies to everyone who creates an account, and to visitors who only read public pages such as this one.',
+        'Verso is an academic project built by students. It is not a commercial product, it is not backed by a company, and it should not be treated as a system of record for anything you cannot afford to lose. We still hold ourselves to the practices described here.',
       ],
     },
     {
@@ -108,7 +108,7 @@ export const privacyPolicy: LegalDocument = {
       heading: '12. Contact',
       paragraphs: [
         `Privacy questions and rights requests: ${PRIVACY_CONTACT_EMAIL}. Security reports go to the same address with SECURITY in the subject line.`,
-        'ft_transcendence is an academic project, so there is no separate legal entity behind it and no appointed data protection officer. Requests reach the maintaining team directly.',
+        'Verso is an academic project, so there is no separate legal entity behind it and no appointed data protection officer. Requests reach the maintaining team directly.',
       ],
     },
   ],
@@ -118,10 +118,10 @@ export const termsOfService: LegalDocument = {
   slug: 'terms',
   title: 'Terms of Service',
   description:
-    'The rules for using ft_transcendence: who may sign up, what counts as acceptable use, what the AI tutor is and is not, and how accounts end.',
+    'The rules for using Verso: who may sign up, what counts as acceptable use, what the AI tutor is and is not, and how accounts end.',
   lastUpdated: '2026-11-20',
   intro:
-    'These terms are the agreement between you and the ft_transcendence maintainers. They are short because the service is small, and specific because an AI tutor and messages between learners both create situations that generic terms do not cover.',
+    'These terms are the agreement between you and the Verso maintainers. They are short because the service is small, and specific because an AI tutor and messages between learners both create situations that generic terms do not cover.',
   sections: [
     {
       id: 'acceptance',
@@ -142,7 +142,7 @@ export const termsOfService: LegalDocument = {
       id: 'acceptable-use',
       heading: '3. Acceptable use',
       paragraphs: [
-        'Use ft_transcendence to learn a language and to help others learn one. That is the whole intended scope.',
+        'Use Verso to learn a language and to help others learn one. That is the whole intended scope.',
         'You may not harass, threaten, or abuse other learners; post sexual content involving minors or any other unlawful material; use the AI tutor to generate hate speech, malware, or content designed to deceive people; scrape the platform or automate accounts; attempt to bypass rate limits, the tutor message limits, or authentication; probe the infrastructure for weaknesses outside a good-faith security report; or resell access to the service.',
         "Rate limits and the tutor message limits protect a shared and genuinely limited resource: every learner's tutor runs on one Gemini key with a small quota. Circumventing them takes capacity from other learners and is treated as abuse rather than as a technical curiosity.",
       ],
@@ -152,7 +152,7 @@ export const termsOfService: LegalDocument = {
       heading: '4. AI-generated content',
       paragraphs: [
         'The tutor of a lesson discussion answers with a large language model, Google Gemini, and the same model wrote some of the placement test questions. The lessons were drafted with the help of a language model and checked before publication; scores and levels come from fixed rules, not from a model. Language models are confidently wrong on a regular basis. Treat everything the tutor produces as practice material from a fallible partner, not as authoritative instruction.',
-        'Before each exam, you can ask the tutor about the lesson. Your questions and the text of the lesson are sent to Google Gemini, as the Privacy Policy explains, and ft_transcendence does not store the discussion. The tutor is not available during the exam.',
+        'Before each exam, you can ask the tutor about the lesson. Your questions and the text of the lesson are sent to Google Gemini, as the Privacy Policy explains, and Verso does not store the discussion. The tutor is not available during the exam.',
         'Placement and exam results estimate your proficiency for the purpose of choosing your next lessons. They are not a certification, they map only loosely onto formal frameworks such as CEFR, and they carry no academic or professional weight. Do not present them as a qualification.',
         'Never rely on the tutor for medical, legal, financial, or safety-critical translation. If a mistranslation could hurt someone, use a qualified human translator.',
       ],

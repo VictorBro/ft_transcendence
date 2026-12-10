@@ -55,7 +55,10 @@ test.describe('internationalisation', () => {
           name: "Apprends une langue avec un tuteur qui s'adapte à toi",
         }),
       ).toBeVisible();
-      await expect(page.getByRole('link', { name: 'Se connecter' })).toBeVisible();
+      // The header's: the page's closing call to action has one too.
+      await expect(
+        page.getByRole('banner').getByRole('link', { name: 'Se connecter' }),
+      ).toBeVisible();
     });
 
     test('the home page renders in German', async ({ page }) => {
@@ -67,7 +70,7 @@ test.describe('internationalisation', () => {
           name: 'Lerne eine Sprache mit einem Tutor, der sich dir anpasst',
         }),
       ).toBeVisible();
-      await expect(page.getByRole('link', { name: 'Anmelden' })).toBeVisible();
+      await expect(page.getByRole('banner').getByRole('link', { name: 'Anmelden' })).toBeVisible();
     });
 
     // Regression guard for the fallback in lib/legal-content/index.ts: before
@@ -97,7 +100,11 @@ test.describe('internationalisation', () => {
         'Learn a language with a tutor',
       );
 
-      await page.getByRole('combobox', { name: 'Language' }).selectOption('fr');
+      // The radio is sr-only: its segment, FR in the header bar, takes the click.
+      await page
+        .getByRole('group', { name: 'Language', exact: true })
+        .getByText('FR', { exact: true })
+        .click();
 
       await expect(page).toHaveURL('/fr');
       await expect(page.getByRole('heading', { level: 1 })).toContainText(
@@ -105,14 +112,17 @@ test.describe('internationalisation', () => {
       );
     });
 
-    // A row of links could not show the current language. The select does, and
-    // its own label is translated too.
+    // A row of links could not show the current language. The segments do, each
+    // named in its own language, and the group's label is translated too.
     test('shows the current language, named in its own language', async ({ page }) => {
       await page.goto('/de');
 
-      const switcher = page.getByRole('combobox', { name: 'Sprache' });
-      await expect(switcher).toHaveValue('de');
-      await expect(switcher.locator('option[value="fr"]')).toHaveText('Français');
+      const switcher = page.getByRole('group', { name: 'Sprache', exact: true });
+      await expect(switcher.getByRole('radio', { name: 'Deutsch' })).toBeChecked();
+      await expect(switcher.getByRole('radio', { name: 'Français' })).toHaveAttribute(
+        'value',
+        'fr',
+      );
     });
   });
 

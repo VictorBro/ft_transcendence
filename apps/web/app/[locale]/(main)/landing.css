@@ -1,0 +1,137 @@
+/* The landing page (page.tsx), after the Verso mockup. Only what Tailwind
+   says badly lives here: the motion, the stage that scales its illustration
+   down on a phone, the full-width band, and the inverse panels. Every colour
+   is a palette variable, so the page turns over with the theme and the
+   accent. */
+
+/* The page sits on the canvas, as in the mockup, not on the app's white. */
+[data-scroll-root]:has(.landing) {
+  background: var(--canvas);
+}
+
+/* The bobbing cards. */
+@keyframes landing-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.landing-float-1 {
+  animation: landing-float 6s ease-in-out infinite;
+}
+.landing-float-2 {
+  animation: landing-float 7s ease-in-out -2s infinite;
+}
+.landing-float-3 {
+  animation: landing-float 8s ease-in-out -4s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .landing-float-1,
+  .landing-float-2,
+  .landing-float-3 {
+    animation: none;
+  }
+}
+
+/* The hero is the first screen, exactly: the viewport less the header bar
+   above it (its pill, 56px, under an 8px or 12px gap and the notch) and the
+   main column's top padding (32px, 48px from sm). Side by side, from where
+   the two columns fit in a row, the whole section fills it; stacked below
+   that, the text alone fills the first screen and the illustration waits
+   under the fold. The padding below lifts the centred block a little above
+   the true middle, where the eye puts the centre of a screen. */
+.landing {
+  --first-screen: calc(100svh - var(--sat) - 96px);
+
+  @media (min-width: 640px) {
+    --first-screen: calc(100svh - var(--sat) - 116px);
+  }
+}
+
+@media (max-width: 1079.98px) {
+  .landing-hero-text {
+    min-height: var(--first-screen);
+  }
+}
+
+@media (min-width: 1080px) {
+  .landing-hero {
+    min-height: var(--first-screen);
+    padding-bottom: clamp(32px, 9svh, 112px);
+  }
+}
+
+/* The hero's illustration is drawn on a fixed 540 × 430 stage, its cards
+   placed in pixels as in the mockup. Below the width it needs, zoom shrinks
+   the whole stage, text included, so nothing overlaps or runs off a phone.
+   The steps keep 540 × zoom inside the screen less the page's gutters. */
+.landing-stage {
+  width: 540px;
+  height: 430px;
+}
+
+@media (max-width: 563px) {
+  .landing-stage {
+    zoom: 0.8;
+  }
+}
+@media (max-width: 455px) {
+  .landing-stage {
+    zoom: 0.66;
+  }
+}
+@media (max-width: 379px) {
+  .landing-stage {
+    zoom: 0.55;
+  }
+}
+
+/* A band as wide as the screen from inside the page's centred column. The
+   shadow paints the sides and clip-path keeps only the band's own height;
+   neither adds to the scroll width, which a 100vw box would. */
+.landing-band {
+  background: var(--card);
+  box-shadow:
+    0 0 0 100vmax var(--card),
+    0 -0.5px 0 100vmax var(--hairline),
+    0 0.5px 0 100vmax var(--hairline);
+  clip-path: inset(-1px -100vmax);
+}
+
+/* The dark panels of the mockup are the palette inverted: ink for ground and
+   the page colour for text, so they turn light in the dark theme rather than
+   sinking into the canvas. The label is mixed toward the text colour; the
+   bubble keeps the plain accent fill, the one shade of every accent that holds
+   white text at 4.5:1 (lib/theme-contrast.test.ts measures both). */
+.landing-inverse {
+  background: var(--ink);
+  color: var(--bg);
+}
+.landing-inverse-2 {
+  color: color-mix(in srgb, var(--bg) 66%, transparent);
+}
+.landing-inverse-3 {
+  color: color-mix(in srgb, var(--bg) 60%, transparent);
+}
+.landing-inverse-fill {
+  background: color-mix(in srgb, var(--bg) 10%, transparent);
+}
+.landing-inverse-accent {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.landing-inverse-label {
+  color: color-mix(in oklab, var(--accent), var(--bg) 40%);
+}
+
+/* The main call to action carries a glow of its own colour. */
+.landing-glow {
+  box-shadow:
+    var(--e-filled),
+    0 6px 20px color-mix(in srgb, var(--accent) 30%, transparent);
+}

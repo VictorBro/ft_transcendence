@@ -46,7 +46,7 @@ flowchart LR
     browser["Navigateur"]
     discord["Channel Discord"]
 
-    subgraph net["Réseau Docker: ft_transcendence_ft"]
+    subgraph net["Réseau Docker: verso_ft"]
         caddy["caddy<br/><small>:443, métriques :2020</small>"]
         web["web<br/><small>:3000</small>"]
         api["api<br/><small>:3001, métriques :9464</small>"]
@@ -145,7 +145,7 @@ une seule fois : la changer plus tard casse tout ce que Grafana a chiffré.
 
 ### Trouver ton chemin
 
-- **Home** est le dashboard Overview. **Dashboards**, dossier `ft_transcendence`, contient les quatre.
+- **Home** est le dashboard Overview. **Dashboards**, dossier `Verso`, contient les quatre.
 - **Alerting** liste les 25 règles Prometheus avec leur état, les alertes que garde Alertmanager, et
   ses silences. Choisis la source de données Alertmanager en haut des pages des alertes et des silences.
   Un silence créé là rend aussi Discord muet.
