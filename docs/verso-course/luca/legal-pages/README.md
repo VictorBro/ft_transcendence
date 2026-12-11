@@ -1,7 +1,7 @@
 # Les pages légales en trois langues : `/privacy` et `/terms`
 
 > PR concernées : **#26** « feat: add i18n in English, French and German » (squash `a4ba4ef`, un seul commit d'origine, de moi) et **#205** « feat: 151 discussion window » (squash `d5119d9`, mon commit `3266105` pour la partie légale).
-> Ma part : les deux pages sous `[locale]`, le dossier `lib/legal-content/`, les versions française et allemande, les tests par langue, la traduction du pied de page.
+> Ma part : les deux pages sous `[locale]`, le dossier `lib/legal/content/`, les versions française et allemande, les tests par langue, la traduction du pied de page.
 > **Pas à moi** : les pages d'origine, tout le texte anglais, `legal.ts`, `legal.test.ts` et `legal-article.tsx` sont de **Victor** (#2). `legal-footer.tsx` a été créé par **Endrit** (#20). Le texte actuel de la politique de confidentialité vient surtout d'**Endrit** (#206) : voir [../../endrit/privacy-and-tu/README.md](../../endrit/privacy-and-tu/README.md).
 > Module du sujet : exigence obligatoire (pages légales), et [i18n](../../../modules/i18n.md) pour les trois langues.
 
@@ -40,15 +40,15 @@ Le mécanisme de langue (le segment `[locale]`, `next-intl`, le `Link` qui garde
 | Fichier | Rôle | Auteur |
 |---|---|---|
 | [privacy/page.tsx](<../../../../apps/web/app/[locale]/(main)/privacy/page.tsx>), [terms/page.tsx](<../../../../apps/web/app/[locale]/(main)/terms/page.tsx>) | Les deux pages. | moi (#26), à la place des pages anglaises de Victor (#2) |
-| [legal-content/index.ts](../../../../apps/web/lib/legal-content/index.ts) | Le registre : une langue donne ses deux documents. | moi (#26), inchangé depuis |
-| [fr.ts](../../../../apps/web/lib/legal-content/fr.ts), [de.ts](../../../../apps/web/lib/legal-content/de.ts) | Le texte français et allemand. | créés par moi (#26), retouchés par Victor et Endrit (section 7) |
-| [en.ts](../../../../apps/web/lib/legal-content/en.ts) | Le texte anglais. | Victor (#2). Dans #26, j'ai seulement déplacé le fichier. |
-| [legal.ts](../../../../apps/web/lib/legal.ts) | Les types, `LEGAL_MINIMUM_CHARACTERS`, trois fonctions d'aide. | Victor (#2). J'y ai déplacé les deux constantes de contact (#26). |
-| [legal.test.ts](../../../../apps/web/lib/legal.test.ts) | Les tests unitaires du contenu. | Victor (#2). J'ai ajouté la boucle sur les langues et le test des ancres (#26). |
-| [legal-article.tsx](../../../../apps/web/components/legal-article.tsx) | Le composant qui dessine un document. | Victor (#2, #27). J'ai traduit « Last updated » (#26). |
-| [legal-footer.tsx](../../../../apps/web/components/legal-footer.tsx) | Le pied de page avec les deux liens. | Endrit (#20). Je l'ai traduit (#26). Victor l'a simplifié (#27). |
+| [legal-content/index.ts](../../../../apps/web/lib/legal/content/index.ts) | Le registre : une langue donne ses deux documents. | moi (#26), inchangé depuis |
+| [fr.ts](../../../../apps/web/lib/legal/content/fr.ts), [de.ts](../../../../apps/web/lib/legal/content/de.ts) | Le texte français et allemand. | créés par moi (#26), retouchés par Victor et Endrit (section 7) |
+| [en.ts](../../../../apps/web/lib/legal/content/en.ts) | Le texte anglais. | Victor (#2). Dans #26, j'ai seulement déplacé le fichier. |
+| [legal.ts](../../../../apps/web/lib/legal/legal.ts) | Les types, `LEGAL_MINIMUM_CHARACTERS`, trois fonctions d'aide. | Victor (#2). J'y ai déplacé les deux constantes de contact (#26). |
+| [legal.test.ts](../../../../apps/web/lib/legal/legal.test.ts) | Les tests unitaires du contenu. | Victor (#2). J'ai ajouté la boucle sur les langues et le test des ancres (#26). |
+| [legal-article.tsx](../../../../apps/web/components/legal/legal-article.tsx) | Le composant qui dessine un document. | Victor (#2, #27). J'ai traduit « Last updated » (#26). |
+| [legal-footer.tsx](../../../../apps/web/components/legal/legal-footer.tsx) | Le pied de page avec les deux liens. | Endrit (#20). Je l'ai traduit (#26). Victor l'a simplifié (#27). |
 
-Pourquoi des fichiers de Victor apparaissent à mon nom dans Git : #26 les a déplacés (`lib/legal-content.ts` est devenu `legal-content/en.ts`) et le squash porte mon nom. `git blame` sur `en.ts` montre encore le commit de Victor.
+Pourquoi des fichiers de Victor apparaissent à mon nom dans Git : #26 les a déplacés (`lib/legal/content.ts` est devenu `legal-content/en.ts`) et le squash porte mon nom. `git blame` sur `en.ts` montre encore le commit de Victor.
 
 ```mermaid
 flowchart LR
@@ -131,7 +131,7 @@ La page de Victor importait `privacyPolicy` directement et exportait un `metadat
 
 Pas de `'use client'` : c'est un **composant serveur**. Le texte est rendu en HTML sur le serveur.
 
-**Pourquoi le texte n'est pas dans `messages/fr.json`.** Le layout envoie tout ce catalogue au navigateur, sur chaque page. Les textes légaux font 20 à 25 ko par langue. Rangés dans `lib/legal-content/`, ils ne sont lus que par leurs deux pages (commentaire de [layout.tsx](<../../../../apps/web/app/[locale]/layout.tsx>)).
+**Pourquoi le texte n'est pas dans `messages/fr.json`.** Le layout envoie tout ce catalogue au navigateur, sur chaque page. Les textes légaux font 20 à 25 ko par langue. Rangés dans `lib/legal/content/`, ils ne sont lus que par leurs deux pages (commentaire de [layout.tsx](<../../../../apps/web/app/[locale]/layout.tsx>)).
 
 ### 3.5 Le rendu et le pied de page
 
@@ -193,14 +193,14 @@ Quelqu'un ouvre le lien `/fr/privacy#retention`.
 
 | Test | Ce qu'il prouve | Auteur |
 |---|---|---|
-| [legal.test.ts](../../../../apps/web/lib/legal.test.ts) : `is at least 1500 characters long`, `has no empty section`, `has a stable, unique anchor for every section`, `carries a fixed last-updated date`, `has metadata the layout can render` | Chaque document a un vrai contenu : au moins `LEGAL_MINIMUM_CHARACTERS` caractères, pas de section vide, des `id` uniques, une date fixe. | Victor ; ma boucle les lance pour les 6 documents (2 × 3 langues) |
+| [legal.test.ts](../../../../apps/web/lib/legal/legal.test.ts) : `is at least 1500 characters long`, `has no empty section`, `has a stable, unique anchor for every section`, `carries a fixed last-updated date`, `has metadata the layout can render` | Chaque document a un vrai contenu : au moins `LEGAL_MINIMUM_CHARACTERS` caractères, pas de section vide, des `id` uniques, une date fixe. | Victor ; ma boucle les lance pour les 6 documents (2 × 3 langues) |
 | `keeps the English section anchors` | Les `id` des sections sont les mêmes qu'en anglais, dans le même ordre. | moi (#26) |
 | [i18n.spec.ts](../../../../e2e/tests/i18n.spec.ts) : `the tab title is translated` | L'onglet de `/fr/privacy` et de `/de/terms` est traduit. | moi (#26) |
 | [i18n.spec.ts](../../../../e2e/tests/i18n.spec.ts) : `legal pages render translated content, not the English fallback` | `/fr/privacy` affiche le français, pas le repli anglais. | moi (#26) |
 | [legal.spec.ts](../../../../e2e/tests/legal.spec.ts) | Les deux pages répondent 200 avec au moins 1500 caractères visibles. Les deux liens sont dans le pied de page des pages listées. | Victor, Endrit ; liens `/en/...` par moi |
 
 ```sh
-pnpm --filter @ft/web exec vitest run lib/legal.test.ts
+pnpm --filter @ft/web exec vitest run lib/legal/legal.test.ts
 make playwright   # toute la suite navigateur, sur la pile déjà démarrée
 ```
 

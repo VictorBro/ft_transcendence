@@ -1,8 +1,8 @@
 import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
 
-import { COURSE_COOKIE } from '@/lib/course-path';
-import { landingPath, requireCourses } from '@/lib/courses';
+import { COURSE_COOKIE } from '@/lib/courses/path';
+import { landingPath, requireCourses } from '@/lib/courses/courses';
 
 /** Reads the session, the courses and the ft.lang cookie on every request. */
 export const dynamic = 'force-dynamic';

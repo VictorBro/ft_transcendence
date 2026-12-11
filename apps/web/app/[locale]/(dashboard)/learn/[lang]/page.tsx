@@ -3,10 +3,10 @@ import { notFound, redirect } from 'next/navigation';
 import { getTranslations } from 'next-intl/server';
 import { LanguageSchema, SERVER_EVENTS } from '@ft/shared';
 
-import { NewToday } from '@/components/gamification';
-import { RefreshOn } from '@/components/refresh-on';
-import { findCourse, requireCourses } from '@/lib/courses';
-import { loadToday } from '@/lib/lessons';
+import { NewToday } from '@/components/courses/gamification';
+import { RefreshOn } from '@/components/realtime/refresh-on';
+import { findCourse, requireCourses } from '@/lib/courses/courses';
+import { loadToday } from '@/lib/lesson/lessons';
 import { DirectLevelPicker } from './direct-level-picker';
 import { GoalPicker } from './goal-picker';
 import { ChallengeCard, PlacementLink, RankCard, StatTiles } from './course-aside';

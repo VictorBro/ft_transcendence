@@ -6,7 +6,7 @@ import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 
 import { routing } from '@/i18n/routing';
-import { parsePreferences, THEME_SCRIPT, themeAttributes, themeColors } from '@/lib/theme';
+import { parsePreferences, THEME_SCRIPT, themeAttributes, themeColors } from '@/lib/theme/theme';
 
 import '../globals.css';
 
@@ -21,7 +21,7 @@ import '../globals.css';
  * stylesheet. Each route group keeps its own layout for its header and footer.
  *
  * The whole catalogue goes to the browser through the provider, which is why
- * the legal documents are not in it. See lib/legal-content.
+ * the legal documents are not in it. See lib/legal/content.
  */
 
 /**
@@ -44,7 +44,7 @@ export async function generateViewport(): Promise<Viewport> {
   };
 }
 
-/** The appearance choices the browser sent as cookies (lib/theme.ts). */
+/** The appearance choices the browser sent as cookies (lib/theme/theme.ts). */
 async function readThemePreferences() {
   const store = await cookies();
   return parsePreferences((key) => store.get(key)?.value);

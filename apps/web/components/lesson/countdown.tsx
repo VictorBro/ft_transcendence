@@ -1,4 +1,4 @@
-import { clock } from '@/lib/clock';
+import { clock } from '@/lib/utils/clock';
 
 /**
  * A countdown box: its label, the time left as m:ss, and a bar. The exam

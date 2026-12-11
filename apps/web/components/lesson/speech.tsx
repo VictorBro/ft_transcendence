@@ -3,13 +3,13 @@
 import { useCallback, useEffect, useSyncExternalStore } from 'react';
 import { useTranslations } from 'next-intl';
 import type { Language } from '@ft/shared';
-import { pickVoice, SERVER_VOICE_RATE, SPEECH_RATE, spokenText } from '@/lib/voice';
+import { pickVoice, SERVER_VOICE_RATE, SPEECH_RATE, spokenText } from '@/lib/speech/voice';
 import {
   createServerVoice,
   createSpeechInfo,
   createSpeechWarmer,
   speechUrl,
-} from '@/lib/speech-client';
+} from '@/lib/speech/speech-client';
 
 /*
  * Speech for the Listen buttons. The server's neural voice (GET /api/speech)
@@ -29,7 +29,7 @@ function subscribe(onChange: () => void) {
   return () => s.removeEventListener('voiceschanged', onChange);
 }
 
-/** The most natural voice of the language (lib/voice), or null: none on the server, and none on many headless browsers. */
+/** The most natural voice of the language (lib/speech/voice), or null: none on the server, and none on many headless browsers. */
 function voiceFor(lang: Language): SpeechSynthesisVoice | null {
   const voices = synth()?.getVoices() ?? [];
   return pickVoice(voices, lang);

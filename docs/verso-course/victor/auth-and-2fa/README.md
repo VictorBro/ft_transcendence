@@ -48,7 +48,7 @@ session starts: `201`, the user and the cookie.
 1. [login-form.tsx](../../../../apps/web/app/%5Blocale%5D/%28main%29/login/login-form.tsx) checks
    `LoginSchema`, the API's own schema. `method="post"` keeps the password out of the URL if Enter
    is pressed before JavaScript loads.
-2. `logIn()` in [auth-client.ts](../../../../apps/web/lib/auth-client.ts) sends
+2. `logIn()` in [auth-client.ts](../../../../apps/web/lib/auth/auth-client.ts) sends
    `POST /api/auth/login` from the browser, same origin. Caddy forwards it to `api:3001`.
 3. The throttler counts `ip:<address>`, `AuthGuard` lets the `@Public` route pass, the pipe checks
    the body.
@@ -187,7 +187,7 @@ export function ThrottleByIp(limit: number, ttl = 60_000) {
 ([app.setup.ts](../../../../apps/api/src/app.setup.ts#L65)) Express trusts one hop: `req.ip` is the
 **right-most** `X-Forwarded-For` entry, the one Caddy wrote, and `req.secure` is true, so the
 `secure` cookie is sent. Caddy is the only way in and rewrites that header. Next.js server renders
-pass the visitor's header on unchanged ([lib/api.ts](../../../../apps/web/lib/api.ts#L103-L108)):
+pass the visitor's header on unchanged ([lib/api/api.ts](../../../../apps/web/lib/api/api.ts#L103-L108)):
 appending would make the web container the right-most entry, one key for all anonymous visitors.
 
 ### 6. Two-factor authentication

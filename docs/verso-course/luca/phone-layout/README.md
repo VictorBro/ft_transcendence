@@ -2,7 +2,7 @@
 
 > PR concernée : **#75** (issue #68), squash `78cf1a1`, dont le sujet porte deux numéros « (#68) (#75) ». Les 4 commits d'origine sont à moi (`lumattei`), 22 fichiers.
 > **Créés par moi** : [e2e/support/layout.ts](../../../../e2e/support/layout.ts) et [e2e/tests/layout.spec.ts](../../../../e2e/tests/layout.spec.ts). C'est la partie qui dure.
-> **Corrigés par moi, pas créés par moi** : le cadre [shell.tsx](../../../../apps/web/components/shell.tsx), l'en-tête et plusieurs pages de `apps/web`. L'en-tête a été refait depuis par Endrit (#220, [son dossier](../../endrit/header-menu/README.md)). Voir [section 7](#7-ce-qui-reste-de-mon-code).
+> **Corrigés par moi, pas créés par moi** : le cadre [shell.tsx](../../../../apps/web/components/shell/shell.tsx), l'en-tête et plusieurs pages de `apps/web`. L'en-tête a été refait depuis par Endrit (#220, [son dossier](../../endrit/header-menu/README.md)). Voir [section 7](#7-ce-qui-reste-de-mon-code).
 > **Pas à moi** : les listes de pages de [routes.ts](../../../../e2e/support/routes.ts) et les comptes de test de [session.ts](../../../../e2e/support/session.ts) (Victor), `expectPinned` (Victor), l'attente du viewport et [layout-gate.spec.ts](../../../../e2e/tests/layout-gate.spec.ts) (Bastian).
 > Sujet : exigence technique obligatoire (chapitre III.3). Modules liés : [2 navigateurs en plus](../../../modules/browsers.md) (mon test tourne sur les trois moteurs) et [Framework](../../../modules/framework.md) (ce sont des pages Next.js).
 
@@ -41,7 +41,7 @@ Personne ne l'avait vu, car tous les tests tournaient à une largeur d'ordinateu
 | [e2e/support/routes.ts](../../../../e2e/support/routes.ts) | Les listes de pages que les tests parcourent. | Victor. J'y avais ajouté `/en/onboarding` ; Victor a réécrit la liste dans #99. |
 | [e2e/support/session.ts](../../../../e2e/support/session.ts) | Les comptes de test (`onboarded`), `placeCourse`. | Victor. |
 | [e2e/tests/layout-gate.spec.ts](../../../../e2e/tests/layout-gate.spec.ts) | Teste ma mesure elle-même. | Bastian (#192). |
-| [shell.tsx](../../../../apps/web/components/shell.tsx), [header-nav.tsx](../../../../apps/web/components/header-nav.tsx), `dashboard-nav.tsx`, `session-nav.tsx`, `log-out-button.tsx` | Le cadre de toutes les pages et la droite de l'en-tête. | Victor. Corrigés par moi (#75). Refaits par Endrit (#220). |
+| [shell.tsx](../../../../apps/web/components/shell/shell.tsx), [header-nav.tsx](../../../../apps/web/components/shell/header-nav.tsx), `dashboard-nav.tsx`, `session-nav.tsx`, `log-out-button.tsx` | Le cadre de toutes les pages et la droite de l'en-tête. | Victor. Corrigés par moi (#75). Refaits par Endrit (#220). |
 | Les pages de `apps/web/app/[locale]/` (liste en section 7) | Les pages corrigées. | Plusieurs personnes ; mes corrections sont dans #75. |
 
 Aussi à moi, hors sujet de cette partie : #225 (le lien du logo) a retouché `shell.tsx` et `header-nav.tsx`, seulement des commentaires dans ces deux fichiers.
@@ -149,7 +149,7 @@ Je passe donc sur **tous** les éléments (`body *`), je garde ceux qui peuvent 
 
 Avant : toujours en ligne. Après : en colonne par défaut, en ligne à partir de 1024 px. C'est « mobile first » : la classe sans préfixe est celle du téléphone. Cette ligne est encore dans le code ; la page des succès et la messagerie ont repris le même couple.
 
-**b) Laisser la page grandir** ([shell.tsx](../../../../apps/web/components/shell.tsx)) :
+**b) Laisser la page grandir** ([shell.tsx](../../../../apps/web/components/shell/shell.tsx)) :
 
 ```diff
 -    <div className={`flex flex-col ${fill ? 'h-dvh' : 'min-h-dvh'}`}>
@@ -158,7 +158,7 @@ Avant : toujours en ligne. Après : en colonne par défaut, en ligne à partir d
 
 `h-dvh` : « exactement la hauteur de l'écran ». Sur ordinateur c'est voulu : le cadre est fixe et chaque panneau défile seul. Mais une fois les colonnes empilées, le contenu est plus haut que l'écran et il était écrasé. Après : `min-h-dvh` (au moins l'écran, la page peut grandir), et la hauteur fixe seulement à partir de `lg`. Dans les pages, `overflow-y-auto` est devenu `lg:overflow-y-auto` pour la même raison. Encore dans le code.
 
-**c) Un en-tête qui passe à la ligne et accepte de rétrécir** ([header-nav.tsx](../../../../apps/web/components/header-nav.tsx)) :
+**c) Un en-tête qui passe à la ligne et accepte de rétrécir** ([header-nav.tsx](../../../../apps/web/components/shell/header-nav.tsx)) :
 
 ```diff
 -    <div className="flex items-center gap-4">

@@ -4,7 +4,7 @@ import { useTranslations } from 'next-intl';
 import type { Language, Level } from '@ft/shared';
 
 import { Link } from '@/i18n/navigation';
-import { FormError, SubmitButton } from '@/components/form';
+import { FormError, SubmitButton } from '@/components/common/form';
 
 export function StartScreen({
   lang,

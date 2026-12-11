@@ -59,8 +59,8 @@ game").
 | ---------------- | ------------- | ----- |
 | At least 3 of the six features | Three: **XP with ranks** (the subject's "XP/level system"), **daily challenges** (one a day out of six), and **achievements** (16). Badges, leaderboards and rewards are not built. | [`packages/shared/src/schemas/gamification.ts`](../../packages/shared/src/schemas/gamification.ts), [`apps/api/src/lessons/gamification.rules.ts`](../../apps/api/src/lessons/gamification.rules.ts) |
 | Stored in the database | Four columns on the course row `UserLevel` (`xp`, `lastChallengeDay`, `lastChallengeCode`, `challengesDone`) and a `UserAchievement` table, one row per earned achievement. Written in the same transaction as the lesson result. | [`apps/api/prisma/schema.prisma`](../../apps/api/prisma/schema.prisma), [`migration.sql`](../../apps/api/prisma/migrations/20261107184854_add_gamification/migration.sql), [`apps/api/src/lessons/gamification.ts`](../../apps/api/src/lessons/gamification.ts) |
-| Visual feedback | Progress bars for the rank, for each achievement and for the whole list; an XP card on the lesson results with each new achievement; a "New today" list and a "Today's challenge" card with a **Done** mark on the course page. | [`apps/web/components/gamification.tsx`](../../apps/web/components/gamification.tsx), [`achievements/page.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/achievements/page.tsx>) |
-| Clear rules and progression | A **How it works** panel on the achievements page lists the XP of each action, the XP each rank starts at, the six challenges and the achievement rules. The XP amounts, the rank thresholds and the pass mark on it come from the shared constants the API uses. Each achievement card says its own rule. | [`achievements/page.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/achievements/page.tsx>) (`HowItWorks`), [`apps/web/lib/achievements.ts`](../../apps/web/lib/achievements.ts) |
+| Visual feedback | Progress bars for the rank, for each achievement and for the whole list; an XP card on the lesson results with each new achievement; a "New today" list and a "Today's challenge" card with a **Done** mark on the course page. | [`apps/web/components/courses/gamification.tsx`](../../apps/web/components/courses/gamification.tsx), [`achievements/page.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/achievements/page.tsx>) |
+| Clear rules and progression | A **How it works** panel on the achievements page lists the XP of each action, the XP each rank starts at, the six challenges and the achievement rules. The XP amounts, the rank thresholds and the pass mark on it come from the shared constants the API uses. Each achievement card says its own rule. | [`achievements/page.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/achievements/page.tsx>) (`HowItWorks`), [`apps/web/lib/gamification/achievements.ts`](../../apps/web/lib/gamification/achievements.ts) |
 
 ## How it works
 
@@ -154,12 +154,12 @@ lesson finished in another tab shows up.
 | [`apps/api/src/lessons/lessons.controller.ts`](../../apps/api/src/lessons/lessons.controller.ts) | `GET /api/courses/:lang/achievements` |
 | [`apps/api/prisma/schema.prisma`](../../apps/api/prisma/schema.prisma) | The gamification columns on `UserLevel`, and `UserAchievement` |
 | [`apps/api/prisma/migrations/20261107184854_add_gamification/`](../../apps/api/prisma/migrations/20261107184854_add_gamification/migration.sql) | The migration that adds them |
-| [`apps/web/components/gamification.tsx`](../../apps/web/components/gamification.tsx) | `RankLine`, `ChallengeCard`, `NewToday`, `FinishXp`, `DoneMark` |
+| [`apps/web/components/courses/gamification.tsx`](../../apps/web/components/courses/gamification.tsx) | `RankLine`, `ChallengeCard`, `NewToday`, `FinishXp`, `DoneMark` |
 | [`apps/web/app/[locale]/(dashboard)/learn/[lang]/achievements/page.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/achievements/page.tsx>) | The achievements page: the 16 cards in four groups, and the **How it works** panel |
 | [`apps/web/app/[locale]/(dashboard)/learn/[lang]/page.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/page.tsx>) | The course page: new today under the title; the rank and today's challenge in the side cards |
 | [`apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/results/page.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/results/page.tsx>) | The lesson results: the XP card at the top |
-| [`apps/web/lib/achievements.ts`](../../apps/web/lib/achievements.ts) | Loads the achievements, and fills the numbers of each rule from the shared constants |
-| [`apps/web/lib/xp-breakdown.ts`](../../apps/web/lib/xp-breakdown.ts) | Splits a finish's XP into lesson, goal and challenge rows |
+| [`apps/web/lib/gamification/achievements.ts`](../../apps/web/lib/gamification/achievements.ts) | Loads the achievements, and fills the numbers of each rule from the shared constants |
+| [`apps/web/lib/gamification/xp-breakdown.ts`](../../apps/web/lib/gamification/xp-breakdown.ts) | Splits a finish's XP into lesson, goal and challenge rows |
 
 ## How to show it at the defence
 
@@ -213,8 +213,8 @@ and **streak7**; `demo-chloe@example.com` lost hers, but keeps **streak7** (best
 | [`packages/shared/src/schemas/gamification.test.ts`](../../packages/shared/src/schemas/gamification.test.ts) | Six challenge codes, sixteen achievement codes in a fixed order, one per CEFR level, the XP prices, and the schemas refusing a bar past its end or a total outside its rank |
 | [`apps/api/test/gamification.e2e-spec.ts`](../../apps/api/test/gamification.e2e-spec.ts) | The real API on a database: the challenge is awarded once when two last pages arrive together; `GOAL_XP` once; a lower retake gains nothing; streak7 and levelA1 come from the right finish only; the achievements list with earned days; a done challenge keeps its code after a level change; achievements are removed with the user; the route is in Swagger |
 | [`e2e/tests/gamification.spec.ts`](../../e2e/tests/gamification.spec.ts) | In the browser: a first finish shows its XP, **First lesson** and the rank on the results, the course page and the achievements page; doing the challenge shows **Done** and reaches rank 2; one click opens the rules; both pages render without JavaScript |
-| [`apps/web/lib/xp-breakdown.test.ts`](../../apps/web/lib/xp-breakdown.test.ts) | The XP card's rows add up to `xpGained` |
-| [`apps/web/lib/messages.test.ts`](../../apps/web/lib/messages.test.ts) | Every achievement and challenge code has a title and a rule in the messages |
+| [`apps/web/lib/gamification/xp-breakdown.test.ts`](../../apps/web/lib/gamification/xp-breakdown.test.ts) | The XP card's rows add up to `xpGained` |
+| [`apps/web/lib/i18n/messages.test.ts`](../../apps/web/lib/i18n/messages.test.ts) | Every achievement and challenge code has a title and a rule in the messages |
 
 ## Limits and choices
 
@@ -236,7 +236,7 @@ and **streak7**; `demo-chloe@example.com` lost hers, but keeps **streak7** (best
 - **Old attempts.** An attempt finished before the awards existed (#95) earned nothing. Its
   results show no XP rows, only that the goal was met (`EARNED_NOTHING` in
   [`attempts.service.ts`](../../apps/api/src/lessons/attempts.service.ts), `legacyGoal` in
-  [`xp-breakdown.ts`](../../apps/web/lib/xp-breakdown.ts)).
+  [`xp-breakdown.ts`](../../apps/web/lib/gamification/xp-breakdown.ts)).
 
 ## Who built it
 

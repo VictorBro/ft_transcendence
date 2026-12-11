@@ -91,7 +91,7 @@ export const JSON_ROUTES: PageRoute[] = [
 
 /**
  * Subject rejection criterion: the legal pages must exist and carry real text.
- * Mirrors LEGAL_MINIMUM_CHARACTERS in apps/web/lib/legal.ts, which a unit test
+ * Mirrors LEGAL_MINIMUM_CHARACTERS in apps/web/lib/legal/legal.ts, which a unit test
  * already asserts on the source data. This is the same floor measured on the
  * rendered page, so a routing or layout regression cannot hide behind a passing
  * unit test.

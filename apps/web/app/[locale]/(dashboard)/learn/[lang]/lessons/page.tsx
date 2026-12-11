@@ -9,8 +9,8 @@ import {
   type LessonKind,
 } from '@ft/shared';
 
-import { findCourse, requireCourses } from '@/lib/courses';
-import { loadLessonPage } from '@/lib/lessons';
+import { findCourse, requireCourses } from '@/lib/courses/courses';
+import { loadLessonPage } from '@/lib/lesson/lessons';
 import {
   ActiveFilters,
   ComingSoon,

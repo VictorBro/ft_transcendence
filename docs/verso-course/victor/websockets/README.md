@@ -193,7 +193,7 @@ The socket lives in module scope in `tab-socket.ts`, not in a React provider. `S
 `ConnectionStatus` only for a signed-in user, and it calls `connectSocket()`. `tab-socket.ts` is the
 only file of the web app that imports `socket.io-client`.
 
-[apps/web/components/tab-socket.ts](../../../../apps/web/components/tab-socket.ts#L108-L119)
+[apps/web/components/realtime/tab-socket.ts](../../../../apps/web/components/realtime/tab-socket.ts#L108-L119)
 
 ```ts
     const created: TabSocket = io({
@@ -212,7 +212,7 @@ only file of the web app that imports `socket.io-client`.
 the connection is lost, the tab runs its own loop:
 
 1. The status becomes `reconnecting`, so the **Reconnecting…** pill shows
-   ([connection-status.tsx](../../../../apps/web/components/connection-status.tsx#L42-L46)).
+   ([connection-status.tsx](../../../../apps/web/components/realtime/connection-status.tsx#L42-L46)).
 2. Wait `backoffMs(attempt)`: 1, 2, 4, 8, then 10 s, each times a random factor from 0.75 to 1.25.
 3. Ask `/healthz/api` ([route.ts](../../../../apps/web/app/healthz/api/route.ts)), a Next.js route
    that always answers 200 with `{ "api": "up" }` or `{ "api": "down" }`.
@@ -220,7 +220,7 @@ the connection is lost, the tab runs its own loop:
 5. On `connect`: reset the attempts, set `connected`. A page with `RefreshOn` refreshes once, since
    events sent while away were not received. The connect snapshot puts dots and badges right.
 
-[apps/web/lib/reconnect.ts](../../../../apps/web/lib/reconnect.ts#L14-L17)
+[apps/web/lib/realtime/reconnect.ts](../../../../apps/web/lib/realtime/reconnect.ts#L14-L17)
 
 ```ts
 /** 1, 2, 4, 8, then 10 s, each spread by a quarter so tabs do not dial in step. */
@@ -326,7 +326,7 @@ Keep DevTools open on the Console tab. Run `make run` and open the address it pr
 | [sockets.service.spec.ts](../../../../apps/api/src/gateway/sockets.service.spec.ts), [socket-exception.filter.spec.ts](../../../../apps/api/src/gateway/socket-exception.filter.spec.ts) | Emits reach the user's room only; `closeSession` closes that session only; a handler error becomes a code |
 | [presence.service.spec.ts](../../../../apps/api/src/presence/presence.service.spec.ts) | Offline only after the grace period, no second online on a reload, the boot reset |
 | [socket.test.ts](../../../../packages/shared/src/events/socket.test.ts) | No event uses a name Socket.IO reserves; every inbound event has a schema |
-| [reconnect.test.ts](../../../../apps/web/lib/reconnect.test.ts) | Backoff values and jitter, what follows each kind of disconnect, the API probe |
+| [reconnect.test.ts](../../../../apps/web/lib/realtime/reconnect.test.ts) | Backoff values and jitter, what follows each kind of disconnect, the API probe |
 | [live.spec.ts](../../../../e2e/tests/live.spec.ts) | A goal or level changed in one tab shows in the other, with no console error |
 | [restart.spec.ts](../../../../e2e/tests/restart.spec.ts) | A real API restart: **Reconnecting…** shows, a new socket joins, live updates work again, clean console |
 
@@ -341,7 +341,7 @@ pnpm --filter @ft/api exec vitest run src/gateway src/presence   # only this par
 
 **What is Socket.IO, and where is the client?** A library on top of WebSocket with named events,
 acks and rooms. The API uses `socket.io` through `@nestjs/platform-socket.io`. The web app lists
-`socket.io-client` in `apps/web/package.json` and imports it only in `components/tab-socket.ts`.
+`socket.io-client` in `apps/web/package.json` and imports it only in `components/realtime/tab-socket.ts`.
 
 **What does "mounted on `/ws`" mean?** engine.io answers the HTTP path `/ws` on the API (port 3001).
 Caddy sends `/ws` and `/ws/*` there, and the client dials `io({ path: '/ws' })` on the same origin.

@@ -11,9 +11,9 @@ import {
 } from '@ft/shared';
 
 import { Link } from '@/i18n/navigation';
-import { Icon, MUTED, type IconName } from '@/components/icons';
-import { ProgressRing } from '@/components/progress-ring';
-import { achievementsPath } from '@/lib/achievements';
+import { Icon, MUTED, type IconName } from '@/components/common/icons';
+import { ProgressRing } from '@/components/common/progress-ring';
+import { achievementsPath } from '@/lib/gamification/achievements';
 
 const CARD = 'rounded-card bg-surface shadow-raised';
 const FOCUS = 'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent';

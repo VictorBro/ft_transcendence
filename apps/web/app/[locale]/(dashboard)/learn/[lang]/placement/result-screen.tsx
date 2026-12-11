@@ -5,10 +5,10 @@ import { useTranslations } from 'next-intl';
 import type { Language, Level, PlacementReportEntry, PlacementResult } from '@ft/shared';
 
 import { Link } from '@/i18n/navigation';
-import { masteredBelow } from '@/lib/level';
-import { ChangeLevel } from '@/components/change-level';
-import { FormError, GO_BUTTON, PRIMARY_BUTTON, WARN_BUTTON } from '@/components/form';
-import { LevelSummary } from '@/components/level-picker';
+import { masteredBelow } from '@/lib/courses/level';
+import { ChangeLevel } from '@/components/courses/change-level';
+import { FormError, GO_BUTTON, PRIMARY_BUTTON, WARN_BUTTON } from '@/components/common/form';
+import { LevelSummary } from '@/components/courses/level-picker';
 
 /**
  * The verdict and what to do with it first, then the answers to revise from. A

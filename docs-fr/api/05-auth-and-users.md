@@ -1100,8 +1100,8 @@ C'est l'idée de l'autorisation par la conception : l'id vient de la session, ja
 
 Deux champs ne sont pas envoyés par un formulaire mais par l'app web elle-même, sur cette même route :
 
-- `locale` : [locale-sync.tsx](../../apps/web/components/locale-sync.tsx) (`LocaleSync`, dans le layout `(dashboard)`) envoie `PATCH /users/me { locale }` quand la langue de la page diffère de `User.locale` (#212, issue #211). Une seule requête à la fois ; après un échec, il réessaie à la page suivante, mais pas après un 400. Le tuteur de leçon lit `User.locale` pour répondre dans cette langue ([discussion.service.ts](../../apps/api/src/lessons/discussion.service.ts)).
-- `timeZone` : [time-zone-sync.tsx](../../apps/web/components/time-zone-sync.tsx) envoie le fuseau horaire du navigateur.
+- `locale` : [locale-sync.tsx](../../apps/web/components/sync/locale-sync.tsx) (`LocaleSync`, dans le layout `(dashboard)`) envoie `PATCH /users/me { locale }` quand la langue de la page diffère de `User.locale` (#212, issue #211). Une seule requête à la fois ; après un échec, il réessaie à la page suivante, mais pas après un 400. Le tuteur de leçon lit `User.locale` pour répondre dans cette langue ([discussion.service.ts](../../apps/api/src/lessons/discussion.service.ts)).
+- `timeZone` : [time-zone-sync.tsx](../../apps/web/components/sync/time-zone-sync.tsx) envoie le fuseau horaire du navigateur.
 
 ### POST /users/me/avatar : l'upload
 

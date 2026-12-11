@@ -15,8 +15,8 @@ side, and every answer is **checked with a Zod schema** from `@ft/shared`.
 
 | Side | Module | Used by | Result type |
 | --- | --- | --- | --- |
-| Browser (client components) | `lib/api-client.ts`: `clientGet`, `clientPost`, `clientPut`, `clientPatch`, `clientDelete` | forms, the lesson player, the pickers | `ApiResult<T>` = `{ ok: true, data }` or `{ ok: false, code, status }` |
-| Next.js server (server components) | `lib/api.ts`: `apiGet` (and `fetchSession`) | pages that render data | `BaseResult<T>` = `ok` with data, `signed-out`, or `unavailable` with a reason |
+| Browser (client components) | `lib/api/api-client.ts`: `clientGet`, `clientPost`, `clientPut`, `clientPatch`, `clientDelete` | forms, the lesson player, the pickers | `ApiResult<T>` = `{ ok: true, data }` or `{ ok: false, code, status }` |
+| Next.js server (server components) | `lib/api/api.ts`: `apiGet` (and `fetchSession`) | pages that render data | `BaseResult<T>` = `ok` with data, `signed-out`, or `unavailable` with a reason |
 
 Two rules hold on both sides:
 
@@ -48,12 +48,12 @@ Two rules hold on both sides:
 
 | File | Role | Author |
 | --- | --- | --- |
-| [apps/web/lib/api-client.ts](../../../../apps/web/lib/api-client.ts) | The browser client: `send`, `readCode`, `clientGet` … `clientDelete`, `ApiResult`. | mine (#57), unchanged since |
-| [apps/web/lib/api-client.test.ts](../../../../apps/web/lib/api-client.test.ts) | Its tests. | mine (#57) |
-| [apps/web/lib/api.ts](../../../../apps/web/lib/api.ts) | The server client. | **created by Victor** (#2), the "three answers" idea and the session fetch from Victor (#5) and Endrit (#20). **Mine (#57):** `BaseResult<T>`, the generic `fetchJson`, `apiGet`, `fetchWithRequestHeaderAndIP` (moved here from `session.ts`), `fetchSession` as a call of `fetchJson`. **Mine (#192):** `DEFAULT_TIMEOUT_MS` 2 s → 10 s, `HEALTH_TIMEOUT_MS`. **Not mine:** `FindResult`, `apiFind` and the 404 branch (Anaïs, #104), `settle` (Victor, #200). |
-| [apps/web/lib/api.test.ts](../../../../apps/web/lib/api.test.ts) | Its tests. | many authors; mine: the `apiGet` tests (#57) and "keeps a successful session when the API takes longer than two seconds" (#192) |
-| [apps/web/lib/auth-client.ts](../../../../apps/web/lib/auth-client.ts) | Sign-up, log-in, 2FA, profile, avatar calls. | created by Victor (#5), touched by Luca and Anaïs. **Mine (#57):** rewritten on top of `clientPost`/`clientPatch`/`clientDelete` with a schema for each answer; the old private `send` and `readCode` moved to `api-client.ts`. |
-| [apps/web/lib/session.ts](../../../../apps/web/lib/session.ts) | `loadSession`, `currentUser`, `requireUser`. | created by Victor (#5), Endrit (#20). **Mine (#57):** `loadSession` now calls `fetchWithRequestHeaderAndIP(fetchSession)`; `data` instead of `user`. |
+| [apps/web/lib/api/api-client.ts](../../../../apps/web/lib/api/api-client.ts) | The browser client: `send`, `readCode`, `clientGet` … `clientDelete`, `ApiResult`. | mine (#57), unchanged since |
+| [apps/web/lib/api/api-client.test.ts](../../../../apps/web/lib/api/api-client.test.ts) | Its tests. | mine (#57) |
+| [apps/web/lib/api/api.ts](../../../../apps/web/lib/api/api.ts) | The server client. | **created by Victor** (#2), the "three answers" idea and the session fetch from Victor (#5) and Endrit (#20). **Mine (#57):** `BaseResult<T>`, the generic `fetchJson`, `apiGet`, `fetchWithRequestHeaderAndIP` (moved here from `session.ts`), `fetchSession` as a call of `fetchJson`. **Mine (#192):** `DEFAULT_TIMEOUT_MS` 2 s → 10 s, `HEALTH_TIMEOUT_MS`. **Not mine:** `FindResult`, `apiFind` and the 404 branch (Anaïs, #104), `settle` (Victor, #200). |
+| [apps/web/lib/api/api.test.ts](../../../../apps/web/lib/api/api.test.ts) | Its tests. | many authors; mine: the `apiGet` tests (#57) and "keeps a successful session when the API takes longer than two seconds" (#192) |
+| [apps/web/lib/auth/auth-client.ts](../../../../apps/web/lib/auth/auth-client.ts) | Sign-up, log-in, 2FA, profile, avatar calls. | created by Victor (#5), touched by Luca and Anaïs. **Mine (#57):** rewritten on top of `clientPost`/`clientPatch`/`clientDelete` with a schema for each answer; the old private `send` and `readCode` moved to `api-client.ts`. |
+| [apps/web/lib/auth/session.ts](../../../../apps/web/lib/auth/session.ts) | `loadSession`, `currentUser`, `requireUser`. | created by Victor (#5), Endrit (#20). **Mine (#57):** `loadSession` now calls `fetchWithRequestHeaderAndIP(fetchSession)`; `data` instead of `user`. |
 | [two-factor-panel.tsx](../../../../apps/web/app/%5Blocale%5D/%28main%29/settings/2fa/two-factor-panel.tsx) | The 2FA settings. | not mine (Luca, Victor, Endrit); mine (#57): `loadStatus` uses `clientGet(TwoFactorStatusSchema, ...)` |
 | [infra/caddy/Caddyfile](../../../../infra/caddy/Caddyfile), [infra/caddy/Caddyfile.prod](../../../../infra/caddy/Caddyfile.prod) | The reverse proxy. | Victor's files; mine (#192): `transport http { keepalive 4s }` on the `/api` and `/ws` routes |
 
@@ -67,7 +67,7 @@ In plain words: build the request, send it with the cookie, read the JSON, and t
 outcome into an `ApiResult`. Check the shape with the schema before returning `ok: true`.
 
 ```ts
-// apps/web/lib/api-client.ts
+// apps/web/lib/api/api-client.ts
 export type ApiResult<T> = { ok: true; data: T } | { ok: false; code: string; status: number };
 
 export async function send<Schema extends z.ZodType>(
@@ -123,7 +123,7 @@ Step by step:
 failure (the first is enough):
 
 ```ts
-// apps/web/lib/api-client.ts
+// apps/web/lib/api/api-client.ts
 export function readCode(body: unknown): string | null {
   if (typeof body === 'object' && body !== null && 'message' in body) {
     const { message } = body as { message: unknown };
@@ -137,7 +137,7 @@ export function readCode(body: unknown): string | null {
 The five helpers only set the method and serialise the body:
 
 ```ts
-// apps/web/lib/api-client.ts
+// apps/web/lib/api/api-client.ts
 export function clientPost<Schema extends z.ZodType>(schema: Schema, path: string, body?: unknown, params = {}) {
   return send(schema, path, { method: 'POST', body: serializeBody(body) }, params);
 }
@@ -150,7 +150,7 @@ export function clientPost<Schema extends z.ZodType>(schema: Schema, path: strin
 Before #57, `logIn` had its own `fetch` and returned `body as SessionUser`, trusting the server. After:
 
 ```ts
-// apps/web/lib/auth-client.ts
+// apps/web/lib/auth/auth-client.ts
 const LoginResponseSchema = z.union([SessionUserSchema, TwoFactorRequiredSchema]);
 
 export async function logIn(input: unknown): Promise<LoginResult> {
@@ -176,7 +176,7 @@ or a restart would log everybody out. That idea was already in `fetchSession` (V
 #57 made it **generic**, for any endpoint and any schema:
 
 ```ts
-// apps/web/lib/api.ts
+// apps/web/lib/api/api.ts
 export type BaseResult<T> =
   | { status: 'ok'; data: T }
   | { status: 'signed-out' }
@@ -186,7 +186,7 @@ export type SessionResult = BaseResult<SessionUser>;
 ```
 
 ```ts
-// apps/web/lib/api.ts (fetchJson, simplified)
+// apps/web/lib/api/api.ts (fetchJson, simplified)
 const url = new URL(buildApiUrl(baseUrl, apiPath));
 new URLSearchParams(urlParams).forEach((value, key) => url.searchParams.set(key, value));
 const response = await fetchImpl(url.toString(), {
@@ -214,7 +214,7 @@ And the API rate-limits by IP, so the real visitor IP must be passed on. This co
 `loadSession`; #57 moved it into a reusable wrapper:
 
 ```ts
-// apps/web/lib/api.ts
+// apps/web/lib/api/api.ts
 export async function fetchWithRequestHeaderAndIP<R>(fetcher: (options: FetchSessionOptions) => Promise<R>): Promise<R> {
   const store = await cookies();
   const cookie = store.getAll().map(({ name, value }) => `${name}=${value}`).join('; ');
@@ -243,7 +243,7 @@ longer for a busy API and show an error page although the request would have suc
 now 10 s; only the health ping keeps 2 s.
 
 ```ts
-// apps/web/lib/api.ts
+// apps/web/lib/api/api.ts
 // Page renders need room for a busy API; a two-second cutoff turns brief load
 // spikes into an error page even when the request would complete successfully.
 export const DEFAULT_TIMEOUT_MS = 10_000;
@@ -364,9 +364,9 @@ pnpm --filter @ft/web test        # api-client.test.ts, api.test.ts, auth-client
 
 | Test | What it checks |
 | --- | --- |
-| [api-client.test.ts](../../../../apps/web/lib/api-client.test.ts) | `clientGet` validates and sends the cookie; refuses a wrong shape and broken JSON; network failure as a code; 204 only with a void schema; schema transforms and async checks; query parameters encoded; `clientPost` serialises objects and strings, passes `FormData` as is; headers kept and merged; `Content-Type` only for a JSON body; paths with `?` refused. |
-| [api.test.ts](../../../../apps/web/lib/api.test.ts) | `fetchSession`: 401 is signed-out, 429/500/204/bad JSON are unavailable; a 2.5 s answer still works (#192); a timeout and an unreachable API are unavailable. `apiGet`: forwards cookie and IP, refuses `?`, async refinements. (`apiFind`, `settle`: others' tests.) |
-| [auth-client.test.ts](../../../../apps/web/lib/auth-client.test.ts) | The auth calls on top of the client (several authors). |
+| [api-client.test.ts](../../../../apps/web/lib/api/api-client.test.ts) | `clientGet` validates and sends the cookie; refuses a wrong shape and broken JSON; network failure as a code; 204 only with a void schema; schema transforms and async checks; query parameters encoded; `clientPost` serialises objects and strings, passes `FormData` as is; headers kept and merged; `Content-Type` only for a JSON body; paths with `?` refused. |
+| [api.test.ts](../../../../apps/web/lib/api/api.test.ts) | `fetchSession`: 401 is signed-out, 429/500/204/bad JSON are unavailable; a 2.5 s answer still works (#192); a timeout and an unreachable API are unavailable. `apiGet`: forwards cookie and IP, refuses `?`, async refinements. (`apiFind`, `settle`: others' tests.) |
+| [auth-client.test.ts](../../../../apps/web/lib/auth/auth-client.test.ts) | The auth calls on top of the client (several authors). |
 
 ---
 

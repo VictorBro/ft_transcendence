@@ -80,7 +80,7 @@ The "Turn off" form sent the password without checking it, even when empty. It w
 | [errors.ts](../../../../packages/shared/src/schemas/errors.ts) | The list of error codes, shared between the API and the site. | Luca (#26), team; **me**: `twoFactor.alreadyEnabled` (#219) |
 | [two-factor.ts](../../../../packages/shared/src/schemas/two-factor.ts) | The rules for the 2FA forms (including `DisableTwoFactorSchema`). | Victor, Luca (not changed by me) |
 | [two-factor-panel.tsx](../../../../apps/web/app/[locale]/(main)/settings/2fa/two-factor-panel.tsx) | The 2FA settings page. | Victor (#5), Luca, Bastian; **me**: password check (#218), loading / failed states and handling the 409 (#219) |
-| [auth-client.ts](../../../../apps/web/lib/auth-client.ts) | The browser's calls to the API. | Victor (not changed by me) |
+| [auth-client.ts](../../../../apps/web/lib/auth/auth-client.ts) | The browser's calls to the API. | Victor (not changed by me) |
 | `apps/web/messages/en.json`, `fr.json`, `de.json` | The new texts ("already on" error, "Checking…", "Try again"). | team; **me** (#219) |
 | [e2e/tests/auth.spec.ts](../../../../e2e/tests/auth.spec.ts) | Tests in a real browser. | Victor, Luca, Anaïs, Bastian; **me**: 2 tests (#218, #219) |
 

@@ -16,7 +16,7 @@ numbers is in [ma-trace.md](ma-trace.md).
 | 2 | [gamification-rules/schemas.md](gamification-rules/schemas.md) — the Zod schemas of the gamification | `packages/shared/src/schemas/gamification.ts` | #132, #180 |
 | 3 | [award-xp/](award-xp/README.md) — storing XP, the challenge and achievements, under the course lock | `apps/api/src/lessons/gamification.ts`, migration `add_gamification` | #180 |
 | 4 | [award-xp/flow.md](award-xp/flow.md) — the path of one request, file by file | `attempts.service.ts`, `lessons.service.ts`, `courses.service.ts` | #180, #190 |
-| 5 | [gamification-pages/](gamification-pages/README.md) — rank, challenge, results card, achievements page | `apps/web/components/gamification.tsx`, `achievements/page.tsx` | #199 |
+| 5 | [gamification-pages/](gamification-pages/README.md) — rank, challenge, results card, achievements page | `apps/web/components/courses/gamification.tsx`, `achievements/page.tsx` | #199 |
 | 6 | [lesson-attempts/](lesson-attempts/README.md) — the server runs every lesson: start, pages, finish | `apps/api/src/lessons/attempts.*`, `attempt-ref.ts` | #190 |
 | 7 | [lesson-attempts/grading.md](lesson-attempts/grading.md) — how a lesson is scored (Bastian's core) | `packages/shared/src/lessons/player/score.ts` (not mine) | #175 (Bastian), #190 |
 | 8 | [roadmap-rules/](roadmap-rules/README.md) — daily goal, streak, level completion, time zones | `apps/api/src/lessons/roadmap.rules.ts` | #120 |
@@ -35,9 +35,9 @@ numbers is in [ma-trace.md](ma-trace.md).
   (`applyFinish`, `achievements`, `challengeOfToday`, 3 fields of `today`), `courses.service.ts`
   (`award` call), `lessons.controller.ts` (achievements route), `lessons.dto.ts`, `lesson.ts`
   (`FinishResultSchema` fields); `apps/api/test/gamification.e2e-spec.ts`.
-- **gamification-pages/**: `apps/web/components/gamification.tsx`;
-  `apps/web/app/[locale]/(dashboard)/learn/[lang]/achievements/page.tsx`; `apps/web/lib/achievements.ts`;
-  `apps/web/lib/xp-breakdown.ts` + `.test.ts`; my lines in the course page, the results page and
+- **gamification-pages/**: `apps/web/components/courses/gamification.tsx`;
+  `apps/web/app/[locale]/(dashboard)/learn/[lang]/achievements/page.tsx`; `apps/web/lib/gamification/achievements.ts`;
+  `apps/web/lib/gamification/xp-breakdown.ts` + `.test.ts`; my lines in the course page, the results page and
   `messages.test.ts`; `e2e/tests/gamification.spec.ts`.
 - **lesson-attempts/**: `apps/api/src/lessons/attempts.controller.ts`, `attempts.service.ts`,
   `attempt-ref.ts` + `.spec.ts`; migration `20261103225542_add_lesson_attempt`; my change in
@@ -49,10 +49,10 @@ numbers is in [ma-trace.md](ma-trace.md).
   `SetGoalSchema` in `packages/shared/src/schemas/course.ts`.
 - **avatar-upload/**: `apps/api/src/users/users.controller.ts` and `users.service.ts` (avatar parts),
   `apps/api/src/app.setup.ts`, `apps/api/Dockerfile`, `compose.yml`, the profile edit page,
-  `apps/web/components/avatar.tsx`.
-- **placement-web/**: `apps/web/lib/placement-client.ts` + `.test.ts`, `placement-schema.ts`;
+  `apps/web/components/common/avatar.tsx`.
+- **placement-web/**: `apps/web/lib/placement/placement-client.ts` + `.test.ts`, `placement-schema.ts`;
   `apps/web/app/[locale]/(dashboard)/learn/[lang]/placement/page.tsx` and `placement-exam.tsx`;
-  `useCallback` in `apps/web/lib/error-message.ts`; the first version of `e2e/tests/placement.spec.ts`.
+  `useCallback` in `apps/web/lib/i18n/error-message.ts`; the first version of `e2e/tests/placement.spec.ts`.
 - **onboarding-migration/**: migration `20260913181513_add_user_levels_and_question_bank`; the first
   `UserLevel`, `QuestionBank`, `UserSeenQuestion` models; the signup throttle line in
   `auth.controller.ts`.

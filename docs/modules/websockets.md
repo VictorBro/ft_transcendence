@@ -39,7 +39,7 @@ connection helps with:
 | Real-time features via WebSockets or similar | A socket.io server (a WebSocket library) inside the NestJS API, on the path `/ws`. It only uses the WebSocket transport, never long-polling. Caddy sends `/ws` to the API. | [socket.gateway.ts](../../apps/api/src/gateway/socket.gateway.ts), [Caddyfile](../../infra/caddy/Caddyfile) |
 | Updates across clients | Nine server events. Four live features use them: direct messages and unread counts, friend requests and their count, the online status of friends, and course changes that show in the user's other tabs. One person's action shows on the other person's screen, and in all their own open tabs, without a reload. | [packages/shared/src/events/socket.ts](../../packages/shared/src/events/socket.ts), [messages.service.ts](../../apps/api/src/messages/messages.service.ts), [friends.service.ts](../../apps/api/src/friends/friends.service.ts), [courses.service.ts](../../apps/api/src/courses/courses.service.ts) |
 | Graceful connect | A socket is checked when it opens: same session cookie as the website, same origin, an account that still exists. A refused socket never connects, and the browser logs no error. On connect, the server sends a fresh snapshot: where each friend stands, how many friend requests wait, and what is unread. | [socket.gateway.ts](../../apps/api/src/gateway/socket.gateway.ts), [session-io.adapter.ts](../../apps/api/src/gateway/session-io.adapter.ts) |
-| Graceful disconnect and reconnect | The tab retries with a growing wait (1, 2, 4, 8, then 10 seconds). Before each retry it asks the web server if the API is up, so a server that is down causes no console error. A **Reconnecting…** label shows while it waits. After it is back, the page fetches what it missed. A friend who reloads the page does not flicker offline: offline is sent only 10 seconds after their last tab closed. Logging out closes that session's sockets. | [tab-socket.ts](../../apps/web/components/tab-socket.ts), [reconnect.ts](../../apps/web/lib/reconnect.ts), [connection-status.tsx](../../apps/web/components/connection-status.tsx), [presence.service.ts](../../apps/api/src/presence/presence.service.ts) |
+| Graceful disconnect and reconnect | The tab retries with a growing wait (1, 2, 4, 8, then 10 seconds). Before each retry it asks the web server if the API is up, so a server that is down causes no console error. A **Reconnecting…** label shows while it waits. After it is back, the page fetches what it missed. A friend who reloads the page does not flicker offline: offline is sent only 10 seconds after their last tab closed. Logging out closes that session's sockets. | [tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts), [reconnect.ts](../../apps/web/lib/realtime/reconnect.ts), [connection-status.tsx](../../apps/web/components/realtime/connection-status.tsx), [presence.service.ts](../../apps/api/src/presence/presence.service.ts) |
 | Efficient broadcasting | Every event goes to a room (a named group of sockets) for one user, `user:<id>`, never to everyone. The only way the rest of the API can send is `SocketsService.toUser()`, which addresses one user. Online status goes only to friends. Events are small: most carry only an id or a language, and the page reads the rest itself. Inbound events are limited per socket and checked against a schema. | [sockets.service.ts](../../apps/api/src/gateway/sockets.service.ts), [socket.gateway.ts](../../apps/api/src/gateway/socket.gateway.ts) |
 
 All three points are met. "Efficient broadcasting" is met by sending each event only to the people
@@ -63,7 +63,7 @@ flowchart LR
 
 1. **The tab opens the socket.** `ConnectionStatus` sits in the header of every signed-in page
    and calls `connectSocket()`. The socket lives in module scope in
-   [tab-socket.ts](../../apps/web/components/tab-socket.ts), not in a React component. So moving
+   [tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts), not in a React component. So moving
    between pages, or changing the interface language, keeps the same socket.
 2. **The server checks it.** Before the socket is accepted, a socket.io middleware in
    [socket.gateway.ts](../../apps/api/src/gateway/socket.gateway.ts) (`authenticate`):
@@ -104,7 +104,7 @@ The API and the web app both import it, so the names and payloads cannot drift a
 
 Most server events carry only an id or a language, not the data itself. The page then asks the
 server for the fresh page (`router.refresh()` in
-[refresh-on.tsx](../../apps/web/components/refresh-on.tsx)). So there is one source of truth, the
+[refresh-on.tsx](../../apps/web/components/realtime/refresh-on.tsx)). So there is one source of truth, the
 REST API. Messages are the exception: `dm:message` carries the message, because messages are
 frequent and a full reload costs several API calls
 ([conversation-list.tsx](<../../apps/web/app/[locale]/(messages)/chat/conversation-list.tsx>)).
@@ -143,8 +143,8 @@ stateDiagram-v2
     signedOut --> [*]: page refreshes, guarded page goes to /login
 ```
 
-The rules are in [reconnect.ts](../../apps/web/lib/reconnect.ts) and the loop is in
-[tab-socket.ts](../../apps/web/components/tab-socket.ts):
+The rules are in [reconnect.ts](../../apps/web/lib/realtime/reconnect.ts) and the loop is in
+[tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts):
 
 - **socket.io's own reconnection is off.** Our loop replaces it, so nothing dials while the API is
   down.
@@ -156,7 +156,7 @@ The rules are in [reconnect.ts](../../apps/web/lib/reconnect.ts) and the loop is
   ([apps/web/app/healthz/api/route.ts](../../apps/web/app/healthz/api/route.ts)). It dials only
   when the API is up.
 - **Visible state:** `ConnectionStatus` shows **Reconnecting…** at the bottom of the page while the
-  tab is reconnecting ([connection-status.tsx](../../apps/web/components/connection-status.tsx),
+  tab is reconnecting ([connection-status.tsx](../../apps/web/components/realtime/connection-status.tsx),
   `Connection.reconnecting` in [en.json](../../apps/web/messages/en.json)).
 - **Catching up.** Events sent while the tab was away are lost, so after every reconnect:
   `RefreshOn` reloads the page once; the open chat thread fetches the newest messages and merges
@@ -164,7 +164,7 @@ The rules are in [reconnect.ts](../../apps/web/lib/reconnect.ts) and the loop is
   the presence, friend request and unread snapshots on connect put the dots and badges right.
 - **No send while offline.** A message sent while not connected fails at once with
   `network.unreachable` ("Could not reach the server"), instead of being queued and delivered much
-  later ([send-message.ts](../../apps/web/lib/send-message.ts)).
+  later ([send-message.ts](../../apps/web/lib/chat/send-message.ts)).
 - **Signed out elsewhere.** When the handshake is refused with `auth.sessionRequired`, the tab
   refreshes the page, and a page that needs a session sends the user to `/login`. So a sign-out in
   another tab shows up here too.
@@ -211,12 +211,12 @@ The Grafana **API** dashboard has a **WebSocket** row with the panels **Open con
 | [apps/api/src/presence/presence.service.ts](../../apps/api/src/presence/presence.service.ts) | The socket count per user in Redis and the 10 second grace period |
 | [apps/api/src/messages/messages.service.ts](../../apps/api/src/messages/messages.service.ts), [friends.service.ts](../../apps/api/src/friends/friends.service.ts), [courses.service.ts](../../apps/api/src/courses/courses.service.ts), [attempts.service.ts](../../apps/api/src/lessons/attempts.service.ts) | Where the events are sent, after each write |
 | [apps/api/src/auth/auth.controller.ts](../../apps/api/src/auth/auth.controller.ts) | Closes the sockets of a session on logout and when the session id changes |
-| [apps/web/components/tab-socket.ts](../../apps/web/components/tab-socket.ts) | The tab's one socket, its status, the retry loop, the presence, unread and friend request stores, and the hooks pages use |
-| [apps/web/lib/reconnect.ts](../../apps/web/lib/reconnect.ts) | The reconnect rules: backoff, what to do after a disconnect or a refusal, the API probe |
-| [apps/web/components/connection-status.tsx](../../apps/web/components/connection-status.tsx) | Opens the socket on signed-in pages and shows **Reconnecting…** |
-| [apps/web/components/refresh-on.tsx](../../apps/web/components/refresh-on.tsx) | Reloads a page's data on an event, and once after each reconnect |
-| [apps/web/components/presence-dot.tsx](../../apps/web/components/presence-dot.tsx), [unread-badge.tsx](../../apps/web/components/unread-badge.tsx) | The online dot and the unread and friend request badges, updated live |
-| [apps/web/lib/send-message.ts](../../apps/web/lib/send-message.ts) | `dm:send` with its ack and a 10 second timeout |
+| [apps/web/components/realtime/tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts) | The tab's one socket, its status, the retry loop, the presence, unread and friend request stores, and the hooks pages use |
+| [apps/web/lib/realtime/reconnect.ts](../../apps/web/lib/realtime/reconnect.ts) | The reconnect rules: backoff, what to do after a disconnect or a refusal, the API probe |
+| [apps/web/components/realtime/connection-status.tsx](../../apps/web/components/realtime/connection-status.tsx) | Opens the socket on signed-in pages and shows **Reconnecting…** |
+| [apps/web/components/realtime/refresh-on.tsx](../../apps/web/components/realtime/refresh-on.tsx) | Reloads a page's data on an event, and once after each reconnect |
+| [apps/web/components/realtime/presence-dot.tsx](../../apps/web/components/realtime/presence-dot.tsx), [unread-badge.tsx](../../apps/web/components/menu/unread-badge.tsx) | The online dot and the unread and friend request badges, updated live |
+| [apps/web/lib/chat/send-message.ts](../../apps/web/lib/chat/send-message.ts) | `dm:send` with its ack and a 10 second timeout |
 | [apps/web/app/healthz/api/route.ts](../../apps/web/app/healthz/api/route.ts) | The probe the tab asks before each retry |
 | [infra/caddy/Caddyfile](../../infra/caddy/Caddyfile) | Routes `/ws` and `/ws/*` to the API |
 
@@ -287,8 +287,8 @@ with separate cookies (for example a normal window and a private window), so you
 | [apps/api/src/gateway/sockets.service.spec.ts](../../apps/api/src/gateway/sockets.service.spec.ts) | Emits go to the user's room only; `closeSession` closes that session's sockets and no one else's |
 | [apps/api/src/presence/presence.service.spec.ts](../../apps/api/src/presence/presence.service.spec.ts) | The grace period: offline only after it, no second "online" on a reload, a count never stays below zero, the boot reset |
 | [apps/api/src/gateway/socket-exception.filter.spec.ts](../../apps/api/src/gateway/socket-exception.filter.spec.ts) | A handler error becomes an ack or an `app:error` with a code |
-| [apps/web/lib/reconnect.test.ts](../../apps/web/lib/reconnect.test.ts) | The backoff values, what happens after each kind of disconnect, the API probe |
-| [apps/web/lib/send-message.test.ts](../../apps/web/lib/send-message.test.ts), [presence.test.ts](../../apps/web/lib/presence.test.ts), [unread.test.ts](../../apps/web/lib/unread.test.ts), [unread-badge.test.tsx](../../apps/web/components/unread-badge.test.tsx) | Sending with an ack and a timeout, the tab's presence map, the unread and friend request snapshots arriving out of order, the badges as the server renders them |
+| [apps/web/lib/realtime/reconnect.test.ts](../../apps/web/lib/realtime/reconnect.test.ts) | The backoff values, what happens after each kind of disconnect, the API probe |
+| [apps/web/lib/chat/send-message.test.ts](../../apps/web/lib/chat/send-message.test.ts), [presence.test.ts](../../apps/web/lib/realtime/presence.test.ts), [unread.test.ts](../../apps/web/lib/realtime/unread.test.ts), [unread-badge.test.tsx](../../apps/web/components/menu/unread-badge.test.tsx) | Sending with an ack and a timeout, the tab's presence map, the unread and friend request snapshots arriving out of order, the badges as the server renders them |
 | [packages/shared/src/events/socket.test.ts](../../packages/shared/src/events/socket.test.ts) | No event uses a name socket.io reserves; every inbound event has a schema; the payload schemas |
 
 How to run them: `make test` runs the unit tests. The API e2e tests need a real database and Redis,
@@ -310,7 +310,7 @@ restart test. `make playwright-all` runs Playwright on Chromium, Firefox and Web
 - **Messages are not queued while offline.** A send without a connection fails at once. If the ack
   does not come within 10 seconds, the page says the send failed, but the server may have stored
   the message, so sending again can show it twice
-  ([send-message.ts](../../apps/web/lib/send-message.ts)).
+  ([send-message.ts](../../apps/web/lib/chat/send-message.ts)).
 - **A reload, not a patch.** Most events make the page reload its data from the server. This costs
   a few API calls, but there is only one source of truth.
 - **Two states only:** online and offline. There is no "away" status.

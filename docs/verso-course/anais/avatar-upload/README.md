@@ -43,14 +43,14 @@ disk, saves its URL on the user row, and serves it back.
 - the `AVATAR_STORAGE_DIR` folder, **served as static assets** under `/api/uploads/avatars`;
 - the **Docker volume** `avatars-data` and the `mkdir` + `chown` in the Dockerfile;
 - **deleting the old file** when a new avatar replaces it (with a file name pattern check);
-- the **profile edit page** and the upload form; a default image; `components/avatar.tsx`.
+- the **profile edit page** and the upload form; a default image; `components/common/avatar.tsx`.
 
 **Victor's rework** (commit `f1c9a94`, in the same PR):
 
 - **magic bytes check** (`looksLikeItsMimeType`): the file must really start like its type;
 - the URL stored **relative** (`/api/uploads/avatars/<file>`), not built from the request's `Host`;
 - `DELETE me/avatar` and `clearAvatar`; `replaceAvatar` shared by both;
-- the **drawn default** (`lib/avatar.ts`: a colour from the name, and the initial) instead of a
+- the **drawn default** (`lib/social/avatar.ts`: a colour from the name, and the initial) instead of a
   default image;
 - `AvatarTooLargeFilter`: a too large file answers a code (`avatar.invalidFile`), not a sentence;
 - `MAX_AVATAR_BYTES` moved to `@ft/shared`; `AVATAR_STORAGE_DIR` required at start;
@@ -63,8 +63,8 @@ disk, saves its URL on the user row, and serves it back.
 | [apps/api/src/app.setup.ts](../../../../apps/api/src/app.setup.ts) | `AVATAR_STORAGE_DIR`, `AVATAR_ROUTE`, `useStaticAssets`. | me first, Victor reworked |
 | [apps/api/Dockerfile](../../../../apps/api/Dockerfile), [compose.yml](../../../../compose.yml) | The folder, its owner, the volume. | me, adjusted by Victor |
 | [apps/web/app/[locale]/(main)/profile/edit/page.tsx](<../../../../apps/web/app/[locale]/(main)/profile/edit/page.tsx>), [profile-form.tsx](<../../../../apps/web/app/[locale]/(main)/profile/edit/profile-form.tsx>) | The edit page and the form. | me first; Victor moved and reworked the form |
-| [apps/web/components/avatar.tsx](../../../../apps/web/components/avatar.tsx) | Shows the image, or the default. | me (#42); Victor changed it for the drawn default |
-| [apps/web/lib/avatar.ts](../../../../apps/web/lib/avatar.ts) | `avatarHue`, `avatarInitial`: the drawn default. | **Victor** |
+| [apps/web/components/common/avatar.tsx](../../../../apps/web/components/common/avatar.tsx) | Shows the image, or the default. | me (#42); Victor changed it for the drawn default |
+| [apps/web/lib/social/avatar.ts](../../../../apps/web/lib/social/avatar.ts) | `avatarHue`, `avatarInitial`: the drawn default. | **Victor** |
 | [apps/api/test/users.e2e-spec.ts](../../../../apps/api/test/users.e2e-spec.ts), [users.service.spec.ts](../../../../apps/api/src/users/users.service.spec.ts), [e2e/tests/avatar.spec.ts](../../../../e2e/tests/avatar.spec.ts) | The tests. | **Victor** (first written in `f1c9a94`; the users e2e file grew later with other features) |
 
 ## 3. The code, piece by piece
@@ -243,10 +243,10 @@ flowchart TD
 | --- | --- |
 | [users.e2e-spec.ts](../../../../apps/api/test/users.e2e-spec.ts) | Anonymous upload refused; a relative path stored and the file served back; the previous file deleted on replace; a non-image type refused with a code; bytes that are not the claimed type refused and nothing kept; an oversized file refused with a code; remove deletes the file; the profile `PATCH` cannot set an avatar URL. |
 | [avatar.spec.ts](../../../../e2e/tests/avatar.spec.ts) | Playwright: a signed-out visitor cannot reach the edit page; upload, render, remove; a file that is not an image is refused. |
-| [lib/avatar.test.ts](../../../../apps/web/lib/avatar.test.ts) | The drawn default: same colour for the same name, initial by code point. |
+| [lib/social/avatar.test.ts](../../../../apps/web/lib/social/avatar.test.ts) | The drawn default: same colour for the same name, initial by code point. |
 
 ```sh
-pnpm --filter @ft/web exec vitest run lib/avatar.test.ts
+pnpm --filter @ft/web exec vitest run lib/social/avatar.test.ts
 make ci     # includes test/users.e2e-spec.ts (needs make stores-up)
 ```
 
@@ -301,4 +301,4 @@ stored. Victor changed it to a relative path, which has no host.
 
 **Q: What does a user without an avatar see?**
 
-A: A circle with their initial, on a colour computed from their name (Victor's `lib/avatar.ts`).
+A: A circle with their initial, on a colour computed from their name (Victor's `lib/social/avatar.ts`).

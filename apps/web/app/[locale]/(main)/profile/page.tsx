@@ -1,10 +1,10 @@
 import type { Metadata } from 'next';
 import { getLocale, getTranslations } from 'next-intl/server';
 
-import { requireUser } from '@/lib/session';
+import { requireUser } from '@/lib/auth/session';
 import { Link } from '@/i18n/navigation';
-import { Avatar } from '@/components/avatar';
-import { TutorCheck } from '@/components/tutor-check';
+import { Avatar } from '@/components/common/avatar';
+import { TutorCheck } from '@/components/tutor/tutor-check';
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations('ProfilePage');

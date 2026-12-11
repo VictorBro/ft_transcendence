@@ -40,18 +40,18 @@ the instant retake and the "one run per learner" logic.
 
 | File | Role | Author |
 | --- | --- | --- |
-| [apps/web/lib/placement-client.ts](../../../../apps/web/lib/placement-client.ts) | `startPlacement`, `submitPlacementAnswer`, `quitPlacement`. | me, unchanged since |
-| [apps/web/lib/placement-schema.ts](../../../../apps/web/lib/placement-schema.ts) | `PlacementStateSchema` (a question **or** a result) and `isPlacementResult`. | me, unchanged since |
-| [apps/web/lib/placement-client.test.ts](../../../../apps/web/lib/placement-client.test.ts) | 13 unit tests of the client, with a fake `fetch`. | me; Victor added the "language" test and fields (26 lines) |
+| [apps/web/lib/placement/placement-client.ts](../../../../apps/web/lib/placement/placement-client.ts) | `startPlacement`, `submitPlacementAnswer`, `quitPlacement`. | me, unchanged since |
+| [apps/web/lib/placement/schema.ts](../../../../apps/web/lib/placement/schema.ts) | `PlacementStateSchema` (a question **or** a result) and `isPlacementResult`. | me, unchanged since |
+| [apps/web/lib/placement/placement-client.test.ts](../../../../apps/web/lib/placement/placement-client.test.ts) | 13 unit tests of the client, with a fake `fetch`. | me; Victor added the "language" test and fields (26 lines) |
 | [learn/[lang]/placement/page.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/placement/page.tsx>) | The server page: guards, reads the current run, picks what to show. | me; Victor added the "one run per learner" redirect (+22 lines) |
 | [learn/[lang]/placement/placement-exam.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/placement/placement-exam.tsx>) | The client state machine: start, answer, quit. | **started by me, much changed by Victor**: since my last commit, +95 / −262 lines (`git diff ce5f5ec main`) |
 | `start-screen.tsx`, `question-screen.tsx`, `result-screen.tsx` | The three screens. | **Victor** (`dc9acfb`), not mine |
-| [apps/web/lib/placement-schema.test.ts](../../../../apps/web/lib/placement-schema.test.ts) | Tests of the schema. | **Victor** (my `placement.test.ts` was replaced) |
-| [apps/web/lib/error-message.ts](../../../../apps/web/lib/error-message.ts) | `useErrorMessage`. I wrapped the returned function in `useCallback`. The hook is the team's. | me for `useCallback` |
+| [apps/web/lib/placement/schema.test.ts](../../../../apps/web/lib/placement/schema.test.ts) | Tests of the schema. | **Victor** (my `placement.test.ts` was replaced) |
+| [apps/web/lib/i18n/error-message.ts](../../../../apps/web/lib/i18n/error-message.ts) | `useErrorMessage`. I wrapped the returned function in `useCallback`. The hook is the team's. | me for `useCallback` |
 | [e2e/tests/placement.spec.ts](../../../../e2e/tests/placement.spec.ts) | Playwright tests of the exam. | me first (≈200 lines), then Victor (+526 / −87 since) |
 | `apps/web/messages/*.json` | The `Placement` sentences. | me first, then others |
 
-To check the numbers above: `git log --all --format='%h %an %s' -- apps/web/lib/placement-client.ts`
+To check the numbers above: `git log --all --format='%h %an %s' -- apps/web/lib/placement/placement-client.ts`
 and `git diff --shortstat ce5f5ec main -- <file>` (`ce5f5ec` is my last commit on the branch).
 
 ### File diagram
@@ -224,11 +224,11 @@ flowchart TD
 
 | File | Number | What it checks |
 | --- | ---: | --- |
-| [placement-client.test.ts](../../../../apps/web/lib/placement-client.test.ts) | 13 | Start: posts the language, returns the first question; the conflict code when a run is open; the onboarding guard; refuses a question without its language (Victor's); a dead network reported, not thrown. Answer: posts the choice; posts an explicit `null` when the countdown ran out; the result when the run ends; refuses a result without a target level; a question mismatch. Quit: the empty 204 is a success; a failure is not hidden. |
+| [placement-client.test.ts](../../../../apps/web/lib/placement/placement-client.test.ts) | 13 | Start: posts the language, returns the first question; the conflict code when a run is open; the onboarding guard; refuses a question without its language (Victor's); a dead network reported, not thrown. Answer: posts the choice; posts an explicit `null` when the countdown ran out; the result when the run ends; refuses a result without a target level; a question mismatch. Quit: the empty 204 is a success; a failure is not hidden. |
 | [placement.spec.ts](../../../../e2e/tests/placement.spec.ts) | e2e | Playwright: my first tests ran the exam against the real backend; Victor extended them a lot. |
 
 ```sh
-pnpm --filter @ft/web exec vitest run lib/placement-client.test.ts lib/placement-schema.test.ts
+pnpm --filter @ft/web exec vitest run lib/placement/placement-client.test.ts lib/placement/schema.test.ts
 ```
 
 ## 7. Concepts I must be able to explain

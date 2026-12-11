@@ -1,7 +1,7 @@
 # The reading lesson in the browser: `kinds/reading.tsx`
 
 > PR involved: **#203** "feat(web): #148 the reading lesson" (squash `0778fce`). The 12 original commits of the PR (`refs/pr/203`) are all under my name (VYAntares).
-> **Mine** (created in #203): [reading.tsx](../../../../apps/web/components/lesson/kinds/reading.tsx), [reading.test.tsx](../../../../apps/web/components/lesson/kinds/reading.test.tsx), [reading-start.tsx](../../../../apps/web/components/lesson/kinds/reading-start.tsx), [lib/reading.ts](../../../../apps/web/lib/reading.ts), [lib/reading.test.ts](../../../../apps/web/lib/reading.test.ts), [countdown.tsx](../../../../apps/web/components/lesson/countdown.tsx), [lib/clock.ts](../../../../apps/web/lib/clock.ts).
+> **Mine** (created in #203): [reading.tsx](../../../../apps/web/components/lesson/kinds/reading.tsx), [reading.test.tsx](../../../../apps/web/components/lesson/kinds/reading.test.tsx), [reading-start.tsx](../../../../apps/web/components/lesson/kinds/reading-start.tsx), [lib/lesson/reading.ts](../../../../apps/web/lib/lesson/reading.ts), [lib/lesson/reading.test.ts](../../../../apps/web/lib/lesson/reading.test.ts), [countdown.tsx](../../../../apps/web/components/lesson/countdown.tsx), [lib/utils/clock.ts](../../../../apps/web/lib/utils/clock.ts).
 > **Not mine, touched by me in #203**: **Bastian**'s lesson player (bastian-schnitzler, #192 and #197): [player.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/player.tsx), [exam-timer.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/exam-timer.tsx), [controls.tsx](../../../../apps/web/components/lesson/controls.tsx), [kinds/index.ts](../../../../apps/web/components/lesson/kinds/index.ts), [lesson.css](../../../../apps/web/app/lesson.css); and the player's shared core, also by Bastian (#174): [player/kinds/reading.ts](../../../../packages/shared/src/lessons/player/kinds/reading.ts), [kind.ts](../../../../packages/shared/src/lessons/player/kinds/kind.ts), [view.ts](../../../../packages/shared/src/lessons/player/view.ts).
 > **Explained elsewhere**: the schema and validation of reading lessons (`schemas/reading.ts`, `validation/reading.ts`, `domain/readingLesson.ts`, mine, #142): [../shared-lessons/schemas.md](../shared-lessons/schemas.md), [../shared-lessons/validation.md](../shared-lessons/validation.md), [../shared-lessons/domain.md](../shared-lessons/domain.md). The Playwright tests of #203: [../e2e-roadmap/README.md](../e2e-roadmap/README.md). The whole player (in English): [docs/web/07-lesson-player.md](../../../web/07-lesson-player.md).
 
@@ -44,15 +44,15 @@ The hard part is the **skim**. The text stays on screen for a few seconds (45 in
 |---|---|---|
 | [kinds/reading.tsx](../../../../apps/web/components/lesson/kinds/reading.tsx) | The 7 reading components (`readingRenderers`) | me (#203) |
 | [kinds/reading-start.tsx](../../../../apps/web/components/lesson/kinds/reading-start.tsx) | `KeyWords`: the "5 key words" line on the intro page | me (#203) |
-| [lib/reading.ts](../../../../apps/web/lib/reading.ts) | The logic with no display: find the key words in the text, compute the countdown | me (#203) |
+| [lib/lesson/reading.ts](../../../../apps/web/lib/lesson/reading.ts) | The logic with no display: find the key words in the text, compute the countdown | me (#203) |
 | [countdown.tsx](../../../../apps/web/components/lesson/countdown.tsx) | `Countdown`: the timer box, for the skim **and** the exam | me (#203) |
-| [lib/clock.ts](../../../../apps/web/lib/clock.ts) | `clock(45)` → `0:45` | me (#203) |
-| [lib/reading.test.ts](../../../../apps/web/lib/reading.test.ts), [kinds/reading.test.tsx](../../../../apps/web/components/lesson/kinds/reading.test.tsx) | The tests | me (#203) |
+| [lib/utils/clock.ts](../../../../apps/web/lib/utils/clock.ts) | `clock(45)` → `0:45` | me (#203) |
+| [lib/lesson/reading.test.ts](../../../../apps/web/lib/lesson/reading.test.ts), [kinds/reading.test.tsx](../../../../apps/web/components/lesson/kinds/reading.test.tsx) | The tests | me (#203) |
 | [kinds/index.ts](../../../../apps/web/components/lesson/kinds/index.ts) | The directory of lesson types. I added the `reading` line. | Bastian (#192) |
 | [controls.tsx](../../../../apps/web/components/lesson/controls.tsx) | The answer buttons. I added `useOrderFocus` and the `labelledBy` option. | Bastian (#192) |
 | [exam-timer.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/exam-timer.tsx) | The exam timer. It now uses my `Countdown` box. | Bastian (#192) |
 | [player.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/player.tsx) | The player. A single line changed (`reading_keyword_matching` in `SLIDING_ITEMS`). | Bastian (#192, #197) |
-| [lib/lesson-client.ts](../../../../apps/web/lib/lesson-client.ts) | `loadKept` / `saveKept`: what is behind `keep`. I only use it. | Bastian (#192) |
+| [lib/lesson/lesson-client.ts](../../../../apps/web/lib/lesson/lesson-client.ts) | `loadKept` / `saveKept`: what is behind `keep`. I only use it. | Bastian (#192) |
 | [lesson.css](../../../../apps/web/app/lesson.css) | The styles. I added the "Reading (#148)" block at the end. | Bastian (#192) |
 | [player/kinds/reading.ts](../../../../packages/shared/src/lessons/player/kinds/reading.ts) | Reading in the shared core. I changed `start` (the number of key words). | Bastian (#174) |
 | [kind.ts](../../../../packages/shared/src/lessons/player/kinds/kind.ts), [view.ts](../../../../packages/shared/src/lessons/player/view.ts) | The data shapes sent to the browser. I only changed comments. | Bastian (#174) |
@@ -72,9 +72,9 @@ flowchart LR
   subgraph MOI["My files (#203)"]
     READ["kinds/reading.tsx"]
     START["reading-start.tsx (KeyWords)"]
-    LIB["lib/reading.ts"]
+    LIB["lib/lesson/reading.ts"]
     CD["countdown.tsx"]
-    CLK["lib/clock.ts"]
+    CLK["lib/utils/clock.ts"]
   end
   PLAYER -->|"looks up the component"| REG
   REG --> READ
@@ -402,7 +402,7 @@ The sample lesson **`fr-reading-a-text-message`** ("Reading a text message"): [b
 
 | File | What it checks |
 |---|---|
-| [lib/reading.test.ts](../../../../apps/web/lib/reading.test.ts) (12 tests) | The `markKeywords` rules (every occurrence, longest first, whole word). The countdown: new, kept after a reload, over, odd value → start over. And `clock`. |
+| [lib/lesson/reading.test.ts](../../../../apps/web/lib/lesson/reading.test.ts) (12 tests) | The `markKeywords` rules (every occurrence, longest first, whole word). The countdown: new, kept after a reload, over, odd value → start over. And `clock`. |
 | [kinds/reading.test.tsx](../../../../apps/web/components/lesson/kinds/reading.test.tsx) (11 tests) | Plays the whole "Reading a text message" lesson on the real shared core, all right (Score 100) then all wrong (Score 0). Checks the HTML of each page: "5 key words" without the situation, the skim empty before hydration, the `0:45` timer, the 6 highlights, the "Correct answer" / "Your answer" notes, the exam text only at the exam. |
 | [player/outline.test.ts](../../../../packages/shared/src/lessons/player/outline.test.ts) (Bastian, touched by me) | The intro gives the number of key words, and never the situation or the genre. |
 | Playwright tests | See [../e2e-roadmap/README.md](../e2e-roadmap/README.md). |
@@ -417,7 +417,7 @@ pnpm --filter @ft/shared test  # including outline.test.ts
 make test                      # all the unit tests of the repo
 ```
 
-To run only mine: `cd apps/web && pnpm exec vitest run lib/reading.test.ts components/lesson/kinds/reading.test.tsx`.
+To run only mine: `cd apps/web && pnpm exec vitest run lib/lesson/reading.test.ts components/lesson/kinds/reading.test.tsx`.
 
 For Vitest to read the `.tsx` tests, #203 added `components/**/*.test.tsx` to [vitest.config.mts](../../../../apps/web/vitest.config.mts).
 
@@ -429,7 +429,7 @@ For Vitest to read the `.tsx` tests, #203 added `components/**/*.test.tsx` to [v
 4. **Do not trust storage blindly.** An odd value → start over.
 5. **Two blocks linked by CSS.** `:has()` hides the question while the text is open.
 6. **`hold`.** A block can block the player's Check button.
-7. **Logic separate from display.** `lib/reading.ts` does not use React: easy to test.
+7. **Logic separate from display.** `lib/lesson/reading.ts` does not use React: easy to test.
 8. **Accessibility.** Timer read out with the time, hidden "Correct answer" text, focus moved when a button disappears.
 9. **Do not give away the answer.** The intro shows neither the situation nor the genre.
 

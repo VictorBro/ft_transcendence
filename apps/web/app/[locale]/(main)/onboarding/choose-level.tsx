@@ -5,12 +5,12 @@ import { useTranslations } from 'next-intl';
 import { type Course, type Level } from '@ft/shared';
 
 import { Link, useRouter } from '@/i18n/navigation';
-import { setCourseLevel } from '@/lib/courses-client';
-import { nextLevel } from '@/lib/level';
-import { useErrorMessage } from '@/lib/error-message';
-import { FormError, PRIMARY_BUTTON, SubmitButton } from '@/components/form';
-import { Flag } from '@/components/flag';
-import { LevelPicker } from '@/components/level-picker';
+import { setCourseLevel } from '@/lib/courses/courses-client';
+import { nextLevel } from '@/lib/courses/level';
+import { useErrorMessage } from '@/lib/i18n/error-message';
+import { FormError, PRIMARY_BUTTON, SubmitButton } from '@/components/common/form';
+import { Flag } from '@/components/common/flag';
+import { LevelPicker } from '@/components/courses/level-picker';
 import { Rocket } from './rocket';
 
 /** Matches the `launch` keyframes in globals.css. */

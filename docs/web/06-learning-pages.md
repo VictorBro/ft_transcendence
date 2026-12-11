@@ -177,7 +177,7 @@ export default async function LearnPage() {
 
 - `dynamic = 'force-dynamic'` tells Next.js: never cache this page, build it for each request
   (it depends on the user and a cookie).
-- `requireCourses()` (from `lib/courses.ts`, Chapter 4) asks the API for the user's courses. If the
+- `requireCourses()` (from `lib/courses/courses.ts`, Chapter 4) asks the API for the user's courses. If the
   user is signed out, it sends them to `/login`.
 - It reads the `ft.lang` cookie: the course this browser opened last.
 - `landingPath()` picks where to go. It tries, in order: the cookie, then `activeLang` (the
@@ -197,9 +197,9 @@ flowchart LR
     D -->|no| H["/onboarding?lang=:lang"]
 ```
 
-### `lib/course-path.ts`
+### `lib/courses/path.ts`
 
-File: [course-path.ts](../../apps/web/lib/course-path.ts)
+File: [course-path.ts](../../apps/web/lib/courses/path.ts)
 
 ```ts
 /** The course last opened here. What NEXT_LOCALE is for the interface. */
@@ -307,7 +307,7 @@ cannot be shown. The order matters:
 3. No course for this language, or a course with no level yet: go to onboarding.
    The comment says why this check is in the page and not in a layout: the placement page sits
    *under* `/learn/<lang>`, and a learner without a level must still reach it.
-4. `loadToday()` reads `GET /api/courses/:lang/today` (in `lib/lessons.ts`). If the session ended
+4. `loadToday()` reads `GET /api/courses/:lang/today` (in `lib/lesson/lessons.ts`). If the session ended
    between the two reads, the answer is `'signed-out'` and we go to `/login`.
 
 `generateMetadata` builds the browser tab title ("German course"). Its comment explains why it
@@ -517,7 +517,7 @@ placement test.
 ### 4.7 Saving course settings: `useCourseSave`
 
 The three client components in the next sections (`StartLevel`, `GoalPicker`,
-`DirectLevelPicker`) save with the same hook, `useCourseSave` from `lib/use-course-save.ts`
+`DirectLevelPicker`) save with the same hook, `useCourseSave` from `lib/courses/use-course-save.ts`
 (Chapter 4). It does three things: run the write (one after another, in order), turn an error code
 into a sentence, then call `router.refresh()` so the server renders the page again with the new
 setting. It returns `{ pending, error, save }`, and `save()` answers `true` or `false`.
@@ -555,7 +555,7 @@ export function StartLevel({ lang, level }: { lang: Language; level: Level }) {
         disabled={pending}
 ```
 
-One button. `setCourseLevel` (in `lib/courses-client.ts`) sends the new level to the API. While
+One button. `setCourseLevel` (in `lib/courses/courses-client.ts`) sends the new level to the API. While
 `pending`, the button is disabled so it cannot send twice.
 
 ### 4.9 `goal-picker.tsx`: saves on change
@@ -621,9 +621,9 @@ kept; only the proposals change.
 
 ---
 
-## 5. Gamification: `components/gamification.tsx` and `lib/achievements.ts`
+## 5. Gamification: `components/courses/gamification.tsx` and `lib/gamification/achievements.ts`
 
-File: [gamification.tsx](../../apps/web/components/gamification.tsx)
+File: [gamification.tsx](../../apps/web/components/courses/gamification.tsx)
 
 Server components with no state, "so a page without JavaScript shows it too". Exports:
 
@@ -656,10 +656,10 @@ text becomes a link to the lessons of that kind, grouped by status:
 
 This is a good example of "filters in the URL" (section 7): any link can open a filtered view.
 
-`FinishXp` is used by the lesson results page; it uses `xpBreakdown()` (from `lib/xp-breakdown.ts`)
+`FinishXp` is used by the lesson results page; it uses `xpBreakdown()` (from `lib/gamification/xp-breakdown.ts`)
 to list the XP rows (lesson, goal, challenge). Chapter 7 explains it in context.
 
-File: [achievements.ts](../../apps/web/lib/achievements.ts)
+File: [achievements.ts](../../apps/web/lib/gamification/achievements.ts)
 
 ```ts
 /** The messages' params for one achievement: its target, or its level. */
@@ -731,9 +731,9 @@ amount on the right). The section has `tabIndex={0}` so Safari's keyboard can sc
 
 ---
 
-## 6. The level helpers: `lib/level.ts`
+## 6. The level helpers: `lib/courses/level.ts`
 
-File: [level.ts](../../apps/web/lib/level.ts)
+File: [level.ts](../../apps/web/lib/courses/level.ts)
 
 The app asks "what have you **mastered**?" and then teaches **the level above**. This file holds
 that rule.
@@ -808,9 +808,9 @@ sequenceDiagram
 Without JavaScript, the same loop happens with the "Apply" button: the browser itself submits the
 `GET` form, and the URL changes the same way.
 
-### 7.1 `lib/lesson-list.ts`
+### 7.1 `lib/lesson/list.ts`
 
-File: [lesson-list.ts](../../apps/web/lib/lesson-list.ts)
+File: [lesson-list.ts](../../apps/web/lib/lesson/list.ts)
 
 ```ts
 /** What a query reads as when the URL says nothing: the API's defaults. */
@@ -849,7 +849,7 @@ export function lessonsHref(lang: string, query: LessonQuery): string {
 
 `lesson-list.test.ts` tests each function (defaults left out, comma lists, runs, a leap day).
 
-`lib/lessons.ts` holds `loadLessonPage(lang, query)`, which calls the API with
+`lib/lesson/lessons.ts` holds `loadLessonPage(lang, query)`, which calls the API with
 `lessonQueryParams(query)`, and `lessonPath(lang, id)`, the link to one lesson.
 
 ### 7.2 `lessons/page.tsx`
@@ -1118,9 +1118,9 @@ The placement exam is an adaptive test: the server picks each question from your
 each question has a timer, and at the end the server gives a level. The page only shows what the
 server sends.
 
-### 8.1 `lib/placement-schema.ts`
+### 8.1 `lib/placement/schema.ts`
 
-File: [placement-schema.ts](../../apps/web/lib/placement-schema.ts)
+File: [placement-schema.ts](../../apps/web/lib/placement/schema.ts)
 
 ```ts
 export const PlacementStateSchema = z.union([PlacementQuestionSchema, PlacementResultSchema]);
@@ -1138,7 +1138,7 @@ Every placement endpoint answers either **a question** or **a result**. The sche
 tells TypeScript "after this check is true, treat `state` as a result". A result has a `report`
 field; a question does not. Tests in `placement-schema.test.ts` check both shapes.
 
-`lib/placement-client.ts` (Chapter 4) has the three browser calls: `startPlacement(lang)`
+`lib/placement/placement-client.ts` (Chapter 4) has the three browser calls: `startPlacement(lang)`
 (`POST /api/placement`), `submitPlacementAnswer(questionId, choice)`
 (`POST /api/placement/answers`) and `quitPlacement()` (`DELETE /api/placement`).
 
@@ -1373,9 +1373,9 @@ The answers heading uses `result.targetLevel`, the level the exam gave. It does 
 
 ## 9. Shared level and course components
 
-### 9.1 `components/course-switcher.tsx`
+### 9.1 `components/courses/course-switcher.tsx`
 
-File: [course-switcher.tsx](../../apps/web/components/course-switcher.tsx)
+File: [course-switcher.tsx](../../apps/web/components/courses/course-switcher.tsx)
 
 A `<select>` in the header (rendered by `DashboardNav`, Chapter 3) to switch between your courses,
 with a last option "Add a language".
@@ -1403,9 +1403,9 @@ with a last option "Add a language".
 - The `in-data-header-menu:` classes change the look when the switcher sits inside the header menu
   (`HeaderMenu`, for a signed-in user, on every screen size; Chapter 3).
 
-### 9.2 `components/level-picker.tsx`
+### 9.2 `components/courses/level-picker.tsx`
 
-File: [level-picker.tsx](../../apps/web/components/level-picker.tsx)
+File: [level-picker.tsx](../../apps/web/components/courses/level-picker.tsx)
 
 Exports `LevelPicker` and `LevelSummary`. Used by onboarding (Chapter 5) and `ChangeLevel`, and
 `LevelSummary` by the result screen. The same pick gives the same course everywhere.
@@ -1438,9 +1438,9 @@ Exports `LevelPicker` and `LevelSummary`. Used by onboarding (Chapter 5) and `Ch
 B1." It has `role="status"`, so a change is announced. `children` lets the result screen put the
 big level inside the same box.
 
-### 9.3 `components/change-level.tsx`
+### 9.3 `components/courses/change-level.tsx`
 
-File: [change-level.tsx](../../apps/web/components/change-level.tsx)
+File: [change-level.tsx](../../apps/web/components/courses/change-level.tsx)
 
 A button that opens a modal `<dialog>` with a `LevelPicker`, to set the level without an exam.
 Used on the placement result screen.
@@ -1471,9 +1471,9 @@ only works when the pick changes the course. On submit it calls `setCourseLevel`
 
 ---
 
-## 10. `lib/onboarding.ts` (used by Chapter 5)
+## 10. `lib/courses/onboarding.ts` (used by Chapter 5)
 
-File: [onboarding.ts](../../apps/web/lib/onboarding.ts)
+File: [onboarding.ts](../../apps/web/lib/courses/onboarding.ts)
 
 Not used by the dashboard pages, but the guards in this chapter send learners to
 `/onboarding?lang=..`, and this function decides which step they see there.

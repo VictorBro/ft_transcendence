@@ -58,8 +58,8 @@ right answer, the right card, the teaching form of a noun all arrive with the **
 | [C/flashcards.tsx](../../../../apps/web/components/lesson/flashcards.tsx) | B3, the flashcards. | mine (#197) |
 | [C/gender-page.tsx](../../../../apps/web/components/lesson/gender-page.tsx) | B4, the gender page. | mine (#197) |
 | [C/matching-pairs.tsx](../../../../apps/web/components/lesson/matching-pairs.tsx) | B2 `pairs` layout: two columns, curves, the slide after Check, `checkedRows`. | mine (#192, #197) |
-| [C/speech.tsx](../../../../apps/web/components/lesson/speech.tsx) | `useSpeech`, `ListenButton`, `stopSpeech`. | mine (#197). **Endrit** (#214) changed the voice choice and rate: `pickVoice`, `SPEECH_RATE` and `spokenText` come from his `lib/voice.ts`. |
-| [lib/lesson-gap.ts](../../../../apps/web/lib/lesson-gap.ts), [lib/lesson-gap.test.ts](../../../../apps/web/lib/lesson-gap.test.ts) | `gluedAfter`: no space between a gap and a following full stop. | mine (#197) |
+| [C/speech.tsx](../../../../apps/web/components/lesson/speech.tsx) | `useSpeech`, `ListenButton`, `stopSpeech`. | mine (#197). **Endrit** (#214) changed the voice choice and rate: `pickVoice`, `SPEECH_RATE` and `spokenText` come from his `lib/speech/voice.ts`. |
+| [lib/lesson/gap.ts](../../../../apps/web/lib/lesson/gap.ts), [lib/lesson/gap.test.ts](../../../../apps/web/lib/lesson/gap.test.ts) | `gluedAfter`: no space between a gap and a following full stop. | mine (#197) |
 | [app/lesson.css](../../../../apps/web/app/lesson.css) | The sections "B3, the flashcards", "B4, the gender page", "Functions (#149)", the matching board and person board rules. | mine (reading sections are Endrit's) |
 
 The B1 controls (`controls.tsx`), the `drag` layout of the board (`board.tsx`) and `Units` are part 4.
@@ -358,7 +358,7 @@ export function useSpeech(lang: Language): ((text: string) => void) | null {
 ### 3.9 `gluedAfter`
 
 ```ts
-// lib/lesson-gap.ts
+// lib/lesson/gap.ts
 export function gluedAfter(after: string | undefined, lang: Language): boolean {
   if (!after) return false;
   return /^[.,…)]/u.test(after) || (lang !== 'fr' && /^[?!;:]/u.test(after));
@@ -460,13 +460,13 @@ French A1 `fr-er-verbs-present`, page `ex-b1-match-1`, a `grammar_person_matchin
 ## 6. Tests
 
 ```bash
-pnpm --filter @ft/web test        # lib/lesson-gap.test.ts
+pnpm --filter @ft/web test        # lib/lesson/gap.test.ts
 pnpm --filter @ft/e2e run test:e2e tests/lesson.spec.ts   # needs the stack (make up)
 ```
 
 | Test | What it checks |
 | --- | --- |
-| [lib/lesson-gap.test.ts](../../../../apps/web/lib/lesson-gap.test.ts) | Full stop and comma glued in every language; French keeps its space before `?` and `!`. |
+| [lib/lesson/gap.test.ts](../../../../apps/web/lib/lesson/gap.test.ts) | Full stop and comma glued in every language; French keeps its space before `?` and `!`. |
 | [e2e/tests/lesson.spec.ts](../../../../e2e/tests/lesson.spec.ts) "a vocabulary lesson" | With no voice: "About N minutes · N words"; flashcards hold Continue ("Flip every card to continue.") and show no Listen button; a wrong typed gap turns its reference card green; the first Next of the exam shows "Type the article before the word."; the lesson reaches its results with a clean console. |
 | "a vocabulary lesson with a voice" | A stubbed `speechSynthesis` adds a French voice after 300 ms with `voiceschanged`: the Listen buttons appear (Chromium only). |
 | "a functions lesson" | No voice: the dialogue plays without speakers, and Show the text answers the listening reply. |

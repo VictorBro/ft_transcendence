@@ -55,9 +55,9 @@ page that shows it, the settings that change it, and a few small server and sche
 | [D/start-level.tsx](../../../../apps/web/app/%5Blocale%5D/%28dashboard%29/learn/%5Blang%5D/start-level.tsx) | "Start A2" on the level complete card. | mine (#186) |
 | [D/direct-level-picker.tsx](../../../../apps/web/app/%5Blocale%5D/%28dashboard%29/learn/%5Blang%5D/direct-level-picker.tsx) | The level select with a Save button. | mine (#186); Endrit (#220) changed its layout classes |
 | [D/goal-picker.tsx](../../../../apps/web/app/%5Blocale%5D/%28dashboard%29/learn/%5Blang%5D/goal-picker.tsx) | The goal select, saved on change. | **created by Victor** (#64). Mine (#186): moved to `useCourseSave`, the optimistic value and the fallback. Endrit (#220) changed its layout classes. |
-| [lib/use-course-save.ts](../../../../apps/web/lib/use-course-save.ts) | The one save path for course settings. | mine (#186) |
-| [lib/serial-queue.ts](../../../../apps/web/lib/serial-queue.ts), [lib/serial-queue.test.ts](../../../../apps/web/lib/serial-queue.test.ts) | Runs writes in order. | mine (#186) |
-| [lib/lessons.ts](../../../../apps/web/lib/lessons.ts) | `loadToday`, `lessonPath`. | mine (#186); `loadLessonPage` is Luca's (#196) |
+| [lib/courses/use-course-save.ts](../../../../apps/web/lib/courses/use-course-save.ts) | The one save path for course settings. | mine (#186) |
+| [lib/utils/serial-queue.ts](../../../../apps/web/lib/utils/serial-queue.ts), [lib/utils/serial-queue.test.ts](../../../../apps/web/lib/utils/serial-queue.test.ts) | Runs writes in order. | mine (#186) |
+| [lib/lesson/lessons.ts](../../../../apps/web/lib/lesson/lessons.ts) | `loadToday`, `lessonPath`. | mine (#186); `loadLessonPage` is Luca's (#196) |
 | [packages/ui/src/components/ProgressBar.tsx](../../../../packages/ui/src/components/ProgressBar.tsx) | `ProgressBar`, `progressPercent`. | mine (#186) |
 | [packages/ui/src/components/components.test.tsx](../../../../packages/ui/src/components/components.test.tsx) | The `ProgressBar` tests. | mine for that block; file created by Victor (#2) |
 | [packages/ui/src/index.ts](../../../../packages/ui/src/index.ts) | Exports `ProgressBar`. | Victor's file; 2 lines mine |
@@ -78,7 +78,7 @@ page that shows it, the settings that change it, and a few small server and sche
 In plain words: the page reads the courses (the guard), then the day, once.
 
 ```ts
-// lib/lessons.ts
+// lib/lesson/lessons.ts
 export async function loadToday(lang: Language): Promise<Today | 'signed-out'> {
   const result = await apiGet(TodaySchema, `/api/courses/${lang}/today`);
   if (result.status === 'unavailable') {
@@ -150,7 +150,7 @@ way: write, show the error in the interface language, then `router.refresh()` so
 page for the new setting.
 
 ```ts
-// lib/use-course-save.ts
+// lib/courses/use-course-save.ts
 export function useCourseSave() {
   const [run] = useState(serialQueue);               // one queue per component
   const inFlight = useRef(0);
@@ -184,7 +184,7 @@ export function useCourseSave() {
 ### 3.5 Writes in order: `serialQueue`
 
 ```ts
-// lib/serial-queue.ts
+// lib/utils/serial-queue.ts
 export function serialQueue() {
   let tail: Promise<unknown> = Promise.resolve();
   return function run<T>(task: () => Promise<T>): Promise<T> {
@@ -289,17 +289,17 @@ So the page can say "3 coming soon" and "See all 15 A1 lessons" (ready + coming 
 
 ```mermaid
 flowchart TD
-  P["D/page.tsx (server)"] --> LT["lib/lessons.ts loadToday"]
+  P["D/page.tsx (server)"] --> LT["lib/lesson/lessons.ts loadToday"]
   LT --> API[("GET /api/courses/:lang/today<br/>rules: roadmap.rules.ts (Anaïs)")]
   P --> T["D/today.tsx<br/>StreakLine, TodayCard, MoreLessons, LevelComplete"]
   T --> PB["@ft/ui ProgressBar"]
   T --> SL["D/start-level.tsx"]
   P --> DL["D/direct-level-picker.tsx"]
   P --> GP["D/goal-picker.tsx"]
-  SL --> CS["lib/use-course-save.ts"]
+  SL --> CS["lib/courses/use-course-save.ts"]
   DL --> CS
   GP --> CS
-  CS --> SQ["lib/serial-queue.ts"]
+  CS --> SQ["lib/utils/serial-queue.ts"]
   CS --> RF["router.refresh()"]
   RF --> P
 ```
@@ -375,7 +375,7 @@ pnpm --filter @ft/api run test:e2e   # lessons.e2e-spec.ts (needs db and redis)
 
 | Test | What it checks |
 | --- | --- |
-| [serial-queue.test.ts](../../../../apps/web/lib/serial-queue.test.ts) | A task starts only after the one before has finished; a failed task does not stop the next, and its caller still gets the error. |
+| [serial-queue.test.ts](../../../../apps/web/lib/utils/serial-queue.test.ts) | A task starts only after the one before has finished; a failed task does not stop the next, and its caller still gets the error. |
 | [components.test.tsx](../../../../packages/ui/src/components/components.test.tsx) ("ProgressBar") | The percent, clamping, empty max, the ARIA values. |
 | [today.spec.ts](../../../../e2e/tests/today.spec.ts) | A fresh day proposes the target with one Next up; the proposal is in the server HTML (no JavaScript); a day: failed lesson counts, goal met, raised, level changed and back. |
 | [placement.spec.ts](../../../../e2e/tests/placement.spec.ts) | Cancel or Escape on another level saves nothing; a refused level keeps the picker open and says why. |

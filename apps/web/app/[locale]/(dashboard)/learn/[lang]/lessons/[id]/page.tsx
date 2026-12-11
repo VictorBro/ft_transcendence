@@ -1,14 +1,14 @@
 import type { Metadata } from 'next';
 import type { CSSProperties } from 'react';
-import { SECTION_COLORS } from '@/lib/lesson-navigation';
+import { SECTION_COLORS } from '@/lib/lesson/navigation';
 import { getLocale, getTranslations } from 'next-intl/server';
 
 import { playable, START_FACTS, START_FIELDS } from '@/components/lesson/kinds';
-import { Icon, KindTile } from '@/components/icons';
+import { Icon, KindTile } from '@/components/common/icons';
 import { Link } from '@/i18n/navigation';
-import { lessonPaths, lessonStage, lessonTitle, loadLesson } from '@/lib/lesson';
-import { cursorOf } from '@/lib/lesson-cursor';
-import { pick } from '@/lib/localized';
+import { lessonPaths, lessonStage, lessonTitle, loadLesson } from '@/lib/lesson/lesson';
+import { cursorOf } from '@/lib/lesson/cursor';
+import { pick } from '@/lib/i18n/localized';
 import { FreshOnReturn, LessonActions } from './lesson-actions';
 
 /** Reads the session, the card and the attempt on every request. */

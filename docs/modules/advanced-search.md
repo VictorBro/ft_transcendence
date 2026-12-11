@@ -47,7 +47,7 @@ flowchart LR
    `theme`, `sort`, `dir`, `group` and `page`. Lists are comma separated (`kind=grammar,reading`)
    or the key repeated (`kind=grammar&kind=reading`, which is what a form of checkboxes sends).
    A default value is left out of the URL, so the bare page is the default view
-   ([`lesson-list.ts`](../../apps/web/lib/lesson-list.ts), `lessonQueryParams` and
+   ([`lesson-list.ts`](../../apps/web/lib/lesson/list.ts), `lessonQueryParams` and
    `lessonsHref`).
 2. **One schema, on both sides.** `LessonQuerySchema` in
    [`packages/shared/src/schemas/lesson.ts`](../../packages/shared/src/schemas/lesson.ts) reads
@@ -59,7 +59,7 @@ flowchart LR
 3. **The server renders the page.**
    [`lessons/page.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/page.tsx>)
    is a server component. It checks the session and the course, then calls `loadLessonPage()`
-   in [`lib/lessons.ts`](../../apps/web/lib/lessons.ts), which calls the API.
+   in [`lib/lesson/lessons.ts`](../../apps/web/lib/lesson/lessons.ts), which calls the API.
 4. **NestJS searches.** `listLessons` in
    [`lessons.controller.ts`](../../apps/api/src/lessons/lessons.controller.ts) answers
    `GET /api/courses/:lang/lessons`. `lessons()` in
@@ -88,7 +88,7 @@ flowchart LR
 
 The course page links to this page with "See all N A1 lessons". When the day's challenge is a
 lesson kind, it links to this page with a filter already set, for example
-`?kind=grammar&group=status` ([`gamification.tsx`](../../apps/web/components/gamification.tsx)).
+`?kind=grammar&group=status` ([`gamification.tsx`](../../apps/web/components/courses/gamification.tsx)).
 
 ## Where the code is
 
@@ -103,8 +103,8 @@ lesson kind, it links to this page with a filter already set, for example
 | [`apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/lesson-list.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/lesson-list.tsx>) | Filters, toolbar, chips, rows, pager |
 | [`apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/live-form.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/live-form.tsx>) | The GET form, applied as it changes when JavaScript is on |
 | [`apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/fold-details.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/fold-details.tsx>) | The folds for Topics and Themes, open while one of their boxes is ticked |
-| [`apps/web/lib/lesson-list.ts`](../../apps/web/lib/lesson-list.ts) | URL building (`lessonQueryParams`, `lessonsHref`) and group headers (`groupRows`) |
-| [`apps/web/lib/lessons.ts`](../../apps/web/lib/lessons.ts) | `loadLessonPage`: the server-side call to the API |
+| [`apps/web/lib/lesson/list.ts`](../../apps/web/lib/lesson/list.ts) | URL building (`lessonQueryParams`, `lessonsHref`) and group headers (`groupRows`) |
+| [`apps/web/lib/lesson/lessons.ts`](../../apps/web/lib/lesson/lessons.ts) | `loadLessonPage`: the server-side call to the API |
 | [`apps/web/messages/en.json`](../../apps/web/messages/en.json) | The `Lessons` labels (and their French and German versions) |
 
 ## How to show it at the defence
@@ -158,7 +158,7 @@ lesson kind, it links to this page with a filter already set, for example
 | [`apps/api/src/lessons/lesson-search.spec.ts`](../../apps/api/src/lessons/lesson-search.spec.ts) | `searchLessons` alone. Text: case and accents, part of a word, "finds Mädchen from maedchen in German only", "keeps oe in French, so coeur finds cœur and never cour", "needs every word, in any order". Filters: any of the listed values, "needs every filter to match", soon and todo. Sort: by score and finishedAt "never started last in both directions", "breaks ties by position ascending, whatever the dir". Groups: status, day and kind order. Pages: "returns one page of LESSONS_PAGE_SIZE and the total", "clamps a page past the end to the last page", "counts the total after the filters, not before", "is page 1 with no matches" |
 | [`apps/api/test/lessons.e2e-spec.ts`](../../apps/api/test/lessons.e2e-spec.ts) | The real route with a database: 401 without a session, 400 for an unknown language, 409 before placement; "lists only the current level"; the search on the title and the summary; statuses, a repeated key, topic and theme; sort by score; groups; "falls back on the defaults for unknown values, never a 400"; "brings a page past the end back to the last one"; "answers an empty page when nothing matches"; Swagger documents the parameters |
 | [`packages/shared/src/schemas/lesson.test.ts`](../../packages/shared/src/schemas/lesson.test.ts) | `LessonQuerySchema`: "defaults every field", "reads page from digits only", "falls back to the defaults and drops unknown list values", "reads a repeated key like one comma list", `q` cut to 100 |
-| [`apps/web/lib/lesson-list.test.ts`](../../apps/web/lib/lesson-list.test.ts) | The URL leaves the defaults out; group headers start wherever the key changes |
+| [`apps/web/lib/lesson/list.test.ts`](../../apps/web/lib/lesson/list.test.ts) | The URL leaves the defaults out; group headers start wherever the key changes |
 | [`e2e/tests/lessons.spec.ts`](../../e2e/tests/lessons.spec.ts) | In a real browser: "a direct load renders exactly the view in its URL", "pages of 20 over the whole level, with a working pager", "a hand-edited URL renders the default view", "groups put a header wherever the group changes", "a box applies as soon as it is checked, and its chip takes it off", "Back undoes one change, not all of them", "a search applies once the typing stops", the phone sheet, "without JavaScript, the form still filters and the pager still pages", "a search without accents finds a title with them, in every interface language", and who can open the page |
 | [`e2e/tests/roadmap.spec.ts`](../../e2e/tests/roadmap.spec.ts) | "the all lessons page: the Passed filter, page 2 by URL, and no JavaScript", after real lessons are played |
 

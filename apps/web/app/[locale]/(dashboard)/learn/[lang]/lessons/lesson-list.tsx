@@ -24,14 +24,14 @@ import {
 } from '@ft/shared';
 
 import { Link } from '@/i18n/navigation';
-import { PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/form';
-import { Icon, KindIcon, MUTED } from '@/components/icons';
-import { groupRows, lessonsHref, pathBlocks, previousDay } from '@/lib/lesson-list';
-import { lessonPath } from '@/lib/lessons';
+import { PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/common/form';
+import { Icon, KindIcon, MUTED } from '@/components/common/icons';
+import { groupRows, lessonsHref, pathBlocks, previousDay } from '@/lib/lesson/list';
+import { lessonPath } from '@/lib/lesson/lessons';
 
 import { FoldDetails } from './fold-details';
 
-// The course home's look (today.tsx) and the form fields' (components/form.tsx).
+// The course home's look (today.tsx) and the form fields' (components/common/form.tsx).
 const HEADING = `text-[13px] font-medium ${MUTED}`;
 /** The small capitals over each block of the filters and over the lessons to resume. */
 const EYEBROW = 'text-xs font-semibold tracking-[0.08em] text-ink/60 uppercase';

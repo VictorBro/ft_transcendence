@@ -90,7 +90,7 @@ question restocks would spend it. The devcontainer image has the system librarie
 | Engine | What goes wrong | The fix | Where |
 | --- | --- | --- | --- |
 | Firefox | Firefox never starts a drag from a `<button>`. | The options of the drag board are a `div` with the button role, which the keyboard still works with Enter and Space. | [apps/web/components/lesson/board.tsx](../../apps/web/components/lesson/board.tsx) |
-| Firefox | Firefox logs an interrupted connection when a page closes with a socket open. | `closeOnBeforeunload: true` closes the socket first. | [apps/web/components/tab-socket.ts](../../apps/web/components/tab-socket.ts) |
+| Firefox | Firefox logs an interrupted connection when a page closes with a socket open. | `closeOnBeforeunload: true` closes the socket first. | [apps/web/components/realtime/tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts) |
 | Safari | Safari ends a typing composition (for example accents typed with a dead key) before the keydown, so Enter could send a half-typed message. | Enter does nothing when `keyCode` is 229. | [apps/web/app/[locale]/(messages)/chat/chat-thread.tsx](<../../apps/web/app/[locale]/(messages)/chat/chat-thread.tsx>) |
 | WebKit | WebKit does not focus a scrolling box by itself, so a keyboard could not reach the end of a long text. | The reading document is a focusable region. | [apps/web/components/lesson/kinds/reading.tsx](../../apps/web/components/lesson/kinds/reading.tsx) |
 
@@ -113,7 +113,7 @@ without sound ([apps/web/components/lesson/kinds/functions.tsx](../../apps/web/c
 | [e2e/support/console-guard.ts](../../e2e/support/console-guard.ts) | The console gate: each engine's words for a cancelled request, the Grafana-only Firefox allowances, `settle()`. |
 | [e2e/support/signup-budget.ts](../../e2e/support/signup-budget.ts) | Three engines sign up three times more accounts. This paces the sign-ups and logins under the API's rate limits. |
 | [apps/web/components/lesson/speech.tsx](../../apps/web/components/lesson/speech.tsx) | Listen buttons only when the browser has a voice for the language. |
-| [apps/web/components/lesson/board.tsx](../../apps/web/components/lesson/board.tsx), [apps/web/components/tab-socket.ts](../../apps/web/components/tab-socket.ts), [chat-thread.tsx](<../../apps/web/app/[locale]/(messages)/chat/chat-thread.tsx>), [reading.tsx](../../apps/web/components/lesson/kinds/reading.tsx) | The fixes for one engine, in the table above. |
+| [apps/web/components/lesson/board.tsx](../../apps/web/components/lesson/board.tsx), [apps/web/components/realtime/tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts), [chat-thread.tsx](<../../apps/web/app/[locale]/(messages)/chat/chat-thread.tsx>), [reading.tsx](../../apps/web/components/lesson/kinds/reading.tsx) | The fixes for one engine, in the table above. |
 | [README.md](../../README.md#browser-support) | The "Browser support" section. |
 
 ## How to show it at the defence

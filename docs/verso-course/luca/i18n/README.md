@@ -1,7 +1,7 @@
 # Internationalisation : tout le site en anglais, français et allemand
 
 > **PR concernées :** **#26** (le module entier : 1 commit d'origine, 87 fichiers) et **#212** (la langue rangée dans `User.locale`, issue #211).
-> **Fichiers principaux :** `apps/web/i18n/` (`routing.ts`, `request.ts`, `navigation.ts`), `apps/web/proxy.ts`, `apps/web/app/[locale]/layout.tsx`, les trois catalogues `apps/web/messages/{en,fr,de}.json`, `apps/web/lib/messages.test.ts`, `apps/web/components/language-switcher.tsx`. Les liens sont dans le tableau du point 2.
+> **Fichiers principaux :** `apps/web/i18n/` (`routing.ts`, `request.ts`, `navigation.ts`), `apps/web/proxy.ts`, `apps/web/app/[locale]/layout.tsx`, les trois catalogues `apps/web/messages/{en,fr,de}.json`, `apps/web/lib/i18n/messages.test.ts`, `apps/web/components/menu/language-switcher.tsx`. Les liens sont dans le tableau du point 2.
 > **Pas à moi :** la liste des langues `SUPPORTED_LOCALES` et la colonne `User.locale` (Victor, #2 et #3), le menu `<select>` actuel (Victor, #27), le cookie du cours dans `proxy.ts` (Victor, #64), le filtre global des codes d'erreur (Endrit, #126), et la plupart des textes des catalogues (toute l'équipe en ajoute).
 > **Module du sujet :** Minor « Support for multiple languages (at least 3 languages) », 1 point : [../../../modules/i18n.md](../../../modules/i18n.md).
 > **Suite de cette partie :** [error-codes.md](error-codes.md) (les erreurs traduites) et [user-locale.md](user-locale.md) (#212).
@@ -55,12 +55,12 @@ L'idée de base est simple. **Un composant n'écrit jamais une phrase. Il demand
 | [apps/web/app/[locale]/error.tsx](<../../../../apps/web/app/[locale]/error.tsx>) | La page d'erreur traduite. | Créée par Victor (sa PR #21, fusionnée dans #20). Je l'ai déplacée sous `[locale]` et traduite (#26). |
 | [apps/web/app/global-error.tsx](../../../../apps/web/app/global-error.tsx) | La page d'erreur de dernier secours, en anglais exprès. | moi (#26) |
 | [apps/web/messages/en.json](../../../../apps/web/messages/en.json), [fr.json](../../../../apps/web/messages/fr.json), [de.json](../../../../apps/web/messages/de.json) | Les trois catalogues. | Créés par moi (#26) avec 125 textes. Aujourd'hui 623 textes : chacun y ajoute ceux de ses pages. Endrit a réécrit le français au tutoiement (#125). |
-| [apps/web/lib/messages.test.ts](../../../../apps/web/lib/messages.test.ts) | Le test qui garde les trois catalogues alignés. | moi (#26) pour 3 tests. Anaïs a ajouté celui des succès (#199), Victor ceux du tuteur (#237). |
-| [apps/web/components/language-switcher.tsx](../../../../apps/web/components/language-switcher.tsx) | Le menu **Langue**. | Créé par moi (#26) comme une rangée de liens. **Réécrit par Victor en `<select>` (#27)**, puis retouché par Victor (#64) et Endrit (#220). |
+| [apps/web/lib/i18n/messages.test.ts](../../../../apps/web/lib/i18n/messages.test.ts) | Le test qui garde les trois catalogues alignés. | moi (#26) pour 3 tests. Anaïs a ajouté celui des succès (#199), Victor ceux du tuteur (#237). |
+| [apps/web/components/menu/language-switcher.tsx](../../../../apps/web/components/menu/language-switcher.tsx) | Le menu **Langue**. | Créé par moi (#26) comme une rangée de liens. **Réécrit par Victor en `<select>` (#27)**, puis retouché par Victor (#64) et Endrit (#220). |
 | [e2e/tests/i18n.spec.ts](../../../../e2e/tests/i18n.spec.ts) | Les tests navigateur du module. | moi (#26). Victor a adapté le test du menu (#27), Endrit les textes au tutoiement (#125). |
 | [e2e/support/routes.ts](../../../../e2e/support/routes.ts) | La liste des pages que la suite visite. | fichier de Victor. Dans #26 j'ai mis `/en` devant chaque adresse. |
 
-Les pages légales (`lib/legal-content/*`, `privacy`, `terms`) sont expliquées dans [../legal-pages/README.md](../legal-pages/README.md).
+Les pages légales (`lib/legal/content/*`, `privacy`, `terms`) sont expliquées dans [../legal-pages/README.md](../legal-pages/README.md).
 
 **Pourquoi « 87 fichiers » dans #26 ?** Parce que j'ai **déplacé toutes les pages** de `app/` vers `app/[locale]/` et remplacé leurs textes par des clés. Ces pages (connexion, profil, 2FA...) avaient été écrites par Victor et Endrit. Mon travail dessus : le déplacement et la traduction, pas leur logique.
 
@@ -80,9 +80,9 @@ flowchart TD
   REST["app/[locale]/[...rest]/page.tsx (notFound)"]
   NF["app/[locale]/not-found.tsx"]
   MSG["messages/en.json, fr.json, de.json"]
-  SW["components/language-switcher.tsx"]
+  SW["components/menu/language-switcher.tsx"]
   PAGES["les pages et les composants : t('cle')"]
-  TEST["lib/messages.test.ts"]
+  TEST["lib/i18n/messages.test.ts"]
 
   ROUT --> LOC
   PROXY --> ROUT
@@ -437,7 +437,7 @@ Une visiteuse, navigateur réglé en français, jamais venue. Elle tape `https:/
 
 ## 6. Les tests
 
-Trois fichiers : [messages.test.ts](../../../../apps/web/lib/messages.test.ts) (unitaire, web), [i18n.spec.ts](../../../../e2e/tests/i18n.spec.ts) (navigateur) et [schemas.test.ts](../../../../packages/shared/src/schemas/schemas.test.ts) (unitaire, code partagé).
+Trois fichiers : [messages.test.ts](../../../../apps/web/lib/i18n/messages.test.ts) (unitaire, web), [i18n.spec.ts](../../../../e2e/tests/i18n.spec.ts) (navigateur) et [schemas.test.ts](../../../../packages/shared/src/schemas/schemas.test.ts) (unitaire, code partagé).
 
 | Test | Ce qu'il prouve |
 |---|---|
@@ -459,7 +459,7 @@ Commandes :
 
 ```sh
 # Le test des catalogues (il faut d'abord compiler @ft/shared)
-pnpm --filter @ft/shared run build && pnpm --filter @ft/web exec vitest run lib/messages.test.ts
+pnpm --filter @ft/shared run build && pnpm --filter @ft/web exec vitest run lib/i18n/messages.test.ts
 
 # Tous les tests unitaires du web
 pnpm --filter @ft/web test

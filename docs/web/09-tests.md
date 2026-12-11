@@ -127,7 +127,7 @@ export default defineConfig({
 
 Line by line:
 
-- `alias '@'`: so `import ... from '@/lib/thread'` works in tests, like in the app (tsconfig has the same alias).
+- `alias '@'`: so `import ... from '@/lib/chat/thread'` works in tests, like in the app (tsconfig has the same alias).
 - `oxc.jsx`: Next.js leaves JSX as is (`"jsx": "preserve"` in tsconfig) because Next compiles it itself. Vitest does
   not use Next, so it must compile the JSX of `.test.tsx` files. `oxc` is the fast compiler Vite uses.
 - `environment: 'node'`: no fake browser. No `document`, no `window` (a test that needs `window` fakes it itself,
@@ -201,9 +201,9 @@ flowchart LR
 
 ---
 
-## Walk-through 1: a library test — `lib/serial-queue.test.ts`
+## Walk-through 1: a library test — `lib/utils/serial-queue.test.ts`
 
-First the code under test, [serial-queue.ts](../../apps/web/lib/serial-queue.ts):
+First the code under test, [serial-queue.ts](../../apps/web/lib/utils/serial-queue.ts):
 
 ```ts
 export function serialQueue() {
@@ -219,9 +219,9 @@ export function serialQueue() {
 
 `serialQueue()` gives you a `run` function. Each task you give to `run` starts only after the one before has
 finished (`tail.then(task)`). `tail = result.catch(...)` means a failed task does not block the next ones. It is
-used by [use-course-save.ts](../../apps/web/lib/use-course-save.ts), so two saves reach the server in order.
+used by [use-course-save.ts](../../apps/web/lib/courses/use-course-save.ts), so two saves reach the server in order.
 
-Now the test, [serial-queue.test.ts](../../apps/web/lib/serial-queue.test.ts):
+Now the test, [serial-queue.test.ts](../../apps/web/lib/utils/serial-queue.test.ts):
 
 ```ts
 import { describe, expect, it } from 'vitest';
@@ -282,7 +282,7 @@ describe('serialQueue', () => {
 
 No mock is needed: the function is pure apart from time, and real timers of 20 ms are fine.
 
-### A test with a mock: `lib/conversations-client.test.ts`
+### A test with a mock: `lib/chat/conversations-client.test.ts`
 
 Many `lib/*-client.test.ts` files follow the same pattern: replace `fetch` with a fake that returns a chosen answer,
 call the function, then check both the result **and** how `fetch` was called.
@@ -323,9 +323,9 @@ describe('fetchNewestMessages', () => {
 
 Other kinds of fakes used in this folder:
 
-- [send-message.test.ts](../../apps/web/lib/send-message.test.ts) builds a **fake socket**: an object with
+- [send-message.test.ts](../../apps/web/lib/chat/send-message.test.ts) builds a **fake socket**: an object with
   `connected` and `timeout(...).emitWithAck(...)`, which is all `sendMessageOver` needs (see chapter 8).
-- [api.test.ts](../../apps/web/lib/api.test.ts) and [session.test.ts](../../apps/web/lib/session.test.ts) use
+- [api.test.ts](../../apps/web/lib/api/api.test.ts) and [session.test.ts](../../apps/web/lib/auth/session.test.ts) use
   `vi.mock('next/headers', ...)` and `vi.mock('next/navigation', ...)` to fake cookies, headers and `redirect`
   (which here throws an error with the path, so the test can check where it would go).
 
@@ -424,69 +424,69 @@ What this style of test **cannot** do: click, type, or run effects (`useEffect` 
 
 | File | What it checks |
 |---|---|
-| [form.test.tsx](../../apps/web/components/form.test.tsx) | `PasswordField` as the server draws it: a plain `type="password"` input with its `autocomplete`, no button (the button is drawn once hydrated), label and hint tied by id, no spellcheck, autocorrect or autocapitalize. `Field` keeps its exact markup. |
+| [form.test.tsx](../../apps/web/components/common/form.test.tsx) | `PasswordField` as the server draws it: a plain `type="password"` input with its `autocomplete`, no button (the button is drawn once hydrated), label and hint tied by id, no spellcheck, autocorrect or autocapitalize. `Field` keeps its exact markup. |
 | [lesson/discussion.test.tsx](../../apps/web/components/lesson/discussion.test.tsx) | Before any message, the tutor panel already has its empty `aria-live` region for "The tutor is thinking…", with no dots and no `role="status"`. |
 | [lesson/tutor-answer.test.tsx](../../apps/web/components/lesson/tutor-answer.test.tsx) | The tutor's Markdown renders as styled HTML (bold, lists, tables, strikethrough), links are safe, raw HTML/images/`javascript:` never render, a cut answer ends with `…`. The thinking dots are `aria-hidden`, bounce only under `motion-safe:`, and have no `data-turn`. |
 | [lesson/kinds/reading.test.tsx](../../apps/web/components/lesson/kinds/reading.test.tsx) | Plays the sample reading lesson "Lire un SMS" through the shared lesson core and renders each page: key word cards, matching board, skim countdown, detail questions, ordering, exam page; wrong answers marked, with the right answer beside them; score 100 when all right, 0 when all wrong. |
-| [tutor-check.test.tsx](../../apps/web/components/tutor-check.test.tsx) | The **AI tutor** section of `/profile` as the server draws it (Test connection, an empty `role="status"`, Loading…), and the result of each check status: its sentence, hint, tone and icon, the model name and HTTP code when they matter, no raw message key; the `ok` wording, the quota of the minute (amber) and of the day (red, the lesson's sentence, with Google's reset time or midnight Pacific time); an `unreachable` with no HTTP status gives no answer time, and one with a 5xx names it. |
-| [unread-badge.test.tsx](../../apps/web/components/unread-badge.test.tsx) | The header badges as the server renders them, in English, French and German: the friend request count and its phrase, nothing at 0, `99+`, the menu button with only the requests known, the unread badge unchanged. |
+| [tutor-check.test.tsx](../../apps/web/components/tutor/tutor-check.test.tsx) | The **AI tutor** section of `/profile` as the server draws it (Test connection, an empty `role="status"`, Loading…), and the result of each check status: its sentence, hint, tone and icon, the model name and HTTP code when they matter, no raw message key; the `ok` wording, the quota of the minute (amber) and of the day (red, the lesson's sentence, with Google's reset time or midnight Pacific time); an `unreachable` with no HTTP status gives no answer time, and one with a 5xx names it. |
+| [unread-badge.test.tsx](../../apps/web/components/menu/unread-badge.test.tsx) | The header badges as the server renders them, in English, French and German: the friend request count and its phrase, nothing at 0, `99+`, the menu button with only the requests known, the unread badge unchanged. |
 
 ### `lib/` — API layer and session
 
 | File | What it checks |
 |---|---|
-| [api.test.ts](../../apps/web/lib/api.test.ts) | API base URL (fallback, trim, slashes), `buildApiUrl`, `describeFetchError`; `fetchSession` forwards the cookie and address, reads 401 as signed out and 429/500/204/bad JSON/timeout as "unavailable". |
-| [api-client.test.ts](../../apps/web/lib/api-client.test.ts) | `clientGet`/`clientPost`: schema validation, credentials, error codes and status, network failure, 204, query parameters, JSON vs `FormData` bodies, headers, refusing a path with `?`. |
-| [session.test.ts](../../apps/web/lib/session.test.ts) | `currentUser` forwards cookies and address, gives `null` when the API is down; `requireUser` returns the user, redirects to login, or throws when the API is down. |
-| [auth-client.test.ts](../../apps/web/lib/auth-client.test.ts) | Sign up, log in (one factor or 202 for 2FA), logout and 2FA disable (204), verify, enrol, profile patch, avatar upload/remove; errors and dead network become codes. |
-| [friends-client.test.ts](../../apps/web/lib/friends-client.test.ts) | Send, accept, delete a friend request, remove a friend: right URL and method, errors as codes. |
-| [friends.test.ts](../../apps/web/lib/friends.test.ts) | `relationTo`: someone is a friend, a received request, a sent request, or nobody. |
-| [conversations-client.test.ts](../../apps/web/lib/conversations-client.test.ts) | Newest page without cursor, earlier page with cursor, failure as a code. |
-| [courses-client.test.ts](../../apps/web/lib/courses-client.test.ts) | `startCourse` and `setCourseLevel`: result, language in the path, conflict/missing course as codes, bad response refused. |
-| [placement-client.test.ts](../../apps/web/lib/placement-client.test.ts) | Start, answer (including `null` when time ran out), result, quit the placement exam; conflict and onboarding codes; bad payloads refused. |
-| [placement-schema.test.ts](../../apps/web/lib/placement-schema.test.ts) | The placement state schema accepts/refuses shapes, keeps reading passages; `isPlacementResult` tells a result from a question. |
-| [lesson-client.test.ts](../../apps/web/lib/lesson-client.test.ts) | Attempt routes (start, post a page, stale page, no answer key leaked), the tab's memory of attempts, and the saved drafts in storage. |
-| [discussion-client.test.ts](../../apps/web/lib/discussion-client.test.ts) | The tutor discussion stream: pieces handed over as they come, error events, cut connection, 429 with wait time, refusals, network failure. `isThinking` from the send to the first word, through a heartbeat and an empty piece. |
-| [tutor-client.test.ts](../../apps/web/lib/tutor-client.test.ts) | `GET /api/tutor` and `POST /api/tutor/check`: same-origin credentials, no body, a `429` as `server.rateLimited`, a `quota_day` answer with its `retryAt`, an unknown status refused, a dead network as a code. |
-| [tutor-status.test.ts](../../apps/web/lib/tutor-status.test.ts) | Every key check status has a tone (good, warn, bad, info; `quota_day` is bad), and each tone its own colour. |
+| [api.test.ts](../../apps/web/lib/api/api.test.ts) | API base URL (fallback, trim, slashes), `buildApiUrl`, `describeFetchError`; `fetchSession` forwards the cookie and address, reads 401 as signed out and 429/500/204/bad JSON/timeout as "unavailable". |
+| [api-client.test.ts](../../apps/web/lib/api/api-client.test.ts) | `clientGet`/`clientPost`: schema validation, credentials, error codes and status, network failure, 204, query parameters, JSON vs `FormData` bodies, headers, refusing a path with `?`. |
+| [session.test.ts](../../apps/web/lib/auth/session.test.ts) | `currentUser` forwards cookies and address, gives `null` when the API is down; `requireUser` returns the user, redirects to login, or throws when the API is down. |
+| [auth-client.test.ts](../../apps/web/lib/auth/auth-client.test.ts) | Sign up, log in (one factor or 202 for 2FA), logout and 2FA disable (204), verify, enrol, profile patch, avatar upload/remove; errors and dead network become codes. |
+| [friends-client.test.ts](../../apps/web/lib/social/friends-client.test.ts) | Send, accept, delete a friend request, remove a friend: right URL and method, errors as codes. |
+| [friends.test.ts](../../apps/web/lib/social/friends.test.ts) | `relationTo`: someone is a friend, a received request, a sent request, or nobody. |
+| [conversations-client.test.ts](../../apps/web/lib/chat/conversations-client.test.ts) | Newest page without cursor, earlier page with cursor, failure as a code. |
+| [courses-client.test.ts](../../apps/web/lib/courses/courses-client.test.ts) | `startCourse` and `setCourseLevel`: result, language in the path, conflict/missing course as codes, bad response refused. |
+| [placement-client.test.ts](../../apps/web/lib/placement/placement-client.test.ts) | Start, answer (including `null` when time ran out), result, quit the placement exam; conflict and onboarding codes; bad payloads refused. |
+| [placement-schema.test.ts](../../apps/web/lib/placement/schema.test.ts) | The placement state schema accepts/refuses shapes, keeps reading passages; `isPlacementResult` tells a result from a question. |
+| [lesson-client.test.ts](../../apps/web/lib/lesson/lesson-client.test.ts) | Attempt routes (start, post a page, stale page, no answer key leaked), the tab's memory of attempts, and the saved drafts in storage. |
+| [discussion-client.test.ts](../../apps/web/lib/lesson/discussion-client.test.ts) | The tutor discussion stream: pieces handed over as they come, error events, cut connection, 429 with wait time, refusals, network failure. `isThinking` from the send to the first word, through a heartbeat and an empty piece. |
+| [tutor-client.test.ts](../../apps/web/lib/tutor/tutor-client.test.ts) | `GET /api/tutor` and `POST /api/tutor/check`: same-origin credentials, no body, a `429` as `server.rateLimited`, a `quota_day` answer with its `retryAt`, an unknown status refused, a dead network as a code. |
+| [tutor-status.test.ts](../../apps/web/lib/tutor/tutor-status.test.ts) | Every key check status has a tone (good, warn, bad, info; `quota_day` is bad), and each tone its own colour. |
 
 ### `lib/` — chat and socket
 
 | File | What it checks |
 |---|---|
-| [send-message.test.ts](../../apps/web/lib/send-message.test.ts) | `sendMessageOver` with a fake socket: stored message back, refused at once offline, timeout as unreachable, refusal codes, `server.unexpected` reworded, bad acks. |
-| [thread.test.ts](../../apps/web/lib/thread.test.ts) | `mergeMessages` (dedupe, order by id in the same millisecond), `catchUp` (meets or restarts, messages heard during the fetch), `addEarlier` (drops a stale page), `timeFormat` (today, older, reader's zone, fallback zone). |
-| [unread.test.ts](../../apps/web/lib/unread.test.ts) | Unread store: nothing before the first snapshot, replace not merge, the later snapshot wins, watchers told every time, clear, unsubscribe; the same for the friend request store; `badgeText` 99+; `unreadTotal`; `menuTotal`. |
-| [presence.test.ts](../../apps/web/lib/presence.test.ts) | Presence map: unknown until heard, latest status kept, watchers told only on change, forget, clear, unsubscribe. |
-| [reconnect.test.ts](../../apps/web/lib/reconnect.test.ts) | `backoffMs` (doubling, spread, cap), `afterDisconnect`, `afterConnectError`, `apiIsUp` (up, down, bad body, failed request, no cache). |
+| [send-message.test.ts](../../apps/web/lib/chat/send-message.test.ts) | `sendMessageOver` with a fake socket: stored message back, refused at once offline, timeout as unreachable, refusal codes, `server.unexpected` reworded, bad acks. |
+| [thread.test.ts](../../apps/web/lib/chat/thread.test.ts) | `mergeMessages` (dedupe, order by id in the same millisecond), `catchUp` (meets or restarts, messages heard during the fetch), `addEarlier` (drops a stale page), `timeFormat` (today, older, reader's zone, fallback zone). |
+| [unread.test.ts](../../apps/web/lib/realtime/unread.test.ts) | Unread store: nothing before the first snapshot, replace not merge, the later snapshot wins, watchers told every time, clear, unsubscribe; the same for the friend request store; `badgeText` 99+; `unreadTotal`; `menuTotal`. |
+| [presence.test.ts](../../apps/web/lib/realtime/presence.test.ts) | Presence map: unknown until heard, latest status kept, watchers told only on change, forget, clear, unsubscribe. |
+| [reconnect.test.ts](../../apps/web/lib/realtime/reconnect.test.ts) | `backoffMs` (doubling, spread, cap), `afterDisconnect`, `afterConnectError`, `apiIsUp` (up, down, bad body, failed request, no cache). |
 
 ### `lib/` — courses, lessons and results
 
 | File | What it checks |
 |---|---|
-| [courses.test.ts](../../apps/web/lib/courses.test.ts) | `findCourse`, which course to land on (cookie, then `activeLang`, then first), `landingPath`, reading the language from a `/learn/...` path. |
-| [onboarding.test.ts](../../apps/web/lib/onboarding.test.ts) | Which onboarding step to show: language choice, level choice, newest unfinished course, the course the learner came from. |
-| [level.test.ts](../../apps/web/lib/level.test.ts) | `nextLevel` (one above, C2 stays C2, beginner at A1) and `masteredBelow`, round trip for every level. |
-| [lesson.test.ts](../../apps/web/lib/lesson.test.ts) | `loadLesson`: card and attempt, 404 for bad/not-ready lessons, onboarding redirect, login redirect; `lessonTitle`; the lesson stage. |
-| [lesson-list.test.ts](../../apps/web/lib/lesson-list.test.ts) | Lesson list URL filters, grouping rows by status and day, `previousDay` across months and leap days. |
-| [lesson-navigation.test.ts](../../apps/web/lib/lesson-navigation.test.ts) | The lesson timeline: practice pages on one point, repeated explanations separate, one colour per section. |
-| [lesson-history.test.ts](../../apps/web/lib/lesson-history.test.ts) | The player's "back" target is remembered in browser history (fake `window`), never back to results on retake or off site. |
-| [lesson-gap.test.ts](../../apps/web/lib/lesson-gap.test.ts) | `gluedAfter`: punctuation glued to a gap, the French space before `?` and `!`. |
-| [reading.test.ts](../../apps/web/lib/reading.test.ts) | `markKeywords` (every match, longest wins, whole words) and the skim countdown (deadline kept across reload, m:ss). |
-| [result-part.test.ts](../../apps/web/lib/result-part.test.ts) | Results page `#part-N` fragments map to the right practice or exam part. |
-| [result-score-tone.test.ts](../../apps/web/lib/result-score-tone.test.ts) | Score bands: low below 50, partial, passed from 70, excellent from 90. |
-| [xp-breakdown.test.ts](../../apps/web/lib/xp-breakdown.test.ts) | XP rows for a finish (goal, challenge) add up to `xpGained`; old finishes and plain finishes. |
-| [voice.test.ts](../../apps/web/lib/voice.test.ts) | `pickVoice` (region order, natural/female/online preferences) and `spokenText` (blanks as pauses, Markdown dropped). |
+| [courses.test.ts](../../apps/web/lib/courses/courses.test.ts) | `findCourse`, which course to land on (cookie, then `activeLang`, then first), `landingPath`, reading the language from a `/learn/...` path. |
+| [onboarding.test.ts](../../apps/web/lib/courses/onboarding.test.ts) | Which onboarding step to show: language choice, level choice, newest unfinished course, the course the learner came from. |
+| [level.test.ts](../../apps/web/lib/courses/level.test.ts) | `nextLevel` (one above, C2 stays C2, beginner at A1) and `masteredBelow`, round trip for every level. |
+| [lesson.test.ts](../../apps/web/lib/lesson/lesson.test.ts) | `loadLesson`: card and attempt, 404 for bad/not-ready lessons, onboarding redirect, login redirect; `lessonTitle`; the lesson stage. |
+| [lesson-list.test.ts](../../apps/web/lib/lesson/list.test.ts) | Lesson list URL filters, grouping rows by status and day, `previousDay` across months and leap days. |
+| [lesson-navigation.test.ts](../../apps/web/lib/lesson/navigation.test.ts) | The lesson timeline: practice pages on one point, repeated explanations separate, one colour per section. |
+| [lesson-history.test.ts](../../apps/web/lib/lesson/history.test.ts) | The player's "back" target is remembered in browser history (fake `window`), never back to results on retake or off site. |
+| [lesson-gap.test.ts](../../apps/web/lib/lesson/gap.test.ts) | `gluedAfter`: punctuation glued to a gap, the French space before `?` and `!`. |
+| [reading.test.ts](../../apps/web/lib/lesson/reading.test.ts) | `markKeywords` (every match, longest wins, whole words) and the skim countdown (deadline kept across reload, m:ss). |
+| [result-part.test.ts](../../apps/web/lib/lesson/result-part.test.ts) | Results page `#part-N` fragments map to the right practice or exam part. |
+| [result-score-tone.test.ts](../../apps/web/lib/lesson/result-score-tone.test.ts) | Score bands: low below 50, partial, passed from 70, excellent from 90. |
+| [xp-breakdown.test.ts](../../apps/web/lib/gamification/xp-breakdown.test.ts) | XP rows for a finish (goal, challenge) add up to `xpGained`; old finishes and plain finishes. |
+| [voice.test.ts](../../apps/web/lib/speech/voice.test.ts) | `pickVoice` (region order, natural/female/online preferences) and `spokenText` (blanks as pauses, Markdown dropped). |
 
 ### `lib/` — texts, translations and small helpers
 
 | File | What it checks |
 |---|---|
-| [messages.test.ts](../../apps/web/lib/messages.test.ts) | `messages/en.json`, `fr.json`, `de.json` have exactly the same keys, translate every error code, every achievement/challenge, every tutor check status, and no empty text; `TutorCard.status.quota_day` is the same sentence as `Errors.llm.quotaExhausted`. |
-| [legal.test.ts](../../apps/web/lib/legal.test.ts) | Privacy and terms pages: long enough, unique stable anchors, no empty section, fixed date, metadata, same anchors in every language. |
-| [localized.test.ts](../../apps/web/lib/localized.test.ts) | `pick`: the text in the interface language, with fallbacks. |
-| [avatar.test.ts](../../apps/web/lib/avatar.test.ts) | Avatar initial (upper case, never half a character, fallback) and colour (stable per name, in range). |
-| [serial-queue.test.ts](../../apps/web/lib/serial-queue.test.ts) | Tasks run one after another; a failure does not stop the next one. |
+| [messages.test.ts](../../apps/web/lib/i18n/messages.test.ts) | `messages/en.json`, `fr.json`, `de.json` have exactly the same keys, translate every error code, every achievement/challenge, every tutor check status, and no empty text; `TutorCard.status.quota_day` is the same sentence as `Errors.llm.quotaExhausted`. |
+| [legal.test.ts](../../apps/web/lib/legal/legal.test.ts) | Privacy and terms pages: long enough, unique stable anchors, no empty section, fixed date, metadata, same anchors in every language. |
+| [localized.test.ts](../../apps/web/lib/i18n/localized.test.ts) | `pick`: the text in the interface language, with fallbacks. |
+| [avatar.test.ts](../../apps/web/lib/social/avatar.test.ts) | Avatar initial (upper case, never half a character, fallback) and colour (stable per name, in range). |
+| [serial-queue.test.ts](../../apps/web/lib/utils/serial-queue.test.ts) | Tasks run one after another; a failure does not stop the next one. |
 
 `messages.test.ts` deserves a note: next-intl does **not** fail the build when a translation is missing — it shows the
 key path on the live page. This test is the only thing that catches a missing translation before a human does.

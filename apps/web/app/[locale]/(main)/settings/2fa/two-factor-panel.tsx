@@ -9,11 +9,11 @@ import {
   TwoFactorStatusSchema,
   type TwoFactorStatus,
 } from '@ft/shared';
-import { clientGet, type ApiResult } from '@/lib/api-client';
-import { beginTwoFactorSetup, disableTwoFactor, enableTwoFactor } from '@/lib/auth-client';
+import { clientGet, type ApiResult } from '@/lib/api/api-client';
+import { beginTwoFactorSetup, disableTwoFactor, enableTwoFactor } from '@/lib/auth/auth-client';
 
-import { useErrorMessage } from '@/lib/error-message';
-import { Field, FormError, PasswordField, SubmitButton } from '@/components/form';
+import { useErrorMessage } from '@/lib/i18n/error-message';
+import { Field, FormError, PasswordField, SubmitButton } from '@/components/common/form';
 
 type Setup = { secret: string; otpauthUri: string; qrDataUrl: string };
 

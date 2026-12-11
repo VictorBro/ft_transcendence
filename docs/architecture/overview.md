@@ -203,7 +203,7 @@ The gateway in a few lines (all of it, with the reasons, is in
   (sent over the socket, read over REST).
 - **One API instance.** Rooms live in the memory of the process holding the
   socket, so the api runs one replica ([architecture/product.md](product.md) §4).
-- **One connection per tab** (`components/tab-socket.ts`), WebSocket transport
+- **One connection per tab** (`components/realtime/tab-socket.ts`), WebSocket transport
   only, and each reconnect first asks `/healthz/api` so a failed dial does not
   reach the console.
 

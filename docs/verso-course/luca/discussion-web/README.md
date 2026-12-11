@@ -1,7 +1,7 @@
 # La fenêtre de discussion : poser une question au tuteur dans le navigateur
 
 > PR concernées : **#205** (issue #151, « discussion window », 5 commits, tous de moi) et **#241** (issue #239, une ligne de commentaire dans le composant, voir [component.md](component.md), section 3.12).
-> Fichiers à moi : [discussion-client.ts](../../../../apps/web/lib/discussion-client.ts) et son test, [discussion.tsx](../../../../apps/web/components/lesson/discussion.tsx), [discussion.spec.ts](../../../../e2e/tests/discussion.spec.ts), et le branchement dans [player.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/player.tsx>).
+> Fichiers à moi : [discussion-client.ts](../../../../apps/web/lib/lesson/discussion-client.ts) et son test, [discussion.tsx](../../../../apps/web/components/lesson/discussion.tsx), [discussion.spec.ts](../../../../e2e/tests/discussion.spec.ts), et le branchement dans [player.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/player.tsx>).
 > **Pas à moi** : le rendu Markdown des réponses (`TutorAnswer`, Endrit, #214, voir [../../endrit/tutor-and-voice/README.md](../../endrit/tutor-and-voice/README.md)) ; les trois points « le tuteur réfléchit » (`TutorThinking`, `isThinking`, Victor, #237) ; le lecteur de leçon lui-même (Bastian, #192) ; le garde-fou du `Makefile` contre un vrai LLM pendant les tests (Victor, #237).
 > Le côté serveur (la route, les limites, le prompt, Gemini) est aussi à moi (#201), mais il est expliqué dans [../discussion-api/README.md](../discussion-api/README.md).
 > Module du sujet : Major « Complete LLM interface », [../../../modules/llm-interface.md](../../../modules/llm-interface.md) (les lignes « Streaming », « Stopping a stream » et « Error handling », côté navigateur).
@@ -46,8 +46,8 @@ Sans ce code, l'apprenant attendrait la réponse entière devant un écran vide,
 
 | Fichier | Rôle | Auteur |
 |---|---|---|
-| [discussion-client.ts](../../../../apps/web/lib/discussion-client.ts) | `sendDiscussion` : l'appel `fetch`, la lecture du flux, le découpage en événements, le résultat. `readEvent` : lit un événement. | moi (#205). `isThinking`, à la fin du fichier, est de Victor (#237) |
-| [discussion-client.test.ts](../../../../apps/web/lib/discussion-client.test.ts) | Tests unitaires du lecteur de flux, avec un faux `fetch`. | moi (#205) pour `sendDiscussion` ; le bloc `isThinking` est de Victor (#237) |
+| [discussion-client.ts](../../../../apps/web/lib/lesson/discussion-client.ts) | `sendDiscussion` : l'appel `fetch`, la lecture du flux, le découpage en événements, le résultat. `readEvent` : lit un événement. | moi (#205). `isThinking`, à la fin du fichier, est de Victor (#237) |
+| [discussion-client.test.ts](../../../../apps/web/lib/lesson/discussion-client.test.ts) | Tests unitaires du lecteur de flux, avec un faux `fetch`. | moi (#205) pour `sendDiscussion` ; le bloc `isThinking` est de Victor (#237) |
 | [discussion.tsx](../../../../apps/web/components/lesson/discussion.tsx) | Le composant `Discussion` : questions suggérées, zone de texte, Envoyer / Arrêter, affichage progressif, erreurs, compte à rebours. | moi (#205, puis #241 pour un commentaire), retouché par Endrit (#214, Markdown) et Victor (#237, les trois points) |
 | [tutor-answer.tsx](../../../../apps/web/components/lesson/tutor-answer.tsx) | `TutorAnswer` (dessine le Markdown) et `TutorThinking` (les trois points). | **pas à moi** : Endrit (#214) et Victor (#237) |
 | [discussion.test.tsx](../../../../apps/web/components/lesson/discussion.test.tsx) | Un test du composant avant tout message. | **pas à moi** : Victor (#237) |
@@ -55,7 +55,7 @@ Sans ce code, l'apprenant attendrait la réponse entière devant un écran vide,
 | [copy.ts](../../../../packages/shared/src/lessons/player/copy.ts) | Les textes fixes du lecteur. J'ai changé le titre de la page : « Ask the tutor. », « Demande au tuteur. », « Frag den Tutor. ». | Bastian (#174, #175) ; ma ligne dans #205 ; Endrit (#208, une autre ligne) |
 | [plan.test.ts](../../../../packages/shared/src/lessons/player/plan.test.ts) | Test du plan de leçon. J'ai adapté une ligne au nouveau titre. | Bastian ; une ligne à moi (#205) |
 | `apps/web/messages/{en,fr,de}.json` | 15 textes de la fenêtre, dans le groupe `Lesson` (voir [component.md](component.md), section 3.11). | moi (#205) pour ces 15 clés ; `tutorThinking` est de Victor (#237). Voir [../i18n/README.md](../i18n/README.md) |
-| `apps/web/lib/legal-content/{en,fr,de}.ts` | La politique de confidentialité et les conditions disent que le tuteur passe par Google Gemini. | moi (#205) pour la première version ; Endrit l'a largement réécrite (#206). Voir [../legal-pages/README.md](../legal-pages/README.md) |
+| `apps/web/lib/legal/content/{en,fr,de}.ts` | La politique de confidentialité et les conditions disent que le tuteur passe par Google Gemini. | moi (#205) pour la première version ; Endrit l'a largement réécrite (#206). Voir [../legal-pages/README.md](../legal-pages/README.md) |
 | [discussion.spec.ts](../../../../e2e/tests/discussion.spec.ts) | Les tests dans un vrai navigateur. | moi (#205), retouché par Victor (#210, #237) |
 | [console-guard.ts](../../../../e2e/support/console-guard.ts) | J'y ai ajouté `isExpectedRefusal`. Le reste (`watchConsole`...) n'est pas à moi. | Victor, Bastian ; ma fonction dans #205 |
 | [signup-budget.ts](../../../../e2e/support/signup-budget.ts) | J'y ai ajouté le budget `DISCUSSIONS` et `discussionSlot`. Le mécanisme de file d'attente (`waitForBudget`) existait déjà. | Bastian, Victor ; mes lignes dans #205 |
@@ -166,7 +166,7 @@ export async function sendDiscussion(
 ```
 
 - `response.ok` est faux pour tout statut hors 200-299. Dans ce cas l'API a répondu en JSON, comme pour n'importe quelle route.
-- `readCode` (dans [api-client.ts](../../../../apps/web/lib/api-client.ts), de Bastian, #57) lit le champ `message` : c'est là que l'API met son code (`attempt.stale`, `llm.tooManyMessages`...).
+- `readCode` (dans [api-client.ts](../../../../apps/web/lib/api/api-client.ts), de Bastian, #57) lit le champ `message` : c'est là que l'API met son code (`attempt.stale`, `llm.tooManyMessages`...).
 - `.catch(() => null)` : si le corps n'est pas du JSON (par exemple un `502` d'un proxy qui dit « Bad gateway »), je ne plante pas. Le code devient `server.unexpected`.
 - `retryAfter` n'est ajouté que si c'est bien un nombre.
 

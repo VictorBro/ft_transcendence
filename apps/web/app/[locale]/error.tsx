@@ -2,8 +2,8 @@
 
 import { useTranslations } from 'next-intl';
 
-import { LegalFooter } from '@/components/legal-footer';
-import { Shell, Wordmark } from '@/components/shell';
+import { LegalFooter } from '@/components/legal/legal-footer';
+import { Shell, Wordmark } from '@/components/shell/shell';
 import { Link } from '@/i18n/navigation';
 
 /**

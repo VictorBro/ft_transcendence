@@ -4,9 +4,9 @@ import { useEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { CourseSchema, DAILY_GOALS, type DailyGoal, type Language } from '@ft/shared';
 
-import { clientPatch } from '@/lib/api-client';
-import { useCourseSave } from '@/lib/use-course-save';
-import { FormError } from '@/components/form';
+import { clientPatch } from '@/lib/api/api-client';
+import { useCourseSave } from '@/lib/courses/use-course-save';
+import { FormError } from '@/components/common/form';
 import { Segmented } from './segmented';
 
 /**

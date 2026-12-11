@@ -80,12 +80,12 @@ Profile editing, the avatar upload and the online status belong only to
 - After each change, `FriendsService` sends `friend:request`, `friend:accepted` or `friend:removed`
   over the WebSocket to both users ([friends.service.ts](../../apps/api/src/friends/friends.service.ts)).
   The friends page, the profile page and the messages page listen for these events and reload
-  their data ([refresh-on.tsx](../../apps/web/components/refresh-on.tsx)).
+  their data ([refresh-on.tsx](../../apps/web/components/realtime/refresh-on.tsx)).
 - The header counts the requests waiting on you, on every page: a red badge on the **Friends** row
   of the menu, added to the **Menu** button's badge. The server renders the count, then
   `friend:pending { count, at }` keeps it current: it goes to the user whose count moved after a
   request is sent, accepted, declined or cancelled, and to each new socket
-  ([unread-badge.tsx](../../apps/web/components/unread-badge.tsx)). A screen reader hears, for
+  ([unread-badge.tsx](../../apps/web/components/menu/unread-badge.tsx)). A screen reader hears, for
   example, "1 friend request".
 - To find people: `GET /api/users?q=` searches display names, and `GET /api/users/recently-active`
   lists learners who opened the app in the last 7 days. Both are explained in
@@ -101,7 +101,7 @@ Profile editing, the avatar upload and the online status belong only to
   "Request sent" with **Cancel request**; "Request received" with **Accept** and **Decline**;
   "Already friends" with **Message** and **Remove**. On your own id it shows **Edit profile**.
 - **Remove** asks first, in a dialog: "Remove {name} from your friends?" with **Cancel** and
-  **Remove** ([friend-buttons.tsx](../../apps/web/components/friend-buttons.tsx)).
+  **Remove** ([friend-buttons.tsx](../../apps/web/components/social/friend-buttons.tsx)).
 - The page needs a session. An unknown id, or text that is not an id, gives a 404 page.
 
 ### Chat
@@ -131,7 +131,7 @@ sequenceDiagram
    checks the text with `MessageTextSchema`. Enter sends, Shift+Enter starts a new line. The box is
    read-only until the server answers, so one message is sent at a time.
 2. The browser emits `dm:send { userId, text }` and waits up to 10 seconds for the answer, the
-   "ack" ([send-message.ts](../../apps/web/lib/send-message.ts)). If the socket is not connected,
+   "ack" ([send-message.ts](../../apps/web/lib/chat/send-message.ts)). If the socket is not connected,
    the send fails at once with "Could not reach the server", and the text stays in the box.
 3. On the server, the gateway's check (`screen` in
    [socket.gateway.ts](../../apps/api/src/gateway/socket.gateway.ts)) runs before any handler. It
@@ -147,7 +147,7 @@ sequenceDiagram
    `Message` row.
 6. It sends `dm:message` to both users' rooms (a room is the group of all sockets of one user). So
    the other person sees it, and so do the sender's other tabs. The thread drops a message it
-   already shows, by id ([thread.ts](../../apps/web/lib/thread.ts)).
+   already shows, by id ([thread.ts](../../apps/web/lib/chat/thread.ts)).
 7. It returns the stored message as the ack, and the box empties.
 
 **Reading the history.** The history is read over HTTP
@@ -175,20 +175,20 @@ sequenceDiagram
   ([unread.ts](../../apps/api/src/messages/unread.ts)). It is always the whole picture, never a
   change to add. The server sends it when a tab connects, to the recipient after each message, and
   to every tab of the reader after each read. `at` is the time of the count, so a tab keeps the
-  newest one, whatever order they arrive in ([lib/unread.ts](../../apps/web/lib/unread.ts)).
+  newest one, whatever order they arrive in ([lib/realtime/unread.ts](../../apps/web/lib/realtime/unread.ts)).
 - When a thread is open, the tab is visible and there is something unread, the page sends
   `dm:read { userId }`. The server sets `readAt` and sends a new count. Reads are limited per account
   to the API's general limit: 100 a minute unless `RATE_LIMIT_PER_MINUTE` in `.env` changes it
   (`READ_LIMIT_PER_MINUTE` in [messages.service.ts](../../apps/api/src/messages/messages.service.ts)).
 - The header shows the total in a badge, and 99+ above 99: on the **Menu** button, where the
   friend requests waiting are added to it, and on the **Messages** row inside that menu
-  ([unread-badge.tsx](../../apps/web/components/unread-badge.tsx),
-  [header-menu.tsx](../../apps/web/components/header-menu.tsx),
-  [session-nav.tsx](../../apps/web/components/session-nav.tsx)). A screen reader hears the exact
+  ([unread-badge.tsx](../../apps/web/components/menu/unread-badge.tsx),
+  [header-menu.tsx](../../apps/web/components/menu/header-menu.tsx),
+  [session-nav.tsx](../../apps/web/components/shell/session-nav.tsx)). A screen reader hears the exact
   number, for example "1 unread message".
 
 **After a lost connection.** Each time the socket connects, the open thread asks for the newest
-page again and merges it by id (`catchUp` in [thread.ts](../../apps/web/lib/thread.ts)). A message
+page again and merges it by id (`catchUp` in [thread.ts](../../apps/web/lib/chat/thread.ts)). A message
 sent while the tab was offline shows up when the connection is back.
 
 **The page.** `/chat` lists the conversations on the left and the open one on the right.
@@ -217,10 +217,10 @@ More about the gateway, the rooms and the socket events is in
 | [apps/web/app/[locale]/(messages)/chat/](<../../apps/web/app/[locale]/(messages)/chat>) | The **Messages** page: the conversation list and the thread with its message box. |
 | [apps/web/app/[locale]/(main)/friends/page.tsx](<../../apps/web/app/[locale]/(main)/friends/page.tsx>) | The **Friends** page. |
 | [apps/web/app/[locale]/(main)/users/[id]/page.tsx](<../../apps/web/app/[locale]/(main)/users/[id]/page.tsx>) | The public profile page. |
-| [apps/web/components/friend-buttons.tsx](../../apps/web/components/friend-buttons.tsx), [apps/web/components/message-link.tsx](../../apps/web/components/message-link.tsx) | The friend buttons, and the **Message** button to a conversation. |
-| [apps/web/components/tab-socket.ts](../../apps/web/components/tab-socket.ts) | The tab's one socket: sends `dm:send` and `dm:read`, keeps the unread counts. |
-| [apps/web/lib/send-message.ts](../../apps/web/lib/send-message.ts), [apps/web/lib/thread.ts](../../apps/web/lib/thread.ts), [apps/web/lib/unread.ts](../../apps/web/lib/unread.ts) | The send and its ack; how new messages and pages join the thread; the unread store and badge text. |
-| [apps/web/components/unread-badge.tsx](../../apps/web/components/unread-badge.tsx), [apps/web/components/header-menu.tsx](../../apps/web/components/header-menu.tsx), [apps/web/components/session-nav.tsx](../../apps/web/components/session-nav.tsx) | The unread badge, and the account links of the header menu, with **Friends** and **Messages**. |
+| [apps/web/components/social/friend-buttons.tsx](../../apps/web/components/social/friend-buttons.tsx), [apps/web/components/social/message-link.tsx](../../apps/web/components/social/message-link.tsx) | The friend buttons, and the **Message** button to a conversation. |
+| [apps/web/components/realtime/tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts) | The tab's one socket: sends `dm:send` and `dm:read`, keeps the unread counts. |
+| [apps/web/lib/chat/send-message.ts](../../apps/web/lib/chat/send-message.ts), [apps/web/lib/chat/thread.ts](../../apps/web/lib/chat/thread.ts), [apps/web/lib/realtime/unread.ts](../../apps/web/lib/realtime/unread.ts) | The send and its ack; how new messages and pages join the thread; the unread store and badge text. |
+| [apps/web/components/menu/unread-badge.tsx](../../apps/web/components/menu/unread-badge.tsx), [apps/web/components/menu/header-menu.tsx](../../apps/web/components/menu/header-menu.tsx), [apps/web/components/shell/session-nav.tsx](../../apps/web/components/shell/session-nav.tsx) | The unread badge, and the account links of the header menu, with **Friends** and **Messages**. |
 
 ## How to show it at the defence
 
@@ -280,7 +280,7 @@ normal window (window 1) and a private window (window 2).
 | [apps/api/src/messages/messages.service.spec.ts](../../apps/api/src/messages/messages.service.spec.ts), [apps/api/src/messages/unread.spec.ts](../../apps/api/src/messages/unread.spec.ts) | Send in one transaction, events to both rooms, the rate limits, read, paging by cursor, the conversation list; the unread count per conversation. |
 | [apps/api/src/friends/friends.service.spec.ts](../../apps/api/src/friends/friends.service.spec.ts) | `pairKey`, sending, accepting a crossed request, the `friend:pending` count after each write, sorting the lists, each friend's online status. |
 | [packages/shared/src/events/socket.test.ts](../../packages/shared/src/events/socket.test.ts) | "direct messages": the payload schemas, "sends trimmed text of 1 to 1,000 characters", and the refused cases (empty, spaces only, too long, not text, a NUL). |
-| [apps/web/lib/thread.test.ts](../../apps/web/lib/thread.test.ts), [apps/web/lib/send-message.test.ts](../../apps/web/lib/send-message.test.ts), [apps/web/lib/unread.test.ts](../../apps/web/lib/unread.test.ts), [apps/web/lib/conversations-client.test.ts](../../apps/web/lib/conversations-client.test.ts) | Merging messages and pages in the thread; the send and its ack; the unread store and the 99+ badge; the history requests. |
+| [apps/web/lib/chat/thread.test.ts](../../apps/web/lib/chat/thread.test.ts), [apps/web/lib/chat/send-message.test.ts](../../apps/web/lib/chat/send-message.test.ts), [apps/web/lib/realtime/unread.test.ts](../../apps/web/lib/realtime/unread.test.ts), [apps/web/lib/chat/conversations-client.test.ts](../../apps/web/lib/chat/conversations-client.test.ts) | Merging messages and pages in the thread; the send and its ack; the unread store and the 99+ badge; the history requests. |
 
 How to run them: `make test` runs the unit tests. The API e2e tests
 (`pnpm --filter @ft/api run test:e2e`) need a real database and Redis, and run in `make ci`.
@@ -298,7 +298,7 @@ Chromium, Firefox and WebKit, as CI does.
   deleted.
 - **Only friends can send.** This stops strangers from writing to someone. After a friend is
   removed, the old conversation stays readable by both, as the privacy policy says
-  ([lib/legal-content/en.ts](../../apps/web/lib/legal-content/en.ts)).
+  ([lib/legal/content/en.ts](../../apps/web/lib/legal/content/en.ts)).
 - **No blocking, no typing indicator, no read receipts.** These belong to the Advanced chat module,
   which we do not claim. Removing a friend is the way to stop messages. The read time is stored,
   only to count unread messages, and the sender never sees it.
@@ -309,7 +309,7 @@ Chromium, Firefox and WebKit, as CI does.
   [user-management.md](./user-management.md).
 - **A resend can show twice.** If the ack does not come within 10 seconds, the page says it failed,
   but the server may have stored the message. Sending it again then shows it twice
-  ([send-message.ts](../../apps/web/lib/send-message.ts)).
+  ([send-message.ts](../../apps/web/lib/chat/send-message.ts)).
 - **One API instance.** Socket rooms live in the memory of the API process, so all users must be
   on the same instance ([../architecture/realtime.md](../architecture/realtime.md), "One API instance").
 

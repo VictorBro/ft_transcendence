@@ -37,19 +37,19 @@ changes `GOAL_XP`, the API and the page change together.
 
 | File | Role | Author |
 | --- | --- | --- |
-| [apps/web/components/gamification.tsx](../../../../apps/web/components/gamification.tsx) | The shared pieces: `RankLine`, `ChallengeCard`, `NewToday`, `FinishXp`, `DoneMark`, `achievementTitle`. | me (#199); Endrit changed one class of `ChallengeCard` in #220 |
+| [apps/web/components/courses/gamification.tsx](../../../../apps/web/components/courses/gamification.tsx) | The shared pieces: `RankLine`, `ChallengeCard`, `NewToday`, `FinishXp`, `DoneMark`, `achievementTitle`. | me (#199); Endrit changed one class of `ChallengeCard` in #220 |
 | [apps/web/app/[locale]/(dashboard)/learn/[lang]/achievements/page.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/achievements/page.tsx>) | The achievements page: the 4 groups, `AchievementCard`, `HowItWorks`. | me (#199) |
-| [apps/web/lib/achievements.ts](../../../../apps/web/lib/achievements.ts) | `loadAchievements`, `loadXp`, `achievementParams`, `rankStartOf`, `achievementsPath`. | me (#199) |
-| [apps/web/lib/xp-breakdown.ts](../../../../apps/web/lib/xp-breakdown.ts) | `xpBreakdown`: splits `xpGained` into lesson / goal / challenge. | me (#199) |
-| [apps/web/lib/xp-breakdown.test.ts](../../../../apps/web/lib/xp-breakdown.test.ts) | 3 unit tests. | me (#199) |
-| [apps/web/lib/messages.test.ts](../../../../apps/web/lib/messages.test.ts) | One test of mine: every achievement and challenge code has a `title` and a `rule` in the messages. The rest of the file is the team's. | me for that test (#199) |
+| [apps/web/lib/gamification/achievements.ts](../../../../apps/web/lib/gamification/achievements.ts) | `loadAchievements`, `loadXp`, `achievementParams`, `rankStartOf`, `achievementsPath`. | me (#199) |
+| [apps/web/lib/gamification/xp-breakdown.ts](../../../../apps/web/lib/gamification/xp-breakdown.ts) | `xpBreakdown`: splits `xpGained` into lesson / goal / challenge. | me (#199) |
+| [apps/web/lib/gamification/xp-breakdown.test.ts](../../../../apps/web/lib/gamification/xp-breakdown.test.ts) | 3 unit tests. | me (#199) |
+| [apps/web/lib/i18n/messages.test.ts](../../../../apps/web/lib/i18n/messages.test.ts) | One test of mine: every achievement and challenge code has a `title` and a `rule` in the messages. The rest of the file is the team's. | me for that test (#199) |
 | [apps/web/app/[locale]/(dashboard)/learn/[lang]/page.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/page.tsx>) | The course page. I added `RankLine`, `ChallengeCard`, `NewToday`. | the page is the team's; my lines (#199) |
 | [apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/results/page.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/results/page.tsx>) | The results page. I added `loadXp` and the `FinishXp` card, and moved the buttons into it. | the page is **Bastian's** (#146, #147/#149); these 20 lines are mine (#199) |
 | `apps/web/messages/{en,fr,de}.json` | The `Gamification` sentences, in 3 languages. | me for that section (#199) |
 | [e2e/tests/gamification.spec.ts](../../../../e2e/tests/gamification.spec.ts) | 3 Playwright tests. | me (#199) |
 
 **What I rely on that is not mine:** `ProgressBar` (`@ft/ui`), `RefreshOn`, `apiGet` (in
-`lib/api.ts`), `requireCourses` / `findCourse` (`lib/courses.ts`), the `[locale]` routing of
+`lib/api/api.ts`), `requireCourses` / `findCourse` (`lib/courses/courses.ts`), the `[locale]` routing of
 `next-intl`. I use them as they are.
 
 ### File diagram
@@ -61,9 +61,9 @@ flowchart LR
     R["lessons/[id]/results/page.tsx<br/>results"]
     A["achievements/page.tsx<br/>(new)"]
   end
-  G["components/gamification.tsx<br/>RankLine, ChallengeCard,<br/>NewToday, FinishXp"]
-  L["lib/achievements.ts<br/>loadAchievements, loadXp,<br/>achievementParams, rankStartOf"]
-  X["lib/xp-breakdown.ts"]
+  G["components/courses/gamification.tsx<br/>RankLine, ChallengeCard,<br/>NewToday, FinishXp"]
+  L["lib/gamification/achievements.ts<br/>loadAchievements, loadXp,<br/>achievementParams, rankStartOf"]
+  X["lib/gamification/xp-breakdown.ts"]
   S["@ft/shared<br/>constants + schemas"]
   API["API<br/>GET today, GET achievements"]
 
@@ -81,7 +81,7 @@ flowchart LR
 
 ## 3. The code, piece by piece
 
-### 3.1 Loading the data: `lib/achievements.ts`
+### 3.1 Loading the data: `lib/gamification/achievements.ts`
 
 ```ts
 export async function loadAchievements(lang: Language): Promise<AchievementList | 'signed-out'> {
@@ -342,14 +342,14 @@ challengeJustDone: true, newAchievements: ['passed10']`.
 
 | File | Number | What it checks |
 | --- | ---: | --- |
-| [xp-breakdown.test.ts](../../../../apps/web/lib/xp-breakdown.test.ts) | 3 | A finish with goal and challenge: the rows add up to `xpGained`. A finish from before #95: no rows, `legacyGoal`. A plain finish: one row. |
-| [messages.test.ts](../../../../apps/web/lib/messages.test.ts) | 1 of mine | Every code of `ACHIEVEMENTS` and `CHALLENGES` has a `title` and a `rule` in the messages. A new code without its sentences fails here, not on the page. |
+| [xp-breakdown.test.ts](../../../../apps/web/lib/gamification/xp-breakdown.test.ts) | 3 | A finish with goal and challenge: the rows add up to `xpGained`. A finish from before #95: no rows, `legacyGoal`. A plain finish: one row. |
+| [messages.test.ts](../../../../apps/web/lib/i18n/messages.test.ts) | 1 of mine | Every code of `ACHIEVEMENTS` and `CHALLENGES` has a `title` and a `rule` in the messages. A new code without its sentences fails here, not on the page. |
 | [gamification.spec.ts](../../../../e2e/tests/gamification.spec.ts) | 3 | Playwright, real browser and real stack. (1) A first finish: lesson XP, "First lesson", "Rank 1 · N of 100 XP", the buttons in the card; the course page; the achievements page (16 cards, 4 groups, "1 of 4", the earned date, a locked bar); then the challenge done, its "+30 XP" row, and rank 2 at 100 XP. (2) One click from the course page to the rules, with "+20 XP", "+30 XP", "from 100 XP". (3) Both pages render **without JavaScript**. |
 
 Commands, from the repo root:
 
 ```sh
-pnpm --filter @ft/web exec vitest run lib/xp-breakdown.test.ts lib/messages.test.ts
+pnpm --filter @ft/web exec vitest run lib/gamification/xp-breakdown.test.ts lib/i18n/messages.test.ts
 make test-e2e   # the whole Playwright suite on the production stack (long)
 ```
 

@@ -16,11 +16,11 @@ import {
 } from '@ft/shared';
 import { ProgressBar } from '@ft/ui';
 
-import { DoneMark } from '@/components/gamification';
-import { RefreshOn } from '@/components/refresh-on';
+import { DoneMark } from '@/components/courses/gamification';
+import { RefreshOn } from '@/components/realtime/refresh-on';
 import { Link } from '@/i18n/navigation';
-import { achievementParams, loadAchievements, rankStartOf } from '@/lib/achievements';
-import { findCourse, requireCourses } from '@/lib/courses';
+import { achievementParams, loadAchievements, rankStartOf } from '@/lib/gamification/achievements';
+import { findCourse, requireCourses } from '@/lib/courses/courses';
 
 /** Reads the session, the courses and the achievements on every request. */
 export const dynamic = 'force-dynamic';
