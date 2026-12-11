@@ -27,8 +27,8 @@ the server.
 
 | The subject asks | What we built | Where |
 | --- | --- | --- |
-| Server-side rendering | All 22 pages are Next.js server components: no `page.tsx` starts with `'use client'`. The pages that show data load it on the server, from NestJS, while they render: the session, the courses, the day's lessons, the friends, the lesson list. The HTML that leaves the server already holds that data. 16 of the pages set `dynamic = 'force-dynamic'`, so they are rendered again on every request, for the user who asks. | [`apps/web/app/[locale]/`](../../apps/web/app), [`lib/session.ts`](../../apps/web/lib/session.ts), [`lib/api.ts`](../../apps/web/lib/api.ts), [`lib/lessons.ts`](../../apps/web/lib/lessons.ts), [`lib/friends.ts`](../../apps/web/lib/friends.ts), [`lib/courses.ts`](../../apps/web/lib/courses.ts) |
-| For improved performance | The first HTML already has the content, so the browser can draw the page before any JavaScript runs. It does not have to call the API itself before it can show the data. The server talks to NestJS over the internal Docker network. Only the parts that react to clicks are client components, in their own files. We have no performance measurement to show; see [Limits and choices](#limits-and-choices). | [`lib/api.ts`](../../apps/web/lib/api.ts) (`API_INTERNAL_URL`), [`lessons/page.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/page.tsx>) |
+| Server-side rendering | All 22 pages are Next.js server components: no `page.tsx` starts with `'use client'`. The pages that show data load it on the server, from NestJS, while they render: the session, the courses, the day's lessons, the friends, the lesson list. The HTML that leaves the server already holds that data. 16 of the pages set `dynamic = 'force-dynamic'`, so they are rendered again on every request, for the user who asks. | [`apps/web/app/[locale]/`](../../apps/web/app), [`lib/auth/session.ts`](../../apps/web/lib/auth/session.ts), [`lib/api/api.ts`](../../apps/web/lib/api/api.ts), [`lib/lesson/lessons.ts`](../../apps/web/lib/lesson/lessons.ts), [`lib/social/friends.ts`](../../apps/web/lib/social/friends.ts), [`lib/courses/courses.ts`](../../apps/web/lib/courses/courses.ts) |
+| For improved performance | The first HTML already has the content, so the browser can draw the page before any JavaScript runs. It does not have to call the API itself before it can show the data. The server talks to NestJS over the internal Docker network. Only the parts that react to clicks are client components, in their own files. We have no performance measurement to show; see [Limits and choices](#limits-and-choices). | [`lib/api/api.ts`](../../apps/web/lib/api/api.ts) (`API_INTERNAL_URL`), [`lessons/page.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/page.tsx>) |
 | For improved SEO | Every page has a `<title>` made on the server, in the page's language. 18 pages set their own with `generateMetadata`; the others get the site name from the root layout. The root layout also sets the site `description` and `<html lang>`. The public pages (home, login, signup, privacy, terms) are full HTML for a search engine. [`robots.txt`](../../apps/web/public/robots.txt) allows the site and keeps `/healthz` and `/grafana` out. | [`[locale]/layout.tsx`](<../../apps/web/app/[locale]/layout.tsx>), [`privacy/page.tsx`](<../../apps/web/app/[locale]/(main)/privacy/page.tsx>), [`apps/web/public/robots.txt`](../../apps/web/public/robots.txt) |
 
 ## How it works
@@ -56,13 +56,13 @@ sequenceDiagram
    all lessons page
    [`lessons/page.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/page.tsx>)
    calls `requireCourses()` and then `loadLessonPage()`.
-3. **The data comes from NestJS.** [`lib/api.ts`](../../apps/web/lib/api.ts) makes every call
+3. **The data comes from NestJS.** [`lib/api/api.ts`](../../apps/web/lib/api/api.ts) makes every call
    from the Next.js server to NestJS. It calls `http://api:3001` (or `API_INTERNAL_URL`),
    passes on the browser's cookie and the visitor's address, sets `cache: 'no-store'`, and
    checks the answer with a Zod schema. A 401 sends the visitor to `/login`. Any other failure
    throws, so the error page shows and nobody is logged out by a restart.
 4. **One session read per render.** `loadSession()` in
-   [`lib/session.ts`](../../apps/web/lib/session.ts) is wrapped in React's `cache`, so the
+   [`lib/auth/session.ts`](../../apps/web/lib/auth/session.ts) is wrapped in React's `cache`, so the
    layout and the page share one call to `/api/auth/me`. `currentUser()` is for pages anyone
    can see; `requireUser()` is for pages that need a signed-in user.
 5. **The title is made on the server too.** `generateMetadata` reads the right catalogue and
@@ -81,7 +81,7 @@ sequenceDiagram
    click handlers). The interactive parts are small client components beside the page: the
    live filter form, the level and goal pickers, the lesson player, the chat. When the server
    data changes because of another user, a client component calls `router.refresh()`, and the
-   server renders the page again ([`refresh-on.tsx`](../../apps/web/components/refresh-on.tsx)).
+   server renders the page again ([`refresh-on.tsx`](../../apps/web/components/realtime/refresh-on.tsx)).
 
 ### Pages built to work without JavaScript
 
@@ -102,14 +102,14 @@ Some pages were built so that the server's HTML is enough on its own:
 | --- | --- |
 | [`apps/web/app/[locale]/`](../../apps/web/app) | All 22 pages, as server components |
 | [`apps/web/app/[locale]/layout.tsx`](<../../apps/web/app/[locale]/layout.tsx>) | Root layout: `<html lang>`, the title template and description, the text catalogue |
-| [`apps/web/lib/api.ts`](../../apps/web/lib/api.ts) | Server-side calls to NestJS: `apiGet`, `apiFind`, cookie and address forwarding, `no-store` |
-| [`apps/web/lib/session.ts`](../../apps/web/lib/session.ts) | `loadSession` (cached per render), `currentUser`, `requireUser` |
-| [`apps/web/lib/courses.ts`](../../apps/web/lib/courses.ts) | `requireCourses`, `findCourse`: the courses a page needs |
-| [`apps/web/lib/lessons.ts`](../../apps/web/lib/lessons.ts) | `loadToday` and `loadLessonPage`, read on the server |
-| [`apps/web/lib/friends.ts`](../../apps/web/lib/friends.ts) | `requireFriends`, `searchUsers`, `loadProfile`, `friendPending`, read on the server |
+| [`apps/web/lib/api/api.ts`](../../apps/web/lib/api/api.ts) | Server-side calls to NestJS: `apiGet`, `apiFind`, cookie and address forwarding, `no-store` |
+| [`apps/web/lib/auth/session.ts`](../../apps/web/lib/auth/session.ts) | `loadSession` (cached per render), `currentUser`, `requireUser` |
+| [`apps/web/lib/courses/courses.ts`](../../apps/web/lib/courses/courses.ts) | `requireCourses`, `findCourse`: the courses a page needs |
+| [`apps/web/lib/lesson/lessons.ts`](../../apps/web/lib/lesson/lessons.ts) | `loadToday` and `loadLessonPage`, read on the server |
+| [`apps/web/lib/social/friends.ts`](../../apps/web/lib/social/friends.ts) | `requireFriends`, `searchUsers`, `loadProfile`, `friendPending`, read on the server |
 | [`apps/web/app/[locale]/(dashboard)/learn/[lang]/page.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/page.tsx>) | The course page: courses and the day's lessons loaded on the server |
 | [`apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/page.tsx`](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/page.tsx>) | The all lessons page: reads its search from the URL on the server |
-| [`apps/web/components/refresh-on.tsx`](../../apps/web/components/refresh-on.tsx) | Asks the server to render the page again when a live event arrives |
+| [`apps/web/components/realtime/refresh-on.tsx`](../../apps/web/components/realtime/refresh-on.tsx) | Asks the server to render the page again when a live event arrives |
 | [`apps/web/public/robots.txt`](../../apps/web/public/robots.txt) | Tells search engines what to index |
 
 ## How to show it at the defence
@@ -158,8 +158,8 @@ Some pages were built so that the server's HTML is enough on its own:
 | [`e2e/tests/gamification.spec.ts`](../../e2e/tests/gamification.spec.ts) | "both pages render without JavaScript": the course page shows the rank and the challenge, and the achievements page shows 16 achievements and "How it works" |
 | [`e2e/tests/legal.spec.ts`](../../e2e/tests/legal.spec.ts) | The privacy and terms pages answer 200 with `text/html` and a real document in the raw HTML |
 | [`e2e/tests/i18n.spec.ts`](../../e2e/tests/i18n.spec.ts) | "the tab title is translated", and each locale sets `lang` on `<html>` |
-| [`apps/web/lib/session.test.ts`](../../apps/web/lib/session.test.ts) | The server-side session read: cookies and address forwarded, redirect to `/login` on 401, throw (not redirect) when the API is down |
-| [`apps/web/lib/api.test.ts`](../../apps/web/lib/api.test.ts) | The server-side API client used by every page render |
+| [`apps/web/lib/auth/session.test.ts`](../../apps/web/lib/auth/session.test.ts) | The server-side session read: cookies and address forwarded, redirect to `/login` on 401, throw (not redirect) when the API is down |
+| [`apps/web/lib/api/api.test.ts`](../../apps/web/lib/api/api.test.ts) | The server-side API client used by every page render |
 
 The Playwright tests run in [`.github/workflows/e2e.yml`](../../.github/workflows/e2e.yml),
 against the production build.
@@ -189,7 +189,7 @@ against the production build.
 
 | Member | GitHub | What they built | Issues and PRs |
 | --- | --- | --- | --- |
-| Victor | [VictorBro](https://github.com/VictorBro) | The Next.js scaffold with server components, the server-side session read (`lib/session.ts`), the course page, and the friends pages loaded on the server. | [#2](https://github.com/VictorBro/ft_transcendence/pull/2), [#5](https://github.com/VictorBro/ft_transcendence/pull/5), [#64](https://github.com/VictorBro/ft_transcendence/pull/64), [#189](https://github.com/VictorBro/ft_transcendence/pull/189) |
+| Victor | [VictorBro](https://github.com/VictorBro) | The Next.js scaffold with server components, the server-side session read (`lib/auth/session.ts`), the course page, and the friends pages loaded on the server. | [#2](https://github.com/VictorBro/ft_transcendence/pull/2), [#5](https://github.com/VictorBro/ft_transcendence/pull/5), [#64](https://github.com/VictorBro/ft_transcendence/pull/64), [#189](https://github.com/VictorBro/ft_transcendence/pull/189) |
 | Bastian | [bastian-schnitzler](https://github.com/bastian-schnitzler) | `apiGet`, the generic server-side API client. The daily goal page and its view-source test. The lesson page, the player and the results, with their no-JavaScript tests. | [#57](https://github.com/VictorBro/ft_transcendence/pull/57), [#186](https://github.com/VictorBro/ft_transcendence/pull/186), [#192](https://github.com/VictorBro/ft_transcendence/pull/192) |
 | Luca | [luca-mattei](https://github.com/luca-mattei) | The root layout under `[locale]` with the translated titles. The all lessons page as a plain GET form that works without JavaScript, with its tests. | [#26](https://github.com/VictorBro/ft_transcendence/pull/26), [#87](https://github.com/VictorBro/ft_transcendence/issues/87), [#196](https://github.com/VictorBro/ft_transcendence/pull/196) |
 | Anaïs | [avarrett](https://github.com/avarrett) (commits as ninisse) | The gamification pages (rank, challenge, achievements) as server components, and their no-JavaScript test. | [#199](https://github.com/VictorBro/ft_transcendence/pull/199) |

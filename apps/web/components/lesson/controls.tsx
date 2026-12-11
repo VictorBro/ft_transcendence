@@ -4,8 +4,8 @@ import { useId, useLayoutEffect, useRef, type KeyboardEvent } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import type { Language } from '@ft/shared';
 
-import { gluedAfter } from '@/lib/lesson-gap';
-import { pick } from '@/lib/localized';
+import { gluedAfter } from '@/lib/lesson/gap';
+import { pick } from '@/lib/i18n/localized';
 import type { Answer, Ref, UnitFeedback, UnitView } from './types';
 
 /*

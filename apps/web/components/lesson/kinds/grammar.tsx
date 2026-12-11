@@ -2,7 +2,7 @@
 
 import { useLocale, useTranslations } from 'next-intl';
 
-import { pick } from '@/lib/localized';
+import { pick } from '@/lib/i18n/localized';
 import { MatchingBoard } from '../board';
 import { RichText } from '../rich-text';
 import type { ItemProps, ItemRenderers } from '../types';

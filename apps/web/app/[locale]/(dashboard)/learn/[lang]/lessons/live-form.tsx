@@ -5,7 +5,7 @@ import { useSearchParams } from 'next/navigation';
 import { LessonQuerySchema, type Language, type LessonQuery } from '@ft/shared';
 
 import { useRouter } from '@/i18n/navigation';
-import { lessonsHref } from '@/lib/lesson-list';
+import { lessonsHref } from '@/lib/lesson/list';
 
 /** What the selects show for a query: the sort and its direction are one select, order. */
 const selectValues = (query: LessonQuery) => ({

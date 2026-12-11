@@ -3,9 +3,9 @@
 import { useTranslations } from 'next-intl';
 import type { Language, Level } from '@ft/shared';
 
-import { setCourseLevel } from '@/lib/courses-client';
-import { useCourseSave } from '@/lib/use-course-save';
-import { FormError, PRIMARY_BUTTON } from '@/components/form';
+import { setCourseLevel } from '@/lib/courses/courses-client';
+import { useCourseSave } from '@/lib/courses/use-course-save';
+import { FormError, PRIMARY_BUTTON } from '@/components/common/form';
 
 /** "Start A2" on the level complete card: the same write as the level picker. */
 export function StartLevel({ lang, level }: { lang: Language; level: Level }) {

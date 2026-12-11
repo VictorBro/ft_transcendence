@@ -195,7 +195,7 @@ A **reverse proxy** is a server that receives the browser's request and passes i
 - A **pipe** transforms or checks the input of a controller method before it runs. Global means "on every route".
 - A **filter** catches errors (exceptions) and builds the HTTP reply.
 
-The comment in the file states the main rule of this API: **every `message` the API returns is an error code, never a sentence**. The API does not know the reader's language; the browser does. So the API sends `"auth.invalidCredentials"`, and the web app turns it into English, French or German (`apps/web/lib/error-message.ts`). Both classes are explained in detail below.
+The comment in the file states the main rule of this API: **every `message` the API returns is an error code, never a sentence**. The API does not know the reader's language; the browser does. So the API sends `"auth.invalidCredentials"`, and the web app turns it into English, French or German (`apps/web/lib/i18n/error-message.ts`). Both classes are explained in detail below.
 
 ### Step 6 — sessions stored in Redis
 

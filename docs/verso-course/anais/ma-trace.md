@@ -45,7 +45,7 @@ its files, as done in each part.
   (`83bc7ab`), the PR title script, Makefile, CONTRIBUTING and docs changes. Endrit (#32, merged into
   #29) adapted `QuestionBank` to the content files and made `sourceId` unique.
 - **#42**: Victor (`f1c9a94`) added the magic bytes check, relative URLs, `DELETE me/avatar`, the drawn
-  default (`lib/avatar.ts`), `AvatarTooLargeFilter` and all the tests.
+  default (`lib/social/avatar.ts`), `AvatarTooLargeFilter` and all the tests.
 - **#104**: Victor (`bd0d66d`, `dc9acfb`, `c2aa327`, `deaf799`) split my exam component into three
   screens, added the level override and the instant retake, and changed the placement API, the item
   bank and the LLM part. Endrit (`90866f8`) changed the look.
@@ -66,8 +66,8 @@ I am most present:
 - `apps/api/prisma/migrations/`: `add_user_levels_and_question_bank` (with Endrit),
   `add_active_lang`, `add_lesson_attempt`, `add_gamification`.
 - `packages/shared/src/schemas/gamification.ts`.
-- `apps/web`: `components/gamification.tsx`, the achievements page, `lib/achievements.ts`,
-  `lib/xp-breakdown.ts`, `lib/placement-client.ts`, `lib/placement-schema.ts`.
+- `apps/web`: `components/courses/gamification.tsx`, the achievements page, `lib/gamification/achievements.ts`,
+  `lib/gamification/xp-breakdown.ts`, `lib/placement/placement-client.ts`, `lib/placement/schema.ts`.
 - Tests: `gamification.e2e-spec.ts`, `attempts.e2e-spec.ts`, `courses.e2e-spec.ts`,
   `roadmap.rules.spec.ts`, `gamification.rules.spec.ts`, `e2e/tests/gamification.spec.ts`.
 

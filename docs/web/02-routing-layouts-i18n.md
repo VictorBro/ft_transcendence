@@ -61,7 +61,7 @@ import createMiddleware from 'next-intl/middleware';
 import type { NextRequest } from 'next/server';
 
 import { routing } from '@/i18n/routing';
-import { COURSE_COOKIE, courseHomeLang } from '@/lib/course-path';
+import { COURSE_COOKIE, courseHomeLang } from '@/lib/courses/path';
 
 const intl = createMiddleware(routing);
 
@@ -92,7 +92,7 @@ Line by line:
 | --- | --- |
 | `createMiddleware(routing)` | Builds the language middleware of `next-intl` from our routing settings (see section 7). This is done once, when the file loads. |
 | `const response = intl(request)` | Runs the `next-intl` middleware. If the URL has no locale (`/login`), it chooses one and **redirects** to `/en/login` (or `/fr/login`...). If the URL already has one, it lets the request go on. It also adds `Link: <...>; hreflang="fr"` headers, so search engines find the other language versions. |
-| `courseHomeLang(pathname)` | From [lib/course-path.ts](../../apps/web/lib/course-path.ts). Returns `"de"` for `/en/learn/de` (a course home page) and `null` for anything else, also for deeper pages like `/en/learn/de/lessons`. |
+| `courseHomeLang(pathname)` | From [lib/courses/path.ts](../../apps/web/lib/courses/path.ts). Returns `"de"` for `/en/learn/de` (a course home page) and `null` for anything else, also for deeper pages like `/en/learn/de/lessons`. |
 | `response.cookies.set(COURSE_COOKIE, ...)` | Saves the cookie `ft.lang` = the course the learner just opened. It lasts one year (`maxAge` in seconds). `httpOnly` means browser JavaScript cannot read it. |
 | `return response` | Sends the (maybe changed) response on. |
 
@@ -307,7 +307,7 @@ Step by step:
 4. `getMessages()` loads the whole translation file (see `i18n/request.ts` below).
 5. `NextIntlClientProvider` makes the translations available to **client components** in the
    browser (server components read them directly). Because the whole file goes to the browser,
-   the long legal texts are kept out of it (they live in `lib/legal-content`).
+   the long legal texts are kept out of it (they live in `lib/legal/content`).
 6. `className="dark"` fixes the app to a dark palette. `suppressHydrationWarning` hides one
    known warning: browser extensions like Dark Reader add attributes to `<html>` before React
    starts, and React would complain. It covers only this one element.
@@ -406,7 +406,7 @@ export default async function DashboardLayout({ children }: { children: ReactNod
 }
 ```
 
-- `currentUser()` (from `lib/session.ts`, chapter 4) returns the signed-in user or `null`.
+- `currentUser()` (from `lib/auth/session.ts`, chapter 4) returns the signed-in user or `null`.
   The layout does not redirect: each page decides.
 - `TimeZoneSync` and `LocaleSync` render nothing. They save the browser's time zone and the
   interface language in the user's profile (chapter 3).
@@ -760,7 +760,7 @@ chosen from the number. They can also have **tags** for rich text, like the foot
 `"... <privacy>Privacy Policy</privacy> and <terms>Terms of Service</terms>."` (chapter 3 shows
 how they become links).
 
-The test [lib/messages.test.ts](../../apps/web/lib/messages.test.ts) checks that `fr.json` and
+The test [lib/i18n/messages.test.ts](../../apps/web/lib/i18n/messages.test.ts) checks that `fr.json` and
 `de.json` have exactly the same keys as `en.json`, that no text is empty, and that every API error
 code and achievement has a translation.
 
@@ -820,7 +820,7 @@ flowchart TD
    client navigation (no full page load; the root layout renders again), and `next-intl` writes
    `NEXT_LOCALE` in the browser. `replace` (not `push`) so the
    Back button does not undo a language change.
-4. **Telling the server**: [LocaleSync](../../apps/web/components/locale-sync.tsx), in the
+4. **Telling the server**: [LocaleSync](../../apps/web/components/sync/locale-sync.tsx), in the
    `(dashboard)` layout only, saves the URL's language in `User.locale` (`PATCH /api/users/me`
    with `{ locale }`) when it differs from the stored one. Only one request is sent at a time. A
    failure is retried on the next page; a `400` is not retried. The API needs it because the lesson

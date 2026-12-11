@@ -1100,8 +1100,8 @@ This is the authorization-by-design idea: the id comes from the session, never f
 
 Two fields are not sent by a form but by the web app itself, on this same route:
 
-- `locale`: [locale-sync.tsx](../../apps/web/components/locale-sync.tsx) (`LocaleSync`, in the `(dashboard)` layout) sends `PATCH /users/me { locale }` when the page language differs from `User.locale` (#212, issue #211). One request at a time; after a failure it tries again on the next page, but not after a 400. The lesson tutor reads `User.locale` to answer in that language ([discussion.service.ts](../../apps/api/src/lessons/discussion.service.ts)).
-- `timeZone`: [time-zone-sync.tsx](../../apps/web/components/time-zone-sync.tsx) sends the browser's time zone.
+- `locale`: [locale-sync.tsx](../../apps/web/components/sync/locale-sync.tsx) (`LocaleSync`, in the `(dashboard)` layout) sends `PATCH /users/me { locale }` when the page language differs from `User.locale` (#212, issue #211). One request at a time; after a failure it tries again on the next page, but not after a 400. The lesson tutor reads `User.locale` to answer in that language ([discussion.service.ts](../../apps/api/src/lessons/discussion.service.ts)).
+- `timeZone`: [time-zone-sync.tsx](../../apps/web/components/sync/time-zone-sync.tsx) sends the browser's time zone.
 
 ### POST /users/me/avatar: the upload
 

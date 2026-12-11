@@ -214,7 +214,7 @@ and tabs work side by side. Changes reach other users live over Socket.IO (rows 
 
 ### Privacy Policy and Terms of Service
 
-- The text is data: `apps/web/lib/legal-content/en.ts`, `fr.ts` and `de.ts`, each with a title, an
+- The text is data: `apps/web/lib/legal/content/en.ts`, `fr.ts` and `de.ts`, each with a title, an
   intro and numbered sections. `/[locale]/privacy` and `/[locale]/terms` render it.
 - The privacy policy has 12 sections: scope, data we collect, why, the AI features, how long we keep
   data, who else sees it, cookies, your rights, security, age, changes, contact.
@@ -329,7 +329,7 @@ in place of `localhost` (`http://caddy/`, `https://caddy/api/...`).
 | [auth.e2e-spec.ts](../../../../apps/api/test/auth.e2e-spec.ts) | A weak password gets 400, a duplicate email 409; the cookie is `httpOnly` |
 | [error-codes.e2e-spec.ts](../../../../apps/api/test/error-codes.e2e-spec.ts) | A body over the parser limit gets `413 request.tooLarge` |
 | [finish.e2e-spec.ts](../../../../apps/api/test/finish.e2e-spec.ts) | Two finishes at the same instant meet the day once |
-| [legal.test.ts](../../../../apps/web/lib/legal.test.ts) | Each legal document, in each language: 1500+ characters, no empty section |
+| [legal.test.ts](../../../../apps/web/lib/legal/legal.test.ts) | Each legal document, in each language: 1500+ characters, no empty section |
 | [legal.spec.ts](../../../../e2e/tests/legal.spec.ts) | Both pages answer 200, render 1500+ characters, and are in every footer |
 | [i18n.spec.ts](../../../../e2e/tests/i18n.spec.ts) | `/fr/privacy` and `/de/terms` show French and German text |
 | [console.spec.ts](../../../../e2e/tests/console.spec.ts) | Every route logs nothing |

@@ -1,9 +1,9 @@
 import type { ReactNode } from 'react';
 
-import { HeaderNav } from '@/components/header-nav';
-import { LegalFooter } from '@/components/legal-footer';
-import { SessionTabs } from '@/components/session-tabs';
-import { Shell, Wordmark } from '@/components/shell';
+import { HeaderNav } from '@/components/shell/header-nav';
+import { LegalFooter } from '@/components/legal/legal-footer';
+import { SessionTabs } from '@/components/shell/session-tabs';
+import { Shell, Wordmark } from '@/components/shell/shell';
 
 /**
  * The Messages shell: pinned to the viewport from `lg`, as (dashboard) is, so

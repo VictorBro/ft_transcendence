@@ -1,12 +1,12 @@
 import type { ReactNode } from 'react';
 
-import { DashboardNav } from '@/components/dashboard-nav';
-import { LegalFooter } from '@/components/legal-footer';
-import { LocaleSync } from '@/components/locale-sync';
-import { SessionTabs } from '@/components/session-tabs';
-import { Shell, Wordmark } from '@/components/shell';
-import { TimeZoneSync } from '@/components/time-zone-sync';
-import { currentUser } from '@/lib/session';
+import { DashboardNav } from '@/components/shell/dashboard-nav';
+import { LegalFooter } from '@/components/legal/legal-footer';
+import { LocaleSync } from '@/components/sync/locale-sync';
+import { SessionTabs } from '@/components/shell/session-tabs';
+import { Shell, Wordmark } from '@/components/shell/shell';
+import { TimeZoneSync } from '@/components/sync/time-zone-sync';
+import { currentUser } from '@/lib/auth/session';
 
 /** The course shell: pinned to the viewport from `lg`, where the pane below owns
  *  the scroll. Below it the panes stack and the page scrolls instead. */

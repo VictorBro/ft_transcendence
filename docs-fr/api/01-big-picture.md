@@ -82,7 +82,7 @@ Le code de statut est un nombre qui dit comment ça s'est passé. Le premier chi
 | `429` | Too Many Requests     | Le rate limiter (limiteur de débit) a dit « ralentis »                                                         |
 | `500` | Internal Server Error | Un bug ou un crash                                                                                             |
 
-Dans cette API, le `message` de chaque erreur est un **code** comme `"auth.sessionRequired"`, jamais une phrase. Le navigateur connaît la langue du lecteur, donc c'est lui qui transforme le code en mots ([apps/web/lib/error-message.ts](../../apps/web/lib/error-message.ts)). Le chapitre 2 montre comment.
+Dans cette API, le `message` de chaque erreur est un **code** comme `"auth.sessionRequired"`, jamais une phrase. Le navigateur connaît la langue du lecteur, donc c'est lui qui transforme le code en mots ([apps/web/lib/i18n/error-message.ts](../../apps/web/lib/i18n/error-message.ts)). Le chapitre 2 montre comment.
 
 ### JSON
 

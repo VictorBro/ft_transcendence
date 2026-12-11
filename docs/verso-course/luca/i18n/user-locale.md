@@ -1,7 +1,7 @@
 # La langue de l'interface rangée dans `User.locale` (#212)
 
 > **PR concernée :** **#212** (ferme l'issue #211), 1 commit d'origine, 3 fichiers. Point d'entrée de la partie : [README.md](README.md).
-> **Fichiers principaux :** [locale-sync.tsx](../../../../apps/web/components/locale-sync.tsx), son branchement dans [(dashboard)/layout.tsx](<../../../../apps/web/app/[locale]/(dashboard)/layout.tsx>), [locale.spec.ts](../../../../e2e/tests/locale.spec.ts).
+> **Fichiers principaux :** [locale-sync.tsx](../../../../apps/web/components/sync/locale-sync.tsx), son branchement dans [(dashboard)/layout.tsx](<../../../../apps/web/app/[locale]/(dashboard)/layout.tsx>), [locale.spec.ts](../../../../e2e/tests/locale.spec.ts).
 > **Pas à moi :** la colonne `User.locale` (Victor, #3), le champ `locale` dans les schémas et la route `PATCH /api/users/me` (Victor, #2 et #5), le client `clientPatch` (Bastian, #57), le code d'erreur `profile.invalidLocale` (Endrit, #126), le menu de l'en-tête que le test ouvre (Endrit, #220).
 > **Module du sujet :** le Minor i18n : [../../../modules/i18n.md](../../../modules/i18n.md), point 8 de « How it works ».
 
@@ -37,11 +37,11 @@ J'avais déjà résolu le même problème pour le fuseau horaire avec `TimeZoneS
 
 | Fichier | Rôle | Auteur |
 |---|---|---|
-| [apps/web/components/locale-sync.tsx](../../../../apps/web/components/locale-sync.tsx) | Le composant `LocaleSync`. N'affiche rien. | moi (#212), jamais retouché |
+| [apps/web/components/sync/locale-sync.tsx](../../../../apps/web/components/sync/locale-sync.tsx) | Le composant `LocaleSync`. N'affiche rien. | moi (#212), jamais retouché |
 | [apps/web/app/[locale]/(dashboard)/layout.tsx](<../../../../apps/web/app/[locale]/(dashboard)/layout.tsx>) | Le layout des pages de cours. Monte `LocaleSync` à côté de `TimeZoneSync`. | Layout partagé (Endrit #20, moi #26, #75, #109, Victor #27, #64, #99). Mes 2 lignes de #212 : l'import et le montage. Endrit a ajouté l'emplacement du bouton « Mon cours » (#220). |
 | [e2e/tests/locale.spec.ts](../../../../e2e/tests/locale.spec.ts) | Trois tests navigateur. | moi (#212). Endrit a ajouté les `openMenu(...)` quand il a rangé le menu derrière un bouton (#220). |
-| [apps/web/components/time-zone-sync.tsx](../../../../apps/web/components/time-zone-sync.tsx) | Le modèle que j'ai suivi. | moi (#109) |
-| [apps/web/lib/auth-client.ts](../../../../apps/web/lib/auth-client.ts) | `updateProfile(input)` : envoie le `PATCH`. | Victor (#5), réécrit par Bastian (#57) |
+| [apps/web/components/sync/time-zone-sync.tsx](../../../../apps/web/components/sync/time-zone-sync.tsx) | Le modèle que j'ai suivi. | moi (#109) |
+| [apps/web/lib/auth/auth-client.ts](../../../../apps/web/lib/auth/auth-client.ts) | `updateProfile(input)` : envoie le `PATCH`. | Victor (#5), réécrit par Bastian (#57) |
 | [apps/api/src/users/users.controller.ts](../../../../apps/api/src/users/users.controller.ts), [users.service.ts](../../../../apps/api/src/users/users.service.ts) | La route `PATCH /api/users/me` et l'écriture en base. | Victor (#5) |
 | [packages/shared/src/schemas/user.ts](../../../../packages/shared/src/schemas/user.ts) | `UpdateProfileSchema` : `locale` est un champ optionnel. | Victor (#5) |
 | [apps/api/src/lessons/discussion.service.ts](../../../../apps/api/src/lessons/discussion.service.ts), [discussion-prompt.ts](../../../../apps/api/src/lessons/discussion-prompt.ts) | Le lecteur : la consigne du tuteur. | moi (#201), voir [../discussion-api/README.md](../discussion-api/README.md) |

@@ -45,7 +45,7 @@ Le sujet l'exige (cité dans [two-factor-auth.md](../../../modules/two-factor-au
 | [item.ts](../../../../packages/shared/src/schemas/item.ts), [language.ts](../../../../packages/shared/src/schemas/language.ts) | `LevelSchema`, `OPTIONS_PER_ITEM`, `LanguageSchema`... : les briques que je réutilise. | pas à moi |
 | [validation.pipe.ts](../../../../apps/api/src/validation.pipe.ts) | `CodeValidationPipe` : répond 400 avec des codes. | Endrit (#126) |
 | [courses.dto.ts](../../../../apps/api/src/courses/courses.dto.ts), [placement.dto.ts](../../../../apps/api/src/placement/placement.dto.ts) | Les DTO fabriqués à partir des schémas. | Anaïs (#60), Bastian (#71) |
-| [courses-client.ts](../../../../apps/web/lib/courses-client.ts) | Les appels du navigateur vers l'API des cours. | moi (#67), voir [../onboarding/README.md](../onboarding/README.md) |
+| [courses-client.ts](../../../../apps/web/lib/courses/courses-client.ts) | Les appels du navigateur vers l'API des cours. | moi (#67), voir [../onboarding/README.md](../onboarding/README.md) |
 
 ```mermaid
 flowchart LR
@@ -144,7 +144,7 @@ export const SubmitAnswerSchema = z.object({
 
 Dans #59 j'ai ajouté à `ERROR_CODES` : `course.alreadyStarted`, `course.notFound`, `placement.inProgress`, `placement.notFound`, `placement.expired`, `placement.poolExhausted`. L'API les lève elle-même, par exemple `throw new ConflictException('course.alreadyStarted')` dans [courses.service.ts](../../../../apps/api/src/courses/courses.service.ts).
 
-J'ai écrit en même temps leurs phrases en trois langues. C'est obligatoire : [messages.test.ts](../../../../apps/web/lib/messages.test.ts) exige que les codes et les clés du groupe `Errors` soient **exactement** les mêmes. Pourquoi des codes : une phrase écrite par le serveur ne peut plus être traduite une fois envoyée. Voir [../../endrit/error-codes/README.md](../../endrit/error-codes/README.md) et [../i18n/README.md](../i18n/README.md).
+J'ai écrit en même temps leurs phrases en trois langues. C'est obligatoire : [messages.test.ts](../../../../apps/web/lib/i18n/messages.test.ts) exige que les codes et les clés du groupe `Errors` soient **exactement** les mêmes. Pourquoi des codes : une phrase écrite par le serveur ne peut plus être traduite une fois envoyée. Voir [../../endrit/error-codes/README.md](../../endrit/error-codes/README.md) et [../i18n/README.md](../i18n/README.md).
 
 ### 3.4 Où ces contrats sont utilisés
 
@@ -156,7 +156,7 @@ J'ai écrit en même temps leurs phrases en trois langues. C'est obligatoire : [
    ```
 
 3. **L'API vérifie ce qu'elle renvoie** : `return CourseSchema.parse(course);` dans `CoursesService`. `CourseSchema` n'est pas strict : ce `parse` garde les trois champs du contrat et retire le reste.
-4. **Le web vérifie la réponse** ([courses-client.ts](../../../../apps/web/lib/courses-client.ts), à moi) :
+4. **Le web vérifie la réponse** ([courses-client.ts](../../../../apps/web/lib/courses/courses-client.ts), à moi) :
 
    ```ts
    export function startCourse(input: unknown): Promise<ApiResult<Course>> {
@@ -164,7 +164,7 @@ J'ai écrit en même temps leurs phrases en trois langues. C'est obligatoire : [
    }
    ```
 
-   `clientPost` ([api-client.ts](../../../../apps/web/lib/api-client.ts), Bastian #57) passe la réponse dans `schema.safeParseAsync`. Une réponse hors contrat donne `{ ok: false, code: 'server.unexpected' }`.
+   `clientPost` ([api-client.ts](../../../../apps/web/lib/api/api-client.ts), Bastian #57) passe la réponse dans `schema.safeParseAsync`. Une réponse hors contrat donne `{ ok: false, code: 'server.unexpected' }`.
 5. **Le web utilise les types** ([choose-course.tsx](<../../../../apps/web/app/[locale]/(main)/onboarding/choose-course.tsx>)) : `const DAILY_GOALS: readonly DailyGoal[] = [10, 30, 60];`. Si le contrat retire une valeur, ce fichier ne compile plus.
 
 ### 3.5 Comment `@ft/shared` est construit et importé

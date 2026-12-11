@@ -6,10 +6,10 @@ import { MAX_AVATAR_BYTES, UpdateProfileSchema, type SessionUser } from '@ft/sha
 
 import { useRouter } from '@/i18n/navigation';
 
-import { removeAvatar, updateProfile, uploadAvatar } from '@/lib/auth-client';
-import { useErrorMessage } from '@/lib/error-message';
-import { Field, FormError, SubmitButton } from '@/components/form';
-import { Avatar } from '@/components/avatar';
+import { removeAvatar, updateProfile, uploadAvatar } from '@/lib/auth/auth-client';
+import { useErrorMessage } from '@/lib/i18n/error-message';
+import { Field, FormError, SubmitButton } from '@/components/common/form';
+import { Avatar } from '@/components/common/avatar';
 
 export function ProfileForm({ user }: { user: SessionUser }) {
   const router = useRouter();

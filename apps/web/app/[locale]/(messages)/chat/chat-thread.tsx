@@ -13,18 +13,18 @@ import { useFormatter, useTranslations } from 'next-intl';
 import { MessageTextSchema, SERVER_EVENTS, type MessagePage, type PublicUser } from '@ft/shared';
 
 import { Link } from '@/i18n/navigation';
-import { FormError, SECONDARY_BUTTON } from '@/components/form';
-import { Icon } from '@/components/icons';
-import { AvatarWithDot } from '@/components/presence-dot';
+import { FormError, SECONDARY_BUTTON } from '@/components/common/form';
+import { Icon } from '@/components/common/icons';
+import { AvatarWithDot } from '@/components/realtime/presence-dot';
 import {
   markRead,
   sendMessage,
   useServerEvent,
   useSocketStatus,
   useUnreadCounts,
-} from '@/components/tab-socket';
-import { fetchEarlierMessages, fetchNewestMessages } from '@/lib/conversations-client';
-import { useErrorMessage } from '@/lib/error-message';
+} from '@/components/realtime/tab-socket';
+import { fetchEarlierMessages, fetchNewestMessages } from '@/lib/chat/conversations-client';
+import { useErrorMessage } from '@/lib/i18n/error-message';
 import {
   addEarlier,
   catchUp,
@@ -33,7 +33,7 @@ import {
   mergeMessages,
   threadDays,
   type ThreadItem,
-} from '@/lib/thread';
+} from '@/lib/chat/thread';
 
 import { FriendStatus } from './conversation-list';
 

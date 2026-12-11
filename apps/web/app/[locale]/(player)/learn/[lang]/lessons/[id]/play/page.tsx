@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 
 import { playable } from '@/components/lesson/kinds';
-import { lessonPaths, lessonStage, lessonTitle, loadLesson } from '@/lib/lesson';
+import { lessonPaths, lessonStage, lessonTitle, loadLesson } from '@/lib/lesson/lesson';
 import { LessonPlayer } from './player';
 
 /** The attempt changes with every page: never cached. */

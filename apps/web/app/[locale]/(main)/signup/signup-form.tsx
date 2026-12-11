@@ -5,9 +5,9 @@ import { Link, useRouter } from '@/i18n/navigation';
 import { useTranslations } from 'next-intl';
 import { SignUpFormSchema } from '@ft/shared';
 
-import { signUp } from '@/lib/auth-client';
-import { useErrorMessage } from '@/lib/error-message';
-import { Field, FormError, PasswordField, SubmitButton } from '@/components/form';
+import { signUp } from '@/lib/auth/auth-client';
+import { useErrorMessage } from '@/lib/i18n/error-message';
+import { Field, FormError, PasswordField, SubmitButton } from '@/components/common/form';
 
 export function SignUpForm() {
   const router = useRouter();

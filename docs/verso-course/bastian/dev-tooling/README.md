@@ -292,7 +292,7 @@ sequenceDiagram
 
 **Monday morning, a teammate forgets to branch.**
 
-1. On `main`, they edit `apps/web/lib/api.ts`, `git add -A`, `git commit -m "fix: ..."`.
+1. On `main`, they edit `apps/web/lib/api/api.ts`, `git add -A`, `git commit -m "fix: ..."`.
 2. husky runs `.husky/pre-commit`. `git branch --show-current` prints `main`.
 3. They see "Commits go on a branch, not on main. Start one: git switch -c feat/your-change". Exit 1:
    no commit was made, and their changes are still staged.

@@ -55,11 +55,11 @@ Presque toutes les pages ici sont construites de la même façon. Pense à un re
 flowchart LR
   subgraph Server["Serveur (Next.js)"]
     P["page.tsx<br/>server component async"]
-    S["lib/session.ts<br/>lib/friends.ts<br/>lib/courses.ts"]
+    S["lib/auth/session.ts<br/>lib/social/friends.ts<br/>lib/courses/courses.ts"]
   end
   subgraph Browser["Navigateur"]
     F["xxx-form.tsx<br/>'use client'"]
-    C["lib/auth-client.ts<br/>lib/friends-client.ts<br/>lib/courses-client.ts"]
+    C["lib/auth/auth-client.ts<br/>lib/social/friends-client.ts<br/>lib/courses/courses-client.ts"]
   end
   API[("API NestJS")]
   P -->|"lit les données"| S --> API
@@ -152,17 +152,17 @@ export default async function HomePage() {
           </Link>
 ```
 
-- **Données :** `currentUser()` de [lib/session.ts](../../apps/web/lib/session.ts). Il renvoie l'utilisateur ou `null`. Il ne redirige jamais : la page d'accueil est pour tout le monde, donc si la vérification de session échoue, la page montre juste la version "non connecté".
+- **Données :** `currentUser()` de [lib/auth/session.ts](../../apps/web/lib/auth/session.ts). Il renvoie l'utilisateur ou `null`. Il ne redirige jamais : la page d'accueil est pour tout le monde, donc si la vérification de session échoue, la page montre juste la version "non connecté".
 - **Ce que l'utilisateur peut faire :** cliquer sur un bouton. Un visiteur connecté voit "Continue learning" (Continuer à apprendre) et va sur `/learn`. Un visiteur non connecté va sur `/signup`.
-- **Pourquoi `force-dynamic` :** le commentaire le dit : une copie construite une seule fois au moment du build, quand personne n'est connecté, montrerait à tout le monde le bouton "Start now" (Commencer). La lecture de la session l'empêche déjà : `currentUser()` lit les cookies de la requête (`cookies()` dans [lib/api.ts](../../apps/web/lib/api.ts)), et le `HeaderNav` du layout l'appelle aussi, donc Next.js rend la page à chaque requête, avec ou sans cette ligne. `force-dynamic` le dit explicitement, pour que la page ne dépende pas de cet effet de bord.
+- **Pourquoi `force-dynamic` :** le commentaire le dit : une copie construite une seule fois au moment du build, quand personne n'est connecté, montrerait à tout le monde le bouton "Start now" (Commencer). La lecture de la session l'empêche déjà : `currentUser()` lit les cookies de la requête (`cookies()` dans [lib/api/api.ts](../../apps/web/lib/api/api.ts)), et le `HeaderNav` du layout l'appelle aussi, donc Next.js rend la page à chaque requête, avec ou sans cette ligne. `force-dynamic` le dit explicitement, pour que la page ne dépende pas de cet effet de bord.
 
 Le logo utilise le `<Image>` de Next avec `width={896}` (deux fois la plus grande taille à l'écran, pour qu'il reste net sur un écran retina) et `priority` (le charger en premier, c'est l'image principale). Les classes `flex-col-reverse ... lg:flex-row` mettent le logo au-dessus du texte sur les petits écrans et à droite sur les grands.
 
 ---
 
-## Les morceaux de formulaire partagés — `components/form.tsx`
+## Les morceaux de formulaire partagés — `components/common/form.tsx`
 
-Avant les formulaires de connexion et d'inscription, il nous faut les petites pièces qui servent à les construire. [form.tsx](../../apps/web/components/form.tsx) est un fichier de **client component** (`'use client'`) qui exporte :
+Avant les formulaires de connexion et d'inscription, il nous faut les petites pièces qui servent à les construire. [form.tsx](../../apps/web/components/common/form.tsx) est un fichier de **client component** (`'use client'`) qui exporte :
 
 | Export                                                           | Ce que c'est                                                                                                                                                                        |
 | ---------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -382,9 +382,9 @@ export async function generateMetadata(): Promise<Metadata> {
 
 1. `event.preventDefault()` empêche le navigateur d'envoyer la page entière. On gère l'envoi en JavaScript.
 2. `FormData` lit les valeurs des inputs grâce à leur `name`.
-3. `SignUpFormSchema.safeParse(...)` vérifie les valeurs avec le schema Zod partagé. `safeParse` ne lance pas d'erreur : il renvoie `{ success, data }` ou `{ success: false, error }`. Le message d'erreur est un **code** (comme `password.tooShort`), et `errorMessage()` (la fonction que renvoie le hook `useErrorMessage()` de [lib/error-message.ts](../../apps/web/lib/error-message.ts), voir chapitre 4) le transforme en phrase dans la langue de la page. Seul le premier problème est affiché.
+3. `SignUpFormSchema.safeParse(...)` vérifie les valeurs avec le schema Zod partagé. `safeParse` ne lance pas d'erreur : il renvoie `{ success, data }` ou `{ success: false, error }`. Le message d'erreur est un **code** (comme `password.tooShort`), et `errorMessage()` (la fonction que renvoie le hook `useErrorMessage()` de [lib/i18n/error-message.ts](../../apps/web/lib/i18n/error-message.ts), voir chapitre 4) le transforme en phrase dans la langue de la page. Seul le premier problème est affiché.
 4. La valeur "confirmation du mot de passe" est retirée avant l'envoi, car l'API ne la connaît pas.
-5. `signUp()` de [lib/auth-client.ts](../../apps/web/lib/auth-client.ts) envoie `POST /api/auth/signup`. L'API crée l'utilisateur et pose le cookie de session.
+5. `signUp()` de [lib/auth/auth-client.ts](../../apps/web/lib/auth/auth-client.ts) envoie `POST /api/auth/signup`. L'API crée l'utilisateur et pose le cookie de session.
 6. En cas de succès, on va sur `/onboarding`. `router.replace` (et pas `push`) veut dire que le bouton Retour ne ramènera pas au formulaire d'inscription. `router.refresh()` fait réafficher l'en-tête, maintenant connecté.
 7. `finally` remet toujours `pending` à faux, même si quelque chose a lancé une erreur.
 
@@ -526,9 +526,9 @@ flowchart TD
 
 L'idée clé : **l'étape n'est pas gardée dans le state React**. Elle est calculée sur le serveur à partir des cours de l'utilisateur, à chaque affichage de la page. Un cours avec `level: null` veut dire "étape 1 faite, étape 2 pas faite". Donc un rafraîchissement, le bouton Retour ou un test de placement abandonné au milieu ramènent tous l'utilisateur à la bonne étape, sans effort.
 
-### `lib/onboarding.ts`
+### `lib/courses/onboarding.ts`
 
-[onboarding.ts](../../apps/web/lib/onboarding.ts) contient cette décision sous forme de fonction pure (pas de React, pas de fetch), donc elle est facile à tester.
+[onboarding.ts](../../apps/web/lib/courses/onboarding.ts) contient cette décision sous forme de fonction pure (pas de React, pas de fetch), donc elle est facile à tester.
 
 ```ts
 export type OnboardingStep =
@@ -564,7 +564,7 @@ export function resolveOnboardingStep(
 | sinon, un cours n'a pas de niveau                      | étape 2 pour le **plus récent** de ces cours (`findLast`)  |
 | sinon (chaque cours a un niveau)                       | étape 1, rien de sélectionné (ajout d'une nouvelle langue) |
 
-Le type de retour est une **union discriminée** : le champ `step` dit à TypeScript quel autre champ existe. [onboarding.test.ts](../../apps/web/lib/onboarding.test.ts) teste chaque ligne de ce tableau.
+Le type de retour est une **union discriminée** : le champ `step` dit à TypeScript quel autre champ existe. [onboarding.test.ts](../../apps/web/lib/courses/onboarding.test.ts) teste chaque ligne de ce tableau.
 
 ### `onboarding/page.tsx`
 
@@ -599,7 +599,7 @@ export default async function OnboardingPage({
 }
 ```
 
-- **Données :** `requireCourses()` de [lib/courses.ts](../../apps/web/lib/courses.ts) (`GET /api/courses`). Il redirige aussi un visiteur non connecté vers `/login`. Il donne la liste des cours et `activeLang`, le cours que l'utilisateur a utilisé en dernier.
+- **Données :** `requireCourses()` de [lib/courses/courses.ts](../../apps/web/lib/courses/courses.ts) (`GET /api/courses`). Il redirige aussi un visiteur non connecté vers `/login`. Il donne la liste des cours et `activeLang`, le cours que l'utilisateur a utilisé en dernier.
 - `searchParams` est une Promise dans cette version de Next.js, donc on l'attend avec `await`.
 - `?lang=` est vérifié avec `LanguageSchema`. Une mauvaise valeur (`?lang=xyz`) est simplement ignorée.
 - La page sert aussi à **ajouter une deuxième langue plus tard**. Le commentaire explique pourquoi elle n'est pas sous `/learn/[lang]` : le `[lang]` est justement ce que cette page choisit.
@@ -646,14 +646,14 @@ const DAILY_GOALS: readonly DailyGoal[] = [10, 30, 60];
       router.refresh();
 ```
 
-`startCourse()` de [lib/courses-client.ts](../../apps/web/lib/courses-client.ts) envoie `POST /api/courses`. Le cours est enregistré **tout de suite**, sans niveau. C'est ce qui permet à l'étape 2 de survivre à un rafraîchissement. Ensuite la page se recharge avec `?lang=` mis sur le nouveau cours, et `resolveOnboardingStep` renvoie maintenant l'étape 2.
+`startCourse()` de [lib/courses/courses-client.ts](../../apps/web/lib/courses/courses-client.ts) envoie `POST /api/courses`. Le cours est enregistré **tout de suite**, sans niveau. C'est ce qui permet à l'étape 2 de survivre à un rafraîchissement. Ensuite la page se recharge avec `?lang=` mis sur le nouveau cours, et `resolveOnboardingStep` renvoie maintenant l'étape 2.
 
 ### `onboarding/choose-level.tsx` — étape 2
 
 [choose-level.tsx](<../../apps/web/app/[locale]/(main)/onboarding/choose-level.tsx>) est un **client component**. Il reçoit le `course` en prop. Il montre le drapeau, le nom de la langue et l'objectif par jour, puis deux choix :
 
 - **Take the placement test** (Passer le test de niveau) : un simple lien vers `/learn/<lang>/placement`, l'examen de placement (chapitre 6). C'est l'examen lui-même qui enregistre le niveau.
-- **I already know my level** (Je connais déjà mon niveau) : ouvre le `LevelPicker` ([components/level-picker.tsx](../../apps/web/components/level-picker.tsx), expliqué au chapitre 6). L'utilisateur clique sur ce qu'il maîtrise déjà : `A0` (rien), `A1`, ... `C2`.
+- **I already know my level** (Je connais déjà mon niveau) : ouvre le `LevelPicker` ([components/courses/level-picker.tsx](../../apps/web/components/courses/level-picker.tsx), expliqué au chapitre 6). L'utilisateur clique sur ce qu'il maîtrise déjà : `A0` (rien), `A1`, ... `C2`.
 
 Le state a un type subtil :
 
@@ -693,7 +693,7 @@ Le state a un type subtil :
       router.refresh();
 ```
 
-- `nextLevel()` de [lib/level.ts](../../apps/web/lib/level.ts) transforme "maîtrisé" en "ce qu'il faut enseigner" : `A2` maîtrisé veut dire que le cours est `B1` ; rien de maîtrisé (`null`) veut dire `A1` ; `C2` reste `C2`.
+- `nextLevel()` de [lib/courses/level.ts](../../apps/web/lib/courses/level.ts) transforme "maîtrisé" en "ce qu'il faut enseigner" : `A2` maîtrisé veut dire que le cours est `B1` ; rien de maîtrisé (`null`) veut dire `A1` ; `C2` reste `C2`.
 - `setCourseLevel()` envoie `PATCH /api/courses/<lang>/level`. L'examen de placement n'appelle pas cet endpoint : l'API enregistre elle-même son niveau, avec la même méthode `CoursesService.setLevel()`. Donc le niveau n'a toujours qu'un seul endroit qui l'écrit.
 - `Promise.all` attend à la fois l'appel à l'API et un minuteur de 1,5 s. Si le réseau est lent, l'utilisateur n'attend pas 1,5 s **de plus** : les deux tournent en même temps. `LAUNCH_MS` (1500) correspond aux keyframes `launch` dans `app/globals.css`.
 - `prefersReducedMotion()` lit le réglage du système "réduire les animations". S'il est activé, il n'y a pas d'animation du tout et le minuteur est de 0 ms.
@@ -721,11 +721,11 @@ export function Rocket({ className, bob = true }: { className?: string; bob?: bo
 
 ---
 
-## Les avatars — `lib/avatar.ts` et `components/avatar.tsx`
+## Les avatars — `lib/social/avatar.ts` et `components/common/avatar.tsx`
 
 Les pages profil et amis montrent des avatars, alors regardons-les d'abord.
 
-[lib/avatar.ts](../../apps/web/lib/avatar.ts) a deux fonctions pures pour le **dessin de secours** (le cercle coloré avec une lettre, affiché quand il n'y a pas d'image envoyée). Elles sont dans `lib/` et pas dans le composant, pour que la suite de tests de lib puisse les tester sans DOM de navigateur.
+[lib/social/avatar.ts](../../apps/web/lib/social/avatar.ts) a deux fonctions pures pour le **dessin de secours** (le cercle coloré avec une lettre, affiché quand il n'y a pas d'image envoyée). Elles sont dans `lib/` et pas dans le composant, pour que la suite de tests de lib puisse les tester sans DOM de navigateur.
 
 ```ts
 /** Stable per name, so the same person keeps the same colour. */
@@ -745,9 +745,9 @@ export function avatarInitial(name: string): string {
 - `avatarHue` est un tout petit hash : le même nom donne toujours le même nombre entre 0 et 359, utilisé comme teinte de couleur.
 - `avatarInitial` utilise `[...name]` pour découper selon les vrais caractères (code points). `name[0]` couperait un emoji (ou un caractère rare hors du BMP) en deux, car ils prennent deux "code units" dans les chaînes JavaScript. Un caractère chinois courant n'en prend qu'une.
 
-[avatar.test.ts](../../apps/web/lib/avatar.test.ts) vérifie la majuscule, le cas de l'emoji, le secours `'?'` et que la teinte est stable.
+[avatar.test.ts](../../apps/web/lib/social/avatar.test.ts) vérifie la majuscule, le cas de l'emoji, le secours `'?'` et que la teinte est stable.
 
-[components/avatar.tsx](../../apps/web/components/avatar.tsx) est un composant sans `'use client'`, donc il peut tourner sur le serveur ou dans des client components.
+[components/common/avatar.tsx](../../apps/web/components/common/avatar.tsx) est un composant sans `'use client'`, donc il peut tourner sur le serveur ou dans des client components.
 
 ```tsx
 export function Avatar({ src, name, size }: { src: string | null; name: string; size: number }) {
@@ -798,7 +798,7 @@ export default async function ProfilePage() {
 
 Les classes `max-sm:flex-col-reverse` mettent l'avatar au-dessus du nom sur les téléphones.
 
-### `components/tutor-check.tsx` — la section du tuteur IA
+### `components/tutor/tutor-check.tsx` — la section du tuteur IA
 
 Tous les apprenants partagent l'unique clé LLM du serveur. Une mauvaise clé, un mauvais modèle et une panne de Google s'affichent tous "The tutor cannot answer right now" dans une leçon. Cette section fait la différence. La page affiche le titre "AI tutor" et sa phrase sur le serveur, puis `<TutorCheck />`, un **client component** :
 
@@ -815,7 +815,7 @@ Tous les apprenants partagent l'unique clé LLM du serveur. Une mauvaise clé, u
 </section>
 ```
 
-Comme le panneau 2FA, il charge ses données dans le navigateur, une seule fois, avec `useEffect` : `loadTutorInfo()` appelle `GET /api/tutor` ([lib/tutor-client.ts](../../apps/web/lib/tutor-client.ts)). Un `<dl>` montre ensuite le **Provider** (fournisseur : "Google Gemini", "Practice tutor (fixture), no key needed" ou "None, the tutor is off") et, quand il y en a un, le **Model** (modèle) dans un `<code>`. Son state vaut `TutorInfo | 'loading' | 'failed'`. Quand le chargement échoue, le `<dl>` est caché, et le test marche quand même : sa réponse remplit le fournisseur et le modèle.
+Comme le panneau 2FA, il charge ses données dans le navigateur, une seule fois, avec `useEffect` : `loadTutorInfo()` appelle `GET /api/tutor` ([lib/tutor/tutor-client.ts](../../apps/web/lib/tutor/tutor-client.ts)). Un `<dl>` montre ensuite le **Provider** (fournisseur : "Google Gemini", "Practice tutor (fixture), no key needed" ou "None, the tutor is off") et, quand il y en a un, le **Model** (modèle) dans un `<code>`. Son state vaut `TutorInfo | 'loading' | 'failed'`. Quand le chargement échoue, le `<dl>` est caché, et le test marche quand même : sa réponse remplit le fournisseur et le modèle.
 
 Le bouton **Test connection** (Tester la connexion) appelle `checkTutor()`, c'est-à-dire `POST /api/tutor/check` :
 
@@ -844,11 +844,11 @@ Le bouton **Test connection** (Tester la connexion) appelle `checkTutor()`, c'es
 | Conseil | `TutorCard.hint.<status>`, ce qu'il faut faire, par exemple "Whoever runs this server must set a new LLM_API_KEY in .env and restart the api." Le conseil de `quota_day` est un `select` ICU sur `hasTime` : "Google resets it around 9:00 AM." à partir du `retryAt` de la réponse, formaté dans la langue de la page à la minute près, ou "Google resets it at midnight Pacific time." quand Google n'a donné aucune attente.                    |
 | Heure   | "Answered in 171 ms, at 10:42:07 AM." quand Google a répondu (un statut HTTP est revenu), ou "Checked at 10:42:07 AM." pour la fixture, `disabled` et un test auquel Google n'a jamais répondu.                                                                                                                                                                                                                                                    |
 
-Le ton de chaque statut est dans [lib/tutor-status.ts](../../apps/web/lib/tutor-status.ts) : `ok` est bon ; `quota` et `unreachable` sont en attente (ils passent tout seuls en une minute) ; `invalid_key`, `model_not_found` et `unexpected` sont mauvais (il faut la personne qui gère le serveur), et `quota_day` aussi (le tuteur est absent jusqu'à ce que Google remette le quota à zéro) ; `fixture` et `disabled` sont de l'info. `TONE_CLASS` associe chaque ton à une couleur que l'app utilise déjà (`text-green-400`, `text-amber-300`, `text-red-400`, `text-slate-300`).
+Le ton de chaque statut est dans [lib/tutor/tutor-status.ts](../../apps/web/lib/tutor/tutor-status.ts) : `ok` est bon ; `quota` et `unreachable` sont en attente (ils passent tout seuls en une minute) ; `invalid_key`, `model_not_found` et `unexpected` sont mauvais (il faut la personne qui gère le serveur), et `quota_day` aussi (le tuteur est absent jusqu'à ce que Google remette le quota à zéro) ; `fixture` et `disabled` sont de l'info. `TONE_CLASS` associe chaque ton à une couleur que l'app utilise déjà (`text-green-400`, `text-amber-300`, `text-red-400`, `text-slate-300`).
 
 Le test demande un mot au modèle, comme le ferait la question d'un apprenant, donc `ok` affiche "Working: Google answered a test message." et son conseil dit ce que ça coûte : "Each test uses one request of the key's quota for today." Une clé au-delà de son quota distingue les deux quotas : `quota` est le quota de la minute ("The key is over its per-minute quota."), `quota_day` le quota du jour, avec la phrase même qu'un apprenant lit dans une leçon, `Errors.llm.quotaExhausted` : "The tutor has used up today's quota. It's back tomorrow." Les heures sont celles du navigateur, avec `toLocaleTimeString`. Le résultat n'apparaît qu'après un clic, donc le serveur ne l'affiche jamais, et les deux ne peuvent pas différer.
 
-Tests : [tutor-client.test.ts](../../apps/web/lib/tutor-client.test.ts) (les deux requêtes, un `429`, un statut hors du contrat, pas de réseau), [tutor-status.test.ts](../../apps/web/lib/tutor-status.test.ts) (un ton pour chaque statut, quatre couleurs différentes) et [tutor-check.test.tsx](../../apps/web/components/tutor-check.test.tsx) (le premier rendu, une phrase et un conseil pour chaque statut, la formulation de `ok`, le quota de la minute et celui du jour, avec et sans l'heure donnée par Google, un `unreachable` avec et sans statut HTTP). [messages.test.ts](../../apps/web/lib/messages.test.ts) vérifie que chaque statut a une phrase et un conseil, et chaque fournisseur un nom, dans les trois langues, et que `quota_day` dit ce que dit `llm.quotaExhausted`.
+Tests : [tutor-client.test.ts](../../apps/web/lib/tutor/tutor-client.test.ts) (les deux requêtes, un `429`, un statut hors du contrat, pas de réseau), [tutor-status.test.ts](../../apps/web/lib/tutor/tutor-status.test.ts) (un ton pour chaque statut, quatre couleurs différentes) et [tutor-check.test.tsx](../../apps/web/components/tutor/tutor-check.test.tsx) (le premier rendu, une phrase et un conseil pour chaque statut, la formulation de `ok`, le quota de la minute et celui du jour, avec et sans l'heure donnée par Google, un `unreachable` avec et sans statut HTTP). [messages.test.ts](../../apps/web/lib/i18n/messages.test.ts) vérifie que chaque statut a une phrase et un conseil, et chaque fournisseur un nom, dans les trois langues, et que `quota_day` dit ce que dit `llm.quotaExhausted`.
 
 ---
 
@@ -1017,9 +1017,9 @@ Le code et le mot de passe sont d'abord vérifiés dans le navigateur avec `Enab
 
 La page des amis et la page d'un utilisateur sont construites à partir de quelques composants partagés. Les voici, du plus petit au plus grand.
 
-### `lib/presence.ts` — qui est en ligne, d'après ce que l'onglet a entendu en dernier
+### `lib/realtime/presence.ts` — qui est en ligne, d'après ce que l'onglet a entendu en dernier
 
-[presence.ts](../../apps/web/lib/presence.ts) exporte `createPresenceMap()`. C'est un petit store : une `Map` qui va de l'id d'un utilisateur vers `true`/`false` (en ligne ou non), plus une liste d'"observateurs" à appeler quand quelque chose change.
+[presence.ts](../../apps/web/lib/realtime/presence.ts) exporte `createPresenceMap()`. C'est un petit store : une `Map` qui va de l'id d'un utilisateur vers `true`/`false` (en ligne ou non), plus une liste d'"observateurs" à appeler quand quelque chose change.
 
 ```ts
 export function createPresenceMap(): PresenceMap {
@@ -1055,15 +1055,15 @@ export function createPresenceMap(): PresenceMap {
 }
 ```
 
-Qui l'utilise : [components/tab-socket.ts](../../apps/web/components/tab-socket.ts) (chapitre 3) crée **une seule** map pour tout l'onglet du navigateur. Quand le WebSocket reçoit `presence:update`, il appelle `apply` ; sur `friend:removed` et `friend:accepted`, `forget` (le point d'un nouvel ami part alors du nouveau rendu serveur) ; à la déconnexion ou à une nouvelle connexion, `clear`. La map n'appelle les observateurs que quand une valeur change vraiment, donc React ne réaffiche pas pour rien.
+Qui l'utilise : [components/realtime/tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts) (chapitre 3) crée **une seule** map pour tout l'onglet du navigateur. Quand le WebSocket reçoit `presence:update`, il appelle `apply` ; sur `friend:removed` et `friend:accepted`, `forget` (le point d'un nouvel ami part alors du nouveau rendu serveur) ; à la déconnexion ou à une nouvelle connexion, `clear`. La map n'appelle les observateurs que quand une valeur change vraiment, donc React ne réaffiche pas pour rien.
 
 Pourquoi une map qui vit dans l'onglet, et pas dans une page ? Le commentaire le dit : Next.js peut restaurer une ancienne page depuis son cache quand tu appuies sur Retour. Cette ancienne page a été affichée avec d'anciennes valeurs "en ligne". La map se souvient de ce qui s'est passé pendant que la page n'était pas là. `get()` renvoie `undefined` pour un ami dont l'onglet n'a pas eu de nouvelles, et alors l'appelant utilise la valeur affichée par le serveur.
 
-[presence.test.ts](../../apps/web/lib/presence.test.ts) vérifie : undefined avant toute nouvelle, le dernier statut gagne, les observateurs ne sont appelés que sur de vrais changements, `forget`, `clear`, et le désabonnement.
+[presence.test.ts](../../apps/web/lib/realtime/presence.test.ts) vérifie : undefined avant toute nouvelle, le dernier statut gagne, les observateurs ne sont appelés que sur de vrais changements, `forget`, `clear`, et le désabonnement.
 
-### `components/presence-dot.tsx` — le point vert ou gris
+### `components/realtime/presence-dot.tsx` — le point vert ou gris
 
-[presence-dot.tsx](../../apps/web/components/presence-dot.tsx) est un **client component**, car le point doit changer sans recharger la page.
+[presence-dot.tsx](../../apps/web/components/realtime/presence-dot.tsx) est un **client component**, car le point doit changer sans recharger la page.
 
 ```tsx
 export function PresenceDot({ userId, online }: { userId: string; online: boolean }) {
@@ -1089,9 +1089,9 @@ export function PresenceDot({ userId, online }: { userId: string; online: boolea
 
 `AvatarWithDot` place un `Avatar` et, **seulement si `online` est donné**, un `PresenceDot` dans son coin en bas à droite. Pas de prop `online` veut dire pas de point. C'est voulu : seuls les amis ont le droit de voir quand tu es en ligne.
 
-### `components/user-row.tsx` — une personne dans une liste
+### `components/social/user-row.tsx` — une personne dans une liste
 
-[user-row.tsx](../../apps/web/components/user-row.tsx) n'a pas de `'use client'` ; il est affiché par les pages serveur. Il montre un avatar (peut-être avec un point), le nom sous forme de lien vers `/users/<id>`, une ligne facultative de langues, puis ses `children` (les boutons).
+[user-row.tsx](../../apps/web/components/social/user-row.tsx) n'a pas de `'use client'` ; il est affiché par les pages serveur. Il montre un avatar (peut-être avec un point), le nom sous forme de lien vers `/users/<id>`, une ligne facultative de langues, puis ses `children` (les boutons).
 
 ```tsx
         {/* No prefetch: a list of people would cost a render each against the rate limit. */}
@@ -1113,13 +1113,13 @@ export function PresenceDot({ userId, online }: { userId: string; online: boolea
 - `format.list(...)` de next-intl relie les noms comme le fait la langue : "French and German" en anglais, "français et allemand" en français.
 - Le conteneur des actions utilise `max-sm:basis-full` (sur téléphone, les boutons ont leur propre ligne sous le nom) et `sm:contents` (sur les écrans plus grands, le conteneur "disparaît" et les boutons se placent dans la ligne).
 
-### `components/message-link.tsx`
+### `components/social/message-link.tsx`
 
-[message-link.tsx](../../apps/web/components/message-link.tsx) est un lien stylé comme un bouton secondaire, vers `/chat?with=<userId>` (les pages de chat sont dans [08-chat.md](08-chat.md)). Son texte est juste "Message", sans le nom, pour qu'on ne le confonde jamais avec le lien du profil juste à côté. Il a aussi `prefetch={false}`, pour la même raison que `UserRow`.
+[message-link.tsx](../../apps/web/components/social/message-link.tsx) est un lien stylé comme un bouton secondaire, vers `/chat?with=<userId>` (les pages de chat sont dans [08-chat.md](08-chat.md)). Son texte est juste "Message", sans le nom, pour qu'on ne le confonde jamais avec le lien du profil juste à côté. Il a aussi `prefetch={false}`, pour la même raison que `UserRow`.
 
-### `components/friend-buttons.tsx` — ajouter, accepter, refuser, annuler, retirer
+### `components/social/friend-buttons.tsx` — ajouter, accepter, refuser, annuler, retirer
 
-[friend-buttons.tsx](../../apps/web/components/friend-buttons.tsx) est un fichier de **client component**. Il exporte `FriendButton`, `RequestButtons` et `RemoveFriendButton`.
+[friend-buttons.tsx](../../apps/web/components/social/friend-buttons.tsx) est un fichier de **client component**. Il exporte `FriendButton`, `RequestButtons` et `RemoveFriendButton`.
 
 ```tsx
 type Action = 'add' | 'accept' | 'decline' | 'cancelRequest';
@@ -1134,7 +1134,7 @@ const ACTIONS = {
 } satisfies Record<...>;
 ```
 
-Un server component ne peut pas passer une **fonction** en prop à un client component (les fonctions ne peuvent pas être envoyées sur le réseau). Donc la page serveur passe un **nom** comme `action="add"`, et ce tableau transforme le nom en fonction et en style. Les fonctions d'écriture sont dans [lib/friends-client.ts](../../apps/web/lib/friends-client.ts) :
+Un server component ne peut pas passer une **fonction** en prop à un client component (les fonctions ne peuvent pas être envoyées sur le réseau). Donc la page serveur passe un **nom** comme `action="add"`, et ce tableau transforme le nom en fonction et en style. Les fonctions d'écriture sont dans [lib/social/friends-client.ts](../../apps/web/lib/social/friends-client.ts) :
 
 | Action                     | Fonction              | Appel API                                   |
 | -------------------------- | --------------------- | ------------------------------------------- |
@@ -1214,7 +1214,7 @@ La page est rafraîchie **même quand l'appel échoue**. Le commentaire au-dessu
   ]);
 ```
 
-**Données** (toutes venant de [lib/friends.ts](../../apps/web/lib/friends.ts), chargées en parallèle avec `Promise.all`) :
+**Données** (toutes venant de [lib/social/friends.ts](../../apps/web/lib/social/friends.ts), chargées en parallèle avec `Promise.all`) :
 
 | Helper             | Appel API                        | Donne                                                                                  |
 | ------------------ | -------------------------------- | -------------------------------------------------------------------------------------- |
@@ -1262,9 +1262,9 @@ async function SearchAction({ relation, userId }: { relation: Relation; userId: 
 }
 ```
 
-`relationTo(lists, userId)` (dans `lib/friends.ts`) regarde dans tes trois listes et renvoie `'friend'`, `'received'`, `'sent'` ou `'none'`.
+`relationTo(lists, userId)` (dans `lib/social/friends.ts`) regarde dans tes trois listes et renvoie `'friend'`, `'received'`, `'sent'` ou `'none'`.
 
-**Mises à jour en direct :** `<RefreshOn events={FRIEND_EVENTS} />` ([components/refresh-on.tsx](../../apps/web/components/refresh-on.tsx), chapitre 3) n'affiche rien. Il écoute sur le WebSocket de l'onglet les événements `friend:request`, `friend:accepted` et `friend:removed`, et appelle `router.refresh()` quand l'un d'eux arrive. Donc si quelqu'un t'envoie une demande, elle apparaît sur ta page d'amis sans recharger. Il rafraîchit aussi après la reconnexion du socket, car les événements envoyés pendant la coupure sont perdus.
+**Mises à jour en direct :** `<RefreshOn events={FRIEND_EVENTS} />` ([components/realtime/refresh-on.tsx](../../apps/web/components/realtime/refresh-on.tsx), chapitre 3) n'affiche rien. Il écoute sur le WebSocket de l'onglet les événements `friend:request`, `friend:accepted` et `friend:removed`, et appelle `router.refresh()` quand l'un d'eux arrive. Donc si quelqu'un t'envoie une demande, elle apparaît sur ta page d'amis sans recharger. Il rafraîchit aussi après la reconnexion du socket, car les événements envoyés pendant la coupure sont perdus.
 
 ### `friends/friend-search.tsx`
 
@@ -1366,9 +1366,9 @@ Ce sont les mêmes composants que sur la page des amis, donc les appels à l'API
 
 Le sujet du projet rejette un projet sans politique de confidentialité ni conditions d'utilisation. Donc cette partie est construite pour être **testable**.
 
-### `lib/legal.ts` — la forme d'un document légal
+### `lib/legal/legal.ts` — la forme d'un document légal
 
-[legal.ts](../../apps/web/lib/legal.ts) :
+[legal.ts](../../apps/web/lib/legal/legal.ts) :
 
 ```ts
 /**
@@ -1387,9 +1387,9 @@ Il exporte :
 - Les types `LegalSection` (`id`, `heading`, `paragraphs`) et `LegalDocument` (`slug`, `title`, `description`, `lastUpdated`, `intro`, `sections`). `lastUpdated` est une chaîne fixe : calculer une date au moment de l'affichage donnerait une valeur différente entre le serveur et le navigateur et casserait l'hydratation (chapitre 1).
 - `legalDocumentText`, `legalDocumentLength`, `legalSectionIds` : des helpers qui assemblent tout le texte, le mesurent, et listent les ids des sections. Les tests les utilisent.
 
-### `lib/legal-content/` — le texte en trois langues
+### `lib/legal/content/` — le texte en trois langues
 
-[en.ts](../../apps/web/lib/legal-content/en.ts), [fr.ts](../../apps/web/lib/legal-content/fr.ts) et [de.ts](../../apps/web/lib/legal-content/de.ts) exportent chacun `privacyPolicy`, `termsOfService` et `legalDocuments` (une liste des deux). Le texte est de la simple donnée :
+[en.ts](../../apps/web/lib/legal/content/en.ts), [fr.ts](../../apps/web/lib/legal/content/fr.ts) et [de.ts](../../apps/web/lib/legal/content/de.ts) exportent chacun `privacyPolicy`, `termsOfService` et `legalDocuments` (une liste des deux). Le texte est de la simple donnée :
 
 ```ts
 export const privacyPolicy: LegalDocument = {
@@ -1409,7 +1409,7 @@ export const privacyPolicy: LegalDocument = {
 
 La politique de confidentialité a 12 sections (champ d'application, données collectées, pourquoi, traitement par l'IA avec Google Gemini, durée de conservation, partage, cookies, tes droits, sécurité, âge, changements, contact). Les conditions en ont 11 (acceptation, conditions d'accès, usage acceptable, contenu de l'IA, ton contenu, amis et messages, disponibilité, résiliation, limites de responsabilité, droit applicable, contact). Les trois fichiers utilisent les **mêmes ids de section**, donc un lien comme `/fr/privacy#retention` marche dans toutes les langues.
 
-[index.ts](../../apps/web/lib/legal-content/index.ts) est le registre :
+[index.ts](../../apps/web/lib/legal/content/index.ts) est le registre :
 
 ```ts
 const CATALOGUE: Partial<Record<Locale, LegalContent>> = { en, fr, de };
@@ -1424,11 +1424,11 @@ export function getLegalContent(locale: Locale): LegalContent {
 
 `getLegalContent` revient à l'anglais pour une langue sans texte. Le commentaire explique : afficher une 404 ou une page vide ferait échouer le sujet, donc un vrai texte dans une autre langue vaut mieux.
 
-[legal.test.ts](../../apps/web/lib/legal.test.ts) vérifie chaque document : au moins 1500 caractères, des ids de section uniques, aucune section vide, une date fixe, les metadata présentes, et que chaque langue garde les ids de section anglais.
+[legal.test.ts](../../apps/web/lib/legal/legal.test.ts) vérifie chaque document : au moins 1500 caractères, des ids de section uniques, aucune section vide, une date fixe, les metadata présentes, et que chaque langue garde les ids de section anglais.
 
-### `components/legal-article.tsx`
+### `components/legal/legal-article.tsx`
 
-[legal-article.tsx](../../apps/web/components/legal-article.tsx) est un **server component** async qui dessine un `LegalDocument` :
+[legal-article.tsx](../../apps/web/components/legal/legal-article.tsx) est un **server component** async qui dessine un `LegalDocument` :
 
 ```tsx
 export async function LegalArticle({ doc }: { doc: LegalDocument }) {
@@ -1478,9 +1478,9 @@ Ils lisent la `locale` dans l'URL, choisissent le document, et en tirent le titr
 
 ---
 
-## `components/flag.tsx`
+## `components/common/flag.tsx`
 
-[flag.tsx](../../apps/web/components/flag.tsx) dessine un petit drapeau pour une langue qu'on peut apprendre (`fr`, `de`, `en`) en SVG inline. L'onboarding l'utilise pour les boutons de langue et à côté du nom du cours.
+[flag.tsx](../../apps/web/components/common/flag.tsx) dessine un petit drapeau pour une langue qu'on peut apprendre (`fr`, `de`, `en`) en SVG inline. L'onboarding l'utilise pour les boutons de langue et à côté du nom du cours.
 
 ```tsx
 export function Flag({ lang, className }: { lang: Language; className?: string }) {
@@ -1516,7 +1516,7 @@ export function Flag({ lang, className }: { lang: Language; className?: string }
 - Les boutons d'amis reçoivent un **nom** d'action de la page serveur, rafraîchissent la page après chaque écriture (même ratée), et restent désactivés jusqu'à l'arrivée de la page fraîche.
 - La recherche d'amis écrit seulement `?q=` dans l'URL ; c'est la page serveur qui fait la recherche, donc les rafraîchissements en direct gardent des résultats justes.
 - Seuls les amis voient un point de présence. Le point lit une map de présence commune à tout l'onglet, alimentée par le WebSocket, et revient à la valeur du serveur sinon.
-- Le texte légal est de la donnée (`lib/legal-content/*`), avec les mêmes ids de section dans chaque langue, un secours en anglais, et des tests qui vérifient un minimum de 1500 caractères.
+- Le texte légal est de la donnée (`lib/legal/content/*`), avec les mêmes ids de section dans chaque langue, un secours en anglais, et des tests qui vérifient un minimum de 1500 caractères.
 
 ---
 

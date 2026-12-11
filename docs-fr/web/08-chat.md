@@ -26,8 +26,8 @@ Deux canaux sont utilisés :
 
 | Canal                 | Sert à                                                                                  | Code                                                                                                                           |
 | --------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| HTTP (`fetch`)        | Premier affichage de la page, « charger plus ancien », rattrapage après une reconnexion | [conversations.ts](../../apps/web/lib/conversations.ts), [conversations-client.ts](../../apps/web/lib/conversations-client.ts) |
-| WebSocket (socket.io) | Envoyer (`dm:send`), marquer comme lu (`dm:read`), recevoir (`dm:message`, `dm:unread`) | [tab-socket.ts](../../apps/web/components/tab-socket.ts), [send-message.ts](../../apps/web/lib/send-message.ts)                |
+| HTTP (`fetch`)        | Premier affichage de la page, « charger plus ancien », rattrapage après une reconnexion | [conversations.ts](../../apps/web/lib/chat/conversations.ts), [conversations-client.ts](../../apps/web/lib/chat/conversations-client.ts) |
+| WebSocket (socket.io) | Envoyer (`dm:send`), marquer comme lu (`dm:read`), recevoir (`dm:message`, `dm:unread`) | [tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts), [send-message.ts](../../apps/web/lib/chat/send-message.ts)                |
 
 Un **WebSocket** est une connexion qui reste ouverte, donc le serveur peut envoyer des nouvelles au navigateur à tout
 moment. HTTP, c'est « demander, puis recevoir une réponse » ; un WebSocket, c'est « garder la ligne de téléphone ouverte ».
@@ -207,11 +207,11 @@ est rendue à nouveau depuis le serveur, parce que ça change les personnes à q
 
 ---
 
-## `lib/conversations.ts` et `lib/conversations-client.ts` — les appels HTTP
+## `lib/chat/conversations.ts` et `lib/chat/conversations-client.ts` — les appels HTTP
 
 Comme les autres fichiers d'API (chapitre 4), il y a une **moitié serveur** et une **moitié navigateur**.
 
-[conversations.ts](../../apps/web/lib/conversations.ts) (serveur, utilisé par `page.tsx`) :
+[conversations.ts](../../apps/web/lib/chat/conversations.ts) (serveur, utilisé par `page.tsx`) :
 
 ```ts
 export async function requireConversations(): Promise<Conversation[]> {
@@ -227,7 +227,7 @@ export async function loadMessagePage(userId: string): Promise<MessagePage> {
 }
 ```
 
-[conversations-client.ts](../../apps/web/lib/conversations-client.ts) (navigateur, utilisé par `chat-thread.tsx`) :
+[conversations-client.ts](../../apps/web/lib/chat/conversations-client.ts) (navigateur, utilisé par `chat-thread.tsx`) :
 
 ```ts
 export function fetchNewestMessages(userId: string): Promise<ApiResult<MessagePage>> {
@@ -253,7 +253,7 @@ Les formes des données viennent de `@ft/shared` ([message.ts](../../packages/sh
 Un **cursor** est un marque-page : « donne-moi les messages avant celui-ci ». Ici c'est l'id du message le plus ancien de la
 page. C'est mieux que « page numéro 3 », parce que les nouveaux messages ne décalent pas les pages.
 
-Tests : [conversations-client.test.ts](../../apps/web/lib/conversations-client.test.ts) vérifie l'URL avec et
+Tests : [conversations-client.test.ts](../../apps/web/lib/chat/conversations-client.test.ts) vérifie l'URL avec et
 sans `cursor`, et qu'un échec revient sous forme de code.
 
 ---
@@ -499,9 +499,9 @@ et `keyCode === 229` le détecte sur Safari.
 
 ---
 
-## `lib/send-message.ts` — `dm:send` et son ack
+## `lib/chat/send-message.ts` — `dm:send` et son ack
 
-[send-message.ts](../../apps/web/lib/send-message.ts) contient la logique d'envoi. Elle est gardée en dehors de `tab-socket.ts` pour
+[send-message.ts](../../apps/web/lib/chat/send-message.ts) contient la logique d'envoi. Elle est gardée en dehors de `tab-socket.ts` pour
 pouvoir être testée avec un faux socket (le vrai a besoin d'un navigateur). `tab-socket.ts` l'appelle simplement :
 
 ```ts
@@ -550,7 +550,7 @@ export async function sendMessageOver(
 `SendSocket` est une petite interface : juste `connected` et `timeout(...).emitWithAck(...)`. Le test passe un faux
 objet avec cette forme.
 
-Tests : [send-message.test.ts](../../apps/web/lib/send-message.test.ts) — succès, refus hors ligne (rien
+Tests : [send-message.test.ts](../../apps/web/lib/chat/send-message.test.ts) — succès, refus hors ligne (rien
 d'envoyé), timeout, un code de refus, `server.unexpected`, et de mauvaises réponses.
 
 ---
@@ -601,9 +601,9 @@ chapitre 9 de l'API) :
 
 ---
 
-## `lib/thread.ts` — la fusion, gardée pure
+## `lib/chat/thread.ts` — la fusion, gardée pure
 
-[thread.ts](../../apps/web/lib/thread.ts) contient les règles de fusion sous forme de **fonctions pures** : elles prennent seulement des valeurs et
+[thread.ts](../../apps/web/lib/chat/thread.ts) contient les règles de fusion sous forme de **fonctions pures** : elles prennent seulement des valeurs et
 renvoient de nouvelles valeurs, sans React, sans réseau. Ça les rend faciles à tester.
 
 ### `mergeMessages`
@@ -677,16 +677,16 @@ Renvoie les options d'`Intl.DateTimeFormat` : seulement l'heure pour un message 
 décidé dans le fuseau horaire du **lecteur** (celui de son compte). Si le navigateur ne connaît pas ce nom de fuseau, il se rabat
 sur le fuseau du navigateur lui-même (`knownZone`).
 
-Tests : [thread.test.ts](../../apps/web/lib/thread.test.ts) couvre chaque cas : doublons, même milliseconde, un rattrapage
+Tests : [thread.test.ts](../../apps/web/lib/chat/thread.test.ts) couvre chaque cas : doublons, même milliseconde, un rattrapage
 qui rejoint ou non, un message entendu pendant le fetch, une page plus ancienne jetée, et les formats d'heure.
 
 ---
 
-## Les compteurs de non-lus : `lib/unread.ts`, `tab-socket.ts`, `unread-badge.tsx`
+## Les compteurs de non-lus : `lib/realtime/unread.ts`, `tab-socket.ts`, `unread-badge.tsx`
 
 ### Le store
 
-[unread.ts](../../apps/web/lib/unread.ts) crée un petit store (magasin de données) qui vit aussi longtemps que le socket de l'onglet (pas une seule
+[unread.ts](../../apps/web/lib/realtime/unread.ts) crée un petit store (magasin de données) qui vit aussi longtemps que le socket de l'onglet (pas une seule
 page), donc le badge de l'en-tête est juste sur **chaque** page.
 
 Le serveur envoie toujours **l'image complète** (`dm:unread` = `{ counts: { userId: n }, at }`), jamais « +1 ». Donc un
@@ -738,7 +738,7 @@ gagne. Le serveur envoie un `dm:unread` à chaque connexion, donc ce passage se 
 
 ### Le badge
 
-[unread-badge.tsx](../../apps/web/components/unread-badge.tsx) :
+[unread-badge.tsx](../../apps/web/components/menu/unread-badge.tsx) :
 
 ```tsx
 export function UnreadBadge({ count }: { count: number | undefined }) {
@@ -757,9 +757,9 @@ export function UnreadTotalBadge() {
 - L'œil voit `99+` ; un lecteur d'écran entend la phrase complète avec le nombre exact.
 - `CountBadge` est la pastille rouge : les chiffres pour l'œil, la phrase en `sr-only`.
 - `UnreadBadge` est utilisé pour chaque ligne de la liste des conversations. `UnreadTotalBadge` est sur la ligne Messages dans le
-  menu ([session-nav.tsx](../../apps/web/components/session-nav.tsx)). Le bouton du menu affiche `MenuBadge` : le même total
+  menu ([session-nav.tsx](../../apps/web/components/shell/session-nav.tsx)). Le bouton du menu affiche `MenuBadge` : le même total
   plus les demandes d'ami en attente, pour que le nombre se voie quand le menu est fermé
-  ([header-menu.tsx](../../apps/web/components/header-menu.tsx), chapitre 3).
+  ([header-menu.tsx](../../apps/web/components/menu/header-menu.tsx), chapitre 3).
 
 ```mermaid
 flowchart LR
@@ -772,16 +772,16 @@ flowchart LR
   SO -->|"dm:read"| API
 ```
 
-Tests : [unread.test.ts](../../apps/web/lib/unread.test.ts) — rien avant le premier snapshot, remplacer et pas fusionner,
+Tests : [unread.test.ts](../../apps/web/lib/realtime/unread.test.ts) — rien avant le premier snapshot, remplacer et pas fusionner,
 snapshots dans le désordre, ceux qui écoutent prévenus même sans changement, clear, `badgeText`, `unreadTotal`, le store des
 demandes d'ami et `menuTotal`.
 
 ---
 
-## La présence : `presence-dot.tsx` et `lib/presence.ts`
+## La présence : `presence-dot.tsx` et `lib/realtime/presence.ts`
 
-Le chapitre 3 couvre [presence.ts](../../apps/web/lib/presence.ts) et les listeners du socket. Dans le chat, c'est utilisé par
-`AvatarWithDot` dans [presence-dot.tsx](../../apps/web/components/presence-dot.tsx), dans chaque ligne de la liste et dans
+Le chapitre 3 couvre [presence.ts](../../apps/web/lib/realtime/presence.ts) et les listeners du socket. Dans le chat, c'est utilisé par
+`AvatarWithDot` dans [presence-dot.tsx](../../apps/web/components/realtime/presence-dot.tsx), dans chaque ligne de la liste et dans
 l'en-tête du fil :
 
 ```tsx
@@ -812,13 +812,13 @@ export function AvatarWithDot({
   tant que l'onglet n'a rien entendu sur cet ami. Vert quand il est en ligne, gris sinon, avec un libellé « Online »/« Offline » pour les
   lecteurs d'écran.
 
-Tests : [presence.test.ts](../../apps/web/lib/presence.test.ts).
+Tests : [presence.test.ts](../../apps/web/lib/realtime/presence.test.ts).
 
 ---
 
 ## `message-link.tsx` — la porte d'entrée
 
-[message-link.tsx](../../apps/web/components/message-link.tsx) est le bouton « Message » sur la
+[message-link.tsx](../../apps/web/components/social/message-link.tsx) est le bouton « Message » sur la
 [page des amis](<../../apps/web/app/[locale]/(main)/friends/page.tsx>) et sur un
 [profil utilisateur](<../../apps/web/app/[locale]/(main)/users/[id]/page.tsx>) :
 
@@ -839,11 +839,11 @@ lien du profil juste à côté. Pas de prefetch, encore pour la limite de requê
 
 ---
 
-## La reconnexion : `lib/reconnect.ts` (en bref)
+## La reconnexion : `lib/realtime/reconnect.ts` (en bref)
 
 Le chapitre 3 explique la boucle de nouvel essai en détail. Pour le chat, ce qui compte :
 
-| Événement           | Règle dans [reconnect.ts](../../apps/web/lib/reconnect.ts) | Ce que voit le chat                                                                                                                                 |
+| Événement           | Règle dans [reconnect.ts](../../apps/web/lib/realtime/reconnect.ts) | Ce que voit le chat                                                                                                                                 |
 | ------------------- | ---------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Connexion perdue    | `afterDisconnect` → `'reconnect'`                          | statut `reconnecting` ; les envois échouent tout de suite (`network.unreachable`)                                                                   |
 | Nouvel essai        | `backoffMs` : 1, 2, 4, 8, puis 10 s, ±25 % au hasard       | `apiIsUp()` vérifie `/healthz/api` avant de se connecter                                                                                            |
@@ -869,15 +869,15 @@ sequenceDiagram
   T->>T: catchUp(held, newest, before)
 ```
 
-Tests : [reconnect.test.ts](../../apps/web/lib/reconnect.test.ts).
+Tests : [reconnect.test.ts](../../apps/web/lib/realtime/reconnect.test.ts).
 
 ---
 
-## `lib/serial-queue.ts` — pas une partie du chat
+## `lib/utils/serial-queue.ts` — pas une partie du chat
 
-[serial-queue.ts](../../apps/web/lib/serial-queue.ts) lance des tâches async l'une après l'autre, dans l'ordre. Il était listé
+[serial-queue.ts](../../apps/web/lib/utils/serial-queue.ts) lance des tâches async l'une après l'autre, dans l'ordre. Il était listé
 avec les fichiers du chat, mais le chat ne l'utilise **pas** : le `Composer` permet un envoi à la fois avec son drapeau `sending`
-à la place. Son seul utilisateur est [use-course-save.ts](../../apps/web/lib/use-course-save.ts) (chapitre 6), pour que deux sauvegardes
+à la place. Son seul utilisateur est [use-course-save.ts](../../apps/web/lib/courses/use-course-save.ts) (chapitre 6), pour que deux sauvegardes
 du même réglage arrivent au serveur dans l'ordre où l'apprenant les a faites. Le chapitre 9 parcourt son test.
 
 ---

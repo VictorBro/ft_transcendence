@@ -192,7 +192,7 @@ Anna sends Ben a friend request. Ben has /friends open in two tabs.
 4. Every tab on /friends renders `<RefreshOn events={FRIEND_EVENTS} />`. On the event it calls
    `router.refresh()`:
 
-[apps/web/components/refresh-on.tsx](../../../../apps/web/components/refresh-on.tsx#L33-L38)
+[apps/web/components/realtime/refresh-on.tsx](../../../../apps/web/components/realtime/refresh-on.tsx#L33-L38)
 
 ```tsx
 function RefreshOnEvent({ event }: { event: ServerEventName }) {

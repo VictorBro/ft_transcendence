@@ -4,7 +4,7 @@ import { useEffect, useId } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { lessons } from '@ft/shared';
 
-import { pick } from '@/lib/localized';
+import { pick } from '@/lib/i18n/localized';
 import { MatchingBoard } from '../board';
 import { Flashcards } from '../flashcards';
 import { GenderPage } from '../gender-page';

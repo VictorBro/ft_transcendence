@@ -1,7 +1,7 @@
 # Les erreurs traduites : des codes, pas des phrases
 
 > **PR concernée :** **#26** (la même que le reste du module i18n). Point d'entrée de la partie : [README.md](README.md).
-> **Fichiers principaux :** [errors.ts](../../../../packages/shared/src/schemas/errors.ts), [error-message.ts](../../../../apps/web/lib/error-message.ts), les règles Zod de [user.ts](../../../../packages/shared/src/schemas/user.ts) et [two-factor.ts](../../../../packages/shared/src/schemas/two-factor.ts), l'espace de noms `Errors` des catalogues.
+> **Fichiers principaux :** [errors.ts](../../../../packages/shared/src/schemas/errors.ts), [error-message.ts](../../../../apps/web/lib/i18n/error-message.ts), les règles Zod de [user.ts](../../../../packages/shared/src/schemas/user.ts) et [two-factor.ts](../../../../packages/shared/src/schemas/two-factor.ts), l'espace de noms `Errors` des catalogues.
 > **Pas à moi :** le pipe `CodeValidationPipe` et le filtre `ErrorCodeFilter` (Endrit, #126), le client HTTP actuel `api-client.ts` (Bastian, #57), et la plupart des 66 codes d'aujourd'hui (j'en ai posé 26 ; chacun, moi compris, en ajoute avec ses fonctionnalités).
 > **Module du sujet :** le Minor i18n, point « All user-facing text must be translatable » : [../../../modules/i18n.md](../../../modules/i18n.md).
 > **La suite de l'histoire :** [../../endrit/error-codes/README.md](../../endrit/error-codes/README.md) (#126).
@@ -40,12 +40,12 @@ Image : l'API envoie un **numéro de panneau**. Chaque pays a son panneau, avec 
 | [packages/shared/src/schemas/two-factor.ts](../../../../packages/shared/src/schemas/two-factor.ts) | Les règles des codes 2FA. | Fichier de Victor (#5). Mêmes remplacements par moi (#26), complétés par Endrit (#126). |
 | [apps/api/src/auth/auth.service.ts](../../../../apps/api/src/auth/auth.service.ts), [auth.controller.ts](../../../../apps/api/src/auth/auth.controller.ts), [two-factor.service.ts](../../../../apps/api/src/auth/two-factor.service.ts), [users.service.ts](../../../../apps/api/src/users/users.service.ts) | Les exceptions lancées par l'API. | Code de Victor. Dans #26 j'ai changé **seulement le texte** de 10 `throw` : une phrase devient un code. |
 | [apps/api/src/app.setup.ts](../../../../apps/api/src/app.setup.ts) | La mise en route de l'API. | Fichier de Victor. Dans #26 : un commentaire qui écrit la règle. Endrit y a branché son pipe et son filtre (#126). |
-| [apps/web/lib/error-message.ts](../../../../apps/web/lib/error-message.ts) | `useErrorMessage()` : un code devient une phrase. | moi (#26). Victor a raccourci le commentaire (#27). Anaïs a ajouté `useCallback` (#104). |
-| [apps/web/lib/api-client.ts](../../../../apps/web/lib/api-client.ts) | `readCode()` : lit le code dans la réponse de l'API. | J'ai écrit `readCode` dans `auth-client.ts` (#26). Bastian l'a déplacé ici dans son client générique (#57). |
-| [apps/web/lib/auth-client.ts](../../../../apps/web/lib/auth-client.ts) | Les appels du navigateur vers l'API (connexion, profil...). | Fichier de Victor (#5). Dans #26 : le résultat d'un échec porte `code` au lieu de `message`. Réécrit par Bastian (#57). |
-| [apps/web/components/form.tsx](../../../../apps/web/components/form.tsx) | `Field`, `FormError`, `SubmitButton`. | Fichier de Victor (#5). Dans #26 : le texte « Working… » du bouton devient `t('working')`. `FormError` n'a pas changé : il affiche la phrase déjà traduite. |
+| [apps/web/lib/i18n/error-message.ts](../../../../apps/web/lib/i18n/error-message.ts) | `useErrorMessage()` : un code devient une phrase. | moi (#26). Victor a raccourci le commentaire (#27). Anaïs a ajouté `useCallback` (#104). |
+| [apps/web/lib/api/api-client.ts](../../../../apps/web/lib/api/api-client.ts) | `readCode()` : lit le code dans la réponse de l'API. | J'ai écrit `readCode` dans `auth-client.ts` (#26). Bastian l'a déplacé ici dans son client générique (#57). |
+| [apps/web/lib/auth/auth-client.ts](../../../../apps/web/lib/auth/auth-client.ts) | Les appels du navigateur vers l'API (connexion, profil...). | Fichier de Victor (#5). Dans #26 : le résultat d'un échec porte `code` au lieu de `message`. Réécrit par Bastian (#57). |
+| [apps/web/components/common/form.tsx](../../../../apps/web/components/common/form.tsx) | `Field`, `FormError`, `SubmitButton`. | Fichier de Victor (#5). Dans #26 : le texte « Working… » du bouton devient `t('working')`. `FormError` n'a pas changé : il affiche la phrase déjà traduite. |
 | [apps/web/messages/fr.json](../../../../apps/web/messages/fr.json) (et `en`, `de`) | Le groupe `Errors` : une phrase par code. | moi (#26) pour les 26 premiers, puis toute l'équipe. |
-| [apps/web/lib/messages.test.ts](../../../../apps/web/lib/messages.test.ts), [schemas.test.ts](../../../../packages/shared/src/schemas/schemas.test.ts) | Les deux tests qui tiennent le contrat. | moi (#26), cas ajoutés depuis par les autres. |
+| [apps/web/lib/i18n/messages.test.ts](../../../../apps/web/lib/i18n/messages.test.ts), [schemas.test.ts](../../../../packages/shared/src/schemas/schemas.test.ts) | Les deux tests qui tiennent le contrat. | moi (#26), cas ajoutés depuis par les autres. |
 
 ```mermaid
 flowchart LR
@@ -299,8 +299,8 @@ Deuxième cas : le formulaire est correct, mais l'email est déjà pris.
 | Test | Ce qu'il prouve |
 |---|---|
 | [schemas.test.ts](../../../../packages/shared/src/schemas/schemas.test.ts) : `validation messages`, `%s reports codes, not prose` | Pour chaque schéma, une entrée refusée donne des issues dont le `message` est un code de la liste. Protège contre les messages anglais par défaut de Zod. J'ai écrit le test et ses 8 premiers cas (#26). Les autres cas ont été ajoutés depuis. |
-| [messages.test.ts](../../../../apps/web/lib/messages.test.ts) : `translates exactly the declared error codes` | Dans chaque langue, les clés de `Errors` sont **exactement** `ERROR_CODES`. Un code sans phrase, ou une phrase sans code, fait échouer. |
-| [auth-client.test.ts](../../../../apps/web/lib/auth-client.test.ts) : `surfaces the first code of a validation array`, `falls back to a generic code...`, `reports a dead network rather than throwing` | Le client rend le premier code d'un tableau, `server.unexpected` sans code, `network.unreachable` sans réseau. Fichier de Victor, adapté aux codes par moi (#26), réécrit par Bastian (#57). |
+| [messages.test.ts](../../../../apps/web/lib/i18n/messages.test.ts) : `translates exactly the declared error codes` | Dans chaque langue, les clés de `Errors` sont **exactement** `ERROR_CODES`. Un code sans phrase, ou une phrase sans code, fait échouer. |
+| [auth-client.test.ts](../../../../apps/web/lib/auth/auth-client.test.ts) : `surfaces the first code of a validation array`, `falls back to a generic code...`, `reports a dead network rather than throwing` | Le client rend le premier code d'un tableau, `server.unexpected` sans code, `network.unreachable` sans réseau. Fichier de Victor, adapté aux codes par moi (#26), réécrit par Bastian (#57). |
 | [error-codes.e2e-spec.ts](../../../../apps/api/test/error-codes.e2e-spec.ts) | Pas à moi : Endrit (#126). Une requête par source d'erreur de l'API. |
 
 Les deux premiers tests sont les deux moitiés du contrat : le code partagé **n'émet que des codes**, et le web **doit une phrase à chaque code**.
@@ -310,7 +310,7 @@ Les deux premiers tests sont les deux moitiés du contrat : le code partagé **n
 pnpm --filter @ft/shared test
 
 # La moitié « chaque code a ses trois phrases »
-pnpm --filter @ft/shared run build && pnpm --filter @ft/web exec vitest run lib/messages.test.ts
+pnpm --filter @ft/shared run build && pnpm --filter @ft/web exec vitest run lib/i18n/messages.test.ts
 ```
 
 ## 7. Les concepts à savoir expliquer
@@ -331,7 +331,7 @@ R : L'API ne connaît pas la langue du lecteur. Elle est dans l'adresse du navig
 R : C'est possible, mais il faudrait des catalogues dans l'API aussi, et l'en-tête dit la langue du navigateur, pas celle de la page. Quelqu'un peut lire `/de/...` avec un navigateur français. Avec les codes, il y a un seul endroit où sont les phrases.
 
 **Q : Où un code devient-il une phrase ?**
-R : À un seul endroit : `useErrorMessage()` dans `apps/web/lib/error-message.ts`. Il lit le groupe `Errors` du catalogue.
+R : À un seul endroit : `useErrorMessage()` dans `apps/web/lib/i18n/error-message.ts`. Il lit le groupe `Errors` du catalogue.
 
 **Q : Que voit l'utilisateur si l'API envoie un code que le web ne connaît pas ?**
 R : `isErrorCode` répond faux, donc on affiche `Errors.unknown` : « Une erreur est survenue. Réessaie. » dans sa langue. Pas le code brut, pas de l'anglais.

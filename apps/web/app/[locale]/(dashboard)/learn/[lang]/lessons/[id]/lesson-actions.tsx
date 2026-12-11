@@ -4,14 +4,14 @@ import { useEffect, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { LocaleSchema, type Language } from '@ft/shared';
 
-import { FormError, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/form';
+import { FormError, PRIMARY_BUTTON, SECONDARY_BUTTON } from '@/components/common/form';
 import { ConfirmDialog } from '@/components/lesson/confirm-dialog';
 import { Link, useRouter } from '@/i18n/navigation';
-import { useErrorMessage } from '@/lib/error-message';
-import type { LessonStage } from '@/lib/lesson';
-import { forgetAttempt, isStale, rememberAttempt, startAttempt } from '@/lib/lesson-client';
-import { preparePlayerNavigation } from '@/lib/lesson-history';
-import type { Cursor } from '@/lib/lesson-cursor';
+import { useErrorMessage } from '@/lib/i18n/error-message';
+import type { LessonStage } from '@/lib/lesson/lesson';
+import { forgetAttempt, isStale, rememberAttempt, startAttempt } from '@/lib/lesson/lesson-client';
+import { preparePlayerNavigation } from '@/lib/lesson/history';
+import type { Cursor } from '@/lib/lesson/cursor';
 
 /** Starts (or retakes) the lesson, then opens the player. */
 function useStartLesson(lang: Language, id: string, playPath: string) {

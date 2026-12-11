@@ -169,7 +169,7 @@ Un **kind** (grammaire, vocabulaire, fonctions, lecture) apporte une table « ty
 
 ---
 
-## Les helpers côté serveur : [lib/lesson.ts](../../apps/web/lib/lesson.ts)
+## Les helpers côté serveur : [lib/lesson/lesson.ts](../../apps/web/lib/lesson/lesson.ts)
 
 Les trois pages commencent de la même façon, donc elles partagent `loadLesson`. C'est le **guard** (garde) des pages de leçon :
 
@@ -225,9 +225,9 @@ export function lessonStage(attempt: AttemptRead['attempt']): LessonStage {
 }
 ```
 
-Testé dans `lib/lesson.test.ts` (l'ordre du guard, le titre, l'étape).
+Testé dans `lib/lesson/lesson.test.ts` (l'ordre du guard, le titre, l'étape).
 
-### [lib/lesson-cursor.ts](../../apps/web/lib/lesson-cursor.ts)
+### [lib/lesson/cursor.ts](../../apps/web/lib/lesson/cursor.ts)
 
 Un tout petit fichier partagé par les pages serveur et le code du navigateur (donc il n'importe ni l'un ni l'autre) :
 
@@ -340,7 +340,7 @@ Il ne rend rien (`return null`). C'est un petit composant de « comportement ».
 
 ---
 
-## Les helpers navigateur pour l'attempt : [lib/lesson-client.ts](../../apps/web/lib/lesson-client.ts) (en bref)
+## Les helpers navigateur pour l'attempt : [lib/lesson/lesson-client.ts](../../apps/web/lib/lesson/lesson-client.ts) (en bref)
 
 Le chapitre [04-talking-to-the-api.md](04-talking-to-the-api.md) explique `clientGet` / `clientPost` et `ApiResult`. Ce fichier a trois parties.
 
@@ -377,9 +377,9 @@ L'index de la page **et** l'id de l'attempt sont envoyés. Si le cursor du serve
 
 Chaque accès au stockage est dans un `try/catch` : le stockage peut être désactivé (navigation privée) ou plein, et la leçon doit quand même marcher.
 
-Testé dans `lib/lesson-client.test.ts` (« the attempt routes », « the tab memory », « the drafts »).
+Testé dans `lib/lesson/lesson-client.test.ts` (« the attempt routes », « the tab memory », « the drafts »).
 
-### [lib/lesson-history.ts](../../apps/web/lib/lesson-history.ts)
+### [lib/lesson/history.ts](../../apps/web/lib/lesson/history.ts)
 
 Le bouton ✕ du player doit se comporter comme Retour **si** le player a été ouvert depuis la page de leçon, et sinon aller sur la page de leçon. Ce fichier s'en souvient, dans l'entrée de l'historique du navigateur elle-même :
 
@@ -401,7 +401,7 @@ export function recordPlayerOrigin(pagePath: string) {
 2. Quand le player se monte, `recordPlayerOrigin` le stocke dans `history.state` sous `ftLessonSource`. `history.state` survit à un rechargement et à Avancer.
 3. `playerHasLessonOrigin` le relit.
 
-Testé dans `lib/lesson-history.test.ts`.
+Testé dans `lib/lesson/history.test.ts`.
 
 ---
 
@@ -798,11 +798,11 @@ Le player donne au timer `key={`${view.attemptId}:${page.index}`}`, donc chaque 
 
 ### [components/lesson/countdown.tsx](../../apps/web/components/lesson/countdown.tsx)
 
-La boîte dessinée par le timer de l'examen et par la page de survol de la lecture. Elle affiche le libellé, le temps en `m:ss` (`clock()` de `lib/clock`) et une barre. Les 10 dernières secondes sont en rouge. Pour l'accessibilité, le temps a `role="timer"` et un `aria-label` comme « Time left: 0:45 » ; le libellé visible est `aria-hidden` pour ne pas être lu deux fois. Un timer n'est pas une région live : rien n'est annoncé chaque seconde.
+La boîte dessinée par le timer de l'examen et par la page de survol de la lecture. Elle affiche le libellé, le temps en `m:ss` (`clock()` de `lib/utils/clock`) et une barre. Les 10 dernières secondes sont en rouge. Pour l'accessibilité, le temps a `role="timer"` et un `aria-label` comme « Time left: 0:45 » ; le libellé visible est `aria-hidden` pour ne pas être lu deux fois. Un timer n'est pas une région live : rien n'est annoncé chaque seconde.
 
 ---
 
-## La navigation : [components/lesson/navigation.tsx](../../apps/web/components/lesson/navigation.tsx) et [lib/lesson-navigation.ts](../../apps/web/lib/lesson-navigation.ts)
+## La navigation : [components/lesson/navigation.tsx](../../apps/web/components/lesson/navigation.tsx) et [lib/lesson/navigation.ts](../../apps/web/lib/lesson/navigation.ts)
 
 La barre latérale liste les **points** de la leçon (les points d'enseignement numérotés) et l'examen final. La version téléphone est une bande de marqueurs ronds avec une infobulle.
 
@@ -824,7 +824,7 @@ outline.pages.forEach((page, index) => {
 });
 ```
 
-Un nouveau point commence avec chaque page de présentation, ou avec une page d'entraînement dont le libellé `step` est différent de la précédente. Chaque point reçoit aussi une couleur de `SECTION_COLORS` (une par section). Testé dans `lib/lesson-navigation.test.ts`.
+Un nouveau point commence avec chaque page de présentation, ou avec une page d'entraînement dont le libellé `step` est différent de la précédente. Chaque point reçoit aussi une couleur de `SECTION_COLORS` (une par section). Testé dans `lib/lesson/navigation.test.ts`.
 
 `LessonNavigation` construit ensuite les lignes : `current` (cette page appartient au point), `done` (on a dépassé sa dernière page), ou « pas encore ouvert ». **Pendant l'examen**, la barre latérale passe à une ligne par page d'examen (« Page 1 · 5 questions · 60 s », ✓ quand c'est répondu) et une note qui dit qu'on ne peut pas revenir en arrière. La bande téléphone garde les lignes de la leçon ; un appui sur un marqueur ouvre ou ferme une infobulle, fermée par un clic à l'extérieur ou Échap (deux listeners sur `document` dans un `useEffect`).
 
@@ -870,7 +870,7 @@ Le commentaire dit tout :
 | `FeedbackNote`                        | Le texte de correction : résultat, « la réponse était … », « … est accepté aussi », et l'explication.                                                                                                                                                                                                               |
 | `UnitControl`                         | Un `switch` sur `unit.kind` pour choisir l'un des quatre contrôles.                                                                                                                                                                                                                                                 |
 
-`TextControl` utilise `gluedAfter` de [lib/lesson-gap.ts](../../apps/web/lib/lesson-gap.ts) :
+`TextControl` utilise `gluedAfter` de [lib/lesson/gap.ts](../../apps/web/lib/lesson/gap.ts) :
 
 ```ts
 export function gluedAfter(after: string | undefined, lang: Language): boolean {
@@ -879,7 +879,7 @@ export function gluedAfter(after: string | undefined, lang: Language): boolean {
 }
 ```
 
-Il dit si le texte après un trou doit y être collé (« un ___. » n'a pas d'espace avant le point). La typographie française garde une espace avant `? ! ; :`, donc ceux-là ne se collent qu'en anglais et en allemand. Utilisé aussi par la page des résultats. Testé dans `lib/lesson-gap.test.ts`.
+Il dit si le texte après un trou doit y être collé (« un ___. » n'a pas d'espace avant le point). La typographie française garde une espace avant `? ! ; :`, donc ceux-là ne se collent qu'en anglais et en allemand. Utilisé aussi par la page des résultats. Testé dans `lib/lesson/gap.test.ts`.
 
 ### [board.tsx](../../apps/web/components/lesson/board.tsx) — le tableau d'association (« B2 »)
 
@@ -1024,9 +1024,9 @@ Helpers : `splitLine` coupe « Marc: Bonjour ! » en rôle et texte ; `otherRole
 
 `ListeningChoice` affiche toujours « Show the text » : sans voix dans le navigateur, c'est le seul moyen d'avancer.
 
-### [kinds/reading.tsx](../../apps/web/components/lesson/kinds/reading.tsx) et [lib/reading.ts](../../apps/web/lib/reading.ts)
+### [kinds/reading.tsx](../../apps/web/components/lesson/kinds/reading.tsx) et [lib/lesson/reading.ts](../../apps/web/lib/lesson/reading.ts)
 
-La logique sans navigateur est dans `lib/reading.ts`, et les composants dessinent seulement ce qu'elle renvoie.
+La logique sans navigateur est dans `lib/lesson/reading.ts`, et les composants dessinent seulement ce qu'elle renvoie.
 
 `markKeywords(paragraph, highlights)` coupe un paragraphe en segments `{ text, mark }`. Les règles du commentaire : chaque occurrence est marquée, la plus longue d'abord quand deux se chevauchent (« on se voit » avant « on »), et seulement des mots entiers (« avant » pas à l'intérieur de « auparavant », avec la classe Unicode `[\p{L}\p{N}]`).
 
@@ -1047,7 +1047,7 @@ export function readSkim(kept: string | null, now: number, seconds: number): Ski
 }
 ```
 
-Donc un rechargement ne redonne pas le temps, et ne remontre pas le document. `skimValue` écrit l'état sous la forme `"reading:<deadline>"` ou `"question"` ; `secondsLeft` fait le même calcul de date limite que le timer de l'examen. Testé dans `lib/reading.test.ts`.
+Donc un rechargement ne redonne pas le temps, et ne remontre pas le document. `skimValue` écrit l'état sous la forme `"reading:<deadline>"` ou `"question"` ; `secondsLeft` fait le même calcul de date limite que le timer de l'examen. Testé dans `lib/lesson/reading.test.ts`.
 
 Les composants :
 
@@ -1076,7 +1076,7 @@ Les états de `SkimDocument` : `null` avant l'hydratation (il dessine une case v
 
 Après l'entraînement et avant l'examen, il y a une page de **discussion** : l'apprenant peut poser des questions sur la leçon à un tuteur IA. L'examen se fait ensuite sans le tuteur.
 
-### [lib/discussion-client.ts](../../apps/web/lib/discussion-client.ts) (en bref ; voir aussi le [chapitre 4](04-talking-to-the-api.md))
+### [lib/lesson/discussion-client.ts](../../apps/web/lib/lesson/discussion-client.ts) (en bref ; voir aussi le [chapitre 4](04-talking-to-the-api.md))
 
 Le serveur répond avec des **Server-Sent Events (SSE)** : une longue réponse HTTP qui envoie de petits événements texte l'un après l'autre. Le navigateur a un `EventSource` intégré pour les SSE, mais il ne fait que du GET sans body. Ici on doit faire un POST avec le message et l'historique, donc le code utilise `fetch` et lit le body **à la main** :
 
@@ -1119,7 +1119,7 @@ try {
 - Refusé **avant** le stream (400, 404, 409, 429) : une erreur JSON normale, avec `retryAfter` sur un 429.
 - La connexion qui se termine sans `done`, ou l'`AbortSignal` qui se déclenche (Stop), renvoie `network.unreachable`. Le `finally` annule le reader pour que la réponse se ferme.
 
-Testé dans `lib/discussion-client.test.ts`.
+Testé dans `lib/lesson/discussion-client.test.ts`.
 
 ### [components/lesson/discussion.tsx](../../apps/web/components/lesson/discussion.tsx)
 
@@ -1149,7 +1149,7 @@ Il n'y a pas de nouveau state pour ça. `thinking = isThinking(asking)` (de `dis
 - **Entendu :** un `<p aria-live="polite" className="sr-only">` après la liste contient `t('tutorThinking')` tant que `thinking` est vrai, et rien sinon. Il est toujours sur la page, parce qu'un lecteur d'écran annonce plus sûrement une région live déjà là qu'une région ajoutée avec son texte. Il est hors de la liste, qui est `aria-busy` pendant que la réponse arrive. Il utilise `aria-live`, pas `role="status"` : le compte à rebours du 429 garde le seul rôle status de la section. Son texte part au premier mot, donc il est dit une fois par message, pas une fois par morceau.
 - Les points s'affichent tout de suite, sans délai. Sur la fixture, ils durent environ 50 ms. Avec Gemini, ils durent jusqu'au premier mot du modèle.
 
-Testé dans `lib/discussion-client.test.ts` (`isThinking` à travers un heartbeat, un morceau vide et le premier mot), `components/lesson/discussion.test.tsx` (la région live vide est sur la page avant tout message, sans points et sans `role="status"`), `tutor-answer.test.tsx` (les points), et `e2e/tests/discussion.spec.ts` (les points et leur texte pendant qu'une requête retenue attend ; plus de points après Stop, une réponse, une erreur ou un 429).
+Testé dans `lib/lesson/discussion-client.test.ts` (`isThinking` à travers un heartbeat, un morceau vide et le premier mot), `components/lesson/discussion.test.tsx` (la région live vide est sur la page avant tout message, sans points et sans `role="status"`), `tutor-answer.test.tsx` (les points), et `e2e/tests/discussion.spec.ts` (les points et leur texte pendant qu'une requête retenue attend ; plus de points après Stop, une réponse, une erreur ou un 429).
 
 ### Séquence : poser une question au tuteur
 
@@ -1209,7 +1209,7 @@ Le même fichier contient `TutorThinking`, les trois points montrés avant le pr
 
 ---
 
-## La synthèse vocale : [components/lesson/speech.tsx](../../apps/web/components/lesson/speech.tsx) et [lib/voice.ts](../../apps/web/lib/voice.ts)
+## La synthèse vocale : [components/lesson/speech.tsx](../../apps/web/components/lesson/speech.tsx) et [lib/speech/voice.ts](../../apps/web/lib/speech/voice.ts)
 
 La **Web Speech API** a une partie appelée `speechSynthesis` : le navigateur (ou le système d'exploitation) lit du texte à voix haute. Pas de serveur, pas de coût. Rien dans une leçon n'a **besoin** d'une voix : sans voix pour la langue du cours, les boutons Écouter ne sont tout simplement pas rendus.
 
@@ -1266,7 +1266,7 @@ Le classement est une liste de nombres comparés un par un (comme trier des mots
 
 `spokenText(text)` nettoie le texte avant qu'il soit prononcé : un trou (`___`) devient une pause (`, `), `a / b` devient `a, b`, et les symboles Markdown sont enlevés, pour que la voix ne dise pas « underscore underscore ».
 
-Testé dans `lib/voice.test.ts` (`pickVoice`, `spokenText`).
+Testé dans `lib/speech/voice.test.ts` (`pickVoice`, `spokenText`).
 
 ---
 
@@ -1276,7 +1276,7 @@ Un server component. Il charge la leçon ; s'il n'y a pas de résultats (`read.a
 
 Il rend `<FreshOnReturn>` et `<ResultsReview>` avec :
 
-- un emplacement **résumé** : `<FinishXp>` (la carte XP, de `components/gamification.tsx`) avec les actions (Recommencer si jouable, Retour au cours), la progression de l'objectif du jour, le meilleur score, et les totaux de l'entraînement et de l'examen ;
+- un emplacement **résumé** : `<FinishXp>` (la carte XP, de `components/courses/gamification.tsx`) avec les actions (Recommencer si jouable, Retour au cours), la progression de l'objectif du jour, le meilleur score, et les totaux de l'entraînement et de l'examen ;
 - un **panneau par étape** (`results.steps`), chacun avec une liste de `ResultRow` pour les lignes de cette étape.
 
 `points(n)` affiche au plus une décimale (« 7.5 », « 12 ») : les demi-points existent.
@@ -1305,7 +1305,7 @@ Encore `useSyncExternalStore`, cette fois sur `window.location.hash` avec l'év�
 
 Chaque panneau a un bandeau avec le score de la partie, coloré selon son pourcentage.
 
-### [lib/result-part.ts](../../apps/web/lib/result-part.ts) et [lib/result-score-tone.ts](../../apps/web/lib/result-score-tone.ts)
+### [lib/lesson/result-part.ts](../../apps/web/lib/lesson/result-part.ts) et [lib/lesson/result-score-tone.ts](../../apps/web/lib/lesson/result-score-tone.ts)
 
 ```ts
 export function resultPart(hash: string, count: number, fallback: number): number {
@@ -1318,7 +1318,7 @@ export function resultPart(hash: string, count: number, fallback: number): numbe
 
 `#part-3` → index 2 ; tout ce qui n'est pas valide → la valeur de repli (la première étape d'examen). `resultScoreTone(score)` associe un pourcentage à une classe CSS : ≥ 90 `score-excellent`, ≥ 70 `score-passed`, ≥ 50 `score-partial`, sinon `score-low`. Les deux ont de petits tests.
 
-### [lib/xp-breakdown.ts](../../apps/web/lib/xp-breakdown.ts)
+### [lib/gamification/xp-breakdown.ts](../../apps/web/lib/gamification/xp-breakdown.ts)
 
 La carte XP dit de quoi sont faits les XP. `xpBreakdown(finish)` découpe `xpGained` en lignes :
 
@@ -1338,7 +1338,7 @@ return {
 };
 ```
 
-La part de la leçon, c'est ce qui reste après le bonus de l'objectif du jour (`GOAL_XP`) et le bonus du défi (`CHALLENGE_XP`). Un cas spécial : une ancienne fin de leçon (faite avant que les XP existent) a `goalJustMet` mais n'a rien gagné. Alors il n'y a pas de lignes (on n'affiche pas un montant qui n'a jamais été donné), et `legacyGoal` dit que l'objectif a été atteint. `FinishXp` dans `components/gamification.tsx` nomme seulement les lignes. Testé dans `lib/xp-breakdown.test.ts`.
+La part de la leçon, c'est ce qui reste après le bonus de l'objectif du jour (`GOAL_XP`) et le bonus du défi (`CHALLENGE_XP`). Un cas spécial : une ancienne fin de leçon (faite avant que les XP existent) a `goalJustMet` mais n'a rien gagné. Alors il n'y a pas de lignes (on n'affiche pas un montant qui n'a jamais été donné), et `legacyGoal` dit que l'objectif a été atteint. `FinishXp` dans `components/courses/gamification.tsx` nomme seulement les lignes. Testé dans `lib/gamification/xp-breakdown.test.ts`.
 
 ---
 

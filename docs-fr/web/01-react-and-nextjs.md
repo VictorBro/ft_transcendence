@@ -31,7 +31,7 @@ flowchart LR
   A --> D[("PostgreSQL / Redis")]
 ```
 
-Caddy est la porte d'entrée. Il envoie les requêtes `/api/...` à NestJS et tout le reste à Next.js. Next.js appelle aussi l'API lui-même, depuis le serveur, par le réseau Docker interne (voir [lib/api.ts](../../apps/web/lib/api.ts), `DEFAULT_API_INTERNAL_URL = 'http://api:3001'`).
+Caddy est la porte d'entrée. Il envoie les requêtes `/api/...` à NestJS et tout le reste à Next.js. Next.js appelle aussi l'API lui-même, depuis le serveur, par le réseau Docker interne (voir [lib/api/api.ts](../../apps/web/lib/api/api.ts), `DEFAULT_API_INTERNAL_URL = 'http://api:3001'`).
 
 ### HTML, CSS et JavaScript dans le navigateur
 
@@ -103,14 +103,14 @@ Les règles du JSX à connaître :
 - `{ ... }` ouvre une « fenêtre JavaScript » : `{t('heading')}` met le résultat d'un appel de fonction dans la page.
 - L'attribut HTML `class` s'écrit `className` (parce que `class` est un mot réservé en JS), et `for` s'écrit `htmlFor`.
 - Un component renvoie un seul élément racine. Pour en renvoyer plusieurs sans enveloppe, utilise un **fragment** `<>...</>` (tu le verras dans `ProfileAction` dans la page utilisateur).
-- Renvoyer `null` veut dire « ne rien dessiner ». [time-zone-sync.tsx](../../apps/web/components/time-zone-sync.tsx) renvoie `null` : il fait seulement un travail, il n'affiche rien.
+- Renvoyer `null` veut dire « ne rien dessiner ». [time-zone-sync.tsx](../../apps/web/components/sync/time-zone-sync.tsx) renvoie `null` : il fait seulement un travail, il n'affiche rien.
 - Les conditions utilisent du JS normal : `cond ? <A /> : <B />` ou `cond ? <A /> : null`.
 
 ### Components et props
 
 Les **props** (propriétés) sont les entrées d'un component, comme les arguments d'une fonction. Un parent les passe comme des attributs, et l'enfant les reçoit dans un seul objet. Pour l'enfant, elles sont en lecture seule.
 
-Le meilleur exemple est [components/shell.tsx](../../apps/web/components/shell.tsx), le cadre dans lequel chaque page s'affiche :
+Le meilleur exemple est [components/shell/shell.tsx](../../apps/web/components/shell/shell.tsx), le cadre dans lequel chaque page s'affiche :
 
 ```tsx
 export interface ShellProps {
@@ -160,7 +160,7 @@ export default async function MainLayout({ children }: { children: ReactNode }) 
 
 Les props viennent du parent. Le **state** (état) est la mémoire propre du component : une valeur qui peut changer avec le temps, comme « le bouton est-il occupé ? ». Quand le state change, React redessine le component avec la nouvelle valeur.
 
-Un **hook** est une fonction dont le nom commence par `use`. Les hooks permettent à un component de se brancher sur des fonctionnalités de React (mémoire, effets de bord...). `useState` est le premier. Tiré de [log-out-button.tsx](../../apps/web/components/log-out-button.tsx) :
+Un **hook** est une fonction dont le nom commence par `use`. Les hooks permettent à un component de se brancher sur des fonctionnalités de React (mémoire, effets de bord...). `useState` est le premier. Tiré de [log-out-button.tsx](../../apps/web/components/menu/log-out-button.tsx) :
 
 ```tsx
 export function LogOutButton() {
@@ -193,7 +193,7 @@ export function LogOutButton() {
 
 `useState(false)` renvoie une paire : la valeur actuelle (`pending`) et un setter (`setPending`). Appeler `setPending(true)` ne change pas `pending` sur place. Ça demande à React de relancer `LogOutButton()`, et dans ce nouveau passage `pending` vaut `true`, donc le bouton affiche "Signing out..." (« Déconnexion... ») et il est désactivé.
 
-Les règles des hooks (vérifiées par ESLint, voir section 7) : appelle les hooks seulement au premier niveau d'un component ou d'un autre hook, jamais dans un `if` ou une boucle. Le commentaire dans [refresh-on.tsx](../../apps/web/components/refresh-on.tsx) montre que l'app respecte ça : _"One component per event: a hook cannot run in a loop."_ (un component par événement : un hook ne peut pas tourner dans une boucle).
+Les règles des hooks (vérifiées par ESLint, voir section 7) : appelle les hooks seulement au premier niveau d'un component ou d'un autre hook, jamais dans un `if` ou une boucle. Le commentaire dans [refresh-on.tsx](../../apps/web/components/realtime/refresh-on.tsx) montre que l'app respecte ça : _"One component per event: a hook cannot run in a loop."_ (un component par événement : un hook ne peut pas tourner dans une boucle).
 
 ### Le rendu et le re-rendu
 
@@ -220,7 +220,7 @@ React garde une copie légère du dernier résultat et compare le nouveau avec. 
 
 Le rendu doit être « pur » : calculer du JSX à partir des props et du state, rien d'autre. Le travail qui touche le monde extérieur (timers, appels réseau, APIs du navigateur, sockets) va dans un **effect** (effet). `useEffect(fn, deps)` lance `fn` _après_ que React a dessiné l'écran, et le relance seulement quand une valeur de la liste `deps` change.
 
-[time-zone-sync.tsx](../../apps/web/components/time-zone-sync.tsx) lit le fuseau horaire du navigateur et l'enregistre s'il est différent de celui stocké :
+[time-zone-sync.tsx](../../apps/web/components/sync/time-zone-sync.tsx) lit le fuseau horaire du navigateur et l'enregistre s'il est différent de celui stocké :
 
 ```tsx
   useEffect(() => {
@@ -268,30 +268,30 @@ Une recherche dans `apps/web` (`app`, `components`, `lib`) trouve ces hooks. Cha
 
 | Hook                   | Vient de                            | Ce qu'il fait                                                                                    | Vrai exemple                                                                                                           |
 | ---------------------- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| `useState`             | react                               | Mémoire du component qui déclenche un re-rendu                                                   | `pending` dans [log-out-button.tsx](../../apps/web/components/log-out-button.tsx)                                      |
-| `useEffect`            | react                               | Lancer des effets de bord après le rendu, avec cleanup                                           | [time-zone-sync.tsx](../../apps/web/components/time-zone-sync.tsx)                                                     |
-| `useRef`               | react                               | Mémoire qui ne déclenche **pas** de re-rendu ; peut aussi tenir un élément du DOM                | `inFlight`, `rejected` dans time-zone-sync ; `wasAway` dans [refresh-on.tsx](../../apps/web/components/refresh-on.tsx) |
-| `useId`                | react                               | Un id unique, le même sur le serveur et dans le navigateur                                       | la paire label/input dans [form.tsx](../../apps/web/components/form.tsx)                                               |
+| `useState`             | react                               | Mémoire du component qui déclenche un re-rendu                                                   | `pending` dans [log-out-button.tsx](../../apps/web/components/menu/log-out-button.tsx)                                      |
+| `useEffect`            | react                               | Lancer des effets de bord après le rendu, avec cleanup                                           | [time-zone-sync.tsx](../../apps/web/components/sync/time-zone-sync.tsx)                                                     |
+| `useRef`               | react                               | Mémoire qui ne déclenche **pas** de re-rendu ; peut aussi tenir un élément du DOM                | `inFlight`, `rejected` dans time-zone-sync ; `wasAway` dans [refresh-on.tsx](../../apps/web/components/realtime/refresh-on.tsx) |
+| `useId`                | react                               | Un id unique, le même sur le serveur et dans le navigateur                                       | la paire label/input dans [form.tsx](../../apps/web/components/common/form.tsx)                                               |
 | `useMemo`              | react                               | Retenir une valeur calculée jusqu'à ce que ses deps changent                                     | `keep` dans [player.tsx](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/play/player.tsx>)          |
 | `useCallback`          | react                               | Retenir une fonction jusqu'à ce que ses deps changent                                            | `show` et `hold` dans player.tsx                                                                                       |
 | `useTransition`        | react                               | Marquer une mise à jour comme « pas urgente » et obtenir un drapeau `pending`                    | [friend-search.tsx](<../../apps/web/app/[locale]/(main)/friends/friend-search.tsx>)                                    |
 | `useLayoutEffect`      | react                               | Comme `useEffect`, mais tourne avant que le navigateur dessine                                   | garder la position du scroll dans [chat-thread.tsx](<../../apps/web/app/[locale]/(messages)/chat/chat-thread.tsx>)     |
-| `useSyncExternalStore` | react                               | Lire une valeur qui vit hors de React et refaire le rendu quand elle change                      | état du socket, compteurs de non-lus dans [tab-socket.ts](../../apps/web/components/tab-socket.ts)                     |
+| `useSyncExternalStore` | react                               | Lire une valeur qui vit hors de React et refaire le rendu quand elle change                      | état du socket, compteurs de non-lus dans [tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts)                     |
 | `useEffectEvent`       | react                               | Une fonction qu'un effect peut appeler, qui voit toujours les dernières props, sans être une dep | `zero` dans exam-timer.tsx                                                                                             |
 | `useRouter`            | next-intl (via `@/i18n/navigation`) | Aller sur une autre page ou rafraîchir les données du serveur depuis le code                     | `router.replace('/')` dans log-out-button.tsx                                                                          |
 | `usePathname`          | next-intl (via `@/i18n/navigation`) | Le chemin actuel de l'URL (sans la locale)                                                       | déclencheur dans time-zone-sync.tsx                                                                                    |
 | `useSearchParams`      | next/navigation                     | Lire la partie `?a=b` de l'URL                                                                   | [live-form.tsx](<../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/live-form.tsx>)                          |
 | `useTranslations`      | next-intl                           | Obtenir la fonction `t()` pour une partie du catalogue de textes                                 | presque tous les components                                                                                            |
-| `useLocale`            | next-intl                           | La langue actuelle (`en`, `fr`, `de`)                                                            | [language-switcher.tsx](../../apps/web/components/language-switcher.tsx)                                               |
+| `useLocale`            | next-intl                           | La langue actuelle (`en`, `fr`, `de`)                                                            | [language-switcher.tsx](../../apps/web/components/menu/language-switcher.tsx)                                               |
 | `useFormatter`         | next-intl                           | Formater les dates et les nombres dans la langue actuelle                                        | l'heure des messages dans [chat-thread.tsx](<../../apps/web/app/[locale]/(messages)/chat/chat-thread.tsx>)             |
 
 `useActionState`, `useOptimistic`, `useFormStatus` et `use()` ne sont **pas** utilisés dans cette app.
 
-L'app écrit aussi ses propres hooks (un hook personnalisé est juste une fonction qui commence par `use` et qui appelle d'autres hooks). Ceux qui sont partagés : `useServerEvent`, `useSocketStatus`, `useUnreadCounts`, `useUnreadTotal`, `useUnread`, `useFriendOnline` dans [tab-socket.ts](../../apps/web/components/tab-socket.ts), `useScrollLock` dans [scroll-lock.ts](../../apps/web/components/scroll-lock.ts), `useErrorMessage` dans [lib/error-message.ts](../../apps/web/lib/error-message.ts), et `useCourseSave` dans [lib/use-course-save.ts](../../apps/web/lib/use-course-save.ts). Les chapitres 3 et 4 les expliquent. Quelques autres sont posés à côté du code qui les utilise (les pages et le lecteur de leçon, le chat, les boutons d'amis).
+L'app écrit aussi ses propres hooks (un hook personnalisé est juste une fonction qui commence par `use` et qui appelle d'autres hooks). Ceux qui sont partagés : `useServerEvent`, `useSocketStatus`, `useUnreadCounts`, `useUnreadTotal`, `useUnread`, `useFriendOnline` dans [tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts), `useScrollLock` dans [scroll-lock.ts](../../apps/web/components/menu/scroll-lock.ts), `useErrorMessage` dans [lib/i18n/error-message.ts](../../apps/web/lib/i18n/error-message.ts), et `useCourseSave` dans [lib/courses/use-course-save.ts](../../apps/web/lib/courses/use-course-save.ts). Les chapitres 3 et 4 les expliquent. Quelques autres sont posés à côté du code qui les utilise (les pages et le lecteur de leçon, le chat, les boutons d'amis).
 
 Quelques mots de plus sur les moins courants :
 
-**`useRef`** est une boîte avec un champ `.current`. Changer `.current` ne refait pas de rendu. Dans [refresh-on.tsx](../../apps/web/components/refresh-on.tsx), il retient « le socket était-il absent avant ? » entre deux rendus :
+**`useRef`** est une boîte avec un champ `.current`. Changer `.current` ne refait pas de rendu. Dans [refresh-on.tsx](../../apps/web/components/realtime/refresh-on.tsx), il retient « le socket était-il absent avant ? » entre deux rendus :
 
 ```tsx
   const seen = useRef(false);
@@ -397,7 +397,7 @@ Le modèle suivi par les formulaires de texte libre de l'app (connexion, inscrip
 
 Les inputs sont **non contrôlés** (uncontrolled) : ils gardent leur propre valeur et le code la lit à l'envoi (`defaultValue` donne la première valeur). Un input **contrôlé** (controlled) serait `value={state}` plus `onChange={...}` pour mettre à jour le state à chaque touche.
 
-Les pièces de formulaire partagées vivent dans [components/form.tsx](../../apps/web/components/form.tsx) : `Field` (un label lié à un input avec `useId`, pour les lecteurs d'écran), `FormError` (`role="alert"` pour que l'erreur soit annoncée), `SubmitButton`, et des chaînes de classes pour les boutons.
+Les pièces de formulaire partagées vivent dans [components/common/form.tsx](../../apps/web/components/common/form.tsx) : `Field` (un label lié à un input avec `useId`, pour les lecteurs d'écran), `FormError` (`role="alert"` pour que l'erreur soit annoncée), `SubmitButton`, et des chaînes de classes pour les boutons.
 
 ---
 
@@ -540,7 +540,7 @@ Comment les deux sortes se mélangent, avec la page utilisateur comme exemple :
 - `UserPage` est un Server Component (`async`, pas de `'use client'`). Il appelle `requireUser()`, `loadProfile(id)` et `requireFriends()` sur le serveur.
 - Il affiche `PresenceDot` et `FriendButton`, qui sont des Client Components (ils doivent changer sans rechargement). Il leur passe des données simples en props : `userId`, `online`.
 - Les props passées du serveur au client doivent être **sérialisables** (chaînes, nombres, objets simples, tableaux, JSX). Tu ne peux pas passer une fonction d'un Server Component à un Client Component.
-- Un Client Component ne peut pas importer un Server Component, mais il peut en recevoir un comme `children` ou comme autre prop JSX. C'est pour ça que [shell.tsx](../../apps/web/components/shell.tsx) prend `nav` en prop au lieu d'afficher lui-même la nav de session : le commentaire dit que ça garde le Shell utilisable depuis l'error boundary, qui est un Client Component.
+- Un Client Component ne peut pas importer un Server Component, mais il peut en recevoir un comme `children` ou comme autre prop JSX. C'est pour ça que [shell.tsx](../../apps/web/components/shell/shell.tsx) prend `nav` en prop au lieu d'afficher lui-même la nav de session : le commentaire dit que ça garde le Shell utilisable depuis l'error boundary, qui est un Client Component.
 
 Comment savoir lequel est lequel en lisant un fichier :
 
@@ -582,7 +582,7 @@ sequenceDiagram
 
 ### Charger les données sur le serveur, avec les cookies
 
-Un Server Component peut simplement faire `await` sur une fonction qui appelle l'API. L'astuce, c'est que l'API a besoin du **cookie de session** du visiteur, mais l'appel vient du serveur Next.js, pas du navigateur. Donc le serveur copie le cookie de la requête entrante dans sa propre requête. C'est fait à un seul endroit, [lib/api.ts](../../apps/web/lib/api.ts) :
+Un Server Component peut simplement faire `await` sur une fonction qui appelle l'API. L'astuce, c'est que l'API a besoin du **cookie de session** du visiteur, mais l'appel vient du serveur Next.js, pas du navigateur. Donc le serveur copie le cookie de la requête entrante dans sa propre requête. C'est fait à un seul endroit, [lib/api/api.ts](../../apps/web/lib/api/api.ts) :
 
 ```ts
 export async function fetchWithRequestHeaderAndIP<R>(
@@ -607,7 +607,7 @@ export async function fetchWithRequestHeaderAndIP<R>(
 
 `cookies()` et `headers()` viennent de `next/headers` et ne marchent que sur le serveur, pendant une requête. Le fetch lui-même utilise `cache: 'no-store'` pour que les données d'un visiteur ne soient jamais mises en cache pour un autre.
 
-Ensuite, [lib/session.ts](../../apps/web/lib/session.ts) l'enveloppe pour les pages :
+Ensuite, [lib/auth/session.ts](../../apps/web/lib/auth/session.ts) l'enveloppe pour les pages :
 
 ```ts
 export const loadSession = cache(async function loadSession(): Promise<SessionResult> {
@@ -621,12 +621,12 @@ Les deux façons dont l'app parle à l'API :
 
 | Depuis                                    | Comment                                                                                                  | Fichiers                                              |
 | ----------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- |
-| Server Components (lecture pour une page) | `http://api:3001`, cookie copié à la main                                                                | `lib/api.ts`, `lib/session.ts`, `lib/friends.ts`, ... |
-| Client Components (formulaires, boutons)  | `fetch('/api/...')` depuis le navigateur, en passant par Caddy ; le navigateur envoie le cookie lui-même | `lib/api-client.ts`, `lib/*-client.ts`                |
+| Server Components (lecture pour une page) | `http://api:3001`, cookie copié à la main                                                                | `lib/api/api.ts`, `lib/auth/session.ts`, `lib/social/friends.ts`, ... |
+| Client Components (formulaires, boutons)  | `fetch('/api/...')` depuis le navigateur, en passant par Caddy ; le navigateur envoie le cookie lui-même | `lib/api/api-client.ts`, `lib/*-client.ts`                |
 
 ### Server actions : pas utilisées
 
-Next.js a des **server actions** (des fonctions marquées `'use server'` qu'un formulaire peut appeler directement sur le serveur). Cette app n'en a **aucune**. La raison est écrite en haut de [lib/auth-client.ts](../../apps/web/lib/auth-client.ts) : _"These run in the page rather than through a server action because the session cookie is set by the API's response, and Caddy serves both origins as one, so the browser's own request carries and receives it with nothing to relay."_ (Elles tournent dans la page plutôt que via une server action parce que le cookie de session est posé par la réponse de l'API, et Caddy sert les deux origines comme une seule, donc la propre requête du navigateur l'envoie et le reçoit sans rien à relayer.)
+Next.js a des **server actions** (des fonctions marquées `'use server'` qu'un formulaire peut appeler directement sur le serveur). Cette app n'en a **aucune**. La raison est écrite en haut de [lib/auth/auth-client.ts](../../apps/web/lib/auth/auth-client.ts) : _"These run in the page rather than through a server action because the session cookie is set by the API's response, and Caddy serves both origins as one, so the browser's own request carries and receives it with nothing to relay."_ (Elles tournent dans la page plutôt que via une server action parce que le cookie de session est posé par la réponse de l'API, et Caddy sert les deux origines comme une seule, donc la propre requête du navigateur l'envoie et le reçoit sans rien à relayer.)
 
 ### Les route handlers
 
@@ -657,7 +657,7 @@ import { routing } from './routing';
 export const { Link, redirect, usePathname, useRouter, getPathname } = createNavigation(routing);
 ```
 
-`router.refresh()` est beaucoup utilisé : après la connexion, après la déconnexion, après un événement du socket ([refresh-on.tsx](../../apps/web/components/refresh-on.tsx)). C'est la façon dont le client dit « les données ont changé, donne-moi un nouveau rendu serveur ».
+`router.refresh()` est beaucoup utilisé : après la connexion, après la déconnexion, après un événement du socket ([refresh-on.tsx](../../apps/web/components/realtime/refresh-on.tsx)). C'est la façon dont le client dit « les données ont changé, donne-moi un nouveau rendu serveur ».
 
 ---
 
@@ -720,7 +720,7 @@ Tailwind tourne comme un plugin **PostCSS** (PostCSS est un outil qui transforme
 
 Tous les fichiers sont en `.ts` / `.tsx` (TypeScript, `.tsx` = TypeScript avec du JSX). TypeScript vérifie les types avant que le code ne tourne. Dans React, l'usage principal est de **typer les props**. Trois styles apparaissent dans l'app :
 
-Type en ligne, pour les petits components ([unread-badge.tsx](../../apps/web/components/unread-badge.tsx)) :
+Type en ligne, pour les petits components ([unread-badge.tsx](../../apps/web/components/menu/unread-badge.tsx)) :
 
 ```tsx
 export function UnreadBadge({ count }: { count: number | undefined }) {
@@ -728,7 +728,7 @@ export function UnreadBadge({ count }: { count: number | undefined }) {
 
 Une `interface` nommée, quand les props sont nombreuses ou documentées (`ShellProps` dans shell.tsx, montré plus haut).
 
-Étendre les attributs HTML, pour qu'un component accepte toutes les props normales d'un `<input>` plus les siennes ([form.tsx](../../apps/web/components/form.tsx)) :
+Étendre les attributs HTML, pour qu'un component accepte toutes les props normales d'un `<input>` plus les siennes ([form.tsx](../../apps/web/components/common/form.tsx)) :
 
 ```tsx
 type FieldProps = InputHTMLAttributes<HTMLInputElement> & {
@@ -759,10 +759,33 @@ Les types de données partagés avec l'API (`PublicUser`, `SessionUser`, `Langua
 ```
 apps/web/
 ├── app/                 Routes: pages, layouts, error pages, CSS (chapter 2, 5-8)
-├── components/          Shared React components (chapter 3)
-│   └── lesson/          The lesson player pieces (chapter 7)
-├── lib/                 Plain TypeScript: API calls, session, helpers, + *.test.ts (chapter 4)
-│   └── legal-content/   Privacy and terms texts, kept out of the catalogue
+├── components/          Shared React components (chapter 3), one folder per area
+│   ├── common/          Primitives: form fields, icons, flag, avatar, ring, segmented control
+│   ├── courses/         Course switcher, level picker, change level, gamification cards
+│   ├── legal/           Legal article and footer
+│   ├── lesson/          The lesson player pieces (chapter 7)
+│   ├── menu/            The header's account menu and what sits in it
+│   ├── realtime/        The tab's socket and what reacts to it
+│   ├── shell/           The page frame: shell, header navs, tabs
+│   ├── social/          Friend buttons, message link, user row
+│   ├── sync/            Invisible locale and time zone sync
+│   └── tutor/           The tutor check on /profile
+├── lib/                 Plain TypeScript, one folder per domain, + *.test.ts (chapter 4)
+│   ├── api/             The API client: server (api.ts) and browser (api-client.ts)
+│   ├── auth/            Session and browser auth calls
+│   ├── chat/            Conversations, thread, sending a message
+│   ├── courses/         Courses, level, onboarding, course path
+│   ├── gamification/    Achievements, XP breakdown
+│   ├── i18n/            Localized texts, error messages, catalogue tests
+│   ├── legal/           Legal rules and content/ (privacy and terms texts)
+│   ├── lesson/          Lesson pages, list, navigation, reading, discussion
+│   ├── placement/       Placement exam client and schema
+│   ├── realtime/        Reconnect rules, presence, unread counts
+│   ├── social/          Friends, avatar fallback
+│   ├── speech/          Server voice and browser voice choice
+│   ├── theme/           Appearance preferences
+│   ├── tutor/           Tutor info and key check status
+│   └── utils/           Clock, serial queue
 ├── i18n/                next-intl setup: routing.ts, request.ts, navigation.ts (chapter 2)
 ├── messages/            Translation catalogues: en.json, fr.json, de.json (chapter 2)
 ├── public/              Static files served as-is: logo.webp, robots.txt
@@ -879,7 +902,7 @@ export default withNextIntl(nextConfig);
 
 [tsconfig.json](../../apps/web/tsconfig.json) étend la config partagée `@ft/tsconfig/nextjs.json` (qui règle `jsx: "preserve"` pour que Next compile le JSX lui-même, `moduleResolution: "bundler"`, `noEmit`, le plugin `next`, et les types du DOM). Il ajoute :
 
-- `paths: { "@/*": ["./*"] }` : l'alias `@/`. `import { Field } from '@/components/form'` veut dire `apps/web/components/form`, quelle que soit la profondeur du dossier.
+- `paths: { "@/*": ["./*"] }` : l'alias `@/`. `import { Field } from '@/components/common/form'` veut dire `apps/web/components/common/form`, quelle que soit la profondeur du dossier.
 - `include` : tous les fichiers `.ts`, `.mts`, `.tsx`, `next-env.d.ts`, et `.next/types/**/*.ts` (les fichiers de routes typées que Next génère ; le commentaire explique pourquoi `.next` n'est pas exclu).
 
 ### postcss.config.mjs
@@ -945,7 +968,7 @@ Les deux listent ce que Docker ne doit pas copier dans le build (`node_modules`,
 - Les listes utilisent `.map()` avec une `key` stable ; les événements prennent une fonction (`onClick={fn}`) ; les formulaires utilisent `preventDefault()`, `FormData` et les schemas Zod partagés.
 - Dans l'**App Router**, les dossiers sont des URLs : `page.tsx` est une page, `layout.tsx` enveloppe des pages, `(group)` n'est pas dans l'URL, `[x]` est un param, `[...x]` attrape le reste.
 - Les components sont des **Server Components par défaut**. `'use client'` est nécessaire pour le state, les effects et les événements. Le code serveur peut faire `await`, lire les cookies et appeler l'API ; son code n'arrive jamais au navigateur.
-- Les pages sont **rendues sur le serveur** avec le cookie du visiteur copié dans l'appel à l'API (`lib/api.ts`), puis **hydratées** dans le navigateur. Les formulaires appellent l'API depuis le navigateur. Il n'y a pas de server actions.
+- Les pages sont **rendues sur le serveur** avec le cookie du visiteur copié dans l'appel à l'API (`lib/api/api.ts`), puis **hydratées** dans le navigateur. Les formulaires appellent l'API depuis le navigateur. Il n'y a pas de server actions.
 - Utilise `Link` et `useRouter` de `@/i18n/navigation` pour que les URLs gardent leur locale. Le code serveur utilise `redirect` de `next/navigation`, et `proxy.ts` ajoute la locale. `router.refresh()` demande un nouveau rendu serveur.
 - Le style, c'est **Tailwind 4**, configuré dans `app/globals.css` (pas de `tailwind.config.js`).
 - `output: 'standalone'` plus le `Dockerfile` multi-stage donnent une petite image de production qui lance `node apps/web/server.js`.

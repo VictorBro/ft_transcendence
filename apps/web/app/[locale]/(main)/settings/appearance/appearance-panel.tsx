@@ -3,10 +3,10 @@
 import { useId, type ReactNode } from 'react';
 import { useTranslations } from 'next-intl';
 
-import { MenuGlyph } from '@/components/menu-icon';
-import { ThemeModeSwitch } from '@/components/theme-mode-switch';
-import { setThemePreference, useThemePreferences } from '@/lib/theme-client';
-import { ACCENTS, BACKGROUNDS, CARD_STYLES } from '@/lib/theme';
+import { MenuGlyph } from '@/components/menu/menu-icon';
+import { ThemeModeSwitch } from '@/components/menu/theme-mode-switch';
+import { setThemePreference, useThemePreferences } from '@/lib/theme/theme-client';
+import { ACCENTS, BACKGROUNDS, CARD_STYLES } from '@/lib/theme/theme';
 
 /**
  * The choices, each a group of native radios as SegmentedControl draws

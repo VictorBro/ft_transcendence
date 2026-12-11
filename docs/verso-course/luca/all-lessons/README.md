@@ -1,7 +1,7 @@
 # La page « toutes les leçons » : recherche, filtres, tri, groupes et pages
 
 > PR concernées : **#196** (la page, squash `7d26dc5`, 21 commits d'origine, tous de moi), puis deux corrections à moi : **#227** (issue #223 : filtres qui ne pouvaient donner que 0 leçon, compteurs à côté des cases) et **#228** (issue #226 : un clic sur un lien annulé par un changement de filtre).
-> Fichiers principaux : [page.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/page.tsx>), [lesson-list.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/lesson-list.tsx>), [live-form.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/live-form.tsx>), [fold-details.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/fold-details.tsx>), [lib/lesson-list.ts](../../../../apps/web/lib/lesson-list.ts), [e2e/tests/lessons.spec.ts](../../../../e2e/tests/lessons.spec.ts).
+> Fichiers principaux : [page.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/page.tsx>), [lesson-list.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/lesson-list.tsx>), [live-form.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/live-form.tsx>), [fold-details.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/fold-details.tsx>), [lib/lesson/list.ts](../../../../apps/web/lib/lesson/list.ts), [e2e/tests/lessons.spec.ts](../../../../e2e/tests/lessons.spec.ts).
 > **Pas à moi** : l'API de recherche `GET /api/courses/:lang/lessons` et `searchLessons` sont d'Endrit (#128, voir [../../endrit/lessons-api/README.md](../../endrit/lessons-api/README.md)). Le schéma `LessonQuerySchema`, `LESSONS_PAGE_SIZE` et `foldText` sont de Bastian (#103). Le client `apiGet` est de Bastian (#57). J'ai seulement **ajouté** des choses dans ces fichiers : je dis lesquelles plus bas.
 > Modules du sujet : [Advanced search](../../../modules/advanced-search.md) (Minor) et [Server-Side Rendering](../../../modules/ssr.md) (Minor).
 > Suite : [live-form.md](live-form.md) (le détail de `LiveForm`), [tests.md](tests.md), [concepts.md](concepts.md) (concepts et questions).
@@ -58,8 +58,8 @@ L'idée centrale : **toute la vue est écrite dans l'adresse de la page**. Par e
 | [lesson-list.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/lesson-list.tsx>) | Les morceaux de la page, tous rendus sur le serveur : `LessonFilters`, `LessonToolbar`, `ActiveFilters`, `LessonRows`, `LessonPager`. | Moi (#196, puis #227 pour les compteurs et les cases désactivées). |
 | [live-form.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/live-form.tsx>) | Composant client. Le `<form method="get">`, et ce que JavaScript ajoute : appliquer chaque changement tout de suite. | Moi (#196, #227, #228). Endrit y a ajouté **deux lignes de commentaire** dans #203 (voir plus bas). |
 | [fold-details.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/fold-details.tsx>) | Composant client. Le pli `<details>` de Topics et Themes, qui ne se referme pas sous la souris. | Moi (#196). |
-| [lib/lesson-list.ts](../../../../apps/web/lib/lesson-list.ts) | Logique pure, sans React : écrire la vue dans une URL (`lessonQueryParams`, `lessonsHref`), grouper les lignes (`groupKey`, `groupRows`), `previousDay`. | Moi (#196). |
-| [lib/lesson-list.test.ts](../../../../apps/web/lib/lesson-list.test.ts) | Les tests unitaires de ce fichier. | Moi (#196). |
+| [lib/lesson/list.ts](../../../../apps/web/lib/lesson/list.ts) | Logique pure, sans React : écrire la vue dans une URL (`lessonQueryParams`, `lessonsHref`), grouper les lignes (`groupKey`, `groupRows`), `previousDay`. | Moi (#196). |
+| [lib/lesson/list.test.ts](../../../../apps/web/lib/lesson/list.test.ts) | Les tests unitaires de ce fichier. | Moi (#196). |
 | [e2e/tests/lessons.spec.ts](../../../../e2e/tests/lessons.spec.ts) | Les tests navigateur de la page. | Moi (#196, #227, #228). |
 | `apps/web/messages/en.json`, `fr.json`, `de.json` | #196 y ajoute les blocs `Lessons`, `Topics` et `Themes` (les textes de la page, en trois langues). | Fichiers partagés par toute l'équipe ; ces blocs sont de moi. |
 
@@ -67,7 +67,7 @@ L'idée centrale : **toute la vue est écrite dans l'adresse de la page**. Par e
 
 | Fichier | À qui | Ce que j'y ai changé |
 | --- | --- | --- |
-| [lib/lessons.ts](../../../../apps/web/lib/lessons.ts) | Bastian (#186 : `loadToday`, `lessonPath`) | #196 ajoute `loadLessonPage` : l'appel serveur à `GET /api/courses/:lang/lessons`. |
+| [lib/lesson/lessons.ts](../../../../apps/web/lib/lesson/lessons.ts) | Bastian (#186 : `loadToday`, `lessonPath`) | #196 ajoute `loadLessonPage` : l'appel serveur à `GET /api/courses/:lang/lessons`. |
 | [packages/shared/src/schemas/lesson.ts](../../../../packages/shared/src/schemas/lesson.ts) | Bastian (#103), Endrit (#128), Anaïs | #196 : le champ `ready` sur `LessonCardSchema`, `LESSON_ROW_STATUSES`, `rowStatus`, et le filtre `status` accepte `soon`. #227 : `LessonCountsSchema` et le champ `counts` de `LessonPageSchema`. Plus les tests dans [lesson.test.ts](../../../../packages/shared/src/schemas/lesson.test.ts). |
 | [lesson-search.ts](../../../../apps/api/src/lessons/lesson-search.ts) et [son test](../../../../apps/api/src/lessons/lesson-search.spec.ts) | Endrit (#128) | #196 : le statut `soon` dans les filtres, les groupes et les tris. #227 : Topics et Themes deviennent un seul filtre (un OU), et la fonction `filterCounts`. Détail en 3.8. |
 | [course-lookup.ts](../../../../apps/api/src/lessons/course-lookup.ts) et [son test](../../../../apps/api/src/lessons/course-lookup.spec.ts) | Endrit (#128), Bastian (#171) | #196 : une ligne, `ready: true` dans `LESSON_SELECT`. |
@@ -83,9 +83,9 @@ Dans #203 (sa PR de la leçon de lecture), Endrit a ajouté deux lignes à `move
 ### Sur quoi je m'appuie
 
 - **L'API de recherche d'Endrit** (#128) : elle garde, trie et coupe les leçons. Ma page lui envoie la vue et affiche sa réponse.
-- **`apiGet` de Bastian** (#57), dans [lib/api.ts](../../../../apps/web/lib/api.ts) (fichier commencé par Victor) : l'appel du serveur Next vers NestJS, avec le cookie.
-- **`requireCourses` et `findCourse` de Victor**, dans [lib/courses.ts](../../../../apps/web/lib/courses.ts) : savoir qui est connecté et quels cours il suit.
-- **Le lien « See all lessons »** de la page du cours est de Bastian (#186). Le défi du jour d'Anaïs envoie aussi vers ma page avec un filtre déjà posé (`?kind=...&group=status`, dans `components/gamification.tsx`).
+- **`apiGet` de Bastian** (#57), dans [lib/api/api.ts](../../../../apps/web/lib/api/api.ts) (fichier commencé par Victor) : l'appel du serveur Next vers NestJS, avec le cookie.
+- **`requireCourses` et `findCourse` de Victor**, dans [lib/courses/courses.ts](../../../../apps/web/lib/courses/courses.ts) : savoir qui est connecté et quels cours il suit.
+- **Le lien « See all lessons »** de la page du cours est de Bastian (#186). Le défi du jour d'Anaïs envoie aussi vers ma page avec un filtre déjà posé (`?kind=...&group=status`, dans `components/courses/gamification.tsx`).
 
 ### Diagramme des fichiers
 
@@ -95,10 +95,10 @@ flowchart TD
     LIST["lesson-list.tsx (serveur)"]
     LIVE["live-form.tsx (client)"]
     FOLD["fold-details.tsx (client)"]
-    LL["lib/lesson-list.ts (logique pure)"]
-    LES["lib/lessons.ts : loadLessonPage"]
-    API["lib/api.ts : apiGet (Bastian, Victor)"]
-    CRS["lib/courses.ts (Victor)"]
+    LL["lib/lesson/list.ts (logique pure)"]
+    LES["lib/lesson/lessons.ts : loadLessonPage"]
+    API["lib/api/api.ts : apiGet (Bastian, Victor)"]
+    CRS["lib/courses/courses.ts (Victor)"]
     SH["packages/shared : schemas/lesson.ts"]
     NEST["NestJS : lessons.controller, lessons.service"]
     SEARCH["lesson-search.ts (Endrit, plus mes ajouts)"]
@@ -215,7 +215,7 @@ Une liste peut s'écrire de deux façons, lues pareil : `kind=grammar,reading` (
 
 ### 3.3 L'appel à l'API pendant le rendu : `loadLessonPage`
 
-Dans [lib/lessons.ts](../../../../apps/web/lib/lessons.ts) :
+Dans [lib/lesson/lessons.ts](../../../../apps/web/lib/lesson/lessons.ts) :
 
 ```ts
 export async function loadLessonPage(
@@ -235,7 +235,7 @@ export async function loadLessonPage(
 }
 ```
 
-Le navigateur ne parle pas à l'API ici. C'est **le serveur Next.js** qui appelle NestJS, pendant qu'il fabrique la page. Trois points à savoir sur `apiGet` (de Bastian, dans [lib/api.ts](../../../../apps/web/lib/api.ts)) :
+Le navigateur ne parle pas à l'API ici. C'est **le serveur Next.js** qui appelle NestJS, pendant qu'il fabrique la page. Trois points à savoir sur `apiGet` (de Bastian, dans [lib/api/api.ts](../../../../apps/web/lib/api/api.ts)) :
 
 - **Le cookie est recopié.** `apiGet` lit les cookies de la requête du navigateur (`cookies()` de Next) et les met dans l'en-tête `cookie` de son propre appel. Sans ça, l'API ne saurait pas qui demande. Il recopie aussi `x-forwarded-for` (l'adresse du visiteur), pour que la limite de débit compte la bonne personne.
 - **L'adresse est interne** : `API_INTERNAL_URL`, ou `http://api:3001` par défaut (le réseau Docker). Avec `cache: 'no-store'` : jamais de réponse gardée.
@@ -243,7 +243,7 @@ Le navigateur ne parle pas à l'API ici. C'est **le serveur Next.js** qui appell
 
 Ma fonction traite les deux échecs différemment : `signed-out` → la page redirige vers `/login`. `unavailable` → je lance une erreur, et la page d'erreur s'affiche. Je ne redirige pas vers le login dans ce cas : une panne de l'API ne doit pas ressembler à une déconnexion.
 
-### 3.4 Écrire la vue dans une adresse : `lib/lesson-list.ts`
+### 3.4 Écrire la vue dans une adresse : `lib/lesson/list.ts`
 
 ```ts
 /** What a query reads as when the URL says nothing: the API's defaults. */
@@ -556,7 +556,7 @@ Je clique ensuite **Retour** : l'adresse redevient `/en/learn/fr/lessons`, et `L
 
 Dans [tests.md](tests.md) : les cinq fichiers de tests, ce que chacun prouve, les tests navigateur à citer, et les commandes.
 
-En bref : la logique d'URL est testée seule ([lib/lesson-list.test.ts](../../../../apps/web/lib/lesson-list.test.ts)), mes ajouts à l'API ont leurs tests dans les fichiers d'Endrit, et la page entière est testée dans un vrai navigateur ([e2e/tests/lessons.spec.ts](../../../../e2e/tests/lessons.spec.ts)), dont trois tests avec JavaScript coupé.
+En bref : la logique d'URL est testée seule ([lib/lesson/list.test.ts](../../../../apps/web/lib/lesson/list.test.ts)), mes ajouts à l'API ont leurs tests dans les fichiers d'Endrit, et la page entière est testée dans un vrai navigateur ([e2e/tests/lessons.spec.ts](../../../../e2e/tests/lessons.spec.ts)), dont trois tests avec JavaScript coupé.
 
 ## 7. Les concepts à savoir expliquer
 

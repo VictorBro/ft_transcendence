@@ -18,7 +18,7 @@ not mine. My numbers and PRs are in [ma-trace.md](ma-trace.md).
 | 4 | [lesson-player-web/](lesson-player-web/README.md): the lesson page, the player and the results in Next.js | `apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/[id]/`, `components/lesson/`, `lib/lesson-*.ts` | #192, #197 |
 | 5 | [lesson-kinds-web/](lesson-kinds-web/README.md): the grammar, vocabulary and functions screens | `apps/web/components/lesson/kinds/`, `matching-pairs.tsx`, `flashcards.tsx`, `gender-page.tsx`, `speech.tsx` | #192, #197 |
 | 6 | [daily-goal-page/](daily-goal-page/README.md): the course page with today's lessons | `apps/web/app/[locale]/(dashboard)/learn/[lang]/` | #186 |
-| 7 | [api-client/](api-client/README.md): how the web app calls the API | `apps/web/lib/api-client.ts`, `apps/web/lib/api.ts`, `infra/caddy/` | #57, #192 |
+| 7 | [api-client/](api-client/README.md): how the web app calls the API | `apps/web/lib/api/api-client.ts`, `apps/web/lib/api/api.ts`, `infra/caddy/` | #57, #192 |
 | 8 | [lesson-contracts/](lesson-contracts/README.md): the shared lesson schemas and the content checks | `packages/shared/src/schemas/lesson.ts`, `apps/api/src/lessons/*-files.spec.ts` | #103, #114 |
 | 9 | [ready-flag-and-french-a1/](ready-flag-and-french-a1/README.md): playable lessons only, the first French A1 lessons and outline | `Lesson.ready`, `roadmap.rules.ts`, `content/` | #171, #107, #127 |
 | 10 | [dev-tooling/](dev-tooling/README.md): no commit on main, no `make` outside the devcontainer, PR history commands | `.husky/pre-commit`, `Makefile`, `.devcontainer/` | #31, #62, #57, #114 |

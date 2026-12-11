@@ -72,13 +72,13 @@ what comes back. If someone changes the JavaScript, they can change what they se
 | [components/lesson/rich-text.tsx](../../../../apps/web/components/lesson/rich-text.tsx) | Draws the simple Markdown of an explanation. | mine (the parser `parseRichText` is Endrit's) |
 | [components/lesson/types.ts](../../../../apps/web/components/lesson/types.ts) | `AnswerProps`, `Hold`, `ItemProps`, `KindParts`: the web-side contract. | mine (#192, #197) |
 | [components/lesson/kinds/index.ts](../../../../apps/web/components/lesson/kinds/index.ts) | The registry: `ITEM_RENDERERS`, `START_FIELDS`, `START_FACTS`, `playable`. | mine; Endrit (#203) added the reading line |
-| [lib/lesson.ts](../../../../apps/web/lib/lesson.ts) | `loadLesson`, `lessonTitle`, `lessonPaths`, `lessonStage`. | mine |
-| [lib/lesson-client.ts](../../../../apps/web/lib/lesson-client.ts) | The attempt routes, the tab memory, the drafts. See [data-flow.md](data-flow.md). | mine |
-| [lib/lesson-cursor.ts](../../../../apps/web/lib/lesson-cursor.ts) | `Cursor`, `cursorOf`. | mine |
-| [lib/lesson-history.ts](../../../../apps/web/lib/lesson-history.ts) | Where ✕ goes: Back, or the lesson page. | mine |
-| [lib/lesson-navigation.ts](../../../../apps/web/lib/lesson-navigation.ts) | `lessonPoints`, `SECTION_COLORS`. | mine |
-| [lib/localized.ts](../../../../apps/web/lib/localized.ts) | `pick`, `pickNative`. | mine |
-| [lib/result-part.ts](../../../../apps/web/lib/result-part.ts), [lib/result-score-tone.ts](../../../../apps/web/lib/result-score-tone.ts) | `#part-n` to a part; a score to a colour. | mine |
+| [lib/lesson/lesson.ts](../../../../apps/web/lib/lesson/lesson.ts) | `loadLesson`, `lessonTitle`, `lessonPaths`, `lessonStage`. | mine |
+| [lib/lesson/lesson-client.ts](../../../../apps/web/lib/lesson/lesson-client.ts) | The attempt routes, the tab memory, the drafts. See [data-flow.md](data-flow.md). | mine |
+| [lib/lesson/cursor.ts](../../../../apps/web/lib/lesson/cursor.ts) | `Cursor`, `cursorOf`. | mine |
+| [lib/lesson/history.ts](../../../../apps/web/lib/lesson/history.ts) | Where ✕ goes: Back, or the lesson page. | mine |
+| [lib/lesson/navigation.ts](../../../../apps/web/lib/lesson/navigation.ts) | `lessonPoints`, `SECTION_COLORS`. | mine |
+| [lib/i18n/localized.ts](../../../../apps/web/lib/i18n/localized.ts) | `pick`, `pickNative`. | mine |
+| [lib/lesson/result-part.ts](../../../../apps/web/lib/lesson/result-part.ts), [lib/lesson/result-score-tone.ts](../../../../apps/web/lib/lesson/result-score-tone.ts) | `#part-n` to a part; a score to a colour. | mine |
 | [app/lesson.css](../../../../apps/web/app/lesson.css) | All the lesson styles, after the mockups. | mine; Endrit added the reading styles (#203) and changed paths in comments (#215) |
 | [app/globals.css](../../../../apps/web/app/globals.css) | The `@import './lesson.css'` and the `lesson-slide` and `lesson-flash` animations. | team file; these lines mine |
 | [e2e/support/lesson-play.ts](../../../../e2e/support/lesson-play.ts) | Plays a lesson in the browser from the lesson file. | mine; Endrit added `playToLastPage`, `finishThroughApi` (#202) and the reading skim (#203); Luca one line (#205) |
@@ -103,7 +103,7 @@ best score) and the **attempt read** (the outline and the attempt). `loadLesson`
 decides where to send the learner when something is wrong.
 
 ```ts
-// lib/lesson.ts
+// lib/lesson/lesson.ts
 export async function loadLesson(lang: string, id: string): Promise<LessonData> {
   const { courses } = await requireCourses();            // no session: /login
   // ... not a language or not an id: notFound()
@@ -136,7 +136,7 @@ const readLesson = cache(async function readLesson(lang: Language, id: string) {
 `lessonStage` turns the attempt into what the lesson page offers:
 
 ```ts
-// lib/lesson.ts
+// lib/lesson/lesson.ts
 export function lessonStage(attempt: AttemptRead['attempt']): LessonStage {
   if (attempt === null) return 'new';
   if (attempt.current === null) return 'finished';
@@ -403,7 +403,7 @@ when there are none.
 - The parts are **links** `#part-1`, `#part-2`... The selected part comes from the fragment:
 
 ```ts
-// lib/result-part.ts
+// lib/lesson/result-part.ts
 export function resultPart(hash: string, count: number, fallback: number): number {
   const match = /^#part-([1-9]\d*)$/.exec(hash);
   if (match === null) return fallback;
@@ -542,11 +542,11 @@ make test-e2e                     # the whole browser suite, see e2e-browsers/
 
 | Test | What it checks |
 | --- | --- |
-| [lib/lesson.test.ts](../../../../apps/web/lib/lesson.test.ts) | `loadLesson`: card + attempt; 404 for a bad language, id or lesson not ready; onboarding without a level; `/login` when signed out; throws when the API is away. `lessonStage`, `lessonPaths`. |
-| [lib/lesson-client.test.ts](../../../../apps/web/lib/lesson-client.test.ts) | The routes; a view with a key in it is refused; the tab memory; the drafts (sweep, bad data, no storage). |
-| [lib/lesson-history.test.ts](../../../../apps/web/lib/lesson-history.test.ts) | ✕ goes back only when the player was opened from the lesson page. |
-| [lib/lesson-navigation.test.ts](../../../../apps/web/lib/lesson-navigation.test.ts) | Consecutive practice pages are one point; one colour per section. |
-| [lib/result-part.test.ts](../../../../apps/web/lib/result-part.test.ts), [lib/result-score-tone.test.ts](../../../../apps/web/lib/result-score-tone.test.ts), [lib/localized.test.ts](../../../../apps/web/lib/localized.test.ts) | The small helpers. |
+| [lib/lesson/lesson.test.ts](../../../../apps/web/lib/lesson/lesson.test.ts) | `loadLesson`: card + attempt; 404 for a bad language, id or lesson not ready; onboarding without a level; `/login` when signed out; throws when the API is away. `lessonStage`, `lessonPaths`. |
+| [lib/lesson/lesson-client.test.ts](../../../../apps/web/lib/lesson/lesson-client.test.ts) | The routes; a view with a key in it is refused; the tab memory; the drafts (sweep, bad data, no storage). |
+| [lib/lesson/history.test.ts](../../../../apps/web/lib/lesson/history.test.ts) | ✕ goes back only when the player was opened from the lesson page. |
+| [lib/lesson/navigation.test.ts](../../../../apps/web/lib/lesson/navigation.test.ts) | Consecutive practice pages are one point; one colour per section. |
+| [lib/lesson/result-part.test.ts](../../../../apps/web/lib/lesson/result-part.test.ts), [lib/lesson/result-score-tone.test.ts](../../../../apps/web/lib/lesson/result-score-tone.test.ts), [lib/i18n/localized.test.ts](../../../../apps/web/lib/i18n/localized.test.ts) | The small helpers. |
 | [e2e/tests/lesson.spec.ts](../../../../e2e/tests/lesson.spec.ts) | A grammar lesson from the lesson page to the results (and they stay after reloads), retake; place kept through reloads, Back and Forward; a second tab gets a 409 and catches up; the countdown at zero posts the drafts (Playwright's fake clock); "time ran out while you were away" (Chromium only, it waits a real exam page); every French A1 grammar, vocabulary and functions lesson plays to its results. |
 | [e2e/tests/lesson-regressions.spec.ts](../../../../e2e/tests/lesson-regressions.spec.ts) | An old exam refresh cannot rewind a submitted page; result fragments with and without JavaScript; matching curves on phones; corrections beside typed answers; yellow feedback waits for Continue, green goes on; a retake found through a 409 restores its own drafts. |
 

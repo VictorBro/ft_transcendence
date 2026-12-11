@@ -3,10 +3,14 @@ import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { UserSearchQuerySchema } from '@ft/shared';
 
-import { FriendButton, RemoveFriendButton, RequestButtons } from '@/components/friend-buttons';
-import { MessageLink } from '@/components/message-link';
-import { RefreshOn } from '@/components/refresh-on';
-import { UserRow } from '@/components/user-row';
+import {
+  FriendButton,
+  RemoveFriendButton,
+  RequestButtons,
+} from '@/components/social/friend-buttons';
+import { MessageLink } from '@/components/social/message-link';
+import { RefreshOn } from '@/components/realtime/refresh-on';
+import { UserRow } from '@/components/social/user-row';
 import {
   FRIEND_EVENTS,
   recentlyActive,
@@ -14,7 +18,7 @@ import {
   requireFriends,
   searchUsers,
   type Relation,
-} from '@/lib/friends';
+} from '@/lib/social/friends';
 import { FriendSearch } from './friend-search';
 
 // One key feeds this title, the heading and the link in the account menu.

@@ -70,7 +70,7 @@ export function configureApp(app: INestApplication): void {
   // Every `message` this API returns is an ERROR_CODES entry, never a
   // sentence, whether it comes from this pipe or a thrown HttpException. The reader's
   // language is known in the browser and nowhere near here, so the wording is
-  // chosen there; see apps/web/lib/error-message.ts.
+  // chosen there; see apps/web/lib/i18n/error-message.ts.
   app.useGlobalPipes(new CodeValidationPipe());
   // And whatever never reaches the pipe or our throws: a malformed or oversized
   // body, an unknown route, a crash.

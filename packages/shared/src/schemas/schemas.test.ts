@@ -156,7 +156,7 @@ describe('TutorCheckSchema', () => {
     expect(TutorCheckSchema.safeParse({ ...working, ...change }).success).toBe(false);
   });
 
-  // The web's sentences and hints are keyed by this list (apps/web/lib/messages.test.ts).
+  // The web's sentences and hints are keyed by this list (apps/web/lib/i18n/messages.test.ts).
   it('lists every status in TUTOR_CHECK_STATUSES', () => {
     expect(TutorCheckStatusSchema.options).toEqual([...TUTOR_CHECK_STATUSES]);
   });
@@ -446,7 +446,7 @@ describe('placement', () => {
 /**
  * Half of the error contract: every message this package emits is an
  * ERROR_CODES entry rather than a sentence. That each code has three
- * translations is asserted in apps/web/lib/messages.test.ts.
+ * translations is asserted in apps/web/lib/i18n/messages.test.ts.
  *
  * The trap this exists for is Zod's own defaults: a rule declared without an
  * explicit message still produces an issue, in English, that no catalogue can
