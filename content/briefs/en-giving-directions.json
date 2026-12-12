@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 2,
+  "id": "en-giving-directions",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Giving directions in town",
+  "objective": {
+    "en": "Ask the way and give directions in town: go along a road, take a turning, cross a bridge, say where a place is and that it is easy to find.",
+    "fr": "Demander son chemin et indiquer le chemin en ville : suivre une rue, prendre une rue, traverser un pont, dire où est un lieu et qu’il est facile à trouver.",
+    "de": "In der Stadt nach dem Weg fragen und den Weg erklären: einer Straße folgen, abbiegen, eine Brücke überqueren, sagen, wo ein Ort ist und dass man ihn leicht findet."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:17:35.511Z",
+    "inputHashes": {
+      "outline": "385b75ae23c978fb6b041ccf57675244b447e06088df1953eb3dc6cabd9a3c60"
+    }
+  },
+  "kind": "functions",
+  "theme": "places",
+  "situation": {
+    "en": "A tourist asks a passer-by the way to the post office.",
+    "fr": "Un touriste demande à une passante le chemin de la poste.",
+    "de": "Ein Tourist fragt eine Passantin nach dem Weg zur Post."
+  },
+  "coverageNotes": {
+    "en": "Asking the way (How do I get to …?), giving directions (Go along this road, Take the second left, Cross the bridge), saying where a place is (It’s opposite the post office) and that it is easy to find (You can’t miss it). Words for finding the way: map, crossroads, signpost.",
+    "fr": "Demander le chemin (How do I get to …?), indiquer le chemin (Go along this road, Take the second left, Cross the bridge), dire où se trouve un lieu (It’s opposite the post office) et qu’il est facile à trouver (You can’t miss it). Des mots pour trouver son chemin : map, crossroads, signpost.",
+    "de": "Nach dem Weg fragen (How do I get to …?), den Weg erklären (Go along this road, Take the second left, Cross the bridge), sagen, wo ein Ort liegt (It’s opposite the post office) und dass man ihn leicht findet (You can’t miss it). Wörter, um den Weg zu finden: map, crossroads, signpost."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "tourist",
+      "label": "the tourist",
+      "translation": {
+        "fr": "le touriste",
+        "de": "der Tourist"
+      }
+    },
+    {
+      "id": "passer-by",
+      "label": "the passer-by",
+      "translation": {
+        "fr": "la passante",
+        "de": "die Passantin"
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "how-do-i-get-to",
+      "text": "How do I get to",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Comment aller à"],
+        "de": ["Wie komme ich zu"]
+      },
+      "explanation": {
+        "en": "Asks the way politely, often after Excuse me: How do I get to + the place?",
+        "fr": "Pour demander le chemin poliment, souvent après Excuse me : How do I get to + le lieu ?",
+        "de": "So fragst du höflich nach dem Weg, oft nach Excuse me: How do I get to + der Ort?"
+      },
+      "example": {
+        "text": "Excuse me, how do I get to the station?",
+        "translation": {
+          "fr": "Excusez-moi, comment aller à la gare ?",
+          "de": "Entschuldigung, wie komme ich zum Bahnhof?"
+        }
+      }
+    },
+    {
+      "id": "go-along",
+      "text": "Go along",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Suivez"],
+        "de": ["Gehen Sie … entlang"]
+      },
+      "explanation": {
+        "en": "Tells someone to stay on the same road: Go along + this road, the river.",
+        "fr": "Pour dire de rester sur la même rue : Go along + this road, the river.",
+        "de": "Damit sagst du, dass man auf derselben Straße bleibt: Go along + this road, the river."
+      },
+      "example": {
+        "text": "Go along this road for five minutes.",
+        "translation": {
+          "fr": "Suivez cette rue pendant cinq minutes.",
+          "de": "Gehen Sie diese Straße fünf Minuten entlang."
+        }
+      }
+    },
+    {
+      "id": "take-second-left",
+      "text": "Take the second left",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Prenez la deuxième à gauche"],
+        "de": ["Nehmen Sie die zweite Straße links"]
+      },
+      "explanation": {
+        "en": "The second road on the left. You can also say the first right or the third left.",
+        "fr": "La deuxième rue à gauche. Tu peux aussi dire the first right ou the third left.",
+        "de": "Die zweite Straße links. Du kannst auch the first right oder the third left sagen."
+      },
+      "example": {
+        "text": "Take the second left after the church.",
+        "translation": {
+          "fr": "Prenez la deuxième à gauche après l’église.",
+          "de": "Nehmen Sie nach der Kirche die zweite Straße links."
+        }
+      }
+    },
+    {
+      "id": "cross-the",
+      "text": "Cross the",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Traversez"],
+        "de": ["Überqueren Sie"]
+      },
+      "explanation": {
+        "en": "Go from one side to the other: Cross the road, Cross the bridge.",
+        "fr": "Passer d’un côté à l’autre : Cross the road, Cross the bridge.",
+        "de": "Von einer Seite auf die andere gehen: Cross the road, Cross the bridge."
+      },
+      "example": {
+        "text": "Cross the bridge and turn right.",
+        "translation": {
+          "fr": "Traversez le pont et tournez à droite.",
+          "de": "Überqueren Sie die Brücke und biegen Sie rechts ab."
+        }
+      }
+    },
+    {
+      "id": "its-opposite",
+      "text": "It’s opposite",
+      "openEnd": true,
+      "translations": {
+        "fr": ["C’est en face de"],
+        "de": ["Es ist gegenüber"]
+      },
+      "explanation": {
+        "en": "On the other side of the street, facing the place. Here opposite takes no of: opposite the bank.",
+        "fr": "De l’autre côté de la rue, face au lieu. Ici, opposite se construit sans of : opposite the bank.",
+        "de": "Auf der anderen Straßenseite, direkt gegenüber. Hier steht nach opposite kein of: opposite the bank."
+      },
+      "example": {
+        "text": "The café? It’s opposite the post office.",
+        "translation": {
+          "fr": "Le café ? Il est en face de la poste.",
+          "de": "Das Café? Es ist gegenüber der Post."
+        }
+      }
+    },
+    {
+      "id": "cant-miss-it",
+      "text": "You can’t miss it",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Vous ne pouvez pas le manquer"],
+        "de": ["Sie können es nicht verfehlen"]
+      },
+      "explanation": {
+        "en": "Says the place is very easy to find, because it is big or special.",
+        "fr": "Pour dire que le lieu est très facile à trouver, parce qu’il est grand ou spécial.",
+        "de": "Damit sagst du, dass der Ort sehr leicht zu finden ist, weil er groß oder besonders ist."
+      },
+      "example": {
+        "text": "It’s a big white building. You can’t miss it.",
+        "translation": {
+          "fr": "C’est un grand bâtiment blanc. Vous ne pouvez pas le manquer.",
+          "de": "Es ist ein großes weißes Gebäude. Sie können es nicht verfehlen."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "map",
+      "term": "map",
+      "teachingForm": "a map",
+      "translations": {
+        "fr": ["plan", "carte"],
+        "de": ["Stadtplan", "Karte"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Noun: a drawing of a town or a country that shows its roads and places.",
+        "fr": "Nom : un dessin d’une ville ou d’un pays qui montre ses rues et ses lieux. Le plan d’une ville est aussi a map.",
+        "de": "Nomen: eine Zeichnung einer Stadt oder eines Landes, die ihre Straßen und Orte zeigt. Auch ein Stadtplan ist a map."
+      },
+      "example": {
+        "text": "Can you show me on the map?",
+        "translation": {
+          "fr": "Vous pouvez me montrer sur le plan ?",
+          "de": "Können Sie es mir auf dem Stadtplan zeigen?"
+        }
+      }
+    },
+    {
+      "id": "crossroads",
+      "term": "crossroads",
+      "teachingForm": "a crossroads",
+      "translations": {
+        "fr": ["carrefour"],
+        "de": ["Kreuzung"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Noun: a place where two roads cross. It ends in -s but is singular: a crossroads.",
+        "fr": "Nom : l’endroit où deux routes se croisent. Il finit par -s mais il est singulier : a crossroads.",
+        "de": "Nomen: ein Ort, an dem sich zwei Straßen kreuzen. Es endet auf -s, ist aber Singular: a crossroads."
+      },
+      "example": {
+        "text": "The hotel is at the crossroads.",
+        "translation": {
+          "fr": "L’hôtel est au carrefour.",
+          "de": "Das Hotel ist an der Kreuzung."
+        }
+      }
+    },
+    {
+      "id": "signpost",
+      "term": "signpost",
+      "teachingForm": "a signpost",
+      "translations": {
+        "fr": ["panneau indicateur"],
+        "de": ["Wegweiser"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Noun: a sign by the road with arrows that show the way to places.",
+        "fr": "Nom : un panneau au bord de la route, avec des flèches qui indiquent la direction des lieux.",
+        "de": "Nomen: ein Schild am Straßenrand mit Pfeilen, die den Weg zu Orten zeigen."
+      },
+      "example": {
+        "text": "Follow the signposts to the station.",
+        "translation": {
+          "fr": "Suivez les panneaux jusqu’à la gare.",
+          "de": "Folgen Sie den Wegweisern zum Bahnhof."
+        }
+      }
+    }
+  ],
+  "scoring": {
+    "practiceWeight": 35,
+    "examWeight": 65,
+    "orthographyCredit": 0.5
+  }
+}

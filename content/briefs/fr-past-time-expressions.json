@@ -102,7 +102,7 @@
       "examPrompt": null,
       "gap": {
         "before": "Aujourd’hui, c’est mardi, donc ",
-        "after": " c’était lundi.",
+        "after": ", c’était lundi.",
         "accepted": { "answers": ["hier"] },
         "referenceTargetIds": ["hier", "avant-hier", "semaine-derniere", "mois-dernier"],
         "explanation": {
@@ -116,7 +116,7 @@
     {
       "id": "hier-soir",
       "term": "hier soir",
-      "translations": { "en": ["last night", "yesterday evening"], "de": ["gestern Abend"] },
+      "translations": { "en": ["yesterday evening", "last night"], "de": ["gestern Abend"] },
       "wordClass": "phrase",
       "genders": [],
       "number": null,
@@ -242,7 +242,7 @@
     {
       "id": "tout-a-lheure",
       "term": "tout à l’heure",
-      "translations": { "en": ["earlier", "a little while ago"], "de": ["vorhin"] },
+      "translations": { "en": ["a little while ago", "earlier"], "de": ["vorhin"] },
       "wordClass": "phrase",
       "genders": [],
       "number": null,
@@ -260,9 +260,9 @@
         }
       },
       "ambiguityNote": {
-        "en": "Careful: with the future (on se voit tout à l’heure) it means in a little while. With the passé composé it means a little while ago.",
-        "fr": "Attention : avec le futur (on se voit tout à l’heure), il signifie dans un moment. Avec le passé composé, il signifie il y a un moment.",
-        "de": "Achtung: Mit dem Futur (on se voit tout à l’heure) bedeutet es gleich. Mit dem passé composé bedeutet es vorhin."
+        "en": "Careful: when you talk about what is coming (on se voit tout à l’heure), it means in a little while. With the passé composé it means a little while ago.",
+        "fr": "Attention : quand on parle de ce qui va arriver (on se voit tout à l’heure), il signifie dans un moment. Avec le passé composé, il signifie il y a un moment.",
+        "de": "Achtung: Wenn es um etwas Kommendes geht (on se voit tout à l’heure), bedeutet es gleich. Mit dem passé composé bedeutet es vorhin."
       },
       "explanation": {
         "en": "Tout à l’heure with a past verb means a short time ago, the same day.",
@@ -273,7 +273,7 @@
       "matchingLabel": null,
       "examPrompt": null,
       "gap": {
-        "before": "Où est Paul ? Il était ici ",
+        "before": "Où est Paul ? Je l’ai vu ici ",
         "after": ", il y a dix minutes.",
         "accepted": { "answers": ["tout à l’heure", "tout à l'heure"] },
         "referenceTargetIds": ["tout-a-lheure", "hier", "semaine-derniere", "ete-dernier"],
@@ -293,7 +293,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "il y a trois jours",
-      "examForms": ["il y a trois jours"],
+      "examForms": ["il y a trois jours", "il y a 3 jours"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/il ja tʁwa ʒuʁ/",
@@ -317,7 +317,7 @@
       "gap": {
         "before": "Aujourd’hui, c’est vendredi. Je suis arrivé mardi, c’est-à-dire ",
         "after": ".",
-        "accepted": { "answers": ["il y a trois jours"] },
+        "accepted": { "answers": ["il y a trois jours", "il y a 3 jours"] },
         "referenceTargetIds": ["il-y-a-3-jours", "hier", "avant-hier", "mois-dernier"],
         "explanation": {
           "en": "From Tuesday to Friday is three days.",
@@ -335,7 +335,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "la semaine dernière",
-      "examForms": ["la semaine dernière"],
+      "examForms": ["la semaine dernière", "la semaine passée"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/la sə.mɛn dɛʁ.njɛʁ/",
@@ -359,7 +359,7 @@
       "gap": {
         "before": "Nous avons visité Lyon la ",
         "after": ", du lundi au vendredi.",
-        "accepted": { "answers": ["semaine dernière"] },
+        "accepted": { "answers": ["semaine dernière", "semaine passée"] },
         "referenceTargetIds": ["semaine-derniere", "mois-dernier", "ete-dernier", "hier"],
         "explanation": {
           "en": "Monday to Friday is a week, and la needs a feminine word.",
@@ -382,7 +382,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "le mois dernier",
-      "examForms": ["le mois dernier"],
+      "examForms": ["le mois dernier", "le mois passé"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/lə mwa dɛʁ.nje/",
@@ -406,7 +406,7 @@
       "gap": {
         "before": "Nous sommes en novembre. Nous avons déménagé le ",
         "after": ", en octobre.",
-        "accepted": { "answers": ["mois dernier"] },
+        "accepted": { "answers": ["mois dernier", "mois passé"] },
         "referenceTargetIds": ["mois-dernier", "hier", "ete-dernier", "annee-derniere"],
         "explanation": {
           "en": "October is the month before November.",
@@ -429,7 +429,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "l’été dernier",
-      "examForms": ["l’été dernier", "l'été dernier"],
+      "examForms": ["l’été dernier", "l'été dernier", "l’été passé", "l'été passé"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/le.te dɛʁ.nje/",
@@ -453,12 +453,12 @@
       "gap": {
         "before": "Nous avons fait du camping à la montagne l’",
         "after": ", en juillet et en août.",
-        "accepted": { "answers": ["été dernier"] },
+        "accepted": { "answers": ["été dernier", "été passé"] },
         "referenceTargetIds": ["ete-dernier", "hier-soir", "mois-dernier", "ce-matin"],
         "explanation": {
-          "en": "July and August are the summer months of the year before.",
-          "fr": "Juillet et août sont les mois d’été de l’an passé.",
-          "de": "Juli und August sind die Sommermonate des vergangenen Jahres."
+          "en": "July and August are the months of the most recent summer.",
+          "fr": "Juillet et août sont les mois du dernier été.",
+          "de": "Juli und August sind die Monate des letzten Sommers."
         }
       },
       "listeningOptionTargetIds": [
@@ -476,7 +476,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "l’année dernière",
-      "examForms": ["l’année dernière", "l'année dernière"],
+      "examForms": ["l’année dernière", "l’an dernier", "l’année passée", "l’an passé"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/la.ne dɛʁ.njɛʁ/",
@@ -500,7 +500,7 @@
       "gap": {
         "before": "Nous sommes en 2026. J’ai commencé à apprendre le français en 2025, c’est-à-dire l’",
         "after": ".",
-        "accepted": { "answers": ["année dernière"] },
+        "accepted": { "answers": ["année dernière", "an dernier", "année passée", "an passé"] },
         "referenceTargetIds": ["annee-derniere", "semaine-derniere", "avant-hier", "tout-a-lheure"],
         "explanation": {
           "en": "2025 is the year before 2026.",

@@ -81,7 +81,7 @@
                 {
                   "text": "Tu es déjà allé à Paris ?",
                   "translation": {
-                    "en": "Have you already been to Paris?",
+                    "en": "Have you ever been to Paris?",
                     "de": "Warst du schon in Paris?"
                   }
                 },
@@ -339,7 +339,11 @@
               "before": "Elles sont",
               "after": "parties en vacances.",
               "accepted": { "answers": ["déjà"] },
-              "hint": null,
+              "hint": {
+                "en": "Already: it happened before now.",
+                "fr": "Déjà : c’est arrivé avant maintenant.",
+                "de": "Schon: Das war vor jetzt."
+              },
               "ruleIds": ["r-deja"],
               "answerExplanation": {
                 "en": "Déjà goes between the auxiliary and the participle.",
@@ -365,7 +369,11 @@
               "before": "Je n'ai pas",
               "after": "fini mes devoirs.",
               "accepted": { "answers": ["encore"] },
-              "hint": null,
+              "hint": {
+                "en": "Not yet: it may happen soon.",
+                "fr": "Pas encore : cela peut arriver bientôt.",
+                "de": "Noch nicht: Das kann bald passieren."
+              },
               "ruleIds": ["r-pas-encore"],
               "answerExplanation": {
                 "en": "To say not yet, use ne… pas encore around the auxiliary.",
@@ -599,7 +607,7 @@
               "ruleIds": ["r-jamais"],
               "answerExplanation": {
                 "en": "Ne… jamais means never and goes around the auxiliary.",
-                "fr": "Ne… jamais veut dire « jamais » et entoure l’auxiliaire.",
+                "fr": "Ne… jamais entoure l’auxiliaire : la chose n’est arrivée à aucun moment.",
                 "de": "Ne… jamais heißt „nie“ und steht um das Hilfsverb."
               }
             }
@@ -663,7 +671,7 @@
               "ruleIds": ["r-jamais"],
               "answerExplanation": {
                 "en": "Ne… jamais means never and goes around the auxiliary.",
-                "fr": "Ne… jamais veut dire « jamais » et entoure l’auxiliaire.",
+                "fr": "Ne… jamais entoure l’auxiliaire : la chose n’est arrivée à aucun moment.",
                 "de": "Ne… jamais heißt „nie“ und steht um das Hilfsverb."
               }
             }
@@ -737,7 +745,7 @@
               "ruleIds": ["r-jamais"],
               "answerExplanation": {
                 "en": "Ne… jamais means never and goes around the auxiliary.",
-                "fr": "Ne… jamais veut dire « jamais » et entoure l’auxiliaire.",
+                "fr": "Ne… jamais entoure l’auxiliaire : la chose n’est arrivée à aucun moment.",
                 "de": "Ne… jamais heißt „nie“ und steht um das Hilfsverb."
               }
             }
@@ -819,7 +827,11 @@
               "before": "Marie n'a pas",
               "after": "répondu.",
               "accepted": { "answers": ["encore"] },
-              "hint": null,
+              "hint": {
+                "en": "Not yet: it may happen soon.",
+                "fr": "Pas encore : cela peut arriver bientôt.",
+                "de": "Noch nicht: Das kann bald passieren."
+              },
               "ruleIds": ["r-pas-encore"],
               "answerExplanation": {
                 "en": "To say not yet, use ne… pas encore around the auxiliary.",
@@ -862,9 +874,9 @@
               ],
               "faultyTokenId": "t-4",
               "correction": {
-                "mode": "type",
+                "mode": "select",
                 "accepted": { "answers": ["encore"] },
-                "choices": []
+                "choices": ["encore", "jamais", "déjà"]
               },
               "ruleIds": ["r-pas-encore"],
               "answerExplanation": {
@@ -892,10 +904,13 @@
                 { "tokenId": "t-1", "text": "Il" },
                 { "tokenId": "t-2", "text": "n'a" },
                 { "tokenId": "t-3", "text": "jamais" },
-                { "tokenId": "t-4", "text": "allé" },
-                { "tokenId": "t-5", "text": "à" },
-                { "tokenId": "t-6", "text": "Londres" },
-                { "tokenId": "t-7", "text": "." }
+                { "tokenId": "t-4", "text": "sorti" },
+                { "tokenId": "t-5", "text": "de" },
+                { "tokenId": "t-6", "text": "sa" },
+                { "tokenId": "t-7", "text": "chambre" },
+                { "tokenId": "t-8", "text": "avant" },
+                { "tokenId": "t-9", "text": "midi" },
+                { "tokenId": "t-10", "text": "." }
               ],
               "faultyTokenId": "t-2",
               "correction": {
@@ -905,9 +920,9 @@
               },
               "ruleIds": ["r-jamais"],
               "answerExplanation": {
-                "en": "Aller takes être in the passé composé: il n'est jamais allé.",
-                "fr": "Aller se conjugue avec être au passé composé : il n'est jamais allé.",
-                "de": "Aller bildet das passé composé mit être: il n'est jamais allé."
+                "en": "Sortir takes être in the passé composé: il n'est jamais sorti.",
+                "fr": "Sortir se conjugue avec être au passé composé : il n'est jamais sorti.",
+                "de": "Sortir bildet das passé composé mit être: il n'est jamais sorti."
               }
             }
           ]
@@ -1056,7 +1071,7 @@
               "type": "grammar_gap_typing",
               "itemId": "exam-1-1",
               "before": "Mon père est",
-              "after": "arrivé au bureau.",
+              "after": "arrivé au bureau, et il est seulement sept heures !",
               "accepted": { "answers": ["déjà"] },
               "hint": null,
               "ruleIds": ["r-deja"],
@@ -1069,8 +1084,8 @@
             {
               "type": "grammar_gap_typing",
               "itemId": "exam-1-2",
-              "before": "Les enfants ne sont pas",
-              "after": "couchés.",
+              "before": "Le bébé n'est pas",
+              "after": "couché, mais il va bientôt dormir.",
               "accepted": { "answers": ["encore"] },
               "hint": null,
               "ruleIds": ["r-pas-encore"],
@@ -1084,7 +1099,7 @@
               "type": "grammar_gap_typing",
               "itemId": "exam-1-3",
               "before": "Vous avez",
-              "after": "essayé ce restaurant ?",
+              "after": "essayé ce restaurant, ou c’est la première fois ?",
               "accepted": { "answers": ["déjà"] },
               "hint": null,
               "ruleIds": ["r-deja"],
@@ -1098,7 +1113,7 @@
               "type": "grammar_gap_typing",
               "itemId": "exam-1-4",
               "before": "Je n'ai pas",
-              "after": "lu ce livre.",
+              "after": "lu ce livre : je vais le commencer demain.",
               "accepted": { "answers": ["encore"] },
               "hint": null,
               "ruleIds": ["r-pas-encore"],

@@ -41,11 +41,11 @@
     {
       "id": "good",
       "label": { "en": "Good feelings", "fr": "Sentiments positifs", "de": "Gute Gefühle" },
-      "targetIds": ["delighted", "relieved", "proud", "good-mood"],
+      "targetIds": ["delighted", "relieved", "grateful", "good-mood"],
       "introduction": {
-        "en": "These words show **good feelings**. Use them after `be` or `feel`:\n\n- `delighted`\n- `relieved`\n- `proud`\n- `in a good mood`",
-        "fr": "Ces mots expriment des **sentiments positifs**. Utilise-les après `be` ou `feel` :\n\n- `delighted`\n- `relieved`\n- `proud`\n- `in a good mood`",
-        "de": "Diese Wörter drücken **gute Gefühle** aus. Verwende sie nach `be` oder `feel`:\n\n- `delighted`\n- `relieved`\n- `proud`\n- `in a good mood`"
+        "en": "These words show **good feelings**. Use them after `be` or `feel`:\n\n- `delighted`\n- `relieved`\n- `grateful`\n- `in a good mood`",
+        "fr": "Ces mots expriment des **sentiments positifs**. Utilise-les après `be` ou `feel` :\n\n- `delighted`\n- `relieved`\n- `grateful`\n- `in a good mood`",
+        "de": "Diese Wörter drücken **gute Gefühle** aus. Verwende sie nach `be` oder `feel`:\n\n- `delighted`\n- `relieved`\n- `grateful`\n- `in a good mood`"
       }
     },
     {
@@ -53,7 +53,7 @@
       "label": {
         "en": "Upset and annoyed",
         "fr": "Contrarié et agacé",
-        "de": "Aufgewühlt und genervt"
+        "de": "Traurig und genervt"
       },
       "targetIds": ["upset", "annoyed", "disappointed", "fed-up", "jealous", "bad-mood"],
       "introduction": {
@@ -81,7 +81,7 @@
     {
       "id": "delighted",
       "term": "delighted",
-      "translations": { "fr": ["ravi"], "de": ["begeistert"] },
+      "translations": { "fr": ["ravi"], "de": ["hocherfreut"] },
       "wordClass": "adjective",
       "genders": [],
       "number": null,
@@ -95,7 +95,7 @@
         "sentence": "She was delighted with her new job.",
         "translation": {
           "fr": "Elle était ravie de son nouveau travail.",
-          "de": "Sie war begeistert von ihrer neuen Arbeit."
+          "de": "Sie war hocherfreut über ihre neue Stelle."
         }
       },
       "ambiguityNote": null,
@@ -114,8 +114,8 @@
         "referenceTargetIds": ["delighted", "jealous", "fed-up", "anxious"],
         "explanation": {
           "en": "Winning a prize makes you delighted.",
-          "fr": "Gagner un prix rend ravi.",
-          "de": "Einen Preis zu gewinnen macht begeistert."
+          "fr": "Quand on gagne un prix, on est ravi.",
+          "de": "Wer einen Preis gewinnt, ist hocherfreut."
         }
       },
       "listeningOptionTargetIds": ["delighted", "relieved", "disappointed", "annoyed"]
@@ -123,7 +123,7 @@
     {
       "id": "upset",
       "term": "upset",
-      "translations": { "fr": ["bouleversé", "contrarié"], "de": ["aufgewühlt", "betrübt"] },
+      "translations": { "fr": ["peiné", "contrarié"], "de": ["betrübt", "gekränkt"] },
       "wordClass": "adjective",
       "genders": [],
       "number": null,
@@ -136,31 +136,31 @@
       "context": {
         "sentence": "He was upset when his friend forgot his birthday.",
         "translation": {
-          "fr": "Il était bouleversé quand son ami a oublié son anniversaire.",
-          "de": "Er war aufgewühlt, als sein Freund seinen Geburtstag vergaß."
+          "fr": "Il était peiné que son ami ait oublié son anniversaire.",
+          "de": "Er war gekränkt, als sein Freund seinen Geburtstag vergaß."
         }
       },
       "ambiguityNote": null,
       "explanation": {
         "en": "Upset means sad and troubled because something bad happened.",
         "fr": "Upset veut dire triste et troublé parce que quelque chose de mal est arrivé.",
-        "de": "Upset bedeutet traurig und aufgewühlt, weil etwas Schlimmes passiert ist."
+        "de": "Upset bedeutet traurig und durcheinander, weil etwas Schlimmes passiert ist."
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "fr": "peiné, contrarié (u…)", "de": "betrübt, gekränkt (u…)" },
       "gap": {
         "before": "He was very ",
         "after": " when his dog got lost.",
         "accepted": { "answers": ["upset"] },
-        "referenceTargetIds": ["upset", "proud", "relieved", "delighted"],
+        "referenceTargetIds": ["upset", "grateful", "relieved", "delighted"],
         "explanation": {
           "en": "Losing a pet makes you upset.",
-          "fr": "Perdre un animal rend bouleversé.",
-          "de": "Ein Haustier zu verlieren macht aufgewühlt."
+          "fr": "Quand on perd son chien, on est très peiné.",
+          "de": "Wenn der Hund verloren geht, ist man sehr betrübt."
         }
       },
-      "listeningOptionTargetIds": ["upset", "annoyed", "anxious", "proud"]
+      "listeningOptionTargetIds": ["upset", "annoyed", "anxious", "grateful"]
     },
     {
       "id": "annoyed",
@@ -195,11 +195,11 @@
         "before": "I'm ",
         "after": " because my neighbour plays loud music every night.",
         "accepted": { "answers": ["annoyed"] },
-        "referenceTargetIds": ["annoyed", "relieved", "proud", "delighted"],
+        "referenceTargetIds": ["annoyed", "relieved", "grateful", "delighted"],
         "explanation": {
           "en": "Noisy neighbours make you annoyed.",
-          "fr": "Des voisins bruyants rendent agacé.",
-          "de": "Laute Nachbarn machen genervt."
+          "fr": "Des voisins bruyants, ça agace.",
+          "de": "Laute Nachbarn nerven."
         }
       },
       "listeningOptionTargetIds": ["annoyed", "upset", "delighted", "embarrassed"]
@@ -237,11 +237,11 @@
         "before": "We were ",
         "after": " that the concert was cancelled; we had waited months for it.",
         "accepted": { "answers": ["disappointed"] },
-        "referenceTargetIds": ["disappointed", "proud", "relieved", "good-mood"],
+        "referenceTargetIds": ["disappointed", "grateful", "relieved", "good-mood"],
         "explanation": {
           "en": "A cancelled concert makes you disappointed.",
-          "fr": "Un concert annulé rend déçu.",
-          "de": "Ein abgesagtes Konzert macht enttäuscht."
+          "fr": "Quand un concert est annulé, on est déçu.",
+          "de": "Wenn ein Konzert abgesagt wird, ist man enttäuscht."
         }
       },
       "listeningOptionTargetIds": ["disappointed", "delighted", "annoyed", "embarrassed"]
@@ -254,7 +254,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "fed up",
-      "examForms": ["fed up"],
+      "examForms": ["fed up", "be fed up", "fed up with", "fed-up"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/ˌfɛd ˈʌp/",
@@ -274,16 +274,16 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "fr": "en avoir marre (f… u…)", "de": "es satt haben (f… u…)" },
       "gap": {
         "before": "I'm ",
         "after": " with this rain; it has been raining for a week.",
-        "accepted": { "answers": ["fed up"] },
-        "referenceTargetIds": ["fed-up", "delighted", "proud", "relieved"],
+        "accepted": { "answers": ["fed up", "fed-up"] },
+        "referenceTargetIds": ["fed-up", "delighted", "grateful", "relieved"],
         "explanation": {
           "en": "Rain for a whole week makes you fed up.",
-          "fr": "Une semaine de pluie fait qu'on en a marre.",
-          "de": "Eine ganze Woche Regen lässt einen es satt haben."
+          "fr": "Après une semaine de pluie, on en a marre.",
+          "de": "Nach einer Woche Regen hat man es satt."
         }
       },
       "listeningOptionTargetIds": ["fed-up", "upset", "annoyed", "bad-mood"]
@@ -291,7 +291,7 @@
     {
       "id": "jealous",
       "term": "jealous",
-      "translations": { "fr": ["jaloux"], "de": ["neidisch", "eifersüchtig"] },
+      "translations": { "fr": ["jaloux"], "de": ["eifersüchtig", "neidisch"] },
       "wordClass": "adjective",
       "genders": [],
       "number": null,
@@ -324,8 +324,8 @@
         "referenceTargetIds": ["jealous", "relieved", "delighted", "anxious"],
         "explanation": {
           "en": "Wanting what your sister has makes you jealous.",
-          "fr": "Vouloir ce que possède sa sœur rend jaloux.",
-          "de": "Zu wollen, was die Schwester hat, macht neidisch."
+          "fr": "Quand on veut ce que sa sœur a, on est jaloux.",
+          "de": "Wer haben will, was die Schwester hat, ist neidisch."
         }
       },
       "listeningOptionTargetIds": ["jealous", "embarrassed", "anxious", "relieved"]
@@ -366,8 +366,8 @@
         "referenceTargetIds": ["relieved", "annoyed", "jealous", "upset"],
         "explanation": {
           "en": "Finding lost keys makes you relieved.",
-          "fr": "Retrouver ses clés perdues rend soulagé.",
-          "de": "Verlorene Schlüssel zu finden macht erleichtert."
+          "fr": "Quand on retrouve ses clés, on est soulagé.",
+          "de": "Wenn man die Schlüssel wiederfindet, ist man erleichtert."
         }
       },
       "listeningOptionTargetIds": ["relieved", "delighted", "jealous", "disappointed"]
@@ -405,7 +405,7 @@
         "before": "Don't talk to him; he's ",
         "after": " today.",
         "accepted": { "answers": ["in a bad mood"] },
-        "referenceTargetIds": ["bad-mood", "good-mood", "proud", "delighted"],
+        "referenceTargetIds": ["bad-mood", "good-mood", "grateful", "delighted"],
         "explanation": {
           "en": "People avoid someone who is in a bad mood.",
           "fr": "On évite quelqu'un qui est de mauvaise humeur.",
@@ -454,7 +454,7 @@
           "de": "Singen zeigt, dass jemand gut gelaunt ist."
         }
       },
-      "listeningOptionTargetIds": ["good-mood", "bad-mood", "proud", "delighted"]
+      "listeningOptionTargetIds": ["good-mood", "bad-mood", "grateful", "delighted"]
     },
     {
       "id": "embarrassed",
@@ -489,11 +489,11 @@
         "before": "He felt ",
         "after": " when he forgot her name.",
         "accepted": { "answers": ["embarrassed"] },
-        "referenceTargetIds": ["embarrassed", "proud", "delighted", "relieved"],
+        "referenceTargetIds": ["embarrassed", "grateful", "delighted", "relieved"],
         "explanation": {
           "en": "Forgetting a name in public makes you embarrassed.",
-          "fr": "Oublier un prénom en public rend gêné.",
-          "de": "Einen Namen in der Öffentlichkeit zu vergessen macht verlegen."
+          "fr": "Quand on oublie un prénom devant les autres, on est gêné.",
+          "de": "Wenn man vor anderen einen Namen vergisst, ist man verlegen."
         }
       },
       "listeningOptionTargetIds": ["embarrassed", "jealous", "annoyed", "anxious"]
@@ -501,7 +501,7 @@
     {
       "id": "anxious",
       "term": "anxious",
-      "translations": { "fr": ["anxieux"], "de": ["besorgt"] },
+      "translations": { "fr": ["anxieux"], "de": ["besorgt", "unruhig"] },
       "wordClass": "adjective",
       "genders": [],
       "number": null,
@@ -526,61 +526,61 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "fr": "anxieux", "de": "besorgt, unruhig (a…)" },
       "gap": {
         "before": "I'm ",
         "after": " about tomorrow's job interview and couldn't sleep last night.",
         "accepted": { "answers": ["anxious"] },
-        "referenceTargetIds": ["anxious", "delighted", "good-mood", "proud"],
+        "referenceTargetIds": ["anxious", "delighted", "good-mood", "grateful"],
         "explanation": {
           "en": "Waiting for an interview makes you anxious.",
-          "fr": "Attendre un entretien rend anxieux.",
-          "de": "Auf ein Vorstellungsgespräch zu warten macht besorgt."
+          "fr": "Avant un entretien, on est souvent anxieux.",
+          "de": "Vor einem Vorstellungsgespräch ist man oft unruhig und besorgt."
         }
       },
       "listeningOptionTargetIds": ["anxious", "annoyed", "embarrassed", "jealous"]
     },
     {
-      "id": "proud",
-      "term": "proud",
-      "translations": { "fr": ["fier"], "de": ["stolz"] },
+      "id": "grateful",
+      "term": "grateful",
+      "translations": { "fr": ["reconnaissant"], "de": ["dankbar"] },
       "wordClass": "adjective",
       "genders": [],
       "number": null,
-      "teachingForm": "proud",
-      "examForms": ["proud"],
+      "teachingForm": "grateful",
+      "examForms": ["grateful"],
       "articleException": null,
       "genderVariants": [],
-      "pronunciation": "/praʊd/",
+      "pronunciation": "/ˈɡreɪtfl/",
       "difficulty": "core",
       "context": {
-        "sentence": "My parents are proud of me.",
+        "sentence": "I'm very grateful for your help.",
         "translation": {
-          "fr": "Mes parents sont fiers de moi.",
-          "de": "Meine Eltern sind stolz auf mich."
+          "fr": "Je te suis très reconnaissant de ton aide.",
+          "de": "Ich bin dir sehr dankbar für deine Hilfe."
         }
       },
       "ambiguityNote": null,
       "explanation": {
-        "en": "Proud means very pleased about something you or someone close to you did. It is followed by of.",
-        "fr": "Proud veut dire très content de ce que tu as fait ou de ce qu'un proche a fait. On dit proud of.",
-        "de": "Proud bedeutet sehr zufrieden mit etwas, das man selbst oder jemand Nahestehendes getan hat. Danach folgt of."
+        "en": "Grateful means thankful because someone helped you or gave you something. It is followed by for (a thing) or to (a person).",
+        "fr": "Grateful veut dire reconnaissant parce que quelqu’un t’a aidé ou t’a donné quelque chose. On dit grateful for (une chose) ou grateful to (une personne).",
+        "de": "Grateful bedeutet dankbar, weil dir jemand geholfen oder etwas gegeben hat. Danach folgt for (eine Sache) oder to (eine Person)."
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "fr": "reconnaissant (g…)", "de": "dankbar (g…)" },
       "gap": {
-        "before": "My parents are ",
-        "after": " of me because I passed the exam.",
-        "accepted": { "answers": ["proud"] },
-        "referenceTargetIds": ["proud", "upset", "annoyed", "fed-up"],
+        "before": "Thank you so much for helping me move house. I am really ",
+        "after": ".",
+        "accepted": { "answers": ["grateful", "thankful"] },
+        "referenceTargetIds": ["grateful", "upset", "annoyed", "fed-up"],
         "explanation": {
-          "en": "Passing an exam makes parents proud.",
-          "fr": "Réussir un examen rend les parents fiers.",
-          "de": "Eine bestandene Prüfung macht Eltern stolz."
+          "en": "Thanking someone for their help shows you are grateful.",
+          "fr": "Quand on remercie quelqu’un pour son aide, on lui est reconnaissant.",
+          "de": "Wenn man sich für Hilfe bedankt, ist man dankbar."
         }
       },
-      "listeningOptionTargetIds": ["proud", "delighted", "relieved", "good-mood"]
+      "listeningOptionTargetIds": ["grateful", "delighted", "relieved", "good-mood"]
     }
   ],
   "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }

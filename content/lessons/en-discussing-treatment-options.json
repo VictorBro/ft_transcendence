@@ -1,0 +1,1260 @@
+{
+  "schemaVersion": 2,
+  "id": "en-discussing-treatment-options",
+  "lang": "en",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Discussing treatment options",
+  "objective": {
+    "en": "Ask a doctor about treatment options, risks, side effects and alternatives, and what would happen without treatment.",
+    "fr": "Interroger un médecin sur les traitements possibles, les risques, les effets secondaires et les alternatives, et sur ce qui se passerait sans traitement.",
+    "de": "Einen Arzt nach Behandlungsmöglichkeiten, Risiken, Nebenwirkungen und Alternativen fragen und danach, was ohne Behandlung passieren würde."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:48:58.261Z",
+    "inputHashes": {
+      "outline": "e12147ad277b202bf32f2929037c0c04043b2c5123d2ccd69795a5588204a725",
+      "brief": "f3aa9a2b19e95c68f0cf9cbe6d91c6c52035b1eef57fa1208996dd6b34400bec"
+    }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "options",
+                "risks",
+                "side-effects",
+                "alternative",
+                "what-would-happen",
+                "recommend"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "doctor",
+                  "text": "Your scan shows a small hernia. I’d suggest an operation to repair it.",
+                  "translation": {
+                    "fr": "Votre scanner montre une petite hernie. Je vous conseillerais une opération pour la réparer.",
+                    "de": "Ihr Scan zeigt eine kleine Hernie. Ich würde eine Operation vorschlagen, um sie zu beheben."
+                  },
+                  "note": {
+                    "en": "The doctor gives the diagnosis. I’d suggest… is a polite recommendation.",
+                    "fr": "Le médecin donne le diagnostic. I’d suggest… est une recommandation polie.",
+                    "de": "Der Arzt nennt die Diagnose. I’d suggest… ist eine höfliche Empfehlung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "patient",
+                  "text": "I see. Before I decide, what are my options?",
+                  "translation": {
+                    "fr": "Je vois. Avant de décider, quelles sont mes options ?",
+                    "de": "Verstehe. Bevor ich mich entscheide: Welche Möglichkeiten habe ich?"
+                  },
+                  "note": {
+                    "en": "She wants to hear every possible treatment before she decides.",
+                    "fr": "Elle veut connaître tous les traitements possibles avant de décider.",
+                    "de": "Sie möchte alle möglichen Behandlungen hören, bevor sie entscheidet."
+                  },
+                  "expressionIds": ["options"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "doctor",
+                  "text": "We could operate, or we could simply keep an eye on it for now.",
+                  "translation": {
+                    "fr": "Nous pourrions opérer, ou simplement la surveiller pour l’instant.",
+                    "de": "Wir könnten operieren oder sie vorerst einfach beobachten."
+                  },
+                  "note": {
+                    "en": "Keep an eye on something: watch it to see if it changes.",
+                    "fr": "Keep an eye on something : surveiller quelque chose pour voir si ça change.",
+                    "de": "Keep an eye on something: etwas beobachten, um zu sehen, ob es sich verändert."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "patient",
+                  "text": "What would happen if I didn’t have the operation?",
+                  "translation": {
+                    "fr": "Que se passerait-il si je ne me faisais pas opérer ?",
+                    "de": "Was würde passieren, wenn ich die Operation nicht machen lassen würde?"
+                  },
+                  "note": {
+                    "en": "Would happen + if + past simple: an imagined situation, not a decision.",
+                    "fr": "Would happen + if + prétérit : une situation imaginée, pas une décision.",
+                    "de": "Would happen + if + Past Simple: eine gedachte Situation, keine Entscheidung."
+                  },
+                  "expressionIds": ["what-would-happen"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "doctor",
+                  "text": "It might get bigger and start to hurt, but it isn’t dangerous at the moment.",
+                  "translation": {
+                    "fr": "Elle pourrait grossir et commencer à faire mal, mais elle n’est pas dangereuse pour le moment.",
+                    "de": "Sie könnte größer werden und anfangen wehzutun, aber im Moment ist sie nicht gefährlich."
+                  },
+                  "note": {
+                    "en": "Might: a possibility, not a certainty.",
+                    "fr": "Might : une possibilité, pas une certitude.",
+                    "de": "Might: eine Möglichkeit, keine Gewissheit."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "patient",
+                  "text": "And the operation itself, what are the risks?",
+                  "translation": {
+                    "fr": "Et l’opération elle-même, quels sont les risques ?",
+                    "de": "Und die Operation selbst: Welche Risiken gibt es?"
+                  },
+                  "note": {
+                    "en": "She names the topic first, then asks what could go wrong.",
+                    "fr": "Elle nomme d’abord le sujet, puis demande ce qui pourrait mal se passer.",
+                    "de": "Sie nennt zuerst das Thema und fragt dann, was schiefgehen könnte."
+                  },
+                  "expressionIds": ["risks"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "doctor",
+                  "text": "As with any surgery, there’s a small risk of infection or bleeding.",
+                  "translation": {
+                    "fr": "Comme pour toute chirurgie, il y a un petit risque d’infection ou de saignement.",
+                    "de": "Wie bei jeder Operation gibt es ein kleines Risiko für Infektionen oder Blutungen."
+                  },
+                  "note": {
+                    "en": "A risk of + noun names what could go wrong.",
+                    "fr": "A risk of + nom indique ce qui pourrait mal se passer.",
+                    "de": "A risk of + Nomen nennt, was schiefgehen könnte."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "patient",
+                  "text": "Is there an alternative to surgery?",
+                  "translation": {
+                    "fr": "Y a-t-il une alternative à la chirurgie ?",
+                    "de": "Gibt es eine Alternative zur Operation?"
+                  },
+                  "note": {
+                    "en": "An alternative to + noun: something that could replace it.",
+                    "fr": "An alternative to + nom : quelque chose qui pourrait le remplacer.",
+                    "de": "An alternative to + Nomen: etwas, das es ersetzen könnte."
+                  },
+                  "expressionIds": ["alternative"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "doctor",
+                  "text": "You could wear a support belt, and take painkillers if it hurts.",
+                  "translation": {
+                    "fr": "Vous pourriez porter une ceinture de maintien et prendre des antidouleurs si ça fait mal.",
+                    "de": "Sie könnten einen Stützgurt tragen und Schmerzmittel nehmen, wenn es wehtut."
+                  },
+                  "note": {
+                    "en": "You could…: the doctor suggests another option.",
+                    "fr": "You could… : le médecin propose une autre possibilité.",
+                    "de": "You could…: Der Arzt schlägt eine andere Möglichkeit vor."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "patient",
+                  "text": "Are there any side effects with the painkillers?",
+                  "translation": {
+                    "fr": "Les antidouleurs ont-ils des effets secondaires ?",
+                    "de": "Haben die Schmerzmittel Nebenwirkungen?"
+                  },
+                  "note": {
+                    "en": "Side effects: unwanted effects of a medicine.",
+                    "fr": "Side effects : les effets indésirables d’un médicament.",
+                    "de": "Side effects: unerwünschte Wirkungen eines Medikaments."
+                  },
+                  "expressionIds": ["side-effects"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "doctor",
+                  "text": "Some people feel a bit sick or drowsy, but it usually passes quickly.",
+                  "translation": {
+                    "fr": "Certaines personnes ont un peu la nausée ou somnolent, mais ça passe en général vite.",
+                    "de": "Manchen wird etwas übel oder sie werden schläfrig, aber das geht meist schnell vorbei."
+                  },
+                  "note": {
+                    "en": "Feel sick (British English): feel that you might vomit.",
+                    "fr": "Feel sick (anglais britannique) : avoir la nausée.",
+                    "de": "Feel sick (britisches Englisch): Übelkeit haben."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "patient",
+                  "text": "So, what would you recommend?",
+                  "translation": {
+                    "fr": "Alors, que me conseilleriez-vous ?",
+                    "de": "Also, was würden Sie empfehlen?"
+                  },
+                  "note": {
+                    "en": "She asks for the doctor’s advice before she decides.",
+                    "fr": "Elle demande le conseil du médecin avant de décider.",
+                    "de": "Sie bittet den Arzt um Rat, bevor sie entscheidet."
+                  },
+                  "expressionIds": ["recommend"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "doctor",
+                  "text": "In your case, I’d recommend the operation. Most people are back to normal within a few weeks.",
+                  "translation": {
+                    "fr": "Dans votre cas, je recommanderais l’opération. La plupart des gens se remettent en quelques semaines.",
+                    "de": "In Ihrem Fall würde ich die Operation empfehlen. Die meisten sind nach ein paar Wochen wieder fit."
+                  },
+                  "note": {
+                    "en": "I’d recommend + noun: the doctor gives advice.",
+                    "fr": "I’d recommend + nom : le médecin donne un conseil.",
+                    "de": "I’d recommend + Nomen: Der Arzt gibt einen Rat."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "patient",
+                  "text": "Thank you. I’ll think about it and let you know.",
+                  "translation": {
+                    "fr": "Merci. Je vais y réfléchir et je vous tiens au courant.",
+                    "de": "Danke. Ich denke darüber nach und sage Ihnen Bescheid."
+                  },
+                  "note": {
+                    "en": "Let someone know: tell them your decision later.",
+                    "fr": "Let someone know : informer quelqu’un plus tard de ta décision.",
+                    "de": "Let someone know: jemandem später deine Entscheidung mitteilen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "options",
+                  "answerExplanation": {
+                    "en": "A general question to hear all the possible treatments before you decide.",
+                    "fr": "Une question générale pour connaître tous les traitements possibles avant de décider.",
+                    "de": "Eine allgemeine Frage, um alle möglichen Behandlungen zu hören, bevor du entscheidest."
+                  }
+                },
+                {
+                  "id": "risks",
+                  "answerExplanation": {
+                    "en": "Asks what could go wrong with a treatment.",
+                    "fr": "Pour demander ce qui pourrait mal se passer avec un traitement.",
+                    "de": "Fragt, was bei einer Behandlung schiefgehen könnte."
+                  }
+                },
+                {
+                  "id": "side-effects",
+                  "answerExplanation": {
+                    "en": "Asks about unwanted effects of a medicine or treatment.",
+                    "fr": "Pour demander les effets indésirables d’un médicament ou d’un traitement.",
+                    "de": "Fragt nach unerwünschten Wirkungen eines Medikaments oder einer Behandlung."
+                  }
+                },
+                {
+                  "id": "alternative",
+                  "answerExplanation": {
+                    "en": "Asks whether another treatment is possible.",
+                    "fr": "Pour demander si un autre traitement est possible.",
+                    "de": "Fragt, ob eine andere Behandlung möglich ist."
+                  }
+                },
+                {
+                  "id": "what-would-happen",
+                  "answerExplanation": {
+                    "en": "Asks about an imagined situation: would happen, then if + past simple.",
+                    "fr": "Pour parler d’une situation imaginée : would happen, puis if + prétérit.",
+                    "de": "Fragt nach einer gedachten Situation: would happen, dann if + Past Simple."
+                  }
+                },
+                {
+                  "id": "recommend",
+                  "answerExplanation": {
+                    "en": "Asks for the doctor’s advice politely.",
+                    "fr": "Pour demander poliment le conseil du médecin.",
+                    "de": "Bittet höflich um den Rat des Arztes."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "side-effects",
+              "context": {
+                "roleId": "doctor",
+                "text": "These tablets should bring your blood pressure down."
+              },
+              "roleId": "patient",
+              "before": "",
+              "after": "Will they make me dizzy?",
+              "choiceExpressionIds": ["side-effects", "what-would-happen", "recommend", "options"],
+              "answerExplanation": {
+                "en": "She worries the tablets will make her dizzy, so she asks about side effects.",
+                "fr": "Elle craint que les comprimés lui donnent des vertiges, alors elle demande les effets secondaires.",
+                "de": "Sie fürchtet, dass ihr von den Tabletten schwindlig wird, also fragt sie nach Nebenwirkungen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "what-would-happen",
+              "context": {
+                "roleId": "doctor",
+                "text": "You don’t have to have the operation, of course."
+              },
+              "roleId": "patient",
+              "before": "",
+              "after": "I decided not to have it?",
+              "choiceExpressionIds": [
+                "what-would-happen",
+                "side-effects",
+                "alternative",
+                "recommend"
+              ],
+              "answerExplanation": {
+                "en": "Only What would happen if … can continue the sentence: if + past simple.",
+                "fr": "Seul What would happen if … peut continuer la phrase : if + prétérit.",
+                "de": "Nur What would happen if … kann den Satz fortsetzen: if + Past Simple."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "alternative",
+              "context": {
+                "roleId": "doctor",
+                "text": "The usual treatment is an injection every month."
+              },
+              "roleId": "patient",
+              "before": "I’m really scared of needles.",
+              "after": "Could I take tablets instead?",
+              "choiceExpressionIds": ["alternative", "side-effects", "risks", "what-would-happen"],
+              "answerExplanation": {
+                "en": "She is afraid of injections and wants another treatment.",
+                "fr": "Elle a peur des piqûres et veut un autre traitement.",
+                "de": "Sie hat Angst vor Spritzen und möchte eine andere Behandlung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "risks",
+              "context": {
+                "roleId": "doctor",
+                "text": "Keyhole surgery is very safe, but nothing is completely risk-free."
+              },
+              "roleId": "patient",
+              "before": "I understand.",
+              "after": "Could I get an infection?",
+              "choiceExpressionIds": ["risks", "what-would-happen", "recommend", "options"],
+              "answerExplanation": {
+                "en": "The doctor mentions risk, and she asks what could go wrong.",
+                "fr": "Le médecin parle de risque, et elle demande ce qui pourrait mal se passer.",
+                "de": "Der Arzt spricht vom Risiko, und sie fragt, was schiefgehen könnte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "recommend",
+              "context": {
+                "roleId": "doctor",
+                "text": "We could try physiotherapy first, or go straight to surgery."
+              },
+              "roleId": "patient",
+              "before": "I can’t decide between them.",
+              "after": "You’re the expert.",
+              "choiceExpressionIds": ["recommend", "options", "what-would-happen", "side-effects"],
+              "answerExplanation": {
+                "en": "She already knows the options but can’t choose, so she asks for advice.",
+                "fr": "Elle connaît déjà les options mais n’arrive pas à choisir, alors elle demande conseil.",
+                "de": "Sie kennt die Möglichkeiten schon, kann sich aber nicht entscheiden und bittet um Rat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "options",
+              "context": {
+                "roleId": "doctor",
+                "text": "Your knee won’t get better on its own, I’m afraid."
+              },
+              "roleId": "patient",
+              "before": "I see.",
+              "after": "Surgery, physiotherapy or something else?",
+              "choiceExpressionIds": [
+                "options",
+                "alternative",
+                "side-effects",
+                "what-would-happen"
+              ],
+              "answerExplanation": {
+                "en": "No treatment has been offered yet, so she asks to hear all the possibilities.",
+                "fr": "Aucun traitement n’a encore été proposé, alors elle demande toutes les possibilités.",
+                "de": "Noch wurde keine Behandlung genannt, also fragt sie nach allen Möglichkeiten."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "options",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "What" },
+                { "tokenId": "t2", "text": "are" },
+                { "tokenId": "t3", "text": "my options" },
+                { "tokenId": "t4", "text": "if the tablets" },
+                { "tokenId": "t5", "text": "don’t work?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The question comes first, then the condition with if.",
+                "fr": "La question vient d’abord, puis la condition avec if.",
+                "de": "Zuerst die Frage, dann die Bedingung mit if."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "risks",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "What" },
+                { "tokenId": "t2", "text": "are" },
+                { "tokenId": "t3", "text": "the risks" },
+                { "tokenId": "t4", "text": "for someone" },
+                { "tokenId": "t5", "text": "my age?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "What are the risks, then who they concern: for someone my age.",
+                "fr": "What are the risks, puis pour qui : for someone my age.",
+                "de": "What are the risks, dann für wen: for someone my age."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "side-effects",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Are" },
+                { "tokenId": "t2", "text": "there" },
+                { "tokenId": "t3", "text": "any" },
+                { "tokenId": "t4", "text": "side effects" },
+                { "tokenId": "t5", "text": "with this cream?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "A question with there: Are there + any + plural noun.",
+                "fr": "Question avec there : Are there + any + nom au pluriel.",
+                "de": "Frage mit there: Are there + any + Nomen im Plural."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "alternative",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Is" },
+                { "tokenId": "t2", "text": "there" },
+                { "tokenId": "t3", "text": "an alternative" },
+                { "tokenId": "t4", "text": "to the operation?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Is there + an alternative + to + the treatment it replaces.",
+                "fr": "Is there + an alternative + to + le traitement qu’elle remplace.",
+                "de": "Is there + an alternative + to + die Behandlung, die sie ersetzt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "what-would-happen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "What" },
+                { "tokenId": "t2", "text": "would" },
+                { "tokenId": "t3", "text": "happen" },
+                { "tokenId": "t4", "text": "if" },
+                { "tokenId": "t5", "text": "I" },
+                { "tokenId": "t6", "text": "waited" },
+                { "tokenId": "t7", "text": "a few months?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Would happen, then if + past simple: if I waited.",
+                "fr": "Would happen, puis if + prétérit : if I waited.",
+                "de": "Would happen, dann if + Past Simple: if I waited."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "recommend",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Honestly," },
+                { "tokenId": "t2", "text": "what" },
+                { "tokenId": "t3", "text": "would" },
+                { "tokenId": "t4", "text": "you" },
+                { "tokenId": "t5", "text": "recommend?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Honestly at the start shows you want a frank answer.",
+                "fr": "Honestly au début montre que tu veux une réponse franche.",
+                "de": "Honestly am Anfang zeigt, dass du eine ehrliche Antwort willst."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "options",
+              "context": { "roleId": "doctor", "text": "I’m afraid the tablets haven’t worked." },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "Oh no. So what are my options now?" },
+                { "optionId": "o2", "text": "Twice a week, usually." },
+                { "optionId": "o3", "text": "Yes, I’d love a cup of tea." },
+                { "optionId": "o4", "text": "No, I’ve never broken a bone." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The treatment has failed, so she asks what else is possible.",
+                "fr": "Le traitement n’a pas marché, alors elle demande ce qui est encore possible.",
+                "de": "Die Behandlung hat nicht gewirkt, also fragt sie, was sonst möglich ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "risks",
+              "context": {
+                "roleId": "doctor",
+                "text": "We could remove it with a small operation."
+              },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "I see. What are the risks?" },
+                { "optionId": "o2", "text": "I usually take two a day." },
+                { "optionId": "o3", "text": "Yes, my mother is a nurse." },
+                { "optionId": "o4", "text": "No, I don’t smoke." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Before she agrees to an operation, she asks what could go wrong.",
+                "fr": "Avant d’accepter une opération, elle demande ce qui pourrait mal se passer.",
+                "de": "Bevor sie einer Operation zustimmt, fragt sie, was schiefgehen könnte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "side-effects",
+              "context": {
+                "roleId": "doctor",
+                "text": "I’d like you to start taking these tablets tomorrow."
+              },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "All right. Are there any side effects?" },
+                { "optionId": "o2", "text": "Yes, I’ve had it for two weeks." },
+                { "optionId": "o3", "text": "No, I’ve never been to hospital." },
+                { "optionId": "o4", "text": "It hurts when I walk." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The doctor gives her tablets, and she asks about their unwanted effects.",
+                "fr": "Le médecin lui donne des comprimés, et elle demande leurs effets indésirables.",
+                "de": "Der Arzt gibt ihr Tabletten, und sie fragt nach unerwünschten Wirkungen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "alternative",
+              "context": {
+                "roleId": "doctor",
+                "text": "The standard treatment is a steroid injection."
+              },
+              "roleId": "patient",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "I’d rather avoid injections. Is there an alternative?"
+                },
+                { "optionId": "o2", "text": "I’ve been coughing for a week." },
+                { "optionId": "o3", "text": "No, it doesn’t hurt at all." },
+                { "optionId": "o4", "text": "Yes, I’m allergic to cats." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She wants to avoid injections and asks for another treatment.",
+                "fr": "Elle veut éviter les piqûres et demande un autre traitement.",
+                "de": "Sie möchte Spritzen vermeiden und fragt nach einer anderen Behandlung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "what-would-happen",
+              "context": {
+                "roleId": "doctor",
+                "text": "I’d strongly advise you to have the operation."
+              },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "What would happen if I said no?" },
+                { "optionId": "o2", "text": "Twice a day, with food." },
+                { "optionId": "o3", "text": "It started last Tuesday." },
+                { "optionId": "o4", "text": "No, I don’t drink coffee." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She imagines refusing: would happen + if + past simple.",
+                "fr": "Elle imagine un refus : would happen + if + prétérit.",
+                "de": "Sie stellt sich vor abzulehnen: would happen + if + Past Simple."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "recommend",
+              "context": {
+                "roleId": "doctor",
+                "text": "You could have physiotherapy or an injection. It’s up to you."
+              },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "I’m not sure. What would you recommend?" },
+                { "optionId": "o2", "text": "It hurts mostly at night." },
+                { "optionId": "o3", "text": "About three weeks ago." },
+                { "optionId": "o4", "text": "Yes, I’ve had a flu jab." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The doctor leaves the choice to her, so she asks for advice.",
+                "fr": "Le médecin lui laisse le choix, alors elle demande conseil.",
+                "de": "Der Arzt überlässt ihr die Wahl, also bittet sie um Rat."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "side-effects",
+              "context": {
+                "roleId": "doctor",
+                "text": "I’m going to put you on some new tablets."
+              },
+              "roleId": "patient",
+              "tokens": [
+                { "tokenId": "t1", "text": "Are" },
+                { "tokenId": "t2", "text": "there" },
+                { "tokenId": "t3", "text": "any" },
+                { "tokenId": "t4", "text": "side effects" },
+                { "tokenId": "t5", "text": "with these tablets?" },
+                { "tokenId": "t6", "text": "Is" }
+              ],
+              "distractorTokenIds": ["t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Side effects is plural, so Are there, not Is there.",
+                "fr": "Side effects est au pluriel : Are there, pas Is there.",
+                "de": "Side effects ist Plural: Are there, nicht Is there."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "alternative",
+              "context": { "roleId": "doctor", "text": "I think you need a knee replacement." },
+              "roleId": "patient",
+              "tokens": [
+                { "tokenId": "t1", "text": "Is" },
+                { "tokenId": "t2", "text": "there" },
+                { "tokenId": "t3", "text": "an alternative" },
+                { "tokenId": "t4", "text": "to" },
+                { "tokenId": "t5", "text": "a knee replacement?" },
+                { "tokenId": "t6", "text": "Are" }
+              ],
+              "distractorTokenIds": ["t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "An alternative is singular, so Is there, not Are there.",
+                "fr": "An alternative est au singulier : Is there, pas Are there.",
+                "de": "An alternative ist Singular: Is there, nicht Are there."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "what-would-happen",
+              "context": {
+                "roleId": "doctor",
+                "text": "You should really start the treatment this month."
+              },
+              "roleId": "patient",
+              "tokens": [
+                { "tokenId": "t1", "text": "What" },
+                { "tokenId": "t2", "text": "would" },
+                { "tokenId": "t3", "text": "happen" },
+                { "tokenId": "t4", "text": "if" },
+                { "tokenId": "t5", "text": "I" },
+                { "tokenId": "t6", "text": "waited" },
+                { "tokenId": "t7", "text": "until the summer?" },
+                { "tokenId": "t8", "text": "will" }
+              ],
+              "distractorTokenIds": ["t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "An imagined situation: would happen + if + past simple, not will.",
+                "fr": "Situation imaginée : would happen + if + prétérit, pas will.",
+                "de": "Gedachte Situation: would happen + if + Past Simple, nicht will."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "recommend",
+              "context": {
+                "roleId": "doctor",
+                "text": "There are two treatments that could work for you."
+              },
+              "roleId": "patient",
+              "tokens": [
+                { "tokenId": "t1", "text": "In my case," },
+                { "tokenId": "t2", "text": "what" },
+                { "tokenId": "t3", "text": "would" },
+                { "tokenId": "t4", "text": "you" },
+                { "tokenId": "t5", "text": "recommend?" },
+                { "tokenId": "t6", "text": "recommends?" }
+              ],
+              "distractorTokenIds": ["t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After would, the verb has no -s: would you recommend.",
+                "fr": "Après would, le verbe ne prend pas de -s : would you recommend.",
+                "de": "Nach would hat das Verb kein -s: would you recommend."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 124,
+          "timeLimitS": 186,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "doctor",
+                  "before": "Your scan shows a small kidney stone.",
+                  "translation": {
+                    "fr": "Votre scanner montre un petit calcul rénal.",
+                    "de": "Ihr Scan zeigt einen kleinen Nierenstein."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "patient",
+                  "before": "Oh dear.",
+                  "translation": {
+                    "fr": "Oh là là. Quelles sont mes options ?",
+                    "de": "Oje. Welche Möglichkeiten habe ich?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "options",
+                    "accepted": {
+                      "answers": [
+                        "What are my options",
+                        "What options do I have",
+                        "What are my choices",
+                        "What choices do I have"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks to hear all the possible treatments: What are my options?",
+                      "fr": "Elle demande tous les traitements possibles : What are my options?",
+                      "de": "Sie fragt nach allen möglichen Behandlungen: What are my options?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "doctor",
+                  "before": "It may pass on its own, or we can break it up with shock waves.",
+                  "translation": {
+                    "fr": "Il peut s’évacuer tout seul, ou nous pouvons le fragmenter avec des ondes de choc.",
+                    "de": "Er kann von selbst abgehen, oder wir zertrümmern ihn mit Stoßwellen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "patient",
+                  "before": "And with the shock waves,",
+                  "translation": {
+                    "fr": "Et avec les ondes de choc, quels sont les risques ?",
+                    "de": "Und bei den Stoßwellen: Welche Risiken gibt es?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "risks",
+                    "accepted": {
+                      "answers": [
+                        "what are the risks",
+                        "What are the risks",
+                        "what would the risks be"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks what could go wrong with this treatment: what are the risks?",
+                      "fr": "Elle demande ce qui pourrait mal se passer avec ce traitement : what are the risks?",
+                      "de": "Sie fragt, was bei dieser Behandlung schiefgehen könnte: what are the risks?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "doctor",
+                  "before": "There may be some bruising. You’d also need painkillers for a few days.",
+                  "translation": {
+                    "fr": "Il peut y avoir quelques bleus. Vous auriez aussi besoin d’antidouleurs pendant quelques jours.",
+                    "de": "Es kann zu Blutergüssen kommen. Sie bräuchten auch ein paar Tage lang Schmerzmittel."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "patient",
+                  "before": "",
+                  "translation": {
+                    "fr": "Ceux-là ont-ils des effets secondaires ?",
+                    "de": "Haben die denn Nebenwirkungen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "side-effects",
+                    "accepted": {
+                      "answers": [
+                        "Are there any side effects",
+                        "Are there side effects",
+                        "Are there any side-effects"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks about unwanted effects of the painkillers: Are there any side effects?",
+                      "fr": "Elle demande les effets indésirables des antidouleurs : Are there any side effects?",
+                      "de": "Sie fragt nach unerwünschten Wirkungen der Schmerzmittel: Are there any side effects?"
+                    }
+                  },
+                  "after": "with those?"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "doctor",
+                  "before": "Some people feel a little sick, but it’s usually mild.",
+                  "translation": {
+                    "fr": "Certaines personnes ont un peu la nausée, mais c’est en général léger.",
+                    "de": "Manchen wird etwas übel, aber das ist meist harmlos."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "patient",
+                  "before": "That sounds fine. I’ll think about it and call you next week.",
+                  "translation": {
+                    "fr": "Ça me va. Je vais y réfléchir et je vous appelle la semaine prochaine.",
+                    "de": "Das klingt gut. Ich denke darüber nach und rufe Sie nächste Woche an."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -133,7 +133,7 @@
               "after": ".",
               "choices": [
                 { "choiceId": "c-1", "text": "pleuvait" },
-                { "choiceId": "c-2", "text": "a plu" },
+                { "choiceId": "c-2", "text": "pleuvra" },
                 { "choiceId": "c-3", "text": "pleuvrait" },
                 { "choiceId": "c-4", "text": "pleut" }
               ],
@@ -197,7 +197,7 @@
               "after": "fatigués, alors nous sommes rentrés tôt.",
               "choices": [
                 { "choiceId": "c-1", "text": "étions" },
-                { "choiceId": "c-2", "text": "avons été" },
+                { "choiceId": "c-2", "text": "serions" },
                 { "choiceId": "c-3", "text": "serons" },
                 { "choiceId": "c-4", "text": "sommes" }
               ],
@@ -521,7 +521,11 @@
                 { "tokenId": "t-9", "text": "fermé" }
               ],
               "faultyTokenId": "t-8",
-              "correction": { "mode": "type", "accepted": { "answers": ["était"] }, "choices": [] },
+              "correction": {
+                "mode": "select",
+                "accepted": { "answers": ["était"] },
+                "choices": ["était", "sera", "soit"]
+              },
               "ruleIds": ["r-scene"],
               "answerExplanation": {
                 "en": "The shop being closed is a state in the past: imparfait, était.",
@@ -739,7 +743,7 @@
               "after": "nos gants.",
               "choices": [
                 { "choiceId": "c-1", "text": "avions oublié" },
-                { "choiceId": "c-2", "text": "avons oublié" },
+                { "choiceId": "c-2", "text": "avaient oublié" },
                 { "choiceId": "c-3", "text": "oubliions" },
                 { "choiceId": "c-4", "text": "oublierons" }
               ],
@@ -872,7 +876,7 @@
               "type": "grammar_gap_typing",
               "itemId": "ex-pqp-typing-3",
               "before": "Il faisait nuit quand je suis arrivé : le magasin",
-              "after": "depuis une heure.",
+              "after": "une heure plus tôt.",
               "accepted": { "answers": ["avait fermé"] },
               "hint": {
                 "en": "fermer, plus-que-parfait",
@@ -1146,7 +1150,7 @@
             {
               "type": "grammar_gap_typing",
               "itemId": "exam-before-1",
-              "before": "Je ne suis pas allé à la fête parce que je",
+              "before": "Je ne suis pas allé à la fête parce que j'",
               "after": "malade la veille. (tomber)",
               "accepted": { "answers": ["étais tombé"] },
               "hint": null,

@@ -229,7 +229,7 @@
               "type": "grammar_gap_typing",
               "itemId": "ex-aff-typing-1",
               "before": "There",
-              "after": "a big storm last night.",
+              "after": "a big storm last night, and the wind broke our fence.",
               "accepted": { "answers": ["was"] },
               "hint": { "en": "one thing", "fr": "un seul élément", "de": "eine Sache" },
               "ruleIds": ["rule-affirmative"],
@@ -243,7 +243,7 @@
               "type": "grammar_gap_typing",
               "itemId": "ex-aff-typing-2",
               "before": "There",
-              "after": "ten students in the class last Monday.",
+              "after": "ten students in the class last Monday, so we needed ten chairs.",
               "accepted": { "answers": ["were"] },
               "hint": { "en": "more than one", "fr": "plusieurs", "de": "mehrere" },
               "ruleIds": ["rule-affirmative"],
@@ -257,7 +257,7 @@
               "type": "grammar_gap_typing",
               "itemId": "ex-aff-typing-3",
               "before": "There",
-              "after": "a lot of snow in the mountains last winter.",
+              "after": "a lot of snow in the mountains last winter, so we went skiing every weekend.",
               "accepted": { "answers": ["was"] },
               "hint": {
                 "en": "snow is uncountable",
@@ -275,7 +275,7 @@
               "type": "grammar_gap_typing",
               "itemId": "ex-aff-typing-4",
               "before": "There",
-              "after": "two good films on TV last night.",
+              "after": "two good films on TV last night, and I watched both of them.",
               "accepted": { "answers": ["were"] },
               "hint": { "en": "more than one", "fr": "plusieurs", "de": "mehrere" },
               "ruleIds": ["rule-affirmative"],
@@ -361,23 +361,21 @@
               "tokens": [
                 { "tokenId": "t-1", "text": "There" },
                 { "tokenId": "t-2", "text": "was" },
-                { "tokenId": "t-3", "text": "a" },
-                { "tokenId": "t-4", "text": "lot" },
-                { "tokenId": "t-5", "text": "of" },
-                { "tokenId": "t-6", "text": "people" },
-                { "tokenId": "t-7", "text": "in" },
-                { "tokenId": "t-8", "text": "the" },
-                { "tokenId": "t-9", "text": "shop" },
-                { "tokenId": "t-10", "text": "yesterday" },
-                { "tokenId": "t-11", "text": "." }
+                { "tokenId": "t-3", "text": "ten" },
+                { "tokenId": "t-4", "text": "people" },
+                { "tokenId": "t-5", "text": "in" },
+                { "tokenId": "t-6", "text": "the" },
+                { "tokenId": "t-7", "text": "shop" },
+                { "tokenId": "t-8", "text": "yesterday" },
+                { "tokenId": "t-9", "text": "." }
               ],
               "faultyTokenId": "t-2",
               "correction": { "mode": "type", "accepted": { "answers": ["were"] }, "choices": [] },
               "ruleIds": ["rule-affirmative"],
               "answerExplanation": {
-                "en": "People is plural, so there were.",
-                "fr": "People est au pluriel : there were.",
-                "de": "People ist Plural, also there were."
+                "en": "Ten people is plural, so there were.",
+                "fr": "Ten people est au pluriel : there were.",
+                "de": "Ten people ist Plural, also there were."
               }
             }
           ]
@@ -505,7 +503,7 @@
               "type": "grammar_gap_choice",
               "itemId": "ex-neg-choice-2",
               "before": "",
-              "after": "there a bank near the hotel on your holiday?",
+              "after": "there a bank near your hotel last summer?",
               "choices": [
                 { "choiceId": "c-1", "text": "Were" },
                 { "choiceId": "c-2", "text": "Was" },
@@ -545,7 +543,7 @@
               "type": "grammar_gap_choice",
               "itemId": "ex-neg-choice-4",
               "before": "",
-              "after": "there any good restaurants in the town on your trip?",
+              "after": "there any good restaurants in the town on your trip last year?",
               "choices": [
                 { "choiceId": "c-1", "text": "Was" },
                 { "choiceId": "c-2", "text": "Are" },
@@ -648,7 +646,7 @@
               "type": "grammar_word_order",
               "itemId": "ex-neg-order-4",
               "tokens": [
-                { "tokenId": "t-1", "text": "doctor" },
+                { "tokenId": "t-1", "text": "café" },
                 { "tokenId": "t-2", "text": "wasn't" },
                 { "tokenId": "t-3", "text": "on" },
                 { "tokenId": "t-4", "text": "There" },
@@ -660,9 +658,9 @@
               "acceptedOrders": [["t-4", "t-2", "t-7", "t-1", "t-3", "t-6", "t-5", "t-8"]],
               "ruleIds": ["rule-negative"],
               "answerExplanation": {
-                "en": "One thing in the negative: there wasn't a doctor.",
-                "fr": "Un seul élément à la forme négative : there wasn't a doctor.",
-                "de": "Eine Sache in der Verneinung: there wasn't a doctor."
+                "en": "One thing in the negative: there wasn't a café.",
+                "fr": "Un seul élément à la forme négative : there wasn't a café.",
+                "de": "Eine Sache in der Verneinung: there wasn't a café."
               }
             }
           ]
@@ -688,19 +686,15 @@
             {
               "type": "grammar_gap_typing",
               "itemId": "ex-neg-typing-1",
-              "before": "",
-              "after": "there a pool at the campsite last summer?",
-              "accepted": { "answers": ["Was"] },
-              "hint": {
-                "en": "question, one thing",
-                "fr": "question, un seul élément",
-                "de": "Frage, eine Sache"
-              },
+              "before": "Were there any taxis at the station? No, there",
+              "after": ".",
+              "accepted": { "answers": ["weren't", "were not"] },
+              "hint": { "en": "short answer", "fr": "réponse courte", "de": "Kurzantwort" },
               "ruleIds": ["rule-question"],
               "answerExplanation": {
-                "en": "A question about one thing in the past: Was there...?",
-                "fr": "Question sur un seul élément au passé : Was there... ?",
-                "de": "Frage zu einer Sache in der Vergangenheit: Was there...?"
+                "en": "The short answer repeats were from the question: No, there weren't.",
+                "fr": "La réponse courte reprend were de la question : No, there weren't.",
+                "de": "Die Kurzantwort wiederholt were aus der Frage: No, there weren't."
               }
             },
             {
@@ -726,7 +720,7 @@
               "itemId": "ex-neg-typing-3",
               "before": "",
               "after": "there any snow in the mountains last March?",
-              "accepted": { "answers": ["Was"] },
+              "accepted": { "answers": ["Was", "Wasn't"] },
               "hint": {
                 "en": "question, uncountable",
                 "fr": "question, indénombrable",
@@ -800,7 +794,7 @@
               "type": "grammar_gap_typing",
               "itemId": "exam-gaps-1-1",
               "before": "There",
-              "after": "a football match last Sunday.",
+              "after": "a football match last Sunday, and we watched it.",
               "accepted": { "answers": ["was"] },
               "hint": null,
               "ruleIds": ["rule-affirmative"],
@@ -814,7 +808,7 @@
               "type": "grammar_gap_typing",
               "itemId": "exam-gaps-1-2",
               "before": "There",
-              "after": "five people in the lift yesterday.",
+              "after": "five people in the lift yesterday, so it was full.",
               "accepted": { "answers": ["were"] },
               "hint": null,
               "ruleIds": ["rule-affirmative"],
@@ -867,15 +861,15 @@
             {
               "type": "grammar_gap_typing",
               "itemId": "exam-gaps-2-1",
-              "before": "",
-              "after": "there a swimming pool at your hotel last summer?",
-              "accepted": { "answers": ["Was"] },
+              "before": "Was there a swimming pool at your hotel last summer? Yes, there",
+              "after": ".",
+              "accepted": { "answers": ["was"] },
               "hint": null,
               "ruleIds": ["rule-question"],
               "answerExplanation": {
-                "en": "A question about one thing in the past: Was there...?",
-                "fr": "Question sur un seul élément au passé : Was there... ?",
-                "de": "Frage zu einer Sache in der Vergangenheit: Was there...?"
+                "en": "The short answer repeats was from the question: Yes, there was.",
+                "fr": "La réponse courte reprend was de la question : Yes, there was.",
+                "de": "Die Kurzantwort wiederholt was aus der Frage: Yes, there was."
               }
             },
             {
@@ -883,7 +877,7 @@
               "itemId": "exam-gaps-2-2",
               "before": "",
               "after": "there any tickets left for the concert last night?",
-              "accepted": { "answers": ["Were"] },
+              "accepted": { "answers": ["Were", "Weren't"] },
               "hint": null,
               "ruleIds": ["rule-question"],
               "answerExplanation": {
@@ -897,7 +891,7 @@
               "itemId": "exam-gaps-2-3",
               "before": "",
               "after": "there much traffic on the road yesterday morning?",
-              "accepted": { "answers": ["Was"] },
+              "accepted": { "answers": ["Was", "Wasn't"] },
               "hint": null,
               "ruleIds": ["rule-question"],
               "answerExplanation": {

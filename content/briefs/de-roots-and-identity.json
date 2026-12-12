@@ -129,7 +129,10 @@
     {
       "id": "heimat",
       "term": "Heimat",
-      "translations": { "en": ["homeland", "home region"], "fr": ["le pays natal", "la patrie"] },
+      "translations": {
+        "en": ["homeland", "home region"],
+        "fr": ["le pays natal", "la terre natale"]
+      },
       "wordClass": "noun",
       "genders": ["feminine"],
       "number": "singular",
@@ -162,11 +165,14 @@
         "de": "Heimat ist feminin, deshalb heißt der Artikel die."
       },
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "homeland, home region (feminine noun)",
+        "fr": "le pays natal, la terre natale (nom féminin)"
+      },
       "gap": {
         "before": "Nach zehn Jahren im Ausland kehrte sie in ihre ",
         "after": " zurück.",
-        "accepted": { "answers": ["Heimat"] },
+        "accepted": { "answers": ["Heimat", "Heimatstadt"] },
         "referenceTargetIds": ["heimat", "stammen", "zweisprachig", "brauch"],
         "explanation": {
           "en": "She returns to the place she belongs to: Heimat.",
@@ -213,14 +219,14 @@
         "fr": "les racines (pluriel, au sens figuré)"
       },
       "gap": {
-        "before": "Obwohl er seit Jahren in Wien lebt, hat er seine ",
-        "after": " in der Türkei nie vergessen.",
-        "accepted": { "answers": ["Wurzeln"] },
+        "before": "Er lebt seit Jahren in Wien, aber seine ",
+        "after": " liegen in der Türkei.",
+        "accepted": { "answers": ["Wurzeln", "Ursprünge"] },
         "referenceTargetIds": ["wurzeln", "aufwachsen", "zweisprachig", "heimisch"],
         "explanation": {
-          "en": "The plural noun Wurzeln fits after seine.",
-          "fr": "Le nom pluriel Wurzeln convient après seine.",
-          "de": "Das Plural-Nomen Wurzeln passt nach seine."
+          "en": "The plural verb liegen needs a plural noun: seine Wurzeln (or Ursprünge) liegen in der Türkei.",
+          "fr": "Le verbe au pluriel liegen demande un nom pluriel : seine Wurzeln (ou Ursprünge) liegen in der Türkei.",
+          "de": "Das Verb im Plural, liegen, verlangt ein Plural-Nomen: Seine Wurzeln (oder Ursprünge) liegen in der Türkei."
         }
       },
       "listeningOptionTargetIds": ["wurzeln", "herkunft", "brauch", "muttersprache"]
@@ -356,12 +362,12 @@
       "gap": {
         "before": "Meine ",
         "after": " ist Türkisch, aber im Alltag spreche ich meistens Deutsch.",
-        "accepted": { "answers": ["Muttersprache"] },
+        "accepted": { "answers": ["Muttersprache", "Erstsprache"] },
         "referenceTargetIds": ["muttersprache", "brauch", "heimisch", "stammen"],
         "explanation": {
-          "en": "The first language a person learned is the Muttersprache.",
-          "fr": "La première langue apprise est la Muttersprache.",
-          "de": "Die erste gelernte Sprache ist die Muttersprache."
+          "en": "The first language a person learned is the Muttersprache (or Erstsprache).",
+          "fr": "La première langue apprise est la Muttersprache (ou Erstsprache).",
+          "de": "Die erste gelernte Sprache ist die Muttersprache (oder Erstsprache)."
         }
       },
       "listeningOptionTargetIds": ["muttersprache", "zweisprachig", "heimat", "wurzeln"]
@@ -489,12 +495,12 @@
       "gap": {
         "before": "Meine Großmutter ",
         "after": " aus einem kleinen Dorf in Sizilien.",
-        "accepted": { "answers": ["stammt", "stammte"] },
+        "accepted": { "answers": ["stammt", "stammte", "kommt", "kam"] },
         "referenceTargetIds": ["stammen", "zweisprachig", "brauch", "heimat"],
         "explanation": {
-          "en": "The verb stammen with aus gives her origin: sie stammt aus.",
-          "fr": "Le verbe stammen avec aus indique son origine : sie stammt aus.",
-          "de": "Das Verb stammen mit aus gibt ihre Herkunft an: sie stammt aus."
+          "en": "The verb stammen with aus gives her origin: sie stammt aus (kommt aus also fits).",
+          "fr": "Le verbe stammen avec aus indique son origine : sie stammt aus (kommt aus convient aussi).",
+          "de": "Das Verb stammen mit aus gibt ihre Herkunft an: sie stammt aus (auch kommt aus passt)."
         }
       },
       "listeningOptionTargetIds": ["stammen", "aufwachsen", "heimat", "brauch"]
@@ -573,12 +579,12 @@
       "gap": {
         "before": "Ich bin von zwei Kulturen ",
         "after": ".",
-        "accepted": { "answers": ["geprägt"] },
+        "accepted": { "answers": ["geprägt", "beeinflusst", "geformt"] },
         "referenceTargetIds": ["gepraegt", "zugehoerigkeit", "muttersprache", "brauch"],
         "explanation": {
-          "en": "Two cultures have influenced me: ich bin geprägt.",
-          "fr": "Deux cultures m’ont influencé : ich bin geprägt.",
-          "de": "Zwei Kulturen haben mich beeinflusst: ich bin geprägt."
+          "en": "Two cultures have shaped me: ich bin geprägt (beeinflusst or geformt also fit).",
+          "fr": "Deux cultures m’ont façonné : ich bin geprägt (beeinflusst ou geformt conviennent aussi).",
+          "de": "Zwei Kulturen haben mich geformt: ich bin geprägt (auch beeinflusst oder geformt passen)."
         }
       },
       "listeningOptionTargetIds": ["gepraegt", "brauch", "aufwachsen", "identitaet"]
@@ -591,7 +597,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "sich heimisch fühlen",
-      "examForms": ["sich heimisch fühlen", "sich zu Hause fühlen"],
+      "examForms": ["sich heimisch fühlen", "sich zu Hause fühlen", "sich zuhause fühlen"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/zɪç ˈhaɪ̯mɪʃ ˈfyːlən/",
@@ -615,7 +621,7 @@
       "gap": {
         "before": "Nach einem Jahr in Berlin fühle ich mich endlich ",
         "after": ".",
-        "accepted": { "answers": ["heimisch"] },
+        "accepted": { "answers": ["heimisch", "zu Hause", "zuhause", "wohl"] },
         "referenceTargetIds": ["heimisch", "wurzeln", "stammen", "brauch"],
         "explanation": {
           "en": "After a year the speaker feels at home: ich fühle mich heimisch.",

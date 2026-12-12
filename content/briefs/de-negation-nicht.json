@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 2,
+  "id": "de-negation-nicht",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Verneinung mit nicht",
+  "objective": {
+    "en": "Negate sentences with nicht: at the end of the sentence, or before an adjective or a place.",
+    "fr": "Mettre une phrase à la forme négative avec nicht : à la fin de la phrase, ou devant un adjectif ou un lieu.",
+    "de": "Sätze mit nicht verneinen: am Satzende oder vor einem Adjektiv und einer Ortsangabe."
+  },
+  "estimatedMinutes": 14,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:15:11.575Z",
+    "inputHashes": { "outline": "4dcda3c3d8dc9351a065b2876cf07493ae9c79d1ff57eebc2ea3549802764fee" }
+  },
+  "kind": "grammar",
+  "topic": "negation",
+  "scopeBoundaries": {
+    "en": "Covers the position of nicht in short statements: at the end, after das, before an adjective and before a place. Excludes kein, doch, questions, modal verbs and nicht with nouns.",
+    "fr": "Couvre la place de nicht dans des phrases affirmatives courtes : à la fin, après das, devant un adjectif et devant un lieu. Exclut kein, doch, les questions, les verbes de modalité et nicht avec des noms.",
+    "de": "Behandelt die Stellung von nicht in kurzen Aussagesätzen: am Ende, nach das, vor Adjektiv und vor Ortsangabe. Ohne kein, doch, Fragen, Modalverben und nicht vor Nomen."
+  },
+  "prerequisites": [
+    {
+      "en": "The verb sein in the present tense: ich bin, du bist, er ist…",
+      "fr": "Le verbe sein au présent : ich bin, du bist, er ist…",
+      "de": "Das Verb sein im Präsens: ich bin, du bist, er ist …"
+    },
+    {
+      "en": "Regular verbs in the present tense: ich wohne, er wohnt…",
+      "fr": "Les verbes réguliers au présent : ich wohne, er wohnt…",
+      "de": "Regelmäßige Verben im Präsens: ich wohne, er wohnt …"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-nicht-end",
+      "summary": {
+        "en": "In a short sentence, nicht goes at the end, after the verb and after das: Ich komme nicht. Ich verstehe das nicht.",
+        "fr": "Dans une phrase courte, nicht se place à la fin, après le verbe et après das : Ich komme nicht. Ich verstehe das nicht.",
+        "de": "Im kurzen Satz steht nicht am Ende, nach dem Verb und nach das: Ich komme nicht. Ich verstehe das nicht."
+      }
+    },
+    {
+      "id": "rule-nicht-adjective",
+      "summary": {
+        "en": "nicht goes before an adjective: Ich bin nicht müde.",
+        "fr": "nicht se place devant un adjectif : Ich bin nicht müde.",
+        "de": "nicht steht vor einem Adjektiv: Ich bin nicht müde."
+      }
+    },
+    {
+      "id": "rule-nicht-place",
+      "summary": {
+        "en": "nicht goes before a place: Er wohnt nicht in Wien.",
+        "fr": "nicht se place devant un lieu : Er wohnt nicht in Wien.",
+        "de": "nicht steht vor einer Ortsangabe: Er wohnt nicht in Wien."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-end",
+      "title": {
+        "en": "nicht at the end of the sentence",
+        "fr": "nicht à la fin de la phrase",
+        "de": "nicht am Satzende"
+      },
+      "ruleIds": ["rule-nicht-end"],
+      "explanationPlan": {
+        "en": "Show that nicht negates a whole sentence and goes at the end when nothing else follows the verb, also after das. The verb stays in second place.",
+        "fr": "Montrer que nicht nie toute la phrase et se place à la fin quand rien ne suit le verbe, aussi après das. Le verbe reste en deuxième position.",
+        "de": "Zeigen, dass nicht den ganzen Satz verneint und am Ende steht, wenn nach dem Verb nichts folgt, auch nach das. Das Verb bleibt auf Position 2."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ich komme nicht.",
+          "translation": { "en": "I'm not coming.", "fr": "Je ne viens pas." }
+        },
+        {
+          "text": "Er arbeitet nicht.",
+          "translation": { "en": "He doesn't work.", "fr": "Il ne travaille pas." }
+        },
+        {
+          "text": "Wir tanzen nicht.",
+          "translation": { "en": "We don't dance.", "fr": "Nous ne dansons pas." }
+        },
+        {
+          "text": "Ich verstehe das nicht.",
+          "translation": { "en": "I don't understand that.", "fr": "Je ne comprends pas ça." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put nicht before the verb: Ich komme nicht, not Ich nicht komme.",
+          "fr": "Ne mets pas nicht devant le verbe : Ich komme nicht, et non Ich nicht komme.",
+          "de": "Das Wort nicht kommt hier nach dem Verb: Ich komme nicht ist richtig, Ich nicht komme ist falsch."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-end-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht-end"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-end-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht-end"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-end-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht-end"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "block-adj-place",
+      "title": {
+        "en": "nicht before adjectives and places",
+        "fr": "nicht devant l'adjectif et le lieu",
+        "de": "nicht vor Adjektiv und Ortsangabe"
+      },
+      "ruleIds": ["rule-nicht-adjective", "rule-nicht-place"],
+      "explanationPlan": {
+        "en": "Show that nicht goes before an adjective (Ich bin nicht müde) and before a place (Er wohnt nicht in Wien), not at the end. Contrast with the wrong orders.",
+        "fr": "Montrer que nicht se place devant un adjectif (Ich bin nicht müde) et devant un lieu (Er wohnt nicht in Wien), pas à la fin. Comparer avec les ordres faux.",
+        "de": "Zeigen, dass nicht vor einem Adjektiv (Ich bin nicht müde) und vor einer Ortsangabe (Er wohnt nicht in Wien) steht, nicht am Ende. Mit falschen Stellungen vergleichen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Ich bin nicht müde.",
+          "translation": { "en": "I'm not tired.", "fr": "Je ne suis pas fatigué." }
+        },
+        {
+          "text": "Das ist nicht teuer.",
+          "translation": { "en": "That isn't expensive.", "fr": "Ce n'est pas cher." }
+        },
+        {
+          "text": "Er wohnt nicht in Wien.",
+          "translation": { "en": "He doesn't live in Vienna.", "fr": "Il n'habite pas à Vienne." }
+        },
+        {
+          "text": "Wir sind nicht zu Hause.",
+          "translation": { "en": "We aren't at home.", "fr": "Nous ne sommes pas à la maison." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put nicht at the end when an adjective or a place follows: Ich bin nicht müde, not Ich bin müde nicht.",
+          "fr": "Ne mets pas nicht à la fin quand un adjectif ou un lieu suit : Ich bin nicht müde, et non Ich bin müde nicht.",
+          "de": "Stell nicht nicht ans Ende, wenn ein Adjektiv oder ein Ort folgt: Ich bin nicht müde, nicht Ich bin müde nicht."
+        },
+        {
+          "en": "Before an adjective, use nicht, not kein: Das ist nicht teuer.",
+          "fr": "Devant un adjectif, on utilise nicht, pas kein : Das ist nicht teuer.",
+          "de": "Vor einem Adjektiv steht nicht, nicht kein: Das ist nicht teuer."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-ap-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht-adjective", "rule-nicht-place"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-ap-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht-adjective", "rule-nicht-place"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-ap-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht-adjective", "rule-nicht-place"],
+          "estimatedDurationS": 80
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "verstehen", "translations": { "en": "to understand", "fr": "comprendre" } },
+    { "infinitive": "glauben", "translations": { "en": "to believe", "fr": "croire" } },
+    { "infinitive": "kennen", "translations": { "en": "to know", "fr": "connaître" } },
+    { "infinitive": "schlafen", "translations": { "en": "to sleep", "fr": "dormir" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-gaps",
+        "type": "grammar_gap_typing",
+        "itemCount": 6,
+        "ruleIds": ["rule-nicht-end", "rule-nicht-adjective", "rule-nicht-place"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 5,
+        "ruleIds": ["rule-nicht-end", "rule-nicht-adjective", "rule-nicht-place"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 170
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

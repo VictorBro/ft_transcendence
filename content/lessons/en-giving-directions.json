@@ -1,0 +1,1665 @@
+{
+  "schemaVersion": 2,
+  "id": "en-giving-directions",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Giving directions in town",
+  "objective": {
+    "en": "Ask the way and give directions in town: go along a road, take a turning, cross a bridge, say where a place is and that it is easy to find.",
+    "fr": "Demander son chemin et indiquer le chemin en ville : suivre une rue, prendre une rue, traverser un pont, dire où est un lieu et qu’il est facile à trouver.",
+    "de": "In der Stadt nach dem Weg fragen und den Weg erklären: einer Straße folgen, abbiegen, eine Brücke überqueren, sagen, wo ein Ort ist und dass man ihn leicht findet."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:17:35.511Z",
+    "inputHashes": {
+      "outline": "385b75ae23c978fb6b041ccf57675244b447e06088df1953eb3dc6cabd9a3c60",
+      "brief": "b39e18da4b1fac6b6d3944e435e9e6a8ed66f618fc30b3175828f0469714d221"
+    }
+  },
+  "kind": "functions",
+  "theme": "places",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": {
+        "en": "Flashcards",
+        "fr": "Cartes mémoire",
+        "de": "Karteikarten"
+      },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["map", "crossroads", "signpost"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "how-do-i-get-to",
+                "go-along",
+                "take-second-left",
+                "cross-the",
+                "its-opposite",
+                "cant-miss-it"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": {
+        "en": "Dialogue",
+        "fr": "Dialogue",
+        "de": "Dialog"
+      },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "tourist",
+                  "text": "Excuse me. How do I get to the post office?",
+                  "translation": {
+                    "fr": "Excusez-moi. Comment aller à la poste ?",
+                    "de": "Entschuldigung. Wie komme ich zur Post?"
+                  },
+                  "note": {
+                    "en": "Start with Excuse me to stop someone politely, then ask the way.",
+                    "fr": "Commence par Excuse me pour arrêter quelqu’un poliment, puis demande le chemin.",
+                    "de": "Fang mit Excuse me an, um jemanden höflich anzusprechen, dann frag nach dem Weg."
+                  },
+                  "expressionIds": ["how-do-i-get-to"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "passer-by",
+                  "text": "The post office? Go along this road to the roundabout.",
+                  "translation": {
+                    "fr": "La poste ? Suivez cette rue jusqu’au rond-point.",
+                    "de": "Die Post? Gehen Sie diese Straße entlang bis zum Kreisverkehr."
+                  },
+                  "note": {
+                    "en": "Go along this road: stay on the same road.",
+                    "fr": "Go along this road : reste sur la même rue.",
+                    "de": "Go along this road: Bleib auf derselben Straße."
+                  },
+                  "expressionIds": ["go-along"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "tourist",
+                  "text": "To the roundabout. And then?",
+                  "translation": {
+                    "fr": "Jusqu’au rond-point. Et ensuite ?",
+                    "de": "Bis zum Kreisverkehr. Und dann?"
+                  },
+                  "note": {
+                    "en": "Repeating the directions helps you remember them.",
+                    "fr": "Répéter les indications t’aide à t’en souvenir.",
+                    "de": "Wenn du die Wegbeschreibung wiederholst, merkst du sie dir besser."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "passer-by",
+                  "text": "After the roundabout, take the second left.",
+                  "translation": {
+                    "fr": "Après le rond-point, prenez la deuxième à gauche.",
+                    "de": "Nach dem Kreisverkehr nehmen Sie die zweite Straße links."
+                  },
+                  "note": {
+                    "en": "The second left is the second road on the left.",
+                    "fr": "The second left, c’est la deuxième rue à gauche.",
+                    "de": "The second left ist die zweite Straße links."
+                  },
+                  "expressionIds": ["take-second-left"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "tourist",
+                  "text": "The second left. Is it far?",
+                  "translation": {
+                    "fr": "La deuxième à gauche. C’est loin ?",
+                    "de": "Die zweite links. Ist es weit?"
+                  },
+                  "note": {
+                    "en": "Is it far? asks about the distance.",
+                    "fr": "Is it far? demande la distance.",
+                    "de": "Is it far? fragt nach der Entfernung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "passer-by",
+                  "text": "No, it isn’t far. Then cross the bridge.",
+                  "translation": {
+                    "fr": "Non, ce n’est pas loin. Ensuite, traversez le pont.",
+                    "de": "Nein, es ist nicht weit. Dann überqueren Sie die Brücke."
+                  },
+                  "note": {
+                    "en": "Cross the bridge: go over it to the other side.",
+                    "fr": "Cross the bridge : passe sur le pont, de l’autre côté.",
+                    "de": "Cross the bridge: Geh über die Brücke auf die andere Seite."
+                  },
+                  "expressionIds": ["cross-the"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "tourist",
+                  "text": "OK. And after the bridge?",
+                  "translation": {
+                    "fr": "D’accord. Et après le pont ?",
+                    "de": "Okay. Und nach der Brücke?"
+                  },
+                  "note": {
+                    "en": "And after …? asks for the next part of the way.",
+                    "fr": "And after …? demande la suite du chemin.",
+                    "de": "And after …? fragt nach dem nächsten Teil des Wegs."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "passer-by",
+                  "text": "The post office is on the left. It’s opposite the bank.",
+                  "translation": {
+                    "fr": "La poste est à gauche. Elle est en face de la banque.",
+                    "de": "Die Post ist links. Sie ist gegenüber der Bank."
+                  },
+                  "note": {
+                    "en": "It’s opposite the bank: on the other side of the street from it.",
+                    "fr": "It’s opposite the bank : de l’autre côté de la rue, face à la banque.",
+                    "de": "It’s opposite the bank: auf der anderen Straßenseite, gegenüber der Bank."
+                  },
+                  "expressionIds": ["its-opposite"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "tourist",
+                  "text": "Opposite the bank. Is it a big building?",
+                  "translation": {
+                    "fr": "En face de la banque. C’est un grand bâtiment ?",
+                    "de": "Gegenüber der Bank. Ist es ein großes Gebäude?"
+                  },
+                  "note": {
+                    "en": "He checks what the building looks like.",
+                    "fr": "Il vérifie à quoi ressemble le bâtiment.",
+                    "de": "Er fragt, wie das Gebäude aussieht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "passer-by",
+                  "text": "Yes, it’s big and red. You can’t miss it.",
+                  "translation": {
+                    "fr": "Oui, il est grand et rouge. Vous ne pouvez pas le manquer.",
+                    "de": "Ja, es ist groß und rot. Sie können es nicht verfehlen."
+                  },
+                  "note": {
+                    "en": "You can’t miss it: it is very easy to find.",
+                    "fr": "You can’t miss it : il est très facile à trouver.",
+                    "de": "You can’t miss it: Es ist sehr leicht zu finden."
+                  },
+                  "expressionIds": ["cant-miss-it"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "tourist",
+                  "text": "Great. Thank you very much!",
+                  "translation": {
+                    "fr": "Super. Merci beaucoup !",
+                    "de": "Super. Vielen Dank!"
+                  },
+                  "note": {
+                    "en": "Always thank the person who helps you.",
+                    "fr": "Remercie toujours la personne qui t’aide.",
+                    "de": "Bedank dich immer bei der Person, die dir hilft."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "passer-by",
+                  "text": "You’re welcome. Have a nice day!",
+                  "translation": {
+                    "fr": "De rien. Bonne journée !",
+                    "de": "Gern geschehen. Schönen Tag noch!"
+                  },
+                  "note": {
+                    "en": "You’re welcome answers Thank you.",
+                    "fr": "You’re welcome répond à Thank you.",
+                    "de": "You’re welcome ist die Antwort auf Thank you."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": {
+        "en": "Matching",
+        "fr": "Association",
+        "de": "Zuordnen"
+      },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "how-do-i-get-to",
+                  "answerExplanation": {
+                    "en": "Asks the way politely, often after Excuse me: How do I get to + the place?",
+                    "fr": "Pour demander le chemin poliment, souvent après Excuse me : How do I get to + le lieu ?",
+                    "de": "So fragst du höflich nach dem Weg, oft nach Excuse me: How do I get to + der Ort?"
+                  }
+                },
+                {
+                  "id": "go-along",
+                  "answerExplanation": {
+                    "en": "Tells someone to stay on the same road: Go along + this road, the river.",
+                    "fr": "Pour dire de rester sur la même rue : Go along + this road, the river.",
+                    "de": "Damit sagst du, dass man auf derselben Straße bleibt: Go along + this road, the river."
+                  }
+                },
+                {
+                  "id": "take-second-left",
+                  "answerExplanation": {
+                    "en": "The second road on the left. You can also say the first right or the third left.",
+                    "fr": "La deuxième rue à gauche. Tu peux aussi dire the first right ou the third left.",
+                    "de": "Die zweite Straße links. Du kannst auch the first right oder the third left sagen."
+                  }
+                },
+                {
+                  "id": "cross-the",
+                  "answerExplanation": {
+                    "en": "Go from one side to the other: Cross the road, Cross the bridge.",
+                    "fr": "Passer d’un côté à l’autre : Cross the road, Cross the bridge.",
+                    "de": "Von einer Seite auf die andere gehen: Cross the road, Cross the bridge."
+                  }
+                },
+                {
+                  "id": "its-opposite",
+                  "answerExplanation": {
+                    "en": "On the other side of the street, facing the place. Here opposite takes no of: opposite the bank.",
+                    "fr": "De l’autre côté de la rue, face au lieu. Ici, opposite se construit sans of : opposite the bank.",
+                    "de": "Auf der anderen Straßenseite, direkt gegenüber. Hier steht nach opposite kein of: opposite the bank."
+                  }
+                },
+                {
+                  "id": "cant-miss-it",
+                  "answerExplanation": {
+                    "en": "Says the place is very easy to find, because it is big or special.",
+                    "fr": "Pour dire que le lieu est très facile à trouver, parce qu’il est grand ou spécial.",
+                    "de": "Damit sagst du, dass der Ort sehr leicht zu finden ist, weil er groß oder besonders ist."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "map",
+                  "answerExplanation": {
+                    "en": "A map: a drawing that shows the roads and places of a town.",
+                    "fr": "A map : un plan qui montre les rues et les lieux d’une ville.",
+                    "de": "A map: ein Plan, der die Straßen und Orte einer Stadt zeigt."
+                  }
+                },
+                {
+                  "id": "crossroads",
+                  "answerExplanation": {
+                    "en": "A crossroads: a place where two roads cross.",
+                    "fr": "A crossroads : l’endroit où deux routes se croisent.",
+                    "de": "A crossroads: ein Ort, an dem sich zwei Straßen kreuzen."
+                  }
+                },
+                {
+                  "id": "signpost",
+                  "answerExplanation": {
+                    "en": "A signpost: a sign with arrows that show the way.",
+                    "fr": "A signpost : un panneau avec des flèches qui indiquent la direction.",
+                    "de": "A signpost: ein Schild mit Pfeilen, die den Weg zeigen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": {
+        "en": "Dialogue gaps",
+        "fr": "Dialogue à trous",
+        "de": "Dialoglücken"
+      },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "how-do-i-get-to",
+              "context": {
+                "roleId": "passer-by",
+                "text": "Hello! Can I help you?"
+              },
+              "roleId": "tourist",
+              "before": "Yes, please.",
+              "after": "the museum?",
+              "choiceExpressionIds": [
+                "how-do-i-get-to",
+                "go-along",
+                "take-second-left",
+                "cant-miss-it"
+              ],
+              "answerExplanation": {
+                "en": "The tourist asks the way: How do I get to + the place?",
+                "fr": "Le touriste demande le chemin : How do I get to + le lieu ?",
+                "de": "Der Tourist fragt nach dem Weg: How do I get to + der Ort?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "go-along",
+              "context": {
+                "roleId": "tourist",
+                "text": "How do I get to the castle?"
+              },
+              "roleId": "passer-by",
+              "before": "",
+              "after": "this road and turn right at the end.",
+              "choiceExpressionIds": ["go-along", "cross-the", "its-opposite", "how-do-i-get-to"],
+              "answerExplanation": {
+                "en": "Go along this road: stay on it until the end.",
+                "fr": "Go along this road : reste sur cette rue jusqu’au bout.",
+                "de": "Go along this road: Bleib bis zum Ende auf dieser Straße."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "take-second-left",
+              "context": {
+                "roleId": "tourist",
+                "text": "Is the hospital on this road?"
+              },
+              "roleId": "passer-by",
+              "before": "No.",
+              "after": "and it’s on the right.",
+              "choiceExpressionIds": [
+                "take-second-left",
+                "cross-the",
+                "how-do-i-get-to",
+                "its-opposite"
+              ],
+              "answerExplanation": {
+                "en": "The hospital is on another road: take the second left.",
+                "fr": "L’hôpital est dans une autre rue : take the second left.",
+                "de": "Das Krankenhaus liegt in einer anderen Straße: take the second left."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "cross-the",
+              "context": {
+                "roleId": "tourist",
+                "text": "Is the castle on this side of the river?"
+              },
+              "roleId": "passer-by",
+              "before": "No, it isn’t.",
+              "after": "bridge and it’s on your left.",
+              "choiceExpressionIds": ["cross-the", "go-along", "take-second-left", "cant-miss-it"],
+              "answerExplanation": {
+                "en": "The castle is on the other side, so you cross the bridge.",
+                "fr": "Le château est de l’autre côté, donc on traverse le pont : cross the bridge.",
+                "de": "Die Burg ist auf der anderen Seite, also überquerst du die Brücke: cross the bridge."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "its-opposite",
+              "context": {
+                "roleId": "tourist",
+                "text": "Where’s the bank?"
+              },
+              "roleId": "passer-by",
+              "before": "",
+              "after": "the post office, on the corner.",
+              "choiceExpressionIds": [
+                "its-opposite",
+                "take-second-left",
+                "how-do-i-get-to",
+                "cross-the"
+              ],
+              "answerExplanation": {
+                "en": "She says where the bank is: It’s opposite + a place.",
+                "fr": "Elle dit où est la banque : It’s opposite + un lieu.",
+                "de": "Sie sagt, wo die Bank ist: It’s opposite + ein Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "cant-miss-it",
+              "context": {
+                "roleId": "tourist",
+                "text": "Is the museum a big building?"
+              },
+              "roleId": "passer-by",
+              "before": "Yes, it’s very big.",
+              "after": "",
+              "choiceExpressionIds": ["cant-miss-it", "how-do-i-get-to", "go-along", "cross-the"],
+              "answerExplanation": {
+                "en": "It is very big, so it is easy to find: You can’t miss it.",
+                "fr": "Il est très grand, donc facile à trouver : You can’t miss it.",
+                "de": "Es ist sehr groß, also leicht zu finden: You can’t miss it."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": {
+        "en": "Word order",
+        "fr": "Ordre des mots",
+        "de": "Wortstellung"
+      },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "how-do-i-get-to",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Excuse me,"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "how"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "do"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "I"
+                },
+                {
+                  "tokenId": "t5",
+                  "text": "get"
+                },
+                {
+                  "tokenId": "t6",
+                  "text": "to"
+                },
+                {
+                  "tokenId": "t7",
+                  "text": "the castle?"
+                }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "A question: how + do + I + get to + the place.",
+                "fr": "Une question : how + do + I + get to + le lieu.",
+                "de": "Eine Frage: how + do + I + get to + der Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "go-along",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Go"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "along"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "this road"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "to the bridge."
+                }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Go along + the road, then where it ends: to the bridge.",
+                "fr": "Go along + la rue, puis le point d’arrivée : to the bridge.",
+                "de": "Go along + die Straße, dann das Ziel: to the bridge."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "take-second-left",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Then"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "take"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "the second"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "left."
+                }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Then comes first, then take the second left.",
+                "fr": "Then vient d’abord, puis take the second left.",
+                "de": "Zuerst Then, dann take the second left."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "cross-the",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Cross"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "the square"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "and"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "turn left."
+                }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "First cross the square, and then turn left.",
+                "fr": "D’abord on traverse la place (cross the square), puis on tourne à gauche.",
+                "de": "Erst überquerst du den Platz (cross the square), dann biegst du links ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "its-opposite",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "It’s"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "opposite"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "the big"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "hotel."
+                }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "It’s opposite + the place: the big hotel.",
+                "fr": "It’s opposite + le lieu : the big hotel.",
+                "de": "It’s opposite + der Ort: the big hotel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "cant-miss-it",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "It’s very big."
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "You"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "can’t"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "miss"
+                },
+                {
+                  "tokenId": "t5",
+                  "text": "it."
+                }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5"],
+                ["t2", "t3", "t4", "t5", "t1"]
+              ],
+              "answerExplanation": {
+                "en": "You can’t miss it: subject, can’t, then the verb and it.",
+                "fr": "You can’t miss it : le sujet, can’t, puis le verbe et it.",
+                "de": "You can’t miss it: Subjekt, can’t, dann das Verb und it."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": {
+        "en": "Listening",
+        "fr": "Écoute",
+        "de": "Hören"
+      },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "how-do-i-get-to",
+              "context": {
+                "roleId": "passer-by",
+                "text": "Hello, can I help you?"
+              },
+              "roleId": "tourist",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Yes. How do I get to the station?"
+                },
+                {
+                  "optionId": "o2",
+                  "text": "You can’t miss it."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Take the second left."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "It’s opposite the bank."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She offers help, so the tourist asks the way.",
+                "fr": "Elle propose son aide, alors le touriste demande le chemin.",
+                "de": "Sie bietet Hilfe an, also fragt der Tourist nach dem Weg."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "go-along",
+              "context": {
+                "roleId": "tourist",
+                "text": "Excuse me, where’s the bridge?"
+              },
+              "roleId": "passer-by",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Go along this road. It’s at the end."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "How do I get to the bridge?"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Thank you very much!"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Is it far?"
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She gives directions: go along this road.",
+                "fr": "Elle indique le chemin : go along this road.",
+                "de": "Sie erklärt den Weg: go along this road."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "take-second-left",
+              "context": {
+                "roleId": "tourist",
+                "text": "How do I get to the hospital?"
+              },
+              "roleId": "passer-by",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Take the second left. It’s on the right."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Excuse me, how do I get to the hospital?"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Thank you!"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Is it a big building?"
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks the way; she answers with directions.",
+                "fr": "Il demande le chemin ; elle répond par des indications.",
+                "de": "Er fragt nach dem Weg; sie antwortet mit einer Wegbeschreibung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "cross-the",
+              "context": {
+                "roleId": "tourist",
+                "text": "Is the park on the other side of the river?"
+              },
+              "roleId": "passer-by",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Yes. Cross the bridge and it’s on the left."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "How do I get to the river?"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Thank you very much!"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "You’re welcome. Goodbye!"
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The park is on the other side, so he must cross the bridge.",
+                "fr": "Le parc est de l’autre côté, donc il doit traverser le pont.",
+                "de": "Der Park ist auf der anderen Seite, also muss er die Brücke überqueren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "its-opposite",
+              "context": {
+                "roleId": "tourist",
+                "text": "Where’s the post office?"
+              },
+              "roleId": "passer-by",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "It’s opposite the bank, on the corner."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "How do I get to the bank?"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "You’re welcome!"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Yes, it is."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Where …? asks for a place: It’s opposite the bank.",
+                "fr": "Where …? demande un lieu : It’s opposite the bank.",
+                "de": "Where …? fragt nach einem Ort: It’s opposite the bank."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "cant-miss-it",
+              "context": {
+                "roleId": "tourist",
+                "text": "Is the hotel easy to find?"
+              },
+              "roleId": "passer-by",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Yes. It’s very big. You can’t miss it."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "How do I get to the hotel?"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Thank you, goodbye!"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "No, thank you."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Easy to find? Yes: you can’t miss it.",
+                "fr": "Facile à trouver ? Oui : you can’t miss it.",
+                "de": "Leicht zu finden? Ja: you can’t miss it."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": {
+        "en": "Final exam",
+        "fr": "Examen final",
+        "de": "Abschlussprüfung"
+      },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 45,
+          "timeLimitS": 68,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-map",
+              "wordId": "map",
+              "prompt": {
+                "fr": "plan (d’une ville)",
+                "de": "Stadtplan"
+              },
+              "accepted": {
+                "answers": [
+                  "a map",
+                  "map",
+                  "a town map",
+                  "town map",
+                  "a city map",
+                  "city map",
+                  "a street map",
+                  "street map"
+                ]
+              },
+              "answerExplanation": {
+                "en": "A map: it shows the roads and places of a town.",
+                "fr": "A map : le plan d’une ville, avec ses rues et ses lieux.",
+                "de": "A map: der Stadtplan, mit Straßen und Orten."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-crossroads",
+              "wordId": "crossroads",
+              "prompt": {
+                "fr": "carrefour",
+                "de": "Kreuzung"
+              },
+              "accepted": {
+                "answers": [
+                  "a crossroads",
+                  "crossroads",
+                  "a junction",
+                  "junction",
+                  "an intersection",
+                  "intersection"
+                ]
+              },
+              "answerExplanation": {
+                "en": "A crossroads: singular, even with -s at the end.",
+                "fr": "A crossroads : singulier, même avec un -s à la fin.",
+                "de": "A crossroads: Singular, auch mit -s am Ende."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-signpost",
+              "wordId": "signpost",
+              "prompt": {
+                "fr": "panneau indicateur",
+                "de": "Wegweiser"
+              },
+              "accepted": {
+                "answers": [
+                  "a signpost",
+                  "signpost",
+                  "a sign post",
+                  "sign post",
+                  "a road sign",
+                  "road sign",
+                  "a sign",
+                  "sign"
+                ]
+              },
+              "answerExplanation": {
+                "en": "A signpost: one word, a sign that shows the way.",
+                "fr": "A signpost : un seul mot, un panneau qui indique la direction.",
+                "de": "A signpost: ein Wort, ein Schild, das den Weg zeigt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "go-along",
+              "context": {
+                "roleId": "tourist",
+                "text": "Excuse me, how do I get to the museum?"
+              },
+              "roleId": "passer-by",
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Go"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "along"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "this road"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "to the end."
+                },
+                {
+                  "tokenId": "t5",
+                  "text": "Goes"
+                }
+              ],
+              "distractorTokenIds": ["t5"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Directions use the base form of the verb: Go, not Goes.",
+                "fr": "Les indications utilisent la forme de base du verbe : Go, pas Goes.",
+                "de": "Wegbeschreibungen nutzen die Grundform des Verbs: Go, nicht Goes."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "take-second-left",
+              "context": {
+                "roleId": "tourist",
+                "text": "Is the cinema on this road?"
+              },
+              "roleId": "passer-by",
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "No."
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "Take"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "the second"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "left"
+                },
+                {
+                  "tokenId": "t5",
+                  "text": "after the bank."
+                },
+                {
+                  "tokenId": "t6",
+                  "text": "two"
+                }
+              ],
+              "distractorTokenIds": ["t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Use the second (an ordinal number), not two: take the second left.",
+                "fr": "On utilise the second (nombre ordinal), pas two : take the second left.",
+                "de": "Man sagt the second (Ordnungszahl), nicht two: take the second left."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "cross-the",
+              "context": {
+                "roleId": "tourist",
+                "text": "Where’s the park?"
+              },
+              "roleId": "passer-by",
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Cross"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "the bridge"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "and"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "it’s"
+                },
+                {
+                  "tokenId": "t5",
+                  "text": "on your right."
+                },
+                {
+                  "tokenId": "t6",
+                  "text": "Crossing"
+                }
+              ],
+              "distractorTokenIds": ["t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "An instruction starts with the base form: Cross the bridge.",
+                "fr": "Une indication commence par la forme de base : Cross the bridge.",
+                "de": "Eine Anweisung beginnt mit der Grundform: Cross the bridge."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "its-opposite",
+              "context": {
+                "roleId": "tourist",
+                "text": "Where’s the café, please?"
+              },
+              "roleId": "passer-by",
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "It’s"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "opposite"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "the cinema,"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "on the left."
+                },
+                {
+                  "tokenId": "t5",
+                  "text": "of"
+                }
+              ],
+              "distractorTokenIds": ["t5"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Here opposite takes no of: It’s opposite the cinema.",
+                "fr": "Ici, opposite se construit sans of : It’s opposite the cinema.",
+                "de": "Hier steht nach opposite kein of: It’s opposite the cinema."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "tourist",
+                  "before": "Excuse me,",
+                  "translation": {
+                    "fr": "Excusez-moi, comment aller à la piscine ?",
+                    "de": "Entschuldigung, wie komme ich zum Schwimmbad?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "how-do-i-get-to",
+                    "accepted": {
+                      "answers": ["how do I get to", "how can I get to"]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks the way: how do I get to + the place?",
+                      "fr": "Il demande le chemin : how do I get to + le lieu ?",
+                      "de": "Er fragt nach dem Weg: how do I get to + der Ort?"
+                    }
+                  },
+                  "after": "the swimming pool?"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "passer-by",
+                  "before": "Yes, of course. Go along this road to the roundabout.",
+                  "translation": {
+                    "fr": "Oui, bien sûr. Suivez cette rue jusqu’au rond-point.",
+                    "de": "Ja, natürlich. Gehen Sie diese Straße entlang bis zum Kreisverkehr."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "tourist",
+                  "before": "OK. And after the roundabout?",
+                  "translation": {
+                    "fr": "D’accord. Et après le rond-point ?",
+                    "de": "Okay. Und nach dem Kreisverkehr?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "passer-by",
+                  "before": "After the roundabout,",
+                  "translation": {
+                    "fr": "Après le rond-point, prenez la deuxième à gauche, près de l’église.",
+                    "de": "Nach dem Kreisverkehr nehmen Sie die zweite Straße links, bei der Kirche."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "take-second-left",
+                    "accepted": {
+                      "answers": [
+                        "take the second left",
+                        "take the second on the left",
+                        "take the second turning on the left",
+                        "take the second turn on the left",
+                        "take the second road on the left",
+                        "take the second street on the left"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The second road on the left: take the second left.",
+                      "fr": "La deuxième rue à gauche : take the second left.",
+                      "de": "Die zweite Straße links: take the second left."
+                    }
+                  },
+                  "after": ", by the church."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "tourist",
+                  "before": "Is the swimming pool far from there?",
+                  "translation": {
+                    "fr": "La piscine est loin de là ?",
+                    "de": "Ist das Schwimmbad weit von dort?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "passer-by",
+                  "before": "No, not far.",
+                  "translation": {
+                    "fr": "Non, pas loin. Elle est en face d’un grand supermarché.",
+                    "de": "Nein, nicht weit. Es ist gegenüber von einem großen Supermarkt."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "its-opposite",
+                    "accepted": {
+                      "answers": ["It’s opposite", "It's opposite", "It is opposite"]
+                    },
+                    "answerExplanation": {
+                      "en": "On the other side of the street from the supermarket: It’s opposite.",
+                      "fr": "De l’autre côté de la rue, face au supermarché : It’s opposite.",
+                      "de": "Auf der anderen Straßenseite, gegenüber dem Supermarkt: It’s opposite."
+                    }
+                  },
+                  "after": "a big supermarket."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "tourist",
+                  "before": "A big supermarket. Is the swimming pool a big building too?",
+                  "translation": {
+                    "fr": "Un grand supermarché. La piscine est aussi un grand bâtiment ?",
+                    "de": "Ein großer Supermarkt. Ist das Schwimmbad auch ein großes Gebäude?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "passer-by",
+                  "before": "Yes, it’s very big and blue.",
+                  "translation": {
+                    "fr": "Oui, elle est très grande et bleue. Vous ne pouvez pas la manquer !",
+                    "de": "Ja, es ist sehr groß und blau. Sie können es nicht verfehlen!"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "cant-miss-it",
+                    "accepted": {
+                      "answers": [
+                        "You can’t miss it",
+                        "You can't miss it",
+                        "You cannot miss it",
+                        "You can not miss it"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "It is big and easy to find: You can’t miss it.",
+                      "fr": "Elle est grande et facile à trouver : You can’t miss it.",
+                      "de": "Es ist groß und leicht zu finden: You can’t miss it."
+                    }
+                  },
+                  "after": "!"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "tourist",
+                  "before": "Great, thank you very much!",
+                  "translation": {
+                    "fr": "Super, merci beaucoup !",
+                    "de": "Super, vielen Dank!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "passer-by",
+                  "before": "You’re welcome. Enjoy your swim!",
+                  "translation": {
+                    "fr": "De rien. Bonne baignade !",
+                    "de": "Gern geschehen. Viel Spaß beim Schwimmen!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

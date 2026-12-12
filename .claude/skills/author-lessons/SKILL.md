@@ -38,6 +38,12 @@ envelope, provenance and scoring.
    note the lesson and its issues for the hand-over, and go on.
 5. **Read it once** for gross errors the checks cannot see: the wrong language, nonsense, a wrong
    exam answer, an exam that does not match what the lesson teaches. Fix and check again.
+   Then **try to break every exam item**: answer it as a learner who knows the whole language,
+   not only this lesson, and look for a second correct answer the key rejects (a synonym,
+   another tense, the full form beside the contraction, the other gender, a distractor that also
+   fits, another word an error spotter could change). The section "What the checks cannot see"
+   of `--rules` lists what the reviews of the existing lessons kept finding. Rule each one out
+   with context or a hint, or accept it.
 6. **Write it:** add `--write` to the passing check. It writes the completed, formatted files
    into `content/` and refuses if they exist.
 

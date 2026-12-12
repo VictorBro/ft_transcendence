@@ -92,16 +92,16 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "fr": "fatigué (après beaucoup de sport)", "de": "müde (nach viel Sport)" },
       "gap": {
-        "before": "I run for two hours. Now I'm very ",
+        "before": "After a two-hour run, I need to sit down. I'm very ",
         "after": ".",
         "accepted": { "answers": ["tired"] },
         "referenceTargetIds": ["tired", "sad", "bored", "cold"],
         "explanation": {
-          "en": "After a long run you are tired.",
-          "fr": "Après une longue course, on est tired.",
-          "de": "Nach einem langen Lauf ist man tired."
+          "en": "After a long run you need rest, so you are tired.",
+          "fr": "Après une longue course, on a besoin de repos : on est tired.",
+          "de": "Nach einem langen Lauf braucht man Ruhe, also ist man tired."
         }
       },
       "listeningOptionTargetIds": ["tired", "thirsty", "bored", "sad"]
@@ -135,12 +135,12 @@
       "gap": {
         "before": "It's midnight and I want my bed. I'm ",
         "after": ".",
-        "accepted": { "answers": ["sleepy"] },
+        "accepted": { "answers": ["sleepy", "tired"] },
         "referenceTargetIds": ["sleepy", "happy", "hungry", "angry"],
         "explanation": {
-          "en": "At midnight, in need of a bed, you are sleepy.",
-          "fr": "À minuit, avec envie de dormir, on est sleepy.",
-          "de": "Um Mitternacht, mit Lust auf das Bett, ist man sleepy."
+          "en": "At midnight, in need of a bed, you are sleepy (or tired).",
+          "fr": "À minuit, avec envie de dormir, on est sleepy (ou tired).",
+          "de": "Um Mitternacht, mit Lust auf das Bett, ist man sleepy (oder tired)."
         }
       },
       "listeningOptionTargetIds": ["sleepy", "happy", "sad", "hungry"]
@@ -407,7 +407,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "fine",
-      "examForms": ["fine"],
+      "examForms": ["fine", "well", "good", "OK"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/faɪn/",
@@ -424,11 +424,14 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "fr": "bien (réponse à How are you ?)",
+        "de": "gut (Antwort auf How are you?)"
+      },
       "gap": {
         "before": "How are you? I'm ",
         "after": ", thanks.",
-        "accepted": { "answers": ["fine"] },
+        "accepted": { "answers": ["fine", "well", "good", "OK", "okay"] },
         "referenceTargetIds": ["fine", "thirsty", "cold", "angry"],
         "explanation": {
           "en": "Fine is the usual answer to How are you?",
@@ -468,14 +471,14 @@
       "matchingLabel": null,
       "examPrompt": null,
       "gap": {
-        "before": "He breaks my phone. I'm very ",
+        "before": "My brother always takes my phone. I'm very ",
         "after": ".",
         "accepted": { "answers": ["angry"] },
         "referenceTargetIds": ["angry", "fine", "happy", "thirsty"],
         "explanation": {
-          "en": "A broken phone makes you angry.",
-          "fr": "Un téléphone cassé nous rend angry.",
-          "de": "Ein kaputtes Handy macht einen angry."
+          "en": "When someone always takes your phone, you are angry.",
+          "fr": "Quand quelqu'un prend toujours ton téléphone, tu es angry.",
+          "de": "Wenn jemand immer dein Handy nimmt, bist du angry."
         }
       },
       "listeningOptionTargetIds": ["angry", "hungry", "happy", "sad"]

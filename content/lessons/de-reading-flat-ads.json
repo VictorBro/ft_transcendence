@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-flat-ads",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Wohnungsanzeigen lesen",
+  "objective": {
+    "en": "Understand flat ads with abbreviations such as 2 ZKB, 60 qm, KM, NK, EBK and ab sofort, and compare flats by rent, size and location.",
+    "fr": "Comprendre des annonces de logement avec des abréviations comme 2 ZKB, 60 qm, KM, NK, EBK et ab sofort, et comparer des appartements selon le loyer, la taille et le quartier.",
+    "de": "Wohnungsanzeigen mit Abkürzungen wie 2 ZKB, 60 qm, KM, NK, EBK und ab sofort verstehen und Wohnungen nach Miete, Größe und Lage vergleichen."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:28:01.176Z",
+    "inputHashes": {
+      "outline": "5cdc1cdb1a8787e210c0644ac143a367fbb5b7a3038c3deab0259a6f1a3bf2a1",
+      "brief": "f6996d263f73becd914a607d401ebb446e6f570d0e354d7c451bf3caa8d7b89a"
+    }
+  },
+  "kind": "reading",
+  "theme": "house_and_home",
+  "genre": "classified_ad",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Mietwohnungen",
+      "meta": ["Wochenblatt Freiburg", "Kleinanzeigen"],
+      "paragraphs": [
+        "Freiburg-Zentrum, direkt am Münsterplatz: helle 2 ZKB, 60 qm, 3. Stock, Balkon.\nKM 820 €, NK 150 €, EBK.\nFrei ab sofort. Tel. 0761 234567",
+        "Freiburg-Haslach, 15 Minuten mit der Straßenbahn ins Zentrum: 1 ZKB, 35 qm, Erdgeschoss.\nKM 480 €, NK 90 €, keine EBK.\nFrei ab 1. Dezember. Ideal für Studenten. Tel. 0761 889120",
+        "Freiburg-Wiehre, ruhige Lage, 10 Minuten zu Fuß ins Zentrum: 3 ZKB, 85 qm, 2. Stock, großer Balkon.\nKM 1.250 €, NK 200 €, EBK.\nFrei ab 1. November. Kaution: drei Kaltmieten. Tel. 0761 407733"
+      ],
+      "highlights": [
+        { "keywordId": "zkb", "text": "ZKB" },
+        { "keywordId": "qm", "text": "qm" },
+        { "keywordId": "km", "text": "KM" },
+        { "keywordId": "nk", "text": "NK" },
+        { "keywordId": "ebk", "text": "EBK" },
+        { "keywordId": "ab-sofort", "text": "ab sofort" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Wohnungen in Leipzig",
+      "meta": ["Leipziger Kleinanzeigen"],
+      "paragraphs": [
+        "Leipzig-Südvorstadt: 2 ZKB, 55 qm, 4. Stock, kein Balkon.\nKM 560 €, NK 140 €, EBK.\nFrei ab sofort. Tel. 0341 556677",
+        "Leipzig-Grünau, 25 Minuten mit der Straßenbahn ins Zentrum: 3 ZKB, 70 qm, Balkon.\nKM 520 €, NK 180 €, keine EBK.\nFrei ab 1. Januar. Tel. 0341 902418"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["zkb", "qm", "km", "nk", "ebk", "ab-sofort"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["zkb", "qm", "km", "nk", "ebk", "ab-sofort"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 80,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 60
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "Was für ein Text ist das?",
+              "options": [
+                { "optionId": "o1", "text": "Ein Mietvertrag" },
+                { "optionId": "o2", "text": "Wohnungsanzeigen aus einer Zeitung" },
+                { "optionId": "o3", "text": "Eine E-Mail an eine Vermieterin" },
+                { "optionId": "o4", "text": "Ein Fahrplan der Straßenbahn" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Three short texts from the Kleinanzeigen of a Wochenblatt, each with qm, KM, NK and a phone number: these are flat ads.",
+                "fr": "Trois textes courts des Kleinanzeigen d’un Wochenblatt, chacun avec qm, KM, NK et un numéro de téléphone : ce sont des annonces de logement.",
+                "de": "Drei kurze Texte aus den Kleinanzeigen eines Wochenblatts, jeder mit qm, KM, NK und Telefonnummer: Das sind Wohnungsanzeigen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-cheap",
+              "question": "Welche Wohnung hat die niedrigste Kaltmiete?",
+              "options": [
+                { "optionId": "o1", "text": "Die Wohnung am Münsterplatz" },
+                { "optionId": "o2", "text": "Die Wohnung in Haslach" },
+                { "optionId": "o3", "text": "Die Wohnung in der Wiehre" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Compare the KM: Münsterplatz 820 €, Haslach 480 €, Wiehre 1,250 €. Haslach is the cheapest.",
+                "fr": "Compare les KM : Münsterplatz 820 €, Haslach 480 €, Wiehre 1 250 €. Haslach est le moins cher.",
+                "de": "Vergleiche die KM: Münsterplatz 820 €, Haslach 480 €, Wiehre 1.250 €. Haslach ist am billigsten."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-size",
+              "question": "Wie groß ist die Wohnung in der Wiehre?",
+              "options": [
+                { "optionId": "o1", "text": "35 qm" },
+                { "optionId": "o2", "text": "60 qm" },
+                { "optionId": "o3", "text": "85 qm" },
+                { "optionId": "o4", "text": "200 qm" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "3 ZKB, 85 qm. 200 € are the NK, not the size.",
+                "fr": "3 ZKB, 85 qm. Les 200 €, ce sont les NK, pas la surface.",
+                "de": "3 ZKB, 85 qm. 200 € sind die NK, nicht die Größe."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-tram",
+              "question": "Wie fährt man laut Anzeige von Haslach ins Zentrum?",
+              "options": [
+                { "optionId": "o1", "text": "Mit dem Bus" },
+                { "optionId": "o2", "text": "Mit dem Zug" },
+                { "optionId": "o3", "text": "Mit dem Fahrrad" },
+                { "optionId": "o4", "text": "Mit der Straßenbahn" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "15 Minuten mit der Straßenbahn ins Zentrum: Haslach is outside the centre, 15 minutes by tram.",
+                "fr": "15 Minuten mit der Straßenbahn ins Zentrum : Haslach est hors du centre, à 15 minutes en tram.",
+                "de": "15 Minuten mit der Straßenbahn ins Zentrum: Haslach liegt außerhalb, 15 Minuten mit der Straßenbahn."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-kitchen",
+              "statement": "Die Wohnung in Haslach hat eine Einbauküche.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the ad says keine EBK, so there is no fitted kitchen.",
+                "fr": "Faux : l’annonce dit keine EBK, il n’y a donc pas de cuisine équipée.",
+                "de": "Falsch: In der Anzeige steht keine EBK, also gibt es keine Einbauküche."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 45,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Eine große Wohnung in ruhiger Lage in der Wiehre" },
+                { "pieceId": "p1", "text": "Eine helle Wohnung am Münsterplatz, frei ab sofort" },
+                { "pieceId": "p2", "text": "Eine kleine Wohnung für Studenten in Haslach" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3"]],
+              "answerExplanation": {
+                "en": "First the 2 ZKB at the Münsterplatz (ab sofort), then the small 1 ZKB in Haslach (Ideal für Studenten), last the 3 ZKB in the Wiehre (ruhige Lage).",
+                "fr": "D’abord le 2 ZKB au Münsterplatz (ab sofort), puis le petit 1 ZKB à Haslach (Ideal für Studenten), enfin le 3 ZKB dans la Wiehre (ruhige Lage).",
+                "de": "Zuerst die 2 ZKB am Münsterplatz (ab sofort), dann die kleine 1 ZKB in Haslach (Ideal für Studenten), zuletzt die 3 ZKB in der Wiehre (ruhige Lage)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 134,
+          "timeLimitS": 205,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-cheap",
+              "question": "Welche Wohnung hat die niedrigere Kaltmiete?",
+              "options": [
+                { "optionId": "o1", "text": "Die Wohnung in der Südvorstadt" },
+                { "optionId": "o2", "text": "Die Wohnung in Grünau" },
+                { "optionId": "o3", "text": "Beide haben die gleiche Kaltmiete" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "KM 560 € in the Südvorstadt, KM 520 € in Grünau: Grünau is cheaper.",
+                "fr": "KM 560 € dans la Südvorstadt, KM 520 € à Grünau : Grünau est moins cher.",
+                "de": "KM 560 € in der Südvorstadt, KM 520 € in Grünau: Grünau ist billiger."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-rooms",
+              "question": "Wie viele Zimmer hat die Wohnung in Grünau?",
+              "options": [
+                { "optionId": "o1", "text": "ein Zimmer" },
+                { "optionId": "o2", "text": "zwei Zimmer" },
+                { "optionId": "o3", "text": "drei Zimmer" },
+                { "optionId": "o4", "text": "vier Zimmer" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "3 ZKB: three rooms, plus a kitchen and a bathroom.",
+                "fr": "3 ZKB : trois pièces, plus une cuisine et une salle de bains.",
+                "de": "3 ZKB: drei Zimmer, dazu Küche und Bad."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-total",
+              "statement": "Mit Nebenkosten kostet jede Wohnung 700 € im Monat.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Südvorstadt 560 + 140 = 700 €, Grünau 520 + 180 = 700 €. The KM differ, but KM + NK is the same.",
+                "fr": "Vrai : Südvorstadt 560 + 140 = 700 €, Grünau 520 + 180 = 700 €. Les KM sont différents, mais KM + NK est pareil.",
+                "de": "Richtig: Südvorstadt 560 + 140 = 700 €, Grünau 520 + 180 = 700 €. Die KM sind verschieden, aber KM + NK ist gleich."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-kitchen",
+              "question": "Welche Wohnung hat eine Einbauküche?",
+              "options": [
+                { "optionId": "o1", "text": "Die Wohnung in der Südvorstadt" },
+                { "optionId": "o2", "text": "Die Wohnung in Grünau" },
+                { "optionId": "o3", "text": "Beide Wohnungen" },
+                { "optionId": "o4", "text": "Keine Wohnung" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The Südvorstadt ad says EBK; the Grünau ad says keine EBK.",
+                "fr": "L’annonce de la Südvorstadt dit EBK ; celle de Grünau dit keine EBK.",
+                "de": "In der Anzeige für die Südvorstadt steht EBK, in der für Grünau keine EBK."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-free",
+              "statement": "Die Wohnung in Grünau ist ab sofort frei.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Grünau is free ab 1. Januar, from 1 January. The Südvorstadt flat is free ab sofort.",
+                "fr": "Faux : Grünau est libre ab 1. Januar, à partir du 1er janvier. C’est l’appartement de la Südvorstadt qui est libre ab sofort.",
+                "de": "Falsch: Grünau ist erst ab 1. Januar frei. Die Wohnung in der Südvorstadt ist ab sofort frei."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

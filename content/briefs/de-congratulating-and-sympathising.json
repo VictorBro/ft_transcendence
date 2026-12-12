@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 2,
+  "id": "de-congratulating-and-sympathising",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Gratulieren und Mitgefühl zeigen",
+  "objective": {
+    "en": "Congratulate someone on a birthday, a wedding or a passed exam, wish them well, and show sympathy when you hear bad news.",
+    "fr": "Féliciter pour un anniversaire, un mariage ou un examen réussi, souhaiter bonne chance et montrer ta compassion face à une mauvaise nouvelle.",
+    "de": "Zum Geburtstag, zur Hochzeit oder zur bestandenen Prüfung gratulieren, Gutes wünschen und Mitgefühl zeigen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:21:51.622Z",
+    "inputHashes": { "outline": "ed743bf7e1db91d12524ff7efc290924e36daa05934b63cff58e07b2d2acd5f1" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "Two friends, Lena and Jonas, share good and bad news and react to each other.",
+    "fr": "Deux amis, Lena et Jonas, échangent de bonnes et de mauvaises nouvelles et y réagissent.",
+    "de": "Zwei Freunde, Lena und Jonas, erzählen gute und schlechte Neuigkeiten und reagieren darauf."
+  },
+  "coverageNotes": {
+    "en": "Congratulating (Herzlichen Glückwunsch zum/zur …, Ich freue mich für dich), wishing well (Viel Erfolg, Gute Besserung) and showing sympathy (Das tut mir leid, Was ist denn passiert?). Words for the occasions: der Geburtstag, die Hochzeit, die Prüfung, bestehen.",
+    "fr": "Féliciter (Herzlichen Glückwunsch zum/zur …, Ich freue mich für dich), souhaiter quelque chose (Viel Erfolg, Gute Besserung) et montrer sa compassion (Das tut mir leid, Was ist denn passiert?). Mots des occasions : der Geburtstag, die Hochzeit, die Prüfung, bestehen.",
+    "de": "Gratulieren (Herzlichen Glückwunsch zum/zur …, Ich freue mich für dich), Gutes wünschen (Viel Erfolg, Gute Besserung) und Mitgefühl zeigen (Das tut mir leid, Was ist denn passiert?). Wörter für die Anlässe: der Geburtstag, die Hochzeit, die Prüfung, bestehen."
+  },
+  "prerequisites": [],
+  "roles": [
+    { "id": "lena", "label": "Lena", "translation": { "en": "Lena", "fr": "Lena" } },
+    { "id": "jonas", "label": "Jonas", "translation": { "en": "Jonas", "fr": "Jonas" } }
+  ],
+  "expressions": [
+    {
+      "id": "herzlichen-glueckwunsch",
+      "text": "Herzlichen Glückwunsch!",
+      "openEnd": false,
+      "translations": { "en": ["Congratulations!"], "fr": ["Félicitations !"] },
+      "explanation": {
+        "en": "Congratulates someone on a birthday, a wedding or a passed exam. Add zum (der/das nouns) or zur (die nouns): zum Geburtstag, zur Hochzeit.",
+        "fr": "Pour féliciter quelqu’un pour un anniversaire, un mariage ou un examen réussi. Ajoute zum (noms en der/das) ou zur (noms en die) : zum Geburtstag, zur Hochzeit.",
+        "de": "Damit gratulierst du zum Geburtstag, zur Hochzeit oder zur bestandenen Prüfung. Mit zum (Nomen mit der/das) oder zur (Nomen mit die): zum Geburtstag, zur Hochzeit."
+      },
+      "example": {
+        "text": "Herzlichen Glückwunsch zum Geburtstag!",
+        "translation": { "en": "Happy birthday!", "fr": "Joyeux anniversaire !" }
+      }
+    },
+    {
+      "id": "ich-freue-mich",
+      "text": "Ich freue mich für dich.",
+      "openEnd": false,
+      "translations": { "en": ["I’m happy for you."], "fr": ["Je me réjouis pour toi."] },
+      "explanation": {
+        "en": "Shows that you share a friend’s joy about good news. With dich: informal (du).",
+        "fr": "Pour montrer que tu partages la joie d’un ami. Avec dich : familier (du).",
+        "de": "Zeigt, dass du dich über die gute Nachricht mitfreust. Mit dich: informell (du)."
+      },
+      "example": {
+        "text": "Das ist toll! Ich freue mich für dich.",
+        "translation": {
+          "en": "That’s great! I’m happy for you.",
+          "fr": "C’est génial ! Je me réjouis pour toi."
+        }
+      }
+    },
+    {
+      "id": "viel-erfolg",
+      "text": "Viel Erfolg!",
+      "openEnd": false,
+      "translations": { "en": ["Good luck!", "Every success!"], "fr": ["Bonne chance !"] },
+      "explanation": {
+        "en": "Wishes someone success before something important: an exam, a new job.",
+        "fr": "Pour souhaiter bonne chance avant quelque chose d’important : un examen, un nouveau travail.",
+        "de": "Damit wünschst du Erfolg vor etwas Wichtigem: einer Prüfung, einer neuen Arbeit."
+      },
+      "example": {
+        "text": "Viel Erfolg bei der Prüfung!",
+        "translation": { "en": "Good luck in the exam!", "fr": "Bonne chance pour l’examen !" }
+      }
+    },
+    {
+      "id": "gute-besserung",
+      "text": "Gute Besserung!",
+      "openEnd": false,
+      "translations": { "en": ["Get well soon!"], "fr": ["Bon rétablissement !"] },
+      "explanation": {
+        "en": "Said to someone who is ill, or about someone ill: Gute Besserung an deine Oma!",
+        "fr": "Se dit à une personne malade, ou pour elle : Gute Besserung an deine Oma!",
+        "de": "Das sagst du zu jemandem, der krank ist, oder für ihn: Gute Besserung an deine Oma!"
+      },
+      "example": {
+        "text": "Du bist krank? Gute Besserung!",
+        "translation": {
+          "en": "You’re ill? Get well soon!",
+          "fr": "Tu es malade ? Bon rétablissement !"
+        }
+      }
+    },
+    {
+      "id": "das-tut-mir-leid",
+      "text": "Das tut mir leid.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’m sorry."],
+        "fr": ["Je suis désolé(e).", "Je suis désolé.", "Je suis désolée."]
+      },
+      "explanation": {
+        "en": "Shows sympathy when someone tells you bad news.",
+        "fr": "Pour montrer ta compassion quand quelqu’un t’annonce une mauvaise nouvelle.",
+        "de": "Zeigt Mitgefühl, wenn dir jemand eine schlechte Nachricht erzählt."
+      },
+      "example": {
+        "text": "Du hast die Prüfung nicht bestanden? Das tut mir leid.",
+        "translation": {
+          "en": "You didn’t pass the exam? I’m sorry.",
+          "fr": "Tu n’as pas réussi l’examen ? Je suis désolé(e)."
+        }
+      }
+    },
+    {
+      "id": "was-ist-passiert",
+      "text": "Was ist denn passiert?",
+      "openEnd": false,
+      "translations": { "en": ["What happened?"], "fr": ["Qu’est-ce qui s’est passé ?"] },
+      "explanation": {
+        "en": "Asks with interest about bad news; denn makes the question friendlier.",
+        "fr": "Pour demander ce qui s’est passé ; denn rend la question plus amicale.",
+        "de": "Damit fragst du interessiert nach; denn macht die Frage freundlicher."
+      },
+      "example": {
+        "text": "Du siehst traurig aus. Was ist denn passiert?",
+        "translation": {
+          "en": "You look sad. What happened?",
+          "fr": "Tu as l’air triste. Qu’est-ce qui s’est passé ?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "geburtstag",
+      "term": "Geburtstag",
+      "teachingForm": "der Geburtstag",
+      "translations": { "en": ["birthday"], "fr": ["anniversaire"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Geburtstag.",
+        "fr": "Nom masculin : der Geburtstag.",
+        "de": "Maskulines Nomen: der Geburtstag."
+      },
+      "example": {
+        "text": "Wann hast du Geburtstag?",
+        "translation": { "en": "When is your birthday?", "fr": "C’est quand, ton anniversaire ?" }
+      }
+    },
+    {
+      "id": "hochzeit",
+      "term": "Hochzeit",
+      "teachingForm": "die Hochzeit",
+      "translations": { "en": ["wedding"], "fr": ["mariage"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Hochzeit.",
+        "fr": "Nom féminin : die Hochzeit.",
+        "de": "Feminines Nomen: die Hochzeit."
+      },
+      "example": {
+        "text": "Die Hochzeit ist im Juni.",
+        "translation": { "en": "The wedding is in June.", "fr": "Le mariage est en juin." }
+      }
+    },
+    {
+      "id": "pruefung",
+      "term": "Prüfung",
+      "teachingForm": "die Prüfung",
+      "translations": { "en": ["exam"], "fr": ["examen"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Prüfung.",
+        "fr": "Nom féminin : die Prüfung.",
+        "de": "Feminines Nomen: die Prüfung."
+      },
+      "example": {
+        "text": "Die Prüfung war schwer.",
+        "translation": { "en": "The exam was hard.", "fr": "L’examen était difficile." }
+      }
+    },
+    {
+      "id": "bestehen",
+      "term": "bestehen",
+      "teachingForm": "bestehen",
+      "translations": { "en": ["to pass (an exam)"], "fr": ["réussir (un examen)"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Verb: eine Prüfung bestehen (to pass an exam). Perfekt: hat bestanden.",
+        "fr": "Verbe : eine Prüfung bestehen (réussir un examen). Parfait : hat bestanden.",
+        "de": "Verb: eine Prüfung bestehen. Perfekt: hat bestanden."
+      },
+      "example": {
+        "text": "Ich will die Prüfung bestehen.",
+        "translation": { "en": "I want to pass the exam.", "fr": "Je veux réussir l’examen." }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

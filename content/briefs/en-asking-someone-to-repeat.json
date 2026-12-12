@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 2,
+  "id": "en-asking-someone-to-repeat",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Sorry? Asking someone to repeat",
+  "objective": {
+    "en": "Say that you don’t understand and ask someone to repeat or to speak more slowly: Sorry?, I don’t understand, Can you say that again, please?",
+    "fr": "Dire que tu ne comprends pas et demander de répéter ou de parler plus lentement : Sorry?, I don’t understand, Can you say that again, please?",
+    "de": "Sagen, dass du nicht verstehst, und um Wiederholung oder langsameres Sprechen bitten: Sorry?, I don’t understand, Can you say that again, please?"
+  },
+  "estimatedMinutes": 14,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:13:13.392Z",
+    "inputHashes": { "outline": "df991396d460abab3bbcfd8d308edd7ce5a1e5bb30c01f665ab7613e9acd753b" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "A guest arrives at a hotel in the evening; the receptionist speaks very fast.",
+    "fr": "Un client arrive le soir dans un hôtel ; la réceptionniste parle très vite.",
+    "de": "Ein Gast kommt am Abend in einem Hotel an; die Rezeptionistin spricht sehr schnell."
+  },
+  "coverageNotes": {
+    "en": "Asking someone to repeat (Sorry? with a rising voice, Can you say that again, please?), saying you don’t understand (I don’t understand) and asking someone to slow down (Can you speak more slowly?).",
+    "fr": "Demander de répéter (Sorry? avec une voix qui monte, Can you say that again, please?), dire que tu ne comprends pas (I don’t understand) et demander de parler moins vite (Can you speak more slowly?).",
+    "de": "Um Wiederholung bitten (Sorry? mit steigender Stimme, Can you say that again, please?), sagen, dass du nicht verstehst (I don’t understand), und bitten, langsamer zu sprechen (Can you speak more slowly?)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "receptionist",
+      "label": "the receptionist",
+      "translation": { "fr": "la réceptionniste", "de": "die Rezeptionistin" }
+    },
+    { "id": "guest", "label": "the guest", "translation": { "fr": "le client", "de": "der Gast" } }
+  ],
+  "expressions": [
+    {
+      "id": "sorry",
+      "text": "Sorry?",
+      "openEnd": false,
+      "translations": { "fr": ["Pardon ?"], "de": ["Wie bitte?"] },
+      "explanation": {
+        "en": "Say it with a rising voice when you did not hear or understand. With a falling voice, Sorry. is an apology.",
+        "fr": "Dis-le avec une voix qui monte quand tu n’as pas entendu ou compris. Avec une voix qui descend, Sorry. est une excuse.",
+        "de": "Sag es mit steigender Stimme, wenn du etwas nicht gehört oder verstanden hast. Mit fallender Stimme ist Sorry. eine Entschuldigung."
+      },
+      "example": {
+        "text": "Sorry? What’s your name?",
+        "translation": {
+          "fr": "Pardon ? Quel est votre nom ?",
+          "de": "Wie bitte? Wie ist Ihr Name?"
+        }
+      }
+    },
+    {
+      "id": "dont-understand",
+      "text": "I don’t understand",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je ne comprends pas."],
+        "de": ["Ich verstehe nicht.", "Ich verstehe das nicht."]
+      },
+      "explanation": {
+        "en": "Says that you do not understand. Don’t is the short form of do not. Start with Sorry, to be polite.",
+        "fr": "Pour dire que tu ne comprends pas. Don’t est la forme courte de do not. Commence par Sorry, pour être poli.",
+        "de": "Sagt, dass du nicht verstehst. Don’t ist die Kurzform von do not. Mit Sorry, davor klingt es höflich."
+      },
+      "example": {
+        "text": "Sorry, I don’t understand.",
+        "translation": {
+          "fr": "Pardon, je ne comprends pas.",
+          "de": "Entschuldigung, ich verstehe nicht."
+        }
+      }
+    },
+    {
+      "id": "say-again",
+      "text": "Can you say that again, please?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Vous pouvez répéter, s’il vous plaît ?", "Tu peux répéter, s’il te plaît ?"],
+        "de": ["Können Sie das bitte noch einmal sagen?", "Kannst du das bitte noch einmal sagen?"]
+      },
+      "explanation": {
+        "en": "Asks the person to say the same words again. Please makes it polite.",
+        "fr": "Demande à la personne de redire les mêmes mots. Please rend la demande polie.",
+        "de": "Bittet die Person, dieselben Wörter noch einmal zu sagen. Please macht es höflich."
+      },
+      "example": {
+        "text": "Sorry, can you say that again, please?",
+        "translation": {
+          "fr": "Pardon, vous pouvez répéter, s’il vous plaît ?",
+          "de": "Entschuldigung, können Sie das bitte noch einmal sagen?"
+        }
+      }
+    },
+    {
+      "id": "speak-slowly",
+      "text": "Can you speak more slowly?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Vous pouvez parler plus lentement ?", "Tu peux parler plus lentement ?"],
+        "de": ["Können Sie langsamer sprechen?", "Kannst du langsamer sprechen?"]
+      },
+      "explanation": {
+        "en": "Asks the person to talk less fast. Say slowly, not slow: it tells how someone speaks.",
+        "fr": "Demande à la personne de parler moins vite. Dis slowly, pas slow : il dit comment on parle.",
+        "de": "Bittet die Person, weniger schnell zu sprechen. Sag slowly, nicht slow: Es sagt, wie jemand spricht."
+      },
+      "example": {
+        "text": "Can you speak more slowly, please?",
+        "translation": {
+          "fr": "Vous pouvez parler plus lentement, s’il vous plaît ?",
+          "de": "Können Sie bitte langsamer sprechen?"
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

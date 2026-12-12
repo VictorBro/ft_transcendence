@@ -337,15 +337,15 @@
               "type": "function_dialogue_gap_choice",
               "itemId": "gap-3",
               "expressionId": "whats-your-name",
-              "context": { "roleId": "ana", "text": "Hello." },
+              "context": { "roleId": "ana", "text": "Hi! I'm a new student from Brazil." },
               "roleId": "tom",
               "before": "Hello. I'm Tom.",
               "after": "",
-              "choiceExpressionIds": ["whats-your-name", "im-from", "hi-im", "nice-to-meet-you"],
+              "choiceExpressionIds": ["whats-your-name", "im-from", "hi-im", "where-are-you-from"],
               "answerExplanation": {
-                "en": "After saying his name, Tom asks for hers.",
-                "fr": "Après avoir dit son prénom, Tom demande le sien.",
-                "de": "Nachdem Tom seinen Namen gesagt hat, fragt er nach ihrem."
+                "en": "She has said where she is from, but not her name, so Tom asks for it.",
+                "fr": "Elle a dit d'où elle vient, mais pas son prénom : Tom le lui demande.",
+                "de": "Sie hat gesagt, woher sie kommt, aber nicht ihren Namen, also fragt Tom danach."
               }
             }
           ]
@@ -395,7 +395,7 @@
               "roleId": "ana",
               "before": "Hi, Tom. I'm Ana.",
               "after": "",
-              "choiceExpressionIds": ["nice-to-meet-you", "where-are-you-from", "im-from", "hi-im"],
+              "choiceExpressionIds": ["nice-to-meet-you", "whats-your-name", "im-from", "hi-im"],
               "answerExplanation": {
                 "en": "They have just met, so she says Nice to meet you.",
                 "fr": "Ils viennent de se rencontrer, donc elle dit Nice to meet you.",
@@ -771,11 +771,14 @@
                 { "tokenId": "t8", "text": "are" }
               ],
               "distractorTokenIds": ["t7", "t8"],
-              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t4", "t5", "t6", "t2", "t3"]
+              ],
               "answerExplanation": {
-                "en": "He says his name, then asks What's your name?",
-                "fr": "Il dit son prénom, puis demande What's your name ?",
-                "de": "Er sagt seinen Namen und fragt dann What's your name?"
+                "en": "He says his name and asks What's your name?",
+                "fr": "Il dit son prénom et demande What's your name ?",
+                "de": "Er sagt seinen Namen und fragt What's your name?"
               }
             },
             {
@@ -882,6 +885,8 @@
                         "Hello, I'm",
                         "Hi! I'm",
                         "Hello! I'm",
+                        "Hi. I'm",
+                        "Hello. I'm",
                         "Hi, I am",
                         "Hello, I am"
                       ]
@@ -940,7 +945,14 @@
                   "gap": {
                     "gapId": "gap-4",
                     "expressionId": "where-are-you-from",
-                    "accepted": { "answers": ["Where are you from?", "Where are you from"] },
+                    "accepted": {
+                      "answers": [
+                        "Where are you from?",
+                        "Where are you from",
+                        "Where do you come from?",
+                        "Where do you come from"
+                      ]
+                    },
                     "answerExplanation": {
                       "en": "He asks about her country: Where are you from?",
                       "fr": "Il demande son pays : Where are you from ?",
@@ -960,7 +972,7 @@
                   "gap": {
                     "gapId": "gap-5",
                     "expressionId": "im-from",
-                    "accepted": { "answers": ["I'm from", "I am from"] },
+                    "accepted": { "answers": ["I'm from", "I am from", "I come from"] },
                     "answerExplanation": {
                       "en": "She names her country: I'm from + country.",
                       "fr": "Elle nomme son pays : I'm from + pays.",

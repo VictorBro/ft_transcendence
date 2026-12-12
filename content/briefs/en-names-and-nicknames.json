@@ -21,9 +21,9 @@
   "kind": "vocabulary",
   "theme": "personal_identification",
   "coverageNotes": {
-    "en": "Twelve words and phrases: the parts of a name (given name, middle name, surname, full name, initials, maiden name) and the words for nicknames, changed names and naming people (nickname, married name, stage name, go by, be short for, name someone after).",
-    "fr": "Douze mots et expressions : les parties d'un nom (prénom, deuxième prénom, nom de famille, nom complet, initiales, nom de jeune fille) et les mots pour les surnoms, les noms changés et le fait de nommer quelqu'un (surnom, nom d'épouse, nom de scène, go by, be short for, name someone after).",
-    "de": "Zwölf Wörter und Wendungen: die Teile eines Namens (Vorname, zweiter Vorname, Nachname, vollständiger Name, Initialen, Mädchenname) und die Wörter für Spitznamen, geänderte Namen und Namensgebung (Spitzname, Ehename, Künstlername, go by, be short for, name someone after)."
+    "en": "Twelve words and phrases: the parts of a name (given name, middle name, double-barrelled name, full name, initials, maiden name) and the words for nicknames, changed names and naming people (nickname, married name, stage name, go by, be short for, name someone after).",
+    "fr": "Douze mots et expressions : les parties d'un nom (prénom, deuxième prénom, nom composé, nom complet, initiales, nom de jeune fille) et les mots pour les surnoms, les noms changés et le fait de nommer quelqu'un (surnom, nom d'épouse, nom de scène, go by, be short for, name someone after).",
+    "de": "Zwölf Wörter und Wendungen: die Teile eines Namens (Vorname, zweiter Vorname, Doppelname, vollständiger Name, Initialen, Mädchenname) und die Wörter für Spitznamen, geänderte Namen und Namensgebung (Spitzname, Ehename, Künstlername, go by, be short for, name someone after)."
   },
   "targetCount": 12,
   "countRationale": {
@@ -45,11 +45,18 @@
         "fr": "Les parties d'un nom",
         "de": "Die Teile eines Namens"
       },
-      "targetIds": ["given-name", "middle-name", "surname", "full-name", "initials", "maiden-name"],
+      "targetIds": [
+        "given-name",
+        "middle-name",
+        "double-barrelled-name",
+        "full-name",
+        "initials",
+        "maiden-name"
+      ],
       "introduction": {
-        "en": "Learn **six words** for the parts of a name:\n\n- `given name`\n- `middle name`\n- `surname`\n- `full name`\n- `initials`\n- `maiden name`\n\nYour `full name` is your `given name`, your `middle name` and your `surname` together.",
-        "fr": "Apprends **six mots** pour les parties d'un nom :\n\n- `given name`\n- `middle name`\n- `surname`\n- `full name`\n- `initials`\n- `maiden name`\n\nTon `full name` réunit ton `given name`, ton `middle name` et ton `surname`.",
-        "de": "Lerne **sechs Wörter** für die Teile eines Namens:\n\n- `given name`\n- `middle name`\n- `surname`\n- `full name`\n- `initials`\n- `maiden name`\n\nDein `full name` besteht aus `given name`, `middle name` und `surname` zusammen."
+        "en": "Learn **six words** for the parts of a name:\n\n- `given name`\n- `middle name`\n- `double-barrelled name`\n- `full name`\n- `initials`\n- `maiden name`\n\nYour `full name` is your `given name`, your `middle name` and your `surname` together.",
+        "fr": "Apprends **six mots** pour les parties d'un nom :\n\n- `given name`\n- `middle name`\n- `double-barrelled name`\n- `full name`\n- `initials`\n- `maiden name`\n\nTon `full name` réunit ton `given name`, ton `middle name` et ton `surname`.",
+        "de": "Lerne **sechs Wörter** für die Teile eines Namens:\n\n- `given name`\n- `middle name`\n- `double-barrelled name`\n- `full name`\n- `initials`\n- `maiden name`\n\nDein `full name` besteht aus `given name`, `middle name` und `surname` zusammen."
       }
     },
     {
@@ -76,7 +83,7 @@
       "genders": [],
       "number": "singular",
       "teachingForm": "given name",
-      "examForms": ["given name", "first name"],
+      "examForms": ["given name", "first name", "forename"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/ˈɡɪvn neɪm/",
@@ -100,15 +107,20 @@
       "gap": {
         "before": "My first name, or ",
         "after": ", is Daniel.",
-        "accepted": { "answers": ["given name"] },
-        "referenceTargetIds": ["given-name", "surname", "full-name", "maiden-name"],
+        "accepted": { "answers": ["given name", "forename"] },
+        "referenceTargetIds": ["given-name", "double-barrelled-name", "full-name", "maiden-name"],
         "explanation": {
           "en": "A first name is also called a given name.",
           "fr": "Un first name s'appelle aussi un given name.",
           "de": "Ein first name heißt auch given name."
         }
       },
-      "listeningOptionTargetIds": ["given-name", "middle-name", "surname", "full-name"]
+      "listeningOptionTargetIds": [
+        "given-name",
+        "middle-name",
+        "double-barrelled-name",
+        "full-name"
+      ]
     },
     {
       "id": "middle-name",
@@ -150,49 +162,71 @@
           "de": "Der Name zwischen Vorname und Nachname ist der middle name."
         }
       },
-      "listeningOptionTargetIds": ["given-name", "middle-name", "surname", "full-name"]
+      "listeningOptionTargetIds": [
+        "given-name",
+        "middle-name",
+        "double-barrelled-name",
+        "full-name"
+      ]
     },
     {
-      "id": "surname",
-      "term": "surname",
-      "translations": { "fr": ["nom de famille"], "de": ["Nachname"] },
+      "id": "double-barrelled-name",
+      "term": "double-barrelled name",
+      "translations": { "fr": ["nom composé"], "de": ["Doppelname"] },
       "wordClass": "noun",
       "genders": [],
       "number": "singular",
-      "teachingForm": "surname",
-      "examForms": ["surname", "last name", "family name"],
+      "teachingForm": "double-barrelled name",
+      "examForms": [
+        "double-barrelled name",
+        "double-barrelled surname",
+        "double-barreled name",
+        "double-barreled surname"
+      ],
       "articleException": null,
       "genderVariants": [],
-      "pronunciation": "/ˈsɜːneɪm/",
+      "pronunciation": "/ˌdʌbl ˈbærəld neɪm/",
       "difficulty": "core",
       "context": {
-        "sentence": "Please spell your surname for me.",
+        "sentence": "Her double-barrelled name, Smith-Jones, comes from both her parents.",
         "translation": {
-          "fr": "Pouvez-vous épeler votre nom de famille, s'il vous plaît ?",
-          "de": "Bitte buchstabieren Sie mir Ihren Nachnamen."
+          "fr": "Son nom composé, Smith-Jones, vient de ses deux parents.",
+          "de": "Ihr Doppelname Smith-Jones kommt von beiden Eltern."
         }
       },
       "ambiguityNote": null,
       "explanation": {
-        "en": "Your surname is your family name; it is also called your last name.",
-        "fr": "Le surname est le nom de famille ; on dit aussi last name.",
-        "de": "Der surname ist der Familienname; man sagt auch last name."
+        "en": "A double-barrelled name is a surname made of two names joined by a hyphen, such as Smith-Jones.",
+        "fr": "Un double-barrelled name est un nom de famille formé de deux noms reliés par un trait d’union, comme Smith-Jones.",
+        "de": "Ein double-barrelled name ist ein Nachname aus zwei Namen mit Bindestrich, zum Beispiel Smith-Jones."
       },
       "genderExplanation": null,
       "matchingLabel": null,
       "examPrompt": null,
       "gap": {
-        "before": "In English, the ",
-        "after": " usually comes last, as in Smith.",
-        "accepted": { "answers": ["surname", "last name", "family name"] },
-        "referenceTargetIds": ["surname", "given-name", "middle-name", "initials"],
+        "before": "Her mother is a Smith and her father is a Jones, so she has a ",
+        "after": ": Smith-Jones.",
+        "accepted": {
+          "answers": [
+            "double-barrelled name",
+            "double-barrelled surname",
+            "double-barreled name",
+            "double-barreled surname"
+          ]
+        },
+        "referenceTargetIds": ["double-barrelled-name", "given-name", "middle-name", "initials"],
         "explanation": {
-          "en": "Smith is a surname, the family name at the end of a full name.",
-          "fr": "Smith est un surname, le nom de famille placé à la fin du nom complet.",
-          "de": "Smith ist ein surname, der Familienname am Ende des vollständigen Namens."
+          "en": "Two surnames joined by a hyphen make a double-barrelled name.",
+          "fr": "Deux noms de famille reliés par un trait d’union forment un double-barrelled name.",
+          "de": "Zwei Nachnamen mit Bindestrich bilden einen double-barrelled name."
         }
       },
-      "listeningOptionTargetIds": ["given-name", "middle-name", "surname", "full-name"]
+      "listeningOptionTargetIds": [
+        "given-name",
+        "middle-name",
+        "double-barrelled-name",
+        "full-name"
+      ]
     },
     {
       "id": "full-name",
@@ -234,7 +268,12 @@
           "de": "Vorname und Nachname zusammen bilden den full name."
         }
       },
-      "listeningOptionTargetIds": ["given-name", "middle-name", "surname", "full-name"]
+      "listeningOptionTargetIds": [
+        "given-name",
+        "middle-name",
+        "double-barrelled-name",
+        "full-name"
+      ]
     },
     {
       "id": "initials",
@@ -269,7 +308,7 @@
         "before": "Her name is Jane Kate Brown, so her ",
         "after": " are J.K.B.",
         "accepted": { "answers": ["initials"] },
-        "referenceTargetIds": ["initials", "nickname", "surname", "middle-name"],
+        "referenceTargetIds": ["initials", "nickname", "double-barrelled-name", "middle-name"],
         "explanation": {
           "en": "J.K.B. are the first letters of her names, so they are her initials.",
           "fr": "J.K.B. sont les premières lettres de ses noms : ce sont ses initials.",
@@ -350,10 +389,10 @@
       "matchingLabel": null,
       "examPrompt": null,
       "gap": {
-        "before": "Everyone at school calls him Tiny. It is only a ",
-        "after": ", because he is very tall.",
+        "before": "Everyone at school calls him Tiny as a joke, because he is very tall. It isn't his real name; it's a ",
+        "after": ".",
         "accepted": { "answers": ["nickname"] },
-        "referenceTargetIds": ["nickname", "middle-name", "surname", "maiden-name"],
+        "referenceTargetIds": ["nickname", "middle-name", "double-barrelled-name", "maiden-name"],
         "explanation": {
           "en": "Tiny is an informal name given by friends, so it is a nickname.",
           "fr": "Tiny est un nom informel donné par les amis : c'est un nickname.",
@@ -474,7 +513,7 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "fr": "se faire appeler (g… b…)", "de": "sich nennen lassen (g… b…)" },
       "gap": {
         "before": "My name is Elizabeth, but I ",
         "after": " Liz.",
@@ -516,7 +555,10 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "fr": "être le diminutif de (s… f…)",
+        "de": "die Kurzform von etwas sein (s… f…)"
+      },
       "gap": {
         "before": "Bill is ",
         "after": " William.",
@@ -541,7 +583,12 @@
       "genders": [],
       "number": null,
       "teachingForm": "name someone after",
-      "examForms": ["name someone after", "name after"],
+      "examForms": [
+        "name someone after",
+        "name after",
+        "name somebody after",
+        "name someone after someone"
+      ],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/neɪm ˈsʌmwʌn ˈɑːftə/",
@@ -561,7 +608,10 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "fr": "donner à quelqu'un le nom de (n… a…)",
+        "de": "jemanden nach jemandem benennen (n… a…)"
+      },
       "gap": {
         "before": "When their son was born, they decided to ",
         "after": " his grandfather, so the baby is called George.",
@@ -571,7 +621,8 @@
             "name their son after",
             "name the baby after",
             "name the boy after",
-            "name the child after"
+            "name the child after",
+            "call him after"
           ]
         },
         "referenceTargetIds": ["name-after", "go-by", "nickname", "stage-name"],

@@ -45,11 +45,11 @@
         "fr": "Naissance et enfance",
         "de": "Geburt und Kindheit"
       },
-      "targetIds": ["geburt", "geboren", "baby", "kind", "kindheit", "jugend"],
+      "targetIds": ["geburt", "geboren", "baby", "kindheit", "schulzeit", "jugend"],
       "introduction": {
-        "en": "A life begins with birth. Learn the first stages:\n\n- `die Geburt`\n- `geboren`\n- `das Baby`\n- `das Kind`\n- `die Kindheit`\n- `die Jugend`",
-        "fr": "Une vie commence par la naissance. Apprends les premières étapes :\n\n- `die Geburt`\n- `geboren`\n- `das Baby`\n- `das Kind`\n- `die Kindheit`\n- `die Jugend`",
-        "de": "Ein Leben beginnt mit der Geburt. Lerne die ersten Abschnitte:\n\n- `die Geburt`\n- `geboren`\n- `das Baby`\n- `das Kind`\n- `die Kindheit`\n- `die Jugend`"
+        "en": "A life begins with birth. Learn the first stages:\n\n- `die Geburt`\n- `geboren`\n- `das Baby`\n- `die Kindheit`\n- `die Schulzeit`\n- `die Jugend`",
+        "fr": "Une vie commence par la naissance. Apprends les premières étapes :\n\n- `die Geburt`\n- `geboren`\n- `das Baby`\n- `die Kindheit`\n- `die Schulzeit`\n- `die Jugend`",
+        "de": "Ein Leben beginnt mit der Geburt. Lerne die ersten Abschnitte:\n\n- `die Geburt`\n- `geboren`\n- `das Baby`\n- `die Kindheit`\n- `die Schulzeit`\n- `die Jugend`"
       }
     },
     {
@@ -191,53 +191,61 @@
           "de": "Nur ein Baby ist drei Wochen alt und trinkt Milch."
         }
       },
-      "listeningOptionTargetIds": ["baby", "kind", "leben", "alter"]
+      "listeningOptionTargetIds": ["baby", "schulzeit", "leben", "alter"]
     },
     {
-      "id": "kind",
-      "term": "Kind",
-      "translations": { "en": ["child"], "fr": ["enfant"] },
+      "id": "schulzeit",
+      "term": "Schulzeit",
+      "translations": {
+        "en": ["school years"],
+        "fr": ["années d’école", "scolarité"]
+      },
       "wordClass": "noun",
-      "genders": ["neuter"],
+      "genders": ["feminine"],
       "number": "singular",
-      "teachingForm": "das Kind",
-      "examForms": ["das Kind"],
+      "teachingForm": "die Schulzeit",
+      "examForms": ["die Schulzeit"],
       "articleException": null,
       "genderVariants": [],
-      "pronunciation": "/kɪnt/",
+      "pronunciation": "/ˈʃuːlˌtsaɪ̯t/",
       "difficulty": "core",
       "context": {
-        "sentence": "Das Kind spielt im Garten.",
+        "sentence": "In meiner Schulzeit hatte ich viele Freunde.",
         "translation": {
-          "en": "The child is playing in the garden.",
-          "fr": "L’enfant joue dans le jardin."
+          "en": "In my school years I had a lot of friends.",
+          "fr": "Pendant mes années d’école, j’avais beaucoup d’amis."
         }
       },
       "ambiguityNote": null,
       "explanation": {
-        "en": "Das Kind is a young person who is not yet grown up.",
-        "fr": "Das Kind est une jeune personne qui n’est pas encore adulte.",
-        "de": "Das Kind ist ein junger Mensch, noch nicht erwachsen."
+        "en": "Die Schulzeit is the time when you go to school.",
+        "fr": "Die Schulzeit, ce sont les années où l’on va à l’école.",
+        "de": "Die Schulzeit ist die Zeit, in der man zur Schule geht."
       },
       "genderExplanation": {
-        "en": "Kind is neuter, so its article is das.",
-        "fr": "Kind est neutre : on dit das Kind.",
-        "de": "Kind ist neutral, deshalb heißt es das Kind."
+        "en": "Schulzeit ends in Zeit, and die Zeit is feminine: die Schulzeit.",
+        "fr": "Schulzeit se termine par Zeit, et die Zeit est féminin : die Schulzeit.",
+        "de": "Schulzeit endet auf Zeit, und die Zeit ist feminin: die Schulzeit."
       },
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "school years (one noun, singular)",
+        "fr": "années d’école (un seul nom, au singulier)"
+      },
       "gap": {
-        "before": "Mein ",
-        "after": " geht noch in den Kindergarten.",
-        "accepted": { "answers": ["Kind"] },
-        "referenceTargetIds": ["kind", "rente", "alter", "leben"],
+        "before": "Nach der ",
+        "after": " habe ich eine Ausbildung gemacht.",
+        "accepted": {
+          "answers": ["Schulzeit"]
+        },
+        "referenceTargetIds": ["schulzeit", "rente", "alter", "leben"],
         "explanation": {
-          "en": "Only a child goes to kindergarten.",
-          "fr": "Seul un enfant va à la maternelle.",
-          "de": "Nur ein Kind geht in den Kindergarten."
+          "en": "First you go to school, then you do vocational training: „Schulzeit“.",
+          "fr": "D’abord on va à l’école, ensuite on fait une formation : « Schulzeit ».",
+          "de": "Erst geht man zur Schule, dann macht man eine Ausbildung: „Schulzeit“."
         }
       },
-      "listeningOptionTargetIds": ["kind", "kindheit", "jugend", "baby"]
+      "listeningOptionTargetIds": ["schulzeit", "kindheit", "jugend", "geburt"]
     },
     {
       "id": "kindheit",
@@ -271,16 +279,16 @@
       "examPrompt": null,
       "gap": {
         "before": "In meiner ",
-        "after": " habe ich noch mit Puppen gespielt.",
+        "after": " habe ich noch mit Puppen gespielt, lange vor der Schule.",
         "accepted": { "answers": ["Kindheit"] },
-        "referenceTargetIds": ["kindheit", "rentnerin", "geburt", "kind"],
+        "referenceTargetIds": ["kindheit", "rentnerin", "geburt", "rente"],
         "explanation": {
-          "en": "Playing with dolls belongs to childhood; the feminine meiner fits Kindheit.",
-          "fr": "Jouer à la poupée appartient à l’enfance ; meiner convient au féminin Kindheit.",
-          "de": "Mit Puppen spielen gehört zur Kindheit; meiner passt zu einem femininen Wort."
+          "en": "Playing with dolls long before school belongs to childhood; the feminine meiner fits Kindheit.",
+          "fr": "Jouer à la poupée bien avant l’école appartient à l’enfance ; meiner convient au féminin Kindheit.",
+          "de": "Lange vor der Schule mit Puppen spielen gehört zur Kindheit; meiner passt zu einem femininen Wort."
         }
       },
-      "listeningOptionTargetIds": ["kindheit", "kind", "jugend", "geburt"]
+      "listeningOptionTargetIds": ["kindheit", "schulzeit", "jugend", "geburt"]
     },
     {
       "id": "jugend",
@@ -314,7 +322,7 @@
         "de": "Jugend ist feminin, deshalb heißt es die Jugend."
       },
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "en": "youth (the time of life)", "fr": "jeunesse (la période de la vie)" },
       "gap": {
         "before": "Mit 16 ist man in der ",
         "after": " und will oft allein sein.",
@@ -356,12 +364,12 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "en": "grown-up (adjective)", "fr": "adulte (adjectif)" },
       "gap": {
         "before": "Meine Tochter ist 25 Jahre alt, sie ist schon ",
         "after": ".",
         "accepted": { "answers": ["erwachsen"] },
-        "referenceTargetIds": ["erwachsen", "baby", "kind", "rente"],
+        "referenceTargetIds": ["erwachsen", "baby", "geburt", "rente"],
         "explanation": {
           "en": "A 25-year-old is grown up.",
           "fr": "À 25 ans, on est adulte.",
@@ -454,14 +462,14 @@
         "before": "Mit 80 Jahren ist man im ",
         "after": " und braucht oft Hilfe.",
         "accepted": { "answers": ["Alter"] },
-        "referenceTargetIds": ["alter", "baby", "kind", "jugend"],
+        "referenceTargetIds": ["alter", "baby", "geburt", "jugend"],
         "explanation": {
           "en": "At eighty you are in old age (im Alter).",
           "fr": "À quatre-vingts ans, on est dans la vieillesse (im Alter).",
           "de": "Mit 80 ist man im Alter."
         }
       },
-      "listeningOptionTargetIds": ["alter", "kind", "rente", "leben"]
+      "listeningOptionTargetIds": ["alter", "schulzeit", "rente", "leben"]
     },
     {
       "id": "rente",
@@ -487,7 +495,7 @@
       "explanation": {
         "en": "Die Rente is the money you get after you stop working.",
         "fr": "Die Rente est l’argent que l’on reçoit quand on ne travaille plus.",
-        "de": "Die Rente ist das Geld, das man nach der Arbeit bekommt."
+        "de": "Die Rente ist das Geld, das man bekommt, wenn man nicht mehr arbeitet."
       },
       "genderExplanation": {
         "en": "Rente is feminine, so its article is die.",
@@ -495,7 +503,10 @@
         "de": "Rente ist feminin, deshalb heißt es die Rente."
       },
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "pension (the monthly money after work)",
+        "fr": "la retraite (l’argent versé chaque mois)"
+      },
       "gap": {
         "before": "Mein Opa bekommt jeden Monat 1.200 Euro ",
         "after": ".",
@@ -545,7 +556,7 @@
       "gap": {
         "before": "Mein Opa arbeitet nicht mehr, er ist ",
         "after": ".",
-        "accepted": { "answers": ["Rentner"] },
+        "accepted": { "answers": ["Rentner", "in Rente"] },
         "referenceTargetIds": ["rentner", "rentnerin", "baby", "leben"],
         "explanation": {
           "en": "A man who no longer works is a Rentner; Rentnerin is the feminine form.",
@@ -591,7 +602,7 @@
       "gap": {
         "before": "Meine Oma arbeitet nicht mehr, sie ist ",
         "after": ".",
-        "accepted": { "answers": ["Rentnerin"] },
+        "accepted": { "answers": ["Rentnerin", "in Rente"] },
         "referenceTargetIds": ["rentnerin", "rentner", "rente", "alter"],
         "explanation": {
           "en": "For a woman you need the feminine form Rentnerin.",

@@ -21,9 +21,9 @@
   "kind": "vocabulary",
   "theme": "personal_identification",
   "coverageNotes": {
-    "en": "Twelve expressions for talking about life changes: the trigger (un tournant, un déclic, un défi), leaving and moving (démissionner, déménager, s’installer), and starting over (se lancer, repartir de zéro, tourner la page, réaliser un rêve, se reconvertir). Time markers and appearance are taught in neighbouring lessons.",
-    "fr": "Douze expressions pour parler des changements de vie : le déclencheur (un tournant, un déclic, un défi), le départ et le déménagement (démissionner, déménager, s’installer), puis le nouveau départ (se lancer, repartir de zéro, tourner la page, réaliser un rêve, se reconvertir). Les marqueurs de temps et l’apparence sont traités dans d’autres leçons.",
-    "de": "Zwölf Ausdrücke für Lebensveränderungen: der Auslöser (un tournant, un déclic, un défi), Abschied und Umzug (démissionner, déménager, s’installer) und der Neuanfang (se lancer, repartir de zéro, tourner la page, réaliser un rêve, se reconvertir). Zeitangaben und Aussehen werden in anderen Lektionen behandelt."
+    "en": "Twelve expressions for talking about life changes: the trigger (un tournant, un déclic, un défi), losses and new places (perdre son emploi, une rupture, s’installer), and starting over (se lancer, repartir de zéro, tourner la page, réaliser un rêve, se reconvertir). Time markers and appearance are taught in neighbouring lessons.",
+    "fr": "Douze expressions pour parler des changements de vie : le déclencheur (un tournant, un déclic, un défi), les pertes et les nouveaux lieux (perdre son emploi, une rupture, s’installer), puis le nouveau départ (se lancer, repartir de zéro, tourner la page, réaliser un rêve, se reconvertir). Les marqueurs de temps et l’apparence sont traités dans d’autres leçons.",
+    "de": "Zwölf Ausdrücke für Lebensveränderungen: der Auslöser (un tournant, un déclic, un défi), Verluste und neue Orte (perdre son emploi, une rupture, s’installer) und der Neuanfang (se lancer, repartir de zéro, tourner la page, réaliser un rêve, se reconvertir). Zeitangaben und Aussehen werden in anderen Lektionen behandelt."
   },
   "targetCount": 12,
   "countRationale": {
@@ -45,11 +45,11 @@
         "fr": "Le moment du changement",
         "de": "Der Moment der Veränderung"
       },
-      "targetIds": ["tournant", "declic", "defi", "changer-de-vie", "demissionner", "demenager"],
+      "targetIds": ["tournant", "declic", "defi", "changer-de-vie", "perdre-son-emploi", "rupture"],
       "introduction": {
-        "en": "These expressions describe the **moment** when a life changes:\n\n- `un tournant` : a turning point\n- `un déclic` : a sudden realisation\n- `un défi` : a challenge\n- `changer de vie` : to start a new life\n- `démissionner` : to resign\n- `déménager` : to move house",
-        "fr": "Ces expressions décrivent le **moment** où une vie change :\n\n- `un tournant` : un moment qui change la direction d’une vie\n- `un déclic` : une prise de conscience soudaine\n- `un défi` : une difficulté qu’on veut relever\n- `changer de vie` : vivre tout autrement\n- `démissionner` : quitter son travail\n- `déménager` : quitter son logement pour un autre",
-        "de": "Diese Ausdrücke beschreiben den **Moment**, in dem sich ein Leben ändert:\n\n- `un tournant` : ein Wendepunkt\n- `un déclic` : eine plötzliche Erkenntnis\n- `un défi` : eine Herausforderung\n- `changer de vie` : ein neues Leben beginnen\n- `démissionner` : kündigen\n- `déménager` : umziehen"
+        "en": "These expressions describe the **moment** when a life changes:\n\n- `un tournant` : a turning point\n- `un déclic` : a sudden realisation\n- `un défi` : a challenge\n- `changer de vie` : to start a new life\n- `perdre son emploi` : to lose one’s job\n- `une rupture` : a break-up",
+        "fr": "Ces expressions décrivent le **moment** où une vie change :\n\n- `un tournant` : un moment qui change la direction d’une vie\n- `un déclic` : une prise de conscience soudaine\n- `un défi` : une difficulté qu’on veut relever\n- `changer de vie` : vivre tout autrement\n- `perdre son emploi` : ne plus avoir de travail\n- `une rupture` : la fin d’une relation amoureuse",
+        "de": "Diese Ausdrücke beschreiben den **Moment**, in dem sich ein Leben ändert:\n\n- `un tournant` : ein Wendepunkt\n- `un déclic` : eine plötzliche Erkenntnis\n- `un défi` : eine Herausforderung\n- `changer de vie` : ein neues Leben beginnen\n- `perdre son emploi` : seine Arbeit verlieren\n- `une rupture` : eine Trennung"
       }
     },
     {
@@ -108,7 +108,7 @@
         "before": "Ce voyage a été un ",
         "after": " dans ma vie.",
         "accepted": { "answers": ["tournant"] },
-        "referenceTargetIds": ["tournant", "demenager", "se-lancer", "tourner-la-page"],
+        "referenceTargetIds": ["tournant", "rupture", "se-lancer", "tourner-la-page"],
         "explanation": {
           "en": "Only tournant fits: un tournant dans la vie.",
           "fr": "Seul « tournant » convient : un tournant dans la vie.",
@@ -120,7 +120,10 @@
     {
       "id": "declic",
       "term": "déclic",
-      "translations": { "en": ["lightbulb moment", "trigger"], "de": ["Auslöser", "Aha-Erlebnis"] },
+      "translations": {
+        "en": ["lightbulb moment", "moment of realisation"],
+        "de": ["Aha-Erlebnis"]
+      },
       "wordClass": "noun",
       "genders": ["masculine"],
       "number": "singular",
@@ -149,19 +152,19 @@
         "de": "Déclic ist maskulin, daher lautet der unbestimmte Artikel un."
       },
       "matchingLabel": null,
-      "examPrompt": { "en": "a lightbulb moment", "de": "ein Auslöser" },
+      "examPrompt": { "en": "a lightbulb moment", "de": "ein Aha-Erlebnis" },
       "gap": {
         "before": "Un jour, il y a eu un ",
         "after": " : j’ai compris qu’il fallait agir.",
         "accepted": { "answers": ["déclic"] },
-        "referenceTargetIds": ["declic", "s-installer", "demissionner", "repartir-de-zero"],
+        "referenceTargetIds": ["declic", "s-installer", "perdre-son-emploi", "repartir-de-zero"],
         "explanation": {
           "en": "Only déclic fits: un déclic is the sudden realisation.",
           "fr": "Seul « déclic » convient : c’est la prise de conscience soudaine.",
           "de": "Nur „déclic“ passt: Es ist die plötzliche Erkenntnis."
         }
       },
-      "listeningOptionTargetIds": ["declic", "defi", "demissionner", "demenager"]
+      "listeningOptionTargetIds": ["declic", "defi", "perdre-son-emploi", "rupture"]
     },
     {
       "id": "defi",
@@ -200,14 +203,14 @@
         "before": "Ouvrir un restaurant à quarante ans, c’est un grand ",
         "after": ".",
         "accepted": { "answers": ["défi"] },
-        "referenceTargetIds": ["defi", "se-reconvertir", "demenager", "tourner-la-page"],
+        "referenceTargetIds": ["defi", "se-reconvertir", "rupture", "tourner-la-page"],
         "explanation": {
           "en": "Only défi fits: un grand défi.",
           "fr": "Seul « défi » convient : un grand défi.",
           "de": "Nur „défi“ passt: un grand défi."
         }
       },
-      "listeningOptionTargetIds": ["defi", "declic", "demenager", "demissionner"]
+      "listeningOptionTargetIds": ["defi", "declic", "rupture", "perdre-son-emploi"]
     },
     {
       "id": "changer-de-vie",
@@ -220,7 +223,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "changer de vie",
-      "examForms": ["changer de vie"],
+      "examForms": ["changer de vie", "changer sa vie"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/ʃɑ̃ʒe də vi/",
@@ -244,102 +247,111 @@
       "gap": {
         "before": "Après sa maladie, elle a décidé de ",
         "after": ".",
-        "accepted": { "answers": ["changer de vie"] },
+        "accepted": { "answers": ["changer de vie", "changer sa vie"] },
         "referenceTargetIds": ["changer-de-vie", "tournant", "declic", "defi"],
         "explanation": {
-          "en": "Only changer de vie fits after « décider de ».",
-          "fr": "Seul « changer de vie » convient après « décider de ».",
-          "de": "Nur „changer de vie“ passt nach „décider de“."
+          "en": "After her illness she wants to live differently: changer de vie (or changer sa vie).",
+          "fr": "Après sa maladie, elle veut vivre autrement : changer de vie (ou changer sa vie).",
+          "de": "Nach ihrer Krankheit will sie anders leben: changer de vie (oder changer sa vie)."
         }
       },
       "listeningOptionTargetIds": ["changer-de-vie", "se-lancer", "s-installer", "repartir-de-zero"]
     },
     {
-      "id": "demissionner",
-      "term": "démissionner",
+      "id": "perdre-son-emploi",
+      "term": "perdre son emploi",
       "translations": {
-        "en": ["to resign", "to quit one’s job"],
-        "de": ["kündigen", "seinen Job aufgeben"]
+        "en": ["to lose one’s job"],
+        "de": ["seine Arbeit verlieren", "seine Stelle verlieren"]
       },
-      "wordClass": "verb",
+      "wordClass": "phrase",
       "genders": [],
       "number": null,
-      "teachingForm": "démissionner",
-      "examForms": ["démissionner"],
+      "teachingForm": "perdre son emploi",
+      "examForms": ["perdre son emploi", "perdre son travail", "perdre son poste"],
       "articleException": null,
       "genderVariants": [],
-      "pronunciation": "/demisjɔne/",
+      "pronunciation": "/pɛʁdʁ sɔ̃n ɑ̃plwa/",
       "difficulty": "core",
       "context": {
-        "sentence": "Elle a démissionné pour voyager.",
+        "sentence": "Il a perdu son emploi à cinquante ans.",
         "translation": {
-          "en": "She resigned in order to travel.",
-          "de": "Sie hat gekündigt, um zu reisen."
+          "en": "He lost his job at fifty.",
+          "de": "Er hat mit fünfzig seine Arbeit verloren."
         }
       },
       "ambiguityNote": null,
       "explanation": {
-        "en": "Démissionner means to leave your job by your own decision.",
-        "fr": "Démissionner, c’est quitter son travail de sa propre décision.",
-        "de": "Démissionner bedeutet, die Arbeit aus eigenem Entschluss zu verlassen."
+        "en": "Perdre son emploi means no longer having your job, often because the company has let you go.",
+        "fr": "Perdre son emploi, c’est ne plus avoir de travail, souvent parce que l’entreprise s’est séparée de vous.",
+        "de": "Perdre son emploi heißt, seine Arbeit zu verlieren, oft weil die Firma einen entlassen hat."
       },
       "genderExplanation": null,
       "matchingLabel": null,
       "examPrompt": null,
       "gap": {
-        "before": "Il n’était plus heureux : il a décidé de ",
-        "after": " et de voyager.",
-        "accepted": { "answers": ["démissionner"] },
-        "referenceTargetIds": ["demissionner", "defi", "tournant", "declic"],
+        "before": "Quand l’usine a fermé, mon père a ",
+        "after": " et il a dû chercher un autre travail.",
+        "accepted": { "answers": ["perdu son emploi", "perdu son travail", "perdu son poste"] },
+        "referenceTargetIds": ["perdre-son-emploi", "defi", "tournant", "declic"],
         "explanation": {
-          "en": "Only démissionner fits: it means leaving a job.",
-          "fr": "Seul « démissionner » convient : c’est quitter un emploi.",
-          "de": "Nur „démissionner“ passt: Es heißt, eine Stelle zu verlassen."
+          "en": "The factory closed, so he no longer had a job: il a perdu son emploi.",
+          "fr": "L’usine a fermé, il n’avait donc plus de travail : il a perdu son emploi.",
+          "de": "Die Fabrik hat geschlossen, also hatte er keine Arbeit mehr: il a perdu son emploi."
         }
       },
-      "listeningOptionTargetIds": ["demissionner", "demenager", "declic", "defi"]
+      "listeningOptionTargetIds": [
+        "perdre-son-emploi",
+        "repartir-de-zero",
+        "changer-de-vie",
+        "se-reconvertir"
+      ]
     },
     {
-      "id": "demenager",
-      "term": "déménager",
-      "translations": { "en": ["to move (house)"], "de": ["umziehen"] },
-      "wordClass": "verb",
-      "genders": [],
-      "number": null,
-      "teachingForm": "déménager",
-      "examForms": ["déménager"],
+      "id": "rupture",
+      "term": "rupture",
+      "translations": { "en": ["break-up"], "de": ["Trennung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une rupture",
+      "examForms": ["une rupture", "une séparation"],
       "articleException": null,
       "genderVariants": [],
-      "pronunciation": "/demenaʒe/",
+      "pronunciation": "/yn ʁyptyʁ/",
       "difficulty": "core",
       "context": {
-        "sentence": "Nous avons déménagé à Lyon en 2019.",
+        "sentence": "Après sa rupture avec Julien, Léa est partie vivre à Montréal.",
         "translation": {
-          "en": "We moved to Lyon in 2019.",
-          "de": "Wir sind 2019 nach Lyon umgezogen."
+          "en": "After her break-up with Julien, Léa went to live in Montreal.",
+          "de": "Nach ihrer Trennung von Julien ist Léa nach Montreal gezogen."
         }
       },
       "ambiguityNote": null,
       "explanation": {
-        "en": "Déménager means to leave one home for another.",
-        "fr": "Déménager, c’est quitter un logement pour un autre.",
-        "de": "Déménager bedeutet, eine Wohnung zu verlassen und in eine andere zu ziehen."
+        "en": "Une rupture is the end of a love relationship, when two people separate.",
+        "fr": "Une rupture, c’est la fin d’une relation amoureuse, quand deux personnes se séparent.",
+        "de": "Une rupture ist das Ende einer Liebesbeziehung, wenn sich zwei Menschen trennen."
       },
-      "genderExplanation": null,
+      "genderExplanation": {
+        "en": "Rupture is feminine, so its indefinite article is une.",
+        "fr": "Rupture est féminin : on dit une rupture.",
+        "de": "Rupture ist feminin, daher lautet der unbestimmte Artikel une."
+      },
       "matchingLabel": null,
       "examPrompt": null,
       "gap": {
-        "before": "Notre appartement est trop petit : nous allons ",
-        "after": " le mois prochain.",
-        "accepted": { "answers": ["déménager"] },
-        "referenceTargetIds": ["demenager", "tournant", "defi", "declic"],
+        "before": "Après dix ans de vie commune, ils se sont séparés : cette ",
+        "after": " a été très difficile pour lui.",
+        "accepted": { "answers": ["rupture", "séparation"] },
+        "referenceTargetIds": ["rupture", "tournant", "defi", "declic"],
         "explanation": {
-          "en": "Only déménager fits: they are leaving a flat that is too small.",
-          "fr": "Seul « déménager » convient : on quitte un appartement trop petit.",
-          "de": "Nur „déménager“ passt: Man verlässt eine zu kleine Wohnung."
+          "en": "They separated after ten years together: cette rupture, the end of their relationship.",
+          "fr": "Ils se sont séparés après dix ans ensemble : cette rupture, c’est la fin de leur relation.",
+          "de": "Sie haben sich nach zehn Jahren getrennt: cette rupture, das Ende ihrer Beziehung."
         }
       },
-      "listeningOptionTargetIds": ["demenager", "demissionner", "declic", "defi"]
+      "listeningOptionTargetIds": ["rupture", "tournant", "tourner-la-page", "defi"]
     },
     {
       "id": "s-installer",
@@ -397,7 +409,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "se lancer",
-      "examForms": ["se lancer"],
+      "examForms": ["se lancer", "sauter le pas", "se jeter à l’eau"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/sə lɑ̃se/",
@@ -421,12 +433,12 @@
       "gap": {
         "before": "Elle a enfin osé ",
         "after": " dans la création d’entreprise.",
-        "accepted": { "answers": ["se lancer"] },
+        "accepted": { "answers": ["se lancer", "se jeter"] },
         "referenceTargetIds": ["se-lancer", "tournant", "declic", "defi"],
         "explanation": {
-          "en": "Only se lancer fits: « se lancer dans » means to start something new.",
-          "fr": "Seul « se lancer » convient : « se lancer dans » veut dire commencer quelque chose.",
-          "de": "Nur „se lancer“ passt: „se lancer dans“ heißt, etwas Neues zu beginnen."
+          "en": "« Se lancer dans » means to dare to start something new; « se jeter dans » also works.",
+          "fr": "« Se lancer dans » veut dire oser commencer quelque chose ; « se jeter dans » convient aussi.",
+          "de": "„Se lancer dans“ heißt, etwas Neues zu wagen; „se jeter dans“ passt auch."
         }
       },
       "listeningOptionTargetIds": ["se-lancer", "s-installer", "se-reconvertir", "tourner-la-page"]
@@ -442,7 +454,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "repartir de zéro",
-      "examForms": ["repartir de zéro"],
+      "examForms": ["repartir de zéro", "recommencer à zéro", "partir de zéro", "repartir à zéro"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/ʁəpaʁtiʁ də zeʁo/",
@@ -466,12 +478,12 @@
       "gap": {
         "before": "Son entreprise a fait faillite : il a dû ",
         "after": " à cinquante ans.",
-        "accepted": { "answers": ["repartir de zéro"] },
+        "accepted": { "answers": ["repartir de zéro", "recommencer à zéro", "repartir à zéro"] },
         "referenceTargetIds": ["repartir-de-zero", "tournant", "declic", "defi"],
         "explanation": {
-          "en": "Only repartir de zéro fits: after a bankruptcy he starts over.",
-          "fr": "Seul « repartir de zéro » convient : après une faillite, il recommence tout.",
-          "de": "Nur „repartir de zéro“ passt: Nach einer Pleite fängt er neu an."
+          "en": "After a bankruptcy he starts over: repartir de zéro (or recommencer à zéro).",
+          "fr": "Après une faillite, il recommence tout : repartir de zéro (ou recommencer à zéro).",
+          "de": "Nach einer Pleite fängt er neu an: repartir de zéro (oder recommencer à zéro)."
         }
       },
       "listeningOptionTargetIds": [
@@ -513,12 +525,12 @@
       "gap": {
         "before": "Elle a économisé pendant dix ans pour ",
         "after": " : ouvrir une librairie.",
-        "accepted": { "answers": ["réaliser un rêve"] },
+        "accepted": { "answers": ["réaliser un rêve", "réaliser son rêve"] },
         "referenceTargetIds": ["realiser-un-reve", "tournant", "declic", "defi"],
         "explanation": {
-          "en": "Only réaliser un rêve fits: opening a bookshop was her dream.",
-          "fr": "Seul « réaliser un rêve » convient : ouvrir une librairie était son rêve.",
-          "de": "Nur „réaliser un rêve“ passt: Eine Buchhandlung zu eröffnen war ihr Traum."
+          "en": "Opening a bookshop was her dream: réaliser un rêve (or réaliser son rêve).",
+          "fr": "Ouvrir une librairie était son rêve : réaliser un rêve (ou réaliser son rêve).",
+          "de": "Eine Buchhandlung zu eröffnen war ihr Traum: réaliser un rêve (oder réaliser son rêve)."
         }
       },
       "listeningOptionTargetIds": [

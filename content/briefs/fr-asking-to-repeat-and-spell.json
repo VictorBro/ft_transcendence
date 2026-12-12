@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-asking-to-repeat-and-spell",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Demander de répéter ou d’épeler",
+  "objective": {
+    "en": "Say that you do not understand, ask someone to repeat, to spell a word and to speak more slowly.",
+    "fr": "Dire qu’on ne comprend pas, faire répéter, faire épeler un mot et demander de parler plus lentement.",
+    "de": "Sagen, dass man nicht versteht, um Wiederholung bitten, ein Wort buchstabieren lassen und um langsameres Sprechen bitten."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T01:57:05.603Z",
+    "inputHashes": { "outline": "26cdf222a7403a64cbd13b49dc532026b5c34f18c3314cdf8ca6f28ec13d7f6a" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "A student enrols at a language school in Lyon; the secretary fills in his form.",
+    "fr": "Un étudiant s’inscrit dans une école de langues à Lyon ; la secrétaire remplit sa fiche.",
+    "de": "Ein Student meldet sich an einer Sprachschule in Lyon an; die Sekretärin füllt sein Formular aus."
+  },
+  "coverageNotes": {
+    "en": "Not hearing or not understanding (Pardon ?, Je ne comprends pas.), asking for a repeat (Vous pouvez répéter ?), asking for the spelling (Ça s’écrit comment ?, Vous pouvez épeler ?) and asking for slower speech (Plus lentement, s’il vous plaît.). The words nom, prénom, mot and lettre are what people spell.",
+    "fr": "Ne pas entendre ou ne pas comprendre (Pardon ?, Je ne comprends pas.), faire répéter (Vous pouvez répéter ?), demander l’orthographe (Ça s’écrit comment ?, Vous pouvez épeler ?) et faire parler plus lentement (Plus lentement, s’il vous plaît.). Les mots nom, prénom, mot et lettre sont ce qu’on épelle.",
+    "de": "Nicht hören oder nicht verstehen (Pardon ?, Je ne comprends pas.), um Wiederholung bitten (Vous pouvez répéter ?), nach der Schreibweise fragen (Ça s’écrit comment ?, Vous pouvez épeler ?) und um langsameres Sprechen bitten (Plus lentement, s’il vous plaît.). Die Wörter nom, prénom, mot und lettre sind das, was man buchstabiert."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "secretaire",
+      "label": "la secrétaire",
+      "translation": { "en": "the secretary", "de": "die Sekretärin" }
+    },
+    {
+      "id": "etudiant",
+      "label": "l’étudiant",
+      "translation": { "en": "the student", "de": "der Student" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "pardon",
+      "text": "Pardon ?",
+      "openEnd": false,
+      "translations": { "en": ["Sorry?", "Pardon?"], "de": ["Wie bitte?"] },
+      "explanation": {
+        "en": "Said with a rising voice when you did not hear or understand: the other person says it again.",
+        "fr": "Dit avec une voix qui monte quand tu n’as pas entendu ou compris : l’autre personne répète.",
+        "de": "Mit steigender Stimme, wenn du etwas nicht gehört oder verstanden hast: Die andere Person wiederholt es."
+      },
+      "example": {
+        "text": "Pardon ? Votre prénom, c’est Léa ?",
+        "translation": {
+          "en": "Sorry? Your first name is Léa?",
+          "de": "Wie bitte? Ihr Vorname ist Léa?"
+        }
+      }
+    },
+    {
+      "id": "je-ne-comprends-pas",
+      "text": "Je ne comprends pas.",
+      "openEnd": false,
+      "translations": { "en": ["I don’t understand."], "de": ["Ich verstehe nicht."] },
+      "explanation": {
+        "en": "Says clearly that you do not understand. Ne and pas go around the verb.",
+        "fr": "Pour dire clairement que tu ne comprends pas. Ne et pas entourent le verbe.",
+        "de": "Sagt deutlich, dass du nicht verstehst. Ne und pas stehen um das Verb herum."
+      },
+      "example": {
+        "text": "Excusez-moi, je ne comprends pas.",
+        "translation": {
+          "en": "Excuse me, I don’t understand.",
+          "de": "Entschuldigung, ich verstehe nicht."
+        }
+      }
+    },
+    {
+      "id": "vous-pouvez-repeter",
+      "text": "Vous pouvez répéter ?",
+      "openEnd": false,
+      "translations": { "en": ["Can you repeat that?"], "de": ["Können Sie das wiederholen?"] },
+      "explanation": {
+        "en": "Asks someone politely (vous) to say it again. Add s’il vous plaît to be even more polite.",
+        "fr": "Pour demander poliment (vous) de redire la phrase. Ajoute s’il vous plaît pour être encore plus poli.",
+        "de": "Bittet höflich (vous), es noch einmal zu sagen. Mit s’il vous plaît klingt es noch höflicher."
+      },
+      "example": {
+        "text": "Vous pouvez répéter, s’il vous plaît ?",
+        "translation": {
+          "en": "Can you repeat that, please?",
+          "de": "Können Sie das bitte wiederholen?"
+        }
+      }
+    },
+    {
+      "id": "ca-secrit-comment",
+      "text": "Ça s’écrit comment ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How do you spell that?", "How is it spelt?"],
+        "de": ["Wie schreibt man das?"]
+      },
+      "explanation": {
+        "en": "Asks how a name or a word is spelt. Comment ça s’écrit ? means the same.",
+        "fr": "Pour demander comment on écrit un nom ou un mot. Comment ça s’écrit ? veut dire la même chose.",
+        "de": "Fragt, wie man einen Namen oder ein Wort schreibt. Comment ça s’écrit ? bedeutet dasselbe."
+      },
+      "example": {
+        "text": "Votre nom de famille, ça s’écrit comment ?",
+        "translation": {
+          "en": "Your surname, how do you spell it?",
+          "de": "Ihr Nachname, wie schreibt man den?"
+        }
+      }
+    },
+    {
+      "id": "vous-pouvez-epeler",
+      "text": "Vous pouvez épeler ?",
+      "openEnd": false,
+      "translations": { "en": ["Can you spell it?"], "de": ["Können Sie das buchstabieren?"] },
+      "explanation": {
+        "en": "Asks someone politely (vous) to say the letters of a word one by one.",
+        "fr": "Pour demander poliment (vous) de dire les lettres d’un mot une par une.",
+        "de": "Bittet höflich (vous), die Buchstaben eines Wortes einzeln zu sagen."
+      },
+      "example": {
+        "text": "Vous pouvez épeler votre nom, s’il vous plaît ?",
+        "translation": {
+          "en": "Can you spell your name, please?",
+          "de": "Können Sie bitte Ihren Namen buchstabieren?"
+        }
+      }
+    },
+    {
+      "id": "plus-lentement",
+      "text": "Plus lentement, s’il vous plaît.",
+      "openEnd": false,
+      "translations": {
+        "en": ["More slowly, please.", "Slower, please."],
+        "de": ["Langsamer, bitte."]
+      },
+      "explanation": {
+        "en": "Asks someone to speak more slowly: lentement means slowly.",
+        "fr": "Pour demander de parler moins vite : lentement, c’est le contraire de vite.",
+        "de": "Bittet jemanden, langsamer zu sprechen: lentement heißt langsam."
+      },
+      "example": {
+        "text": "Vous parlez vite ! Plus lentement, s’il vous plaît.",
+        "translation": {
+          "en": "You speak fast! More slowly, please.",
+          "de": "Sie sprechen schnell! Langsamer, bitte."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "nom",
+      "term": "nom",
+      "teachingForm": "un nom",
+      "translations": { "en": ["name"], "de": ["Name"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un nom. It can mean your surname or your full name.",
+        "fr": "Nom masculin : un nom. C’est le nom de famille ou le nom complet.",
+        "de": "Maskulines Nomen: un nom. Das ist der Nachname oder der ganze Name."
+      },
+      "example": {
+        "text": "Mon nom, c’est Dupont.",
+        "translation": { "en": "My name is Dupont.", "de": "Mein Name ist Dupont." }
+      }
+    },
+    {
+      "id": "prenom",
+      "term": "prénom",
+      "teachingForm": "un prénom",
+      "translations": { "en": ["first name"], "de": ["Vorname"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un prénom, the name before your surname.",
+        "fr": "Nom masculin : un prénom, le nom avant le nom de famille.",
+        "de": "Maskulines Nomen: un prénom, der Name vor dem Nachnamen."
+      },
+      "example": {
+        "text": "Mon prénom, c’est Hugo.",
+        "translation": { "en": "My first name is Hugo.", "de": "Mein Vorname ist Hugo." }
+      }
+    },
+    {
+      "id": "mot",
+      "term": "mot",
+      "teachingForm": "un mot",
+      "translations": { "en": ["word"], "de": ["Wort"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un mot.",
+        "fr": "Nom masculin : un mot.",
+        "de": "Maskulines Nomen: un mot."
+      },
+      "example": {
+        "text": "Je ne comprends pas ce mot.",
+        "translation": {
+          "en": "I don’t understand this word.",
+          "de": "Ich verstehe dieses Wort nicht."
+        }
+      }
+    },
+    {
+      "id": "lettre",
+      "term": "lettre",
+      "teachingForm": "une lettre",
+      "translations": { "en": ["letter"], "de": ["Buchstabe", "Brief"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une lettre is a letter of the alphabet, and also a letter you post.",
+        "fr": "Nom féminin : une lettre de l’alphabet, ou une lettre qu’on envoie.",
+        "de": "Feminines Nomen: une lettre ist ein Buchstabe, aber auch ein Brief."
+      },
+      "example": {
+        "text": "Le mot « chat » a quatre lettres.",
+        "translation": {
+          "en": "The word chat has four letters.",
+          "de": "Das Wort chat hat vier Buchstaben."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

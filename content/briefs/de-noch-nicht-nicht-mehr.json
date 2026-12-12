@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 2,
+  "id": "de-noch-nicht-nicht-mehr",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Noch nicht, nicht mehr, kein … mehr",
+  "objective": {
+    "en": "Say that something has not happened yet with noch nicht, and that it has stopped with nicht mehr or kein … mehr.",
+    "fr": "Dire avec noch nicht que quelque chose n’est pas encore arrivé, et avec nicht mehr ou kein … mehr que c’est fini.",
+    "de": "Mit noch nicht sagen, dass etwas noch nicht passiert ist, und mit nicht mehr oder kein … mehr, dass es vorbei ist."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:28:16.592Z",
+    "inputHashes": { "outline": "0e3382315adee47299577062af2459e6dc8f5aefa2dbdf4d8b49e7b5bd0f4f82" }
+  },
+  "kind": "grammar",
+  "topic": "negation",
+  "scopeBoundaries": {
+    "en": "Covers noch nicht as the negative answer to schon, and nicht mehr and kein … mehr for things that have stopped. Excludes noch kein, the meanings of schon, noch and erst, and stronger negation such as gar nicht.",
+    "fr": "Couvre noch nicht comme réponse négative à schon, et nicht mehr et kein … mehr pour ce qui est fini. Exclut noch kein, le sens de schon, noch et erst, et la négation renforcée comme gar nicht.",
+    "de": "Behandelt noch nicht als verneinte Antwort auf schon sowie nicht mehr und kein … mehr für Dinge, die vorbei sind. Ausgeschlossen sind noch kein, die Bedeutung von schon, noch und erst und verstärkte Verneinung wie gar nicht."
+  },
+  "prerequisites": [
+    {
+      "en": "Negation with nicht and kein",
+      "fr": "La négation avec nicht et kein",
+      "de": "Verneinung mit nicht und kein"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-noch-nicht",
+      "summary": {
+        "en": "Answer a schon question with noch nicht when something has not happened yet: Hast du schon gegessen? – Nein, noch nicht.",
+        "fr": "Réponds à une question avec schon par noch nicht quand ce n’est pas encore fait : Hast du schon gegessen? – Nein, noch nicht.",
+        "de": "Auf eine Frage mit schon antwortest du mit noch nicht, wenn etwas noch nicht passiert ist: Hast du schon gegessen? – Nein, noch nicht."
+      }
+    },
+    {
+      "id": "rule-nicht-mehr",
+      "summary": {
+        "en": "Use nicht mehr when something was true before but has stopped: Ich rauche nicht mehr.",
+        "fr": "Utilise nicht mehr quand quelque chose était vrai avant mais s’est arrêté : Ich rauche nicht mehr.",
+        "de": "Mit nicht mehr sagst du, dass etwas früher so war, jetzt aber vorbei ist: Ich rauche nicht mehr."
+      }
+    },
+    {
+      "id": "rule-kein-mehr",
+      "summary": {
+        "en": "Before a noun with ein or no article, use kein … mehr, with kein before the noun and mehr after it: Wir haben keine Milch mehr.",
+        "fr": "Devant un nom avec ein ou sans article, utilise kein … mehr, kein devant le nom et mehr après : Wir haben keine Milch mehr.",
+        "de": "Vor einem Nomen mit ein oder ohne Artikel nimmst du kein … mehr, kein vor dem Nomen und mehr danach: Wir haben keine Milch mehr."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-noch-nicht",
+      "title": { "en": "Not yet: noch nicht", "fr": "Pas encore : noch nicht", "de": "Noch nicht" },
+      "ruleIds": ["rule-noch-nicht"],
+      "explanationPlan": {
+        "en": "Show noch nicht as the negative answer to a question with schon: it has not happened but will. Show its place, where nicht alone would go.",
+        "fr": "Montrer noch nicht comme réponse négative à une question avec schon : ce n’est pas encore fait, mais ça viendra. Montrer sa place, celle de nicht seul.",
+        "de": "Noch nicht als verneinte Antwort auf eine Frage mit schon zeigen: Es ist noch nicht passiert, kommt aber noch. Die Stellung zeigen, wie bei nicht allein."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Hast du schon gegessen? – Nein, noch nicht.",
+          "translation": {
+            "en": "Have you eaten yet? – No, not yet.",
+            "fr": "Tu as déjà mangé ? – Non, pas encore."
+          }
+        },
+        {
+          "text": "Hat Tom schon angerufen? – Nein, er hat noch nicht angerufen.",
+          "translation": {
+            "en": "Has Tom called yet? – No, he hasn’t called yet.",
+            "fr": "Tom a déjà appelé ? – Non, il n’a pas encore appelé."
+          }
+        },
+        {
+          "text": "Der Kaffee ist noch nicht fertig.",
+          "translation": {
+            "en": "The coffee isn’t ready yet.",
+            "fr": "Le café n’est pas encore prêt."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not answer a schon question with nicht mehr: nicht mehr means that something has stopped.",
+          "fr": "Ne réponds pas à une question avec schon par nicht mehr : nicht mehr veut dire que quelque chose s’est arrêté.",
+          "de": "Antworte auf eine Frage mit schon nicht mit nicht mehr: nicht mehr heißt, dass etwas vorbei ist."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-nn-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-noch-nicht"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-nn-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-noch-nicht"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-nicht-mehr",
+      "title": { "en": "No longer: nicht mehr", "fr": "Ne… plus : nicht mehr", "de": "Nicht mehr" },
+      "ruleIds": ["rule-nicht-mehr"],
+      "explanationPlan": {
+        "en": "Show nicht mehr for something that was true before and has stopped, often as the answer to a question with noch. The two words stay together where nicht would go.",
+        "fr": "Montrer nicht mehr pour ce qui était vrai avant et s’est arrêté, souvent en réponse à une question avec noch. Les deux mots restent ensemble, à la place de nicht.",
+        "de": "Nicht mehr für etwas zeigen, das früher so war und jetzt vorbei ist, oft als Antwort auf eine Frage mit noch. Die beiden Wörter stehen zusammen, wo nicht stehen würde."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ich rauche nicht mehr.",
+          "translation": { "en": "I don’t smoke any more.", "fr": "Je ne fume plus." }
+        },
+        {
+          "text": "Wohnst du noch in Wien? – Nein, nicht mehr.",
+          "translation": {
+            "en": "Do you still live in Vienna? – No, not any more.",
+            "fr": "Tu habites encore à Vienne ? – Non, plus maintenant."
+          }
+        },
+        {
+          "text": "Das Handy funktioniert nicht mehr.",
+          "translation": {
+            "en": "The mobile doesn’t work any more.",
+            "fr": "Le portable ne fonctionne plus."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Keep nicht and mehr together: Ich rauche nicht mehr, not Ich rauche mehr nicht.",
+          "fr": "Garde nicht et mehr ensemble : Ich rauche nicht mehr, et non Ich rauche mehr nicht.",
+          "de": "Lass nicht und mehr zusammen: Ich rauche nicht mehr, nicht Ich rauche mehr nicht."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-nm-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht-mehr"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-nm-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-nicht-mehr"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-kein-mehr",
+      "title": {
+        "en": "No more: kein … mehr",
+        "fr": "Plus de… : kein … mehr",
+        "de": "Kein … mehr"
+      },
+      "ruleIds": ["rule-kein-mehr", "rule-nicht-mehr"],
+      "explanationPlan": {
+        "en": "Show kein … mehr before a noun with ein or no article, with the endings of kein. Contrast with nicht mehr after der, die, das, and with verbs and adjectives.",
+        "fr": "Montrer kein … mehr devant un nom avec ein ou sans article, avec les terminaisons de kein. Opposer à nicht mehr avec der, die, das, les verbes et les adjectifs.",
+        "de": "Kein … mehr vor einem Nomen mit ein oder ohne Artikel zeigen, mit den Endungen von kein. Abgrenzen von nicht mehr bei der, die, das, Verben und Adjektiven."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Wir haben keine Milch mehr.",
+          "translation": {
+            "en": "We haven’t got any milk left.",
+            "fr": "Nous n’avons plus de lait."
+          }
+        },
+        {
+          "text": "Er hat keinen Hunger mehr.",
+          "translation": { "en": "He isn’t hungry any more.", "fr": "Il n’a plus faim." }
+        },
+        {
+          "text": "Ich habe das Buch nicht mehr.",
+          "translation": {
+            "en": "I haven’t got the book any more.",
+            "fr": "Je n’ai plus le livre."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put nicht before a noun without an article: say keine Milch mehr, not nicht Milch mehr.",
+          "fr": "Ne mets pas nicht devant un nom sans article : dis keine Milch mehr, et non nicht Milch mehr.",
+          "de": "Vor einem Nomen ohne Artikel steht kein statt nicht: Sag keine Milch mehr statt nicht Milch mehr."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-km-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["rule-kein-mehr", "rule-nicht-mehr"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-km-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-kein-mehr", "rule-nicht-mehr"],
+          "estimatedDurationS": 100
+        }
+      ]
+    }
+  ],
+  "newVerbs": [{ "infinitive": "rauchen", "translations": { "en": "to smoke", "fr": "fumer" } }],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-gaps",
+        "type": "grammar_gap_typing",
+        "itemCount": 6,
+        "ruleIds": ["rule-noch-nicht", "rule-nicht-mehr", "rule-kein-mehr"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-noch-nicht", "rule-nicht-mehr", "rule-kein-mehr"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -131,47 +131,44 @@
                 {
                   "lineId": "line-5",
                   "roleId": "lena",
-                  "text": "Guten Tag, Tim! Jetzt ist Mittag.",
-                  "translation": {
-                    "en": "Hello, Tim! It is noon now.",
-                    "fr": "Bonjour, Tim ! C’est midi."
-                  },
+                  "text": "Guten Tag, Frau Roth!",
+                  "translation": { "en": "Hello, Mrs Roth!", "fr": "Bonjour, Madame Roth !" },
                   "note": {
-                    "en": "Later, at noon: Guten Tag is the greeting for the daytime.",
-                    "fr": "Plus tard, à midi : Guten Tag est la salutation de la journée.",
-                    "de": "Später, zu Mittag: Guten Tag ist der Gruß für den Tag."
+                    "en": "At noon Lena meets Frau Roth, an older neighbour. She says Sie to her, so she uses the polite Guten Tag.",
+                    "fr": "À midi, Lena croise Frau Roth, une voisine plus âgée. Elle la vouvoie (Sie), donc elle dit le poli Guten Tag.",
+                    "de": "Zu Mittag trifft Lena Frau Roth, eine ältere Nachbarin. Sie sagt Sie zu ihr, also sagt sie das höfliche Guten Tag."
                   },
                   "expressionIds": ["guten-tag"]
                 },
                 {
                   "lineId": "line-6",
                   "roleId": "tim",
-                  "text": "Gut, wir essen zusammen.",
+                  "text": "Hallo, Lena! Wir essen jetzt zusammen, ja?",
                   "translation": {
-                    "en": "Good, let’s eat together.",
-                    "fr": "Bien, mangeons ensemble."
+                    "en": "Hi, Lena! Shall we eat together now?",
+                    "fr": "Salut, Lena ! On mange ensemble maintenant ?"
                   },
                   "note": {
-                    "en": "Tim answers and suggests lunch.",
-                    "fr": "Tim répond et propose de déjeuner.",
-                    "de": "Tim antwortet und schlägt das Mittagessen vor."
+                    "en": "Tim arrives. To his friend Lena he says Hallo and suggests lunch.",
+                    "fr": "Tim arrive. À son amie Lena, il dit Hallo et propose de déjeuner.",
+                    "de": "Tim kommt dazu. Zu seiner Freundin Lena sagt er Hallo und schlägt das Mittagessen vor."
                   },
-                  "expressionIds": []
+                  "expressionIds": ["hallo"]
                 },
                 {
                   "lineId": "line-7",
                   "roleId": "lena",
-                  "text": "Ja, gern! Bis heute Abend.",
+                  "text": "Ja, gern! Auf Wiedersehen, Frau Roth!",
                   "translation": {
-                    "en": "Yes, gladly! See you this evening.",
-                    "fr": "Oui, avec plaisir ! À ce soir."
+                    "en": "Yes, gladly! Goodbye, Mrs Roth!",
+                    "fr": "Oui, avec plaisir ! Au revoir, Madame Roth !"
                   },
                   "note": {
-                    "en": "Bis heute Abend means see you this evening.",
-                    "fr": "Bis heute Abend signifie à ce soir.",
-                    "de": "Bis heute Abend heißt: Wir sehen uns heute Abend."
+                    "en": "Lena says goodbye to Frau Roth: with Sie, the polite Auf Wiedersehen.",
+                    "fr": "Lena prend congé de Frau Roth : avec Sie, on dit le poli Auf Wiedersehen.",
+                    "de": "Lena verabschiedet sich von Frau Roth: Bei Sie sagt man das höfliche Auf Wiedersehen."
                   },
-                  "expressionIds": []
+                  "expressionIds": ["auf-wiedersehen"]
                 },
                 {
                   "lineId": "line-8",
@@ -206,14 +203,17 @@
                 {
                   "lineId": "line-10",
                   "roleId": "tim",
-                  "text": "Auf Wiedersehen, Lena!",
-                  "translation": { "en": "Goodbye, Lena!", "fr": "Au revoir, Lena !" },
-                  "note": {
-                    "en": "Auf Wiedersehen is the polite goodbye; it also works between friends.",
-                    "fr": "Auf Wiedersehen est l’au revoir poli ; il convient aussi entre amis.",
-                    "de": "Auf Wiedersehen ist die höfliche Verabschiedung; es passt auch unter Freunden."
+                  "text": "Tschüss, Lena! Bis morgen.",
+                  "translation": {
+                    "en": "Bye, Lena! See you tomorrow.",
+                    "fr": "Salut, Lena ! À demain."
                   },
-                  "expressionIds": ["auf-wiedersehen"]
+                  "note": {
+                    "en": "Between friends the goodbye is Tschüss.",
+                    "fr": "Entre amis, on prend congé avec Tschüss.",
+                    "de": "Unter Freunden verabschiedet man sich mit Tschüss."
+                  },
+                  "expressionIds": ["tschuess"]
                 }
               ]
             }
@@ -343,18 +343,15 @@
               "type": "function_dialogue_gap_choice",
               "itemId": "gap-2",
               "expressionId": "guten-tag",
-              "context": {
-                "roleId": "lena",
-                "text": "Ah, Tim! Du kommst zum Mittagessen, es ist zwölf Uhr."
-              },
+              "context": { "roleId": "lena", "text": "Da kommt Frau Roth. Es ist zwölf Uhr." },
               "roleId": "tim",
               "before": "",
-              "after": ", Lena!",
+              "after": ", Frau Roth!",
               "choiceExpressionIds": ["guten-morgen", "guten-abend", "tschuess", "guten-tag"],
               "answerExplanation": {
-                "en": "At twelve o’clock the greeting of the daytime fits: Guten Tag.",
-                "fr": "À midi, la salutation de la journée convient : Guten Tag.",
-                "de": "Um zwölf Uhr passt der Gruß für den Tag: Guten Tag."
+                "en": "It is twelve o’clock and they say Sie to Frau Roth: the polite daytime greeting Guten Tag.",
+                "fr": "Il est midi et ils vouvoient Frau Roth : la salutation polie de la journée, Guten Tag.",
+                "de": "Es ist zwölf Uhr und sie sagen Sie zu Frau Roth: der höfliche Gruß für den Tag, Guten Tag."
               }
             }
           ]
@@ -430,18 +427,15 @@
               "type": "function_dialogue_gap_choice",
               "itemId": "gap-5",
               "expressionId": "auf-wiedersehen",
-              "context": {
-                "roleId": "tim",
-                "text": "Danke für das Gespräch. Das war alles für heute."
-              },
+              "context": { "roleId": "tim", "text": "Frau Roth geht jetzt nach Hause." },
               "roleId": "lena",
               "before": "",
-              "after": ", Tim!",
+              "after": ", Frau Roth!",
               "choiceExpressionIds": ["guten-morgen", "hallo", "auf-wiedersehen", "guten-tag"],
               "answerExplanation": {
-                "en": "The conversation is over, so Lena says goodbye: Auf Wiedersehen.",
-                "fr": "La conversation est finie, donc Lena prend congé : Auf Wiedersehen.",
-                "de": "Das Gespräch ist zu Ende, also verabschiedet sich Lena: Auf Wiedersehen."
+                "en": "Frau Roth is leaving and they say Sie to her: Auf Wiedersehen.",
+                "fr": "Frau Roth s’en va et ils la vouvoient : Auf Wiedersehen.",
+                "de": "Frau Roth geht und sie sagen Sie zu ihr: Auf Wiedersehen."
               }
             }
           ]
@@ -726,19 +720,22 @@
               "type": "function_listening_choice",
               "itemId": "listening-2",
               "expressionId": "guten-tag",
-              "context": { "roleId": "tim", "text": "Es ist zwölf Uhr mittags, Lena." },
+              "context": {
+                "roleId": "tim",
+                "text": "Schau, da ist Frau Roth! Es ist zwölf Uhr mittags."
+              },
               "roleId": "lena",
               "options": [
-                { "optionId": "o1", "text": "Guten Morgen, Tim!" },
-                { "optionId": "o2", "text": "Guten Abend, Tim!" },
-                { "optionId": "o3", "text": "Guten Tag, Tim!" },
-                { "optionId": "o4", "text": "Tschüss, Tim!" }
+                { "optionId": "o1", "text": "Guten Morgen, Frau Roth!" },
+                { "optionId": "o2", "text": "Guten Abend, Frau Roth!" },
+                { "optionId": "o3", "text": "Guten Tag, Frau Roth!" },
+                { "optionId": "o4", "text": "Tschüss, Frau Roth!" }
               ],
               "answerOptionId": "o3",
               "answerExplanation": {
-                "en": "At noon the greeting is Guten Tag.",
-                "fr": "À midi, la salutation est Guten Tag.",
-                "de": "Zu Mittag lautet der Gruß Guten Tag."
+                "en": "At noon, to Frau Roth (Sie), the greeting is Guten Tag.",
+                "fr": "À midi, à Frau Roth (Sie), la salutation est Guten Tag.",
+                "de": "Zu Mittag sagt man zu Frau Roth (Sie) Guten Tag."
               }
             }
           ]
@@ -824,20 +821,20 @@
               "expressionId": "auf-wiedersehen",
               "context": {
                 "roleId": "tim",
-                "text": "Danke für Ihren Besuch. Das Gespräch ist zu Ende."
+                "text": "Frau Roth geht jetzt. Das Gespräch ist zu Ende."
               },
               "roleId": "lena",
               "options": [
-                { "optionId": "o1", "text": "Auf Wiedersehen, Tim!" },
-                { "optionId": "o2", "text": "Guten Morgen, Tim!" },
-                { "optionId": "o3", "text": "Guten Abend, Tim!" },
-                { "optionId": "o4", "text": "Hallo, Tim!" }
+                { "optionId": "o1", "text": "Auf Wiedersehen, Frau Roth!" },
+                { "optionId": "o2", "text": "Guten Morgen, Frau Roth!" },
+                { "optionId": "o3", "text": "Guten Abend, Frau Roth!" },
+                { "optionId": "o4", "text": "Hallo, Frau Roth!" }
               ],
               "answerOptionId": "o1",
               "answerExplanation": {
-                "en": "The conversation is over and the tone is polite (Sie): Auf Wiedersehen.",
-                "fr": "La conversation est finie et le ton est poli (Sie) : Auf Wiedersehen.",
-                "de": "Das Gespräch ist zu Ende und der Ton ist höflich (Sie): Auf Wiedersehen."
+                "en": "Frau Roth is leaving and they say Sie to her: Auf Wiedersehen.",
+                "fr": "Frau Roth s’en va et ils la vouvoient : Auf Wiedersehen.",
+                "de": "Frau Roth geht und sie sagen Sie zu ihr: Auf Wiedersehen."
               }
             }
           ]
@@ -930,14 +927,14 @@
                 { "tokenId": "t3", "text": "ich" },
                 { "tokenId": "t4", "text": "bin" },
                 { "tokenId": "t5", "text": "Lena." },
-                { "tokenId": "t6", "text": "bist" }
+                { "tokenId": "t6", "text": "Tschüss," }
               ],
               "distractorTokenIds": ["t6"],
               "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
               "answerExplanation": {
-                "en": "With ich the verb is bin, not bist.",
-                "fr": "Avec ich, le verbe est bin, pas bist.",
-                "de": "Zu ich gehört bin, nicht bist."
+                "en": "Lena meets Mia, so she greets her with Hallo, not the goodbye Tschüss.",
+                "fr": "Lena rencontre Mia, donc elle la salue avec Hallo, pas avec Tschüss, qui sert à prendre congé.",
+                "de": "Lena lernt Mia kennen, also grüßt sie mit Hallo, nicht mit der Verabschiedung Tschüss."
               }
             },
             {
@@ -1012,7 +1009,9 @@
                   "gap": {
                     "gapId": "egap-1",
                     "expressionId": "guten-morgen",
-                    "accepted": { "answers": ["Guten Morgen", "Hallo", "Guten Tag"] },
+                    "accepted": {
+                      "answers": ["Guten Morgen", "Morgen", "Moin", "Hallo", "Hi", "Guten Tag"]
+                    },
                     "answerExplanation": {
                       "en": "It is morning: Guten Morgen.",
                       "fr": "C’est le matin : Guten Morgen.",
@@ -1065,7 +1064,7 @@
                   "gap": {
                     "gapId": "egap-2",
                     "expressionId": "guten-tag",
-                    "accepted": { "answers": ["Guten Tag", "Hallo"] },
+                    "accepted": { "answers": ["Guten Tag", "Tag", "Hallo", "Hi"] },
                     "answerExplanation": {
                       "en": "It is noon: Guten Tag.",
                       "fr": "C’est midi : Guten Tag.",
@@ -1088,10 +1087,10 @@
                 {
                   "lineId": "exam-line-7",
                   "roleId": "tim",
-                  "before": "Ich bin schon im Kurs. Es ist acht Uhr abends.",
+                  "before": "Da bist du ja! Es ist schon acht Uhr abends.",
                   "translation": {
-                    "en": "I am already in the class. It is eight in the evening.",
-                    "fr": "Je suis déjà au cours. Il est vingt heures."
+                    "en": "There you are! It is already eight in the evening.",
+                    "fr": "Te voilà ! Il est déjà vingt heures."
                   },
                   "gap": null,
                   "after": ""
@@ -1107,7 +1106,7 @@
                   "gap": {
                     "gapId": "egap-3",
                     "expressionId": "guten-abend",
-                    "accepted": { "answers": ["Guten Abend", "Hallo"] },
+                    "accepted": { "answers": ["Guten Abend", "Abend", "Hallo", "Hi"] },
                     "answerExplanation": {
                       "en": "It is evening: Guten Abend.",
                       "fr": "C’est le soir : Guten Abend.",

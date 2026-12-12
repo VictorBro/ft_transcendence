@@ -90,7 +90,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "selbstbewusst",
-      "examForms": ["selbstbewusst"],
+      "examForms": ["selbstbewusst", "selbstsicher"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/ˈzɛlpstbəˌvʊst/",
@@ -114,7 +114,7 @@
       "gap": {
         "before": "Sie ist sehr ",
         "after": " und hält ohne Angst vor 200 Leuten eine Rede.",
-        "accepted": { "answers": ["selbstbewusst"] },
+        "accepted": { "answers": ["selbstbewusst", "selbstsicher"] },
         "referenceTargetIds": ["selbstbewusst", "zurueckhaltend", "geizig", "verschwenderisch"],
         "explanation": {
           "en": "Someone who speaks to 200 people without fear is selbstbewusst.",
@@ -159,13 +159,15 @@
       "examPrompt": null,
       "gap": {
         "before": "Auf Partys ist er eher ",
-        "after": ": Er hört lieber zu und erzählt wenig von sich.",
-        "accepted": { "answers": ["zurückhaltend"] },
+        "after": ": nicht aus Unsicherheit, sondern weil er lieber zuhört und wenig von sich erzählt.",
+        "accepted": {
+          "answers": ["zurückhaltend", "still", "ruhig", "schweigsam", "introvertiert"]
+        },
         "referenceTargetIds": ["zurueckhaltend", "gesellig", "rechthaberisch", "verschwenderisch"],
         "explanation": {
-          "en": "Listening rather than talking about oneself is zurückhaltend.",
-          "fr": "Écouter plutôt que parler de soi, c’est être zurückhaltend.",
-          "de": "Lieber zuzuhören, als von sich zu erzählen, ist zurückhaltend."
+          "en": "Holding back by choice, not out of insecurity, is zurückhaltend (still, ruhig, schweigsam or introvertiert also fit); schüchtern would mean out of fear.",
+          "fr": "Se tenir en retrait par choix, et non par manque d’assurance, c’est être zurückhaltend (still, ruhig, schweigsam ou introvertiert conviennent aussi) ; schüchtern voudrait dire par peur.",
+          "de": "Wer sich bewusst und nicht aus Unsicherheit zurückhält, ist zurückhaltend (auch still, ruhig, schweigsam oder introvertiert passen); schüchtern hieße: aus Angst."
         }
       },
       "listeningOptionTargetIds": ["zurueckhaltend", "ausgeglichen", "rechthaberisch", "gesellig"]
@@ -198,7 +200,7 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "en": "sociable (enjoys company)", "fr": "sociable (aime la compagnie)" },
       "gap": {
         "before": "Sie ist sehr ",
         "after": " und lädt fast jedes Wochenende Freunde zum Essen ein.",
@@ -242,14 +244,23 @@
       "matchingLabel": null,
       "examPrompt": null,
       "gap": {
-        "before": "Seit sie Yoga macht, ist sie viel ",
+        "before": "Seit sie Yoga macht, ist sie ",
         "after": ": ruhig, zufrieden und selten schlecht gelaunt.",
-        "accepted": { "answers": ["ausgeglichen"] },
+        "accepted": {
+          "answers": [
+            "ausgeglichen",
+            "gelassen",
+            "entspannt",
+            "ausgeglichener",
+            "gelassener",
+            "entspannter"
+          ]
+        },
         "referenceTargetIds": ["ausgeglichen", "rechthaberisch", "verschwenderisch", "geizig"],
         "explanation": {
-          "en": "Calm, content and rarely in a bad mood: that is ausgeglichen.",
-          "fr": "Calme, satisfaite et rarement de mauvaise humeur : c’est être ausgeglichen.",
-          "de": "Ruhig, zufrieden und selten schlecht gelaunt: Das ist ausgeglichen."
+          "en": "Calm, content and rarely in a bad mood: that is ausgeglichen (gelassen or entspannt also fit, and so do the comparatives ausgeglichener, gelassener and entspannter).",
+          "fr": "Calme, satisfaite et rarement de mauvaise humeur : c’est être ausgeglichen (gelassen ou entspannt conviennent aussi, de même que les comparatifs ausgeglichener, gelassener et entspannter).",
+          "de": "Ruhig, zufrieden und selten schlecht gelaunt: Das ist ausgeglichen (auch gelassen oder entspannt passen, ebenso die Komparative ausgeglichener, gelassener und entspannter)."
         }
       },
       "listeningOptionTargetIds": ["ausgeglichen", "eingebildet", "belastbar", "zurueckhaltend"]
@@ -282,16 +293,19 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "goal-driven (steadily pursuing one goal)",
+        "fr": "qui poursuit son but avec constance"
+      },
       "gap": {
         "before": "Sie ist sehr ",
-        "after": ": Seit der Schule will sie Ärztin werden, und nichts bringt sie davon ab.",
+        "after": ": Ruhm und Geld sind ihr egal, aber seit der Schule arbeitet sie Schritt für Schritt auf ihr Ziel hin, Ärztin zu werden.",
         "accepted": { "answers": ["zielstrebig"] },
         "referenceTargetIds": ["zielstrebig", "gesellig", "geizig", "zurueckhaltend"],
         "explanation": {
-          "en": "Following one goal for years without giving up is zielstrebig.",
-          "fr": "Poursuivre un seul objectif pendant des années sans renoncer, c’est être zielstrebig.",
-          "de": "Jahrelang ein Ziel zu verfolgen, ohne aufzugeben, ist zielstrebig."
+          "en": "Working step by step towards one goal for years, without caring about fame or money, is zielstrebig (not ehrgeizig).",
+          "fr": "Avancer pas à pas vers un seul objectif pendant des années, sans se soucier de la gloire ni de l’argent, c’est être zielstrebig (et non ehrgeizig).",
+          "de": "Jahrelang Schritt für Schritt auf ein Ziel hinzuarbeiten, ohne auf Ruhm oder Geld zu achten, ist zielstrebig (nicht ehrgeizig)."
         }
       },
       "listeningOptionTargetIds": ["zielstrebig", "selbstbewusst", "eingebildet", "belastbar"]
@@ -363,7 +377,7 @@
       },
       "ambiguityNote": {
         "en": "Do not confuse geizig (stingy) with ehrgeizig (ambitious): they sound alike but mean different things.",
-        "fr": "Ne confondez pas geizig (avare) et ehrgeizig (ambitieux) : ils se ressemblent à l’oreille mais n’ont pas le même sens.",
+        "fr": "Ne confonds pas geizig (avare) et ehrgeizig (ambitieux) : ils se ressemblent à l’oreille mais n’ont pas le même sens.",
         "de": "Nicht verwechseln: geizig (gibt ungern Geld aus) und ehrgeizig (will viel erreichen) klingen ähnlich, bedeuten aber Verschiedenes."
       },
       "explanation": {
@@ -541,7 +555,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "eingebildet",
-      "examForms": ["eingebildet"],
+      "examForms": ["eingebildet", "arrogant", "überheblich"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/ˈaɪ̯nɡəˌbɪldət/",
@@ -569,12 +583,14 @@
       "gap": {
         "before": "Seit sie berühmt ist, ist sie ziemlich ",
         "after": " und glaubt, sie sei etwas Besseres.",
-        "accepted": { "answers": ["eingebildet"] },
+        "accepted": {
+          "answers": ["eingebildet", "arrogant", "überheblich", "hochnäsig", "abgehoben"]
+        },
         "referenceTargetIds": ["eingebildet", "gesellig", "belastbar", "verschwenderisch"],
         "explanation": {
-          "en": "Believing you are something better than others is eingebildet.",
-          "fr": "Se croire supérieur aux autres, c’est être eingebildet.",
-          "de": "Zu glauben, man sei etwas Besseres, ist eingebildet."
+          "en": "Believing you are something better than others is eingebildet (arrogant, überheblich, hochnäsig or abgehoben also fit).",
+          "fr": "Se croire supérieur aux autres, c’est être eingebildet (arrogant, überheblich, hochnäsig ou abgehoben conviennent aussi).",
+          "de": "Zu glauben, man sei etwas Besseres, ist eingebildet (auch arrogant, überheblich, hochnäsig oder abgehoben passen)."
         }
       },
       "listeningOptionTargetIds": ["eingebildet", "selbstbewusst", "rechthaberisch", "ausgeglichen"]
@@ -607,7 +623,10 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "cosmopolitan (open to other countries and cultures)",
+        "fr": "ouvert sur le monde (aux autres pays et cultures)"
+      },
       "gap": {
         "before": "Sie ist sehr ",
         "after": ": Sie reist gern, lernt fremde Sprachen und interessiert sich für andere Kulturen.",

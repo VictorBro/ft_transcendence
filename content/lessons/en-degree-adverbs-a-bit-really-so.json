@@ -242,7 +242,7 @@
               "itemId": "ex-a-typing-1",
               "before": "The coffee is",
               "after": "bitter, but I like it.",
-              "accepted": { "answers": ["a bit"] },
+              "accepted": { "answers": ["a bit", "a little"] },
               "hint": {
                 "en": "Weaker: slightly (two words)",
                 "fr": "Plus faible : légèrement (deux mots)",
@@ -260,7 +260,7 @@
               "itemId": "ex-a-typing-2",
               "before": "I'm",
               "after": "nervous about the interview.",
-              "accepted": { "answers": ["a bit"] },
+              "accepted": { "answers": ["a bit", "a little"] },
               "hint": {
                 "en": "Weaker: slightly (two words)",
                 "fr": "Plus faible : légèrement (deux mots)",
@@ -360,7 +360,10 @@
                 { "tokenId": "t-5", "text": "was" },
                 { "tokenId": "t-6", "text": "." }
               ],
-              "acceptedOrders": [["t-2", "t-4", "t-5", "t-3", "t-1", "t-6"]],
+              "acceptedOrders": [
+                ["t-2", "t-4", "t-5", "t-3", "t-1", "t-6"],
+                ["t-2", "t-4", "t-3", "t-5", "t-1", "t-6"]
+              ],
               "ruleIds": ["r-really"],
               "answerExplanation": {
                 "en": "really comes before the adjective: really hot.",
@@ -380,7 +383,11 @@
                 { "tokenId": "t-6", "text": "really" },
                 { "tokenId": "t-7", "text": "." }
               ],
-              "acceptedOrders": [["t-3", "t-5", "t-2", "t-6", "t-4", "t-1", "t-7"]],
+              "acceptedOrders": [
+                ["t-3", "t-5", "t-2", "t-6", "t-4", "t-1", "t-7"],
+                ["t-3", "t-5", "t-6", "t-2", "t-4", "t-1", "t-7"],
+                ["t-3", "t-6", "t-5", "t-2", "t-4", "t-1", "t-7"]
+              ],
               "ruleIds": ["r-really"],
               "answerExplanation": {
                 "en": "In the noun phrase, really comes before the adjective: a really cold night.",
@@ -422,9 +429,9 @@
                 "de": "so und extremely"
               },
               "text": {
-                "en": "`so` and `extremely` make an adjective much stronger, and `extremely` is the strongest: `The hotel was extremely expensive.`\n\n`so` is very common in speech, often with feelings: `I'm so tired.` Use it before an adjective on its own, not before a noun: `The film was so long.`\n\nFrom weak to strong: `a bit cold`, `really cold`, `so cold`, `extremely cold`.\n\n- Do not say `a so long film`: say `a really long film`.\n- Before `extremely` use `an`, not `a`: `an extremely hot day`.",
-                "fr": "`so` et `extremely` renforcent beaucoup un adjectif, et `extremely` est le plus fort : `The hotel was extremely expensive.`\n\n`so` est très courant à l'oral, souvent avec des sentiments : `I'm so tired.` Emploie-le devant un adjectif seul, pas devant un nom : `The film was so long.`\n\nDu plus faible au plus fort : `a bit cold`, `really cold`, `so cold`, `extremely cold`.\n\n- Ne dis pas `a so long film` : dites `a really long film`.\n- Devant `extremely`, emploie `an` et non `a` : `an extremely hot day`.",
-                "de": "`so` und `extremely` verstärken ein Adjektiv deutlich, und `extremely` ist am stärksten: `The hotel was extremely expensive.`\n\n`so` ist in der gesprochenen Sprache sehr häufig, oft bei Gefühlen: `I'm so tired.` Es steht vor einem Adjektiv allein, nicht vor einem Nomen: `The film was so long.`\n\nVon schwach zu stark: `a bit cold`, `really cold`, `so cold`, `extremely cold`.\n\n- Sag nicht `a so long film`, sondern `a really long film`.\n- Vor `extremely` steht `an`, nicht `a`: `an extremely hot day`."
+                "en": "`so` makes an adjective stronger, about as strong as `really`. `extremely` is the strongest: `The hotel was extremely expensive.`\n\n`so` is very common in speech, often with feelings: `I'm so tired.` Use it before an adjective on its own, not before a noun: `The film was so long.`\n\nFrom weak to strong: `a bit cold`, then `really cold` or `so cold` (about the same), then `extremely cold`.\n\n- Do not say `a so long film`: say `a really long film`.\n- Before `extremely` use `an`, not `a`: `an extremely hot day`.",
+                "fr": "`so` renforce un adjectif, à peu près autant que `really`. `extremely` est le plus fort : `The hotel was extremely expensive.`\n\n`so` est très courant à l'oral, souvent avec des sentiments : `I'm so tired.` Emploie-le devant un adjectif seul, pas devant un nom : `The film was so long.`\n\nDu plus faible au plus fort : `a bit cold`, puis `really cold` ou `so cold` (à peu près pareils), puis `extremely cold`.\n\n- Ne dis pas `a so long film` : dis `a really long film`.\n- Devant `extremely`, emploie `an` et non `a` : `an extremely hot day`.",
+                "de": "`so` verstärkt ein Adjektiv, etwa so stark wie `really`. `extremely` ist am stärksten: `The hotel was extremely expensive.`\n\n`so` ist in der gesprochenen Sprache sehr häufig, oft bei Gefühlen: `I'm so tired.` Es steht vor einem Adjektiv allein, nicht vor einem Nomen: `The film was so long.`\n\nVon schwach zu stark: `a bit cold`, dann `really cold` oder `so cold` (etwa gleich stark), dann `extremely cold`.\n\n- Sag nicht `a so long film`, sondern `a really long film`.\n- Vor `extremely` steht `an`, nicht `a`: `an extremely hot day`."
               },
               "formTable": [
                 { "subject": "so", "form": "so tired", "example": "I'm so tired." },
@@ -489,7 +496,7 @@
             {
               "type": "grammar_gap_choice",
               "itemId": "ex-b-choice-1",
-              "before": "I can't sleep. I'm",
+              "before": "I worked for twelve hours. I'm",
               "after": "tired!",
               "choices": [
                 { "choiceId": "c-1", "text": "so" },
@@ -534,27 +541,23 @@
               "choices": [
                 { "choiceId": "c-1", "text": "a bit" },
                 { "choiceId": "c-2", "text": "extremely" },
-                { "choiceId": "c-3", "text": "really" },
-                { "choiceId": "c-4", "text": "so" }
+                { "choiceId": "c-3", "text": "much" },
+                { "choiceId": "c-4", "text": "such" }
               ],
               "answerChoiceId": "c-2",
-              "hint": {
-                "en": "The strongest word of the four",
-                "fr": "Le mot le plus fort des quatre",
-                "de": "Das stärkste der vier Wörter"
-              },
+              "hint": null,
               "ruleIds": ["r-extremely"],
               "answerExplanation": {
-                "en": "extremely is the strongest, and three houses and a plane is a lot.",
-                "fr": "extremely est le plus fort, et trois maisons et un avion, c'est beaucoup.",
-                "de": "extremely ist am stärksten, und drei Häuser und ein Flugzeug sind viel."
+                "en": "extremely makes rich much stronger. much and such do not go before an adjective on its own, and a bit is too weak for three houses and a plane.",
+                "fr": "extremely renforce beaucoup rich. much et such ne se placent pas devant un adjectif seul, et a bit est trop faible pour trois maisons et un avion.",
+                "de": "extremely verstärkt rich deutlich. much und such stehen nicht vor einem Adjektiv allein, und a bit ist zu schwach für drei Häuser und ein Flugzeug."
               }
             },
             {
               "type": "grammar_gap_choice",
               "itemId": "ex-b-choice-4",
-              "before": "It was",
-              "after": "cold on the mountain: minus twenty degrees.",
+              "before": "It was an",
+              "after": "cold night on the mountain: minus twenty degrees.",
               "choices": [
                 { "choiceId": "c-1", "text": "so" },
                 { "choiceId": "c-2", "text": "really" },
@@ -562,16 +565,12 @@
                 { "choiceId": "c-4", "text": "a bit" }
               ],
               "answerChoiceId": "c-3",
-              "hint": {
-                "en": "The strongest word of the four",
-                "fr": "Le mot le plus fort des quatre",
-                "de": "Das stärkste der vier Wörter"
-              },
+              "hint": null,
               "ruleIds": ["r-extremely"],
               "answerExplanation": {
-                "en": "Minus twenty is very cold, so extremely is the best choice.",
-                "fr": "Moins vingt, c'est très froid : extremely convient le mieux.",
-                "de": "Minus zwanzig ist sehr kalt, also passt extremely am besten."
+                "en": "After an, the next word starts with a vowel sound: an extremely cold night. really and a bit would need a, and so does not go in a noun phrase.",
+                "fr": "Après an, le mot suivant commence par un son voyelle : an extremely cold night. really et a bit demanderaient a, et so ne va pas dans un groupe nominal.",
+                "de": "Nach an beginnt das nächste Wort mit einem Vokallaut: an extremely cold night. really und a bit bräuchten a, und so steht nicht in einer Nominalgruppe."
               }
             }
           ]
@@ -615,7 +614,7 @@
               "ruleIds": ["r-so"],
               "answerExplanation": {
                 "en": "so does not go in a noun phrase with a noun. Say a really big dog.",
-                "fr": "so ne s'emploie pas dans un groupe nominal avec un nom. Dites a really big dog.",
+                "fr": "so ne s'emploie pas dans un groupe nominal avec un nom. Dis a really big dog.",
                 "de": "so steht nicht in einer Nominalgruppe mit Nomen. Sag a really big dog."
               }
             },
@@ -634,13 +633,13 @@
               "faultyTokenId": "t-4",
               "correction": {
                 "mode": "type",
-                "accepted": { "answers": ["really", "very"] },
+                "accepted": { "answers": ["really", "very", "pretty", "rather", "fairly"] },
                 "choices": []
               },
               "ruleIds": ["r-so"],
               "answerExplanation": {
                 "en": "Not a so hot day: say a really hot day (or a very hot day), or The day was so hot.",
-                "fr": "Pas a so hot day : dites a really hot day (ou a very hot day), ou The day was so hot.",
+                "fr": "Pas a so hot day : dis a really hot day (ou a very hot day), ou The day was so hot.",
                 "de": "Nicht a so hot day: sag a really hot day (oder a very hot day) oder The day was so hot."
               }
             },
@@ -648,22 +647,26 @@
               "type": "grammar_error_spotter",
               "itemId": "ex-b-spot-3",
               "tokens": [
-                { "tokenId": "t-1", "text": "We" },
-                { "tokenId": "t-2", "text": "stayed" },
-                { "tokenId": "t-3", "text": "in" },
+                { "tokenId": "t-1", "text": "My" },
+                { "tokenId": "t-2", "text": "brother" },
+                { "tokenId": "t-3", "text": "has" },
                 { "tokenId": "t-4", "text": "a" },
-                { "tokenId": "t-5", "text": "extremely" },
-                { "tokenId": "t-6", "text": "small" },
-                { "tokenId": "t-7", "text": "hotel" },
+                { "tokenId": "t-5", "text": "so" },
+                { "tokenId": "t-6", "text": "old" },
+                { "tokenId": "t-7", "text": "car" },
                 { "tokenId": "t-8", "text": "." }
               ],
-              "faultyTokenId": "t-4",
-              "correction": { "mode": "type", "accepted": { "answers": ["an"] }, "choices": [] },
-              "ruleIds": ["r-extremely"],
+              "faultyTokenId": "t-5",
+              "correction": {
+                "mode": "select",
+                "accepted": { "answers": ["really"] },
+                "choices": ["extremely", "really", "much"]
+              },
+              "ruleIds": ["r-so", "r-extremely"],
               "answerExplanation": {
-                "en": "Extremely starts with a vowel sound, so use an extremely.",
-                "fr": "Extremely commence par un son voyelle : on dit an extremely.",
-                "de": "Extremely beginnt mit einem Vokallaut, also an extremely."
+                "en": "so does not go in a noun phrase with a noun: say a really old car. extremely needs an (an extremely old car), and much does not go before an adjective.",
+                "fr": "so ne s'emploie pas dans un groupe nominal avec un nom : dis a really old car. extremely demande an (an extremely old car), et much ne se place pas devant un adjectif.",
+                "de": "so steht nicht in einer Nominalgruppe mit Nomen: Sag a really old car. Vor extremely steht an (an extremely old car), und much steht nicht vor einem Adjektiv."
               }
             }
           ]
@@ -847,7 +850,7 @@
               "itemId": "exam-typing1-1",
               "before": "My shoes are",
               "after": "wet, but it doesn't matter.",
-              "accepted": { "answers": ["a bit", "a little", "slightly"] },
+              "accepted": { "answers": ["a bit", "a little", "slightly", "a little bit"] },
               "hint": null,
               "ruleIds": ["r-bit"],
               "answerExplanation": {
@@ -860,14 +863,14 @@
               "type": "grammar_gap_typing",
               "itemId": "exam-typing1-2",
               "before": "Our flight was",
-              "after": "late, so we missed the connection.",
-              "accepted": { "answers": ["really", "extremely", "so", "very"] },
+              "after": "late: we waited nine hours at the airport.",
+              "accepted": { "answers": ["really", "extremely", "so", "very", "incredibly"] },
               "hint": null,
               "ruleIds": ["r-really"],
               "answerExplanation": {
-                "en": "Missing the connection means very late, so use a strong adverb such as really.",
-                "fr": "Rater la correspondance veut dire très en retard : un adverbe fort comme really convient.",
-                "de": "Den Anschluss zu verpassen heißt sehr spät, also passt ein starkes Adverb wie really."
+                "en": "Nine hours is a long wait, so use a strong adverb such as really.",
+                "fr": "Neuf heures, c'est une longue attente : un adverbe fort comme really convient.",
+                "de": "Neun Stunden sind eine lange Wartezeit, also passt ein starkes Adverb wie really."
               }
             },
             {
@@ -875,7 +878,7 @@
               "itemId": "exam-typing1-3",
               "before": "Don't worry. The exercise is only",
               "after": "difficult.",
-              "accepted": { "answers": ["a bit", "a little", "slightly"] },
+              "accepted": { "answers": ["a bit", "a little", "slightly", "a little bit"] },
               "hint": null,
               "ruleIds": ["r-bit"],
               "answerExplanation": {
@@ -889,7 +892,7 @@
               "itemId": "exam-typing1-4",
               "before": "I had a",
               "after": "good weekend, thank you.",
-              "accepted": { "answers": ["really", "very"] },
+              "accepted": { "answers": ["really", "very", "pretty", "fairly", "rather"] },
               "hint": null,
               "ruleIds": ["r-really"],
               "answerExplanation": {
@@ -915,7 +918,9 @@
               "itemId": "exam-typing2-1",
               "before": "I need to go to bed. I'm",
               "after": "tired! I can't keep my eyes open.",
-              "accepted": { "answers": ["so", "really", "extremely", "very"] },
+              "accepted": {
+                "answers": ["so", "really", "extremely", "very", "incredibly", "terribly"]
+              },
               "hint": null,
               "ruleIds": ["r-so"],
               "answerExplanation": {
@@ -929,7 +934,7 @@
               "itemId": "exam-typing2-2",
               "before": "Her new phone was",
               "after": "expensive: it cost two thousand euros.",
-              "accepted": { "answers": ["extremely", "really", "so", "very"] },
+              "accepted": { "answers": ["extremely", "really", "so", "very", "incredibly"] },
               "hint": null,
               "ruleIds": ["r-extremely"],
               "answerExplanation": {
@@ -943,7 +948,18 @@
               "itemId": "exam-typing2-3",
               "before": "It was an",
               "after": "hot day in the desert.",
-              "accepted": { "answers": ["extremely"] },
+              "accepted": {
+                "answers": [
+                  "extremely",
+                  "incredibly",
+                  "unbelievably",
+                  "exceptionally",
+                  "unusually",
+                  "awfully",
+                  "unbearably",
+                  "especially"
+                ]
+              },
               "hint": null,
               "ruleIds": ["r-extremely"],
               "answerExplanation": {

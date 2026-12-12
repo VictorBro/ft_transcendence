@@ -319,17 +319,25 @@
               "type": "grammar_error_spotter",
               "itemId": "ex-sg-spot-1",
               "tokens": [
-                { "tokenId": "t-1", "text": "Ich" },
-                { "tokenId": "t-2", "text": "bist" },
-                { "tokenId": "t-3", "text": "hier" }
+                { "tokenId": "t-1", "text": "Bist" },
+                { "tokenId": "t-2", "text": "du" },
+                { "tokenId": "t-3", "text": "Lena" },
+                { "tokenId": "t-4", "text": "?" },
+                { "tokenId": "t-5", "text": "–" },
+                { "tokenId": "t-6", "text": "Ja" },
+                { "tokenId": "t-7", "text": "," },
+                { "tokenId": "t-8", "text": "ich" },
+                { "tokenId": "t-9", "text": "bist" },
+                { "tokenId": "t-10", "text": "Lena" },
+                { "tokenId": "t-11", "text": "." }
               ],
-              "faultyTokenId": "t-2",
+              "faultyTokenId": "t-9",
               "correction": { "mode": "type", "accepted": { "answers": ["bin"] }, "choices": [] },
               "ruleIds": ["rule-singular-forms"],
               "answerExplanation": {
-                "en": "Ich takes bin, not bist: ich bin.",
-                "fr": "Avec ich, on dit bin et non bist : ich bin.",
-                "de": "Zu ich gehört bin, nicht bist: ich bin."
+                "en": "Lena answers about herself, and ich takes bin, not bist: Ja, ich bin Lena.",
+                "fr": "Lena répond pour elle-même, et avec ich, on dit bin et non bist : Ja, ich bin Lena.",
+                "de": "Lena antwortet über sich selbst, und zu ich gehört bin, nicht bist: Ja, ich bin Lena."
               }
             }
           ]
@@ -348,18 +356,24 @@
               "type": "grammar_error_spotter",
               "itemId": "ex-sg-spot-2",
               "tokens": [
-                { "tokenId": "t-1", "text": "Du" },
+                { "tokenId": "t-1", "text": "Woher" },
                 { "tokenId": "t-2", "text": "ist" },
-                { "tokenId": "t-3", "text": "aus" },
-                { "tokenId": "t-4", "text": "Spanien" }
+                { "tokenId": "t-3", "text": "du" },
+                { "tokenId": "t-4", "text": "?" },
+                { "tokenId": "t-5", "text": "–" },
+                { "tokenId": "t-6", "text": "Ich" },
+                { "tokenId": "t-7", "text": "bin" },
+                { "tokenId": "t-8", "text": "aus" },
+                { "tokenId": "t-9", "text": "Spanien" },
+                { "tokenId": "t-10", "text": "." }
               ],
               "faultyTokenId": "t-2",
               "correction": { "mode": "type", "accepted": { "answers": ["bist"] }, "choices": [] },
               "ruleIds": ["rule-singular-forms"],
               "answerExplanation": {
-                "en": "Du takes bist; ist is the form for er, sie, es.",
-                "fr": "Avec du, on écrit bist ; ist est la forme de er, sie, es.",
-                "de": "Zu du gehört bist; ist ist die Form für er, sie, es."
+                "en": "The answer Ich bin … shows that the question uses du, and du takes bist; ist is the form for er, sie, es.",
+                "fr": "La réponse Ich bin … montre que la question se fait avec du, et avec du, on écrit bist ; ist est la forme de er, sie, es.",
+                "de": "Die Antwort Ich bin … zeigt, dass die Frage mit du gestellt wird, und zu du gehört bist; ist ist die Form für er, sie, es."
               }
             }
           ]
@@ -378,11 +392,13 @@
               "type": "grammar_error_spotter",
               "itemId": "ex-sg-spot-3",
               "tokens": [
-                { "tokenId": "t-1", "text": "Er" },
-                { "tokenId": "t-2", "text": "bin" },
-                { "tokenId": "t-3", "text": "Koch" }
+                { "tokenId": "t-1", "text": "Mein" },
+                { "tokenId": "t-2", "text": "Bruder" },
+                { "tokenId": "t-3", "text": "bin" },
+                { "tokenId": "t-4", "text": "Lehrer" },
+                { "tokenId": "t-5", "text": "." }
               ],
-              "faultyTokenId": "t-2",
+              "faultyTokenId": "t-3",
               "correction": {
                 "mode": "select",
                 "accepted": { "answers": ["ist"] },
@@ -390,9 +406,9 @@
               },
               "ruleIds": ["rule-singular-forms"],
               "answerExplanation": {
-                "en": "Er is 3rd person singular, so sein is ist.",
-                "fr": "Er est à la 3e personne du singulier : sein devient ist.",
-                "de": "Er ist 3. Person Singular, also heißt sein ist."
+                "en": "Mein Bruder is 3rd person singular (like er), so sein is ist.",
+                "fr": "Mein Bruder est à la 3e personne du singulier (comme er) : sein devient ist.",
+                "de": "Mein Bruder ist 3. Person Singular (wie er), also heißt sein ist."
               }
             }
           ]
@@ -1063,16 +1079,16 @@
           "estimatedDurationS": 60,
           "timeLimitS": 100,
           "instructions": {
-            "en": "Type the missing words.",
-            "fr": "Écris les mots manquants.",
-            "de": "Schreib die fehlenden Wörter."
+            "en": "Type the right form of sein.",
+            "fr": "Écris la bonne forme de sein.",
+            "de": "Schreib die richtige Form von sein."
           },
           "items": [
             {
               "type": "grammar_gap_typing",
               "itemId": "exam-gaps-1",
               "before": "Mein Bruder",
-              "after": "Koch.",
+              "after": "jetzt Koch.",
               "accepted": { "answers": ["ist"] },
               "hint": null,
               "ruleIds": ["rule-singular-forms"],
@@ -1086,7 +1102,7 @@
               "type": "grammar_gap_typing",
               "itemId": "exam-gaps-2",
               "before": "Die Lehrer",
-              "after": "im Garten.",
+              "after": "jetzt im Garten.",
               "accepted": { "answers": ["sind"] },
               "hint": null,
               "ruleIds": ["rule-plural-forms"],
@@ -1100,7 +1116,7 @@
               "type": "grammar_gap_typing",
               "itemId": "exam-gaps-3",
               "before": "Frau Keller,",
-              "after": "Sie müde?",
+              "after": "Sie jetzt müde?",
               "accepted": { "answers": ["sind"] },
               "hint": null,
               "ruleIds": ["rule-formal-sie"],
@@ -1114,7 +1130,7 @@
               "type": "grammar_gap_typing",
               "itemId": "exam-gaps-4",
               "before": "Ihr",
-              "after": "heute spät.",
+              "after": "jetzt in Berlin.",
               "accepted": { "answers": ["seid"] },
               "hint": null,
               "ruleIds": ["rule-plural-forms"],

@@ -145,7 +145,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "la veille",
-      "examForms": ["la veille"],
+      "examForms": ["la veille", "le jour précédent", "le jour d’avant", "le jour d'avant"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/la vɛj/",
@@ -187,7 +187,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "le lendemain",
-      "examForms": ["le lendemain"],
+      "examForms": ["le lendemain", "le jour suivant"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/lə lɑ̃dmɛ̃/",
@@ -229,7 +229,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "deux jours plus tard",
-      "examForms": ["deux jours plus tard"],
+      "examForms": ["deux jours plus tard", "deux jours après"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/dø ʒuʁ ply taʁ/",
@@ -252,18 +252,18 @@
       "examPrompt": null,
       "gap": {
         "before": "Léa a envoyé sa lettre lundi ; ",
-        "after": ", on l’a appelée pour un entretien.",
-        "accepted": { "answers": ["deux jours plus tard"] },
+        "after": ", le mercredi, on l’a appelée pour un entretien.",
+        "accepted": { "answers": ["deux jours plus tard", "deux jours après"] },
         "referenceTargetIds": [
           "deux-jours-plus-tard",
           "quelques-semaines-plus-tot",
-          "a-ce-moment-la",
-          "soudain"
+          "la-veille",
+          "ce-jour-la"
         ],
         "explanation": {
-          "en": "Only deux jours plus tard fits: it counts forward from Monday.",
-          "fr": "Seul « deux jours plus tard » convient : il compte à partir de lundi.",
-          "de": "Nur „deux jours plus tard“ passt: Es zählt ab Montag vorwärts."
+          "en": "Deux jours plus tard fits: Wednesday is two days after Monday (deux jours après is also accepted).",
+          "fr": "« Deux jours plus tard » convient : mercredi, c’est deux jours après lundi (« deux jours après » est aussi accepté).",
+          "de": "„Deux jours plus tard“ passt: Mittwoch ist zwei Tage nach Montag („deux jours après“ wird auch akzeptiert)."
         }
       },
       "listeningOptionTargetIds": [
@@ -281,7 +281,11 @@
       "genders": [],
       "number": null,
       "teachingForm": "quelques semaines plus tôt",
-      "examForms": ["quelques semaines plus tôt"],
+      "examForms": [
+        "quelques semaines plus tôt",
+        "quelques semaines avant",
+        "quelques semaines auparavant"
+      ],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/kɛlk səmɛn ply to/",
@@ -295,7 +299,7 @@
       },
       "ambiguityNote": {
         "en": "Plus tôt looks back in time, plus tard looks forward: do not mix them up.",
-        "fr": "« Plus tôt » regarde en arrière, « plus tard » regarde en avant : ne les confondez pas.",
+        "fr": "« Plus tôt » regarde en arrière, « plus tard » regarde en avant : ne les confonds pas.",
         "de": "„Plus tôt“ blickt zurück, „plus tard“ blickt nach vorn: nicht verwechseln."
       },
       "explanation": {
@@ -309,7 +313,13 @@
       "gap": {
         "before": "Le mariage a eu lieu le 12 juin. Les invitations, elles, sont parties ",
         "after": ".",
-        "accepted": { "answers": ["quelques semaines plus tôt"] },
+        "accepted": {
+          "answers": [
+            "quelques semaines plus tôt",
+            "quelques semaines avant",
+            "quelques semaines auparavant"
+          ]
+        },
         "referenceTargetIds": [
           "quelques-semaines-plus-tot",
           "le-lendemain",
@@ -317,9 +327,9 @@
           "pendant-ce-temps"
         ],
         "explanation": {
-          "en": "Only quelques semaines plus tôt fits: invitations go out before the wedding.",
-          "fr": "Seul « quelques semaines plus tôt » convient : les invitations partent avant le mariage.",
-          "de": "Nur „quelques semaines plus tôt“ passt: Einladungen werden vor der Hochzeit verschickt."
+          "en": "Quelques semaines plus tôt fits: invitations go out before the wedding (quelques semaines avant or auparavant are also accepted).",
+          "fr": "« Quelques semaines plus tôt » convient : les invitations partent avant le mariage (« quelques semaines avant » ou « auparavant » sont aussi acceptés).",
+          "de": "„Quelques semaines plus tôt“ passt: Einladungen werden vor der Hochzeit verschickt („quelques semaines avant“ oder „auparavant“ werden auch akzeptiert)."
         }
       },
       "listeningOptionTargetIds": [
@@ -389,7 +399,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "pendant ce temps",
-      "examForms": ["pendant ce temps"],
+      "examForms": ["pendant ce temps", "entre-temps"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/pɑ̃dɑ̃ sə tɑ̃/",
@@ -412,18 +422,18 @@
       "examPrompt": null,
       "gap": {
         "before": "Paul préparait le dîner dans la cuisine ; ",
-        "after": ", les enfants jouaient dans le jardin.",
-        "accepted": { "answers": ["pendant ce temps"] },
+        "after": ", les enfants jouaient dans le jardin en l’attendant.",
+        "accepted": { "answers": ["pendant ce temps", "entre-temps"] },
         "referenceTargetIds": [
           "pendant-ce-temps",
-          "le-lendemain",
-          "tout-a-coup",
+          "la-veille",
+          "quelques-semaines-plus-tot",
           "deux-jours-plus-tard"
         ],
         "explanation": {
-          "en": "Only pendant ce temps fits: two actions happen at the same time.",
-          "fr": "Seul « pendant ce temps » convient : deux actions ont lieu en même temps.",
-          "de": "Nur „pendant ce temps“ passt: Zwei Handlungen laufen gleichzeitig ab."
+          "en": "Pendant ce temps fits: the children play while Paul is cooking, waiting for him.",
+          "fr": "« Pendant ce temps » convient : les enfants jouent pendant que Paul cuisine, en l’attendant.",
+          "de": "„Pendant ce temps“ passt: Die Kinder spielen, während Paul kocht, und warten auf ihn."
         }
       },
       "listeningOptionTargetIds": [
@@ -485,7 +495,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "peu après",
-      "examForms": ["peu après"],
+      "examForms": ["peu après", "peu de temps après"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/pø apʁɛ/",
@@ -509,7 +519,7 @@
       "gap": {
         "before": "Le film s’est terminé à vingt-deux heures ; ",
         "after": ", nous étions tous au lit.",
-        "accepted": { "answers": ["peu après"] },
+        "accepted": { "answers": ["peu après", "peu de temps après"] },
         "referenceTargetIds": [
           "peu-apres",
           "auparavant",
@@ -517,9 +527,9 @@
           "quelques-semaines-plus-tot"
         ],
         "explanation": {
-          "en": "Only peu après fits: bedtime follows the end of the film closely.",
-          "fr": "Seul « peu après » convient : le coucher suit de près la fin du film.",
-          "de": "Nur „peu après“ passt: Das Zubettgehen folgt dem Filmende kurz darauf."
+          "en": "Peu après fits: bedtime follows the end of the film closely (peu de temps après is also accepted).",
+          "fr": "« Peu après » convient : le coucher suit de près la fin du film (« peu de temps après » est aussi accepté).",
+          "de": "„Peu après“ passt: Das Zubettgehen folgt dem Filmende kurz darauf („peu de temps après“ wird auch akzeptiert)."
         }
       },
       "listeningOptionTargetIds": ["peu-apres", "auparavant", "soudain", "pendant-ce-temps"]
@@ -532,7 +542,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "auparavant",
-      "examForms": ["auparavant"],
+      "examForms": ["auparavant", "avant", "précédemment"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/opaʁavɑ̃/",
@@ -556,12 +566,12 @@
       "gap": {
         "before": "En 2020, Samir a ouvert son restaurant ; ",
         "after": ", il travaillait dans une banque.",
-        "accepted": { "answers": ["auparavant"] },
+        "accepted": { "answers": ["auparavant", "avant", "précédemment"] },
         "referenceTargetIds": ["auparavant", "soudain", "le-lendemain", "peu-apres"],
         "explanation": {
-          "en": "Only auparavant fits: it describes his life before the restaurant opened.",
-          "fr": "Seul « auparavant » convient : il décrit sa vie avant l’ouverture du restaurant.",
-          "de": "Nur „auparavant“ passt: Es beschreibt sein Leben vor der Eröffnung des Restaurants."
+          "en": "Auparavant fits: it describes his life before the restaurant opened (avant and précédemment are also accepted).",
+          "fr": "« Auparavant » convient : il décrit sa vie avant l’ouverture du restaurant (« avant » et « précédemment » sont aussi acceptés).",
+          "de": "„Auparavant“ passt: Es beschreibt sein Leben vor der Eröffnung des Restaurants („avant“ und „précédemment“ werden auch akzeptiert)."
         }
       },
       "listeningOptionTargetIds": ["auparavant", "peu-apres", "le-lendemain", "soudain"]
@@ -574,7 +584,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "soudain",
-      "examForms": ["soudain", "tout à coup"],
+      "examForms": ["soudain", "tout à coup", "tout d’un coup", "soudainement"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/sudɛ̃/",
@@ -602,7 +612,9 @@
       "gap": {
         "before": "Nous marchions tranquillement dans la forêt quand, ",
         "after": ", un bruit étrange a retenti.",
-        "accepted": { "answers": ["soudain"] },
+        "accepted": {
+          "answers": ["soudain", "tout à coup", "tout d’un coup", "tout d'un coup", "soudainement"]
+        },
         "referenceTargetIds": [
           "soudain",
           "auparavant",
@@ -610,9 +622,9 @@
           "quelques-semaines-plus-tot"
         ],
         "explanation": {
-          "en": "Only soudain fits: the noise comes without warning.",
-          "fr": "Seul « soudain » convient : le bruit arrive sans prévenir.",
-          "de": "Nur „soudain“ passt: Das Geräusch kommt ohne Vorwarnung."
+          "en": "Soudain fits: the noise comes without warning (tout à coup, tout d’un coup and soudainement are also accepted).",
+          "fr": "« Soudain » convient : le bruit arrive sans prévenir (« tout à coup », « tout d’un coup » et « soudainement » sont aussi acceptés).",
+          "de": "„Soudain“ passt: Das Geräusch kommt ohne Vorwarnung („tout à coup“, „tout d’un coup“ und „soudainement“ werden auch akzeptiert)."
         }
       },
       "listeningOptionTargetIds": ["soudain", "tout-a-coup", "peu-apres", "auparavant"]
@@ -625,7 +637,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "tout à coup",
-      "examForms": ["tout à coup", "soudain"],
+      "examForms": ["tout à coup", "soudain", "tout d’un coup", "soudainement"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/tu ta ku/",
@@ -653,7 +665,9 @@
       "gap": {
         "before": "La mer était calme ; ",
         "after": ", le vent s’est levé et les vagues sont arrivées.",
-        "accepted": { "answers": ["tout à coup"] },
+        "accepted": {
+          "answers": ["tout à coup", "soudain", "tout d’un coup", "tout d'un coup", "soudainement"]
+        },
         "referenceTargetIds": [
           "tout-a-coup",
           "la-veille",
@@ -661,9 +675,9 @@
           "quelques-semaines-plus-tot"
         ],
         "explanation": {
-          "en": "Only tout à coup fits: a calm sea is suddenly broken by the wind.",
-          "fr": "Seul « tout à coup » convient : le calme de la mer est brusquement rompu par le vent.",
-          "de": "Nur „tout à coup“ passt: Das ruhige Meer wird plötzlich vom Wind aufgewühlt."
+          "en": "Tout à coup fits: a calm sea is suddenly broken by the wind (soudain, soudainement and tout d’un coup are also accepted).",
+          "fr": "« Tout à coup » convient : le calme de la mer est brusquement rompu par le vent (« soudain », « soudainement » et « tout d’un coup » sont aussi acceptés).",
+          "de": "„Tout à coup“ passt: Das ruhige Meer wird plötzlich vom Wind aufgewühlt („soudain“, „soudainement“ und „tout d’un coup“ werden auch akzeptiert)."
         }
       },
       "listeningOptionTargetIds": [

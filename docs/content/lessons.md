@@ -17,9 +17,9 @@ lesson loop at evaluation.
 | Term | What it is | Where it lives | How many today |
 |---|---|---|---|
 | **Outline entry** | The plan of one lesson: id, kind, topic or theme, working title, intent | `content/outlines/<lang>-<level>.json`, committed | 3,990 (1,330 per language) |
-| **Authored lesson** | The lesson's files: a brief, plus a content file for every kind but vocabulary | `content/briefs/<id>.json`, `content/lessons/<id>.json`, committed | 216 briefs, 108 content files |
+| **Authored lesson** | The lesson's files: a brief, plus a content file for every kind but vocabulary | `content/briefs/<id>.json`, `content/lessons/<id>.json`, committed | 432 briefs, 218 content files |
 | **Seeded lesson** | One `Lesson` row per outline entry, written by `db:seed` | Postgres | 3,990: every entry, authored or not |
-| **Ready lesson** | A seeded lesson whose files exist and pass `validateLesson`: `Lesson.ready = true` | Postgres | 216: the first 12 by position of each of the 18 language and level pairs |
+| **Ready lesson** | A seeded lesson whose files exist and pass `validateLesson`: `Lesson.ready = true` | Postgres | 432: the first 24 by position of each of the 18 language and level pairs |
 
 **Everything under `content/` is written offline and committed.** The seed only reads it. No
 lesson, brief or outline is generated at runtime, at deploy time or inside the tooling image: the
@@ -143,18 +143,21 @@ every level of the outlines.
 
 ### What is ready today
 
-12 lessons per language and level are written, the first 12 entries of each outline: 18 × 12 =
-**216 ready lessons**. Ready lessons always form the head of their outline, with no gap (a check of
-§8 enforces it), so "the next lesson to write" is always the 13th, then the 14th.
+24 lessons per language and level are written, the first 24 entries of each outline: 18 × 24 =
+**432 ready lessons**. Ready lessons always form the head of their outline, with no gap (a check of
+§8 enforces it), so "the next lesson to write" is always the 25th, then the 26th.
 
 | | Vocabulary | Grammar | Functions | Reading | All |
 |---|---|---|---|---|---|
-| Ready, all 18 levels | 108 | 61 | 26 | 21 | 216 |
+| Ready, all 18 levels | 214 | 120 | 50 | 48 | 432 |
 
 The mix per level follows each outline's order, not `KIND_COUNTS`. All 18 levels have ready
-vocabulary and grammar lessons, 16 have functions (not en C1 or fr C2) and 13 have reading (not
-de A1, en A1, fr A1, fr C1 or fr C2). A daily challenge that asks for a kind is only drawn when the
-level has a ready lesson of that kind (#95).
+vocabulary and grammar lessons, 17 have functions (not fr C2) and 15 have reading (not de A1,
+en A1 or fr C2). A daily challenge that asks for a kind is only drawn when the level has a ready
+lesson of that kind (#95).
+
+Positions 1 to 12 came with #183, #184 and #185. Positions 13 to 24 were written with
+`lessons:author` on Opus with prompt version `author-5`, then reviewed as §8 describes.
 
 **French A1** is the demo level and the one every e2e test onboards into. Its first twelve lessons
 landed in PR #171 (#84): ten copied from the lesson prototype (`lesson_prototype` at `c806f47`),
@@ -289,7 +292,7 @@ and reseeding, and stops being ready when they are removed: no migration, and no
 
 | Reads | Uses |
 |---|---|
-| The daily proposal and the level's progress (`plan()`, `levelProgress()` in `roadmap.rules.ts`) | Ready lessons only. A French A1 course has `progress.total` 12, and 10 passed lessons (80%) complete it |
+| The daily proposal and the level's progress (`plan()`, `levelProgress()` in `roadmap.rules.ts`) | Ready lessons only. A French A1 course has `progress.total` 24, and 20 passed lessons (80%) complete it |
 | The attempt routes and the discussion (§10, §12) | Ready lessons only: anything else is 404 `lesson.notFound` |
 | The all lessons page and `GET lessons` | Every row. A row that is not ready has the status `soon` and shows "Coming soon" |
 | The daily challenge (#95) | A kind challenge only when the level has a ready lesson of that kind |
@@ -427,6 +430,7 @@ Measured on real runs; `lessons:author` prints these figures at the end of each 
 | Level | Way | Model | Vocabulary | Grammar | Functions | Reading |
 |---|---|---|---|---|---|---|
 | de C1 | `lessons:author`, 4 at a time | sonnet | 2 min 14 s | 5 min 18 s | 4 min 44 s | 2 min 27 s |
+| All 18 levels, positions 13 to 24 | `lessons:author`, 3 at a time per language | opus | 3 min 3 s | 5 min 8 s | 5 min 40 s | 2 min 41 s |
 
 ---
 
@@ -471,6 +475,13 @@ The checks catch shapes, not mistakes.
 - **Lessons:** in each PR, read a few lessons of each kind for gross errors: the wrong language,
   nonsense, a wrong answer key, an exam that does not match the lesson. When a guide could have
   prevented the error, fix the guide in the same PR.
+- **Answer keys:** the validators cannot tell whether a learner who answers correctly is marked
+  right, and most review findings on the first 216 lessons were exactly that: a second correct
+  answer the key rejected. All 432 lessons were reviewed level by level by model readers, who
+  tried to break every scored item and checked the language, translations, facts and level fit.
+  An editor judged and fixed each finding, a second reader checked every edit, and a last pass
+  tried the answer keys again. What the reviews kept finding is in the prompt's
+  "What the checks cannot see" (`apps/api/scripts/lessons/prompt.ts`).
 
 ---
 

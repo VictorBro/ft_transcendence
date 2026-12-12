@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 2,
+  "id": "de-introducing-someone",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Jemanden vorstellen",
+  "objective": {
+    "en": "Introduce friends, family or colleagues and react when someone is introduced to you.",
+    "fr": "Présenter des amis, de la famille ou des collègues et réagir quand on te présente quelqu’un.",
+    "de": "Freunde, Familie oder Kollegen vorstellen und reagieren, wenn dir jemand vorgestellt wird."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:16:26.508Z",
+    "inputHashes": { "outline": "c6d2aef2f9208ef920aca5fee75ca64e09df954377ca2f727daffb8234fdbba9" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "At Sara’s birthday party, Lea and Tom meet and introduce the people they came with.",
+    "fr": "À l’anniversaire de Sara, Lea et Tom se rencontrent et présentent les personnes qui les accompagnent.",
+    "de": "Auf Saras Geburtstagsparty lernen sich Lea und Tom kennen und stellen ihre Begleiter vor."
+  },
+  "coverageNotes": {
+    "en": "Introducing one person (Das ist) and several people (Das sind), with relations such as meine Schwester or mein Kollege; asking Kennst du schon …?; reacting with Freut mich!, Mich auch! and Wir kennen uns schon.",
+    "fr": "Présenter une personne (Das ist) et plusieurs personnes (Das sind), avec des liens comme meine Schwester ou mein Kollege ; demander Kennst du schon … ? ; réagir avec Freut mich!, Mich auch! et Wir kennen uns schon.",
+    "de": "Eine Person (Das ist) und mehrere Personen (Das sind) vorstellen, mit Beziehungen wie meine Schwester oder mein Kollege; Kennst du schon …? fragen; mit Freut mich!, Mich auch! und Wir kennen uns schon reagieren."
+  },
+  "prerequisites": [
+    {
+      "en": "mein and meine before a noun (mein Bruder, meine Schwester).",
+      "fr": "mein et meine devant un nom (mein Bruder, meine Schwester).",
+      "de": "mein und meine vor einem Nomen (mein Bruder, meine Schwester)."
+    }
+  ],
+  "roles": [
+    { "id": "lea", "label": "Lea", "translation": { "en": "Lea", "fr": "Lea" } },
+    { "id": "tom", "label": "Tom", "translation": { "en": "Tom", "fr": "Tom" } }
+  ],
+  "expressions": [
+    {
+      "id": "das-ist",
+      "text": "Das ist",
+      "openEnd": true,
+      "translations": { "en": ["This is"], "fr": ["Voici", "C’est"] },
+      "explanation": {
+        "en": "Introduces one person: Das ist + the name or who the person is (meine Schwester, mein Kollege).",
+        "fr": "Présente une personne : Das ist + le prénom ou qui est la personne (meine Schwester, mein Kollege).",
+        "de": "Stellt eine Person vor: Das ist + der Name oder wer die Person ist (meine Schwester, mein Kollege)."
+      },
+      "example": {
+        "text": "Das ist meine Schwester Mia.",
+        "translation": { "en": "This is my sister Mia.", "fr": "Voici ma sœur Mia." }
+      }
+    },
+    {
+      "id": "das-sind",
+      "text": "Das sind",
+      "openEnd": true,
+      "translations": { "en": ["These are"], "fr": ["Ce sont"] },
+      "explanation": {
+        "en": "Introduces two or more people: Das sind + plural (meine Eltern).",
+        "fr": "Présente deux personnes ou plus : Das sind + pluriel (meine Eltern).",
+        "de": "Stellt zwei oder mehr Personen vor: Das sind + Plural (meine Eltern)."
+      },
+      "example": {
+        "text": "Das sind meine Eltern.",
+        "translation": { "en": "These are my parents.", "fr": "Ce sont mes parents." }
+      }
+    },
+    {
+      "id": "kennst-du-schon",
+      "text": "Kennst du schon",
+      "openEnd": true,
+      "translations": { "en": ["Do you already know …?"], "fr": ["Tu connais déjà … ?"] },
+      "explanation": {
+        "en": "Asks if someone has already met a person, informally (du). Formal: Kennen Sie schon …?",
+        "fr": "Demande si quelqu’un connaît déjà une personne, entre amis (du). Poli : Kennen Sie schon … ?",
+        "de": "Fragt, ob jemand eine Person schon kennt, informell (du). Formell: Kennen Sie schon …?"
+      },
+      "example": {
+        "text": "Kennst du schon meine Freundin Lisa?",
+        "translation": {
+          "en": "Do you already know my friend Lisa?",
+          "fr": "Tu connais déjà mon amie Lisa ?"
+        }
+      }
+    },
+    {
+      "id": "freut-mich",
+      "text": "Freut mich!",
+      "openEnd": false,
+      "translations": { "en": ["Nice to meet you!"], "fr": ["Enchanté(e) !"] },
+      "explanation": {
+        "en": "The usual reply when someone is introduced to you, with du or Sie. Freut mich sehr! is a little warmer.",
+        "fr": "La réponse habituelle quand on te présente quelqu’un, avec du ou Sie. Freut mich sehr! est un peu plus chaleureux.",
+        "de": "Die übliche Antwort, wenn dir jemand vorgestellt wird, mit du oder Sie. Freut mich sehr! ist etwas herzlicher."
+      },
+      "example": {
+        "text": "Guten Tag, Frau Weber. Freut mich!",
+        "translation": {
+          "en": "Hello, Ms Weber. Nice to meet you!",
+          "fr": "Bonjour, Madame Weber. Enchanté !"
+        }
+      }
+    },
+    {
+      "id": "mich-auch",
+      "text": "Mich auch!",
+      "openEnd": false,
+      "translations": { "en": ["Likewise!", "Me too!"], "fr": ["Moi de même !", "Moi aussi !"] },
+      "explanation": {
+        "en": "Short reply to Freut mich!: you are pleased to meet the other person too.",
+        "fr": "Réponse courte à Freut mich! : toi aussi, tu es ravi de la rencontre.",
+        "de": "Kurze Antwort auf Freut mich!: Du freust dich auch."
+      },
+      "example": {
+        "text": "Mich auch, Tom!",
+        "translation": { "en": "Likewise, Tom!", "fr": "Moi de même, Tom !" }
+      }
+    },
+    {
+      "id": "wir-kennen-uns",
+      "text": "Wir kennen uns schon.",
+      "openEnd": false,
+      "translations": { "en": ["We already know each other."], "fr": ["On se connaît déjà."] },
+      "explanation": {
+        "en": "Says that you have already met, so no introduction is needed.",
+        "fr": "Dit que vous vous êtes déjà rencontrés : pas besoin de présentation.",
+        "de": "Sagt, dass ihr euch schon kennt: Eine Vorstellung ist nicht nötig."
+      },
+      "example": {
+        "text": "Hallo, Paul! Wir kennen uns schon.",
+        "translation": {
+          "en": "Hello, Paul! We already know each other.",
+          "fr": "Salut, Paul ! On se connaît déjà."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "schwester",
+      "term": "Schwester",
+      "teachingForm": "die Schwester",
+      "translations": { "en": ["sister"], "fr": ["sœur"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Schwester. With mein: meine Schwester.",
+        "fr": "Nom féminin : die Schwester. Avec mein : meine Schwester.",
+        "de": "Feminines Nomen: die Schwester. Mit mein: meine Schwester."
+      },
+      "example": {
+        "text": "Meine Schwester heißt Mia.",
+        "translation": { "en": "My sister is called Mia.", "fr": "Ma sœur s’appelle Mia." }
+      }
+    },
+    {
+      "id": "bruder",
+      "term": "Bruder",
+      "teachingForm": "der Bruder",
+      "translations": { "en": ["brother"], "fr": ["frère"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Bruder. With mein: mein Bruder.",
+        "fr": "Nom masculin : der Bruder. Avec mein : mein Bruder.",
+        "de": "Maskulines Nomen: der Bruder. Mit mein: mein Bruder."
+      },
+      "example": {
+        "text": "Mein Bruder wohnt in Hamburg.",
+        "translation": {
+          "en": "My brother lives in Hamburg.",
+          "fr": "Mon frère habite à Hambourg."
+        }
+      }
+    },
+    {
+      "id": "kollege",
+      "term": "Kollege",
+      "teachingForm": "der Kollege",
+      "translations": { "en": ["colleague"], "fr": ["collègue"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Kollege. For a woman: die Kollegin.",
+        "fr": "Nom masculin : der Kollege. Pour une femme : die Kollegin.",
+        "de": "Maskulines Nomen: der Kollege. Für eine Frau: die Kollegin."
+      },
+      "example": {
+        "text": "Herr Demir ist mein Kollege.",
+        "translation": { "en": "Mr Demir is my colleague.", "fr": "M. Demir est mon collègue." }
+      }
+    },
+    {
+      "id": "freundin",
+      "term": "Freundin",
+      "teachingForm": "die Freundin",
+      "translations": { "en": ["friend"], "fr": ["amie"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Freundin, a female friend. For a man: der Freund.",
+        "fr": "Nom féminin : die Freundin, une amie. Pour un homme : der Freund.",
+        "de": "Feminines Nomen: die Freundin. Für einen Mann: der Freund."
+      },
+      "example": {
+        "text": "Anna ist eine Freundin aus Berlin.",
+        "translation": {
+          "en": "Anna is a friend from Berlin.",
+          "fr": "Anna est une amie de Berlin."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -182,12 +182,12 @@
                 {
                   "lineId": "line-8",
                   "roleId": "lena",
-                  "text": "Super! Tschüs, Tom.",
+                  "text": "Super! Tschüss, Tom.",
                   "translation": { "en": "Great! Bye, Tom.", "fr": "Super ! Salut, Tom." },
                   "note": {
-                    "en": "Tschüs is an informal goodbye.",
-                    "fr": "Tschüs est un au revoir informel.",
-                    "de": "Tschüs ist eine informelle Verabschiedung."
+                    "en": "Tschüss is an informal goodbye.",
+                    "fr": "Tschüss est un au revoir informel.",
+                    "de": "Tschüss ist eine informelle Verabschiedung."
                   },
                   "expressionIds": []
                 }
@@ -727,7 +727,7 @@
               "roleId": "tom",
               "options": [
                 { "optionId": "o1", "text": "Hallo! Wie heißt du?" },
-                { "optionId": "o2", "text": "Tschüs, Lena!" },
+                { "optionId": "o2", "text": "Tschüss, Lena!" },
                 { "optionId": "o3", "text": "Ich wohne in Wien." },
                 { "optionId": "o4", "text": "Ich komme aus Wien." }
               ],
@@ -791,7 +791,7 @@
                 { "optionId": "o1", "text": "Hallo, Lena! Woher kommst du?" },
                 { "optionId": "o2", "text": "Wie heißt du?" },
                 { "optionId": "o3", "text": "Ich heiße Lena." },
-                { "optionId": "o4", "text": "Tschüs, Lena!" }
+                { "optionId": "o4", "text": "Tschüss, Lena!" }
               ],
               "answerOptionId": "o1",
               "answerExplanation": {
@@ -851,7 +851,7 @@
               "roleId": "tom",
               "options": [
                 { "optionId": "o1", "text": "Aha! Wo wohnst du?" },
-                { "optionId": "o2", "text": "Tschüs, Lena!" },
+                { "optionId": "o2", "text": "Tschüss, Lena!" },
                 { "optionId": "o3", "text": "Ich komme aus Polen." },
                 { "optionId": "o4", "text": "Woher kommst du?" }
               ],
@@ -955,16 +955,15 @@
               "context": { "roleId": "lena", "text": "Ich komme aus Spanien." },
               "roleId": "tom",
               "tokens": [
-                { "tokenId": "t1", "text": "Aha!" },
-                { "tokenId": "t2", "text": "Und" },
-                { "tokenId": "t3", "text": "wo" },
-                { "tokenId": "t4", "text": "wohnst" },
-                { "tokenId": "t5", "text": "du?" },
-                { "tokenId": "t6", "text": "wohne" },
-                { "tokenId": "t7", "text": "woher" }
+                { "tokenId": "t1", "text": "Aha! Und" },
+                { "tokenId": "t2", "text": "wo" },
+                { "tokenId": "t3", "text": "wohnst" },
+                { "tokenId": "t4", "text": "du?" },
+                { "tokenId": "t5", "text": "wohne" },
+                { "tokenId": "t6", "text": "woher" }
               ],
-              "distractorTokenIds": ["t6", "t7"],
-              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
               "answerExplanation": {
                 "en": "Wo asks where, and after du the verb ends in -st: wohnst.",
                 "fr": "Wo demande où, et après du le verbe finit en -st : wohnst.",
@@ -990,23 +989,23 @@
                 {
                   "lineId": "exam-line-1",
                   "roleId": "lena",
-                  "before": "Guten Tag!",
-                  "translation": { "en": "Good day!", "fr": "Bonjour !" },
+                  "before": "Hallo!",
+                  "translation": { "en": "Hi!", "fr": "Salut !" },
                   "gap": null,
                   "after": ""
                 },
                 {
                   "lineId": "exam-line-2",
                   "roleId": "tom",
-                  "before": "Guten Tag!",
+                  "before": "Hallo, ich bin neu hier.",
                   "translation": {
-                    "en": "Good day! What is your name?",
-                    "fr": "Bonjour ! Comment tu t’appelles ?"
+                    "en": "Hi, I am new here. What is your name?",
+                    "fr": "Salut, je suis nouveau ici. Comment tu t’appelles ?"
                   },
                   "gap": {
                     "gapId": "gap-1",
                     "expressionId": "wie-heisst-du",
-                    "accepted": { "answers": ["Wie heißt du", "wie heißt du"] },
+                    "accepted": { "answers": ["Wie heißt du", "Wie ist dein Name"] },
                     "answerExplanation": {
                       "en": "He asks her name: Wie heißt du?",
                       "fr": "Il lui demande son nom : Wie heißt du ?",
@@ -1026,7 +1025,7 @@
                   "gap": {
                     "gapId": "gap-2",
                     "expressionId": "ich-heisse",
-                    "accepted": { "answers": ["Ich heiße", "ich heiße", "Ich bin", "ich bin"] },
+                    "accepted": { "answers": ["Ich heiße", "Ich bin", "Mein Name ist"] },
                     "answerExplanation": {
                       "en": "She says her name: Ich heiße Lena.",
                       "fr": "Elle dit son nom : Ich heiße Lena.",
@@ -1057,14 +1056,7 @@
                   "gap": {
                     "gapId": "gap-3",
                     "expressionId": "woher-kommst-du",
-                    "accepted": {
-                      "answers": [
-                        "Woher kommst du",
-                        "woher kommst du",
-                        "Woher bist du",
-                        "woher bist du"
-                      ]
-                    },
+                    "accepted": { "answers": ["Woher kommst du", "Woher bist du"] },
                     "answerExplanation": {
                       "en": "She asks about his origin: Woher kommst du?",
                       "fr": "Elle lui demande son origine : Woher kommst du ?",
@@ -1081,9 +1073,7 @@
                   "gap": {
                     "gapId": "gap-4",
                     "expressionId": "ich-komme-aus",
-                    "accepted": {
-                      "answers": ["Ich komme aus", "ich komme aus", "Ich bin aus", "ich bin aus"]
-                    },
+                    "accepted": { "answers": ["Ich komme aus", "Ich bin aus"] },
                     "answerExplanation": {
                       "en": "He says where he is from: Ich komme aus Italien.",
                       "fr": "Il dit d’où il vient : Ich komme aus Italien.",
@@ -1117,7 +1107,7 @@
                 {
                   "lineId": "exam-line-9",
                   "roleId": "lena",
-                  "before": "Ich wohne in Berlin. Tschüs, Tom!",
+                  "before": "Ich wohne in Berlin. Tschüss, Tom!",
                   "translation": {
                     "en": "I live in Berlin. Bye, Tom!",
                     "fr": "J’habite à Berlin. Salut, Tom !"
@@ -1128,7 +1118,7 @@
                 {
                   "lineId": "exam-line-10",
                   "roleId": "tom",
-                  "before": "Tschüs, Lena!",
+                  "before": "Tschüss, Lena!",
                   "translation": { "en": "Bye, Lena!", "fr": "Salut, Lena !" },
                   "gap": null,
                   "after": ""

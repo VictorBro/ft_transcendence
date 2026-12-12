@@ -67,7 +67,7 @@
     {
       "id": "keen",
       "term": "be keen on",
-      "translations": { "fr": ["être enthousiaste pour"], "de": ["sehr gern mögen"] },
+      "translations": { "fr": ["être amateur de", "aimer beaucoup"], "de": ["sehr gern mögen"] },
       "wordClass": "phrase",
       "genders": [],
       "number": null,
@@ -80,7 +80,7 @@
       "context": {
         "sentence": "My sister is really keen on hiking.",
         "translation": {
-          "fr": "Ma sœur est vraiment enthousiaste pour la randonnée.",
+          "fr": "Ma sœur aime vraiment beaucoup la randonnée.",
           "de": "Meine Schwester mag Wandern wirklich sehr."
         }
       },
@@ -92,7 +92,7 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "fr": "être amateur de (k…)", "de": "sehr gern mögen (k…)" },
       "gap": {
         "before": "My sister is really ",
         "after": " hiking.",
@@ -100,7 +100,7 @@
         "referenceTargetIds": ["keen", "stand", "thing", "bear"],
         "explanation": {
           "en": "Keen on fits: she is enthusiastic about hiking.",
-          "fr": "Keen on convient : elle est enthousiaste pour la randonnée.",
+          "fr": "Keen on convient : elle aime beaucoup la randonnée.",
           "de": "Keen on passt: Sie ist vom Wandern begeistert."
         }
       },
@@ -109,7 +109,7 @@
     {
       "id": "into",
       "term": "be into",
-      "translations": { "fr": ["être branché par"], "de": ["stehen auf"] },
+      "translations": { "fr": ["être à fond dans"], "de": ["stehen auf"] },
       "wordClass": "phrase",
       "genders": [],
       "number": null,
@@ -122,7 +122,7 @@
       "context": {
         "sentence": "He is really into old vinyl records.",
         "translation": {
-          "fr": "Il est vraiment branché vieux vinyles.",
+          "fr": "Il est vraiment à fond dans les vieux vinyles.",
           "de": "Er steht total auf alte Schallplatten."
         }
       },
@@ -134,7 +134,7 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "fr": "être à fond dans (i…)", "de": "stehen auf (i…)" },
       "gap": {
         "before": "He is really ",
         "after": " old vinyl records; he buys a new one every week.",
@@ -175,8 +175,8 @@
         "de": "Be fond of bedeutet, jemanden oder etwas auf warme, zärtliche Weise zu mögen."
       },
       "genderExplanation": null,
-      "matchingLabel": null,
-      "examPrompt": null,
+      "matchingLabel": { "fr": "avoir de l'affection pour", "de": "gernhaben (mit Zuneigung)" },
+      "examPrompt": { "fr": "avoir de l'affection pour (f…)", "de": "gernhaben (f…)" },
       "gap": {
         "before": "I am very ",
         "after": " my grandmother's cat.",
@@ -198,7 +198,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "be crazy about",
-      "examForms": ["be crazy about", "crazy about"],
+      "examForms": ["be crazy about", "crazy about", "be mad about", "mad about"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/bi ˈkreɪzi əˈbaʊt/",
@@ -222,12 +222,12 @@
       "gap": {
         "before": "She is ",
         "after": " horror films; she watches one every night and never gets tired of them.",
-        "accepted": { "answers": ["crazy about"] },
+        "accepted": { "answers": ["crazy about", "mad about"] },
         "referenceTargetIds": ["crazy", "bear", "fan", "sick"],
         "explanation": {
-          "en": "Crazy about fits: she loves horror films and watches one every night.",
-          "fr": "Crazy about convient : elle adore les films d'horreur et en regarde un chaque soir.",
-          "de": "Crazy about passt: Sie liebt Horrorfilme und sieht jeden Abend einen."
+          "en": "Crazy about (or mad about) fits: she loves horror films and watches one every night.",
+          "fr": "Crazy about (ou mad about) convient : elle adore les films d'horreur et en regarde un chaque soir.",
+          "de": "Crazy about (oder mad about) passt: Sie liebt Horrorfilme und sieht jeden Abend einen."
         }
       },
       "listeningOptionTargetIds": ["crazy", "keen", "into", "fond"]
@@ -260,7 +260,7 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "fr": "être passionné par (p…)", "de": "eine Leidenschaft haben für (p…)" },
       "gap": {
         "before": "Tom is ",
         "after": " saving the planet; he gives all his free time to it.",
@@ -282,7 +282,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "can't get enough of",
-      "examForms": ["can't get enough of"],
+      "examForms": ["can't get enough of", "cannot get enough of"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/kɑːnt ɡet ɪˈnʌf əv/",
@@ -302,14 +302,17 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "fr": "ne pas se lasser de (can't g…)",
+        "de": "nicht genug bekommen von (can't g…)"
+      },
       "gap": {
-        "before": "These cookies are great. I ",
+        "before": "These biscuits are great. I ",
         "after": " them!",
         "accepted": { "answers": ["can't get enough of", "cannot get enough of"] },
         "referenceTargetIds": ["enough", "keen", "notime", "thing"],
         "explanation": {
-          "en": "Can't get enough of fits: you love the cookies and want more.",
+          "en": "Can't get enough of fits: you love the biscuits and want more.",
           "fr": "Can't get enough of convient : tu adores les biscuits et en veux encore.",
           "de": "Can't get enough of passt: Du liebst die Kekse und willst mehr."
         }
@@ -324,7 +327,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "can't stand",
-      "examForms": ["can't stand"],
+      "examForms": ["can't stand", "cannot stand"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/kɑːnt stænd/",
@@ -344,7 +347,10 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "fr": "ne pas supporter (can't s…)",
+        "de": "nicht ausstehen können (can't s…)"
+      },
       "gap": {
         "before": "I ",
         "after": " waiting in long queues.",
@@ -366,7 +372,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "can't bear",
-      "examForms": ["can't bear"],
+      "examForms": ["can't bear", "cannot bear"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/kɑːnt beə/",
@@ -385,8 +391,14 @@
         "de": "Can't bear ist eine etwas förmlichere Art zu sagen, dass du etwas nicht aushältst."
       },
       "genderExplanation": null,
-      "matchingLabel": null,
-      "examPrompt": null,
+      "matchingLabel": {
+        "fr": "ne pas pouvoir tolérer (plus soutenu)",
+        "de": "nicht ertragen können (förmlicher)"
+      },
+      "examPrompt": {
+        "fr": "ne pas pouvoir tolérer (can't b…)",
+        "de": "nicht ertragen können (can't b…)"
+      },
       "gap": {
         "before": "I ",
         "after": " the noise of the traffic at night.",
@@ -408,7 +420,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "not my thing",
-      "examForms": ["not my thing"],
+      "examForms": ["not my thing", "it's not my thing", "it is not my thing", "it isn't my thing"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/nɒt maɪ θɪŋ/",
@@ -445,7 +457,7 @@
     {
       "id": "fan",
       "term": "not a big fan of",
-      "translations": { "fr": ["ne pas être fan de"], "de": ["kein großer Fan von"] },
+      "translations": { "fr": ["ne pas être un grand fan de"], "de": ["kein großer Fan von"] },
       "wordClass": "phrase",
       "genders": [],
       "number": null,
@@ -458,7 +470,7 @@
       "context": {
         "sentence": "I'm not a big fan of spicy food.",
         "translation": {
-          "fr": "Je ne suis pas fan de la nourriture épicée.",
+          "fr": "Je ne suis pas un grand fan de la nourriture épicée.",
           "de": "Ich bin kein großer Fan von scharfem Essen."
         }
       },
@@ -512,7 +524,7 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "fr": "en avoir marre de (s…)", "de": "die Nase voll haben von (s…)" },
       "gap": {
         "before": "I'm ",
         "after": " eating the same lunch every day; I want something different.",
@@ -554,7 +566,10 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "fr": "ne pas avoir de patience pour (have no t…)",
+        "de": "nichts übrig haben für (have no t…)"
+      },
       "gap": {
         "before": "I ",
         "after": " people who are always late.",

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 2,
+  "id": "en-introducing-someone",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Introducing someone",
+  "objective": {
+    "en": "Introduce a friend or a family member, ask who someone is, and reply when someone is introduced to you.",
+    "fr": "Présenter un ami ou un membre de ta famille, demander qui est quelqu’un et répondre quand on te présente quelqu’un.",
+    "de": "Einen Freund oder ein Familienmitglied vorstellen, fragen, wer jemand ist, und antworten, wenn dir jemand vorgestellt wird."
+  },
+  "estimatedMinutes": 14,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:07:29.344Z",
+    "inputHashes": { "outline": "c322bad9fc41ff2783e4a1c0045e8a4eb15159d9bec7b977d366c25cd67c3867" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "At Mia’s birthday party, Lucy meets Anna, Mia’s mum, and they introduce their children.",
+    "fr": "À l’anniversaire de Mia, Lucy rencontre Anna, la mère de Mia, et elles présentent leurs enfants.",
+    "de": "Auf Mias Geburtstagsfeier lernt Lucy Anna, Mias Mutter, kennen, und sie stellen sich ihre Kinder vor."
+  },
+  "coverageNotes": {
+    "en": "Introducing someone (This is my friend Tom, This is my sister), preparing an introduction (Have you met…?), asking who someone is (Is this your…?), and the two replies: Nice to meet you. and Nice to meet you, too.",
+    "fr": "Présenter quelqu’un (This is my friend Tom, This is my sister), préparer une présentation (Have you met…?), demander qui est quelqu’un (Is this your…?) et les deux réponses : Nice to meet you. et Nice to meet you, too.",
+    "de": "Jemanden vorstellen (This is my friend Tom, This is my sister), eine Vorstellung vorbereiten (Have you met…?), fragen, wer jemand ist (Is this your…?), und die zwei Antworten: Nice to meet you. und Nice to meet you, too."
+  },
+  "prerequisites": [],
+  "roles": [
+    { "id": "anna", "label": "Anna", "translation": { "fr": "Anna", "de": "Anna" } },
+    { "id": "lucy", "label": "Lucy", "translation": { "fr": "Lucy", "de": "Lucy" } }
+  ],
+  "expressions": [
+    {
+      "id": "this-is",
+      "text": "This is",
+      "openEnd": true,
+      "translations": { "fr": ["Je te présente", "Voici"], "de": ["Das ist"] },
+      "explanation": {
+        "en": "Use This is + a name or a person to introduce someone: This is my sister.",
+        "fr": "Utilise This is + un nom ou une personne pour présenter quelqu’un : This is my sister.",
+        "de": "Mit This is + Name oder Person stellst du jemanden vor: This is my sister."
+      },
+      "example": {
+        "text": "This is my friend Tom.",
+        "translation": { "fr": "Je te présente mon ami Tom.", "de": "Das ist mein Freund Tom." }
+      }
+    },
+    {
+      "id": "nice-to-meet-you",
+      "text": "Nice to meet you.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Enchanté.", "Enchantée."],
+        "de": ["Freut mich.", "Schön, dich kennenzulernen."]
+      },
+      "explanation": {
+        "en": "Say it when you meet someone for the first time.",
+        "fr": "Dis-le quand tu rencontres quelqu’un pour la première fois.",
+        "de": "Sag das, wenn du jemanden zum ersten Mal triffst."
+      },
+      "example": {
+        "text": "Hello, Kate. Nice to meet you.",
+        "translation": { "fr": "Bonjour, Kate. Enchanté.", "de": "Hallo, Kate. Freut mich." }
+      }
+    },
+    {
+      "id": "nice-to-meet-you-too",
+      "text": "Nice to meet you, too.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Moi aussi, enchanté.", "Enchanté également.", "Moi de même."],
+        "de": ["Freut mich auch."]
+      },
+      "explanation": {
+        "en": "The reply when the other person says Nice to meet you first.",
+        "fr": "La réponse quand l’autre personne dit d’abord Nice to meet you.",
+        "de": "Die Antwort, wenn die andere Person zuerst Nice to meet you sagt."
+      },
+      "example": {
+        "text": "Hi, Sam. Nice to meet you, too.",
+        "translation": {
+          "fr": "Salut, Sam. Moi aussi, enchanté.",
+          "de": "Hallo, Sam. Freut mich auch."
+        }
+      }
+    },
+    {
+      "id": "have-you-met",
+      "text": "Have you met",
+      "openEnd": true,
+      "translations": { "fr": ["Tu connais déjà"], "de": ["Kennst du schon"] },
+      "explanation": {
+        "en": "Ask it before you introduce someone: Have you met my brother?",
+        "fr": "Pose cette question avant de présenter quelqu’un : Have you met my brother?",
+        "de": "Frag das, bevor du jemanden vorstellst: Have you met my brother?"
+      },
+      "example": {
+        "text": "Have you met my parents?",
+        "translation": {
+          "fr": "Tu connais déjà mes parents ?",
+          "de": "Kennst du schon meine Eltern?"
+        }
+      }
+    },
+    {
+      "id": "is-this-your",
+      "text": "Is this your",
+      "openEnd": true,
+      "translations": { "fr": ["C’est ton", "C’est ta"], "de": ["Ist das dein", "Ist das deine"] },
+      "explanation": {
+        "en": "Ask who the person with someone is: Is this your son?",
+        "fr": "Pour demander qui est la personne avec quelqu’un : Is this your son?",
+        "de": "So fragst du, wer die Person bei jemandem ist: Is this your son?"
+      },
+      "example": {
+        "text": "Is this your sister?",
+        "translation": { "fr": "C’est ta sœur ?", "de": "Ist das deine Schwester?" }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

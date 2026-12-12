@@ -47,9 +47,9 @@
       },
       "targetIds": ["eprouver", "nourrir", "essuyer", "encourir"],
       "introduction": {
-        "en": "These verbs say what a person **feels** or **undergoes**, instead of a flat avoir:\n\n- `éprouver une crainte`\n- `nourrir un espoir`\n- `essuyer un revers`\n- `encourir une peine`",
-        "fr": "Ces verbes disent ce qu’une personne **ressent** ou **subit**, au lieu d’un simple avoir :\n\n- `éprouver une crainte`\n- `nourrir un espoir`\n- `essuyer un revers`\n- `encourir une peine`",
-        "de": "Diese Verben sagen, was jemand **empfindet** oder **erleidet**, statt eines blassen avoir:\n\n- `éprouver une crainte`\n- `nourrir un espoir`\n- `essuyer un revers`\n- `encourir une peine`"
+        "en": "These verbs say what a person **feels** or **undergoes**, instead of a flat avoir:\n\n- `éprouver une crainte`\n- `nourrir un espoir`\n- `essuyer un échec`\n- `encourir une peine`",
+        "fr": "Ces verbes disent ce qu’une personne **ressent** ou **subit**, au lieu d’un simple avoir :\n\n- `éprouver une crainte`\n- `nourrir un espoir`\n- `essuyer un échec`\n- `encourir une peine`",
+        "de": "Diese Verben sagen, was jemand **empfindet** oder **erleidet**, statt eines blassen avoir:\n\n- `éprouver une crainte`\n- `nourrir un espoir`\n- `essuyer un échec`\n- `encourir une peine`"
       }
     },
     {
@@ -111,8 +111,8 @@
       "genderExplanation": null,
       "matchingLabel": null,
       "examPrompt": {
-        "en": "to feel (a fear, a feeling)",
-        "de": "empfinden (eine Furcht, ein Gefühl)"
+        "en": "to feel (a fear, a need); also: to put to the test",
+        "de": "empfinden (eine Furcht, ein Bedürfnis); auch: auf die Probe stellen"
       },
       "gap": {
         "before": "Devant tant de misère, elle ne put s’empêcher d’",
@@ -166,7 +166,7 @@
       "gap": {
         "before": "Depuis des années, elle ",
         "after": " l’espoir de revoir son village natal.",
-        "accepted": { "answers": ["nourrit"] },
+        "accepted": { "answers": ["nourrit", "nourrissait"] },
         "referenceTargetIds": ["nourrir", "commettre", "effectuer", "encourir"],
         "explanation": {
           "en": "Only nourrir fits: one harbours a hope over a long time.",
@@ -179,7 +179,7 @@
     {
       "id": "essuyer",
       "term": "essuyer",
-      "translations": { "en": ["to suffer (a setback)", "to endure"], "de": ["erleiden"] },
+      "translations": { "en": ["to suffer (a failure, losses)", "to endure"], "de": ["erleiden"] },
       "wordClass": "verb",
       "genders": [],
       "number": null,
@@ -198,25 +198,25 @@
       },
       "ambiguityNote": null,
       "explanation": {
-        "en": "Essuyer un échec, un revers or des pertes means to undergo a setback and go through it.",
-        "fr": "Essuyer un échec, un revers ou des pertes, c’est subir une épreuve et la traverser.",
-        "de": "Essuyer un échec, un revers oder des pertes heißt, einen Rückschlag zu erleiden und durchzustehen."
+        "en": "Essuyer un échec or des pertes means to undergo a failure or losses and live through them.",
+        "fr": "Essuyer un échec ou des pertes, c’est subir une épreuve et la traverser.",
+        "de": "Essuyer un échec oder des pertes heißt, einen Misserfolg oder Verluste zu erleiden und durchzustehen."
       },
       "genderExplanation": null,
       "matchingLabel": null,
       "examPrompt": {
-        "en": "to suffer (a setback, losses)",
-        "de": "erleiden (einen Rückschlag, Verluste)"
+        "en": "to suffer (a failure, losses); literally ‘to wipe’",
+        "de": "erleiden (einen Misserfolg, Verluste); wörtlich „abwischen“"
       },
       "gap": {
         "before": "L’entreprise a ",
-        "after": " plusieurs revers successifs sur le marché asiatique.",
-        "accepted": { "answers": ["essuyé"] },
+        "after": " plusieurs échecs successifs sur le marché asiatique.",
+        "accepted": { "answers": ["essuyé", "subi"] },
         "referenceTargetIds": ["essuyer", "formuler", "dresser", "mener"],
         "explanation": {
-          "en": "Only essuyer fits: a company undergoes setbacks.",
-          "fr": "Seul essuyer convient : une entreprise subit des revers.",
-          "de": "Nur essuyer passt: Ein Unternehmen erleidet Rückschläge."
+          "en": "Essuyer fits: a company undergoes failures. Subir des échecs is also correct.",
+          "fr": "Essuyer convient : une entreprise subit des échecs. Subir des échecs est aussi correct.",
+          "de": "Essuyer passt: Ein Unternehmen erleidet Misserfolge. Subir des échecs ist auch richtig."
         }
       },
       "listeningOptionTargetIds": ["eprouver", "essuyer", "effectuer", "emettre"]
@@ -256,7 +256,7 @@
       "gap": {
         "before": "Quiconque falsifie ces documents ",
         "after": " une peine de trois ans de prison.",
-        "accepted": { "answers": ["encourt"] },
+        "accepted": { "answers": ["encourt", "encourra"] },
         "referenceTargetIds": ["encourir", "nourrir", "formuler", "fournir"],
         "explanation": {
           "en": "Only encourir fits: the offender exposes himself to a penalty.",
@@ -385,18 +385,18 @@
       "genderExplanation": null,
       "matchingLabel": null,
       "examPrompt": {
-        "en": "to conduct (an investigation, a campaign)",
-        "de": "führen (eine Untersuchung, eine Kampagne)"
+        "en": "to conduct (an investigation, a campaign); also: to be ahead (in a match)",
+        "de": "führen (eine Untersuchung, eine Kampagne); auch: (im Spiel) vorn liegen"
       },
       "gap": {
         "before": "La police ",
         "after": " depuis trois mois une enquête approfondie sur cette affaire.",
-        "accepted": { "answers": ["mène"] },
+        "accepted": { "answers": ["mène", "menait", "conduit", "conduisait"] },
         "referenceTargetIds": ["mener", "eprouver", "encourir", "dresser"],
         "explanation": {
-          "en": "Only mener fits: an investigation is conducted over time.",
-          "fr": "Seul mener convient : une enquête se mène dans la durée.",
-          "de": "Nur mener passt: Eine Untersuchung wird über längere Zeit geführt."
+          "en": "Mener fits: an investigation is conducted over time. Conduire une enquête is also correct.",
+          "fr": "Mener convient : une enquête se mène dans la durée. Conduire une enquête est aussi correct.",
+          "de": "Mener passt: Eine Untersuchung wird über längere Zeit geführt. Conduire une enquête ist auch richtig."
         }
       },
       "listeningOptionTargetIds": ["nourrir", "fournir", "mener", "encourir"]
@@ -433,8 +433,8 @@
       "genderExplanation": null,
       "matchingLabel": null,
       "examPrompt": {
-        "en": "to provide (an effort, a proof)",
-        "de": "erbringen (eine Anstrengung, einen Beweis)"
+        "en": "to provide (an effort, proof)",
+        "de": "erbringen (eine Leistung, einen Beweis), aufbringen (eine Anstrengung)"
       },
       "gap": {
         "before": "Pour réussir ce projet, il faudra ",
@@ -478,18 +478,29 @@
       "genderExplanation": null,
       "matchingLabel": null,
       "examPrompt": {
-        "en": "to draw up (a report, a list)",
-        "de": "erstellen (eine Bilanz, eine Liste)"
+        "en": "to draw up (a report, a list); also: to train (an animal)",
+        "de": "erstellen (eine Bilanz, eine Liste); auch: (ein Tier) abrichten"
       },
       "gap": {
         "before": "À la fin de l’année, le directeur ",
         "after": " un bilan détaillé des ventes.",
-        "accepted": { "answers": ["dresse"] },
+        "accepted": {
+          "answers": [
+            "dresse",
+            "dressera",
+            "a dressé",
+            "dressait",
+            "établit",
+            "établira",
+            "a établi",
+            "établissait"
+          ]
+        },
         "referenceTargetIds": ["dresser", "essuyer", "encourir", "eprouver"],
         "explanation": {
-          "en": "Only dresser fits: a review is drawn up.",
-          "fr": "Seul dresser convient : un bilan se dresse.",
-          "de": "Nur dresser passt: Eine Bilanz wird erstellt."
+          "en": "Dresser fits: a review is drawn up. Établir un bilan is also correct.",
+          "fr": "Dresser convient : un bilan se dresse. Établir un bilan est aussi correct.",
+          "de": "Dresser passt: Eine Bilanz wird erstellt. Établir un bilan ist auch richtig."
         }
       },
       "listeningOptionTargetIds": ["dresser", "essuyer", "constituer", "formuler"]
@@ -529,7 +540,9 @@
       "gap": {
         "before": "Cette faille de sécurité ",
         "after": " un risque majeur pour les données des clients.",
-        "accepted": { "answers": ["constitue"] },
+        "accepted": {
+          "answers": ["constitue", "constituait", "constituera", "a constitué", "constituerait"]
+        },
         "referenceTargetIds": ["constituer", "eprouver", "nourrir", "commettre"],
         "explanation": {
           "en": "Only constituer fits: the flaw is, in itself, a risk.",
@@ -574,12 +587,12 @@
       "gap": {
         "before": "Le comité a ",
         "after": " plusieurs recommandations précises à l’attention du ministre.",
-        "accepted": { "answers": ["formulé"] },
+        "accepted": { "answers": ["formulé", "émis"] },
         "referenceTargetIds": ["formuler", "essuyer", "encourir", "mener"],
         "explanation": {
-          "en": "Only formuler fits: recommendations are put into precise words.",
-          "fr": "Seul formuler convient : des recommandations s’expriment en termes précis.",
-          "de": "Nur formuler passt: Empfehlungen werden in präzise Worte gefasst."
+          "en": "Formuler fits: recommendations are put into precise words. Émettre des recommandations is also correct.",
+          "fr": "Formuler convient : des recommandations s’expriment en termes précis. Émettre des recommandations est aussi correct.",
+          "de": "Formuler passt: Empfehlungen werden in präzise Worte gefasst. Émettre des recommandations ist auch richtig."
         }
       },
       "listeningOptionTargetIds": ["commettre", "emettre", "constituer", "formuler"]
@@ -606,25 +619,25 @@
       },
       "ambiguityNote": null,
       "explanation": {
-        "en": "Émettre une réserve, un avis or un doute means to put an official opinion into circulation.",
-        "fr": "Émettre une réserve, un avis ou un doute, c’est donner officiellement une opinion.",
-        "de": "Émettre une réserve, un avis oder un doute heißt, offiziell eine Meinung abzugeben."
+        "en": "Émettre une réserve, un avis or un doute means to voice it, in formal language.",
+        "fr": "Émettre une réserve, un avis ou un doute, c’est l’exprimer, dans un registre soutenu.",
+        "de": "Émettre une réserve, un avis oder un doute heißt, sie in gehobener Sprache zu äußern."
       },
       "genderExplanation": null,
       "matchingLabel": null,
       "examPrompt": {
-        "en": "to express (a reservation, an opinion)",
-        "de": "äußern (einen Vorbehalt, eine Meinung)"
+        "en": "to issue (a reservation, an opinion), as one issues a signal",
+        "de": "(einen Vorbehalt, eine Meinung) äußern, so wie man ein Signal aussendet"
       },
       "gap": {
         "before": "Le juge a ",
         "after": " des réserves quant à la recevabilité de la demande.",
-        "accepted": { "answers": ["émis"] },
+        "accepted": { "answers": ["émis", "formulé"] },
         "referenceTargetIds": ["emettre", "encourir", "essuyer", "commettre"],
         "explanation": {
-          "en": "Only émettre fits: reservations are expressed officially.",
-          "fr": "Seul émettre convient : des réserves s’expriment officiellement.",
-          "de": "Nur émettre passt: Vorbehalte werden offiziell geäußert."
+          "en": "Émettre fits: in formal language, one voices reservations with émettre. Formuler des réserves is also correct.",
+          "fr": "Émettre convient : dans un registre soutenu, on émet des réserves. Formuler des réserves est aussi correct.",
+          "de": "Émettre passt: In gehobener Sprache äußert man Vorbehalte mit émettre. Formuler des réserves ist auch richtig."
         }
       },
       "listeningOptionTargetIds": ["eprouver", "essuyer", "effectuer", "emettre"]

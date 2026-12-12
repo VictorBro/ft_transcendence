@@ -76,7 +76,7 @@
       "genders": ["masculine"],
       "number": "singular",
       "teachingForm": "der Partner",
-      "examForms": ["der Partner"],
+      "examForms": ["der Partner", "der Lebenspartner", "der Lebensgefährte"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/ˈpaʁtnɐ/",
@@ -122,7 +122,7 @@
       "genders": ["feminine"],
       "number": "singular",
       "teachingForm": "die Partnerin",
-      "examForms": ["die Partnerin"],
+      "examForms": ["die Partnerin", "die Lebenspartnerin", "die Lebensgefährtin"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/ˈpaʁtnəʁɪn/",
@@ -300,7 +300,7 @@
       "ambiguityNote": null,
       "explanation": {
         "en": "Die Hochzeit is the wedding day or party, not the marriage itself.",
-        "fr": "Die Hochzeit est la cérémonie ou la fête, pas l’union elle-même.",
+        "fr": "Die Hochzeit est le jour du mariage ou la fête, pas l’union elle-même.",
         "de": "Die Hochzeit ist der Tag oder das Fest, nicht die Ehe selbst."
       },
       "genderExplanation": {
@@ -308,8 +308,8 @@
         "fr": "Hochzeit est féminin : die Hochzeit.",
         "de": "Hochzeit ist feminin: die Hochzeit."
       },
-      "matchingLabel": { "en": "wedding", "fr": "la cérémonie de mariage" },
-      "examPrompt": { "en": "wedding", "fr": "la cérémonie de mariage" },
+      "matchingLabel": { "en": "wedding", "fr": "le mariage (le jour de fête)" },
+      "examPrompt": { "en": "wedding", "fr": "le mariage (le jour de fête)" },
       "gap": {
         "before": "Zur ",
         "after": " kommen hundert Gäste.",
@@ -355,7 +355,7 @@
         "de": "Ehe ist feminin: die Ehe."
       },
       "matchingLabel": { "en": "marriage", "fr": "le mariage (l’union)" },
-      "examPrompt": { "en": "marriage", "fr": "le mariage (l’union)" },
+      "examPrompt": { "en": "marriage (the union, not the wedding)", "fr": "le mariage (l’union)" },
       "gap": {
         "before": "Ihre ",
         "after": " dauert schon dreißig Jahre.",
@@ -398,11 +398,14 @@
         "de": "Ehemann ist maskulin: der Ehemann."
       },
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "husband (compound with Ehe-)",
+        "fr": "le mari (mot composé avec Ehe-)"
+      },
       "gap": {
         "before": "Meine Schwester ist verheiratet. Sie und ihr ",
         "after": " haben zwei Kinder.",
-        "accepted": { "answers": ["Ehemann"] },
+        "accepted": { "answers": ["Ehemann", "Mann"] },
         "referenceTargetIds": ["ehemann", "ehefrau", "getrennt", "hochzeit"],
         "explanation": {
           "en": "She is married, and „ihr“ comes before a masculine noun: „Ehemann“.",
@@ -441,11 +444,11 @@
         "de": "Ehefrau ist feminin: die Ehefrau."
       },
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "en": "wife (compound with Ehe-)", "fr": "l’épouse (mot composé avec Ehe-)" },
       "gap": {
         "before": "Herr Weber ist verheiratet. Er und seine ",
         "after": " kommen heute.",
-        "accepted": { "answers": ["Ehefrau"] },
+        "accepted": { "answers": ["Ehefrau", "Frau"] },
         "referenceTargetIds": ["ehefrau", "ehemann", "ehe", "verheiratet"],
         "explanation": {
           "en": "He is married, and „seine“ comes before a feminine noun: „Ehefrau“.",
@@ -566,7 +569,7 @@
       "matchingLabel": null,
       "examPrompt": null,
       "gap": {
-        "before": "Das Gericht hat die Ehe beendet. Sie sind seit einem Jahr ",
+        "before": "Ihre Ehe ist offiziell zu Ende. Sie sind seit einem Jahr ",
         "after": ".",
         "accepted": { "answers": ["geschieden"] },
         "referenceTargetIds": ["geschieden", "heiraten", "hochzeit", "partnerin"],
