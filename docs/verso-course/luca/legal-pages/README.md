@@ -40,7 +40,7 @@ Le mécanisme de langue (le segment `[locale]`, `next-intl`, le `Link` qui garde
 | Fichier | Rôle | Auteur |
 |---|---|---|
 | [privacy/page.tsx](<../../../../apps/web/app/[locale]/(main)/privacy/page.tsx>), [terms/page.tsx](<../../../../apps/web/app/[locale]/(main)/terms/page.tsx>) | Les deux pages. | moi (#26), à la place des pages anglaises de Victor (#2) |
-| [legal-content/index.ts](../../../../apps/web/lib/legal/content/index.ts) | Le registre : une langue donne ses deux documents. | moi (#26), inchangé depuis |
+| [legal/content/index.ts](../../../../apps/web/lib/legal/content/index.ts) | Le registre : une langue donne ses deux documents. | moi (#26), inchangé depuis |
 | [fr.ts](../../../../apps/web/lib/legal/content/fr.ts), [de.ts](../../../../apps/web/lib/legal/content/de.ts) | Le texte français et allemand. | créés par moi (#26), retouchés par Victor et Endrit (section 7) |
 | [en.ts](../../../../apps/web/lib/legal/content/en.ts) | Le texte anglais. | Victor (#2). Dans #26, j'ai seulement déplacé le fichier. |
 | [legal.ts](../../../../apps/web/lib/legal/legal.ts) | Les types, `LEGAL_MINIMUM_CHARACTERS`, trois fonctions d'aide. | Victor (#2). J'y ai déplacé les deux constantes de contact (#26). |
@@ -48,12 +48,12 @@ Le mécanisme de langue (le segment `[locale]`, `next-intl`, le `Link` qui garde
 | [legal-article.tsx](../../../../apps/web/components/legal/legal-article.tsx) | Le composant qui dessine un document. | Victor (#2, #27). J'ai traduit « Last updated » (#26). |
 | [legal-footer.tsx](../../../../apps/web/components/legal/legal-footer.tsx) | Le pied de page avec les deux liens. | Endrit (#20). Je l'ai traduit (#26). Victor l'a simplifié (#27). |
 
-Pourquoi des fichiers de Victor apparaissent à mon nom dans Git : #26 les a déplacés (`lib/legal/content.ts` est devenu `legal-content/en.ts`) et le squash porte mon nom. `git blame` sur `en.ts` montre encore le commit de Victor.
+Pourquoi des fichiers de Victor apparaissent à mon nom dans Git : #26 les a déplacés (`lib/legal-content.ts` est devenu `legal-content/en.ts`) et le squash porte mon nom. `git blame` sur `en.ts` montre encore le commit de Victor.
 
 ```mermaid
 flowchart LR
   PAGE["privacy/page.tsx et terms/page.tsx"]
-  IDX["legal-content/index.ts (getLegalContent)"]
+  IDX["legal/content/index.ts (getLegalContent)"]
   TXT["en.ts, fr.ts, de.ts"]
   LEGAL["legal.ts (types, constantes)"]
   ART["legal-article.tsx"]

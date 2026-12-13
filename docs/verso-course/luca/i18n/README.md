@@ -514,7 +514,7 @@ R : Serveur : `const t = await getTranslations('LoginPage')`. Client : `const t 
 R : On l'écrit dans `en.json`, `fr.json` et `de.json`, au même endroit, puis on appelle `t('laCle')`. Si on en oublie une, `messages.test.ts` échoue.
 
 **Q : Comment ajoute-t-on une langue, par exemple l'espagnol ?**
-R : Ajouter `'es'` à `SUPPORTED_LOCALES` : le routage, le menu et la validation suivent. Créer `messages/es.json` avec toutes les clés. Ajouter `es` dans l'objet `CATALOGUES` de `messages.test.ts`, qui est écrit à la main. Ajouter la clé `LanguageSwitcher.es` dans chaque catalogue. Ajouter `es` à l'enum `Locale` de Prisma, avec une migration. Écrire `lib/legal-content/es.ts`, sinon les pages légales retombent sur l'anglais. Le compilateur signale les autres endroits typés par `Locale`.
+R : Ajouter `'es'` à `SUPPORTED_LOCALES` : le routage, le menu et la validation suivent. Créer `messages/es.json` avec toutes les clés. Ajouter `es` dans l'objet `CATALOGUES` de `messages.test.ts`, qui est écrit à la main. Ajouter la clé `LanguageSwitcher.es` dans chaque catalogue. Ajouter `es` à l'enum `Locale` de Prisma, avec une migration. Écrire `lib/legal/content/es.ts`, sinon les pages légales retombent sur l'anglais. Le compilateur signale les autres endroits typés par `Locale`.
 
 **Q : Comment garantis-tu qu'aucune clé ne manque ?**
 R : Par un test unitaire. Il aplatit chaque catalogue en liste de chemins et compare avec l'anglais, dans les deux sens. Il tourne avec les tests unitaires. Limite : il compare les catalogues entre eux, pas avec le code. Une clé utilisée dans un composant mais absente des trois fichiers ne le fait pas échouer.

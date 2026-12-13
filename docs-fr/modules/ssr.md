@@ -177,9 +177,11 @@ sur le build de production.
   qu'on affirme est ce que le sujet dit du SSR : le premier HTML contient déjà le contenu.
 - **Le SEO est basique.** Des titres, une description, `lang`, `robots.txt`, et les liens `hreflang`
   entre les trois langues : le middleware `next-intl` de [`proxy.ts`](../../apps/web/proxy.ts) ajoute
-  à chaque page un header `Link` qui les contient (`en`, `fr`, `de`, `x-default`). Il n'y a pas de
-  sitemap ni de balises Open Graph. La plupart des pages demandent un
-  compte, donc elles ne sont de toute façon pas faites pour les moteurs de recherche.
+  à chaque page un header `Link` qui les contient (`en`, `fr`, `de`, `x-default`). Le layout racine
+  ([`layout.tsx`](<../../apps/web/app/[locale]/layout.tsx>)) ajoute les balises Open Graph et Twitter
+  card, donc un lien partagé affiche un aperçu dans la langue de l'URL. Il n'y a pas de sitemap. La
+  plupart des pages demandent un compte, donc elles ne sont de toute façon pas faites pour les
+  moteurs de recherche.
 - **Le HTML transporte aussi le catalogue de textes.** Le layout racine passe tout le catalogue de
   la langue de la page aux client components. C'est pour ça que les tests e2e vérifient ce qui est affiché
   avec des locators par rôle, et pas en cherchant une phrase dans le HTML brut (le commentaire dans

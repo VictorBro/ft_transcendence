@@ -80,6 +80,9 @@ services:
       PORT: 3000
       API_INTERNAL_URL: http://api:3001
       NEXT_TELEMETRY_DISABLED: 1
+      # Link previews (og:image) resolve against this host, so each server
+      # points at itself rather than at the main deployment.
+      SITE_DOMAIN: ${SITE_DOMAIN:?set the public hostname, e.g. ft.example.com}
     networks:
       - ft
     restart: unless-stopped

@@ -177,9 +177,10 @@ against the production build.
   claim is the one the subject makes for SSR: the first HTML already holds the content.
 - **SEO is basic.** Titles, a description, `lang`, `robots.txt`, and the `hreflang` links
   between the three languages: the `next-intl` middleware in [`proxy.ts`](../../apps/web/proxy.ts)
-  adds a `Link` header with them (`en`, `fr`, `de`, `x-default`) to every page. There is no
-  sitemap and no Open Graph tags. Most pages need an
-  account, so they are not meant for search engines anyway.
+  adds a `Link` header with them (`en`, `fr`, `de`, `x-default`) to every page. The root layout
+  ([`layout.tsx`](<../../apps/web/app/[locale]/layout.tsx>)) adds Open Graph and Twitter card tags,
+  so a shared link shows a preview in the language of the URL. There is no sitemap. Most pages
+  need an account, so they are not meant for search engines anyway.
 - **The HTML also carries the text catalogue.** The root layout passes the whole catalogue of
   the page's language to the client components. This is why the e2e tests check what is shown
   with role locators, not by searching the raw HTML for a sentence (the comment in

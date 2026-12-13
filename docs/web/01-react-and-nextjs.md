@@ -391,7 +391,7 @@ The pattern used by the free-text forms of the app (login, signup, profile, sear
 
 1. `preventDefault()`, read `FormData`.
 2. Validate with the **same Zod schema the API uses** (from `@ft/shared`), so obvious mistakes never leave the page. The pickers (course, level, goal) skip this step: they only offer valid values, and the API validates what they send. The typed answers of the lesson player are a third case: they are controlled inputs (`value` plus `onChange`) with no Zod check on the page, and `maxLength={300}` on each one ([controls.tsx](../../apps/web/components/lesson/controls.tsx), [vocabulary.tsx](../../apps/web/components/lesson/kinds/vocabulary.tsx)) mirrors the limit of `AnswerSchema` in `@ft/shared` (`text: z.string().max(300)`), so the browser cannot send a text the API would refuse.
-3. Call the API from the browser (functions in `lib/*-client.ts`) or change the URL.
+3. Call the API from the browser (functions in `lib/**/*-client.ts`) or change the URL.
 4. Show errors with `FormError`, show "working" with `SubmitButton pending`.
 
 The inputs are **uncontrolled**: they keep their own value and the code reads it on submit (`defaultValue` sets the first value). A **controlled** input would be `value={state}` plus `onChange={...}` to update the state on every key press.
@@ -621,7 +621,7 @@ Two ways the app talks to the API:
 | From | How | Files |
 | --- | --- | --- |
 | Server Components (reading for a page) | `http://api:3001`, cookie copied by hand | `lib/api/api.ts`, `lib/auth/session.ts`, `lib/social/friends.ts`, ... |
-| Client Components (forms, buttons) | `fetch('/api/...')` from the browser, through Caddy; the browser sends the cookie itself | `lib/api/api-client.ts`, `lib/*-client.ts` |
+| Client Components (forms, buttons) | `fetch('/api/...')` from the browser, through Caddy; the browser sends the cookie itself | `lib/api/api-client.ts`, `lib/**/*-client.ts` |
 
 ### Server actions: not used
 

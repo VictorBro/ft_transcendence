@@ -284,7 +284,7 @@ No mock is needed: the function is pure apart from time, and real timers of 20 m
 
 ### A test with a mock: `lib/chat/conversations-client.test.ts`
 
-Many `lib/*-client.test.ts` files follow the same pattern: replace `fetch` with a fake that returns a chosen answer,
+Many `lib/**/*-client.test.ts` files follow the same pattern: replace `fetch` with a fake that returns a chosen answer,
 call the function, then check both the result **and** how `fetch` was called.
 
 ```ts

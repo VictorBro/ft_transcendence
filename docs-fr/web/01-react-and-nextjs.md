@@ -392,7 +392,7 @@ Le modèle suivi par les formulaires de texte libre de l'app (connexion, inscrip
 
 1. `preventDefault()`, lire `FormData`.
 2. Valider avec le **même schema Zod que celui de l'API** (venant de `@ft/shared`), pour que les erreurs évidentes ne quittent jamais la page. Les sélecteurs (cours, niveau, objectif) sautent cette étape : ils ne proposent que des valeurs valides, et l'API valide ce qu'ils envoient. Les réponses tapées du lecteur de leçon sont un troisième cas : ce sont des inputs contrôlés (`value` plus `onChange`) sans vérification Zod dans la page, et le `maxLength={300}` de chacun ([controls.tsx](../../apps/web/components/lesson/controls.tsx), [vocabulary.tsx](../../apps/web/components/lesson/kinds/vocabulary.tsx)) reprend la limite d'`AnswerSchema` dans `@ft/shared` (`text: z.string().max(300)`), pour que le navigateur ne puisse pas envoyer un texte que l'API refuserait.
-3. Appeler l'API depuis le navigateur (fonctions dans `lib/*-client.ts`) ou changer l'URL.
+3. Appeler l'API depuis le navigateur (fonctions dans `lib/**/*-client.ts`) ou changer l'URL.
 4. Afficher les erreurs avec `FormError`, afficher « en cours » avec `SubmitButton pending`.
 
 Les inputs sont **non contrôlés** (uncontrolled) : ils gardent leur propre valeur et le code la lit à l'envoi (`defaultValue` donne la première valeur). Un input **contrôlé** (controlled) serait `value={state}` plus `onChange={...}` pour mettre à jour le state à chaque touche.
@@ -622,7 +622,7 @@ Les deux façons dont l'app parle à l'API :
 | Depuis                                    | Comment                                                                                                  | Fichiers                                              |
 | ----------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- |
 | Server Components (lecture pour une page) | `http://api:3001`, cookie copié à la main                                                                | `lib/api/api.ts`, `lib/auth/session.ts`, `lib/social/friends.ts`, ... |
-| Client Components (formulaires, boutons)  | `fetch('/api/...')` depuis le navigateur, en passant par Caddy ; le navigateur envoie le cookie lui-même | `lib/api/api-client.ts`, `lib/*-client.ts`                |
+| Client Components (formulaires, boutons)  | `fetch('/api/...')` depuis le navigateur, en passant par Caddy ; le navigateur envoie le cookie lui-même | `lib/api/api-client.ts`, `lib/**/*-client.ts`                |
 
 ### Server actions : pas utilisées
 

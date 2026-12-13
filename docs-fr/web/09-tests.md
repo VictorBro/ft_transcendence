@@ -286,7 +286,7 @@ Aucun mock n'est nécessaire : la fonction est pure à part le temps, et de vrai
 
 ### Un test avec un mock : `lib/chat/conversations-client.test.ts`
 
-Beaucoup de fichiers `lib/*-client.test.ts` suivent le même modèle : remplacer `fetch` par un faux qui renvoie une réponse choisie,
+Beaucoup de fichiers `lib/**/*-client.test.ts` suivent le même modèle : remplacer `fetch` par un faux qui renvoie une réponse choisie,
 appeler la fonction, puis vérifier à la fois le résultat **et** la façon dont `fetch` a été appelé.
 
 ```ts

@@ -66,8 +66,17 @@ const IOS_NO_FOCUS_ZOOM = `(function () {
   if (!cap()) document.addEventListener('DOMContentLoaded', cap);
 })();`;
 
-/** The public origin, which share previews need to resolve /og/… to a full URL. */
-const SITE_URL = 'https://trans.vyantares.ch';
+/**
+ * The public origin, which share previews need to resolve /og/… to a full URL.
+ * Each host passes its own SITE_DOMAIN (a bare hostname, as Caddy takes it), so
+ * a second deployment or a local run points at itself. The layout reads
+ * cookies, so this is read per request, not baked in at build time.
+ */
+function siteUrl(): string {
+  const domain = process.env.SITE_DOMAIN?.trim();
+  if (!domain) return 'https://trans.vyantares.ch';
+  return /^https?:\/\//.test(domain) ? domain : `https://${domain}`;
+}
 
 /** Open Graph wants a territory with the language. */
 const OG_LOCALES: Record<string, string> = { en: 'en_US', fr: 'fr_FR', de: 'de_DE' };
@@ -91,7 +100,8 @@ export async function generateMetadata({
 
   // The link preview on WhatsApp, Messenger, LinkedIn, X, Discord, Slack,
   // iMessage… in the language of the URL. Pages set no openGraph or twitter
-  // of their own, so they all inherit this card and its image.
+  // of their own, so they all inherit this card and its image: nothing here
+  // may name a page URL.
   const shareTitle = t('shareTitle');
   const shareDescription = t('shareDescription');
   const shareImage = {
@@ -103,17 +113,16 @@ export async function generateMetadata({
   };
 
   return {
-    // Turns the relative image and page URLs below into absolute ones, which
+    // Turns the relative image URLs below into absolute ones, which
     // the crawlers require.
-    metadataBase: new URL(SITE_URL),
-    alternates: {
-      canonical: `/${locale}`,
-      languages: { en: '/en', fr: '/fr', de: '/de', 'x-default': '/en' },
-    },
+    metadataBase: new URL(siteUrl()),
+    // No `alternates` and no `openGraph.url`: every page inherits this
+    // metadata, so a canonical or og:url here would point /fr/terms at /fr.
+    // The per-page hreflang comes from the Link header next-intl sends
+    // (proxy.ts), and without og:url the apps keep the URL that was shared.
     openGraph: {
       type: 'website',
       siteName: productName,
-      url: `/${locale}`,
       title: shareTitle,
       description: shareDescription,
       locale: OG_LOCALES[locale],
