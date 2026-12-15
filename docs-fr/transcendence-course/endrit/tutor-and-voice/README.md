@@ -1,7 +1,7 @@
-# Le tuteur en Markdown et la voix « Écouter » : `tutor-answer.tsx` et `lib/voice.ts`
+# Le tuteur en Markdown et la voix « Écouter » : `tutor-answer.tsx` et `lib/speech/voice.ts`
 
 > PR concernée : **#214** « fix(web): #213 render the tutor's Markdown and pick a natural Listen voice » (squash `6c67ad2`). Les 3 commits d'origine (`refs/pr/214`) sont à mon nom (VYAntares).
-> **À moi** (créés dans #214) : [tutor-answer.tsx](../../../../apps/web/components/lesson/tutor-answer.tsx), [tutor-answer.test.tsx](../../../../apps/web/components/lesson/tutor-answer.test.tsx), [lib/voice.ts](../../../../apps/web/lib/voice.ts), [lib/voice.test.ts](../../../../apps/web/lib/voice.test.ts), et les deux dépendances `react-markdown` et `remark-gfm` dans [apps/web/package.json](../../../../apps/web/package.json).
+> **À moi** (créés dans #214) : [tutor-answer.tsx](../../../../apps/web/components/lesson/tutor-answer.tsx), [tutor-answer.test.tsx](../../../../apps/web/components/lesson/tutor-answer.test.tsx), [lib/speech/voice.ts](../../../../apps/web/lib/speech/voice.ts), [lib/speech/voice.test.ts](../../../../apps/web/lib/speech/voice.test.ts), et les deux dépendances `react-markdown` et `remark-gfm` dans [apps/web/package.json](../../../../apps/web/package.json).
 > **Pas à moi, retouché par moi** : [discussion.tsx](../../../../apps/web/components/lesson/discussion.tsx), la fenêtre du tuteur de **Luca** (luca-mattei, #201 pour le flux de réponse, #205 pour la fenêtre) ; [speech.tsx](../../../../apps/web/components/lesson/speech.tsx), la lecture à voix haute de **Bastian** (bastian-schnitzler, #197). J'y ai changé une quinzaine de lignes chacun.
 > Le lecteur de leçon en entier (en anglais) : [docs/web/07-lesson-player.md](../../../web/07-lesson-player.md). Ma leçon de lecture : [../reading-lesson/README.md](../reading-lesson/README.md).
 
@@ -39,8 +39,8 @@ L'issue #213 avait deux problèmes, tous les deux dans le lecteur de leçon.
 |---|---|---|
 | [tutor-answer.tsx](../../../../apps/web/components/lesson/tutor-answer.tsx) | `TutorAnswer` : affiche une réponse du tuteur en Markdown, de façon sûre. Depuis, le fichier a aussi `TutorThinking`, les trois points pendant que le tuteur prépare sa réponse | moi (#214) ; `TutorThinking` : Victor |
 | [tutor-answer.test.tsx](../../../../apps/web/components/lesson/tutor-answer.test.tsx) | 7 tests : Markdown, tableaux, liens, HTML brut, images, réponse coupée (mes 6), et les trois points de `TutorThinking` | moi (#214) ; le 7ᵉ : Victor |
-| [lib/voice.ts](../../../../apps/web/lib/voice.ts) | `pickVoice` (choisir la voix), `spokenText` (nettoyer le texte), `SPEECH_RATE` (0,85) | moi (#214) |
-| [lib/voice.test.ts](../../../../apps/web/lib/voice.test.ts) | 19 tests sur le choix de voix et le nettoyage | moi (#214) |
+| [lib/speech/voice.ts](../../../../apps/web/lib/speech/voice.ts) | `pickVoice` (choisir la voix), `spokenText` (nettoyer le texte), `SPEECH_RATE` (0,85) | moi (#214) |
+| [lib/speech/voice.test.ts](../../../../apps/web/lib/speech/voice.test.ts) | 19 tests sur le choix de voix et le nettoyage | moi (#214) |
 | [discussion.tsx](../../../../apps/web/components/lesson/discussion.tsx) | La fenêtre du tuteur. J'ai remplacé `{turn.text}` par `<TutorAnswer>` pour les réponses du tuteur. | Luca (#205), retouché par moi |
 | [speech.tsx](../../../../apps/web/components/lesson/speech.tsx) | `useSpeech`, `ListenButton`, `stopSpeech`. J'ai branché `pickVoice`, `spokenText` et `SPEECH_RATE`. | Bastian (#197), retouché par moi |
 | [apps/web/package.json](../../../../apps/web/package.json) | Ajout de `react-markdown` `10.1.0` et `remark-gfm` `4.0.1`, versions exactes | moi (#214) |
@@ -51,7 +51,7 @@ L'issue #213 avait deux problèmes, tous les deux dans le lecteur de leçon.
 flowchart LR
   subgraph LUCA["Tuteur (Luca)"]
     DISC["discussion.tsx (Discussion)"]
-    CLIENT["lib/discussion-client.ts (flux de la réponse)"]
+    CLIENT["lib/lesson/discussion-client.ts (flux de la réponse)"]
   end
   subgraph BASTIAN["Voix (Bastian)"]
     SPEECH["speech.tsx (useSpeech, ListenButton)"]
@@ -59,7 +59,7 @@ flowchart LR
   end
   subgraph MOI["Mes fichiers (#214)"]
     TA["tutor-answer.tsx (TutorAnswer)"]
-    VOICE["lib/voice.ts (pickVoice, spokenText)"]
+    VOICE["lib/speech/voice.ts (pickVoice, spokenText)"]
   end
   RM["react-markdown 10.1.0"]
   GFM["remark-gfm 4.0.1"]
@@ -263,7 +263,7 @@ sequenceDiagram
   participant U as Apprenant
   participant LB as ListenButton (Bastian)
   participant US as useSpeech (Bastian)
-  participant V as lib/voice.ts (moi)
+  participant V as lib/speech/voice.ts (moi)
   participant S as speechSynthesis (navigateur)
 
   S-->>US: voiceschanged (la liste est prête)
@@ -356,7 +356,7 @@ Puis l'apprenant clique Écouter sur « Je ___ français. ». `spokenText` donne
 | Fichier | Ce qu'il vérifie |
 |---|---|
 | [tutor-answer.test.tsx](../../../../apps/web/components/lesson/tutor-answer.test.tsx) (7 tests) | Le Markdown est rendu (gras, italique, listes, titre), sans `*` ni `#` qui restent. Les tableaux et le texte barré (GFM). Un lien normal s'ouvre dans un nouvel onglet, une note reste sur la page. Le HTML brut reste du texte. Pas d'image, pas de `javascript:`. La réponse coupée finit par « … ». Le 7ᵉ, ajouté après moi : `TutorThinking` dessine trois points, cachés aux lecteurs d'écran, animés seulement si le système accepte les animations. |
-| [lib/voice.test.ts](../../../../apps/web/lib/voice.test.ts) (19 tests) | `pickVoice` : `null` sans voix de la langue ; la région principale d'abord ; `en-GB` avant `en-US` ; une autre région si besoin ; `fr`, `fr-FR`, `fr_FR` acceptés ; naturelle avant basique ; femme parmi les naturelles ; naturelle d'homme avant basique de femme ; en ligne puis défaut ; sinon la première. `spokenText` : phrase normale inchangée, trou → pause, Markdown retiré, `/` → virgule, texte vide si rien à dire. |
+| [lib/speech/voice.test.ts](../../../../apps/web/lib/speech/voice.test.ts) (19 tests) | `pickVoice` : `null` sans voix de la langue ; la région principale d'abord ; `en-GB` avant `en-US` ; une autre région si besoin ; `fr`, `fr-FR`, `fr_FR` acceptés ; naturelle avant basique ; femme parmi les naturelles ; naturelle d'homme avant basique de femme ; en ligne puis défaut ; sinon la première. `spokenText` : phrase normale inchangée, trou → pause, Markdown retiré, `/` → virgule, texte vide si rien à dire. |
 
 Les tests de composants utilisent `renderToStaticMarkup` : ils transforment le composant en HTML, sans navigateur. C'est suffisant ici, car `TutorAnswer` n'a ni état ni effet. `pickVoice` est testé avec de fausses voix (un simple objet `lang`, `name`, `localService`, `default`) : pas besoin d'un vrai navigateur.
 
@@ -367,7 +367,7 @@ pnpm --filter @ft/web test   # tous les tests de apps/web
 make test                    # tous les tests unitaires du dépôt
 ```
 
-Pour lancer seulement les miens : `cd apps/web && pnpm exec vitest run lib/voice.test.ts components/lesson/tutor-answer.test.tsx`.
+Pour lancer seulement les miens : `cd apps/web && pnpm exec vitest run lib/speech/voice.test.ts components/lesson/tutor-answer.test.tsx`.
 
 ## 7. Les concepts à savoir expliquer
 

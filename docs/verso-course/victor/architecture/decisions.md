@@ -191,7 +191,7 @@ sent never becomes `req.ip`. When Next.js renders a page, it passes the header o
 The same setting lets Express see the request was HTTPS; without it the `secure` cookie would never
 be set.
 Source: [app.setup.ts](../../../../apps/api/src/app.setup.ts#L62-L65),
-[apps/web/lib/api.ts](../../../../apps/web/lib/api.ts#L94-L115).
+[apps/web/lib/api/api.ts](../../../../apps/web/lib/api/api.ts#L94-L115).
 
 ## Real time
 
@@ -244,7 +244,7 @@ copy in the browser. Events go out after the transaction commits, so a refresh n
 unfinished data. Direct messages are the exception: `dm:message` carries the message, so the
 thread shows it at once.
 Source: [realtime.md, the events](../../../architecture/realtime.md#the-events),
-[refresh-on.tsx](../../../../apps/web/components/refresh-on.tsx).
+[refresh-on.tsx](../../../../apps/web/components/realtime/refresh-on.tsx).
 
 **Why rooms per user, and never a broadcast?**
 One user has many tabs and devices. Each socket joins `user:<id>` (to reach all that user's tabs)

@@ -180,7 +180,7 @@ export function levelProgress(lessons: RuleLesson[], results: RuleResult[]): Tod
 
 /**
  * The level after this one, null after C2. Not named nextLevel: the web app's
- * apps/web/lib/level.ts has one, answering a different question — what a course
+ * apps/web/lib/courses/level.ts has one, answering a different question — what a course
  * should teach, where C2 maps to itself rather than to nothing.
  */
 export function levelAfter(level: Level): Level | null {

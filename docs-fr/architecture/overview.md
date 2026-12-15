@@ -203,7 +203,7 @@ Le gateway en quelques lignes (tout, avec les raisons, est dans
   (envoyés par le socket, lus par REST).
 - **Une seule instance de l'API.** Les rooms vivent dans la mémoire du process qui tient le
   socket, donc l'api tourne avec une seule réplique ([architecture/product.md](product.md) §4).
-- **Une connexion par onglet** (`components/tab-socket.ts`), transport WebSocket
+- **Une connexion par onglet** (`components/realtime/tab-socket.ts`), transport WebSocket
   uniquement, et chaque reconnexion demande d'abord `/healthz/api` pour qu'une tentative ratée
   n'arrive pas dans la console.
 

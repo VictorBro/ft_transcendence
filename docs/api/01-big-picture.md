@@ -82,7 +82,7 @@ The status code is a number that says how it went. The first digit is the family
 | `429` | Too Many Requests | The rate limiter said "slow down" |
 | `500` | Internal Server Error | A bug or a crash |
 
-In this API, the `message` of every error is a **code** like `"auth.sessionRequired"`, never a sentence. The browser knows the reader's language, so it turns the code into words ([apps/web/lib/error-message.ts](../../apps/web/lib/error-message.ts)). Chapter 2 shows how.
+In this API, the `message` of every error is a **code** like `"auth.sessionRequired"`, never a sentence. The browser knows the reader's language, so it turns the code into words ([apps/web/lib/i18n/error-message.ts](../../apps/web/lib/i18n/error-message.ts)). Chapter 2 shows how.
 
 ### JSON
 

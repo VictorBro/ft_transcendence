@@ -136,19 +136,19 @@ pas de server actions (`'use server'`) dans `apps/web`.
 Il y a deux chemins, et les deux arrivent aux mêmes routes NestJS.
 
 1. **Depuis le serveur Next.js, pendant qu'il fait le rendu d'une page.**
-   [`apps/web/lib/api.ts`](../../apps/web/lib/api.ts) est « the only place apps/web
+   [`apps/web/lib/api/api.ts`](../../apps/web/lib/api/api.ts) est « the only place apps/web
    talks to NestJS » (le seul endroit où apps/web parle à NestJS, d'après son propre commentaire). Il appelle `http://api:3001` par le réseau
    Docker (`API_INTERNAL_URL`), transmet le cookie du navigateur et l'adresse du
    visiteur, et vérifie la réponse avec un schema Zod. Un 401 veut dire « déconnecté » ; tout
    autre échec veut dire « l'API n'est pas disponible » (une page peut aussi demander qu'un 404
-   veuille dire « introuvable »), donc un redémarrage ne déconnecte jamais personne. [`apps/web/lib/session.ts`](../../apps/web/lib/session.ts) l'utilise pour charger
+   veuille dire « introuvable »), donc un redémarrage ne déconnecte jamais personne. [`apps/web/lib/auth/session.ts`](../../apps/web/lib/auth/session.ts) l'utilise pour charger
    l'utilisateur connecté.
 2. **Depuis le navigateur, après le chargement de la page.**
-   [`apps/web/lib/api-client.ts`](../../apps/web/lib/api-client.ts) envoie
+   [`apps/web/lib/api/api-client.ts`](../../apps/web/lib/api/api-client.ts) envoie
    des requêtes same-origin vers `/api/...` (par exemple `/api/auth/login` dans
-   [`auth-client.ts`](../../apps/web/lib/auth-client.ts)). Caddy les passe à
+   [`auth-client.ts`](../../apps/web/lib/auth/auth-client.ts)). Caddy les passe à
    NestJS. Le client WebSocket dans
-   [`tab-socket.ts`](../../apps/web/components/tab-socket.ts) se connecte à `/ws`
+   [`tab-socket.ts`](../../apps/web/components/realtime/tab-socket.ts) se connecte à `/ws`
    de la même façon.
 
 Les deux apps partagent la forme de leurs données via
@@ -167,9 +167,9 @@ d'inscription vérifie `SignUpFormSchema` dans le navigateur, et l'API vérifie
 | [`apps/web/app/[locale]/`](../../apps/web/app)                                 | Toutes les pages, un dossier par route                                     |
 | [`apps/web/proxy.ts`](../../apps/web/proxy.ts)                                 | Tourne avant chaque page : préfixe de langue et cookie du cours            |
 | [`apps/web/next.config.ts`](../../apps/web/next.config.ts)                     | Les réglages de Next.js : build standalone, plugin `next-intl`             |
-| [`apps/web/lib/api.ts`](../../apps/web/lib/api.ts)                             | Les appels côté serveur de Next.js vers NestJS                             |
-| [`apps/web/lib/api-client.ts`](../../apps/web/lib/api-client.ts)               | Les appels du navigateur vers `/api/...`                                   |
-| [`apps/web/lib/session.ts`](../../apps/web/lib/session.ts)                     | Charge l'utilisateur connecté pour une page (`currentUser`, `requireUser`) |
+| [`apps/web/lib/api/api.ts`](../../apps/web/lib/api/api.ts)                             | Les appels côté serveur de Next.js vers NestJS                             |
+| [`apps/web/lib/api/api-client.ts`](../../apps/web/lib/api/api-client.ts)               | Les appels du navigateur vers `/api/...`                                   |
+| [`apps/web/lib/auth/session.ts`](../../apps/web/lib/auth/session.ts)                     | Charge l'utilisateur connecté pour une page (`currentUser`, `requireUser`) |
 | [`apps/web/app/healthz/`](../../apps/web/app/healthz)                          | Route handlers Next.js : santé du web, et si le web peut joindre l'API     |
 | [`apps/api/`](../../apps/api)                                                  | L'app NestJS                                                               |
 | [`apps/api/src/main.ts`](../../apps/api/src/main.ts)                           | Démarre NestJS sur le port 3001                                            |
@@ -205,8 +205,8 @@ d'inscription vérifie `SignUpFormSchema` dans le navigateur, et l'API vérifie
 8. Dans le code, montre une route de bout en bout : la page
    [`profile/page.tsx`](<../../apps/web/app/[locale]/(main)/profile/page.tsx>) (un
    server component qui appelle `requireUser()`), puis
-   [`session.ts`](../../apps/web/lib/session.ts) et
-   [`api.ts`](../../apps/web/lib/api.ts), puis `@Get('me')` dans
+   [`session.ts`](../../apps/web/lib/auth/session.ts) et
+   [`api.ts`](../../apps/web/lib/api/api.ts), puis `@Get('me')` dans
    [`auth.controller.ts`](../../apps/api/src/auth/auth.controller.ts).
 
 Si la stack ne tourne pas sur le port 443, utilise l'adresse que `make` affiche
@@ -220,9 +220,9 @@ Si la stack ne tourne pas sur le port 443, utilise l'adresse que `make` affiche
 | [`apps/api/test/app.e2e-spec.ts`](../../apps/api/test/app.e2e-spec.ts)                 | Démarre la vraie app NestJS avec `configureApp()` et Supertest : `/api/health` correspond au schema partagé, et `/api/docs-json` est servi                                                                                                                       |
 | [`apps/api/test/error-codes.e2e-spec.ts`](../../apps/api/test/error-codes.e2e-spec.ts) | Le pipe et le filter : les bodies invalides, les routes inconnues, les plantages et les limites de requêtes répondent tous avec un code d'erreur                                                                                                                 |
 | [`apps/api/src/auth/auth.guard.spec.ts`](../../apps/api/src/auth/auth.guard.spec.ts)   | Le guard global : une route `@Public` passe, une route sans session est refusée                                                                                                                                                                                  |
-| [`apps/web/lib/api.test.ts`](../../apps/web/lib/api.test.ts)                           | Le client côté serveur : construction de l'URL, transmission du cookie et de l'adresse, 401 lu comme déconnecté, 429, 500 et les délais dépassés lus comme indisponible                                                                                          |
-| [`apps/web/lib/api-client.test.ts`](../../apps/web/lib/api-client.test.ts)             | Le client du navigateur : credentials same-origin, bodies JSON et FormData, vérifications par schema, erreurs réseau transformées en codes                                                                                                                       |
-| [`apps/web/lib/session.test.ts`](../../apps/web/lib/session.test.ts)                   | `currentUser` et `requireUser` : redirection vers `/login` sur un 401, lève une erreur (sans rediriger) quand l'API est en panne                                                                                                                                 |
+| [`apps/web/lib/api/api.test.ts`](../../apps/web/lib/api/api.test.ts)                           | Le client côté serveur : construction de l'URL, transmission du cookie et de l'adresse, 401 lu comme déconnecté, 429, 500 et les délais dépassés lus comme indisponible                                                                                          |
+| [`apps/web/lib/api/api-client.test.ts`](../../apps/web/lib/api/api-client.test.ts)             | Le client du navigateur : credentials same-origin, bodies JSON et FormData, vérifications par schema, erreurs réseau transformées en codes                                                                                                                       |
+| [`apps/web/lib/auth/session.test.ts`](../../apps/web/lib/auth/session.test.ts)                   | `currentUser` et `requireUser` : redirection vers `/login` sur un 401, lève une erreur (sans rediriger) quand l'API est en panne                                                                                                                                 |
 
 La suite Supertest de NestJS tourne dans la CI dans
 [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml) (`test:e2e`). La

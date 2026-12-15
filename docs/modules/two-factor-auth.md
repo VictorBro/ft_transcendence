@@ -160,7 +160,7 @@ dashboard has a "2FA failures" panel. The `SignInFailuresSpike` alert counts fai
 | [apps/web/app/[locale]/(main)/settings/2fa/two-factor-panel.tsx](../../apps/web/app/%5Blocale%5D/%28main%29/settings/2fa/two-factor-panel.tsx) | Set up, scan, confirm, recovery codes, turn off |
 | [apps/web/app/[locale]/(main)/login/login-form.tsx](../../apps/web/app/%5Blocale%5D/%28main%29/login/login-form.tsx) | The password step and the code step |
 | [apps/web/app/[locale]/(main)/profile/page.tsx](../../apps/web/app/%5Blocale%5D/%28main%29/profile/page.tsx) | The **Security** section, with the link to the settings page |
-| [apps/web/lib/auth-client.ts](../../apps/web/lib/auth-client.ts) | The browser calls to the 2FA routes |
+| [apps/web/lib/auth/auth-client.ts](../../apps/web/lib/auth/auth-client.ts) | The browser calls to the 2FA routes |
 | [apps/web/messages/en.json](../../apps/web/messages/en.json) | The texts (`TwoFactorPage`, `TwoFactorPanel`, `LoginForm`, `Errors.twoFactor`), also in `fr.json` and `de.json` |
 
 ## How to show it at the defence

@@ -1,7 +1,7 @@
 # Le fuseau horaire de l'apprenant : « aujourd'hui » dépend d'où on est
 
 > **PR concernée :** #109 (issue #78), squash `f8736f66`. Les 4 commits de code d'origine sont de moi (`lumattei`). Victor n'a fait que des `Merge branch 'main'` dans la branche : c'est pour ça que le squash porte `Co-authored-by: VictorBro`.
-> **Fichiers principaux :** la migration `add_user_time_zone`, [user.ts](../../../../packages/shared/src/schemas/user.ts) (`TimeZoneSchema`), [time-zone-sync.tsx](../../../../apps/web/components/time-zone-sync.tsx), [time-zone.spec.ts](../../../../e2e/tests/time-zone.spec.ts). Le tableau de la section 2 les liste tous.
+> **Fichiers principaux :** la migration `add_user_time_zone`, [user.ts](../../../../packages/shared/src/schemas/user.ts) (`TimeZoneSchema`), [time-zone-sync.tsx](../../../../apps/web/components/sync/time-zone-sync.tsx), [time-zone.spec.ts](../../../../e2e/tests/time-zone.spec.ts). Le tableau de la section 2 les liste tous.
 > **Pas à moi :** la route `PATCH /api/users/me` et `UsersService.updateProfile` (Victor, #5 : ma PR ne touche pas [users.service.ts](../../../../apps/api/src/users/users.service.ts)), le calcul du jour local `localDay` et `courseDay` (Anaïs, #120), les lectures `today` et `lessons` qui passent `user.timeZone` (Endrit, #128), le profil public (Victor, #193), les apprenants de démo (Endrit, #143).
 > **Module du sujet :** « Standard user management » : [../../../modules/user-management.md](../../../modules/user-management.md) (le fuseau est un champ du profil, enregistré par `PATCH /api/users/me`). Le champ sert ensuite à l'objectif quotidien et au streak : [../../../modules/gamification.md](../../../modules/gamification.md) et [../finish-lesson/README.md](../finish-lesson/README.md).
 
@@ -48,7 +48,7 @@ L'apprenant ne voit rien : pas de formulaire, pas de menu. Il voit seulement que
 | [auth.service.ts](../../../../apps/api/src/auth/auth.service.ts) | `toSessionUser` copie `timeZone` de la ligne `User` vers l'utilisateur de session. | Victor (#5) ; moi pour la ligne `timeZone` (#109) |
 | [users.service.ts](../../../../apps/api/src/users/users.service.ts) | `updateProfile` écrit les champs reçus avec Prisma. | Victor (#5). **Pas touché par #109** : il écrit ce que le schéma a validé. |
 | [users.controller.ts](../../../../apps/api/src/users/users.controller.ts) | La route `PATCH /api/users/me`. | Victor (#5) |
-| [time-zone-sync.tsx](../../../../apps/web/components/time-zone-sync.tsx) | Le composant invisible qui envoie le fuseau du navigateur. | moi (#109), jamais retouché |
+| [time-zone-sync.tsx](../../../../apps/web/components/sync/time-zone-sync.tsx) | Le composant invisible qui envoie le fuseau du navigateur. | moi (#109), jamais retouché |
 | [layout.tsx](<../../../../apps/web/app/[locale]/(dashboard)/layout.tsx>) | Monte `<TimeZoneSync storedTimeZone={user.timeZone} />` pour un utilisateur connecté. | Victor ; moi pour `currentUser()` et le montage (#109), puis `LocaleSync` (#212) ; Endrit (#220) |
 | [fr.json](../../../../apps/web/messages/fr.json), `en.json`, `de.json` | La phrase de `profile.invalidTimeZone` dans les trois langues. | moi pour cette clé (#109) |
 | [playwright.config.ts](../../../../e2e/playwright.config.ts) | `timezoneId: 'UTC'` pour tous les tests navigateur. | Victor ; moi pour ces trois lignes (#109) ; Bastian et Victor ensuite |
@@ -83,7 +83,7 @@ flowchart LR
   GUARD["auth.guard.ts (relit le User à chaque requête) - Victor"]
   LAYOUT["(dashboard)/layout.tsx"]
   SYNC["time-zone-sync.tsx (TimeZoneSync)"]
-  CLIENT["lib/auth-client.ts (updateProfile) - Victor"]
+  CLIENT["lib/auth/auth-client.ts (updateProfile) - Victor"]
   RULES["roadmap.rules.ts (localDay, courseDay) - Anaïs"]
   GOAL["goal.ts (currentDay)"]
 
@@ -414,7 +414,7 @@ Rien n'est écrit en base.
 | même fichier | `retries on the next page when the PATCH fails` | Un faux 500, puis un changement de cours côté client : le `PATCH` est retenté et passe. |
 | même fichier | `does not retry a zone the server rejects` | Un faux 400, puis un changement de cours : toujours un seul `PATCH`. |
 
-Dans [auth.service.spec.ts](../../../../apps/api/src/auth/auth.service.spec.ts), [users.service.spec.ts](../../../../apps/api/src/users/users.service.spec.ts), [api.test.ts](../../../../apps/web/lib/api.test.ts) et [auth-client.test.ts](../../../../apps/web/lib/auth-client.test.ts), je n'ai ajouté qu'une ligne : `timeZone: 'UTC'` dans le faux utilisateur (`SessionUserSchema` exige maintenant ce champ). Le test du streak dans le fuseau `America/Los_Angeles`, dans `users.service.spec.ts`, est de Victor (#193).
+Dans [auth.service.spec.ts](../../../../apps/api/src/auth/auth.service.spec.ts), [users.service.spec.ts](../../../../apps/api/src/users/users.service.spec.ts), [api.test.ts](../../../../apps/web/lib/api/api.test.ts) et [auth-client.test.ts](../../../../apps/web/lib/auth/auth-client.test.ts), je n'ai ajouté qu'une ligne : `timeZone: 'UTC'` dans le faux utilisateur (`SessionUserSchema` exige maintenant ce champ). Le test du streak dans le fuseau `America/Los_Angeles`, dans `users.service.spec.ts`, est de Victor (#193).
 
 **Comment on teste un fuseau dans Playwright.** Playwright peut donner un fuseau au navigateur qu'il pilote, avec l'option `timezoneId`.
 

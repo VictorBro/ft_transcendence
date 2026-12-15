@@ -3,7 +3,7 @@ import { getLocale, getTranslations } from 'next-intl/server';
 import { SUPPORTED_LOCALES, type Locale } from '@ft/shared';
 
 import { Link } from '@/i18n/navigation';
-import { currentUser } from '@/lib/session';
+import { currentUser } from '@/lib/auth/session';
 import { HeroDemo } from './hero-demo';
 import './landing.css';
 

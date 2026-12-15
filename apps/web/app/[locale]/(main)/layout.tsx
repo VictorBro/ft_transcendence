@@ -1,10 +1,10 @@
 import type { ReactNode } from 'react';
 
-import { HeaderNav } from '@/components/header-nav';
-import { LegalFooter } from '@/components/legal-footer';
-import { SessionTabs } from '@/components/session-tabs';
-import { Shell, Wordmark } from '@/components/shell';
-import { currentUser } from '@/lib/session';
+import { HeaderNav } from '@/components/shell/header-nav';
+import { LegalFooter } from '@/components/legal/legal-footer';
+import { SessionTabs } from '@/components/shell/session-tabs';
+import { Shell, Wordmark } from '@/components/shell/shell';
+import { currentUser } from '@/lib/auth/session';
 
 /**
  * The marketing and account shell. Not `fill`: these are documents that may run

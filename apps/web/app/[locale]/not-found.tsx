@@ -1,9 +1,9 @@
 import { getTranslations } from 'next-intl/server';
 
-import { LegalFooter } from '@/components/legal-footer';
-import { Shell, Wordmark } from '@/components/shell';
+import { LegalFooter } from '@/components/legal/legal-footer';
+import { Shell, Wordmark } from '@/components/shell/shell';
 import { Link } from '@/i18n/navigation';
-import { currentUser } from '@/lib/session';
+import { currentUser } from '@/lib/auth/session';
 
 /**
  * The 404 a reader actually sees. Every unmatched path goes through the

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 
 import { Link } from '@/i18n/navigation';
-import { requireUser } from '@/lib/session';
+import { requireUser } from '@/lib/auth/session';
 import { ProfileForm } from './profile-form';
 
 export async function generateMetadata(): Promise<Metadata> {

@@ -11,16 +11,16 @@ Les parties qui comptent le plus pour la défense sont en premier : le tuteur LL
 | # | Dossier | Code | PR |
 | - | ------- | ---- | -- |
 | 1 | [discussion-api/](discussion-api/README.md) — le tuteur LLM côté API : la route, le flux SSE, Gemini en streaming, les limites, le prompt (**priorité**) | `apps/api/src/lessons/discussion*.ts`, `event-stream.ts`, `apps/api/src/llm/` | #201, #241 |
-| 2 | [discussion-web/](discussion-web/README.md) — la fenêtre de discussion dans le navigateur : lire le flux, arrêter, traduire les erreurs | `apps/web/lib/discussion-client.ts`, `components/lesson/discussion.tsx` | #205, #241 |
+| 2 | [discussion-web/](discussion-web/README.md) — la fenêtre de discussion dans le navigateur : lire le flux, arrêter, traduire les erreurs | `apps/web/lib/lesson/discussion-client.ts`, `components/lesson/discussion.tsx` | #205, #241 |
 | 3 | [i18n/](i18n/README.md) — tout le site en anglais, français et allemand, la langue dans l'adresse (**priorité**) | `apps/web/i18n/`, `proxy.ts`, `app/[locale]/`, `messages/` | #26, #212 |
-| 4 | [all-lessons/](all-lessons/README.md) — la page « toutes les leçons » : recherche, filtres, tri, groupes, pages, chaque vue est une URL | `app/[locale]/(dashboard)/learn/[lang]/lessons/`, `lib/lesson-list.ts` | #196, #227, #228 |
+| 4 | [all-lessons/](all-lessons/README.md) — la page « toutes les leçons » : recherche, filtres, tri, groupes, pages, chaque vue est une URL | `app/[locale]/(dashboard)/learn/[lang]/lessons/`, `lib/lesson/list.ts` | #196, #227, #228 |
 | 5 | [finish-lesson/](finish-lesson/README.md) — finir une leçon, atteindre l'objectif quotidien, garder le streak | `apps/api/src/lessons/goal.ts`, `lessons.service.ts`, `courses.service.ts` | #141 |
 | 6 | [lesson-tables/](lesson-tables/README.md) — les tables des leçons, leur migration, le seed lancé sur chaque pile | `apps/api/prisma/` (migration `add_lessons`, `schema.prisma`, `seed.ts`) | #123 |
-| 7 | [time-zone/](time-zone/README.md) — le fuseau horaire de l'apprenant : « aujourd'hui » dépend d'où on est | `components/time-zone-sync.tsx`, `packages/shared/src/schemas/user.ts`, migration `add_user_time_zone` | #109 |
-| 8 | [onboarding/](onboarding/README.md) — l'onboarding côté web : choisir une langue, un objectif et un niveau | `app/[locale]/(main)/onboarding/`, `lib/onboarding.ts`, `lib/courses-client.ts` | #67 |
+| 7 | [time-zone/](time-zone/README.md) — le fuseau horaire de l'apprenant : « aujourd'hui » dépend d'où on est | `components/sync/time-zone-sync.tsx`, `packages/shared/src/schemas/user.ts`, migration `add_user_time_zone` | #109 |
+| 8 | [onboarding/](onboarding/README.md) — l'onboarding côté web : choisir une langue, un objectif et un niveau | `app/[locale]/(main)/onboarding/`, `lib/courses/onboarding.ts`, `lib/courses/courses-client.ts` | #67 |
 | 9 | [shared-contracts/](shared-contracts/README.md) — les contrats des cours et du placement, partagés entre le web et l'API | `packages/shared/src/schemas/course.ts`, `placement.ts` | #59 |
-| 10 | [phone-layout/](phone-layout/README.md) — la mise en page pour téléphone, et le test qui vérifie chaque page à 360 px | `e2e/support/layout.ts`, `e2e/tests/layout.spec.ts`, `components/shell.tsx` | #75 |
-| 11 | [legal-pages/](legal-pages/README.md) — les pages de confidentialité et de conditions, en trois langues | `apps/web/lib/legal-content/`, `app/[locale]/(main)/privacy/`, `terms/` | #26, #205 |
+| 10 | [phone-layout/](phone-layout/README.md) — la mise en page pour téléphone, et le test qui vérifie chaque page à 360 px | `e2e/support/layout.ts`, `e2e/tests/layout.spec.ts`, `components/shell/shell.tsx` | #75 |
+| 11 | [legal-pages/](legal-pages/README.md) — les pages de confidentialité et de conditions, en trois langues | `apps/web/lib/legal/content/`, `app/[locale]/(main)/privacy/`, `terms/` | #26, #205 |
 
 Beaucoup de ce code a été retouché depuis par l'équipe. Les dossiers 5, 9 et 10 ont une section « Ce qui reste de mon code », et le dossier 6 une section « Ce que #123 a posé, et ce qu'il en reste ». Les autres le disent fichier par fichier, dans leur tableau des fichiers.
 
@@ -49,7 +49,7 @@ Ces fichiers sont dans ma section de `code-ownership.md`, sans dossier à eux :
 | `README.md`, `docs/operations/deployment.md`, `docs/operations/monitoring.md`, `apps/api/src/llm/GEMINI_PROVIDER.md` | De la documentation mise à jour avec le code, pas du code. |
 | `apps/web/app/healthz/route.ts`, `healthz/upstream/route.ts` | #26 les a seulement déplacés hors du groupe `(main)`, sans changer une ligne (`R100` dans `git show --name-status a4ba4efe`). |
 | Les pages de connexion, d'inscription, de profil et de 2FA sous `app/[locale]/(main)/` | #26 les a déplacées sous `[locale]` et a traduit leurs textes. Le mécanisme est dans [i18n/](i18n/README.md) ; les pages elles-mêmes ne sont pas à moi. |
-| `apps/web/components/header-nav.tsx`, `shell.tsx`, `app/[locale]/not-found.tsx`, `e2e/tests/dashboard.spec.ts` pour #225 | Le lien du logo vers `/learn` (#224) : une petite correction, fusionnée après le calcul de `code-ownership.md`. |
+| `apps/web/components/shell/header-nav.tsx`, `shell.tsx`, `app/[locale]/not-found.tsx`, `e2e/tests/dashboard.spec.ts` pour #225 | Le lien du logo vers `/learn` (#224) : une petite correction, fusionnée après le calcul de `code-ownership.md`. |
 
 ## Comment tout s'enchaîne
 

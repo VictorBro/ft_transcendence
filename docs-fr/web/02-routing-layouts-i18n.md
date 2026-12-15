@@ -61,7 +61,7 @@ import createMiddleware from 'next-intl/middleware';
 import type { NextRequest } from 'next/server';
 
 import { routing } from '@/i18n/routing';
-import { COURSE_COOKIE, courseHomeLang } from '@/lib/course-path';
+import { COURSE_COOKIE, courseHomeLang } from '@/lib/courses/path';
 
 const intl = createMiddleware(routing);
 
@@ -92,7 +92,7 @@ Ligne par ligne :
 | ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `createMiddleware(routing)`                | Construit le middleware de langue de `next-intl` à partir de nos réglages de routing (voir section 7). C'est fait une seule fois, quand le fichier se charge.                                                                                                                                                                                      |
 | `const response = intl(request)`           | Lance le middleware `next-intl`. Si l'URL n'a pas de locale (`/login`), il en choisit une et **redirige** vers `/en/login` (ou `/fr/login`...). Si l'URL en a déjà une, il laisse la requête continuer. Il ajoute aussi des headers `Link: <...>; hreflang="fr"`, pour que les moteurs de recherche trouvent les versions dans les autres langues. |
-| `courseHomeLang(pathname)`                 | Vient de [lib/course-path.ts](../../apps/web/lib/course-path.ts). Renvoie `"de"` pour `/en/learn/de` (une page d'accueil de cours) et `null` pour tout le reste, y compris pour les pages plus profondes comme `/en/learn/de/lessons`.                                                                                                             |
+| `courseHomeLang(pathname)`                 | Vient de [lib/courses/path.ts](../../apps/web/lib/courses/path.ts). Renvoie `"de"` pour `/en/learn/de` (une page d'accueil de cours) et `null` pour tout le reste, y compris pour les pages plus profondes comme `/en/learn/de/lessons`.                                                                                                             |
 | `response.cookies.set(COURSE_COOKIE, ...)` | Enregistre le cookie `ft.lang` = le cours que l'apprenant vient d'ouvrir. Il dure un an (`maxAge` en secondes). `httpOnly` veut dire que le JavaScript du navigateur ne peut pas le lire.                                                                                                                                                          |
 | `return response`                          | Transmet la réponse (peut-être modifiée).                                                                                                                                                                                                                                                                                                          |
 
@@ -307,7 +307,7 @@ vient quand même d'un fichier de traduction, parce que les règles du projet di
 4. `getMessages()` charge tout le fichier de traduction (voir `i18n/request.ts` plus bas).
 5. `NextIntlClientProvider` rend les traductions disponibles pour les **client components** dans le
    navigateur (les server components les lisent directement). Comme tout le fichier part dans le navigateur,
-   les longs textes juridiques en sont tenus à l'écart (ils vivent dans `lib/legal-content`).
+   les longs textes juridiques en sont tenus à l'écart (ils vivent dans `lib/legal/content`).
 6. `className="dark"` fixe l'app sur une palette sombre. `suppressHydrationWarning` cache un
    avertissement connu : les extensions du navigateur comme Dark Reader ajoutent des attributs à `<html>` avant que React
    démarre, et React se plaindrait. Ça couvre seulement cet élément-là.
@@ -406,7 +406,7 @@ export default async function DashboardLayout({ children }: { children: ReactNod
 }
 ```
 
-- `currentUser()` (de `lib/session.ts`, chapitre 4) renvoie l'utilisateur connecté ou `null`.
+- `currentUser()` (de `lib/auth/session.ts`, chapitre 4) renvoie l'utilisateur connecté ou `null`.
   Le layout ne redirige pas : chaque page décide.
 - `TimeZoneSync` et `LocaleSync` n'affichent rien. Ils enregistrent le fuseau horaire du navigateur et la
   langue de l'interface dans le profil de l'utilisateur (chapitre 3).
@@ -760,7 +760,7 @@ choisie selon le nombre. Ils peuvent aussi avoir des **balises** pour du texte e
 `"... <privacy>Privacy Policy</privacy> and <terms>Terms of Service</terms>."` (le chapitre 3 montre
 comment elles deviennent des liens).
 
-Le test [lib/messages.test.ts](../../apps/web/lib/messages.test.ts) vérifie que `fr.json` et
+Le test [lib/i18n/messages.test.ts](../../apps/web/lib/i18n/messages.test.ts) vérifie que `fr.json` et
 `de.json` ont exactement les mêmes clés que `en.json`, qu'aucun texte n'est vide, et que chaque code d'erreur de l'API
 et chaque succès a une traduction.
 
@@ -820,7 +820,7 @@ flowchart TD
    navigation côté client (pas de rechargement complet ; le layout racine refait son rendu), et `next-intl` écrit
    `NEXT_LOCALE` dans le navigateur. `replace` (pas `push`) pour que le
    bouton Retour n'annule pas un changement de langue.
-4. **Prévenir le serveur** : [LocaleSync](../../apps/web/components/locale-sync.tsx), seulement dans le
+4. **Prévenir le serveur** : [LocaleSync](../../apps/web/components/sync/locale-sync.tsx), seulement dans le
    layout `(dashboard)`, enregistre la langue de l'URL dans `User.locale` (`PATCH /api/users/me`
    avec `{ locale }`) quand elle diffère de celle stockée. Une seule requête part à la fois. Un
    échec est réessayé à la page suivante ; un `400` n'est pas réessayé. L'API en a besoin parce que le

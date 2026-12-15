@@ -4,19 +4,23 @@ import { getTranslations } from 'next-intl/server';
 import { UserIdSchema, type PublicUser } from '@ft/shared';
 
 import { Link } from '@/i18n/navigation';
-import { Avatar } from '@/components/avatar';
-import { FriendButton, RemoveFriendButton, RequestButtons } from '@/components/friend-buttons';
-import { MessageLink } from '@/components/message-link';
-import { PresenceDot } from '@/components/presence-dot';
-import { RefreshOn } from '@/components/refresh-on';
+import { Avatar } from '@/components/common/avatar';
+import {
+  FriendButton,
+  RemoveFriendButton,
+  RequestButtons,
+} from '@/components/social/friend-buttons';
+import { MessageLink } from '@/components/social/message-link';
+import { PresenceDot } from '@/components/realtime/presence-dot';
+import { RefreshOn } from '@/components/realtime/refresh-on';
 import {
   FRIEND_EVENTS,
   loadProfile,
   relationTo,
   requireFriends,
   type Relation,
-} from '@/lib/friends';
-import { requireUser } from '@/lib/session';
+} from '@/lib/social/friends';
+import { requireUser } from '@/lib/auth/session';
 
 export async function generateMetadata({
   params,

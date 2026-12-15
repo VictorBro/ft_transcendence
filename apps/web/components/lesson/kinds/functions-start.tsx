@@ -1,6 +1,6 @@
 import { useLocale } from 'next-intl';
 
-import { pick } from '@/lib/localized';
+import { pick } from '@/lib/i18n/localized';
 import type { StartField } from '../types';
 
 /** The functions field of the lesson page: the situation of the dialogue, under the minutes. */

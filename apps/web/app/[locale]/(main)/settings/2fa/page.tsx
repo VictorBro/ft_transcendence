@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 
-import { requireUser } from '@/lib/session';
+import { requireUser } from '@/lib/auth/session';
 import { TwoFactorPanel } from './two-factor-panel';
 
 export async function generateMetadata(): Promise<Metadata> {

@@ -80,12 +80,12 @@ La modification du profil, l'envoi de l'avatar et le statut en ligne n'appartien
 - Après chaque changement, `FriendsService` envoie `friend:request`, `friend:accepted` ou `friend:removed`
   par le WebSocket aux deux utilisateurs ([friends.service.ts](../../apps/api/src/friends/friends.service.ts)).
   La page des amis, la page de profil et la page des messages écoutent ces événements et rechargent
-  leurs données ([refresh-on.tsx](../../apps/web/components/refresh-on.tsx)).
+  leurs données ([refresh-on.tsx](../../apps/web/components/realtime/refresh-on.tsx)).
 - Le header compte les demandes qui t'attendent, sur chaque page : un badge rouge sur la ligne
   **Friends** du menu, ajouté au badge du bouton **Menu**. Le serveur rend le nombre, puis
   `friend:pending { count, at }` le garde à jour : il va à l'utilisateur dont le nombre a bougé après
   l'envoi, l'acceptation, le refus ou l'annulation d'une demande, et à chaque nouveau socket
-  ([unread-badge.tsx](../../apps/web/components/unread-badge.tsx)). Un lecteur d'écran entend, par
+  ([unread-badge.tsx](../../apps/web/components/menu/unread-badge.tsx)). Un lecteur d'écran entend, par
   exemple, "1 friend request".
 - Pour trouver des gens : `GET /api/users?q=` cherche dans les display names, et `GET /api/users/recently-active`
   liste les apprenants qui ont ouvert l'app dans les 7 derniers jours. Les deux sont expliqués dans
@@ -101,7 +101,7 @@ La modification du profil, l'envoi de l'avatar et le statut en ligne n'appartien
   "Request sent" avec **Cancel request** ; "Request received" avec **Accept** et **Decline** ;
   "Already friends" avec **Message** et **Remove**. Sur ton propre id, elle montre **Edit profile**.
 - **Remove** demande d'abord, dans une boîte de dialogue : "Remove {name} from your friends?" avec **Cancel** et
-  **Remove** ([friend-buttons.tsx](../../apps/web/components/friend-buttons.tsx)).
+  **Remove** ([friend-buttons.tsx](../../apps/web/components/social/friend-buttons.tsx)).
 - La page a besoin d'une session. Un id inconnu, ou un texte qui n'est pas un id, donne une page 404.
 
 ### Chat
@@ -131,7 +131,7 @@ sequenceDiagram
    vérifie le texte avec `MessageTextSchema`. Entrée envoie, Shift+Entrée commence une nouvelle ligne. La zone est
    en lecture seule jusqu'à ce que le serveur réponde, donc un seul message est envoyé à la fois.
 2. Le navigateur émet `dm:send { userId, text }` et attend jusqu'à 10 secondes la réponse, le
-   "ack" (accusé de réception) ([send-message.ts](../../apps/web/lib/send-message.ts)). Si le socket n'est pas connecté,
+   "ack" (accusé de réception) ([send-message.ts](../../apps/web/lib/chat/send-message.ts)). Si le socket n'est pas connecté,
    l'envoi échoue tout de suite avec "Could not reach the server", et le texte reste dans la zone.
 3. Sur le serveur, la vérification du gateway (`screen` dans
    [socket.gateway.ts](../../apps/api/src/gateway/socket.gateway.ts)) tourne avant tout handler. Elle
@@ -147,7 +147,7 @@ sequenceDiagram
    ligne `Message`.
 6. Il envoie `dm:message` aux rooms des deux utilisateurs (une room est le groupe de tous les sockets d'un utilisateur). Donc
    l'autre personne le voit, et les autres onglets de l'expéditeur aussi. Le fil ignore un message qu'il
-   affiche déjà, par son id ([thread.ts](../../apps/web/lib/thread.ts)).
+   affiche déjà, par son id ([thread.ts](../../apps/web/lib/chat/thread.ts)).
 7. Il renvoie le message stocké comme ack, et la zone se vide.
 
 **Lire l'historique.** L'historique est lu par HTTP
@@ -175,20 +175,20 @@ sequenceDiagram
   ([unread.ts](../../apps/api/src/messages/unread.ts)). C'est toujours l'état complet, jamais une
   différence à ajouter. Le serveur l'envoie quand un onglet se connecte, au destinataire après chaque message, et
   à chaque onglet du lecteur après chaque lecture. `at` est l'heure du comptage, donc un onglet garde le
-  plus récent, quel que soit l'ordre d'arrivée ([lib/unread.ts](../../apps/web/lib/unread.ts)).
+  plus récent, quel que soit l'ordre d'arrivée ([lib/realtime/unread.ts](../../apps/web/lib/realtime/unread.ts)).
 - Quand un fil est ouvert, que l'onglet est visible et qu'il y a quelque chose de non lu, la page envoie
   `dm:read { userId }`. Le serveur remplit `readAt` et envoie un nouveau comptage. Les lectures sont limitées par compte
   à la limite générale de l'API : 100 par minute sauf si `RATE_LIMIT_PER_MINUTE` dans `.env` la change
   (`READ_LIMIT_PER_MINUTE` dans [messages.service.ts](../../apps/api/src/messages/messages.service.ts)).
 - Le header affiche le total dans un badge, et 99+ au-dessus de 99 : sur le bouton **Menu**, où les
   demandes d'ami en attente s'y ajoutent, et sur la ligne **Messages** dans ce menu
-  ([unread-badge.tsx](../../apps/web/components/unread-badge.tsx),
-  [header-menu.tsx](../../apps/web/components/header-menu.tsx),
-  [session-nav.tsx](../../apps/web/components/session-nav.tsx)). Un lecteur d'écran entend le nombre
+  ([unread-badge.tsx](../../apps/web/components/menu/unread-badge.tsx),
+  [header-menu.tsx](../../apps/web/components/menu/header-menu.tsx),
+  [session-nav.tsx](../../apps/web/components/shell/session-nav.tsx)). Un lecteur d'écran entend le nombre
   exact, par exemple "1 unread message".
 
 **Après une connexion perdue.** Chaque fois que le socket se connecte, le fil ouvert redemande la page
-la plus récente et la fusionne par id (`catchUp` dans [thread.ts](../../apps/web/lib/thread.ts)). Un message
+la plus récente et la fusionne par id (`catchUp` dans [thread.ts](../../apps/web/lib/chat/thread.ts)). Un message
 envoyé pendant que l'onglet était hors ligne apparaît quand la connexion revient.
 
 **La page.** `/chat` liste les conversations à gauche et celle qui est ouverte à droite.
@@ -217,10 +217,10 @@ Plus de détails sur le gateway, les rooms et les événements du socket sont da
 | [apps/web/app/[locale]/(messages)/chat/](<../../apps/web/app/[locale]/(messages)/chat>)                                                                                            | La page **Messages** : la liste des conversations et le fil avec sa zone de message.                                                                                                         |
 | [apps/web/app/[locale]/(main)/friends/page.tsx](<../../apps/web/app/[locale]/(main)/friends/page.tsx>)                                                                             | La page **Friends**.                                                                                                                                                                         |
 | [apps/web/app/[locale]/(main)/users/[id]/page.tsx](<../../apps/web/app/[locale]/(main)/users/[id]/page.tsx>)                                                                       | La page de profil publique.                                                                                                                                                                  |
-| [apps/web/components/friend-buttons.tsx](../../apps/web/components/friend-buttons.tsx), [apps/web/components/message-link.tsx](../../apps/web/components/message-link.tsx)         | Les boutons d'ami, et le bouton **Message** vers une conversation.                                                                                                                           |
-| [apps/web/components/tab-socket.ts](../../apps/web/components/tab-socket.ts)                                                                                                       | Le socket unique de l'onglet : envoie `dm:send` et `dm:read`, garde les nombres de non-lus.                                                                                                  |
-| [apps/web/lib/send-message.ts](../../apps/web/lib/send-message.ts), [apps/web/lib/thread.ts](../../apps/web/lib/thread.ts), [apps/web/lib/unread.ts](../../apps/web/lib/unread.ts) | L'envoi et son ack ; comment les nouveaux messages et les pages rejoignent le fil ; le stockage des non-lus et le texte du badge.                                                            |
-| [apps/web/components/unread-badge.tsx](../../apps/web/components/unread-badge.tsx), [apps/web/components/header-menu.tsx](../../apps/web/components/header-menu.tsx), [apps/web/components/session-nav.tsx](../../apps/web/components/session-nav.tsx)               | Le badge des non-lus, et les liens du compte dans le menu du header, avec **Friends** et **Messages**.                                                                                                                         |
+| [apps/web/components/social/friend-buttons.tsx](../../apps/web/components/social/friend-buttons.tsx), [apps/web/components/social/message-link.tsx](../../apps/web/components/social/message-link.tsx)         | Les boutons d'ami, et le bouton **Message** vers une conversation.                                                                                                                           |
+| [apps/web/components/realtime/tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts)                                                                                                       | Le socket unique de l'onglet : envoie `dm:send` et `dm:read`, garde les nombres de non-lus.                                                                                                  |
+| [apps/web/lib/chat/send-message.ts](../../apps/web/lib/chat/send-message.ts), [apps/web/lib/chat/thread.ts](../../apps/web/lib/chat/thread.ts), [apps/web/lib/realtime/unread.ts](../../apps/web/lib/realtime/unread.ts) | L'envoi et son ack ; comment les nouveaux messages et les pages rejoignent le fil ; le stockage des non-lus et le texte du badge.                                                            |
+| [apps/web/components/menu/unread-badge.tsx](../../apps/web/components/menu/unread-badge.tsx), [apps/web/components/menu/header-menu.tsx](../../apps/web/components/menu/header-menu.tsx), [apps/web/components/shell/session-nav.tsx](../../apps/web/components/shell/session-nav.tsx)               | Le badge des non-lus, et les liens du compte dans le menu du header, avec **Friends** et **Messages**.                                                                                                                         |
 
 ## Comment le montrer à la soutenance
 
@@ -280,7 +280,7 @@ fenêtre normale (fenêtre 1) et une fenêtre privée (fenêtre 2).
 | [apps/api/src/messages/messages.service.spec.ts](../../apps/api/src/messages/messages.service.spec.ts), [apps/api/src/messages/unread.spec.ts](../../apps/api/src/messages/unread.spec.ts)                                                                                                                     | L'envoi dans une seule transaction, les événements vers les deux rooms, les limites de débit, la lecture, la pagination par curseur, la liste des conversations ; le nombre de non-lus par conversation.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | [apps/api/src/friends/friends.service.spec.ts](../../apps/api/src/friends/friends.service.spec.ts)                                                                                                                                                                                                             | `pairKey`, l'envoi, l'acceptation d'une demande croisée, le nombre `friend:pending` après chaque écriture, le tri des listes, le statut en ligne de chaque ami.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | [packages/shared/src/events/socket.test.ts](../../packages/shared/src/events/socket.test.ts)                                                                                                                                                                                                                   | "direct messages" : les schemas des payloads, "sends trimmed text of 1 to 1,000 characters", et les cas refusés (vide, seulement des espaces, trop long, pas du texte, un NUL).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| [apps/web/lib/thread.test.ts](../../apps/web/lib/thread.test.ts), [apps/web/lib/send-message.test.ts](../../apps/web/lib/send-message.test.ts), [apps/web/lib/unread.test.ts](../../apps/web/lib/unread.test.ts), [apps/web/lib/conversations-client.test.ts](../../apps/web/lib/conversations-client.test.ts) | La fusion des messages et des pages dans le fil ; l'envoi et son ack ; le stockage des non-lus et le badge 99+ ; les requêtes de l'historique.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| [apps/web/lib/chat/thread.test.ts](../../apps/web/lib/chat/thread.test.ts), [apps/web/lib/chat/send-message.test.ts](../../apps/web/lib/chat/send-message.test.ts), [apps/web/lib/realtime/unread.test.ts](../../apps/web/lib/realtime/unread.test.ts), [apps/web/lib/chat/conversations-client.test.ts](../../apps/web/lib/chat/conversations-client.test.ts) | La fusion des messages et des pages dans le fil ; l'envoi et son ack ; le stockage des non-lus et le badge 99+ ; les requêtes de l'historique.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
 Comment les lancer : `make test` lance les tests unitaires. Les tests e2e de l'API
 (`pnpm --filter @ft/api run test:e2e`) ont besoin d'une vraie base de données et de Redis, et tournent dans `make ci`.
@@ -298,7 +298,7 @@ Chromium, Firefox et WebKit, comme la CI.
   supprimé.
 - **Seuls les amis peuvent envoyer.** Ça empêche des inconnus d'écrire à quelqu'un. Après qu'un ami a été
   retiré, l'ancienne conversation reste lisible par les deux, comme le dit la politique de confidentialité
-  ([lib/legal-content/en.ts](../../apps/web/lib/legal-content/en.ts)).
+  ([lib/legal/content/en.ts](../../apps/web/lib/legal/content/en.ts)).
 - **Pas de blocage, pas d'indicateur de saisie, pas d'accusés de lecture.** Ça appartient au module Advanced chat,
   qu'on ne revendique pas. Retirer un ami est le moyen d'arrêter les messages. L'heure de lecture est stockée,
   seulement pour compter les messages non lus, et l'expéditeur ne la voit jamais.
@@ -309,7 +309,7 @@ Chromium, Firefox et WebKit, comme la CI.
   [user-management.md](user-management.md).
 - **Un renvoi peut s'afficher deux fois.** Si l'ack n'arrive pas en 10 secondes, la page dit que l'envoi a échoué,
   mais le serveur a peut-être stocké le message. L'envoyer de nouveau l'affiche alors deux fois
-  ([send-message.ts](../../apps/web/lib/send-message.ts)).
+  ([send-message.ts](../../apps/web/lib/chat/send-message.ts)).
 - **Une seule instance de l'API.** Les rooms des sockets vivent dans la mémoire du processus de l'API, donc tous les utilisateurs doivent être
   sur la même instance ([../architecture/realtime.md](../architecture/realtime.md), « Une seule instance de l'API »).
 

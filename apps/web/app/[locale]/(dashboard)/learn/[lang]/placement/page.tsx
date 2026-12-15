@@ -3,9 +3,9 @@ import { notFound, redirect } from 'next/navigation';
 import { getTranslations } from 'next-intl/server';
 import { LanguageSchema } from '@ft/shared';
 
-import { findCourse, requireCourses } from '@/lib/courses';
-import { apiFind } from '@/lib/api';
-import { isPlacementResult, PlacementStateSchema } from '@/lib/placement-schema';
+import { findCourse, requireCourses } from '@/lib/courses/courses';
+import { apiFind } from '@/lib/api/api';
+import { isPlacementResult, PlacementStateSchema } from '@/lib/placement/schema';
 import { PlacementExam } from './placement-exam';
 
 export const dynamic = 'force-dynamic';

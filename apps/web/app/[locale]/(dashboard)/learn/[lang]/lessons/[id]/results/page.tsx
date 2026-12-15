@@ -3,16 +3,16 @@ import { redirect } from 'next/navigation';
 import { getLocale, getTranslations } from 'next-intl/server';
 import type { Language, lessons } from '@ft/shared';
 
-import { PRIMARY_BUTTON } from '@/components/form';
-import { FinishXp } from '@/components/gamification';
-import { loadXp } from '@/lib/achievements';
+import { PRIMARY_BUTTON } from '@/components/common/form';
+import { FinishXp } from '@/components/courses/gamification';
+import { loadXp } from '@/lib/gamification/achievements';
 import { playable } from '@/components/lesson/kinds';
-import { gluedAfter } from '@/lib/lesson-gap';
+import { gluedAfter } from '@/lib/lesson/gap';
 import { ResultsReview } from '@/components/lesson/results-review';
 import { Link } from '@/i18n/navigation';
-import { lessonPaths, lessonTitle, loadLesson } from '@/lib/lesson';
-import { cursorOf } from '@/lib/lesson-cursor';
-import { pick } from '@/lib/localized';
+import { lessonPaths, lessonTitle, loadLesson } from '@/lib/lesson/lesson';
+import { cursorOf } from '@/lib/lesson/cursor';
+import { pick } from '@/lib/i18n/localized';
 import { FreshOnReturn, RetakeLesson } from '../lesson-actions';
 
 /** The results change with every retake: never cached. */

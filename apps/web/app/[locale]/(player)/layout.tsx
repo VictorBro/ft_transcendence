@@ -1,8 +1,8 @@
 import type { ReactNode } from 'react';
 
-import { LocaleSync } from '@/components/locale-sync';
-import { TimeZoneSync } from '@/components/time-zone-sync';
-import { currentUser } from '@/lib/session';
+import { LocaleSync } from '@/components/sync/locale-sync';
+import { TimeZoneSync } from '@/components/sync/time-zone-sync';
+import { currentUser } from '@/lib/auth/session';
 
 /**
  * The lesson player, full screen: no header, no tab bar, nothing between the

@@ -5,8 +5,8 @@ import { useTranslations } from 'next-intl';
 import { UserSearchQuerySchema } from '@ft/shared';
 
 import { useRouter } from '@/i18n/navigation';
-import { useErrorMessage } from '@/lib/error-message';
-import { Field, FormError, SubmitButton } from '@/components/form';
+import { useErrorMessage } from '@/lib/i18n/error-message';
+import { Field, FormError, SubmitButton } from '@/components/common/form';
 
 /** The query goes in the URL: the page renders the results, so a live refresh updates them too. */
 export function FriendSearch({ query }: { query: string }) {

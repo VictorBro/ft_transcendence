@@ -110,7 +110,7 @@ body with none of them gets 400. `locale` and `timeZone` are sent by the app its
    file to delete comes from the user's own row, and only inside the avatar folder.
 7. **Storage.** The API does not start without `AVATAR_STORAGE_DIR`. In Docker it is `/data/avatars`
    on the `avatars-data` volume, so files survive a restart.
-8. **Default.** With no `avatarUrl`, [avatar.tsx](../../../../apps/web/components/avatar.tsx) draws an
+8. **Default.** With no `avatarUrl`, [avatar.tsx](../../../../apps/web/components/common/avatar.tsx) draws an
    SVG circle with the first letter, its colour a hash of the name: same person, same colour.
 
 ### 3. Friends: one row per pair
@@ -341,7 +341,7 @@ The stack runs (`make run`, or `make` for every check first) at `https://localho
 
 ```sh
 pnpm --filter @ft/api exec vitest run src/users src/friends src/presence src/gateway/socket.gateway.spec.ts
-pnpm --filter @ft/web exec vitest run lib/avatar.test.ts lib/presence.test.ts lib/friends.test.ts
+pnpm --filter @ft/web exec vitest run lib/social/avatar.test.ts lib/realtime/presence.test.ts lib/social/friends.test.ts
 make test       # all unit tests
 make ci         # everything CI runs, with the API e2e suite on real Postgres and Redis
 make test-e2e   # Playwright on Chromium against the production stack

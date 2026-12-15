@@ -4,7 +4,7 @@
 /* Verso, the theme drawn in docs-fr/design (styles.css there is the source of
    every value below). Light by default, dark when the system asks for it, and
    either one when the reader picked it in the menu: <html data-theme="light">
-   or "dark" wins over the system, no attribute follows it (lib/theme.ts). The
+   or "dark" wins over the system, no attribute follows it (lib/theme/theme.ts). The
    two palettes swap through the same variables, so nothing else has to know.
    `dark:` follows the same rule, and a `.dark` subtree is dark on any system. */
 @custom-variant dark {
@@ -60,7 +60,7 @@
   --ink: #0b0b0c;
   /* 0.78 rather than the design's 0.64: secondary text keeps 4.5:1 on every
      background of the appearance page, the tinted canvases and the
-     gradient's glow included (lib/theme-contrast.test.ts). */
+     gradient's glow included (lib/theme/contrast.test.ts). */
   --ink-2: rgba(60, 60, 67, 0.78);
   --ink-3: rgba(60, 60, 67, 0.4);
   --hairline: rgba(0, 0, 0, 0.08);
@@ -224,7 +224,7 @@
   The accent colours of the appearance page, on <html data-accent> or on any
   element (a swatch previews its own). Blue is Verso's and needs no attribute.
   Each fill holds white text at 4.5:1 or more, each ink 4.5:1 on every
-  background below; lib/theme-contrast.test.ts measures all of them.
+  background below; lib/theme/contrast.test.ts measures all of them.
 */
 [data-accent='violet'] {
   --accent: #7c3aed;
@@ -468,7 +468,7 @@
 }
 
 /*
-  The account menu (components/header-menu.tsx), portalled to <body>. A
+  The account menu (components/menu/header-menu.tsx), portalled to <body>. A
   backdrop dims and blurs the page, header included, and swallows the click
   that closes it. The panel is a sheet at the bottom of a phone, in reach of
   the thumb, and from `sm` a card hung under the avatar button at the place
@@ -722,7 +722,7 @@
   --sar: env(safe-area-inset-right, 0px);
 }
 
-/* The app is a fixed frame with one scroller inside (components/shell.tsx):
+/* The app is a fixed frame with one scroller inside (components/shell/shell.tsx):
    the document itself never scrolls. html carries the page colour, so a strip
    nothing covers still matches. */
 html,

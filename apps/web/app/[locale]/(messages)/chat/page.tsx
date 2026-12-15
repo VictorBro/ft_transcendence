@@ -3,11 +3,11 @@ import { getTranslations } from 'next-intl/server';
 import { UserIdInputSchema } from '@ft/shared';
 
 import { Link } from '@/i18n/navigation';
-import { Icon } from '@/components/icons';
-import { RefreshOn } from '@/components/refresh-on';
-import { loadMessagePage, requireConversations } from '@/lib/conversations';
-import { FRIEND_EVENTS, requireFriends } from '@/lib/friends';
-import { requireUser } from '@/lib/session';
+import { Icon } from '@/components/common/icons';
+import { RefreshOn } from '@/components/realtime/refresh-on';
+import { loadMessagePage, requireConversations } from '@/lib/chat/conversations';
+import { FRIEND_EVENTS, requireFriends } from '@/lib/social/friends';
+import { requireUser } from '@/lib/auth/session';
 import { ChatThread } from './chat-thread';
 import { ConversationList, UnreadSummary } from './conversation-list';
 

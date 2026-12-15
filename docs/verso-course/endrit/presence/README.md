@@ -1,8 +1,8 @@
 # Online status: the friends' green dot
 
 > PR: **#195** ("feat: #157 online status", squash `477b3d4`). All 10 original commits of the PR are mine (`VYAntares`). Two of them answer reviews from Victor and Bastian.
-> **My files (created in #195)**: [presence.service.ts](../../../../apps/api/src/presence/presence.service.ts) and its [test](../../../../apps/api/src/presence/presence.service.spec.ts), [presence.module.ts](../../../../apps/api/src/presence/presence.module.ts), [friend-ids.ts](../../../../apps/api/src/friends/friend-ids.ts) (the `friendIds` function), [presence-dot.tsx](../../../../apps/web/components/presence-dot.tsx) (the `PresenceDot` component), [lib/presence.ts](../../../../apps/web/lib/presence.ts) and its [test](../../../../apps/web/lib/presence.test.ts).
-> **Not mine**: the real-time connection (WebSocket) is **Victor's** (VictorBro), PR **#181**: [socket.gateway.ts](../../../../apps/api/src/gateway/socket.gateway.ts), [sockets.service.ts](../../../../apps/api/src/gateway/sockets.service.ts), [tab-socket.ts](../../../../apps/web/components/tab-socket.ts), the events in [socket.ts](../../../../packages/shared/src/events/socket.ts). Friends are his too (#189, #193): [friends.service.ts](../../../../apps/api/src/friends/friends.service.ts), [user-row.tsx](../../../../apps/web/components/user-row.tsx), the `/friends` and `/users/[id]` pages. **I added presence into those files.**
+> **My files (created in #195)**: [presence.service.ts](../../../../apps/api/src/presence/presence.service.ts) and its [test](../../../../apps/api/src/presence/presence.service.spec.ts), [presence.module.ts](../../../../apps/api/src/presence/presence.module.ts), [friend-ids.ts](../../../../apps/api/src/friends/friend-ids.ts) (the `friendIds` function), [presence-dot.tsx](../../../../apps/web/components/realtime/presence-dot.tsx) (the `PresenceDot` component), [lib/realtime/presence.ts](../../../../apps/web/lib/realtime/presence.ts) and its [test](../../../../apps/web/lib/realtime/presence.test.ts).
+> **Not mine**: the real-time connection (WebSocket) is **Victor's** (VictorBro), PR **#181**: [socket.gateway.ts](../../../../apps/api/src/gateway/socket.gateway.ts), [sockets.service.ts](../../../../apps/api/src/gateway/sockets.service.ts), [tab-socket.ts](../../../../apps/web/components/realtime/tab-socket.ts), the events in [socket.ts](../../../../packages/shared/src/events/socket.ts). Friends are his too (#189, #193): [friends.service.ts](../../../../apps/api/src/friends/friends.service.ts), [user-row.tsx](../../../../apps/web/components/social/user-row.tsx), the `/friends` and `/users/[id]` pages. **I added presence into those files.**
 > **After me**: in his PR **#200** (private messages), Victor added `areFriends` in `friend-ids.ts`, `AvatarWithDot` in `presence-dot.tsx`, and unread messages in `arrived()`. Then, for the friend-request badge, `pendingRequests` in `friend-ids.ts` and sending `friend:pending` in `arrived()`, just before the unread messages. Those parts are his.
 
 ## 1. What it's for
@@ -61,11 +61,11 @@ This counter is stored in **Redis**. There are only two states: `online` and `of
 | [redis.service.ts](../../../../apps/api/src/redis/redis.service.ts) | The single Redis connection. I only updated the comment. | Victor, comment by me |
 | [socket.ts](../../../../packages/shared/src/events/socket.ts) | The messages shared between server and browser. I reduced the states to `online` / `offline`. | Victor (#181), me |
 | [friend.ts](../../../../packages/shared/src/schemas/friend.ts) | I added `FriendSchema`: a user + `online`. | Victor (#189), me |
-| [lib/presence.ts](../../../../apps/web/lib/presence.ts) | The tab's notebook: "this friend is online or not". | me (#195) |
-| [lib/presence.test.ts](../../../../apps/web/lib/presence.test.ts) | 6 tests of the notebook. | me (#195) |
-| [tab-socket.ts](../../../../apps/web/components/tab-socket.ts) | The tab's single socket. I plugged the notebook and the `useFriendOnline` hook into it. | Victor (#181), me |
-| [presence-dot.tsx](../../../../apps/web/components/presence-dot.tsx) | `PresenceDot`: the green or grey dot. | me (#195), `AvatarWithDot` by Victor (#200) |
-| [user-row.tsx](../../../../apps/web/components/user-row.tsx) | One row of a list. I added the `online` prop: without it, no dot. | Victor (#189), me |
+| [lib/realtime/presence.ts](../../../../apps/web/lib/realtime/presence.ts) | The tab's notebook: "this friend is online or not". | me (#195) |
+| [lib/realtime/presence.test.ts](../../../../apps/web/lib/realtime/presence.test.ts) | 6 tests of the notebook. | me (#195) |
+| [tab-socket.ts](../../../../apps/web/components/realtime/tab-socket.ts) | The tab's single socket. I plugged the notebook and the `useFriendOnline` hook into it. | Victor (#181), me |
+| [presence-dot.tsx](../../../../apps/web/components/realtime/presence-dot.tsx) | `PresenceDot`: the green or grey dot. | me (#195), `AvatarWithDot` by Victor (#200) |
+| [user-row.tsx](../../../../apps/web/components/social/user-row.tsx) | One row of a list. I added the `online` prop: without it, no dot. | Victor (#189), me |
 | [friends/page.tsx](<../../../../apps/web/app/[locale]/(main)/friends/page.tsx>) | Gives `online` to the rows of the friends list, and only to them. | Victor (#189), me |
 | [users/[id]/page.tsx](<../../../../apps/web/app/[locale]/(main)/users/[id]/page.tsx>) | The profile: a dot next to the name, if it's a friend. | Victor (#193), me |
 | [friends.e2e-spec.ts](../../../../apps/api/test/friends.e2e-spec.ts) | I added a test: a friend is told, a mere requester is not. | Victor (#189), me |
@@ -84,7 +84,7 @@ flowchart LR
   end
   subgraph WEB["Browser (apps/web)"]
     TS["tab-socket.ts - Victor + me"]
-    MAP["lib/presence.ts (notebook) - me"]
+    MAP["lib/realtime/presence.ts (notebook) - me"]
     DOT["presence-dot.tsx (dot) - me"]
     PAGES["/friends and /users/[id] pages"]
   end
@@ -530,7 +530,7 @@ Alice and Bob are friends. Karim has only sent Alice a request. I write `alice`,
 | [socket.gateway.spec.ts](../../../../apps/api/src/gateway/socket.gateway.spec.ts) (the `SocketGateway presence` part) | 6 tests: friends are told on the first tab, not the second; the snapshot goes to the new tab only; friends are told when the last tab has stayed closed; nothing is done if a tab came back; a Redis failure is logged without bringing the server down. |
 | [friends.service.spec.ts](../../../../apps/api/src/friends/friends.service.spec.ts) | Each friend gets `online`, and the question is asked only once, for friends only. |
 | [socket.test.ts](../../../../packages/shared/src/events/socket.test.ts) | The `away` state is rejected. |
-| [presence.test.ts](../../../../apps/web/lib/presence.test.ts) | 6 tests of the notebook: empty at first, keeps the last state, notifies only on change, can forget and clear itself. |
+| [presence.test.ts](../../../../apps/web/lib/realtime/presence.test.ts) | 6 tests of the notebook: empty at first, keeps the last state, notifies only on change, can forget and clear itself. |
 | [friends.e2e-spec.ts](../../../../apps/api/test/friends.e2e-spec.ts) | Real server, real sockets: the friend is told; someone who only sent a request is not. |
 | [e2e/tests/friends.spec.ts](../../../../e2e/tests/friends.spec.ts) | Two real browsers: we close the friend's only tab, their dot becomes "Offline"; we reopen it, it becomes "Online" again. Without reloading the watching page. |
 
@@ -541,7 +541,7 @@ Alice and Bob are friends. Karim has only sent Alice a request. I write `alice`,
 pnpm --filter @ft/api exec vitest run src/presence src/gateway/socket.gateway.spec.ts src/friends
 
 # Browser-side notebook test (run: 6 tests, all pass)
-pnpm --filter @ft/web exec vitest run lib/presence.test.ts
+pnpm --filter @ft/web exec vitest run lib/realtime/presence.test.ts
 
 # All the project's unit tests
 make test

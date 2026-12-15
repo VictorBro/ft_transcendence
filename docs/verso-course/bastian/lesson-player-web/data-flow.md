@@ -1,9 +1,9 @@
 # How the player talks to the server: `lesson-client.ts`, `lesson-history.ts`, the player's moves
 
 > Part of [lesson-player-web](README.md). PR **#192**.
-> Files: [lesson-client.ts](../../../../apps/web/lib/lesson-client.ts),
-> [lesson-cursor.ts](../../../../apps/web/lib/lesson-cursor.ts),
-> [lesson-history.ts](../../../../apps/web/lib/lesson-history.ts),
+> Files: [lesson-client.ts](../../../../apps/web/lib/lesson/lesson-client.ts),
+> [lesson-cursor.ts](../../../../apps/web/lib/lesson/cursor.ts),
+> [lesson-history.ts](../../../../apps/web/lib/lesson/history.ts),
 > [lesson-actions.tsx](../../../../apps/web/app/%5Blocale%5D/%28dashboard%29/learn/%5Blang%5D/lessons/%5Bid%5D/lesson-actions.tsx)
 > (`FreshOnReturn`),
 > [player.tsx](../../../../apps/web/app/%5Blocale%5D/%28dashboard%29/learn/%5Blang%5D/lessons/%5Bid%5D/play/player.tsx)
@@ -45,7 +45,7 @@ These files solve each of those, without ever letting the browser decide a score
 ## 2. The three routes
 
 ```ts
-// lib/lesson-client.ts
+// lib/lesson/lesson-client.ts
 function attemptPath(lang: Language, id: string) {
   return `/api/courses/${lang}/lessons/${id}/attempt`;
 }
@@ -139,7 +139,7 @@ cache**, as it was rendered before the start: "Start the lesson". That is wrong.
 Every time the player gets an attempt, it writes it into a `Map` of this tab:
 
 ```ts
-// lib/lesson-client.ts
+// lib/lesson/lesson-client.ts
 interface Seen { view: AttemptView; at: number }   // at: Date.now() when it was asked for
 const seen = new Map<string, Seen>();
 export function rememberAttempt(lang, id, view, at = Date.now()) { seen.set(key(lang, id), { view, at }); }
@@ -148,7 +148,7 @@ export function rememberAttempt(lang, id, view, at = Date.now()) { seen.set(key(
 ### 4.3 Is the page on show older than what this tab saw?
 
 ```ts
-// lib/lesson-client.ts
+// lib/lesson/lesson-client.ts
 export function isStale(lang: Language, id: string, rendered: Cursor | null): boolean {
   const last = seen.get(key(lang, id));
   if (!last) return false;
@@ -191,7 +191,7 @@ Forward to `/play` also comes from the cache, with the attempt of the first rend
 hydration the player takes the newer of the two:
 
 ```ts
-// lib/lesson-client.ts
+// lib/lesson/lesson-client.ts
 export function newerAttempt(lang, id, rendered, renderedAt): Seen {
   const last = seen.get(key(lang, id));
   if (!last || last.view.attemptId !== rendered.attemptId) return { view: rendered, at: renderedAt };
@@ -211,7 +211,7 @@ lesson page otherwise (a direct link, a retake from the results). Going "back" f
 leave the site.
 
 ```ts
-// lib/lesson-history.ts
+// lib/lesson/history.ts
 export function preparePlayerNavigation(playPath: string) {      // before the push to /play
   const lessonPath = playPath.replace(/\/play$/, '');
   pendingSource = window.location.pathname.endsWith(lessonPath) ? window.location.pathname : null;
@@ -246,7 +246,7 @@ function leave() {
 What the learner typed or picked is kept in `localStorage`, so a reload keeps it.
 
 ```ts
-// lib/lesson-client.ts
+// lib/lesson/lesson-client.ts
 const DRAFTS = 'ft.lesson.drafts.';
 // key: ft.lesson.drafts.<lang>.<lessonId>.<attemptId>   value: { "<unit ref>": <answer>, ... }
 ```

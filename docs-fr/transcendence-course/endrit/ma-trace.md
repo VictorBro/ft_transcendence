@@ -89,7 +89,7 @@ La liste des fichiers que j'ai touchés, dossier par dossier, est dans [docs/cod
 ## 4. Hors backend
 
 - **`packages/shared/src/lessons/`** (#142, #162) : `schemas/*` (vocabulaire, grammaire, lecture, fonctions, `artifactCommon`), `validation/*` (`validateBrief`, `validateContent`, `checkGrammarContent`…), `domain/*` (`parseRichText`, `vocabularyLesson`, `lessonCopy`…), `validateLesson`. Porté du prototype de Bastian (`bastian-schnitzler/lesson_prototype@928484d`), puis étendu à DE et EN.
-- **Frontend** (#20, #125) : page chat et coquille `(mode)` (supprimées depuis par VictorBro : les autres modes dans la #64, la page chat et la coquille dans la #200), `healthz/upstream`, parties de `lib/api.ts` et `lib/session.ts`, tutoiement en français.
+- **Frontend** (#20, #125) : page chat et coquille `(mode)` (supprimées depuis par VictorBro : les autres modes dans la #64, la page chat et la coquille dans la #200), `healthz/upstream`, parties de `lib/api/api.ts` et `lib/auth/session.ts`, tutoiement en français.
 - **Frontend, depuis le 2026-11-05** : la leçon de lecture (#203, [reading-lesson/](reading-lesson/README.md)), le tuteur en Markdown et la voix « Écouter » (#214, [tutor-and-voice/](tutor-and-voice/README.md)), le menu du header et les écrans de téléphone (#220, [header-menu/](header-menu/README.md)), le point vert (#195), le mot de passe vérifié dans le navigateur pour couper la 2FA (#218).
 - **Tests navigateur** : la boucle parcours et leçon sur de vraies leçons (#202, [e2e-roadmap/](e2e-roadmap/README.md)).
 - **Textes** : la politique de confidentialité alignée sur ce que fait la plateforme (#206), le tutoiement partout en français (#125, #208). Voir [privacy-and-tu/](privacy-and-tu/README.md).
@@ -138,9 +138,9 @@ Les PR après #185 ne sont pas dans l'ancienne analyse : pas de compte de lignes
 
 ### Attention : du code à mon nom que je n'ai pas écrit
 
-- `apps/web/components/shell.tsx` et `throttle-by-ip.decorator.ts` (`@ThrottleByIp`) : écrits par VictorBro (#21, commit `e2768146`, fusionnée dans ma #20). Le même commit retravaille aussi `identity-throttler.guard.ts` et son test.
+- `apps/web/components/shell/shell.tsx` et `throttle-by-ip.decorator.ts` (`@ThrottleByIp`) : écrits par VictorBro (#21, commit `e2768146`, fusionnée dans ma #20). Le même commit retravaille aussi `identity-throttler.guard.ts` et son test.
 - Les fichiers de branding de la #133 : le commit d'origine est de `eahmeti`, une identité que Git ne rattache pas à mon compte. Ils ont été supprimés depuis (commit `0b00fa7`).
-- `lib/api.test.ts` et `e2e/support/session.ts` : environ 40 à 45 % écrits par VictorBro.
+- `lib/api/api.test.ts` et `e2e/support/session.ts` : environ 40 à 45 % écrits par VictorBro.
 
 ## 6. Ce que je dois savoir expliquer
 

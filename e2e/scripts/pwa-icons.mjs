@@ -1,6 +1,6 @@
 /**
  * The PWA icons, rendered from the Verso mark (apps/web/app/icon.svg, the
- * same drawing as VersoMark in components/shell.tsx) with Chromium, as the
+ * same drawing as VersoMark in components/shell/shell.tsx) with Chromium, as the
  * Dashy method says: no ImageMagick, one screenshot per size.
  *
  *   icon-192, icon-512    the mark, transparent around it

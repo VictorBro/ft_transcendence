@@ -1,7 +1,7 @@
 # Le menu du header et les cartes du cours
 
 > PR concernée : **#220** (« fix(web): header menu, course cards and phone layouts », squash `8586314`). Les deux commits de la PR sont à moi (`VYAntares`).
-> **Créés par moi** : [header-menu.tsx](../../../../apps/web/components/header-menu.tsx), [menu-icon.tsx](../../../../apps/web/components/menu-icon.tsx), [scroll-lock.ts](../../../../apps/web/components/scroll-lock.ts), [course-menu.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/course-menu.tsx), [course-menu-slot.ts](../../../../apps/web/lib/course-menu-slot.ts), [e2e/support/menu.ts](../../../../e2e/support/menu.ts).
+> **Créés par moi** : [header-menu.tsx](../../../../apps/web/components/menu/header-menu.tsx), [menu-icon.tsx](../../../../apps/web/components/menu/menu-icon.tsx), [scroll-lock.ts](../../../../apps/web/components/menu/scroll-lock.ts), [course-menu.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/course-menu.tsx), [course-menu-slot.ts](../../../../apps/web/lib/course-menu-slot.ts), [e2e/support/menu.ts](../../../../e2e/support/menu.ts).
 > **Pas à moi** (je les ai seulement modifiés) : `header-nav.tsx` (créé par Victor, #27), `session-nav.tsx` (Victor, #5, puis Luca et Anaïs), `shell.tsx` et `(dashboard)/layout.tsx` (Victor, dans sa #21 fusionnée dans ma #20 ; le layout a été déplacé sous `[locale]` par Luca, #26), `dashboard-nav.tsx` et la page du cours `learn/[lang]/page.tsx` (Victor, #64, puis Luca, Bastian, Anaïs), `course-switcher.tsx` (Victor), `language-switcher.tsx` (Luca), `log-out-button.tsx` (Victor), `connection-status.tsx` (Victor, #181). Les tests e2e touchés ont été écrits par d'autres : j'y ai seulement ajouté l'ouverture du menu.
 > Après moi, Luca a retouché `header-nav.tsx` et `shell.tsx` (#225, le lien du logo). Puis Victor a ajouté le badge des demandes d'ami : `HeaderMenu` reçoit `requests`, son bouton montre `MenuBadge`, et la ligne « Amis » du menu a son propre badge. Les extraits ci-dessous sont le code **actuel**.
 
@@ -40,20 +40,20 @@ La même PR a aussi découpé la colonne du cours en **cartes séparées**, et c
 
 | Fichier | Rôle | Auteur |
 |---|---|---|
-| [header-menu.tsx](../../../../apps/web/components/header-menu.tsx) | Le bouton ☰, le fond sombre et le panneau du menu du compte. | moi (#220) |
-| [menu-icon.tsx](../../../../apps/web/components/menu-icon.tsx) | Les petites icônes des lignes du menu, et le style commun d'une ligne (`MENU_ROW`). | moi (#220) |
-| [scroll-lock.ts](../../../../apps/web/components/scroll-lock.ts) | `useScrollLock` : bloque le défilement de la page quand un menu est ouvert. | moi (#220) |
+| [header-menu.tsx](../../../../apps/web/components/menu/header-menu.tsx) | Le bouton ☰, le fond sombre et le panneau du menu du compte. | moi (#220) |
+| [menu-icon.tsx](../../../../apps/web/components/menu/menu-icon.tsx) | Les petites icônes des lignes du menu, et le style commun d'une ligne (`MENU_ROW`). | moi (#220) |
+| [scroll-lock.ts](../../../../apps/web/components/menu/scroll-lock.ts) | `useScrollLock` : bloque le défilement de la page quand un menu est ouvert. | moi (#220) |
 | [course-menu.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/course-menu.tsx) | `CourseMenu` : les cartes du cours, pliées derrière « Mon cours » sur écran étroit. | moi (#220) |
 | [course-menu-slot.ts](../../../../apps/web/lib/course-menu-slot.ts) | Le nom de la case du header où va le bouton « Mon cours ». | moi (#220) |
 | [e2e/support/menu.ts](../../../../e2e/support/menu.ts) | `openMenu` : une aide pour que les tests ouvrent le menu. | moi (#220) |
-| [header-nav.tsx](../../../../apps/web/components/header-nav.tsx) | La droite du header (pages hors cours). J'ai ajouté : connecté → menu, visiteur → une ligne. | Victor (#27), Luca ; moi |
-| [dashboard-nav.tsx](../../../../apps/web/components/dashboard-nav.tsx) | Pareil pour les pages de cours, avec le choix du cours en plus. | Victor (#64), Luca ; moi |
-| [session-nav.tsx](../../../../apps/web/components/session-nav.tsx) | Les liens du compte. J'en ai fait des lignes de menu avec icônes. | Victor (#5), Luca, Anaïs ; moi |
-| [shell.tsx](../../../../apps/web/components/shell.tsx) | Le cadre de toutes les pages. J'ai mis le header au-dessus de la page (`z-50`) et caché le logo quand « Mon cours » est là. | Victor (#21), Luca ; moi |
+| [header-nav.tsx](../../../../apps/web/components/shell/header-nav.tsx) | La droite du header (pages hors cours). J'ai ajouté : connecté → menu, visiteur → une ligne. | Victor (#27), Luca ; moi |
+| [dashboard-nav.tsx](../../../../apps/web/components/shell/dashboard-nav.tsx) | Pareil pour les pages de cours, avec le choix du cours en plus. | Victor (#64), Luca ; moi |
+| [session-nav.tsx](../../../../apps/web/components/shell/session-nav.tsx) | Les liens du compte. J'en ai fait des lignes de menu avec icônes. | Victor (#5), Luca, Anaïs ; moi |
+| [shell.tsx](../../../../apps/web/components/shell/shell.tsx) | Le cadre de toutes les pages. J'ai mis le header au-dessus de la page (`z-50`) et caché le logo quand « Mon cours » est là. | Victor (#21), Luca ; moi |
 | [(dashboard)/layout.tsx](../../../../apps/web/app/[locale]/(dashboard)/layout.tsx) | Le cadre des pages de cours. J'ai ajouté la case pour « Mon cours ». | Victor (#21), Luca (#26) ; moi |
 | [learn/[lang]/page.tsx](../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/page.tsx) | La page d'un cours. J'ai mis les cartes dans `CourseMenu`. | Victor (#64), Luca, Bastian, Anaïs ; moi |
-| [course-switcher.tsx](../../../../apps/web/components/course-switcher.tsx), [language-switcher.tsx](../../../../apps/web/components/language-switcher.tsx), [log-out-button.tsx](../../../../apps/web/components/log-out-button.tsx) | Les deux listes déroulantes et le bouton de déconnexion. J'ai ajouté une icône et un style « dans le menu ». | Victor, Luca ; moi |
-| [connection-status.tsx](../../../../apps/web/components/connection-status.tsx) | La pastille « Reconnexion… ». J'ai ajouté une classe pour qu'elle reste visible. | Victor (#181) ; moi |
+| [course-switcher.tsx](../../../../apps/web/components/courses/course-switcher.tsx), [language-switcher.tsx](../../../../apps/web/components/menu/language-switcher.tsx), [log-out-button.tsx](../../../../apps/web/components/menu/log-out-button.tsx) | Les deux listes déroulantes et le bouton de déconnexion. J'ai ajouté une icône et un style « dans le menu ». | Victor, Luca ; moi |
+| [connection-status.tsx](../../../../apps/web/components/realtime/connection-status.tsx) | La pastille « Reconnexion… ». J'ai ajouté une classe pour qu'elle reste visible. | Victor (#181) ; moi |
 | `messages/en.json`, `fr.json`, `de.json` | Nouveaux textes : « Menu », « Mon cours », « Ton rang ». | équipe ; moi |
 
 ### Diagramme des fichiers et dépendances

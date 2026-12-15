@@ -1,7 +1,7 @@
-# The tutor in Markdown and the "Listen" voice: `tutor-answer.tsx` and `lib/voice.ts`
+# The tutor in Markdown and the "Listen" voice: `tutor-answer.tsx` and `lib/speech/voice.ts`
 
 > PR concerned: **#214** "fix(web): #213 render the tutor's Markdown and pick a natural Listen voice" (squash `6c67ad2`). The 3 original commits (`refs/pr/214`) are under my name (VYAntares).
-> **Mine** (created in #214): [tutor-answer.tsx](../../../../apps/web/components/lesson/tutor-answer.tsx), [tutor-answer.test.tsx](../../../../apps/web/components/lesson/tutor-answer.test.tsx), [lib/voice.ts](../../../../apps/web/lib/voice.ts), [lib/voice.test.ts](../../../../apps/web/lib/voice.test.ts), and the two dependencies `react-markdown` and `remark-gfm` in [apps/web/package.json](../../../../apps/web/package.json).
+> **Mine** (created in #214): [tutor-answer.tsx](../../../../apps/web/components/lesson/tutor-answer.tsx), [tutor-answer.test.tsx](../../../../apps/web/components/lesson/tutor-answer.test.tsx), [lib/speech/voice.ts](../../../../apps/web/lib/speech/voice.ts), [lib/speech/voice.test.ts](../../../../apps/web/lib/speech/voice.test.ts), and the two dependencies `react-markdown` and `remark-gfm` in [apps/web/package.json](../../../../apps/web/package.json).
 > **Not mine, touched by me**: [discussion.tsx](../../../../apps/web/components/lesson/discussion.tsx), **Luca**'s tutor window (luca-mattei, #201 for the answer stream, #205 for the window); [speech.tsx](../../../../apps/web/components/lesson/speech.tsx), **Bastian**'s read-aloud (bastian-schnitzler, #197). I changed about fifteen lines in each.
 > The whole lesson player (in English): [docs/web/07-lesson-player.md](../../../web/07-lesson-player.md). My reading lesson: [../reading-lesson/README.md](../reading-lesson/README.md).
 
@@ -39,8 +39,8 @@ Issue #213 had two problems, both in the lesson player.
 |---|---|---|
 | [tutor-answer.tsx](../../../../apps/web/components/lesson/tutor-answer.tsx) | `TutorAnswer`: shows a tutor answer in Markdown, safely. Since then, the file also has `TutorThinking`, the three dots while the tutor prepares its answer | me (#214); `TutorThinking`: Victor |
 | [tutor-answer.test.tsx](../../../../apps/web/components/lesson/tutor-answer.test.tsx) | 7 tests: Markdown, tables, links, raw HTML, images, cut-off answer (my 6), and the three dots of `TutorThinking` | me (#214); the 7th: Victor |
-| [lib/voice.ts](../../../../apps/web/lib/voice.ts) | `pickVoice` (choose the voice), `spokenText` (clean the text), `SPEECH_RATE` (0.85) | me (#214) |
-| [lib/voice.test.ts](../../../../apps/web/lib/voice.test.ts) | 19 tests on voice choice and cleaning | me (#214) |
+| [lib/speech/voice.ts](../../../../apps/web/lib/speech/voice.ts) | `pickVoice` (choose the voice), `spokenText` (clean the text), `SPEECH_RATE` (0.85) | me (#214) |
+| [lib/speech/voice.test.ts](../../../../apps/web/lib/speech/voice.test.ts) | 19 tests on voice choice and cleaning | me (#214) |
 | [discussion.tsx](../../../../apps/web/components/lesson/discussion.tsx) | The tutor window. I replaced `{turn.text}` with `<TutorAnswer>` for the tutor's answers. | Luca (#205), touched by me |
 | [speech.tsx](../../../../apps/web/components/lesson/speech.tsx) | `useSpeech`, `ListenButton`, `stopSpeech`. I plugged in `pickVoice`, `spokenText` and `SPEECH_RATE`. | Bastian (#197), touched by me |
 | [apps/web/package.json](../../../../apps/web/package.json) | Added `react-markdown` `10.1.0` and `remark-gfm` `4.0.1`, exact versions | me (#214) |
@@ -51,7 +51,7 @@ Issue #213 had two problems, both in the lesson player.
 flowchart LR
   subgraph LUCA["Tutor (Luca)"]
     DISC["discussion.tsx (Discussion)"]
-    CLIENT["lib/discussion-client.ts (answer stream)"]
+    CLIENT["lib/lesson/discussion-client.ts (answer stream)"]
   end
   subgraph BASTIAN["Voice (Bastian)"]
     SPEECH["speech.tsx (useSpeech, ListenButton)"]
@@ -59,7 +59,7 @@ flowchart LR
   end
   subgraph MOI["My files (#214)"]
     TA["tutor-answer.tsx (TutorAnswer)"]
-    VOICE["lib/voice.ts (pickVoice, spokenText)"]
+    VOICE["lib/speech/voice.ts (pickVoice, spokenText)"]
   end
   RM["react-markdown 10.1.0"]
   GFM["remark-gfm 4.0.1"]
@@ -263,7 +263,7 @@ sequenceDiagram
   participant U as Learner
   participant LB as ListenButton (Bastian)
   participant US as useSpeech (Bastian)
-  participant V as lib/voice.ts (me)
+  participant V as lib/speech/voice.ts (me)
   participant S as speechSynthesis (browser)
 
   S-->>US: voiceschanged (the list is ready)
@@ -356,7 +356,7 @@ Then the learner clicks Listen on "Je ___ français.". `spokenText` gives "Je, f
 | File | What it checks |
 |---|---|
 | [tutor-answer.test.tsx](../../../../apps/web/components/lesson/tutor-answer.test.tsx) (7 tests) | The Markdown is rendered (bold, italics, lists, heading), with no `*` or `#` left over. Tables and strikethrough (GFM). A normal link opens in a new tab, a footnote stays on the page. Raw HTML stays text. No image, no `javascript:`. The cut-off answer ends with "…". The 7th, added after me: `TutorThinking` draws three dots, hidden from screen readers, animated only if the system allows animations. |
-| [lib/voice.test.ts](../../../../apps/web/lib/voice.test.ts) (19 tests) | `pickVoice`: `null` with no voice for the language; the main region first; `en-GB` before `en-US`; another region if needed; `fr`, `fr-FR`, `fr_FR` accepted; natural before basic; female among the natural ones; natural male before basic female; online then default; otherwise the first. `spokenText`: normal sentence unchanged, blank → pause, Markdown removed, `/` → comma, empty text if there's nothing to say. |
+| [lib/speech/voice.test.ts](../../../../apps/web/lib/speech/voice.test.ts) (19 tests) | `pickVoice`: `null` with no voice for the language; the main region first; `en-GB` before `en-US`; another region if needed; `fr`, `fr-FR`, `fr_FR` accepted; natural before basic; female among the natural ones; natural male before basic female; online then default; otherwise the first. `spokenText`: normal sentence unchanged, blank → pause, Markdown removed, `/` → comma, empty text if there's nothing to say. |
 
 The component tests use `renderToStaticMarkup`: they turn the component into HTML, without a browser. That's enough here, because `TutorAnswer` has neither state nor effects. `pickVoice` is tested with fake voices (a plain object with `lang`, `name`, `localService`, `default`): no need for a real browser.
 
@@ -367,7 +367,7 @@ pnpm --filter @ft/web test   # all the tests in apps/web
 make test                    # all the repo's unit tests
 ```
 
-To run only mine: `cd apps/web && pnpm exec vitest run lib/voice.test.ts components/lesson/tutor-answer.test.tsx`.
+To run only mine: `cd apps/web && pnpm exec vitest run lib/speech/voice.test.ts components/lesson/tutor-answer.test.tsx`.
 
 ## 7. The concepts to be able to explain
 

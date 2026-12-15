@@ -6,7 +6,7 @@ In this chapter:
 - Why `apps/web/lib/` has two kinds of files: server files (`x.ts`) and browser files (`x-client.ts`).
 - How an error travels as a short code (an `ERROR_CODES` entry) and becomes a sentence in the reader's language.
 - Every file of the API layer, in the order the app uses them, starting with the two base files
-  [api.ts](../../apps/web/lib/api.ts) and [api-client.ts](../../apps/web/lib/api-client.ts).
+  [api.ts](../../apps/web/lib/api/api.ts) and [api-client.ts](../../apps/web/lib/api/api-client.ts).
 - A table of every browser function with its HTTP method and API route.
 
 ---
@@ -102,7 +102,7 @@ apps/web/lib/
 | Used by | server components (`page.tsx`, `layout.tsx`) | client components (`'use client'`) |
 | Typical job | **read** data to build the page | **write** after a click (POST, PATCH, DELETE) |
 | Cookie | copied by hand from `next/headers` | added by the browser |
-| Base file | [api.ts](../../apps/web/lib/api.ts) | [api-client.ts](../../apps/web/lib/api-client.ts) |
+| Base file | [api.ts](../../apps/web/lib/api/api.ts) | [api-client.ts](../../apps/web/lib/api/api-client.ts) |
 | Result type | `{ status: 'ok' \| 'signed-out' \| 'unavailable' \| 'not-found' }` | `{ ok: true, data }` or `{ ok: false, code, status }` |
 | On failure | redirect to `/login` or throw (error page) | return a code, the component shows a message |
 
@@ -147,7 +147,7 @@ sequenceDiagram
   participant B as Browser
   participant C as Caddy
   participant N as Next.js server (page.tsx)
-  participant L as lib/friends.ts + lib/api.ts
+  participant L as lib/social/friends.ts + lib/api/api.ts
   participant A as NestJS API
   B->>C: GET /fr/friends (cookie ft.sid)
   C->>N: forward request (cookie, x-forwarded-for)
@@ -163,13 +163,13 @@ sequenceDiagram
 
 ## Sequence 2: a client component calls the API after a click
 
-Example: the "Add friend" button in `components/friend-buttons.tsx`.
+Example: the "Add friend" button in `components/social/friend-buttons.tsx`.
 
 ```mermaid
 sequenceDiagram
   participant U as User
   participant K as FriendButton (client)
-  participant F as lib/friends-client.ts + api-client.ts
+  participant F as lib/social/friends-client.ts + api-client.ts
   participant C as Caddy
   participant A as NestJS API
   U->>K: click Add
@@ -192,7 +192,7 @@ server components read again (Sequence 1). There is one source of truth: the API
 
 ### `api.ts` — the server base
 
-[api.ts](../../apps/web/lib/api.ts) is "the only place apps/web talks to NestJS" from the server. Its top
+[api.ts](../../apps/web/lib/api/api.ts) is "the only place apps/web talks to NestJS" from the server. Its top
 comment says Next.js does "presentation and SSR only" (SSR = server-side rendering: building HTML on the
 server), so nothing here knows business rules. It builds a URL, calls the API, and checks the answer.
 
@@ -340,23 +340,23 @@ export async function apiGet<Schema extends z.ZodType>(
 
 - `apiGet(schema, path, params)`: read with the visitor's cookie. Gives `BaseResult`.
 - `apiFind(schema, path, params)`: the same, but a 404 gives `not-found`, so the page can show "nothing
-  here" instead of an error page. Used by `loadProfile`, `lib/lesson.ts` and the placement page.
+  here" instead of an error page. Used by `loadProfile`, `lib/lesson/lesson.ts` and the placement page.
 - `fetchSession(options)`: `fetchJson(SessionUserSchema, '/api/auth/me', options)`. It does not read the
-  request itself; [session.ts](../../apps/web/lib/session.ts) wraps it.
+  request itself; [session.ts](../../apps/web/lib/auth/session.ts) wraps it.
 - `pingApi(options)`: used by `app/healthz/api` and `app/healthz/upstream` (chapter 2). It only asks "can
   the web container reach the API at all?". Any HTTP answer, even 500, counts as `ok`; only a network
   error or a 2-second timeout is `unreachable`.
 
 Callers of `api.ts`: `session.ts`, `courses.ts`, `friends.ts`, `conversations.ts`, `lessons.ts`, and also
-`lib/lesson.ts`, `lib/achievements.ts` and the placement page (covered in chapters 6 and 7).
+`lib/lesson/lesson.ts`, `lib/gamification/achievements.ts` and the placement page (covered in chapters 6 and 7).
 
-**Test:** [api.test.ts](../../apps/web/lib/api.test.ts) checks the URL helpers, the timeout name, that
+**Test:** [api.test.ts](../../apps/web/lib/api/api.test.ts) checks the URL helpers, the timeout name, that
 `fetchSession`/`apiGet`/`apiFind` give `signed-out`, `not-found` and `unavailable` in the right cases,
 `pingApi`, and `settle`.
 
 ### `session.ts` — who is the visitor?
 
-[session.ts](../../apps/web/lib/session.ts) answers "who is signed in?" for server components.
+[session.ts](../../apps/web/lib/auth/session.ts) answers "who is signed in?" for server components.
 
 ```ts
 export const loadSession = cache(async function loadSession(): Promise<SessionResult> {
@@ -388,13 +388,13 @@ Callers: `app/[locale]/(main)/page.tsx`, profile pages, `settings/2fa`, `chat`, 
 `(dashboard)` layout, and the nav components from chapter 3 (`session-nav.tsx`, `header-nav.tsx`,
 `dashboard-nav.tsx`).
 
-**Test:** [session.test.ts](../../apps/web/lib/session.test.ts) checks that the cookies are forwarded as
+**Test:** [session.test.ts](../../apps/web/lib/auth/session.test.ts) checks that the cookies are forwarded as
 one header, the IP is forwarded unchanged, `currentUser` degrades to `null`, and `requireUser` redirects
 on 401 but throws when the API is unavailable.
 
 ### `courses.ts` — the learner's courses
 
-[courses.ts](../../apps/web/lib/courses.ts) is the server half of the courses API.
+[courses.ts](../../apps/web/lib/courses/courses.ts) is the server half of the courses API.
 
 ```ts
 /** Memoised per request: the header and the page body both ask. */
@@ -420,15 +420,15 @@ It also has three pure helpers (no network):
 - `landingPath(cookieLang, courses)`: the final URL: `/onboarding` if there is no course,
   `/onboarding?lang=xx` if the course has no level yet, else `/learn/xx`.
 
-Callers: the `/learn` pages, `onboarding/page.tsx`, `dashboard-nav.tsx`, `lib/lesson.ts`.
+Callers: the `/learn` pages, `onboarding/page.tsx`, `dashboard-nav.tsx`, `lib/lesson/lesson.ts`.
 
-**Test:** [courses.test.ts](../../apps/web/lib/courses.test.ts) checks `findCourse`, the landing order
+**Test:** [courses.test.ts](../../apps/web/lib/courses/courses.test.ts) checks `findCourse`, the landing order
 (cookie, then `activeLang`, then first) and `landingPath`. It also tests `learnPathLang` and
-`courseHomeLang` from `lib/course-path.ts`.
+`courseHomeLang` from `lib/courses/path.ts`.
 
 ### `friends.ts` — friends, search, profiles
 
-[friends.ts](../../apps/web/lib/friends.ts) is the server half of the friends API.
+[friends.ts](../../apps/web/lib/social/friends.ts) is the server half of the friends API.
 
 - `FRIEND_EVENTS`: the three socket events (`FRIEND_REQUEST`, `FRIEND_ACCEPTED`, `FRIEND_REMOVED`) that
   should make a friends page re-render. Pages pass it to the `RefreshOn` component (chapter 3).
@@ -455,11 +455,11 @@ export function relationTo(lists: Friends, userId: string): Relation {
 
 Callers: `friends/page.tsx`, `users/[id]/page.tsx`, `chat/page.tsx`.
 
-**Test:** [friends.test.ts](../../apps/web/lib/friends.test.ts) checks `relationTo` for each case.
+**Test:** [friends.test.ts](../../apps/web/lib/social/friends.test.ts) checks `relationTo` for each case.
 
 ### `conversations.ts` — chat on first paint
 
-[conversations.ts](../../apps/web/lib/conversations.ts) has two readers, both through `settle`:
+[conversations.ts](../../apps/web/lib/chat/conversations.ts) has two readers, both through `settle`:
 
 - `requireConversations()`: `GET /api/conversations`, the list on `/chat`.
 - `loadMessagePage(userId)`: `GET /api/conversations/:userId/messages`, the newest page of messages
@@ -470,7 +470,7 @@ Older pages, and the catch-up after a reconnect, are loaded later in the browser
 
 ### `lessons.ts` — today and the lesson list
 
-[lessons.ts](../../apps/web/lib/lessons.ts) does not use `settle`. It handles the result by hand:
+[lessons.ts](../../apps/web/lib/lesson/lessons.ts) does not use `settle`. It handles the result by hand:
 
 ```ts
 export async function loadToday(lang: Language): Promise<Today | 'signed-out'> {
@@ -489,10 +489,10 @@ what to do, instead of redirecting from inside.
 
 - `loadToday(lang)`: `GET /api/courses/:lang/today`.
 - `loadLessonPage(lang, query)`: `GET /api/courses/:lang/lessons` with query params built by
-  `lessonQueryParams` from `lib/lesson-list.ts` (it leaves out default values so links stay short).
+  `lessonQueryParams` from `lib/lesson/list.ts` (it leaves out default values so links stay short).
 - `lessonPath(lang, id)`: pure helper, gives `/learn/:lang/lessons/:id`.
 
-Callers: `learn/[lang]/page.tsx`, `today.tsx`, `lessons/page.tsx`, `lesson-list.tsx`, `lib/lesson.ts`.
+Callers: `learn/[lang]/page.tsx`, `today.tsx`, `lessons/page.tsx`, `lesson-list.tsx`, `lib/lesson/lesson.ts`.
 No test file of its own.
 
 ---
@@ -501,7 +501,7 @@ No test file of its own.
 
 ### `api-client.ts` — the browser base
 
-[api-client.ts](../../apps/web/lib/api-client.ts) is the browser half. Its top comment states the rule:
+[api-client.ts](../../apps/web/lib/api/api-client.ts) is the browser half. Its top comment states the rule:
 
 > Failures carry a code, never a sentence: the component that displays them turns it into text in the
 > reader's language through useErrorMessage().
@@ -600,12 +600,12 @@ Callers: all `*-client.ts` files, plus a few components that call it directly (f
 `goal-picker.tsx` calls `clientPatch` on `/api/courses/:lang`, and `two-factor-panel.tsx` calls
 `clientGet` on `/api/auth/2fa`).
 
-**Test:** [api-client.test.ts](../../apps/web/lib/api-client.test.ts) checks schema validation, bad JSON,
+**Test:** [api-client.test.ts](../../apps/web/lib/api/api-client.test.ts) checks schema validation, bad JSON,
 network failure as a code, 204 with a void schema, query params, JSON vs `FormData` bodies, and headers.
 
 ### `error-message.ts` — the code becomes a sentence
 
-[error-message.ts](../../apps/web/lib/error-message.ts) is "the one place an error code becomes a
+[error-message.ts](../../apps/web/lib/i18n/error-message.ts) is "the one place an error code becomes a
 sentence". It is a React hook, so it has `'use client'`.
 
 ```ts
@@ -636,12 +636,12 @@ setError(result.ok ? null : errorMessage(result.code, result.status));
 ```
 
 Callers: every form and button that writes (login, signup, profile, 2FA, onboarding, friends, chat,
-placement exam, lesson player...). No test file of its own, but `lib/messages.test.ts` checks that the
+placement exam, lesson player...). No test file of its own, but `lib/i18n/messages.test.ts` checks that the
 `Errors` keys in each language file are exactly the `ERROR_CODES` list.
 
 ### `auth-client.ts` — sign up, log in, 2FA, profile
 
-[auth-client.ts](../../apps/web/lib/auth-client.ts) explains why login runs in the browser and not in a
+[auth-client.ts](../../apps/web/lib/auth/auth-client.ts) explains why login runs in the browser and not in a
 Next.js server action:
 
 > the session cookie is set by the API's response, and Caddy serves both origins as one, so the browser's
@@ -680,12 +680,12 @@ with the field `avatar`. `removeAvatar()` goes back to the default image. Functi
 Callers: `login-form.tsx`, `signup-form.tsx`, `profile-form.tsx`, `two-factor-panel.tsx`, and from
 chapter 3 `log-out-button.tsx`, `locale-sync.tsx`, `time-zone-sync.tsx` (these two call `updateProfile`).
 
-**Test:** [auth-client.test.ts](../../apps/web/lib/auth-client.test.ts) checks signup, the first code of a
+**Test:** [auth-client.test.ts](../../apps/web/lib/auth/auth-client.test.ts) checks signup, the first code of a
 validation array, the fallback code, the 200 vs 202 login, network failure, and the calls that answer 204.
 
 ### `courses-client.ts` — start a course, set a level
 
-[courses-client.ts](../../apps/web/lib/courses-client.ts):
+[courses-client.ts](../../apps/web/lib/courses/courses-client.ts):
 
 ```ts
 export function startCourse(input: unknown): Promise<ApiResult<Course>> {
@@ -706,29 +706,29 @@ This route calls it for a level picked by hand; the placement exam calls it dire
 (`placement.service.ts`), without this route.
 
 Callers: `onboarding/choose-course.tsx`, `onboarding/choose-level.tsx`, `start-level.tsx`,
-`direct-level-picker.tsx`, `components/change-level.tsx`.
+`direct-level-picker.tsx`, `components/courses/change-level.tsx`.
 
-**Test:** [courses-client.test.ts](../../apps/web/lib/courses-client.test.ts) checks both calls, the
+**Test:** [courses-client.test.ts](../../apps/web/lib/courses/courses-client.test.ts) checks both calls, the
 language in the path, errors as codes, and a response that is not a course.
 
 ### `friends-client.ts` — friend requests
 
-[friends-client.ts](../../apps/web/lib/friends-client.ts): four writes, each one names the other user in
+[friends-client.ts](../../apps/web/lib/social/friends-client.ts): four writes, each one names the other user in
 the path. `sendFriendRequest` returns a `FriendRequestResult` (it tells if the request became a friendship
 right away, when the other person had already asked you). The three others answer 204 (`z.void()`).
 `deleteFriendRequest` is used both to **decline** theirs and to **cancel** yours, because "there is at most
 one request between two people".
 
-Caller: `components/friend-buttons.tsx` (see Sequence 2). After each write it calls `router.refresh()`,
+Caller: `components/social/friend-buttons.tsx` (see Sequence 2). After each write it calls `router.refresh()`,
 even on failure, because a failure is "nearly always the other side moving first". The one exception is
 a network failure (`status: 0`): offline, the refresh could not reach the server either.
 
-**Test:** [friends-client.test.ts](../../apps/web/lib/friends-client.test.ts) checks the method and path
+**Test:** [friends-client.test.ts](../../apps/web/lib/social/friends-client.test.ts) checks the method and path
 of each call, the 204 as success, and errors as codes.
 
 ### `conversations-client.ts` — more messages
 
-[conversations-client.ts](../../apps/web/lib/conversations-client.ts):
+[conversations-client.ts](../../apps/web/lib/chat/conversations-client.ts):
 
 ```ts
 /** What the thread catches up with after a connect. */
@@ -749,12 +749,12 @@ A **cursor** is a bookmark: the API gives one with each page (`nextCursor`), and
 the page before. Caller: `chat/chat-thread.tsx` (chapter 8). Sending a message goes over the WebSocket,
 not here.
 
-**Test:** [conversations-client.test.ts](../../apps/web/lib/conversations-client.test.ts) checks the path
+**Test:** [conversations-client.test.ts](../../apps/web/lib/chat/conversations-client.test.ts) checks the path
 without and with the cursor, and a failure as a code.
 
 ### `lesson-client.ts` — lesson attempts, tab memory, drafts
 
-[lesson-client.ts](../../apps/web/lib/lesson-client.ts) has three parts.
+[lesson-client.ts](../../apps/web/lib/lesson/lesson-client.ts) has three parts.
 
 **1. The attempt routes.** An "attempt" is one run through a lesson.
 
@@ -794,12 +794,12 @@ be off or full, and the page must still work.
 
 Callers: `lessons/[id]/lesson-actions.tsx` and `lessons/[id]/play/player.tsx` (chapter 7).
 
-**Test:** [lesson-client.test.ts](../../apps/web/lib/lesson-client.test.ts) checks the attempt routes and
+**Test:** [lesson-client.test.ts](../../apps/web/lib/lesson/lesson-client.test.ts) checks the attempt routes and
 codes, the tab memory (stale, forget, newer), and that drafts are kept and cleared.
 
 ### `discussion-client.ts` — a streamed answer from the tutor
 
-[discussion-client.ts](../../apps/web/lib/discussion-client.ts) is different: it does not use `send`,
+[discussion-client.ts](../../apps/web/lib/lesson/discussion-client.ts) is different: it does not use `send`,
 because the answer is not one JSON body. The API **streams** it with Server-Sent Events (SSE: the server
 keeps the response open and writes small events one after another). The text arrives piece by piece, like
 someone typing.
@@ -858,7 +858,7 @@ Caller: `components/lesson/discussion.tsx` (chapter 7).
 The file also exports `isThinking(asking)`: true from the send until the first word of the answer. A
 heartbeat or an empty piece does not end it. The discussion shows its "thinking" dots with it (chapter 7).
 
-**Test:** [discussion-client.test.ts](../../apps/web/lib/discussion-client.test.ts) checks the route,
+**Test:** [discussion-client.test.ts](../../apps/web/lib/lesson/discussion-client.test.ts) checks the route,
 pieces cut anywhere in the body, text arriving before the end, an error event, a cut stream, a 429 with
 `retryAfter`, a refusal with and without JSON, and a network failure. For `isThinking`, it feeds a
 heartbeat, an empty piece, then the first word, and checks it is false after an error or when `asking`
@@ -866,15 +866,15 @@ is `null`.
 
 ### `placement-client.ts` — the placement exam
 
-[placement-client.ts](../../apps/web/lib/placement-client.ts): three calls. `startPlacement(lang)` and
+[placement-client.ts](../../apps/web/lib/placement/placement-client.ts): three calls. `startPlacement(lang)` and
 `submitPlacementAnswer(questionId, choice)` both return a `PlacementState` (the next question, or the
 result). `choice` can be `null` when the countdown ran out. `quitPlacement()` deletes the run (204). The
-schema comes from `lib/placement-schema.ts`.
+schema comes from `lib/placement/schema.ts`.
 
 Caller: `learn/[lang]/placement/placement-exam.tsx` (chapter 6). The first state on page load is read on
 the server with `apiFind(PlacementStateSchema, '/api/placement')`.
 
-**Test:** [placement-client.test.ts](../../apps/web/lib/placement-client.test.ts) checks start and answer
+**Test:** [placement-client.test.ts](../../apps/web/lib/placement/placement-client.test.ts) checks start and answer
 bodies (including `null`), the final result, conflict and onboarding codes, bad payloads, and network
 failure.
 
@@ -884,7 +884,7 @@ failure.
 
 ### `serial-queue.ts` — one write after another
 
-[serial-queue.ts](../../apps/web/lib/serial-queue.ts) is tiny:
+[serial-queue.ts](../../apps/web/lib/utils/serial-queue.ts) is tiny:
 
 ```ts
 export function serialQueue() {
@@ -903,12 +903,12 @@ clicks "goal 10" then "goal 20" very fast, the two requests reach the server in 
 value is 20. `tail` swallows errors (`catch(() => undefined)`) so one failed task does not block the
 next ones, but `result` still fails for its own caller.
 
-**Test:** [serial-queue.test.ts](../../apps/web/lib/serial-queue.test.ts) checks that a task waits for the
+**Test:** [serial-queue.test.ts](../../apps/web/lib/utils/serial-queue.test.ts) checks that a task waits for the
 one before, and that a failure does not stop the next task.
 
 ### `use-course-save.ts` — save a course setting
 
-[use-course-save.ts](../../apps/web/lib/use-course-save.ts) is a client hook used by `GoalPicker`,
+[use-course-save.ts](../../apps/web/lib/courses/use-course-save.ts) is a client hook used by `GoalPicker`,
 `DirectLevelPicker` and `StartLevel`. It puts together everything above: the queue, the error message, and
 the refresh.
 
@@ -955,7 +955,7 @@ No test file of its own.
 
 ### `localized.ts` — pick the right language
 
-[localized.ts](../../apps/web/lib/localized.ts) has two pure functions for content that comes from the API
+[localized.ts](../../apps/web/lib/i18n/localized.ts) has two pure functions for content that comes from the API
 in several languages (lesson texts):
 
 ```ts
@@ -969,7 +969,7 @@ export function pick(text: { en: string; fr: string; de: string }, locale: strin
 there, else the first of `en`, `fr`, `de`, else an empty string. Callers: lesson pages and most of
 `components/lesson/*` (chapter 7).
 
-**Test:** [localized.test.ts](../../apps/web/lib/localized.test.ts) checks both functions.
+**Test:** [localized.test.ts](../../apps/web/lib/i18n/localized.test.ts) checks both functions.
 
 ---
 
@@ -1030,7 +1030,7 @@ And the server readers, for comparison (all GET, called from `http://api:3001`):
 | lessons.ts | `loadToday` | `/api/courses/:lang/today` |
 | lessons.ts | `loadLessonPage` | `/api/courses/:lang/lessons?...` |
 
-`lib/lesson.ts`, `lib/achievements.ts` and the placement page also read through `api.ts`. Chapters 6
+`lib/lesson/lesson.ts`, `lib/gamification/achievements.ts` and the placement page also read through `api.ts`. Chapters 6
 and 7 show them.
 
 ---

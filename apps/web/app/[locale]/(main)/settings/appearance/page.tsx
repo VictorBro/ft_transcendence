@@ -11,7 +11,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 /**
  * Light or dark, the accent colour and the background. Open to visitors too:
- * the choices belong to the device (lib/theme.ts), not to an account.
+ * the choices belong to the device (lib/theme/theme.ts), not to an account.
  */
 export default async function AppearancePage() {
   const t = await getTranslations('Appearance');

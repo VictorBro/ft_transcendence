@@ -3,8 +3,8 @@
 import { useEffect, useId, useRef, useState, type CSSProperties } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 
-import { lessonPoints } from '@/lib/lesson-navigation';
-import { pick } from '@/lib/localized';
+import { lessonPoints } from '@/lib/lesson/navigation';
+import { pick } from '@/lib/i18n/localized';
 import type { LessonOutline } from './types';
 
 export function ExamFlag() {

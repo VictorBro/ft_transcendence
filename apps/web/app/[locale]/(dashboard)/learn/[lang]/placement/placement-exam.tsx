@@ -4,10 +4,14 @@ import { useRef, useState } from 'react';
 import type { Language, Level } from '@ft/shared';
 
 import { useRouter } from '@/i18n/navigation';
-import type { ApiResult } from '@/lib/api-client';
-import { useErrorMessage } from '@/lib/error-message';
-import { quitPlacement, startPlacement, submitPlacementAnswer } from '@/lib/placement-client';
-import { isPlacementResult, type PlacementState } from '@/lib/placement-schema';
+import type { ApiResult } from '@/lib/api/api-client';
+import { useErrorMessage } from '@/lib/i18n/error-message';
+import {
+  quitPlacement,
+  startPlacement,
+  submitPlacementAnswer,
+} from '@/lib/placement/placement-client';
+import { isPlacementResult, type PlacementState } from '@/lib/placement/schema';
 import { QuestionScreen } from './question-screen';
 import { ResultScreen } from './result-screen';
 import { StartScreen } from './start-screen';

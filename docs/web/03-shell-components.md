@@ -6,7 +6,7 @@ In this chapter:
 - Which layout draws which piece (a component tree)
 - The header: `HeaderNav`, `DashboardNav`, `HeaderMenu`, `SessionNav` and their small parts
 - Small invisible helpers: `LocaleSync`, `TimeZoneSync`, `useScrollLock`
-- The live connection: **one socket per browser tab** (`tab-socket.ts`, `lib/reconnect.ts`)
+- The live connection: **one socket per browser tab** (`tab-socket.ts`, `lib/realtime/reconnect.ts`)
 - How `RefreshOn` re-renders a page when the server sends an event
 - The unread and friend request badges, and the "Reconnecting…" pill
 
@@ -73,7 +73,7 @@ order of the screen: frame, header, menu, helpers, then the socket.
 
 ## 2. `shell.tsx`: the frame
 
-File: [shell.tsx](../../apps/web/components/shell.tsx) — exports `Shell`, `ShellProps` and
+File: [shell.tsx](../../apps/web/components/shell/shell.tsx) — exports `Shell`, `ShellProps` and
 `Wordmark`.
 
 The comment says the groups differ in only four ways, and all four are props: what is left of
@@ -179,7 +179,7 @@ lives in a plain module both can import.
 
 ### `header-nav.tsx`
 
-File: [header-nav.tsx](../../apps/web/components/header-nav.tsx) — used by `(main)` and
+File: [header-nav.tsx](../../apps/web/components/shell/header-nav.tsx) — used by `(main)` and
 `(messages)`.
 
 ```tsx
@@ -206,7 +206,7 @@ A server component. Same items in both cases, different wrapping:
   them into a menu would hide "Sign in".
 - **Signed in**: everything goes into the `HeaderMenu` (one button that opens a panel). It gets
   `requests`, the number of friend requests waiting, from `friendPending()`
-  ([lib/friends.ts](../../apps/web/lib/friends.ts), `GET /api/friends/pending`). So the count is in
+  ([lib/social/friends.ts](../../apps/web/lib/social/friends.ts), `GET /api/friends/pending`). So the count is in
   the first HTML, before any socket. `friendPending()` returns `undefined` when the API cannot
   answer: the badge then waits for the socket, and the page does not fail.
 
@@ -216,7 +216,7 @@ and the Friends row ask once.
 
 ### `dashboard-nav.tsx`
 
-File: [dashboard-nav.tsx](../../apps/web/components/dashboard-nav.tsx) — used by `(dashboard)`.
+File: [dashboard-nav.tsx](../../apps/web/components/shell/dashboard-nav.tsx) — used by `(dashboard)`.
 
 ```tsx
 export async function DashboardNav() {
@@ -241,7 +241,7 @@ it ends like `HeaderNav`: `<HeaderMenu requests={await friendPending()}>`.
 
 ## 4. `header-menu.tsx`: the menu button and panel
 
-File: [header-menu.tsx](../../apps/web/components/header-menu.tsx) — a client component, exports
+File: [header-menu.tsx](../../apps/web/components/menu/header-menu.tsx) — a client component, exports
 `HeaderMenu`.
 
 It folds the signed-in links behind one button (a "hamburger" ☰ that becomes ✕), on every screen
@@ -297,7 +297,7 @@ How it closes:
 
 ### `scroll-lock.ts`
 
-File: [scroll-lock.ts](../../apps/web/components/scroll-lock.ts) — exports the hook
+File: [scroll-lock.ts](../../apps/web/components/menu/scroll-lock.ts) — exports the hook
 `useScrollLock(locked)`.
 
 While a menu is open, a swipe on the dark page behind must not scroll it.
@@ -340,7 +340,7 @@ export function useScrollLock(locked: boolean): void {
 
 ### `menu-icon.tsx`
 
-File: [menu-icon.tsx](../../apps/web/components/menu-icon.tsx) — exports `MenuIcon` and
+File: [menu-icon.tsx](../../apps/web/components/menu/menu-icon.tsx) — exports `MenuIcon` and
 `MENU_ROW`.
 
 `MenuIcon` draws one small SVG icon by name: `course`, `language`, `friends`, `messages`,
@@ -355,7 +355,7 @@ File: [menu-icon.tsx](../../apps/web/components/menu-icon.tsx) — exports `Menu
 
 ## 5. `session-nav.tsx`: who is signed in
 
-File: [session-nav.tsx](../../apps/web/components/session-nav.tsx) — a server component, exports
+File: [session-nav.tsx](../../apps/web/components/shell/session-nav.tsx) — a server component, exports
 `SessionNav`.
 
 The comment: a server component, so the first paint already knows who is signed in. Doing it in
@@ -395,7 +395,7 @@ signed-in pages.
 
 ### `log-out-button.tsx`
 
-File: [log-out-button.tsx](../../apps/web/components/log-out-button.tsx) — client component.
+File: [log-out-button.tsx](../../apps/web/components/menu/log-out-button.tsx) — client component.
 
 ```tsx
   async function onClick() {
@@ -413,7 +413,7 @@ File: [log-out-button.tsx](../../apps/web/components/log-out-button.tsx) — cli
   }
 ```
 
-1. `logOut()` (from `lib/auth-client.ts`, chapter 4) asks the API to end the session.
+1. `logOut()` (from `lib/auth/auth-client.ts`, chapter 4) asks the API to end the session.
 2. `closeSocket()` closes the live connection (section 8). Otherwise its quiet retry would dial
    again from the anonymous page.
 3. `router.replace('/')` goes home; `router.refresh()` re-renders the server components, so the
@@ -425,7 +425,7 @@ File: [log-out-button.tsx](../../apps/web/components/log-out-button.tsx) — cli
 
 ## 6. `language-switcher.tsx`
 
-File: [language-switcher.tsx](../../apps/web/components/language-switcher.tsx) — client
+File: [language-switcher.tsx](../../apps/web/components/menu/language-switcher.tsx) — client
 component.
 
 ```tsx
@@ -494,7 +494,7 @@ sequenceDiagram
 
 ### `time-zone-sync.tsx`
 
-File: [time-zone-sync.tsx](../../apps/web/components/time-zone-sync.tsx)
+File: [time-zone-sync.tsx](../../apps/web/components/sync/time-zone-sync.tsx)
 
 The server needs the learner's time zone to know when "today" starts (daily goals, streaks).
 
@@ -532,7 +532,7 @@ The server needs the learner's time zone to know when "today" starts (daily goal
 
 ### `locale-sync.tsx`
 
-File: [locale-sync.tsx](../../apps/web/components/locale-sync.tsx)
+File: [locale-sync.tsx](../../apps/web/components/sync/locale-sync.tsx)
 
 The same pattern for the interface language. The API needs it because the lesson tutor answers
 in it.
@@ -564,7 +564,7 @@ ref (`stored`), or every page would send the PATCH again.
 
 ### `legal-footer.tsx`
 
-File: [legal-footer.tsx](../../apps/web/components/legal-footer.tsx)
+File: [legal-footer.tsx](../../apps/web/components/legal/legal-footer.tsx)
 
 The small footer with the Privacy and Terms links, the same in every shell.
 
@@ -618,7 +618,7 @@ The event names are shared between API and web in `@ft/shared`:
 
 ### Why "one socket per tab", and why not a React provider?
 
-File: [tab-socket.ts](../../apps/web/components/tab-socket.ts)
+File: [tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts)
 
 The usual React way would be a "SocketProvider" component near the top of the tree. The comment
 explains why that does not work here: route groups remount when you move between them, and the
@@ -650,9 +650,9 @@ const pending = createPendingStore();
 | `timer`, `attempt` | The pending retry and how many failed in a row |
 | `dial` | A counter to cancel an old probe (see below) |
 | `watchers` | React components that want to know when `status` changes |
-| `presence` | Who is online (from [lib/presence.ts](../../apps/web/lib/presence.ts), chapter 8) |
-| `unread` | Unread counts per conversation (from [lib/unread.ts](../../apps/web/lib/unread.ts), chapter 8) |
-| `pending` | How many friend requests wait on this user (also from `lib/unread.ts`) |
+| `presence` | Who is online (from [lib/realtime/presence.ts](../../apps/web/lib/realtime/presence.ts), chapter 8) |
+| `unread` | Unread counts per conversation (from [lib/realtime/unread.ts](../../apps/web/lib/realtime/unread.ts), chapter 8) |
+| `pending` | How many friend requests wait on this user (also from `lib/realtime/unread.ts`) |
 
 Nothing runs during the server render: the socket is only created when browser code first calls
 `socket()`.
@@ -714,9 +714,9 @@ The listeners: on `connect`, reset the retry counter and clear the presence map 
 brings a full fresh snapshot of friends). Presence, unread and friend request events go straight
 into their stores, so nothing is missed even when no component is listening.
 
-### The rules: `lib/reconnect.ts`
+### The rules: `lib/realtime/reconnect.ts`
 
-File: [reconnect.ts](../../apps/web/lib/reconnect.ts)
+File: [reconnect.ts](../../apps/web/lib/realtime/reconnect.ts)
 
 The decisions are pure functions, kept out of `tab-socket.ts` so they can be tested without a
 browser.
@@ -764,7 +764,7 @@ export function afterConnectError(active: boolean, message: string): NextStep {
   answer with a zod schema. That route always answers 200, so the probe itself never logs a
   console error.
 
-The test [lib/reconnect.test.ts](../../apps/web/lib/reconnect.test.ts) checks the backoff values
+The test [lib/realtime/reconnect.test.ts](../../apps/web/lib/realtime/reconnect.test.ts) checks the backoff values
 and spread, each disconnect reason, each connect error, and `apiIsUp` for up, down, a strange
 body, a failed request, and that it never uses a cached answer.
 
@@ -847,7 +847,7 @@ stateDiagram-v2
 | `useFriendOnline(id, rendered)` | presence dots (chapter 8) | Is this friend online? |
 | `useUnreadCounts()`, `useUnreadTotal()`, `useUnread(id, rendered)` | badges, chat (chapter 8) | Unread counts. |
 | `useFriendPending(rendered)` | badges (section 11) | Friend requests waiting: the last `friend:pending`, or `rendered`, the server's count, until the first one. |
-| `sendMessage(userId, text)` | chat (chapter 8) | Sends a message over the socket, through `lib/send-message.ts`. |
+| `sendMessage(userId, text)` | chat (chapter 8) | Sends a message over the socket, through `lib/chat/send-message.ts`. |
 | `markRead(userId)` | chat thread (chapter 8) | Says "I read it", only while connected. |
 
 **How do React components see module variables?** With `useSyncExternalStore`, a React hook made
@@ -899,7 +899,7 @@ re-added on each render, but it always calls the latest handler.
 
 ## 9. `connection-status.tsx`: opening the socket and the pill
 
-File: [connection-status.tsx](../../apps/web/components/connection-status.tsx)
+File: [connection-status.tsx](../../apps/web/components/realtime/connection-status.tsx)
 
 ```tsx
   const pathname = usePathname();
@@ -938,7 +938,7 @@ File: [connection-status.tsx](../../apps/web/components/connection-status.tsx)
 
 ## 10. `refresh-on.tsx`: re-render on server events
 
-File: [refresh-on.tsx](../../apps/web/components/refresh-on.tsx) — exports `RefreshOn`.
+File: [refresh-on.tsx](../../apps/web/components/realtime/refresh-on.tsx) — exports `RefreshOn`.
 
 Pages in this app are mostly server components: their data is read on the server. When a friend
 accepts your request, the server sends `friend:accepted`, but the page HTML is old. `RefreshOn`
@@ -951,7 +951,7 @@ Used on these pages:
 | Page | Events |
 | --- | --- |
 | `learn/[lang]` (course home), `learn/[lang]/achievements` | `course:updated` |
-| `friends`, `users/[id]`, `chat` | `FRIEND_EVENTS` = `friend:request`, `friend:accepted`, `friend:removed` (from `lib/friends.ts`) |
+| `friends`, `users/[id]`, `chat` | `FRIEND_EVENTS` = `friend:request`, `friend:accepted`, `friend:removed` (from `lib/social/friends.ts`) |
 
 ```tsx
 // in app/[locale]/(dashboard)/learn/[lang]/page.tsx
@@ -1013,7 +1013,7 @@ sequenceDiagram
 
 ## 11. `unread-badge.tsx`
 
-File: [unread-badge.tsx](../../apps/web/components/unread-badge.tsx) — exports `UnreadBadge`,
+File: [unread-badge.tsx](../../apps/web/components/menu/unread-badge.tsx) — exports `UnreadBadge`,
 `UnreadTotalBadge`, `FriendPendingBadge` and `MenuBadge`. They all draw the same red pill:
 
 ```tsx
@@ -1052,7 +1052,7 @@ export function FriendPendingBadge({ rendered }: { rendered: number | undefined 
 
 - A red circle with the count. Nothing at 0, and nothing before anything is known
   (`undefined`), so a "0" never flashes on first paint.
-- The eye sees `badgeText(count)` (`99+` at most, from `lib/unread.ts`). A screen reader hears the
+- The eye sees `badgeText(count)` (`99+` at most, from `lib/realtime/unread.ts`). A screen reader hears the
   full sentence with the exact number: `"3 unread messages"` (an ICU plural, chapter 2).
 - `UnreadTotalBadge` sums all conversations from the tab socket's unread store. It is on the
   "Messages" row. Chapter 8 uses `UnreadBadge` per conversation.
@@ -1081,7 +1081,7 @@ export function MenuBadge({ requests: rendered }: { requests: number | undefined
 }
 ```
 
-- The digits are the sum (`menuTotal` in `lib/unread.ts`: `undefined` only while neither count is
+- The digits are the sum (`menuTotal` in `lib/realtime/unread.ts`: `undefined` only while neither count is
   known).
 - The screen reader label names each part, joined by `format.list` in the page's language:
   `"1 friend request and 2 unread messages"`. With no request it is exactly `"1 unread message"`,
@@ -1089,14 +1089,14 @@ export function MenuBadge({ requests: rendered }: { requests: number | undefined
 - On first paint only the friend requests are known: unread messages still come from the socket
   only. So the number can grow a moment later, when `dm:unread` arrives.
 
-Tests: [unread-badge.test.tsx](../../apps/web/components/unread-badge.test.tsx) renders the
+Tests: [unread-badge.test.tsx](../../apps/web/components/menu/unread-badge.test.tsx) renders the
 badges as the server does (`renderToStaticMarkup`), in English, French and German.
 
 ---
 
-## 12. About `lib/clock.ts`
+## 12. About `lib/utils/clock.ts`
 
-File: [clock.ts](../../apps/web/lib/clock.ts)
+File: [clock.ts](../../apps/web/lib/utils/clock.ts)
 
 ```ts
 /** m:ss, for a countdown: 45 is 0:45, 70 is 1:10. */
@@ -1121,7 +1121,7 @@ It turns seconds into `m:ss`. It is **not** used by the shell: only the lesson c
 - The tab has **one socket**, kept in module variables in `tab-socket.ts`, not in a React
   provider, so navigation and language switches do not drop it.
 - Retries wait 1 → 10 s with random spread, and first ask `/healthz/api`, so a down API makes no
-  console errors. The rules live in `lib/reconnect.ts` and are unit tested.
+  console errors. The rules live in `lib/realtime/reconnect.ts` and are unit tested.
 - React reads the module state through `useSyncExternalStore` (`useSocketStatus`, unread, friend
   request and presence hooks).
 - `ConnectionStatus` (only in the signed-in `SessionNav`) opens the socket and shows

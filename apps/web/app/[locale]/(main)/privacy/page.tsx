@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import type { Locale } from '@ft/shared';
 
-import { LegalArticle } from '@/components/legal-article';
-import { getLegalContent } from '@/lib/legal-content';
+import { LegalArticle } from '@/components/legal/legal-article';
+import { getLegalContent } from '@/lib/legal/content';
 
 type Props = { params: Promise<{ locale: Locale }> };
 
