@@ -23,9 +23,9 @@
   "kind": "vocabulary",
   "theme": "personal_identification",
   "coverageNotes": {
-    "en": "Twelve words a form uses for personal details, from the outline list: first name, surname, date and place of birth, nationality, occupation, address, postcode, phone number, email address, signature, and the word form itself.",
-    "fr": "Douze mots qu’un formulaire utilise pour les informations personnelles, tirés de la liste du plan : prénom, nom de famille, date et lieu de naissance, nationalité, profession, adresse, code postal, numéro de téléphone, adresse e-mail, signature, et le mot formulaire lui-même.",
-    "de": "Zwölf Wörter, die ein Formular für persönliche Angaben verwendet, aus der Liste der Gliederung: Vorname, Nachname, Geburtsdatum und Geburtsort, Staatsangehörigkeit, Beruf, Adresse, Postleitzahl, Telefonnummer, E-Mail-Adresse, Unterschrift und das Wort Formular selbst."
+    "en": "Twelve words a form uses for personal details, from the outline list: first name, surname, date and place of birth, nationality, occupation, address, postcode, phone number, country, signature, and the word form itself.",
+    "fr": "Douze mots qu’un formulaire utilise pour les informations personnelles, tirés de la liste du plan : prénom, nom de famille, date et lieu de naissance, nationalité, profession, adresse, code postal, numéro de téléphone, pays, signature, et le mot formulaire lui-même.",
+    "de": "Zwölf Wörter, die ein Formular für persönliche Angaben verwendet, aus der Liste der Gliederung: Vorname, Nachname, Geburtsdatum und Geburtsort, Staatsangehörigkeit, Beruf, Adresse, Postleitzahl, Telefonnummer, Land, Unterschrift und das Wort Formular selbst."
   },
   "targetCount": 12,
   "countRationale": {
@@ -68,11 +68,11 @@
         "fr": "Où te trouver",
         "de": "Wo man dich findet"
       },
-      "targetIds": ["address", "postcode", "phone-number", "email-address", "signature", "form"],
+      "targetIds": ["address", "postcode", "phone-number", "country", "signature", "form"],
       "introduction": {
-        "en": "Then a form asks **where to find you**. At the end, you sign it.\n\n- `address`: 12 Park Road, London\n- `postcode`: NW1 4RY\n- `phone number`: 07700 900123\n- `email address`: ana.costa@mail.com\n- `signature`: your name, written by hand\n- `form`: the paper or web page you fill in",
-        "fr": "Ensuite, un formulaire demande **où te trouver**. À la fin, tu le signes.\n\n- `address` : 12 Park Road, London\n- `postcode` : NW1 4RY\n- `phone number` : 07700 900123\n- `email address` : ana.costa@mail.com\n- `signature` : ton nom, écrit à la main\n- `form` : la feuille ou la page web que tu remplis",
-        "de": "Dann fragt ein Formular, **wo man dich findet**. Am Ende unterschreibst du.\n\n- `address`: 12 Park Road, London\n- `postcode`: NW1 4RY\n- `phone number`: 07700 900123\n- `email address`: ana.costa@mail.com\n- `signature`: dein Name, von Hand geschrieben\n- `form`: das Blatt oder die Webseite, die du ausfüllst"
+        "en": "Then a form asks **where to find you**. At the end, you sign it.\n\n- `address`: 12 Park Road, London\n- `postcode`: NW1 4RY\n- `phone number`: 07700 900123\n- `country`: the UK\n- `signature`: your name, written by hand\n- `form`: the paper or web page you fill in",
+        "fr": "Ensuite, un formulaire demande **où te trouver**. À la fin, tu le signes.\n\n- `address` : 12 Park Road, London\n- `postcode` : NW1 4RY\n- `phone number` : 07700 900123\n- `country` : the UK\n- `signature` : ton nom, écrit à la main\n- `form` : la feuille ou la page web que tu remplis",
+        "de": "Dann fragt ein Formular, **wo man dich findet**. Am Ende unterschreibst du.\n\n- `address`: 12 Park Road, London\n- `postcode`: NW1 4RY\n- `phone number`: 07700 900123\n- `country`: the UK\n- `signature`: dein Name, von Hand geschrieben\n- `form`: das Blatt oder die Webseite, die du ausfüllst"
       }
     }
   ],
@@ -113,7 +113,7 @@
         "before": "My ",
         "after": " is Anna and my surname is Smith.",
         "accepted": {
-          "answers": ["first name", "forename", "given name"]
+          "answers": ["first name", "name", "forename", "given name"]
         },
         "referenceTargetIds": ["first-name", "surname", "nationality", "occupation"],
         "explanation": {
@@ -416,7 +416,7 @@
           "de": "Hausnummer, Straße und Stadt ergeben eine Adresse."
         }
       },
-      "listeningOptionTargetIds": ["address", "email-address", "postcode", "form"]
+      "listeningOptionTargetIds": ["address", "country", "postcode", "form"]
     },
     {
       "id": "postcode",
@@ -458,9 +458,9 @@
         "before": "I live at 12 Park Road, London, and my ",
         "after": " is NW1 4RY.",
         "accepted": {
-          "answers": ["postcode", "post code"]
+          "answers": ["postcode", "post code", "postal code", "zip code"]
         },
-        "referenceTargetIds": ["postcode", "phone-number", "email-address", "form"],
+        "referenceTargetIds": ["postcode", "phone-number", "country", "form"],
         "explanation": {
           "en": "NW1 4RY comes after the town: it is a postcode.",
           "fr": "NW1 4RY vient après la ville : c’est un code postal.",
@@ -507,7 +507,7 @@
         "accepted": {
           "answers": ["phone number", "telephone number", "mobile number", "mobile", "number"]
         },
-        "referenceTargetIds": ["phone-number", "postcode", "address", "email-address"],
+        "referenceTargetIds": ["phone-number", "postcode", "address", "country"],
         "explanation": {
           "en": "You call a phone number.",
           "fr": "On appelle un numéro de téléphone.",
@@ -517,51 +517,54 @@
       "listeningOptionTargetIds": ["phone-number", "postcode", "first-name", "form"]
     },
     {
-      "id": "email-address",
-      "term": "email address",
+      "id": "country",
+      "term": "country",
       "translations": {
-        "fr": ["adresse e-mail"],
-        "de": ["E-Mail-Adresse"]
+        "fr": ["pays"],
+        "de": ["Land"]
       },
       "wordClass": "noun",
       "genders": [],
       "number": "singular",
-      "teachingForm": "email address",
-      "examForms": ["email address", "e-mail address"],
+      "teachingForm": "country",
+      "examForms": ["country", "a country"],
       "articleException": null,
       "genderVariants": [],
-      "pronunciation": "/ˈiːmeɪl əˌdres/",
+      "pronunciation": "/ˈkʌntri/",
       "difficulty": "core",
       "context": {
-        "sentence": "My email address is anna@mail.com.",
+        "sentence": "Write your town and your country.",
         "translation": {
-          "fr": "Mon adresse e-mail est anna@mail.com.",
-          "de": "Meine E-Mail-Adresse ist anna@mail.com."
+          "fr": "Écris ta ville et ton pays.",
+          "de": "Schreib deine Stadt und dein Land."
         }
       },
       "ambiguityNote": null,
       "explanation": {
-        "en": "Email address is your address for emails, with the @ sign in it.",
-        "fr": "Email address, c’est ton adresse e-mail, avec le signe @.",
-        "de": "Email address ist deine E-Mail-Adresse, mit dem Zeichen @."
+        "en": "Country is a place like Spain, Japan or the UK. On a form it comes after your town and postcode.",
+        "fr": "Country, c’est un pays, comme l’Espagne, le Japon ou le Royaume-Uni. Sur un formulaire, il vient après la ville et le code postal.",
+        "de": "Country ist ein Land wie Spanien, Japan oder das Vereinigte Königreich. Im Formular steht es nach Stadt und Postleitzahl."
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "fr": "pays",
+        "de": "Land (zum Beispiel Spanien)"
+      },
       "gap": {
-        "before": "Write to me! My ",
-        "after": " is anna.smith@mail.com.",
+        "before": "My city is London and my ",
+        "after": " is the UK.",
         "accepted": {
-          "answers": ["email address", "e-mail address", "email", "e-mail"]
+          "answers": ["country", "home country"]
         },
-        "referenceTargetIds": ["email-address", "address", "phone-number", "signature"],
+        "referenceTargetIds": ["country", "postcode", "phone-number", "signature"],
         "explanation": {
-          "en": "It has the @ sign, so it is an email address.",
-          "fr": "Il y a le signe @ : c’est une adresse e-mail.",
-          "de": "Es hat das Zeichen @, also ist es eine E-Mail-Adresse."
+          "en": "London is a city; the UK is a country.",
+          "fr": "Londres est une ville ; le Royaume-Uni est un pays.",
+          "de": "London ist eine Stadt; das Vereinigte Königreich ist ein Land."
         }
       },
-      "listeningOptionTargetIds": ["email-address", "address", "date-of-birth", "signature"]
+      "listeningOptionTargetIds": ["country", "address", "date-of-birth", "signature"]
     },
     {
       "id": "signature",
@@ -648,7 +651,7 @@
         "accepted": {
           "answers": ["form"]
         },
-        "referenceTargetIds": ["form", "signature", "postcode", "email-address"],
+        "referenceTargetIds": ["form", "signature", "postcode", "country"],
         "explanation": {
           "en": "You fill in a form with your details.",
           "fr": "On remplit un formulaire avec ses informations.",

@@ -171,10 +171,10 @@
                 {
                   "lineId": "line-7",
                   "roleId": "receptionist",
-                  "text": "Of course. Your room is number twelve. Breakfast is at seven.",
+                  "text": "Of course. Your room is number twelve. Breakfast is from seven to ten.",
                   "translation": {
-                    "fr": "Bien sûr. Votre chambre est la numéro douze. Le petit-déjeuner est à sept heures.",
-                    "de": "Natürlich. Ihr Zimmer ist Nummer zwölf. Das Frühstück ist um sieben."
+                    "fr": "Bien sûr. Votre chambre est la numéro douze. Le petit-déjeuner est de sept à dix heures.",
+                    "de": "Natürlich. Ihr Zimmer ist Nummer zwölf. Das Frühstück ist von sieben bis zehn."
                   },
                   "note": {
                     "en": "Now she speaks slowly, in short sentences.",
@@ -286,7 +286,7 @@
                 {
                   "id": "speak-slowly",
                   "answerExplanation": {
-                    "en": "Asks the person to talk less fast.",
+                    "en": "Asks the person to speak more slowly.",
                     "fr": "Demande à la personne de parler moins vite.",
                     "de": "Bittet die Person, weniger schnell zu sprechen."
                   }
@@ -327,12 +327,12 @@
               },
               "roleId": "guest",
               "before": "",
-              "after": "Number fourteen? It’s very noisy here.",
+              "after": "I understand English, but it’s very noisy here. Can you say the number again, please?",
               "choiceExpressionIds": ["sorry", "dont-understand", "say-again", "speak-slowly"],
               "answerExplanation": {
-                "en": "He did not hear well: he says Sorry? and checks the number.",
-                "fr": "Il a mal entendu : il dit Sorry? et vérifie le numéro.",
-                "de": "Er hat nicht gut gehört: Er sagt Sorry? und prüft die Nummer."
+                "en": "He did not hear well: first he says Sorry?, then he asks for the number again.",
+                "fr": "Il a mal entendu : il dit d’abord Sorry?, puis il redemande le numéro.",
+                "de": "Er hat nicht gut gehört: Erst sagt er Sorry?, dann fragt er noch einmal nach der Nummer."
               }
             }
           ]
@@ -1077,22 +1077,22 @@
                   "roleId": "guest",
                   "before": "Good morning, Anna. Sorry, you speak very fast.",
                   "translation": {
-                    "fr": "Bonjour, Anna. Pardon, vous parlez très vite. Vous pouvez parler plus lentement ?",
-                    "de": "Guten Morgen, Anna. Entschuldigung, Sie sprechen sehr schnell. Können Sie langsamer sprechen?"
+                    "fr": "Bonjour, Anna. Pardon, vous parlez très vite. Vous pouvez parler plus lentement, s’il vous plaît ?",
+                    "de": "Guten Morgen, Anna. Entschuldigung, Sie sprechen sehr schnell. Können Sie bitte langsamer sprechen?"
                   },
                   "gap": {
                     "gapId": "gap-2",
                     "expressionId": "speak-slowly",
                     "accepted": {
                       "answers": [
-                        "Can you speak more slowly?",
                         "Can you speak more slowly",
-                        "Can you speak more slowly, please?",
-                        "Can you speak more slowly, please",
-                        "Can you speak more slowly please?",
-                        "Can you speak more slowly please",
-                        "Could you speak more slowly?",
-                        "Could you speak more slowly, please?"
+                        "Could you speak more slowly",
+                        "Can you speak slowly",
+                        "Could you speak slowly",
+                        "Can you speak slower",
+                        "Could you speak slower",
+                        "Can you talk more slowly",
+                        "Could you talk more slowly"
                       ]
                     },
                     "answerExplanation": {
@@ -1101,15 +1101,15 @@
                       "de": "Sie spricht schnell: Can you speak more slowly?"
                     }
                   },
-                  "after": ""
+                  "after": ", please?"
                 },
                 {
                   "lineId": "exam-line-3",
                   "roleId": "receptionist",
-                  "before": "Of course. Your taxi is at nine.",
+                  "before": "Of course. I always speak too fast! Your taxi is at nine.",
                   "translation": {
-                    "fr": "Bien sûr. Votre taxi est à neuf heures.",
-                    "de": "Natürlich. Ihr Taxi kommt um neun."
+                    "fr": "Bien sûr. Je parle toujours trop vite ! Votre taxi est à neuf heures.",
+                    "de": "Natürlich. Ich spreche immer zu schnell! Ihr Taxi kommt um neun."
                   },
                   "gap": null,
                   "after": ""
@@ -1126,7 +1126,7 @@
                     "gapId": "gap-4",
                     "expressionId": "sorry",
                     "accepted": {
-                      "answers": ["Sorry?", "Sorry", "Sorry ?", "Pardon?", "Pardon", "Excuse me?"]
+                      "answers": ["Sorry", "Pardon", "Excuse me", "I’m sorry", "Pardon me"]
                     },
                     "answerExplanation": {
                       "en": "He checks what he heard: Sorry? with a rising voice.",
@@ -1134,7 +1134,7 @@
                       "de": "Er prüft, was er gehört hat: Sorry? mit steigender Stimme."
                     }
                   },
-                  "after": "At nine?"
+                  "after": "? At nine?"
                 },
                 {
                   "lineId": "exam-line-5",
@@ -1181,7 +1181,7 @@
                   "before": "It’s a glass room next to the garden.",
                   "translation": {
                     "fr": "C’est une pièce en verre à côté du jardin.",
-                    "de": "Das ist ein Glasraum neben dem Garten."
+                    "de": "Das ist ein Raum aus Glas neben dem Garten."
                   },
                   "gap": null,
                   "after": ""
@@ -1221,14 +1221,14 @@
                     "expressionId": "say-again",
                     "accepted": {
                       "answers": [
-                        "Can you say that again, please?",
                         "Can you say that again, please",
-                        "Can you say that again please?",
                         "Can you say that again please",
-                        "Can you say that again?",
                         "Can you say that again",
-                        "Could you say that again, please?",
-                        "Can you repeat that, please?"
+                        "Could you say that again, please",
+                        "Could you say that again please",
+                        "Could you say that again",
+                        "Can you repeat that, please",
+                        "Can you repeat that"
                       ]
                     },
                     "answerExplanation": {
@@ -1237,7 +1237,7 @@
                       "de": "Er will es noch einmal hören: Can you say that again, please?"
                     }
                   },
-                  "after": ""
+                  "after": "?"
                 },
                 {
                   "lineId": "exam-line-11",

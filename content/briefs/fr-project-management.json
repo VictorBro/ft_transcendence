@@ -21,9 +21,9 @@
   "kind": "vocabulary",
   "theme": "daily_life",
   "coverageNotes": {
-    "en": "The eight words of the outline (piloter, jalon, livrable, comité de pilotage, arbitrer, périmètre, feuille de route, retard de planning), plus four frequent companions: cahier des charges, échéance, prioriser, partie prenante.",
-    "fr": "Les huit mots du plan (piloter, jalon, livrable, comité de pilotage, arbitrer, périmètre, feuille de route, retard de planning), plus quatre mots qui les accompagnent souvent : cahier des charges, échéance, prioriser, partie prenante.",
-    "de": "Die acht Wörter der Gliederung (piloter, jalon, livrable, comité de pilotage, arbitrer, périmètre, feuille de route, retard de planning) und vier häufige Begleiter: cahier des charges, échéance, prioriser, partie prenante."
+    "en": "The eight words of the outline (piloter, jalon, livrable, comité de pilotage, arbitrer, périmètre, feuille de route, retard de planning), plus four frequent companions: cahier des charges, échéance, déléguer, partie prenante.",
+    "fr": "Les huit mots du plan (piloter, jalon, livrable, comité de pilotage, arbitrer, périmètre, feuille de route, retard de planning), plus quatre mots qui les accompagnent souvent : cahier des charges, échéance, déléguer, partie prenante.",
+    "de": "Die acht Wörter der Gliederung (piloter, jalon, livrable, comité de pilotage, arbitrer, périmètre, feuille de route, retard de planning) und vier häufige Begleiter: cahier des charges, échéance, déléguer, partie prenante."
   },
   "targetCount": 12,
   "countRationale": {
@@ -69,15 +69,15 @@
       "targetIds": [
         "piloter",
         "arbitrer",
-        "prioriser",
+        "deleguer",
         "comite-de-pilotage",
         "partie-prenante",
         "retard-de-planning"
       ],
       "introduction": {
-        "en": "Steering a project means making **decisions** with everyone involved.\n\n- `piloter`\n- `arbitrer`\n- `prioriser`\n- `un comité de pilotage`\n- `une partie prenante`\n- `un retard de planning`\n\nAt work, `le comité de pilotage` is often shortened to `le COPIL`.",
-        "fr": "Piloter un projet, c'est prendre des **décisions** avec toutes les personnes concernées.\n\n- `piloter`\n- `arbitrer`\n- `prioriser`\n- `un comité de pilotage`\n- `une partie prenante`\n- `un retard de planning`\n\nAu travail, on abrège souvent `le comité de pilotage` en `le COPIL`.",
-        "de": "Ein Projekt steuern heißt, mit allen Beteiligten **Entscheidungen** zu treffen.\n\n- `piloter`\n- `arbitrer`\n- `prioriser`\n- `un comité de pilotage`\n- `une partie prenante`\n- `un retard de planning`\n\nIm Berufsalltag wird `le comité de pilotage` oft zu `le COPIL` abgekürzt."
+        "en": "Steering a project means making **decisions** with everyone involved.\n\n- `piloter`\n- `arbitrer`\n- `déléguer`\n- `un comité de pilotage`\n- `une partie prenante`\n- `un retard de planning`\n\nAt work, `le comité de pilotage` is often shortened to `le COPIL`.",
+        "fr": "Piloter un projet, c'est prendre des **décisions** avec toutes les personnes concernées.\n\n- `piloter`\n- `arbitrer`\n- `déléguer`\n- `un comité de pilotage`\n- `une partie prenante`\n- `un retard de planning`\n\nAu travail, on abrège souvent `le comité de pilotage` en `le COPIL`.",
+        "de": "Ein Projekt steuern heißt, mit allen Beteiligten **Entscheidungen** zu treffen.\n\n- `piloter`\n- `arbitrer`\n- `déléguer`\n- `un comité de pilotage`\n- `une partie prenante`\n- `un retard de planning`\n\nIm Berufsalltag wird `le comité de pilotage` oft zu `le COPIL` abgekürzt."
       }
     }
   ],
@@ -130,7 +130,7 @@
           "de": "Eine Anfrage außerhalb des vereinbarten Umfangs „sort du périmètre“; „sort du cahier des charges“ ist auch richtig."
         }
       },
-      "listeningOptionTargetIds": ["perimetre", "partie-prenante", "piloter", "prioriser"]
+      "listeningOptionTargetIds": ["perimetre", "partie-prenante", "piloter", "deleguer"]
     },
     {
       "id": "cahier-des-charges",
@@ -321,12 +321,12 @@
       "gap": {
         "before": "Le premier ",
         "after": ", un rapport d'audit de quarante pages, sera remis au client fin mars.",
-        "accepted": { "answers": ["livrable"] },
+        "accepted": { "answers": ["livrable", "document"] },
         "referenceTargetIds": ["livrable", "jalon", "perimetre", "retard-de-planning"],
         "explanation": {
-          "en": "A forty-page report handed over to the client is a livrable.",
-          "fr": "Un rapport de quarante pages remis au client, c'est un livrable.",
-          "de": "Ein vierzigseitiger Bericht, der dem Kunden übergeben wird, ist ein livrable."
+          "en": "A forty-page report handed over to the client is a livrable; the general word document is also accepted.",
+          "fr": "Un rapport de quarante pages remis au client, c'est un livrable ; le mot général « document » est aussi accepté.",
+          "de": "Ein vierzigseitiger Bericht, der dem Kunden übergeben wird, ist ein livrable; das allgemeine Wort „document“ wird auch akzeptiert."
         }
       },
       "listeningOptionTargetIds": ["livrable", "arbitrer", "jalon", "retard-de-planning"]
@@ -412,15 +412,26 @@
       "gap": {
         "before": "Nommée cheffe de projet, c'est elle qui va ",
         "after": " la migration, du lancement jusqu'à la mise en production.",
-        "accepted": { "answers": ["piloter"] },
-        "referenceTargetIds": ["piloter", "arbitrer", "prioriser", "comite-de-pilotage"],
+        "accepted": {
+          "answers": [
+            "piloter",
+            "diriger",
+            "conduire",
+            "gérer",
+            "superviser",
+            "mener",
+            "coordonner",
+            "organiser"
+          ]
+        },
+        "referenceTargetIds": ["piloter", "arbitrer", "partie-prenante", "comite-de-pilotage"],
         "explanation": {
-          "en": "Leading the migration from launch to going live is piloter.",
-          "fr": "Conduire la migration du lancement à la mise en production, c'est la piloter.",
-          "de": "Die Migration vom Start bis zur Inbetriebnahme zu leiten heißt piloter."
+          "en": "Leading the migration from launch to going live is piloter; synonyms such as diriger, gérer or superviser are also accepted.",
+          "fr": "Conduire la migration du lancement à la mise en production, c'est la piloter ; des synonymes comme « diriger », « gérer » ou « superviser » sont aussi acceptés.",
+          "de": "Die Migration vom Start bis zur Inbetriebnahme zu leiten heißt piloter; Synonyme wie „diriger“, „gérer“ oder „superviser“ werden auch akzeptiert."
         }
       },
-      "listeningOptionTargetIds": ["piloter", "prioriser", "comite-de-pilotage", "arbitrer"]
+      "listeningOptionTargetIds": ["piloter", "deleguer", "comite-de-pilotage", "arbitrer"]
     },
     {
       "id": "arbitrer",
@@ -472,49 +483,51 @@
           "de": "Zwischen zwei Funktionen zu wählen, wenn das Budget nicht für beide reicht, heißt arbitrer; „trancher“ wird auch akzeptiert."
         }
       },
-      "listeningOptionTargetIds": ["arbitrer", "livrable", "piloter", "prioriser"]
+      "listeningOptionTargetIds": ["arbitrer", "livrable", "piloter", "deleguer"]
     },
     {
-      "id": "prioriser",
-      "term": "prioriser",
-      "translations": { "en": ["to prioritise"], "de": ["priorisieren"] },
+      "id": "deleguer",
+      "term": "déléguer",
+      "translations": { "en": ["to delegate"], "de": ["delegieren", "übertragen"] },
       "wordClass": "verb",
       "genders": [],
       "number": null,
-      "teachingForm": "prioriser",
-      "examForms": ["prioriser", "hiérarchiser"],
+      "teachingForm": "déléguer",
+      "examForms": ["déléguer"],
       "articleException": null,
       "genderVariants": [],
-      "pronunciation": "/pʁijɔʁize/",
+      "pronunciation": "/deleɡe/",
       "difficulty": "core",
       "context": {
-        "sentence": "Il faut prioriser les demandes du client.",
+        "sentence": "Une bonne cheffe de projet sait déléguer.",
         "translation": {
-          "en": "We need to prioritise the client's requests.",
-          "de": "Wir müssen die Anfragen des Kunden priorisieren."
+          "en": "A good project manager knows how to delegate.",
+          "de": "Eine gute Projektleiterin kann delegieren."
         }
       },
       "ambiguityNote": null,
       "explanation": {
-        "en": "Prioriser means putting tasks in order of importance.",
-        "fr": "Prioriser, c'est classer des tâches par ordre d'importance.",
-        "de": "Prioriser heißt, Aufgaben nach ihrer Wichtigkeit zu ordnen."
+        "en": "Déléguer means handing a task or a decision over to someone else while staying responsible for it.",
+        "fr": "Déléguer, c'est confier une tâche ou une décision à quelqu'un d'autre tout en en restant responsable.",
+        "de": "Déléguer heißt, eine Aufgabe oder Entscheidung an jemand anderen abzugeben und doch dafür verantwortlich zu bleiben."
       },
       "genderExplanation": null,
       "matchingLabel": null,
       "examPrompt": null,
       "gap": {
-        "before": "Avec une équipe réduite, il faut ",
-        "after": " les tâches : d'abord les correctifs critiques, ensuite le reste.",
-        "accepted": { "answers": ["prioriser", "hiérarchiser"] },
-        "referenceTargetIds": ["prioriser", "piloter", "arbitrer", "partie-prenante"],
+        "before": "Elle ne peut pas tout faire elle-même : elle doit apprendre à ",
+        "after": " certaines tâches à son équipe.",
+        "accepted": {
+          "answers": ["déléguer", "confier", "laisser", "transmettre", "donner", "attribuer"]
+        },
+        "referenceTargetIds": ["deleguer", "piloter", "arbitrer", "partie-prenante"],
         "explanation": {
-          "en": "Putting tasks in order (critical fixes first, then the rest) is prioriser; hiérarchiser is also accepted.",
-          "fr": "Mettre les tâches dans un ordre (d'abord, ensuite), c'est les prioriser ; « hiérarchiser » est aussi accepté.",
-          "de": "Aufgaben in eine Reihenfolge zu bringen (zuerst, dann) heißt prioriser; „hiérarchiser“ wird auch akzeptiert."
+          "en": "Handing tasks over to the team is déléguer des tâches à l'équipe; confier, laisser, transmettre, donner and attribuer are also accepted.",
+          "fr": "Remettre des tâches à l'équipe, c'est les lui déléguer ; « confier », « laisser », « transmettre », « donner » et « attribuer » sont aussi acceptés.",
+          "de": "Aufgaben an das Team abzugeben heißt déléguer; „confier“, „laisser“, „transmettre“, „donner“ und „attribuer“ werden auch akzeptiert."
         }
       },
-      "listeningOptionTargetIds": ["prioriser", "piloter", "perimetre", "partie-prenante"]
+      "listeningOptionTargetIds": ["deleguer", "piloter", "perimetre", "partie-prenante"]
     },
     {
       "id": "comite-de-pilotage",
@@ -552,7 +565,7 @@
       "gap": {
         "before": "Le ",
         "after": " se réunit chaque mois pour valider les grandes décisions du projet.",
-        "accepted": { "answers": ["comité de pilotage", "COPIL", "copil"] },
+        "accepted": { "answers": ["comité de pilotage", "COPIL", "copil", "comité"] },
         "referenceTargetIds": [
           "comite-de-pilotage",
           "cahier-des-charges",
@@ -560,9 +573,9 @@
           "perimetre"
         ],
         "explanation": {
-          "en": "A body that meets every month to approve the major decisions is the comité de pilotage (COPIL).",
-          "fr": "L'instance qui se réunit chaque mois pour valider les grandes décisions, c'est le comité de pilotage (COPIL).",
-          "de": "Das Gremium, das monatlich die großen Entscheidungen genehmigt, ist der comité de pilotage (COPIL)."
+          "en": "A body that meets every month to approve the major decisions is the comité de pilotage (COPIL); comité alone is also accepted.",
+          "fr": "L'instance qui se réunit chaque mois pour valider les grandes décisions, c'est le comité de pilotage (COPIL) ; « comité » seul est aussi accepté.",
+          "de": "Das Gremium, das monatlich die großen Entscheidungen genehmigt, ist der comité de pilotage (COPIL); „comité“ allein wird auch akzeptiert."
         }
       },
       "listeningOptionTargetIds": [
@@ -607,8 +620,8 @@
       "examPrompt": null,
       "gap": {
         "before": "Avant de modifier le planning, consulte chaque ",
-        "after": " concernée : client, équipe technique et direction.",
-        "accepted": { "answers": ["partie prenante"] },
+        "after": " du projet : client, équipe technique et direction.",
+        "accepted": { "answers": ["partie prenante", "partie", "acteur", "intervenant"] },
         "referenceTargetIds": [
           "partie-prenante",
           "feuille-de-route",
@@ -616,12 +629,12 @@
           "comite-de-pilotage"
         ],
         "explanation": {
-          "en": "The client, the technical team and management are each a partie prenante; concernée agrees with this feminine noun.",
-          "fr": "Le client, l'équipe technique et la direction sont chacun une partie prenante ; « concernée » s'accorde avec ce nom féminin.",
-          "de": "Kunde, technisches Team und Leitung sind jeweils eine partie prenante; „concernée“ richtet sich nach diesem femininen Nomen."
+          "en": "The client, the technical team and management are each a partie prenante of the project; partie, acteur and intervenant are also accepted.",
+          "fr": "Le client, l'équipe technique et la direction sont chacun une partie prenante du projet ; « partie », « acteur » et « intervenant » sont aussi acceptés.",
+          "de": "Kunde, technisches Team und Leitung sind jeweils eine partie prenante des Projekts; „partie“, „acteur“ und „intervenant“ werden auch akzeptiert."
         }
       },
-      "listeningOptionTargetIds": ["partie-prenante", "perimetre", "prioriser", "feuille-de-route"]
+      "listeningOptionTargetIds": ["partie-prenante", "perimetre", "deleguer", "feuille-de-route"]
     },
     {
       "id": "retard-de-planning",

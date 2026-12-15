@@ -764,19 +764,19 @@
               "type": "function_listening_choice",
               "itemId": "listening-5",
               "expressionId": "is-this-your",
-              "context": { "roleId": "lucy", "text": "Hi, Anna! Sorry I’m late." },
+              "context": { "roleId": "lucy", "text": "Hello, Anna! We’re here!" },
               "roleId": "anna",
               "options": [
-                { "optionId": "o1", "text": "No problem! Is this your son?" },
+                { "optionId": "o1", "text": "Hi, Lucy! Come in! Is this your sister?" },
                 { "optionId": "o2", "text": "Nice to meet you, too." },
                 { "optionId": "o3", "text": "No, I haven’t." },
                 { "optionId": "o4", "text": "Yes, this is my husband." }
               ],
               "answerOptionId": "o1",
               "answerExplanation": {
-                "en": "Anna says it is fine, then asks who the boy is.",
-                "fr": "Anna dit que ce n’est pas grave, puis demande qui est le garçon.",
-                "de": "Anna sagt, dass es kein Problem ist, und fragt dann, wer der Junge ist."
+                "en": "Anna asks them to come in, then asks who the woman with Lucy is.",
+                "fr": "Anna les invite à entrer, puis demande qui est la femme avec Lucy.",
+                "de": "Anna bittet sie herein und fragt dann, wer die Frau bei Lucy ist."
               }
             }
           ]
@@ -803,19 +803,18 @@
               "type": "function_word_order",
               "itemId": "reply-1",
               "expressionId": "this-is",
-              "context": { "roleId": "anna", "text": "Lucy, is this your friend?" },
+              "context": { "roleId": "anna", "text": "Lucy, who’s the man next to you?" },
               "roleId": "lucy",
               "tokens": [
-                { "tokenId": "t1", "text": "Yes." },
-                { "tokenId": "t2", "text": "This" },
-                { "tokenId": "t3", "text": "is" },
-                { "tokenId": "t4", "text": "my" },
-                { "tokenId": "t5", "text": "friend" },
-                { "tokenId": "t6", "text": "Sara." },
-                { "tokenId": "t7", "text": "are" }
+                { "tokenId": "t1", "text": "This" },
+                { "tokenId": "t2", "text": "is" },
+                { "tokenId": "t3", "text": "my" },
+                { "tokenId": "t4", "text": "husband," },
+                { "tokenId": "t5", "text": "Paul." },
+                { "tokenId": "t6", "text": "are" }
               ],
-              "distractorTokenIds": ["t7"],
-              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "distractorTokenIds": ["t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
               "answerExplanation": {
                 "en": "For one person, use This is, not are.",
                 "fr": "Pour une seule personne, on dit This is, pas are.",
@@ -993,7 +992,9 @@
                   "gap": {
                     "gapId": "gap-6",
                     "expressionId": "have-you-met",
-                    "accepted": { "answers": ["Have you met"] },
+                    "accepted": {
+                      "answers": ["Have you met", "Have you already met", "Do you know"]
+                    },
                     "answerExplanation": {
                       "en": "Lucy asks before she introduces Kate: Have you met her?",
                       "fr": "Lucy pose la question avant de présenter Kate : Have you met her?",
@@ -1005,7 +1006,7 @@
                 {
                   "lineId": "exam-line-7",
                   "roleId": "anna",
-                  "before": "No, I haven’t.",
+                  "before": "No, not yet.",
                   "translation": { "fr": "Non, pas encore.", "de": "Nein, noch nicht." },
                   "gap": null,
                   "after": ""
