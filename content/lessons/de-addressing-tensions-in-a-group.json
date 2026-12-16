@@ -1,0 +1,1800 @@
+{
+  "schemaVersion": 2,
+  "id": "de-addressing-tensions-in-a-group",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Spannungen in einer Gruppe ansprechen",
+  "objective": {
+    "en": "Raise unspoken tensions in a group tactfully: name the mood, suggest talking openly, soften criticism and help clear things up.",
+    "fr": "Aborder avec tact les tensions non dites dans un groupe : nommer l’ambiance, proposer d’en parler ouvertement, adoucir une critique et aider à dissiper le malaise.",
+    "de": "Unausgesprochene Spannungen in einer Gruppe behutsam ansprechen: die Stimmung benennen, ein offenes Gespräch vorschlagen, Kritik abfedern und Konflikte aus der Welt schaffen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T12:10:23.453Z",
+    "inputHashes": {
+      "outline": "6abe7852cb542c1e40f8a7e36364a301208e0e0634fc13625dd34a0f229ac0f4",
+      "brief": "40ca077ed94e5a79c82dab136bce1c00b0d3382683b9a5381e5c5ae1af4f6db3"
+    }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": {
+        "en": "Flashcards",
+        "fr": "Cartes mémoire",
+        "de": "Karteikarten"
+      },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["verstimmung", "unmut", "zwist", "unstimmigkeit"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "eindruck",
+                "in-der-luft",
+                "offen-ansprechen",
+                "zu-nahe-treten",
+                "nicht-persoenlich",
+                "aus-der-welt"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": {
+        "en": "Dialogue",
+        "fr": "Dialogue",
+        "de": "Dialog"
+      },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 152,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "teamleiterin",
+                  "text": "Bevor wir anfangen: Ich habe den Eindruck, dass seit der Umstrukturierung etwas nicht stimmt.",
+                  "translation": {
+                    "en": "Before we start: I have the impression that something hasn’t been right since the restructuring.",
+                    "fr": "Avant de commencer : j’ai l’impression que quelque chose ne va pas depuis la restructuration."
+                  },
+                  "note": {
+                    "en": "She starts with her own impression, not with an accusation.",
+                    "fr": "Elle commence par sa propre impression, pas par un reproche.",
+                    "de": "Sie beginnt mit ihrem eigenen Eindruck, nicht mit einem Vorwurf."
+                  },
+                  "expressionIds": ["eindruck"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "kollege",
+                  "text": "Das sehe ich ähnlich. Es liegt etwas in der Luft.",
+                  "translation": {
+                    "en": "I see it the same way. There’s something in the air.",
+                    "fr": "Je vois les choses de la même façon. Il y a de l’électricité dans l’air."
+                  },
+                  "note": {
+                    "en": "He confirms the feeling and names the tension.",
+                    "fr": "Il confirme cette impression et nomme la tension.",
+                    "de": "Er bestätigt das Gefühl und benennt die Spannung."
+                  },
+                  "expressionIds": ["in-der-luft"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "teamleiterin",
+                  "text": "Sollen wir das offen ansprechen? Lieber jetzt als in drei Monaten.",
+                  "translation": {
+                    "en": "Shall we talk about it openly? Better now than in three months.",
+                    "fr": "Et si on en parlait ouvertement ? Mieux vaut maintenant que dans trois mois."
+                  },
+                  "note": {
+                    "en": "A question leaves the group free to agree.",
+                    "fr": "Une question laisse le groupe libre d’accepter.",
+                    "de": "Eine Frage lässt der Gruppe die Wahl."
+                  },
+                  "expressionIds": ["offen-ansprechen"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "kollege",
+                  "text": "Von mir aus gern. Aber wer fängt an?",
+                  "translation": {
+                    "en": "Fine by me. But who’s going to start?",
+                    "fr": "Moi, je veux bien. Mais qui commence ?"
+                  },
+                  "note": {
+                    "en": "Von mir aus: fine by me, a relaxed way to agree.",
+                    "fr": "Von mir aus : « moi, je veux bien », une façon détendue d’accepter.",
+                    "de": "Von mir aus: eine lockere Art zuzustimmen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "teamleiterin",
+                  "text": "Ich fange an. Ich will niemandem zu nahe treten, aber in den Besprechungen fallen wir uns ständig ins Wort.",
+                  "translation": {
+                    "en": "I’ll start. I don’t want to offend anyone, but in meetings we keep interrupting each other.",
+                    "fr": "Je commence. Je ne veux vexer personne, mais en réunion, nous nous coupons sans cesse la parole."
+                  },
+                  "note": {
+                    "en": "She softens the criticism first; with uns she includes herself.",
+                    "fr": "Elle adoucit d’abord la critique ; avec uns, elle s’inclut elle-même.",
+                    "de": "Sie federt die Kritik zuerst ab; mit uns schließt sie sich selbst ein."
+                  },
+                  "expressionIds": ["zu-nahe-treten"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "kollege",
+                  "text": "Da ist was dran. Ich komme manchmal kaum zu Wort.",
+                  "translation": {
+                    "en": "There’s something in that. Sometimes I can hardly get a word in.",
+                    "fr": "Il y a du vrai là-dedans. Parfois, j’ai du mal à placer un mot."
+                  },
+                  "note": {
+                    "en": "Da ist was dran: he admits she has a point.",
+                    "fr": "Da ist was dran : il reconnaît qu’elle a raison.",
+                    "de": "Da ist was dran: Er gibt ihr recht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "teamleiterin",
+                  "text": "Bitte nehmt das nicht persönlich. Ich schließe mich da selbst ein.",
+                  "translation": {
+                    "en": "Please don’t take it personally. I include myself in that.",
+                    "fr": "Ne le prenez pas personnellement, s’il vous plaît. Je m’inclus moi-même."
+                  },
+                  "note": {
+                    "en": "She speaks to the whole team, hence the ihr form: nehmt.",
+                    "fr": "Elle s’adresse à toute l’équipe, d’où la forme ihr : nehmt.",
+                    "de": "Sie spricht das ganze Team an, deshalb die ihr-Form: nehmt."
+                  },
+                  "expressionIds": ["nicht-persoenlich"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "kollege",
+                  "text": "Schon gut. Vieles davon beruht wohl auf Unstimmigkeiten aus der Zeit der Umstrukturierung.",
+                  "translation": {
+                    "en": "That’s fine. A lot of it probably stems from disagreements during the restructuring.",
+                    "fr": "Pas de souci. Une bonne partie vient sans doute de désaccords datant de la restructuration."
+                  },
+                  "note": {
+                    "en": "Wohl turns the statement into a cautious guess.",
+                    "fr": "Wohl présente l’affirmation comme une supposition prudente.",
+                    "de": "Wohl macht die Aussage zu einer vorsichtigen Vermutung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "teamleiterin",
+                  "text": "Gut, lasst uns das aus der Welt schaffen. Wie wäre es mit einer festen Redeliste?",
+                  "translation": {
+                    "en": "Good, let’s clear this up. How about a fixed list of speakers?",
+                    "fr": "Bien, mettons les choses au clair. Que diriez-vous d’une liste fixe des prises de parole ?"
+                  },
+                  "note": {
+                    "en": "She moves from the problem to a concrete solution.",
+                    "fr": "Elle passe du problème à une solution concrète.",
+                    "de": "Sie geht vom Problem zu einer konkreten Lösung über."
+                  },
+                  "expressionIds": ["aus-der-welt"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "kollege",
+                  "text": "Gute Idee. Und in einem Monat schauen wir, ob es besser läuft.",
+                  "translation": {
+                    "en": "Good idea. And in a month we’ll see whether things are going better.",
+                    "fr": "Bonne idée. Et dans un mois, on regarde si ça va mieux."
+                  },
+                  "note": {
+                    "en": "He agrees and suggests checking the result later.",
+                    "fr": "Il approuve et propose de vérifier le résultat plus tard.",
+                    "de": "Er stimmt zu und schlägt vor, das Ergebnis später zu prüfen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "teamleiterin",
+                  "text": "Einverstanden. Danke euch allen für eure Offenheit.",
+                  "translation": {
+                    "en": "Agreed. Thank you all for being so open.",
+                    "fr": "D’accord. Merci à vous tous pour votre franchise."
+                  },
+                  "note": {
+                    "en": "Thanking the group for its openness ends the talk on a positive note.",
+                    "fr": "Remercier le groupe pour sa franchise termine l’échange sur une note positive.",
+                    "de": "Der Dank für die Offenheit beendet das Gespräch positiv."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": {
+        "en": "Matching",
+        "fr": "Association",
+        "de": "Zuordnen"
+      },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "eindruck",
+                  "answerExplanation": {
+                    "en": "Introduces a careful observation instead of an accusation; in the dass clause the verb goes to the end.",
+                    "fr": "Introduit une observation prudente plutôt qu’un reproche ; dans la subordonnée avec dass, le verbe va à la fin.",
+                    "de": "Leitet eine vorsichtige Beobachtung statt eines Vorwurfs ein; im dass-Satz steht das Verb am Ende."
+                  }
+                },
+                {
+                  "id": "in-der-luft",
+                  "answerExplanation": {
+                    "en": "Names a tension that everyone feels but nobody mentions.",
+                    "fr": "Nomme une tension que tout le monde sent mais que personne ne mentionne.",
+                    "de": "Benennt eine Spannung, die alle spüren, aber niemand erwähnt."
+                  }
+                },
+                {
+                  "id": "offen-ansprechen",
+                  "answerExplanation": {
+                    "en": "Suggests bringing the issue into the open; as a question it leaves the group free to agree.",
+                    "fr": "Propose de mettre le problème sur la table ; sous forme de question, elle laisse le groupe libre d’accepter.",
+                    "de": "Schlägt vor, das Problem auf den Tisch zu bringen; als Frage lässt es der Gruppe die Wahl."
+                  }
+                },
+                {
+                  "id": "zu-nahe-treten",
+                  "answerExplanation": {
+                    "en": "Softens criticism before it comes; zu nahe treten takes the dative: niemandem.",
+                    "fr": "Adoucit une critique avant de la formuler ; zu nahe treten demande le datif : niemandem.",
+                    "de": "Federt Kritik ab, bevor sie kommt; zu nahe treten verlangt den Dativ: niemandem."
+                  }
+                },
+                {
+                  "id": "nicht-persoenlich",
+                  "answerExplanation": {
+                    "en": "Reassures a group after criticism (ihr form); to one person: Bitte nimm das nicht persönlich.",
+                    "fr": "Rassure un groupe après une critique (forme ihr) ; à une seule personne : Bitte nimm das nicht persönlich.",
+                    "de": "Beruhigt eine Gruppe nach einer Kritik (ihr-Form); zu einer Person: Bitte nimm das nicht persönlich."
+                  }
+                },
+                {
+                  "id": "aus-der-welt",
+                  "answerExplanation": {
+                    "en": "Proposes settling a conflict for good; lasst uns includes the speaker and the group.",
+                    "fr": "Propose de régler un conflit pour de bon ; lasst uns inclut la personne qui parle et le groupe.",
+                    "de": "Schlägt vor, einen Konflikt endgültig zu klären; lasst uns schließt die sprechende Person und die Gruppe ein."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "verstimmung",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Verstimmung, a mild ill feeling between people that often goes unspoken; plural die Verstimmungen.",
+                    "fr": "Nom féminin : die Verstimmung, un léger froid entre des personnes, souvent non dit ; pluriel die Verstimmungen.",
+                    "de": "Feminines Nomen: die Verstimmung, eine leichte, oft unausgesprochene Missstimmung zwischen Menschen; Plural die Verstimmungen."
+                  }
+                },
+                {
+                  "id": "unmut",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Unmut, noticeable but restrained displeasure; no plural.",
+                    "fr": "Nom masculin : der Unmut, un mécontentement perceptible mais contenu ; pas de pluriel.",
+                    "de": "Maskulines Nomen: der Unmut, spürbare, aber verhaltene Unzufriedenheit; ohne Plural."
+                  }
+                },
+                {
+                  "id": "zwist",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Zwist, a formal word for a lasting quarrel; plural die Zwiste.",
+                    "fr": "Nom masculin : der Zwist, mot soutenu pour une querelle qui dure ; pluriel die Zwiste.",
+                    "de": "Maskulines Nomen: der Zwist, gehobenes Wort für einen länger dauernden Streit; Plural die Zwiste."
+                  }
+                },
+                {
+                  "id": "unstimmigkeit",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Unstimmigkeit, a difference of opinion or a discrepancy; mostly in the plural: Unstimmigkeiten.",
+                    "fr": "Nom féminin : die Unstimmigkeit, une divergence de vues ou une incohérence ; surtout au pluriel : Unstimmigkeiten.",
+                    "de": "Feminines Nomen: die Unstimmigkeit, eine Meinungsverschiedenheit oder ein Widerspruch; meist im Plural: Unstimmigkeiten."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": {
+        "en": "Gender",
+        "fr": "Genre",
+        "de": "Genus"
+      },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["verstimmung", "unmut", "zwist", "unstimmigkeit"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": {
+        "en": "Dialogue gaps",
+        "fr": "Dialogue à trous",
+        "de": "Dialoglücken"
+      },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "eindruck",
+              "context": {
+                "roleId": "kollege",
+                "text": "Du wirkst heute so nachdenklich."
+              },
+              "roleId": "teamleiterin",
+              "before": "",
+              "after": "die Stimmung im Team kippt.",
+              "choiceExpressionIds": [
+                "eindruck",
+                "in-der-luft",
+                "offen-ansprechen",
+                "nicht-persoenlich"
+              ],
+              "answerExplanation": {
+                "en": "After Ich habe den Eindruck, dass the verb goes to the end: kippt.",
+                "fr": "Après Ich habe den Eindruck, dass, le verbe va à la fin : kippt.",
+                "de": "Nach Ich habe den Eindruck, dass steht das Verb am Ende: kippt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "in-der-luft",
+              "context": {
+                "roleId": "teamleiterin",
+                "text": "Unter vier Augen: Wie würdest du die Stimmung im Team beschreiben?"
+              },
+              "roleId": "kollege",
+              "before": "Ehrlich gesagt angespannt.",
+              "after": "",
+              "choiceExpressionIds": [
+                "in-der-luft",
+                "eindruck",
+                "zu-nahe-treten",
+                "nicht-persoenlich"
+              ],
+              "answerExplanation": {
+                "en": "He names the tension. The other expressions only begin a sentence, and nehmt addresses several people, not one.",
+                "fr": "Il nomme la tension. Les débuts de phrase restent incomplets, et nehmt s’adresse à plusieurs personnes, pas à une seule.",
+                "de": "Er benennt die Spannung. Die Satzanfänge bleiben unvollständig, und nehmt spricht mehrere Personen an, nicht eine."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "offen-ansprechen",
+              "context": {
+                "roleId": "kollege",
+                "text": "Alle reden hinter vorgehaltener Hand über die neue Aufgabenverteilung."
+              },
+              "roleId": "teamleiterin",
+              "before": "Das ist kein guter Zustand.",
+              "after": "Am besten gleich in der nächsten Sitzung.",
+              "choiceExpressionIds": [
+                "offen-ansprechen",
+                "eindruck",
+                "in-der-luft",
+                "zu-nahe-treten"
+              ],
+              "answerExplanation": {
+                "en": "She suggests putting the issue on the table; the next sentence says when.",
+                "fr": "Elle propose de mettre le problème sur la table ; la phrase suivante dit quand.",
+                "de": "Sie schlägt vor, das Problem anzusprechen; der nächste Satz sagt, wann."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "zu-nahe-treten",
+              "context": {
+                "roleId": "kollege",
+                "text": "Du wolltest noch etwas zur Urlaubsplanung sagen?"
+              },
+              "roleId": "teamleiterin",
+              "before": "Ja.",
+              "after": "manche Anträge liegen seit Wochen unbearbeitet herum.",
+              "choiceExpressionIds": [
+                "zu-nahe-treten",
+                "eindruck",
+                "in-der-luft",
+                "nicht-persoenlich"
+              ],
+              "answerExplanation": {
+                "en": "After aber the verb comes second (liegen); after dass it would have to go to the end.",
+                "fr": "Après aber, le verbe est en deuxième position (liegen) ; après dass, il devrait aller à la fin.",
+                "de": "Nach aber steht das Verb an zweiter Stelle (liegen); nach dass müsste es am Ende stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "nicht-persoenlich",
+              "context": {
+                "roleId": "kollege",
+                "text": "Das klingt, als wärst du mit uns allen unzufrieden."
+              },
+              "roleId": "teamleiterin",
+              "before": "Nein, gar nicht.",
+              "after": "Es geht mir nur um die Abläufe.",
+              "choiceExpressionIds": [
+                "nicht-persoenlich",
+                "eindruck",
+                "in-der-luft",
+                "zu-nahe-treten"
+              ],
+              "answerExplanation": {
+                "en": "She reassures the whole group (ihr): the criticism is about processes, not people.",
+                "fr": "Elle rassure tout le groupe (ihr) : la critique porte sur l’organisation, pas sur les personnes.",
+                "de": "Sie beruhigt die ganze Gruppe (ihr): Die Kritik betrifft die Abläufe, nicht die Menschen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "aus-der-welt",
+              "context": {
+                "roleId": "kollege",
+                "text": "Ich glaube, hinter dem Ganzen steckt ein alter Zwist zwischen zwei Abteilungen."
+              },
+              "roleId": "teamleiterin",
+              "before": "Gut möglich.",
+              "after": "Ich lade beide Seiten zu einem Gespräch ein.",
+              "choiceExpressionIds": [
+                "aus-der-welt",
+                "eindruck",
+                "zu-nahe-treten",
+                "nicht-persoenlich"
+              ],
+              "answerExplanation": {
+                "en": "She proposes settling the quarrel; the next sentence says how.",
+                "fr": "Elle propose de régler la querelle ; la phrase suivante dit comment.",
+                "de": "Sie schlägt vor, den Zwist beizulegen; der nächste Satz sagt, wie."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": {
+        "en": "Word order",
+        "fr": "Ordre des mots",
+        "de": "Wortstellung"
+      },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "eindruck",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Ich"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "habe"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "den Eindruck,"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "dass"
+                },
+                {
+                  "tokenId": "t5",
+                  "text": "keiner mehr offen redet."
+                }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Main clause first, then the dass clause with the verb at the end.",
+                "fr": "D’abord la principale, puis la subordonnée avec dass, verbe à la fin.",
+                "de": "Erst der Hauptsatz, dann der dass-Satz mit dem Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "in-der-luft",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Merkt"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "ihr das auch?"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "Es"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "liegt"
+                },
+                {
+                  "tokenId": "t5",
+                  "text": "etwas in der Luft."
+                }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5"],
+                ["t3", "t4", "t5", "t1", "t2"]
+              ],
+              "answerExplanation": {
+                "en": "Es liegt etwas in der Luft: es first, verb second. The question can come before or after.",
+                "fr": "Es liegt etwas in der Luft : es d’abord, verbe en deuxième position. La question peut venir avant ou après.",
+                "de": "Es liegt etwas in der Luft: erst es, dann das Verb. Die Frage kann davor oder danach stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "offen-ansprechen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Es brodelt"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "schon lange."
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "Sollen wir"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "das offen"
+                },
+                {
+                  "tokenId": "t5",
+                  "text": "ansprechen?"
+                }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5"],
+                ["t3", "t4", "t5", "t1", "t2"]
+              ],
+              "answerExplanation": {
+                "en": "In the question the modal verb comes first and ansprechen goes to the end.",
+                "fr": "Dans la question, le verbe de modalité vient en premier et ansprechen va à la fin.",
+                "de": "In der Frage steht das Modalverb vorn und ansprechen am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "zu-nahe-treten",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Ich will"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "niemandem"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "zu nahe treten,"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "aber"
+                },
+                {
+                  "tokenId": "t5",
+                  "text": "die Fristen"
+                },
+                {
+                  "tokenId": "t6",
+                  "text": "werden ständig"
+                },
+                {
+                  "tokenId": "t7",
+                  "text": "überschritten."
+                }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The softener comes first; after aber the subject and the verb follow in normal order.",
+                "fr": "La précaution vient d’abord ; après aber, sujet et verbe suivent dans l’ordre normal.",
+                "de": "Die Abfederung kommt zuerst; nach aber folgen Subjekt und Verb in normaler Stellung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "nicht-persoenlich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Bitte nehmt"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "das nicht persönlich."
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "Es ist"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "nur eine Beobachtung."
+                }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4"],
+                ["t3", "t4", "t1", "t2"]
+              ],
+              "answerExplanation": {
+                "en": "Bitte nehmt das nicht persönlich can come before or after the explanation.",
+                "fr": "Bitte nehmt das nicht persönlich peut venir avant ou après l’explication.",
+                "de": "Bitte nehmt das nicht persönlich kann vor oder nach der Erklärung stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "aus-der-welt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Lasst"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "uns"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "das"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "aus"
+                },
+                {
+                  "tokenId": "t5",
+                  "text": "der Welt"
+                },
+                {
+                  "tokenId": "t6",
+                  "text": "schaffen."
+                }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Lasst uns first, then das, aus der Welt and schaffen at the end.",
+                "fr": "D’abord lasst uns, puis das, aus der Welt et schaffen à la fin.",
+                "de": "Zuerst lasst uns, dann das, aus der Welt und schaffen am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": {
+        "en": "Listening",
+        "fr": "Écoute",
+        "de": "Hören"
+      },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "eindruck",
+              "context": {
+                "roleId": "kollege",
+                "text": "Warum hast du heute so kurzfristig ein Teamtreffen angesetzt?"
+              },
+              "roleId": "teamleiterin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ich habe den Eindruck, dass sich bei uns einiges angestaut hat."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Ja, das finde ich auch."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Bitte nehmt das nicht persönlich."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Gern geschehen."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks why; she gives her reason as a careful impression.",
+                "fr": "Il demande pourquoi ; elle donne sa raison sous forme d’impression prudente.",
+                "de": "Er fragt nach dem Grund; sie nennt ihn als vorsichtigen Eindruck."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "in-der-luft",
+              "context": {
+                "roleId": "teamleiterin",
+                "text": "Du warst in der Sitzung so still. Was ist los?"
+              },
+              "roleId": "kollege",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ich weiß nicht genau. Es liegt etwas in der Luft."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Ja, gern, morgen um neun."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Danke, gleichfalls."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Bitte nehmt das nicht persönlich."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She asks what is wrong; he names a vague tension.",
+                "fr": "Elle demande ce qui ne va pas ; il évoque une tension diffuse.",
+                "de": "Sie fragt, was los ist; er benennt eine unbestimmte Spannung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "offen-ansprechen",
+              "context": {
+                "roleId": "kollege",
+                "text": "Alle tuscheln über die neue Stellenverteilung, aber keiner sagt etwas."
+              },
+              "roleId": "teamleiterin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Das kann so nicht bleiben. Sollen wir das offen ansprechen?"
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Gern geschehen, das ist doch selbstverständlich."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Nein, danke, für einen Kaffee habe ich keine Zeit."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Das freut mich sehr zu hören."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Nobody speaks up, so she suggests talking about it openly.",
+                "fr": "Personne n’ose parler, alors elle propose d’en parler ouvertement.",
+                "de": "Niemand traut sich, also schlägt sie ein offenes Gespräch vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "zu-nahe-treten",
+              "context": {
+                "roleId": "kollege",
+                "text": "Du siehst aus, als hättest du noch etwas auf dem Herzen."
+              },
+              "roleId": "teamleiterin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ja. Ich will niemandem zu nahe treten, aber die Protokolle kommen immer zu spät."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Nein, ich habe nichts gesehen."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Danke, mit meinem Herzen ist alles in Ordnung."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Gute Reise und bis bald!"
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Etwas auf dem Herzen haben means wanting to say something; she softens her criticism.",
+                "fr": "Etwas auf dem Herzen haben signifie avoir quelque chose à dire ; elle adoucit sa critique.",
+                "de": "Etwas auf dem Herzen haben heißt, etwas sagen wollen; sie federt ihre Kritik ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "nicht-persoenlich",
+              "context": {
+                "roleId": "kollege",
+                "text": "Meinst du mit deiner Kritik etwa uns alle?"
+              },
+              "roleId": "teamleiterin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Nein, ich spreche nur über Abläufe. Bitte nehmt das nicht persönlich."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Ja, ich nehme gern noch einen Kaffee."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Herzlichen Glückwunsch zur Beförderung!"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Nein, danke, ich bin schon satt."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He feels criticised; she reassures the whole group.",
+                "fr": "Il se sent visé ; elle rassure tout le groupe.",
+                "de": "Er fühlt sich kritisiert; sie beruhigt die ganze Gruppe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "aus-der-welt",
+              "context": {
+                "roleId": "kollege",
+                "text": "Ich glaube, zwischen Marketing und Vertrieb gibt es Unstimmigkeiten."
+              },
+              "roleId": "teamleiterin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Lasst uns das aus der Welt schaffen, bevor es eskaliert."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Danke, gleichfalls."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Bitte nehmt das nicht persönlich."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Herzlich willkommen im Team!"
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Disagreements are mentioned; she proposes clearing them up before things escalate.",
+                "fr": "Des désaccords sont évoqués ; elle propose de les dissiper avant que la situation ne dégénère.",
+                "de": "Unstimmigkeiten werden erwähnt; sie schlägt vor, sie zu klären, bevor es eskaliert."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": {
+        "en": "Final exam",
+        "fr": "Examen final",
+        "de": "Abschlussprüfung"
+      },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-verstimmung",
+              "wordId": "verstimmung",
+              "prompt": {
+                "en": "ill feeling (mild, between people)",
+                "fr": "froid, malaise (léger, entre personnes)"
+              },
+              "accepted": {
+                "answers": ["die Verstimmung", "die Verstimmungen", "die Missstimmung"]
+              },
+              "answerExplanation": {
+                "en": "Feminine noun: die Verstimmung, a mild ill feeling between people that often goes unspoken; plural die Verstimmungen.",
+                "fr": "Nom féminin : die Verstimmung, un léger froid entre des personnes, souvent non dit ; pluriel die Verstimmungen.",
+                "de": "Feminines Nomen: die Verstimmung, eine leichte, oft unausgesprochene Missstimmung zwischen Menschen; Plural die Verstimmungen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-unmut",
+              "wordId": "unmut",
+              "prompt": {
+                "en": "displeasure",
+                "fr": "mécontentement"
+              },
+              "accepted": {
+                "answers": ["der Unmut", "das Missfallen", "die Unzufriedenheit", "der Verdruss"]
+              },
+              "answerExplanation": {
+                "en": "Masculine noun: der Unmut, noticeable but restrained displeasure; no plural.",
+                "fr": "Nom masculin : der Unmut, un mécontentement perceptible mais contenu ; pas de pluriel.",
+                "de": "Maskulines Nomen: der Unmut, spürbare, aber verhaltene Unzufriedenheit; ohne Plural."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zwist",
+              "wordId": "zwist",
+              "prompt": {
+                "en": "quarrel (formal, lasting)",
+                "fr": "querelle (soutenu, qui dure)"
+              },
+              "accepted": {
+                "answers": [
+                  "der Zwist",
+                  "die Zwiste",
+                  "die Zwistigkeit",
+                  "die Zwistigkeiten",
+                  "die Zwietracht",
+                  "das Zerwürfnis",
+                  "der Streit"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Masculine noun: der Zwist, a formal word for a lasting quarrel; plural die Zwiste.",
+                "fr": "Nom masculin : der Zwist, mot soutenu pour une querelle qui dure ; pluriel die Zwiste.",
+                "de": "Maskulines Nomen: der Zwist, gehobenes Wort für einen länger dauernden Streit; Plural die Zwiste."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-unstimmigkeit",
+              "wordId": "unstimmigkeit",
+              "prompt": {
+                "en": "disagreement, discrepancy (often plural)",
+                "fr": "désaccord, divergence (souvent au pluriel)"
+              },
+              "accepted": {
+                "answers": [
+                  "die Unstimmigkeit",
+                  "die Unstimmigkeiten",
+                  "die Meinungsverschiedenheit",
+                  "die Meinungsverschiedenheiten"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Feminine noun: die Unstimmigkeit, a difference of opinion or a discrepancy; mostly in the plural: Unstimmigkeiten.",
+                "fr": "Nom féminin : die Unstimmigkeit, une divergence de vues ou une incohérence ; surtout au pluriel : Unstimmigkeiten.",
+                "de": "Feminines Nomen: die Unstimmigkeit, eine Meinungsverschiedenheit oder ein Widerspruch; meist im Plural: Unstimmigkeiten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "offen-ansprechen",
+              "context": {
+                "roleId": "kollege",
+                "text": "Seit dem Streit gestern sagt keiner mehr ein Wort."
+              },
+              "roleId": "teamleiterin",
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Das geht so nicht weiter."
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "Sollen"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "wir"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "das offen"
+                },
+                {
+                  "tokenId": "t5",
+                  "text": "ansprechen?"
+                },
+                {
+                  "tokenId": "t6",
+                  "text": "Soll"
+                }
+              ],
+              "distractorTokenIds": ["t6"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5"],
+                ["t2", "t3", "t4", "t5", "t1"]
+              ],
+              "answerExplanation": {
+                "en": "With wir the verb is sollen: Sollen wir …? Soll goes with ich or er.",
+                "fr": "Avec wir, le verbe est sollen : Sollen wir … ? Soll va avec ich ou er.",
+                "de": "Mit wir heißt das Verb sollen: Sollen wir …? Soll gehört zu ich oder er."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "zu-nahe-treten",
+              "context": {
+                "roleId": "teamleiterin",
+                "text": "Hast du noch Anmerkungen zum Projektplan?"
+              },
+              "roleId": "kollege",
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Ja."
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "Ich will"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "niemandem"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "zu nahe treten,"
+                },
+                {
+                  "tokenId": "t5",
+                  "text": "aber"
+                },
+                {
+                  "tokenId": "t6",
+                  "text": "der Zeitplan"
+                },
+                {
+                  "tokenId": "t7",
+                  "text": "ist"
+                },
+                {
+                  "tokenId": "t8",
+                  "text": "unrealistisch."
+                },
+                {
+                  "tokenId": "t9",
+                  "text": "niemanden"
+                }
+              ],
+              "distractorTokenIds": ["t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Zu nahe treten takes the dative: niemandem, not niemanden.",
+                "fr": "Zu nahe treten demande le datif : niemandem, pas niemanden.",
+                "de": "Zu nahe treten verlangt den Dativ: niemandem, nicht niemanden."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "nicht-persoenlich",
+              "context": {
+                "roleId": "kollege",
+                "text": "Puh, das war deutlich. Jetzt sind alle ganz still."
+              },
+              "roleId": "teamleiterin",
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Bitte"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "nehmt"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "das"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "nicht"
+                },
+                {
+                  "tokenId": "t5",
+                  "text": "persönlich."
+                },
+                {
+                  "tokenId": "t6",
+                  "text": "Mir geht es"
+                },
+                {
+                  "tokenId": "t7",
+                  "text": "nur um das Ergebnis."
+                },
+                {
+                  "tokenId": "t8",
+                  "text": "nimm"
+                }
+              ],
+              "distractorTokenIds": ["t8"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t6", "t7", "t1", "t2", "t3", "t4", "t5"]
+              ],
+              "answerExplanation": {
+                "en": "She speaks to everyone, so the ihr form nehmt; nimm is for one person.",
+                "fr": "Elle s’adresse à tout le monde, d’où la forme ihr nehmt ; nimm s’adresse à une seule personne.",
+                "de": "Sie spricht alle an, deshalb die ihr-Form nehmt; nimm gilt für eine Person."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "aus-der-welt",
+              "context": {
+                "roleId": "kollege",
+                "text": "Die Verstimmung beim Kunden belastet das ganze Team."
+              },
+              "roleId": "teamleiterin",
+              "tokens": [
+                {
+                  "tokenId": "t1",
+                  "text": "Dann"
+                },
+                {
+                  "tokenId": "t2",
+                  "text": "lasst"
+                },
+                {
+                  "tokenId": "t3",
+                  "text": "uns"
+                },
+                {
+                  "tokenId": "t4",
+                  "text": "das"
+                },
+                {
+                  "tokenId": "t5",
+                  "text": "aus der Welt"
+                },
+                {
+                  "tokenId": "t6",
+                  "text": "schaffen."
+                },
+                {
+                  "tokenId": "t7",
+                  "text": "lassen"
+                }
+              ],
+              "distractorTokenIds": ["t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Lasst uns is the ihr imperative of lassen; the infinitive lassen does not fit here.",
+                "fr": "Lasst uns est l’impératif de lassen à la forme ihr ; l’infinitif lassen ne convient pas ici.",
+                "de": "Lasst uns ist der Imperativ von lassen in der ihr-Form; der Infinitiv lassen passt hier nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 176,
+          "timeLimitS": 264,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "teamleiterin",
+                  "before": "Danke, dass ihr alle gekommen seid.",
+                  "translation": {
+                    "en": "Thank you all for coming.",
+                    "fr": "Merci à vous tous d’être venus."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "kollege",
+                  "before": "Klar. Worum geht es denn?",
+                  "translation": {
+                    "en": "Of course. So what’s it about?",
+                    "fr": "Bien sûr. De quoi s’agit-il ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "teamleiterin",
+                  "before": "Ganz offen:",
+                  "translation": {
+                    "en": "Quite frankly: I have the impression that we’ve been avoiding each other since the merger.",
+                    "fr": "Très franchement : j’ai l’impression que nous nous évitons depuis la fusion."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "eindruck",
+                    "accepted": {
+                      "answers": ["Ich habe den Eindruck, dass", "ich habe den Eindruck, dass"]
+                    },
+                    "answerExplanation": {
+                      "en": "Her impression comes first; the verb of the dass clause goes to the end: gehen.",
+                      "fr": "Son impression vient d’abord ; le verbe de la subordonnée avec dass va à la fin : gehen.",
+                      "de": "Ihr Eindruck kommt zuerst; das Verb im dass-Satz steht am Ende: gehen."
+                    }
+                  },
+                  "after": "wir uns seit der Fusion aus dem Weg gehen."
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "kollege",
+                  "before": "Das stimmt. Seit Wochen ist die Stimmung gedrückt.",
+                  "translation": {
+                    "en": "That’s true. The mood has been low for weeks. There’s something in the air.",
+                    "fr": "C’est vrai. L’ambiance est morose depuis des semaines. Il y a de l’électricité dans l’air."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "in-der-luft",
+                    "accepted": {
+                      "answers": [
+                        "Es liegt etwas in der Luft",
+                        "Es liegt was in der Luft",
+                        "Da liegt etwas in der Luft",
+                        "Da liegt was in der Luft",
+                        "Hier liegt etwas in der Luft",
+                        "Hier liegt was in der Luft"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He names the tension: Es liegt etwas in der Luft.",
+                      "fr": "Il nomme la tension : Es liegt etwas in der Luft.",
+                      "de": "Er benennt die Spannung: Es liegt etwas in der Luft."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "teamleiterin",
+                  "before": "Genau deshalb sitzen wir hier.",
+                  "translation": {
+                    "en": "That’s exactly why we’re here. Shall we talk about it openly?",
+                    "fr": "C’est justement pour ça que nous sommes là. Et si on en parlait ouvertement ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "offen-ansprechen",
+                    "accepted": {
+                      "answers": [
+                        "Sollen wir das offen ansprechen",
+                        "Wollen wir das offen ansprechen",
+                        "Sollten wir das offen ansprechen",
+                        "Sollen wir das offen besprechen",
+                        "Sollen wir offen darüber sprechen",
+                        "Sollen wir offen darüber reden",
+                        "Sollen wir es offen ansprechen",
+                        "Wollen wir es offen ansprechen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She proposes an open talk: Sollen wir das offen ansprechen?",
+                      "fr": "Elle propose d’en parler franchement : Sollen wir das offen ansprechen ?",
+                      "de": "Sie schlägt ein offenes Gespräch vor: Sollen wir das offen ansprechen?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "kollege",
+                  "before": "Ja. Mich stört vor allem, dass Entscheidungen über unsere Köpfe hinweg getroffen werden.",
+                  "translation": {
+                    "en": "Yes. What bothers me most is that decisions are made over our heads.",
+                    "fr": "Oui. Ce qui me dérange surtout, c’est que des décisions sont prises sans nous consulter."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "teamleiterin",
+                  "before": "Das ist ein berechtigter Punkt. Ab jetzt stimmen wir uns vorher ab.",
+                  "translation": {
+                    "en": "That’s a fair point. From now on we’ll coordinate beforehand.",
+                    "fr": "C’est une remarque justifiée. Désormais, nous nous concerterons avant."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "kollege",
+                  "before": "Gut. Gibt es noch etwas von deiner Seite?",
+                  "translation": {
+                    "en": "Good. Is there anything else from your side?",
+                    "fr": "Bien. Tu as encore quelque chose à dire de ton côté ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "teamleiterin",
+                  "before": "Ja. Manche Berichte kommen regelmäßig zu spät.",
+                  "translation": {
+                    "en": "Yes. Some reports regularly arrive late. Please don’t take it personally.",
+                    "fr": "Oui. Certains rapports arrivent régulièrement en retard. Ne le prenez pas personnellement, s’il vous plaît."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "nicht-persoenlich",
+                    "accepted": {
+                      "answers": [
+                        "Bitte nehmt das nicht persönlich",
+                        "Nehmt das bitte nicht persönlich",
+                        "Bitte nehmt es nicht persönlich",
+                        "Nehmt es bitte nicht persönlich",
+                        "Nehmt das nicht persönlich",
+                        "Nehmt es nicht persönlich"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She speaks to the whole team, so the ihr form: Bitte nehmt das nicht persönlich.",
+                      "fr": "Elle s’adresse à toute l’équipe, d’où la forme ihr : Bitte nehmt das nicht persönlich.",
+                      "de": "Sie spricht das ganze Team an, also die ihr-Form: Bitte nehmt das nicht persönlich."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "kollege",
+                  "before": "Keine Sorge, das tun wir nicht. Danke für deine Offenheit.",
+                  "translation": {
+                    "en": "Don’t worry, we won’t. Thank you for being so open.",
+                    "fr": "Ne t’inquiète pas, ce n’est pas le cas. Merci pour ta franchise."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "teamleiterin",
+                  "before": "Dann bis nächste Woche. Und danke euch allen!",
+                  "translation": {
+                    "en": "See you next week, then. And thank you all!",
+                    "fr": "Alors à la semaine prochaine. Et merci à vous tous !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "kollege",
+                  "before": "Bis nächste Woche!",
+                  "translation": {
+                    "en": "See you next week!",
+                    "fr": "À la semaine prochaine !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

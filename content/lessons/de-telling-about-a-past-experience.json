@@ -188,9 +188,9 @@
                     "fr": "Je suis rentrée en voiture. Soudain, le téléphone a sonné."
                   },
                   "note": {
-                    "en": "Plötzlich is followed by the verb in the simple past.",
-                    "fr": "Plötzlich est suivi du verbe au prétérit.",
-                    "de": "Nach Plötzlich steht das Verb im Präteritum."
+                    "en": "After Plötzlich the verb comes second: Plötzlich klingelte das Telefon.",
+                    "fr": "Après Plötzlich, le verbe vient en deuxième position : Plötzlich klingelte das Telefon.",
+                    "de": "Nach Plötzlich steht das Verb an zweiter Stelle: Plötzlich klingelte das Telefon."
                   },
                   "expressionIds": ["ploetzlich"]
                 },
@@ -259,9 +259,9 @@
                 {
                   "id": "ploetzlich",
                   "answerExplanation": {
-                    "en": "Introduces a sudden event: Plötzlich + verb in the simple past.",
-                    "fr": "Introduit un événement soudain : Plötzlich + verbe au prétérit.",
-                    "de": "Leitet ein plötzliches Ereignis ein: Plötzlich + Verb im Präteritum."
+                    "en": "Introduces a sudden event: Plötzlich comes first and the verb follows in second position.",
+                    "fr": "Introduit un événement soudain : Plötzlich se place en tête et le verbe suit en deuxième position.",
+                    "de": "Leitet ein plötzliches Ereignis ein: Plötzlich steht am Anfang, das Verb folgt an zweiter Stelle."
                   }
                 },
                 {
@@ -391,7 +391,7 @@
               "expressionId": "zum-glueck",
               "context": { "roleId": "zuhoerer", "text": "Hattest du gestern Probleme?" },
               "roleId": "erzaehlerin",
-              "before": "Ja. Ich verlor meinen Schlüssel.",
+              "before": "Ja. Ich habe meinen Schlüssel verloren.",
               "after": "fand ihn meine Nachbarin.",
               "choiceExpressionIds": [
                 "zum-glueck",
@@ -877,7 +877,7 @@
               "expressionId": "ich-fuehlte-mich",
               "context": {
                 "roleId": "zuhoerer",
-                "text": "Du standest vor deiner Klasse. Wie hast du dich gefühlt?"
+                "text": "Du hast vor deiner Klasse gestanden. Wie hast du dich gefühlt?"
               },
               "roleId": "erzaehlerin",
               "options": [
@@ -980,7 +980,7 @@
               "expressionId": "ploetzlich",
               "context": {
                 "roleId": "zuhoerer",
-                "text": "Du schliefst schon fast. Was weckte dich?"
+                "text": "Du bist schon fast eingeschlafen. Was hat dich geweckt?"
               },
               "roleId": "erzaehlerin",
               "tokens": [
@@ -996,9 +996,9 @@
               "distractorTokenIds": ["t8"],
               "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
               "answerExplanation": {
-                "en": "Plötzlich comes first, then the verb in the simple past.",
-                "fr": "Plötzlich vient en premier, puis le verbe au prétérit.",
-                "de": "Plötzlich steht zuerst, dann das Verb im Präteritum."
+                "en": "Plötzlich comes first, then the verb in second position.",
+                "fr": "Plötzlich vient en premier, puis le verbe en deuxième position.",
+                "de": "Plötzlich steht zuerst, dann das Verb an zweiter Stelle."
               }
             },
             {
@@ -1094,7 +1094,7 @@
                   "gap": {
                     "gapId": "gap-1",
                     "expressionId": "damals-war-ich",
-                    "accepted": { "answers": ["Damals war ich", "damals war ich"] },
+                    "accepted": { "answers": ["Damals war ich", "Ich war", "Ich war damals"] },
                     "answerExplanation": {
                       "en": "She sets the scene in the past: Damals war ich.",
                       "fr": "Elle pose la scène dans le passé : Damals war ich.",
@@ -1125,7 +1125,7 @@
                   "gap": {
                     "gapId": "gap-2",
                     "expressionId": "ploetzlich",
-                    "accepted": { "answers": ["Plötzlich", "plötzlich"] },
+                    "accepted": { "answers": ["Plötzlich"] },
                     "answerExplanation": {
                       "en": "A sudden event: Plötzlich.",
                       "fr": "Un événement soudain : Plötzlich.",
@@ -1137,20 +1137,24 @@
                 {
                   "lineId": "exam-line-5",
                   "roleId": "zuhoerer",
-                  "before": "Das ist ja schlimm!",
+                  "before": "Das ist ja schlimm! Und",
                   "translation": {
-                    "en": "That's terrible! What happened then?",
-                    "fr": "C’est terrible ! Que s’est-il passé ensuite ?"
+                    "en": "That's terrible! And what happened then?",
+                    "fr": "C’est terrible ! Et que s’est-il passé ensuite ?"
                   },
                   "gap": {
                     "gapId": "gap-5",
                     "expressionId": "was-dann-passiert",
                     "accepted": {
                       "answers": [
-                        "Was ist dann passiert?",
-                        "Was ist dann passiert ?",
-                        "Was ist dann passiert",
-                        "was ist dann passiert?"
+                        "was ist dann passiert",
+                        "was passierte dann",
+                        "was ist dann geschehen",
+                        "was geschah dann",
+                        "was ist denn dann passiert",
+                        "was ist danach passiert",
+                        "was passierte danach",
+                        "was geschah danach"
                       ]
                     },
                     "answerExplanation": {
@@ -1159,7 +1163,7 @@
                       "de": "Der Zuhörer fragt, wie es weiterging: Was ist dann passiert?"
                     }
                   },
-                  "after": ""
+                  "after": "?"
                 },
                 {
                   "lineId": "exam-line-6",
@@ -1194,9 +1198,7 @@
                   "gap": {
                     "gapId": "gap-8",
                     "expressionId": "ich-fuehlte-mich",
-                    "accepted": {
-                      "answers": ["ich fühlte mich", "Ich fühlte mich", "ich war", "Ich war"]
-                    },
+                    "accepted": { "answers": ["ich fühlte mich", "ich war"] },
                     "answerExplanation": {
                       "en": "She names her feeling: ich fühlte mich.",
                       "fr": "Elle nomme son sentiment : ich fühlte mich.",
@@ -1227,7 +1229,7 @@
                   "gap": {
                     "gapId": "gap-10",
                     "expressionId": "zum-glueck",
-                    "accepted": { "answers": ["Zum Glück", "zum Glück"] },
+                    "accepted": { "answers": ["Zum Glück"] },
                     "answerExplanation": {
                       "en": "A good turn of events: Zum Glück.",
                       "fr": "Une tournure heureuse : Zum Glück.",
@@ -1259,7 +1261,14 @@
                     "gapId": "gap-12",
                     "expressionId": "am-ende-war-ich",
                     "accepted": {
-                      "answers": ["am Ende war ich", "Am Ende war ich"]
+                      "answers": [
+                        "am Ende war ich",
+                        "ich war",
+                        "ich fühlte mich",
+                        "ich war am Ende",
+                        "ich fühlte mich am Ende",
+                        "am Ende fühlte ich mich"
+                      ]
                     },
                     "answerExplanation": {
                       "en": "The end of the story and the final feeling: am Ende war ich.",

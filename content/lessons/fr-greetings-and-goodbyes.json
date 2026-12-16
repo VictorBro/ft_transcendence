@@ -287,7 +287,7 @@
               "expressionId": "bonjour",
               "context": { "roleId": "lea", "text": "Tout le monde est là." },
               "roleId": "marc",
-              "before": "Il est huit heures.",
+              "before": "Il est huit heures du matin.",
               "after": "à tous !",
               "choiceExpressionIds": ["bonjour", "bonsoir", "au-revoir", "ca-va"],
               "answerExplanation": {
@@ -312,7 +312,7 @@
               "type": "function_dialogue_gap_choice",
               "itemId": "gap-2",
               "expressionId": "bonsoir",
-              "context": { "roleId": "lea", "text": "Il est vingt heures, Marc." },
+              "context": { "roleId": "lea", "text": "Ah, Marc, tu arrives ! Il est vingt heures." },
               "roleId": "marc",
               "before": "",
               "after": "Léa !",
@@ -422,7 +422,7 @@
               "expressionId": "ca-va",
               "context": { "roleId": "lea", "text": "Salut, Marc !" },
               "roleId": "marc",
-              "before": "Salut Léa !",
+              "before": "Salut, Léa !",
               "after": "",
               "choiceExpressionIds": ["ca-va", "au-revoir", "bonsoir", "a-bientot"],
               "answerExplanation": {
@@ -852,7 +852,10 @@
               "type": "function_word_order",
               "itemId": "reply-1",
               "expressionId": "bonjour",
-              "context": { "roleId": "lea", "text": "Il est neuf heures. Voilà madame Petit." },
+              "context": {
+                "roleId": "lea",
+                "text": "Il est neuf heures du matin. Voilà madame Petit."
+              },
               "roleId": "marc",
               "tokens": [
                 { "tokenId": "t1", "text": "Bonjour," },
@@ -958,7 +961,7 @@
                   "gap": {
                     "gapId": "gap-1",
                     "expressionId": "bonsoir",
-                    "accepted": { "answers": ["Bonsoir"] },
+                    "accepted": { "answers": ["Bonsoir", "Bonsoir,"] },
                     "answerExplanation": {
                       "en": "In the evening we greet with Bonsoir.",
                       "fr": "Le soir, on salue avec Bonsoir.",
@@ -970,22 +973,33 @@
                 {
                   "lineId": "exam-line-2",
                   "roleId": "marc",
-                  "before": "Bonsoir Léa.",
+                  "before": "Bonsoir !",
                   "translation": {
-                    "en": "Good evening, Léa. How are you?",
-                    "de": "Guten Abend, Léa. Wie geht’s dir?"
+                    "en": "Good evening! How are you, Léa?",
+                    "de": "Guten Abend! Wie geht’s dir, Léa?"
                   },
                   "gap": {
                     "gapId": "gap-2",
                     "expressionId": "ca-va",
-                    "accepted": { "answers": ["Ça va", "Ça va ?"] },
+                    "accepted": {
+                      "answers": [
+                        "Ça va",
+                        "Comment ça va",
+                        "Comment vas-tu",
+                        "Comment tu vas",
+                        "Ça va,",
+                        "Comment ça va,",
+                        "Comment vas-tu,",
+                        "Comment tu vas,"
+                      ]
+                    },
                     "answerExplanation": {
                       "en": "Marc asks how she is: Ça va ?",
                       "fr": "Marc demande comment elle va : Ça va ?",
                       "de": "Marc fragt, wie es ihr geht: Ça va ?"
                     }
                   },
-                  "after": "?"
+                  "after": ", Léa ?"
                 },
                 {
                   "lineId": "exam-line-3",
@@ -1017,7 +1031,7 @@
                   "gap": {
                     "gapId": "gap-5",
                     "expressionId": "salut",
-                    "accepted": { "answers": ["Salut", "Au revoir", "À bientôt"] },
+                    "accepted": { "answers": ["Salut", "Salut,", "Au revoir", "Au revoir,"] },
                     "answerExplanation": {
                       "en": "Between friends, Salut also means bye.",
                       "fr": "Entre amis, Salut veut aussi dire au revoir.",
@@ -1034,7 +1048,7 @@
                   "gap": {
                     "gapId": "gap-6",
                     "expressionId": "a-bientot",
-                    "accepted": { "answers": ["À bientôt", "Au revoir"] },
+                    "accepted": { "answers": ["À bientôt", "À bientôt,"] },
                     "answerExplanation": {
                       "en": "They will meet again soon: À bientôt.",
                       "fr": "Ils vont se revoir bientôt : À bientôt.",

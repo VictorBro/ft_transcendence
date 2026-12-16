@@ -123,10 +123,10 @@
                 {
                   "lineId": "line-4",
                   "roleId": "tom",
-                  "text": "Very well, thank you. Is Ben here?",
+                  "text": "Very well, thank you. Oh, here’s Ben!",
                   "translation": {
-                    "fr": "Très bien, merci. Ben est-il là ?",
-                    "de": "Sehr gut, danke. Ist Ben da?"
+                    "fr": "Très bien, merci. Oh, voilà Ben !",
+                    "de": "Sehr gut, danke. Oh, da ist Ben!"
                   },
                   "note": {
                     "en": "Very well, thank you is another way to say you are fine.",
@@ -138,11 +138,8 @@
                 {
                   "lineId": "line-5",
                   "roleId": "anna",
-                  "text": "Yes, he is. Hi, Ben!",
-                  "translation": {
-                    "fr": "Oui, il est là. Salut, Ben !",
-                    "de": "Ja, er ist da. Hallo, Ben!"
-                  },
+                  "text": "Hi, Ben!",
+                  "translation": { "fr": "Salut, Ben !", "de": "Hallo, Ben!" },
                   "note": {
                     "en": "Hi is informal: use it with friends.",
                     "fr": "Hi est familier : on l’utilise avec des amis.",
@@ -153,15 +150,15 @@
                 {
                   "lineId": "line-6",
                   "roleId": "tom",
-                  "text": "Hi, Ben! Anna, I must go now.",
+                  "text": "Hi, Ben! Anna, I have a class now.",
                   "translation": {
-                    "fr": "Salut, Ben ! Anna, je dois partir maintenant.",
-                    "de": "Hallo, Ben! Anna, ich muss jetzt gehen."
+                    "fr": "Salut, Ben ! Anna, j’ai cours maintenant.",
+                    "de": "Hallo, Ben! Anna, ich habe jetzt Unterricht."
                   },
                   "note": {
-                    "en": "I must go now explains why you leave.",
-                    "fr": "I must go now explique pourquoi on part.",
-                    "de": "I must go now erklärt, warum man geht."
+                    "en": "I have a class now explains why you leave.",
+                    "fr": "I have a class now explique pourquoi on part.",
+                    "de": "I have a class now erklärt, warum man geht."
                   },
                   "expressionIds": []
                 },
@@ -995,7 +992,7 @@
               "expressionId": "good-morning",
               "context": {
                 "roleId": "tom",
-                "text": "It’s nine o’clock in the morning. Welcome, Anna. Here is the team."
+                "text": "It’s nine o’clock in the morning. Welcome, Anna. This is the team."
               },
               "roleId": "anna",
               "tokens": [
@@ -1107,19 +1104,19 @@
                 {
                   "lineId": "exam-line-2",
                   "roleId": "anna",
-                  "before": "Oh, Tom!",
-                  "translation": { "fr": "Oh, Tom ! Salut !", "de": "Oh, Tom! Hallo!" },
+                  "before": "Oh,",
+                  "translation": { "fr": "Oh, salut, Tom !", "de": "Oh, hallo, Tom!" },
                   "gap": {
                     "gapId": "gap-1",
                     "expressionId": "hi",
-                    "accepted": { "answers": ["Hi", "Hi!"] },
+                    "accepted": { "answers": ["hi", "hello", "hey", "good evening"] },
                     "answerExplanation": {
-                      "en": "A friendly greeting between friends: Hi!",
-                      "fr": "Une salutation amicale entre amis : Hi !",
-                      "de": "Eine freundliche Begrüßung unter Freunden: Hi!"
+                      "en": "A friendly greeting between friends: Oh, hi, Tom!",
+                      "fr": "Une salutation amicale entre amis : Oh, hi, Tom!",
+                      "de": "Eine freundliche Begrüßung unter Freunden: Oh, hi, Tom!"
                     }
                   },
-                  "after": ""
+                  "after": ", Tom!"
                 },
                 {
                   "lineId": "exam-line-3",
@@ -1135,29 +1132,33 @@
                 {
                   "lineId": "exam-line-4",
                   "roleId": "anna",
-                  "before": "",
+                  "before": "I’m",
                   "translation": {
                     "fr": "Ça va bien, merci. Et comment va ton frère ?",
-                    "de": "Gut, danke. Und wie geht es deinem Bruder?"
+                    "de": "Mir geht’s gut, danke. Und wie geht es deinem Bruder?"
                   },
                   "gap": {
                     "gapId": "gap-2",
                     "expressionId": "fine-thanks",
                     "accepted": {
                       "answers": [
-                        "Fine, thanks.",
-                        "Fine, thanks",
-                        "I’m fine, thanks.",
-                        "I’m fine, thanks"
+                        "fine, thanks",
+                        "fine, thank you",
+                        "very well, thanks",
+                        "very well, thank you",
+                        "good, thanks",
+                        "good, thank you",
+                        "well, thanks",
+                        "OK, thanks"
                       ]
                     },
                     "answerExplanation": {
-                      "en": "She answers How are you? with Fine, thanks.",
-                      "fr": "Elle répond à How are you ? par Fine, thanks.",
-                      "de": "Sie antwortet auf How are you? mit Fine, thanks."
+                      "en": "She answers How are you? with I’m fine, thanks.",
+                      "fr": "Elle répond à How are you ? par I’m fine, thanks.",
+                      "de": "Sie antwortet auf How are you? mit I’m fine, thanks."
                     }
                   },
-                  "after": "And how is your brother?"
+                  "after": ". And how is your brother?"
                 },
                 {
                   "lineId": "exam-line-5",
@@ -1184,10 +1185,10 @@
                 {
                   "lineId": "exam-line-7",
                   "roleId": "tom",
-                  "before": "No problem.",
+                  "before": "Oh, OK. Run, Anna!",
                   "translation": {
-                    "fr": "Pas de problème.",
-                    "de": "Kein Problem."
+                    "fr": "Ah, d’accord. Cours, Anna !",
+                    "de": "Ach so, okay. Lauf, Anna!"
                   },
                   "gap": null,
                   "after": ""
@@ -1195,19 +1196,28 @@
                 {
                   "lineId": "exam-line-8",
                   "roleId": "anna",
-                  "before": "OK, Tom.",
-                  "translation": { "fr": "D’accord, Tom. Salut !", "de": "Okay, Tom. Tschüss!" },
+                  "before": "OK.",
+                  "translation": { "fr": "D’accord. Salut, Tom !", "de": "Okay. Tschüss, Tom!" },
                   "gap": {
                     "gapId": "gap-3",
                     "expressionId": "bye",
-                    "accepted": { "answers": ["Bye", "Bye!", "Goodbye", "Goodbye!"] },
+                    "accepted": {
+                      "answers": [
+                        "Bye",
+                        "Goodbye",
+                        "See you later",
+                        "See you",
+                        "Bye bye",
+                        "Bye-bye"
+                      ]
+                    },
                     "answerExplanation": {
-                      "en": "A short, informal goodbye: Bye!",
-                      "fr": "Un au revoir court et familier : Bye !",
-                      "de": "Ein kurzer, lockerer Abschied: Bye!"
+                      "en": "A short, informal goodbye: Bye, Tom!",
+                      "fr": "Un au revoir court et familier : Bye, Tom!",
+                      "de": "Ein kurzer, lockerer Abschied: Bye, Tom!"
                     }
                   },
-                  "after": ""
+                  "after": ", Tom!"
                 },
                 {
                   "lineId": "exam-line-9",

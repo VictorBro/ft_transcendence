@@ -486,7 +486,7 @@
                   "text": "Er wusste die Antwort nicht.",
                   "translation": {
                     "en": "He did not know the answer.",
-                    "fr": "Il ne connaissait pas la réponse."
+                    "fr": "Il ne savait pas la réponse."
                   }
                 },
                 {
@@ -751,8 +751,8 @@
               "type": "grammar_error_spotter",
               "itemId": "ex-m-spot-3",
               "tokens": [
-                { "tokenId": "t-1", "text": "Die" },
-                { "tokenId": "t-2", "text": "Kinder" },
+                { "tokenId": "t-1", "text": "Meine" },
+                { "tokenId": "t-2", "text": "Eltern" },
                 { "tokenId": "t-3", "text": "dachtet" },
                 { "tokenId": "t-4", "text": "oft" },
                 { "tokenId": "t-5", "text": "an" },
@@ -767,9 +767,9 @@
               },
               "ruleIds": ["rule-mixed", "rule-endings"],
               "answerExplanation": {
-                "en": "Die Kinder is sie (plural): dachten with -n, not dachtet (ihr).",
-                "fr": "Die Kinder correspond à sie (pluriel) : dachten avec -n, et non dachtet (ihr).",
-                "de": "Die Kinder entspricht sie (Plural): dachten mit -n, nicht dachtet (ihr)."
+                "en": "Meine Eltern is sie (plural): dachten with -n, not dachtet (ihr).",
+                "fr": "Meine Eltern correspond à sie (pluriel) : dachten avec -n, et non dachtet (ihr).",
+                "de": "Meine Eltern entspricht sie (Plural): dachten mit -n, nicht dachtet (ihr)."
               }
             },
             {
@@ -777,23 +777,24 @@
               "itemId": "ex-m-spot-4",
               "tokens": [
                 { "tokenId": "t-1", "text": "Er" },
-                { "tokenId": "t-2", "text": "kennte" },
+                { "tokenId": "t-2", "text": "kennete" },
                 { "tokenId": "t-3", "text": "meine" },
                 { "tokenId": "t-4", "text": "Schwester" },
-                { "tokenId": "t-5", "text": "gut" },
-                { "tokenId": "t-6", "text": "." }
+                { "tokenId": "t-5", "text": "damals" },
+                { "tokenId": "t-6", "text": "gut" },
+                { "tokenId": "t-7", "text": "." }
               ],
               "faultyTokenId": "t-2",
               "correction": {
                 "mode": "select",
                 "accepted": { "answers": ["kannte"] },
-                "choices": ["kannte", "kanntest", "kennt"]
+                "choices": ["kannte", "kanntest", "kannten"]
               },
               "ruleIds": ["rule-mixed"],
               "answerExplanation": {
-                "en": "kennen changes its vowel: er kannte, not kennte.",
-                "fr": "kennen change de voyelle : er kannte, et non kennte.",
-                "de": "kennen wechselt den Vokal: er kannte, nicht kennte."
+                "en": "kennen is a mixed verb: the vowel changes and -te is added: er kannte, not kennete.",
+                "fr": "kennen est un verbe mixte : la voyelle change et on ajoute -te : er kannte, et non kennete.",
+                "de": "kennen ist ein gemischtes Verb: Der Vokal wechselt, und -te kommt dazu: er kannte, nicht kennete."
               }
             }
           ]

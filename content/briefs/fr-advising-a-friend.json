@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-advising-a-friend",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Moi, à ta place : conseiller un ami",
+  "objective": {
+    "en": "Listen to a friend’s problem, ask what is wrong and give advice tactfully, without giving orders.",
+    "fr": "Écouter le problème d’un ami, lui demander ce qui ne va pas et le conseiller avec tact, sans lui donner d’ordres.",
+    "de": "Dem Problem eines Freundes zuhören, nachfragen, was los ist, und taktvoll Rat geben, ohne Befehle zu erteilen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-code",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T20:01:14.207Z",
+    "inputHashes": { "outline": "3e7dfd1f4e9d55f5eb8bfec654bf5c067d936f46dc84ff6099ce45176d63ae70" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "Hugo tells his friend Léa about a problem; she listens and gives him tactful advice.",
+    "fr": "Hugo parle d’un problème à son amie Léa ; elle l’écoute et le conseille avec tact.",
+    "de": "Hugo erzählt seiner Freundin Léa von einem Problem; sie hört zu und gibt ihm taktvoll Rat."
+  },
+  "coverageNotes": {
+    "en": "Listening to the problem (Qu’est-ce qui ne va pas ?, Je ne sais pas quoi faire.), then the four tactful ways of advising from the outline: Moi, à ta place (+ conditional), Tu as pensé à… ?, Ce serait peut-être mieux de…, Rien ne t’oblige à…. Friends, so everything uses tu.",
+    "fr": "Écouter le problème (Qu’est-ce qui ne va pas ?, Je ne sais pas quoi faire.), puis les quatre façons de conseiller avec tact de l’intention : Moi, à ta place (+ conditionnel), Tu as pensé à… ?, Ce serait peut-être mieux de…, Rien ne t’oblige à…. Entre amis, donc toujours avec tu.",
+    "de": "Dem Problem zuhören (Qu’est-ce qui ne va pas ?, Je ne sais pas quoi faire.), dann die vier taktvollen Arten, Rat zu geben, aus der Gliederung: Moi, à ta place (+ Konditional), Tu as pensé à… ?, Ce serait peut-être mieux de…, Rien ne t’oblige à…. Unter Freunden, also immer mit tu."
+  },
+  "prerequisites": [
+    {
+      "en": "The present conditional (je voudrais, tu pourrais, il faudrait).",
+      "fr": "Le conditionnel présent (je voudrais, tu pourrais, il faudrait).",
+      "de": "Das Konditional Präsens (je voudrais, tu pourrais, il faudrait)."
+    }
+  ],
+  "roles": [
+    {
+      "id": "lea",
+      "label": "Léa",
+      "translation": {
+        "en": "Léa (the friend who gives advice)",
+        "de": "Léa (die Freundin, die Rat gibt)"
+      }
+    },
+    {
+      "id": "hugo",
+      "label": "Hugo",
+      "translation": {
+        "en": "Hugo (the friend with a problem)",
+        "de": "Hugo (der Freund mit dem Problem)"
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "quest-ce-qui-ne-va-pas",
+      "text": "Qu’est-ce qui ne va pas ?",
+      "openEnd": false,
+      "translations": { "en": ["What’s wrong?"], "de": ["Was ist los?"] },
+      "explanation": {
+        "en": "Asks a friend gently what the problem is. Neutral: it works with tu and with vous.",
+        "fr": "Pour demander gentiment quel est le problème. Neutre : ça marche avec tu et avec vous.",
+        "de": "Fragt behutsam, was das Problem ist. Neutral: passt zu tu und zu vous."
+      },
+      "example": {
+        "text": "Tu as l’air triste. Qu’est-ce qui ne va pas ?",
+        "translation": {
+          "en": "You look sad. What’s wrong?",
+          "de": "Du siehst traurig aus. Was ist los?"
+        }
+      }
+    },
+    {
+      "id": "je-ne-sais-pas-quoi-faire",
+      "text": "Je ne sais pas quoi faire.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I don’t know what to do."],
+        "de": ["Ich weiß nicht, was ich tun soll."]
+      },
+      "explanation": {
+        "en": "Says you need help without asking for it directly. In casual speech, ne is often dropped: Je sais pas quoi faire.",
+        "fr": "Pour dire qu’on a besoin d’aide sans le demander directement. À l’oral familier, on oublie souvent ne : Je sais pas quoi faire.",
+        "de": "Sagt, dass man Hilfe braucht, ohne direkt darum zu bitten. Umgangssprachlich fällt ne oft weg: Je sais pas quoi faire."
+      },
+      "example": {
+        "text": "J’ai deux offres d’emploi et je ne sais pas quoi faire.",
+        "translation": {
+          "en": "I have two job offers and I don’t know what to do.",
+          "de": "Ich habe zwei Jobangebote und weiß nicht, was ich tun soll."
+        }
+      }
+    },
+    {
+      "id": "tu-as-pense-a",
+      "text": "Tu as pensé à",
+      "openEnd": true,
+      "translations": { "en": ["Have you thought about"], "de": ["Hast du daran gedacht"] },
+      "explanation": {
+        "en": "Suggests an idea as a question, followed by an infinitive or a noun: your friend can still say no. With tu; with vous: Vous avez pensé à.",
+        "fr": "Propose une idée sous forme de question, suivie d’un infinitif ou d’un nom : ton ami peut encore dire non. Avec tu ; avec vous : Vous avez pensé à.",
+        "de": "Schlägt eine Idee als Frage vor, mit Infinitiv oder Nomen: Dein Freund kann noch Nein sagen. Mit tu; mit vous: Vous avez pensé à."
+      },
+      "example": {
+        "text": "Tu as pensé à demander conseil à ta sœur ?",
+        "translation": {
+          "en": "Have you thought about asking your sister for advice?",
+          "de": "Hast du daran gedacht, deine Schwester um Rat zu fragen?"
+        }
+      }
+    },
+    {
+      "id": "ce-serait-mieux",
+      "text": "Ce serait peut-être mieux de",
+      "openEnd": true,
+      "translations": { "en": ["It might be better to"], "de": ["Es wäre vielleicht besser"] },
+      "explanation": {
+        "en": "Soft advice: the conditional serait and peut-être make it sound less like an order. Followed by an infinitive; de becomes d’ before a vowel.",
+        "fr": "Un conseil doux : le conditionnel serait et peut-être évitent le ton d’un ordre. Suivi d’un infinitif ; de devient d’ devant une voyelle.",
+        "de": "Ein sanfter Rat: Das Konditional serait und peut-être klingen nicht wie ein Befehl. Mit Infinitiv; vor einem Vokal wird de zu d’."
+      },
+      "example": {
+        "text": "Ce serait peut-être mieux de prendre le train.",
+        "translation": {
+          "en": "It might be better to take the train.",
+          "de": "Es wäre vielleicht besser, den Zug zu nehmen."
+        }
+      }
+    },
+    {
+      "id": "moi-a-ta-place",
+      "text": "Moi, à ta place",
+      "openEnd": true,
+      "translations": { "en": ["If I were you"], "de": ["An deiner Stelle"] },
+      "explanation": {
+        "en": "Says what you would do yourself; the verb that follows is in the conditional: Moi, à ta place, j’attendrais. With tu; with vous: à votre place.",
+        "fr": "Pour dire ce que tu ferais toi-même ; le verbe qui suit est au conditionnel : Moi, à ta place, j’attendrais. Avec tu ; avec vous : à votre place.",
+        "de": "Sagt, was du selbst tun würdest; das Verb danach steht im Konditional: Moi, à ta place, j’attendrais. Mit tu; mit vous: à votre place."
+      },
+      "example": {
+        "text": "Moi, à ta place, j’en parlerais à ton patron.",
+        "translation": {
+          "en": "If I were you, I’d talk to your boss about it.",
+          "de": "An deiner Stelle würde ich mit deinem Chef darüber reden."
+        }
+      }
+    },
+    {
+      "id": "rien-ne-toblige",
+      "text": "Rien ne t’oblige à",
+      "openEnd": true,
+      "translations": {
+        "en": ["Nothing forces you to", "You don’t have to"],
+        "de": ["Nichts zwingt dich"]
+      },
+      "explanation": {
+        "en": "Reassures a friend that they don’t have to do something. Followed by an infinitive; rien already makes it negative, so no pas. With tu; with vous: Rien ne vous oblige à.",
+        "fr": "Pour rassurer un ami : il n’est pas obligé de faire quelque chose. Suivi d’un infinitif ; rien rend déjà la phrase négative, donc pas de pas. Avec tu ; avec vous : Rien ne vous oblige à.",
+        "de": "Beruhigt einen Freund: Er muss etwas nicht tun. Mit Infinitiv; rien verneint schon, also kein pas. Mit tu; mit vous: Rien ne vous oblige à."
+      },
+      "example": {
+        "text": "Rien ne t’oblige à accepter tout de suite.",
+        "translation": {
+          "en": "Nothing forces you to accept straight away.",
+          "de": "Nichts zwingt dich, sofort zuzusagen."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "conseil",
+      "term": "conseil",
+      "teachingForm": "un conseil",
+      "translations": { "en": ["piece of advice", "advice"], "de": ["Rat", "Ratschlag"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un conseil. Donner un conseil à quelqu’un: to give someone advice.",
+        "fr": "Nom masculin : un conseil. Donner un conseil à quelqu’un.",
+        "de": "Maskulines Nomen: un conseil. Donner un conseil à quelqu’un: jemandem einen Rat geben."
+      },
+      "example": {
+        "text": "Merci pour ton conseil, ça m’aide beaucoup.",
+        "translation": {
+          "en": "Thanks for your advice, it helps me a lot.",
+          "de": "Danke für deinen Rat, das hilft mir sehr."
+        }
+      }
+    },
+    {
+      "id": "dispute",
+      "term": "dispute",
+      "teachingForm": "une dispute",
+      "translations": { "en": ["argument", "quarrel"], "de": ["Streit"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une dispute. The verb is se disputer (avec quelqu’un).",
+        "fr": "Nom féminin : une dispute. Le verbe est se disputer (avec quelqu’un).",
+        "de": "Feminines Nomen: une dispute. Das Verb ist se disputer (avec quelqu’un)."
+      },
+      "example": {
+        "text": "J’ai eu une dispute avec ma colocataire.",
+        "translation": {
+          "en": "I had an argument with my flatmate.",
+          "de": "Ich hatte einen Streit mit meiner Mitbewohnerin."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

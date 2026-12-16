@@ -1,0 +1,1666 @@
+{
+  "schemaVersion": 2,
+  "id": "de-nested-clauses",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Schachtelsätze: mehrfach eingebettete Nebensätze",
+  "objective": {
+    "en": "Decode sentences with several nested subordinate clauses and verbs piled up at the end, punctuate them correctly and break them into clearer sentences.",
+    "fr": "Comprendre des phrases aux subordonnées imbriquées et aux verbes accumulés en fin de phrase, les ponctuer correctement et les découper en phrases plus claires.",
+    "de": "Satzgefüge mit mehrfach eingebetteten Nebensätzen und gehäuften Verben am Ende entschlüsseln, richtig mit Kommas versehen und in klarere Sätze zerlegen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T12:07:35.945Z",
+    "inputHashes": {
+      "outline": "a375c48997ca6f812274c63a3ee994ef5c88928a0d2906dcff4889a8cf5abe31",
+      "brief": "93f1ef895057a7c157f816f5798c693294430bc1018e9b17c76519e3d7cc113c"
+    }
+  },
+  "kind": "grammar",
+  "topic": "syntax_and_sentence_structure",
+  "steps": [
+    {
+      "id": "block-nesting-explanation",
+      "role": "explanation",
+      "blockId": "block-nesting",
+      "label": {
+        "en": "Clauses inside clauses",
+        "fr": "Des subordonnées dans des subordonnées",
+        "de": "Nebensätze in Nebensätzen"
+      },
+      "pages": [
+        {
+          "pageId": "block-nesting-explanation",
+          "estimatedDurationS": 180,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the explanation and the examples.",
+            "fr": "Lis l’explication et les exemples.",
+            "de": "Lies die Erklärung und die Beispiele."
+          },
+          "items": [
+            {
+              "type": "grammar_explanation",
+              "itemId": "block-nesting-explanation",
+              "ruleIds": ["rule-embedding", "rule-closing-order"],
+              "heading": {
+                "en": "Boxes in boxes",
+                "fr": "Des boîtes dans des boîtes",
+                "de": "Schachteln in Schachteln"
+              },
+              "text": {
+                "en": "In a **Schachtelsatz**, one subordinate clause sits inside another, like boxes in boxes. The outer clause pauses, the inner clause runs to its own verb, then the outer clause resumes and ends with its verb:\n\n`…, dass er, als er merkte, dass es zu spät war, umkehrte.`\n\nWhen the clauses are fully nested, the verbs pile up at the end. The clause opened last closes first, so the verbs come from the inside out:\n\n`…, dass der Mann, der das Bild, das im Flur hängt, gemalt hat, berühmt ist.`\n\n- `hängt` closes the clause about the picture.\n- `gemalt hat` closes the clause about the man.\n- `berühmt ist` closes the dass clause.\n\nTo decode such a sentence, pair each subject with its verb: the verb agrees with its own subject, however far apart they are.",
+                "fr": "Dans un **Schachtelsatz**, une subordonnée s’insère dans une autre, comme des boîtes dans des boîtes. La subordonnée externe s’interrompt, l’interne va jusqu’à son verbe, puis l’externe reprend et se termine par son propre verbe :\n\n`…, dass er, als er merkte, dass es zu spät war, umkehrte.`\n\nQuand les subordonnées sont entièrement imbriquées, les verbes s’accumulent à la fin. La dernière subordonnée ouverte se ferme la première : les verbes vont de l’intérieur vers l’extérieur.\n\n`…, dass der Mann, der das Bild, das im Flur hängt, gemalt hat, berühmt ist.`\n\n- `hängt` ferme la subordonnée sur le tableau.\n- `gemalt hat` ferme celle sur l’homme.\n- `berühmt ist` ferme la subordonnée en dass.\n\nPour décoder une telle phrase, associe chaque sujet à son verbe : le verbe s’accorde avec son propre sujet, même s’ils sont très éloignés.",
+                "de": "In einem **Schachtelsatz** steckt ein Nebensatz in einem anderen, wie Schachteln in Schachteln. Der äußere Nebensatz wird unterbrochen, der innere läuft bis zu seinem Verb, dann geht der äußere weiter und endet mit seinem eigenen Verb:\n\n`…, dass er, als er merkte, dass es zu spät war, umkehrte.`\n\nSind die Nebensätze ganz ineinander eingebettet, häufen sich die Verben am Ende. Der zuletzt geöffnete Nebensatz wird zuerst geschlossen: Die Verben folgen von innen nach außen.\n\n`…, dass der Mann, der das Bild, das im Flur hängt, gemalt hat, berühmt ist.`\n\n- `hängt` schließt den Satz über das Bild.\n- `gemalt hat` schließt den Satz über den Mann.\n- `berühmt ist` schließt den dass-Satz.\n\nUm so einen Satz zu entschlüsseln, ordne jedem Subjekt sein Verb zu: Das Verb richtet sich nach seinem eigenen Subjekt, egal wie weit beide auseinanderstehen."
+              },
+              "formTable": [],
+              "examples": [
+                {
+                  "text": "Er sagte, dass er, als er merkte, dass es zu spät war, umkehrte.",
+                  "translation": {
+                    "en": "He said that he turned back when he realised it was too late.",
+                    "fr": "Il a dit qu’il avait fait demi-tour quand il s’était rendu compte qu’il était trop tard."
+                  }
+                },
+                {
+                  "text": "Sie glaubt, dass der Mann, der das Bild, das im Flur hängt, gemalt hat, berühmt ist.",
+                  "translation": {
+                    "en": "She thinks that the man who painted the picture hanging in the hall is famous.",
+                    "fr": "Elle croit que l’homme qui a peint le tableau accroché dans le couloir est célèbre."
+                  }
+                },
+                {
+                  "text": "Ich weiß, dass das Paket, das du, bevor du verreist bist, abgeschickt hast, angekommen ist.",
+                  "translation": {
+                    "en": "I know that the parcel you sent before you went away has arrived.",
+                    "fr": "Je sais que le colis que tu as envoyé avant de partir en voyage est arrivé."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-close-choice",
+      "role": "exercise",
+      "blockId": "block-nesting",
+      "label": {
+        "en": "Closing the clauses",
+        "fr": "Fermer les subordonnées",
+        "de": "Die Sätze schließen"
+      },
+      "pages": [
+        {
+          "pageId": "ex-close-choice-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-close-choice-1",
+              "before": "Ich habe gehört, dass die Frau, die das Haus, das am See",
+              "after": "Ärztin ist.",
+              "choices": [
+                {
+                  "choiceId": "c-1",
+                  "text": "gekauft hat, steht,"
+                },
+                {
+                  "choiceId": "c-2",
+                  "text": "steht, gekauft hat,"
+                },
+                {
+                  "choiceId": "c-3",
+                  "text": "steht, gekauft haben,"
+                },
+                {
+                  "choiceId": "c-4",
+                  "text": "stehen, gekauft hat,"
+                }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": null,
+              "ruleIds": ["rule-closing-order"],
+              "answerExplanation": {
+                "en": "The clause opened last (das am See …) closes first with steht; then the clause about the woman closes with gekauft hat, singular for die Frau.",
+                "fr": "La subordonnée ouverte en dernier (das am See …) se ferme d’abord avec steht ; puis celle sur la femme se ferme avec gekauft hat, au singulier pour die Frau.",
+                "de": "Der zuletzt geöffnete Satz (das am See …) schließt zuerst mit steht; dann schließt der Satz über die Frau mit gekauft hat, Singular wegen die Frau."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-close-choice-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-close-choice-2",
+              "before": "Wir wussten nicht, ob der Zug, der, weil ein Baum auf den Gleisen",
+              "after": "noch fahren würde.",
+              "choices": [
+                {
+                  "choiceId": "c-1",
+                  "text": "lag, Verspätung hatte,"
+                },
+                {
+                  "choiceId": "c-2",
+                  "text": "Verspätung hatte, lag,"
+                },
+                {
+                  "choiceId": "c-3",
+                  "text": "lagen, Verspätung hatte,"
+                },
+                {
+                  "choiceId": "c-4",
+                  "text": "lag, Verspätung hatten,"
+                }
+              ],
+              "answerChoiceId": "c-1",
+              "hint": null,
+              "ruleIds": ["rule-closing-order"],
+              "answerExplanation": {
+                "en": "weil ein Baum … closes first with lag (one tree); then der … closes with Verspätung hatte (one train).",
+                "fr": "weil ein Baum … se ferme d’abord avec lag (un seul arbre) ; puis der … se ferme avec Verspätung hatte (un seul train).",
+                "de": "weil ein Baum … schließt zuerst mit lag (ein Baum); dann schließt der … mit Verspätung hatte (ein Zug)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-close-choice-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-close-choice-3",
+              "before": "Es ist bekannt, dass der Dichter, der das Gedicht, das wir gestern",
+              "after": "früh starb.",
+              "choices": [
+                {
+                  "choiceId": "c-1",
+                  "text": "schrieb, gelesen haben,"
+                },
+                {
+                  "choiceId": "c-2",
+                  "text": "gelesen hat, schrieb,"
+                },
+                {
+                  "choiceId": "c-3",
+                  "text": "gelesen haben, schrieb,"
+                },
+                {
+                  "choiceId": "c-4",
+                  "text": "gelesen haben, schrieben,"
+                }
+              ],
+              "answerChoiceId": "c-3",
+              "hint": null,
+              "ruleIds": ["rule-closing-order"],
+              "answerExplanation": {
+                "en": "das wir gestern … closes first with gelesen haben (wir); then der … closes with schrieb (der Dichter).",
+                "fr": "das wir gestern … se ferme d’abord avec gelesen haben (wir) ; puis der … se ferme avec schrieb (der Dichter).",
+                "de": "das wir gestern … schließt zuerst mit gelesen haben (wir); dann schließt der … mit schrieb (der Dichter)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-close-choice-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-close-choice-4",
+              "before": "Sie erzählte, dass ihr Bruder, als er erfuhr, dass die Stelle, auf die er sich",
+              "after": "sehr enttäuscht war.",
+              "choices": [
+                {
+                  "choiceId": "c-1",
+                  "text": "beworben hatten, gestrichen worden war,"
+                },
+                {
+                  "choiceId": "c-2",
+                  "text": "beworben hatte, gestrichen worden waren,"
+                },
+                {
+                  "choiceId": "c-3",
+                  "text": "gestrichen worden war, beworben hatte,"
+                },
+                {
+                  "choiceId": "c-4",
+                  "text": "beworben hatte, gestrichen worden war,"
+                }
+              ],
+              "answerChoiceId": "c-4",
+              "hint": null,
+              "ruleIds": ["rule-closing-order"],
+              "answerExplanation": {
+                "en": "The innermost clause auf die er sich … closes first with beworben hatte; then dass die Stelle … closes with gestrichen worden war, singular for die Stelle.",
+                "fr": "La subordonnée la plus interne, auf die er sich …, se ferme d’abord avec beworben hatte ; puis dass die Stelle … se ferme avec gestrichen worden war, au singulier pour die Stelle.",
+                "de": "Der innerste Satz auf die er sich … schließt zuerst mit beworben hatte; dann schließt dass die Stelle … mit gestrichen worden war, Singular wegen die Stelle."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-nest-spot",
+      "role": "exercise",
+      "blockId": "block-nesting",
+      "label": {
+        "en": "Who does what?",
+        "fr": "Qui fait quoi ?",
+        "de": "Wer tut was?"
+      },
+      "pages": [
+        {
+          "pageId": "ex-nest-spot-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Find the wrong word and correct it.",
+            "fr": "Trouve le mot faux et corrige-le.",
+            "de": "Finde das falsche Wort und korrigiere es."
+          },
+          "items": [
+            {
+              "type": "grammar_error_spotter",
+              "itemId": "ex-nest-spot-1",
+              "tokens": [
+                {
+                  "tokenId": "t-1",
+                  "text": "Wir"
+                },
+                {
+                  "tokenId": "t-2",
+                  "text": "hoffen,"
+                },
+                {
+                  "tokenId": "t-3",
+                  "text": "dass"
+                },
+                {
+                  "tokenId": "t-4",
+                  "text": "die"
+                },
+                {
+                  "tokenId": "t-5",
+                  "text": "Gäste,"
+                },
+                {
+                  "tokenId": "t-6",
+                  "text": "die"
+                },
+                {
+                  "tokenId": "t-7",
+                  "text": "wir,"
+                },
+                {
+                  "tokenId": "t-8",
+                  "text": "als"
+                },
+                {
+                  "tokenId": "t-9",
+                  "text": "wir"
+                },
+                {
+                  "tokenId": "t-10",
+                  "text": "reisten,"
+                },
+                {
+                  "tokenId": "t-11",
+                  "text": "kennengelernt"
+                },
+                {
+                  "tokenId": "t-12",
+                  "text": "haben,"
+                },
+                {
+                  "tokenId": "t-13",
+                  "text": "bald"
+                },
+                {
+                  "tokenId": "t-14",
+                  "text": "kommt"
+                },
+                {
+                  "tokenId": "t-15",
+                  "text": "."
+                }
+              ],
+              "faultyTokenId": "t-14",
+              "correction": {
+                "mode": "type",
+                "accepted": {
+                  "answers": ["kommen"]
+                },
+                "choices": []
+              },
+              "ruleIds": ["rule-embedding"],
+              "answerExplanation": {
+                "en": "Pair subject and verb: the subject of bald … is die Gäste, plural, so kommen.",
+                "fr": "Associe sujet et verbe : le sujet de bald … est die Gäste, au pluriel, donc kommen.",
+                "de": "Ordne Subjekt und Verb zu: Das Subjekt zu bald … ist die Gäste, Plural, also kommen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-nest-spot-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Find the wrong word and correct it.",
+            "fr": "Trouve le mot faux et corrige-le.",
+            "de": "Finde das falsche Wort und korrigiere es."
+          },
+          "items": [
+            {
+              "type": "grammar_error_spotter",
+              "itemId": "ex-nest-spot-2",
+              "tokens": [
+                {
+                  "tokenId": "t-1",
+                  "text": "Der"
+                },
+                {
+                  "tokenId": "t-2",
+                  "text": "Bericht,"
+                },
+                {
+                  "tokenId": "t-3",
+                  "text": "den"
+                },
+                {
+                  "tokenId": "t-4",
+                  "text": "die"
+                },
+                {
+                  "tokenId": "t-5",
+                  "text": "Forscherin,"
+                },
+                {
+                  "tokenId": "t-6",
+                  "text": "nachdem"
+                },
+                {
+                  "tokenId": "t-7",
+                  "text": "sie"
+                },
+                {
+                  "tokenId": "t-8",
+                  "text": "die"
+                },
+                {
+                  "tokenId": "t-9",
+                  "text": "Daten"
+                },
+                {
+                  "tokenId": "t-10",
+                  "text": "geprüft"
+                },
+                {
+                  "tokenId": "t-11",
+                  "text": "hatte,"
+                },
+                {
+                  "tokenId": "t-12",
+                  "text": "veröffentlichten"
+                },
+                {
+                  "tokenId": "t-13",
+                  "text": ","
+                },
+                {
+                  "tokenId": "t-14",
+                  "text": "sorgte"
+                },
+                {
+                  "tokenId": "t-15",
+                  "text": "für"
+                },
+                {
+                  "tokenId": "t-16",
+                  "text": "Aufsehen."
+                }
+              ],
+              "faultyTokenId": "t-12",
+              "correction": {
+                "mode": "select",
+                "accepted": {
+                  "answers": ["veröffentlichte"]
+                },
+                "choices": ["veröffentlichte", "veröffentlichtet", "veröffentlichen"]
+              },
+              "ruleIds": ["rule-embedding"],
+              "answerExplanation": {
+                "en": "In den die Forscherin … the subject is die Forscherin, singular, so veröffentlichte.",
+                "fr": "Dans den die Forscherin …, le sujet est die Forscherin, au singulier, donc veröffentlichte.",
+                "de": "In den die Forscherin … ist die Forscherin das Subjekt, Singular, also veröffentlichte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-nest-spot-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Find the wrong word and correct it.",
+            "fr": "Trouve le mot faux et corrige-le.",
+            "de": "Finde das falsche Wort und korrigiere es."
+          },
+          "items": [
+            {
+              "type": "grammar_error_spotter",
+              "itemId": "ex-nest-spot-3",
+              "tokens": [
+                {
+                  "tokenId": "t-1",
+                  "text": "Sie"
+                },
+                {
+                  "tokenId": "t-2",
+                  "text": "erzählte,"
+                },
+                {
+                  "tokenId": "t-3",
+                  "text": "dass"
+                },
+                {
+                  "tokenId": "t-4",
+                  "text": "die"
+                },
+                {
+                  "tokenId": "t-5",
+                  "text": "Kinder,"
+                },
+                {
+                  "tokenId": "t-6",
+                  "text": "die"
+                },
+                {
+                  "tokenId": "t-7",
+                  "text": "der"
+                },
+                {
+                  "tokenId": "t-8",
+                  "text": "Nachbar,"
+                },
+                {
+                  "tokenId": "t-9",
+                  "text": "als"
+                },
+                {
+                  "tokenId": "t-10",
+                  "text": "es"
+                },
+                {
+                  "tokenId": "t-11",
+                  "text": "brannte,"
+                },
+                {
+                  "tokenId": "t-12",
+                  "text": "betreuten"
+                },
+                {
+                  "tokenId": "t-13",
+                  "text": ","
+                },
+                {
+                  "tokenId": "t-14",
+                  "text": "unverletzt"
+                },
+                {
+                  "tokenId": "t-15",
+                  "text": "blieben."
+                }
+              ],
+              "faultyTokenId": "t-12",
+              "correction": {
+                "mode": "type",
+                "accepted": {
+                  "answers": ["betreute"]
+                },
+                "choices": []
+              },
+              "ruleIds": ["rule-embedding"],
+              "answerExplanation": {
+                "en": "In die der Nachbar … the subject is der Nachbar, singular; die (the children) is the object. So betreute.",
+                "fr": "Dans die der Nachbar …, le sujet est der Nachbar, au singulier ; die (les enfants) est le complément d’objet. Donc betreute.",
+                "de": "In die der Nachbar … ist der Nachbar das Subjekt, Singular; die (die Kinder) ist das Objekt. Also betreute."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-nest-order",
+      "role": "exercise",
+      "blockId": "block-nesting",
+      "label": {
+        "en": "Building nested sentences",
+        "fr": "Construire des phrases imbriquées",
+        "de": "Schachtelsätze bauen"
+      },
+      "pages": [
+        {
+          "pageId": "ex-nest-order-1",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-nest-order-1",
+              "tokens": [
+                {
+                  "tokenId": "a-1",
+                  "text": "zurücktreten müsse."
+                },
+                {
+                  "tokenId": "a-2",
+                  "text": "Er behauptete,"
+                },
+                {
+                  "tokenId": "a-3",
+                  "text": "den die Experten vorgelegt hatten,"
+                },
+                {
+                  "tokenId": "a-4",
+                  "text": "dass die Ministerin,"
+                },
+                {
+                  "tokenId": "a-5",
+                  "text": "ablehnte,"
+                },
+                {
+                  "tokenId": "a-6",
+                  "text": "die den Plan,"
+                }
+              ],
+              "acceptedOrders": [["a-2", "a-4", "a-6", "a-3", "a-5", "a-1"]],
+              "ruleIds": ["rule-embedding", "rule-closing-order"],
+              "answerExplanation": {
+                "en": "Ministerin, then Plan, then Experten: the verbs close from the inside out: vorgelegt hatten, ablehnte, zurücktreten müsse.",
+                "fr": "Ministerin, puis Plan, puis Experten : les verbes ferment de l’intérieur vers l’extérieur : vorgelegt hatten, ablehnte, zurücktreten müsse.",
+                "de": "Ministerin, dann Plan, dann Experten: Die Verben schließen von innen nach außen: vorgelegt hatten, ablehnte, zurücktreten müsse."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-nest-order-2",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-nest-order-2",
+              "tokens": [
+                {
+                  "tokenId": "b-1",
+                  "text": "geschickt hast,"
+                },
+                {
+                  "tokenId": "b-2",
+                  "text": "Ich vermute,"
+                },
+                {
+                  "tokenId": "b-3",
+                  "text": "als ich im Urlaub war,"
+                },
+                {
+                  "tokenId": "b-4",
+                  "text": "verloren gegangen ist."
+                },
+                {
+                  "tokenId": "b-5",
+                  "text": "dass das Paket,"
+                },
+                {
+                  "tokenId": "b-6",
+                  "text": "das du,"
+                }
+              ],
+              "acceptedOrders": [["b-2", "b-5", "b-6", "b-3", "b-1", "b-4"]],
+              "ruleIds": ["rule-embedding", "rule-closing-order"],
+              "answerExplanation": {
+                "en": "The als clause sits inside the das clause: war closes it, then geschickt hast, then verloren gegangen ist.",
+                "fr": "La subordonnée en als est insérée dans la relative en das : war la ferme, puis geschickt hast, puis verloren gegangen ist.",
+                "de": "Der als-Satz steckt im das-Satz: war schließt ihn, dann geschickt hast, dann verloren gegangen ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-nest-order-3",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-nest-order-3",
+              "tokens": [
+                {
+                  "tokenId": "c-1",
+                  "text": "schrieb,"
+                },
+                {
+                  "tokenId": "c-2",
+                  "text": "ob der Brief,"
+                },
+                {
+                  "tokenId": "c-3",
+                  "text": "je angekommen ist."
+                },
+                {
+                  "tokenId": "c-4",
+                  "text": "Man weiß nicht,"
+                },
+                {
+                  "tokenId": "c-5",
+                  "text": "bevor er nach Italien reiste,"
+                },
+                {
+                  "tokenId": "c-6",
+                  "text": "den Goethe,"
+                }
+              ],
+              "acceptedOrders": [["c-4", "c-2", "c-6", "c-5", "c-1", "c-3"]],
+              "ruleIds": ["rule-embedding", "rule-closing-order"],
+              "answerExplanation": {
+                "en": "bevor … reiste closes first, then den Goethe … schrieb, then ob … je angekommen ist.",
+                "fr": "bevor … reiste se ferme d’abord, puis den Goethe … schrieb, puis ob … je angekommen ist.",
+                "de": "bevor … reiste schließt zuerst, dann den Goethe … schrieb, dann ob … je angekommen ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-nest-order-4",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-nest-order-4",
+              "tokens": [
+                {
+                  "tokenId": "d-1",
+                  "text": "starb,"
+                },
+                {
+                  "tokenId": "d-2",
+                  "text": "nicht bei ihm sein konnte."
+                },
+                {
+                  "tokenId": "d-3",
+                  "text": "Sie bedauerte,"
+                },
+                {
+                  "tokenId": "d-4",
+                  "text": "der lange krank gewesen war,"
+                },
+                {
+                  "tokenId": "d-5",
+                  "text": "dass sie,"
+                },
+                {
+                  "tokenId": "d-6",
+                  "text": "als ihr Vater,"
+                }
+              ],
+              "acceptedOrders": [["d-3", "d-5", "d-6", "d-4", "d-1", "d-2"]],
+              "ruleIds": ["rule-embedding", "rule-closing-order"],
+              "answerExplanation": {
+                "en": "The relative clause about the father closes first (gewesen war), then the als clause (starb), then the dass clause (sein konnte).",
+                "fr": "La relative sur le père se ferme d’abord (gewesen war), puis la subordonnée en als (starb), puis celle en dass (sein konnte).",
+                "de": "Der Relativsatz über den Vater schließt zuerst (gewesen war), dann der als-Satz (starb), dann der dass-Satz (sein konnte)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block-unpacking-explanation",
+      "role": "explanation",
+      "blockId": "block-unpacking",
+      "label": {
+        "en": "Commas and untangling",
+        "fr": "Les virgules et le démêlage",
+        "de": "Kommas und Entzerren"
+      },
+      "pages": [
+        {
+          "pageId": "block-unpacking-explanation",
+          "estimatedDurationS": 180,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the explanation and the examples.",
+            "fr": "Lis l’explication et les exemples.",
+            "de": "Lies die Erklärung und die Beispiele."
+          },
+          "items": [
+            {
+              "type": "grammar_explanation",
+              "itemId": "block-unpacking-explanation",
+              "ruleIds": ["rule-commas", "rule-unpacking"],
+              "heading": {
+                "en": "Two commas, then clearer sentences",
+                "fr": "Deux virgules, puis des phrases plus claires",
+                "de": "Zwei Kommas, dann klarere Sätze"
+              },
+              "text": {
+                "en": "An embedded clause is enclosed by **two commas**: one before it and one straight after its last verb. Then the outer clause goes on:\n\n`Der Zug, der, weil es stürmte, Verspätung hatte, war überfüllt.`\n\nA deeply nested sentence is correct but hard to follow. You can untangle it in two ways:\n\n1. Move a clause to the end, after the verb, instead of putting it inside: `Er kehrte um, als er merkte, dass es zu spät war.`\n2. Turn a clause into a main clause that starts with a linking adverb such as `daraufhin`, `deshalb`, `trotzdem` or `danach`. The finite verb then comes second: `Er merkte, dass es zu spät war. Daraufhin kehrte er um.`\n\nConjunctions such as `weil`, `obwohl` or `nachdem` cannot start such a main clause: they send the verb to the end.",
+                "fr": "Une subordonnée insérée est encadrée par **deux virgules** : une avant elle et une juste après son dernier verbe. Puis la phrase externe continue :\n\n`Der Zug, der, weil es stürmte, Verspätung hatte, war überfüllt.`\n\nUne phrase très imbriquée est correcte mais difficile à suivre. Tu peux la démêler de deux façons :\n\n1. Place une subordonnée à la fin, après le verbe, au lieu de l’insérer : `Er kehrte um, als er merkte, dass es zu spät war.`\n2. Transforme une subordonnée en principale qui commence par un adverbe de liaison comme `daraufhin`, `deshalb`, `trotzdem` ou `danach`. Le verbe conjugué vient alors en deuxième position : `Er merkte, dass es zu spät war. Daraufhin kehrte er um.`\n\nLes conjonctions comme `weil`, `obwohl` ou `nachdem` ne peuvent pas ouvrir une telle principale : elles renvoient le verbe à la fin.",
+                "de": "Ein eingebetteter Nebensatz steht zwischen **zwei Kommas**: eins davor und eins direkt nach seinem letzten Verb. Dann geht der äußere Satz weiter:\n\n`Der Zug, der, weil es stürmte, Verspätung hatte, war überfüllt.`\n\nEin stark verschachtelter Satz ist korrekt, aber schwer zu verfolgen. Du kannst ihn auf zwei Arten entzerren:\n\n1. Stell einen Nebensatz ans Ende, hinter das Verb, statt ihn einzuschieben: `Er kehrte um, als er merkte, dass es zu spät war.`\n2. Mach aus einem Nebensatz einen Hauptsatz, der mit einem Adverb wie `daraufhin`, `deshalb`, `trotzdem` oder `danach` beginnt. Das finite Verb steht dann an zweiter Stelle: `Er merkte, dass es zu spät war. Daraufhin kehrte er um.`\n\nKonjunktionen wie `weil`, `obwohl` oder `nachdem` können so einen Hauptsatz nicht einleiten: Sie schicken das Verb ans Ende."
+              },
+              "formTable": [],
+              "examples": [
+                {
+                  "text": "Der Zug, der, weil es stürmte, Verspätung hatte, war überfüllt.",
+                  "translation": {
+                    "en": "The train, which was late because of the storm, was overcrowded.",
+                    "fr": "Le train, qui avait du retard à cause de la tempête, était bondé."
+                  }
+                },
+                {
+                  "text": "Er kehrte um, als er merkte, dass es zu spät war.",
+                  "translation": {
+                    "en": "He turned back when he realised it was too late.",
+                    "fr": "Il a fait demi-tour quand il s’est rendu compte qu’il était trop tard."
+                  }
+                },
+                {
+                  "text": "Er merkte, dass es zu spät war. Daraufhin kehrte er um.",
+                  "translation": {
+                    "en": "He realised it was too late. At that, he turned back.",
+                    "fr": "Il s’est rendu compte qu’il était trop tard. Là-dessus, il a fait demi-tour."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-comma-choice",
+      "role": "exercise",
+      "blockId": "block-unpacking",
+      "label": {
+        "en": "Placing the commas",
+        "fr": "Placer les virgules",
+        "de": "Kommas setzen"
+      },
+      "pages": [
+        {
+          "pageId": "ex-comma-choice-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-comma-choice-1",
+              "before": "Wir wissen, dass die Straße, die man, als der Fluss über die Ufer trat,",
+              "after": "bald wieder geöffnet wird.",
+              "choices": [
+                {
+                  "choiceId": "c-1",
+                  "text": "gesperrt hatte"
+                },
+                {
+                  "choiceId": "c-2",
+                  "text": "gesperrt, hatte,"
+                },
+                {
+                  "choiceId": "c-3",
+                  "text": "gesperrt hatte,"
+                },
+                {
+                  "choiceId": "c-4",
+                  "text": ", gesperrt hatte,"
+                }
+              ],
+              "answerChoiceId": "c-3",
+              "hint": null,
+              "ruleIds": ["rule-commas"],
+              "answerExplanation": {
+                "en": "The relative clause ends with gesperrt hatte, and a comma closes it before the dass clause goes on.",
+                "fr": "La relative se termine par gesperrt hatte, et une virgule la ferme avant que la subordonnée en dass continue.",
+                "de": "Der Relativsatz endet mit gesperrt hatte, und ein Komma schließt ihn, bevor der dass-Satz weitergeht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-comma-choice-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-comma-choice-2",
+              "before": "Es ist fraglich, ob die Firma,",
+              "after": "noch zu retten ist.",
+              "choices": [
+                {
+                  "choiceId": "c-1",
+                  "text": "deren Chef, als die Krise begann, schwieg,"
+                },
+                {
+                  "choiceId": "c-2",
+                  "text": "deren Chef als die Krise begann, schwieg,"
+                },
+                {
+                  "choiceId": "c-3",
+                  "text": "deren Chef, als die Krise begann schwieg,"
+                },
+                {
+                  "choiceId": "c-4",
+                  "text": "deren Chef, als die Krise begann, schwieg"
+                }
+              ],
+              "answerChoiceId": "c-1",
+              "hint": null,
+              "ruleIds": ["rule-commas"],
+              "answerExplanation": {
+                "en": "The als clause needs a comma on both sides, and the relative clause closes with a comma after schwieg.",
+                "fr": "La subordonnée en als demande une virgule de chaque côté, et la relative se ferme par une virgule après schwieg.",
+                "de": "Der als-Satz braucht auf beiden Seiten ein Komma, und der Relativsatz schließt mit einem Komma nach schwieg."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-comma-choice-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-comma-choice-3",
+              "before": "Sie erinnerte sich daran, dass",
+              "after": "im Schlamm spielten.",
+              "choices": [
+                {
+                  "choiceId": "c-1",
+                  "text": "die Kinder wenn es geregnet hatte,"
+                },
+                {
+                  "choiceId": "c-2",
+                  "text": "die Kinder, wenn es geregnet hatte"
+                },
+                {
+                  "choiceId": "c-3",
+                  "text": "die Kinder, wenn es, geregnet hatte,"
+                },
+                {
+                  "choiceId": "c-4",
+                  "text": "die Kinder, wenn es geregnet hatte,"
+                }
+              ],
+              "answerChoiceId": "c-4",
+              "hint": null,
+              "ruleIds": ["rule-commas"],
+              "answerExplanation": {
+                "en": "The wenn clause is enclosed by two commas: one after Kinder and one after hatte.",
+                "fr": "La subordonnée en wenn est encadrée par deux virgules : une après Kinder et une après hatte.",
+                "de": "Der wenn-Satz steht zwischen zwei Kommas: eins nach Kinder und eins nach hatte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-comma-choice-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-comma-choice-4",
+              "before": "Er gab zu, dass das Bild, das er, als er in Paris",
+              "after": "eine Fälschung ist.",
+              "choices": [
+                {
+                  "choiceId": "c-1",
+                  "text": "lebte kopiert hatte,"
+                },
+                {
+                  "choiceId": "c-2",
+                  "text": "lebte, kopiert hatte,"
+                },
+                {
+                  "choiceId": "c-3",
+                  "text": "lebte, kopiert hatte"
+                },
+                {
+                  "choiceId": "c-4",
+                  "text": "lebte, kopiert, hatte,"
+                }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": null,
+              "ruleIds": ["rule-commas"],
+              "answerExplanation": {
+                "en": "Each closing verb is followed by a comma: lebte ends the als clause, kopiert hatte the relative clause.",
+                "fr": "Chaque verbe de fermeture est suivi d’une virgule : lebte termine la subordonnée en als, kopiert hatte la relative.",
+                "de": "Nach jedem schließenden Verb steht ein Komma: lebte beendet den als-Satz, kopiert hatte den Relativsatz."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-unpack-choice",
+      "role": "exercise",
+      "blockId": "block-unpacking",
+      "label": {
+        "en": "Linking adverbs",
+        "fr": "Les adverbes de liaison",
+        "de": "Verbindende Adverbien"
+      },
+      "pages": [
+        {
+          "pageId": "ex-unpack-choice-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-unpack-choice-1",
+              "before": "Die Ministerin erfuhr, dass die Zahlen gefälscht waren.",
+              "after": "trat sie zurück.",
+              "choices": [
+                {
+                  "choiceId": "c-1",
+                  "text": "Weil"
+                },
+                {
+                  "choiceId": "c-2",
+                  "text": "Daraufhin"
+                },
+                {
+                  "choiceId": "c-3",
+                  "text": "Obwohl"
+                },
+                {
+                  "choiceId": "c-4",
+                  "text": "Sodass"
+                }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": null,
+              "ruleIds": ["rule-unpacking"],
+              "answerExplanation": {
+                "en": "Daraufhin is an adverb, so the verb trat stays second. Weil, obwohl and sodass would send the verb to the end.",
+                "fr": "Daraufhin est un adverbe : le verbe trat reste en deuxième position. Weil, obwohl et sodass renverraient le verbe à la fin.",
+                "de": "Daraufhin ist ein Adverb, also bleibt trat an zweiter Stelle. Weil, obwohl und sodass würden das Verb ans Ende schicken."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-unpack-choice-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-unpack-choice-2",
+              "before": "Das Museum, das lange renoviert wurde, war geschlossen.",
+              "after": "besuchten wir die Galerie nebenan.",
+              "choices": [
+                {
+                  "choiceId": "c-1",
+                  "text": "Deshalb"
+                },
+                {
+                  "choiceId": "c-2",
+                  "text": "Weil"
+                },
+                {
+                  "choiceId": "c-3",
+                  "text": "Obwohl"
+                },
+                {
+                  "choiceId": "c-4",
+                  "text": "Falls"
+                }
+              ],
+              "answerChoiceId": "c-1",
+              "hint": null,
+              "ruleIds": ["rule-unpacking"],
+              "answerExplanation": {
+                "en": "Deshalb is an adverb, followed by the verb in second position; weil, obwohl and falls need the verb at the end.",
+                "fr": "Deshalb est un adverbe, suivi du verbe en deuxième position ; weil, obwohl et falls demandent le verbe à la fin.",
+                "de": "Deshalb ist ein Adverb, danach steht das Verb an zweiter Stelle; weil, obwohl und falls verlangen das Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-unpack-choice-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-unpack-choice-3",
+              "before": "Alle hielten den Plan für riskant.",
+              "after": "ging er auf.",
+              "choices": [
+                {
+                  "choiceId": "c-1",
+                  "text": "Obwohl"
+                },
+                {
+                  "choiceId": "c-2",
+                  "text": "Weil"
+                },
+                {
+                  "choiceId": "c-3",
+                  "text": "Trotzdem"
+                },
+                {
+                  "choiceId": "c-4",
+                  "text": "Bevor"
+                }
+              ],
+              "answerChoiceId": "c-3",
+              "hint": null,
+              "ruleIds": ["rule-unpacking"],
+              "answerExplanation": {
+                "en": "Trotzdem is an adverb with the verb second; obwohl, weil and bevor are conjunctions.",
+                "fr": "Trotzdem est un adverbe suivi du verbe en deuxième position ; obwohl, weil et bevor sont des conjonctions.",
+                "de": "Trotzdem ist ein Adverb mit dem Verb an zweiter Stelle; obwohl, weil und bevor sind Konjunktionen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-unpack-choice-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-unpack-choice-4",
+              "before": "Sie las den Vertrag, den ihr Anwalt aufgesetzt hatte, sehr genau.",
+              "after": "unterschrieb sie ihn.",
+              "choices": [
+                {
+                  "choiceId": "c-1",
+                  "text": "Nachdem"
+                },
+                {
+                  "choiceId": "c-2",
+                  "text": "Bevor"
+                },
+                {
+                  "choiceId": "c-3",
+                  "text": "Als"
+                },
+                {
+                  "choiceId": "c-4",
+                  "text": "Danach"
+                }
+              ],
+              "answerChoiceId": "c-4",
+              "hint": null,
+              "ruleIds": ["rule-unpacking"],
+              "answerExplanation": {
+                "en": "Danach is an adverb with the verb second; nachdem, bevor and als are conjunctions and need the verb at the end.",
+                "fr": "Danach est un adverbe suivi du verbe en deuxième position ; nachdem, bevor et als sont des conjonctions et demandent le verbe à la fin.",
+                "de": "Danach ist ein Adverb mit dem Verb an zweiter Stelle; nachdem, bevor und als sind Konjunktionen und verlangen das Verb am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-unpack-typing",
+      "role": "exercise",
+      "blockId": "block-unpacking",
+      "label": {
+        "en": "Untangling sentences",
+        "fr": "Démêler les phrases",
+        "de": "Sätze entzerren"
+      },
+      "pages": [
+        {
+          "pageId": "ex-unpack-typing-1",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-unpack-typing-1",
+              "before": "Er begann, nachdem er den Brief geöffnet hatte, zu lesen. Klarer: Er öffnete den Brief. Dann",
+              "after": "er an zu lesen.",
+              "accepted": {
+                "answers": ["fing"]
+              },
+              "hint": {
+                "en": "anfangen, simple past",
+                "fr": "anfangen, prétérit",
+                "de": "anfangen, Präteritum"
+              },
+              "ruleIds": ["rule-unpacking"],
+              "answerExplanation": {
+                "en": "After Dann the finite verb comes second: fing; the prefix an goes to the end.",
+                "fr": "Après Dann, le verbe conjugué vient en deuxième position : fing ; la particule an va à la fin.",
+                "de": "Nach Dann steht das finite Verb an zweiter Stelle: fing; die Vorsilbe an rückt ans Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-unpack-typing-2",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-unpack-typing-2",
+              "before": "Der Gast, der sich, weil das Essen kalt war, beschwert hatte, bekam ein Dessert. Klarer: Das Essen war kalt. Deshalb",
+              "after": "sich der Gast. Dann bekam er ein Dessert.",
+              "accepted": {
+                "answers": ["beschwerte"]
+              },
+              "hint": {
+                "en": "sich beschweren, simple past",
+                "fr": "sich beschweren, prétérit",
+                "de": "sich beschweren, Präteritum"
+              },
+              "ruleIds": ["rule-unpacking"],
+              "answerExplanation": {
+                "en": "After Deshalb the finite verb comes second: beschwerte, before sich and the subject.",
+                "fr": "Après Deshalb, le verbe conjugué vient en deuxième position : beschwerte, avant sich et le sujet.",
+                "de": "Nach Deshalb steht das finite Verb an zweiter Stelle: beschwerte, vor sich und dem Subjekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-unpack-typing-3",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-unpack-typing-3",
+              "before": "Der Bürgermeister, der, als der Skandal bekannt wurde, schwieg, verlor das Vertrauen der Bürger. Klarer: Der Skandal wurde bekannt. Daraufhin",
+              "after": "der Bürgermeister. Deshalb verlor er das Vertrauen der Bürger.",
+              "accepted": {
+                "answers": ["schwieg"]
+              },
+              "hint": {
+                "en": "schweigen, simple past",
+                "fr": "schweigen, prétérit",
+                "de": "schweigen, Präteritum"
+              },
+              "ruleIds": ["rule-unpacking"],
+              "answerExplanation": {
+                "en": "After Daraufhin the finite verb comes second: schwieg.",
+                "fr": "Après Daraufhin, le verbe conjugué vient en deuxième position : schwieg.",
+                "de": "Nach Daraufhin steht das finite Verb an zweiter Stelle: schwieg."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-unpack-typing-4",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-unpack-typing-4",
+              "before": "Die Polizei, die, nachdem sie die Straße gesperrt hatte, den Verkehr umleitete, bat um Geduld. Klarer: Die Polizei sperrte die Straße. Danach",
+              "after": "sie den Verkehr um und bat um Geduld.",
+              "accepted": {
+                "answers": ["leitete"]
+              },
+              "hint": {
+                "en": "umleiten, simple past",
+                "fr": "umleiten, prétérit",
+                "de": "umleiten, Präteritum"
+              },
+              "ruleIds": ["rule-unpacking"],
+              "answerExplanation": {
+                "en": "After Danach the finite verb comes second: leitete; the prefix um goes to the end.",
+                "fr": "Après Danach, le verbe conjugué vient en deuxième position : leitete ; la particule um va à la fin.",
+                "de": "Nach Danach steht das finite Verb an zweiter Stelle: leitete; die Vorsilbe um rückt ans Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feedback",
+      "role": "feedback",
+      "blockId": null,
+      "label": {
+        "en": "Your feedback",
+        "fr": "Ton retour",
+        "de": "Dein Feedback"
+      },
+      "pages": [
+        {
+          "pageId": "feedback",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Continue to the final exam.",
+            "fr": "Passe à l’examen final.",
+            "de": "Weiter zur Abschlussprüfung."
+          },
+          "items": [
+            {
+              "type": "production_feedback_placeholder",
+              "itemId": "feedback"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "role": "exam",
+      "blockId": null,
+      "label": {
+        "en": "Final exam",
+        "fr": "Examen final",
+        "de": "Abschlussprüfung"
+      },
+      "pages": [
+        {
+          "pageId": "exam-verbs",
+          "estimatedDurationS": 120,
+          "timeLimitS": 200,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-verbs-1",
+              "before": "Die Ärztin erklärte, dass der Patient, der, als er die Treppe",
+              "after": ", gestürzt war, bald entlassen wird. (hinuntergehen, Präteritum)",
+              "accepted": {
+                "answers": ["hinunterging"]
+              },
+              "hint": null,
+              "ruleIds": ["rule-embedding"],
+              "answerExplanation": {
+                "en": "The als clause sits inside the relative clause and ends with its own verb: hinunterging, prefix joined to the verb.",
+                "fr": "La subordonnée en als est insérée dans la relative et se termine par son propre verbe : hinunterging, particule soudée au verbe.",
+                "de": "Der als-Satz steckt im Relativsatz und endet mit seinem eigenen Verb: hinunterging, Vorsilbe mit dem Verb verbunden."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-verbs-2",
+              "before": "Wir befürchten, dass die Brücke, die man, weil das Geld fehlte, nie",
+              "after": ", bald einstürzt. (sanieren, Perfekt)",
+              "accepted": {
+                "answers": ["saniert hat"]
+              },
+              "hint": null,
+              "ruleIds": ["rule-embedding", "rule-closing-order"],
+              "answerExplanation": {
+                "en": "After the weil clause, the relative clause die man … closes: saniert hat, participle then auxiliary.",
+                "fr": "Après la subordonnée en weil, la relative die man … se ferme : saniert hat, participe puis auxiliaire.",
+                "de": "Nach dem weil-Satz schließt der Relativsatz die man …: saniert hat, erst Partizip, dann Hilfsverb."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-verbs-3",
+              "before": "Ich bezweifle, dass die Firma, deren Gründer, als der Markt einbrach, alle Warnungen ignorierte, das Jahr",
+              "after": ". (überstehen, Präsens)",
+              "accepted": {
+                "answers": ["übersteht"]
+              },
+              "hint": null,
+              "ruleIds": ["rule-closing-order"],
+              "answerExplanation": {
+                "en": "Once deren Gründer … ignorierte has closed, the dass clause ends with its own verb: übersteht, singular for die Firma.",
+                "fr": "Une fois deren Gründer … ignorierte fermée, la subordonnée en dass se termine par son propre verbe : übersteht, au singulier pour die Firma.",
+                "de": "Wenn deren Gründer … ignorierte geschlossen ist, endet der dass-Satz mit seinem eigenen Verb: übersteht, Singular wegen die Firma."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-verbs-4",
+              "before": "Niemand wusste, ob der Brief, den der Minister, bevor er",
+              "after": ", unterschrieben hatte, je abgeschickt worden war. (zurücktreten, Präteritum)",
+              "accepted": {
+                "answers": ["zurücktrat"]
+              },
+              "hint": null,
+              "ruleIds": ["rule-embedding", "rule-closing-order"],
+              "answerExplanation": {
+                "en": "bevor er zurücktrat closes first; in a subordinate clause the prefix zurück joins the verb at the end.",
+                "fr": "bevor er zurücktrat se ferme d’abord ; dans une subordonnée, la particule zurück se soude au verbe à la fin.",
+                "de": "bevor er zurücktrat schließt zuerst; im Nebensatz steht die Vorsilbe zurück mit dem Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-order",
+          "estimatedDurationS": 105,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "exam-order-1",
+              "tokens": [
+                {
+                  "tokenId": "w-4",
+                  "text": "gestohlen hatte"
+                },
+                {
+                  "tokenId": "w-2",
+                  "text": ","
+                },
+                {
+                  "tokenId": "w-6",
+                  "text": "längst im Ausland ist."
+                },
+                {
+                  "tokenId": "w-1",
+                  "text": "Man vermutet, dass der Dieb"
+                },
+                {
+                  "tokenId": "w-5",
+                  "text": ","
+                },
+                {
+                  "tokenId": "w-3",
+                  "text": "der das Gemälde, als das Museum renoviert wurde,"
+                }
+              ],
+              "acceptedOrders": [
+                ["w-1", "w-2", "w-3", "w-4", "w-5", "w-6"],
+                ["w-1", "w-5", "w-3", "w-4", "w-2", "w-6"]
+              ],
+              "ruleIds": ["rule-embedding", "rule-closing-order", "rule-commas"],
+              "answerExplanation": {
+                "en": "The relative clause about the thief sits between two commas and closes with gestohlen hatte; then the dass clause ends with längst im Ausland ist.",
+                "fr": "La relative sur le voleur est entre deux virgules et se ferme avec gestohlen hatte ; puis la subordonnée en dass se termine par längst im Ausland ist.",
+                "de": "Der Relativsatz über den Dieb steht zwischen zwei Kommas und schließt mit gestohlen hatte; dann endet der dass-Satz mit längst im Ausland ist."
+              }
+            },
+            {
+              "type": "grammar_word_order",
+              "itemId": "exam-order-2",
+              "tokens": [
+                {
+                  "tokenId": "x-6",
+                  "text": "je veröffentlicht werden."
+                },
+                {
+                  "tokenId": "x-3",
+                  "text": "die sie, während sie in Rom lebte,"
+                },
+                {
+                  "tokenId": "x-2",
+                  "text": ","
+                },
+                {
+                  "tokenId": "x-1",
+                  "text": "Ich frage mich, ob die Briefe"
+                },
+                {
+                  "tokenId": "x-4",
+                  "text": "schrieb"
+                },
+                {
+                  "tokenId": "x-5",
+                  "text": ","
+                }
+              ],
+              "acceptedOrders": [
+                ["x-1", "x-2", "x-3", "x-4", "x-5", "x-6"],
+                ["x-1", "x-5", "x-3", "x-4", "x-2", "x-6"]
+              ],
+              "ruleIds": ["rule-embedding", "rule-closing-order", "rule-commas"],
+              "answerExplanation": {
+                "en": "die sie, während …, schrieb is enclosed by two commas; then ob … je veröffentlicht werden ends the sentence.",
+                "fr": "die sie, während …, schrieb est encadrée par deux virgules ; puis ob … je veröffentlicht werden termine la phrase.",
+                "de": "die sie, während …, schrieb steht zwischen zwei Kommas; dann beendet ob … je veröffentlicht werden den Satz."
+              }
+            },
+            {
+              "type": "grammar_word_order",
+              "itemId": "exam-order-3",
+              "tokens": [
+                {
+                  "tokenId": "y-5",
+                  "text": ","
+                },
+                {
+                  "tokenId": "y-4",
+                  "text": "aufgesetzt hatte"
+                },
+                {
+                  "tokenId": "y-1",
+                  "text": "Sie gab zu, dass sie den Vertrag"
+                },
+                {
+                  "tokenId": "y-6",
+                  "text": "nie gelesen hatte."
+                },
+                {
+                  "tokenId": "y-3",
+                  "text": "den ihr Anwalt, obwohl er Bedenken hatte,"
+                },
+                {
+                  "tokenId": "y-2",
+                  "text": ","
+                }
+              ],
+              "acceptedOrders": [
+                ["y-1", "y-2", "y-3", "y-4", "y-5", "y-6"],
+                ["y-1", "y-5", "y-3", "y-4", "y-2", "y-6"]
+              ],
+              "ruleIds": ["rule-embedding", "rule-closing-order", "rule-commas"],
+              "answerExplanation": {
+                "en": "den ihr Anwalt … aufgesetzt hatte is enclosed by two commas; the dass clause then closes with nie gelesen hatte.",
+                "fr": "den ihr Anwalt … aufgesetzt hatte est encadrée par deux virgules ; la subordonnée en dass se ferme ensuite avec nie gelesen hatte.",
+                "de": "den ihr Anwalt … aufgesetzt hatte steht zwischen zwei Kommas; danach schließt der dass-Satz mit nie gelesen hatte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-unpack",
+          "estimatedDurationS": 60,
+          "timeLimitS": 100,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-unpack-1",
+              "before": "Die Firma, die das Gutachten, das sie in Auftrag gegeben hatte, erst sehr spät erhielt, zog ihr Angebot zurück. Klarer: Die Firma erhielt das Gutachten erst sehr spät. Daraufhin",
+              "after": "sie ihr Angebot zurück. (zurückziehen)",
+              "accepted": {
+                "answers": ["zog"]
+              },
+              "hint": null,
+              "ruleIds": ["rule-unpacking"],
+              "answerExplanation": {
+                "en": "After Daraufhin the finite verb comes second: zog; the prefix zurück goes to the end.",
+                "fr": "Après Daraufhin, le verbe conjugué vient en deuxième position : zog ; la particule zurück va à la fin.",
+                "de": "Nach Daraufhin steht das finite Verb an zweiter Stelle: zog; die Vorsilbe zurück rückt ans Ende."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-unpack-2",
+              "before": "Ihr wurde, nachdem sie den Brief ihrer Schwester gelesen hatte, klar, dass sie sich geirrt hatte. Klarer: Sie las den Brief ihrer Schwester. Danach",
+              "after": "ihr klar, dass sie sich geirrt hatte. (werden)",
+              "accepted": {
+                "answers": ["wurde"]
+              },
+              "hint": null,
+              "ruleIds": ["rule-unpacking"],
+              "answerExplanation": {
+                "en": "After Danach the finite verb comes second: wurde, in the simple past like las.",
+                "fr": "Après Danach, le verbe conjugué vient en deuxième position : wurde, au prétérit comme las.",
+                "de": "Nach Danach steht das finite Verb an zweiter Stelle: wurde, im Präteritum wie las."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-unpack-3",
+              "before": "Die Gäste, die, weil der Redner sich verspätete, lange gewartet hatten, verließen verärgert den Saal. Klarer: Der Redner verspätete sich. Deshalb warteten die Gäste lange. Schließlich",
+              "after": "sie verärgert den Saal. (verlassen)",
+              "accepted": {
+                "answers": ["verließen"]
+              },
+              "hint": null,
+              "ruleIds": ["rule-unpacking"],
+              "answerExplanation": {
+                "en": "After Schließlich the finite verb comes second: verließen, plural for sie (the guests).",
+                "fr": "Après Schließlich, le verbe conjugué vient en deuxième position : verließen, au pluriel pour sie (les invités).",
+                "de": "Nach Schließlich steht das finite Verb an zweiter Stelle: verließen, Plural wegen sie (die Gäste)."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

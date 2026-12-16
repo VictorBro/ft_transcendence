@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 2,
+  "id": "de-nested-clauses",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Schachtelsätze: mehrfach eingebettete Nebensätze",
+  "objective": {
+    "en": "Decode sentences with several nested subordinate clauses and verbs piled up at the end, punctuate them correctly and break them into clearer sentences.",
+    "fr": "Comprendre des phrases aux subordonnées imbriquées et aux verbes accumulés en fin de phrase, les ponctuer correctement et les découper en phrases plus claires.",
+    "de": "Satzgefüge mit mehrfach eingebetteten Nebensätzen und gehäuften Verben am Ende entschlüsseln, richtig mit Kommas versehen und in klarere Sätze zerlegen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T12:07:35.945Z",
+    "inputHashes": { "outline": "a375c48997ca6f812274c63a3ee994ef5c88928a0d2906dcff4889a8cf5abe31" }
+  },
+  "kind": "grammar",
+  "topic": "syntax_and_sentence_structure",
+  "scopeBoundaries": {
+    "en": "Covers subordinate clauses nested inside other subordinate clauses: the order of the verbs at the end, agreement across the embedding, commas, and untangling into clearer sentences. Excludes the Ersatzinfinitiv (hätte machen müssen) and the basics of single subordinate clauses.",
+    "fr": "Couvre les subordonnées imbriquées dans d’autres subordonnées : ordre des verbes en fin de phrase, accord malgré l’imbrication, virgules et découpage en phrases plus claires. Exclut l’Ersatzinfinitiv (hätte machen müssen) et les bases des subordonnées simples.",
+    "de": "Behandelt Nebensätze, die in anderen Nebensätzen stecken: Reihenfolge der Verben am Ende, Kongruenz über die Einbettung hinweg, Kommas und das Zerlegen in klarere Sätze. Nicht behandelt: der Ersatzinfinitiv (hätte machen müssen) und die Grundlagen einfacher Nebensätze."
+  },
+  "prerequisites": [
+    {
+      "en": "Single subordinate clauses with the verb at the end: dass, weil, als, bevor, relative clauses.",
+      "fr": "Les subordonnées simples avec le verbe à la fin : dass, weil, als, bevor, relatives.",
+      "de": "Einfache Nebensätze mit dem Verb am Ende: dass, weil, als, bevor, Relativsätze."
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-embedding",
+      "summary": {
+        "en": "A subordinate clause can sit inside another: the outer clause pauses, the inner one runs to its verb, then the outer one resumes and ends with its own verb, which agrees with its own subject.",
+        "fr": "Une subordonnée peut s’insérer dans une autre : l’externe s’interrompt, l’interne va jusqu’à son verbe, puis l’externe reprend et se termine par son propre verbe, accordé avec son propre sujet.",
+        "de": "Ein Nebensatz kann in einem anderen stecken: Der äußere wird unterbrochen, der innere läuft bis zu seinem Verb, dann endet der äußere mit seinem eigenen Verb, das zu seinem eigenen Subjekt passt."
+      }
+    },
+    {
+      "id": "rule-closing-order",
+      "summary": {
+        "en": "When clauses are fully nested, the verbs pile up at the end and close the clauses from the inside out: the clause opened last ends first.",
+        "fr": "Quand les subordonnées sont entièrement imbriquées, les verbes s’accumulent à la fin et les ferment de l’intérieur vers l’extérieur : la dernière ouverte se ferme la première.",
+        "de": "Sind Nebensätze ganz ineinander eingebettet, häufen sich die Verben am Ende und schließen sie von innen nach außen: Der zuletzt geöffnete Satz endet zuerst."
+      }
+    },
+    {
+      "id": "rule-commas",
+      "summary": {
+        "en": "An embedded clause is enclosed by two commas: one before it and one straight after its last verb.",
+        "fr": "Une subordonnée insérée est encadrée par deux virgules : une avant elle et une juste après son dernier verbe.",
+        "de": "Ein eingebetteter Nebensatz steht zwischen zwei Kommas: eins davor und eins direkt nach seinem letzten Verb."
+      }
+    },
+    {
+      "id": "rule-unpacking",
+      "summary": {
+        "en": "To untangle a nested sentence, move a clause to the end or turn it into a main clause with a linking adverb (daraufhin, deshalb, trotzdem, danach), finite verb second.",
+        "fr": "Pour démêler une phrase imbriquée, place une subordonnée à la fin ou transforme-la en principale avec un adverbe de liaison (daraufhin, deshalb, trotzdem, danach), verbe conjugué en deuxième position.",
+        "de": "Um einen Schachtelsatz zu entzerren, stell einen Nebensatz ans Ende oder mach ihn zum Hauptsatz mit Adverb (daraufhin, deshalb, trotzdem, danach), finites Verb an zweiter Stelle."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-nesting",
+      "title": {
+        "en": "Clauses inside clauses",
+        "fr": "Des subordonnées dans des subordonnées",
+        "de": "Nebensätze in Nebensätzen"
+      },
+      "ruleIds": ["rule-embedding", "rule-closing-order"],
+      "explanationPlan": {
+        "en": "Show how one subordinate clause pauses another, how the verbs pile up at the end and close the clauses from the inside out, and how to pair each subject with its verb.",
+        "fr": "Montrer comment une subordonnée en interrompt une autre, comment les verbes s’accumulent à la fin et ferment les subordonnées de l’intérieur vers l’extérieur, et comment associer chaque sujet à son verbe.",
+        "de": "Zeigen, wie ein Nebensatz einen anderen unterbricht, wie sich die Verben am Ende häufen und die Sätze von innen nach außen schließen und wie man jedem Subjekt sein Verb zuordnet."
+      },
+      "explanationDurationS": 180,
+      "examples": [
+        {
+          "text": "Er sagte, dass er, als er merkte, dass es zu spät war, umkehrte.",
+          "translation": {
+            "en": "He said that he turned back when he realised it was too late.",
+            "fr": "Il a dit qu’il avait fait demi-tour quand il s’était rendu compte qu’il était trop tard."
+          }
+        },
+        {
+          "text": "Sie glaubt, dass der Mann, der das Bild, das im Flur hängt, gemalt hat, berühmt ist.",
+          "translation": {
+            "en": "She thinks that the man who painted the picture hanging in the hall is famous.",
+            "fr": "Elle croit que l’homme qui a peint le tableau accroché dans le couloir est célèbre."
+          }
+        },
+        {
+          "text": "Ich weiß, dass das Paket, das du, bevor du verreist bist, abgeschickt hast, angekommen ist.",
+          "translation": {
+            "en": "I know that the parcel you sent before you went away has arrived.",
+            "fr": "Je sais que le colis que tu as envoyé avant de partir en voyage est arrivé."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not attach a verb to the nearest noun: each verb agrees with the subject of its own clause, however far away it is.",
+          "fr": "N’accorde pas le verbe avec le nom le plus proche : chaque verbe s’accorde avec le sujet de sa propre subordonnée, même s’il est loin.",
+          "de": "Richte das Verb nicht nach dem nächsten Nomen: Jedes Verb passt zum Subjekt seines eigenen Satzes, egal wie weit entfernt es steht."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-close-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-closing-order"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-nest-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-embedding"],
+          "estimatedDurationS": 90
+        },
+        {
+          "id": "ex-nest-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-embedding", "rule-closing-order"],
+          "estimatedDurationS": 140
+        }
+      ]
+    },
+    {
+      "id": "block-unpacking",
+      "title": {
+        "en": "Commas and untangling",
+        "fr": "Les virgules et le démêlage",
+        "de": "Kommas und Entzerren"
+      },
+      "ruleIds": ["rule-commas", "rule-unpacking"],
+      "explanationPlan": {
+        "en": "Explain the two commas around every embedded clause, then two ways to untangle a nested sentence: moving a clause to the end, and turning it into a main clause with a linking adverb and the verb second.",
+        "fr": "Expliquer les deux virgules autour de chaque subordonnée insérée, puis deux façons de démêler une phrase imbriquée : déplacer une subordonnée à la fin, ou la transformer en principale avec un adverbe de liaison et le verbe en deuxième position.",
+        "de": "Die zwei Kommas um jeden eingebetteten Nebensatz erklären, dann zwei Wege zum Entzerren: einen Nebensatz ans Ende stellen oder ihn zum Hauptsatz mit Adverb und Verb an zweiter Stelle machen."
+      },
+      "explanationDurationS": 180,
+      "examples": [
+        {
+          "text": "Der Zug, der, weil es stürmte, Verspätung hatte, war überfüllt.",
+          "translation": {
+            "en": "The train, which was late because of the storm, was overcrowded.",
+            "fr": "Le train, qui avait du retard à cause de la tempête, était bondé."
+          }
+        },
+        {
+          "text": "Er kehrte um, als er merkte, dass es zu spät war.",
+          "translation": {
+            "en": "He turned back when he realised it was too late.",
+            "fr": "Il a fait demi-tour quand il s’est rendu compte qu’il était trop tard."
+          }
+        },
+        {
+          "text": "Er merkte, dass es zu spät war. Daraufhin kehrte er um.",
+          "translation": {
+            "en": "He realised it was too late. At that, he turned back.",
+            "fr": "Il s’est rendu compte qu’il était trop tard. Là-dessus, il a fait demi-tour."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not forget the closing comma straight after the last verb of an embedded clause.",
+          "fr": "N’oublie pas la virgule de fermeture juste après le dernier verbe d’une subordonnée insérée.",
+          "de": "Vergiss nicht das schließende Komma direkt nach dem letzten Verb eines eingebetteten Nebensatzes."
+        },
+        {
+          "en": "A main clause cannot start with weil, obwohl or nachdem: use an adverb such as deshalb, trotzdem or danach.",
+          "fr": "Une principale ne peut pas commencer par weil, obwohl ou nachdem : utilise un adverbe comme deshalb, trotzdem ou danach.",
+          "de": "Ein Hauptsatz kann nicht mit weil, obwohl oder nachdem beginnen: Nimm ein Adverb wie deshalb, trotzdem oder danach."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-comma-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-commas"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-unpack-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-unpacking"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-unpack-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-unpacking"],
+          "estimatedDurationS": 80
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-verbs",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-embedding", "rule-closing-order"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 200
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-embedding", "rule-closing-order", "rule-commas"],
+        "estimatedDurationS": 105,
+        "timeLimitS": 180
+      },
+      {
+        "pageId": "exam-unpack",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-unpacking"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

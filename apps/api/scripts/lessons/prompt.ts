@@ -23,7 +23,7 @@ import type {
 } from '@ft/shared';
 
 /** Raise it when the prompt changes: every file records the version it was written with. */
-export const PROMPT_VERSION = 'author-4';
+export const PROMPT_VERSION = 'author-5';
 
 const SHARED = join(__dirname, '../../../../packages/shared');
 const LESSONS = join(SHARED, 'src/lessons');
@@ -139,7 +139,16 @@ The program checks the shape of the lesson, not whether a learner who answers co
 - Agreement follows the sentence: the gender of the speaker (je suis convaincue for a woman), of the noun (la randonnée était fatigante), the number of the subject.
 - A rule, a pitfall or an explanation states no more than is true: no "only", "never" or "nine verbs" unless it holds, and no item, example or answer of the lesson contradicts it.
 - Test only words and forms this lesson or the lessons before it teach.
-- Every text is in its locale's language, and every translation says what the sentence says. A role name matches the name the speaker gives.`;
+- Every text is in its locale's language, and every translation says what the sentence says. A role name matches the name the speaker gives.
+- Try every exam item as a learner who knows the whole language, not only this lesson: a synonym, another tense (a past verb when nothing anchors the present), the subjunctive where the indicative is also standard, the full form beside the contraction (do not, does not), the other spelling (okay, OK). Rule each out with context or accept it.
+- A noun with one form for both genders (un or une touriste, élève, collègue) leaves the agreement open: make the gender clear in the sentence or accept both.
+- A distractor the lesson does not teach can still be correct (le next to un in « C'est ___ cahier. »): every distractor must be wrong in that sentence, whatever the learner knows.
+- An error spotter sentence has exactly one word that can be changed to make it correct. If changing another word also fixes it (Woher wohnst du? fixed as Woher kommst du?), rewrite the sentence.
+- A word at the start of a sentence is written with its capital in answers and accepted answers (D'abord), and a sentence that uses a comma elsewhere in the lesson keeps it in the answers.
+- The German help addresses the learner with du, like the French help with tu, and the English help is British (lift, flat).
+- Facts are true: places, dates, science and what a word means in the other locales. Never invent a word or a compound in a translation.
+- A frame never bends the language to force the answer: if the natural sentence takes another form, change the sentence, not the language.
+- Distractors are plausible at the level, of the same kind as the answer, so the item tests the point and not common sense.`;
 }
 
 interface LessonRequest {

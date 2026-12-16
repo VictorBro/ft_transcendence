@@ -349,8 +349,8 @@ test.describe('the roadmap and lesson loop', () => {
     await expect(row(page, SHORTEST)).toContainText('Passed');
     await settle(page);
 
-    // Page 2 of the unfiltered list, straight from its URL: once the level
-    // has over a page of lessons written, which none has yet.
+    // Page 2 of the unfiltered list, straight from its URL: French A1 has
+    // more lessons written than one page holds.
     const second = await readList(page, `?${OPEN}&page=2`);
     if (second.total > second.pageSize) {
       await visit(page, list('?page=2'));
@@ -365,16 +365,17 @@ test.describe('the roadmap and lesson loop', () => {
     }
     expectSilent(violations);
 
-    // Without JavaScript, the list still renders, the passed lesson in it.
-    const first = await readList(page, `?${OPEN}`);
+    // Without JavaScript, the list still renders, the passed lesson on its page.
+    const n = await listPageOf(page, SHORTEST);
+    const held = await readList(page, `?${OPEN}&page=${n}`);
     const context = await browser.newContext({
       storageState: await page.context().storageState(),
       javaScriptEnabled: false,
     });
     try {
       const noScript = await context.newPage();
-      await noScript.goto(list());
-      await expect(noScript.locator('[data-lesson]')).toHaveCount(first.items.length);
+      await noScript.goto(list(`?page=${n}`));
+      await expect(noScript.locator('[data-lesson]')).toHaveCount(held.items.length);
       await expect(row(noScript, SHORTEST)).toContainText('Passed');
     } finally {
       await context.close();
@@ -384,7 +385,7 @@ test.describe('the roadmap and lesson loop', () => {
   test('a lesson not ready is out of the list, counted as coming soon, and its URL is the 404 page', async ({
     onboarded: page,
   }) => {
-    // The first lesson of the level without its files: #13 of French A1 today.
+    // The first lesson of the level without its files: #25 of French A1 today.
     const soonList = await readList(page, '?status=soon');
     const soon = soonList.items.find((card) => !card.ready);
     expect(soon, 'a Coming soon lesson').toBeDefined();

@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 2,
+  "id": "de-possessive-articles-mein-dein",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Possessivartikel: mein, dein, Ihr",
+  "objective": {
+    "en": "Say who something belongs to with mein, dein and Ihr, adding -e before feminine nouns and in the plural.",
+    "fr": "Dire à qui appartient quelque chose avec mein, dein et Ihr, en ajoutant -e devant les noms féminins et au pluriel.",
+    "de": "Mit mein, dein und Ihr sagen, wem etwas gehört, mit -e bei femininen Nomen und im Plural."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:12:05.737Z",
+    "inputHashes": { "outline": "92a3891c69f2cb77fa0d78aec69c21d8a981427051cf28c4a6304f7acc7760ab" }
+  },
+  "kind": "grammar",
+  "topic": "nouns_and_determiners",
+  "scopeBoundaries": {
+    "en": "Covers mein, dein and Ihr in the nominative (Das ist …, Wo ist …?, Wie ist …?). Excludes sein, ihr (her/their), unser, euer, and accusative and dative forms.",
+    "fr": "Couvre mein, dein et Ihr au nominatif (Das ist …, Wo ist …?, Wie ist …?). Exclut sein, ihr (son/leur), unser, euer, ainsi que l'accusatif et le datif.",
+    "de": "Behandelt mein, dein und Ihr im Nominativ (Das ist …, Wo ist …?, Wie ist …?). Ausgeschlossen sind sein, ihr (Besitz von ihr/ihnen), unser, euer sowie Akkusativ und Dativ."
+  },
+  "prerequisites": [
+    {
+      "en": "Definite articles and gender: der, die, das; die in the plural",
+      "fr": "Les articles définis et le genre : der, die, das ; die au pluriel",
+      "de": "Bestimmte Artikel und Genus: der, die, das; im Plural die"
+    },
+    {
+      "en": "Formal Sie and informal du",
+      "fr": "Le Sie de politesse et le du familier",
+      "de": "Höfliches Sie und vertrautes du"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-owner-mein-dein",
+      "summary": {
+        "en": "The owner decides the word: ich → mein (my), du → dein (your, informal).",
+        "fr": "Le possesseur décide du mot : ich → mein (mon, ma), du → dein (ton, ta).",
+        "de": "Der Besitzer bestimmt das Wort: ich → mein, du → dein."
+      }
+    },
+    {
+      "id": "rule-formal-ihr",
+      "summary": {
+        "en": "Sie → Ihr (your, formal), always with a capital I.",
+        "fr": "Sie → Ihr (votre), toujours avec une majuscule.",
+        "de": "Sie → Ihr, immer mit großem I."
+      }
+    },
+    {
+      "id": "rule-ending-e",
+      "summary": {
+        "en": "Before a feminine noun or a plural, add -e: meine Schwester, Ihre Telefonnummer, meine Eltern. Before a masculine or neuter noun: no ending (mein Bruder, dein Buch).",
+        "fr": "Devant un nom féminin ou au pluriel, ajoute -e : meine Schwester, Ihre Telefonnummer, meine Eltern. Devant un nom masculin ou neutre : pas de terminaison (mein Bruder, dein Buch).",
+        "de": "Vor femininen Nomen und im Plural kommt -e dazu: meine Schwester, Ihre Telefonnummer, meine Eltern. Vor maskulinen und neutralen Nomen: keine Endung (mein Bruder, dein Buch)."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-owner",
+      "title": {
+        "en": "Whose is it? mein, dein, Ihr",
+        "fr": "À qui est-ce ? mein, dein, Ihr",
+        "de": "Wem gehört es? mein, dein, Ihr"
+      },
+      "ruleIds": ["rule-owner-mein-dein", "rule-formal-ihr"],
+      "explanationPlan": {
+        "en": "Show that the owner decides the word: ich → mein, du → dein, Sie → Ihr. Ihr always has a capital I. Use only masculine and neuter nouns here, which take no ending.",
+        "fr": "Montrer que le possesseur décide du mot : ich → mein, du → dein, Sie → Ihr. Ihr prend toujours une majuscule. N'utiliser ici que des noms masculins et neutres, sans terminaison.",
+        "de": "Zeigen, dass der Besitzer das Wort bestimmt: ich → mein, du → dein, Sie → Ihr. Ihr immer mit großem I. Hier nur maskuline und neutrale Nomen ohne Endung verwenden."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Das ist mein Bruder.",
+          "translation": { "en": "This is my brother.", "fr": "C'est mon frère." }
+        },
+        {
+          "text": "Ist das dein Buch?",
+          "translation": { "en": "Is that your book?", "fr": "C'est ton livre ?" }
+        },
+        {
+          "text": "Wie ist Ihr Name?",
+          "translation": { "en": "What is your name?", "fr": "Quel est votre nom ?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "With a small i, ihr means 'her' or 'their': write formal Ihr with a capital I.",
+          "fr": "Avec une minuscule, ihr veut dire « son » ou « leur » : écris le Ihr de politesse avec une majuscule.",
+          "de": "Klein geschrieben bedeutet ihr etwas anderes: Schreib das höfliche Ihr mit großem I."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-owner-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-owner-mein-dein", "rule-formal-ihr"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-owner-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-owner-mein-dein", "rule-formal-ihr"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-owner-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-owner-mein-dein", "rule-formal-ihr"],
+          "estimatedDurationS": 45
+        }
+      ]
+    },
+    {
+      "id": "block-ending",
+      "title": {
+        "en": "The ending -e: meine, deine, Ihre",
+        "fr": "La terminaison -e : meine, deine, Ihre",
+        "de": "Die Endung -e: meine, deine, Ihre"
+      },
+      "ruleIds": ["rule-ending-e"],
+      "explanationPlan": {
+        "en": "Teach that before a feminine noun (die) and in the plural, mein, dein and Ihr add -e; before der and das nouns there is no ending. Contrast mein Bruder, meine Schwester, mein Buch, meine Eltern.",
+        "fr": "Enseigner que devant un nom féminin (die) et au pluriel, mein, dein et Ihr prennent -e ; devant les noms en der et das, pas de terminaison. Opposer mein Bruder, meine Schwester, mein Buch, meine Eltern.",
+        "de": "Vermitteln, dass mein, dein und Ihr vor femininen Nomen (die) und im Plural ein -e bekommen; vor der- und das-Nomen keine Endung. Gegenüberstellen: mein Bruder, meine Schwester, mein Buch, meine Eltern."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Das ist meine Schwester.",
+          "translation": { "en": "This is my sister.", "fr": "C'est ma sœur." }
+        },
+        {
+          "text": "Ist das deine Telefonnummer?",
+          "translation": {
+            "en": "Is that your phone number?",
+            "fr": "C'est ton numéro de téléphone ?"
+          }
+        },
+        {
+          "text": "Das sind meine Eltern.",
+          "translation": { "en": "These are my parents.", "fr": "Ce sont mes parents." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "No -e before a masculine noun: mein Bruder, not meine Bruder.",
+          "fr": "Pas de -e devant un nom masculin : mein Bruder, et non meine Bruder.",
+          "de": "Kein -e vor maskulinen Nomen: mein Bruder, nicht meine Bruder."
+        },
+        {
+          "en": "Eltern is always plural: meine Eltern.",
+          "fr": "Eltern est toujours au pluriel : meine Eltern.",
+          "de": "Eltern steht immer im Plural: meine Eltern."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-ending-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-ending-e"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-ending-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-ending-e"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-ending-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-ending-e"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-ending-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-ending-e"],
+          "estimatedDurationS": 45
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-owner",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-owner-mein-dein", "rule-formal-ihr"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-ending",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-ending-e"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-owner-mein-dein", "rule-formal-ihr", "rule-ending-e"],
+        "estimatedDurationS": 45,
+        "timeLimitS": 90
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

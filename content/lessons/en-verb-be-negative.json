@@ -54,9 +54,9 @@
                 "de": "not nach am und is"
               },
               "text": {
-                "en": "To make **be** negative, put `not` after `am`, `is` or `are`. With I, you say `I am not` or `I'm not`.\n\nWith he, she, it and one person's name, use `is not`, short: `isn't` or `'s not`.\n\n- `I'm not tired.`\n- `He isn't here.`\n- `She's not hungry.`\n- Never say `amn't`.",
-                "fr": "Pour mettre **be** à la forme négative, placez `not` après `am`, `is` ou `are`. Avec I, on dit `I am not` ou `I'm not`.\n\nAvec he, she, it et le prénom d'une personne, on utilise `is not`, en forme courte : `isn't` ou `'s not`.\n\n- `I'm not tired.`\n- `He isn't here.`\n- `She's not hungry.`\n- Ne dis jamais `amn't`.",
-                "de": "Um **be** zu verneinen, setze `not` nach `am`, `is` oder `are`. Bei I sagt man `I am not` oder `I'm not`.\n\nBei he, she, it und dem Namen einer Person benutzt man `is not`, kurz: `isn't` oder `'s not`.\n\n- `I'm not tired.`\n- `He isn't here.`\n- `She's not hungry.`\n- Sag nie `amn't`."
+                "en": "To make **be** negative, put `not` after `am`, `is` or `are`. With I, you say `I am not` or `I'm not`.\n\nWith he, she, it, one person's name or one thing (`the car`), use `is not`, short: `isn't` or `'s not`.\n\n- `I'm not tired.`\n- `He isn't here.`\n- `She's not hungry.`\n- Never say `amn't`.",
+                "fr": "Pour mettre **be** à la forme négative, place `not` après `am`, `is` ou `are`. Avec I, on dit `I am not` ou `I'm not`.\n\nAvec he, she, it, le prénom d'une personne ou une seule chose (`the car`), on utilise `is not`, en forme courte : `isn't` ou `'s not`.\n\n- `I'm not tired.`\n- `He isn't here.`\n- `She's not hungry.`\n- Ne dis jamais `amn't`.",
+                "de": "Um **be** zu verneinen, setze `not` nach `am`, `is` oder `are`. Bei I sagt man `I am not` oder `I'm not`.\n\nBei he, she, it, dem Namen einer Person oder einer Sache (`the car`) benutzt man `is not`, kurz: `isn't` oder `'s not`.\n\n- `I'm not tired.`\n- `He isn't here.`\n- `She's not hungry.`\n- Sag nie `amn't`."
               },
               "formTable": [
                 { "subject": "I", "form": "'m not", "example": "I'm not tired." },
@@ -410,13 +410,15 @@
               "type": "grammar_error_spotter",
               "itemId": "ex-b1-spot-2",
               "tokens": [
-                { "tokenId": "t-1", "text": "She" },
-                { "tokenId": "t-2", "text": "aren't" },
-                { "tokenId": "t-3", "text": "at" },
-                { "tokenId": "t-4", "text": "work" },
-                { "tokenId": "t-5", "text": "." }
+                { "tokenId": "t-1", "text": "My" },
+                { "tokenId": "t-2", "text": "friend" },
+                { "tokenId": "t-3", "text": "Ana" },
+                { "tokenId": "t-4", "text": "aren't" },
+                { "tokenId": "t-5", "text": "at" },
+                { "tokenId": "t-6", "text": "work" },
+                { "tokenId": "t-7", "text": "." }
               ],
-              "faultyTokenId": "t-2",
+              "faultyTokenId": "t-4",
               "correction": {
                 "mode": "select",
                 "accepted": { "answers": ["isn't", "isn’t"] },
@@ -424,9 +426,9 @@
               },
               "ruleIds": ["r-is-not"],
               "answerExplanation": {
-                "en": "She takes isn't, not aren't.",
-                "fr": "She prend isn't, pas aren't.",
-                "de": "Zu she gehört isn't, nicht aren't."
+                "en": "My friend Ana is one person, like she: isn't, not aren't.",
+                "fr": "My friend Ana est une seule personne, comme she : isn't, pas aren't.",
+                "de": "My friend Ana ist eine Person, wie she: isn't, nicht aren't."
               }
             }
           ]
@@ -445,19 +447,21 @@
               "type": "grammar_error_spotter",
               "itemId": "ex-b1-spot-3",
               "tokens": [
-                { "tokenId": "t-1", "text": "Maria" },
-                { "tokenId": "t-2", "text": "am" },
-                { "tokenId": "t-3", "text": "not" },
-                { "tokenId": "t-4", "text": "busy" },
-                { "tokenId": "t-5", "text": "." }
+                { "tokenId": "t-1", "text": "My" },
+                { "tokenId": "t-2", "text": "sister" },
+                { "tokenId": "t-3", "text": "Maria" },
+                { "tokenId": "t-4", "text": "am" },
+                { "tokenId": "t-5", "text": "not" },
+                { "tokenId": "t-6", "text": "busy" },
+                { "tokenId": "t-7", "text": "." }
               ],
-              "faultyTokenId": "t-2",
+              "faultyTokenId": "t-4",
               "correction": { "mode": "type", "accepted": { "answers": ["is"] }, "choices": [] },
               "ruleIds": ["r-is-not"],
               "answerExplanation": {
-                "en": "One name takes is, not am: Maria is not busy.",
-                "fr": "Un prénom prend is, pas am : Maria is not busy.",
-                "de": "Ein Name hat is, nicht am: Maria is not busy."
+                "en": "My sister Maria is one person, like she: is, not am. My sister Maria is not busy.",
+                "fr": "My sister Maria est une seule personne, comme she : is, pas am. My sister Maria is not busy.",
+                "de": "My sister Maria ist eine Person, wie she: is, nicht am. My sister Maria is not busy."
               }
             }
           ]
@@ -971,9 +975,9 @@
           "estimatedDurationS": 80,
           "timeLimitS": 120,
           "instructions": {
-            "en": "Type the missing words.",
-            "fr": "Écris les mots manquants.",
-            "de": "Schreib die fehlenden Wörter."
+            "en": "Make the sentences negative: type the missing words.",
+            "fr": "Mets les phrases à la forme négative : écris les mots manquants.",
+            "de": "Verneine die Sätze: Schreib die fehlenden Wörter."
           },
           "items": [
             {
@@ -993,15 +997,15 @@
             {
               "type": "grammar_gap_typing",
               "itemId": "exam-gaps-2",
-              "before": "The bus",
-              "after": "full.",
+              "before": "The car",
+              "after": "new.",
               "accepted": { "answers": ["isn't", "is not", "isn’t", "'s not", "’s not"] },
               "hint": null,
               "ruleIds": ["r-is-not"],
               "answerExplanation": {
-                "en": "One bus is like it: isn't.",
-                "fr": "Un seul bus se comporte comme it : isn't.",
-                "de": "Ein Bus ist wie it: isn't."
+                "en": "One car is like it: isn't.",
+                "fr": "Une seule voiture se comporte comme it : isn't.",
+                "de": "Ein Auto ist wie it: isn't."
               }
             },
             {
@@ -1108,9 +1112,9 @@
           "estimatedDurationS": 60,
           "timeLimitS": 100,
           "instructions": {
-            "en": "Type the missing words.",
-            "fr": "Écris les mots manquants.",
-            "de": "Schreib die fehlenden Wörter."
+            "en": "Make the sentences negative: type the missing words.",
+            "fr": "Mets les phrases à la forme négative : écris les mots manquants.",
+            "de": "Verneine die Sätze: Schreib die fehlenden Wörter."
           },
           "items": [
             {

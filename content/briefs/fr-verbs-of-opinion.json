@@ -71,7 +71,10 @@
     {
       "id": "estimer",
       "term": "estimer",
-      "translations": { "en": ["to deem"], "de": ["erachten"] },
+      "translations": {
+        "en": ["to reckon", "to estimate"],
+        "de": ["der Ansicht sein", "schätzen"]
+      },
       "wordClass": "verb",
       "genders": [],
       "number": null,
@@ -84,8 +87,8 @@
       "context": {
         "sentence": "J’estime que cette décision est prématurée.",
         "translation": {
-          "en": "I deem this decision premature.",
-          "de": "Ich erachte diese Entscheidung als verfrüht."
+          "en": "I believe this decision is premature.",
+          "de": "Ich bin der Ansicht, dass diese Entscheidung verfrüht ist."
         }
       },
       "ambiguityNote": null,
@@ -96,16 +99,30 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "to reckon, to estimate (give a measured opinion)",
+        "de": "schätzen, der Ansicht sein (abgewogene Meinung)"
+      },
       "gap": {
         "before": "Les experts ",
-        "after": " que le chantier coûtera environ deux millions d’euros.",
-        "accepted": { "answers": ["estiment"] },
+        "after": " le coût du chantier à environ deux millions d’euros.",
+        "accepted": {
+          "answers": [
+            "estiment",
+            "ont estimé",
+            "estimaient",
+            "évaluent",
+            "ont évalué",
+            "évaluaient",
+            "chiffrent",
+            "ont chiffré"
+          ]
+        },
         "referenceTargetIds": ["estimer", "contester", "adherer", "recuser"],
         "explanation": {
-          "en": "Only estimer fits: it gives an approximate, reasoned assessment.",
-          "fr": "Seul estimer convient : il donne une évaluation approximative et raisonnée.",
-          "de": "Nur estimer passt: Es gibt eine ungefähre, begründete Einschätzung."
+          "en": "Estimer fits: estimer un coût à gives an approximate, reasoned assessment. Évaluer and chiffrer are also correct.",
+          "fr": "Estimer convient : estimer un coût à donne une évaluation approximative et raisonnée. Évaluer et chiffrer sont aussi corrects.",
+          "de": "Estimer passt: estimer un coût à gibt eine ungefähre, begründete Einschätzung. Évaluer und chiffrer sind auch richtig."
         }
       },
       "listeningOptionTargetIds": ["estimer", "considerer", "juger", "admettre"]
@@ -140,14 +157,16 @@
       "matchingLabel": null,
       "examPrompt": null,
       "gap": {
-        "before": "On ",
+        "before": "Aujourd’hui, on ",
         "after": " généralement cette réforme comme un tournant historique.",
-        "accepted": { "answers": ["considère"] },
+        "accepted": {
+          "answers": ["considère", "voit", "perçoit", "regarde", "présente", "décrit"]
+        },
         "referenceTargetIds": ["considerer", "admettre", "adherer", "recuser"],
         "explanation": {
-          "en": "Only considérer works with the structure … comme ….",
-          "fr": "Seul considérer fonctionne avec la structure … comme ….",
-          "de": "Nur considérer passt zur Struktur … comme …."
+          "en": "Considérer fits: considérer … comme … says how something is viewed. Voir, percevoir, regarder, présenter and décrire … comme … are also correct.",
+          "fr": "Considérer convient : considérer … comme … dit comment on voit une chose. Voir, percevoir, regarder, présenter et décrire … comme … sont aussi corrects.",
+          "de": "Considérer passt: considérer … comme … sagt, wie man etwas sieht. Voir, percevoir, regarder, présenter und décrire … comme … sind auch richtig."
         }
       },
       "listeningOptionTargetIds": ["considerer", "estimer", "contester", "recuser"]
@@ -184,12 +203,12 @@
       "gap": {
         "before": "Le jury doit ",
         "after": " chaque candidat sur la clarté de son exposé.",
-        "accepted": { "answers": ["juger"] },
+        "accepted": { "answers": ["juger", "évaluer", "noter"] },
         "referenceTargetIds": ["juger", "adherer", "se-rallier", "affirmer"],
         "explanation": {
-          "en": "Only juger means to evaluate a person against a criterion.",
-          "fr": "Seul juger signifie évaluer une personne selon un critère.",
-          "de": "Nur juger bedeutet, eine Person nach einem Maßstab zu bewerten."
+          "en": "Juger fits: it means to evaluate a person against a criterion. Évaluer and noter are also correct.",
+          "fr": "Juger convient : il signifie évaluer une personne selon un critère. Évaluer et noter sont aussi corrects.",
+          "de": "Juger passt: Es bedeutet, eine Person nach einem Maßstab zu bewerten. Évaluer und noter sind auch richtig."
         }
       },
       "listeningOptionTargetIds": ["juger", "estimer", "affirmer", "admettre"]
@@ -222,16 +241,21 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "to maintain (a view against objections); also: to support (a person, a team)",
+        "de": "(gegen Einwände) vertreten; auch: (eine Person, ein Team) unterstützen"
+      },
       "gap": {
-        "before": "Face aux critiques, elle ",
-        "after": " avec constance que le projet reste viable.",
-        "accepted": { "answers": ["soutient"] },
+        "before": "Face aux critiques, elle a ",
+        "after": " avec constance que le projet restait viable.",
+        "accepted": {
+          "answers": ["soutenu", "maintenu", "affirmé", "assuré", "répété"]
+        },
         "referenceTargetIds": ["soutenir", "recuser", "se-rallier", "adherer"],
         "explanation": {
-          "en": "Only soutenir fits: it expresses a view held firmly despite criticism.",
-          "fr": "Seul soutenir convient : il exprime une position tenue fermement malgré les critiques.",
-          "de": "Nur soutenir passt: Es drückt eine trotz Kritik fest vertretene Position aus."
+          "en": "Soutenir fits best: it expresses a view held firmly despite criticism. Maintenir and affirmer are also correct.",
+          "fr": "Soutenir convient le mieux : il exprime une position tenue fermement malgré les critiques. Maintenir et affirmer sont aussi corrects.",
+          "de": "Soutenir passt am besten: Es drückt eine trotz Kritik fest vertretene Position aus. Maintenir und affirmer sind auch richtig."
         }
       },
       "listeningOptionTargetIds": ["soutenir", "contester", "affirmer", "adherer"]
@@ -264,16 +288,27 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "en": "to state as certain", "de": "(mit Gewissheit) behaupten, versichern" },
       "gap": {
-        "before": "Le témoin ",
+        "before": "Le témoin a ",
         "after": " catégoriquement n’avoir rien vu ce soir-là.",
-        "accepted": { "answers": ["affirme"] },
+        "accepted": {
+          "answers": [
+            "affirmé",
+            "soutenu",
+            "assuré",
+            "maintenu",
+            "déclaré",
+            "juré",
+            "prétendu",
+            "dit"
+          ]
+        },
         "referenceTargetIds": ["affirmer", "adherer", "se-rallier", "juger"],
         "explanation": {
-          "en": "Only affirmer fits: it expresses a categorical statement.",
-          "fr": "Seul affirmer convient : il exprime une déclaration catégorique.",
-          "de": "Nur affirmer passt: Es drückt eine kategorische Aussage aus."
+          "en": "Affirmer fits: it expresses a categorical statement. Soutenir, assurer, maintenir and déclarer are also correct.",
+          "fr": "Affirmer convient : il exprime une déclaration catégorique. Soutenir, assurer, maintenir et déclarer sont aussi corrects.",
+          "de": "Affirmer passt: Es drückt eine kategorische Aussage aus. Soutenir, assurer, maintenir und déclarer sind auch richtig."
         }
       },
       "listeningOptionTargetIds": ["affirmer", "adherer", "admettre", "soutenir"]
@@ -310,12 +345,22 @@
       "gap": {
         "before": "Après réflexion, il a fini par ",
         "after": " qu’il s’était trompé.",
-        "accepted": { "answers": ["admettre"] },
+        "accepted": {
+          "answers": [
+            "admettre",
+            "reconnaître",
+            "reconnaitre",
+            "avouer",
+            "concéder",
+            "convenir",
+            "comprendre"
+          ]
+        },
         "referenceTargetIds": ["admettre", "juger", "recuser", "adherer"],
         "explanation": {
-          "en": "Only admettre fits: he recognises his own mistake.",
-          "fr": "Seul admettre convient : il reconnaît sa propre erreur.",
-          "de": "Nur admettre passt: Er erkennt seinen eigenen Fehler an."
+          "en": "Among these verbs, admettre fits: he recognises his own mistake.",
+          "fr": "Parmi ces verbes, admettre convient : il reconnaît sa propre erreur.",
+          "de": "Unter diesen Verben passt admettre: Er erkennt seinen eigenen Fehler an."
         }
       },
       "listeningOptionTargetIds": ["admettre", "affirmer", "estimer", "contester"]
@@ -352,12 +397,20 @@
       "gap": {
         "before": "Les syndicats ",
         "after": " la validité de ce chiffre et exigent une nouvelle enquête.",
-        "accepted": { "answers": ["contestent"] },
+        "accepted": {
+          "answers": [
+            "contestent",
+            "récusent",
+            "remettent en cause",
+            "remettent en question",
+            "mettent en doute"
+          ]
+        },
         "referenceTargetIds": ["contester", "estimer", "se-rallier", "adherer"],
         "explanation": {
-          "en": "Only contester fits: they question the figure and demand a new inquiry.",
-          "fr": "Seul contester convient : ils remettent le chiffre en cause et exigent une enquête.",
-          "de": "Nur contester passt: Sie stellen die Zahl infrage und fordern eine neue Untersuchung."
+          "en": "Among these verbs, contester fits: they question the figure and demand a new inquiry.",
+          "fr": "Parmi ces verbes, contester convient : ils remettent le chiffre en cause et exigent une enquête.",
+          "de": "Unter diesen Verben passt contester: Sie stellen die Zahl infrage und fordern eine neue Untersuchung."
         }
       },
       "listeningOptionTargetIds": ["contester", "considerer", "soutenir", "recuser"]
@@ -376,10 +429,10 @@
       "pronunciation": "/ʁe.ky.ze/",
       "difficulty": "demanding",
       "context": {
-        "sentence": "Elle récuse toute responsabilité dans cet échec.",
+        "sentence": "Elle récuse les conclusions de ce rapport, qu’elle juge partiales.",
         "translation": {
-          "en": "She rejects any responsibility for this failure.",
-          "de": "Sie weist jede Verantwortung für dieses Scheitern zurück."
+          "en": "She rejects the conclusions of this report, which she considers biased.",
+          "de": "Sie weist die Schlussfolgerungen dieses Berichts zurück, die sie für parteiisch hält."
         }
       },
       "ambiguityNote": {
@@ -394,7 +447,10 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "to reject outright; to challenge (a judge, a witness)",
+        "de": "grundsätzlich zurückweisen; (einen Richter, Zeugen) ablehnen"
+      },
       "gap": {
         "before": "L’avocat a demandé à ",
         "after": " un juge soupçonné de partialité.",
@@ -416,7 +472,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "se rallier à",
-      "examForms": ["se rallier à"],
+      "examForms": ["se rallier à", "se rallier"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/sə ʁa.lje a/",
@@ -440,12 +496,12 @@
       "gap": {
         "before": "Après de longs débats, la majorité a fini par ",
         "after": " à la proposition du président.",
-        "accepted": { "answers": ["se rallier"] },
+        "accepted": { "answers": ["se rallier", "adhérer"] },
         "referenceTargetIds": ["se-rallier", "juger", "affirmer", "considerer"],
         "explanation": {
-          "en": "Only se rallier fits before à: the majority joins the president’s view.",
-          "fr": "Seul se rallier convient devant à : la majorité rejoint l’avis du président.",
-          "de": "Nur se rallier passt vor à: Die Mehrheit schließt sich der Ansicht des Präsidenten an."
+          "en": "Se rallier fits best: after long debates, the majority comes round to the president’s view. Adhérer (full agreement) is also correct.",
+          "fr": "Se rallier convient le mieux : après de longs débats, la majorité rejoint l’avis du président. Adhérer (accord complet) est aussi correct.",
+          "de": "Se rallier passt am besten: Nach langen Debatten schließt sich die Mehrheit der Ansicht des Präsidenten an. Adhérer (volle Zustimmung) ist auch richtig."
         }
       },
       "listeningOptionTargetIds": ["se-rallier", "adherer", "recuser", "soutenir"]
@@ -458,7 +514,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "adhérer à",
-      "examForms": ["adhérer à"],
+      "examForms": ["adhérer à", "adhérer"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/a.de.ʁe a/",
@@ -478,16 +534,19 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "to adhere to (an idea, a principle); also: to join (a party, a club)",
+        "de": "(einer Idee, einem Prinzip) voll zustimmen; auch: (einer Partei, einem Verein) beitreten"
+      },
       "gap": {
         "before": "Elle n’",
         "after": " pas à cette théorie, qu’elle trouve trop simpliste.",
         "accepted": { "answers": ["adhère"] },
         "referenceTargetIds": ["adherer", "juger", "affirmer", "contester"],
         "explanation": {
-          "en": "Only adhérer fits before à: she does not agree with the theory.",
-          "fr": "Seul adhérer convient devant à : elle n’est pas d’accord avec la théorie.",
-          "de": "Nur adhérer passt vor à: Sie stimmt der Theorie nicht zu."
+          "en": "Adhérer fits: n’ needs a verb starting with a vowel, and she does not agree with the theory.",
+          "fr": "Adhérer convient : n’ demande un verbe commençant par une voyelle, et elle n’est pas d’accord avec la théorie.",
+          "de": "Adhérer passt: n’ verlangt ein Verb, das mit einem Vokal beginnt, und sie stimmt der Theorie nicht zu."
         }
       },
       "listeningOptionTargetIds": ["adherer", "se-rallier", "admettre", "affirmer"]

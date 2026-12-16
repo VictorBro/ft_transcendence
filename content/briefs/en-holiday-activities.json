@@ -45,11 +45,11 @@
         "fr": "Soleil, mer et nature",
         "de": "Sonne, Meer und Natur"
       },
-      "targetIds": ["sunbathe", "swim-sea", "sandcastle", "relax", "hiking", "photos"],
+      "targetIds": ["sunbathe", "swim-sea", "sandcastle", "relax", "beach", "photos"],
       "introduction": {
-        "en": "Learn **six activities** for the beach and the countryside:\n\n- `sunbathe`\n- `swim in the sea`\n- `build a sandcastle`\n- `relax`\n- `go hiking`\n- `take photos`",
-        "fr": "Apprends **six activités** pour la plage et la campagne :\n\n- `sunbathe`\n- `swim in the sea`\n- `build a sandcastle`\n- `relax`\n- `go hiking`\n- `take photos`",
-        "de": "Lerne **sechs Aktivitäten** für den Strand und das Land:\n\n- `sunbathe`\n- `swim in the sea`\n- `build a sandcastle`\n- `relax`\n- `go hiking`\n- `take photos`"
+        "en": "Learn **six activities** for the beach and nature:\n\n- `sunbathe`\n- `swim in the sea`\n- `build a sandcastle`\n- `relax`\n- `go to the beach`\n- `take photos`",
+        "fr": "Apprends **six activités** pour la plage et la nature :\n\n- `sunbathe`\n- `swim in the sea`\n- `build a sandcastle`\n- `relax`\n- `go to the beach`\n- `take photos`",
+        "de": "Lerne **sechs Aktivitäten** für den Strand und die Natur:\n\n- `sunbathe`\n- `swim in the sea`\n- `build a sandcastle`\n- `relax`\n- `go to the beach`\n- `take photos`"
       }
     },
     {
@@ -85,7 +85,7 @@
         "sentence": "I sunbathe on the beach every morning.",
         "translation": {
           "fr": "Je bronze sur la plage tous les matins.",
-          "de": "Ich sonnenbade jeden Morgen am Strand."
+          "de": "Ich liege jeden Morgen am Strand in der Sonne."
         }
       },
       "ambiguityNote": null,
@@ -96,12 +96,12 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "fr": "prendre un bain de soleil", "de": "sonnenbaden" },
       "gap": {
         "before": "I lie on a towel in the sun to ",
         "after": " and get a tan.",
         "accepted": { "answers": ["sunbathe"] },
-        "referenceTargetIds": ["sunbathe", "swim-sea", "sandcastle", "hiking"],
+        "referenceTargetIds": ["sunbathe", "swim-sea", "sandcastle", "museum"],
         "explanation": {
           "en": "You lie in the sun to get a tan, so the word is sunbathe.",
           "fr": "On s’allonge au soleil pour bronzer : le mot est sunbathe.",
@@ -141,9 +141,9 @@
       "examPrompt": null,
       "gap": {
         "before": "The water is warm, so let’s ",
-        "after": " this afternoon.",
-        "accepted": { "answers": ["swim in the sea"] },
-        "referenceTargetIds": ["swim-sea", "sunbathe", "sandcastle", "hiking"],
+        "after": " today, not in the pool.",
+        "accepted": { "answers": ["swim in the sea", "go swimming in the sea"] },
+        "referenceTargetIds": ["swim-sea", "sunbathe", "sandcastle", "museum"],
         "explanation": {
           "en": "The warm water suggests swimming, so the phrase is swim in the sea.",
           "fr": "L’eau chaude invite à nager : l’expression est swim in the sea.",
@@ -192,7 +192,7 @@
           "de": "Eimer und Schaufel braucht man, um eine Sandburg zu bauen."
         }
       },
-      "listeningOptionTargetIds": ["sandcastle", "swim-sea", "sunbathe", "hiking"]
+      "listeningOptionTargetIds": ["sandcastle", "swim-sea", "sunbathe", "beach"]
     },
     {
       "id": "relax",
@@ -227,56 +227,56 @@
         "before": "After work I like to ",
         "after": " on the sofa with a book.",
         "accepted": { "answers": ["relax"] },
-        "referenceTargetIds": ["relax", "sunbathe", "hiking", "sandcastle"],
+        "referenceTargetIds": ["relax", "sunbathe", "beach", "sandcastle"],
         "explanation": {
           "en": "Resting on the sofa with a book is to relax.",
           "fr": "Se reposer sur le canapé avec un livre, c’est relax.",
           "de": "Sich mit einem Buch auf dem Sofa auszuruhen heißt relax."
         }
       },
-      "listeningOptionTargetIds": ["relax", "sunbathe", "hiking", "photos"]
+      "listeningOptionTargetIds": ["relax", "sunbathe", "beach", "photos"]
     },
     {
-      "id": "hiking",
-      "term": "go hiking",
-      "translations": { "fr": ["faire de la randonnée"], "de": ["wandern gehen"] },
+      "id": "beach",
+      "term": "go to the beach",
+      "translations": { "fr": ["aller à la plage"], "de": ["an den Strand gehen"] },
       "wordClass": "phrase",
       "genders": [],
       "number": null,
-      "teachingForm": "go hiking",
-      "examForms": ["go hiking", "hike"],
+      "teachingForm": "go to the beach",
+      "examForms": ["go to the beach"],
       "articleException": null,
       "genderVariants": [],
-      "pronunciation": "/ɡəʊ ˈhaɪkɪŋ/",
+      "pronunciation": "/ɡəʊ tə ðə ˈbiːtʃ/",
       "difficulty": "core",
       "context": {
-        "sentence": "In summer we go hiking in the hills.",
+        "sentence": "In summer we go to the beach every day.",
         "translation": {
-          "fr": "En été, nous faisons de la randonnée dans les collines.",
-          "de": "Im Sommer gehen wir in den Hügeln wandern."
+          "fr": "En été, nous allons à la plage tous les jours.",
+          "de": "Im Sommer gehen wir jeden Tag an den Strand."
         }
       },
       "ambiguityNote": null,
       "explanation": {
-        "en": "You go hiking when you take a long walk in the countryside.",
-        "fr": "On fait de la randonnée quand on marche longtemps à la campagne.",
-        "de": "Man geht wandern, wenn man lange in der Natur spaziert."
+        "en": "You go to the beach to be by the sea, on the sand.",
+        "fr": "On va à la plage pour être au bord de la mer, sur le sable.",
+        "de": "Man geht an den Strand, um am Meer im Sand zu sein."
       },
       "genderExplanation": null,
       "matchingLabel": null,
       "examPrompt": null,
       "gap": {
-        "before": "We put on strong boots and ",
-        "after": " in the mountains.",
-        "accepted": { "answers": ["go hiking"] },
-        "referenceTargetIds": ["hiking", "relax", "swim-sea", "sandcastle"],
+        "before": "Our hotel is near the sea, so every morning we ",
+        "after": " on foot: it’s only two minutes away.",
+        "accepted": { "answers": ["go to the beach", "go down to the beach"] },
+        "referenceTargetIds": ["beach", "museum", "souvenirs", "tour"],
         "explanation": {
-          "en": "Strong boots and mountains go with hiking.",
-          "fr": "Des chaussures solides et la montagne vont avec la randonnée.",
-          "de": "Feste Schuhe und Berge passen zum Wandern."
+          "en": "The sea is only two minutes away on foot, so you go to the beach.",
+          "fr": "La mer est à deux minutes à pied : on va à la plage.",
+          "de": "Das Meer ist nur zwei Minuten zu Fuß entfernt: man geht an den Strand."
         }
       },
-      "listeningOptionTargetIds": ["hiking", "relax", "sunbathe", "photos"]
+      "listeningOptionTargetIds": ["beach", "relax", "sunbathe", "photos"]
     },
     {
       "id": "photos",
@@ -318,7 +318,7 @@
           "de": "Von einer schönen Aussicht macht man Fotos."
         }
       },
-      "listeningOptionTargetIds": ["photos", "hiking", "relax", "sandcastle"]
+      "listeningOptionTargetIds": ["photos", "beach", "relax", "sandcastle"]
     },
     {
       "id": "sightseeing",
@@ -412,7 +412,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "go on a tour",
-      "examForms": ["go on a tour", "take a tour"],
+      "examForms": ["go on a tour", "take a tour", "go on a guided tour", "take a guided tour"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/ɡəʊ ɒn ə tʊə/",
@@ -436,12 +436,20 @@
       "gap": {
         "before": "A guide shows us the city when we ",
         "after": " by bus.",
-        "accepted": { "answers": ["go on a tour"] },
+        "accepted": {
+          "answers": [
+            "go on a tour",
+            "take a tour",
+            "go on a guided tour",
+            "take a guided tour",
+            "go sightseeing"
+          ]
+        },
         "referenceTargetIds": ["tour", "souvenirs", "museum", "bike"],
         "explanation": {
-          "en": "With a guide and a bus, you go on a tour.",
-          "fr": "Avec un guide et un bus, on fait une visite guidée.",
-          "de": "Mit Guide und Bus macht man eine Tour."
+          "en": "With a guide and a bus, you go on a tour. Go sightseeing also fits here.",
+          "fr": "Avec un guide et un bus, on fait une visite guidée. Go sightseeing convient aussi ici.",
+          "de": "Mit Guide und Bus macht man eine Tour. Go sightseeing passt hier auch."
         }
       },
       "listeningOptionTargetIds": ["tour", "sightseeing", "souvenirs", "explore"]

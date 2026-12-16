@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-an-online-profile",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire un profil en ligne",
+  "objective": {
+    "en": "Read a short profile on a language exchange website and find the person’s name, age, city, job and languages.",
+    "fr": "Lire un court profil sur un site d’échange linguistique et retrouver le nom, l’âge, la ville, la profession et les langues de la personne.",
+    "de": "Ein kurzes Profil auf einer Sprachaustausch-Website lesen und Name, Alter, Stadt, Beruf und Sprachen der Person finden."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:09:20.608Z",
+    "inputHashes": {
+      "outline": "8b41567363f7ea5955cfea724de2b66b11b64030cdbefef36d253d3af7182a2a",
+      "brief": "82ce5f24efb1759b4f2fb29846952c4f69e642475237b62a891aa739571b203c"
+    }
+  },
+  "kind": "reading",
+  "theme": "personal_identification",
+  "genre": "profile",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Ana M.",
+      "meta": ["Échange linguistique"],
+      "paragraphs": [
+        "Bonjour ! Je m’appelle Ana. J’ai 25 ans. Je suis portugaise, mais j’habite à Lyon, en France.",
+        "Je suis infirmière. Je travaille dans un hôpital.",
+        "Je parle portugais, anglais et un peu français. J’apprends l’allemand. Je cherche un partenaire pour parler allemand et français. Écris-moi !"
+      ],
+      "highlights": [
+        { "keywordId": "je-m-appelle", "text": "Je m’appelle" },
+        { "keywordId": "ans", "text": "ans" },
+        { "keywordId": "j-habite-a", "text": "j’habite à" },
+        { "keywordId": "je-suis", "text": "Je suis" },
+        { "keywordId": "je-parle", "text": "Je parle" },
+        { "keywordId": "j-apprends", "text": "J’apprends" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Karl B.",
+      "meta": ["Échange linguistique"],
+      "paragraphs": [
+        "Salut ! Je m’appelle Karl. J’ai 31 ans et j’habite à Berlin. Je suis professeur de musique.",
+        "Je parle allemand et anglais. J’apprends le français. Écris-moi !"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "je-m-appelle",
+                "ans",
+                "j-habite-a",
+                "je-suis",
+                "je-parle",
+                "j-apprends"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "je-m-appelle",
+                "ans",
+                "j-habite-a",
+                "je-suis",
+                "je-parle",
+                "j-apprends"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 40
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Ana écrit ce profil…",
+              "options": [
+                { "optionId": "o1", "text": "pour trouver un travail d’infirmière" },
+                { "optionId": "o2", "text": "pour chercher un appartement à Lyon" },
+                { "optionId": "o3", "text": "pour trouver un partenaire pour parler" },
+                { "optionId": "o4", "text": "pour présenter sa famille" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Je cherche un partenaire pour parler allemand et français: Ana wants someone to practise languages with.",
+                "fr": "Je cherche un partenaire pour parler allemand et français : Ana veut pratiquer les langues avec quelqu’un.",
+                "de": "Je cherche un partenaire pour parler allemand et français: Ana sucht jemanden, um Sprachen zu üben."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-age",
+              "question": "Quel âge a Ana ?",
+              "options": [
+                { "optionId": "o1", "text": "15 ans" },
+                { "optionId": "o2", "text": "25 ans" },
+                { "optionId": "o3", "text": "35 ans" },
+                { "optionId": "o4", "text": "52 ans" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Ana writes: J’ai 25 ans, so she is 25 years old.",
+                "fr": "Ana écrit : J’ai 25 ans.",
+                "de": "Ana schreibt: J’ai 25 ans, also ist sie 25 Jahre alt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-city",
+              "question": "Où habite Ana ?",
+              "options": [
+                { "optionId": "o1", "text": "À Lisbonne" },
+                { "optionId": "o2", "text": "À Paris" },
+                { "optionId": "o3", "text": "À Berlin" },
+                { "optionId": "o4", "text": "À Lyon" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Ana is Portuguese (je suis portugaise), but j’habite à Lyon: she lives in Lyon.",
+                "fr": "Ana est portugaise, mais elle écrit : j’habite à Lyon.",
+                "de": "Ana ist Portugiesin (je suis portugaise), aber j’habite à Lyon: Sie wohnt in Lyon."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-job",
+              "question": "Quelle est la profession d’Ana ?",
+              "options": [
+                { "optionId": "o1", "text": "Infirmière" },
+                { "optionId": "o2", "text": "Professeure" },
+                { "optionId": "o3", "text": "Médecin" },
+                { "optionId": "o4", "text": "Serveuse" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Je suis infirmière: Ana is a nurse and works in a hospital (dans un hôpital).",
+                "fr": "Je suis infirmière : Ana travaille dans un hôpital.",
+                "de": "Je suis infirmière: Ana ist Krankenpflegerin und arbeitet in einem Krankenhaus (dans un hôpital)."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-learn",
+              "statement": "Ana apprend l’allemand.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Ana writes J’apprends l’allemand.",
+                "fr": "Vrai : Ana écrit J’apprends l’allemand.",
+                "de": "Richtig: Ana schreibt J’apprends l’allemand."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 90,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Sa profession" },
+                { "pieceId": "p1", "text": "Son nom" },
+                { "pieceId": "p6", "text": "Ce qu’elle cherche" },
+                { "pieceId": "p3", "text": "Sa ville" },
+                { "pieceId": "p5", "text": "Ses langues" },
+                { "pieceId": "p2", "text": "Son âge" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5", "p6"]],
+              "answerExplanation": {
+                "en": "First her name (Je m’appelle Ana), then her age (J’ai 25 ans) and her city (j’habite à Lyon), then her job (Je suis infirmière), her languages (Je parle…), and last what she is looking for (Je cherche…).",
+                "fr": "D’abord son nom (Je m’appelle Ana), puis son âge (J’ai 25 ans) et sa ville (j’habite à Lyon), ensuite sa profession (Je suis infirmière), ses langues (Je parle…) et enfin ce qu’elle cherche (Je cherche…).",
+                "de": "Zuerst ihr Name (Je m’appelle Ana), dann ihr Alter (J’ai 25 ans) und ihre Stadt (j’habite à Lyon), dann ihr Beruf (Je suis infirmière), ihre Sprachen (Je parle…) und zuletzt, was sie sucht (Je cherche…)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 123,
+          "timeLimitS": 185,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-age",
+              "question": "Quel âge a Karl ?",
+              "options": [
+                { "optionId": "o1", "text": "13 ans" },
+                { "optionId": "o2", "text": "21 ans" },
+                { "optionId": "o3", "text": "31 ans" },
+                { "optionId": "o4", "text": "30 ans" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Karl writes: J’ai 31 ans.",
+                "fr": "Karl écrit : J’ai 31 ans.",
+                "de": "Karl schreibt: J’ai 31 ans."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-city",
+              "question": "Où habite Karl ?",
+              "options": [
+                { "optionId": "o1", "text": "À Berlin" },
+                { "optionId": "o2", "text": "À Lyon" },
+                { "optionId": "o3", "text": "À Vienne" },
+                { "optionId": "o4", "text": "À Munich" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "J’habite à Berlin: Karl lives in Berlin.",
+                "fr": "Karl écrit : j’habite à Berlin.",
+                "de": "J’habite à Berlin: Karl wohnt in Berlin."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-job",
+              "question": "Quel est le métier de Karl ?",
+              "options": [
+                { "optionId": "o1", "text": "Infirmier" },
+                { "optionId": "o2", "text": "Professeur de musique" },
+                { "optionId": "o3", "text": "Serveur" },
+                { "optionId": "o4", "text": "Médecin" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Je suis professeur de musique: Karl is a music teacher.",
+                "fr": "Karl écrit : Je suis professeur de musique.",
+                "de": "Je suis professeur de musique: Karl ist Musiklehrer."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-speak",
+              "statement": "Karl parle allemand et anglais.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Karl writes Je parle allemand et anglais.",
+                "fr": "Vrai : Karl écrit Je parle allemand et anglais.",
+                "de": "Richtig: Karl schreibt Je parle allemand et anglais."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-learn",
+              "question": "Karl apprend quelle langue ?",
+              "options": [
+                { "optionId": "o1", "text": "L’anglais" },
+                { "optionId": "o2", "text": "L’allemand" },
+                { "optionId": "o3", "text": "Le portugais" },
+                { "optionId": "o4", "text": "Le français" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "J’apprends le français: Karl is learning French. He already speaks German and English.",
+                "fr": "Karl écrit J’apprends le français. Il parle déjà allemand et anglais.",
+                "de": "J’apprends le français: Karl lernt Französisch. Deutsch und Englisch spricht er schon."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

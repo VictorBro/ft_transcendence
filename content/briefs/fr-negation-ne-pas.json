@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-negation-ne-pas",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "La négation ne… pas",
+  "objective": {
+    "en": "Make a sentence negative with ne… pas around the verb, and use n' before a vowel or a mute h: je ne parle pas, je n'habite pas.",
+    "fr": "Mettre une phrase à la forme négative avec ne… pas autour du verbe, et n' devant une voyelle ou un h muet : je ne parle pas, je n'habite pas.",
+    "de": "Einen Satz mit ne… pas um das Verb verneinen und n' vor Vokal oder stummem h verwenden: je ne parle pas, je n'habite pas."
+  },
+  "estimatedMinutes": 15,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:10:12.157Z",
+    "inputHashes": { "outline": "078446959aa285cbf75f09d67558dd26db4d3f7725b45d2e27e09f93693ea261" }
+  },
+  "kind": "grammar",
+  "topic": "negation",
+  "scopeBoundaries": {
+    "en": "Covers ne… pas around a present-tense verb and the short form n' before a vowel or a mute h. Excludes pas de after a negation (je n'ai pas de…), other negations (ne… jamais, ne… plus), negative questions and the passé composé.",
+    "fr": "Couvre ne… pas autour d'un verbe au présent et la forme n' devant une voyelle ou un h muet. Exclut pas de après la négation (je n'ai pas de…), les autres négations (ne… jamais, ne… plus), les questions négatives et le passé composé.",
+    "de": "Behandelt ne… pas um ein Verb im Präsens und die Kurzform n' vor Vokal oder stummem h. Ausgeschlossen sind pas de nach der Verneinung (je n'ai pas de…), andere Verneinungen (ne… jamais, ne… plus), verneinte Fragen und das passé composé."
+  },
+  "prerequisites": [
+    {
+      "en": "The present tense of être and of -er verbs",
+      "fr": "Le présent d'être et des verbes en -er",
+      "de": "Das Präsens von être und der Verben auf -er"
+    },
+    {
+      "en": "Subject pronouns: je, tu, il, elle, nous, vous, ils, elles",
+      "fr": "Les pronoms sujets : je, tu, il, elle, nous, vous, ils, elles",
+      "de": "Die Subjektpronomen: je, tu, il, elle, nous, vous, ils, elles"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-ne-pas",
+      "summary": {
+        "en": "Put ne before the conjugated verb and pas after it: je ne parle pas.",
+        "fr": "Mets ne devant le verbe conjugué et pas après : je ne parle pas.",
+        "de": "Setze ne vor das konjugierte Verb und pas dahinter: je ne parle pas."
+      }
+    },
+    {
+      "id": "rule-elision",
+      "summary": {
+        "en": "Before a vowel or a mute h, ne becomes n': je n'aime pas, je n'habite pas.",
+        "fr": "Devant une voyelle ou un h muet, ne devient n' : je n'aime pas, je n'habite pas.",
+        "de": "Vor einem Vokal oder stummen h wird ne zu n': je n'aime pas, je n'habite pas."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-ne-pas",
+      "title": {
+        "en": "ne… pas around the verb",
+        "fr": "ne… pas autour du verbe",
+        "de": "ne… pas um das Verb"
+      },
+      "ruleIds": ["rule-ne-pas"],
+      "explanationPlan": {
+        "en": "Show that ne goes before the conjugated verb and pas after it, with affirmative and negative pairs. Mention that ne is often dropped in speech but always written here.",
+        "fr": "Montrer que ne se place devant le verbe conjugué et pas après, avec des paires affirmatif/négatif. Signaler qu'on oublie souvent ne à l'oral, mais qu'on l'écrit toujours ici.",
+        "de": "Zeigen, dass ne vor dem konjugierten Verb und pas dahinter steht, mit Paaren bejaht/verneint. Erwähnen, dass ne mündlich oft wegfällt, hier aber immer geschrieben wird."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Je ne parle pas allemand.",
+          "translation": { "en": "I don't speak German.", "de": "Ich spreche kein Deutsch." }
+        },
+        {
+          "text": "Il ne travaille pas à Paris.",
+          "translation": { "en": "He doesn't work in Paris.", "de": "Er arbeitet nicht in Paris." }
+        },
+        {
+          "text": "Nous ne sommes pas en retard.",
+          "translation": { "en": "We aren't late.", "de": "Wir sind nicht zu spät." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not use non before the verb: je ne parle pas, not je non parle.",
+          "fr": "N'utilise pas non devant le verbe : je ne parle pas, et non je non parle.",
+          "de": "Verwende nicht non vor dem Verb: je ne parle pas, nicht je non parle."
+        },
+        {
+          "en": "In writing, do not forget ne: je ne parle pas, not je parle pas.",
+          "fr": "À l'écrit, n'oublie pas ne : je ne parle pas, et non je parle pas.",
+          "de": "Vergiss ne beim Schreiben nicht: je ne parle pas, nicht je parle pas."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-np-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-ne-pas"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-np-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-ne-pas"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-np-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-ne-pas"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-elision",
+      "title": {
+        "en": "n' before a vowel or a mute h",
+        "fr": "n' devant une voyelle ou un h muet",
+        "de": "n' vor Vokal oder stummem h"
+      },
+      "ruleIds": ["rule-elision"],
+      "explanationPlan": {
+        "en": "Explain that ne becomes n' before a verb starting with a vowel or a mute h (aimer, être, habiter), and stays ne before a consonant.",
+        "fr": "Expliquer que ne devient n' devant un verbe qui commence par une voyelle ou un h muet (aimer, être, habiter), et reste ne devant une consonne.",
+        "de": "Erklären, dass ne vor einem Verb mit Vokal oder stummem h am Anfang zu n' wird (aimer, être, habiter) und vor einem Konsonanten ne bleibt."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Je n'habite pas à Paris.",
+          "translation": { "en": "I don't live in Paris.", "de": "Ich wohne nicht in Paris." }
+        },
+        {
+          "text": "Elle n'aime pas le thé.",
+          "translation": { "en": "She doesn't like tea.", "de": "Sie mag keinen Tee." }
+        },
+        {
+          "text": "Vous n'êtes pas en retard.",
+          "translation": { "en": "You aren't late.", "de": "Ihr seid nicht zu spät." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not write ne before a vowel: je n'aime pas, not je ne aime pas.",
+          "fr": "N'écris pas ne devant une voyelle : je n'aime pas, et non je ne aime pas.",
+          "de": "Schreib nicht ne vor einem Vokal: je n'aime pas, nicht je ne aime pas."
+        },
+        {
+          "en": "A mute h works like a vowel: je n'habite pas.",
+          "fr": "Un h muet fonctionne comme une voyelle : je n'habite pas.",
+          "de": "Ein stummes h zählt wie ein Vokal: je n'habite pas."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-el-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-elision"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-el-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-elision"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-el-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-elision"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 5,
+        "ruleIds": ["rule-ne-pas", "rule-elision"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-gaps",
+        "type": "grammar_gap_typing",
+        "itemCount": 6,
+        "ruleIds": ["rule-ne-pas", "rule-elision"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

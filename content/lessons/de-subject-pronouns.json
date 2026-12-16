@@ -249,7 +249,7 @@
             {
               "type": "grammar_gap_typing",
               "itemId": "ex-sg-typing-3",
-              "before": "Das Hotel in Zürich?",
+              "before": "Das Hotel ist in Zürich.",
               "after": "heißt Alpenblick.",
               "accepted": { "answers": ["Es"] },
               "hint": {
@@ -267,7 +267,7 @@
             {
               "type": "grammar_gap_typing",
               "itemId": "ex-sg-typing-4",
-              "before": "Lena?",
+              "before": "Das ist Lena.",
               "after": "wohnt in Hamburg.",
               "accepted": { "answers": ["Sie"] },
               "hint": { "en": "for a woman", "fr": "pour une femme", "de": "für eine Frau" },
@@ -303,20 +303,23 @@
               "itemId": "ex-sg-spot-1",
               "tokens": [
                 { "tokenId": "t-1", "text": "Anna" },
-                { "tokenId": "t-2", "text": "?" },
-                { "tokenId": "t-3", "text": "Er" },
-                { "tokenId": "t-4", "text": "wohnt" },
-                { "tokenId": "t-5", "text": "in" },
-                { "tokenId": "t-6", "text": "Bonn" },
-                { "tokenId": "t-7", "text": "." }
+                { "tokenId": "t-2", "text": "ist" },
+                { "tokenId": "t-3", "text": "eine" },
+                { "tokenId": "t-4", "text": "Frau" },
+                { "tokenId": "t-5", "text": "." },
+                { "tokenId": "t-6", "text": "Er" },
+                { "tokenId": "t-7", "text": "wohnt" },
+                { "tokenId": "t-8", "text": "in" },
+                { "tokenId": "t-9", "text": "Bonn" },
+                { "tokenId": "t-10", "text": "." }
               ],
-              "faultyTokenId": "t-3",
+              "faultyTokenId": "t-6",
               "correction": { "mode": "type", "accepted": { "answers": ["Sie"] }, "choices": [] },
               "ruleIds": ["r-singular"],
               "answerExplanation": {
                 "en": "Anna is a woman: she is sie, not er.",
                 "fr": "Anna est une femme : elle se dit sie, pas er.",
-                "de": "Anna ist eine Frau: Sie heißt sie, nicht er."
+                "de": "Anna ist eine Frau: Das Pronomen ist sie, nicht er."
               }
             },
             {
@@ -324,14 +327,17 @@
               "itemId": "ex-sg-spot-2",
               "tokens": [
                 { "tokenId": "t-1", "text": "Peter" },
-                { "tokenId": "t-2", "text": "?" },
-                { "tokenId": "t-3", "text": "Sie" },
-                { "tokenId": "t-4", "text": "kommt" },
-                { "tokenId": "t-5", "text": "aus" },
-                { "tokenId": "t-6", "text": "Wien" },
-                { "tokenId": "t-7", "text": "." }
+                { "tokenId": "t-2", "text": "ist" },
+                { "tokenId": "t-3", "text": "ein" },
+                { "tokenId": "t-4", "text": "Mann" },
+                { "tokenId": "t-5", "text": "." },
+                { "tokenId": "t-6", "text": "Sie" },
+                { "tokenId": "t-7", "text": "kommt" },
+                { "tokenId": "t-8", "text": "aus" },
+                { "tokenId": "t-9", "text": "Wien" },
+                { "tokenId": "t-10", "text": "." }
               ],
-              "faultyTokenId": "t-3",
+              "faultyTokenId": "t-6",
               "correction": {
                 "mode": "select",
                 "accepted": { "answers": ["Er"] },
@@ -341,7 +347,7 @@
               "answerExplanation": {
                 "en": "Peter is a man: he is er, not sie.",
                 "fr": "Peter est un homme : il se dit er, pas sie.",
-                "de": "Peter ist ein Mann: Er heißt er, nicht sie."
+                "de": "Peter ist ein Mann: Das Pronomen ist er, nicht sie."
               }
             },
             {
@@ -350,19 +356,24 @@
               "tokens": [
                 { "tokenId": "t-1", "text": "Lena" },
                 { "tokenId": "t-2", "text": "," },
-                { "tokenId": "t-3", "text": "wohnst" },
-                { "tokenId": "t-4", "text": "ich" },
-                { "tokenId": "t-5", "text": "in" },
-                { "tokenId": "t-6", "text": "Bonn" },
-                { "tokenId": "t-7", "text": "?" }
+                { "tokenId": "t-3", "text": "wo" },
+                { "tokenId": "t-4", "text": "wohnst" },
+                { "tokenId": "t-5", "text": "ich" },
+                { "tokenId": "t-6", "text": "?" },
+                { "tokenId": "t-7", "text": "–" },
+                { "tokenId": "t-8", "text": "Ich" },
+                { "tokenId": "t-9", "text": "wohne" },
+                { "tokenId": "t-10", "text": "in" },
+                { "tokenId": "t-11", "text": "Bonn" },
+                { "tokenId": "t-12", "text": "." }
               ],
-              "faultyTokenId": "t-4",
+              "faultyTokenId": "t-5",
               "correction": { "mode": "type", "accepted": { "answers": ["du"] }, "choices": [] },
               "ruleIds": ["r-singular"],
               "answerExplanation": {
-                "en": "You talk to Lena: du, not ich. The ending -st goes with du.",
-                "fr": "Tu parles à Lena : du, pas ich. La terminaison -st va avec du.",
-                "de": "Du sprichst mit Lena: du, nicht ich. Die Endung -st gehört zu du."
+                "en": "You ask Lena where she lives, and she answers Ich wohne …: du, not ich. The ending -st goes with du.",
+                "fr": "Tu demandes à Lena où elle habite, et elle répond Ich wohne … : du, pas ich. La terminaison -st va avec du.",
+                "de": "Du fragst Lena, wo sie wohnt, und sie antwortet Ich wohne …: du, nicht ich. Die Endung -st gehört zu du."
               }
             }
           ]
@@ -653,7 +664,7 @@
             {
               "type": "grammar_gap_typing",
               "itemId": "ex-pl-typing-2",
-              "before": "Paul und Eva?",
+              "before": "Das sind Paul und Eva.",
               "after": "wohnen in Zürich.",
               "accepted": { "answers": ["Sie"] },
               "hint": {
@@ -1086,7 +1097,7 @@
             {
               "type": "grammar_gap_typing",
               "itemId": "exam-pronouns-4",
-              "before": "Hallo Mia und Tom! Wo wohnt",
+              "before": "Hallo, Mia und Tom! Wo wohnt",
               "after": "?",
               "accepted": { "answers": ["ihr"] },
               "hint": null,

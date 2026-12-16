@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 2,
+  "id": "de-yes-no-questions",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ja-Nein-Fragen",
+  "objective": {
+    "en": "Ask yes/no questions with the verb in position 1 and answer them with ja or nein: Wohnst du in Berlin? Ja, ich wohne in Berlin.",
+    "fr": "Poser des questions fermées avec le verbe en position 1 et y répondre par ja ou nein : Wohnst du in Berlin? Ja, ich wohne in Berlin.",
+    "de": "Ja-Nein-Fragen mit dem Verb auf Position 1 bilden und mit ja oder nein antworten: Wohnst du in Berlin? Ja, ich wohne in Berlin."
+  },
+  "estimatedMinutes": 14,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:02:09.928Z",
+    "inputHashes": { "outline": "c21b923550f3059ed54c1344d2c839ead4add4c8d37a6cf25df044e6638a631b" }
+  },
+  "kind": "grammar",
+  "topic": "syntax_and_sentence_structure",
+  "scopeBoundaries": {
+    "en": "Covers yes/no questions in the present tense with the verb in position 1, and short or full answers with ja or nein. Excludes W-questions, negative questions and doch, modal verbs and separable verbs.",
+    "fr": "Couvre les questions fermées au présent avec le verbe en position 1, et les réponses courtes ou complètes avec ja ou nein. Exclut les questions avec W, les questions négatives et doch, les verbes de modalité et les verbes séparables.",
+    "de": "Behandelt Ja-Nein-Fragen im Präsens mit dem Verb auf Position 1 und kurze oder ganze Antworten mit ja oder nein. Ausgeschlossen sind W-Fragen, verneinte Fragen und doch, Modalverben und trennbare Verben."
+  },
+  "prerequisites": [
+    {
+      "en": "Present tense of regular verbs: ich wohne, du wohnst, Sie wohnen",
+      "fr": "Le présent des verbes réguliers : ich wohne, du wohnst, Sie wohnen",
+      "de": "Präsens der regelmäßigen Verben: ich wohne, du wohnst, Sie wohnen"
+    },
+    {
+      "en": "The verb sein in the present: ich bin, du bist, Sie sind",
+      "fr": "Le verbe sein au présent : ich bin, du bist, Sie sind",
+      "de": "Das Verb sein im Präsens: ich bin, du bist, Sie sind"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-verb-first",
+      "summary": {
+        "en": "In a yes/no question the conjugated verb is in position 1, followed by the subject: Wohnst du in Berlin?",
+        "fr": "Dans une question fermée, le verbe conjugué est en position 1, suivi du sujet : Wohnst du in Berlin?",
+        "de": "In einer Ja-Nein-Frage steht das konjugierte Verb auf Position 1, danach das Subjekt: Wohnst du in Berlin?"
+      }
+    },
+    {
+      "id": "rule-answer-ja-nein",
+      "summary": {
+        "en": "The answer starts with Ja or Nein and a comma; a full answer is a statement with the verb in position 2: Ja, ich wohne in Berlin.",
+        "fr": "La réponse commence par Ja ou Nein et une virgule ; une réponse complète est une phrase affirmative avec le verbe en position 2 : Ja, ich wohne in Berlin.",
+        "de": "Die Antwort beginnt mit Ja oder Nein und einem Komma; eine ganze Antwort ist ein Aussagesatz mit dem Verb auf Position 2: Ja, ich wohne in Berlin."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-question",
+      "title": {
+        "en": "Questions: the verb comes first",
+        "fr": "La question : le verbe en premier",
+        "de": "Die Frage: das Verb auf Position 1"
+      },
+      "ruleIds": ["rule-verb-first"],
+      "explanationPlan": {
+        "en": "Show that a yes/no question puts the conjugated verb first and the subject second, compared with a statement (verb in position 2). Show du and Sie questions, and the question mark with rising intonation.",
+        "fr": "Montrer que la question fermée met le verbe conjugué en premier et le sujet en second, comparé à la phrase affirmative (verbe en position 2). Montrer des questions avec du et Sie, le point d'interrogation et l'intonation montante.",
+        "de": "Zeigen, dass die Ja-Nein-Frage das konjugierte Verb an den Anfang stellt und das Subjekt danach, im Vergleich zum Aussagesatz (Verb auf Position 2). Fragen mit du und Sie, Fragezeichen und steigende Intonation zeigen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Wohnst du in Berlin?",
+          "translation": { "en": "Do you live in Berlin?", "fr": "Tu habites à Berlin ?" }
+        },
+        {
+          "text": "Sprechen Sie Englisch?",
+          "translation": { "en": "Do you speak English?", "fr": "Vous parlez anglais ?" }
+        },
+        {
+          "text": "Kommt Anna aus Spanien?",
+          "translation": { "en": "Is Anna from Spain?", "fr": "Est-ce qu'Anna vient d'Espagne ?" }
+        },
+        {
+          "text": "Bist du müde?",
+          "translation": { "en": "Are you tired?", "fr": "Tu es fatigué ?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Keep the verb ending that matches the subject: Kommst du, not Kommen du.",
+          "fr": "Garde la terminaison du verbe qui correspond au sujet : Kommst du, et non Kommen du.",
+          "de": "Behalte die Verbendung, die zum Subjekt passt: Kommst du, nicht Kommen du."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-q-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-verb-first"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-q-order",
+          "type": "grammar_word_order",
+          "itemCount": 5,
+          "ruleIds": ["rule-verb-first"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-q-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-verb-first"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-answer",
+      "title": {
+        "en": "Answering with ja or nein",
+        "fr": "Répondre par ja ou nein",
+        "de": "Mit ja oder nein antworten"
+      },
+      "ruleIds": ["rule-answer-ja-nein"],
+      "explanationPlan": {
+        "en": "Teach answers with Ja or Nein and a comma: short answers (Ja, ein bisschen.) and full answers where a normal statement follows with the verb in position 2. Show that the verb changes with the person (du wohnst → ich wohne) and that Ja and Nein do not take position 1.",
+        "fr": "Enseigner les réponses avec Ja ou Nein et une virgule : réponses courtes (Ja, ein bisschen.) et réponses complètes où suit une phrase affirmative avec le verbe en position 2. Montrer que le verbe change avec la personne (du wohnst → ich wohne) et que Ja et Nein n'occupent pas la position 1.",
+        "de": "Antworten mit Ja oder Nein und Komma vermitteln: kurze Antworten (Ja, ein bisschen.) und ganze Antworten, in denen ein Aussagesatz mit dem Verb auf Position 2 folgt. Zeigen, dass sich das Verb mit der Person ändert (du wohnst → ich wohne) und dass Ja und Nein nicht Position 1 besetzen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Sprechen Sie Englisch? – Ja, ein bisschen.",
+          "translation": {
+            "en": "Do you speak English? – Yes, a little.",
+            "fr": "Vous parlez anglais ? – Oui, un peu."
+          }
+        },
+        {
+          "text": "Wohnst du in Berlin? – Ja, ich wohne in Berlin.",
+          "translation": {
+            "en": "Do you live in Berlin? – Yes, I live in Berlin.",
+            "fr": "Tu habites à Berlin ? – Oui, j'habite à Berlin."
+          }
+        },
+        {
+          "text": "Kommen Sie aus Polen? – Nein, ich komme aus Tschechien.",
+          "translation": {
+            "en": "Are you from Poland? – No, I'm from the Czech Republic.",
+            "fr": "Vous venez de Pologne ? – Non, je viens de la République tchèque."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "In the answer, use the verb form of the person who answers: Ja, ich wohne, not Ja, ich wohnst.",
+          "fr": "Dans la réponse, utilise la forme du verbe de la personne qui répond : Ja, ich wohne, et non Ja, ich wohnst.",
+          "de": "In der Antwort steht die Verbform der Person, die antwortet: Ja, ich wohne, nicht Ja, ich wohnst."
+        },
+        {
+          "en": "Ja and Nein are followed by a comma and do not take position 1: Ja, ich komme aus Polen.",
+          "fr": "Ja et Nein sont suivis d'une virgule et n'occupent pas la position 1 : Ja, ich komme aus Polen.",
+          "de": "Nach Ja und Nein steht ein Komma, und sie besetzen nicht Position 1: Ja, ich komme aus Polen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-a-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-answer-ja-nein"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-a-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-answer-ja-nein"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-a-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-answer-ja-nein"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-questions",
+        "type": "grammar_word_order",
+        "itemCount": 5,
+        "ruleIds": ["rule-verb-first"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-answers",
+        "type": "grammar_gap_typing",
+        "itemCount": 6,
+        "ruleIds": ["rule-verb-first", "rule-answer-ja-nein"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 140
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

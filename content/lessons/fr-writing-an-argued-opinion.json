@@ -1,0 +1,1430 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-writing-an-argued-opinion",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Rédiger un avis argumenté",
+  "objective": {
+    "en": "Write a short argued opinion for a forum or a newspaper: a hook, a thesis, two illustrated arguments, a concession and a conclusion that opens the debate.",
+    "fr": "Écrire un court texte argumenté pour un forum ou un journal : accroche, thèse, deux arguments illustrés, concession et conclusion qui ouvre le débat.",
+    "de": "Einen kurzen Meinungstext für ein Forum oder eine Zeitung schreiben: Aufhänger, These, zwei belegte Argumente, ein Zugeständnis und ein Schluss, der die Debatte öffnet."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:56:18.275Z",
+    "inputHashes": {
+      "outline": "8b7689bc15993e7de23ee1ba3e37a6dcb44393fee54abeac80da93d640f41120",
+      "brief": "435a2f7fbfa41611ce632a2f02dfb5fa19532e7d0d30ef13f10531478f40a335"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["accroche", "these", "concession"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "qui-na-jamais",
+                "a-mes-yeux",
+                "prenons-lexemple",
+                "qui-plus-est",
+                "il-est-vrai-que",
+                "quen-pensez-vous"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "redactrice",
+                  "text": "Bonjour ! J’ai lu votre brouillon. Comment commencez-vous votre tribune ?",
+                  "translation": {
+                    "en": "Hello! I have read your draft. How do you begin your opinion piece?",
+                    "de": "Guten Tag! Ich habe Ihren Entwurf gelesen. Wie beginnen Sie Ihren Meinungsbeitrag?"
+                  },
+                  "note": {
+                    "en": "The editor asks about the first line of the text.",
+                    "fr": "La rédactrice demande quelle est la première phrase du texte.",
+                    "de": "Die Redakteurin fragt nach dem ersten Satz des Textes."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "auteur",
+                  "text": "Par une question : qui n’a jamais toussé derrière un bus en plein centre ?",
+                  "translation": {
+                    "en": "With a question: who has never coughed behind a bus right in the town centre?",
+                    "de": "Mit einer Frage: Wer hat nicht schon einmal mitten in der Stadt hinter einem Bus gehustet?"
+                  },
+                  "note": {
+                    "en": "Qui n’a jamais + past participle: every reader feels concerned.",
+                    "fr": "Qui n’a jamais + participe passé : chaque lecteur se sent concerné.",
+                    "de": "Qui n’a jamais + Partizip Perfekt: Jeder Leser fühlt sich angesprochen."
+                  },
+                  "expressionIds": ["qui-na-jamais"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "redactrice",
+                  "text": "Bonne accroche. Et votre thèse, où l’annoncez-vous ?",
+                  "translation": {
+                    "en": "Good hook. And your thesis, where do you state it?",
+                    "de": "Guter Aufhänger. Und Ihre These, wo kündigen Sie sie an?"
+                  },
+                  "note": {
+                    "en": "The thesis comes early, just after the hook.",
+                    "fr": "La thèse vient tôt, juste après l’accroche.",
+                    "de": "Die These kommt früh, gleich nach dem Aufhänger."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "auteur",
+                  "text": "Juste après : « À mes yeux, le centre-ville doit devenir piéton. »",
+                  "translation": {
+                    "en": "Right after: ‘In my view, the town centre must become pedestrian.’",
+                    "de": "Direkt danach: „In meinen Augen muss die Innenstadt autofrei werden.“"
+                  },
+                  "note": {
+                    "en": "À mes yeux announces a personal, clear position.",
+                    "fr": "À mes yeux annonce une position personnelle et claire.",
+                    "de": "À mes yeux kündigt eine persönliche, klare Position an."
+                  },
+                  "expressionIds": ["a-mes-yeux"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "redactrice",
+                  "text": "Il vous faut des arguments concrets. Vous avez des exemples ?",
+                  "translation": {
+                    "en": "You need concrete arguments. Do you have examples?",
+                    "de": "Sie brauchen konkrete Argumente. Haben Sie Beispiele?"
+                  },
+                  "note": {
+                    "en": "An argument convinces better with an example.",
+                    "fr": "Un argument convainc mieux avec un exemple.",
+                    "de": "Ein Argument überzeugt besser mit einem Beispiel."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "auteur",
+                  "text": "Oui. Prenons l’exemple de Pontevedra, en Espagne : le centre y est piéton depuis plus de vingt ans.",
+                  "translation": {
+                    "en": "Yes. Take the example of Pontevedra, in Spain: its centre has been pedestrian for more than twenty years.",
+                    "de": "Ja. Nehmen wir zum Beispiel Pontevedra in Spanien: Dort ist die Innenstadt seit über zwanzig Jahren autofrei."
+                  },
+                  "note": {
+                    "en": "Prenons l’exemple de + a real case illustrates the argument.",
+                    "fr": "Prenons l’exemple de + un cas réel illustre l’argument.",
+                    "de": "Prenons l’exemple de + ein echter Fall belegt das Argument."
+                  },
+                  "expressionIds": ["prenons-lexemple"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "redactrice",
+                  "text": "Très bien. Et votre deuxième argument ?",
+                  "translation": {
+                    "en": "Very good. And your second argument?",
+                    "de": "Sehr gut. Und Ihr zweites Argument?"
+                  },
+                  "note": {
+                    "en": "The text needs two arguments.",
+                    "fr": "Le texte a besoin de deux arguments.",
+                    "de": "Der Text braucht zwei Argumente."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "auteur",
+                  "text": "Qui plus est, les commerces du centre attireraient davantage de promeneurs.",
+                  "translation": {
+                    "en": "What is more, the shops in the centre would attract more people out for a stroll.",
+                    "de": "Darüber hinaus würden die Geschäfte in der Innenstadt mehr Spaziergänger anziehen."
+                  },
+                  "note": {
+                    "en": "Qui plus est adds the second argument, in a formal register.",
+                    "fr": "Qui plus est ajoute le second argument, dans un registre soutenu.",
+                    "de": "Qui plus est fügt das zweite Argument hinzu, in gehobener Sprache."
+                  },
+                  "expressionIds": ["qui-plus-est"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "redactrice",
+                  "text": "Attention : un texte sans concession paraît partial.",
+                  "translation": {
+                    "en": "Be careful: a text without a concession seems biased.",
+                    "de": "Vorsicht: Ein Text ohne Zugeständnis wirkt parteiisch."
+                  },
+                  "note": {
+                    "en": "Granting a point makes you more credible.",
+                    "fr": "Accorder un point te rend plus crédible.",
+                    "de": "Einen Punkt einzuräumen macht dich glaubwürdiger."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "auteur",
+                  "text": "J’y ai pensé : il est vrai que les livraisons deviendraient plus compliquées.",
+                  "translation": {
+                    "en": "I have thought of that: it is true that deliveries would become more complicated.",
+                    "de": "Daran habe ich gedacht: Es stimmt zwar, dass Lieferungen komplizierter würden."
+                  },
+                  "note": {
+                    "en": "Il est vrai que grants a point to the other side.",
+                    "fr": "Il est vrai que accorde un point au camp adverse.",
+                    "de": "Il est vrai que räumt der Gegenseite einen Punkt ein."
+                  },
+                  "expressionIds": ["il-est-vrai-que"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "redactrice",
+                  "text": "Parfait. Et pour conclure ?",
+                  "translation": {
+                    "en": "Perfect. And to conclude?",
+                    "de": "Perfekt. Und zum Schluss?"
+                  },
+                  "note": {
+                    "en": "The conclusion is the last part of the text.",
+                    "fr": "La conclusion est la dernière partie du texte.",
+                    "de": "Der Schluss ist der letzte Teil des Textes."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "auteur",
+                  "text": "Je m’adresse aux lecteurs : et vous, qu’en pensez-vous ?",
+                  "translation": {
+                    "en": "I speak to the readers: and what do you think?",
+                    "de": "Ich wende mich an die Leser: Und was meinen Sie dazu?"
+                  },
+                  "note": {
+                    "en": "A final question opens the debate with the readers.",
+                    "fr": "Une question finale ouvre le débat avec les lecteurs.",
+                    "de": "Eine Schlussfrage öffnet die Debatte mit den Lesern."
+                  },
+                  "expressionIds": ["quen-pensez-vous"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "qui-na-jamais",
+                  "answerExplanation": {
+                    "en": "A hook: a question every reader answers with ‘me’.",
+                    "fr": "Une accroche : une question à laquelle chaque lecteur répond « moi ».",
+                    "de": "Ein Aufhänger: eine Frage, auf die jeder Leser „ich“ antwortet."
+                  }
+                },
+                {
+                  "id": "a-mes-yeux",
+                  "answerExplanation": {
+                    "en": "Announces your thesis: your personal position.",
+                    "fr": "Annonce ta thèse : ta position personnelle.",
+                    "de": "Kündigt deine These an: deine persönliche Position."
+                  }
+                },
+                {
+                  "id": "prenons-lexemple",
+                  "answerExplanation": {
+                    "en": "Illustrates an argument with a concrete case.",
+                    "fr": "Illustre un argument par un cas concret.",
+                    "de": "Belegt ein Argument mit einem konkreten Fall."
+                  }
+                },
+                {
+                  "id": "qui-plus-est",
+                  "answerExplanation": {
+                    "en": "Adds a second argument, in a formal register.",
+                    "fr": "Ajoute un second argument, dans un registre soutenu.",
+                    "de": "Fügt ein zweites Argument hinzu, in gehobener Sprache."
+                  }
+                },
+                {
+                  "id": "il-est-vrai-que",
+                  "answerExplanation": {
+                    "en": "Grants a point to the other side.",
+                    "fr": "Accorde un point au camp adverse.",
+                    "de": "Räumt der Gegenseite einen Punkt ein."
+                  }
+                },
+                {
+                  "id": "quen-pensez-vous",
+                  "answerExplanation": {
+                    "en": "Ends the text by inviting the readers to react.",
+                    "fr": "Termine le texte en invitant les lecteurs à réagir.",
+                    "de": "Beendet den Text und lädt die Leser zum Reagieren ein."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "accroche",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une accroche.",
+                    "fr": "Nom féminin : une accroche.",
+                    "de": "Feminines Nomen: une accroche."
+                  }
+                },
+                {
+                  "id": "these",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une thèse.",
+                    "fr": "Nom féminin : une thèse.",
+                    "de": "Feminines Nomen: une thèse."
+                  }
+                },
+                {
+                  "id": "concession",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une concession.",
+                    "fr": "Nom féminin : une concession.",
+                    "de": "Feminines Nomen: une concession."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["accroche", "these", "concession"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "qui-na-jamais",
+              "context": {
+                "roleId": "redactrice",
+                "text": "Il faut une accroche qui parle à tous les lecteurs."
+              },
+              "roleId": "auteur",
+              "before": "",
+              "after": "cherché une place de parking pendant vingt minutes ?",
+              "choiceExpressionIds": [
+                "qui-na-jamais",
+                "a-mes-yeux",
+                "qui-plus-est",
+                "il-est-vrai-que"
+              ],
+              "answerExplanation": {
+                "en": "Only Qui n’a jamais can be followed by a past participle (cherché).",
+                "fr": "Seul Qui n’a jamais peut être suivi d’un participe passé (cherché).",
+                "de": "Nur auf Qui n’a jamais kann ein Partizip Perfekt (cherché) folgen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "a-mes-yeux",
+              "context": {
+                "roleId": "redactrice",
+                "text": "Quelle est votre thèse, en une phrase ?"
+              },
+              "roleId": "auteur",
+              "before": "",
+              "after": ", les écrans n’ont rien à faire à l’école primaire.",
+              "choiceExpressionIds": [
+                "a-mes-yeux",
+                "qui-na-jamais",
+                "prenons-lexemple",
+                "quen-pensez-vous"
+              ],
+              "answerExplanation": {
+                "en": "The thesis is a personal position: À mes yeux + a full sentence.",
+                "fr": "La thèse est une position personnelle : À mes yeux + une phrase complète.",
+                "de": "Die These ist eine persönliche Position: À mes yeux + ein ganzer Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "prenons-lexemple",
+              "context": {
+                "roleId": "redactrice",
+                "text": "Votre argument manque d’illustration."
+              },
+              "roleId": "auteur",
+              "before": "Vous avez raison.",
+              "after": "la Finlande, où l’école commence à sept ans.",
+              "choiceExpressionIds": [
+                "prenons-lexemple",
+                "a-mes-yeux",
+                "il-est-vrai-que",
+                "qui-plus-est"
+              ],
+              "answerExplanation": {
+                "en": "After the gap there is only a noun, no verb: Prenons l’exemple de + a country.",
+                "fr": "Après le trou, il n’y a qu’un nom, sans verbe : Prenons l’exemple de + un pays.",
+                "de": "Nach der Lücke steht nur ein Nomen ohne Verb: Prenons l’exemple de + ein Land."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "qui-plus-est",
+              "context": {
+                "roleId": "redactrice",
+                "text": "Un seul argument, c’est un peu court."
+              },
+              "roleId": "auteur",
+              "before": "J’en ajoute un second.",
+              "after": ", le vélo coûte bien moins cher que la voiture.",
+              "choiceExpressionIds": [
+                "qui-plus-est",
+                "qui-na-jamais",
+                "prenons-lexemple",
+                "quen-pensez-vous"
+              ],
+              "answerExplanation": {
+                "en": "Qui plus est introduces the second argument, a full sentence.",
+                "fr": "Qui plus est introduit le second argument, une phrase complète.",
+                "de": "Qui plus est leitet das zweite Argument ein, einen ganzen Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "il-est-vrai-que",
+              "context": {
+                "roleId": "redactrice",
+                "text": "Votre texte ne concède rien à l’autre camp."
+              },
+              "roleId": "auteur",
+              "before": "D’accord, j’ajoute une concession :",
+              "after": "le vélo n’est pas pratique sous la pluie.",
+              "choiceExpressionIds": [
+                "il-est-vrai-que",
+                "qui-na-jamais",
+                "prenons-lexemple",
+                "quen-pensez-vous"
+              ],
+              "answerExplanation": {
+                "en": "The concession grants a point: Il est vrai que + a full sentence.",
+                "fr": "La concession accorde un point : Il est vrai que + une phrase complète.",
+                "de": "Das Zugeständnis räumt einen Punkt ein: Il est vrai que + ein ganzer Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "quen-pensez-vous",
+              "context": {
+                "roleId": "redactrice",
+                "text": "Comment terminez-vous pour lancer la discussion ?"
+              },
+              "roleId": "auteur",
+              "before": "Par une question aux lecteurs :",
+              "after": "",
+              "choiceExpressionIds": [
+                "quen-pensez-vous",
+                "a-mes-yeux",
+                "qui-plus-est",
+                "il-est-vrai-que"
+              ],
+              "answerExplanation": {
+                "en": "Only a complete question can end the text and open the debate.",
+                "fr": "Seule une question complète peut terminer le texte et ouvrir le débat.",
+                "de": "Nur eine vollständige Frage kann den Text beenden und die Debatte öffnen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "qui-na-jamais",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Qui" },
+                { "tokenId": "t2", "text": "n’a jamais" },
+                { "tokenId": "t3", "text": "rêvé" },
+                { "tokenId": "t4", "text": "d’une ville sans voitures" },
+                { "tokenId": "t5", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Qui n’a jamais, then the past participle, then the rest.",
+                "fr": "Qui n’a jamais, puis le participe passé, puis la suite.",
+                "de": "Qui n’a jamais, dann das Partizip Perfekt, dann der Rest."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "a-mes-yeux",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "À mes yeux," },
+                { "tokenId": "t2", "text": "le télétravail" },
+                { "tokenId": "t3", "text": "devrait rester" },
+                { "tokenId": "t4", "text": "un choix." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "À mes yeux opens the sentence, then the thesis.",
+                "fr": "À mes yeux ouvre la phrase, puis vient la thèse.",
+                "de": "À mes yeux eröffnet den Satz, dann folgt die These."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "prenons-lexemple",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Prenons" },
+                { "tokenId": "t2", "text": "l’exemple" },
+                { "tokenId": "t3", "text": "de Strasbourg" },
+                { "tokenId": "t4", "text": "et de ses pistes cyclables." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Prenons l’exemple de + the town that illustrates the argument.",
+                "fr": "Prenons l’exemple de + la ville qui illustre l’argument.",
+                "de": "Prenons l’exemple de + die Stadt, die das Argument belegt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "qui-plus-est",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Qui plus est," },
+                { "tokenId": "t2", "text": "les transports en commun" },
+                { "tokenId": "t3", "text": "sont souvent" },
+                { "tokenId": "t4", "text": "saturés." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Qui plus est comes first and adds the new argument.",
+                "fr": "Qui plus est vient en tête et ajoute le nouvel argument.",
+                "de": "Qui plus est steht am Anfang und fügt das neue Argument hinzu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "il-est-vrai-que",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il est vrai que" },
+                { "tokenId": "t2", "text": "le projet" },
+                { "tokenId": "t3", "text": "coûte cher," },
+                { "tokenId": "t4", "text": "mais il sera rentable à long terme." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The concession first, then the answer with mais.",
+                "fr": "D’abord la concession, puis la réponse avec mais.",
+                "de": "Zuerst das Zugeständnis, dann die Antwort mit mais."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "quen-pensez-vous",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Et vous," },
+                { "tokenId": "t2", "text": "qu’en" },
+                { "tokenId": "t3", "text": "pensez-vous" },
+                { "tokenId": "t4", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Et vous, then the question with en before the inverted verb.",
+                "fr": "Et vous, puis la question avec en devant le verbe inversé.",
+                "de": "Et vous, dann die Frage mit en vor dem umgestellten Verb."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "qui-na-jamais",
+              "context": {
+                "roleId": "redactrice",
+                "text": "Il me faut une première phrase qui accroche."
+              },
+              "roleId": "auteur",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Qui n’a jamais perdu une heure dans les embouteillages ?"
+                },
+                { "optionId": "o2", "text": "Et vous, qu’en pensez-vous ?" },
+                { "optionId": "o3", "text": "Il est vrai que c’est compliqué." },
+                { "optionId": "o4", "text": "Qui plus est, c’est cher." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "A hook is a question every reader recognises: Qui n’a jamais…",
+                "fr": "Une accroche est une question où chaque lecteur se reconnaît : Qui n’a jamais…",
+                "de": "Ein Aufhänger ist eine Frage, in der sich jeder Leser wiedererkennt: Qui n’a jamais…"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "a-mes-yeux",
+              "context": {
+                "roleId": "redactrice",
+                "text": "Résumez votre position en une phrase."
+              },
+              "roleId": "auteur",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "À mes yeux, la gratuité des transports est une nécessité."
+                },
+                { "optionId": "o2", "text": "Prenons l’exemple de Montpellier." },
+                { "optionId": "o3", "text": "Qui n’a jamais pris le bus ?" },
+                { "optionId": "o4", "text": "Et vous, qu’en pensez-vous ?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "A position is a thesis: À mes yeux + what you defend.",
+                "fr": "Une position, c’est une thèse : À mes yeux + ce que tu défends.",
+                "de": "Eine Position ist eine These: À mes yeux + was du verteidigst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "prenons-lexemple",
+              "context": {
+                "roleId": "redactrice",
+                "text": "Cet argument mériterait un exemple concret."
+              },
+              "roleId": "auteur",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Prenons l’exemple de Dunkerque, où le bus est gratuit depuis 2018."
+                },
+                { "optionId": "o2", "text": "À mes yeux, c’est évident." },
+                { "optionId": "o3", "text": "Et vous, qu’en pensez-vous ?" },
+                { "optionId": "o4", "text": "Qui n’a jamais attendu un bus ?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The editor wants a concrete case: Prenons l’exemple de + a town.",
+                "fr": "La rédactrice veut un cas concret : Prenons l’exemple de + une ville.",
+                "de": "Die Redakteurin will einen konkreten Fall: Prenons l’exemple de + eine Stadt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "qui-plus-est",
+              "context": { "roleId": "redactrice", "text": "Vous avez un autre argument ?" },
+              "roleId": "auteur",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Oui. Qui plus est, les bus gratuits réduisent la circulation."
+                },
+                { "optionId": "o2", "text": "Il est vrai que vous avez raison." },
+                { "optionId": "o3", "text": "Qui n’a jamais pris le train ?" },
+                { "optionId": "o4", "text": "Et vous, qu’en pensez-vous ?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Another argument is added with Qui plus est.",
+                "fr": "On ajoute un autre argument avec Qui plus est.",
+                "de": "Ein weiteres Argument fügt man mit Qui plus est hinzu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "il-est-vrai-que",
+              "context": {
+                "roleId": "redactrice",
+                "text": "N’oubliez pas les objections de vos adversaires."
+              },
+              "roleId": "auteur",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "D’accord. Il est vrai que la gratuité a un coût pour la ville."
+                },
+                { "optionId": "o2", "text": "Qui plus est, j’ai raison." },
+                { "optionId": "o3", "text": "Prenons l’exemple de mon quartier." },
+                { "optionId": "o4", "text": "Qui n’a jamais pris le bus ?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Answering an objection starts with a concession: Il est vrai que…",
+                "fr": "Répondre à une objection commence par une concession : Il est vrai que…",
+                "de": "Auf einen Einwand antwortet man zuerst mit einem Zugeständnis: Il est vrai que…"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "quen-pensez-vous",
+              "context": {
+                "roleId": "redactrice",
+                "text": "Comment allez-vous inviter les lecteurs à réagir ?"
+              },
+              "roleId": "auteur",
+              "options": [
+                { "optionId": "o1", "text": "Je finis par : et vous, qu’en pensez-vous ?" },
+                { "optionId": "o2", "text": "Je finis par : qui plus est, c’est gratuit." },
+                { "optionId": "o3", "text": "Je finis par : il est vrai que c’est cher." },
+                { "optionId": "o4", "text": "Je finis par : prenons l’exemple de Dunkerque." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Only a question to the readers invites them to react.",
+                "fr": "Seule une question aux lecteurs les invite à réagir.",
+                "de": "Nur eine Frage an die Leser lädt sie zum Reagieren ein."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 45,
+          "timeLimitS": 68,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-accroche",
+              "wordId": "accroche",
+              "prompt": { "en": "hook", "de": "Aufhänger" },
+              "accepted": { "answers": ["une accroche"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une accroche.",
+                "fr": "Nom féminin : une accroche.",
+                "de": "Feminines Nomen: une accroche."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-these",
+              "wordId": "these",
+              "prompt": { "en": "thesis", "de": "These" },
+              "accepted": { "answers": ["une thèse"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une thèse, with an accent grave on the e.",
+                "fr": "Nom féminin : une thèse, avec un accent grave sur le e.",
+                "de": "Feminines Nomen: une thèse, mit einem accent grave auf dem e."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-concession",
+              "wordId": "concession",
+              "prompt": { "en": "concession", "de": "Zugeständnis" },
+              "accepted": { "answers": ["une concession"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une concession.",
+                "fr": "Nom féminin : une concession.",
+                "de": "Feminines Nomen: une concession."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "qui-na-jamais",
+              "context": {
+                "roleId": "redactrice",
+                "text": "Commencez par une accroche, s’il vous plaît."
+              },
+              "roleId": "auteur",
+              "tokens": [
+                { "tokenId": "t1", "text": "Qui" },
+                { "tokenId": "t2", "text": "n’a jamais" },
+                { "tokenId": "t3", "text": "vu" },
+                { "tokenId": "t4", "text": "un élève" },
+                { "tokenId": "t5", "text": "consulter son téléphone en classe" },
+                { "tokenId": "t6", "text": "?" },
+                { "tokenId": "t7", "text": "n’est jamais" }
+              ],
+              "distractorTokenIds": ["t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Voir takes avoir in the passé composé: Qui n’a jamais vu…",
+                "fr": "Voir se conjugue avec avoir au passé composé : Qui n’a jamais vu…",
+                "de": "Voir bildet das passé composé mit avoir: Qui n’a jamais vu…"
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "a-mes-yeux",
+              "context": { "roleId": "redactrice", "text": "Et votre thèse ?" },
+              "roleId": "auteur",
+              "tokens": [
+                { "tokenId": "t1", "text": "À mes yeux," },
+                { "tokenId": "t2", "text": "le portable" },
+                { "tokenId": "t3", "text": "n’a pas sa place" },
+                { "tokenId": "t4", "text": "en classe." },
+                { "tokenId": "t5", "text": "À mon yeux," }
+              ],
+              "distractorTokenIds": ["t5"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Yeux is plural, so the possessive is mes: À mes yeux.",
+                "fr": "Yeux est au pluriel, donc le possessif est mes : À mes yeux.",
+                "de": "Yeux steht im Plural, also heißt das Possessiv mes: À mes yeux."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "prenons-lexemple",
+              "context": {
+                "roleId": "redactrice",
+                "text": "Un exemple rendrait votre argument plus solide."
+              },
+              "roleId": "auteur",
+              "tokens": [
+                { "tokenId": "t1", "text": "Prenons" },
+                { "tokenId": "t2", "text": "l’exemple" },
+                { "tokenId": "t3", "text": "de" },
+                { "tokenId": "t4", "text": "la France," },
+                { "tokenId": "t5", "text": "qui a interdit le portable au collège en 2018." },
+                { "tokenId": "t6", "text": "du" }
+              ],
+              "distractorTokenIds": ["t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "De + la stays de la; du is only for de + le.",
+                "fr": "De + la reste de la ; du remplace seulement de + le.",
+                "de": "De + la bleibt de la; du steht nur für de + le."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "il-est-vrai-que",
+              "context": {
+                "roleId": "redactrice",
+                "text": "Vos adversaires parleront de la sécurité des élèves."
+              },
+              "roleId": "auteur",
+              "tokens": [
+                { "tokenId": "t1", "text": "Il est vrai que" },
+                { "tokenId": "t2", "text": "les parents" },
+                { "tokenId": "t3", "text": "veulent pouvoir joindre" },
+                { "tokenId": "t4", "text": "leurs enfants," },
+                { "tokenId": "t5", "text": "mais un appel au secrétariat suffit." },
+                { "tokenId": "t6", "text": "Il est vrai qu’" }
+              ],
+              "distractorTokenIds": ["t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Que becomes qu’ only before a vowel; les starts with a consonant.",
+                "fr": "Que devient qu’ seulement devant une voyelle ; les commence par une consonne.",
+                "de": "Que wird nur vor einem Vokal zu qu’; les beginnt mit einem Konsonanten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "redactrice",
+                  "before": "Alors, où en est votre tribune sur les portables ?",
+                  "translation": {
+                    "en": "So, how is your opinion piece on mobile phones coming along?",
+                    "de": "Und, wie weit ist Ihr Meinungsbeitrag über Handys?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "auteur",
+                  "before": "Presque finie. Ma thèse est claire ;",
+                  "translation": {
+                    "en": "Almost finished. My thesis is clear; in my view, they should be banned at the lycée (upper secondary school) too.",
+                    "de": "Fast fertig. Meine These ist klar; in meinen Augen sollte man sie auch in der Oberstufe (lycée) verbieten."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "a-mes-yeux",
+                    "accepted": {
+                      "answers": [
+                        "à mes yeux",
+                        "à mon avis",
+                        "selon moi",
+                        "pour moi",
+                        "d’après moi",
+                        "à mon sens",
+                        "de mon point de vue"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The thesis is a personal position: à mes yeux.",
+                      "fr": "La thèse est une position personnelle : à mes yeux.",
+                      "de": "Die These ist eine persönliche Position: à mes yeux."
+                    }
+                  },
+                  "after": ", il faut les interdire au lycée aussi."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "redactrice",
+                  "before": "Et vos arguments ?",
+                  "translation": { "en": "And your arguments?", "de": "Und Ihre Argumente?" },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "auteur",
+                  "before": "D’abord, les élèves se concentrent mieux.",
+                  "translation": {
+                    "en": "First, pupils concentrate better. What is more, break time becomes a moment for talking again.",
+                    "de": "Erstens konzentrieren sich die Schüler besser. Darüber hinaus wird die Pause wieder zu einem Moment des Austauschs."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "qui-plus-est",
+                    "accepted": {
+                      "answers": [
+                        "Qui plus est",
+                        "De plus",
+                        "En outre",
+                        "Ensuite",
+                        "Par ailleurs",
+                        "De surcroît"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The second argument is added with Qui plus est.",
+                      "fr": "Le second argument s’ajoute avec Qui plus est.",
+                      "de": "Das zweite Argument kommt mit Qui plus est hinzu."
+                    }
+                  },
+                  "after": ", la récréation redevient un moment d’échange."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "redactrice",
+                  "before": "Et la concession ?",
+                  "translation": { "en": "And the concession?", "de": "Und das Zugeständnis?" },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "auteur",
+                  "before": "J’écris :",
+                  "translation": {
+                    "en": "I write: it is true that some parents worry about safety.",
+                    "de": "Ich schreibe: Es stimmt zwar, dass sich manche Eltern um die Sicherheit sorgen."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "il-est-vrai-que",
+                    "accepted": {
+                      "answers": [
+                        "il est vrai que",
+                        "Il est vrai que",
+                        "c’est vrai que",
+                        "C’est vrai que",
+                        "c'est vrai que",
+                        "C'est vrai que"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The concession grants a point: il est vrai que.",
+                      "fr": "La concession accorde un point : il est vrai que.",
+                      "de": "Das Zugeständnis räumt einen Punkt ein: il est vrai que."
+                    }
+                  },
+                  "after": "certains parents s’inquiètent pour la sécurité."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "redactrice",
+                  "before": "Bien. Et la conclusion ?",
+                  "translation": {
+                    "en": "Good. And the conclusion?",
+                    "de": "Gut. Und der Schluss?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "auteur",
+                  "before": "Une question aux lecteurs :",
+                  "translation": {
+                    "en": "A question for the readers: and what do you think?",
+                    "de": "Eine Frage an die Leser: Und was meinen Sie dazu?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "quen-pensez-vous",
+                    "accepted": {
+                      "answers": [
+                        "et vous, qu’en pensez-vous",
+                        "Et vous, qu’en pensez-vous",
+                        "Et vous, qu’en pensez-vous ?",
+                        "qu’en pensez-vous",
+                        "Qu’en pensez-vous"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The conclusion opens the debate: et vous, qu’en pensez-vous ?",
+                      "fr": "La conclusion ouvre le débat : et vous, qu’en pensez-vous ?",
+                      "de": "Der Schluss öffnet die Debatte: et vous, qu’en pensez-vous ?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "redactrice",
+                  "before": "Parfait. Je la publie dans l’édition de lundi.",
+                  "translation": {
+                    "en": "Perfect. I will publish it in Monday’s edition.",
+                    "de": "Perfekt. Ich veröffentliche ihn in der Montagsausgabe."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "auteur",
+                  "before": "Merci beaucoup ! J’ai hâte de lire les réactions.",
+                  "translation": {
+                    "en": "Thank you very much! I can’t wait to read the reactions.",
+                    "de": "Vielen Dank! Ich freue mich darauf, die Reaktionen zu lesen."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

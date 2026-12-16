@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-a-short-biography",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire une courte biographie",
+  "objective": {
+    "en": "Read the short biography of a French singer and put the stages of her life in order with their dates.",
+    "fr": "Lire la courte biographie d’une chanteuse française et remettre dans l’ordre les étapes de sa vie avec leur date.",
+    "de": "Die kurze Biografie einer französischen Sängerin lesen und die Etappen ihres Lebens mit ihren Daten ordnen."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:11:49.543Z",
+    "inputHashes": {
+      "outline": "59f51c930e174f56d552ec941ad619a6fc1cc8cb7f735a90e45f0a09fec49724",
+      "brief": "fe79054009fd5be76884606188f543c6dc59099675621bf8815e0fb1c9559aec"
+    }
+  },
+  "kind": "reading",
+  "theme": "personal_identification",
+  "genre": "profile",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Claire Morel, chanteuse",
+      "meta": ["Musique"],
+      "paragraphs": [
+        "Claire Morel est née en 1975 à Marseille. Mais elle a grandi à Lille, dans le nord de la France, avec ses parents et ses deux frères. Son père était professeur de piano.",
+        "En 1993, elle a déménagé à Paris pour faire des études de musique. Pendant ses études, elle a chanté le soir dans des petits cafés.",
+        "En 2001, elle a sorti son premier album, « Lumière du nord ». Le disque a eu beaucoup de succès et, en 2002, elle a fait sa première tournée en France.",
+        "Aujourd’hui, Claire Morel habite à Bordeaux avec son mari et sa fille. Elle a sorti six albums et elle chante toujours !"
+      ],
+      "highlights": [
+        { "keywordId": "est-nee", "text": "est née" },
+        { "keywordId": "a-grandi", "text": "a grandi" },
+        { "keywordId": "a-demenage", "text": "a déménagé" },
+        { "keywordId": "premier-album", "text": "premier album" },
+        { "keywordId": "tournee", "text": "tournée" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Marc Lefèvre",
+      "meta": [],
+      "paragraphs": [
+        "Marc Lefèvre est né en 1982 à Nantes. Il a grandi à la campagne, près de Lyon. À seize ans, il a appris la guitare.",
+        "En 2004, il a déménagé à Bruxelles. Il a sorti son premier album en 2008 et il a fait une grande tournée en Europe en 2010. Aujourd’hui, il habite à Montréal."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["est-nee", "a-grandi", "a-demenage", "premier-album", "tournee"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["est-nee", "a-grandi", "a-demenage", "premier-album", "tournee"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 95,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 75
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "Quel genre de texte est-ce ?",
+              "options": [
+                { "optionId": "o1", "text": "La biographie d’une chanteuse" },
+                { "optionId": "o2", "text": "Une lettre de Claire à sa fille" },
+                { "optionId": "o3", "text": "Une publicité pour un concert" },
+                { "optionId": "o4", "text": "Une interview de son mari" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The text tells the stages of Claire Morel’s life with dates (est née en 1975, a grandi à Lille…): it is a biography.",
+                "fr": "Le texte raconte les étapes de la vie de Claire Morel avec des dates (est née en 1975, a grandi à Lille…) : c’est une biographie.",
+                "de": "Der Text erzählt die Etappen von Claire Morels Leben mit Daten (est née en 1975, a grandi à Lille…): Es ist eine Biografie."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-born",
+              "question": "En quelle année Claire Morel est-elle née ?",
+              "options": [
+                { "optionId": "o1", "text": "En 1993" },
+                { "optionId": "o2", "text": "En 1975" },
+                { "optionId": "o3", "text": "En 2001" },
+                { "optionId": "o4", "text": "En 2002" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Claire Morel est née en 1975. 1993 is when she moved to Paris, 2001 her first album.",
+                "fr": "Claire Morel est née en 1975. En 1993, elle a déménagé à Paris ; en 2001, c’est le premier album.",
+                "de": "Claire Morel est née en 1975. 1993 ist sie nach Paris gezogen, 2001 kam ihr erstes Album heraus."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-grew-up",
+              "question": "Dans quelle ville a-t-elle grandi ?",
+              "options": [
+                { "optionId": "o1", "text": "À Marseille" },
+                { "optionId": "o2", "text": "À Paris" },
+                { "optionId": "o3", "text": "À Lille" },
+                { "optionId": "o4", "text": "À Bordeaux" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She was born in Marseille, but elle a grandi à Lille. She lives in Bordeaux today.",
+                "fr": "Elle est née à Marseille, mais elle a grandi à Lille. Aujourd’hui, elle habite à Bordeaux.",
+                "de": "Sie ist in Marseille geboren, aber elle a grandi à Lille. Heute wohnt sie in Bordeaux."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-paris",
+              "statement": "Claire est allée à Paris pour faire des études de musique.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: elle a déménagé à Paris pour faire des études de musique.",
+                "fr": "Vrai : elle a déménagé à Paris pour faire des études de musique.",
+                "de": "Richtig: elle a déménagé à Paris pour faire des études de musique."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-album",
+              "question": "En quelle année a-t-elle sorti son premier album ?",
+              "options": [
+                { "optionId": "o1", "text": "En 2002" },
+                { "optionId": "o2", "text": "En 1993" },
+                { "optionId": "o3", "text": "En 1975" },
+                { "optionId": "o4", "text": "En 2001" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "En 2001, elle a sorti son premier album. 2002 is the year of her first tour.",
+                "fr": "En 2001, elle a sorti son premier album. 2002, c’est l’année de sa première tournée.",
+                "de": "En 2001, elle a sorti son premier album. 2002 ist das Jahr ihrer ersten Tournee."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the stages of Claire’s life in order, from first to last.",
+            "fr": "Remets les étapes de la vie de Claire dans l’ordre, de la première à la dernière.",
+            "de": "Bring die Etappen von Claires Leben in die richtige Reihenfolge, von der ersten bis zur letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Elle a déménagé à Paris en 1993." },
+                { "pieceId": "p5", "text": "Elle a fait sa première tournée en 2002." },
+                { "pieceId": "p1", "text": "Elle est née à Marseille en 1975." },
+                { "pieceId": "p4", "text": "Elle a sorti son premier album en 2001." },
+                { "pieceId": "p2", "text": "Elle a grandi à Lille." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Born in Marseille in 1975, then childhood in Lille, then the move to Paris in 1993, the first album in 2001 and the first tour in 2002.",
+                "fr": "Née à Marseille en 1975, puis l’enfance à Lille, puis le déménagement à Paris en 1993, le premier album en 2001 et la première tournée en 2002.",
+                "de": "1975 in Marseille geboren, dann die Kindheit in Lille, dann 1993 der Umzug nach Paris, 2001 das erste Album und 2002 die erste Tournee."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 139,
+          "timeLimitS": 210,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-born",
+              "question": "Dans quelle ville Marc Lefèvre est-il né ?",
+              "options": [
+                { "optionId": "o1", "text": "À Lyon" },
+                { "optionId": "o2", "text": "À Bruxelles" },
+                { "optionId": "o3", "text": "À Nantes" },
+                { "optionId": "o4", "text": "À Montréal" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Marc Lefèvre est né en 1982 à Nantes. He grew up near Lyon.",
+                "fr": "Marc Lefèvre est né en 1982 à Nantes. Il a grandi près de Lyon.",
+                "de": "Marc Lefèvre est né en 1982 à Nantes. Aufgewachsen ist er bei Lyon."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-guitar",
+              "statement": "Marc a appris la guitare à seize ans.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: À seize ans, il a appris la guitare.",
+                "fr": "Vrai : À seize ans, il a appris la guitare.",
+                "de": "Richtig: À seize ans, il a appris la guitare."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-move",
+              "question": "En quelle année a-t-il déménagé à Bruxelles ?",
+              "options": [
+                { "optionId": "o1", "text": "En 2008" },
+                { "optionId": "o2", "text": "En 2004" },
+                { "optionId": "o3", "text": "En 1982" },
+                { "optionId": "o4", "text": "En 2010" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "En 2004, il a déménagé à Bruxelles.",
+                "fr": "En 2004, il a déménagé à Bruxelles.",
+                "de": "En 2004, il a déménagé à Bruxelles."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-album",
+              "statement": "Son premier album est sorti en 2010.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: his first album came out in 2008. In 2010, he went on a big tour in Europe.",
+                "fr": "Faux : son premier album est sorti en 2008. En 2010, il a fait une grande tournée en Europe.",
+                "de": "Falsch: Sein erstes Album ist 2008 herausgekommen. 2010 hat er eine große Tournee in Europa gemacht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-now",
+              "question": "Où habite-t-il aujourd’hui ?",
+              "options": [
+                { "optionId": "o1", "text": "À Montréal" },
+                { "optionId": "o2", "text": "À Lyon" },
+                { "optionId": "o3", "text": "À Bruxelles" },
+                { "optionId": "o4", "text": "À Nantes" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Aujourd’hui, il habite à Montréal. He lived in Brussels from 2004.",
+                "fr": "Aujourd’hui, il habite à Montréal. Bruxelles, c’est la ville de 2004.",
+                "de": "Aujourd’hui, il habite à Montréal. Nach Brüssel ist er 2004 gezogen."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

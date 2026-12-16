@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-flat-ads",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Wohnungsanzeigen lesen",
+  "objective": {
+    "en": "Understand flat ads with abbreviations such as 2 ZKB, 60 qm, KM, NK, EBK and ab sofort, and compare flats by rent, size and location.",
+    "fr": "Comprendre des annonces de logement avec des abréviations comme 2 ZKB, 60 qm, KM, NK, EBK et ab sofort, et comparer des appartements selon le loyer, la taille et le quartier.",
+    "de": "Wohnungsanzeigen mit Abkürzungen wie 2 ZKB, 60 qm, KM, NK, EBK und ab sofort verstehen und Wohnungen nach Miete, Größe und Lage vergleichen."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:28:01.176Z",
+    "inputHashes": { "outline": "5cdc1cdb1a8787e210c0644ac143a367fbb5b7a3038c3deab0259a6f1a3bf2a1" }
+  },
+  "kind": "reading",
+  "theme": "house_and_home",
+  "genre": "classified_ad",
+  "situation": {
+    "en": "Three landlords advertise flats to rent in the small ads of a Freiburg weekly paper. People looking for a flat read them.",
+    "fr": "Trois propriétaires proposent des appartements à louer dans les petites annonces d’un hebdomadaire de Fribourg-en-Brisgau. Les personnes qui cherchent un logement les lisent.",
+    "de": "Drei Vermieter bieten in den Kleinanzeigen eines Freiburger Wochenblatts Mietwohnungen an. Wer eine Wohnung sucht, liest sie."
+  },
+  "readerTask": {
+    "en": "Decode the abbreviations and compare the flats by rent, size and location.",
+    "fr": "Décoder les abréviations et comparer les appartements selon le loyer, la taille et le quartier.",
+    "de": "Die Abkürzungen entschlüsseln und die Wohnungen nach Miete, Größe und Lage vergleichen."
+  },
+  "keywords": [
+    {
+      "id": "zkb",
+      "term": "ZKB",
+      "translations": {
+        "en": ["rooms, kitchen, bathroom"],
+        "fr": ["pièces, cuisine, salle de bains"]
+      },
+      "explanation": {
+        "en": "Short for Zimmer, Küche, Bad. The number before it counts the rooms: 2 ZKB is two rooms plus a kitchen and a bathroom.",
+        "fr": "Abréviation de Zimmer, Küche, Bad. Le chiffre devant compte les pièces : 2 ZKB, c’est deux pièces, plus une cuisine et une salle de bains.",
+        "de": "Kurz für Zimmer, Küche, Bad. Die Zahl davor nennt die Zimmer: 2 ZKB sind zwei Zimmer plus Küche und Bad."
+      }
+    },
+    {
+      "id": "qm",
+      "term": "qm",
+      "translations": { "en": ["square metres"], "fr": ["mètres carrés"] },
+      "explanation": {
+        "en": "Short for Quadratmeter: the size of the flat. You also see it written m².",
+        "fr": "Abréviation de Quadratmeter : la surface de l’appartement. On l’écrit aussi m².",
+        "de": "Kurz für Quadratmeter: die Größe der Wohnung. Man schreibt auch m²."
+      }
+    },
+    {
+      "id": "km",
+      "term": "KM",
+      "translations": { "en": ["basic rent"], "fr": ["loyer hors charges"] },
+      "explanation": {
+        "en": "Short for Kaltmiete: the rent without heating and other costs. The NK come on top.",
+        "fr": "Abréviation de Kaltmiete : le loyer sans le chauffage ni les autres frais. Les NK s’ajoutent.",
+        "de": "Kurz für Kaltmiete: die Miete ohne Heizung und andere Kosten. Die NK kommen dazu."
+      }
+    },
+    {
+      "id": "nk",
+      "term": "NK",
+      "translations": { "en": ["service charges", "bills"], "fr": ["charges"] },
+      "explanation": {
+        "en": "Short for Nebenkosten: heating, water, rubbish collection… KM + NK is what you pay each month.",
+        "fr": "Abréviation de Nebenkosten : chauffage, eau, ordures… KM + NK, c’est ce que tu paies chaque mois.",
+        "de": "Kurz für Nebenkosten: Heizung, Wasser, Müllabfuhr … KM + NK ist das, was du jeden Monat zahlst."
+      }
+    },
+    {
+      "id": "ebk",
+      "term": "EBK",
+      "translations": { "en": ["fitted kitchen"], "fr": ["cuisine équipée"] },
+      "explanation": {
+        "en": "Short for Einbauküche: the kitchen already has cupboards, a cooker and a sink. Keine EBK: you bring your own.",
+        "fr": "Abréviation de Einbauküche : la cuisine a déjà des placards, une cuisinière et un évier. Keine EBK : tu apportes la tienne.",
+        "de": "Kurz für Einbauküche: Die Küche hat schon Schränke, Herd und Spüle. Keine EBK: Du bringst deine eigene mit."
+      }
+    },
+    {
+      "id": "ab-sofort",
+      "term": "ab sofort",
+      "translations": {
+        "en": ["from now on", "available now"],
+        "fr": ["dès maintenant", "libre immédiatement"]
+      },
+      "explanation": {
+        "en": "From now: you can move in straight away. Ab 1. Dezember means from 1 December.",
+        "fr": "À partir de maintenant : tu peux emménager tout de suite. Ab 1. Dezember veut dire à partir du 1er décembre.",
+        "de": "Ab jetzt: Du kannst sofort einziehen. Ab 1. Dezember heißt: erst vom 1. Dezember an."
+      }
+    }
+  ],
+  "documents": {
+    "main": {
+      "targetWords": 88,
+      "contents": {
+        "en": "Three small ads in a Freiburg weekly: a bright 2 ZKB, 60 qm, by the Münsterplatz, KM 820 €, NK 150 €, EBK, free ab sofort; a 1 ZKB, 35 qm, in Haslach, 15 minutes by tram, KM 480 €, NK 90 €, no EBK, from 1 December; a 3 ZKB, 85 qm, quiet, in the Wiehre, KM 1,250 €, NK 200 €, EBK, from 1 November.",
+        "fr": "Trois petites annonces d’un hebdomadaire de Fribourg : un 2 ZKB lumineux de 60 qm près du Münsterplatz, KM 820 €, NK 150 €, EBK, libre ab sofort ; un 1 ZKB de 35 qm à Haslach, à 15 minutes en tram, KM 480 €, NK 90 €, sans EBK, libre au 1er décembre ; un 3 ZKB de 85 qm au calme dans la Wiehre, KM 1 250 €, NK 200 €, EBK, libre au 1er novembre.",
+        "de": "Drei Kleinanzeigen in einem Freiburger Wochenblatt: helle 2 ZKB, 60 qm, am Münsterplatz, KM 820 €, NK 150 €, EBK, ab sofort frei; 1 ZKB, 35 qm, in Haslach, 15 Minuten mit der Straßenbahn, KM 480 €, NK 90 €, keine EBK, ab 1. Dezember; 3 ZKB, 85 qm, ruhig in der Wiehre, KM 1.250 €, NK 200 €, EBK, ab 1. November."
+      }
+    },
+    "exam": {
+      "targetWords": 51,
+      "contents": {
+        "en": "Two flat ads in Leipzig: a 2 ZKB, 55 qm, in the Südvorstadt, KM 560 €, NK 140 €, EBK, free ab sofort; a 3 ZKB, 70 qm, in Grünau, 25 minutes by tram, KM 520 €, NK 180 €, no EBK, from 1 January. With NK, both cost 700 €.",
+        "fr": "Deux annonces de logement à Leipzig : un 2 ZKB de 55 qm dans la Südvorstadt, KM 560 €, NK 140 €, EBK, libre ab sofort ; un 3 ZKB de 70 qm à Grünau, à 25 minutes en tram, KM 520 €, NK 180 €, sans EBK, libre au 1er janvier. Charges comprises, les deux coûtent 700 €.",
+        "de": "Zwei Wohnungsanzeigen aus Leipzig: 2 ZKB, 55 qm, in der Südvorstadt, KM 560 €, NK 140 €, EBK, ab sofort frei; 3 ZKB, 70 qm, in Grünau, 25 Minuten mit der Straßenbahn, KM 520 €, NK 180 €, keine EBK, ab 1. Januar. Mit NK kosten beide 700 €."
+      }
+    }
+  },
+  "skim": { "focus": "genre" },
+  "detailQuestions": [
+    {
+      "id": "q-cheap",
+      "type": "reading_choice",
+      "focus": {
+        "en": "Which flat has the lowest basic rent",
+        "fr": "Quel appartement a le loyer hors charges le plus bas",
+        "de": "Welche Wohnung die niedrigste Kaltmiete hat"
+      }
+    },
+    {
+      "id": "q-size",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The size of the flat in the Wiehre",
+        "fr": "La surface de l’appartement dans la Wiehre",
+        "de": "Die Größe der Wohnung in der Wiehre"
+      }
+    },
+    {
+      "id": "q-tram",
+      "type": "reading_choice",
+      "focus": {
+        "en": "How to get from Haslach to the centre",
+        "fr": "Comment aller de Haslach au centre",
+        "de": "Wie man von Haslach ins Zentrum kommt"
+      }
+    },
+    {
+      "id": "q-kitchen",
+      "type": "reading_true_false",
+      "focus": {
+        "en": "Whether the flat in Haslach has a fitted kitchen",
+        "fr": "Si l’appartement de Haslach a une cuisine équipée",
+        "de": "Ob die Wohnung in Haslach eine Einbauküche hat"
+      }
+    }
+  ],
+  "exam": { "types": ["reading_choice", "reading_true_false"] },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

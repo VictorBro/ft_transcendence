@@ -35,13 +35,14 @@ test('the level complete card starts the next level', async ({
   freshLearner: page,
   browserName,
 }) => {
-  // Some three hundred pages through the API, which allows a learner 100
-  // requests a minute: minutes of waiting, and no engine in the path.
+  // Some six hundred pages through the API (24 ready A1 lessons), which
+  // allows a learner 100 requests a minute: minutes of waiting, and no
+  // engine in the path.
   test.skip(
     browserName !== 'chromium',
     'API play: the engine adds nothing, the rate limit minutes',
   );
-  test.setTimeout(6 * 60_000);
+  test.setTimeout(12 * 60_000);
   const lang = ONBOARDED_COURSE.lang;
   await placeCourse(page, { lang, level: 'A1', dailyGoal: 10 });
 

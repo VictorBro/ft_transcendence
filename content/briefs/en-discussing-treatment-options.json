@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 2,
+  "id": "en-discussing-treatment-options",
+  "lang": "en",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Discussing treatment options",
+  "objective": {
+    "en": "Ask a doctor about treatment options, risks, side effects and alternatives, and what would happen without treatment.",
+    "fr": "Interroger un médecin sur les traitements possibles, les risques, les effets secondaires et les alternatives, et sur ce qui se passerait sans traitement.",
+    "de": "Einen Arzt nach Behandlungsmöglichkeiten, Risiken, Nebenwirkungen und Alternativen fragen und danach, was ohne Behandlung passieren würde."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:48:58.261Z",
+    "inputHashes": { "outline": "e12147ad277b202bf32f2929037c0c04043b2c5123d2ccd69795a5588204a725" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "A patient discusses a recommended operation with her doctor.",
+    "fr": "Une patiente parle avec son médecin d’une opération qu’il lui conseille.",
+    "de": "Eine Patientin bespricht mit ihrem Arzt eine Operation, die er ihr empfiehlt."
+  },
+  "coverageNotes": {
+    "en": "Hearing the choices and asking for advice (What are my options?, What would you recommend?), risks and side effects (What are the risks?, Are there any side effects?), alternatives and saying no (Is there an alternative?, What would happen if I didn’t …?, with the second conditional).",
+    "fr": "Connaître les choix et demander conseil (What are my options?, What would you recommend?), les risques et les effets secondaires (What are the risks?, Are there any side effects?), les alternatives et le refus (Is there an alternative?, What would happen if I didn’t …?, avec le conditionnel en if + prétérit).",
+    "de": "Die Möglichkeiten erfahren und um Rat bitten (What are my options?, What would you recommend?), Risiken und Nebenwirkungen (What are the risks?, Are there any side effects?), Alternativen und Ablehnen (Is there an alternative?, What would happen if I didn’t …?, mit dem Konditional if + Past Simple)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "doctor",
+      "label": "the doctor",
+      "translation": { "fr": "le médecin", "de": "der Arzt" }
+    },
+    {
+      "id": "patient",
+      "label": "the patient",
+      "translation": { "fr": "la patiente", "de": "die Patientin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "options",
+      "text": "What are my options?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Quelles sont mes options ?"],
+        "de": ["Welche Möglichkeiten habe ich?"]
+      },
+      "explanation": {
+        "en": "A general question to hear all the possible treatments before you decide.",
+        "fr": "Une question générale pour connaître tous les traitements possibles avant de décider.",
+        "de": "Eine allgemeine Frage, um alle möglichen Behandlungen zu hören, bevor du entscheidest."
+      },
+      "example": {
+        "text": "Doctor, what are my options now?",
+        "translation": {
+          "fr": "Docteur, quelles sont mes options maintenant ?",
+          "de": "Herr Doktor, welche Möglichkeiten habe ich jetzt?"
+        }
+      }
+    },
+    {
+      "id": "risks",
+      "text": "What are the risks?",
+      "openEnd": false,
+      "translations": { "fr": ["Quels sont les risques ?"], "de": ["Welche Risiken gibt es?"] },
+      "explanation": {
+        "en": "Asks what could go wrong. Add of + noun for a specific treatment: the risks of surgery.",
+        "fr": "Pour demander ce qui pourrait mal se passer. Ajoute of + nom pour un traitement précis : the risks of surgery.",
+        "de": "Fragt, was schiefgehen könnte. Mit of + Nomen nennst du eine bestimmte Behandlung: the risks of surgery."
+      },
+      "example": {
+        "text": "What are the risks of this procedure?",
+        "translation": {
+          "fr": "Quels sont les risques de cette intervention ?",
+          "de": "Welche Risiken hat dieser Eingriff?"
+        }
+      }
+    },
+    {
+      "id": "side-effects",
+      "text": "Are there any side effects?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Y a-t-il des effets secondaires ?"],
+        "de": ["Gibt es Nebenwirkungen?"]
+      },
+      "explanation": {
+        "en": "Asks about unwanted effects of a medicine or treatment. The question uses any.",
+        "fr": "Pour demander les effets indésirables d’un médicament ou d’un traitement. La question utilise any.",
+        "de": "Fragt nach unerwünschten Wirkungen eines Medikaments oder einer Behandlung. Die Frage verwendet any."
+      },
+      "example": {
+        "text": "Are there any side effects I should know about?",
+        "translation": {
+          "fr": "Y a-t-il des effets secondaires que je devrais connaître ?",
+          "de": "Gibt es Nebenwirkungen, die ich kennen sollte?"
+        }
+      }
+    },
+    {
+      "id": "alternative",
+      "text": "Is there an alternative?",
+      "openEnd": false,
+      "translations": { "fr": ["Y a-t-il une alternative ?"], "de": ["Gibt es eine Alternative?"] },
+      "explanation": {
+        "en": "Asks whether another treatment is possible. Add to + noun to say what it replaces: an alternative to surgery.",
+        "fr": "Pour demander si un autre traitement est possible. Ajoute to + nom pour dire ce qu’il remplace : an alternative to surgery.",
+        "de": "Fragt, ob eine andere Behandlung möglich ist. Mit to + Nomen sagst du, was sie ersetzt: an alternative to surgery."
+      },
+      "example": {
+        "text": "Is there an alternative to these injections?",
+        "translation": {
+          "fr": "Y a-t-il une alternative à ces injections ?",
+          "de": "Gibt es eine Alternative zu diesen Spritzen?"
+        }
+      }
+    },
+    {
+      "id": "what-would-happen",
+      "text": "What would happen if",
+      "openEnd": true,
+      "translations": { "fr": ["Que se passerait-il si"], "de": ["Was würde passieren, wenn"] },
+      "explanation": {
+        "en": "Asks about an imagined situation: would happen, then if + past simple (if I didn’t…).",
+        "fr": "Pour parler d’une situation imaginée : would happen, puis if + prétérit (if I didn’t…).",
+        "de": "Fragt nach einer gedachten Situation: would happen, dann if + Past Simple (if I didn’t…)."
+      },
+      "example": {
+        "text": "What would happen if I stopped taking the tablets?",
+        "translation": {
+          "fr": "Que se passerait-il si j’arrêtais de prendre les comprimés ?",
+          "de": "Was würde passieren, wenn ich die Tabletten nicht mehr nehmen würde?"
+        }
+      }
+    },
+    {
+      "id": "recommend",
+      "text": "What would you recommend?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Que me conseilleriez-vous ?"],
+        "de": ["Was würden Sie empfehlen?"]
+      },
+      "explanation": {
+        "en": "Asks for the doctor’s advice politely; would makes it softer than What do you recommend?",
+        "fr": "Pour demander poliment le conseil du médecin ; would rend la question plus douce que What do you recommend?",
+        "de": "Bittet höflich um den Rat des Arztes; would macht die Frage weicher als What do you recommend?"
+      },
+      "example": {
+        "text": "If you were me, what would you recommend?",
+        "translation": {
+          "fr": "Si vous étiez à ma place, que me conseilleriez-vous ?",
+          "de": "Was würden Sie an meiner Stelle empfehlen?"
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

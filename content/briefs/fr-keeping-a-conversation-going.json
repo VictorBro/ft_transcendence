@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-keeping-a-conversation-going",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Faire durer la conversation",
+  "objective": {
+    "en": "Keep a conversation going with questions and reactions: show interest, ask for details and get the other person to tell their story.",
+    "fr": "Relancer une conversation par des questions et des réactions : montrer ton intérêt, demander des précisions et faire raconter l’autre.",
+    "de": "Ein Gespräch mit Fragen und Reaktionen am Laufen halten: Interesse zeigen, nachfragen und den anderen erzählen lassen."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T02:37:50.072Z",
+    "inputHashes": { "outline": "1b709b902723194211555f9cb8963345888a1f8bde9dc898dd33390e2b3cb3a2" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "Léa tells her friend Hugo about her weekend; Hugo reacts and asks questions so that she goes on.",
+    "fr": "Léa raconte son week-end à son ami Hugo ; Hugo réagit et pose des questions pour qu’elle continue.",
+    "de": "Léa erzählt ihrem Freund Hugo von ihrem Wochenende; Hugo reagiert und fragt nach, damit sie weitererzählt."
+  },
+  "coverageNotes": {
+    "en": "Five ways to keep a story going: reacting with surprise (Ah bon ?), asking what came next (Et alors ?), asking for a clarification (C’est-à-dire ?), inviting the whole story (Raconte !) and asking how an event went (Et ça s’est passé comment ?). The exclamations of fr-reacting-to-a-story and the filler words of fr-filler-words are left out.",
+    "fr": "Cinq façons de relancer un récit : réagir avec surprise (Ah bon ?), demander la suite (Et alors ?), demander une précision (C’est-à-dire ?), inviter à tout raconter (Raconte !) et demander comment un événement s’est passé (Et ça s’est passé comment ?). Les exclamations de fr-reacting-to-a-story et les petits mots de fr-filler-words ne sont pas traités.",
+    "de": "Fünf Arten, eine Erzählung in Gang zu halten: überrascht reagieren (Ah bon ?), nach der Fortsetzung fragen (Et alors ?), um eine Erklärung bitten (C’est-à-dire ?), zum Erzählen auffordern (Raconte !) und fragen, wie ein Ereignis gelaufen ist (Et ça s’est passé comment ?). Die Ausrufe aus fr-reacting-to-a-story und die Füllwörter aus fr-filler-words sind nicht enthalten."
+  },
+  "prerequisites": [
+    {
+      "en": "The passé composé, to tell and ask about past events.",
+      "fr": "Le passé composé, pour raconter et poser des questions sur le passé.",
+      "de": "Das passé composé, um von Vergangenem zu erzählen und danach zu fragen."
+    }
+  ],
+  "roles": [
+    { "id": "lea", "label": "Léa", "translation": { "en": "Léa", "de": "Léa" } },
+    { "id": "hugo", "label": "Hugo", "translation": { "en": "Hugo", "de": "Hugo" } }
+  ],
+  "expressions": [
+    {
+      "id": "ah-bon",
+      "text": "Ah bon ?",
+      "openEnd": false,
+      "translations": { "en": ["Really?", "Oh really?"], "de": ["Wirklich?", "Ach ja?", "Echt?"] },
+      "explanation": {
+        "en": "Shows surprise or interest at news and invites the other person to go on. Neutral: fine with tu and vous.",
+        "fr": "Montre ta surprise ou ton intérêt pour une nouvelle et invite l’autre à continuer. Neutre : possible avec tu et vous.",
+        "de": "Zeigt Überraschung oder Interesse an einer Neuigkeit und lädt zum Weitererzählen ein. Neutral: mit tu und vous möglich."
+      },
+      "example": {
+        "text": "Ah bon ? Je ne savais pas qu’elle habitait à Lyon.",
+        "translation": {
+          "en": "Really? I didn’t know she lived in Lyon.",
+          "de": "Wirklich? Ich wusste nicht, dass sie in Lyon wohnt."
+        }
+      }
+    },
+    {
+      "id": "et-alors",
+      "text": "Et alors ?",
+      "openEnd": false,
+      "translations": { "en": ["And then?", "And then what?"], "de": ["Und dann?", "Und weiter?"] },
+      "explanation": {
+        "en": "Asks what happened next when a story stops. Careful: said in a sharp tone, it means ‘So what?’.",
+        "fr": "Demande la suite quand une histoire s’arrête. Attention : sur un ton sec, ça veut dire « Et ça change quoi ? ».",
+        "de": "Fragt, wie es weitergeht, wenn eine Geschichte stockt. Vorsicht: in scharfem Ton heißt es „Na und?“."
+      },
+      "example": {
+        "text": "Tu as raté ton train ? Et alors ? Qu’est-ce que tu as fait ?",
+        "translation": {
+          "en": "You missed your train? And then? What did you do?",
+          "de": "Du hast deinen Zug verpasst? Und dann? Was hast du gemacht?"
+        }
+      }
+    },
+    {
+      "id": "cest-a-dire",
+      "text": "C’est-à-dire ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What do you mean?", "Meaning what?"],
+        "de": ["Wie meinst du das?", "Das heißt?"]
+      },
+      "explanation": {
+        "en": "Asks the speaker to explain a vague or surprising word: what do you mean exactly?",
+        "fr": "Demande à l’autre d’expliquer un mot vague ou surprenant : qu’est-ce que tu veux dire exactement ?",
+        "de": "Bittet darum, ein vages oder überraschendes Wort zu erklären: Was meinst du genau?"
+      },
+      "example": {
+        "text": "C’est-à-dire ? Tu peux expliquer ?",
+        "translation": {
+          "en": "Meaning what? Can you explain?",
+          "de": "Wie meinst du das? Kannst du das erklären?"
+        }
+      }
+    },
+    {
+      "id": "raconte",
+      "text": "Raconte !",
+      "openEnd": false,
+      "translations": {
+        "en": ["Tell me!", "Tell me everything!"],
+        "de": ["Erzähl!", "Erzähl mal!"]
+      },
+      "explanation": {
+        "en": "Invites a friend to tell the whole story. Informal, with tu; with vous, say Racontez !",
+        "fr": "Invite un ami à raconter toute l’histoire. Familier, avec tu ; avec vous, on dit Racontez !",
+        "de": "Fordert einen Freund auf, alles zu erzählen. Informell, mit tu; mit vous sagt man Racontez !"
+      },
+      "example": {
+        "text": "Tu es allée à son mariage ? Raconte !",
+        "translation": {
+          "en": "You went to her wedding? Tell me!",
+          "de": "Du warst auf ihrer Hochzeit? Erzähl!"
+        }
+      }
+    },
+    {
+      "id": "ca-sest-passe-comment",
+      "text": "Et ça s’est passé comment ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["And how did it go?"],
+        "de": ["Und wie ist es gelaufen?", "Und wie war es?"]
+      },
+      "explanation": {
+        "en": "Asks how an event went (an exam, a trip, a meeting). Et links the question to what was just said.",
+        "fr": "Demande comment un événement s’est déroulé (un examen, un voyage, une rencontre). Et relie la question à ce qui vient d’être dit.",
+        "de": "Fragt, wie ein Ereignis gelaufen ist (eine Prüfung, eine Reise, ein Treffen). Et knüpft die Frage an das Gesagte an."
+      },
+      "example": {
+        "text": "Tu as passé ton entretien hier ? Et ça s’est passé comment ?",
+        "translation": {
+          "en": "You had your interview yesterday? And how did it go?",
+          "de": "Du hattest gestern dein Vorstellungsgespräch? Und wie ist es gelaufen?"
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

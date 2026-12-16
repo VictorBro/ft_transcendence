@@ -138,7 +138,7 @@
               "choices": [
                 { "choiceId": "c-1", "text": "j'ai" },
                 { "choiceId": "c-2", "text": "tu as" },
-                { "choiceId": "c-3", "text": "nous avons" },
+                { "choiceId": "c-3", "text": "vous avez" },
                 { "choiceId": "c-4", "text": "ils ont" }
               ],
               "answerChoiceId": "c-1",
@@ -398,7 +398,9 @@
               ],
               "acceptedOrders": [
                 ["t-4", "t-2", "t-7", "t-9", "t-6", "t-3", "t-8", "t-1", "t-5"],
-                ["t-4", "t-8", "t-7", "t-9", "t-6", "t-3", "t-2", "t-1", "t-5"]
+                ["t-4", "t-8", "t-7", "t-9", "t-6", "t-3", "t-2", "t-1", "t-5"],
+                ["t-4", "t-2", "t-1", "t-8", "t-7", "t-9", "t-6", "t-3", "t-5"],
+                ["t-4", "t-8", "t-1", "t-2", "t-7", "t-9", "t-6", "t-3", "t-5"]
               ],
               "ruleIds": ["rule-modesty-reproach"],
               "answerExplanation": {
@@ -454,7 +456,7 @@
                 {
                   "subject": "on = exclusion",
                   "form": "ils / les autres",
-                  "example": "Ces gens-là, on ne les voit jamais au marché."
+                  "example": "Chez ces gens-là, on ne dit jamais merci."
                 },
                 {
                   "subject": "on = nous (accord)",
@@ -478,10 +480,10 @@
                   }
                 },
                 {
-                  "text": "Ces gens-là, on ne les voit jamais au marché.",
+                  "text": "Chez ces gens-là, on ne dit jamais merci.",
                   "translation": {
-                    "en": "Those people, one never sees them at the market.",
-                    "de": "Diese Leute sieht man nie auf dem Markt."
+                    "en": "Those people never say thank you.",
+                    "de": "Bei diesen Leuten sagt man nie danke."
                   }
                 },
                 {
@@ -554,7 +556,7 @@
                 },
                 {
                   "person": "3pl",
-                  "pronoun": "Dans ce village, on ne ferme jamais les portes à clé.",
+                  "pronoun": "Chez eux, au village, on ne ferme jamais les portes à clé.",
                   "native": null,
                   "answer": "ils",
                   "answerExplanation": {
@@ -694,35 +696,39 @@
               "itemId": "ex-2-spot-1",
               "tokens": [
                 { "tokenId": "t-1", "text": "On" },
-                { "tokenId": "t-2", "text": "sommes" },
-                { "tokenId": "t-3", "text": "arrivés" },
-                { "tokenId": "t-4", "text": "en" },
-                { "tokenId": "t-5", "text": "retard" },
-                { "tokenId": "t-6", "text": "." }
+                { "tokenId": "t-2", "text": "se" },
+                { "tokenId": "t-3", "text": "voyons" },
+                { "tokenId": "t-4", "text": "demain" },
+                { "tokenId": "t-5", "text": "?" }
               ],
-              "faultyTokenId": "t-2",
-              "correction": { "mode": "type", "accepted": { "answers": ["est"] }, "choices": [] },
+              "faultyTokenId": "t-3",
+              "correction": { "mode": "type", "accepted": { "answers": ["voit"] }, "choices": [] },
               "ruleIds": ["rule-agreement"],
               "answerExplanation": {
-                "en": "The verb after on is always 3rd person singular: on est arrivés.",
-                "fr": "Le verbe après on est toujours à la 3e personne du singulier : on est arrivés.",
-                "de": "Das Verb nach on steht immer in der 3. Person Singular: on est arrivés."
+                "en": "Even when on means nous, the verb after on is 3rd person singular: on se voit demain ?",
+                "fr": "Même quand on signifie nous, le verbe après on est à la 3e personne du singulier : on se voit demain ?",
+                "de": "Auch wenn on nous bedeutet, steht das Verb nach on in der 3. Person Singular: on se voit demain ?"
               }
             },
             {
               "type": "grammar_error_spotter",
               "itemId": "ex-2-spot-2",
               "tokens": [
-                { "tokenId": "t-1", "text": "Entre" },
-                { "tokenId": "t-2", "text": "sœurs" },
-                { "tokenId": "t-3", "text": "," },
-                { "tokenId": "t-4", "text": "on" },
-                { "tokenId": "t-5", "text": "est" },
-                { "tokenId": "t-6", "text": "partis" },
-                { "tokenId": "t-7", "text": "ensemble" },
-                { "tokenId": "t-8", "text": "." }
+                { "tokenId": "t-1", "text": "Ma" },
+                { "tokenId": "t-2", "text": "sœur" },
+                { "tokenId": "t-3", "text": "et" },
+                { "tokenId": "t-4", "text": "moi" },
+                { "tokenId": "t-5", "text": "," },
+                { "tokenId": "t-6", "text": "la" },
+                { "tokenId": "t-7", "text": "cadette" },
+                { "tokenId": "t-8", "text": "," },
+                { "tokenId": "t-9", "text": "on" },
+                { "tokenId": "t-10", "text": "est" },
+                { "tokenId": "t-11", "text": "partis" },
+                { "tokenId": "t-12", "text": "ensemble" },
+                { "tokenId": "t-13", "text": "." }
               ],
-              "faultyTokenId": "t-6",
+              "faultyTokenId": "t-11",
               "correction": {
                 "mode": "type",
                 "accepted": { "answers": ["parties", "parti"] },
@@ -730,9 +736,9 @@
               },
               "ruleIds": ["rule-agreement"],
               "answerExplanation": {
-                "en": "Here on means nous, and the real persons are all women, so the masculine plural partis is wrong. Either the participle agrees with them in the feminine plural, parties, or it stays in the masculine singular of on, parti.",
-                "fr": "Ici on signifie nous, et les personnes réelles sont toutes des femmes : le masculin pluriel partis est donc fautif. Soit le participe s'accorde avec elles au féminin pluriel, parties, soit il reste au masculin singulier de on, parti.",
-                "de": "Hier bedeutet on nous, und die realen Personen sind lauter Frauen, daher ist der maskuline Plural partis falsch. Entweder wird das Partizip an sie angeglichen, im Femininum Plural parties, oder es bleibt im Maskulinum Singular von on, parti."
+                "en": "Here on means nous, and the real persons are two sisters, both women, so the masculine plural partis is wrong. Either the participle agrees with them in the feminine plural, parties, or it stays in the masculine singular of on, parti.",
+                "fr": "Ici on signifie nous, et les personnes réelles sont deux sœurs, donc des femmes : le masculin pluriel partis est fautif. Soit le participe s'accorde avec elles au féminin pluriel, parties, soit il reste au masculin singulier de on, parti.",
+                "de": "Hier bedeutet on nous, und die realen Personen sind zwei Schwestern, also Frauen, daher ist der maskuline Plural partis falsch. Entweder wird das Partizip an sie angeglichen, im Femininum Plural parties, oder es bleibt im Maskulinum Singular von on, parti."
               }
             },
             {
@@ -740,24 +746,24 @@
               "itemId": "ex-2-spot-3",
               "tokens": [
                 { "tokenId": "t-1", "text": "On" },
-                { "tokenId": "t-2", "text": "avez" },
-                { "tokenId": "t-3", "text": "tous" },
-                { "tokenId": "t-4", "text": "faim" },
-                { "tokenId": "t-5", "text": "," },
-                { "tokenId": "t-6", "text": "non" },
-                { "tokenId": "t-7", "text": "?" }
+                { "tokenId": "t-2", "text": "se" },
+                { "tokenId": "t-3", "text": "calmez" },
+                { "tokenId": "t-4", "text": "," },
+                { "tokenId": "t-5", "text": "les" },
+                { "tokenId": "t-6", "text": "enfants" },
+                { "tokenId": "t-7", "text": "!" }
               ],
-              "faultyTokenId": "t-2",
+              "faultyTokenId": "t-3",
               "correction": {
                 "mode": "select",
-                "accepted": { "answers": ["a"] },
-                "choices": ["a", "avez", "ont"]
+                "accepted": { "answers": ["calme"] },
+                "choices": ["calme", "calmez", "calment"]
               },
               "ruleIds": ["rule-agreement"],
               "answerExplanation": {
-                "en": "Even with tous, the verb stays singular: on a tous faim.",
-                "fr": "Même avec tous, le verbe reste au singulier : on a tous faim.",
-                "de": "Auch mit tous bleibt das Verb im Singular: on a tous faim."
+                "en": "Even when on means vous and addresses several children, the verb stays singular: on se calme.",
+                "fr": "Même quand on signifie vous et s'adresse à plusieurs enfants, le verbe reste au singulier : on se calme.",
+                "de": "Auch wenn on vous bedeutet und sich an mehrere Kinder richtet, bleibt das Verb im Singular: on se calme."
               }
             },
             {
@@ -773,19 +779,24 @@
                 { "tokenId": "t-7", "text": "fatigués" },
                 { "tokenId": "t-8", "text": "ce" },
                 { "tokenId": "t-9", "text": "soir" },
-                { "tokenId": "t-10", "text": "?" }
+                { "tokenId": "t-10", "text": "?" },
+                { "tokenId": "t-11", "text": "Moi" },
+                { "tokenId": "t-12", "text": "," },
+                { "tokenId": "t-13", "text": "je suis" },
+                { "tokenId": "t-14", "text": "en pleine forme" },
+                { "tokenId": "t-15", "text": "!" }
               ],
               "faultyTokenId": "t-7",
               "correction": {
                 "mode": "type",
-                "accepted": { "answers": ["fatiguée"] },
+                "accepted": { "answers": ["fatiguée", "fatigué"] },
                 "choices": []
               },
               "ruleIds": ["rule-agreement"],
               "answerExplanation": {
-                "en": "On addresses Léa alone, so the adjective is feminine singular: fatiguée.",
-                "fr": "On s'adresse à Léa seule, donc l'adjectif est au féminin singulier : fatiguée.",
-                "de": "on richtet sich allein an Léa, also steht das Adjektiv im Femininum Singular: fatiguée."
+                "en": "The speaker is in great shape, so on addresses Léa alone and the plural fatigués is wrong. Either the adjective agrees with her in the feminine singular, fatiguée, or it stays in the masculine singular of on, fatigué.",
+                "fr": "Celui qui parle est en pleine forme, donc on s'adresse à Léa seule : le pluriel fatigués est fautif. Soit l'adjectif s'accorde avec elle au féminin singulier, fatiguée, soit il reste au masculin singulier de on, fatigué.",
+                "de": "Wer spricht, ist topfit, also richtet sich on allein an Léa, und daher ist der Plural fatigués falsch. Entweder wird das Adjektiv an sie angeglichen, im Femininum Singular fatiguée, oder es bleibt im Maskulinum Singular von on, fatigué."
               }
             }
           ]
@@ -837,9 +848,9 @@
               "after": "de son nouveau bureau ?",
               "accepted": { "answers": ["contente"] },
               "hint": {
-                "en": "adjective, feminine singular",
-                "fr": "adjectif, féminin singulier",
-                "de": "Adjektiv, Femininum Singular"
+                "en": "content, feminine singular",
+                "fr": "content, féminin singulier",
+                "de": "content, Femininum Singular"
               },
               "ruleIds": ["rule-agreement"],
               "answerExplanation": {
@@ -932,7 +943,7 @@
             {
               "type": "grammar_gap_typing",
               "itemId": "exam-gaps-2",
-              "before": "Un enseignant à un élève qui arrive en retard : « Alors, on se lève tard ? » Ici, on =",
+              "before": "Une institutrice à un élève de CE1 qui arrive en retard : « Alors, on se lève tard ? » Ici, on =",
               "after": ".",
               "accepted": { "answers": ["tu"] },
               "hint": null,
@@ -976,20 +987,20 @@
               "itemId": "exam-gaps-5",
               "before": "Un Parisien parle des habitants d'un hameau : « Là-haut, on ne voit personne de tout l'hiver. » Ici, on =",
               "after": ".",
-              "accepted": { "answers": ["ils"] },
+              "accepted": { "answers": ["ils", "les autres"] },
               "hint": null,
               "ruleIds": ["rule-exclusion"],
               "answerExplanation": {
-                "en": "The speaker is outside the group: the excluding on means ils.",
-                "fr": "Le locuteur est extérieur au groupe : le on qui exclut signifie ils.",
-                "de": "Der Sprecher steht außerhalb der Gruppe: das ausschließende on bedeutet ils."
+                "en": "The speaker is outside the group: the excluding on means ils (les autres).",
+                "fr": "Le locuteur est extérieur au groupe : le on qui exclut signifie ils (les autres).",
+                "de": "Der Sprecher steht außerhalb der Gruppe: das ausschließende on bedeutet ils (les autres)."
               }
             },
             {
               "type": "grammar_gap_typing",
               "itemId": "exam-gaps-6",
               "before": "Avec mes cousines, on est toutes",
-              "after": "à Nice cet été.",
+              "after": "à Nice cet été. (rester)",
               "accepted": { "answers": ["restées"] },
               "hint": null,
               "ruleIds": ["rule-agreement"],

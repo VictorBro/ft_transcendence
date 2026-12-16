@@ -115,13 +115,13 @@
       "examPrompt": { "en": "a person’s origin or background", "fr": "l’origine d’une personne" },
       "gap": {
         "before": "Man sollte niemanden nach seiner ",
-        "after": " beurteilen.",
-        "accepted": { "answers": ["Herkunft"] },
+        "after": " beurteilen: Wo jemand geboren ist, sagt nichts über den Charakter.",
+        "accepted": { "answers": ["Herkunft", "Abstammung", "Nationalität"] },
         "referenceTargetIds": ["herkunft", "brauch", "aufwachsen", "zweisprachig"],
         "explanation": {
-          "en": "You should not judge anyone by their origin, so Herkunft fits.",
-          "fr": "On ne devrait juger personne selon ses origines : Herkunft convient.",
-          "de": "Man sollte niemanden nach der Herkunft beurteilen, deshalb passt Herkunft."
+          "en": "You should not judge anyone by their origin, so Herkunft fits. Abstammung or Nationalität also fit.",
+          "fr": "On ne devrait juger personne selon ses origines : Herkunft convient. Abstammung ou Nationalität conviennent aussi.",
+          "de": "Man sollte niemanden nach der Herkunft beurteilen, deshalb passt Herkunft. Auch Abstammung oder Nationalität passen."
         }
       },
       "listeningOptionTargetIds": ["herkunft", "heimat", "zugehoerigkeit", "identitaet"]
@@ -129,7 +129,10 @@
     {
       "id": "heimat",
       "term": "Heimat",
-      "translations": { "en": ["homeland", "home region"], "fr": ["le pays natal", "la patrie"] },
+      "translations": {
+        "en": ["homeland", "home region"],
+        "fr": ["le pays natal", "la terre natale"]
+      },
       "wordClass": "noun",
       "genders": ["feminine"],
       "number": "singular",
@@ -162,16 +165,21 @@
         "de": "Heimat ist feminin, deshalb heißt der Artikel die."
       },
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "homeland, home region (feminine noun)",
+        "fr": "le pays natal, la terre natale (nom féminin)"
+      },
       "gap": {
         "before": "Nach zehn Jahren im Ausland kehrte sie in ihre ",
         "after": " zurück.",
-        "accepted": { "answers": ["Heimat"] },
+        "accepted": {
+          "answers": ["Heimat", "Heimatstadt", "Heimatregion", "Heimatgemeinde", "Geburtsstadt"]
+        },
         "referenceTargetIds": ["heimat", "stammen", "zweisprachig", "brauch"],
         "explanation": {
-          "en": "She returns to the place she belongs to: Heimat.",
-          "fr": "Elle retourne dans le lieu auquel elle appartient : Heimat.",
-          "de": "Sie kehrt an den Ort zurück, zu dem sie gehört: in die Heimat."
+          "en": "She returns to the place she belongs to: Heimat. Heimatstadt, Heimatregion, Heimatgemeinde or Geburtsstadt also fit.",
+          "fr": "Elle retourne dans le lieu auquel elle appartient : Heimat. Heimatstadt, Heimatregion, Heimatgemeinde ou Geburtsstadt conviennent aussi.",
+          "de": "Sie kehrt an den Ort zurück, zu dem sie gehört: in die Heimat. Auch Heimatstadt, Heimatregion, Heimatgemeinde oder Geburtsstadt passen."
         }
       },
       "listeningOptionTargetIds": ["heimat", "herkunft", "heimisch", "brauch"]
@@ -213,14 +221,14 @@
         "fr": "les racines (pluriel, au sens figuré)"
       },
       "gap": {
-        "before": "Obwohl er seit Jahren in Wien lebt, hat er seine ",
-        "after": " in der Türkei nie vergessen.",
-        "accepted": { "answers": ["Wurzeln"] },
+        "before": "Er lebt seit Jahren in Wien, aber seine ",
+        "after": " liegen in der Türkei.",
+        "accepted": { "answers": ["Wurzeln", "Ursprünge"] },
         "referenceTargetIds": ["wurzeln", "aufwachsen", "zweisprachig", "heimisch"],
         "explanation": {
-          "en": "The plural noun Wurzeln fits after seine.",
-          "fr": "Le nom pluriel Wurzeln convient après seine.",
-          "de": "Das Plural-Nomen Wurzeln passt nach seine."
+          "en": "The plural verb liegen needs a plural noun: seine Wurzeln (or Ursprünge) liegen in der Türkei.",
+          "fr": "Le verbe au pluriel liegen demande un nom pluriel : seine Wurzeln (ou Ursprünge) liegen in der Türkei.",
+          "de": "Das Verb im Plural, liegen, verlangt ein Plural-Nomen: Seine Wurzeln (oder Ursprünge) liegen in der Türkei."
         }
       },
       "listeningOptionTargetIds": ["wurzeln", "herkunft", "brauch", "muttersprache"]
@@ -261,12 +269,12 @@
       "gap": {
         "before": "Für viele Jugendliche ist die Suche nach der eigenen ",
         "after": " eine wichtige Phase.",
-        "accepted": { "answers": ["Identität"] },
+        "accepted": { "answers": ["Identität", "Persönlichkeit"] },
         "referenceTargetIds": ["identitaet", "brauch", "stammen", "gepraegt"],
         "explanation": {
-          "en": "Young people search for their own identity, so Identität fits.",
-          "fr": "Les jeunes cherchent leur propre identité : Identität convient.",
-          "de": "Jugendliche suchen nach der eigenen Identität, deshalb passt Identität."
+          "en": "Young people search for their own identity, so Identität fits. Persönlichkeit also fits.",
+          "fr": "Les jeunes cherchent leur propre identité : Identität convient. Persönlichkeit convient aussi.",
+          "de": "Jugendliche suchen nach der eigenen Identität, deshalb passt Identität. Auch Persönlichkeit passt."
         }
       },
       "listeningOptionTargetIds": ["identitaet", "zugehoerigkeit", "herkunft", "heimat"]
@@ -307,12 +315,12 @@
       "gap": {
         "before": "In der neuen Stadt hatte sie lange kein Gefühl der ",
         "after": ".",
-        "accepted": { "answers": ["Zugehörigkeit"] },
+        "accepted": { "answers": ["Zugehörigkeit", "Geborgenheit", "Verbundenheit", "Sicherheit"] },
         "referenceTargetIds": ["zugehoerigkeit", "stammen", "zweisprachig", "brauch"],
         "explanation": {
-          "en": "A feeling of belonging is Zugehörigkeit.",
-          "fr": "Un sentiment d’appartenance se dit Zugehörigkeit.",
-          "de": "Ein Gefühl des Dazugehörens heißt Zugehörigkeit."
+          "en": "A feeling of belonging is Zugehörigkeit. Geborgenheit, Verbundenheit or Sicherheit also fit.",
+          "fr": "Un sentiment d’appartenance se dit Zugehörigkeit. Geborgenheit, Verbundenheit ou Sicherheit conviennent aussi.",
+          "de": "Ein Gefühl des Dazugehörens heißt Zugehörigkeit. Auch Geborgenheit, Verbundenheit oder Sicherheit passen."
         }
       },
       "listeningOptionTargetIds": ["zugehoerigkeit", "identitaet", "gepraegt", "zweisprachig"]
@@ -356,12 +364,12 @@
       "gap": {
         "before": "Meine ",
         "after": " ist Türkisch, aber im Alltag spreche ich meistens Deutsch.",
-        "accepted": { "answers": ["Muttersprache"] },
+        "accepted": { "answers": ["Muttersprache", "Erstsprache"] },
         "referenceTargetIds": ["muttersprache", "brauch", "heimisch", "stammen"],
         "explanation": {
-          "en": "The first language a person learned is the Muttersprache.",
-          "fr": "La première langue apprise est la Muttersprache.",
-          "de": "Die erste gelernte Sprache ist die Muttersprache."
+          "en": "The first language a person learned is the Muttersprache (or Erstsprache).",
+          "fr": "La première langue apprise est la Muttersprache (ou Erstsprache).",
+          "de": "Die erste gelernte Sprache ist die Muttersprache (oder Erstsprache)."
         }
       },
       "listeningOptionTargetIds": ["muttersprache", "zweisprachig", "heimat", "wurzeln"]
@@ -489,12 +497,12 @@
       "gap": {
         "before": "Meine Großmutter ",
         "after": " aus einem kleinen Dorf in Sizilien.",
-        "accepted": { "answers": ["stammt", "stammte"] },
+        "accepted": { "answers": ["stammt", "stammte", "kommt", "kam"] },
         "referenceTargetIds": ["stammen", "zweisprachig", "brauch", "heimat"],
         "explanation": {
-          "en": "The verb stammen with aus gives her origin: sie stammt aus.",
-          "fr": "Le verbe stammen avec aus indique son origine : sie stammt aus.",
-          "de": "Das Verb stammen mit aus gibt ihre Herkunft an: sie stammt aus."
+          "en": "The verb stammen with aus gives her origin: sie stammt aus (kommt aus also fits).",
+          "fr": "Le verbe stammen avec aus indique son origine : sie stammt aus (kommt aus convient aussi).",
+          "de": "Das Verb stammen mit aus gibt ihre Herkunft an: sie stammt aus (auch kommt aus passt)."
         }
       },
       "listeningOptionTargetIds": ["stammen", "aufwachsen", "heimat", "brauch"]
@@ -573,12 +581,12 @@
       "gap": {
         "before": "Ich bin von zwei Kulturen ",
         "after": ".",
-        "accepted": { "answers": ["geprägt"] },
+        "accepted": { "answers": ["geprägt", "beeinflusst", "geformt"] },
         "referenceTargetIds": ["gepraegt", "zugehoerigkeit", "muttersprache", "brauch"],
         "explanation": {
-          "en": "Two cultures have influenced me: ich bin geprägt.",
-          "fr": "Deux cultures m’ont influencé : ich bin geprägt.",
-          "de": "Zwei Kulturen haben mich beeinflusst: ich bin geprägt."
+          "en": "Two cultures have shaped me: ich bin geprägt (beeinflusst or geformt also fit).",
+          "fr": "Deux cultures m’ont façonné : ich bin geprägt (beeinflusst ou geformt conviennent aussi).",
+          "de": "Zwei Kulturen haben mich geformt: ich bin geprägt (auch beeinflusst oder geformt passen)."
         }
       },
       "listeningOptionTargetIds": ["gepraegt", "brauch", "aufwachsen", "identitaet"]
@@ -591,7 +599,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "sich heimisch fühlen",
-      "examForms": ["sich heimisch fühlen", "sich zu Hause fühlen"],
+      "examForms": ["sich heimisch fühlen", "sich zu Hause fühlen", "sich zuhause fühlen"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/zɪç ˈhaɪ̯mɪʃ ˈfyːlən/",
@@ -615,12 +623,14 @@
       "gap": {
         "before": "Nach einem Jahr in Berlin fühle ich mich endlich ",
         "after": ".",
-        "accepted": { "answers": ["heimisch"] },
+        "accepted": {
+          "answers": ["heimisch", "zu Hause", "zuhause", "wohl", "angekommen", "integriert"]
+        },
         "referenceTargetIds": ["heimisch", "wurzeln", "stammen", "brauch"],
         "explanation": {
-          "en": "After a year the speaker feels at home: ich fühle mich heimisch.",
-          "fr": "Après un an, la personne se sent chez elle : ich fühle mich heimisch.",
-          "de": "Nach einem Jahr fühlt sich die Person zu Hause: Ich fühle mich heimisch."
+          "en": "After a year the speaker feels at home: ich fühle mich heimisch. Wohl, angekommen or integriert also fit.",
+          "fr": "Après un an, la personne se sent chez elle : ich fühle mich heimisch. Wohl, angekommen ou integriert conviennent aussi.",
+          "de": "Nach einem Jahr fühlt sich die Person zu Hause: Ich fühle mich heimisch. Auch wohl, angekommen oder integriert passen."
         }
       },
       "listeningOptionTargetIds": ["heimisch", "heimat", "herkunft", "zweisprachig"]

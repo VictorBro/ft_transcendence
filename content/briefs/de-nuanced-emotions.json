@@ -16,7 +16,9 @@
     "model": "sonnet",
     "promptVersion": "author-3",
     "generatedAt": "2026-11-02T12:37:21.665Z",
-    "inputHashes": { "outline": "2716177a7699ddbaa5e73b4f3df7e49088a7fc1476c70cbc02b30a01989f90ad" }
+    "inputHashes": {
+      "outline": "2716177a7699ddbaa5e73b4f3df7e49088a7fc1476c70cbc02b30a01989f90ad"
+    }
   },
   "kind": "vocabulary",
   "theme": "personal_identification",
@@ -108,7 +110,7 @@
       "ambiguityNote": null,
       "explanation": {
         "en": "Wehmut is a gentle, bittersweet sadness about something that is past.",
-        "fr": "La Wehmut est une tristesse douce et douce-amère à propos du passé.",
+        "fr": "La Wehmut est une tristesse douce-amère à propos du passé.",
         "de": "Wehmut ist eine sanfte, bittersüße Traurigkeit über Vergangenes."
       },
       "genderExplanation": {
@@ -117,11 +119,16 @@
         "de": "Wehmut ist feminin, obwohl Mut maskulin ist: die Wehmut."
       },
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "wistfulness (a compound with weh)",
+        "fr": "la nostalgie douce-amère (composé avec weh)"
+      },
       "gap": {
         "before": "Beim Anblick des Elternhauses empfand er leise ",
         "after": " darüber, dass seine Kindheit vorbei war.",
-        "accepted": { "answers": ["Wehmut"] },
+        "accepted": {
+          "answers": ["Wehmut", "Trauer", "Melancholie", "Traurigkeit"]
+        },
         "referenceTargetIds": ["wehmut", "groll", "ausgelassen", "beklommen"],
         "explanation": {
           "en": "Wehmut is the gentle sadness about a past time.",
@@ -134,7 +141,10 @@
     {
       "id": "sehnsucht",
       "term": "Sehnsucht",
-      "translations": { "en": ["longing", "yearning"], "fr": ["le désir ardent", "l’aspiration"] },
+      "translations": {
+        "en": ["longing", "yearning"],
+        "fr": ["le désir ardent", "le manque"]
+      },
       "wordClass": "noun",
       "genders": ["feminine"],
       "number": "singular",
@@ -167,7 +177,9 @@
       "gap": {
         "before": "Im Büro hatte sie große ",
         "after": " nach dem Meer.",
-        "accepted": { "answers": ["Sehnsucht"] },
+        "accepted": {
+          "answers": ["Sehnsucht"]
+        },
         "referenceTargetIds": ["sehnsucht", "groll", "verlegenheit", "gekraenkt"],
         "explanation": {
           "en": "Only Sehnsucht goes with nach and a place you miss.",
@@ -216,7 +228,9 @@
       "gap": {
         "before": "Als die Schüler ihm zum Abschied ein Lied sangen, konnte der Lehrer vor ",
         "after": " kaum sprechen.",
-        "accepted": { "answers": ["Rührung"] },
+        "accepted": {
+          "answers": ["Rührung", "Ergriffenheit", "Freude", "Traurigkeit", "Tränen"]
+        },
         "referenceTargetIds": ["ruehrung", "missgunst", "unbehagen", "groll"],
         "explanation": {
           "en": "Vor Rührung means being too moved by a warm gesture to speak.",
@@ -229,7 +243,10 @@
     {
       "id": "ausgelassen",
       "term": "ausgelassen",
-      "translations": { "en": ["exuberant", "boisterous"], "fr": ["exubérant", "déchaîné"] },
+      "translations": {
+        "en": ["exuberant", "boisterous"],
+        "fr": ["exubérant", "déchaîné"]
+      },
       "wordClass": "adjective",
       "genders": [],
       "number": null,
@@ -254,16 +271,30 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "exuberant, of a celebration (from auslassen)",
+        "fr": "exubérant, d’une fête (de auslassen)"
+      },
       "gap": {
-        "before": "Nach der bestandenen Prüfung feierten alle ",
-        "after": " bis spät in die Nacht.",
-        "accepted": { "answers": ["ausgelassen"] },
+        "before": "Nach der bestandenen Prüfung feierten alle so ",
+        "after": ", dass sich die Nachbarn über den Lärm beschwerten.",
+        "accepted": {
+          "answers": [
+            "ausgelassen",
+            "fröhlich",
+            "ausgiebig",
+            "laut",
+            "lautstark",
+            "wild",
+            "lange",
+            "heftig"
+          ]
+        },
         "referenceTargetIds": ["ausgelassen", "niedergeschlagen", "gekraenkt", "beklommen"],
         "explanation": {
-          "en": "Only ausgelassen fits a loud, happy celebration.",
-          "fr": "Seul ausgelassen convient à une fête bruyante et joyeuse.",
-          "de": "Nur ausgelassen passt zu einer lauten, fröhlichen Feier."
+          "en": "Ausgelassen fits a loud, happy celebration (fröhlich, ausgiebig, laut, lautstark, wild, lange and heftig are also right).",
+          "fr": "Ausgelassen convient à une fête bruyante et joyeuse (fröhlich, ausgiebig, laut, lautstark, wild, lange et heftig sont aussi justes).",
+          "de": "Ausgelassen passt zu einer lauten, fröhlichen Feier (auch fröhlich, ausgiebig, laut, lautstark, wild, lange und heftig sind richtig)."
         }
       },
       "listeningOptionTargetIds": ["ausgelassen", "niedergeschlagen", "gekraenkt", "beklommen"]
@@ -271,7 +302,10 @@
     {
       "id": "niedergeschlagen",
       "term": "niedergeschlagen",
-      "translations": { "en": ["downcast", "dejected"], "fr": ["abattu", "démoralisé"] },
+      "translations": {
+        "en": ["downcast", "dejected"],
+        "fr": ["abattu", "démoralisé"]
+      },
       "wordClass": "adjective",
       "genders": [],
       "number": null,
@@ -296,16 +330,30 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "downcast (from niederschlagen)",
+        "fr": "abattu (de niederschlagen)"
+      },
       "gap": {
         "before": "Nach der Absage seiner Bewerbung saß er den ganzen Abend mutlos und ",
         "after": " auf dem Sofa.",
-        "accepted": { "answers": ["niedergeschlagen"] },
+        "accepted": {
+          "answers": [
+            "niedergeschlagen",
+            "geknickt",
+            "bedrückt",
+            "deprimiert",
+            "traurig",
+            "entmutigt",
+            "resigniert",
+            "enttäuscht"
+          ]
+        },
         "referenceTargetIds": ["niedergeschlagen", "ausgelassen", "zwiespaeltig", "groll"],
         "explanation": {
-          "en": "Mutlos and the rejection point to niedergeschlagen, not a happy mood.",
-          "fr": "Mutlos et le refus indiquent niedergeschlagen, pas une humeur joyeuse.",
-          "de": "Mutlos und die Absage weisen auf niedergeschlagen, nicht auf gute Laune."
+          "en": "Mutlos and the rejection point to niedergeschlagen (sad or discouraged words such as geknickt, traurig and entmutigt are also right), not a happy mood.",
+          "fr": "Mutlos et le refus indiquent niedergeschlagen (des mots de tristesse ou de découragement comme geknickt, traurig et entmutigt sont aussi justes), pas une humeur joyeuse.",
+          "de": "Mutlos und die Absage weisen auf niedergeschlagen (auch Wörter für Trauer oder Mutlosigkeit wie geknickt, traurig und entmutigt sind richtig), nicht auf gute Laune."
         }
       },
       "listeningOptionTargetIds": ["ausgelassen", "niedergeschlagen", "gekraenkt", "beklommen"]
@@ -313,7 +361,10 @@
     {
       "id": "groll",
       "term": "Groll",
-      "translations": { "en": ["resentment", "grudge"], "fr": ["la rancune", "le ressentiment"] },
+      "translations": {
+        "en": ["resentment", "grudge"],
+        "fr": ["la rancune", "le ressentiment"]
+      },
       "wordClass": "noun",
       "genders": ["masculine"],
       "number": "singular",
@@ -346,12 +397,14 @@
       "gap": {
         "before": "Seit dem Streit hegte er einen tiefen ",
         "after": " gegen seinen Bruder.",
-        "accepted": { "answers": ["Groll"] },
+        "accepted": {
+          "answers": ["Groll", "Hass", "Zorn"]
+        },
         "referenceTargetIds": ["groll", "wehmut", "unbehagen", "ruehrung"],
         "explanation": {
-          "en": "Einen tiefen needs a masculine noun, and Groll goes with gegen.",
-          "fr": "Einen tiefen demande un nom masculin, et Groll va avec gegen.",
-          "de": "Einen tiefen verlangt ein maskulines Nomen, und Groll passt zu gegen."
+          "en": "Einen tiefen needs a masculine noun for lasting anger against someone (gegen): Groll (Hass and Zorn are also right).",
+          "fr": "Einen tiefen demande un nom masculin pour une colère durable contre quelqu’un (gegen) : Groll (Hass et Zorn sont aussi justes).",
+          "de": "Einen tiefen verlangt ein maskulines Nomen für anhaltenden Ärger gegen jemanden: Groll (auch Hass und Zorn sind richtig)."
         }
       },
       "listeningOptionTargetIds": ["groll", "missgunst", "genugtuung", "schadenfreude"]
@@ -395,12 +448,14 @@
       "gap": {
         "before": "Statt sich mit ihr zu freuen, reagierten einige Kollegen mit ",
         "after": " auf ihre Beförderung.",
-        "accepted": { "answers": ["Missgunst"] },
+        "accepted": {
+          "answers": ["Missgunst", "Neid", "Eifersucht"]
+        },
         "referenceTargetIds": ["missgunst", "sehnsucht", "ruehrung", "wehmut"],
         "explanation": {
-          "en": "Statt sich zu freuen shows a hostile reaction to someone else’s success.",
-          "fr": "Statt sich zu freuen montre une réaction hostile au succès d’autrui.",
-          "de": "Statt sich zu freuen zeigt eine feindselige Reaktion auf fremden Erfolg."
+          "en": "Statt sich zu freuen shows a hostile reaction to someone else’s success: Missgunst (Neid and Eifersucht are also right).",
+          "fr": "Statt sich zu freuen montre une réaction hostile au succès d’autrui : Missgunst (Neid et Eifersucht sont aussi justes).",
+          "de": "Statt sich zu freuen zeigt eine feindselige Reaktion auf fremden Erfolg: Missgunst (auch Neid und Eifersucht sind richtig)."
         }
       },
       "listeningOptionTargetIds": ["groll", "missgunst", "genugtuung", "schadenfreude"]
@@ -444,7 +499,9 @@
       "gap": {
         "before": "Als der Angeber durchfiel, spürte mancher im Saal heimlich ",
         "after": ", obwohl er es nie zugegeben hätte.",
-        "accepted": { "answers": ["Schadenfreude"] },
+        "accepted": {
+          "answers": ["Schadenfreude", "Genugtuung", "Häme", "Freude", "Befriedigung"]
+        },
         "referenceTargetIds": ["schadenfreude", "sehnsucht", "reue", "unbehagen"],
         "explanation": {
           "en": "Pleasure at a show-off’s failure is Schadenfreude.",
@@ -492,13 +549,15 @@
       "examPrompt": null,
       "gap": {
         "before": "Nach Jahren des Streits erhielt sie endlich eine Entschuldigung und empfand tiefe ",
-        "after": ".",
-        "accepted": { "answers": ["Genugtuung"] },
+        "after": ": Man gab ihr recht.",
+        "accepted": {
+          "answers": ["Genugtuung", "Erleichterung", "Zufriedenheit", "Befriedigung"]
+        },
         "referenceTargetIds": ["genugtuung", "groll", "unbehagen", "missgunst"],
         "explanation": {
-          "en": "A long-awaited apology brings Genugtuung.",
-          "fr": "Des excuses longtemps attendues apportent de la Genugtuung.",
-          "de": "Eine lang erwartete Entschuldigung bringt Genugtuung."
+          "en": "A long-awaited apology that proves her right brings Genugtuung (Erleichterung, Zufriedenheit and Befriedigung are also right).",
+          "fr": "Des excuses longtemps attendues qui lui donnent raison apportent de la Genugtuung (Erleichterung, Zufriedenheit et Befriedigung sont aussi justes).",
+          "de": "Eine lang erwartete Entschuldigung, die ihr recht gibt, bringt Genugtuung (auch Erleichterung, Zufriedenheit und Befriedigung sind richtig)."
         }
       },
       "listeningOptionTargetIds": ["groll", "missgunst", "genugtuung", "schadenfreude"]
@@ -506,7 +565,10 @@
     {
       "id": "reue",
       "term": "Reue",
-      "translations": { "en": ["remorse", "regret"], "fr": ["le remords", "le repentir"] },
+      "translations": {
+        "en": ["remorse", "regret"],
+        "fr": ["le remords", "le repentir"]
+      },
       "wordClass": "noun",
       "genders": ["feminine"],
       "number": "singular",
@@ -535,11 +597,16 @@
         "de": "Reue ist feminin: die Reue."
       },
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "remorse (the noun behind bereuen)",
+        "fr": "le remords (le nom derrière bereuen)"
+      },
       "gap": {
         "before": "Er bereute seinen Fehler und zeigte aufrichtige ",
         "after": " über sein Verhalten.",
-        "accepted": { "answers": ["Reue"] },
+        "accepted": {
+          "answers": ["Reue"]
+        },
         "referenceTargetIds": ["reue", "groll", "sehnsucht", "beklommen"],
         "explanation": {
           "en": "Regretting your own mistake is Reue.",
@@ -580,16 +647,29 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "offended, hurt (past participle of kränken)",
+        "fr": "vexé (participe passé de kränken)"
+      },
       "gap": {
         "before": "Weil niemand sein Angebot würdigte, fühlte er sich ",
         "after": " und zog sich zurück.",
-        "accepted": { "answers": ["gekränkt"] },
+        "accepted": {
+          "answers": [
+            "gekränkt",
+            "beleidigt",
+            "verletzt",
+            "enttäuscht",
+            "übergangen",
+            "zurückgesetzt",
+            "missachtet"
+          ]
+        },
         "referenceTargetIds": ["gekraenkt", "ausgelassen", "zwiespaeltig", "sehnsucht"],
         "explanation": {
-          "en": "Being unappreciated and withdrawing shows hurt pride: gekränkt.",
-          "fr": "Ne pas être apprécié et se retirer montre un amour-propre blessé : gekränkt.",
-          "de": "Nicht gewürdigt zu werden und sich zurückzuziehen zeigt verletzten Stolz: gekränkt."
+          "en": "Being unappreciated and withdrawing shows hurt pride: gekränkt (beleidigt, verletzt and übergangen, for example, are also right).",
+          "fr": "Ne pas être apprécié et se retirer montre un amour-propre blessé : gekränkt (beleidigt, verletzt et übergangen, par exemple, sont aussi justes).",
+          "de": "Nicht gewürdigt zu werden und sich zurückzuziehen zeigt verletzten Stolz: gekränkt (auch beleidigt, verletzt und übergangen sind zum Beispiel richtig)."
         }
       },
       "listeningOptionTargetIds": ["ausgelassen", "niedergeschlagen", "gekraenkt", "beklommen"]
@@ -597,7 +677,10 @@
     {
       "id": "verlegenheit",
       "term": "Verlegenheit",
-      "translations": { "en": ["embarrassment"], "fr": ["l’embarras", "la gêne"] },
+      "translations": {
+        "en": ["embarrassment"],
+        "fr": ["l’embarras", "la gêne"]
+      },
       "wordClass": "noun",
       "genders": ["feminine"],
       "number": "singular",
@@ -630,7 +713,9 @@
       "gap": {
         "before": "Als alle ihn ansahen, wurde er rot und suchte vor ",
         "after": " nach Worten.",
-        "accepted": { "answers": ["Verlegenheit"] },
+        "accepted": {
+          "answers": ["Verlegenheit", "Scham", "Aufregung", "Nervosität", "Unsicherheit"]
+        },
         "referenceTargetIds": ["verlegenheit", "groll", "missgunst", "genugtuung"],
         "explanation": {
           "en": "Blushing under everyone’s eyes shows Verlegenheit.",
@@ -679,12 +764,14 @@
       "gap": {
         "before": "Mit wachsendem ",
         "after": " sah sie, wie der Fremde näher kam.",
-        "accepted": { "answers": ["Unbehagen"] },
+        "accepted": {
+          "answers": ["Unbehagen", "Misstrauen", "Argwohn", "Entsetzen", "Grauen"]
+        },
         "referenceTargetIds": ["unbehagen", "sehnsucht", "wehmut", "schadenfreude"],
         "explanation": {
-          "en": "Mit wachsendem needs a neuter noun, and a stranger approaching causes Unbehagen.",
-          "fr": "Mit wachsendem demande un nom neutre, et un inconnu qui approche cause de l’Unbehagen.",
-          "de": "Mit wachsendem verlangt ein neutrales Nomen, und ein näher kommender Fremder löst Unbehagen aus."
+          "en": "Mit wachsendem needs a masculine or neuter noun, which rules out the feminine Sehnsucht, Wehmut and Schadenfreude; a stranger approaching causes Unbehagen.",
+          "fr": "Mit wachsendem demande un nom masculin ou neutre, ce qui exclut les noms féminins Sehnsucht, Wehmut et Schadenfreude ; un inconnu qui approche cause de l’Unbehagen.",
+          "de": "Mit wachsendem verlangt ein maskulines oder neutrales Nomen; damit fallen die femininen Nomen Sehnsucht, Wehmut und Schadenfreude weg, und ein näher kommender Fremder löst Unbehagen aus."
         }
       },
       "listeningOptionTargetIds": ["verlegenheit", "unbehagen", "beklommen", "zwiespaeltig"]
@@ -724,12 +811,14 @@
       "gap": {
         "before": "Vor dem schwierigen Gespräch mit dem Chef war ihr ",
         "after": " zumute.",
-        "accepted": { "answers": ["beklommen"] },
+        "accepted": {
+          "answers": ["beklommen", "mulmig", "bang", "bange", "unwohl", "unbehaglich", "ängstlich"]
+        },
         "referenceTargetIds": ["beklommen", "ausgelassen", "gekraenkt", "genugtuung"],
         "explanation": {
-          "en": "Before a difficult talk, one feels beklommen; zumute needs an adjective.",
-          "fr": "Avant une conversation difficile, on est beklommen ; zumute demande un adjectif.",
-          "de": "Vor einem schwierigen Gespräch ist man beklommen; zumute verlangt ein Adjektiv."
+          "en": "Before a difficult talk, one feels beklommen; zumute needs an adjective (mulmig, bang, bange, unwohl, unbehaglich and ängstlich are also right).",
+          "fr": "Avant une conversation difficile, on est beklommen ; zumute demande un adjectif (mulmig, bang, bange, unwohl, unbehaglich et ängstlich sont aussi justes).",
+          "de": "Vor einem schwierigen Gespräch ist man beklommen; zumute verlangt ein Adjektiv (auch mulmig, bang, bange, unwohl, unbehaglich und ängstlich sind richtig)."
         }
       },
       "listeningOptionTargetIds": ["ausgelassen", "niedergeschlagen", "gekraenkt", "beklommen"]
@@ -737,7 +826,10 @@
     {
       "id": "zwiespaeltig",
       "term": "zwiespältig",
-      "translations": { "en": ["ambivalent", "conflicted"], "fr": ["partagé", "ambivalent"] },
+      "translations": {
+        "en": ["ambivalent", "conflicted"],
+        "fr": ["partagé", "ambivalent"]
+      },
       "wordClass": "adjective",
       "genders": [],
       "number": null,
@@ -748,10 +840,10 @@
       "pronunciation": "/ˈtsviːˌʃpɛltɪç/",
       "difficulty": "demanding",
       "context": {
-        "sentence": "Sie blickte zwiespältig auf den Umzug.",
+        "sentence": "Sie sah dem Umzug mit zwiespältigen Gefühlen entgegen.",
         "translation": {
-          "en": "She had mixed feelings about the move.",
-          "fr": "Elle avait des sentiments partagés à propos du déménagement."
+          "en": "She looked ahead to the move with mixed feelings.",
+          "fr": "Elle envisageait le déménagement avec des sentiments partagés."
         }
       },
       "ambiguityNote": null,
@@ -762,11 +854,24 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "ambivalent, torn (from der Zwiespalt)",
+        "fr": "partagé (de der Zwiespalt)"
+      },
       "gap": {
         "before": "Seine Gefühle gegenüber dem Umzug waren ",
         "after": ": Er freute sich darauf, hatte aber auch Angst davor.",
-        "accepted": { "answers": ["zwiespältig"] },
+        "accepted": {
+          "answers": [
+            "zwiespältig",
+            "ambivalent",
+            "gemischt",
+            "gespalten",
+            "zwiegespalten",
+            "widersprüchlich",
+            "geteilt"
+          ]
+        },
         "referenceTargetIds": ["zwiespaeltig", "ausgelassen", "ruehrung", "groll"],
         "explanation": {
           "en": "Joy and fear at once make a feeling zwiespältig.",
@@ -777,5 +882,9 @@
       "listeningOptionTargetIds": ["verlegenheit", "unbehagen", "beklommen", "zwiespaeltig"]
     }
   ],
-  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+  "scoring": {
+    "practiceWeight": 35,
+    "examWeight": 65,
+    "orthographyCredit": 0.5
+  }
 }

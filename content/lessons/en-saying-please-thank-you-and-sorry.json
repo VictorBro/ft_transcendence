@@ -256,7 +256,7 @@
                   "answerExplanation": {
                     "en": "The usual reply when someone thanks you.",
                     "fr": "La réponse habituelle quand quelqu’un te remercie.",
-                    "de": "Die übliche Antwort, wenn sich jemand bei Ihnen bedankt."
+                    "de": "Die übliche Antwort, wenn sich jemand bei dir bedankt."
                   }
                 },
                 {
@@ -417,7 +417,7 @@
               "type": "function_dialogue_gap_choice",
               "itemId": "gap-5",
               "expressionId": "excuse-me",
-              "context": { "roleId": "assistant", "text": "Hello. Can I help you?" },
+              "context": { "roleId": "assistant", "text": "Good morning! It’s cold today." },
               "roleId": "customer",
               "before": "",
               "after": ", where is the station?",
@@ -805,7 +805,7 @@
               "type": "function_listening_choice",
               "itemId": "listening-5",
               "expressionId": "excuse-me",
-              "context": { "roleId": "assistant", "text": "Yes? How can I help?" },
+              "context": { "roleId": "assistant", "text": "Right, that’s done." },
               "roleId": "customer",
               "options": [
                 { "optionId": "o1", "text": "Excuse me, where is the bank?" },
@@ -1083,7 +1083,17 @@
                   "gap": {
                     "gapId": "gap-8",
                     "expressionId": "thats-ok",
-                    "accepted": { "answers": ["That’s OK"] },
+                    "accepted": {
+                      "answers": [
+                        "That’s OK",
+                        "That’s okay",
+                        "That’s all right",
+                        "That’s alright",
+                        "That’s fine",
+                        "It’s OK",
+                        "No problem"
+                      ]
+                    },
                     "answerExplanation": {
                       "en": "That’s OK answers an apology.",
                       "fr": "That’s OK répond à des excuses.",

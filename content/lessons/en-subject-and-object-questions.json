@@ -54,9 +54,9 @@
                 "de": "Fragen zum Subjekt"
               },
               "text": {
-                "en": "In a **subject question** the question word is the subject, so you do not use `do`, `does` or `did`. Put the verb straight after the question word: `Who called you?` `What happened?`\n\nThe verb keeps its normal form: **-s** in the present and the past form in the past.\n\n- `Who lives here?` (not `Who does live here?`)\n- `What made that noise?` (not `What did make that noise?`)\n- `Which team won?`",
-                "fr": "Dans une **question sur le sujet**, le mot interrogatif est le sujet : on n'emploie donc pas `do`, `does` ni `did`. Le verbe suit directement le mot interrogatif : `Who called you?` `What happened?`\n\nLe verbe garde sa forme normale : **-s** au présent et la forme du passé au prétérit.\n\n- `Who lives here?` (et non `Who does live here?`)\n- `What made that noise?` (et non `What did make that noise?`)\n- `Which team won?`",
-                "de": "In einer **Subjektfrage** ist das Fragewort das Subjekt, deshalb benutzt man kein `do`, `does` oder `did`. Das Verb steht direkt hinter dem Fragewort: `Who called you?` `What happened?`\n\nDas Verb behält seine normale Form: **-s** im Präsens und die Vergangenheitsform im Past Simple.\n\n- `Who lives here?` (nicht `Who does live here?`)\n- `What made that noise?` (nicht `What did make that noise?`)\n- `Which team won?`"
+                "en": "In a **subject question** the question word is the subject, so you do not use `do`, `does` or `did`. Put the verb straight after the question word: `Who called you?` `What happened?`\n\nThe verb agrees with its subject as usual: **-s** with a singular subject in the present, and the past form in the past.\n\n- `Who lives here?` (not `Who does live here?`)\n- `What made that noise?` (not `What did make that noise?`)\n- `Which team won?`",
+                "fr": "Dans une **question sur le sujet**, le mot interrogatif est le sujet : on n'emploie donc pas `do`, `does` ni `did`. Le verbe suit directement le mot interrogatif : `Who called you?` `What happened?`\n\nLe verbe s'accorde avec son sujet comme d'habitude : **-s** avec un sujet au singulier au présent, et la forme du passé au prétérit.\n\n- `Who lives here?` (et non `Who does live here?`)\n- `What made that noise?` (et non `What did make that noise?`)\n- `Which team won?`",
+                "de": "In einer **Subjektfrage** ist das Fragewort das Subjekt, deshalb benutzt man kein `do`, `does` oder `did`. Das Verb steht direkt hinter dem Fragewort: `Who called you?` `What happened?`\n\nDas Verb richtet sich wie sonst nach dem Subjekt: **-s** bei einem Subjekt im Singular im Präsens und die Vergangenheitsform im Past Simple.\n\n- `Who lives here?` (nicht `Who does live here?`)\n- `What made that noise?` (nicht `What did make that noise?`)\n- `Which team won?`"
               },
               "formTable": [],
               "examples": [
@@ -362,22 +362,25 @@
               "type": "grammar_error_spotter",
               "itemId": "ex-s-spot-4",
               "tokens": [
-                { "tokenId": "t-1", "text": "Which" },
-                { "tokenId": "t-2", "text": "shop" },
-                { "tokenId": "t-3", "text": "sell" },
-                { "tokenId": "t-4", "text": "fresh" },
-                { "tokenId": "t-5", "text": "bread" },
-                { "tokenId": "t-6", "text": "near" },
-                { "tokenId": "t-7", "text": "here" },
-                { "tokenId": "t-8", "text": "?" }
+                { "tokenId": "t-1", "text": "Who" },
+                { "tokenId": "t-2", "text": "sell" },
+                { "tokenId": "t-3", "text": "fresh" },
+                { "tokenId": "t-4", "text": "bread" },
+                { "tokenId": "t-5", "text": "near" },
+                { "tokenId": "t-6", "text": "here" },
+                { "tokenId": "t-7", "text": "?" }
               ],
-              "faultyTokenId": "t-3",
-              "correction": { "mode": "type", "accepted": { "answers": ["sells"] }, "choices": [] },
+              "faultyTokenId": "t-2",
+              "correction": {
+                "mode": "type",
+                "accepted": { "answers": ["sells", "sold"] },
+                "choices": []
+              },
               "ruleIds": ["rule-verb-form"],
               "answerExplanation": {
-                "en": "Which shop is singular in the present, so the verb takes -s: sells.",
-                "fr": "Which shop est au singulier au présent, donc le verbe prend -s : sells.",
-                "de": "Which shop ist im Präsens Singular, also bekommt das Verb -s: sells."
+                "en": "Who takes a singular verb, so in the present the verb takes -s: sells (or the past form sold).",
+                "fr": "Who prend un verbe au singulier : au présent, le verbe prend -s, sells (ou la forme du passé sold).",
+                "de": "Who verlangt ein Verb im Singular: Im Präsens bekommt das Verb -s, sells (oder die Vergangenheitsform sold)."
               }
             }
           ]
@@ -769,7 +772,7 @@
               "type": "grammar_gap_typing",
               "itemId": "exam-subject-1",
               "before": "What",
-              "after": "to your phone yesterday?",
+              "after": "to your phone yesterday? (happen)",
               "accepted": { "answers": ["happened"] },
               "hint": null,
               "ruleIds": ["rule-subject-no-aux"],
@@ -782,8 +785,8 @@
             {
               "type": "grammar_gap_typing",
               "itemId": "exam-subject-2",
-              "before": "Who",
-              "after": "the Spanish class on Fridays this year? (teach)",
+              "before": "Who usually",
+              "after": "the Spanish class on Fridays? (teach)",
               "accepted": { "answers": ["teaches"] },
               "hint": null,
               "ruleIds": ["rule-verb-form"],
@@ -930,9 +933,9 @@
               ],
               "ruleIds": ["rule-object-aux"],
               "answerExplanation": {
-                "en": "What is the thing Lena bought, so it is the object: What + did + Lena + base verb.",
-                "fr": "What est ce que Lena a acheté, donc le complément : What + did + Lena + infinitif.",
-                "de": "What ist das, was Lena gekauft hat, also das Objekt: What + did + Lena + Grundform."
+                "en": "What is the thing that was bought, so it is the object: What + did + subject + base verb (What did Lena buy for her mother? or What did her mother buy for Lena?).",
+                "fr": "What est la chose achetée, donc le complément : What + did + sujet + infinitif (What did Lena buy for her mother? ou What did her mother buy for Lena?).",
+                "de": "What ist das Gekaufte, also das Objekt: What + did + Subjekt + Grundform (What did Lena buy for her mother? oder What did her mother buy for Lena?)."
               }
             },
             {

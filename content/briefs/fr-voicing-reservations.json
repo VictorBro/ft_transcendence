@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-voicing-reservations",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Émettre des réserves",
+  "objective": {
+    "en": "Voice reservations about a proposal without rejecting it: agree in principle, name a reservation, set a condition, ask for more study.",
+    "fr": "Émettre des réserves sur une proposition sans la rejeter : accepter sur le principe, formuler une réserve, poser une condition, demander un examen approfondi.",
+    "de": "Vorbehalte gegen einen Vorschlag äußern, ohne ihn abzulehnen: grundsätzlich zustimmen, einen Vorbehalt nennen, eine Bedingung stellen, eine genauere Prüfung verlangen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T11:35:50.476Z",
+    "inputHashes": { "outline": "2bab5061554aaeb335b585c292ca54eb9cbdc48351117bbb38103971ded0ef1b" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "In meetings, the director makes proposals; the finance manager voices reservations without rejecting them.",
+    "fr": "En réunion, la directrice fait des propositions ; le responsable financier émet des réserves sans les rejeter.",
+    "de": "In Sitzungen macht die Direktorin Vorschläge; der Finanzleiter äußert Vorbehalte, ohne sie abzulehnen."
+  },
+  "coverageNotes": {
+    "en": "Agreeing in principle before a limit (Sur le principe, je suis favorable, mais…), naming a precise reservation (J’aurais une réserve sur…), deferring the decision (Cela mérite d’être approfondi), raising an open question (Reste à savoir si…), setting a condition (Encore faut-il que…, Sous réserve de…). Words: un bémol, une réticence, un garde-fou.",
+    "fr": "Accepter sur le principe avant une limite (Sur le principe, je suis favorable, mais…), formuler une réserve précise (J’aurais une réserve sur…), reporter la décision (Cela mérite d’être approfondi), soulever une question ouverte (Reste à savoir si…), poser une condition (Encore faut-il que…, Sous réserve de…). Mots : un bémol, une réticence, un garde-fou.",
+    "de": "Grundsätzlich zustimmen, dann einschränken (Sur le principe, je suis favorable, mais…), einen genauen Vorbehalt nennen (J’aurais une réserve sur…), die Entscheidung vertagen (Cela mérite d’être approfondi), eine offene Frage aufwerfen (Reste à savoir si…), eine Bedingung stellen (Encore faut-il que…, Sous réserve de…). Wörter: un bémol, une réticence, un garde-fou."
+  },
+  "prerequisites": [
+    {
+      "en": "The present subjunctive after que.",
+      "fr": "Le subjonctif présent après que.",
+      "de": "Der Subjonctif Präsens nach que."
+    },
+    {
+      "en": "The present conditional (j’aurais, nous pourrions).",
+      "fr": "Le conditionnel présent (j’aurais, nous pourrions).",
+      "de": "Das Konditional Präsens (j’aurais, nous pourrions)."
+    }
+  ],
+  "roles": [
+    {
+      "id": "directrice",
+      "label": "la directrice",
+      "translation": { "en": "the director", "de": "die Direktorin" }
+    },
+    {
+      "id": "responsable",
+      "label": "le responsable financier",
+      "translation": { "en": "the finance manager", "de": "der Finanzleiter" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "sur-le-principe",
+      "text": "Sur le principe, je suis favorable",
+      "openEnd": true,
+      "translations": {
+        "en": ["In principle, I’m in favour"],
+        "de": ["Grundsätzlich bin ich dafür"]
+      },
+      "explanation": {
+        "en": "Accepts the idea in general, then sets a limit with mais. En principe more often means ‘normally’.",
+        "fr": "Accepte l’idée dans son ensemble, puis pose une limite avec mais. En principe veut plus souvent dire « normalement ».",
+        "de": "Nimmt die Idee im Ganzen an und setzt dann mit mais eine Grenze. En principe heißt öfter „normalerweise“."
+      },
+      "example": {
+        "text": "Sur le principe, je suis favorable, mais le budget me paraît trop serré.",
+        "translation": {
+          "en": "In principle, I’m in favour, but the budget seems too tight to me.",
+          "de": "Grundsätzlich bin ich dafür, aber das Budget erscheint mir zu knapp."
+        }
+      }
+    },
+    {
+      "id": "une-reserve",
+      "text": "J’aurais une réserve sur",
+      "openEnd": true,
+      "translations": {
+        "en": ["I have one reservation about"],
+        "de": ["Ich hätte einen Vorbehalt bezüglich"]
+      },
+      "explanation": {
+        "en": "The conditional aurais softens the objection; sur introduces the point concerned.",
+        "fr": "Le conditionnel aurais adoucit l’objection ; sur introduit le point concerné.",
+        "de": "Das Konditional aurais mildert den Einwand; sur leitet den betroffenen Punkt ein."
+      },
+      "example": {
+        "text": "J’aurais une réserve sur le calendrier proposé.",
+        "translation": {
+          "en": "I have one reservation about the proposed timetable.",
+          "de": "Ich hätte einen Vorbehalt bezüglich des vorgeschlagenen Zeitplans."
+        }
+      }
+    },
+    {
+      "id": "merite-approfondi",
+      "text": "Cela mérite d’être approfondi",
+      "openEnd": false,
+      "translations": {
+        "en": ["That needs to be looked into further."],
+        "de": ["Das sollte man genauer prüfen."]
+      },
+      "explanation": {
+        "en": "Defers the decision without saying no. Approfondi agrees with cela; with a feminine subject: cette question mérite d’être approfondie.",
+        "fr": "Reporte la décision sans dire non. Approfondi s’accorde avec cela ; avec un sujet féminin : cette question mérite d’être approfondie.",
+        "de": "Vertagt die Entscheidung, ohne Nein zu sagen. Approfondi richtet sich nach cela; mit femininem Subjekt: cette question mérite d’être approfondie."
+      },
+      "example": {
+        "text": "L’idée est intéressante, mais cela mérite d’être approfondi.",
+        "translation": {
+          "en": "The idea is interesting, but it needs to be looked into further.",
+          "de": "Die Idee ist interessant, aber das sollte man genauer prüfen."
+        }
+      }
+    },
+    {
+      "id": "reste-a-savoir",
+      "text": "Reste à savoir si",
+      "openEnd": true,
+      "translations": { "en": ["It remains to be seen whether"], "de": ["Bleibt abzuwarten, ob"] },
+      "explanation": {
+        "en": "Raises an open question, with no il at the start. Si becomes s’ before il and ils.",
+        "fr": "Soulève une question ouverte, sans il en tête. Si devient s’ devant il et ils.",
+        "de": "Wirft eine offene Frage auf, ohne il am Anfang. Si wird vor il und ils zu s’."
+      },
+      "example": {
+        "text": "Le projet est séduisant ; reste à savoir si les équipes suivront.",
+        "translation": {
+          "en": "The project is appealing; it remains to be seen whether the teams will follow.",
+          "de": "Das Projekt ist reizvoll; bleibt abzuwarten, ob die Teams mitziehen."
+        }
+      }
+    },
+    {
+      "id": "encore-faut-il",
+      "text": "Encore faut-il que",
+      "openEnd": true,
+      "translations": {
+        "en": ["Provided, of course, that"],
+        "de": ["Vorausgesetzt natürlich, dass"]
+      },
+      "explanation": {
+        "en": "Names a condition not yet met. Note the inversion after encore and the subjunctive after que.",
+        "fr": "Pose une condition pas encore remplie. Note l’inversion après encore et le subjonctif après que.",
+        "de": "Nennt eine noch nicht erfüllte Bedingung. Beachte die Inversion nach encore und den Subjonctif nach que."
+      },
+      "example": {
+        "text": "Le plan est solide. Encore faut-il que la direction le soutienne.",
+        "translation": {
+          "en": "The plan is sound. The management still has to back it, though.",
+          "de": "Der Plan ist solide. Allerdings muss die Geschäftsleitung ihn auch unterstützen."
+        }
+      }
+    },
+    {
+      "id": "sous-reserve",
+      "text": "Sous réserve de",
+      "openEnd": true,
+      "translations": { "en": ["Subject to"], "de": ["Vorbehaltlich"] },
+      "explanation": {
+        "en": "Agrees on a condition: sous réserve de + a noun. Formal, common in meetings and contracts.",
+        "fr": "Accepte sous condition : sous réserve de + un nom. Soutenu, fréquent en réunion et dans les contrats.",
+        "de": "Stimmt unter einer Bedingung zu: sous réserve de + Nomen. Gehoben, häufig in Sitzungen und Verträgen."
+      },
+      "example": {
+        "text": "Sous réserve de l’accord du conseil, nous pouvons commencer en mars.",
+        "translation": {
+          "en": "Subject to the board’s approval, we can start in March.",
+          "de": "Vorbehaltlich der Zustimmung des Vorstands können wir im März beginnen."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "bemol",
+      "term": "bémol",
+      "teachingForm": "un bémol",
+      "translations": { "en": ["caveat"], "de": ["Einschränkung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un bémol, a reservation that tempers praise. Mettre un bémol à: to tone down.",
+        "fr": "Nom masculin : un bémol, une réserve qui tempère un éloge. Mettre un bémol à : nuancer.",
+        "de": "Maskulines Nomen: un bémol, ein Vorbehalt, der Lob abschwächt. Mettre un bémol à: abschwächen."
+      },
+      "example": {
+        "text": "Je mettrais toutefois un bémol à cet enthousiasme.",
+        "translation": {
+          "en": "I would, however, temper this enthusiasm a little.",
+          "de": "Ich würde diese Begeisterung allerdings etwas dämpfen."
+        }
+      }
+    },
+    {
+      "id": "reticence",
+      "term": "réticence",
+      "teachingForm": "une réticence",
+      "translations": { "en": ["reluctance"], "de": ["Zurückhaltung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une réticence, reluctance to accept or to act.",
+        "fr": "Nom féminin : une réticence, une hésitation à accepter ou à agir.",
+        "de": "Feminines Nomen: une réticence, Zögern beim Zustimmen oder Handeln."
+      },
+      "example": {
+        "text": "La réticence des équipes est compréhensible.",
+        "translation": {
+          "en": "The teams’ reluctance is understandable.",
+          "de": "Die Zurückhaltung der Teams ist verständlich."
+        }
+      }
+    },
+    {
+      "id": "garde-fou",
+      "term": "garde-fou",
+      "teachingForm": "un garde-fou",
+      "translations": { "en": ["safeguard"], "de": ["Schutzvorkehrung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un garde-fou, a safeguard against excesses; plural des garde-fous.",
+        "fr": "Nom masculin : un garde-fou, une protection contre les dérives ; pluriel des garde-fous.",
+        "de": "Maskulines Nomen: un garde-fou, eine Schutzvorkehrung gegen Fehlentwicklungen; Plural des garde-fous."
+      },
+      "example": {
+        "text": "Ce projet a besoin d’un garde-fou juridique.",
+        "translation": {
+          "en": "This project needs a legal safeguard.",
+          "de": "Dieses Projekt braucht eine rechtliche Schutzvorkehrung."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

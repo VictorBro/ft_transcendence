@@ -1,0 +1,1446 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-advising-a-friend",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Moi, à ta place : conseiller un ami",
+  "objective": {
+    "en": "Listen to a friend’s problem, ask what is wrong and give advice tactfully, without giving orders.",
+    "fr": "Écouter le problème d’un ami, lui demander ce qui ne va pas et le conseiller avec tact, sans lui donner d’ordres.",
+    "de": "Dem Problem eines Freundes zuhören, nachfragen, was los ist, und taktvoll Rat geben, ohne Befehle zu erteilen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-code",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T20:01:14.207Z",
+    "inputHashes": {
+      "outline": "3e7dfd1f4e9d55f5eb8bfec654bf5c067d936f46dc84ff6099ce45176d63ae70",
+      "brief": "9cc83f963d182402c5f2a90c593319d45c2d5130c62973af7227d3434bc22e7e"
+    }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["conseil", "dispute"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "quest-ce-qui-ne-va-pas",
+                "je-ne-sais-pas-quoi-faire",
+                "tu-as-pense-a",
+                "ce-serait-mieux",
+                "moi-a-ta-place",
+                "rien-ne-toblige"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "lea",
+                  "text": "Salut Hugo, tu as l’air soucieux. Qu’est-ce qui ne va pas ?",
+                  "translation": {
+                    "en": "Hi Hugo, you look worried. What’s wrong?",
+                    "de": "Hallo Hugo, du siehst besorgt aus. Was ist los?"
+                  },
+                  "note": {
+                    "en": "Léa notices that something is wrong and invites Hugo to talk.",
+                    "fr": "Léa remarque que quelque chose ne va pas et invite Hugo à parler.",
+                    "de": "Léa merkt, dass etwas nicht stimmt, und lädt Hugo ein zu erzählen."
+                  },
+                  "expressionIds": ["quest-ce-qui-ne-va-pas"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "hugo",
+                  "text": "Je me suis disputé avec mon frère samedi, et depuis, il ne me répond plus.",
+                  "translation": {
+                    "en": "I had an argument with my brother on Saturday, and since then he hasn’t answered me.",
+                    "de": "Ich habe mich am Samstag mit meinem Bruder gestritten, und seitdem antwortet er mir nicht mehr."
+                  },
+                  "note": {
+                    "en": "Hugo explains his problem. Se disputer avec quelqu’un: to argue with someone.",
+                    "fr": "Hugo explique son problème. Se disputer avec quelqu’un : avoir une dispute.",
+                    "de": "Hugo erklärt sein Problem. Se disputer avec quelqu’un: sich mit jemandem streiten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "lea",
+                  "text": "Ah bon ? Vous vous êtes disputés à propos de quoi ?",
+                  "translation": {
+                    "en": "Really? What did you argue about?",
+                    "de": "Echt? Worüber habt ihr euch gestritten?"
+                  },
+                  "note": {
+                    "en": "Ah bon ? shows interest and keeps Hugo talking.",
+                    "fr": "Ah bon ? montre l’intérêt de Léa et relance la conversation.",
+                    "de": "Ah bon ? zeigt Interesse und hält das Gespräch am Laufen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "hugo",
+                  "text": "Il croit que j’ai oublié son anniversaire, mais c’est un malentendu. Je ne sais pas quoi faire.",
+                  "translation": {
+                    "en": "He thinks I forgot his birthday, but it’s a misunderstanding. I don’t know what to do.",
+                    "de": "Er glaubt, ich habe seinen Geburtstag vergessen, aber das ist ein Missverständnis. Ich weiß nicht, was ich tun soll."
+                  },
+                  "note": {
+                    "en": "Je ne sais pas quoi faire. asks for help without saying it directly.",
+                    "fr": "Je ne sais pas quoi faire. demande de l’aide sans le dire directement.",
+                    "de": "Je ne sais pas quoi faire. bittet um Hilfe, ohne es direkt zu sagen."
+                  },
+                  "expressionIds": ["je-ne-sais-pas-quoi-faire"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "lea",
+                  "text": "Tu as pensé à l’appeler pour lui expliquer ?",
+                  "translation": {
+                    "en": "Have you thought about calling him to explain?",
+                    "de": "Hast du daran gedacht, ihn anzurufen und es ihm zu erklären?"
+                  },
+                  "note": {
+                    "en": "Tu as pensé à + infinitive suggests an idea as a question: Hugo stays free to say no.",
+                    "fr": "Tu as pensé à + infinitif propose une idée sous forme de question : Hugo reste libre de dire non.",
+                    "de": "Tu as pensé à + Infinitiv schlägt eine Idee als Frage vor: Hugo kann frei Nein sagen."
+                  },
+                  "expressionIds": ["tu-as-pense-a"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "hugo",
+                  "text": "Oui, mais il ne décroche pas. Je ne vais pas l’appeler dix fois !",
+                  "translation": {
+                    "en": "Yes, but he doesn’t pick up. I’m not going to call him ten times!",
+                    "de": "Ja, aber er geht nicht ran. Ich rufe ihn doch nicht zehnmal an!"
+                  },
+                  "note": {
+                    "en": "Hugo explains why the first idea does not work.",
+                    "fr": "Hugo explique pourquoi la première idée ne marche pas.",
+                    "de": "Hugo erklärt, warum die erste Idee nicht funktioniert."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "lea",
+                  "text": "Alors ce serait peut-être mieux de lui écrire un message.",
+                  "translation": {
+                    "en": "Then it might be better to send him a message.",
+                    "de": "Dann wäre es vielleicht besser, ihm eine Nachricht zu schreiben."
+                  },
+                  "note": {
+                    "en": "Ce serait peut-être mieux de + infinitive: the conditional and peut-être make the advice softer.",
+                    "fr": "Ce serait peut-être mieux de + infinitif : le conditionnel et peut-être adoucissent le conseil.",
+                    "de": "Ce serait peut-être mieux de + Infinitiv: Konditional und peut-être machen den Rat sanfter."
+                  },
+                  "expressionIds": ["ce-serait-mieux"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "hugo",
+                  "text": "Tu crois ? J’ai peur qu’il soit encore fâché.",
+                  "translation": {
+                    "en": "Do you think so? I’m afraid he’s still angry.",
+                    "de": "Meinst du? Ich habe Angst, dass er noch sauer ist."
+                  },
+                  "note": {
+                    "en": "Hugo is still unsure. Tu crois ? asks for confirmation.",
+                    "fr": "Hugo hésite encore. Tu crois ? demande une confirmation.",
+                    "de": "Hugo zögert noch. Tu crois ? bittet um Bestätigung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "lea",
+                  "text": "Moi, à ta place, je lui laisserais un peu de temps, puis je lui écrirais.",
+                  "translation": {
+                    "en": "If I were you, I’d give him a bit of time, then I’d write to him.",
+                    "de": "An deiner Stelle würde ich ihm ein bisschen Zeit lassen und ihm dann schreiben."
+                  },
+                  "note": {
+                    "en": "Moi, à ta place, + a verb in the conditional: Léa says what she would do herself.",
+                    "fr": "Moi, à ta place, + un verbe au conditionnel : Léa dit ce qu’elle ferait elle-même.",
+                    "de": "Moi, à ta place, + Verb im Konditional: Léa sagt, was sie selbst tun würde."
+                  },
+                  "expressionIds": ["moi-a-ta-place"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "hugo",
+                  "text": "Et nos parents ? Je dois leur raconter toute l’histoire ?",
+                  "translation": {
+                    "en": "And our parents? Do I have to tell them the whole story?",
+                    "de": "Und unsere Eltern? Muss ich ihnen die ganze Geschichte erzählen?"
+                  },
+                  "note": {
+                    "en": "Hugo asks if he has to tell his family too.",
+                    "fr": "Hugo demande s’il doit aussi tout raconter à sa famille.",
+                    "de": "Hugo fragt, ob er es auch seiner Familie erzählen muss."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "lea",
+                  "text": "Non, rien ne t’oblige à leur en parler. C’est entre ton frère et toi.",
+                  "translation": {
+                    "en": "No, nothing forces you to talk to them about it. It’s between you and your brother.",
+                    "de": "Nein, nichts zwingt dich, mit ihnen darüber zu sprechen. Das ist eine Sache zwischen dir und deinem Bruder."
+                  },
+                  "note": {
+                    "en": "Rien ne t’oblige à + infinitive reassures: Hugo does not have to do it.",
+                    "fr": "Rien ne t’oblige à + infinitif rassure : Hugo n’est pas obligé de le faire.",
+                    "de": "Rien ne t’oblige à + Infinitiv beruhigt: Hugo muss es nicht tun."
+                  },
+                  "expressionIds": ["rien-ne-toblige"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "hugo",
+                  "text": "Tu as raison. Merci pour tes conseils, Léa !",
+                  "translation": {
+                    "en": "You’re right. Thanks for your advice, Léa!",
+                    "de": "Du hast recht. Danke für deine Ratschläge, Léa!"
+                  },
+                  "note": {
+                    "en": "Hugo thanks Léa for her advice.",
+                    "fr": "Hugo remercie Léa pour ses conseils.",
+                    "de": "Hugo dankt Léa für ihre Ratschläge."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "quest-ce-qui-ne-va-pas",
+                  "answerExplanation": {
+                    "en": "Asks a friend gently what the problem is.",
+                    "fr": "Pour demander gentiment quel est le problème.",
+                    "de": "Fragt behutsam, was das Problem ist."
+                  }
+                },
+                {
+                  "id": "je-ne-sais-pas-quoi-faire",
+                  "answerExplanation": {
+                    "en": "Says you need help without asking for it directly.",
+                    "fr": "Pour dire qu’on a besoin d’aide sans le demander directement.",
+                    "de": "Sagt, dass man Hilfe braucht, ohne direkt darum zu bitten."
+                  }
+                },
+                {
+                  "id": "tu-as-pense-a",
+                  "answerExplanation": {
+                    "en": "Suggests an idea as a question.",
+                    "fr": "Propose une idée sous forme de question.",
+                    "de": "Schlägt eine Idee als Frage vor."
+                  }
+                },
+                {
+                  "id": "ce-serait-mieux",
+                  "answerExplanation": {
+                    "en": "Soft advice with the conditional serait and peut-être.",
+                    "fr": "Un conseil doux, avec le conditionnel serait et peut-être.",
+                    "de": "Ein sanfter Rat mit dem Konditional serait und peut-être."
+                  }
+                },
+                {
+                  "id": "moi-a-ta-place",
+                  "answerExplanation": {
+                    "en": "Says what you would do yourself, with a verb in the conditional.",
+                    "fr": "Pour dire ce que tu ferais toi-même, avec un verbe au conditionnel.",
+                    "de": "Sagt, was du selbst tun würdest, mit einem Verb im Konditional."
+                  }
+                },
+                {
+                  "id": "rien-ne-toblige",
+                  "answerExplanation": {
+                    "en": "Reassures a friend that they don’t have to do something.",
+                    "fr": "Pour rassurer un ami : il n’est pas obligé de faire quelque chose.",
+                    "de": "Beruhigt einen Freund: Er muss etwas nicht tun."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "conseil",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un conseil.",
+                    "fr": "Nom masculin : un conseil.",
+                    "de": "Maskulines Nomen: un conseil."
+                  }
+                },
+                {
+                  "id": "dispute",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une dispute.",
+                    "fr": "Nom féminin : une dispute.",
+                    "de": "Feminines Nomen: une dispute."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            { "type": "function_gender_select", "itemId": "gender", "ids": ["conseil", "dispute"] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "quest-ce-qui-ne-va-pas",
+              "context": { "roleId": "hugo", "text": "Bof, ça ne va pas très fort aujourd’hui." },
+              "roleId": "lea",
+              "before": "Ah bon ?",
+              "after": "",
+              "choiceExpressionIds": [
+                "quest-ce-qui-ne-va-pas",
+                "je-ne-sais-pas-quoi-faire",
+                "moi-a-ta-place",
+                "rien-ne-toblige"
+              ],
+              "answerExplanation": {
+                "en": "Hugo says he is not doing well: Léa asks what the problem is.",
+                "fr": "Hugo dit que ça ne va pas : Léa demande quel est le problème.",
+                "de": "Hugo sagt, dass es ihm nicht gut geht: Léa fragt, was das Problem ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "je-ne-sais-pas-quoi-faire",
+              "context": { "roleId": "lea", "text": "Alors, tu vas accepter ce poste à Lyon ?" },
+              "roleId": "hugo",
+              "before": "",
+              "after": "Le salaire est meilleur, mais ma copine habite ici.",
+              "choiceExpressionIds": [
+                "je-ne-sais-pas-quoi-faire",
+                "quest-ce-qui-ne-va-pas",
+                "tu-as-pense-a",
+                "ce-serait-mieux"
+              ],
+              "answerExplanation": {
+                "en": "Hugo hesitates between two choices: he does not know what to do.",
+                "fr": "Hugo hésite entre deux choix : il ne sait pas quoi faire.",
+                "de": "Hugo schwankt zwischen zwei Möglichkeiten: Er weiß nicht, was er tun soll."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "tu-as-pense-a",
+              "context": {
+                "roleId": "hugo",
+                "text": "Demain, je vais passer toute la journée à la bibliothèque."
+              },
+              "roleId": "lea",
+              "before": "",
+              "after": "ton rendez-vous chez le dentiste ?",
+              "choiceExpressionIds": [
+                "tu-as-pense-a",
+                "ce-serait-mieux",
+                "rien-ne-toblige",
+                "moi-a-ta-place"
+              ],
+              "answerExplanation": {
+                "en": "Of the four choices, only Tu as pensé à can be followed by a noun here: ton rendez-vous.",
+                "fr": "Des quatre choix, seul Tu as pensé à peut être suivi ici d’un nom : ton rendez-vous.",
+                "de": "Von den vier Möglichkeiten passt hier nur Tu as pensé à vor einem Nomen: ton rendez-vous."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "ce-serait-mieux",
+              "context": {
+                "roleId": "hugo",
+                "text": "Mon voisin fait du bruit tous les soirs. J’ai envie de crier sur lui !"
+              },
+              "roleId": "lea",
+              "before": "Calme-toi.",
+              "after": "lui en parler gentiment que de crier.",
+              "choiceExpressionIds": [
+                "ce-serait-mieux",
+                "tu-as-pense-a",
+                "rien-ne-toblige",
+                "quest-ce-qui-ne-va-pas"
+              ],
+              "answerExplanation": {
+                "en": "… que de crier compares two options: only mieux makes the comparison possible.",
+                "fr": "… que de crier compare deux solutions : seul mieux rend la comparaison possible.",
+                "de": "… que de crier vergleicht zwei Möglichkeiten: Nur mieux macht den Vergleich möglich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "moi-a-ta-place",
+              "context": {
+                "roleId": "hugo",
+                "text": "Ma collègue me demande toujours de finir son travail."
+              },
+              "roleId": "lea",
+              "before": "",
+              "after": ", je lui dirais non.",
+              "choiceExpressionIds": [
+                "moi-a-ta-place",
+                "tu-as-pense-a",
+                "ce-serait-mieux",
+                "je-ne-sais-pas-quoi-faire"
+              ],
+              "answerExplanation": {
+                "en": "Léa says what she would do herself: after Moi, à ta place comes the conditional dirais.",
+                "fr": "Léa dit ce qu’elle ferait elle-même : après Moi, à ta place vient le conditionnel dirais.",
+                "de": "Léa sagt, was sie selbst tun würde: Nach Moi, à ta place folgt das Konditional dirais."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "rien-ne-toblige",
+              "context": {
+                "roleId": "hugo",
+                "text": "Mes amis veulent que je vienne au festival, mais je déteste la foule."
+              },
+              "roleId": "lea",
+              "before": "",
+              "after": "y aller si tu n’en as pas envie.",
+              "choiceExpressionIds": [
+                "rien-ne-toblige",
+                "tu-as-pense-a",
+                "ce-serait-mieux",
+                "moi-a-ta-place"
+              ],
+              "answerExplanation": {
+                "en": "Léa reassures Hugo: he does not have to go. With Ce serait peut-être mieux de, you would need d’y.",
+                "fr": "Léa rassure Hugo : il n’est pas obligé d’y aller. Avec Ce serait peut-être mieux de, il faudrait d’y.",
+                "de": "Léa beruhigt Hugo: Er muss nicht hingehen. Mit Ce serait peut-être mieux de bräuchte man d’y."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "quest-ce-qui-ne-va-pas",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Dis-moi," },
+                { "tokenId": "t2", "text": "qu’est-ce" },
+                { "tokenId": "t3", "text": "qui" },
+                { "tokenId": "t4", "text": "ne" },
+                { "tokenId": "t5", "text": "va" },
+                { "tokenId": "t6", "text": "pas" },
+                { "tokenId": "t7", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Dis-moi gets your friend’s attention, then comes the question qu’est-ce qui ne va pas ?",
+                "fr": "Dis-moi attire l’attention, puis vient la question qu’est-ce qui ne va pas ?",
+                "de": "Dis-moi lenkt die Aufmerksamkeit, dann kommt die Frage qu’est-ce qui ne va pas ?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "je-ne-sais-pas-quoi-faire",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "ne" },
+                { "tokenId": "t3", "text": "sais" },
+                { "tokenId": "t4", "text": "pas" },
+                { "tokenId": "t5", "text": "quoi" },
+                { "tokenId": "t6", "text": "faire" },
+                { "tokenId": "t7", "text": "avec" },
+                { "tokenId": "t8", "text": "ma" },
+                { "tokenId": "t9", "text": "sœur." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"]],
+              "answerExplanation": {
+                "en": "Ne… pas surrounds the verb sais; quoi faire comes after it.",
+                "fr": "Ne… pas entoure le verbe sais ; quoi faire vient après.",
+                "de": "Ne… pas umschließt das Verb sais; quoi faire folgt danach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "tu-as-pense-a",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Tu" },
+                { "tokenId": "t2", "text": "as" },
+                { "tokenId": "t3", "text": "pensé" },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "prendre" },
+                { "tokenId": "t6", "text": "des" },
+                { "tokenId": "t7", "text": "vacances" },
+                { "tokenId": "t8", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Tu as pensé à + infinitive: prendre des vacances.",
+                "fr": "Tu as pensé à + infinitif : prendre des vacances.",
+                "de": "Tu as pensé à + Infinitiv: prendre des vacances."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "ce-serait-mieux",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ce" },
+                { "tokenId": "t2", "text": "serait" },
+                { "tokenId": "t3", "text": "peut-être mieux" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "partir" },
+                { "tokenId": "t6", "text": "plus tôt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Ce serait peut-être mieux de + infinitive: partir plus tôt.",
+                "fr": "Ce serait peut-être mieux de + infinitif : partir plus tôt.",
+                "de": "Ce serait peut-être mieux de + Infinitiv: partir plus tôt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "moi-a-ta-place",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Moi," },
+                { "tokenId": "t2", "text": "à" },
+                { "tokenId": "t3", "text": "ta" },
+                { "tokenId": "t4", "text": "place," },
+                { "tokenId": "t5", "text": "je" },
+                { "tokenId": "t6", "text": "resterais" },
+                { "tokenId": "t7", "text": "chez" },
+                { "tokenId": "t8", "text": "moi." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Moi, à ta place, opens the sentence; then the subject and the conditional resterais.",
+                "fr": "Moi, à ta place, ouvre la phrase ; puis viennent le sujet et le conditionnel resterais.",
+                "de": "Moi, à ta place, steht am Anfang; dann folgen das Subjekt und das Konditional resterais."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "rien-ne-toblige",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Rien" },
+                { "tokenId": "t2", "text": "ne" },
+                { "tokenId": "t3", "text": "t’oblige" },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "répondre" },
+                { "tokenId": "t6", "text": "tout de suite." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Rien is the subject; ne comes before the verb, without pas.",
+                "fr": "Rien est le sujet ; ne vient avant le verbe, sans pas.",
+                "de": "Rien ist das Subjekt; ne steht vor dem Verb, ohne pas."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "quest-ce-qui-ne-va-pas",
+              "context": {
+                "roleId": "hugo",
+                "text": "Ah, Léa… je passe une très mauvaise journée."
+              },
+              "roleId": "lea",
+              "options": [
+                { "optionId": "o1", "text": "Oh non ! Qu’est-ce qui ne va pas ?" },
+                { "optionId": "o2", "text": "Je ne sais pas quoi faire." },
+                { "optionId": "o3", "text": "Rien ne t’oblige à venir." },
+                { "optionId": "o4", "text": "Merci pour ton conseil." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Hugo is having a bad day: Léa asks him what is wrong.",
+                "fr": "Hugo passe une mauvaise journée : Léa lui demande ce qui ne va pas.",
+                "de": "Hugo hat einen schlechten Tag: Léa fragt ihn, was los ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "je-ne-sais-pas-quoi-faire",
+              "context": {
+                "roleId": "lea",
+                "text": "Tu as l’air perdu. Qu’est-ce qui ne va pas ?"
+              },
+              "roleId": "hugo",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Mon propriétaire veut vendre l’appartement, et je ne sais pas quoi faire."
+                },
+                { "optionId": "o2", "text": "Moi, à ta place, j’attendrais." },
+                { "optionId": "o3", "text": "Ce serait peut-être mieux de partir." },
+                { "optionId": "o4", "text": "Tu as pensé à lui en parler ?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Léa asks what is wrong: Hugo explains his problem instead of giving advice.",
+                "fr": "Léa demande ce qui ne va pas : Hugo explique son problème au lieu de donner un conseil.",
+                "de": "Léa fragt, was los ist: Hugo erklärt sein Problem, statt einen Rat zu geben."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "tu-as-pense-a",
+              "context": {
+                "roleId": "hugo",
+                "text": "Je n’arrive pas à dormir à cause du stress."
+              },
+              "roleId": "lea",
+              "options": [
+                { "optionId": "o1", "text": "Tu as pensé à faire du sport le soir ?" },
+                { "optionId": "o2", "text": "Je ne sais pas quoi faire." },
+                { "optionId": "o3", "text": "Merci, c’est gentil." },
+                { "optionId": "o4", "text": "Oui, j’ai très bien dormi." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Léa suggests an idea as a question: Tu as pensé à…",
+                "fr": "Léa propose une idée sous forme de question : Tu as pensé à…",
+                "de": "Léa schlägt eine Idee als Frage vor: Tu as pensé à…"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "ce-serait-mieux",
+              "context": {
+                "roleId": "hugo",
+                "text": "J’ai très mal au dos depuis une semaine, mais je continue d’aller à la salle de sport."
+              },
+              "roleId": "lea",
+              "options": [
+                { "optionId": "o1", "text": "Ce serait peut-être mieux de voir un médecin." },
+                { "optionId": "o2", "text": "Je ne sais pas quoi faire." },
+                { "optionId": "o3", "text": "Merci pour ton conseil." },
+                { "optionId": "o4", "text": "Bonne nuit, à demain !" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Léa gives soft advice: Ce serait peut-être mieux de voir un médecin.",
+                "fr": "Léa donne un conseil doux : Ce serait peut-être mieux de voir un médecin.",
+                "de": "Léa gibt einen sanften Rat: Ce serait peut-être mieux de voir un médecin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "moi-a-ta-place",
+              "context": {
+                "roleId": "hugo",
+                "text": "On m’a proposé un travail à Montréal. Toi, tu ferais quoi ?"
+              },
+              "roleId": "lea",
+              "options": [
+                { "optionId": "o1", "text": "Moi, à ta place, j’accepterais tout de suite." },
+                { "optionId": "o2", "text": "Je ne sais pas quoi faire." },
+                { "optionId": "o3", "text": "Qu’est-ce qui ne va pas ?" },
+                { "optionId": "o4", "text": "Merci, c’est gentil." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Hugo asks what Léa would do: she answers with Moi, à ta place + the conditional.",
+                "fr": "Hugo demande ce que Léa ferait : elle répond avec Moi, à ta place + le conditionnel.",
+                "de": "Hugo fragt, was Léa tun würde: Sie antwortet mit Moi, à ta place + Konditional."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "rien-ne-toblige",
+              "context": {
+                "roleId": "hugo",
+                "text": "Mon cousin veut que je lui prête ma voiture, mais je n’ai pas envie."
+              },
+              "roleId": "lea",
+              "options": [
+                { "optionId": "o1", "text": "Rien ne t’oblige à dire oui, tu sais." },
+                { "optionId": "o2", "text": "Qu’est-ce qui ne va pas ?" },
+                { "optionId": "o3", "text": "Je ne sais pas quoi faire." },
+                { "optionId": "o4", "text": "Merci pour ta voiture !" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Léa reassures Hugo: he does not have to say yes.",
+                "fr": "Léa rassure Hugo : il n’est pas obligé de dire oui.",
+                "de": "Léa beruhigt Hugo: Er muss nicht Ja sagen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 30,
+          "timeLimitS": 45,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-conseil",
+              "wordId": "conseil",
+              "prompt": { "en": "piece of advice", "de": "Rat" },
+              "accepted": { "answers": ["un conseil"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un conseil.",
+                "fr": "Nom masculin : un conseil.",
+                "de": "Maskulines Nomen: un conseil."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-dispute",
+              "wordId": "dispute",
+              "prompt": { "en": "argument", "de": "Streit" },
+              "accepted": { "answers": ["une dispute", "une querelle"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une dispute.",
+                "fr": "Nom féminin : une dispute.",
+                "de": "Feminines Nomen: une dispute."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "moi-a-ta-place",
+              "context": {
+                "roleId": "hugo",
+                "text": "Ma sœur m’invite à son mariage en Australie, mais le billet coûte très cher."
+              },
+              "roleId": "lea",
+              "tokens": [
+                { "tokenId": "t1", "text": "Moi," },
+                { "tokenId": "t2", "text": "à" },
+                { "tokenId": "t3", "text": "ta" },
+                { "tokenId": "t4", "text": "place," },
+                { "tokenId": "t5", "text": "je" },
+                { "tokenId": "t6", "text": "lui" },
+                { "tokenId": "t7", "text": "expliquerais" },
+                { "tokenId": "t8", "text": "la" },
+                { "tokenId": "t9", "text": "situation." },
+                { "tokenId": "t10", "text": "expliquerai" },
+                { "tokenId": "t11", "text": "ton" }
+              ],
+              "distractorTokenIds": ["t10", "t11"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"]],
+              "answerExplanation": {
+                "en": "After à ta place, use the conditional (expliquerais), not the future (expliquerai). Place is feminine: ta place.",
+                "fr": "Après à ta place, on utilise le conditionnel (expliquerais), pas le futur (expliquerai). Place est féminin : ta place.",
+                "de": "Nach à ta place steht das Konditional (expliquerais), nicht das Futur (expliquerai). Place ist feminin: ta place."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "tu-as-pense-a",
+              "context": { "roleId": "hugo", "text": "Je n’ai plus d’argent à la fin du mois." },
+              "roleId": "lea",
+              "tokens": [
+                { "tokenId": "t1", "text": "Tu" },
+                { "tokenId": "t2", "text": "as" },
+                { "tokenId": "t3", "text": "pensé" },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "faire" },
+                { "tokenId": "t6", "text": "un" },
+                { "tokenId": "t7", "text": "budget" },
+                { "tokenId": "t8", "text": "?" },
+                { "tokenId": "t9", "text": "de" }
+              ],
+              "distractorTokenIds": ["t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Penser takes à, not de: Tu as pensé à faire un budget ?",
+                "fr": "Penser se construit avec à, pas avec de : Tu as pensé à faire un budget ?",
+                "de": "Penser steht mit à, nicht mit de: Tu as pensé à faire un budget ?"
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "ce-serait-mieux",
+              "context": {
+                "roleId": "hugo",
+                "text": "Je travaille tous les soirs jusqu’à minuit."
+              },
+              "roleId": "lea",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ce" },
+                { "tokenId": "t2", "text": "serait" },
+                { "tokenId": "t3", "text": "peut-être mieux" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "te" },
+                { "tokenId": "t6", "text": "reposer" },
+                { "tokenId": "t7", "text": "un peu." },
+                { "tokenId": "t8", "text": "serais" },
+                { "tokenId": "t9", "text": "à" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "With ce, the verb is serait (not serais), and mieux is followed by de + infinitive.",
+                "fr": "Avec ce, le verbe est serait (pas serais), et mieux est suivi de de + infinitif.",
+                "de": "Mit ce heißt das Verb serait (nicht serais), und nach mieux folgt de + Infinitiv."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "rien-ne-toblige",
+              "context": {
+                "roleId": "hugo",
+                "text": "Mon chef veut que je travaille samedi, mais j’ai déjà des projets."
+              },
+              "roleId": "lea",
+              "tokens": [
+                { "tokenId": "t1", "text": "Rien" },
+                { "tokenId": "t2", "text": "ne" },
+                { "tokenId": "t3", "text": "t’oblige" },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "accepter," },
+                { "tokenId": "t6", "text": "tu sais." },
+                { "tokenId": "t7", "text": "pas" },
+                { "tokenId": "t8", "text": "de" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Rien already makes the sentence negative, so ne without pas; obliger takes à.",
+                "fr": "Rien rend déjà la phrase négative, donc ne sans pas ; obliger se construit avec à.",
+                "de": "Rien verneint den Satz schon, also ne ohne pas; obliger steht mit à."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 180,
+          "timeLimitS": 270,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "lea",
+                  "before": "Salut Hugo ! Tu fais une drôle de tête.",
+                  "translation": {
+                    "en": "Hi Hugo! You’ve got a funny look on your face. What’s wrong?",
+                    "de": "Hallo Hugo! Du machst so ein komisches Gesicht. Was ist los?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "quest-ce-qui-ne-va-pas",
+                    "accepted": {
+                      "answers": [
+                        "Qu’est-ce qui ne va pas",
+                        "Qu’est-ce qu’il y a",
+                        "Qu’est-ce qui se passe",
+                        "Qu’est-ce que tu as",
+                        "Qu’est-ce qui t’arrive",
+                        "Qu’as-tu",
+                        "Il y a un problème",
+                        "Ça ne va pas"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Léa invites Hugo to talk: Qu’est-ce qui ne va pas ?",
+                      "fr": "Léa invite Hugo à parler : Qu’est-ce qui ne va pas ?",
+                      "de": "Léa lädt Hugo ein zu erzählen: Qu’est-ce qui ne va pas ?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "hugo",
+                  "before": "C’est mon colocataire. Il ne fait jamais la vaisselle, et je n’ose pas lui en parler.",
+                  "translation": {
+                    "en": "It’s my flatmate. He never does the washing-up, and I don’t dare talk to him about it.",
+                    "de": "Es geht um meinen Mitbewohner. Er spült nie ab, und ich traue mich nicht, ihn darauf anzusprechen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "lea",
+                  "before": "Depuis combien de temps ça dure ?",
+                  "translation": {
+                    "en": "How long has this been going on?",
+                    "de": "Wie lange geht das schon so?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "hugo",
+                  "before": "Depuis trois mois. Franchement,",
+                  "translation": {
+                    "en": "For three months. Honestly, I don’t know what to do.",
+                    "de": "Seit drei Monaten. Ehrlich gesagt weiß ich nicht, was ich tun soll."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "je-ne-sais-pas-quoi-faire",
+                    "accepted": {
+                      "answers": [
+                        "je ne sais pas quoi faire",
+                        "Je ne sais pas quoi faire",
+                        "je ne sais pas que faire",
+                        "je sais pas quoi faire",
+                        "je ne sais plus quoi faire",
+                        "Je ne sais plus quoi faire",
+                        "je ne sais plus que faire",
+                        "je sais plus quoi faire"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Hugo asks for help indirectly: je ne sais pas quoi faire.",
+                      "fr": "Hugo demande de l’aide sans le dire : je ne sais pas quoi faire.",
+                      "de": "Hugo bittet indirekt um Hilfe: je ne sais pas quoi faire."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "lea",
+                  "before": "",
+                  "translation": {
+                    "en": "Have you thought about making a rota for the housework?",
+                    "de": "Hast du daran gedacht, einen Putzplan zu machen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "tu-as-pense-a",
+                    "accepted": {
+                      "answers": ["Tu as pensé à", "As-tu pensé à", "Est-ce que tu as pensé à"]
+                    },
+                    "answerExplanation": {
+                      "en": "Léa suggests an idea as a question: Tu as pensé à + infinitive.",
+                      "fr": "Léa propose une idée sous forme de question : Tu as pensé à + infinitif.",
+                      "de": "Léa schlägt eine Idee als Frage vor: Tu as pensé à + Infinitiv."
+                    }
+                  },
+                  "after": "faire un planning pour les tâches ménagères ?"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "hugo",
+                  "before": "Oui, mais il dit qu’il n’a pas le temps. Je pourrais peut-être déménager ?",
+                  "translation": {
+                    "en": "Yes, but he says he hasn’t got time. Maybe I could move out?",
+                    "de": "Ja, aber er sagt, er hat keine Zeit. Vielleicht könnte ich ausziehen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "lea",
+                  "before": "Déménager ? Non !",
+                  "translation": {
+                    "en": "Move out? No! If I were you, I’d discuss it with him once more.",
+                    "de": "Ausziehen? Nein! An deiner Stelle würde ich noch einmal mit ihm darüber reden."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "moi-a-ta-place",
+                    "accepted": {
+                      "answers": [
+                        "Moi, à ta place",
+                        "Moi à ta place",
+                        "À ta place",
+                        "A ta place",
+                        "Si j’étais toi",
+                        "Moi, si j’étais toi"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Léa says what she would do herself: Moi, à ta place + the conditional discuterais.",
+                      "fr": "Léa dit ce qu’elle ferait elle-même : Moi, à ta place + le conditionnel discuterais.",
+                      "de": "Léa sagt, was sie selbst tun würde: Moi, à ta place + Konditional discuterais."
+                    }
+                  },
+                  "after": ", j’en discuterais encore une fois avec lui."
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "hugo",
+                  "before": "D’accord. Mais je dois aussi en parler au propriétaire ?",
+                  "translation": {
+                    "en": "OK. But do I have to tell the landlord about it too?",
+                    "de": "Okay. Aber muss ich auch mit dem Vermieter darüber reden?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "lea",
+                  "before": "Non,",
+                  "translation": {
+                    "en": "No, nothing forces you to do that. It’s between the two of you.",
+                    "de": "Nein, nichts zwingt dich dazu. Das ist eine Sache zwischen euch beiden."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "rien-ne-toblige",
+                    "accepted": {
+                      "answers": [
+                        "rien ne t’oblige à",
+                        "Rien ne t’oblige à",
+                        "rien ne te force à",
+                        "Rien ne te force à",
+                        "tu n’es pas obligé de",
+                        "Tu n’es pas obligé de",
+                        "tu n’as pas à",
+                        "Tu n’as pas à"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Léa reassures Hugo: rien ne t’oblige à + infinitive, without pas (tu n’es pas obligé de also works).",
+                      "fr": "Léa rassure Hugo : rien ne t’oblige à + infinitif, sans pas (tu n’es pas obligé de convient aussi).",
+                      "de": "Léa beruhigt Hugo: rien ne t’oblige à + Infinitiv, ohne pas (tu n’es pas obligé de passt auch)."
+                    }
+                  },
+                  "after": "le faire. C’est entre vous deux."
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "hugo",
+                  "before": "Tu as raison. Je lui parle ce soir. Merci, Léa !",
+                  "translation": {
+                    "en": "You’re right. I’ll talk to him tonight. Thanks, Léa!",
+                    "de": "Du hast recht. Ich rede heute Abend mit ihm. Danke, Léa!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

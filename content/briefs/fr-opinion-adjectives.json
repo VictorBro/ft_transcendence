@@ -85,20 +85,34 @@
       "explanation": {
         "en": "Génial means fantastic: you say it about something you loved.",
         "fr": "Génial veut dire « très, très bien » : on le dit de ce qu’on a adoré.",
-        "de": "Génial bedeutet „toll“: Man sagt es über etwas, das man geliebt hat."
+        "de": "Génial bedeutet „toll“: Man sagt es über etwas, das einem sehr gut gefallen hat."
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": {
+        "en": "brilliant, great (not “super”)",
+        "de": "genial, toll (nicht „super“)"
+      },
       "gap": {
         "before": "Le concert était ",
         "after": " : j’ai adoré !",
-        "accepted": { "answers": ["génial"] },
+        "accepted": {
+          "answers": [
+            "génial",
+            "super",
+            "magnifique",
+            "passionnant",
+            "excellent",
+            "fantastique",
+            "formidable",
+            "extraordinaire"
+          ]
+        },
         "referenceTargetIds": ["genial", "ennuyeux", "moyen", "bizarre"],
         "explanation": {
-          "en": "After “j’ai adoré”, only génial fits; the other words are not enthusiastic.",
-          "fr": "Après « j’ai adoré », seul « génial » convient ; les autres mots ne sont pas enthousiastes.",
-          "de": "Nach „j’ai adoré“ passt nur „génial“; die anderen Wörter sind nicht begeistert."
+          "en": "“J’ai adoré” shows great enthusiasm: génial. Super and magnifique are right too.",
+          "fr": "« J’ai adoré » montre un grand enthousiasme : génial. Super et magnifique sont justes aussi.",
+          "de": "„J’ai adoré“ zeigt große Begeisterung: génial. Super und magnifique sind auch richtig."
         }
       },
       "listeningOptionTargetIds": ["genial", "magnifique", "fatigant", "moyen"]
@@ -131,13 +145,24 @@
       "examPrompt": null,
       "gap": {
         "before": "— C’était comment, le film ? — C’était ",
-        "after": " ! Je veux le revoir.",
-        "accepted": { "answers": ["super"] },
+        "after": " ! Je lui donne dix sur dix.",
+        "accepted": {
+          "answers": [
+            "super",
+            "génial",
+            "passionnant",
+            "magnifique",
+            "excellent",
+            "fantastique",
+            "formidable",
+            "parfait"
+          ]
+        },
         "referenceTargetIds": ["super", "nul", "fatigant", "moyen"],
         "explanation": {
-          "en": "“Je veux le revoir” shows a very positive opinion, so only super fits.",
-          "fr": "« Je veux le revoir » montre un avis très positif : seul « super » convient.",
-          "de": "„Je veux le revoir“ zeigt eine sehr positive Meinung, also passt nur „super“."
+          "en": "Ten out of ten is a very positive opinion: super, or génial.",
+          "fr": "Dix sur dix, c’est un avis très positif : super, ou génial.",
+          "de": "Zehn von zehn Punkten sind eine sehr positive Meinung: super oder génial."
         }
       },
       "listeningOptionTargetIds": ["super", "nul", "drole", "bizarre"]
@@ -171,7 +196,7 @@
       "gap": {
         "before": "Ce livre est ",
         "after": " : je ne peux pas arrêter de lire.",
-        "accepted": { "answers": ["passionnant"] },
+        "accepted": { "answers": ["passionnant", "captivant", "génial", "super", "excellent"] },
         "referenceTargetIds": ["passionnant", "ennuyeux", "moyen", "nul"],
         "explanation": {
           "en": "If you cannot stop reading, the book is passionnant, not boring or bad.",
@@ -213,12 +238,12 @@
       "gap": {
         "before": "Le musée était ",
         "after": " : j’ai appris beaucoup de choses.",
-        "accepted": { "answers": ["intéressant"] },
+        "accepted": { "answers": ["intéressant", "passionnant", "instructif", "génial", "super"] },
         "referenceTargetIds": ["interessant", "nul", "bizarre", "fatigant"],
         "explanation": {
-          "en": "Learning many things makes a museum intéressant; the other words do not fit.",
-          "fr": "Apprendre beaucoup de choses rend un musée intéressant ; les autres mots ne conviennent pas.",
-          "de": "Wenn man viel lernt, ist ein Museum intéressant; die anderen Wörter passen nicht."
+          "en": "Learning many things makes a museum intéressant, or even passionnant.",
+          "fr": "Apprendre beaucoup de choses rend un musée intéressant, ou même passionnant.",
+          "de": "Wenn man viel lernt, ist ein Museum intéressant oder sogar passionnant."
         }
       },
       "listeningOptionTargetIds": ["interessant", "passionnant", "magnifique", "moyen"]
@@ -231,7 +256,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "drôle",
-      "examForms": ["drôle"],
+      "examForms": ["drôle", "amusant", "marrant", "rigolo"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/dʁol/",
@@ -252,7 +277,7 @@
       "gap": {
         "before": "Ton ami est ",
         "after": " : on rit tout le temps.",
-        "accepted": { "answers": ["drôle"] },
+        "accepted": { "answers": ["drôle", "amusant", "marrant", "rigolo"] },
         "referenceTargetIds": ["drole", "ennuyeux", "fatigant", "moyen"],
         "explanation": {
           "en": "People who make you laugh are drôle.",
@@ -270,7 +295,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "magnifique",
-      "examForms": ["magnifique"],
+      "examForms": ["magnifique", "superbe"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/ma.ɲi.fik/",
@@ -287,16 +312,25 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "en": "magnificent, stunning", "de": "wunderschön, prächtig" },
       "gap": {
-        "before": "Le paysage était ",
-        "after": " : les montagnes étaient superbes.",
-        "accepted": { "answers": ["magnifique"] },
+        "before": "Le paysage était plus que beau, il était ",
+        "after": " !",
+        "accepted": {
+          "answers": [
+            "magnifique",
+            "superbe",
+            "splendide",
+            "sublime",
+            "merveilleux",
+            "extraordinaire"
+          ]
+        },
         "referenceTargetIds": ["magnifique", "nul", "moyen", "fatigant"],
         "explanation": {
-          "en": "Superb mountains make a landscape magnifique.",
-          "fr": "Des montagnes superbes rendent un paysage magnifique.",
-          "de": "Prächtige Berge machen eine Landschaft magnifique."
+          "en": "Magnifique is stronger than beau: very, very beautiful.",
+          "fr": "Magnifique est plus fort que beau : très, très beau.",
+          "de": "Magnifique ist stärker als beau: sehr, sehr schön."
         }
       },
       "listeningOptionTargetIds": ["magnifique", "genial", "fatigant", "pas-mal"]
@@ -334,7 +368,7 @@
       "gap": {
         "before": "Le repas n’était pas excellent, mais c’était ",
         "after": ", on a bien mangé.",
-        "accepted": { "answers": ["pas mal"] },
+        "accepted": { "answers": ["pas mal", "bon", "pas mauvais", "correct"] },
         "referenceTargetIds": ["pas-mal", "nul", "ennuyeux", "fatigant"],
         "explanation": {
           "en": "“On a bien mangé” is positive but not enthusiastic: pas mal fits.",
@@ -410,14 +444,14 @@
       "matchingLabel": null,
       "examPrompt": null,
       "gap": {
-        "before": "Le cours était ",
-        "after": " : je regardais l’heure toutes les cinq minutes.",
-        "accepted": { "answers": ["ennuyeux"] },
+        "before": "Le cours n’était pas passionnant, au contraire, il était ",
+        "after": " : j’ai regardé l’heure toutes les cinq minutes.",
+        "accepted": { "answers": ["ennuyeux", "nul", "barbant", "interminable", "long"] },
         "referenceTargetIds": ["ennuyeux", "genial", "drole", "passionnant"],
         "explanation": {
-          "en": "Checking the time all the time means the class was boring.",
-          "fr": "Regarder l’heure tout le temps veut dire que le cours était ennuyeux.",
-          "de": "Ständig auf die Uhr zu schauen bedeutet, dass der Unterricht langweilig war."
+          "en": "The opposite of passionnant, with your eyes on the clock: ennuyeux. Nul is right too.",
+          "fr": "Le contraire de passionnant, avec les yeux sur l’heure : ennuyeux. Nul est juste aussi.",
+          "de": "Das Gegenteil von passionnant, mit Blick auf die Uhr: ennuyeux. Nul ist auch richtig."
         }
       },
       "listeningOptionTargetIds": ["ennuyeux", "passionnant", "fatigant", "interessant"]
@@ -450,13 +484,13 @@
       "examPrompt": null,
       "gap": {
         "before": "Le trajet était ",
-        "after": " : j’étais épuisé après.",
-        "accepted": { "answers": ["fatigant"] },
+        "after": " : après, j’ai dormi douze heures.",
+        "accepted": { "answers": ["fatigant", "épuisant"] },
         "referenceTargetIds": ["fatigant", "drole", "magnifique", "super"],
         "explanation": {
-          "en": "Being exhausted afterwards means the journey was tiring.",
-          "fr": "Être épuisé après veut dire que le trajet était fatigant.",
-          "de": "Danach erschöpft zu sein bedeutet, dass die Fahrt anstrengend war."
+          "en": "Sleeping twelve hours afterwards means the journey was tiring.",
+          "fr": "Dormir douze heures après veut dire que le trajet était fatigant.",
+          "de": "Danach zwölf Stunden zu schlafen bedeutet, dass die Fahrt anstrengend war."
         }
       },
       "listeningOptionTargetIds": ["fatigant", "passionnant", "ennuyeux", "genial"]
@@ -488,14 +522,14 @@
       "matchingLabel": null,
       "examPrompt": null,
       "gap": {
-        "before": "Le film ? Je n’ai rien aimé, c’était vraiment ",
+        "before": "Le film ? Je ne me suis pas ennuyé, mais les acteurs jouaient très mal et l’histoire était idiote : c’était vraiment ",
         "after": ".",
-        "accepted": { "answers": ["nul"] },
+        "accepted": { "answers": ["nul", "mauvais", "horrible", "catastrophique", "raté"] },
         "referenceTargetIds": ["nul", "genial", "magnifique", "interessant"],
         "explanation": {
-          "en": "“I liked nothing” means the film was really bad: nul.",
-          "fr": "« Je n’ai rien aimé » veut dire que le film était vraiment mauvais : nul.",
-          "de": "„Je n’ai rien aimé“ bedeutet, dass der Film wirklich schlecht war: nul."
+          "en": "Bad acting and a silly story make a really bad film: nul. The person was not bored, so not ennuyeux.",
+          "fr": "De mauvais acteurs et une histoire idiote : le film était vraiment mauvais, donc nul. La personne ne s’est pas ennuyée, donc pas ennuyeux.",
+          "de": "Schlechte Schauspieler und eine dumme Geschichte: Der Film war wirklich schlecht, also nul. Die Person hat sich nicht gelangweilt, also nicht ennuyeux."
         }
       },
       "listeningOptionTargetIds": ["nul", "drole", "super", "moyen"]
@@ -508,7 +542,7 @@
       "genders": [],
       "number": null,
       "teachingForm": "bizarre",
-      "examForms": ["bizarre"],
+      "examForms": ["bizarre", "étrange"],
       "articleException": null,
       "genderVariants": [],
       "pronunciation": "/bi.zaʁ/",
@@ -525,16 +559,16 @@
       },
       "genderExplanation": null,
       "matchingLabel": null,
-      "examPrompt": null,
+      "examPrompt": { "en": "weird, odd", "de": "bizarr, merkwürdig" },
       "gap": {
         "before": "C’était ",
-        "after": " : un chat parlait et personne ne trouvait ça normal.",
-        "accepted": { "answers": ["bizarre"] },
+        "after": " : un chat a parlé ! Ce n’est pas normal.",
+        "accepted": { "answers": ["bizarre", "étrange"] },
         "referenceTargetIds": ["bizarre", "super", "moyen", "fatigant"],
         "explanation": {
-          "en": "A talking cat that nobody finds normal is strange: bizarre.",
-          "fr": "Un chat qui parle et que personne ne trouve normal, c’est bizarre.",
-          "de": "Eine sprechende Katze, die niemand normal findet, ist bizarre."
+          "en": "A talking cat is not normal, so it is strange: bizarre.",
+          "fr": "Un chat qui parle, ce n’est pas normal : c’est bizarre.",
+          "de": "Eine sprechende Katze ist nicht normal, also seltsam: bizarre."
         }
       },
       "listeningOptionTargetIds": ["bizarre", "magnifique", "super", "pas-mal"]

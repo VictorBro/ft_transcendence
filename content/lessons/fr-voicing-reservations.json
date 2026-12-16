@@ -1,0 +1,1486 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-voicing-reservations",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Émettre des réserves",
+  "objective": {
+    "en": "Voice reservations about a proposal without rejecting it: agree in principle, name a reservation, set a condition, ask for more study.",
+    "fr": "Émettre des réserves sur une proposition sans la rejeter : accepter sur le principe, formuler une réserve, poser une condition, demander un examen approfondi.",
+    "de": "Vorbehalte gegen einen Vorschlag äußern, ohne ihn abzulehnen: grundsätzlich zustimmen, einen Vorbehalt nennen, eine Bedingung stellen, eine genauere Prüfung verlangen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-12T11:35:50.476Z",
+    "inputHashes": {
+      "outline": "2bab5061554aaeb335b585c292ca54eb9cbdc48351117bbb38103971ded0ef1b",
+      "brief": "d41bd037b3d0774007225df5b86d86d9c62ba839da1c0351d5797eef845ec912"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["bemol", "reticence", "garde-fou"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "sur-le-principe",
+                "une-reserve",
+                "merite-approfondi",
+                "reste-a-savoir",
+                "encore-faut-il",
+                "sous-reserve"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "directrice",
+                  "text": "Je vous propose de passer à la semaine de quatre jours dès septembre.",
+                  "translation": {
+                    "en": "I propose that we switch to a four-day week from September.",
+                    "de": "Ich schlage Ihnen vor, ab September zur Vier-Tage-Woche überzugehen."
+                  },
+                  "note": {
+                    "en": "The director puts her proposal on the table.",
+                    "fr": "La directrice soumet sa proposition.",
+                    "de": "Die Direktorin bringt ihren Vorschlag ein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "responsable",
+                  "text": "Sur le principe, je suis favorable, mais le calendrier me semble ambitieux.",
+                  "translation": {
+                    "en": "In principle, I’m in favour, but the timetable seems ambitious to me.",
+                    "de": "Grundsätzlich bin ich dafür, aber der Zeitplan erscheint mir ehrgeizig."
+                  },
+                  "note": {
+                    "en": "He accepts the idea in principle, then adds a limit with mais.",
+                    "fr": "Il accepte l’idée sur le principe, puis pose une limite avec mais.",
+                    "de": "Er stimmt der Idee grundsätzlich zu und setzt dann mit mais eine Grenze."
+                  },
+                  "expressionIds": ["sur-le-principe"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "directrice",
+                  "text": "Qu’est-ce qui vous inquiète exactement ?",
+                  "translation": {
+                    "en": "What exactly worries you?",
+                    "de": "Was genau beunruhigt Sie?"
+                  },
+                  "note": {
+                    "en": "She invites him to be specific.",
+                    "fr": "Elle l’invite à préciser.",
+                    "de": "Sie bittet ihn, genauer zu werden."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "responsable",
+                  "text": "J’aurais une réserve sur le coût des recrutements.",
+                  "translation": {
+                    "en": "I have one reservation about the cost of recruitment.",
+                    "de": "Ich hätte einen Vorbehalt bezüglich der Einstellungskosten."
+                  },
+                  "note": {
+                    "en": "The conditional aurais softens the reservation; sur names its object.",
+                    "fr": "Le conditionnel aurais adoucit la réserve ; sur en indique l’objet.",
+                    "de": "Das Konditional aurais mildert den Vorbehalt; sur nennt seinen Gegenstand."
+                  },
+                  "expressionIds": ["une-reserve"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "directrice",
+                  "text": "Les embauches seraient limitées à deux postes.",
+                  "translation": {
+                    "en": "Hiring would be limited to two posts.",
+                    "de": "Die Neueinstellungen wären auf zwei Stellen begrenzt."
+                  },
+                  "note": {
+                    "en": "She answers the objection with a concrete limit.",
+                    "fr": "Elle répond à l’objection par une limite concrète.",
+                    "de": "Sie antwortet auf den Einwand mit einer konkreten Grenze."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "responsable",
+                  "text": "Soit. Reste à savoir si cela suffira pour assurer l’accueil du public.",
+                  "translation": {
+                    "en": "Fine. It remains to be seen whether that will be enough to keep serving the public.",
+                    "de": "Gut. Bleibt abzuwarten, ob das reicht, um den Publikumsverkehr zu gewährleisten."
+                  },
+                  "note": {
+                    "en": "Soit concedes the point; reste à savoir si opens a question.",
+                    "fr": "Soit concède le point ; reste à savoir si ouvre une question.",
+                    "de": "Soit räumt den Punkt ein; reste à savoir si wirft eine Frage auf."
+                  },
+                  "expressionIds": ["reste-a-savoir"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "directrice",
+                  "text": "Nous pourrions organiser des roulements entre les équipes.",
+                  "translation": {
+                    "en": "We could organise rotas between the teams.",
+                    "de": "Wir könnten einen Rotationsplan für die Teams aufstellen."
+                  },
+                  "note": {
+                    "en": "She suggests a solution with the conditional pourrions.",
+                    "fr": "Elle suggère une solution avec le conditionnel pourrions.",
+                    "de": "Sie schlägt mit dem Konditional pourrions eine Lösung vor."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "responsable",
+                  "text": "C’est une piste. Encore faut-il que les syndicats l’acceptent.",
+                  "translation": {
+                    "en": "That’s one option. The unions would still have to accept it, though.",
+                    "de": "Das ist ein Ansatz. Allerdings müssen die Gewerkschaften ihn auch akzeptieren."
+                  },
+                  "note": {
+                    "en": "Encore faut-il que + subjunctive (acceptent): a condition still to be met.",
+                    "fr": "Encore faut-il que + subjonctif (acceptent) : une condition encore à remplir.",
+                    "de": "Encore faut-il que + Subjonctif (acceptent): eine Bedingung, die noch erfüllt werden muss."
+                  },
+                  "expressionIds": ["encore-faut-il"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "directrice",
+                  "text": "Je les rencontre la semaine prochaine.",
+                  "translation": {
+                    "en": "I’m meeting them next week.",
+                    "de": "Ich treffe sie nächste Woche."
+                  },
+                  "note": {
+                    "en": "She commits to a next step.",
+                    "fr": "Elle s’engage sur une prochaine étape.",
+                    "de": "Sie sagt einen nächsten Schritt zu."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "responsable",
+                  "text": "Très bien. Sous réserve de leur accord, je validerai le budget.",
+                  "translation": {
+                    "en": "Very well. Subject to their agreement, I’ll approve the budget.",
+                    "de": "Sehr gut. Vorbehaltlich ihrer Zustimmung genehmige ich das Budget."
+                  },
+                  "note": {
+                    "en": "Sous réserve de: he agrees, provided the unions agree.",
+                    "fr": "Sous réserve de : il accepte, à condition que les syndicats soient d’accord.",
+                    "de": "Sous réserve de: Er stimmt zu, vorausgesetzt, die Gewerkschaften sind einverstanden."
+                  },
+                  "expressionIds": ["sous-reserve"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "directrice",
+                  "text": "Et pour l’évaluation de l’expérience ?",
+                  "translation": {
+                    "en": "And what about assessing the trial?",
+                    "de": "Und wie steht es mit der Auswertung des Versuchs?"
+                  },
+                  "note": {
+                    "en": "She raises a point not yet discussed.",
+                    "fr": "Elle soulève un point pas encore abordé.",
+                    "de": "Sie spricht einen noch offenen Punkt an."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "responsable",
+                  "text": "Cela mérite d’être approfondi. Parlons-en lors de la prochaine réunion.",
+                  "translation": {
+                    "en": "That needs to be looked into further. Let’s discuss it at the next meeting.",
+                    "de": "Das sollte man genauer prüfen. Sprechen wir in der nächsten Sitzung darüber."
+                  },
+                  "note": {
+                    "en": "He postpones without refusing: the point needs more study.",
+                    "fr": "Il reporte sans refuser : le point demande à être étudié.",
+                    "de": "Er vertagt, ohne abzulehnen: Der Punkt muss genauer geprüft werden."
+                  },
+                  "expressionIds": ["merite-approfondi"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "sur-le-principe",
+                  "answerExplanation": {
+                    "en": "Accepts the idea in general, then sets a limit with mais.",
+                    "fr": "Accepte l’idée dans son ensemble, puis pose une limite avec mais.",
+                    "de": "Nimmt die Idee im Ganzen an und setzt dann mit mais eine Grenze."
+                  }
+                },
+                {
+                  "id": "une-reserve",
+                  "answerExplanation": {
+                    "en": "The conditional aurais softens the objection; sur introduces the point concerned.",
+                    "fr": "Le conditionnel aurais adoucit l’objection ; sur introduit le point concerné.",
+                    "de": "Das Konditional aurais mildert den Einwand; sur leitet den betroffenen Punkt ein."
+                  }
+                },
+                {
+                  "id": "merite-approfondi",
+                  "answerExplanation": {
+                    "en": "Defers the decision without saying no.",
+                    "fr": "Reporte la décision sans dire non.",
+                    "de": "Vertagt die Entscheidung, ohne Nein zu sagen."
+                  }
+                },
+                {
+                  "id": "reste-a-savoir",
+                  "answerExplanation": {
+                    "en": "Raises an open question about the outcome.",
+                    "fr": "Soulève une question ouverte sur le résultat.",
+                    "de": "Wirft eine offene Frage zum Ergebnis auf."
+                  }
+                },
+                {
+                  "id": "encore-faut-il",
+                  "answerExplanation": {
+                    "en": "Names a condition not yet met, with the subjunctive after que.",
+                    "fr": "Pose une condition pas encore remplie, avec le subjonctif après que.",
+                    "de": "Nennt eine noch nicht erfüllte Bedingung, mit dem Subjonctif nach que."
+                  }
+                },
+                {
+                  "id": "sous-reserve",
+                  "answerExplanation": {
+                    "en": "Agrees on a condition: sous réserve de + a noun.",
+                    "fr": "Accepte sous condition : sous réserve de + un nom.",
+                    "de": "Stimmt unter einer Bedingung zu: sous réserve de + Nomen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "bemol",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un bémol, a reservation that tempers praise.",
+                    "fr": "Nom masculin : un bémol, une réserve qui tempère un éloge.",
+                    "de": "Maskulines Nomen: un bémol, ein Vorbehalt, der Lob abschwächt."
+                  }
+                },
+                {
+                  "id": "reticence",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une réticence, reluctance to accept or to act.",
+                    "fr": "Nom féminin : une réticence, une hésitation à accepter ou à agir.",
+                    "de": "Feminines Nomen: une réticence, Zögern beim Zustimmen oder Handeln."
+                  }
+                },
+                {
+                  "id": "garde-fou",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un garde-fou, a safeguard against excesses.",
+                    "fr": "Nom masculin : un garde-fou, une protection contre les dérives.",
+                    "de": "Maskulines Nomen: un garde-fou, eine Schutzvorkehrung gegen Fehlentwicklungen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["bemol", "reticence", "garde-fou"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "sur-le-principe",
+              "context": {
+                "roleId": "directrice",
+                "text": "Que pensez-vous de mon idée de fusionner les deux services ?"
+              },
+              "roleId": "responsable",
+              "before": "",
+              "after": ", mais je crains des tensions entre les équipes.",
+              "choiceExpressionIds": [
+                "sur-le-principe",
+                "une-reserve",
+                "reste-a-savoir",
+                "sous-reserve"
+              ],
+              "answerExplanation": {
+                "en": "Only this one is a complete clause before mais; the others need a noun or a clause after them.",
+                "fr": "Seule cette expression forme une proposition complète avant mais ; les autres demandent un nom ou une proposition.",
+                "de": "Nur dieser Ausdruck ist vor mais ein vollständiger Satz; die anderen brauchen ein Nomen oder einen Nebensatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "une-reserve",
+              "context": { "roleId": "directrice", "text": "Le plan vous convient-il ?" },
+              "roleId": "responsable",
+              "before": "Dans l’ensemble, oui.",
+              "after": "le montant de l’investissement.",
+              "choiceExpressionIds": [
+                "une-reserve",
+                "sous-reserve",
+                "reste-a-savoir",
+                "encore-faut-il"
+              ],
+              "answerExplanation": {
+                "en": "Sur + a noun names the point of the reservation; sous réserve de would need du, and the others a verb.",
+                "fr": "Sur + un nom indique l’objet de la réserve ; sous réserve de demanderait du, et les autres un verbe.",
+                "de": "Sur + Nomen nennt den Gegenstand des Vorbehalts; sous réserve de bräuchte du, die anderen ein Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "merite-approfondi",
+              "context": {
+                "roleId": "directrice",
+                "text": "Faut-il étendre ce dispositif à toutes nos filiales ?"
+              },
+              "roleId": "responsable",
+              "before": "Je n’ai pas d’avis tranché.",
+              "after": ".",
+              "choiceExpressionIds": [
+                "merite-approfondi",
+                "reste-a-savoir",
+                "encore-faut-il",
+                "sous-reserve"
+              ],
+              "answerExplanation": {
+                "en": "The gap is a whole sentence: only Cela mérite d’être approfondi stands alone.",
+                "fr": "Le trou est une phrase entière : seul Cela mérite d’être approfondi se suffit à lui-même.",
+                "de": "Die Lücke ist ein ganzer Satz: Nur Cela mérite d’être approfondi steht für sich allein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "reste-a-savoir",
+              "context": {
+                "roleId": "directrice",
+                "text": "Le nouveau logiciel fera gagner un temps précieux."
+              },
+              "roleId": "responsable",
+              "before": "Peut-être.",
+              "after": "les agents sauront s’en servir.",
+              "choiceExpressionIds": [
+                "reste-a-savoir",
+                "encore-faut-il",
+                "une-reserve",
+                "sous-reserve"
+              ],
+              "answerExplanation": {
+                "en": "Si + indicative (sauront) asks an open question; encore faut-il que would need the subjunctive sachent.",
+                "fr": "Si + indicatif (sauront) pose une question ouverte ; encore faut-il que demanderait le subjonctif sachent.",
+                "de": "Si + Indikativ (sauront) stellt eine offene Frage; encore faut-il que bräuchte den Subjonctif sachent."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "encore-faut-il",
+              "context": {
+                "roleId": "directrice",
+                "text": "Avec ce projet, nous pourrions doubler nos ventes à l’export."
+              },
+              "roleId": "responsable",
+              "before": "C’est possible.",
+              "after": "nous puissions compter sur des partenaires fiables.",
+              "choiceExpressionIds": [
+                "encore-faut-il",
+                "reste-a-savoir",
+                "une-reserve",
+                "sous-reserve"
+              ],
+              "answerExplanation": {
+                "en": "Puissions is subjunctive: it follows Encore faut-il que, not si.",
+                "fr": "Puissions est au subjonctif : il suit Encore faut-il que, pas si.",
+                "de": "Puissions ist Subjonctif: Es folgt auf Encore faut-il que, nicht auf si."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "sous-reserve",
+              "context": {
+                "roleId": "directrice",
+                "text": "Pouvez-vous valider ce budget aujourd’hui ?"
+              },
+              "roleId": "responsable",
+              "before": "Oui.",
+              "after": "l’accord du directeur général.",
+              "choiceExpressionIds": [
+                "sous-reserve",
+                "reste-a-savoir",
+                "encore-faut-il",
+                "merite-approfondi"
+              ],
+              "answerExplanation": {
+                "en": "He says yes on a condition: sous réserve de + a noun.",
+                "fr": "Il dit oui sous condition : sous réserve de + un nom.",
+                "de": "Er sagt Ja unter einer Bedingung: sous réserve de + Nomen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "sur-le-principe",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sur le principe," },
+                { "tokenId": "t2", "text": "je suis" },
+                { "tokenId": "t3", "text": "favorable," },
+                { "tokenId": "t4", "text": "mais" },
+                { "tokenId": "t5", "text": "le délai me paraît court." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First agreement in principle, then the limit after mais.",
+                "fr": "D’abord l’accord sur le principe, puis la limite après mais.",
+                "de": "Erst die grundsätzliche Zustimmung, dann die Grenze nach mais."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "une-reserve",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’aurais" },
+                { "tokenId": "t2", "text": "une réserve" },
+                { "tokenId": "t3", "text": "sur" },
+                { "tokenId": "t4", "text": "la méthode" },
+                { "tokenId": "t5", "text": "retenue." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Une réserve sur + the point concerned.",
+                "fr": "Une réserve sur + le point concerné.",
+                "de": "Une réserve sur + der betroffene Punkt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "merite-approfondi",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Le sujet est délicat ;" },
+                { "tokenId": "t2", "text": "cela mérite" },
+                { "tokenId": "t3", "text": "d’être approfondi." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "Mériter de + infinitive: cela mérite d’être approfondi.",
+                "fr": "Mériter de + infinitif : cela mérite d’être approfondi.",
+                "de": "Mériter de + Infinitiv: cela mérite d’être approfondi."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "reste-a-savoir",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Reste" },
+                { "tokenId": "t2", "text": "à savoir" },
+                { "tokenId": "t3", "text": "si" },
+                { "tokenId": "t4", "text": "le public" },
+                { "tokenId": "t5", "text": "suivra." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Reste à savoir si + a clause, with no il before reste.",
+                "fr": "Reste à savoir si + une proposition, sans il devant reste.",
+                "de": "Reste à savoir si + Nebensatz, ohne il vor reste."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "encore-faut-il",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Encore" },
+                { "tokenId": "t2", "text": "faut-il" },
+                { "tokenId": "t3", "text": "que" },
+                { "tokenId": "t4", "text": "le budget" },
+                { "tokenId": "t5", "text": "le permette." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Encore first, then the inversion faut-il, then que + subjunctive (permette).",
+                "fr": "Encore en tête, puis l’inversion faut-il, puis que + subjonctif (permette).",
+                "de": "Encore zuerst, dann die Inversion faut-il, dann que + Subjonctif (permette)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "sous-reserve",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sous" },
+                { "tokenId": "t2", "text": "réserve" },
+                { "tokenId": "t3", "text": "de" },
+                { "tokenId": "t4", "text": "votre accord," },
+                { "tokenId": "t5", "text": "nous lançons" },
+                { "tokenId": "t6", "text": "l’étude." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The condition comes first: sous réserve de + a noun, then the main clause.",
+                "fr": "La condition vient d’abord : sous réserve de + un nom, puis la principale.",
+                "de": "Die Bedingung steht vorn: sous réserve de + Nomen, dann der Hauptsatz."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "sur-le-principe",
+              "context": {
+                "roleId": "directrice",
+                "text": "Êtes-vous favorable à cette réorganisation ?"
+              },
+              "roleId": "responsable",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Sur le principe, je suis favorable, mais il faudra consulter les équipes."
+                },
+                { "optionId": "o2", "text": "La réunion a lieu au troisième étage." },
+                { "optionId": "o3", "text": "Je l’ai envoyé par courriel ce matin." },
+                { "optionId": "o4", "text": "Comptez une vingtaine de minutes." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She asks his opinion: he agrees in principle and adds a limit.",
+                "fr": "Elle demande son avis : il est d’accord sur le principe et ajoute une limite.",
+                "de": "Sie fragt nach seiner Meinung: Er stimmt grundsätzlich zu und fügt eine Grenze hinzu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "une-reserve",
+              "context": {
+                "roleId": "directrice",
+                "text": "Avez-vous des remarques sur le contrat ?"
+              },
+              "roleId": "responsable",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Oui, j’aurais une réserve sur la clause de confidentialité."
+                },
+                { "optionId": "o2", "text": "La photocopieuse est encore en panne." },
+                { "optionId": "o3", "text": "Je pars en congé lundi." },
+                { "optionId": "o4", "text": "Mon bureau est au fond du couloir." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She asks for remarks: he names one precise reservation.",
+                "fr": "Elle demande des remarques : il formule une réserve précise.",
+                "de": "Sie bittet um Anmerkungen: Er nennt einen genauen Vorbehalt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "merite-approfondi",
+              "context": { "roleId": "directrice", "text": "Faut-il trancher dès aujourd’hui ?" },
+              "roleId": "responsable",
+              "options": [
+                { "optionId": "o1", "text": "Pas encore. Cela mérite d’être approfondi." },
+                { "optionId": "o2", "text": "Au deuxième étage, à gauche." },
+                { "optionId": "o3", "text": "Je l’ai rencontrée à Lyon." },
+                { "optionId": "o4", "text": "Deux sucres, s’il vous plaît." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He would rather not decide yet: the question needs more study.",
+                "fr": "Il préfère ne pas décider tout de suite : la question demande à être étudiée.",
+                "de": "Er will noch nicht entscheiden: Die Frage muss genauer geprüft werden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "reste-a-savoir",
+              "context": {
+                "roleId": "directrice",
+                "text": "Ce nouveau fournisseur promet des délais très courts."
+              },
+              "roleId": "responsable",
+              "options": [
+                { "optionId": "o1", "text": "Reste à savoir si ces promesses seront tenues." },
+                { "optionId": "o2", "text": "Je vous remercie de votre accueil." },
+                { "optionId": "o3", "text": "Elle habite en banlieue." },
+                { "optionId": "o4", "text": "Nous fermons à dix-huit heures." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He doubts the promise without rejecting the supplier.",
+                "fr": "Il doute de la promesse sans rejeter le fournisseur.",
+                "de": "Er bezweifelt das Versprechen, ohne den Lieferanten abzulehnen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "encore-faut-il",
+              "context": {
+                "roleId": "directrice",
+                "text": "Nous pourrions ouvrir une agence à Lille."
+              },
+              "roleId": "responsable",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Pourquoi pas. Encore faut-il que le marché soit porteur."
+                },
+                { "optionId": "o2", "text": "Il a plu toute la journée." },
+                { "optionId": "o3", "text": "Bon anniversaire, Claire !" },
+                { "optionId": "o4", "text": "Je ne bois jamais de café le soir." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He accepts the idea on one condition, with the subjunctive soit.",
+                "fr": "Il accepte l’idée à une condition, avec le subjonctif soit.",
+                "de": "Er nimmt die Idee unter einer Bedingung an, mit dem Subjonctif soit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "sous-reserve",
+              "context": { "roleId": "directrice", "text": "Signez-vous la convention ?" },
+              "roleId": "responsable",
+              "options": [
+                { "optionId": "o1", "text": "Sous réserve de quelques corrections, oui." },
+                { "optionId": "o2", "text": "Il est déjà dix heures." },
+                { "optionId": "o3", "text": "Le parking est complet." },
+                { "optionId": "o4", "text": "J’ai pris le bus ce matin." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He says yes, provided a few corrections are made.",
+                "fr": "Il dit oui, à condition que quelques corrections soient faites.",
+                "de": "Er sagt Ja, vorausgesetzt, einige Korrekturen werden gemacht."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 45,
+          "timeLimitS": 68,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-bemol",
+              "wordId": "bemol",
+              "prompt": { "en": "caveat", "de": "Einschränkung" },
+              "accepted": { "answers": ["un bémol", "le bémol", "une réserve"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un bémol.",
+                "fr": "Nom masculin : un bémol.",
+                "de": "Maskulines Nomen: un bémol."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-reticence",
+              "wordId": "reticence",
+              "prompt": { "en": "reluctance", "de": "Zurückhaltung" },
+              "accepted": { "answers": ["une réticence", "la réticence"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une réticence.",
+                "fr": "Nom féminin : une réticence.",
+                "de": "Feminines Nomen: une réticence."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-garde-fou",
+              "wordId": "garde-fou",
+              "prompt": { "en": "safeguard", "de": "Schutzvorkehrung" },
+              "accepted": {
+                "answers": ["un garde-fou", "le garde-fou", "une garantie", "une protection"]
+              },
+              "answerExplanation": {
+                "en": "Masculine noun: un garde-fou.",
+                "fr": "Nom masculin : un garde-fou.",
+                "de": "Maskulines Nomen: un garde-fou."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "sur-le-principe",
+              "context": {
+                "roleId": "directrice",
+                "text": "Que pensez-vous du projet de crèche d’entreprise ?"
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sur le principe," },
+                { "tokenId": "t2", "text": "je suis" },
+                { "tokenId": "t3", "text": "favorable," },
+                { "tokenId": "t4", "text": "mais" },
+                { "tokenId": "t5", "text": "son financement reste flou." },
+                { "tokenId": "t6", "text": "Pour le principe," }
+              ],
+              "distractorTokenIds": ["t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The fixed phrase is sur le principe, not pour le principe.",
+                "fr": "L’expression figée est sur le principe, pas pour le principe.",
+                "de": "Die feste Wendung ist sur le principe, nicht pour le principe."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "une-reserve",
+              "context": {
+                "roleId": "directrice",
+                "text": "Le contrat vous semble-t-il acceptable ?"
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "Globalement, oui, mais" },
+                { "tokenId": "t2", "text": "j’aurais" },
+                { "tokenId": "t3", "text": "une réserve" },
+                { "tokenId": "t4", "text": "sur" },
+                { "tokenId": "t5", "text": "la durée d’engagement." },
+                { "tokenId": "t6", "text": "à" }
+              ],
+              "distractorTokenIds": ["t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Une réserve takes sur (or concernant), not à.",
+                "fr": "Une réserve se construit avec sur (ou concernant), pas avec à.",
+                "de": "Une réserve steht mit sur (oder concernant), nicht mit à."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "merite-approfondi",
+              "context": {
+                "roleId": "directrice",
+                "text": "Pouvons-nous adopter ce protocole dès demain ?"
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "Pas si vite :" },
+                { "tokenId": "t2", "text": "cela" },
+                { "tokenId": "t3", "text": "mérite" },
+                { "tokenId": "t4", "text": "d’être" },
+                { "tokenId": "t5", "text": "approfondi." },
+                { "tokenId": "t6", "text": "approfondie." }
+              ],
+              "distractorTokenIds": ["t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Cela is neuter: the participle takes the default masculine singular, so approfondi has no -e.",
+                "fr": "Cela est neutre : l’accord se fait au masculin singulier, donc approfondi ne prend pas de -e.",
+                "de": "Cela ist neutral: Das Partizip steht dann im Maskulinum Singular, deshalb hat approfondi kein -e."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "reste-a-savoir",
+              "context": {
+                "roleId": "directrice",
+                "text": "Les clients adoreront cette nouvelle formule."
+              },
+              "roleId": "responsable",
+              "tokens": [
+                { "tokenId": "t1", "text": "Peut-être," },
+                { "tokenId": "t2", "text": "mais" },
+                { "tokenId": "t3", "text": "reste" },
+                { "tokenId": "t4", "text": "à savoir" },
+                { "tokenId": "t5", "text": "si" },
+                { "tokenId": "t6", "text": "les prix resteront compétitifs." },
+                { "tokenId": "t7", "text": "que" }
+              ],
+              "distractorTokenIds": ["t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Savoir si introduces an open question; savoir que would state a fact.",
+                "fr": "Savoir si introduit une question ouverte ; savoir que énoncerait un fait.",
+                "de": "Savoir si leitet eine offene Frage ein; savoir que würde eine Tatsache feststellen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "directrice",
+                  "before": "Je souhaite réaménager nos bureaux en open space d’ici l’été.",
+                  "translation": {
+                    "en": "I want to convert our offices into an open-plan space by the summer.",
+                    "de": "Ich möchte unsere Büros bis zum Sommer in ein Großraumbüro umbauen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "responsable",
+                  "before": "",
+                  "translation": {
+                    "en": "In principle, I’m in favour, but the works risk disrupting business.",
+                    "de": "Grundsätzlich bin ich dafür, aber die Bauarbeiten könnten den Betrieb stören."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-2",
+                    "expressionId": "sur-le-principe",
+                    "accepted": {
+                      "answers": [
+                        "Sur le principe, je suis favorable",
+                        "Sur le principe je suis favorable",
+                        "Sur le principe, j’y suis favorable",
+                        "Sur le principe j’y suis favorable",
+                        "En principe, je suis favorable",
+                        "En principe je suis favorable",
+                        "En principe, j’y suis favorable",
+                        "En principe j’y suis favorable"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Agreement in principle before the limit: Sur le principe, je suis favorable.",
+                      "fr": "Accord sur le principe avant la limite : Sur le principe, je suis favorable.",
+                      "de": "Grundsätzliche Zustimmung vor der Grenze: Sur le principe, je suis favorable."
+                    }
+                  },
+                  "after": ", mais les travaux risquent de perturber l’activité."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "directrice",
+                  "before": "Nous travaillerons pendant les congés d’août.",
+                  "translation": {
+                    "en": "We’ll do the work during the August holidays.",
+                    "de": "Wir bauen während der Betriebsferien im August um."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "responsable",
+                  "before": "Soit.",
+                  "translation": {
+                    "en": "Fine. I have one reservation about the choice of contractor.",
+                    "de": "Gut. Ich hätte einen Vorbehalt bezüglich der Wahl des Dienstleisters."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-4",
+                    "expressionId": "une-reserve",
+                    "accepted": {
+                      "answers": [
+                        "J’aurais une réserve sur",
+                        "J'aurais une réserve sur",
+                        "J’aurais une réserve concernant",
+                        "J’ai une réserve sur",
+                        "J'ai une réserve sur",
+                        "J’aurais des réserves sur",
+                        "J’ai des réserves sur",
+                        "J’émets une réserve sur"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A precise reservation, softened by the conditional: J’aurais une réserve sur.",
+                      "fr": "Une réserve précise, adoucie par le conditionnel : J’aurais une réserve sur.",
+                      "de": "Ein genauer Vorbehalt, durch das Konditional gemildert: J’aurais une réserve sur."
+                    }
+                  },
+                  "after": "le choix du prestataire."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "directrice",
+                  "before": "Il a pourtant les meilleurs tarifs du marché.",
+                  "translation": {
+                    "en": "Yet they have the best rates on the market.",
+                    "de": "Dabei hat er die besten Preise auf dem Markt."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "responsable",
+                  "before": "Certes.",
+                  "translation": {
+                    "en": "Granted. It remains to be seen whether their deadlines will be met.",
+                    "de": "Gewiss. Bleibt abzuwarten, ob seine Fristen eingehalten werden."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-6",
+                    "expressionId": "reste-a-savoir",
+                    "accepted": {
+                      "answers": [
+                        "Reste à savoir si",
+                        "Il reste à savoir si",
+                        "Reste à voir si",
+                        "Il reste à voir si"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "An open question with si + indicative (seront): Reste à savoir si.",
+                      "fr": "Une question ouverte avec si + indicatif (seront) : Reste à savoir si.",
+                      "de": "Eine offene Frage mit si + Indikativ (seront): Reste à savoir si."
+                    }
+                  },
+                  "after": "ses délais seront respectés."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "directrice",
+                  "before": "Je lui demanderai des garanties écrites.",
+                  "translation": {
+                    "en": "I’ll ask them for written guarantees.",
+                    "de": "Ich werde schriftliche Garantien von ihm verlangen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "responsable",
+                  "before": "Bonne idée.",
+                  "translation": {
+                    "en": "Good idea. Those guarantees still have to be legally binding, though.",
+                    "de": "Gute Idee. Allerdings müssen diese Garantien auch rechtlich bindend sein."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-8",
+                    "expressionId": "encore-faut-il",
+                    "accepted": {
+                      "answers": [
+                        "Encore faut-il que",
+                        "Encore faudrait-il que",
+                        "Il faut encore que",
+                        "Il faudrait encore que",
+                        "Sous réserve que"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A condition with the subjunctive aient: Encore faut-il que.",
+                      "fr": "Une condition avec le subjonctif aient : Encore faut-il que.",
+                      "de": "Eine Bedingung mit dem Subjonctif aient: Encore faut-il que."
+                    }
+                  },
+                  "after": "ces garanties aient une valeur juridique."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "directrice",
+                  "before": "Et le déménagement provisoire des équipes ?",
+                  "translation": {
+                    "en": "And the teams’ temporary move?",
+                    "de": "Und der vorübergehende Umzug der Teams?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "responsable",
+                  "before": "Je n’ai pas encore regardé ce point.",
+                  "translation": {
+                    "en": "I haven’t looked at that point yet. It needs to be looked into further.",
+                    "de": "Diesen Punkt habe ich mir noch nicht angesehen. Das sollte man genauer prüfen."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-10",
+                    "expressionId": "merite-approfondi",
+                    "accepted": {
+                      "answers": [
+                        "Cela mérite d’être approfondi",
+                        "Ça mérite d’être approfondi",
+                        "Cela mériterait d’être approfondi",
+                        "Ça mériterait d’être approfondi",
+                        "Ce point mérite d’être approfondi",
+                        "Ce point mériterait d’être approfondi",
+                        "Il mérite d’être approfondi",
+                        "Il mériterait d’être approfondi"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He defers without refusing: Cela mérite d’être approfondi.",
+                      "fr": "Il reporte sans refuser : Cela mérite d’être approfondi.",
+                      "de": "Er vertagt, ohne abzulehnen: Cela mérite d’être approfondi."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "directrice",
+                  "before": "Alors, je peux présenter le projet au comité ?",
+                  "translation": {
+                    "en": "So can I present the project to the committee?",
+                    "de": "Kann ich das Projekt also dem Ausschuss vorstellen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "responsable",
+                  "before": "Oui,",
+                  "translation": {
+                    "en": "Yes, subject to these checks.",
+                    "de": "Ja, vorbehaltlich dieser Prüfungen."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-12",
+                    "expressionId": "sous-reserve",
+                    "accepted": { "answers": ["sous réserve de", "moyennant"] },
+                    "answerExplanation": {
+                      "en": "He agrees on a condition: sous réserve de + a noun.",
+                      "fr": "Il accepte sous condition : sous réserve de + un nom.",
+                      "de": "Er stimmt unter einer Bedingung zu: sous réserve de + Nomen."
+                    }
+                  },
+                  "after": "ces vérifications."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
