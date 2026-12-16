@@ -177,7 +177,7 @@ export default async function LearnPage() {
 
 - `dynamic = 'force-dynamic'` dit à Next.js : ne mets jamais cette page en cache, construis-la à chaque requête
   (elle dépend de l'utilisateur et d'un cookie).
-- `requireCourses()` (de `lib/courses.ts`, Chapitre 4) demande à l'API les cours de l'utilisateur. Si
+- `requireCourses()` (de `lib/courses/courses.ts`, Chapitre 4) demande à l'API les cours de l'utilisateur. Si
   l'utilisateur n'est pas connecté, il l'envoie vers `/login`.
 - Elle lit le cookie `ft.lang` : le dernier cours ouvert dans ce navigateur.
 - `landingPath()` choisit où aller. Elle essaie, dans l'ordre : le cookie, puis `activeLang` (la
@@ -197,9 +197,9 @@ flowchart LR
     D -->|non| H["/onboarding?lang=:lang"]
 ```
 
-### `lib/course-path.ts`
+### `lib/courses/path.ts`
 
-Fichier : [course-path.ts](../../apps/web/lib/course-path.ts)
+Fichier : [course-path.ts](../../apps/web/lib/courses/path.ts)
 
 ```ts
 /** The course last opened here. What NEXT_LOCALE is for the interface. */
@@ -307,7 +307,7 @@ ne peut pas être affichée. L'ordre compte :
 3. Pas de cours pour cette langue, ou un cours sans niveau : on va vers l'onboarding.
    Le commentaire dit pourquoi cette vérification est dans la page et pas dans un layout : la page du test de niveau est
    _sous_ `/learn/<lang>`, et un apprenant sans niveau doit quand même pouvoir l'atteindre.
-4. `loadToday()` lit `GET /api/courses/:lang/today` (dans `lib/lessons.ts`). Si la session s'est terminée
+4. `loadToday()` lit `GET /api/courses/:lang/today` (dans `lib/lesson/lessons.ts`). Si la session s'est terminée
    entre les deux lectures, la réponse est `'signed-out'` et on va vers `/login`.
 
 `generateMetadata` construit le titre de l'onglet du navigateur (« German course »). Son commentaire explique pourquoi il
@@ -519,7 +519,7 @@ test de niveau.
 ### 4.7 Enregistrer les réglages du cours : `useCourseSave`
 
 Les trois client components des sections suivantes (`StartLevel`, `GoalPicker`,
-`DirectLevelPicker`) enregistrent avec le même hook, `useCourseSave` de `lib/use-course-save.ts`
+`DirectLevelPicker`) enregistrent avec le même hook, `useCourseSave` de `lib/courses/use-course-save.ts`
 (Chapitre 4). Il fait trois choses : lancer l'écriture (l'une après l'autre, dans l'ordre), transformer un code d'erreur
 en phrase, puis appeler `router.refresh()` pour que le serveur affiche à nouveau la page avec le nouveau
 réglage. Il renvoie `{ pending, error, save }`, et `save()` répond `true` ou `false`.
@@ -557,7 +557,7 @@ export function StartLevel({ lang, level }: { lang: Language; level: Level }) {
         disabled={pending}
 ```
 
-Un seul bouton. `setCourseLevel` (dans `lib/courses-client.ts`) envoie le nouveau niveau à l'API. Pendant
+Un seul bouton. `setCourseLevel` (dans `lib/courses/courses-client.ts`) envoie le nouveau niveau à l'API. Pendant
 `pending`, le bouton est désactivé pour qu'il ne puisse pas envoyer deux fois.
 
 ### 4.9 `goal-picker.tsx` : enregistre au changement
@@ -623,9 +623,9 @@ gardée ; seules les propositions changent.
 
 ---
 
-## 5. Gamification : `components/gamification.tsx` et `lib/achievements.ts`
+## 5. Gamification : `components/courses/gamification.tsx` et `lib/gamification/achievements.ts`
 
-Fichier : [gamification.tsx](../../apps/web/components/gamification.tsx)
+Fichier : [gamification.tsx](../../apps/web/components/courses/gamification.tsx)
 
 Des server components sans state, « so a page without JavaScript shows it too » (pour qu'une page sans JavaScript les montre aussi). Exports :
 
@@ -658,10 +658,10 @@ texte devient un lien vers les leçons de ce type, groupées par statut :
 
 C'est un bon exemple de « filtres dans l'URL » (section 7) : n'importe quel lien peut ouvrir une vue filtrée.
 
-`FinishXp` est utilisé par la page des résultats de leçon ; il utilise `xpBreakdown()` (de `lib/xp-breakdown.ts`)
+`FinishXp` est utilisé par la page des résultats de leçon ; il utilise `xpBreakdown()` (de `lib/gamification/xp-breakdown.ts`)
 pour lister les lignes d'XP (leçon, objectif, défi). Le Chapitre 7 l'explique dans son contexte.
 
-Fichier : [achievements.ts](../../apps/web/lib/achievements.ts)
+Fichier : [achievements.ts](../../apps/web/lib/gamification/achievements.ts)
 
 ```ts
 /** The messages' params for one achievement: its target, or its level. */
@@ -733,9 +733,9 @@ le montant à droite). La section a `tabIndex={0}` pour que le clavier de Safari
 
 ---
 
-## 6. Les helpers de niveau : `lib/level.ts`
+## 6. Les helpers de niveau : `lib/courses/level.ts`
 
-Fichier : [level.ts](../../apps/web/lib/level.ts)
+Fichier : [level.ts](../../apps/web/lib/courses/level.ts)
 
 L'app demande « qu'est-ce que tu **maîtrises** ? » puis enseigne **le niveau au-dessus**. Ce fichier contient
 cette règle.
@@ -810,9 +810,9 @@ sequenceDiagram
 Sans JavaScript, la même boucle se passe avec le bouton « Apply » : le navigateur envoie lui-même le
 formulaire `GET`, et l'URL change de la même façon.
 
-### 7.1 `lib/lesson-list.ts`
+### 7.1 `lib/lesson/list.ts`
 
-Fichier : [lesson-list.ts](../../apps/web/lib/lesson-list.ts)
+Fichier : [lesson-list.ts](../../apps/web/lib/lesson/list.ts)
 
 ```ts
 /** What a query reads as when the URL says nothing: the API's defaults. */
@@ -851,7 +851,7 @@ export function lessonsHref(lang: string, query: LessonQuery): string {
 
 `lesson-list.test.ts` teste chaque fonction (valeurs par défaut laissées de côté, listes à virgules, suites, un 29 février).
 
-`lib/lessons.ts` contient `loadLessonPage(lang, query)`, qui appelle l'API avec
+`lib/lesson/lessons.ts` contient `loadLessonPage(lang, query)`, qui appelle l'API avec
 `lessonQueryParams(query)`, et `lessonPath(lang, id)`, le lien vers une leçon.
 
 ### 7.2 `lessons/page.tsx`
@@ -1120,9 +1120,9 @@ Le test de niveau est un test adaptatif : le serveur choisit chaque question à 
 chaque question a un minuteur, et à la fin le serveur donne un niveau. La page montre seulement ce que le
 serveur envoie.
 
-### 8.1 `lib/placement-schema.ts`
+### 8.1 `lib/placement/schema.ts`
 
-Fichier : [placement-schema.ts](../../apps/web/lib/placement-schema.ts)
+Fichier : [placement-schema.ts](../../apps/web/lib/placement/schema.ts)
 
 ```ts
 export const PlacementStateSchema = z.union([PlacementQuestionSchema, PlacementResultSchema]);
@@ -1140,7 +1140,7 @@ Chaque endpoint du test de niveau répond soit **une question**, soit **un résu
 dit à TypeScript « après que cette vérification est vraie, traite `state` comme un résultat ». Un résultat a un champ
 `report` ; une question n'en a pas. Les tests dans `placement-schema.test.ts` vérifient les deux formes.
 
-`lib/placement-client.ts` (Chapitre 4) contient les trois appels du navigateur : `startPlacement(lang)`
+`lib/placement/placement-client.ts` (Chapitre 4) contient les trois appels du navigateur : `startPlacement(lang)`
 (`POST /api/placement`), `submitPlacementAnswer(questionId, choice)`
 (`POST /api/placement/answers`) et `quitPlacement()` (`DELETE /api/placement`).
 
@@ -1375,9 +1375,9 @@ Le titre des réponses utilise `result.targetLevel`, le niveau donné par le tes
 
 ## 9. Composants partagés de niveau et de cours
 
-### 9.1 `components/course-switcher.tsx`
+### 9.1 `components/courses/course-switcher.tsx`
 
-Fichier : [course-switcher.tsx](../../apps/web/components/course-switcher.tsx)
+Fichier : [course-switcher.tsx](../../apps/web/components/courses/course-switcher.tsx)
 
 Un `<select>` dans le header (affiché par `DashboardNav`, Chapitre 3) pour passer d'un de tes cours à l'autre,
 avec une dernière option « Add a language ».
@@ -1405,9 +1405,9 @@ avec une dernière option « Add a language ».
 - Les classes `in-data-header-menu:` changent l'apparence quand le sélecteur est dans le menu du header
   (`HeaderMenu`, pour un utilisateur connecté, à toutes les tailles d'écran ; Chapitre 3).
 
-### 9.2 `components/level-picker.tsx`
+### 9.2 `components/courses/level-picker.tsx`
 
-Fichier : [level-picker.tsx](../../apps/web/components/level-picker.tsx)
+Fichier : [level-picker.tsx](../../apps/web/components/courses/level-picker.tsx)
 
 Exporte `LevelPicker` et `LevelSummary`. Utilisé par l'onboarding (Chapitre 5) et `ChangeLevel`, et
 `LevelSummary` par l'écran de résultat. Le même choix donne le même cours partout.
@@ -1440,9 +1440,9 @@ Exporte `LevelPicker` et `LevelSummary`. Utilisé par l'onboarding (Chapitre 5) 
 B1. » Il a `role="status"`, donc un changement est annoncé. `children` permet à l'écran de résultat de mettre le
 grand niveau dans la même boîte.
 
-### 9.3 `components/change-level.tsx`
+### 9.3 `components/courses/change-level.tsx`
 
-Fichier : [change-level.tsx](../../apps/web/components/change-level.tsx)
+Fichier : [change-level.tsx](../../apps/web/components/courses/change-level.tsx)
 
 Un bouton qui ouvre un `<dialog>` modal avec un `LevelPicker`, pour fixer le niveau sans test.
 Utilisé sur l'écran de résultat du test de niveau.
@@ -1473,9 +1473,9 @@ ne marche que quand le choix change le cours. À l'envoi, il appelle `setCourseL
 
 ---
 
-## 10. `lib/onboarding.ts` (utilisé par le Chapitre 5)
+## 10. `lib/courses/onboarding.ts` (utilisé par le Chapitre 5)
 
-Fichier : [onboarding.ts](../../apps/web/lib/onboarding.ts)
+Fichier : [onboarding.ts](../../apps/web/lib/courses/onboarding.ts)
 
 Pas utilisé par les pages du tableau de bord, mais les guards de ce chapitre envoient les apprenants vers
 `/onboarding?lang=..`, et cette fonction décide quelle étape ils y voient.

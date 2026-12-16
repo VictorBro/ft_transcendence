@@ -49,7 +49,7 @@ Friends and the profile page also count for [Standard user management](../../../
 | Profile page | Showing a user's data | Reaching someone: **Add friend** or **Message** |
 | Chat | Not part of it | All of it |
 
-The **Message** button ([message-link.tsx](../../../../apps/web/components/message-link.tsx)) sits on
+The **Message** button ([message-link.tsx](../../../../apps/web/components/social/message-link.tsx)) sits on
 each row of "Your friends" on `/friends` and on a friend's profile. It links to `/chat?with=<userId>`.
 
 ### 2. The two tables, and where the receiver is
@@ -124,7 +124,7 @@ other person like this:
 1. **The box checks first.** The Composer in [chat-thread.tsx](<../../../../apps/web/app/[locale]/(messages)/chat/chat-thread.tsx#L261-L335>)
    parses the text with `MessageTextSchema`. Enter sends, Shift+Enter starts a new line. The box is
    read-only until the answer, so one message is sent at a time.
-2. **The tab emits with a timeout.** [send-message.ts](../../../../apps/web/lib/send-message.ts#L39-L65)
+2. **The tab emits with a timeout.** [send-message.ts](../../../../apps/web/lib/chat/send-message.ts#L39-L65)
    answers at once `network.unreachable` ("Could not reach the server") when the socket is not
    connected. Otherwise it emits `dm:send { userId, text }` and waits up to 10 s (`SEND_TIMEOUT_MS`).
 3. **The gateway screens every event** before any handler
@@ -171,7 +171,7 @@ other person like this:
    to [SocketExceptionFilter](../../../../apps/api/src/gateway/socket-exception.filter.ts): a coded
    error keeps its code (`message.notFriends`), anything else is logged and becomes `server.unexpected`.
 6. **The page shows it.** The thread adds each `dm:message` of this conversation, merged by id
-   ([thread.ts](../../../../apps/web/lib/thread.ts#L20-L24)). Then the ack arrives and the box empties.
+   ([thread.ts](../../../../apps/web/lib/chat/thread.ts#L20-L24)). Then the ack arrives and the box empties.
 
 ### 4. Reading the history
 
@@ -233,10 +233,10 @@ sequenceDiagram
   receiver after each message, and to every tab of the reader after each read.
 - **`at` is taken before the count.** Two snapshots can cross (a read and a new message). The tab
   keeps the one with the latest `at`, whatever order they arrive in
-  ([lib/unread.ts](../../../../apps/web/lib/unread.ts#L39-L43)).
+  ([lib/realtime/unread.ts](../../../../apps/web/lib/realtime/unread.ts#L39-L43)).
 - **When the thread reads:** the tab is visible, the socket is connected, and this conversation has
   unread messages. Each new snapshot checks again, so a message that lands during a read gets read too.
-- **The badges** ([unread-badge.tsx](../../../../apps/web/components/unread-badge.tsx)): the header
+- **The badges** ([unread-badge.tsx](../../../../apps/web/components/menu/unread-badge.tsx)): the header
   **Menu** button shows unread messages plus friend requests waiting; the **Messages** row in the menu
   shows the unread total; each conversation row shows its own count. Nothing at 0, `99+` above 99, and
   a screen reader hears "1 unread message".
@@ -252,7 +252,7 @@ once: the message on the other side, the sender's other tabs, the counts
 
 **Why only friends can write, and why keep the history after unfriending?** A stranger cannot write
 to someone who never accepted them. Removing a friend stops new messages, and the conversation stays
-readable by both, as the privacy policy says ([legal-content/en.ts](../../../../apps/web/lib/legal-content/en.ts)).
+readable by both, as the privacy policy says ([legal-content/en.ts](../../../../apps/web/lib/legal/content/en.ts)).
 
 **Why one `Conversation` keyed by `pairKey`, and not a participants table?** The chat is one to one,
 so two user columns are enough. The primary key makes two conversations for one pair impossible. The
@@ -266,7 +266,7 @@ fake message, no undo code. On failure the text stays in the box
 
 **Why answer at once when offline, and not let Socket.IO buffer?** Socket.IO would hold the event and
 deliver it on reconnect, long after the page said it failed. Answering at once leaves the text in the
-box, ready to send again ([send-message.ts](../../../../apps/web/lib/send-message.ts#L34-L44)).
+box, ready to send again ([send-message.ts](../../../../apps/web/lib/chat/send-message.ts#L34-L44)).
 
 **Why keyset pages, and not OFFSET?** The cursor is a message, so a new message does not shift older
 pages. The `(pairKey, createdAt, id)` index is built for this order. `id` breaks ties inside one
@@ -333,13 +333,13 @@ one (W2). Keep DevTools on the Console tab: no error, no warning.
 | [unread.spec.ts](../../../../apps/api/src/messages/unread.spec.ts) | Counts per conversation; empty ones left out; stamped before the count. |
 | [socket-exception.filter.spec.ts](../../../../apps/api/src/gateway/socket-exception.filter.spec.ts) | A service's code answers the ack; without an ack it is `app:error`. |
 | [socket.test.ts](../../../../packages/shared/src/events/socket.test.ts) | "direct messages": trimmed 1 to 1,000 characters; empty, spaces only, too long, not text and NUL refused. |
-| [thread.test.ts](../../../../apps/web/lib/thread.test.ts), [send-message.test.ts](../../../../apps/web/lib/send-message.test.ts), [unread.test.ts](../../../../apps/web/lib/unread.test.ts), [conversations-client.test.ts](../../../../apps/web/lib/conversations-client.test.ts) | Merge and catch-up; send and ack, refused at once offline; the latest snapshot wins, `99+`; the history requests. |
+| [thread.test.ts](../../../../apps/web/lib/chat/thread.test.ts), [send-message.test.ts](../../../../apps/web/lib/chat/send-message.test.ts), [unread.test.ts](../../../../apps/web/lib/realtime/unread.test.ts), [conversations-client.test.ts](../../../../apps/web/lib/chat/conversations-client.test.ts) | Merge and catch-up; send and ack, refused at once offline; the latest snapshot wins, `99+`; the history requests. |
 | [e2e/tests/messages.spec.ts](../../../../e2e/tests/messages.spec.ts) | Two browsers: live message, badge, read clears it, reload keeps it; a message sent while the socket was down arrives; an ex-friend's thread stays readable, without a box. |
 
 ```sh
 # unit tests of this part
 pnpm --filter @ft/api exec vitest run src/messages src/gateway/socket-exception.filter.spec.ts
-pnpm --filter @ft/web exec vitest run lib/thread.test.ts lib/send-message.test.ts lib/unread.test.ts lib/conversations-client.test.ts
+pnpm --filter @ft/web exec vitest run lib/chat/thread.test.ts lib/chat/send-message.test.ts lib/realtime/unread.test.ts lib/chat/conversations-client.test.ts
 pnpm --filter @ft/shared exec vitest run src/events/socket.test.ts
 make ci         # API e2e on real Postgres and Redis, with every other check
 make test-e2e   # browsers, against the production stack

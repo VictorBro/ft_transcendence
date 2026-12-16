@@ -15,7 +15,7 @@ sides:
   [lessons.service.ts](../../../../apps/api/src/lessons/lessons.service.ts)). A bug in the API then
   gives an error, not a strange page;
 - the **web app** parses the achievements list again when it receives it
-  ([lib/achievements.ts](../../../../apps/web/lib/achievements.ts));
+  ([lib/gamification/achievements.ts](../../../../apps/web/lib/gamification/achievements.ts));
 - the **Swagger docs** of the routes come from them too (`TodayDto`, `AchievementListDto` in
   [lessons.dto.ts](../../../../apps/api/src/lessons/lessons.dto.ts), with `createZodDto`);
 - the **TypeScript types** come from the schemas (`z.infer`), so the API code and the page code

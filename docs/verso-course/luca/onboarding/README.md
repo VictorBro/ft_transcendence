@@ -1,8 +1,8 @@
 # L'onboarding côté web : choisir une langue et un niveau
 
 > **PR concernée :** #67 (issue #49), squash `2a8e485e`. Dix commits d'origine : **neuf de moi** (`lumattei`) et **un de Victor** (`efe02d68`, « the course starts one level above the learner »). Le squash est à mon nom, avec `Co-authored-by: VictorBro`.
-> **Fichiers principaux :** [page.tsx](<../../../../apps/web/app/[locale]/(main)/onboarding/page.tsx>), [choose-course.tsx](<../../../../apps/web/app/[locale]/(main)/onboarding/choose-course.tsx>), [choose-level.tsx](<../../../../apps/web/app/[locale]/(main)/onboarding/choose-level.tsx>), [rocket.tsx](<../../../../apps/web/app/[locale]/(main)/onboarding/rocket.tsx>), [onboarding.ts](../../../../apps/web/lib/onboarding.ts), [courses-client.ts](../../../../apps/web/lib/courses-client.ts), [flag.tsx](../../../../apps/web/components/flag.tsx), [onboarding.spec.ts](../../../../e2e/tests/onboarding.spec.ts).
-> **Pas à moi :** l'API des cours `POST /api/courses`, `PATCH /api/courses/:lang/level`, `GET /api/courses` (Anaïs, #60) ; le test de positionnement côté web (Anaïs et Victor, #104) ; toutes les **redirections vers `/onboarding`** et le paramètre `?lang=` (Victor, #99) ; la règle « le cours commence un niveau au-dessus », `LevelPicker` et [level.ts](../../../../apps/web/lib/level.ts) (Victor, dans #67 puis dans #104).
+> **Fichiers principaux :** [page.tsx](<../../../../apps/web/app/[locale]/(main)/onboarding/page.tsx>), [choose-course.tsx](<../../../../apps/web/app/[locale]/(main)/onboarding/choose-course.tsx>), [choose-level.tsx](<../../../../apps/web/app/[locale]/(main)/onboarding/choose-level.tsx>), [rocket.tsx](<../../../../apps/web/app/[locale]/(main)/onboarding/rocket.tsx>), [onboarding.ts](../../../../apps/web/lib/courses/onboarding.ts), [courses-client.ts](../../../../apps/web/lib/courses/courses-client.ts), [flag.tsx](../../../../apps/web/components/common/flag.tsx), [onboarding.spec.ts](../../../../e2e/tests/onboarding.spec.ts).
+> **Pas à moi :** l'API des cours `POST /api/courses`, `PATCH /api/courses/:lang/level`, `GET /api/courses` (Anaïs, #60) ; le test de positionnement côté web (Anaïs et Victor, #104) ; toutes les **redirections vers `/onboarding`** et le paramètre `?lang=` (Victor, #99) ; la règle « le cours commence un niveau au-dessus », `LevelPicker` et [level.ts](../../../../apps/web/lib/courses/level.ts) (Victor, dans #67 puis dans #104).
 > **Module du sujet :** « Framework » : [../../../modules/framework.md](../../../modules/framework.md). La page est aussi rendue côté serveur : [../../../modules/ssr.md](../../../modules/ssr.md).
 
 ## 1. À quoi ça sert
@@ -41,12 +41,12 @@ L'idée la plus importante de cette partie : **la page ne retient pas à quelle 
 | [choose-course.tsx](<../../../../apps/web/app/[locale]/(main)/onboarding/choose-course.tsx>) | Étape 1, composant **client** : langue, objectif, bouton « Suivant ». | moi (#67). Victor : `preselected` et `router.replace` (#99). Bastian : un paramètre de traduction (#173). |
 | [choose-level.tsx](<../../../../apps/web/app/[locale]/(main)/onboarding/choose-level.tsx>) | Étape 2, composant **client** : test ou niveau choisi, fusée, envoi du niveau. | moi (#67). Victor : `mastered` et `nextLevel` (son commit dans #67), puis `LevelPicker` et `PRIMARY_BUTTON` (dans #104). Ma retouche de #75 pour le téléphone portait sur la grille, partie dans `LevelPicker`. |
 | [rocket.tsx](<../../../../apps/web/app/[locale]/(main)/onboarding/rocket.tsx>) | La fusée, dessinée en SVG. | moi (#67), jamais retouché |
-| `level-ladder.tsx` | L'échelle des niveaux. **Supprimé.** | moi (#67), adapté par Victor dans la même PR. Victor l'a supprimé dans #104 : son contenu est maintenant dans [level-picker.tsx](../../../../apps/web/components/level-picker.tsx). |
-| [onboarding.ts](../../../../apps/web/lib/onboarding.ts) | `resolveOnboardingStep` : la règle qui choisit l'étape. | moi (#67). Victor a ajouté le paramètre `wanted` (#99). `nextLevel` en est parti vers `level.ts` (#104). |
-| [onboarding.test.ts](../../../../apps/web/lib/onboarding.test.ts) | Tests unitaires de la règle. | moi : les 4 premiers. Victor : les 3 du second bloc (#99). |
-| [courses-client.ts](../../../../apps/web/lib/courses-client.ts), [courses-client.test.ts](../../../../apps/web/lib/courses-client.test.ts) | `startCourse` et `setCourseLevel` : les deux appels à l'API depuis le navigateur. | moi (#67). Endrit a réécrit un commentaire (#215). |
-| [flag.tsx](../../../../apps/web/components/flag.tsx) | Les trois drapeaux, dessinés en SVG. | moi (#67), jamais retouché |
-| [form.tsx](../../../../apps/web/components/form.tsx) | La propriété `disabled` de `SubmitButton`. | Victor (#5) pour le fichier ; moi pour `disabled` (#67) ; `PRIMARY_BUTTON` vient de #104. |
+| `level-ladder.tsx` | L'échelle des niveaux. **Supprimé.** | moi (#67), adapté par Victor dans la même PR. Victor l'a supprimé dans #104 : son contenu est maintenant dans [level-picker.tsx](../../../../apps/web/components/courses/level-picker.tsx). |
+| [onboarding.ts](../../../../apps/web/lib/courses/onboarding.ts) | `resolveOnboardingStep` : la règle qui choisit l'étape. | moi (#67). Victor a ajouté le paramètre `wanted` (#99). `nextLevel` en est parti vers `level.ts` (#104). |
+| [onboarding.test.ts](../../../../apps/web/lib/courses/onboarding.test.ts) | Tests unitaires de la règle. | moi : les 4 premiers. Victor : les 3 du second bloc (#99). |
+| [courses-client.ts](../../../../apps/web/lib/courses/courses-client.ts), [courses-client.test.ts](../../../../apps/web/lib/courses/courses-client.test.ts) | `startCourse` et `setCourseLevel` : les deux appels à l'API depuis le navigateur. | moi (#67). Endrit a réécrit un commentaire (#215). |
+| [flag.tsx](../../../../apps/web/components/common/flag.tsx) | Les trois drapeaux, dessinés en SVG. | moi (#67), jamais retouché |
+| [form.tsx](../../../../apps/web/components/common/form.tsx) | La propriété `disabled` de `SubmitButton`. | Victor (#5) pour le fichier ; moi pour `disabled` (#67) ; `PRIMARY_BUTTON` vient de #104. |
 | [globals.css](../../../../apps/web/app/globals.css) | Les animations `liftoff`, `launch` et `twinkle`. | moi pour ces trois blocs (#67) |
 | [onboarding.spec.ts](../../../../e2e/tests/onboarding.spec.ts) | Les 13 tests navigateur. | moi : 6 parcours (#67). Victor : 4 des tests actuels dans #67, 3 dans #99, et les aides `enrol` / `atLevelStep` (dans #104). Bastian (#171, #186) et Endrit (#220) : retouches. |
 | [session.ts](../../../../e2e/support/session.ts) | La fixture `freshLearner` : un compte neuf par test. | moi pour `freshLearner` (#67). Le reste : Endrit, Victor, Bastian. |
@@ -57,29 +57,29 @@ L'idée la plus importante de cette partie : **la page ne retient pas à quelle 
 |---|---|---|
 | [courses.controller.ts](../../../../apps/api/src/courses/courses.controller.ts), [courses.service.ts](../../../../apps/api/src/courses/courses.service.ts) | L'API des cours : créer un cours, fixer son niveau. | Anaïs (#60) |
 | [course.ts](../../../../packages/shared/src/schemas/course.ts) | Les schémas `CourseSchema`, `StartCourseSchema`, `SetLevelSchema`. | moi (#59), expliqué dans [../shared-contracts/README.md](../shared-contracts/README.md) |
-| [courses.ts](../../../../apps/web/lib/courses.ts) | `requireCourses` (charger les cours ou rediriger vers `/login`) et `landingPath` (où envoyer l'apprenant). | Victor (#64, #99) |
+| [courses.ts](../../../../apps/web/lib/courses/courses.ts) | `requireCourses` (charger les cours ou rediriger vers `/login`) et `landingPath` (où envoyer l'apprenant). | Victor (#64, #99) |
 | [signup-form.tsx](<../../../../apps/web/app/[locale]/(main)/signup/signup-form.tsx>), [learn/page.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/page.tsx>) | Les redirections vers `/onboarding` (détail en 3.8). | Victor (#99) |
-| [level-picker.tsx](../../../../apps/web/components/level-picker.tsx), [level.ts](../../../../apps/web/lib/level.ts) | Le choix du niveau (A0 à C2) et `nextLevel`. | Victor. Dans Git, ces fichiers sont au nom d'Anaïs : ils sont arrivés avec le squash de sa PR #104, mais le commit d'origine (`dc9acfb1`) est de Victor. |
+| [level-picker.tsx](../../../../apps/web/components/courses/level-picker.tsx), [level.ts](../../../../apps/web/lib/courses/level.ts) | Le choix du niveau (A0 à C2) et `nextLevel`. | Victor. Dans Git, ces fichiers sont au nom d'Anaïs : ils sont arrivés avec le squash de sa PR #104, mais le commit d'origine (`dc9acfb1`) est de Victor. |
 | [placement/page.tsx](<../../../../apps/web/app/[locale]/(dashboard)/learn/[lang]/placement/page.tsx>) | Le test de positionnement. | Anaïs et Victor (#104) |
-| [error-message.ts](../../../../apps/web/lib/error-message.ts) | `useErrorMessage` : transforme un code d'erreur en phrase traduite. | moi (#26), voir [../i18n/README.md](../i18n/README.md) |
+| [error-message.ts](../../../../apps/web/lib/i18n/error-message.ts) | `useErrorMessage` : transforme un code d'erreur en phrase traduite. | moi (#26), voir [../i18n/README.md](../i18n/README.md) |
 
 ### Diagramme des fichiers
 
 ```mermaid
 flowchart LR
   PAGE["onboarding/page.tsx (serveur)"]
-  COURSES["lib/courses.ts (requireCourses) - Victor"]
-  RULE["lib/onboarding.ts (resolveOnboardingStep)"]
+  COURSES["lib/courses/courses.ts (requireCourses) - Victor"]
+  RULE["lib/courses/onboarding.ts (resolveOnboardingStep)"]
   CC["choose-course.tsx (client, étape 1)"]
   CL["choose-level.tsx (client, étape 2)"]
-  CLIENT["lib/courses-client.ts (startCourse, setCourseLevel)"]
+  CLIENT["lib/courses/courses-client.ts (startCourse, setCourseLevel)"]
   API["API NestJS /api/courses - Anaïs"]
   SHARED["@ft/shared (CourseSchema, LEARNABLE_LANGUAGES)"]
-  FLAG["components/flag.tsx"]
+  FLAG["components/common/flag.tsx"]
   ROCKET["rocket.tsx + globals.css (launch)"]
-  FORM["components/form.tsx (SubmitButton, FormError)"]
-  ERR["lib/error-message.ts (useErrorMessage)"]
-  PICKER["components/level-picker.tsx + lib/level.ts - Victor"]
+  FORM["components/common/form.tsx (SubmitButton, FormError)"]
+  ERR["lib/i18n/error-message.ts (useErrorMessage)"]
+  PICKER["components/courses/level-picker.tsx + lib/courses/level.ts - Victor"]
   PLACE["learn/[lang]/placement - Anaïs et Victor"]
 
   PAGE --> COURSES
@@ -245,7 +245,7 @@ export function setCourseLevel(lang: Language, input: unknown): Promise<ApiResul
 }
 ```
 
-Deux fonctions très courtes. `clientPost` et `clientPatch` viennent de [api-client.ts](../../../../apps/web/lib/api-client.ts) (Bastian, #57). Elles ne lancent **jamais** d'exception. Elles renvoient un `ApiResult` :
+Deux fonctions très courtes. `clientPost` et `clientPatch` viennent de [api-client.ts](../../../../apps/web/lib/api/api-client.ts) (Bastian, #57). Elles ne lancent **jamais** d'exception. Elles renvoient un `ApiResult` :
 
 - `{ ok: true, data }` si la réponse est bonne **et** a la forme de `CourseSchema` ;
 - `{ ok: false, code, status }` sinon. `code` est un code d'erreur comme `course.alreadyStarted`, jamais une phrase.
@@ -319,7 +319,7 @@ router.refresh();
 | Moment | Ce qui se passe | Code | Auteur |
 |---|---|---|---|
 | Inscription réussie | `router.replace('/onboarding')` | `signup-form.tsx` | Victor (#99) |
-| Connexion réussie | `router.replace('/learn')`, puis `landingPath` : pas de cours → `/onboarding` ; cours sans niveau → `/onboarding?lang=xx` ; sinon `/learn/xx` | `login-form.tsx`, `learn/page.tsx`, `lib/courses.ts` | Victor (#99) |
+| Connexion réussie | `router.replace('/learn')`, puis `landingPath` : pas de cours → `/onboarding` ; cours sans niveau → `/onboarding?lang=xx` ; sinon `/learn/xx` | `login-form.tsx`, `learn/page.tsx`, `lib/courses/courses.ts` | Victor (#99) |
 | Arrivée sur `/onboarding` | Chargement des cours, choix de l'étape | `page.tsx`, `resolveOnboardingStep` | moi (#67), Victor (#99) |
 | Étape 1 | Langue, objectif, `POST /api/courses` | `choose-course.tsx`, `courses-client.ts` | moi (#67) ; l'API : Anaïs (#60) |
 | Étape 2, chemin A | Test de positionnement. Tant que le cours n'a pas de niveau, la sortie du test ramène à `/onboarding?lang=xx` | `learn/[lang]/placement` (`placement-exam.tsx`) | Anaïs et Victor (#104) ; l'API du test : PR #71 de Bastian |
@@ -413,7 +413,7 @@ Noé vient de créer son compte. L'interface est en français.
 
 ## 6. Les tests
 
-**Tests unitaires** ([onboarding.test.ts](../../../../apps/web/lib/onboarding.test.ts), [courses-client.test.ts](../../../../apps/web/lib/courses-client.test.ts))
+**Tests unitaires** ([onboarding.test.ts](../../../../apps/web/lib/courses/onboarding.test.ts), [courses-client.test.ts](../../../../apps/web/lib/courses/courses-client.test.ts))
 
 | Test | Ce qu'il prouve | Auteur |
 |---|---|---|
@@ -454,7 +454,7 @@ Les commandes :
 
 ```sh
 pnpm --filter @ft/web test                                   # tous les tests unitaires du web
-pnpm --filter @ft/web exec vitest run lib/onboarding.test.ts # un seul fichier
+pnpm --filter @ft/web exec vitest run lib/courses/onboarding.test.ts # un seul fichier
 make playwright                                              # tests navigateur, pile déjà lancée
 ```
 
@@ -492,7 +492,7 @@ R : Un état React disparaît au rechargement : l'apprenant retomberait sur l'é
 
 **Q : Qui redirige vers l'onboarding un compte sans cours ?**
 
-R : Pas mon code. C'est Victor (#99) : `signup-form.tsx` après l'inscription, `landingPath` dans `lib/courses.ts` pour `/learn`, et une garde dans la page du cours. La garde est dans la page, pas dans un layout, pour que le test de positionnement reste accessible.
+R : Pas mon code. C'est Victor (#99) : `signup-form.tsx` après l'inscription, `landingPath` dans `lib/courses/courses.ts` pour `/learn`, et une garde dans la page du cours. La garde est dans la page, pas dans un layout, pour que le test de positionnement reste accessible.
 
 **Q : Pourquoi un composant serveur pour la page et des composants client pour les étapes ?**
 
@@ -508,11 +508,11 @@ R : Oui, mais pas de la même façon. Côté client, le bouton est désactivé t
 
 **Q (piège) : As-tu écrit la règle « le cours commence un niveau au-dessus » ?**
 
-R : Non. C'est le commit de Victor dans ma PR (`efe02d68`). Ma version envoyait le niveau choisi tel quel. Aujourd'hui `nextLevel` est dans `lib/level.ts` et la grille dans `LevelPicker`, tous deux de Victor.
+R : Non. C'est le commit de Victor dans ma PR (`efe02d68`). Ma version envoyait le niveau choisi tel quel. Aujourd'hui `nextLevel` est dans `lib/courses/level.ts` et la grille dans `LevelPicker`, tous deux de Victor.
 
 **Q (piège) : `level-ladder.tsx` est dans ta PR. Où est-il ?**
 
-R : Supprimé dans #104 par Victor. L'échelle existe toujours, dans `components/level-picker.tsx`. Dans Git, ce fichier est au nom d'Anaïs parce que le squash de #104 est le sien.
+R : Supprimé dans #104 par Victor. L'échelle existe toujours, dans `components/courses/level-picker.tsx`. Dans Git, ce fichier est au nom d'Anaïs parce que le squash de #104 est le sien.
 
 **Q (piège) : Y a-t-il un niveau A0 en base ?**
 

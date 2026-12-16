@@ -4,8 +4,8 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { useLocale, useTranslations } from 'next-intl';
 import type { Language } from '@ft/shared';
 
-import { revealAboveFooter } from '@/lib/lesson-scroll';
-import { pick } from '@/lib/localized';
+import { revealAboveFooter } from '@/lib/lesson/scroll';
+import { pick } from '@/lib/i18n/localized';
 import { MatchingBoard } from '../board';
 import { radioArrows, rovingTab, TextControl } from '../controls';
 import { Flashcards } from '../flashcards';

@@ -38,11 +38,11 @@ Signup and login are the mandatory part, not this module, so this file does not 
 
 | The subject asks | What we built | Where |
 | --- | --- | --- |
-| Profile editing | The **Edit profile** page changes the display name and the avatar (next row). The interface language and the time zone are saved on the same route, `PATCH /api/users/me`, but by the app itself, not by a form: the language when a learning page opens in a language other than the saved one (the lesson tutor answers in `User.locale`), the time zone from the browser. Email and password are not on this page (see [Limits and choices](#limits-and-choices)). | [profile-form.tsx](../../apps/web/app/[locale]/(main)/profile/edit/profile-form.tsx), [users.controller.ts](../../apps/api/src/users/users.controller.ts), [locale-sync.tsx](../../apps/web/components/locale-sync.tsx), [time-zone-sync.tsx](../../apps/web/components/time-zone-sync.tsx) |
+| Profile editing | The **Edit profile** page changes the display name and the avatar (next row). The interface language and the time zone are saved on the same route, `PATCH /api/users/me`, but by the app itself, not by a form: the language when a learning page opens in a language other than the saved one (the lesson tutor answers in `User.locale`), the time zone from the browser. Email and password are not on this page (see [Limits and choices](#limits-and-choices)). | [profile-form.tsx](../../apps/web/app/[locale]/(main)/profile/edit/profile-form.tsx), [users.controller.ts](../../apps/api/src/users/users.controller.ts), [locale-sync.tsx](../../apps/web/components/sync/locale-sync.tsx), [time-zone-sync.tsx](../../apps/web/components/sync/time-zone-sync.tsx) |
 | Avatar upload | On the same page: **Upload avatar** (or **Change avatar**) and **Remove avatar**. PNG, JPEG or WebP, 2 MiB at most. The browser checks the size first. The server checks the type, the size and the first bytes of the file. The old file is deleted when it is replaced or removed. | [profile-form.tsx](../../apps/web/app/[locale]/(main)/profile/edit/profile-form.tsx), [users.controller.ts](../../apps/api/src/users/users.controller.ts), [users.service.ts](../../apps/api/src/users/users.service.ts) |
-| With a default | A user with no avatar gets a circle with the first letter of their display name. The colour comes from the name, so the same person always has the same colour. It is drawn in the page (SVG), so there is no image file to lose. | [avatar.tsx](../../apps/web/components/avatar.tsx), [lib/avatar.ts](../../apps/web/lib/avatar.ts) |
+| With a default | A user with no avatar gets a circle with the first letter of their display name. The colour comes from the name, so the same person always has the same colour. It is drawn in the page (SVG), so there is no image file to lose. | [avatar.tsx](../../apps/web/components/common/avatar.tsx), [lib/social/avatar.ts](../../apps/web/lib/social/avatar.ts) |
 | Friends | The **Friends** page: search by display name, a "Recently active" list, send, accept, decline and cancel requests, remove a friend. The other user sees each change without a reload. | [friends/page.tsx](../../apps/web/app/[locale]/(main)/friends/page.tsx), [friends.service.ts](../../apps/api/src/friends/friends.service.ts) |
-| Online status | A green or grey dot next to each friend: on the friends list, on their profile page and in the messages. It changes live over the WebSocket connection. Only friends see it. | [presence.service.ts](../../apps/api/src/presence/presence.service.ts), [socket.gateway.ts](../../apps/api/src/gateway/socket.gateway.ts), [presence-dot.tsx](../../apps/web/components/presence-dot.tsx) |
+| Online status | A green or grey dot next to each friend: on the friends list, on their profile page and in the messages. It changes live over the WebSocket connection. Only friends see it. | [presence.service.ts](../../apps/api/src/presence/presence.service.ts), [socket.gateway.ts](../../apps/api/src/gateway/socket.gateway.ts), [presence-dot.tsx](../../apps/web/components/realtime/presence-dot.tsx) |
 | Profile page | Two pages. `/profile` is your own page: display name, email, join date, avatar, and links to **Edit profile** and **Two factor authentication**. `/users/<id>` is the page any signed-in user sees: display name, avatar, the courses with their level and streak, the online dot for a friend, and the friend buttons. | [profile/page.tsx](../../apps/web/app/[locale]/(main)/profile/page.tsx), [users/[id]/page.tsx](../../apps/web/app/[locale]/(main)/users/[id]/page.tsx) |
 | Forms validated on both sides (mandatory part) | The display name form and the API use the same Zod schema (a rule set for data) from `@ft/shared`: `UpdateProfileSchema`. The 2 MiB limit, `MAX_AVATAR_BYTES`, is shared too. | [packages/shared/src/schemas/user.ts](../../packages/shared/src/schemas/user.ts) |
 
@@ -55,7 +55,7 @@ Signup and login are the mandatory part, not this module, so this file does not 
    login page.
 2. On **Save changes**, the form checks the display name with `UpdateProfileSchema`: 3 to 32
    characters, only letters, digits, dot, underscore and hyphen. Then it sends
-   `PATCH /api/users/me` ([lib/auth-client.ts](../../apps/web/lib/auth-client.ts)).
+   `PATCH /api/users/me` ([lib/auth/auth-client.ts](../../apps/web/lib/auth/auth-client.ts)).
 3. The API checks the body again with the same schema (`UpdateProfileDto` in
    [auth.dto.ts](../../apps/api/src/auth/auth.dto.ts)). The schema accepts only `displayName`,
    `locale` and `timeZone`, and at least one of them. Email, role and avatar are not in it on
@@ -98,9 +98,9 @@ flowchart LR
   `User.avatarUrl`. It never stores a full address built from the request.
 - When the avatar is replaced or removed (`DELETE /api/users/me/avatar`), `UsersService` deletes
   the old file. It takes the file name from the user's own row, and only inside the avatar folder.
-- When `avatarUrl` is empty, the `Avatar` component ([avatar.tsx](../../apps/web/components/avatar.tsx))
+- When `avatarUrl` is empty, the `Avatar` component ([avatar.tsx](../../apps/web/components/common/avatar.tsx))
   draws the default: a circle with the first letter of the display name, in a colour computed
-  from the name ([lib/avatar.ts](../../apps/web/lib/avatar.ts)). The avatar shows in the header menu,
+  from the name ([lib/social/avatar.ts](../../apps/web/lib/social/avatar.ts)). The avatar shows in the header menu,
   on both profile pages, and in every list of users.
 
 ### Friends
@@ -121,7 +121,7 @@ in full. In short:
   ([users.service.ts](../../apps/api/src/users/users.service.ts)).
 - After each change, the API sends `friend:request`, `friend:accepted` or `friend:removed` over
   the WebSocket to both users. The pages listen for them and refresh
-  ([refresh-on.tsx](../../apps/web/components/refresh-on.tsx)).
+  ([refresh-on.tsx](../../apps/web/components/realtime/refresh-on.tsx)).
 
 ### Online status
 
@@ -156,7 +156,7 @@ sequenceDiagram
   current status of each friend, because the page may be a moment old.
 - `GET /api/friends` adds `online: true` or `false` to each friend, read from the same counters,
   so the page is right on first paint.
-- In the browser, `PresenceDot` ([presence-dot.tsx](../../apps/web/components/presence-dot.tsx))
+- In the browser, `PresenceDot` ([presence-dot.tsx](../../apps/web/components/realtime/presence-dot.tsx))
   shows green for online and grey for offline, and updates without a reload. A screen reader says
   "Online" or "Offline".
 - On start, the API deletes every `presence:*` counter, because no connection survives a restart.
@@ -179,9 +179,9 @@ The WebSocket side is explained in [websockets.md](./websockets.md) and in
   your own id it shows **Edit profile** instead.
 - The page needs a session. An unknown id, or text that is not an id, gives a 404 page.
 - Every name in a list (search results, requests, friends, recently active) links to that user's
-  `/users/<id>` page ([user-row.tsx](../../apps/web/components/user-row.tsx)).
+  `/users/<id>` page ([user-row.tsx](../../apps/web/components/social/user-row.tsx)).
 - What other users see is written in the privacy policy
-  ([lib/legal-content/en.ts](../../apps/web/lib/legal-content/en.ts)), shown at `/privacy`.
+  ([lib/legal/content/en.ts](../../apps/web/lib/legal/content/en.ts)), shown at `/privacy`.
 
 ## Where the code is
 
@@ -199,10 +199,10 @@ The WebSocket side is explained in [websockets.md](./websockets.md) and in
 | [apps/web/app/[locale]/(main)/profile/](../../apps/web/app/[locale]/(main)/profile) | The own profile page and the **Edit profile** page with its form. |
 | [apps/web/app/[locale]/(main)/users/[id]/page.tsx](../../apps/web/app/[locale]/(main)/users/[id]/page.tsx) | The public profile page. |
 | [apps/web/app/[locale]/(main)/friends/](../../apps/web/app/[locale]/(main)/friends) | The friends page and its search form. |
-| [apps/web/components/avatar.tsx](../../apps/web/components/avatar.tsx), [apps/web/lib/avatar.ts](../../apps/web/lib/avatar.ts) | The avatar, and the drawn default. |
-| [apps/web/components/presence-dot.tsx](../../apps/web/components/presence-dot.tsx), [apps/web/components/tab-socket.ts](../../apps/web/components/tab-socket.ts), [apps/web/lib/presence.ts](../../apps/web/lib/presence.ts) | The online dot, and the tab's live map of who is online. |
-| [apps/web/components/session-nav.tsx](../../apps/web/components/session-nav.tsx), [apps/web/components/header-menu.tsx](../../apps/web/components/header-menu.tsx) | The account links in the header menu: your avatar and name link to `/profile`, then **Friends**, **Messages** and **Sign out**. |
-| [apps/web/lib/auth-client.ts](../../apps/web/lib/auth-client.ts) | `updateProfile`, `uploadAvatar`, `removeAvatar`: the browser calls to the API. |
+| [apps/web/components/common/avatar.tsx](../../apps/web/components/common/avatar.tsx), [apps/web/lib/social/avatar.ts](../../apps/web/lib/social/avatar.ts) | The avatar, and the drawn default. |
+| [apps/web/components/realtime/presence-dot.tsx](../../apps/web/components/realtime/presence-dot.tsx), [apps/web/components/realtime/tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts), [apps/web/lib/realtime/presence.ts](../../apps/web/lib/realtime/presence.ts) | The online dot, and the tab's live map of who is online. |
+| [apps/web/components/shell/session-nav.tsx](../../apps/web/components/shell/session-nav.tsx), [apps/web/components/menu/header-menu.tsx](../../apps/web/components/menu/header-menu.tsx) | The account links in the header menu: your avatar and name link to `/profile`, then **Friends**, **Messages** and **Sign out**. |
+| [apps/web/lib/auth/auth-client.ts](../../apps/web/lib/auth/auth-client.ts) | `updateProfile`, `uploadAvatar`, `removeAvatar`: the browser calls to the API. |
 
 ## How to show it at the defence
 
@@ -270,7 +270,7 @@ normal window and a private window.
 | [apps/api/src/users/users.service.spec.ts](../../apps/api/src/users/users.service.spec.ts) | Avatar files: relative path, old file deleted, "never unlinks outside the storage directory". A taken display name becomes a conflict. The streak on the public profile uses the owner's day. |
 | [apps/api/src/presence/presence.service.spec.ts](../../apps/api/src/presence/presence.service.spec.ts) | The counter: online on the first connection only, offline only after the grace period, no flicker when a tab comes back, reset at start. |
 | [apps/api/src/gateway/socket.gateway.spec.ts](../../apps/api/src/gateway/socket.gateway.spec.ts) | "SocketGateway presence": who is told when a user comes online or leaves. |
-| [apps/web/lib/avatar.test.ts](../../apps/web/lib/avatar.test.ts), [apps/web/lib/presence.test.ts](../../apps/web/lib/presence.test.ts) | The default avatar's letter and colour; the tab's map of who is online. |
+| [apps/web/lib/social/avatar.test.ts](../../apps/web/lib/social/avatar.test.ts), [apps/web/lib/realtime/presence.test.ts](../../apps/web/lib/realtime/presence.test.ts) | The default avatar's letter and colour; the tab's map of who is online. |
 | [packages/shared/src/schemas/schemas.test.ts](../../packages/shared/src/schemas/schemas.test.ts) | The user schemas, including "keeps the email out of the public projection". |
 
 How to run them: `make test` runs the unit tests. The API e2e tests

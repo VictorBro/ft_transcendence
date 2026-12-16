@@ -4,8 +4,14 @@ import { useEffect, useEffectEvent, useId, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { lessons, type Language } from '@ft/shared';
 
-import { pick } from '@/lib/localized';
-import { markKeywords, readSkim, secondsLeft, skimValue, type SkimState } from '@/lib/reading';
+import { pick } from '@/lib/i18n/localized';
+import {
+  markKeywords,
+  readSkim,
+  secondsLeft,
+  skimValue,
+  type SkimState,
+} from '@/lib/lesson/reading';
 import { MatchingBoard } from '../board';
 import { ChoiceControl, outcomeTone, PlacedPieceLabel, useOrderFocus } from '../controls';
 import { Countdown } from '../countdown';

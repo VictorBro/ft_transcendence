@@ -176,7 +176,7 @@ The columns of `User` that need a word:
 - **`locale`** (default `en`) is the interface language, stored so the server can answer in it:
   the lesson tutor reads it (`discussionPrompt(…, user.locale, …)` in
   [discussion.service.ts](../../apps/api/src/lessons/discussion.service.ts)). The web app writes it:
-  `LocaleSync` ([apps/web/components/locale-sync.tsx](../../apps/web/components/locale-sync.tsx))
+  `LocaleSync` ([apps/web/components/sync/locale-sync.tsx](../../apps/web/components/sync/locale-sync.tsx))
   sends `PATCH /api/users/me { locale }` when the URL's locale differs from the stored one (#211).
   No page renders it.
 - **`timeZone`** is an IANA zone (`Europe/Zurich`), sent by the browser, `UTC` by default. It

@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 import { LanguageSchema } from '@ft/shared';
 
-import { requireCourses } from '@/lib/courses';
-import { resolveOnboardingStep } from '@/lib/onboarding';
+import { requireCourses } from '@/lib/courses/courses';
+import { resolveOnboardingStep } from '@/lib/courses/onboarding';
 import { ChooseCourse } from './choose-course';
 import { ChooseLevel } from './choose-level';
 

@@ -150,7 +150,7 @@ A aussi écrit des commits dans les PR des autres :
 - `apps/web/app/healthz/upstream/` : `route.ts` (Endrit, Luca)
 - `apps/web/components/` : `avatar.tsx` (Anaïs), `change-level.tsx` (Endrit), `connection-status.tsx` (Endrit), `course-switcher.tsx` (Endrit), `dashboard-nav.tsx` (Luca, Endrit), `form.tsx` (Luca, Endrit), `friend-buttons.tsx`, `header-nav.tsx` (Luca, Endrit), `language-switcher.tsx` (Luca, Endrit), `legal-article.tsx` (Endrit, Luca), `legal-footer.tsx` (Endrit, Luca), `level-picker.tsx`, `log-out-button.tsx` (Luca, Endrit), `message-link.tsx`, `presence-dot.tsx` (Endrit), `refresh-on.tsx`, `session-nav.tsx` (Luca, Anaïs, Endrit), `shell.tsx` (Luca, Endrit), `tab-socket.ts` (Endrit), `unread-badge.tsx`, `user-row.tsx` (Endrit)
 - `apps/web/lib/` : `api.test.ts` (Endrit, Bastian, Luca), `api.ts` (Endrit, Bastian), `auth-client.test.ts` (Luca, Bastian), `auth-client.ts` (Luca, Anaïs, Bastian), `avatar.test.ts`, `avatar.ts`, `conversations-client.test.ts`, `conversations-client.ts`, `conversations.ts`, `course-path.ts`, `courses.test.ts`, `courses.ts`, `error-message.ts` (Luca, Anaïs), `friends-client.test.ts`, `friends-client.ts`, `friends.test.ts` (Endrit), `friends.ts`, `legal.test.ts` (Luca), `legal.ts` (Luca), `level.test.ts`, `level.ts`, `messages.test.ts` (Luca, Anaïs), `onboarding.test.ts` (Luca), `onboarding.ts` (Luca), `placement-client.test.ts` (Anaïs), `placement-schema.test.ts`, `reconnect.test.ts`, `reconnect.ts`, `send-message.test.ts`, `send-message.ts`, `session.test.ts` (Endrit, Bastian), `session.ts` (Endrit, Bastian), `thread.test.ts`, `thread.ts`, `unread.test.ts`, `unread.ts`
-- `apps/web/lib/legal-content/` : `de.ts` (Luca, Endrit), `en.ts` (Luca, Endrit), `fr.ts` (Luca, Endrit)
+- `apps/web/lib/legal/content/` : `de.ts` (Luca, Endrit), `en.ts` (Luca, Endrit), `fr.ts` (Luca, Endrit)
 - `apps/web/messages/` : `de.json` (Luca, Anaïs, Bastian, Endrit), `en.json` (Luca, Anaïs, Bastian, Endrit), `fr.json` (Luca, Anaïs, Bastian, Endrit)
 - `apps/web/public/` : `logo.webp`, `robots.txt`
 
@@ -307,7 +307,7 @@ A aussi écrit des commits dans les PR des autres :
 - `apps/web/components/lesson/` : `controls.tsx` (Bastian), `countdown.tsx`, `discussion.tsx` (Luca), `speech.tsx` (Bastian), `tutor-answer.test.tsx`, `tutor-answer.tsx`
 - `apps/web/components/lesson/kinds/` : `index.ts` (Bastian), `reading-start.tsx`, `reading.test.tsx`, `reading.tsx`, `vocabulary-start.tsx` (Bastian)
 - `apps/web/lib/` : `api.test.ts` (Victor, Bastian, Luca), `api.ts` (Victor, Bastian), `clock.ts`, `course-menu-slot.ts`, `friends.test.ts` (Victor), `presence.test.ts`, `presence.ts`, `reading.test.ts`, `reading.ts`, `session.test.ts` (Victor, Bastian), `session.ts` (Victor, Bastian), `voice.test.ts`, `voice.ts`
-- `apps/web/lib/legal-content/` : `de.ts` (Luca, Victor), `en.ts` (Victor, Luca), `fr.ts` (Luca, Victor)
+- `apps/web/lib/legal/content/` : `de.ts` (Luca, Victor), `en.ts` (Victor, Luca), `fr.ts` (Luca, Victor)
 - `apps/web/messages/` : `de.json` (Luca, Victor, Anaïs, Bastian), `en.json` (Luca, Victor, Anaïs, Bastian), `fr.json` (Luca, Victor, Anaïs, Bastian)
 
 #### Code partagé (`packages/`)
@@ -596,7 +596,7 @@ A aussi écrit des commits dans les PR des autres :
 - `apps/web/components/lesson/` : `discussion.tsx` (Endrit)
 - `apps/web/i18n/` : `navigation.ts`, `request.ts`, `routing.ts`
 - `apps/web/lib/` : `api.test.ts` (Victor, Endrit, Bastian), `auth-client.test.ts` (Victor, Bastian), `auth-client.ts` (Victor, Anaïs, Bastian), `courses-client.test.ts`, `courses-client.ts`, `discussion-client.test.ts`, `discussion-client.ts`, `error-message.ts` (Victor, Anaïs), `legal.test.ts` (Victor), `legal.ts` (Victor), `lesson-list.test.ts`, `lesson-list.ts`, `lessons.ts` (Bastian), `messages.test.ts` (Victor, Anaïs), `onboarding.test.ts` (Victor), `onboarding.ts` (Victor)
-- `apps/web/lib/legal-content/` : `de.ts` (Victor, Endrit), `en.ts` (Victor, Endrit), `fr.ts` (Victor, Endrit), `index.ts`
+- `apps/web/lib/legal/content/` : `de.ts` (Victor, Endrit), `en.ts` (Victor, Endrit), `fr.ts` (Victor, Endrit), `index.ts`
 - `apps/web/messages/` : `de.json` (Victor, Anaïs, Bastian, Endrit), `en.json` (Victor, Anaïs, Bastian, Endrit), `fr.json` (Victor, Anaïs, Bastian, Endrit)
 
 #### Code partagé (`packages/`)

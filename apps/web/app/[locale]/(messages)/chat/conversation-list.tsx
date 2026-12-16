@@ -5,17 +5,17 @@ import { useFormatter, useTranslations } from 'next-intl';
 import { SERVER_EVENTS, type Conversation, type Friend, type PublicUser } from '@ft/shared';
 
 import { Link, useRouter } from '@/i18n/navigation';
-import { Avatar } from '@/components/avatar';
-import { Icon } from '@/components/icons';
-import { AvatarWithDot } from '@/components/presence-dot';
+import { Avatar } from '@/components/common/avatar';
+import { Icon } from '@/components/common/icons';
+import { AvatarWithDot } from '@/components/realtime/presence-dot';
 import {
   useFriendOnline,
   useServerEvent,
   useUnread,
   useUnreadTotal,
-} from '@/components/tab-socket';
-import { dayIn, knownZone } from '@/lib/thread';
-import { badgeText } from '@/lib/unread';
+} from '@/components/realtime/tab-socket';
+import { dayIn, knownZone } from '@/lib/chat/thread';
+import { badgeText } from '@/lib/realtime/unread';
 
 /** The small capitals over Online now and Conversations. */
 const EYEBROW = 'text-xs font-semibold tracking-[0.08em] text-ink/60 uppercase';

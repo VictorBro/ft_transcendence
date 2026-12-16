@@ -4,9 +4,9 @@ import { useSyncExternalStore, type ReactNode } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import type { lessons } from '@ft/shared';
 
-import { pick } from '@/lib/localized';
-import { resultPart } from '@/lib/result-part';
-import { resultScoreTone } from '@/lib/result-score-tone';
+import { pick } from '@/lib/i18n/localized';
+import { resultPart } from '@/lib/lesson/result-part';
+import { resultScoreTone } from '@/lib/lesson/result-score-tone';
 
 type Results = lessons.player.Results;
 const points = (value: number) => (Number.isInteger(value) ? `${value}` : value.toFixed(1));

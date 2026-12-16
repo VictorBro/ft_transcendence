@@ -4,7 +4,7 @@
 
 ## 6. Les tests
 
-### Tests unitaires : [discussion-client.test.ts](../../../../apps/web/lib/discussion-client.test.ts)
+### Tests unitaires : [discussion-client.test.ts](../../../../apps/web/lib/lesson/discussion-client.test.ts)
 
 Pas de réseau : `fetch` est remplacé par un faux (`vi.stubGlobal`) qui renvoie une `Response` dont le corps est un `ReadableStream` que le test remplit lui-même, coupé où il veut.
 
@@ -23,7 +23,7 @@ Pas de réseau : `fetch` est remplacé par un faux (`vi.stubGlobal`) qui renvoie
 Le bloc `describe('isThinking')` du même fichier est de Victor (#237).
 
 ```sh
-pnpm --filter @ft/web exec vitest run lib/discussion-client.test.ts
+pnpm --filter @ft/web exec vitest run lib/lesson/discussion-client.test.ts
 pnpm --filter @ft/web test        # tous les tests unitaires du web
 ```
 

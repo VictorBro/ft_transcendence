@@ -2,7 +2,7 @@ import createMiddleware from 'next-intl/middleware';
 import type { NextRequest } from 'next/server';
 
 import { routing } from '@/i18n/routing';
-import { COURSE_COOKIE, courseHomeLang } from '@/lib/course-path';
+import { COURSE_COOKIE, courseHomeLang } from '@/lib/courses/path';
 
 const intl = createMiddleware(routing);
 

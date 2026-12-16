@@ -273,14 +273,14 @@ other instances' counts alone. The api runs one replica by design ([product.md](
 ### The browser side
 
 - **One connection per tab**, held in module scope
-  ([apps/web/components/tab-socket.ts](../../apps/web/components/tab-socket.ts)) and opened by
+  ([apps/web/components/realtime/tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts)) and opened by
   `SessionNav` for a signed-in user, so a route group remount or a locale switch never drops it and
   an anonymous page never opens one. WebSocket transport only: a long poll keeps a request open,
   and a polled 502 is a console error.
 - **Reconnecting without console noise.** A failed WebSocket dial is a console error no code can
   hide, so each retry (1, 2, 4, 8, then every 10 s, jittered) first asks `/healthz/api`, a web route
   that always answers 200, and dials only once the api answers
-  ([apps/web/lib/reconnect.ts](../../apps/web/lib/reconnect.ts)). "Reconnecting…" shows meanwhile,
+  ([apps/web/lib/realtime/reconnect.ts](../../apps/web/lib/realtime/reconnect.ts)). "Reconnecting…" shows meanwhile,
   and coming back refreshes the page, since events sent while away are lost.
 - **What the probe cannot hide**: the api dying between a probe and the dial (one line), and the
   probe's own failure when web restarts too or the laptop goes offline.
@@ -334,7 +334,7 @@ sequenceDiagram
   lesson's brief and the attempt's wrong practice answers (`discussion-prompt.ts`) and stores
   nothing.
 - **The browser** reads it with `fetch` and a stream reader
-  ([apps/web/lib/discussion-client.ts](../../apps/web/lib/discussion-client.ts)), since
+  ([apps/web/lib/lesson/discussion-client.ts](../../apps/web/lib/lesson/discussion-client.ts)), since
   `EventSource` only sends `GET`. A refusal before the stream arrives as the usual JSON error, with
   `retryAfter` on a 429.
 

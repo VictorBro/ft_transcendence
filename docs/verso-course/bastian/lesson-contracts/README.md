@@ -338,7 +338,7 @@ export const LessonQuerySchema = z.object({
 - `[...q]` splits by **code point**, not by UTF-16 unit, so cutting at 100 never cuts an emoji in
   half. Trim again after the cut, in case the cut ends on a space.
 - `page` uses a regex before `Number()` because `Number('0x10')` is 16 and `Number('1e2')` is 100.
-- Lists are comma separated because `apiGet` sets each key once (`apps/web/lib/api.ts`).
+- Lists are comma separated because `apiGet` sets each key once (`apps/web/lib/api/api.ts`).
 
 ### 3.8 The content checks
 

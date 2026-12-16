@@ -136,19 +136,19 @@ are no server actions (`'use server'`) in `apps/web`.
 There are two paths, and both reach the same NestJS routes.
 
 1. **From the Next.js server, while it renders a page.**
-   [`apps/web/lib/api.ts`](../../apps/web/lib/api.ts) is "the only place apps/web
+   [`apps/web/lib/api/api.ts`](../../apps/web/lib/api/api.ts) is "the only place apps/web
    talks to NestJS" (its own comment). It calls `http://api:3001` over the Docker
    network (`API_INTERNAL_URL`), passes on the browser's cookie and the visitor's
    address, and checks the answer with a Zod schema. A 401 means "signed out"; any
    other failure means "the API is unavailable" (a page can also ask for a 404 to
-   mean "not found"), so a restart never logs anyone out. [`apps/web/lib/session.ts`](../../apps/web/lib/session.ts) uses it to load
+   mean "not found"), so a restart never logs anyone out. [`apps/web/lib/auth/session.ts`](../../apps/web/lib/auth/session.ts) uses it to load
    the signed-in user.
 2. **From the browser, after the page has loaded.**
-   [`apps/web/lib/api-client.ts`](../../apps/web/lib/api-client.ts) sends
+   [`apps/web/lib/api/api-client.ts`](../../apps/web/lib/api/api-client.ts) sends
    same-origin requests to `/api/...` (for example `/api/auth/login` in
-   [`auth-client.ts`](../../apps/web/lib/auth-client.ts)). Caddy passes them to
+   [`auth-client.ts`](../../apps/web/lib/auth/auth-client.ts)). Caddy passes them to
    NestJS. The WebSocket client in
-   [`tab-socket.ts`](../../apps/web/components/tab-socket.ts) connects to `/ws`
+   [`tab-socket.ts`](../../apps/web/components/realtime/tab-socket.ts) connects to `/ws`
    the same way.
 
 The two apps share their data shapes through
@@ -167,9 +167,9 @@ form checks `SignUpFormSchema` in the browser, and the API checks
 | [`apps/web/app/[locale]/`](../../apps/web/app) | All pages, one folder per route |
 | [`apps/web/proxy.ts`](../../apps/web/proxy.ts) | Runs before each page: language prefix and course cookie |
 | [`apps/web/next.config.ts`](../../apps/web/next.config.ts) | Next.js settings: standalone build, `next-intl` plugin |
-| [`apps/web/lib/api.ts`](../../apps/web/lib/api.ts) | Server-side calls from Next.js to NestJS |
-| [`apps/web/lib/api-client.ts`](../../apps/web/lib/api-client.ts) | Browser calls to `/api/...` |
-| [`apps/web/lib/session.ts`](../../apps/web/lib/session.ts) | Loads the signed-in user for a page (`currentUser`, `requireUser`) |
+| [`apps/web/lib/api/api.ts`](../../apps/web/lib/api/api.ts) | Server-side calls from Next.js to NestJS |
+| [`apps/web/lib/api/api-client.ts`](../../apps/web/lib/api/api-client.ts) | Browser calls to `/api/...` |
+| [`apps/web/lib/auth/session.ts`](../../apps/web/lib/auth/session.ts) | Loads the signed-in user for a page (`currentUser`, `requireUser`) |
 | [`apps/web/app/healthz/`](../../apps/web/app/healthz) | Next.js route handlers: web health, and whether web can reach the API |
 | [`apps/api/`](../../apps/api) | The NestJS app |
 | [`apps/api/src/main.ts`](../../apps/api/src/main.ts) | Starts NestJS on port 3001 |
@@ -205,8 +205,8 @@ form checks `SignUpFormSchema` in the browser, and the API checks
 8. In the code, show one route end to end: the page
    [`profile/page.tsx`](<../../apps/web/app/[locale]/(main)/profile/page.tsx>) (a
    server component that calls `requireUser()`), then
-   [`session.ts`](../../apps/web/lib/session.ts) and
-   [`api.ts`](../../apps/web/lib/api.ts), then `@Get('me')` in
+   [`session.ts`](../../apps/web/lib/auth/session.ts) and
+   [`api.ts`](../../apps/web/lib/api/api.ts), then `@Get('me')` in
    [`auth.controller.ts`](../../apps/api/src/auth/auth.controller.ts).
 
 If the stack does not run on port 443, use the address that `make` prints
@@ -220,9 +220,9 @@ If the stack does not run on port 443, use the address that `make` prints
 | [`apps/api/test/app.e2e-spec.ts`](../../apps/api/test/app.e2e-spec.ts) | Starts the real NestJS app with `configureApp()` and Supertest: `/api/health` matches the shared schema, and `/api/docs-json` is served |
 | [`apps/api/test/error-codes.e2e-spec.ts`](../../apps/api/test/error-codes.e2e-spec.ts) | The pipe and the filter: invalid bodies, unknown routes, crashes and rate limits all answer with an error code |
 | [`apps/api/src/auth/auth.guard.spec.ts`](../../apps/api/src/auth/auth.guard.spec.ts) | The global guard: a `@Public` route passes, a route without a session is refused |
-| [`apps/web/lib/api.test.ts`](../../apps/web/lib/api.test.ts) | The server-side client: URL building, cookie and address forwarding, 401 read as signed out, 429, 500 and timeouts read as unavailable |
-| [`apps/web/lib/api-client.test.ts`](../../apps/web/lib/api-client.test.ts) | The browser client: same-origin credentials, JSON and FormData bodies, schema checks, network errors as codes |
-| [`apps/web/lib/session.test.ts`](../../apps/web/lib/session.test.ts) | `currentUser` and `requireUser`: redirect to `/login` on 401, throw (not redirect) when the API is down |
+| [`apps/web/lib/api/api.test.ts`](../../apps/web/lib/api/api.test.ts) | The server-side client: URL building, cookie and address forwarding, 401 read as signed out, 429, 500 and timeouts read as unavailable |
+| [`apps/web/lib/api/api-client.test.ts`](../../apps/web/lib/api/api-client.test.ts) | The browser client: same-origin credentials, JSON and FormData bodies, schema checks, network errors as codes |
+| [`apps/web/lib/auth/session.test.ts`](../../apps/web/lib/auth/session.test.ts) | `currentUser` and `requireUser`: redirect to `/login` on 401, throw (not redirect) when the API is down |
 
 The NestJS Supertest suite runs in CI in
 [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml) (`test:e2e`). The

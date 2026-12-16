@@ -2,10 +2,10 @@ import { getTranslations } from 'next-intl/server';
 import { LESSON_MINUTES, type Language, type LessonCard, type Level, type Today } from '@ft/shared';
 
 import { Link } from '@/i18n/navigation';
-import { PRIMARY_BUTTON } from '@/components/form';
-import { Icon, KindTile, MUTED } from '@/components/icons';
-import { ProgressRing } from '@/components/progress-ring';
-import { lessonPath } from '@/lib/lessons';
+import { PRIMARY_BUTTON } from '@/components/common/form';
+import { Icon, KindTile, MUTED } from '@/components/common/icons';
+import { ProgressRing } from '@/components/common/progress-ring';
+import { lessonPath } from '@/lib/lesson/lessons';
 import { StartLevel } from './start-level';
 
 const HEADING = `text-[13px] font-medium ${MUTED}`;

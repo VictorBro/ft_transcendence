@@ -39,10 +39,10 @@
 | [main.ts](../../../../apps/api/src/main.ts) | Creates the app and calls `configureApp(app)` (in `app.setup.ts`). | team |
 | [packages/shared/src/schemas/errors.ts](../../../../packages/shared/src/schemas/errors.ts) | `ERROR_CODES` (the list), the `ErrorCode` type, `isErrorCode()`. **The shared contract** between the API and the front end. | team |
 | [packages/shared/src/schemas/language.ts](../../../../packages/shared/src/schemas/language.ts) | `LanguageSchema = z.enum(LEARNABLE_LANGUAGES, 'course.unknownLanguage')`: used by `LangParam`. | me (created in my PR #32, merged into #29; the error code in #126) |
-| [apps/web/lib/api-client.ts](../../../../apps/web/lib/api-client.ts) | `readCode(body)`: reads `message` (or `message[0]` if it is an array). No JSON body → `server.unexpected`. Network down → `network.unreachable`. | front end |
-| [apps/web/lib/error-message.ts](../../../../apps/web/lib/error-message.ts) | `useErrorMessage()`: turns a code into a translated sentence (`Errors.<code>`). Unknown code → `unknown`. | front end |
+| [apps/web/lib/api/api-client.ts](../../../../apps/web/lib/api/api-client.ts) | `readCode(body)`: reads `message` (or `message[0]` if it is an array). No JSON body → `server.unexpected`. Network down → `network.unreachable`. | front end |
+| [apps/web/lib/i18n/error-message.ts](../../../../apps/web/lib/i18n/error-message.ts) | `useErrorMessage()`: turns a code into a translated sentence (`Errors.<code>`). Unknown code → `unknown`. | front end |
 | [apps/web/messages/fr.json](../../../../apps/web/messages/fr.json) (and `en.json`, `de.json`) | The translations, `Errors` section. | team |
-| [apps/web/lib/messages.test.ts](../../../../apps/web/lib/messages.test.ts) | Checks that `Errors` holds **exactly** the keys of `ERROR_CODES`, in all 3 languages. | team |
+| [apps/web/lib/i18n/messages.test.ts](../../../../apps/web/lib/i18n/messages.test.ts) | Checks that `Errors` holds **exactly** the keys of `ERROR_CODES`, in all 3 languages. | team |
 | [apps/api/test/error-codes.e2e-spec.ts](../../../../apps/api/test/error-codes.e2e-spec.ts) | E2e test: one request per error source, and checks that `message` is a code. | me (#126, for the most part) |
 
 Where `LangParam` is used: `lessons.controller.ts`, `attempts.controller.ts`, `courses.controller.ts`, `discussion.controller.ts`. (`UserIdParam`: `users.controller.ts`, `friends.controller.ts`, `messages.controller.ts`.)
@@ -65,10 +65,10 @@ flowchart LR
     CTRLS["controllers (lessons, courses, attempts...)"]
   end
   subgraph web["apps/web"]
-    CLIENT["lib/api-client.ts (readCode)"]
-    MSG["lib/error-message.ts (useErrorMessage)"]
+    CLIENT["lib/api/api-client.ts (readCode)"]
+    MSG["lib/i18n/error-message.ts (useErrorMessage)"]
     JSON["messages/en, fr, de .json (Errors)"]
-    MTEST["lib/messages.test.ts"]
+    MTEST["lib/i18n/messages.test.ts"]
   end
 
   MAIN --> SETUP
@@ -361,7 +361,7 @@ A: In `configureApp()` (`app.setup.ts`): `useGlobalPipes` and `useGlobalFilters`
 
 **Q: How do you make sure no code is missing a translation?**
 
-A: `apps/web/lib/messages.test.ts` compares the `Errors` keys of the 3 language files with `ERROR_CODES`. If one is missing, the test fails.
+A: `apps/web/lib/i18n/messages.test.ts` compares the `Errors` keys of the 3 language files with `ERROR_CODES`. If one is missing, the test fails.
 
 **Q: What happens if the front end receives an unknown code?**
 

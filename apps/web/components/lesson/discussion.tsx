@@ -9,10 +9,10 @@ import {
   type LessonDiscussionInput,
 } from '@ft/shared';
 
-import { FormError, SECONDARY_BUTTON } from '@/components/form';
-import { Icon } from '@/components/icons';
-import { isThinking, sendDiscussion } from '@/lib/discussion-client';
-import { useErrorMessage } from '@/lib/error-message';
+import { FormError, SECONDARY_BUTTON } from '@/components/common/form';
+import { Icon } from '@/components/common/icons';
+import { isThinking, sendDiscussion } from '@/lib/lesson/discussion-client';
+import { useErrorMessage } from '@/lib/i18n/error-message';
 
 import { TutorAnswer, TutorThinking } from './tutor-answer';
 

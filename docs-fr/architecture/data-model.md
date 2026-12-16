@@ -176,7 +176,7 @@ Les colonnes de `User` qui méritent une explication :
 - **`locale`** (par défaut `en`) est la langue de l'interface, stockée pour que le serveur puisse répondre dans cette langue :
   le tuteur des leçons la lit (`discussionPrompt(…, user.locale, …)` dans
   [discussion.service.ts](../../apps/api/src/lessons/discussion.service.ts)). L'app web l'écrit :
-  `LocaleSync` ([apps/web/components/locale-sync.tsx](../../apps/web/components/locale-sync.tsx))
+  `LocaleSync` ([apps/web/components/sync/locale-sync.tsx](../../apps/web/components/sync/locale-sync.tsx))
   envoie `PATCH /api/users/me { locale }` quand la locale de l'URL est différente de celle stockée (#211).
   Aucune page ne l'affiche.
 - **`timeZone`** est un fuseau IANA (`Europe/Zurich`), envoyé par le navigateur, `UTC` par défaut. Il

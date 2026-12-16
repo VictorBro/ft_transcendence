@@ -4,7 +4,7 @@ import { useEffect, useEffectEvent, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import type { PlacementQuestion } from '@ft/shared';
 
-import { FormError, SECONDARY_BUTTON } from '@/components/form';
+import { FormError, SECONDARY_BUTTON } from '@/components/common/form';
 
 export function QuestionScreen({
   question,

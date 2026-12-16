@@ -271,14 +271,14 @@ compteurs des autres instances. L'api tourne avec une seule réplique par concep
 ### Le côté navigateur
 
 - **Une connexion par onglet**, gardée au niveau du module
-  ([apps/web/components/tab-socket.ts](../../apps/web/components/tab-socket.ts)) et ouverte par
+  ([apps/web/components/realtime/tab-socket.ts](../../apps/web/components/realtime/tab-socket.ts)) et ouverte par
   `SessionNav` pour un utilisateur connecté, donc un remontage de groupe de routes ou un changement de locale ne la coupe jamais, et
   une page anonyme n'en ouvre jamais. Transport WebSocket uniquement : un long poll garde une requête ouverte,
   et un 502 en polling est une erreur dans la console.
 - **Se reconnecter sans bruit dans la console.** Une tentative de connexion WebSocket ratée est une erreur de console qu'aucun code ne peut
   cacher, donc chaque nouvel essai (1, 2, 4, 8, puis toutes les 10 s, avec un peu d'aléatoire) demande d'abord `/healthz/api`, une route web
   qui répond toujours 200, et ne se connecte qu'une fois que l'api répond
-  ([apps/web/lib/reconnect.ts](../../apps/web/lib/reconnect.ts)). « Reconnecting… » (reconnexion…) s'affiche pendant ce temps,
+  ([apps/web/lib/realtime/reconnect.ts](../../apps/web/lib/realtime/reconnect.ts)). « Reconnecting… » (reconnexion…) s'affiche pendant ce temps,
   et revenir rafraîchit la page, car les événements envoyés pendant l'absence sont perdus.
 - **Ce que la sonde ne peut pas cacher** : l'api qui meurt entre une sonde et la connexion (une ligne), et l'échec
   de la sonde elle-même quand web redémarre aussi ou que le portable se retrouve hors ligne.
@@ -332,7 +332,7 @@ sequenceDiagram
   brief de la leçon et les mauvaises réponses d'entraînement de la tentative (`discussion-prompt.ts`) et ne stocke
   rien.
 - **Le navigateur** le lit avec `fetch` et un lecteur de stream
-  ([apps/web/lib/discussion-client.ts](../../apps/web/lib/discussion-client.ts)), car
+  ([apps/web/lib/lesson/discussion-client.ts](../../apps/web/lib/lesson/discussion-client.ts)), car
   `EventSource` n'envoie que des `GET`. Un refus avant le stream arrive comme l'erreur JSON habituelle, avec
   `retryAfter` sur un 429.
 

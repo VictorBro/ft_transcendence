@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 
-import { pingApi } from '@/lib/api';
+import { pingApi } from '@/lib/api/api';
 
 /**
  * Whether the API answers, always as a 200: the tab socket asks this before

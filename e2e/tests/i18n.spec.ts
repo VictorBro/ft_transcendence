@@ -73,7 +73,7 @@ test.describe('internationalisation', () => {
       await expect(page.getByRole('banner').getByRole('link', { name: 'Anmelden' })).toBeVisible();
     });
 
-    // Regression guard for the fallback in lib/legal-content/index.ts: before
+    // Regression guard for the fallback in lib/legal/content/index.ts: before
     // fr.ts and de.ts existed, these routes rendered the English document under
     // a French or German URL, which reads as "translated" without being one.
     test('legal pages render translated content, not the English fallback', async ({ page }) => {

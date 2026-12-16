@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 import { lessons, type Language } from '@ft/shared';
 
-import { FormError, PRIMARY_BUTTON } from '@/components/form';
+import { FormError, PRIMARY_BUTTON } from '@/components/common/form';
 import { ConfirmDialog } from '@/components/lesson/confirm-dialog';
 import { Discussion } from '@/components/lesson/discussion';
 import { ITEM_RENDERERS } from '@/components/lesson/kinds';
@@ -21,7 +21,7 @@ import { MATCH_SLIDE_MS } from '@/components/lesson/matching-pairs';
 import { stopSpeech } from '@/components/lesson/speech';
 import { ItemCard } from '@/components/lesson/units';
 import { useRouter } from '@/i18n/navigation';
-import { useErrorMessage } from '@/lib/error-message';
+import { useErrorMessage } from '@/lib/i18n/error-message';
 import {
   loadDrafts,
   newerAttempt,
@@ -32,11 +32,11 @@ import {
   clearDrafts,
   loadKept,
   saveKept,
-} from '@/lib/lesson-client';
-import { recordPlayerOrigin, playerHasLessonOrigin } from '@/lib/lesson-history';
-import { lessonSegments } from '@/lib/lesson-navigation';
-import { pick } from '@/lib/localized';
-import { Icon } from '@/components/icons';
+} from '@/lib/lesson/lesson-client';
+import { recordPlayerOrigin, playerHasLessonOrigin } from '@/lib/lesson/history';
+import { lessonSegments } from '@/lib/lesson/navigation';
+import { pick } from '@/lib/i18n/localized';
+import { Icon } from '@/components/common/icons';
 import { ExamTimer } from './exam-timer';
 
 type AttemptView = lessons.player.AttemptView;

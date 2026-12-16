@@ -80,7 +80,7 @@ Le formulaire « Désactiver » envoyait le mot de passe sans le vérifier, mêm
 | [errors.ts](../../../../packages/shared/src/schemas/errors.ts) | La liste des codes d'erreur, partagée entre l'API et le site. | Luca (#26), équipe ; **moi** : `twoFactor.alreadyEnabled` (#219) |
 | [two-factor.ts](../../../../packages/shared/src/schemas/two-factor.ts) | Les règles des formulaires 2FA (dont `DisableTwoFactorSchema`). | Victor, Luca (pas modifié par moi) |
 | [two-factor-panel.tsx](../../../../apps/web/app/[locale]/(main)/settings/2fa/two-factor-panel.tsx) | La page des réglages 2FA. | Victor (#5), Luca, Bastian ; **moi** : vérification du mot de passe (#218), états chargement / échec et réaction au 409 (#219) |
-| [auth-client.ts](../../../../apps/web/lib/auth-client.ts) | Les appels du navigateur vers l'API. | Victor (pas modifié par moi) |
+| [auth-client.ts](../../../../apps/web/lib/auth/auth-client.ts) | Les appels du navigateur vers l'API. | Victor (pas modifié par moi) |
 | `apps/web/messages/en.json`, `fr.json`, `de.json` | Les nouveaux textes (erreur « déjà activée », « Vérification… », « Réessayer »). | équipe ; **moi** (#219) |
 | [e2e/tests/auth.spec.ts](../../../../e2e/tests/auth.spec.ts) | Tests dans un vrai navigateur. | Victor, Luca, Anaïs, Bastian ; **moi** : 2 tests (#218, #219) |
 

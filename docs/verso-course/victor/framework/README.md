@@ -220,15 +220,15 @@ sequenceDiagram
     A-->>B: JSON
 ```
 
-- **From the Next.js server:** [lib/api.ts](../../../../apps/web/lib/api.ts), "The only place
+- **From the Next.js server:** [lib/api/api.ts](../../../../apps/web/lib/api/api.ts), "The only place
   apps/web talks to NestJS", calls `http://api:3001` (or `API_INTERNAL_URL`) in plain HTTP (TLS
   stops at Caddy). It copies the browser's cookies, passes `X-Forwarded-For` unchanged (the rate
   limit counts the visitor, not the web container), uses `cache: 'no-store'`, waits at most 10 s,
   and checks the JSON with Zod. Answers: `ok`, `signed-out` (401 only) or `unavailable` (the rest).
-- [lib/session.ts](../../../../apps/web/lib/session.ts#L20-L22) wraps `loadSession` in React's
+- [lib/auth/session.ts](../../../../apps/web/lib/auth/session.ts#L20-L22) wraps `loadSession` in React's
   `cache`: the layout and the page share one `/api/auth/me` call. `requireUser()` redirects to
   `/login` on `signed-out` and throws on `unavailable`, so the error page shows and the cookie stays.
-- **From the browser:** [lib/api-client.ts](../../../../apps/web/lib/api-client.ts) calls
+- **From the browser:** [lib/api/api-client.ts](../../../../apps/web/lib/api/api-client.ts) calls
   `fetch('/api/...')` with `credentials: 'same-origin'`, through Caddy.
 
 ### 9. Docker images and compose files
@@ -308,7 +308,7 @@ on in `X-Forwarded-For`.
   Supertest tests both call it, "so both exercise the same request pipeline".
   ([app.setup.ts](../../../../apps/api/src/app.setup.ts#L49-L53))
 - **Why three answers, and not two?** Only a 401 is a verdict on the visitor. A 429 or a restart
-  says nothing about them, so a private page shows the error page and nobody is logged out. ([api.ts](../../../../apps/web/lib/api.ts#L39-L44))
+  says nothing about them, so a private page shows the error page and nobody is logged out. ([api.ts](../../../../apps/web/lib/api/api.ts#L39-L44))
 - **Why Debian slim, and not Alpine?** Alpine uses musl, another C library. "Prisma engines + native
   modules (argon2) on musl/arm64 is a bug class", so we picked the base where they just work.
   ([technical-plan.md](../../../architecture/technical-plan.md#3-docker))
@@ -326,7 +326,7 @@ on in `X-Forwarded-For`.
 6. Network tab, `https://localhost/en/signup`, fill the form, **Create account**: the request is
    `POST /api/auth/signup` on `localhost` (same origin), and you land on `/en/onboarding`.
 7. One route end to end: [profile/page.tsx](<../../../../apps/web/app/[locale]/(main)/profile/page.tsx>)
-   (`requireUser()`) → [session.ts](../../../../apps/web/lib/session.ts) → [api.ts](../../../../apps/web/lib/api.ts)
+   (`requireUser()`) → [session.ts](../../../../apps/web/lib/auth/session.ts) → [api.ts](../../../../apps/web/lib/api/api.ts)
    → `@Get('me')` in [auth.controller.ts](../../../../apps/api/src/auth/auth.controller.ts#L272-L278).
 8. SSR, if asked: `view-source:https://localhost/en`, search "Learn a language with a tutor that
    adapts to you!". Row 4's JavaScript-off demo is in [ssr.md](../../../modules/ssr.md#how-to-show-it-at-the-defence).
@@ -339,14 +339,14 @@ on in `X-Forwarded-For`.
 | [apps/api/test/app.e2e-spec.ts](../../../../apps/api/test/app.e2e-spec.ts)                 | The real app via `configureApp()`: `/api/health` with database and redis ok, `/api/docs-json` |
 | [apps/api/test/error-codes.e2e-spec.ts](../../../../apps/api/test/error-codes.e2e-spec.ts) | Bad body, no session, unknown route, crash, rate limit: each answers with a code              |
 | [apps/api/src/auth/auth.guard.spec.ts](../../../../apps/api/src/auth/auth.guard.spec.ts)   | `@Public` passes, no session is refused, a deleted user's session is destroyed                |
-| [apps/web/lib/api.test.ts](../../../../apps/web/lib/api.test.ts)                           | Cookie and address forwarding, 401 = signed out, other failures = unavailable                 |
-| [apps/web/lib/session.test.ts](../../../../apps/web/lib/session.test.ts)                   | `requireUser`: redirect to `/login` on 401, throw (no redirect) when the API is down          |
+| [apps/web/lib/api/api.test.ts](../../../../apps/web/lib/api/api.test.ts)                           | Cookie and address forwarding, 401 = signed out, other failures = unavailable                 |
+| [apps/web/lib/auth/session.test.ts](../../../../apps/web/lib/auth/session.test.ts)                   | `requireUser`: redirect to `/login` on 401, throw (no redirect) when the API is down          |
 
 ```sh
 make ci                                                         # what CI runs, Supertest included
 make test-e2e                                                   # Playwright on Chromium, smoke included
 pnpm --filter @ft/api test src/auth/auth.guard.spec.ts
-pnpm --filter @ft/web test lib/api.test.ts lib/session.test.ts
+pnpm --filter @ft/web test lib/api/api.test.ts lib/auth/session.test.ts
 ```
 
 ## Questions an evaluator may ask

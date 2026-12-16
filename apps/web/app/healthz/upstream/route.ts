@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 
-import { pingApi } from '@/lib/api';
+import { pingApi } from '@/lib/api/api';
 
 /**
  * Reports the internal web -> api hop, which no page does: pages fold an

@@ -2,7 +2,7 @@
 
 import type { ReactNode, Ref } from 'react';
 
-import { SECONDARY_BUTTON } from '@/components/form';
+import { SECONDARY_BUTTON } from '@/components/common/form';
 
 /**
  * A question with two answers, shaped like the placement quit dialog. A

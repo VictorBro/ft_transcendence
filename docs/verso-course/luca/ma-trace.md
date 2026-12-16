@@ -58,7 +58,7 @@ dedans. Les commits d'origine se relisent avec
 | PR | Commits d'origine | Ce qui n'est pas à moi |
 | --- | --- | --- |
 | #59 | 2 de moi, 1 de Victor | `4160d1f` « test(shared): assert the placement question shape, not one parse » : touche `placement.ts` et `schemas.test.ts` |
-| #67 | 9 de moi, 1 de Victor | `efe02d68` « feat(web): the course starts one level above the learner » : touche `choose-level.tsx`, `level-ladder.tsx`, `page.tsx`, `lib/onboarding.ts` et son test, les trois catalogues, `onboarding.spec.ts` |
+| #67 | 9 de moi, 1 de Victor | `efe02d68` « feat(web): the course starts one level above the learner » : touche `choose-level.tsx`, `level-ladder.tsx`, `page.tsx`, `lib/courses/onboarding.ts` et son test, les trois catalogues, `onboarding.spec.ts` |
 | les neuf autres | tous de moi | — |
 
 ## 3. Mes PR après #215
@@ -81,12 +81,12 @@ section « Luca (`luca-mattei`) ». Les zones où mon code est le plus présent 
   de l'interface (#26, #212).
 - **`apps/api/src/lessons/discussion*.ts`, `event-stream.ts`** et le streaming dans
   **`apps/api/src/llm/`** : le tuteur côté API (#201, #241).
-- **`apps/web/lib/discussion-client.ts`, `apps/web/components/lesson/discussion.tsx`** : le tuteur
+- **`apps/web/lib/lesson/discussion-client.ts`, `apps/web/components/lesson/discussion.tsx`** : le tuteur
   côté navigateur (#205).
-- **`apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/`, `apps/web/lib/lesson-list.ts`** : la page
+- **`apps/web/app/[locale]/(dashboard)/learn/[lang]/lessons/`, `apps/web/lib/lesson/list.ts`** : la page
   « toutes les leçons » (#196, #227, #228).
-- **`apps/web/app/[locale]/(main)/onboarding/`, `apps/web/lib/onboarding.ts`,
-  `apps/web/lib/courses-client.ts`** : l'onboarding (#67).
+- **`apps/web/app/[locale]/(main)/onboarding/`, `apps/web/lib/courses/onboarding.ts`,
+  `apps/web/lib/courses/courses-client.ts`** : l'onboarding (#67).
 - **`apps/api/src/lessons/goal.ts`** et la fin de leçon (#141) ; **`apps/api/prisma/`** : les
   migrations `add_user_time_zone` (#109) et `add_lessons` (#123).
 - **`e2e/tests/`** : `i18n.spec.ts`, `locale.spec.ts`, `layout.spec.ts`, `onboarding.spec.ts`,

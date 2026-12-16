@@ -18,13 +18,13 @@ The full list of files I touched is in [docs/code-ownership.md](../../code-owner
 | 8 | [llm-question-generation/](llm-question-generation/README.md) — LLM-generated questions | `apps/api/src/llm/`, `question-generation/` | #69, #111, #121 |
 | 9 | [lessons-author/](lessons-author/README.md) — the `lessons:author` tool | `apps/api/scripts/lessons/` | #178 |
 | 10 | [demo/](demo/README.md) — demo learners | `apps/api/src/demo/` | #143 |
-| 11 | [presence/](presence/README.md) — online status: Redis counter, friends' green dot | `apps/api/src/presence/`, `presence-dot.tsx`, `lib/presence.ts` | #195 |
-| 12 | [reading-lesson/](reading-lesson/README.md) — the reading lesson in the browser | `components/lesson/kinds/reading.tsx`, `lib/reading.ts` | #203 |
-| 13 | [tutor-and-voice/](tutor-and-voice/README.md) — tutor answers in Markdown, "Listen" voice | `tutor-answer.tsx`, `lib/voice.ts` | #214 |
+| 11 | [presence/](presence/README.md) — online status: Redis counter, friends' green dot | `apps/api/src/presence/`, `presence-dot.tsx`, `lib/realtime/presence.ts` | #195 |
+| 12 | [reading-lesson/](reading-lesson/README.md) — the reading lesson in the browser | `components/lesson/kinds/reading.tsx`, `lib/lesson/reading.ts` | #203 |
+| 13 | [tutor-and-voice/](tutor-and-voice/README.md) — tutor answers in Markdown, "Listen" voice | `tutor-answer.tsx`, `lib/speech/voice.ts` | #214 |
 | 14 | [header-menu/](header-menu/README.md) — header menu, course cards, phone screens | `header-menu.tsx`, `course-menu.tsx`, `scroll-lock.ts` | #220 |
 | 15 | [two-factor-guards/](two-factor-guards/README.md) — 2FA safeguards | `two-factor.service.ts`, `two-factor-panel.tsx` | #218, #219 |
 | 16 | [e2e-roadmap/](e2e-roadmap/README.md) — browser test of the roadmap and the lessons | `e2e/tests/roadmap.spec.ts`, `e2e/support/lesson-play.ts` | #202, #203, #220 |
-| 17 | [privacy-and-tu/](privacy-and-tu/README.md) — an honest privacy policy, informal "tu" in French | `lib/legal-content/`, `messages/fr.json`, `content/` | #206, #125, #208 |
+| 17 | [privacy-and-tu/](privacy-and-tu/README.md) — an honest privacy policy, informal "tu" in French | `lib/legal/content/`, `messages/fr.json`, `content/` | #206, #125, #208 |
 
 ## Files by folder
 

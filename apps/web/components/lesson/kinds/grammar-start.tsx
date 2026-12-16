@@ -1,6 +1,6 @@
 import { useLocale, useTranslations } from 'next-intl';
 
-import { pickNative } from '@/lib/localized';
+import { pickNative } from '@/lib/i18n/localized';
 import type { StartField } from '../types';
 
 /** The grammar field of the lesson page: the verbs the lesson introduces, as a table. */

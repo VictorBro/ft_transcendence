@@ -3,7 +3,7 @@
 import type { ReactNode } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
 
-import { pick } from '@/lib/localized';
+import { pick } from '@/lib/i18n/localized';
 import { FeedbackNote, UnitControl, type Outcome } from './controls';
 import type { AnswerProps, Localized, UnitView } from './types';
 

@@ -1,8 +1,8 @@
 # Statut en ligne : le point vert des amis
 
 > PR concernée : **#195** (« feat: #157 online status », squash `477b3d4`). Les 10 commits d'origine de la PR sont de moi (`VYAntares`). Deux d'entre eux répondent aux relectures de Victor et de Bastian.
-> **Fichiers à moi (créés dans #195)** : [presence.service.ts](../../../../apps/api/src/presence/presence.service.ts) et son [test](../../../../apps/api/src/presence/presence.service.spec.ts), [presence.module.ts](../../../../apps/api/src/presence/presence.module.ts), [friend-ids.ts](../../../../apps/api/src/friends/friend-ids.ts) (la fonction `friendIds`), [presence-dot.tsx](../../../../apps/web/components/presence-dot.tsx) (le composant `PresenceDot`), [lib/presence.ts](../../../../apps/web/lib/presence.ts) et son [test](../../../../apps/web/lib/presence.test.ts).
-> **Pas à moi** : la connexion temps réel (WebSocket) est de **Victor** (VictorBro), PR **#181** : [socket.gateway.ts](../../../../apps/api/src/gateway/socket.gateway.ts), [sockets.service.ts](../../../../apps/api/src/gateway/sockets.service.ts), [tab-socket.ts](../../../../apps/web/components/tab-socket.ts), les événements de [socket.ts](../../../../packages/shared/src/events/socket.ts). Les amis aussi sont à lui (#189, #193) : [friends.service.ts](../../../../apps/api/src/friends/friends.service.ts), [user-row.tsx](../../../../apps/web/components/user-row.tsx), les pages `/friends` et `/users/[id]`. **Moi, j'ai ajouté la présence dans ces fichiers.**
+> **Fichiers à moi (créés dans #195)** : [presence.service.ts](../../../../apps/api/src/presence/presence.service.ts) et son [test](../../../../apps/api/src/presence/presence.service.spec.ts), [presence.module.ts](../../../../apps/api/src/presence/presence.module.ts), [friend-ids.ts](../../../../apps/api/src/friends/friend-ids.ts) (la fonction `friendIds`), [presence-dot.tsx](../../../../apps/web/components/realtime/presence-dot.tsx) (le composant `PresenceDot`), [lib/realtime/presence.ts](../../../../apps/web/lib/realtime/presence.ts) et son [test](../../../../apps/web/lib/realtime/presence.test.ts).
+> **Pas à moi** : la connexion temps réel (WebSocket) est de **Victor** (VictorBro), PR **#181** : [socket.gateway.ts](../../../../apps/api/src/gateway/socket.gateway.ts), [sockets.service.ts](../../../../apps/api/src/gateway/sockets.service.ts), [tab-socket.ts](../../../../apps/web/components/realtime/tab-socket.ts), les événements de [socket.ts](../../../../packages/shared/src/events/socket.ts). Les amis aussi sont à lui (#189, #193) : [friends.service.ts](../../../../apps/api/src/friends/friends.service.ts), [user-row.tsx](../../../../apps/web/components/social/user-row.tsx), les pages `/friends` et `/users/[id]`. **Moi, j'ai ajouté la présence dans ces fichiers.**
 > **Après moi** : dans sa PR **#200** (messages privés), Victor a ajouté `areFriends` dans `friend-ids.ts`, `AvatarWithDot` dans `presence-dot.tsx`, et les messages non lus dans `arrived()`. Puis, pour le badge des demandes d'ami, `pendingRequests` dans `friend-ids.ts` et l'envoi de `friend:pending` dans `arrived()`, juste avant les messages non lus. Ces parties sont à lui.
 
 ## 1. À quoi ça sert
@@ -61,11 +61,11 @@ Ce compteur est rangé dans **Redis**. Il n'y a que deux états : `online` et `o
 | [redis.service.ts](../../../../apps/api/src/redis/redis.service.ts) | La connexion Redis unique. J'ai juste mis le commentaire à jour. | Victor, commentaire par moi |
 | [socket.ts](../../../../packages/shared/src/events/socket.ts) | Les messages partagés entre serveur et navigateur. J'ai réduit les états à `online` / `offline`. | Victor (#181), moi |
 | [friend.ts](../../../../packages/shared/src/schemas/friend.ts) | J'ai ajouté `FriendSchema` : un utilisateur + `online`. | Victor (#189), moi |
-| [lib/presence.ts](../../../../apps/web/lib/presence.ts) | Le carnet de l'onglet : « tel ami est en ligne ou non ». | moi (#195) |
-| [lib/presence.test.ts](../../../../apps/web/lib/presence.test.ts) | 6 tests du carnet. | moi (#195) |
-| [tab-socket.ts](../../../../apps/web/components/tab-socket.ts) | Le socket unique de l'onglet. J'y ai branché le carnet et le hook `useFriendOnline`. | Victor (#181), moi |
-| [presence-dot.tsx](../../../../apps/web/components/presence-dot.tsx) | `PresenceDot` : le point vert ou gris. | moi (#195), `AvatarWithDot` par Victor (#200) |
-| [user-row.tsx](../../../../apps/web/components/user-row.tsx) | Une ligne de liste. J'ai ajouté la prop `online` : sans elle, pas de point. | Victor (#189), moi |
+| [lib/realtime/presence.ts](../../../../apps/web/lib/realtime/presence.ts) | Le carnet de l'onglet : « tel ami est en ligne ou non ». | moi (#195) |
+| [lib/realtime/presence.test.ts](../../../../apps/web/lib/realtime/presence.test.ts) | 6 tests du carnet. | moi (#195) |
+| [tab-socket.ts](../../../../apps/web/components/realtime/tab-socket.ts) | Le socket unique de l'onglet. J'y ai branché le carnet et le hook `useFriendOnline`. | Victor (#181), moi |
+| [presence-dot.tsx](../../../../apps/web/components/realtime/presence-dot.tsx) | `PresenceDot` : le point vert ou gris. | moi (#195), `AvatarWithDot` par Victor (#200) |
+| [user-row.tsx](../../../../apps/web/components/social/user-row.tsx) | Une ligne de liste. J'ai ajouté la prop `online` : sans elle, pas de point. | Victor (#189), moi |
 | [friends/page.tsx](<../../../../apps/web/app/[locale]/(main)/friends/page.tsx>) | Donne `online` aux lignes de la liste d'amis, et à elles seules. | Victor (#189), moi |
 | [users/[id]/page.tsx](<../../../../apps/web/app/[locale]/(main)/users/[id]/page.tsx>) | Le profil : un point à côté du nom, si c'est un ami. | Victor (#193), moi |
 | [friends.e2e-spec.ts](../../../../apps/api/test/friends.e2e-spec.ts) | J'ai ajouté un test : un ami est prévenu, un simple demandeur non. | Victor (#189), moi |
@@ -84,7 +84,7 @@ flowchart LR
   end
   subgraph WEB["Navigateur (apps/web)"]
     TS["tab-socket.ts - Victor + moi"]
-    MAP["lib/presence.ts (carnet) - moi"]
+    MAP["lib/realtime/presence.ts (carnet) - moi"]
     DOT["presence-dot.tsx (point) - moi"]
     PAGES["pages /friends et /users/[id]"]
   end
@@ -530,7 +530,7 @@ Alice et Bob sont amis. Karim a seulement envoyé une demande à Alice. J'écris
 | [socket.gateway.spec.ts](../../../../apps/api/src/gateway/socket.gateway.spec.ts) (partie `SocketGateway presence`) | 6 tests : les amis sont prévenus au premier onglet, pas au deuxième ; la photo va au nouvel onglet seulement ; les amis sont prévenus quand le dernier onglet est resté fermé ; rien n'est fait si un onglet est revenu ; une panne de Redis est notée dans les logs sans faire tomber le serveur. |
 | [friends.service.spec.ts](../../../../apps/api/src/friends/friends.service.spec.ts) | Chaque ami reçoit `online`, et on ne pose la question qu'une fois, pour les amis seulement. |
 | [socket.test.ts](../../../../packages/shared/src/events/socket.test.ts) | L'état `away` est refusé. |
-| [presence.test.ts](../../../../apps/web/lib/presence.test.ts) | 6 tests du carnet : vide au départ, garde le dernier état, ne prévient que si ça change, sait oublier et s'effacer. |
+| [presence.test.ts](../../../../apps/web/lib/realtime/presence.test.ts) | 6 tests du carnet : vide au départ, garde le dernier état, ne prévient que si ça change, sait oublier et s'effacer. |
 | [friends.e2e-spec.ts](../../../../apps/api/test/friends.e2e-spec.ts) | Vrai serveur, vrais sockets : l'ami est prévenu ; celui qui a juste envoyé une demande ne l'est pas. |
 | [e2e/tests/friends.spec.ts](../../../../e2e/tests/friends.spec.ts) | Deux vrais navigateurs : on ferme le seul onglet de l'ami, son point devient « Offline » ; on le rouvre, il redevient « Online ». Sans recharger la page qui regarde. |
 
@@ -541,7 +541,7 @@ Alice et Bob sont amis. Karim a seulement envoyé une demande à Alice. J'écris
 pnpm --filter @ft/api exec vitest run src/presence src/gateway/socket.gateway.spec.ts src/friends
 
 # Test du carnet côté navigateur (lancé : 6 tests, tout passe)
-pnpm --filter @ft/web exec vitest run lib/presence.test.ts
+pnpm --filter @ft/web exec vitest run lib/realtime/presence.test.ts
 
 # Tous les tests unitaires du projet
 make test

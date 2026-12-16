@@ -169,7 +169,7 @@ A **kind** (grammar, vocabulary, functions, reading) brings a map "item type →
 
 ---
 
-## Server-side helpers: [lib/lesson.ts](../../apps/web/lib/lesson.ts)
+## Server-side helpers: [lib/lesson/lesson.ts](../../apps/web/lib/lesson/lesson.ts)
 
 The three pages start the same way, so they share `loadLesson`. It is the **guard** of the lesson pages:
 
@@ -225,9 +225,9 @@ export function lessonStage(attempt: AttemptRead['attempt']): LessonStage {
 }
 ```
 
-Tested in `lib/lesson.test.ts` (the guard order, the title, the stage).
+Tested in `lib/lesson/lesson.test.ts` (the guard order, the title, the stage).
 
-### [lib/lesson-cursor.ts](../../apps/web/lib/lesson-cursor.ts)
+### [lib/lesson/cursor.ts](../../apps/web/lib/lesson/cursor.ts)
 
 A tiny file shared by the server pages and the browser code (so it imports neither):
 
@@ -340,7 +340,7 @@ It renders nothing (`return null`). It is a small "behaviour" component.
 
 ---
 
-## Browser helpers for the attempt: [lib/lesson-client.ts](../../apps/web/lib/lesson-client.ts) (briefly)
+## Browser helpers for the attempt: [lib/lesson/lesson-client.ts](../../apps/web/lib/lesson/lesson-client.ts) (briefly)
 
 Chapter [04-talking-to-the-api.md](04-talking-to-the-api.md) explains `clientGet` / `clientPost` and `ApiResult`. This file has three parts.
 
@@ -377,9 +377,9 @@ The page index **and** the attempt id are sent. If the server's cursor is somewh
 
 Every storage access is inside `try/catch`: storage can be off (private mode) or full, and the lesson must still work.
 
-Tested in `lib/lesson-client.test.ts` ("the attempt routes", "the tab memory", "the drafts").
+Tested in `lib/lesson/lesson-client.test.ts` ("the attempt routes", "the tab memory", "the drafts").
 
-### [lib/lesson-history.ts](../../apps/web/lib/lesson-history.ts)
+### [lib/lesson/history.ts](../../apps/web/lib/lesson/history.ts)
 
 The ✕ button of the player should behave like Back **if** the player was opened from the lesson page, and otherwise go to the lesson page. This file remembers that, in the browser history entry itself:
 
@@ -401,7 +401,7 @@ export function recordPlayerOrigin(pagePath: string) {
 2. When the player mounts, `recordPlayerOrigin` stores this in `history.state` under `ftLessonSource`. `history.state` survives a reload and Forward.
 3. `playerHasLessonOrigin` reads it back.
 
-Tested in `lib/lesson-history.test.ts`.
+Tested in `lib/lesson/history.test.ts`.
 
 ---
 
@@ -798,11 +798,11 @@ The player gives the timer `key={`${view.attemptId}:${page.index}`}`, so each ex
 
 ### [components/lesson/countdown.tsx](../../apps/web/components/lesson/countdown.tsx)
 
-The box drawn by the exam timer and the reading skim page. It shows the label, the time as `m:ss` (`clock()` from `lib/clock`) and a bar. The last 10 seconds are red. For accessibility, the time has `role="timer"` and an `aria-label` like "Time left: 0:45"; the visible label is `aria-hidden` so it is not read twice. A timer is not a live region: nothing is announced every second.
+The box drawn by the exam timer and the reading skim page. It shows the label, the time as `m:ss` (`clock()` from `lib/utils/clock`) and a bar. The last 10 seconds are red. For accessibility, the time has `role="timer"` and an `aria-label` like "Time left: 0:45"; the visible label is `aria-hidden` so it is not read twice. A timer is not a live region: nothing is announced every second.
 
 ---
 
-## The navigation: [components/lesson/navigation.tsx](../../apps/web/components/lesson/navigation.tsx) and [lib/lesson-navigation.ts](../../apps/web/lib/lesson-navigation.ts)
+## The navigation: [components/lesson/navigation.tsx](../../apps/web/components/lesson/navigation.tsx) and [lib/lesson/navigation.ts](../../apps/web/lib/lesson/navigation.ts)
 
 The sidebar lists the lesson's **points** (numbered teaching points) and the final exam. The phone version is a strip of round markers with a tooltip.
 
@@ -824,7 +824,7 @@ outline.pages.forEach((page, index) => {
 });
 ```
 
-A new point starts with each presentation page, or with a practice page whose `step` label differs from the previous one. Each point also gets a colour from `SECTION_COLORS` (one per section). Tested in `lib/lesson-navigation.test.ts`.
+A new point starts with each presentation page, or with a practice page whose `step` label differs from the previous one. Each point also gets a colour from `SECTION_COLORS` (one per section). Tested in `lib/lesson/navigation.test.ts`.
 
 `LessonNavigation` then builds rows: `current` (this page belongs to the point), `done` (we are past its last page), or "not yet open". **During the exam** the sidebar switches to one row per exam page ("Page 1 · 5 questions · 60 s", ✓ when answered) and a note that you cannot go back. The phone strip keeps the lesson rows; a tap on a marker toggles a tooltip, closed by a click outside or Escape (two `document` listeners in a `useEffect`).
 
@@ -870,7 +870,7 @@ The comment says it all:
 | `FeedbackNote` | The correction text: outcome, "the answer was …", "… is accepted too", and the explanation. |
 | `UnitControl` | A `switch` on `unit.kind` to pick one of the four controls. |
 
-`TextControl` uses `gluedAfter` from [lib/lesson-gap.ts](../../apps/web/lib/lesson-gap.ts):
+`TextControl` uses `gluedAfter` from [lib/lesson/gap.ts](../../apps/web/lib/lesson/gap.ts):
 
 ```ts
 export function gluedAfter(after: string | undefined, lang: Language): boolean {
@@ -879,7 +879,7 @@ export function gluedAfter(after: string | undefined, lang: Language): boolean {
 }
 ```
 
-It says whether the text after a gap must stick to it ("un ___." has no space before the dot). French typography keeps a space before `? ! ; :`, so those only stick in English and German. Also used by the results page. Tested in `lib/lesson-gap.test.ts`.
+It says whether the text after a gap must stick to it ("un ___." has no space before the dot). French typography keeps a space before `? ! ; :`, so those only stick in English and German. Also used by the results page. Tested in `lib/lesson/gap.test.ts`.
 
 ### [board.tsx](../../apps/web/components/lesson/board.tsx) — the matching board ("B2")
 
@@ -1024,9 +1024,9 @@ Helpers: `splitLine` cuts "Marc: Bonjour !" into role and text; `otherRole` find
 
 `ListeningChoice` always shows "Show the text": with no voice in the browser, it is the only way through.
 
-### [kinds/reading.tsx](../../apps/web/components/lesson/kinds/reading.tsx) and [lib/reading.ts](../../apps/web/lib/reading.ts)
+### [kinds/reading.tsx](../../apps/web/components/lesson/kinds/reading.tsx) and [lib/lesson/reading.ts](../../apps/web/lib/lesson/reading.ts)
 
-The browser-free logic is in `lib/reading.ts`, and the components only draw what it returns.
+The browser-free logic is in `lib/lesson/reading.ts`, and the components only draw what it returns.
 
 `markKeywords(paragraph, highlights)` cuts a paragraph into `{ text, mark }` segments. Rules from the comment: every occurrence is marked, the longest first when two overlap ("on se voit" before "on"), and only whole words ("avant" not inside "auparavant", using the Unicode class `[\p{L}\p{N}]`).
 
@@ -1047,7 +1047,7 @@ export function readSkim(kept: string | null, now: number, seconds: number): Ski
 }
 ```
 
-So a reload does not give the time back, and does not show the document again. `skimValue` writes the state as `"reading:<deadline>"` or `"question"`; `secondsLeft` is the same deadline maths as the exam timer. Tested in `lib/reading.test.ts`.
+So a reload does not give the time back, and does not show the document again. `skimValue` writes the state as `"reading:<deadline>"` or `"question"`; `secondsLeft` is the same deadline maths as the exam timer. Tested in `lib/lesson/reading.test.ts`.
 
 The renderers:
 
@@ -1076,7 +1076,7 @@ How do the skim document and its question (two separate items) coordinate? They 
 
 After the practice and before the exam there is a **discussion** page: the learner can ask an AI tutor about the lesson. The exam then runs with the tutor off.
 
-### [lib/discussion-client.ts](../../apps/web/lib/discussion-client.ts) (briefly; see also [chapter 4](04-talking-to-the-api.md))
+### [lib/lesson/discussion-client.ts](../../apps/web/lib/lesson/discussion-client.ts) (briefly; see also [chapter 4](04-talking-to-the-api.md))
 
 The server answers with **Server-Sent Events (SSE)**: a long HTTP response that sends small text events one after the other. The browser has a built-in `EventSource` for SSE, but it only does GET with no body. Here we must POST the message and history, so the code uses `fetch` and reads the body **by hand**:
 
@@ -1119,7 +1119,7 @@ try {
 - Refused **before** the stream (400, 404, 409, 429): a normal JSON error, with `retryAfter` on a 429.
 - The connection ending without `done`, or the `AbortSignal` firing (Stop), returns `network.unreachable`. The `finally` cancels the reader so the response closes.
 
-Tested in `lib/discussion-client.test.ts`.
+Tested in `lib/lesson/discussion-client.test.ts`.
 
 ### [components/lesson/discussion.tsx](../../apps/web/components/lesson/discussion.tsx)
 
@@ -1149,7 +1149,7 @@ There is no new state for it. `thinking = isThinking(asking)` (from `discussion-
 - **Heard:** a `<p aria-live="polite" className="sr-only">` after the list holds `t('tutorThinking')` while `thinking` is true, and nothing otherwise. It is always on the page, because a screen reader announces a live region that was already there more reliably than one added with its text. It is outside the list, which is `aria-busy` while the answer comes. It uses `aria-live`, not `role="status"`: the 429 countdown keeps the section's only status role. Its text goes at the first word, so it is said once per message, not once per piece.
 - The dots show at once, with no delay. On the fixture they last about 50 ms. With Gemini they last until the model's first word.
 
-Tested in `lib/discussion-client.test.ts` (`isThinking` through a heartbeat, an empty piece and the first word), `components/lesson/discussion.test.tsx` (the empty live region is on the page before any message, with no dots and no `role="status"`), `tutor-answer.test.tsx` (the dots), and `e2e/tests/discussion.spec.ts` (the dots and their text while a held request waits; no dots after Stop, an answer, an error or a 429).
+Tested in `lib/lesson/discussion-client.test.ts` (`isThinking` through a heartbeat, an empty piece and the first word), `components/lesson/discussion.test.tsx` (the empty live region is on the page before any message, with no dots and no `role="status"`), `tutor-answer.test.tsx` (the dots), and `e2e/tests/discussion.spec.ts` (the dots and their text while a held request waits; no dots after Stop, an answer, an error or a 429).
 
 ### Sequence: asking the tutor a question
 
@@ -1209,7 +1209,7 @@ The same file has `TutorThinking`, the three dots shown before the first word (s
 
 ---
 
-## Text-to-speech: [components/lesson/speech.tsx](../../apps/web/components/lesson/speech.tsx) and [lib/voice.ts](../../apps/web/lib/voice.ts)
+## Text-to-speech: [components/lesson/speech.tsx](../../apps/web/components/lesson/speech.tsx) and [lib/speech/voice.ts](../../apps/web/lib/speech/voice.ts)
 
 The **Web Speech API** has a part called `speechSynthesis`: the browser (or the operating system) reads text aloud. No server, no cost. Nothing in a lesson **needs** a voice: without one for the course language, the Listen buttons are simply not rendered.
 
@@ -1266,7 +1266,7 @@ The rank is a list of numbers compared one by one (like sorting words letter by 
 
 `spokenText(text)` cleans the text before it is spoken: a blank (`___`) becomes a pause (`, `), `a / b` becomes `a, b`, and Markdown symbols are removed, so the voice does not say "underscore underscore".
 
-Tested in `lib/voice.test.ts` (`pickVoice`, `spokenText`).
+Tested in `lib/speech/voice.test.ts` (`pickVoice`, `spokenText`).
 
 ---
 
@@ -1276,7 +1276,7 @@ A server component. It loads the lesson; with no results (`read.attempt?.results
 
 It renders `<FreshOnReturn>` and `<ResultsReview>` with:
 
-- a **summary** slot: `<FinishXp>` (the XP card, from `components/gamification.tsx`) with the actions (Retake if playable, Back to the course), the daily goal progress, the best score, and the practice and exam tallies;
+- a **summary** slot: `<FinishXp>` (the XP card, from `components/courses/gamification.tsx`) with the actions (Retake if playable, Back to the course), the daily goal progress, the best score, and the practice and exam tallies;
 - one **panel per step** (`results.steps`), each a list of `ResultRow`s for the rows of that step.
 
 `points(n)` shows at most one decimal ("7.5", "12"): half points exist.
@@ -1305,7 +1305,7 @@ Again `useSyncExternalStore`, this time on `window.location.hash` with the `hash
 
 Each panel has a banner with the part's score, coloured by its percentage.
 
-### [lib/result-part.ts](../../apps/web/lib/result-part.ts) and [lib/result-score-tone.ts](../../apps/web/lib/result-score-tone.ts)
+### [lib/lesson/result-part.ts](../../apps/web/lib/lesson/result-part.ts) and [lib/lesson/result-score-tone.ts](../../apps/web/lib/lesson/result-score-tone.ts)
 
 ```ts
 export function resultPart(hash: string, count: number, fallback: number): number {
@@ -1318,7 +1318,7 @@ export function resultPart(hash: string, count: number, fallback: number): numbe
 
 `#part-3` → index 2; anything invalid → the fallback (the first exam step). `resultScoreTone(score)` maps a percentage to a CSS class: ≥ 90 `score-excellent`, ≥ 70 `score-passed`, ≥ 50 `score-partial`, else `score-low`. Both have small tests.
 
-### [lib/xp-breakdown.ts](../../apps/web/lib/xp-breakdown.ts)
+### [lib/gamification/xp-breakdown.ts](../../apps/web/lib/gamification/xp-breakdown.ts)
 
 The XP card says what the XP was made of. `xpBreakdown(finish)` splits `xpGained` into rows:
 
@@ -1338,7 +1338,7 @@ return {
 };
 ```
 
-The lesson's share is what is left after the daily goal bonus (`GOAL_XP`) and the challenge bonus (`CHALLENGE_XP`). A special case: an old finish (made before XP existed) has `goalJustMet` but earned nothing. Then there are no rows (we do not show an amount that was never given), and `legacyGoal` says the goal was met. `FinishXp` in `components/gamification.tsx` only names the rows. Tested in `lib/xp-breakdown.test.ts`.
+The lesson's share is what is left after the daily goal bonus (`GOAL_XP`) and the challenge bonus (`CHALLENGE_XP`). A special case: an old finish (made before XP existed) has `goalJustMet` but earned nothing. Then there are no rows (we do not show an amount that was never given), and `legacyGoal` says the goal was met. `FinishXp` in `components/courses/gamification.tsx` only names the rows. Tested in `lib/gamification/xp-breakdown.test.ts`.
 
 ---
 
