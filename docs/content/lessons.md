@@ -17,9 +17,9 @@ lesson loop at evaluation.
 | Term | What it is | Where it lives | How many today |
 |---|---|---|---|
 | **Outline entry** | The plan of one lesson: id, kind, topic or theme, working title, intent | `content/outlines/<lang>-<level>.json`, committed | 3,990 (1,330 per language) |
-| **Authored lesson** | The lesson's files: a brief, plus a content file for every kind but vocabulary | `content/briefs/<id>.json`, `content/lessons/<id>.json`, committed | 552 briefs, 281 content files |
+| **Authored lesson** | The lesson's files: a brief, plus a content file for every kind but vocabulary | `content/briefs/<id>.json`, `content/lessons/<id>.json`, committed | 564 briefs, 287 content files |
 | **Seeded lesson** | One `Lesson` row per outline entry, written by `db:seed` | Postgres | 3,990: every entry, authored or not |
-| **Ready lesson** | A seeded lesson whose files exist and pass `validateLesson`: `Lesson.ready = true` | Postgres | 552: the head of each of the 18 language and level outlines, 24 to 48 lessons long (§2) |
+| **Ready lesson** | A seeded lesson whose files exist and pass `validateLesson`: `Lesson.ready = true` | Postgres | 564: the head of each of the 18 language and level outlines, 24 to 48 lessons long (§2) |
 
 **Everything under `content/` is written offline and committed.** The seed only reads it. No
 lesson, brief or outline is generated at runtime, at deploy time or inside the tooling image: the
@@ -143,7 +143,7 @@ every level of the outlines.
 
 ### What is ready today
 
-**552 ready lessons** are written. Ready lessons always form the head of their outline, with no gap
+**564 ready lessons** are written. Ready lessons always form the head of their outline, with no gap
 (a check of §8 enforces it), so "the next lesson to write" is always the one after the last ready
 position:
 
@@ -151,11 +151,11 @@ position:
 |---|---|---|---|---|---|---|
 | en | 24 | 24 | 24 | 24 | 24 | 24 |
 | fr | 36 | 36 | 36 | 36 | 36 | 48 |
-| de | 36 | 36 | 36 | 24 | 24 | 24 |
+| de | 36 | 36 | 36 | 36 | 24 | 24 |
 
 | | Vocabulary | Grammar | Functions | Reading | All |
 |---|---|---|---|---|---|
-| Ready, all 18 levels | 271 | 158 | 64 | 59 | 552 |
+| Ready, all 18 levels | 277 | 161 | 65 | 61 | 564 |
 
 The mix per level follows each outline's order, not `KIND_COUNTS`. All 18 levels have ready
 vocabulary, grammar and functions lessons, and 16 have reading (not en A1 or fr C2). A daily challenge that asks for a kind is only drawn when the level has a ready
