@@ -50,13 +50,13 @@
               "ruleIds": ["rule-meaning", "rule-pronoun"],
               "heading": {
                 "en": "Doing something to each other",
-                "fr": "Faire quelque chose l'un pour l'autre",
-                "de": "Etwas füreinander tun"
+                "fr": "Faire quelque chose l'un à l'autre",
+                "de": "Etwas gegenseitig tun"
               },
               "text": {
                 "en": "A **reciprocal** verb says that each person does the action to the other: `Ils se parlent` means each one talks to the other. The subject is plural, or `on` (which means `nous`).\n\nThe little word before the verb changes with the subject:\n\n- `nous nous écrivons`\n- `vous vous écrivez`\n- `ils se téléphonent`, `elles s'écrivent`, `on s'appelle`\n\nBefore a vowel, `se` becomes `s'`: `on s'appelle`, `ils s'aident`. With `on`, the verb stays in the 3rd person singular.",
-                "fr": "Un verbe **réciproque** dit que chacun fait l'action pour l'autre : `Ils se parlent`, c'est « chacun parle à l'autre ». Le sujet est pluriel, ou `on` (qui veut dire `nous`).\n\nLe petit mot devant le verbe change avec le sujet :\n\n- `nous nous écrivons`\n- `vous vous écrivez`\n- `ils se téléphonent`, `elles s'écrivent`, `on s'appelle`\n\nDevant une voyelle, `se` devient `s'` : `on s'appelle`, `ils s'aident`. Avec `on`, le verbe reste à la 3e personne du singulier.",
-                "de": "Ein **reziprokes** Verb sagt, dass jeder die Handlung für den anderen ausführt: `Ils se parlent` heißt, jeder spricht mit dem anderen. Das Subjekt steht im Plural oder ist `on` (das bedeutet `nous`).\n\nDas kleine Wort vor dem Verb ändert sich mit dem Subjekt:\n\n- `nous nous écrivons`\n- `vous vous écrivez`\n- `ils se téléphonent`, `elles s'écrivent`, `on s'appelle`\n\nVor einem Vokal wird `se` zu `s'`: `on s'appelle`, `ils s'aident`. Bei `on` bleibt das Verb in der 3. Person Singular."
+                "fr": "Un verbe **réciproque** dit que les personnes font l'action l'une à l'autre : `Ils se parlent`, c'est « chacun parle à l'autre ». Le sujet est pluriel, ou `on` (qui veut dire `nous`).\n\nLe petit mot devant le verbe change avec le sujet :\n\n- `nous nous écrivons`\n- `vous vous écrivez`\n- `ils se téléphonent`, `elles s'écrivent`, `on s'appelle`\n\nDevant une voyelle, `se` devient `s'` : `on s'appelle`, `ils s'aident`. Avec `on`, le verbe reste à la 3e personne du singulier.",
+                "de": "Ein **reziprokes** Verb sagt, dass die Personen die Handlung gegenseitig ausführen: `Ils se parlent` heißt, jeder spricht mit dem anderen. Das Subjekt steht im Plural oder ist `on` (das bedeutet `nous`).\n\nDas kleine Wort vor dem Verb ändert sich mit dem Subjekt:\n\n- `nous nous écrivons`\n- `vous vous écrivez`\n- `ils se téléphonent`, `elles s'écrivent`, `on s'appelle`\n\nVor einem Vokal wird `se` zu `s'`: `on s'appelle`, `ils s'aident`. Bei `on` bleibt das Verb in der 3. Person Singular."
               },
               "formTable": [
                 {
@@ -994,7 +994,7 @@
               "itemId": "ex-pc-spot-2",
               "tokens": [
                 { "tokenId": "t-1", "text": "Nous" },
-                { "tokenId": "t-2", "text": "vous" },
+                { "tokenId": "t-2", "text": "se" },
                 { "tokenId": "t-3", "text": "sommes" },
                 { "tokenId": "t-4", "text": "retrouvés" },
                 { "tokenId": "t-5", "text": "devant" },
@@ -1006,13 +1006,13 @@
               "correction": {
                 "mode": "select",
                 "accepted": { "answers": ["nous"] },
-                "choices": ["nous", "se", "me"]
+                "choices": ["nous", "vous", "me"]
               },
               "ruleIds": ["rule-passe"],
               "answerExplanation": {
-                "en": "The pronoun matches the subject: Nous nous sommes retrouvés, not Nous vous.",
-                "fr": "Le pronom suit le sujet : Nous nous sommes retrouvés, pas Nous vous.",
-                "de": "Das Pronomen folgt dem Subjekt: Nous nous sommes retrouvés, nicht Nous vous."
+                "en": "The pronoun matches the subject: Nous nous sommes retrouvés, not Nous se.",
+                "fr": "Le pronom suit le sujet : Nous nous sommes retrouvés, pas Nous se.",
+                "de": "Das Pronomen folgt dem Subjekt: Nous nous sommes retrouvés, nicht Nous se."
               }
             }
           ]
@@ -1031,14 +1031,16 @@
               "type": "grammar_error_spotter",
               "itemId": "ex-pc-spot-3",
               "tokens": [
-                { "tokenId": "t-1", "text": "Elles" },
-                { "tokenId": "t-2", "text": "s'est" },
-                { "tokenId": "t-3", "text": "retrouvées" },
-                { "tokenId": "t-4", "text": "au" },
-                { "tokenId": "t-5", "text": "café" },
-                { "tokenId": "t-6", "text": "." }
+                { "tokenId": "t-1", "text": "Léa" },
+                { "tokenId": "t-2", "text": "et" },
+                { "tokenId": "t-3", "text": "Sara" },
+                { "tokenId": "t-4", "text": "s'est" },
+                { "tokenId": "t-5", "text": "retrouvées" },
+                { "tokenId": "t-6", "text": "au" },
+                { "tokenId": "t-7", "text": "café" },
+                { "tokenId": "t-8", "text": "." }
               ],
-              "faultyTokenId": "t-2",
+              "faultyTokenId": "t-4",
               "correction": {
                 "mode": "type",
                 "accepted": { "answers": ["se sont"] },
@@ -1046,9 +1048,9 @@
               },
               "ruleIds": ["rule-passe"],
               "answerExplanation": {
-                "en": "Elles is plural, so you say se sont, not s'est.",
-                "fr": "Elles est pluriel : on dit se sont, pas s'est.",
-                "de": "Elles ist Plural: Es heißt se sont, nicht s'est."
+                "en": "Léa et Sara is a plural subject, so you say se sont, not s'est.",
+                "fr": "Léa et Sara est un sujet pluriel : on dit se sont, pas s'est.",
+                "de": "Léa et Sara ist ein Subjekt im Plural: Es heißt se sont, nicht s'est."
               }
             }
           ]
@@ -1094,7 +1096,7 @@
               "type": "grammar_gap_typing",
               "itemId": "exam-present-1",
               "before": "Léa et Sara sont amies : elles",
-              "after": "après le travail. (se téléphoner)",
+              "after": "après le travail. (se téléphoner, présent)",
               "accepted": { "answers": ["se téléphonent"] },
               "hint": null,
               "ruleIds": ["rule-meaning", "rule-pronoun"],
@@ -1108,7 +1110,7 @@
               "type": "grammar_gap_typing",
               "itemId": "exam-present-2",
               "before": "Ma sœur et moi, nous",
-              "after": "chaque week-end. (se retrouver)",
+              "after": "chaque week-end. (se retrouver, présent)",
               "accepted": { "answers": ["nous retrouvons"] },
               "hint": null,
               "ruleIds": ["rule-pronoun"],
@@ -1122,7 +1124,7 @@
               "type": "grammar_gap_typing",
               "itemId": "exam-present-3",
               "before": "Vous",
-              "after": "des mails ? (s'écrire)",
+              "after": "des mails ? (s'écrire, présent)",
               "accepted": { "answers": ["vous écrivez"] },
               "hint": null,
               "ruleIds": ["rule-pronoun"],
@@ -1136,7 +1138,7 @@
               "type": "grammar_gap_typing",
               "itemId": "exam-present-4",
               "before": "Dans notre équipe, on",
-              "after": "toujours. (s'aider)",
+              "after": "toujours. (s'aider, présent)",
               "accepted": { "answers": ["s'aide", "s’aide"] },
               "hint": null,
               "ruleIds": ["rule-pronoun"],

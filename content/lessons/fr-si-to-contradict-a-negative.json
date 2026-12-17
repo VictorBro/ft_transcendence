@@ -8,7 +8,7 @@
   "objective": {
     "en": "Answer yes to a negative question with si, and react to someone with moi aussi, moi non plus, moi si or pas moi.",
     "fr": "Répondre oui à une question négative avec si, et réagir avec moi aussi, moi non plus, moi si ou pas moi.",
-    "de": "Auf eine verneinte Frage mit si zustimmend antworten und mit moi aussi, moi non plus, moi si oder pas moi reagieren."
+    "de": "Eine verneinte Frage mit si bejahen und mit moi aussi, moi non plus, moi si oder pas moi reagieren."
   },
   "estimatedMinutes": 15,
   "provenance": {
@@ -785,7 +785,7 @@
               "itemId": "ex-moi-typing-1",
               "before": "— Je suis content. — Moi",
               "after": "!",
-              "accepted": { "answers": ["aussi"] },
+              "accepted": { "answers": ["aussi", "également"] },
               "hint": {
                 "en": "Same opinion, positive sentence.",
                 "fr": "Même avis, phrase positive.",
@@ -913,14 +913,13 @@
               "itemId": "ex-moi-order-1",
               "tokens": [
                 { "tokenId": "t-1", "text": "Moi" },
-                { "tokenId": "t-2", "text": "." },
-                { "tokenId": "t-3", "text": "partir" },
-                { "tokenId": "t-4", "text": "!" },
-                { "tokenId": "t-5", "text": "Je" },
-                { "tokenId": "t-6", "text": "aussi" },
-                { "tokenId": "t-7", "text": "veux" }
+                { "tokenId": "t-2", "text": "partir." },
+                { "tokenId": "t-3", "text": "!" },
+                { "tokenId": "t-4", "text": "Je" },
+                { "tokenId": "t-5", "text": "aussi" },
+                { "tokenId": "t-6", "text": "veux" }
               ],
-              "acceptedOrders": [["t-5", "t-7", "t-3", "t-2", "t-1", "t-6", "t-4"]],
+              "acceptedOrders": [["t-4", "t-6", "t-2", "t-1", "t-5", "t-3"]],
               "ruleIds": ["rule-moi-agree"],
               "answerExplanation": {
                 "en": "First the positive sentence, then the same opinion: Je veux partir. Moi aussi !",
@@ -946,18 +945,15 @@
               "tokens": [
                 { "tokenId": "t-1", "text": "plus" },
                 { "tokenId": "t-2", "text": "Je" },
-                { "tokenId": "t-3", "text": "." },
-                { "tokenId": "t-4", "text": "non" },
-                { "tokenId": "t-5", "text": "pas" },
-                { "tokenId": "t-6", "text": "partir" },
-                { "tokenId": "t-7", "text": "!" },
-                { "tokenId": "t-8", "text": "veux" },
-                { "tokenId": "t-9", "text": "Moi" },
-                { "tokenId": "t-10", "text": "ne" }
+                { "tokenId": "t-3", "text": "non" },
+                { "tokenId": "t-4", "text": "pas" },
+                { "tokenId": "t-5", "text": "partir." },
+                { "tokenId": "t-6", "text": "!" },
+                { "tokenId": "t-7", "text": "veux" },
+                { "tokenId": "t-8", "text": "Moi" },
+                { "tokenId": "t-9", "text": "ne" }
               ],
-              "acceptedOrders": [
-                ["t-2", "t-10", "t-8", "t-5", "t-6", "t-3", "t-9", "t-4", "t-1", "t-7"]
-              ],
+              "acceptedOrders": [["t-2", "t-9", "t-7", "t-4", "t-5", "t-8", "t-3", "t-1", "t-6"]],
               "ruleIds": ["rule-moi-agree"],
               "answerExplanation": {
                 "en": "First the negative sentence, then the same opinion: Moi non plus !",
@@ -984,13 +980,12 @@
                 { "tokenId": "t-1", "text": "moi" },
                 { "tokenId": "t-2", "text": "!" },
                 { "tokenId": "t-3", "text": "Je" },
-                { "tokenId": "t-4", "text": "poisson" },
-                { "tokenId": "t-5", "text": "." },
-                { "tokenId": "t-6", "text": "du" },
-                { "tokenId": "t-7", "text": "Pas" },
-                { "tokenId": "t-8", "text": "mange" }
+                { "tokenId": "t-4", "text": "poisson." },
+                { "tokenId": "t-5", "text": "du" },
+                { "tokenId": "t-6", "text": "Pas" },
+                { "tokenId": "t-7", "text": "mange" }
               ],
-              "acceptedOrders": [["t-3", "t-8", "t-6", "t-4", "t-5", "t-7", "t-1", "t-2"]],
+              "acceptedOrders": [["t-3", "t-7", "t-5", "t-4", "t-6", "t-1", "t-2"]],
               "ruleIds": ["rule-moi-contradict"],
               "answerExplanation": {
                 "en": "After a positive sentence, pas moi gives the opposite opinion: Je mange du poisson. Pas moi !",
@@ -1015,19 +1010,16 @@
               "itemId": "ex-moi-order-4",
               "tokens": [
                 { "tokenId": "t-1", "text": "si" },
-                { "tokenId": "t-2", "text": "café" },
+                { "tokenId": "t-2", "text": "café." },
                 { "tokenId": "t-3", "text": "Je" },
                 { "tokenId": "t-4", "text": "!" },
                 { "tokenId": "t-5", "text": "pas" },
-                { "tokenId": "t-6", "text": "." },
-                { "tokenId": "t-7", "text": "Moi" },
-                { "tokenId": "t-8", "text": "de" },
-                { "tokenId": "t-9", "text": "bois" },
-                { "tokenId": "t-10", "text": "ne" }
+                { "tokenId": "t-6", "text": "Moi" },
+                { "tokenId": "t-7", "text": "de" },
+                { "tokenId": "t-8", "text": "bois" },
+                { "tokenId": "t-9", "text": "ne" }
               ],
-              "acceptedOrders": [
-                ["t-3", "t-10", "t-9", "t-5", "t-8", "t-2", "t-6", "t-7", "t-1", "t-4"]
-              ],
+              "acceptedOrders": [["t-3", "t-9", "t-8", "t-5", "t-7", "t-2", "t-6", "t-1", "t-4"]],
               "ruleIds": ["rule-moi-contradict"],
               "answerExplanation": {
                 "en": "After a negative sentence, moi si gives the opposite opinion: Je ne bois pas de café. Moi si !",
@@ -1147,7 +1139,7 @@
               "itemId": "exam-moi-1",
               "before": "— J'aime la neige. — Moi",
               "after": "! Nous aimons tous les deux le ski.",
-              "accepted": { "answers": ["aussi"] },
+              "accepted": { "answers": ["aussi", "également"] },
               "hint": null,
               "ruleIds": ["rule-moi-agree"],
               "answerExplanation": {
@@ -1239,7 +1231,7 @@
               "type": "grammar_word_order",
               "itemId": "exam-order-2",
               "tokens": [
-                { "tokenId": "t-1", "text": "livre" },
+                { "tokenId": "t-1", "text": "travail" },
                 { "tokenId": "t-2", "text": "il" },
                 { "tokenId": "t-3", "text": "pas" },
                 { "tokenId": "t-4", "text": "." },
@@ -1247,9 +1239,9 @@
                 { "tokenId": "t-6", "text": "dort" },
                 { "tokenId": "t-7", "text": "Il" },
                 { "tokenId": "t-8", "text": "?" },
-                { "tokenId": "t-9", "text": "un" },
+                { "tokenId": "t-9", "text": "au" },
                 { "tokenId": "t-10", "text": "ne" },
-                { "tokenId": "t-11", "text": "lit" },
+                { "tokenId": "t-11", "text": "est" },
                 { "tokenId": "t-12", "text": "," }
               ],
               "acceptedOrders": [
@@ -1270,26 +1262,25 @@
               ],
               "ruleIds": ["rule-oui-non-confirm"],
               "answerExplanation": {
-                "en": "To confirm a negative question, say non: Il ne dort pas ? Non, il lit un livre.",
-                "fr": "Pour confirmer une question négative, on dit non : Il ne dort pas ? Non, il lit un livre.",
-                "de": "Um eine verneinte Frage zu bestätigen, sagt man non: Il ne dort pas ? Non, il lit un livre."
+                "en": "To confirm a negative question, say non: Il ne dort pas ? Non, il est au travail.",
+                "fr": "Pour confirmer une question négative, on dit non : Il ne dort pas ? Non, il est au travail.",
+                "de": "Um eine verneinte Frage zu bestätigen, sagt man non: Il ne dort pas ? Non, il est au travail."
               }
             },
             {
               "type": "grammar_word_order",
               "itemId": "exam-order-3",
               "tokens": [
-                { "tokenId": "t-1", "text": "prêt" },
+                { "tokenId": "t-1", "text": "prêt." },
                 { "tokenId": "t-2", "text": "!" },
                 { "tokenId": "t-3", "text": "Moi" },
                 { "tokenId": "t-4", "text": "pas" },
                 { "tokenId": "t-5", "text": "Je" },
                 { "tokenId": "t-6", "text": "si" },
-                { "tokenId": "t-7", "text": "." },
-                { "tokenId": "t-8", "text": "suis" },
-                { "tokenId": "t-9", "text": "ne" }
+                { "tokenId": "t-7", "text": "suis" },
+                { "tokenId": "t-8", "text": "ne" }
               ],
-              "acceptedOrders": [["t-5", "t-9", "t-8", "t-4", "t-1", "t-7", "t-3", "t-6", "t-2"]],
+              "acceptedOrders": [["t-5", "t-8", "t-7", "t-4", "t-1", "t-3", "t-6", "t-2"]],
               "ruleIds": ["rule-moi-contradict"],
               "answerExplanation": {
                 "en": "After a negative sentence, moi si gives the opposite opinion: Je ne suis pas prêt. Moi si !",
