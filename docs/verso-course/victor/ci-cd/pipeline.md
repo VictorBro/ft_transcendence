@@ -89,7 +89,7 @@ The steps of one job:
    The image is `mcr.microsoft.com/playwright:v<version>-noble`, the version read from
    `e2e/package.json`.
 2. **Start the production stack**: `$COMPOSE up -d --build --wait --wait-timeout 300`, with
-   `COMPOSE: docker compose -f compose.yml -f compose.prod.yml`, tried once more if it fails.
+   `COMPOSE: docker compose -f compose.yml -f compose.prod.yml -f .github/compose.e2e.yml`. The last file publishes Caddy on `127.0.0.1` only: some runners already use port 443 on another address.
    `lesson` and `content` start `caddy` and what it needs, not the monitoring. No `.env`: only `SESSION_SECRET`
    and the two Grafana keys are set, as `ci-only-...` values.
 3. **Wait for the proxy**: `curl` on `https://localhost/healthz`, up to 30 tries, 2 s apart.

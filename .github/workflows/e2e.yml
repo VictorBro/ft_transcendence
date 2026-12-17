@@ -56,7 +56,7 @@ jobs:
             shard: 2
 
     env:
-      COMPOSE: docker compose -f compose.yml -f compose.prod.yml
+      COMPOSE: docker compose -f compose.yml -f compose.prod.yml -f .github/compose.e2e.yml
       E2E_BASE_URL: https://localhost
       # compose.prod.yml requires this rather than inheriting the dev fallback,
       # so a real deploy cannot sign cookies with a secret published in this repo.
@@ -98,23 +98,12 @@ jobs:
       # SESSION_SECRET and the Grafana keys, supplied above, so but for the rate
       # limits the stack comes up with the committed defaults, which is what
       # an evaluator gets on a fresh clone via `make`.
-      #
-      # One more try when the start fails: the runner sometimes holds port 443
-      # for a moment, or --wait gives up on containers that are all healthy. The
-      # state it failed in is printed first. A stack that is really broken fails
-      # the second try too.
       - name: Start the production stack and pull the Playwright image
         run: |
           ./scripts/playwright-in-image.sh --version &
           pull=$!
           # Unquoted: no service named is every service.
-          up() { $COMPOSE up -d --build --wait --wait-timeout 300 $SERVICES; }
-          if ! up; then
-            echo "::warning::The stack did not start, trying once more"
-            $COMPOSE ps -a
-            sudo ss -ltnp 'sport = :80 or sport = :443'
-            up
-          fi
+          $COMPOSE up -d --build --wait --wait-timeout 300 $SERVICES
           wait "$pull"
 
       # --wait only proves the containers report healthy. This proves Caddy is
@@ -166,7 +155,7 @@ jobs:
         if: env.STACK_CHECKS == 'true'
         run: ./scripts/playwright-in-image.sh test --project=chromium
         env:
-          COMPOSE_FILE: compose.yml:compose.prod.yml
+          COMPOSE_FILE: compose.yml:compose.prod.yml:.github/compose.e2e.yml
           E2E_RESTART: "1"
 
       # Container logs are the only way to tell an app bug from an
