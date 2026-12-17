@@ -17,9 +17,9 @@ lesson loop at evaluation.
 | Term | What it is | Where it lives | How many today |
 |---|---|---|---|
 | **Outline entry** | The plan of one lesson: id, kind, topic or theme, working title, intent | `content/outlines/<lang>-<level>.json`, committed | 3,990 (1,330 per language) |
-| **Authored lesson** | The lesson's files: a brief, plus a content file for every kind but vocabulary | `content/briefs/<id>.json`, `content/lessons/<id>.json`, committed | 432 briefs, 218 content files |
+| **Authored lesson** | The lesson's files: a brief, plus a content file for every kind but vocabulary | `content/briefs/<id>.json`, `content/lessons/<id>.json`, committed | 504 briefs, 255 content files |
 | **Seeded lesson** | One `Lesson` row per outline entry, written by `db:seed` | Postgres | 3,990: every entry, authored or not |
-| **Ready lesson** | A seeded lesson whose files exist and pass `validateLesson`: `Lesson.ready = true` | Postgres | 432: the first 24 by position of each of the 18 language and level pairs |
+| **Ready lesson** | A seeded lesson whose files exist and pass `validateLesson`: `Lesson.ready = true` | Postgres | 504: the first 36 by position of each English level, the first 24 of each French and German level |
 
 **Everything under `content/` is written offline and committed.** The seed only reads it. No
 lesson, brief or outline is generated at runtime, at deploy time or inside the tooling image: the
@@ -143,21 +143,28 @@ every level of the outlines.
 
 ### What is ready today
 
-24 lessons per language and level are written, the first 24 entries of each outline: 18 × 24 =
-**432 ready lessons**. Ready lessons always form the head of their outline, with no gap (a check of
-§8 enforces it), so "the next lesson to write" is always the 25th, then the 26th.
+**504 ready lessons** are written. Ready lessons always form the head of their outline, with no gap
+(a check of §8 enforces it), so "the next lesson to write" is always the one after the last ready
+position:
+
+| Language | A1 | A2 | B1 | B2 | C1 | C2 |
+|---|---|---|---|---|---|---|
+| en | 36 | 36 | 36 | 36 | 36 | 36 |
+| fr | 24 | 24 | 24 | 24 | 24 | 24 |
+| de | 24 | 24 | 24 | 24 | 24 | 24 |
 
 | | Vocabulary | Grammar | Functions | Reading | All |
 |---|---|---|---|---|---|
-| Ready, all 18 levels | 214 | 120 | 50 | 48 | 432 |
+| Ready, all 18 levels | 249 | 133 | 60 | 62 | 504 |
 
 The mix per level follows each outline's order, not `KIND_COUNTS`. All 18 levels have ready
-vocabulary and grammar lessons, 17 have functions (not fr C2) and 15 have reading (not de A1,
-en A1 or fr C2). A daily challenge that asks for a kind is only drawn when the level has a ready
+vocabulary and grammar lessons, 17 have functions (not fr C2) and 16 have reading (not de A1
+or fr C2). A daily challenge that asks for a kind is only drawn when the level has a ready
 lesson of that kind (#95).
 
 Positions 1 to 12 came with #183, #184 and #185. Positions 13 to 24 were written with
-`lessons:author` on Opus with prompt version `author-5`, then reviewed as §8 describes.
+`lessons:author` on Opus with prompt version `author-5`, then reviewed as §8 describes. Positions
+25 to 36 of English were written and reviewed the same way.
 
 **French A1** is the demo level and the one every e2e test onboards into. Its first twelve lessons
 landed in PR #171 (#84): ten copied from the lesson prototype (`lesson_prototype` at `c806f47`),
@@ -477,7 +484,7 @@ The checks catch shapes, not mistakes.
   prevented the error, fix the guide in the same PR.
 - **Answer keys:** the validators cannot tell whether a learner who answers correctly is marked
   right, and most review findings on the first 216 lessons were exactly that: a second correct
-  answer the key rejected. All 432 lessons were reviewed level by level by model readers, who
+  answer the key rejected. All 504 lessons were reviewed level by level by model readers, who
   tried to break every scored item and checked the language, translations, facts and level fit.
   An editor judged and fixed each finding, a second reader checked every edit, and a last pass
   tried the answer keys again. What the reviews kept finding is in the prompt's

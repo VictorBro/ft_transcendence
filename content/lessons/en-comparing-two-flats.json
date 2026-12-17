@@ -1,0 +1,1545 @@
+{
+  "schemaVersion": 2,
+  "id": "en-comparing-two-flats",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Comparing two flats",
+  "objective": {
+    "en": "Compare two flats with a friend, say which one you prefer and explain why.",
+    "fr": "Comparer deux appartements avec un ami, dire lequel tu préfères et expliquer pourquoi.",
+    "de": "Zwei Wohnungen mit einem Freund vergleichen, sagen, welche dir besser gefällt, und erklären, warum."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T16:33:30.336Z",
+    "inputHashes": {
+      "outline": "1f837ded429e82c374de69b069cbefe26e720ae1c0b16189acc2ae55ec67ab87",
+      "brief": "ad3a4c644d5cd6f664132ee5022d0a4f8ac5fa27c1d728962a2cf529f49d6440"
+    }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["lift", "view", "noisy", "sunny"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "what-like",
+                "this-one",
+                "that-one",
+                "its-nearer",
+                "isnt-as",
+                "which-one",
+                "i-prefer"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "emma",
+                  "text": "Look, Jack. These are photos of the two flats.",
+                  "translation": {
+                    "fr": "Regarde, Jack. Ce sont des photos des deux appartements.",
+                    "de": "Schau mal, Jack. Das sind Fotos von den zwei Wohnungen."
+                  },
+                  "note": {
+                    "en": "Flat is the British word; Americans say apartment.",
+                    "fr": "Flat est le mot britannique ; les Américains disent apartment.",
+                    "de": "Flat ist das britische Wort; Amerikaner sagen apartment."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "jack",
+                  "text": "Nice! Is the first one big?",
+                  "translation": {
+                    "fr": "Super ! Le premier est grand ?",
+                    "de": "Schön! Ist die erste groß?"
+                  },
+                  "note": {
+                    "en": "The first one = the first flat. One avoids repeating flat.",
+                    "fr": "The first one = the first flat. One évite de répéter flat.",
+                    "de": "The first one = the first flat. Mit one wiederholt man flat nicht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "emma",
+                  "text": "Yes. This one’s bigger, but that one’s nearer the station.",
+                  "translation": {
+                    "fr": "Oui. Celui-ci est plus grand, mais celui-là est plus près de la gare.",
+                    "de": "Ja. Diese hier ist größer, aber die da ist näher am Bahnhof."
+                  },
+                  "note": {
+                    "en": "Emma points at one photo (this one), then at the other (that one).",
+                    "fr": "Emma montre une photo (this one), puis l’autre (that one).",
+                    "de": "Emma zeigt auf ein Foto (this one), dann auf das andere (that one)."
+                  },
+                  "expressionIds": ["this-one", "that-one"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "jack",
+                  "text": "What’s the second one like?",
+                  "translation": { "fr": "Comment est le deuxième ?", "de": "Wie ist die zweite?" },
+                  "note": {
+                    "en": "What’s … like? asks for a description.",
+                    "fr": "What’s … like? demande une description.",
+                    "de": "What’s … like? fragt nach einer Beschreibung."
+                  },
+                  "expressionIds": ["what-like"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "emma",
+                  "text": "It’s sunny, and there’s a lift. It’s nearer the shops too.",
+                  "translation": {
+                    "fr": "Il est ensoleillé, et il y a un ascenseur. Il est aussi plus près des magasins.",
+                    "de": "Sie ist sonnig, und es gibt einen Aufzug. Sie ist auch näher an den Geschäften."
+                  },
+                  "note": {
+                    "en": "It’s nearer + a place compares the distance.",
+                    "fr": "It’s nearer + un lieu compare la distance.",
+                    "de": "It’s nearer + ein Ort vergleicht die Entfernung."
+                  },
+                  "expressionIds": ["its-nearer"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "jack",
+                  "text": "Is the first one on a busy road?",
+                  "translation": {
+                    "fr": "Le premier est sur une route passante ?",
+                    "de": "Liegt die erste an einer stark befahrenen Straße?"
+                  },
+                  "note": {
+                    "en": "A busy road has a lot of traffic.",
+                    "fr": "Sur une busy road, il y a beaucoup de circulation.",
+                    "de": "Auf einer busy road ist viel Verkehr."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "emma",
+                  "text": "No, it’s on a quiet street. It isn’t as noisy.",
+                  "translation": {
+                    "fr": "Non, il est dans une rue calme. Il n’est pas aussi bruyant.",
+                    "de": "Nein, sie liegt in einer ruhigen Straße. Sie ist nicht so laut."
+                  },
+                  "note": {
+                    "en": "Emma means: not as noisy as the second flat. She doesn’t need to say it.",
+                    "fr": "Emma veut dire : pas aussi bruyant que le deuxième. Elle n’a pas besoin de le dire.",
+                    "de": "Emma meint: nicht so laut wie die zweite Wohnung. Sie muss es nicht sagen."
+                  },
+                  "expressionIds": ["isnt-as"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "jack",
+                  "text": "And which one’s cheaper?",
+                  "translation": {
+                    "fr": "Et lequel est le moins cher ?",
+                    "de": "Und welche ist billiger?"
+                  },
+                  "note": {
+                    "en": "Which one’s = which one is.",
+                    "fr": "Which one’s = which one is.",
+                    "de": "Which one’s = which one is."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "emma",
+                  "text": "The first one. It’s £100 a month cheaper.",
+                  "translation": {
+                    "fr": "Le premier. Il coûte 100 livres de moins par mois.",
+                    "de": "Die erste. Sie kostet 100 Pfund weniger im Monat."
+                  },
+                  "note": {
+                    "en": "The difference goes before the comparative: £100 a month cheaper.",
+                    "fr": "La différence se met avant le comparatif : £100 a month cheaper.",
+                    "de": "Der Unterschied steht vor dem Komparativ: £100 a month cheaper."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "jack",
+                  "text": "So, which one do you prefer?",
+                  "translation": {
+                    "fr": "Alors, lequel préfères-tu ?",
+                    "de": "Also, welche gefällt dir besser?"
+                  },
+                  "note": {
+                    "en": "Jack asks Emma to choose.",
+                    "fr": "Jack demande à Emma de choisir.",
+                    "de": "Jack bittet Emma, sich zu entscheiden."
+                  },
+                  "expressionIds": ["which-one"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "emma",
+                  "text": "I prefer the first one because it’s cheaper.",
+                  "translation": {
+                    "fr": "Je préfère le premier parce qu’il est moins cher.",
+                    "de": "Mir gefällt die erste besser, weil sie billiger ist."
+                  },
+                  "note": {
+                    "en": "First the choice, then because and the reason.",
+                    "fr": "D’abord le choix, puis because et la raison.",
+                    "de": "Zuerst die Wahl, dann because und der Grund."
+                  },
+                  "expressionIds": ["i-prefer"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "jack",
+                  "text": "Good choice! It’s a lovely flat.",
+                  "translation": {
+                    "fr": "Bon choix ! C’est un très bel appartement.",
+                    "de": "Gute Wahl! Das ist eine sehr schöne Wohnung."
+                  },
+                  "note": {
+                    "en": "Good choice! is a friendly way to agree with a decision.",
+                    "fr": "Good choice! est une façon sympathique d’approuver une décision.",
+                    "de": "Mit Good choice! stimmst du einer Entscheidung freundlich zu."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "what-like",
+                  "answerExplanation": {
+                    "en": "What’s … like? asks for a description.",
+                    "fr": "What’s … like? demande une description.",
+                    "de": "What’s … like? fragt nach einer Beschreibung."
+                  }
+                },
+                {
+                  "id": "this-one",
+                  "answerExplanation": {
+                    "en": "This one’s = this one is: the flat you are pointing at.",
+                    "fr": "This one’s = this one is : l’appartement que tu montres.",
+                    "de": "This one’s = this one is: die Wohnung, auf die du zeigst."
+                  }
+                },
+                {
+                  "id": "that-one",
+                  "answerExplanation": {
+                    "en": "But shows the contrast; that one is the other flat.",
+                    "fr": "But marque le contraste ; that one est l’autre appartement.",
+                    "de": "But zeigt den Gegensatz; that one ist die andere Wohnung."
+                  }
+                },
+                {
+                  "id": "its-nearer",
+                  "answerExplanation": {
+                    "en": "Nearer is the comparative of near.",
+                    "fr": "Nearer est le comparatif de near.",
+                    "de": "Nearer ist der Komparativ von near."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "isnt-as",
+                  "answerExplanation": {
+                    "en": "It isn’t as + adjective says one flat is less noisy, less big … than the other.",
+                    "fr": "It isn’t as + adjectif dit qu’un appartement est moins bruyant, moins grand… que l’autre.",
+                    "de": "It isn’t as + Adjektiv sagt, dass eine Wohnung weniger laut, weniger groß … ist als die andere."
+                  }
+                },
+                {
+                  "id": "which-one",
+                  "answerExplanation": {
+                    "en": "Which one asks for a choice between the flats.",
+                    "fr": "Which one demande un choix entre les appartements.",
+                    "de": "Which one fragt nach einer Wahl zwischen den Wohnungen."
+                  }
+                },
+                {
+                  "id": "i-prefer",
+                  "answerExplanation": {
+                    "en": "It gives your choice, then because introduces the reason.",
+                    "fr": "Tu donnes ton choix, puis because introduit la raison.",
+                    "de": "Du nennst deine Wahl, dann leitet because den Grund ein."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "lift",
+                  "answerExplanation": {
+                    "en": "A lift takes you up and down in a building.",
+                    "fr": "Un lift te fait monter et descendre dans un immeuble.",
+                    "de": "Ein lift bringt dich in einem Gebäude nach oben und unten."
+                  }
+                },
+                {
+                  "id": "view",
+                  "answerExplanation": {
+                    "en": "The view is what you can see from the window.",
+                    "fr": "La view, c’est ce que tu peux voir de la fenêtre.",
+                    "de": "Die view ist das, was du vom Fenster aus sehen kannst."
+                  }
+                },
+                {
+                  "id": "noisy",
+                  "answerExplanation": {
+                    "en": "Noisy comes from noise and is the opposite of quiet.",
+                    "fr": "Noisy vient de noise et c’est le contraire de quiet.",
+                    "de": "Noisy kommt von noise und ist das Gegenteil von quiet."
+                  }
+                },
+                {
+                  "id": "sunny",
+                  "answerExplanation": {
+                    "en": "Sunny comes from sun.",
+                    "fr": "Sunny vient de sun.",
+                    "de": "Sunny kommt von sun."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "what-like",
+              "context": { "roleId": "emma", "text": "The first flat is small and a bit dark." },
+              "roleId": "jack",
+              "before": "OK.",
+              "after": "",
+              "choiceExpressionIds": ["this-one", "what-like", "isnt-as", "i-prefer"],
+              "answerExplanation": {
+                "en": "Jack knows about the first flat, so he asks about the second. The other choices are unfinished sentences.",
+                "fr": "Jack connaît le premier appartement, alors il demande comment est le deuxième. Les autres choix sont des phrases incomplètes.",
+                "de": "Jack weiß, wie die erste Wohnung ist, also fragt er nach der zweiten. Die anderen Möglichkeiten sind unvollständige Sätze."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "this-one",
+              "context": { "roleId": "jack", "text": "Which flat is bigger?" },
+              "roleId": "emma",
+              "before": "",
+              "after": "bigger, but that one’s sunnier.",
+              "choiceExpressionIds": ["isnt-as", "its-nearer", "this-one", "which-one"],
+              "answerExplanation": {
+                "en": "This one’s goes with that one’s. After It isn’t as, you need big, not bigger.",
+                "fr": "This one’s va avec that one’s. Après It isn’t as, il faut big, pas bigger.",
+                "de": "This one’s gehört zu that one’s. Nach It isn’t as steht big, nicht bigger."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "that-one",
+              "context": { "roleId": "jack", "text": "Are the two flats the same?" },
+              "roleId": "emma",
+              "before": "No. This one’s quiet,",
+              "after": "nearer the shops.",
+              "choiceExpressionIds": ["that-one", "isnt-as", "its-nearer", "what-like"],
+              "answerExplanation": {
+                "en": "But that one’s adds the other flat and shows the contrast.",
+                "fr": "But that one’s ajoute l’autre appartement et marque le contraste.",
+                "de": "But that one’s nennt die andere Wohnung und zeigt den Gegensatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "its-nearer",
+              "context": { "roleId": "jack", "text": "Why do you like the second flat?" },
+              "roleId": "emma",
+              "before": "",
+              "after": "my office.",
+              "choiceExpressionIds": ["i-prefer", "isnt-as", "which-one", "its-nearer"],
+              "answerExplanation": {
+                "en": "It’s nearer is followed by a place: my office.",
+                "fr": "It’s nearer est suivi d’un lieu : my office.",
+                "de": "Nach It’s nearer steht ein Ort: my office."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "isnt-as",
+              "context": {
+                "roleId": "jack",
+                "text": "Is the second flat as quiet as the first one?"
+              },
+              "roleId": "emma",
+              "before": "No.",
+              "after": "quiet.",
+              "choiceExpressionIds": ["its-nearer", "isnt-as", "i-prefer", "which-one"],
+              "answerExplanation": {
+                "en": "It isn’t as + adjective: the second flat is less quiet.",
+                "fr": "It isn’t as + adjectif : le deuxième appartement est moins calme.",
+                "de": "It isn’t as + Adjektiv: Die zweite Wohnung ist weniger ruhig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "which-one",
+              "context": { "roleId": "emma", "text": "I like both flats a lot." },
+              "roleId": "jack",
+              "before": "Me too.",
+              "after": "",
+              "choiceExpressionIds": ["this-one", "i-prefer", "which-one", "isnt-as"],
+              "answerExplanation": {
+                "en": "Emma likes both flats, so Jack asks for her choice. The other choices are unfinished sentences.",
+                "fr": "Emma aime les deux appartements, alors Jack lui demande son choix. Les autres choix sont des phrases incomplètes.",
+                "de": "Emma mag beide Wohnungen, also fragt Jack nach ihrer Wahl. Die anderen Möglichkeiten sind unvollständige Sätze."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "i-prefer",
+              "context": { "roleId": "jack", "text": "So, what’s your choice?" },
+              "roleId": "emma",
+              "before": "",
+              "after": "it has a big kitchen.",
+              "choiceExpressionIds": ["i-prefer", "that-one", "its-nearer", "isnt-as"],
+              "answerExplanation": {
+                "en": "Emma gives her choice, and because introduces the reason: it has a big kitchen.",
+                "fr": "Emma donne son choix, et because introduit la raison : it has a big kitchen.",
+                "de": "Emma nennt ihre Wahl, und because leitet den Grund ein: it has a big kitchen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "what-like",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "And" },
+                { "tokenId": "t2", "text": "what’s" },
+                { "tokenId": "t3", "text": "the second" },
+                { "tokenId": "t4", "text": "one" },
+                { "tokenId": "t5", "text": "like" },
+                { "tokenId": "t6", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Like goes at the end of the question.",
+                "fr": "Like se met à la fin de la question.",
+                "de": "Like steht am Ende der Frage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "this-one",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "This one’s" },
+                { "tokenId": "t2", "text": "older," },
+                { "tokenId": "t3", "text": "but" },
+                { "tokenId": "t4", "text": "it’s" },
+                { "tokenId": "t5", "text": "very pretty" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "This one’s + adjective, then but and the second idea.",
+                "fr": "This one’s + adjectif, puis but et la deuxième idée.",
+                "de": "This one’s + Adjektiv, dann but und der zweite Gedanke."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "that-one",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "This one’s" },
+                { "tokenId": "t2", "text": "small," },
+                { "tokenId": "t3", "text": "but" },
+                { "tokenId": "t4", "text": "that one’s" },
+                { "tokenId": "t5", "text": "bigger" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First this one, then but and that one.",
+                "fr": "D’abord this one, puis but et that one.",
+                "de": "Zuerst this one, dann but und that one."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "its-nearer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It’s" },
+                { "tokenId": "t2", "text": "nearer" },
+                { "tokenId": "t3", "text": "the" },
+                { "tokenId": "t4", "text": "city" },
+                { "tokenId": "t5", "text": "centre" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The place comes straight after nearer.",
+                "fr": "Le lieu vient juste après nearer.",
+                "de": "Der Ort steht direkt nach nearer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "isnt-as",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It" },
+                { "tokenId": "t2", "text": "isn’t" },
+                { "tokenId": "t3", "text": "as" },
+                { "tokenId": "t4", "text": "big" },
+                { "tokenId": "t5", "text": "as this one" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The adjective stands between as and as: as big as this one.",
+                "fr": "L’adjectif se place entre as et as : as big as this one.",
+                "de": "Das Adjektiv steht zwischen as und as: as big as this one."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "which-one",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Tell me," },
+                { "tokenId": "t2", "text": "which" },
+                { "tokenId": "t3", "text": "one" },
+                { "tokenId": "t4", "text": "do" },
+                { "tokenId": "t5", "text": "you" },
+                { "tokenId": "t6", "text": "prefer" },
+                { "tokenId": "t7", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Which one comes first, then do + you + verb.",
+                "fr": "Which one vient d’abord, puis do + you + verbe.",
+                "de": "Zuerst kommt which one, dann do + you + Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "i-prefer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I" },
+                { "tokenId": "t2", "text": "prefer" },
+                { "tokenId": "t3", "text": "the first one" },
+                { "tokenId": "t4", "text": "because" },
+                { "tokenId": "t5", "text": "it’s" },
+                { "tokenId": "t6", "text": "quieter" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First your choice, then because and the reason.",
+                "fr": "D’abord ton choix, puis because et la raison.",
+                "de": "Zuerst deine Wahl, dann because und der Grund."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "what-like",
+              "context": {
+                "roleId": "emma",
+                "text": "The first flat has two bedrooms and a garden."
+              },
+              "roleId": "jack",
+              "options": [
+                { "optionId": "o1", "text": "Yes, she lives on the second floor." },
+                { "optionId": "o2", "text": "Nice. What’s the second one like?" },
+                { "optionId": "o3", "text": "You’re welcome, Emma." },
+                { "optionId": "o4", "text": "No, I don’t. I live in a house." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Emma describes the first flat, so Jack asks about the second one.",
+                "fr": "Emma décrit le premier appartement, alors Jack demande comment est le deuxième.",
+                "de": "Emma beschreibt die erste Wohnung, also fragt Jack nach der zweiten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "this-one",
+              "context": { "roleId": "jack", "text": "Which flat is cheaper?" },
+              "roleId": "emma",
+              "options": [
+                { "optionId": "o1", "text": "Yes, it is. It’s very cheap." },
+                { "optionId": "o2", "text": "It’s on the second floor." },
+                { "optionId": "o3", "text": "No, they aren’t my flats." },
+                { "optionId": "o4", "text": "This one’s cheaper, but it’s older." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Which flat asks for a choice, so yes or no doesn’t answer it.",
+                "fr": "Which flat demande un choix : yes ou no ne répond pas à la question.",
+                "de": "Which flat fragt nach einer Auswahl, also passt yes oder no nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "that-one",
+              "context": { "roleId": "jack", "text": "What’s different about the two flats?" },
+              "roleId": "emma",
+              "options": [
+                { "optionId": "o1", "text": "This one’s modern, but that one’s nearer the park." },
+                { "optionId": "o2", "text": "Yes, I like both flats." },
+                { "optionId": "o3", "text": "I’m visiting them tomorrow." },
+                { "optionId": "o4", "text": "No, there are only two." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Jack asks for a difference, and this reply compares the two flats.",
+                "fr": "Jack demande une différence, et cette réponse compare les deux appartements.",
+                "de": "Jack fragt nach einem Unterschied, und diese Antwort vergleicht die zwei Wohnungen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "its-nearer",
+              "context": { "roleId": "jack", "text": "Why is the second flat better for you?" },
+              "roleId": "emma",
+              "options": [
+                { "optionId": "o1", "text": "On Monday morning." },
+                { "optionId": "o2", "text": "Yes, it’s the second one." },
+                { "optionId": "o3", "text": "It’s nearer the station." },
+                { "optionId": "o4", "text": "No, it isn’t better." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Why asks for a reason: the flat is nearer the station.",
+                "fr": "Why demande une raison : l’appartement est plus près de la gare.",
+                "de": "Why fragt nach einem Grund: Die Wohnung ist näher am Bahnhof."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "isnt-as",
+              "context": {
+                "roleId": "jack",
+                "text": "Is the second flat as big as the first one?"
+              },
+              "roleId": "emma",
+              "options": [
+                { "optionId": "o1", "text": "No. It’s the same size." },
+                { "optionId": "o2", "text": "No. It isn’t as big." },
+                { "optionId": "o3", "text": "Yes. It’s much smaller." },
+                { "optionId": "o4", "text": "Yes. It’s on the first floor." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "After No, the second flat must be smaller: It isn’t as big.",
+                "fr": "Après No, le deuxième appartement doit être plus petit : It isn’t as big.",
+                "de": "Nach No muss die zweite Wohnung kleiner sein: It isn’t as big."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "which-one",
+              "context": {
+                "roleId": "emma",
+                "text": "The first one’s quiet, and the second one’s sunny."
+              },
+              "roleId": "jack",
+              "options": [
+                { "optionId": "o1", "text": "No, I don’t live there." },
+                { "optionId": "o2", "text": "Yes, there are three." },
+                { "optionId": "o3", "text": "The second one’s on Friday." },
+                { "optionId": "o4", "text": "Hmm. Which one do you prefer?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Emma names a good point of each flat, so Jack asks for her choice.",
+                "fr": "Emma donne un point positif de chaque appartement, alors Jack lui demande son choix.",
+                "de": "Emma nennt einen Vorteil von jeder Wohnung, also fragt Jack nach ihrer Wahl."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "i-prefer",
+              "context": { "roleId": "jack", "text": "Which flat do you like more?" },
+              "roleId": "emma",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "I prefer the first one because it has a bigger kitchen."
+                },
+                { "optionId": "o2", "text": "Yes, I like it a lot." },
+                { "optionId": "o3", "text": "I like flats more than houses." },
+                { "optionId": "o4", "text": "No, I don’t like it more." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Emma chooses one of the two flats and gives a reason.",
+                "fr": "Emma choisit un des deux appartements et donne une raison.",
+                "de": "Emma wählt eine der zwei Wohnungen und nennt einen Grund."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-lift",
+              "wordId": "lift",
+              "prompt": { "fr": "ascenseur", "de": "Aufzug" },
+              "accepted": {
+                "answers": ["lift", "a lift", "the lift", "elevator", "an elevator", "the elevator"]
+              },
+              "answerExplanation": {
+                "en": "Lift is the British word; Americans say elevator.",
+                "fr": "Lift est le mot britannique ; les Américains disent elevator.",
+                "de": "Lift ist das britische Wort; Amerikaner sagen elevator."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-view",
+              "wordId": "view",
+              "prompt": { "fr": "vue (de la fenêtre)", "de": "Aussicht (aus dem Fenster)" },
+              "accepted": { "answers": ["view", "a view", "the view"] },
+              "answerExplanation": {
+                "en": "The view is what you can see from the window.",
+                "fr": "La view, c’est ce que tu peux voir de la fenêtre.",
+                "de": "Die view ist das, was du vom Fenster aus sehen kannst."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-noisy",
+              "wordId": "noisy",
+              "prompt": { "fr": "bruyant (une rue)", "de": "laut (eine Straße)" },
+              "accepted": { "answers": ["noisy", "loud"] },
+              "answerExplanation": {
+                "en": "A street with a lot of noise is noisy.",
+                "fr": "Une rue avec beaucoup de bruit est noisy.",
+                "de": "Eine Straße mit viel Lärm ist noisy."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-sunny",
+              "wordId": "sunny",
+              "prompt": { "fr": "ensoleillé", "de": "sonnig" },
+              "accepted": { "answers": ["sunny"] },
+              "answerExplanation": {
+                "en": "Sunny comes from sun, with a double n.",
+                "fr": "Sunny vient de sun, avec deux n.",
+                "de": "Sunny kommt von sun, mit doppeltem n."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "what-like",
+              "context": {
+                "roleId": "emma",
+                "text": "The first flat has a big kitchen, but it’s a bit dark."
+              },
+              "roleId": "jack",
+              "tokens": [
+                { "tokenId": "t1", "text": "I see. What’s" },
+                { "tokenId": "t2", "text": "the second one" },
+                { "tokenId": "t3", "text": "like" },
+                { "tokenId": "t4", "text": "?" },
+                { "tokenId": "t5", "text": "does" }
+              ],
+              "distractorTokenIds": ["t5"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "What’s already has the verb is, so there is no does.",
+                "fr": "What’s contient déjà le verbe is, donc il n’y a pas de does.",
+                "de": "What’s enthält schon das Verb is, also steht hier kein does."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "that-one",
+              "context": { "roleId": "jack", "text": "Do the two flats cost the same?" },
+              "roleId": "emma",
+              "tokens": [
+                { "tokenId": "t1", "text": "No. This one’s" },
+                { "tokenId": "t2", "text": "cheaper, but" },
+                { "tokenId": "t3", "text": "that one’s" },
+                { "tokenId": "t4", "text": "sunnier" },
+                { "tokenId": "t5", "text": "more sunnier" },
+                { "tokenId": "t6", "text": "as" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Cheaper and sunnier are already comparatives, so they don’t take more.",
+                "fr": "Cheaper et sunnier sont déjà des comparatifs, donc on n’ajoute pas more.",
+                "de": "Cheaper und sunnier sind schon Komparative, also steht kein more davor."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "isnt-as",
+              "context": { "roleId": "jack", "text": "Is the second flat quiet too?" },
+              "roleId": "emma",
+              "tokens": [
+                { "tokenId": "t1", "text": "No. It" },
+                { "tokenId": "t2", "text": "isn’t as" },
+                { "tokenId": "t3", "text": "quiet as" },
+                { "tokenId": "t4", "text": "the first one" },
+                { "tokenId": "t5", "text": "quiet than" }
+              ],
+              "distractorTokenIds": ["t5"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "As comes before and after the adjective; than goes with a comparative such as quieter.",
+                "fr": "As se met avant et après l’adjectif ; than va avec un comparatif comme quieter.",
+                "de": "As steht vor und nach dem Adjektiv; than gehört zu einem Komparativ wie quieter."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "i-prefer",
+              "context": { "roleId": "jack", "text": "Have you got a favourite?" },
+              "roleId": "emma",
+              "tokens": [
+                { "tokenId": "t1", "text": "Yes. I" },
+                { "tokenId": "t2", "text": "prefer" },
+                { "tokenId": "t3", "text": "the first one because" },
+                { "tokenId": "t4", "text": "it’s" },
+                { "tokenId": "t5", "text": "bigger" },
+                { "tokenId": "t6", "text": "the first one why" },
+                { "tokenId": "t7", "text": "than" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Because gives the reason; why asks for it.",
+                "fr": "Because donne la raison ; why la demande.",
+                "de": "Because nennt den Grund; why fragt danach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "emma",
+                  "before": "Hi, Jack! So you’re looking for a flat too?",
+                  "translation": {
+                    "fr": "Salut, Jack ! Alors, toi aussi, tu cherches un appartement ?",
+                    "de": "Hallo, Jack! Du suchst also auch eine Wohnung?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "jack",
+                  "before": "Yes, look at these two photos.",
+                  "translation": {
+                    "fr": "Oui, regarde ces deux photos. Celui-ci est plus récent, mais la cuisine est petite.",
+                    "de": "Ja, schau dir diese zwei Fotos an. Diese hier ist neuer, aber die Küche ist klein."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "this-one",
+                    "accepted": {
+                      "answers": ["This one’s", "This one is", "This flat’s", "This flat is"]
+                    },
+                    "answerExplanation": {
+                      "en": "Jack points at the first flat: This one’s newer.",
+                      "fr": "Jack montre le premier appartement : This one’s newer.",
+                      "de": "Jack zeigt auf die erste Wohnung: This one’s newer."
+                    }
+                  },
+                  "after": "newer, but the kitchen is small."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "emma",
+                  "before": "It looks nice!",
+                  "translation": {
+                    "fr": "Il a l’air bien ! Comment est le deuxième ?",
+                    "de": "Sie sieht schön aus! Wie ist die zweite?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "what-like",
+                    "accepted": {
+                      "answers": [
+                        "What’s the second one like",
+                        "What is the second one like",
+                        "What’s the second flat like",
+                        "What is the second flat like",
+                        "How’s the second one",
+                        "How is the second one",
+                        "How’s the second flat",
+                        "How is the second flat"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Emma asks for a description: What’s the second one like?",
+                      "fr": "Emma demande une description : What’s the second one like?",
+                      "de": "Emma fragt nach einer Beschreibung: What’s the second one like?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "jack",
+                  "before": "It’s older, and there isn’t a lift.",
+                  "translation": {
+                    "fr": "Il est plus ancien, et il n’y a pas d’ascenseur.",
+                    "de": "Sie ist älter, und es gibt keinen Aufzug."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "emma",
+                  "before": "Is it a long way from your office?",
+                  "translation": {
+                    "fr": "Il est loin de ton bureau ?",
+                    "de": "Ist sie weit von deinem Büro entfernt?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "jack",
+                  "before": "No.",
+                  "translation": {
+                    "fr": "Non. Il est plus près de mon bureau que le premier.",
+                    "de": "Nein. Sie ist näher an meinem Büro als die erste."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "its-nearer",
+                    "accepted": {
+                      "answers": [
+                        "It’s nearer",
+                        "It is nearer",
+                        "It’s nearer to",
+                        "It is nearer to",
+                        "It’s closer to",
+                        "It is closer to"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "It’s nearer (or It’s closer to) + the place: my office.",
+                      "fr": "It’s nearer (ou It’s closer to) + le lieu : my office.",
+                      "de": "It’s nearer (oder It’s closer to) + der Ort: my office."
+                    }
+                  },
+                  "after": "my office than the first one."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "emma",
+                  "before": "Is the first flat on a noisy street?",
+                  "translation": {
+                    "fr": "Le premier appartement est dans une rue bruyante ?",
+                    "de": "Liegt die erste Wohnung an einer lauten Straße?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "jack",
+                  "before": "Yes, a bit. The second flat is better at night.",
+                  "translation": {
+                    "fr": "Oui, un peu. Le deuxième appartement est mieux la nuit. Il n’est pas aussi bruyant.",
+                    "de": "Ja, ein bisschen. Die zweite Wohnung ist nachts besser. Sie ist nicht so laut."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "isnt-as",
+                    "accepted": {
+                      "answers": [
+                        "It isn’t as",
+                        "It’s not as",
+                        "It is not as",
+                        "It isn’t so",
+                        "It’s not so",
+                        "It is not so"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The second flat is less noisy: It isn’t as noisy.",
+                      "fr": "Le deuxième appartement est moins bruyant : It isn’t as noisy.",
+                      "de": "Die zweite Wohnung ist weniger laut: It isn’t as noisy."
+                    }
+                  },
+                  "after": "noisy."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "emma",
+                  "before": "They’re very different!",
+                  "translation": {
+                    "fr": "Ils sont très différents ! Lequel préfères-tu ?",
+                    "de": "Sie sind sehr verschieden! Welche gefällt dir besser?"
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "which-one",
+                    "accepted": {
+                      "answers": [
+                        "Which one do you prefer",
+                        "Which do you prefer",
+                        "Which flat do you prefer",
+                        "Which one do you like better",
+                        "Which one do you like more",
+                        "Which do you like better",
+                        "Which do you like more",
+                        "Which one do you like best"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Emma asks Jack to choose: Which one do you prefer?",
+                      "fr": "Emma demande à Jack de choisir : Which one do you prefer?",
+                      "de": "Emma bittet Jack, sich zu entscheiden: Which one do you prefer?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "jack",
+                  "before": "",
+                  "translation": {
+                    "fr": "Je préfère le premier parce qu’il y a un ascenseur.",
+                    "de": "Mir gefällt die erste besser, weil es einen Aufzug gibt."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "i-prefer",
+                    "accepted": {
+                      "answers": [
+                        "I prefer the first one because",
+                        "I prefer the first one, because",
+                        "I prefer the first because",
+                        "I prefer the first flat because",
+                        "I like the first one better because",
+                        "I like the first one more because",
+                        "I like the first flat better because",
+                        "I like the first flat more because"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Jack gives his choice and his reason: I prefer the first one because there’s a lift.",
+                      "fr": "Jack donne son choix et sa raison : I prefer the first one because there’s a lift.",
+                      "de": "Jack nennt seine Wahl und seinen Grund: I prefer the first one because there’s a lift."
+                    }
+                  },
+                  "after": "there’s a lift."
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "emma",
+                  "before": "Good idea. You’ve got a lot of heavy boxes!",
+                  "translation": {
+                    "fr": "Bonne idée. Tu as beaucoup de cartons lourds !",
+                    "de": "Gute Idee. Du hast viele schwere Kisten!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "jack",
+                  "before": "That’s true! Can you help me on Saturday?",
+                  "translation": {
+                    "fr": "C’est vrai ! Tu peux m’aider samedi ?",
+                    "de": "Das stimmt! Kannst du mir am Samstag helfen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

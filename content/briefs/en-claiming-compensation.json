@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 2,
+  "id": "en-claiming-compensation",
+  "lang": "en",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Claiming compensation for a cancelled flight",
+  "objective": {
+    "en": "Make a case for compensation after a cancelled flight, and say clearly what you will and won’t accept.",
+    "fr": "Défendre ta demande d’indemnisation après l’annulation d’un vol et dire clairement ce que tu acceptes ou refuses.",
+    "de": "Nach einem gestrichenen Flug eine Entschädigung fordern und klar sagen, was du akzeptierst und was nicht."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T16:52:43.581Z",
+    "inputHashes": { "outline": "0a813e040cf7eae6bd56465d9960168c35de9136b764c0a08050107580320d03" }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "situation": {
+    "en": "A passenger whose flight was cancelled negotiates compensation with an airline agent at the customer service desk.",
+    "fr": "Une passagère dont le vol a été annulé négocie une indemnisation avec un agent de la compagnie aérienne, au service clients.",
+    "de": "Eine Passagierin, deren Flug gestrichen wurde, verhandelt am Kundenschalter mit einem Mitarbeiter der Fluggesellschaft über eine Entschädigung."
+  },
+  "coverageNotes": {
+    "en": "Making the case (I’d like to claim compensation for, I believe I’m entitled to), hearing an offer (The most we can offer is), refusing (I’m afraid that’s not acceptable, I’m not prepared to), accepting on conditions (I’d accept a voucher if) and securing the agreement (Could you put that in writing, please?).",
+    "fr": "Présenter sa demande (I’d like to claim compensation for, I believe I’m entitled to), entendre une offre (The most we can offer is), refuser (I’m afraid that’s not acceptable, I’m not prepared to), accepter sous conditions (I’d accept a voucher if) et garantir l’accord (Could you put that in writing, please?).",
+    "de": "Die Forderung vorbringen (I’d like to claim compensation for, I believe I’m entitled to), ein Angebot hören (The most we can offer is), ablehnen (I’m afraid that’s not acceptable, I’m not prepared to), unter Bedingungen annehmen (I’d accept a voucher if) und die Einigung absichern (Could you put that in writing, please?)."
+  },
+  "prerequisites": [
+    {
+      "en": "Vocabulary of passenger rights: compensation, extraordinary circumstances, meal voucher.",
+      "fr": "Le vocabulaire des droits des passagers : compensation, extraordinary circumstances, meal voucher.",
+      "de": "Wortschatz zu Fluggastrechten: compensation, extraordinary circumstances, meal voucher."
+    }
+  ],
+  "roles": [
+    {
+      "id": "agent",
+      "label": "the airline agent",
+      "translation": {
+        "fr": "l’agent de la compagnie aérienne",
+        "de": "der Mitarbeiter der Fluggesellschaft"
+      }
+    },
+    {
+      "id": "passenger",
+      "label": "the passenger",
+      "translation": { "fr": "la passagère", "de": "die Passagierin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "claim",
+      "text": "I’d like to claim compensation for",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je voudrais demander une indemnisation pour"],
+        "de": ["Ich möchte eine Entschädigung fordern für"]
+      },
+      "explanation": {
+        "en": "Opens your case politely but clearly. After for, name the problem: a cancelled flight, a delay.",
+        "fr": "Présente ta demande poliment mais clairement. Après for, nomme le problème : a cancelled flight, a delay.",
+        "de": "Bringt deine Forderung höflich, aber klar vor. Nach for nennst du das Problem: a cancelled flight, a delay."
+      },
+      "example": {
+        "text": "I’d like to claim compensation for my cancelled flight to Rome.",
+        "translation": {
+          "fr": "Je voudrais demander une indemnisation pour mon vol annulé à destination de Rome.",
+          "de": "Ich möchte eine Entschädigung für meinen gestrichenen Flug nach Rom fordern."
+        }
+      }
+    },
+    {
+      "id": "entitled",
+      "text": "I believe I’m entitled to",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je pense avoir droit à"],
+        "de": ["Ich glaube, ich habe Anspruch auf"]
+      },
+      "explanation": {
+        "en": "Says you have a right to something. I believe keeps the tone polite but firm.",
+        "fr": "Dit que tu as droit à quelque chose. I believe garde un ton poli mais ferme.",
+        "de": "Sagt, dass du ein Recht auf etwas hast. I believe hält den Ton höflich, aber bestimmt."
+      },
+      "example": {
+        "text": "I believe I’m entitled to a full refund.",
+        "translation": {
+          "fr": "Je pense avoir droit à un remboursement intégral.",
+          "de": "Ich glaube, ich habe Anspruch auf eine volle Erstattung."
+        }
+      }
+    },
+    {
+      "id": "most-offer",
+      "text": "The most we can offer is",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Le maximum que nous puissions proposer, c’est"],
+        "de": ["Das Höchste, was wir anbieten können, ist"]
+      },
+      "explanation": {
+        "en": "The company uses it to state its upper limit. You can still negotiate after hearing it.",
+        "fr": "L’entreprise l’utilise pour annoncer sa limite. Tu peux encore négocier après l’avoir entendu.",
+        "de": "Damit nennt das Unternehmen seine Obergrenze. Du kannst danach trotzdem weiterverhandeln."
+      },
+      "example": {
+        "text": "The most we can offer is a free upgrade on your next flight.",
+        "translation": {
+          "fr": "Le maximum que nous puissions proposer, c’est un surclassement gratuit sur votre prochain vol.",
+          "de": "Das Höchste, was wir anbieten können, ist ein kostenloses Upgrade auf Ihrem nächsten Flug."
+        }
+      }
+    },
+    {
+      "id": "not-acceptable",
+      "text": "I’m afraid that’s not acceptable.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je regrette, mais ce n’est pas acceptable."],
+        "de": ["Das ist leider nicht akzeptabel."]
+      },
+      "explanation": {
+        "en": "A firm, formal refusal. Here I’m afraid means “I’m sorry to say”, not that you are scared.",
+        "fr": "Un refus ferme et formel. Ici, I’m afraid veut dire « je regrette », pas « j’ai peur ».",
+        "de": "Eine bestimmte, formelle Ablehnung. I’m afraid heißt hier „leider“, nicht „ich habe Angst“."
+      },
+      "example": {
+        "text": "A £20 meal voucher? I’m afraid that’s not acceptable.",
+        "translation": {
+          "fr": "Un bon de repas de 20 £ ? Je regrette, mais ce n’est pas acceptable.",
+          "de": "Ein Essensgutschein über 20 £? Das ist leider nicht akzeptabel."
+        }
+      }
+    },
+    {
+      "id": "not-prepared",
+      "text": "I’m not prepared to",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je ne suis pas disposé(e) à"],
+        "de": ["Ich bin nicht bereit, … zu"]
+      },
+      "explanation": {
+        "en": "Says what you refuse to do: I’m not prepared to + base verb. Here prepared means willing.",
+        "fr": "Dit ce que tu refuses de faire : I’m not prepared to + base verbale. Ici, prepared veut dire « disposé ».",
+        "de": "Sagt, was du ablehnst: I’m not prepared to + Grundform. prepared bedeutet hier „bereit, gewillt“."
+      },
+      "example": {
+        "text": "I’m not prepared to wait three months for my money.",
+        "translation": {
+          "fr": "Je ne suis pas disposée à attendre mon argent pendant trois mois.",
+          "de": "Ich bin nicht bereit, drei Monate auf mein Geld zu warten."
+        }
+      }
+    },
+    {
+      "id": "voucher-if",
+      "text": "I’d accept a voucher if",
+      "openEnd": true,
+      "translations": {
+        "fr": ["J’accepterais un bon si"],
+        "de": ["Ich würde einen Gutschein akzeptieren, wenn"]
+      },
+      "explanation": {
+        "en": "Sets a condition: I’d accept … if + past form. The past form shows that the offer is still hypothetical.",
+        "fr": "Pose une condition : I’d accept … if + forme du passé. Cette forme montre que l’offre est encore hypothétique.",
+        "de": "Stellt eine Bedingung: I’d accept … if + Vergangenheitsform. Diese Form zeigt, dass das Angebot noch hypothetisch ist."
+      },
+      "example": {
+        "text": "I’d accept a voucher if it covered my hotel bill too.",
+        "translation": {
+          "fr": "J’accepterais un bon s’il couvrait aussi ma note d’hôtel.",
+          "de": "Ich würde einen Gutschein akzeptieren, wenn er auch meine Hotelrechnung abdecken würde."
+        }
+      }
+    },
+    {
+      "id": "in-writing",
+      "text": "Could you put that in writing, please?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Pourriez-vous me le confirmer par écrit, s’il vous plaît ?"],
+        "de": ["Könnten Sie mir das bitte schriftlich geben?"]
+      },
+      "explanation": {
+        "en": "Asks politely for written proof of what has been agreed, such as an email.",
+        "fr": "Demande poliment une preuve écrite de l’accord, par exemple un e-mail.",
+        "de": "Bittet höflich um einen schriftlichen Beleg der Vereinbarung, zum Beispiel eine E-Mail."
+      },
+      "example": {
+        "text": "So you’ll pay for the hotel. Could you put that in writing, please?",
+        "translation": {
+          "fr": "Donc vous paierez l’hôtel. Pourriez-vous me le confirmer par écrit, s’il vous plaît ?",
+          "de": "Sie bezahlen also das Hotel. Könnten Sie mir das bitte schriftlich geben?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "goodwill-gesture",
+      "term": "goodwill gesture",
+      "teachingForm": "goodwill gesture",
+      "translations": { "fr": ["geste commercial"], "de": ["Kulanzgeste"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Something a company gives to keep a customer happy, without admitting that it has to.",
+        "fr": "Ce qu’une entreprise offre pour satisfaire un client, sans reconnaître qu’elle y est obligée.",
+        "de": "Etwas, das ein Unternehmen gibt, um Kunden zufriedenzustellen, ohne eine Pflicht anzuerkennen."
+      },
+      "example": {
+        "text": "They gave us free drinks as a goodwill gesture.",
+        "translation": {
+          "fr": "Ils nous ont offert des boissons en guise de geste commercial.",
+          "de": "Sie haben uns als Kulanzgeste Getränke spendiert."
+        }
+      }
+    },
+    {
+      "id": "technical-fault",
+      "term": "technical fault",
+      "teachingForm": "technical fault",
+      "translations": { "fr": ["panne technique"], "de": ["technischer Defekt"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A problem that stops a machine or one of its systems working properly.",
+        "fr": "Un problème qui empêche une machine ou l’un de ses systèmes de bien fonctionner.",
+        "de": "Ein Problem, durch das eine Maschine oder eines ihrer Systeme nicht richtig funktioniert."
+      },
+      "example": {
+        "text": "Our train was an hour late because of a technical fault.",
+        "translation": {
+          "fr": "Notre train a eu une heure de retard à cause d’une panne technique.",
+          "de": "Unser Zug hatte wegen eines technischen Defekts eine Stunde Verspätung."
+        }
+      }
+    },
+    {
+      "id": "reimburse",
+      "term": "reimburse",
+      "teachingForm": "reimburse",
+      "translations": { "fr": ["rembourser"], "de": ["erstatten"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "To pay back money that someone has spent: reimburse your costs.",
+        "fr": "Rendre à quelqu’un l’argent qu’il a dépensé : reimburse your costs.",
+        "de": "Jemandem ausgegebenes Geld zurückzahlen: reimburse your costs."
+      },
+      "example": {
+        "text": "The airline will reimburse your taxi fare.",
+        "translation": {
+          "fr": "La compagnie aérienne remboursera votre course en taxi.",
+          "de": "Die Fluggesellschaft wird Ihre Taxikosten erstatten."
+        }
+      }
+    },
+    {
+      "id": "expiry-date",
+      "term": "expiry date",
+      "teachingForm": "expiry date",
+      "translations": { "fr": ["date d’expiration"], "de": ["Ablaufdatum"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The date after which a voucher or a card can no longer be used.",
+        "fr": "La date après laquelle un bon ou une carte n’est plus utilisable.",
+        "de": "Das Datum, nach dem ein Gutschein oder eine Karte nicht mehr gültig ist."
+      },
+      "example": {
+        "text": "Check the expiry date on your voucher.",
+        "translation": {
+          "fr": "Vérifiez la date d’expiration de votre bon.",
+          "de": "Prüfen Sie das Ablaufdatum auf Ihrem Gutschein."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

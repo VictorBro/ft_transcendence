@@ -1,0 +1,1501 @@
+{
+  "schemaVersion": 2,
+  "id": "en-complaining-in-a-restaurant",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Complaining in a restaurant",
+  "objective": {
+    "en": "Complain politely in a restaurant, explain what is wrong and say what you want the staff to do.",
+    "fr": "Te plaindre poliment au restaurant, expliquer ce qui ne va pas et dire ce que tu veux qu’on fasse.",
+    "de": "Dich im Restaurant höflich beschweren, das Problem erklären und sagen, was getan werden soll."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T16:39:24.517Z",
+    "inputHashes": {
+      "outline": "fae2efa716f7870fc274c22e32778f0f398caf828b17192c51287b70d36f489d",
+      "brief": "f4f0635870086942fd5db4e81f693534e59d1352fe1ba2fc4158050fc990578f"
+    }
+  },
+  "kind": "functions",
+  "theme": "food_and_drink",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["undercooked", "burnt", "complaint", "refund"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "im-afraid",
+                "ordered-ago",
+                "not-what-ordered",
+                "take-back",
+                "off-the-bill",
+                "speak-to-manager"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "customer",
+                  "text": "Excuse me. We ordered over half an hour ago.",
+                  "translation": {
+                    "fr": "Excusez-moi. Nous avons commandé il y a plus d’une demi-heure.",
+                    "de": "Entschuldigung. Wir haben vor über einer halben Stunde bestellt."
+                  },
+                  "note": {
+                    "en": "Excuse me gets the waiter’s attention politely before the complaint.",
+                    "fr": "Excuse me attire poliment l’attention du serveur avant la plainte.",
+                    "de": "Mit Excuse me machst du den Kellner vor der Beschwerde höflich auf dich aufmerksam."
+                  },
+                  "expressionIds": ["ordered-ago"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "waiter",
+                  "text": "I’m sorry about the wait, madam. Here is your soup.",
+                  "translation": {
+                    "fr": "Je suis désolé pour l’attente, madame. Voici votre soupe.",
+                    "de": "Entschuldigen Sie die Wartezeit. Hier ist Ihre Suppe."
+                  },
+                  "note": {
+                    "en": "The wait is a noun here: the time you spend waiting.",
+                    "fr": "The wait est ici un nom : le temps passé à attendre.",
+                    "de": "The wait ist hier ein Nomen: die Zeit, die man wartet."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "customer",
+                  "text": "Sorry, but this isn’t what I ordered. I asked for the tomato soup.",
+                  "translation": {
+                    "fr": "Désolée, mais ce n’est pas ce que j’ai commandé. J’ai demandé la soupe à la tomate.",
+                    "de": "Tut mir leid, aber das ist nicht das, was ich bestellt habe. Ich wollte die Tomatensuppe."
+                  },
+                  "note": {
+                    "en": "After the complaint, say what you asked for.",
+                    "fr": "Après la plainte, dis ce que tu avais demandé.",
+                    "de": "Sag nach der Beschwerde, was du bestellt hattest."
+                  },
+                  "expressionIds": ["not-what-ordered"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "waiter",
+                  "text": "I do apologise. I’ll bring you the tomato soup straight away.",
+                  "translation": {
+                    "fr": "Toutes mes excuses. Je vous apporte tout de suite la soupe à la tomate.",
+                    "de": "Ich bitte um Entschuldigung. Ich bringe Ihnen sofort die Tomatensuppe."
+                  },
+                  "note": {
+                    "en": "I do apologise is a formal, strong way to say sorry.",
+                    "fr": "I do apologise est une façon formelle et appuyée de s’excuser.",
+                    "de": "I do apologise ist eine förmliche, nachdrückliche Entschuldigung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "customer",
+                  "text": "Excuse me again. I’m afraid this soup is cold. Could you take it back?",
+                  "translation": {
+                    "fr": "Excusez-moi encore. Je regrette, mais cette soupe est froide. Pourriez-vous la rapporter en cuisine ?",
+                    "de": "Entschuldigung noch einmal. Es tut mir leid, aber diese Suppe ist kalt. Könnten Sie sie zurück in die Küche bringen?"
+                  },
+                  "note": {
+                    "en": "First the problem with I’m afraid, then the request with Could you.",
+                    "fr": "D’abord le problème avec I’m afraid, puis la demande avec Could you.",
+                    "de": "Zuerst das Problem mit I’m afraid, dann die Bitte mit Could you."
+                  },
+                  "expressionIds": ["im-afraid", "take-back"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "waiter",
+                  "text": "Of course. I’ll ask the chef to heat it up. Is the chicken all right?",
+                  "translation": {
+                    "fr": "Bien sûr. Je vais demander au chef de la réchauffer. Le poulet vous convient ?",
+                    "de": "Natürlich. Ich bitte den Koch, sie aufzuwärmen. Ist das Hähnchen in Ordnung?"
+                  },
+                  "note": {
+                    "en": "Heat something up means make it hot again.",
+                    "fr": "Heat something up veut dire réchauffer quelque chose.",
+                    "de": "Heat something up heißt etwas aufwärmen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "customer",
+                  "text": "No, it’s undercooked, and my friend can’t eat it. Could you take it off the bill?",
+                  "translation": {
+                    "fr": "Non, il n’est pas assez cuit, et mon amie ne peut pas le manger. Pourriez-vous le retirer de l’addition ?",
+                    "de": "Nein, es ist nicht durchgegart, und meine Freundin kann es nicht essen. Könnten Sie es von der Rechnung streichen?"
+                  },
+                  "note": {
+                    "en": "Take it back is about the dish; take it off the bill is about the price.",
+                    "fr": "Take it back concerne le plat ; take it off the bill concerne le prix.",
+                    "de": "Bei take it back geht es um das Gericht, bei take it off the bill um den Preis."
+                  },
+                  "expressionIds": ["off-the-bill"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "waiter",
+                  "text": "I’m afraid I can’t decide that myself.",
+                  "translation": {
+                    "fr": "Je regrette, mais je ne peux pas en décider moi-même.",
+                    "de": "Es tut mir leid, aber das kann ich nicht selbst entscheiden."
+                  },
+                  "note": {
+                    "en": "Staff use I’m afraid too, to refuse politely.",
+                    "fr": "Le personnel utilise aussi I’m afraid pour refuser poliment.",
+                    "de": "Auch das Personal benutzt I’m afraid, um höflich abzulehnen."
+                  },
+                  "expressionIds": ["im-afraid"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "customer",
+                  "text": "I understand. Then I’d like to speak to the manager.",
+                  "translation": {
+                    "fr": "Je comprends. Alors, j’aimerais parler au responsable.",
+                    "de": "Ich verstehe. Dann möchte ich mit dem Geschäftsführer sprechen."
+                  },
+                  "note": {
+                    "en": "She stays calm and polite, but she is firm.",
+                    "fr": "Elle reste calme et polie, mais ferme.",
+                    "de": "Sie bleibt ruhig und höflich, aber bestimmt."
+                  },
+                  "expressionIds": ["speak-to-manager"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "waiter",
+                  "text": "Certainly, madam. I’ll get the manager for you.",
+                  "translation": {
+                    "fr": "Certainement, madame. Je vais chercher le responsable.",
+                    "de": "Selbstverständlich. Ich hole den Geschäftsführer für Sie."
+                  },
+                  "note": {
+                    "en": "Certainly is a formal way to say yes to a request.",
+                    "fr": "Certainly est une façon formelle d’accepter une demande.",
+                    "de": "Mit Certainly stimmt man einer Bitte förmlich zu."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "im-afraid",
+                  "answerExplanation": {
+                    "en": "I’m afraid introduces a complaint politely.",
+                    "fr": "I’m afraid introduit poliment une plainte.",
+                    "de": "I’m afraid leitet eine Beschwerde höflich ein."
+                  }
+                },
+                {
+                  "id": "ordered-ago",
+                  "answerExplanation": {
+                    "en": "Over half an hour ago: more than thirty minutes before now.",
+                    "fr": "Over half an hour ago : il y a plus de trente minutes.",
+                    "de": "Over half an hour ago: vor mehr als dreißig Minuten."
+                  }
+                },
+                {
+                  "id": "not-what-ordered",
+                  "answerExplanation": {
+                    "en": "What I ordered means the thing that I ordered.",
+                    "fr": "What I ordered veut dire « ce que j’ai commandé ».",
+                    "de": "What I ordered heißt „das, was ich bestellt habe“."
+                  }
+                },
+                {
+                  "id": "take-back",
+                  "answerExplanation": {
+                    "en": "Take back: return the dish to the kitchen.",
+                    "fr": "Take back : rapporter le plat en cuisine.",
+                    "de": "Take back: das Gericht in die Küche zurückbringen."
+                  }
+                },
+                {
+                  "id": "off-the-bill",
+                  "answerExplanation": {
+                    "en": "Take off the bill: remove the dish from what you pay.",
+                    "fr": "Take off the bill : retirer le plat de ce que tu paies.",
+                    "de": "Take off the bill: das Gericht von der Rechnung streichen."
+                  }
+                },
+                {
+                  "id": "speak-to-manager",
+                  "answerExplanation": {
+                    "en": "The manager is the person in charge of the restaurant.",
+                    "fr": "The manager est la personne qui dirige le restaurant.",
+                    "de": "The manager ist die Person, die das Restaurant leitet."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "undercooked",
+                  "answerExplanation": {
+                    "en": "Undercooked: not cooked for long enough.",
+                    "fr": "Undercooked : qui n’a pas cuit assez longtemps.",
+                    "de": "Undercooked: nicht lange genug gegart."
+                  }
+                },
+                {
+                  "id": "burnt",
+                  "answerExplanation": {
+                    "en": "Burnt: cooked so much that it is black.",
+                    "fr": "Burnt : tellement cuit que c’est noir.",
+                    "de": "Burnt: so stark gebraten oder gebacken, dass es schwarz ist."
+                  }
+                },
+                {
+                  "id": "complaint",
+                  "answerExplanation": {
+                    "en": "Complaint is the noun from the verb complain.",
+                    "fr": "Complaint est le nom formé sur le verbe complain.",
+                    "de": "Complaint ist das Nomen zum Verb complain."
+                  }
+                },
+                {
+                  "id": "refund",
+                  "answerExplanation": {
+                    "en": "A refund is money you get back.",
+                    "fr": "Un refund est de l’argent qu’on te rend.",
+                    "de": "Ein refund ist Geld, das du zurückbekommst."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "im-afraid",
+              "context": { "roleId": "waiter", "text": "Is everything all right with your meal?" },
+              "roleId": "customer",
+              "before": "Not really.",
+              "after": "the fish is burnt.",
+              "choiceExpressionIds": ["im-afraid", "take-back", "off-the-bill", "speak-to-manager"],
+              "answerExplanation": {
+                "en": "The sentence continues with the problem, so it needs the opening I’m afraid.",
+                "fr": "La phrase continue avec le problème : il faut donc le début de phrase I’m afraid.",
+                "de": "Der Satz geht mit dem Problem weiter, also passt der Satzanfang I’m afraid."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "ordered-ago",
+              "context": { "roleId": "waiter", "text": "Are you still waiting for your food?" },
+              "roleId": "customer",
+              "before": "Yes, we are.",
+              "after": "",
+              "choiceExpressionIds": [
+                "take-back",
+                "ordered-ago",
+                "not-what-ordered",
+                "off-the-bill"
+              ],
+              "answerExplanation": {
+                "en": "The food has not come yet, so she says how long ago they ordered.",
+                "fr": "Les plats ne sont pas encore arrivés : elle dit donc depuis combien de temps ils sont commandés.",
+                "de": "Das Essen ist noch nicht da, also sagt sie, wie lange die Bestellung her ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "not-what-ordered",
+              "context": { "roleId": "waiter", "text": "What is wrong with this dish, madam?" },
+              "roleId": "customer",
+              "before": "",
+              "after": "",
+              "choiceExpressionIds": [
+                "off-the-bill",
+                "im-afraid",
+                "not-what-ordered",
+                "ordered-ago"
+              ],
+              "answerExplanation": {
+                "en": "The waiter asks what the problem with the dish is: it is the wrong one.",
+                "fr": "Le serveur demande quel est le problème avec le plat : ce n’est pas le bon.",
+                "de": "Der Kellner fragt, was mit dem Gericht nicht stimmt: Es ist das falsche."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "take-back",
+              "context": { "roleId": "waiter", "text": "The chef can heat up your soup, madam." },
+              "roleId": "customer",
+              "before": "That would be great.",
+              "after": "",
+              "choiceExpressionIds": [
+                "not-what-ordered",
+                "off-the-bill",
+                "ordered-ago",
+                "take-back"
+              ],
+              "answerExplanation": {
+                "en": "She accepts the offer, so the soup has to go back to the kitchen.",
+                "fr": "Elle accepte la proposition : la soupe doit donc retourner en cuisine.",
+                "de": "Sie nimmt das Angebot an, also muss die Suppe zurück in die Küche."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "off-the-bill",
+              "context": { "roleId": "waiter", "text": "Here is your bill, madam." },
+              "roleId": "customer",
+              "before": "The burnt fish is on it, but I didn’t eat it.",
+              "after": "",
+              "choiceExpressionIds": [
+                "off-the-bill",
+                "ordered-ago",
+                "im-afraid",
+                "not-what-ordered"
+              ],
+              "answerExplanation": {
+                "en": "She does not want to pay for the fish, so she asks the waiter to remove it from the bill.",
+                "fr": "Elle ne veut pas payer le poisson : elle demande donc de le retirer de l’addition.",
+                "de": "Sie möchte den Fisch nicht bezahlen, also soll er von der Rechnung gestrichen werden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "speak-to-manager",
+              "context": {
+                "roleId": "waiter",
+                "text": "I’m just a waiter, madam. I can’t decide about refunds."
+              },
+              "roleId": "customer",
+              "before": "I understand.",
+              "after": "",
+              "choiceExpressionIds": [
+                "ordered-ago",
+                "take-back",
+                "speak-to-manager",
+                "not-what-ordered"
+              ],
+              "answerExplanation": {
+                "en": "The waiter cannot decide, so she asks for the person who can.",
+                "fr": "Le serveur ne peut pas décider : elle demande donc la personne qui le peut.",
+                "de": "Der Kellner kann das nicht entscheiden, also verlangt sie die zuständige Person."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "im-afraid",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’m" },
+                { "tokenId": "t2", "text": "afraid" },
+                { "tokenId": "t3", "text": "this steak" },
+                { "tokenId": "t4", "text": "is" },
+                { "tokenId": "t5", "text": "burnt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "I’m afraid comes first, then a normal sentence with the problem.",
+                "fr": "I’m afraid vient d’abord, puis une phrase normale avec le problème.",
+                "de": "Zuerst I’m afraid, dann ein normaler Satz mit dem Problem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "ordered-ago",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Excuse me," },
+                { "tokenId": "t2", "text": "we" },
+                { "tokenId": "t3", "text": "ordered" },
+                { "tokenId": "t4", "text": "over" },
+                { "tokenId": "t5", "text": "half an hour" },
+                { "tokenId": "t6", "text": "ago." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Ago comes after the length of time: over half an hour ago.",
+                "fr": "Ago se place après la durée : over half an hour ago.",
+                "de": "Ago steht nach der Zeitdauer: over half an hour ago."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "not-what-ordered",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sorry," },
+                { "tokenId": "t2", "text": "but" },
+                { "tokenId": "t3", "text": "this" },
+                { "tokenId": "t4", "text": "isn’t" },
+                { "tokenId": "t5", "text": "what" },
+                { "tokenId": "t6", "text": "I" },
+                { "tokenId": "t7", "text": "ordered." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "After what, the subject comes before the verb: what I ordered.",
+                "fr": "Après what, le sujet vient avant le verbe : what I ordered.",
+                "de": "Nach what steht das Subjekt vor dem Verb: what I ordered."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "take-back",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Excuse me," },
+                { "tokenId": "t2", "text": "could" },
+                { "tokenId": "t3", "text": "you" },
+                { "tokenId": "t4", "text": "take" },
+                { "tokenId": "t5", "text": "it" },
+                { "tokenId": "t6", "text": "back?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The pronoun it goes between take and back.",
+                "fr": "Le pronom it se place entre take et back.",
+                "de": "Das Pronomen it steht zwischen take und back."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "off-the-bill",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "take" },
+                { "tokenId": "t4", "text": "it" },
+                { "tokenId": "t5", "text": "off" },
+                { "tokenId": "t6", "text": "the bill," },
+                { "tokenId": "t7", "text": "please?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Take it comes first, then off the bill.",
+                "fr": "D’abord take it, puis off the bill.",
+                "de": "Zuerst take it, dann off the bill."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "speak-to-manager",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’d" },
+                { "tokenId": "t2", "text": "like" },
+                { "tokenId": "t3", "text": "to" },
+                { "tokenId": "t4", "text": "speak" },
+                { "tokenId": "t5", "text": "to" },
+                { "tokenId": "t6", "text": "the manager," },
+                { "tokenId": "t7", "text": "please." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t1", "t2", "t5", "t4", "t3", "t6", "t7"]
+              ],
+              "answerExplanation": {
+                "en": "You need to twice: I’d like to + verb, and speak to + person.",
+                "fr": "Il faut to deux fois : I’d like to + verbe, et speak to + personne.",
+                "de": "To kommt zweimal vor: I’d like to + Verb und speak to + Person."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "im-afraid",
+              "context": { "roleId": "waiter", "text": "Are you enjoying your soup, madam?" },
+              "roleId": "customer",
+              "options": [
+                { "optionId": "o1", "text": "I’m afraid it’s too salty." },
+                { "optionId": "o2", "text": "Yes, I’ll order the soup, please." },
+                { "optionId": "o3", "text": "We booked a table for two." },
+                { "optionId": "o4", "text": "No, I haven’t ordered yet." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The waiter asks about the soup she is eating: she says politely what is wrong with it.",
+                "fr": "Le serveur parle de la soupe qu’elle est en train de manger : elle dit poliment ce qui ne va pas.",
+                "de": "Der Kellner fragt nach der Suppe, die sie gerade isst: Sie sagt höflich, was nicht stimmt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "ordered-ago",
+              "context": { "roleId": "waiter", "text": "When did you order your food, madam?" },
+              "roleId": "customer",
+              "options": [
+                { "optionId": "o1", "text": "We ordered two salads and a curry." },
+                { "optionId": "o2", "text": "We’ll order in half an hour." },
+                { "optionId": "o3", "text": "We ordered over half an hour ago, I think." },
+                { "optionId": "o4", "text": "We’d like to pay in half an hour." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "When did you order asks for a past time: over half an hour ago.",
+                "fr": "When did you order demande un moment passé : over half an hour ago.",
+                "de": "When did you order fragt nach einem Zeitpunkt in der Vergangenheit: over half an hour ago."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "not-what-ordered",
+              "context": { "roleId": "waiter", "text": "Here you are, madam. One mushroom pizza." },
+              "roleId": "customer",
+              "options": [
+                { "optionId": "o1", "text": "It was delicious, thank you." },
+                {
+                  "optionId": "o2",
+                  "text": "Sorry, this isn’t what I ordered. I wanted the pasta."
+                },
+                { "optionId": "o3", "text": "No, we haven’t booked a table." },
+                { "optionId": "o4", "text": "Yes, I’ve already eaten it." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The pizza has just arrived, but she wanted pasta.",
+                "fr": "La pizza vient d’arriver, mais elle voulait des pâtes.",
+                "de": "Die Pizza ist gerade gekommen, aber sie wollte Nudeln."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "take-back",
+              "context": { "roleId": "waiter", "text": "Oh dear, is the chicken undercooked?" },
+              "roleId": "customer",
+              "options": [
+                { "optionId": "o1", "text": "Yes, it’s cooked perfectly." },
+                { "optionId": "o2", "text": "No, it’s still pink inside." },
+                { "optionId": "o3", "text": "No, I’d prefer a table inside." },
+                { "optionId": "o4", "text": "Yes, it’s pink inside. Could you take it back?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Yes fits with pink inside, and she asks the waiter to return the dish.",
+                "fr": "Yes va bien avec pink inside, et elle demande au serveur de rapporter le plat.",
+                "de": "Yes passt zu pink inside, und sie bittet den Kellner, das Gericht zurückzubringen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "off-the-bill",
+              "context": {
+                "roleId": "waiter",
+                "text": "Would you like another steak instead of the burnt one?"
+              },
+              "roleId": "customer",
+              "options": [
+                { "optionId": "o1", "text": "Yes, please. I don’t want any more food." },
+                { "optionId": "o2", "text": "No, thanks. Could you take it off the bill?" },
+                { "optionId": "o3", "text": "No, thanks. I’d love another steak." },
+                { "optionId": "o4", "text": "Yes, it was ten minutes ago." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She does not want a new steak and does not want to pay for the burnt one.",
+                "fr": "Elle ne veut pas d’un autre steak et ne veut pas payer celui qui est brûlé.",
+                "de": "Sie möchte kein neues Steak und das verbrannte nicht bezahlen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "speak-to-manager",
+              "context": {
+                "roleId": "waiter",
+                "text": "Who would you like to speak to about your complaint?"
+              },
+              "roleId": "customer",
+              "options": [
+                { "optionId": "o1", "text": "I’d like to order the fish, please." },
+                { "optionId": "o2", "text": "I spoke about it for ten minutes." },
+                { "optionId": "o3", "text": "I’d like to speak to the manager, please." },
+                { "optionId": "o4", "text": "I’d like to speak more slowly." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Who asks for a person: the manager.",
+                "fr": "Who demande une personne : the manager.",
+                "de": "Who fragt nach einer Person: the manager."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-undercooked",
+              "wordId": "undercooked",
+              "prompt": {
+                "fr": "pas assez cuit (en un mot)",
+                "de": "nicht durchgegart (ein Wort)"
+              },
+              "accepted": { "answers": ["undercooked", "underdone"] },
+              "answerExplanation": {
+                "en": "Under- + cooked: not cooked enough.",
+                "fr": "Under- + cooked : pas assez cuit.",
+                "de": "Under- + cooked: nicht genug gegart."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-burnt",
+              "wordId": "burnt",
+              "prompt": { "fr": "brûlé", "de": "verbrannt" },
+              "accepted": { "answers": ["burnt", "burned"] },
+              "answerExplanation": {
+                "en": "Burnt is the usual British adjective for food; burned is also possible.",
+                "fr": "Burnt est l’adjectif britannique courant pour la nourriture ; burned est aussi possible.",
+                "de": "Burnt ist das übliche britische Adjektiv für Essen; burned ist auch möglich."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-complaint",
+              "wordId": "complaint",
+              "prompt": {
+                "fr": "réclamation (d’un client mécontent)",
+                "de": "Beschwerde (eines unzufriedenen Kunden)"
+              },
+              "accepted": { "answers": ["complaint", "a complaint"] },
+              "answerExplanation": {
+                "en": "The verb is complain; the noun ends in -t: complaint.",
+                "fr": "Le verbe est complain ; le nom se termine par -t : complaint.",
+                "de": "Das Verb ist complain; das Nomen endet auf -t: complaint."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-refund",
+              "wordId": "refund",
+              "prompt": {
+                "fr": "remboursement (d’un achat)",
+                "de": "Rückerstattung (nach einem Kauf)"
+              },
+              "accepted": { "answers": ["refund", "a refund", "reimbursement"] },
+              "answerExplanation": {
+                "en": "A refund is the money a business gives you back.",
+                "fr": "Un refund est l’argent qu’un commerce te rend.",
+                "de": "Ein refund ist das Geld, das dir ein Geschäft zurückgibt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "im-afraid",
+              "context": { "roleId": "waiter", "text": "How is your meal, madam?" },
+              "roleId": "customer",
+              "tokens": [
+                { "tokenId": "t1", "text": "I’m" },
+                { "tokenId": "t2", "text": "afraid" },
+                { "tokenId": "t3", "text": "the rice" },
+                { "tokenId": "t4", "text": "is" },
+                { "tokenId": "t5", "text": "undercooked." },
+                { "tokenId": "t6", "text": "of" },
+                { "tokenId": "t7", "text": "are" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "A complaint needs I’m afraid + sentence, without of. Rice is singular: is.",
+                "fr": "Pour une plainte : I’m afraid + phrase, sans of. Rice est singulier : is.",
+                "de": "Bei einer Beschwerde steht I’m afraid + Satz, ohne of. Rice ist Singular: is."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "ordered-ago",
+              "context": { "roleId": "waiter", "text": "Is something wrong, madam?" },
+              "roleId": "customer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Yes," },
+                { "tokenId": "t2", "text": "we" },
+                { "tokenId": "t3", "text": "ordered" },
+                { "tokenId": "t4", "text": "over half an hour" },
+                { "tokenId": "t5", "text": "ago." },
+                { "tokenId": "t6", "text": "have" },
+                { "tokenId": "t7", "text": "since" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "With ago, use the past simple: we ordered, not we have ordered.",
+                "fr": "Avec ago, on emploie le past simple : we ordered, pas we have ordered.",
+                "de": "Mit ago steht das Past Simple: we ordered, nicht we have ordered."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "not-what-ordered",
+              "context": {
+                "roleId": "waiter",
+                "text": "Here is your fish, madam. Enjoy your meal!"
+              },
+              "roleId": "customer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sorry," },
+                { "tokenId": "t2", "text": "this" },
+                { "tokenId": "t3", "text": "isn’t" },
+                { "tokenId": "t4", "text": "what" },
+                { "tokenId": "t5", "text": "I" },
+                { "tokenId": "t6", "text": "ordered." },
+                { "tokenId": "t7", "text": "which" },
+                { "tokenId": "t8", "text": "don’t" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "What means the thing that here; which cannot replace it.",
+                "fr": "What veut dire ici « ce que » ; which ne peut pas le remplacer.",
+                "de": "What heißt hier „das, was“; which kann es nicht ersetzen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-2",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "take-back",
+              "context": {
+                "roleId": "waiter",
+                "text": "Is there a problem with the chicken, madam?"
+              },
+              "roleId": "customer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Yes, it’s burnt, so" },
+                { "tokenId": "t2", "text": "could" },
+                { "tokenId": "t3", "text": "you" },
+                { "tokenId": "t4", "text": "take" },
+                { "tokenId": "t5", "text": "it" },
+                { "tokenId": "t6", "text": "back?" },
+                { "tokenId": "t7", "text": "took" },
+                { "tokenId": "t8", "text": "them" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Could is followed by the base form take, and the chicken is it.",
+                "fr": "Could est suivi de la base verbale take, et the chicken se remplace par it.",
+                "de": "Nach could steht die Grundform take, und the chicken wird durch it ersetzt."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-5",
+              "expressionId": "off-the-bill",
+              "context": {
+                "roleId": "waiter",
+                "text": "I’m sorry, madam, but we can’t make you another pizza tonight."
+              },
+              "roleId": "customer",
+              "tokens": [
+                { "tokenId": "t1", "text": "In that case," },
+                { "tokenId": "t2", "text": "could" },
+                { "tokenId": "t3", "text": "you" },
+                { "tokenId": "t4", "text": "take" },
+                { "tokenId": "t5", "text": "it" },
+                { "tokenId": "t6", "text": "off" },
+                { "tokenId": "t7", "text": "the bill?" },
+                { "tokenId": "t8", "text": "of" },
+                { "tokenId": "t9", "text": "taking" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Off, with two f’s, means away from; of does not fit here.",
+                "fr": "Off, avec deux f, exprime l’idée de retirer ; of ne convient pas ici.",
+                "de": "Off mit zwei f drückt das Entfernen aus; of passt hier nicht."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-6",
+              "expressionId": "speak-to-manager",
+              "context": {
+                "roleId": "waiter",
+                "text": "I’m sorry, madam, but I can’t help you with your complaint."
+              },
+              "roleId": "customer",
+              "tokens": [
+                { "tokenId": "t1", "text": "I’d" },
+                { "tokenId": "t2", "text": "like" },
+                { "tokenId": "t3", "text": "to" },
+                { "tokenId": "t4", "text": "speak" },
+                { "tokenId": "t5", "text": "to" },
+                { "tokenId": "t6", "text": "the manager." },
+                { "tokenId": "t7", "text": "speaking" },
+                { "tokenId": "t8", "text": "at" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t2", "t5", "t4", "t3", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "I’d like is followed by to + base form: I’d like to speak.",
+                "fr": "I’d like est suivi de to + base verbale : I’d like to speak.",
+                "de": "Nach I’d like steht to + Grundform: I’d like to speak."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "waiter",
+                  "before": "Good evening, madam. Is everything all right?",
+                  "translation": {
+                    "fr": "Bonsoir, madame. Tout va bien ?",
+                    "de": "Guten Abend. Ist alles in Ordnung?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "customer",
+                  "before": "No, it isn’t.",
+                  "translation": {
+                    "fr": "Non. Nous avons commandé il y a plus d’une demi-heure et nous attendons toujours.",
+                    "de": "Nein. Wir haben vor über einer halben Stunde bestellt und warten immer noch."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "ordered-ago",
+                    "accepted": {
+                      "answers": [
+                        "We ordered over half an hour ago",
+                        "We ordered more than half an hour ago",
+                        "We ordered over thirty minutes ago",
+                        "We ordered more than thirty minutes ago",
+                        "We ordered over 30 minutes ago",
+                        "We ordered more than 30 minutes ago"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Past simple + length of time + ago: We ordered over half an hour ago.",
+                      "fr": "Past simple + durée + ago : We ordered over half an hour ago.",
+                      "de": "Past Simple + Zeitdauer + ago: We ordered over half an hour ago."
+                    }
+                  },
+                  "after": "and we’re still waiting."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "waiter",
+                  "before": "I’m very sorry. Here is your grilled salmon.",
+                  "translation": {
+                    "fr": "Je suis vraiment désolé. Voici votre saumon grillé.",
+                    "de": "Das tut mir sehr leid. Hier ist Ihr gegrillter Lachs."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "customer",
+                  "before": "Oh, no.",
+                  "translation": {
+                    "fr": "Oh, non. Ce n’est pas ce que j’ai commandé comme plat principal.",
+                    "de": "Oh nein. Das ist nicht das, was ich als Hauptgericht bestellt habe."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "not-what-ordered",
+                    "accepted": {
+                      "answers": [
+                        "This isn’t what I ordered",
+                        "This is not what I ordered",
+                        "That isn’t what I ordered",
+                        "That’s not what I ordered",
+                        "That is not what I ordered",
+                        "It isn’t what I ordered",
+                        "It’s not what I ordered",
+                        "It is not what I ordered"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The waiter has brought the wrong dish: This isn’t what I ordered.",
+                      "fr": "Le serveur a apporté le mauvais plat : This isn’t what I ordered.",
+                      "de": "Der Kellner hat das falsche Gericht gebracht: This isn’t what I ordered."
+                    }
+                  },
+                  "after": "for my main course."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "waiter",
+                  "before": "I’m sorry about the mistake. What shall I do with the salmon?",
+                  "translation": {
+                    "fr": "Je suis désolé pour cette erreur. Que dois-je faire du saumon ?",
+                    "de": "Entschuldigen Sie den Fehler. Was soll ich mit dem Lachs machen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "customer",
+                  "before": "",
+                  "translation": {
+                    "fr": "Pourriez-vous le rapporter en cuisine, s’il vous plaît ?",
+                    "de": "Könnten Sie ihn bitte zurück in die Küche bringen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "take-back",
+                    "accepted": {
+                      "answers": [
+                        "Could you take it back",
+                        "Can you take it back",
+                        "Would you take it back",
+                        "Could you send it back",
+                        "Can you send it back",
+                        "Would you send it back",
+                        "Could you return it",
+                        "Can you return it"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A polite request to return the dish: Could you take it back",
+                      "fr": "Une demande polie pour renvoyer le plat : Could you take it back",
+                      "de": "Eine höfliche Bitte, das Gericht zurückzubringen: Could you take it back"
+                    }
+                  },
+                  "after": "to the kitchen, please?"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "waiter",
+                  "before": "Of course. Would you like another dish?",
+                  "translation": {
+                    "fr": "Bien sûr. Voulez-vous un autre plat ?",
+                    "de": "Natürlich. Möchten Sie ein anderes Gericht?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "customer",
+                  "before": "No, it’s too late now.",
+                  "translation": {
+                    "fr": "Non, il est trop tard maintenant. Pourriez-vous plutôt le retirer de l’addition ?",
+                    "de": "Nein, jetzt ist es zu spät. Könnten Sie ihn stattdessen von der Rechnung streichen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "off-the-bill",
+                    "accepted": {
+                      "answers": [
+                        "Could you take it off the bill",
+                        "Can you take it off the bill",
+                        "Would you take it off the bill",
+                        "Could you remove it from the bill",
+                        "Can you remove it from the bill",
+                        "Would you remove it from the bill"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She does not want to pay for the salmon: Could you take it off the bill",
+                      "fr": "Elle ne veut pas payer le saumon : Could you take it off the bill",
+                      "de": "Sie möchte den Lachs nicht bezahlen: Could you take it off the bill"
+                    }
+                  },
+                  "after": "instead?"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "waiter",
+                  "before": "I’m afraid I can’t do that without permission.",
+                  "translation": {
+                    "fr": "Je regrette, mais je ne peux pas faire cela sans autorisation.",
+                    "de": "Es tut mir leid, aber das kann ich nicht ohne Erlaubnis machen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "customer",
+                  "before": "I see.",
+                  "translation": {
+                    "fr": "Je vois. J’aimerais parler au responsable à ce sujet, s’il vous plaît.",
+                    "de": "Ich verstehe. Ich möchte bitte mit dem Geschäftsführer darüber sprechen."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "speak-to-manager",
+                    "accepted": {
+                      "answers": [
+                        "I’d like to speak to the manager",
+                        "I would like to speak to the manager",
+                        "I’d like to talk to the manager",
+                        "I would like to talk to the manager",
+                        "I’d like to speak with the manager",
+                        "I would like to speak with the manager",
+                        "I’d like to talk with the manager",
+                        "I would like to talk with the manager"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The waiter cannot decide, so she asks for the manager politely with I’d like to.",
+                      "fr": "Le serveur ne peut pas décider : elle demande poliment le responsable avec I’d like to.",
+                      "de": "Der Kellner kann nicht entscheiden, also verlangt sie mit I’d like to höflich den Geschäftsführer."
+                    }
+                  },
+                  "after": "about this, please."
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "waiter",
+                  "before": "Certainly, madam. Please wait here a moment.",
+                  "translation": {
+                    "fr": "Certainement, madame. Veuillez patienter ici un instant.",
+                    "de": "Selbstverständlich. Bitte warten Sie hier einen Moment."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "customer",
+                  "before": "Thank you for your help.",
+                  "translation": { "fr": "Merci pour votre aide.", "de": "Danke für Ihre Hilfe." },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

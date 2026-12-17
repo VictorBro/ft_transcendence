@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 2,
+  "id": "en-making-suggestions",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Making suggestions",
+  "objective": {
+    "en": "Suggest things to do at the weekend, react to a friend’s ideas and agree on a plan.",
+    "fr": "Proposer des activités pour le week-end, réagir aux idées d’un ami et se mettre d’accord sur un plan.",
+    "de": "Aktivitäten fürs Wochenende vorschlagen, auf Ideen reagieren und sich auf einen Plan einigen."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T16:39:16.117Z",
+    "inputHashes": { "outline": "135eee416a814dcb6daa865456ea93d640089f9705016a2c0f7def366682f5f8" }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "situation": {
+    "en": "Two friends, Emma and Tom, talk about the weekend and make a plan together.",
+    "fr": "Deux amis, Emma et Tom, parlent du week-end et font un plan ensemble.",
+    "de": "Zwei Freunde, Emma und Tom, sprechen über das Wochenende und machen zusammen einen Plan."
+  },
+  "coverageNotes": {
+    "en": "Suggesting (Why don’t we, How about + -ing), saying yes (Good idea!, That sounds great!), having doubts (I’m not sure., It’s a bit expensive) and agreeing on a plan (What time shall we meet?, Let’s meet). Four adjectives help to give a reason.",
+    "fr": "Proposer (Why don’t we, How about + -ing), accepter (Good idea!, That sounds great!), hésiter (I’m not sure., It’s a bit expensive) et fixer un plan (What time shall we meet?, Let’s meet). Quatre adjectifs aident à donner une raison.",
+    "de": "Vorschlagen (Why don’t we, How about + -ing), zustimmen (Good idea!, That sounds great!), zögern (I’m not sure., It’s a bit expensive) und einen Plan festlegen (What time shall we meet?, Let’s meet). Vier Adjektive helfen beim Begründen."
+  },
+  "prerequisites": [
+    {
+      "en": "The -ing form after prepositions.",
+      "fr": "La forme en -ing après une préposition.",
+      "de": "Die -ing-Form nach Präpositionen."
+    }
+  ],
+  "roles": [
+    { "id": "emma", "label": "Emma", "translation": { "fr": "Emma", "de": "Emma" } },
+    { "id": "tom", "label": "Tom", "translation": { "fr": "Tom", "de": "Tom" } }
+  ],
+  "expressions": [
+    {
+      "id": "why-dont-we",
+      "text": "Why don’t we",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Pourquoi ne pas", "Et si on"],
+        "de": ["Wollen wir nicht", "Warum … wir nicht"]
+      },
+      "explanation": {
+        "en": "Suggests something to do together: Why don’t we + base verb (go, play).",
+        "fr": "Pour proposer une activité à faire ensemble : Why don’t we + base verbale (go, play).",
+        "de": "Schlägt etwas Gemeinsames vor: Why don’t we + Grundform des Verbs (go, play)."
+      },
+      "example": {
+        "text": "Why don’t we go to the beach?",
+        "translation": {
+          "fr": "Pourquoi ne pas aller à la plage ?",
+          "de": "Wollen wir nicht an den Strand gehen?"
+        }
+      }
+    },
+    {
+      "id": "how-about",
+      "text": "How about",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Que dirais-tu de", "Ça te dit de"],
+        "de": ["Wie wäre es mit", "Wie wär’s mit"]
+      },
+      "explanation": {
+        "en": "A friendly suggestion: How about + verb in -ing, or + a noun.",
+        "fr": "Une proposition amicale : How about + verbe en -ing, ou + un nom.",
+        "de": "Ein freundlicher Vorschlag: How about + Verb mit -ing oder + ein Nomen."
+      },
+      "example": {
+        "text": "How about going bowling?",
+        "translation": {
+          "fr": "Que dirais-tu d’aller au bowling ?",
+          "de": "Wie wäre es mit Bowling?"
+        }
+      }
+    },
+    {
+      "id": "good-idea",
+      "text": "Good idea!",
+      "openEnd": false,
+      "translations": { "fr": ["Bonne idée !"], "de": ["Gute Idee!"] },
+      "explanation": {
+        "en": "A short, friendly way to say yes to a suggestion.",
+        "fr": "Une façon courte et amicale d’accepter une proposition.",
+        "de": "Eine kurze, freundliche Art, einem Vorschlag zuzustimmen."
+      },
+      "example": {
+        "text": "Good idea! I love pizza.",
+        "translation": {
+          "fr": "Bonne idée ! J’adore la pizza.",
+          "de": "Gute Idee! Ich liebe Pizza."
+        }
+      }
+    },
+    {
+      "id": "sounds-great",
+      "text": "That sounds great!",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Ça a l’air super !"],
+        "de": ["Das klingt toll!", "Das klingt super!"]
+      },
+      "explanation": {
+        "en": "Shows that you really like the idea you have just heard.",
+        "fr": "Montre que l’idée que tu viens d’entendre te plaît beaucoup.",
+        "de": "Zeigt, dass dir die Idee, die du gerade gehört hast, sehr gefällt."
+      },
+      "example": {
+        "text": "A barbecue in the garden? That sounds great!",
+        "translation": {
+          "fr": "Un barbecue dans le jardin ? Ça a l’air super !",
+          "de": "Ein Grillfest im Garten? Das klingt toll!"
+        }
+      }
+    },
+    {
+      "id": "im-not-sure",
+      "text": "I’m not sure.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je ne suis pas sûr.", "Je ne suis pas sûre.", "Je ne sais pas trop."],
+        "de": ["Ich bin mir nicht sicher.", "Ich bin nicht sicher."]
+      },
+      "explanation": {
+        "en": "A polite way to show doubt. You often give a reason after it.",
+        "fr": "Une façon polie d’hésiter. On donne souvent une raison ensuite.",
+        "de": "Eine höfliche Art, Zweifel zu zeigen. Oft nennt man danach einen Grund."
+      },
+      "example": {
+        "text": "I’m not sure. I don’t like cold water.",
+        "translation": {
+          "fr": "Je ne suis pas sûr. Je n’aime pas l’eau froide.",
+          "de": "Ich bin mir nicht sicher. Ich mag kein kaltes Wasser."
+        }
+      }
+    },
+    {
+      "id": "its-a-bit",
+      "text": "It’s a bit",
+      "openEnd": true,
+      "translations": {
+        "fr": ["C’est un peu"],
+        "de": ["Es ist ein bisschen", "Das ist ein bisschen", "Es ist etwas"]
+      },
+      "explanation": {
+        "en": "Gives a problem gently: It’s a bit + adjective (expensive, cold).",
+        "fr": "Pour parler d’un problème avec douceur : It’s a bit + adjectif (expensive, cold).",
+        "de": "Nennt ein Problem vorsichtig: It’s a bit + Adjektiv (expensive, cold)."
+      },
+      "example": {
+        "text": "It’s a bit expensive for me.",
+        "translation": {
+          "fr": "C’est un peu cher pour moi.",
+          "de": "Es ist ein bisschen teuer für mich."
+        }
+      }
+    },
+    {
+      "id": "what-time",
+      "text": "What time shall we meet?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["On se retrouve à quelle heure ?", "À quelle heure on se retrouve ?"],
+        "de": ["Um wie viel Uhr treffen wir uns?", "Wann treffen wir uns?"]
+      },
+      "explanation": {
+        "en": "Asks the other person to agree on a time. Shall we + base verb asks for their opinion.",
+        "fr": "Pour fixer une heure avec l’autre personne. Shall we + base verbale demande son avis.",
+        "de": "Damit macht man zusammen eine Uhrzeit aus. Shall we + Grundform fragt nach der Meinung des anderen."
+      },
+      "example": {
+        "text": "The film starts at eight. What time shall we meet?",
+        "translation": {
+          "fr": "Le film commence à huit heures. On se retrouve à quelle heure ?",
+          "de": "Der Film beginnt um acht. Um wie viel Uhr treffen wir uns?"
+        }
+      }
+    },
+    {
+      "id": "lets-meet",
+      "text": "Let’s meet",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Retrouvons-nous", "On se retrouve"],
+        "de": ["Treffen wir uns", "Wir treffen uns"]
+      },
+      "explanation": {
+        "en": "Suggests a time or a place to meet. Let’s + base verb means you and me together.",
+        "fr": "Pour proposer une heure ou un lieu de rendez-vous. Let’s + base verbale : toi et moi ensemble.",
+        "de": "Schlägt Zeit oder Ort für ein Treffen vor. Let’s + Grundform: du und ich zusammen."
+      },
+      "example": {
+        "text": "Let’s meet outside the cinema.",
+        "translation": {
+          "fr": "Retrouvons-nous devant le cinéma.",
+          "de": "Treffen wir uns vor dem Kino."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "expensive",
+      "term": "expensive",
+      "teachingForm": "expensive",
+      "translations": { "fr": ["cher"], "de": ["teuer"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: it costs a lot of money.",
+        "fr": "Adjectif : cela coûte beaucoup d’argent.",
+        "de": "Adjektiv: Es kostet viel Geld."
+      },
+      "example": {
+        "text": "This restaurant is very expensive.",
+        "translation": {
+          "fr": "Ce restaurant est très cher.",
+          "de": "Dieses Restaurant ist sehr teuer."
+        }
+      }
+    },
+    {
+      "id": "crowded",
+      "term": "crowded",
+      "teachingForm": "crowded",
+      "translations": { "fr": ["bondé"], "de": ["überfüllt"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: there are too many people in a place.",
+        "fr": "Adjectif : il y a trop de monde dans un lieu.",
+        "de": "Adjektiv: An einem Ort sind zu viele Menschen."
+      },
+      "example": {
+        "text": "The beach is crowded today.",
+        "translation": {
+          "fr": "La plage est bondée aujourd’hui.",
+          "de": "Der Strand ist heute überfüllt."
+        }
+      }
+    },
+    {
+      "id": "boring",
+      "term": "boring",
+      "teachingForm": "boring",
+      "translations": { "fr": ["ennuyeux"], "de": ["langweilig"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: not interesting. The film is boring; I am bored.",
+        "fr": "Adjectif : pas intéressant. The film is boring, mais I am bored (je m’ennuie).",
+        "de": "Adjektiv: nicht interessant. The film is boring, aber I am bored (mir ist langweilig)."
+      },
+      "example": {
+        "text": "The film was boring, so we went home.",
+        "translation": {
+          "fr": "Le film était ennuyeux, alors nous sommes rentrés.",
+          "de": "Der Film war langweilig, also sind wir nach Hause gegangen."
+        }
+      }
+    },
+    {
+      "id": "free",
+      "term": "free",
+      "teachingForm": "free",
+      "translations": { "fr": ["gratuit"], "de": ["kostenlos", "gratis"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: here, you do not have to pay.",
+        "fr": "Adjectif : ici, on ne paie pas.",
+        "de": "Adjektiv: Hier heißt es, dass man nichts bezahlt."
+      },
+      "example": {
+        "text": "The museum is free on Sundays.",
+        "translation": {
+          "fr": "Le musée est gratuit le dimanche.",
+          "de": "Das Museum ist sonntags kostenlos."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

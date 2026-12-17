@@ -256,7 +256,7 @@ avant que l'app soit utilisable.
 | ------------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
 | `content/items/*.json`                | `QuestionBank`, retrouvées par `sourceId`                                  | les questions écrites                                                    |
 | `content/outlines/*.json`             | `Lesson`, une ligne par entrée                                             | 3 990, chaque entrée, écrite ou non                                      |
-| `content/briefs/`, `content/lessons/` | `Lesson.brief`, `Lesson.content`, le titre et le résumé, et `ready = true` | 432 leçons prêtes, les 24 premières de chaque langue et de chaque niveau |
+| `content/briefs/`, `content/lessons/` | `Lesson.brief`, `Lesson.content`, le titre et le résumé, et `ready = true` | 504 leçons prêtes, les 36 premières de chaque niveau d'anglais, les 24 premières de chaque niveau de français et d'allemand |
 
 `ready` est recalculé à chaque lancement à partir des fichiers seulement : une leçon dont les fichiers existent et passent
 `validateLesson` est prête, toutes les autres lignes ne le sont pas, et seules les leçons prêtes peuvent être proposées ou
