@@ -374,7 +374,7 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-  PR["A PR"] --> M["3 browsers x 2 parts = 6 jobs"]
+  PR["A PR"] --> M["3 browsers x 2 parts, + 1 on Chromium = 7 jobs"]
   M --> S1["Start the real site (production)"]
   S1 --> S2["Check that Caddy answers"]
   S2 --> S3["Create the tables and fill the database (seed)"]
@@ -382,7 +382,7 @@ flowchart LR
   S4 --> G["One last job: is everything green?"]
 ```
 
-The tests are split into two parts to go faster: `lesson.spec.ts` on its own (it is very long), and everything else. `roadmap.spec.ts` is in "everything else".
+The tests are split into parts to go faster: the specs that play lessons (`roadmap.spec.ts` is one of them), and everything else. On Chromium, a third part plays every French A1 lesson.
 
 ## 5. A concrete step-by-step example
 

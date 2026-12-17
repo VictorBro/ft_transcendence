@@ -26,17 +26,27 @@ env_args=()
 # The GITHUB_ ones place failure annotations on repo paths and link the report.
 for name in CI GITHUB_ACTIONS GITHUB_WORKSPACE GITHUB_SERVER_URL GITHUB_REPOSITORY GITHUB_SHA GITHUB_RUN_ID \
   E2E_BASE_URL E2E_PART E2E_RESTART \
-  SIGNUP_LIMIT_PER_MINUTE LOGIN_LIMIT_PER_MINUTE \
+  SIGNUP_LIMIT_PER_MINUTE LOGIN_LIMIT_PER_MINUTE LLM_DISCUSSION_GLOBAL_PER_MINUTE \
   COMPOSE_FILE COMPOSE_PROJECT_NAME SESSION_SECRET GRAFANA_ADMIN_PASSWORD GRAFANA_SECRET_KEY; do
   # An unset one stays unset: docker passes only what this shell has.
   env_args+=(-e "$name")
 done
 
+# The restart spec restarts a container, which adds and removes an interface on
+# the host. Chromium sees that and drops its open requests
+# (net::ERR_NETWORK_CHANGED), and the page shows its error screen. Inside
+# Caddy's network it sees no change, and https://localhost is Caddy itself.
+network=host
+if [ -n "${E2E_RESTART:-}" ]; then
+  caddy=$(docker compose ps -q caddy)
+  network="container:${caddy:?caddy is not running: start the stack first}"
+fi
+
 # The runner's user, so the report and the results stay the runner's files;
 # HOME is set since that user has none in the image. The runner's /tmp, as
 # when Playwright ran on the runner: the signup budget's log there spans the
 # suite and the restart run.
-exec docker run --rm --init --ipc=host --network host \
+exec docker run --rm --init --ipc=host --network "$network" \
   --user "$(id -u):$(id -g)" --group-add "$(stat -c %g "$socket")" \
   -v /tmp:/tmp -e HOME=/tmp "${env_args[@]}" \
   -v "$node_home:$node_home:ro" \

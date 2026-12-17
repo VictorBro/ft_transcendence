@@ -11,13 +11,12 @@ name: e2e
 #                 render real content, measured against a character floor.
 #
 # Every spec runs on Chromium, Firefox and WebKit (the additional browsers
-# minor), each browser as two jobs with a stack each: lesson.spec.ts alone is
-# about half of the suite's time, so it is one part and every other spec the
-# other (E2E_PART, see e2e/playwright.config.ts). Playwright's own --shard cuts
-# by test count in file order, which put nearly every slow test in one half.
-# The suite waits on POST /auth/signup, limited to 20 a minute per address, and
-# each stack keeps its own count (e2e/support/signup-budget.ts). The gate at the
-# end carries the check the ruleset requires.
+# minor), in parts with a job and a stack each: the specs that play lessons, and
+# the rest (E2E_PART, see e2e/playwright.config.ts). Chromium has a third part,
+# the tests that play every French A1 lesson, which the other engines skip.
+# Playwright's own --shard cuts by test count in file order, which put nearly
+# every slow test in one half. The gate at the end carries the check the ruleset
+# requires.
 # See ci.yml: once per PR, once when the squash merge lands on main.
 on:
   push:
@@ -42,6 +41,9 @@ jobs:
       matrix:
         browser: [chromium, firefox, webkit]
         part: [lesson, rest]
+        include:
+          - browser: chromium
+            part: content
 
     env:
       COMPOSE: docker compose -f compose.yml -f compose.prod.yml
@@ -53,9 +55,22 @@ jobs:
       # into .env locally; CI has no .env. The suite logs in with the password.
       GRAFANA_ADMIN_PASSWORD: ci-only-grafana-admin-password
       GRAFANA_SECRET_KEY: ci-only-grafana-secret-key
+      # Read by the api and by the suite. Every browser of a job is one address
+      # and each test plays at machine speed, so on the defaults the suite spent
+      # most of its time waiting for the next minute, and a test that ran out
+      # got the error screen. The limits have their own tests in apps/api. The
+      # learner's tutor limit keeps its default: discussion.spec.ts reaches it.
+      RATE_LIMIT_PER_MINUTE: "100000"
+      SIGNUP_LIMIT_PER_MINUTE: "100000"
+      LOGIN_LIMIT_PER_MINUTE: "100000"
+      SPEECH_LIMIT_PER_MINUTE: "100000"
+      LLM_DISCUSSION_GLOBAL_PER_MINUTE: "100000"
       E2E_PART: ${{ matrix.part }}
-      # The checks of the stack itself run in one job, not six: the stack is
-      # the same in every job, only the browser and the specs differ.
+      # Only `rest` opens Grafana (monitoring.spec.ts). The other parts start
+      # caddy and what it depends on: web, api, db and redis. Empty is all.
+      SERVICES: ${{ matrix.part != 'rest' && 'caddy' || '' }}
+      # The checks of the stack itself run in one job, not in each: the stack is
+      # the same in every `rest` job, only the browser differs.
       STACK_CHECKS: ${{ matrix.browser == 'chromium' && matrix.part == 'rest' }}
 
     steps:
@@ -66,17 +81,31 @@ jobs:
       # Playwright runs in its own image, which carries the browsers and their
       # system packages: nothing comes from the runner's apt mirror, which some
       # days took 20 minutes for WebKit's (scripts/playwright-in-image.sh).
-      # Pulled before the stack comes up, so no container idles meanwhile;
-      # --version also proves the image runs the mounted node_modules.
-      - name: Pull the Playwright image
-        run: ./scripts/playwright-in-image.sh --version
-
+      # Pulled while the stack builds; --version also proves the image runs the
+      # mounted node_modules.
+      #
       # No .env file. Every value in compose.yml is ${VAR:-default} except
-      # SESSION_SECRET and the Grafana keys, supplied above, so the stack comes
-      # up with the committed defaults, which is what an evaluator gets on a
-      # fresh clone via `make`.
-      - name: Start the production stack
-        run: $COMPOSE up -d --build --wait --wait-timeout 300
+      # SESSION_SECRET and the Grafana keys, supplied above, so but for the rate
+      # limits the stack comes up with the committed defaults, which is what
+      # an evaluator gets on a fresh clone via `make`.
+      #
+      # One more try when the start fails: the runner sometimes holds port 443
+      # for a moment, or --wait gives up on containers that are all healthy. The
+      # state it failed in is printed first. A stack that is really broken fails
+      # the second try too.
+      - name: Start the production stack and pull the Playwright image
+        run: |
+          ./scripts/playwright-in-image.sh --version &
+          pull=$!
+          # Unquoted: no service named is every service.
+          up() { $COMPOSE up -d --build --wait --wait-timeout 300 $SERVICES; }
+          if ! up; then
+            echo "::warning::The stack did not start, trying once more"
+            $COMPOSE ps -a
+            sudo ss -ltnp 'sport = :80 or sport = :443'
+            up
+          fi
+          wait "$pull"
 
       # --wait only proves the containers report healthy. This proves Caddy is
       # routing to them, which is a different failure and a much clearer one to

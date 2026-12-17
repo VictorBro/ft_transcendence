@@ -78,15 +78,19 @@ The test container joins the runner's network, so `127.0.0.1` reaches the servic
 ## e2e.yml
 
 Matrix: `browser: [chromium, firefox, webkit]` x `part: [lesson, rest]`, `fail-fast: false`, 20
-minutes per job. `lesson` runs `lesson.spec.ts` alone (about half the suite's time), `rest` runs
-every other spec (`E2E_PART` in [playwright.config.ts](../../../../e2e/playwright.config.ts)).
+minutes per job. `lesson` runs the specs that play lessons, `rest` every other spec, and
+`content`, on Chromium only, every French A1 lesson (`E2E_PART` in
+[playwright.config.ts](../../../../e2e/playwright.config.ts)). The API's rate limits are raised, so
+no test waits for the next minute.
 
 The steps of one job:
 
-1. **Pull the Playwright image**: `./scripts/playwright-in-image.sh --version`. The image is
-   `mcr.microsoft.com/playwright:v<version>-noble`, the version read from `e2e/package.json`.
+1. **Pull the Playwright image**, while step 2 builds: `./scripts/playwright-in-image.sh --version`.
+   The image is `mcr.microsoft.com/playwright:v<version>-noble`, the version read from
+   `e2e/package.json`.
 2. **Start the production stack**: `$COMPOSE up -d --build --wait --wait-timeout 300`, with
-   `COMPOSE: docker compose -f compose.yml -f compose.prod.yml`. No `.env`: only `SESSION_SECRET`
+   `COMPOSE: docker compose -f compose.yml -f compose.prod.yml`, tried once more if it fails.
+   `lesson` and `content` start `caddy` and what it needs, not the monitoring. No `.env`: only `SESSION_SECRET`
    and the two Grafana keys are set, as `ci-only-...` values.
 3. **Wait for the proxy**: `curl` on `https://localhost/healthz`, up to 30 tries, 2 s apart.
 4. **Apply migrations**: `make db-ready` (migrate, then seed, from the tooling image built locally).
