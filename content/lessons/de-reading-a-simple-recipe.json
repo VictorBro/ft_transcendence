@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-simple-recipe",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein einfaches Rezept lesen",
+  "objective": {
+    "en": "Read a short recipe, find the ingredients with their amounts and understand the steps in the right order.",
+    "fr": "Lire une courte recette, trouver les ingrédients avec leurs quantités et comprendre les étapes dans le bon ordre.",
+    "de": "Ein kurzes Rezept lesen, die Zutaten mit Mengen finden und die Schritte in der richtigen Reihenfolge verstehen."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T10:17:11.565Z",
+    "inputHashes": {
+      "outline": "d0238d25cfb06f28e02672b5a3a266a9993740f01fd1a211f15b90b2afce5bc9",
+      "brief": "0e79beb8f798450c77e732233df21e2a2af7ac07c1e80515d8bfaa640dfc2d09"
+    }
+  },
+  "kind": "reading",
+  "theme": "food_and_drink",
+  "genre": "recipe",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Einfache Tomatensuppe",
+      "meta": ["Für 4 Personen", "Zeit: 25 Minuten", "Schwierigkeit: leicht"],
+      "paragraphs": [
+        "Diese Suppe ist leicht und schnell. Du brauchst nur einen Topf und ein Messer.",
+        "Zutaten:\n500 g Tomaten\n2 Zwiebeln\n2 Karotten\n1 Esslöffel Öl\n0,5 Liter Wasser\netwas Salz",
+        "Zuerst die Zwiebeln, die Karotten und die Tomaten in kleine Stücke schneiden.",
+        "Danach alles mit dem Öl und dem Wasser in einen großen Topf geben. Alles 10 Minuten kochen.",
+        "Zum Schluss die Suppe mit Salz würzen.",
+        "Tipp: Dazu schmeckt Brot mit Butter. Die Suppe ist auch am nächsten Tag noch lecker."
+      ],
+      "highlights": [
+        { "keywordId": "zutaten", "text": "Zutaten" },
+        { "keywordId": "zuerst", "text": "Zuerst" },
+        { "keywordId": "schneiden", "text": "schneiden" },
+        { "keywordId": "danach", "text": "Danach" },
+        { "keywordId": "kochen", "text": "kochen" },
+        { "keywordId": "wuerzen", "text": "würzen" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Nudeln mit Käse",
+      "meta": ["Für 2 Personen"],
+      "paragraphs": [
+        "Zutaten:\n200 g Nudeln\n100 g Käse\n1 Esslöffel Butter\n2 Liter Wasser\netwas Salz",
+        "Zuerst das Wasser mit Salz in einem Topf kochen. Danach die Nudeln 8 Minuten kochen.",
+        "Zum Schluss den Käse schneiden und mit der Butter zu den Nudeln geben. Fertig!"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["zutaten", "schneiden", "kochen", "wuerzen", "zuerst", "danach"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["zutaten", "schneiden", "kochen", "wuerzen", "zuerst", "danach"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 85,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 65
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "Was für ein Text ist das?",
+              "options": [
+                { "optionId": "o1", "text": "Eine Speisekarte" },
+                { "optionId": "o2", "text": "Ein Rezept" },
+                { "optionId": "o3", "text": "Eine Einkaufsliste" },
+                { "optionId": "o4", "text": "Eine E-Mail" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "It is a recipe: it has a list of ingredients (Zutaten) with amounts, and steps to follow.",
+                "fr": "C’est une recette : elle contient une liste d’ingrédients (Zutaten) avec des quantités et des étapes à suivre.",
+                "de": "Das ist ein Rezept: Es hat eine Liste mit Zutaten und Mengen und Schritte, die man nacheinander macht."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-tomaten",
+              "question": "Wie viel Gramm Tomaten braucht man?",
+              "options": [
+                { "optionId": "o1", "text": "100 Gramm" },
+                { "optionId": "o2", "text": "250 Gramm" },
+                { "optionId": "o3", "text": "500 Gramm" },
+                { "optionId": "o4", "text": "1 Kilo" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The list says 500 g Tomaten.",
+                "fr": "La liste indique 500 g Tomaten.",
+                "de": "In der Liste steht 500 g Tomaten."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-wasser",
+              "question": "Wie viel Wasser braucht man?",
+              "options": [
+                { "optionId": "o1", "text": "0,5 Liter" },
+                { "optionId": "o2", "text": "1 Liter" },
+                { "optionId": "o3", "text": "2 Liter" },
+                { "optionId": "o4", "text": "5 Liter" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The list says 0,5 Liter Wasser: half a litre.",
+                "fr": "La liste indique 0,5 Liter Wasser : un demi-litre.",
+                "de": "In der Liste steht 0,5 Liter Wasser, also einen halben Liter."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-kochen",
+              "question": "Wie lange muss alles kochen?",
+              "options": [
+                { "optionId": "o1", "text": "5 Minuten" },
+                { "optionId": "o2", "text": "10 Minuten" },
+                { "optionId": "o3", "text": "25 Minuten" },
+                { "optionId": "o4", "text": "30 Minuten" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Alles 10 Minuten kochen. The 25 minutes under the title are the time for the whole recipe.",
+                "fr": "Alles 10 Minuten kochen. Les 25 minutes sous le titre sont la durée de toute la recette.",
+                "de": "Alles 10 Minuten kochen. Die 25 Minuten unter dem Titel sind die Zeit für das ganze Rezept."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-salz",
+              "statement": "Man würzt die Suppe am Anfang mit Salz.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the text says Zum Schluss die Suppe mit Salz würzen. The salt comes at the end.",
+                "fr": "Faux : le texte dit Zum Schluss die Suppe mit Salz würzen. Le sel vient à la fin.",
+                "de": "Falsch: Im Text steht Zum Schluss die Suppe mit Salz würzen. Das Salz kommt am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the steps of the recipe in order, from first to last.",
+            "fr": "Remets les étapes de la recette dans l’ordre, de la première à la dernière.",
+            "de": "Bring die Schritte des Rezepts in die Reihenfolge, vom ersten bis zum letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Man kocht alles 10 Minuten." },
+                { "pieceId": "p1", "text": "Man schneidet Zwiebeln, Karotten und Tomaten." },
+                { "pieceId": "p4", "text": "Man würzt die Suppe mit Salz." },
+                { "pieceId": "p2", "text": "Man gibt alles in einen Topf." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "First the vegetables are cut (Zuerst … schneiden), then everything goes into the pot (Danach … geben) and cooks for 10 minutes. The salt comes last (Zum Schluss … würzen).",
+                "fr": "D’abord on coupe les légumes (Zuerst … schneiden), puis tout va dans la casserole (Danach … geben) et cuit 10 minutes. Le sel vient en dernier (Zum Schluss … würzen).",
+                "de": "Zuerst schneidet man das Gemüse (Zuerst … schneiden), danach kommt alles in den Topf (Danach … geben) und kocht 10 Minuten. Das Salz kommt zum Schluss (Zum Schluss … würzen)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 133,
+          "timeLimitS": 200,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-kaese",
+              "question": "Wie viel Käse braucht man?",
+              "options": [
+                { "optionId": "o1", "text": "50 g" },
+                { "optionId": "o2", "text": "100 g" },
+                { "optionId": "o3", "text": "200 g" },
+                { "optionId": "o4", "text": "250 g" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The list says 100 g Käse. 200 g is the amount of pasta (Nudeln).",
+                "fr": "La liste indique 100 g Käse. 200 g, c’est la quantité de pâtes (Nudeln).",
+                "de": "In der Liste steht 100 g Käse. 200 g ist die Menge an Nudeln."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-personen",
+              "question": "Für wie viele Personen ist das Rezept?",
+              "options": [
+                { "optionId": "o1", "text": "Für eine Person" },
+                { "optionId": "o2", "text": "Für zwei Personen" },
+                { "optionId": "o3", "text": "Für vier Personen" },
+                { "optionId": "o4", "text": "Für sechs Personen" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Under the title it says Für 2 Personen.",
+                "fr": "Sous le titre, il est écrit Für 2 Personen.",
+                "de": "Unter dem Titel steht Für 2 Personen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-zuerst",
+              "question": "Was macht man zuerst?",
+              "options": [
+                { "optionId": "o1", "text": "Man schneidet den Käse." },
+                { "optionId": "o2", "text": "Man kocht das Wasser mit Salz." },
+                { "optionId": "o3", "text": "Man kocht die Nudeln." },
+                { "optionId": "o4", "text": "Man gibt die Butter zu den Nudeln." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The first step is Zuerst das Wasser mit Salz in einem Topf kochen.",
+                "fr": "La première étape est Zuerst das Wasser mit Salz in einem Topf kochen.",
+                "de": "Der erste Schritt ist Zuerst das Wasser mit Salz in einem Topf kochen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-minuten",
+              "statement": "Die Nudeln kochen 10 Minuten.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the text says Die Nudeln 8 Minuten kochen.",
+                "fr": "Faux : le texte dit Die Nudeln 8 Minuten kochen.",
+                "de": "Falsch: Im Text steht Die Nudeln 8 Minuten kochen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-schluss",
+              "statement": "Zum Schluss schneidet man den Käse.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Zum Schluss den Käse schneiden und mit der Butter zu den Nudeln geben.",
+                "fr": "Vrai : Zum Schluss den Käse schneiden und mit der Butter zu den Nudeln geben.",
+                "de": "Richtig: Zum Schluss den Käse schneiden und mit der Butter zu den Nudeln geben."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
