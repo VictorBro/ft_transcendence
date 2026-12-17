@@ -22,24 +22,28 @@ const baseURL = process.env.E2E_BASE_URL ?? 'https://localhost';
 // playwright).
 const restartRun = Boolean(process.env.E2E_RESTART);
 
-// CI runs each browser as two jobs, one per part (see the e2e workflow):
-// lesson.spec.ts alone takes about half of the suite's time, so it is one part
-// and every other spec the other. A new spec lands in `rest` without anyone
-// listing it. Unset, everything runs.
+// CI runs each browser in parts, a job each (see the e2e workflow), cut so the
+// jobs take about the same time:
+//   lesson   the specs that play lessons in the browser;
+//   rest     every other spec: a new one lands here without anyone listing it;
+//   content  the @content tests, which play every French A1 lesson. Chromium
+//            only: the other engines skip them, so they have no such job.
+// Unset, everything runs.
+const PARTS = ['lesson', 'rest', 'content'];
 const part = process.env.E2E_PART;
-if (part !== undefined && part !== 'lesson' && part !== 'rest') {
-  throw new Error(`E2E_PART must be lesson or rest, not ${part}`);
+if (part !== undefined && !PARTS.includes(part)) {
+  throw new Error(`E2E_PART must be one of ${PARTS.join(', ')}, not ${part}`);
 }
-const LESSON_SPEC = '**/lesson.spec.ts';
+const LESSON_SPECS = ['**/lesson.spec.ts', '**/lesson-regressions.spec.ts', '**/roadmap.spec.ts'];
 
 export default defineConfig({
   testDir: './tests',
   outputDir: './test-results',
-  ...(part === 'lesson' ? { testMatch: LESSON_SPEC } : {}),
-  ...(part === 'rest' ? { testIgnore: LESSON_SPEC } : {}),
+  ...(part === 'lesson' ? { testMatch: LESSON_SPECS } : {}),
+  ...(part === 'rest' ? { testIgnore: LESSON_SPECS } : {}),
   fullyParallel: true,
-  grep: restartRun ? /@restart/ : undefined,
-  grepInvert: restartRun ? undefined : /@restart/,
+  grep: restartRun ? /@restart/ : part === 'content' ? /@content/ : undefined,
+  grepInvert: restartRun ? undefined : part === 'lesson' ? /@restart|@content/ : /@restart/,
 
   // A .only left in a spec silently narrows the suite to one test and the gate
   // still reports green.
@@ -51,8 +55,9 @@ export default defineConfig({
   retries: 0,
   // Each worker launches a browser beside the compose stack. Four Firefox
   // workers can saturate a local runner and time out even closing a context.
-  // Use the same concurrency locally as in CI; --workers can override it.
-  workers: restartRun ? 1 : 2,
+  // A CI job has the runner's four CPUs to itself and holds three; --workers
+  // overrides both.
+  workers: restartRun ? 1 : process.env.CI ? 3 : 2,
 
   reporter: process.env.CI
     ? [['github'], ['html', { open: 'never', outputFolder: 'playwright-report' }]]

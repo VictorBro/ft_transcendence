@@ -229,12 +229,14 @@ export function Discussion({
   const growth = `${shown.length}:${asking?.answer.length ?? 0}:${asking?.error ?? ''}`;
 
   // An answer over, done, stopped or cut: its text as the page shows it, once.
+  // Not while streaming: React may run the effect of an earlier piece late,
+  // after speak is set, and the page does not show the whole answer yet.
   useEffect(() => {
-    if (!speak.current) return;
+    if (streaming || !speak.current) return;
     speak.current = false;
     const answers = section.current?.querySelectorAll('[data-turn="assistant"]');
     setSpoken(answers?.[answers.length - 1]?.textContent ?? '');
-  }, [turns, asking]);
+  }, [turns, asking, streaming]);
 
   // Stop gone while it had the keyboard's focus: the box takes it, not the page.
   useLayoutEffect(() => {

@@ -10,7 +10,7 @@ import { join } from 'node:path';
  * POST /auth/signup and POST /auth/login are limited per client address
  * (@ThrottleByIp on AuthController). SIGNUPS and LOGINS below read the same
  * variables with the same defaults as apps/api/src/throttler/rate-limits.ts:
- * make passes the .env values, and CI runs the defaults on both sides.
+ * make passes the .env values, and CI sets both sides so high that nothing waits.
  * Every browser in the run reaches Caddy from the same address, so all workers
  * share each budget, and a run needs more accounts than the signup one holds.
  * Rather than let the workers race into a 429, each request first books a send

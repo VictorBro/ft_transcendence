@@ -180,12 +180,17 @@ const pageFor = async (
 
 /**
  * Calls a test on the onboarded account may make to each route the budget
- * below watches. GET /api/courses: its own, and one per render of a dashboard
- * page, which reads the courses for the nav (measured at 6 at most over a full
- * Chromium run). GET /api/courses/:lang/lessons: one per render of the all
- * lessons page and per readPage of lessons.spec.ts. The rest is margin.
+ * below watches, with a margin. GET /api/courses: its own, and one per render
+ * of a dashboard page, which reads the courses for the nav (measured at 6 at
+ * most over a full Chromium run). GET /api/courses/:lang/lessons: four per
+ * render of the all lessons page (the list, the level, coming soon, to
+ * resume), and one per readPage of lessons.spec.ts: a test that changes the
+ * view eight times makes over thirty.
  */
-const READS_PER_TEST = 20;
+const READS_PER_TEST = {
+  '/api/courses': 20,
+  [`/api/courses/${ONBOARDED_COURSE.lang}/lessons`]: 50,
+};
 
 /**
  * Waits for the next rate-limit window when the onboarded account has too few
@@ -201,14 +206,13 @@ const READS_PER_TEST = 20;
  * answer, renders included, so this reads it rather than counting.
  */
 const waitForReadBudget = async (page: Page, testInfo: TestInfo): Promise<void> => {
-  const routes = ['/api/courses', `/api/courses/${ONBOARDED_COURSE.lang}/lessons`];
   const waits = await Promise.all(
-    routes.map(async (route) => {
+    Object.entries(READS_PER_TEST).map(async ([route, reads]) => {
       const response = await page.request.get(route);
       const headers = response.headers();
       return response.status() === 429
         ? Number(headers['retry-after'] ?? 60)
-        : Number(headers['x-ratelimit-remaining']) < READS_PER_TEST
+        : Number(headers['x-ratelimit-remaining']) < reads
           ? Number(headers['x-ratelimit-reset'])
           : 0;
     }),

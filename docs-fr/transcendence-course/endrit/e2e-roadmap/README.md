@@ -374,7 +374,7 @@ La **CI** (intégration continue) lance les tests automatiquement à chaque PR.
 
 ```mermaid
 flowchart LR
-  PR["Une PR"] --> M["3 navigateurs x 2 parties = 6 jobs"]
+  PR["Une PR"] --> M["3 navigateurs x 2 parties, + 1 sur Chromium, + 1 sur WebKit = 8 jobs"]
   M --> S1["Démarrer le vrai site (production)"]
   S1 --> S2["Vérifier que Caddy répond"]
   S2 --> S3["Créer les tables et remplir la base (seed)"]
@@ -382,7 +382,7 @@ flowchart LR
   S4 --> G["Un dernier job : tout est vert ?"]
 ```
 
-Les tests sont coupés en deux parties pour aller plus vite : `lesson.spec.ts` seul (il est très long), et tout le reste. `roadmap.spec.ts` est dans « le reste ».
+Les tests sont coupés en parties pour aller plus vite : les specs qui jouent des leçons (`roadmap.spec.ts` en fait partie), et tout le reste. Sur Chromium, une troisième partie joue toutes les leçons de français A1, et « le reste » est coupé en deux sur WebKit, le plus lent.
 
 ## 5. Un exemple concret pas à pas
 

@@ -5,9 +5,10 @@ import { expect, levelChoice, ONBOARDED_COURSE, placeCourse, test } from '../sup
 
 /**
  * The level complete card of the course home (#86), apart from today.spec.ts:
- * this one test takes about two minutes, nearly all of it waiting out the
- * API's rate limit. Its own file sorts mid-suite, so the tests after it run
- * beside it instead of the run ending on it alone.
+ * on the default rate limit this one test takes minutes, nearly all of it
+ * waiting for the next window. Its own file sorts mid-suite, so the tests after
+ * it run beside it instead of the run ending on it alone. CI raises the limit
+ * (see the e2e workflow), and it takes seconds.
  */
 
 interface Card {
@@ -36,8 +37,8 @@ test('the level complete card starts the next level', async ({
   browserName,
 }) => {
   // Some six hundred pages through the API (24 ready A1 lessons), which
-  // allows a learner 100 requests a minute: minutes of waiting, and no
-  // engine in the path.
+  // allows a learner 100 requests a minute by default: minutes of waiting, and
+  // no engine in the path.
   test.skip(
     browserName !== 'chromium',
     'API play: the engine adds nothing, the rate limit minutes',
