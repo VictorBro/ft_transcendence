@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-ordinal-numbers",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Premier, deuxième, dernier",
+  "objective": {
+    "en": "Say a rank or a floor with ordinal numbers: premier, deuxième, vingt et unième, dernier, and make them agree correctly.",
+    "fr": "Dire un rang ou un étage avec les nombres ordinaux : premier, deuxième, vingt et unième, dernier, et les accorder correctement.",
+    "de": "Einen Rang oder ein Stockwerk mit Ordnungszahlen nennen: premier, deuxième, vingt et unième, dernier, und sie richtig angleichen."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T22:59:39.193Z",
+    "inputHashes": { "outline": "faa9e68843c9070cefe3c16d3964afbca5f8ed28c1d3c358e1d3229ffa0d1fea" }
+  },
+  "kind": "grammar",
+  "topic": "nouns_and_determiners",
+  "scopeBoundaries": {
+    "en": "Covers ordinal numbers from premier to vingt et unième and dernier, their agreement, and their use for floors and ranks. Excludes dates, fractions and the form second/seconde.",
+    "fr": "Couvre les nombres ordinaux de premier à vingt et unième et dernier, leur accord et leur emploi pour les étages et les rangs. Exclut les dates, les fractions et la forme second/seconde.",
+    "de": "Behandelt die Ordnungszahlen von premier bis vingt et unième sowie dernier, ihre Angleichung und ihre Verwendung für Stockwerke und Ränge. Ausgeschlossen sind Datumsangaben, Brüche und die Form second/seconde."
+  },
+  "prerequisites": [
+    {
+      "en": "Numbers from 0 to 100",
+      "fr": "Les nombres de 0 à 100",
+      "de": "Die Zahlen von 0 bis 100"
+    },
+    {
+      "en": "Definite articles le, la, l', les",
+      "fr": "Les articles le, la, l', les",
+      "de": "Die bestimmten Artikel le, la, l', les"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-ieme",
+      "summary": {
+        "en": "Ordinal numbers are formed with the number + -ième, with a few spelling changes (quatrième, cinquième, neuvième, vingt et unième); 1 is premier.",
+        "fr": "On forme l’ordinal avec le nombre + -ième, avec quelques changements d’orthographe (quatrième, cinquième, neuvième, vingt et unième) ; 1 se dit premier.",
+        "de": "Ordnungszahlen bildet man mit Zahl + -ième, mit einigen Schreibänderungen (quatrième, cinquième, neuvième, vingt et unième); 1 heißt premier."
+      }
+    },
+    {
+      "id": "rule-agreement",
+      "summary": {
+        "en": "Premier and dernier agree with the noun; ordinals in -ième keep one form for both genders and take -s in the plural.",
+        "fr": "Premier et dernier s’accordent avec le nom ; les ordinaux en -ième ont une seule forme pour les deux genres et prennent -s au pluriel.",
+        "de": "Premier und dernier richten sich nach dem Nomen; Ordnungszahlen auf -ième haben für beide Genera eine Form und nehmen im Plural ein -s."
+      }
+    },
+    {
+      "id": "rule-usage",
+      "summary": {
+        "en": "Say a floor with au + ordinal + étage (the rez-de-chaussée is the ground floor), and a rank with the ordinal: arrivé deuxième, la dixième fois.",
+        "fr": "On dit l’étage avec au + ordinal + étage (le rez-de-chaussée est le niveau de la rue) et le rang avec l’ordinal : arrivé deuxième, la dixième fois.",
+        "de": "Das Stockwerk nennt man mit au + Ordnungszahl + étage (das rez-de-chaussée ist das Erdgeschoss), den Rang mit der Ordnungszahl: arrivé deuxième, la dixième fois."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-forms",
+      "title": {
+        "en": "Forming ordinal numbers",
+        "fr": "Former les nombres ordinaux",
+        "de": "Ordnungszahlen bilden"
+      },
+      "ruleIds": ["rule-ieme"],
+      "explanationPlan": {
+        "en": "Show how to form an ordinal: number + -ième (deuxième, troisième, sixième, vingtième). Then the spelling changes: quatrième and onzième lose the e, cinquième takes a u, neuvième has a v, vingt et unième changes the last word. For 1, say premier or première.",
+        "fr": "Montrer comment former un ordinal : nombre + -ième (deuxième, troisième, sixième, vingtième). Puis les changements d’orthographe : quatrième et onzième perdent le e, cinquième prend un u, neuvième prend un v, vingt et unième change le dernier mot. Pour 1, on dit premier ou première.",
+        "de": "Zeigen, wie man eine Ordnungszahl bildet: Zahl + -ième (deuxième, troisième, sixième, vingtième). Dann die Schreibänderungen: quatrième und onzième verlieren das e, cinquième bekommt ein u, neuvième ein v, bei vingt et unième ändert sich das letzte Wort. Für 1 sagt man premier oder première."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "J'habite au cinquième étage.",
+          "translation": { "en": "I live on the fifth floor.", "de": "Ich wohne im fünften Stock." }
+        },
+        {
+          "text": "Lyon est la troisième ville de France.",
+          "translation": {
+            "en": "Lyon is the third largest city in France.",
+            "de": "Lyon ist die drittgrößte Stadt Frankreichs."
+          }
+        },
+        {
+          "text": "Elle fête son vingt et unième anniversaire.",
+          "translation": {
+            "en": "She is celebrating her twenty-first birthday.",
+            "de": "Sie feiert ihren einundzwanzigsten Geburtstag."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not say neufième or quatreième: neuf becomes neuvième and quatre becomes quatrième.",
+          "fr": "Ne dis pas « neufième » ni « quatreième » : neuf devient neuvième et quatre devient quatrième.",
+          "de": "Sag nicht „neufième“ oder „quatreième“: neuf wird zu neuvième und quatre zu quatrième."
+        },
+        {
+          "en": "For 1, do not say un étage: say premier étage.",
+          "fr": "Pour 1, ne dis pas « un étage » : dis premier étage.",
+          "de": "Für 1 sagt man nicht „un étage“, sondern premier étage."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-f-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-ieme"],
+          "estimatedDurationS": 30
+        },
+        {
+          "id": "ex-f-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-ieme"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-f-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-ieme"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-agreement",
+      "title": {
+        "en": "Agreement: premier, dernier and -ième",
+        "fr": "L’accord : premier, dernier et -ième",
+        "de": "Angleichung: premier, dernier und -ième"
+      },
+      "ruleIds": ["rule-agreement"],
+      "explanationPlan": {
+        "en": "Show that premier and dernier agree with the noun (le premier étage, la première porte, le dernier jour, la dernière page), that ordinals in -ième have a single form for both genders, and that all of them take an s in the plural. The ordinal comes before the noun.",
+        "fr": "Montrer que premier et dernier s’accordent avec le nom (le premier étage, la première porte, le dernier jour, la dernière page), que les ordinaux en -ième ont une seule forme pour les deux genres et que tous prennent un s au pluriel. L’ordinal se place avant le nom.",
+        "de": "Zeigen, dass premier und dernier sich nach dem Nomen richten (le premier étage, la première porte, le dernier jour, la dernière page), dass Ordnungszahlen auf -ième für beide Genera eine Form haben und dass alle im Plural ein s bekommen. Die Ordnungszahl steht vor dem Nomen."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "Elle habite au premier étage.",
+          "translation": {
+            "en": "She lives on the first floor.",
+            "de": "Sie wohnt im ersten Stock."
+          }
+        },
+        {
+          "text": "Ma chambre est la dernière porte à droite.",
+          "translation": {
+            "en": "My room is the last door on the right.",
+            "de": "Mein Zimmer ist die letzte Tür rechts."
+          }
+        },
+        {
+          "text": "Ce sont mes premières vacances ici.",
+          "translation": {
+            "en": "These are my first holidays here.",
+            "de": "Das sind meine ersten Ferien hier."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not say la premier porte: the feminine of premier is première.",
+          "fr": "Ne dis pas « la premier porte » : le féminin de premier est première.",
+          "de": "Sag nicht „la premier porte“: Das Femininum von premier ist première."
+        },
+        {
+          "en": "Deuxième, troisième and the other ordinals in -ième do not change in the feminine.",
+          "fr": "Deuxième, troisième et les autres ordinaux en -ième ne changent pas au féminin.",
+          "de": "Deuxième, troisième und die anderen Ordnungszahlen auf -ième ändern sich im Femininum nicht."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-a-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-agreement"],
+          "estimatedDurationS": 30
+        },
+        {
+          "id": "ex-a-order",
+          "type": "grammar_word_order",
+          "itemCount": 2,
+          "ruleIds": ["rule-agreement"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-a-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-agreement"],
+          "estimatedDurationS": 45
+        }
+      ]
+    },
+    {
+      "id": "block-usage",
+      "title": {
+        "en": "Floors and ranks",
+        "fr": "Dire l’étage et le rang",
+        "de": "Stockwerk und Rang"
+      },
+      "ruleIds": ["rule-usage"],
+      "explanationPlan": {
+        "en": "Teach au + ordinal + étage for the floor, the rez-de-chaussée and the premier étage just above it, arriver + ordinal for a rank, and la première fois, la dixième fois, la deuxième rue à droite for counting times and streets.",
+        "fr": "Enseigner au + ordinal + étage pour l’étage, le rez-de-chaussée et le premier étage juste au-dessus, arriver + ordinal pour un rang, et la première fois, la dixième fois, la deuxième rue à droite pour compter les fois et les rues.",
+        "de": "Vermitteln: au + Ordnungszahl + étage für das Stockwerk, das rez-de-chaussée und der premier étage direkt darüber, arriver + Ordnungszahl für einen Rang sowie la première fois, la dixième fois, la deuxième rue à droite zum Zählen von Malen und Straßen."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "Ma tante habite au huitième étage.",
+          "translation": {
+            "en": "My aunt lives on the eighth floor.",
+            "de": "Meine Tante wohnt im achten Stock."
+          }
+        },
+        {
+          "text": "Le dentiste est au rez-de-chaussée.",
+          "translation": {
+            "en": "The dentist is on the ground floor.",
+            "de": "Der Zahnarzt ist im Erdgeschoss."
+          }
+        },
+        {
+          "text": "Prends la deuxième rue à gauche.",
+          "translation": {
+            "en": "Take the second street on the left.",
+            "de": "Nimm die zweite Straße links."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "In France, the rez-de-chaussée is not the premier étage: the premier étage is the floor above it.",
+          "fr": "En France, le rez-de-chaussée n’est pas le premier étage : le premier étage est l’étage au-dessus.",
+          "de": "In Frankreich ist das rez-de-chaussée nicht der premier étage: Der premier étage ist das Stockwerk darüber."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-u-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-usage"],
+          "estimatedDurationS": 30
+        },
+        {
+          "id": "ex-u-order",
+          "type": "grammar_word_order",
+          "itemCount": 2,
+          "ruleIds": ["rule-usage"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-u-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-usage"],
+          "estimatedDurationS": 45
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-forms",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-ieme"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 130
+      },
+      {
+        "pageId": "exam-agreement",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-agreement"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      },
+      {
+        "pageId": "exam-usage",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-usage"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

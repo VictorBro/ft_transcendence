@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-turning-down-tactfully",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Refuser sans vexer",
+  "objective": {
+    "en": "Turn down an invitation or a suggestion tactfully: say thanks, give a reason and suggest something else.",
+    "fr": "Refuser une invitation ou une proposition avec tact : remercier, donner une raison, proposer autre chose.",
+    "de": "Eine Einladung oder einen Vorschlag taktvoll ablehnen: danken, einen Grund nennen und etwas anderes vorschlagen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T23:11:45.311Z",
+    "inputHashes": { "outline": "baabcd0250ca08b49eef53cc89db0af3240ae6a9bbe9eccebb7250c0fb1a4cf9" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "Paul invites his friend Léa to dinner; she declines kindly and suggests something else.",
+    "fr": "Paul invite son amie Léa à dîner ; elle refuse gentiment et propose autre chose.",
+    "de": "Paul lädt seine Freundin Léa zum Abendessen ein; sie lehnt freundlich ab und schlägt etwas anderes vor."
+  },
+  "coverageNotes": {
+    "en": "Thanking first (Merci pour l’invitation), softening the refusal (C’est gentil, mais…, J’aimerais bien, mais…), giving a short reason (J’ai déjà quelque chose de prévu), proposing an alternative (On pourrait plutôt…) and leaving the door open (Une autre fois avec plaisir). Three words frame the situation: une invitation, une raison, un dîner.",
+    "fr": "Remercier d’abord (Merci pour l’invitation), adoucir le refus (C’est gentil, mais…, J’aimerais bien, mais…), donner une raison courte (J’ai déjà quelque chose de prévu), proposer autre chose (On pourrait plutôt…) et laisser la porte ouverte (Une autre fois avec plaisir). Trois mots posent la situation : une invitation, une raison, un dîner.",
+    "de": "Zuerst danken (Merci pour l’invitation), die Absage abmildern (C’est gentil, mais…, J’aimerais bien, mais…), einen kurzen Grund nennen (J’ai déjà quelque chose de prévu), eine Alternative vorschlagen (On pourrait plutôt…) und die Tür offen lassen (Une autre fois avec plaisir). Drei Wörter beschreiben die Situation: une invitation, une raison, un dîner."
+  },
+  "prerequisites": [
+    {
+      "en": "The present conditional (je voudrais, tu pourrais)",
+      "fr": "Le conditionnel présent (je voudrais, tu pourrais)",
+      "de": "Das Konditional Präsens (je voudrais, tu pourrais)"
+    }
+  ],
+  "roles": [
+    { "id": "hote", "label": "l’hôte", "translation": { "en": "the host", "de": "der Gastgeber" } },
+    {
+      "id": "invitee",
+      "label": "l’invitée",
+      "translation": { "en": "the guest", "de": "die Eingeladene" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "merci-invitation",
+      "text": "Merci pour l’invitation",
+      "openEnd": false,
+      "translations": { "en": ["Thank you for the invitation"], "de": ["Danke für die Einladung"] },
+      "explanation": {
+        "en": "Start by thanking: it shows you are happy that the person thought of you.",
+        "fr": "Commence par remercier : cela montre que tu es content qu’on ait pensé à toi.",
+        "de": "Beginne mit einem Dank: So zeigst du, dass du dich freust, dass man an dich gedacht hat."
+      },
+      "example": {
+        "text": "Merci pour l’invitation, c’est très gentil.",
+        "translation": {
+          "en": "Thank you for the invitation, that’s very kind.",
+          "de": "Danke für die Einladung, das ist sehr nett."
+        }
+      }
+    },
+    {
+      "id": "cest-gentil",
+      "text": "C’est gentil, mais",
+      "openEnd": true,
+      "translations": { "en": ["That’s kind of you, but"], "de": ["Das ist nett, aber"] },
+      "explanation": {
+        "en": "Thanks the person for an offer or a suggestion before you decline it. Add a reason after mais.",
+        "fr": "Pour remercier d’une offre ou d’une proposition avant de la refuser. Ajoute une raison après mais.",
+        "de": "Bedankt sich für ein Angebot oder einen Vorschlag, bevor du ablehnst. Nenne nach mais einen Grund."
+      },
+      "example": {
+        "text": "C’est gentil, mais je préfère rester chez moi ce soir.",
+        "translation": {
+          "en": "That’s kind of you, but I’d rather stay at home tonight.",
+          "de": "Das ist nett, aber ich bleibe heute Abend lieber zu Hause."
+        }
+      }
+    },
+    {
+      "id": "jaimerais-bien",
+      "text": "J’aimerais bien, mais",
+      "openEnd": true,
+      "translations": { "en": ["I’d love to, but"], "de": ["Ich würde gern, aber"] },
+      "explanation": {
+        "en": "A soft refusal: you say you would like to, but you cannot. It uses the conditional, not j’aime.",
+        "fr": "Un refus doux : tu dis que tu aimerais, mais que tu ne peux pas. On utilise le conditionnel, pas j’aime.",
+        "de": "Eine sanfte Absage: Du sagst, dass du gern würdest, aber nicht kannst. Man benutzt das Konditional, nicht j’aime."
+      },
+      "example": {
+        "text": "J’aimerais bien, mais je travaille tôt demain matin.",
+        "translation": {
+          "en": "I’d love to, but I’m working early tomorrow morning.",
+          "de": "Ich würde gern, aber ich muss morgen früh arbeiten."
+        }
+      }
+    },
+    {
+      "id": "deja-prevu",
+      "text": "J’ai déjà quelque chose de prévu",
+      "openEnd": false,
+      "translations": {
+        "en": ["I already have something planned"],
+        "de": ["Ich habe schon etwas vor"]
+      },
+      "explanation": {
+        "en": "Gives a short reason without details: you already have another plan. You do not need to explain more.",
+        "fr": "Donne une raison courte, sans détails : tu as déjà un autre projet. Pas besoin d’en dire plus.",
+        "de": "Nennt einen kurzen Grund ohne Details: Du hast schon etwas anderes vor. Mehr musst du nicht erklären."
+      },
+      "example": {
+        "text": "Samedi, j’ai déjà quelque chose de prévu.",
+        "translation": {
+          "en": "On Saturday, I already have something planned.",
+          "de": "Am Samstag habe ich schon etwas vor."
+        }
+      }
+    },
+    {
+      "id": "autre-fois",
+      "text": "Une autre fois avec plaisir",
+      "openEnd": false,
+      "translations": { "en": ["Another time, gladly"], "de": ["Ein andermal sehr gern"] },
+      "explanation": {
+        "en": "Ends the refusal warmly: no for now, but you would like to meet another time.",
+        "fr": "Termine le refus sur une note chaleureuse : non pour cette fois, mais avec plaisir une prochaine fois.",
+        "de": "Beendet die Absage freundlich: Diesmal nicht, aber ein andermal gern."
+      },
+      "example": {
+        "text": "Pas ce week-end, mais une autre fois avec plaisir !",
+        "translation": {
+          "en": "Not this weekend, but another time, gladly!",
+          "de": "Dieses Wochenende nicht, aber ein andermal sehr gern!"
+        }
+      }
+    },
+    {
+      "id": "on-pourrait-plutot",
+      "text": "On pourrait plutôt",
+      "openEnd": true,
+      "translations": { "en": ["We could instead"], "de": ["Wir könnten stattdessen"] },
+      "explanation": {
+        "en": "Suggests an alternative after a refusal. It is followed by an infinitive (se voir, déjeuner…).",
+        "fr": "Propose autre chose après un refus. L’expression est suivie d’un infinitif (se voir, déjeuner…).",
+        "de": "Schlägt nach einer Absage etwas anderes vor. Danach steht ein Infinitiv (se voir, déjeuner…)."
+      },
+      "example": {
+        "text": "On pourrait plutôt se voir dimanche après-midi.",
+        "translation": {
+          "en": "We could meet on Sunday afternoon instead.",
+          "de": "Wir könnten uns stattdessen am Sonntagnachmittag treffen."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "invitation",
+      "term": "invitation",
+      "teachingForm": "une invitation",
+      "translations": { "en": ["invitation"], "de": ["Einladung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une invitation. You thank for it (merci pour l’invitation) before you decline.",
+        "fr": "Nom féminin : une invitation. On en remercie (merci pour l’invitation) avant de refuser.",
+        "de": "Feminines Nomen: une invitation. Man bedankt sich dafür (merci pour l’invitation), bevor man ablehnt."
+      },
+      "example": {
+        "text": "Ton invitation m’a fait très plaisir.",
+        "translation": {
+          "en": "Your invitation made me very happy.",
+          "de": "Deine Einladung hat mich sehr gefreut."
+        }
+      }
+    },
+    {
+      "id": "raison",
+      "term": "raison",
+      "teachingForm": "une raison",
+      "translations": { "en": ["reason"], "de": ["Grund"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une raison. Give one short reason, not a long justification.",
+        "fr": "Nom féminin : une raison. Donne une raison courte, pas une longue justification.",
+        "de": "Feminines Nomen: une raison. Nenne einen kurzen Grund, keine lange Rechtfertigung."
+      },
+      "example": {
+        "text": "Donne toujours une raison simple et honnête.",
+        "translation": {
+          "en": "Always give a simple, honest reason.",
+          "de": "Gib immer einen einfachen, ehrlichen Grund an."
+        }
+      }
+    },
+    {
+      "id": "diner",
+      "term": "dîner",
+      "teachingForm": "un dîner",
+      "translations": { "en": ["dinner"], "de": ["Abendessen"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un dîner. It is also a verb: dîner.",
+        "fr": "Nom masculin : un dîner. C’est aussi un verbe : dîner.",
+        "de": "Maskulines Nomen: un dîner. Es ist auch ein Verb: dîner."
+      },
+      "example": {
+        "text": "Le dîner commence à vingt heures.",
+        "translation": {
+          "en": "Dinner starts at eight o’clock.",
+          "de": "Das Abendessen beginnt um zwanzig Uhr."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

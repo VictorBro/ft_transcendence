@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-an-online-profile",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein Online-Profil lesen",
+  "objective": {
+    "en": "Read a short profile on a language-exchange site and find the person’s name, age, origin, home, job, languages and hobbies.",
+    "fr": "Lire un court profil sur un site d’échange linguistique et retrouver le nom, l’âge, l’origine, le lieu de vie, le métier, les langues et les loisirs de la personne.",
+    "de": "Ein kurzes Profil auf einer Sprachtandem-Seite lesen und Name, Alter, Herkunft, Wohnort, Beruf, Sprachen und Hobbys der Person finden."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T22:44:51.619Z",
+    "inputHashes": {
+      "outline": "5cc87425d9542d165917359719a7bdd1d32ab22f31cb3f260adce406e89b0f59",
+      "brief": "e14f49298682d4c9ceb6a75a58be8280c4c00189f14abe5530496388ecd80564"
+    }
+  },
+  "kind": "reading",
+  "theme": "personal_identification",
+  "genre": "profile",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Profil: Mara",
+      "meta": ["Sprachtandem-Portal"],
+      "paragraphs": [
+        "Hallo! Ich heiße Mara, bin 28 und komme aus Graz. Jetzt wohne ich in Wien.",
+        "Ich bin Lehrerin. Ich spreche Deutsch und ein bisschen Englisch. Ich lerne Spanisch.",
+        "Meine Hobbys sind lesen, tanzen und kochen. Ich suche ein Tandem für Spanisch. Schreib mir!"
+      ],
+      "highlights": [
+        { "keywordId": "ich-heisse", "text": "Ich heiße" },
+        { "keywordId": "komme-aus", "text": "komme aus" },
+        { "keywordId": "wohne", "text": "wohne" },
+        { "keywordId": "lehrerin", "text": "Lehrerin" },
+        { "keywordId": "spreche", "text": "spreche" },
+        { "keywordId": "hobbys", "text": "Hobbys" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Profil: Ben",
+      "meta": ["Sprachtandem-Portal"],
+      "paragraphs": [
+        "Hallo! Ich heiße Ben und bin 34. Ich komme aus Zürich, aber ich wohne in Berlin.",
+        "Ich bin Koch. Ich spreche Deutsch und Französisch. Ich fotografiere gern.",
+        "Ich suche ein Tandem für Englisch."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["ich-heisse", "komme-aus", "wohne", "lehrerin", "spreche", "hobbys"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["ich-heisse", "komme-aus", "wohne", "lehrerin", "spreche", "hobbys"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 40
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Warum schreibt Mara diesen Text?",
+              "options": [
+                { "optionId": "o1", "text": "Sie sucht eine Wohnung in Wien." },
+                { "optionId": "o2", "text": "Sie sucht einen Job als Lehrerin." },
+                { "optionId": "o3", "text": "Sie sucht ein Tandem für Spanisch." },
+                { "optionId": "o4", "text": "Sie sucht einen Kurs für Englisch." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Mara ends with Ich suche ein Tandem für Spanisch: she wants a partner to practise Spanish with.",
+                "fr": "Mara termine par Ich suche ein Tandem für Spanisch : elle cherche un partenaire pour pratiquer l’espagnol.",
+                "de": "Mara schreibt am Ende Ich suche ein Tandem für Spanisch: Sie sucht eine Partnerin oder einen Partner für Spanisch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-origin",
+              "question": "Woher kommt Mara?",
+              "options": [
+                { "optionId": "o1", "text": "Aus Wien" },
+                { "optionId": "o2", "text": "Aus Graz" },
+                { "optionId": "o3", "text": "Aus Berlin" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Mara says Ich komme aus Graz. Wien is where she lives now: Jetzt wohne ich in Wien.",
+                "fr": "Mara dit Ich komme aus Graz. Wien, c’est là où elle habite maintenant : Jetzt wohne ich in Wien.",
+                "de": "Mara sagt Ich komme aus Graz. In Wien wohnt sie jetzt: Jetzt wohne ich in Wien."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-job",
+              "question": "Was ist Mara von Beruf?",
+              "options": [
+                { "optionId": "o1", "text": "Studentin" },
+                { "optionId": "o2", "text": "Ärztin" },
+                { "optionId": "o3", "text": "Lehrerin" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Mara says Ich bin Lehrerin: she is a teacher.",
+                "fr": "Mara dit Ich bin Lehrerin : elle est enseignante.",
+                "de": "Mara sagt Ich bin Lehrerin."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-language",
+              "question": "Welche Sprache lernt Mara?",
+              "options": [
+                { "optionId": "o1", "text": "Französisch" },
+                { "optionId": "o2", "text": "Spanisch" },
+                { "optionId": "o3", "text": "Italienisch" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Ich lerne Spanisch. She already speaks German and a little English (Ich spreche Deutsch und ein bisschen Englisch).",
+                "fr": "Ich lerne Spanisch. Elle parle déjà allemand et un peu anglais (Ich spreche Deutsch und ein bisschen Englisch).",
+                "de": "Ich lerne Spanisch. Deutsch und ein bisschen Englisch spricht sie schon (Ich spreche Deutsch und ein bisschen Englisch)."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-age",
+              "statement": "Mara ist 38 Jahre alt.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Mara says Ich … bin 28. She is 28, not 38.",
+                "fr": "Faux : Mara dit Ich … bin 28. Elle a 28 ans, pas 38.",
+                "de": "Falsch: Mara sagt Ich … bin 28. Sie ist 28, nicht 38."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 90,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Sie sagt, was sie von Beruf ist." },
+                { "pieceId": "p1", "text": "Mara sagt, wie sie heißt und woher sie kommt." },
+                { "pieceId": "p5", "text": "Sie nennt ihre Hobbys." },
+                { "pieceId": "p2", "text": "Sie sagt, wo sie wohnt." },
+                { "pieceId": "p6", "text": "Sie sucht ein Tandem für Spanisch." },
+                { "pieceId": "p4", "text": "Sie sagt, welche Sprachen sie spricht." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5", "p6"]],
+              "answerExplanation": {
+                "en": "Mara first gives her name and origin, then where she lives, her job, her languages and her hobbies. Last, she says what she is looking for.",
+                "fr": "Mara donne d’abord son nom et son origine, puis où elle habite, son métier, ses langues et ses loisirs. À la fin, elle dit ce qu’elle cherche.",
+                "de": "Mara nennt zuerst ihren Namen und ihre Herkunft, dann ihren Wohnort, ihren Beruf, ihre Sprachen und ihre Hobbys. Am Ende sagt sie, was sie sucht."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 129,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-home",
+              "question": "Wo wohnt Ben?",
+              "options": [
+                { "optionId": "o1", "text": "In Zürich" },
+                { "optionId": "o2", "text": "In Berlin" },
+                { "optionId": "o3", "text": "In Wien" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Ich wohne in Berlin. Zürich is where he comes from: Ich komme aus Zürich.",
+                "fr": "Ich wohne in Berlin. Zürich, c’est d’où il vient : Ich komme aus Zürich.",
+                "de": "Ich wohne in Berlin. Aus Zürich kommt er: Ich komme aus Zürich."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-job",
+              "question": "Was ist Ben von Beruf?",
+              "options": [
+                { "optionId": "o1", "text": "Koch" },
+                { "optionId": "o2", "text": "Lehrer" },
+                { "optionId": "o3", "text": "Arzt" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Ben says Ich bin Koch: he is a cook.",
+                "fr": "Ben dit Ich bin Koch : il est cuisinier.",
+                "de": "Ben sagt Ich bin Koch."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-age",
+              "statement": "Ben ist 43 Jahre alt.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Ben says Ich … bin 34, not 43.",
+                "fr": "Faux : Ben dit Ich … bin 34, pas 43.",
+                "de": "Falsch: Ben sagt Ich … bin 34, nicht 43."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-lang",
+              "question": "Welche Sprachen spricht Ben?",
+              "options": [
+                { "optionId": "o1", "text": "Deutsch und Italienisch" },
+                { "optionId": "o2", "text": "Englisch und Spanisch" },
+                { "optionId": "o3", "text": "Deutsch und Französisch" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Ich spreche Deutsch und Französisch. He is looking for a tandem for English.",
+                "fr": "Ich spreche Deutsch und Französisch. Il cherche un tandem pour l’anglais.",
+                "de": "Ich spreche Deutsch und Französisch. Ein Tandem sucht er für Englisch."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-hobby",
+              "question": "Was macht Ben gern?",
+              "options": [
+                { "optionId": "o1", "text": "Er tanzt gern." },
+                { "optionId": "o2", "text": "Er fotografiert gern." },
+                { "optionId": "o3", "text": "Er schwimmt gern." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Ben says Ich fotografiere gern: he likes taking photos.",
+                "fr": "Ben dit Ich fotografiere gern : il aime faire des photos.",
+                "de": "Ben sagt Ich fotografiere gern."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-discussing-taboo-subjects",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Aborder un sujet délicat avec tact",
+  "objective": {
+    "en": "Raise a delicate subject (money, health) tactfully, leave the other person free to answer, and know how to back off without offending them.",
+    "fr": "Aborder un sujet délicat (l’argent, la santé) avec tact, laisser l’autre libre de répondre et savoir battre en retraite sans le froisser.",
+    "de": "Ein heikles Thema (Geld, Gesundheit) taktvoll ansprechen, dem anderen die Antwort freistellen und sich zurückziehen, ohne zu verletzen."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T08:25:52.911Z",
+    "inputHashes": { "outline": "7d5b2ea0a8cc5e210e2d0cca1a2d389885d8d6fc3bbbbb1c2c0c316463f317fd" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "At a dinner, Camille tactfully raises the illness of Étienne’s father and his money worries, then backs off when he does not want to talk.",
+    "fr": "Lors d’un dîner, Camille aborde avec tact la maladie du père d’Étienne et ses soucis d’argent, puis bat en retraite quand il ne veut pas en parler.",
+    "de": "Bei einem Abendessen spricht Camille taktvoll die Krankheit von Étiennes Vater und seine Geldsorgen an und zieht sich zurück, als er nicht darüber sprechen möchte."
+  },
+  "coverageNotes": {
+    "en": "Three expressions soften a personal question before or after it (Si ce n’est pas indiscret, Je ne veux pas m’immiscer, mais, Pardonnez mon indiscrétion). One leaves the other person free to refuse (Libre à vous de ne pas répondre). Two let you step back: Je n’insiste pas for the person who asked, Je préfère ne pas en parler for the person who is asked. All of them use vous and a formal register.",
+    "fr": "Trois expressions adoucissent une question personnelle avant ou après qu’on l’a posée (Si ce n’est pas indiscret, Je ne veux pas m’immiscer, mais, Pardonnez mon indiscrétion). Une expression laisse à l’autre la liberté de refuser (Libre à vous de ne pas répondre). Deux permettent de battre en retraite : Je n’insiste pas pour celui qui a posé la question, Je préfère ne pas en parler pour celui à qui on la pose. Toutes emploient vous et un registre soutenu.",
+    "de": "Drei Ausdrücke mildern eine persönliche Frage davor oder danach ab (Si ce n’est pas indiscret, Je ne veux pas m’immiscer, mais, Pardonnez mon indiscrétion). Einer lässt dem anderen die Freiheit zu verweigern (Libre à vous de ne pas répondre). Zwei erlauben den Rückzug: Je n’insiste pas für den Fragenden, Je préfère ne pas en parler für den Gefragten. Alle verwenden vous und ein gehobenes Register."
+  },
+  "prerequisites": [],
+  "roles": [
+    { "id": "camille", "label": "Camille", "translation": { "en": "Camille", "de": "Camille" } },
+    { "id": "etienne", "label": "Étienne", "translation": { "en": "Étienne", "de": "Étienne" } }
+  ],
+  "expressions": [
+    {
+      "id": "si-indiscret",
+      "text": "Si ce n’est pas indiscret,",
+      "openEnd": true,
+      "translations": {
+        "en": ["If it’s not too personal a question,"],
+        "de": ["Wenn die Frage nicht zu indiskret ist,"]
+      },
+      "explanation": {
+        "en": "Softens a personal question (money, health, family) before you ask it. Formal, polite register.",
+        "fr": "Adoucit une question personnelle (argent, santé, famille) avant de la poser. Registre soutenu et poli.",
+        "de": "Mildert eine persönliche Frage (Geld, Gesundheit, Familie), bevor du sie stellst. Gehobenes, höfliches Register."
+      },
+      "example": {
+        "text": "Si ce n’est pas indiscret, combien avez-vous payé cette maison ?",
+        "translation": {
+          "en": "If it’s not too personal a question, how much did you pay for this house?",
+          "de": "Wenn die Frage nicht zu indiskret ist: Wie viel haben Sie für dieses Haus bezahlt?"
+        }
+      }
+    },
+    {
+      "id": "immiscer",
+      "text": "Je ne veux pas m’immiscer, mais",
+      "openEnd": true,
+      "translations": {
+        "en": ["I don’t want to interfere, but"],
+        "de": ["Ich möchte mich nicht einmischen, aber"]
+      },
+      "explanation": {
+        "en": "Announces that you are about to give an opinion on someone’s private life, while showing that you respect their limits.",
+        "fr": "Annonce que tu vas donner ton avis sur la vie privée de quelqu’un, tout en montrant que tu respectes ses limites.",
+        "de": "Kündigt an, dass du dich zum Privatleben eines anderen äußerst, und zeigt zugleich Respekt vor seinen Grenzen."
+      },
+      "example": {
+        "text": "Je ne veux pas m’immiscer, mais vous semblez épuisé.",
+        "translation": {
+          "en": "I don’t want to interfere, but you seem exhausted.",
+          "de": "Ich möchte mich nicht einmischen, aber Sie wirken erschöpft."
+        }
+      }
+    },
+    {
+      "id": "pardonnez",
+      "text": "Pardonnez mon indiscrétion.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Forgive my indiscretion."],
+        "de": ["Verzeihen Sie meine Indiskretion."]
+      },
+      "explanation": {
+        "en": "Apologises for a personal question, just before or just after asking it. Formal register.",
+        "fr": "S’excuse d’une question personnelle, juste avant ou juste après l’avoir posée. Registre soutenu.",
+        "de": "Entschuldigt sich für eine persönliche Frage, kurz davor oder danach. Gehobenes Register."
+      },
+      "example": {
+        "text": "Pardonnez mon indiscrétion. Votre père est-il rentré chez lui ?",
+        "translation": {
+          "en": "Forgive my indiscretion. Has your father come home?",
+          "de": "Verzeihen Sie meine Indiskretion. Ist Ihr Vater wieder zu Hause?"
+        }
+      }
+    },
+    {
+      "id": "libre-a-vous",
+      "text": "Libre à vous de ne pas répondre.",
+      "openEnd": false,
+      "translations": {
+        "en": ["You’re free not to answer."],
+        "de": ["Es steht Ihnen frei, nicht zu antworten."]
+      },
+      "explanation": {
+        "en": "Gives the other person the right to refuse before they feel cornered. Formal register, with vous.",
+        "fr": "Laisse à l’autre le droit de refuser avant qu’il se sente acculé. Registre soutenu, avec vous.",
+        "de": "Lässt dem anderen das Recht zu verweigern, bevor er sich in die Enge getrieben fühlt. Gehobenes Register, mit vous."
+      },
+      "example": {
+        "text": "Libre à vous de ne pas répondre, mais j’aimerais comprendre.",
+        "translation": {
+          "en": "You’re free not to answer, but I’d like to understand.",
+          "de": "Es steht Ihnen frei, nicht zu antworten, aber ich möchte es verstehen."
+        }
+      }
+    },
+    {
+      "id": "insiste",
+      "text": "Je n’insiste pas.",
+      "openEnd": false,
+      "translations": { "en": ["I won’t press the matter."], "de": ["Ich dränge nicht weiter."] },
+      "explanation": {
+        "en": "The person who asked backs off when they sense discomfort; it closes the subject without reproach.",
+        "fr": "Celui qui a posé la question bat en retraite quand il sent une gêne ; cela clôt le sujet sans reproche.",
+        "de": "Wer gefragt hat, zieht sich zurück, wenn er Unbehagen spürt; das beendet das Thema ohne Vorwurf."
+      },
+      "example": {
+        "text": "Je vois que cela vous gêne ; je n’insiste pas.",
+        "translation": {
+          "en": "I can see it bothers you; I won’t press the matter.",
+          "de": "Ich sehe, dass es Ihnen unangenehm ist; ich dränge nicht weiter."
+        }
+      }
+    },
+    {
+      "id": "prefere",
+      "text": "Je préfère ne pas en parler.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’d rather not talk about it."],
+        "de": ["Ich möchte lieber nicht darüber sprechen."]
+      },
+      "explanation": {
+        "en": "The person who is asked declines politely, without lying or attacking. Often after a word of thanks.",
+        "fr": "Celui à qui on pose la question refuse poliment, sans mentir ni attaquer. Souvent après un mot de remerciement.",
+        "de": "Wer gefragt wird, lehnt höflich ab, ohne zu lügen oder anzugreifen. Oft nach einem Wort des Dankes."
+      },
+      "example": {
+        "text": "Merci de votre sollicitude, mais je préfère ne pas en parler.",
+        "translation": {
+          "en": "Thank you for your concern, but I’d rather not talk about it.",
+          "de": "Danke für Ihre Anteilnahme, aber ich möchte lieber nicht darüber sprechen."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

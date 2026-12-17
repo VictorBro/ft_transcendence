@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 2,
+  "id": "de-indefinite-articles",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein, eine: der unbestimmte Artikel",
+  "objective": {
+    "en": "Use ein and eine correctly, leave out the article in the plural, and use ein for new things and der, die, das for known ones.",
+    "fr": "Utiliser ein et eine correctement, omettre l’article au pluriel et employer ein pour le nouveau, der, die, das pour le connu.",
+    "de": "Ein und eine richtig verwenden, im Plural keinen Artikel setzen und ein für Neues, der, die, das für Bekanntes nehmen."
+  },
+  "estimatedMinutes": 14,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T22:48:12.539Z",
+    "inputHashes": { "outline": "462a64430723a503a8cca0fd81e70d6db9ba468a89f9d459d921a80d13ab39e9" }
+  },
+  "kind": "grammar",
+  "topic": "nouns_and_determiners",
+  "scopeBoundaries": {
+    "en": "Covers ein and eine in the nominative, the plural without an article, and new versus known things. Leaves out einen, kein, plural endings and the zero article with professions or uncountable nouns.",
+    "fr": "Couvre ein et eine au nominatif, le pluriel sans article et le nouveau face au connu. Exclut einen, kein, les terminaisons du pluriel et l’article zéro avec les professions ou les noms non dénombrables.",
+    "de": "Behandelt ein und eine im Nominativ, den Plural ohne Artikel und Neues gegenüber Bekanntem. Ausgeschlossen sind einen, kein, Pluralendungen und der Nullartikel bei Berufen oder nicht zählbaren Nomen."
+  },
+  "prerequisites": [
+    {
+      "en": "The gender of nouns: der, die, das",
+      "fr": "Le genre des noms : der, die, das",
+      "de": "Das Genus der Nomen: der, die, das"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-ein",
+      "summary": {
+        "en": "Masculine and neuter nouns take ein: ein Kuli, ein Heft.",
+        "fr": "Les noms masculins et neutres prennent ein : ein Kuli, ein Heft.",
+        "de": "Maskuline und neutrale Nomen haben ein: ein Kuli, ein Heft."
+      }
+    },
+    {
+      "id": "rule-eine",
+      "summary": {
+        "en": "Feminine nouns take eine: eine Uhr, eine Tasche.",
+        "fr": "Les noms féminins prennent eine : eine Uhr, eine Tasche.",
+        "de": "Feminine Nomen haben eine: eine Uhr, eine Tasche."
+      }
+    },
+    {
+      "id": "rule-plural",
+      "summary": {
+        "en": "In the plural there is no indefinite article: Kulis, Hefte.",
+        "fr": "Au pluriel, il n’y a pas d’article indéfini : Kulis, Hefte.",
+        "de": "Im Plural gibt es keinen unbestimmten Artikel: Kulis, Hefte."
+      }
+    },
+    {
+      "id": "rule-new-known",
+      "summary": {
+        "en": "ein or eine for something new, der, die or das once it is known: Da liegt ein Handy. Das Handy ist neu.",
+        "fr": "ein ou eine pour le nouveau, der, die ou das quand c’est connu : Da liegt ein Handy. Das Handy ist neu.",
+        "de": "ein oder eine für Neues, der, die oder das für Bekanntes: Da liegt ein Handy. Das Handy ist neu."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-ein-eine",
+      "title": {
+        "en": "ein and eine: naming something new",
+        "fr": "ein et eine : nommer quelque chose de nouveau",
+        "de": "ein und eine: Neues nennen"
+      },
+      "ruleIds": ["rule-ein", "rule-eine"],
+      "explanationPlan": {
+        "en": "Introduce the indefinite article for something new: Das ist ein Schlüssel. Show ein with masculine and neuter nouns and eine with feminine nouns, with a short list of three nouns. Stress that the gender belongs to the noun and has to be learned with it, and that ein is the same for masculine and neuter.",
+        "fr": "Présenter l’article indéfini pour quelque chose de nouveau : Das ist ein Schlüssel. Montrer ein avec les noms masculins et neutres et eine avec les noms féminins, avec une courte liste de trois noms. Insister sur le fait que le genre appartient au nom et s’apprend avec lui, et que ein est identique pour le masculin et le neutre.",
+        "de": "Den unbestimmten Artikel für Neues einführen: Das ist ein Schlüssel. ein bei maskulinen und neutralen Nomen und eine bei femininen Nomen zeigen, mit einer kurzen Liste von drei Nomen. Betonen, dass das Genus zum Nomen gehört und mit ihm gelernt wird und dass ein bei maskulin und neutral gleich ist."
+      },
+      "explanationDurationS": 90,
+      "examples": [
+        {
+          "text": "Das ist ein Schlüssel.",
+          "translation": { "en": "That is a key.", "fr": "C’est une clé." }
+        },
+        {
+          "text": "Hier ist ein Heft.",
+          "translation": { "en": "Here is an exercise book.", "fr": "Voici un cahier." }
+        },
+        {
+          "text": "Das ist eine Tasche.",
+          "translation": { "en": "That is a bag.", "fr": "C’est un sac." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not use eine with masculine or neuter nouns: ein Kuli, ein Heft, but eine Uhr.",
+          "fr": "N’utilise pas eine avec un nom masculin ou neutre : ein Kuli, ein Heft, mais eine Uhr.",
+          "de": "Verwende eine nicht bei maskulinen oder neutralen Nomen: ein Kuli, ein Heft, aber eine Uhr."
+        },
+        {
+          "en": "Masculine and neuter nouns both take ein, so ein alone does not show the gender.",
+          "fr": "Les noms masculins et neutres prennent tous deux ein : ein seul ne montre donc pas le genre.",
+          "de": "Maskuline und neutrale Nomen haben beide ein: Allein an ein erkennst du das Genus nicht."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-ein-eine-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["rule-ein", "rule-eine"],
+          "estimatedDurationS": 50
+        },
+        {
+          "id": "ex-ein-eine-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-ein", "rule-eine"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-ein-eine-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-ein", "rule-eine"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-plural-known",
+      "title": {
+        "en": "Plural without article, new and known",
+        "fr": "Pluriel sans article, nouveau et connu",
+        "de": "Plural ohne Artikel, neu und bekannt"
+      },
+      "ruleIds": ["rule-plural", "rule-new-known"],
+      "explanationPlan": {
+        "en": "Show that the indefinite article is missing in the plural: ein Heft becomes Hefte, eine Tasche becomes Taschen. Then explain new and known: a noun mentioned for the first time takes ein or eine, afterwards it mostly takes der, die or das. Use the mini text Da liegt ein Handy. Das Handy ist neu.",
+        "fr": "Montrer que l’article indéfini disparaît au pluriel : ein Heft devient Hefte, eine Tasche devient Taschen. Puis expliquer le nouveau et le connu : un nom nommé pour la première fois prend ein ou eine, ensuite il prend le plus souvent der, die ou das. Utiliser le mini-texte Da liegt ein Handy. Das Handy ist neu.",
+        "de": "Zeigen, dass der unbestimmte Artikel im Plural fehlt: ein Heft wird zu Hefte, eine Tasche zu Taschen. Dann Neues und Bekanntes erklären: Ein Nomen, das zum ersten Mal genannt wird, hat ein oder eine, danach meistens der, die oder das. Den Minitext Da liegt ein Handy. Das Handy ist neu. verwenden."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Das sind Kopfhörer.",
+          "translation": { "en": "Those are headphones.", "fr": "Ce sont des écouteurs." }
+        },
+        {
+          "text": "Da liegt ein Handy.",
+          "translation": { "en": "There is a mobile phone.", "fr": "Il y a un portable." }
+        },
+        {
+          "text": "Das Handy ist neu.",
+          "translation": { "en": "The mobile phone is new.", "fr": "Le portable est neuf." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put ein or eine before a plural noun.",
+          "fr": "Ne mets pas ein ou eine devant un nom au pluriel.",
+          "de": "Setze ein oder eine nicht vor ein Nomen im Plural."
+        },
+        {
+          "en": "Do not use ein again for something that both of you already know.",
+          "fr": "N’utilise pas de nouveau ein pour une chose que vous connaissez déjà tous les deux.",
+          "de": "Nimm nicht noch einmal ein für etwas, das ihr beide schon kennt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-plural-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-plural"],
+          "estimatedDurationS": 36
+        },
+        {
+          "id": "ex-plural-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-plural"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-known-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-new-known"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-known-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-new-known"],
+          "estimatedDurationS": 64
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-gaps",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-ein", "rule-eine"],
+        "estimatedDurationS": 70,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-known",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-new-known"],
+        "estimatedDurationS": 50,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-ein", "rule-eine", "rule-plural"],
+        "estimatedDurationS": 70,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

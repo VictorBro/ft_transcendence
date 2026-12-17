@@ -1,0 +1,1758 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-handling-tough-questions",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Répondre aux questions d’un jury",
+  "objective": {
+    "en": "Answer a jury’s questions, even hostile ones: rephrase, concede a point, postpone an answer, disagree politely and admit your limits.",
+    "fr": "Répondre aux questions d’un jury, même hostiles : reformuler, concéder un point, différer une réponse, nuancer et reconnaître ses limites.",
+    "de": "Die Fragen einer Jury beantworten, auch feindselige: umformulieren, einen Punkt einräumen, eine Antwort aufschieben, höflich widersprechen und Grenzen eingestehen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T08:17:54.348Z",
+    "inputHashes": {
+      "outline": "5fddeeb6852a27c82ea3703702e685a8a00fcc12e1820fb1ac7e4afb642eb2a5",
+      "brief": "9e1af068b3a8967358f9367c450a84e42bd2e32a88d46f9cc3339a0ed3a24f49"
+    }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "si-je-comprends",
+                "vous-avez-raison",
+                "jy-reviens",
+                "pas-tout-a-fait",
+                "permettez-moi",
+                "pas-en-mesure",
+                "objection-legitime",
+                "pour-repondre"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "president",
+                  "text": "Merci pour cet exposé, madame. Mais 400 000 euros pour douze voitures : la commune paiera-t-elle seule ?",
+                  "translation": {
+                    "en": "Thank you for the presentation, madam. But 400,000 euros for twelve cars: will the town pay alone?",
+                    "de": "Danke für den Vortrag. Aber 400 000 Euro für zwölf Autos: Zahlt die Gemeinde allein?"
+                  },
+                  "note": {
+                    "en": "The chair opens politely, then asks a hostile question.",
+                    "fr": "Le président ouvre poliment, puis pose une question hostile.",
+                    "de": "Der Vorsitzende beginnt höflich und stellt dann eine feindselige Frage."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "candidate",
+                  "text": "Si je comprends bien votre question, vous craignez que la commune paie seule. Pour répondre directement à votre question, non : la région finance la moitié.",
+                  "translation": {
+                    "en": "If I understand your question correctly, you fear that the town will pay alone. To answer your question directly: no, the region pays half.",
+                    "de": "Wenn ich Ihre Frage richtig verstehe, befürchten Sie, dass die Gemeinde allein zahlt. Um Ihre Frage direkt zu beantworten: Nein, die Region finanziert die Hälfte."
+                  },
+                  "note": {
+                    "en": "She rephrases the question, then answers it head-on.",
+                    "fr": "Elle reformule la question, puis y répond sans détour.",
+                    "de": "Sie formuliert die Frage um und antwortet dann direkt."
+                  },
+                  "expressionIds": ["si-je-comprends", "pour-repondre"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "president",
+                  "text": "Admettons. Mais votre calendrier est irréaliste : l’autopartage de la ville voisine a échoué en deux ans.",
+                  "translation": {
+                    "en": "Let’s suppose so. But your schedule is unrealistic: the car-sharing scheme in the neighbouring town failed within two years.",
+                    "de": "Nehmen wir das an. Aber Ihr Zeitplan ist unrealistisch: Das Carsharing der Nachbarstadt ist innerhalb von zwei Jahren gescheitert."
+                  },
+                  "note": {
+                    "en": "A second attack: a precedent that failed.",
+                    "fr": "Seconde attaque : un précédent qui a échoué.",
+                    "de": "Ein zweiter Angriff: ein Präzedenzfall, der gescheitert ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "candidate",
+                  "text": "Vous avez raison sur ce point, mais notre situation diffère de celle de la ville voisine : son service n’avait qu’une seule station.",
+                  "translation": {
+                    "en": "You are right on this point, but our situation differs from that of the neighbouring town: its scheme had only one station.",
+                    "de": "In diesem Punkt haben Sie recht, aber unsere Lage unterscheidet sich von der der Nachbarstadt: Deren Angebot hatte nur eine einzige Station."
+                  },
+                  "note": {
+                    "en": "She concedes the failure, then explains why her case differs.",
+                    "fr": "Elle concède l’échec, puis explique en quoi son cas diffère.",
+                    "de": "Sie räumt das Scheitern ein und erklärt dann, warum ihr Fall anders ist."
+                  },
+                  "expressionIds": ["vous-avez-raison"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "president",
+                  "text": "Et la maintenance ? Qui s’en chargera, et pour quel montant exactement ?",
+                  "translation": {
+                    "en": "And maintenance? Who will take care of it, and for exactly how much?",
+                    "de": "Und die Wartung? Wer kümmert sich darum, und für welchen Betrag genau?"
+                  },
+                  "note": {
+                    "en": "Two questions at once: she cannot answer both immediately.",
+                    "fr": "Deux questions à la fois : elle ne peut pas répondre aux deux tout de suite.",
+                    "de": "Zwei Fragen auf einmal: Sie kann nicht sofort beide beantworten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "candidate",
+                  "text": "La maintenance, j’y reviens dans un instant. Permettez-moi de préciser d’abord le calendrier : les premières voitures rouleraient en mars, pas en janvier.",
+                  "translation": {
+                    "en": "Maintenance: I will come back to that in a moment. Allow me to clarify the schedule first: the first cars would run in March, not in January.",
+                    "de": "Die Wartung: Darauf komme ich gleich zurück. Erlauben Sie mir, zuerst den Zeitplan zu präzisieren: Die ersten Autos würden im März fahren, nicht im Januar."
+                  },
+                  "note": {
+                    "en": "She postpones one question, then clarifies the schedule first.",
+                    "fr": "Elle reporte une question, puis précise d’abord le calendrier.",
+                    "de": "Sie verschiebt eine Frage und präzisiert zuerst den Zeitplan."
+                  },
+                  "expressionIds": ["jy-reviens", "permettez-moi"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "president",
+                  "text": "Soyons clairs : ce projet relève de la vitrine, pas du service public.",
+                  "translation": {
+                    "en": "Let’s be clear: this project is a showcase, not a public service.",
+                    "de": "Seien wir deutlich: Dieses Projekt ist ein Prestigeobjekt, kein öffentlicher Dienst."
+                  },
+                  "note": {
+                    "en": "A provocation: the chair challenges the purpose of the project.",
+                    "fr": "Une provocation : le président met en cause le but du projet.",
+                    "de": "Eine Provokation: Der Vorsitzende stellt den Zweck des Projekts infrage."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "candidate",
+                  "text": "Je ne partage pas tout à fait votre analyse : un foyer sur trois n’a pas de voiture dans les quartiers concernés.",
+                  "translation": {
+                    "en": "I do not quite share your analysis: one household in three has no car in the districts concerned.",
+                    "de": "Ihre Analyse teile ich nicht ganz: In den betroffenen Vierteln hat jeder dritte Haushalt kein Auto."
+                  },
+                  "note": {
+                    "en": "A polite but firm disagreement, backed by a fact.",
+                    "fr": "Un désaccord poli mais ferme, appuyé sur un fait.",
+                    "de": "Ein höflicher, aber fester Widerspruch, durch eine Tatsache gestützt."
+                  },
+                  "expressionIds": ["pas-tout-a-fait"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "president",
+                  "text": "Vous aviez promis de répondre sur la maintenance. J’attends toujours.",
+                  "translation": {
+                    "en": "You promised to answer on maintenance. I am still waiting.",
+                    "de": "Sie hatten versprochen, zur Wartung zu antworten. Ich warte noch."
+                  },
+                  "note": {
+                    "en": "The chair reminds her of her promise: she must keep it.",
+                    "fr": "Le président lui rappelle sa promesse : elle doit la tenir.",
+                    "de": "Der Vorsitzende erinnert sie an ihr Versprechen: Sie muss es einhalten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "candidate",
+                  "text": "C’est une objection légitime : la maintenance coûterait trente mille euros par an, contrat compris.",
+                  "translation": {
+                    "en": "That is a legitimate objection: maintenance would cost thirty thousand euros a year, contract included.",
+                    "de": "Das ist ein berechtigter Einwand: Die Wartung würde dreißigtausend Euro pro Jahr kosten, Vertrag inklusive."
+                  },
+                  "note": {
+                    "en": "She accepts the reproach and keeps her promise.",
+                    "fr": "Elle accepte le reproche et tient sa promesse.",
+                    "de": "Sie nimmt den Vorwurf an und hält ihr Versprechen."
+                  },
+                  "expressionIds": ["objection-legitime"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "president",
+                  "text": "Et le remplacement des batteries, à quelle échéance ?",
+                  "translation": {
+                    "en": "And replacing the batteries, when?",
+                    "de": "Und der Austausch der Batterien, wann?"
+                  },
+                  "note": {
+                    "en": "A detailed question she cannot answer yet.",
+                    "fr": "Une question de détail à laquelle elle ne peut pas encore répondre.",
+                    "de": "Eine Detailfrage, die sie noch nicht beantworten kann."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "candidate",
+                  "text": "Je ne suis pas en mesure de vous répondre précisément aujourd’hui, mais je vous transmettrai le chiffre d’ici vendredi.",
+                  "translation": {
+                    "en": "I am not in a position to give you a precise answer today, but I will send you the figure by Friday.",
+                    "de": "Heute kann ich Ihnen keine genaue Antwort geben, aber ich schicke Ihnen die Zahl bis Freitag."
+                  },
+                  "note": {
+                    "en": "She admits a limit and commits to a deadline.",
+                    "fr": "Elle reconnaît une limite et s’engage sur une échéance.",
+                    "de": "Sie gesteht eine Grenze ein und verpflichtet sich auf eine Frist."
+                  },
+                  "expressionIds": ["pas-en-mesure"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "si-je-comprends",
+                  "answerExplanation": {
+                    "en": "Rephrases the question before you answer: you check that you understood it and gain a few seconds.",
+                    "fr": "Pour reformuler la question avant d’y répondre : tu vérifies que tu l’as bien comprise et tu gagnes quelques secondes.",
+                    "de": "Damit formulierst du die Frage um, bevor du antwortest: Du prüfst, ob du sie richtig verstanden hast, und gewinnst ein paar Sekunden."
+                  }
+                },
+                {
+                  "id": "vous-avez-raison",
+                  "answerExplanation": {
+                    "en": "Concedes one point to the questioner, then keeps your position: the concession defuses the attack.",
+                    "fr": "Pour concéder un point à celui qui t’interroge, puis maintenir ta position : la concession désamorce l’attaque.",
+                    "de": "Du räumst dem Fragenden einen Punkt ein und hältst dann an deiner Position fest: Das Zugeständnis entschärft den Angriff."
+                  }
+                },
+                {
+                  "id": "jy-reviens",
+                  "answerExplanation": {
+                    "en": "Postpones part of a question without dodging it: you promise to come back, and you must keep that promise.",
+                    "fr": "Pour différer une partie de la question sans l’esquiver : tu promets d’y revenir, et tu dois tenir cette promesse.",
+                    "de": "Du verschiebst einen Teil der Frage, ohne auszuweichen: Du versprichst, darauf zurückzukommen, und musst dieses Versprechen halten."
+                  }
+                },
+                {
+                  "id": "pas-tout-a-fait",
+                  "answerExplanation": {
+                    "en": "A polite but firm disagreement: pas tout à fait softens the refusal without giving way.",
+                    "fr": "Un désaccord poli mais ferme : pas tout à fait adoucit le refus sans céder.",
+                    "de": "Ein höflicher, aber fester Widerspruch: pas tout à fait mildert die Ablehnung, ohne nachzugeben."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "permettez-moi",
+                  "answerExplanation": {
+                    "en": "Introduces a correction or a clarification, for instance when a figure or a sentence has been misunderstood.",
+                    "fr": "Pour introduire une rectification ou une précision, par exemple quand un chiffre ou une phrase a été mal compris.",
+                    "de": "Leitet eine Berichtigung oder Präzisierung ein, zum Beispiel wenn eine Zahl oder ein Satz falsch verstanden wurde."
+                  }
+                },
+                {
+                  "id": "pas-en-mesure",
+                  "answerExplanation": {
+                    "en": "Admits a limit honestly, which is better than inventing a figure; add what you will do to find the answer.",
+                    "fr": "Pour reconnaître honnêtement une limite, ce qui vaut mieux qu’inventer un chiffre ; ajoute ce que tu feras pour trouver la réponse.",
+                    "de": "Du gestehst eine Grenze ehrlich ein, was besser ist, als eine Zahl zu erfinden; füge hinzu, was du tun wirst, um die Antwort zu finden."
+                  }
+                },
+                {
+                  "id": "objection-legitime",
+                  "answerExplanation": {
+                    "en": "Welcomes an objection instead of fighting it: you show respect, then you answer it.",
+                    "fr": "Pour accueillir une objection au lieu de la combattre : tu montres du respect, puis tu y réponds.",
+                    "de": "Du nimmst einen Einwand an, statt ihn zu bekämpfen: Du zeigst Respekt und antwortest dann darauf."
+                  }
+                },
+                {
+                  "id": "pour-repondre",
+                  "answerExplanation": {
+                    "en": "Announces a clear answer to a closed question; use it when the jury expects a yes or a no.",
+                    "fr": "Pour annoncer une réponse nette à une question fermée ; utilise-le quand le jury attend un oui ou un non.",
+                    "de": "Kündigt eine klare Antwort auf eine geschlossene Frage an; nutze es, wenn die Jury ein Ja oder Nein erwartet."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "practice-gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-1",
+              "expressionId": "si-je-comprends",
+              "context": {
+                "roleId": "president",
+                "text": "Vos comptes seront-ils à l’équilibre dès la première année ? J’en doute."
+              },
+              "roleId": "candidate",
+              "before": "",
+              "after": ", vous doutez que l’équilibre financier soit atteint dès la première année.",
+              "choiceExpressionIds": [
+                "pas-tout-a-fait",
+                "jy-reviens",
+                "si-je-comprends",
+                "pas-en-mesure"
+              ],
+              "answerExplanation": {
+                "en": "You rephrase the question before answering: Si je comprends bien votre question…",
+                "fr": "Tu reformules la question avant d’y répondre : Si je comprends bien votre question…",
+                "de": "Du formulierst die Frage um, bevor du antwortest: Si je comprends bien votre question…"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "practice-gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-2",
+              "expressionId": "vous-avez-raison",
+              "context": {
+                "roleId": "president",
+                "text": "Les bornes de recharge ont déjà trois semaines de retard, madame."
+              },
+              "roleId": "candidate",
+              "before": "",
+              "after": "l’essentiel du retard sera rattrapé en avril.",
+              "choiceExpressionIds": [
+                "pas-tout-a-fait",
+                "vous-avez-raison",
+                "objection-legitime",
+                "permettez-moi"
+              ],
+              "answerExplanation": {
+                "en": "You concede the delay, then keep your position: Vous avez raison sur ce point, mais…",
+                "fr": "Tu concèdes le retard, puis tu maintiens ta position : Vous avez raison sur ce point, mais…",
+                "de": "Du räumst die Verspätung ein und hältst dann an deiner Position fest: Vous avez raison sur ce point, mais…"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "practice-gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-3",
+              "expressionId": "jy-reviens",
+              "context": {
+                "roleId": "president",
+                "text": "Et la sécurité des usagers ? Vous n’en avez pas dit un mot."
+              },
+              "roleId": "candidate",
+              "before": "Je termine d’abord le point sur le budget.",
+              "after": ".",
+              "choiceExpressionIds": [
+                "si-je-comprends",
+                "jy-reviens",
+                "vous-avez-raison",
+                "pour-repondre"
+              ],
+              "answerExplanation": {
+                "en": "You promise to come back to the postponed question: J’y reviens dans un instant.",
+                "fr": "Tu promets de revenir sur la question différée : J’y reviens dans un instant.",
+                "de": "Du versprichst, auf die aufgeschobene Frage zurückzukommen: J’y reviens dans un instant."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "practice-gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-4",
+              "expressionId": "pas-tout-a-fait",
+              "context": {
+                "roleId": "president",
+                "text": "Ce service ne profitera qu’aux plus aisés, vous le savez très bien."
+              },
+              "roleId": "candidate",
+              "before": "",
+              "after": ": un foyer sur trois n’a pas de voiture dans ces quartiers.",
+              "choiceExpressionIds": [
+                "si-je-comprends",
+                "vous-avez-raison",
+                "pas-tout-a-fait",
+                "pour-repondre"
+              ],
+              "answerExplanation": {
+                "en": "A polite, firm disagreement, followed by a fact: Je ne partage pas tout à fait votre analyse.",
+                "fr": "Un désaccord poli et ferme, suivi d’un fait : Je ne partage pas tout à fait votre analyse.",
+                "de": "Ein höflicher, fester Widerspruch, gefolgt von einer Tatsache: Je ne partage pas tout à fait votre analyse."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "practice-gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-5",
+              "expressionId": "permettez-moi",
+              "context": {
+                "roleId": "president",
+                "text": "Vous parlez de douze voitures, mais votre dossier n’en mentionne que dix."
+              },
+              "roleId": "candidate",
+              "before": "",
+              "after": "que le dossier date de janvier : douze est le chiffre définitif.",
+              "choiceExpressionIds": [
+                "jy-reviens",
+                "permettez-moi",
+                "si-je-comprends",
+                "objection-legitime"
+              ],
+              "answerExplanation": {
+                "en": "Permettez-moi de préciser is followed by que and the correct fact.",
+                "fr": "Permettez-moi de préciser est suivi de que et du fait exact.",
+                "de": "Auf Permettez-moi de préciser folgen que und die richtige Tatsache."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "practice-gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-6",
+              "expressionId": "pas-en-mesure",
+              "context": {
+                "roleId": "president",
+                "text": "Combien de personnes utiliseront le service la première année, au juste ?"
+              },
+              "roleId": "candidate",
+              "before": "",
+              "after": "avant d’avoir les résultats de l’enquête, mais je vous enverrai une estimation dès demain.",
+              "choiceExpressionIds": [
+                "objection-legitime",
+                "pas-en-mesure",
+                "jy-reviens",
+                "vous-avez-raison"
+              ],
+              "answerExplanation": {
+                "en": "You cannot give the figure yet, so you admit it and promise an estimate.",
+                "fr": "Tu ne peux pas encore donner le chiffre : tu le reconnais et tu promets une estimation.",
+                "de": "Du kannst die Zahl noch nicht nennen: Du gibst es zu und versprichst eine Schätzung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "practice-gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-7",
+              "expressionId": "objection-legitime",
+              "context": {
+                "roleId": "president",
+                "text": "Vous prétendez faire de l’écologie, mais où est le bilan carbone des batteries ?"
+              },
+              "roleId": "candidate",
+              "before": "",
+              "after": ": le bilan carbone manque encore, nous le publierons avant l’ouverture.",
+              "choiceExpressionIds": [
+                "objection-legitime",
+                "si-je-comprends",
+                "vous-avez-raison",
+                "pour-repondre"
+              ],
+              "answerExplanation": {
+                "en": "You welcome the objection before answering it: C’est une objection légitime.",
+                "fr": "Tu accueilles l’objection avant d’y répondre : C’est une objection légitime.",
+                "de": "Du nimmst den Einwand an, bevor du antwortest: C’est une objection légitime."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "practice-gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-choice-8",
+              "expressionId": "pour-repondre",
+              "context": {
+                "roleId": "president",
+                "text": "Renoncerez-vous au projet si la région retire sa subvention, oui ou non ?"
+              },
+              "roleId": "candidate",
+              "before": "",
+              "after": ", non : nous le redimensionnerions, mais nous ne l’abandonnerions pas.",
+              "choiceExpressionIds": [
+                "vous-avez-raison",
+                "pour-repondre",
+                "pas-en-mesure",
+                "jy-reviens"
+              ],
+              "answerExplanation": {
+                "en": "A yes-or-no question deserves a head-on answer: Pour répondre directement à votre question…",
+                "fr": "Une question fermée mérite une réponse nette : Pour répondre directement à votre question…",
+                "de": "Eine Ja-Nein-Frage verdient eine klare Antwort: Pour répondre directement à votre question…"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "si-je-comprends",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Si" },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "comprends" },
+                { "tokenId": "t4", "text": "bien" },
+                { "tokenId": "t5", "text": "votre" },
+                { "tokenId": "t6", "text": "question," },
+                { "tokenId": "t7", "text": "vous" },
+                { "tokenId": "t8", "text": "craignez" },
+                { "tokenId": "t9", "text": "un" },
+                { "tokenId": "t10", "text": "dépassement" },
+                { "tokenId": "t11", "text": "du" },
+                { "tokenId": "t12", "text": "budget." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10", "t11", "t12"]
+              ],
+              "answerExplanation": {
+                "en": "Rephrase first, then say what the person fears.",
+                "fr": "On reformule d’abord, puis on dit ce que la personne craint.",
+                "de": "Erst umformulieren, dann sagen, was die Person befürchtet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "vous-avez-raison",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "avez" },
+                { "tokenId": "t3", "text": "raison" },
+                { "tokenId": "t4", "text": "sur" },
+                { "tokenId": "t5", "text": "ce" },
+                { "tokenId": "t6", "text": "point," },
+                { "tokenId": "t7", "text": "mais" },
+                { "tokenId": "t8", "text": "les" },
+                { "tokenId": "t9", "text": "délais" },
+                { "tokenId": "t10", "text": "restent" },
+                { "tokenId": "t11", "text": "tenables." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10", "t11"]
+              ],
+              "answerExplanation": {
+                "en": "Concession first (Vous avez raison sur ce point), then mais and your position.",
+                "fr": "D’abord la concession (Vous avez raison sur ce point), puis mais et ta position.",
+                "de": "Zuerst das Zugeständnis (Vous avez raison sur ce point), dann mais und deine Position."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "jy-reviens",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "La" },
+                { "tokenId": "t2", "text": "question" },
+                { "tokenId": "t3", "text": "du" },
+                { "tokenId": "t4", "text": "coût" },
+                { "tokenId": "t5", "text": "est" },
+                { "tokenId": "t6", "text": "légitime," },
+                { "tokenId": "t7", "text": "et" },
+                { "tokenId": "t8", "text": "j’y" },
+                { "tokenId": "t9", "text": "reviens" },
+                { "tokenId": "t10", "text": "dans" },
+                { "tokenId": "t11", "text": "un" },
+                { "tokenId": "t12", "text": "instant." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10", "t11", "t12"]
+              ],
+              "answerExplanation": {
+                "en": "Accept the question, then promise to come back to it.",
+                "fr": "On accepte la question, puis on promet d’y revenir.",
+                "de": "Erst die Frage annehmen, dann versprechen, darauf zurückzukommen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "pas-tout-a-fait",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Monsieur," },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "ne" },
+                { "tokenId": "t4", "text": "partage" },
+                { "tokenId": "t5", "text": "pas" },
+                { "tokenId": "t6", "text": "tout" },
+                { "tokenId": "t7", "text": "à" },
+                { "tokenId": "t8", "text": "fait" },
+                { "tokenId": "t9", "text": "votre" },
+                { "tokenId": "t10", "text": "analyse" },
+                { "tokenId": "t11", "text": "du" },
+                { "tokenId": "t12", "text": "budget." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10", "t11", "t12"]
+              ],
+              "answerExplanation": {
+                "en": "Address the chair, then disagree politely.",
+                "fr": "On s’adresse au président, puis on marque son désaccord poliment.",
+                "de": "Erst den Vorsitzenden ansprechen, dann höflich widersprechen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "permettez-moi",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Permettez-moi" },
+                { "tokenId": "t2", "text": "de" },
+                { "tokenId": "t3", "text": "préciser" },
+                { "tokenId": "t4", "text": "un" },
+                { "tokenId": "t5", "text": "point" },
+                { "tokenId": "t6", "text": "sur" },
+                { "tokenId": "t7", "text": "le" },
+                { "tokenId": "t8", "text": "calendrier." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Permettez-moi de préciser is followed by the thing you clarify.",
+                "fr": "Permettez-moi de préciser est suivi de ce que tu précises.",
+                "de": "Auf Permettez-moi de préciser folgt, was du präzisierst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "pas-en-mesure",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "ne" },
+                { "tokenId": "t3", "text": "suis" },
+                { "tokenId": "t4", "text": "pas" },
+                { "tokenId": "t5", "text": "en" },
+                { "tokenId": "t6", "text": "mesure" },
+                { "tokenId": "t7", "text": "de" },
+                { "tokenId": "t8", "text": "vous" },
+                { "tokenId": "t9", "text": "répondre" },
+                { "tokenId": "t10", "text": "précisément," },
+                { "tokenId": "t11", "text": "monsieur." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10", "t11"]
+              ],
+              "answerExplanation": {
+                "en": "The admission comes first, then the polite form of address.",
+                "fr": "L’aveu vient d’abord, puis l’appellation polie.",
+                "de": "Zuerst das Eingeständnis, dann die höfliche Anrede."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "objection-legitime",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "C’est" },
+                { "tokenId": "t2", "text": "une" },
+                { "tokenId": "t3", "text": "objection" },
+                { "tokenId": "t4", "text": "légitime," },
+                { "tokenId": "t5", "text": "et" },
+                { "tokenId": "t6", "text": "nous" },
+                { "tokenId": "t7", "text": "y" },
+                { "tokenId": "t8", "text": "répondrons" },
+                { "tokenId": "t9", "text": "point" },
+                { "tokenId": "t10", "text": "par" },
+                { "tokenId": "t11", "text": "point." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10", "t11"]
+              ],
+              "answerExplanation": {
+                "en": "Welcome the objection, then say how you will answer it.",
+                "fr": "On accueille l’objection, puis on dit comment on y répondra.",
+                "de": "Erst den Einwand annehmen, dann sagen, wie du antworten wirst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "pour-repondre",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Pour" },
+                { "tokenId": "t2", "text": "répondre" },
+                { "tokenId": "t3", "text": "directement" },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "votre" },
+                { "tokenId": "t6", "text": "question," },
+                { "tokenId": "t7", "text": "nous" },
+                { "tokenId": "t8", "text": "ne" },
+                { "tokenId": "t9", "text": "renoncerons" },
+                { "tokenId": "t10", "text": "pas." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10"]],
+              "answerExplanation": {
+                "en": "Announce a head-on answer, then give it.",
+                "fr": "On annonce une réponse nette, puis on la donne.",
+                "de": "Eine klare Antwort ankündigen und sie dann geben."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "si-je-comprends",
+              "context": {
+                "roleId": "president",
+                "text": "Tout cela est bien joli, mais qui paiera à la fin, madame ?"
+              },
+              "roleId": "candidate",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Si je comprends bien votre question, vous craignez que le coût retombe sur les usagers."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Je n’ai pas à répondre à ce genre de question, monsieur."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "La séance est levée ; nous vous communiquerons notre décision demain."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Je vous remercie de ces compliments, ils me touchent beaucoup."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The question is vague: she rephrases it before answering.",
+                "fr": "La question est floue : elle la reformule avant d’y répondre.",
+                "de": "Die Frage ist unklar: Sie formuliert sie um, bevor sie antwortet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "vous-avez-raison",
+              "context": {
+                "roleId": "president",
+                "text": "Votre budget est trop optimiste : vous avez oublié le coût de l’assurance."
+              },
+              "roleId": "candidate",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Le coût de l’assurance ne vous regarde pas, monsieur."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Vous avez raison sur ce point, mais l’écart reste inférieur à deux pour cent du budget."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Nous vous remercions pour cet exposé ; vous recevrez notre réponse par courrier."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Merci de cette excellente idée ; je l’ajoute à mes diapositives dès ce soir."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The criticism is partly true: she concedes it, then limits its importance.",
+                "fr": "La critique est en partie vraie : elle la concède, puis en limite la portée.",
+                "de": "Die Kritik stimmt teilweise: Sie räumt sie ein und relativiert sie dann."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "jy-reviens",
+              "context": {
+                "roleId": "president",
+                "text": "Deux questions : quel sera le prix du billet, et que se passe-t-il en cas de panne ?"
+              },
+              "roleId": "candidate",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ces deux questions sont stupides, monsieur, et je refuse d’y répondre."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Nous avons bien noté vos réponses, madame ; la séance continue demain."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Le prix du billet sera de deux euros ; pour la panne, j’y reviens dans un instant."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Merci, monsieur, mais je n’ai pas encore commencé mon exposé."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Two questions at once: she answers one and postpones the other.",
+                "fr": "Deux questions à la fois : elle répond à l’une et reporte l’autre.",
+                "de": "Zwei Fragen auf einmal: Sie beantwortet eine und verschiebt die andere."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "pas-tout-a-fait",
+              "context": {
+                "roleId": "president",
+                "text": "Votre étude prouve surtout que personne ne veut de ce service."
+              },
+              "roleId": "candidate",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Vos propos sont ridicules, monsieur, je n’ai rien à ajouter."
+                },
+                { "optionId": "o2", "text": "La séance est suspendue jusqu’à quatorze heures." },
+                {
+                  "optionId": "o3",
+                  "text": "Permettez-moi de vous féliciter pour la qualité de votre accueil."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Je ne partage pas tout à fait votre analyse : sept sondés sur dix s’y disent favorables."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She disagrees politely and backs it with a figure; the other replies are rude or not hers to give.",
+                "fr": "Elle marque son désaccord poliment, chiffre à l’appui ; les autres réponses sont impolies ou ne sont pas les siennes.",
+                "de": "Sie widerspricht höflich und belegt es mit einer Zahl; die anderen Antworten sind unhöflich oder nicht ihre."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "permettez-moi",
+              "context": {
+                "roleId": "president",
+                "text": "Tout à l’heure, vous parliez de douze stations ; maintenant, vous en annoncez huit. Laquelle est la bonne ?"
+              },
+              "roleId": "candidate",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Douze, huit, quelle importance ? Les chiffres ne comptent pas, monsieur."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Permettez-moi de préciser : il y en a huit à l’ouverture et douze en deuxième année."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Nous vous remercions, madame ; nous délibérerons à huis clos."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Je suis heureuse que le projet vous plaise autant, monsieur."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The figures differ: she clarifies politely.",
+                "fr": "Les chiffres diffèrent : elle précise poliment.",
+                "de": "Die Zahlen weichen ab: Sie stellt höflich klar."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "pas-en-mesure",
+              "context": {
+                "roleId": "president",
+                "text": "Quel sera le montant exact des économies de carburant dans dix ans ?"
+              },
+              "roleId": "candidate",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Dans dix ans, je serai à la retraite, monsieur, ce n’est plus mon affaire."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "La parole est maintenant à notre deuxième membre du jury."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Merci de cette invitation, je viendrai volontiers dîner chez vous samedi."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Je ne suis pas en mesure de vous répondre précisément, mais notre étude donne une fourchette."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She does not know the figure: she admits it and offers a range instead.",
+                "fr": "Elle ne connaît pas le chiffre : elle le reconnaît et propose une fourchette.",
+                "de": "Sie kennt die Zahl nicht: Sie gibt es zu und bietet stattdessen eine Spanne an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "objection-legitime",
+              "context": {
+                "roleId": "president",
+                "text": "Vous n’avez pas assez parlé des usagers handicapés, madame."
+              },
+              "roleId": "candidate",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Les usagers handicapés ne nous intéressent pas, monsieur."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Votre exposé était remarquable ; la séance est levée, merci à tous."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Je vous remercie de me poser cette question sur l’heure du déjeuner."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "C’est une objection légitime ; les trois premières voitures seront adaptées dès l’ouverture."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The remark is an objection: she welcomes it and answers with a fact.",
+                "fr": "La remarque est une objection : elle l’accueille et répond par un fait.",
+                "de": "Die Bemerkung ist ein Einwand: Sie nimmt ihn an und antwortet mit einer Tatsache."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "pour-repondre",
+              "context": {
+                "roleId": "president",
+                "text": "Soyons directs : êtes-vous prête à renoncer à la première phase, oui ou non ?"
+              },
+              "roleId": "candidate",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Pour répondre directement à votre question, non : la première phase est indispensable."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Votre question est tellement longue que j’en ai oublié le début."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Nous prenons acte de votre réponse ; le vote aura lieu à dix-huit heures."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Merci, mais je préfère rester debout pendant les questions."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "A yes-or-no question: she answers it head-on.",
+                "fr": "Une question fermée : elle y répond sans détour.",
+                "de": "Eine Ja-Nein-Frage: Sie antwortet direkt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-replies",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "vous-avez-raison",
+              "context": {
+                "roleId": "president",
+                "text": "Vos prévisions de fréquentation sont gonflées : l’an dernier, vous n’avez attiré que deux cents visiteurs."
+              },
+              "roleId": "candidate",
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "avez" },
+                { "tokenId": "t3", "text": "raison" },
+                { "tokenId": "t4", "text": "sur" },
+                { "tokenId": "t5", "text": "ce" },
+                { "tokenId": "t6", "text": "point," },
+                { "tokenId": "t7", "text": "mais" },
+                { "tokenId": "t8", "text": "nous" },
+                { "tokenId": "t9", "text": "avons" },
+                { "tokenId": "t10", "text": "signé" },
+                { "tokenId": "t11", "text": "trois" },
+                { "tokenId": "t12", "text": "nouveaux" },
+                { "tokenId": "t13", "text": "contrats." },
+                { "tokenId": "t14", "text": "signés" },
+                { "tokenId": "t15", "text": "cet" }
+              ],
+              "distractorTokenIds": ["t14", "t15"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10", "t11", "t12", "t13"]
+              ],
+              "answerExplanation": {
+                "en": "You concede the point, then bring a new fact: ce point (not cet) and signé (no agreement here).",
+                "fr": "Tu concèdes le point, puis tu apportes un fait nouveau : ce point (et non cet) et signé (sans accord ici).",
+                "de": "Du räumst den Punkt ein und bringst dann eine neue Tatsache: ce point (nicht cet) und signé (hier ohne Angleichung)."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "pas-tout-a-fait",
+              "context": {
+                "roleId": "president",
+                "text": "Soyons réalistes : un tel projet ne peut intéresser que les grandes villes."
+              },
+              "roleId": "candidate",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "ne" },
+                { "tokenId": "t3", "text": "partage" },
+                { "tokenId": "t4", "text": "pas" },
+                { "tokenId": "t5", "text": "tout à fait" },
+                { "tokenId": "t6", "text": "votre" },
+                { "tokenId": "t7", "text": "analyse," },
+                { "tokenId": "t8", "text": "car" },
+                { "tokenId": "t9", "text": "trois" },
+                { "tokenId": "t10", "text": "communes" },
+                { "tokenId": "t11", "text": "rurales" },
+                { "tokenId": "t12", "text": "nous" },
+                { "tokenId": "t13", "text": "ont" },
+                { "tokenId": "t14", "text": "écrit." },
+                { "tokenId": "t15", "text": "partagez" },
+                { "tokenId": "t16", "text": "écrits" }
+              ],
+              "distractorTokenIds": ["t15", "t16"],
+              "acceptedOrders": [
+                [
+                  "t1",
+                  "t2",
+                  "t3",
+                  "t4",
+                  "t5",
+                  "t6",
+                  "t7",
+                  "t8",
+                  "t9",
+                  "t10",
+                  "t11",
+                  "t12",
+                  "t13",
+                  "t14"
+                ]
+              ],
+              "answerExplanation": {
+                "en": "Je takes partage (not partagez); écrit stays unchanged after nous ont.",
+                "fr": "Je se construit avec partage (et non partagez) ; écrit reste invariable après nous ont.",
+                "de": "Je steht mit partage (nicht partagez); écrit bleibt nach nous ont unverändert."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "permettez-moi",
+              "context": {
+                "roleId": "president",
+                "text": "Votre financement repose sur la région, or elle n’a encore rien voté."
+              },
+              "roleId": "candidate",
+              "tokens": [
+                { "tokenId": "t1", "text": "Permettez-moi" },
+                { "tokenId": "t2", "text": "de" },
+                { "tokenId": "t3", "text": "préciser" },
+                { "tokenId": "t4", "text": "que" },
+                { "tokenId": "t5", "text": "le" },
+                { "tokenId": "t6", "text": "vote" },
+                { "tokenId": "t7", "text": "est" },
+                { "tokenId": "t8", "text": "prévu" },
+                { "tokenId": "t9", "text": "en" },
+                { "tokenId": "t10", "text": "juin." },
+                { "tokenId": "t11", "text": "précisé" },
+                { "tokenId": "t12", "text": "prévue" }
+              ],
+              "distractorTokenIds": ["t11", "t12"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10"]],
+              "answerExplanation": {
+                "en": "Préciser stays an infinitive after de; le vote is masculine, so prévu.",
+                "fr": "Préciser reste à l’infinitif après de ; le vote est masculin, donc prévu.",
+                "de": "Préciser bleibt nach de im Infinitiv; le vote ist maskulin, also prévu."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "pour-repondre",
+              "context": {
+                "roleId": "president",
+                "text": "Soyons directs : le projet survivra-t-il sans subvention régionale ?"
+              },
+              "roleId": "candidate",
+              "tokens": [
+                { "tokenId": "t1", "text": "Pour" },
+                { "tokenId": "t2", "text": "répondre" },
+                { "tokenId": "t3", "text": "directement" },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "votre" },
+                { "tokenId": "t6", "text": "question," },
+                { "tokenId": "t7", "text": "oui," },
+                { "tokenId": "t8", "text": "mais" },
+                { "tokenId": "t9", "text": "avec" },
+                { "tokenId": "t10", "text": "moins" },
+                { "tokenId": "t11", "text": "de" },
+                { "tokenId": "t12", "text": "voitures." },
+                { "tokenId": "t13", "text": "notre" },
+                { "tokenId": "t14", "text": "des" }
+              ],
+              "distractorTokenIds": ["t13", "t14"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10", "t11", "t12"]
+              ],
+              "answerExplanation": {
+                "en": "You answer votre question, not notre; moins de takes no article.",
+                "fr": "Tu réponds à votre question, pas à notre ; moins de ne prend pas d’article.",
+                "de": "Du antwortest auf votre question, nicht notre; moins de steht ohne Artikel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 176,
+          "timeLimitS": 264,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "president",
+                  "before": "Merci pour cet exposé, madame. Vos chiffres sont-ils vraiment fiables ?",
+                  "translation": {
+                    "en": "Thank you for the presentation, madam. Are your figures really reliable?",
+                    "de": "Danke für den Vortrag. Sind Ihre Zahlen wirklich zuverlässig?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "candidate",
+                  "before": "",
+                  "translation": {
+                    "en": "If I understand your question correctly, you doubt the reliability of our figures. I will go through them right away.",
+                    "de": "Wenn ich Ihre Frage richtig verstehe, zweifeln Sie an der Zuverlässigkeit unserer Zahlen. Ich erläutere sie gleich im Einzelnen."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "si-je-comprends",
+                    "accepted": {
+                      "answers": [
+                        "Si je comprends bien votre question",
+                        "Si j’ai bien compris votre question",
+                        "Si j'ai bien compris votre question"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "You rephrase the question before answering: Si je comprends bien votre question…",
+                      "fr": "Tu reformules la question avant d’y répondre : Si je comprends bien votre question…",
+                      "de": "Du formulierst die Frage um, bevor du antwortest: Si je comprends bien votre question…"
+                    }
+                  },
+                  "after": ", vous doutez de la fiabilité de nos chiffres. Je les détaille tout de suite."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "president",
+                  "before": "Et le personnel ? Qui conduira le bus, et qui animera les ateliers ?",
+                  "translation": {
+                    "en": "And the staff? Who will drive the bus, and who will run the workshops?",
+                    "de": "Und das Personal? Wer fährt den Bus, und wer leitet die Workshops?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "candidate",
+                  "before": "La conduite est assurée par un agent municipal. L’animation,",
+                  "translation": {
+                    "en": "The driving is handled by a municipal employee. As for the workshops, I will come back to that in a moment.",
+                    "de": "Das Fahren übernimmt ein städtischer Angestellter. Auf die Workshops komme ich gleich zurück."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "jy-reviens",
+                    "accepted": {
+                      "answers": [
+                        "j’y reviens dans un instant",
+                        "j'y reviens dans un instant",
+                        "j’y reviendrai dans un instant",
+                        "j'y reviendrai dans un instant",
+                        "j’y reviens dans un moment",
+                        "j'y reviens dans un moment"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "You postpone the workshops question: j’y reviens dans un instant.",
+                      "fr": "Tu reportes la question des ateliers : j’y reviens dans un instant.",
+                      "de": "Du verschiebst die Frage zu den Workshops: j’y reviens dans un instant."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "president",
+                  "before": "Admettons. Mais votre concurrent a mis dix-huit mois pour ouvrir, et vous en annoncez six.",
+                  "translation": {
+                    "en": "Let’s suppose so. But your competitor took eighteen months to open, and you announce six.",
+                    "de": "Nehmen wir das an. Aber Ihr Konkurrent hat achtzehn Monate bis zur Eröffnung gebraucht, und Sie kündigen sechs an."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "candidate",
+                  "before": "",
+                  "translation": {
+                    "en": "That is a legitimate objection, but our bus already exists: there is no building to construct.",
+                    "de": "Das ist ein berechtigter Einwand, aber unser Bus existiert schon: Es muss kein Gebäude gebaut werden."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "objection-legitime",
+                    "accepted": {
+                      "answers": [
+                        "C’est une objection légitime",
+                        "C'est une objection légitime",
+                        "Cette objection est légitime"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "You welcome the objection before answering it: C’est une objection légitime.",
+                      "fr": "Tu accueilles l’objection avant d’y répondre : C’est une objection légitime.",
+                      "de": "Du nimmst den Einwand an, bevor du antwortest: C’est une objection légitime."
+                    }
+                  },
+                  "after": ", mais notre bus existe déjà : il n’y a aucun bâtiment à construire."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "president",
+                  "before": "Et si la commune retire son soutien l’an prochain ? Que deviennent vos salariés ?",
+                  "translation": {
+                    "en": "And if the town withdraws its support next year? What happens to your employees?",
+                    "de": "Und wenn die Gemeinde ihre Unterstützung nächstes Jahr zurückzieht? Was wird aus Ihren Angestellten?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "candidate",
+                  "before": "",
+                  "translation": {
+                    "en": "I am not in a position to give you a precise answer on that point: everything will depend on the town council’s vote.",
+                    "de": "Dazu kann ich Ihnen keine genaue Antwort geben: Alles hängt von der Abstimmung des Gemeinderats ab."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "pas-en-mesure",
+                    "accepted": {
+                      "answers": [
+                        "Je ne suis pas en mesure de vous répondre précisément",
+                        "Je ne suis pas en mesure de vous répondre avec précision",
+                        "Je ne peux pas vous répondre précisément"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "You admit a limit honestly: Je ne suis pas en mesure de vous répondre précisément.",
+                      "fr": "Tu reconnais honnêtement une limite : Je ne suis pas en mesure de vous répondre précisément.",
+                      "de": "Du gibst eine Grenze ehrlich zu: Je ne suis pas en mesure de vous répondre précisément."
+                    }
+                  },
+                  "after": "sur ce point : tout dépendra du vote du conseil municipal."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "president",
+                  "before": "Dernière question : pourquoi vous confier l’argent public plutôt qu’à une association locale ?",
+                  "translation": {
+                    "en": "Last question: why entrust public money to you rather than to a local association?",
+                    "de": "Letzte Frage: Warum sollte man Ihnen öffentliches Geld anvertrauen statt einem lokalen Verein?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "candidate",
+                  "before": "Parce que nous cumulons trois compétences : le transport, l’animation et la gestion.",
+                  "translation": {
+                    "en": "Because we combine three skills: transport, activities and management.",
+                    "de": "Weil wir drei Kompetenzen vereinen: Transport, Betreuung und Verwaltung."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "president",
+                  "before": "Très bien. Nous délibérerons ce soir.",
+                  "translation": {
+                    "en": "Very well. We will deliberate this evening.",
+                    "de": "Sehr gut. Wir beraten heute Abend."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "candidate",
+                  "before": "Je vous remercie de votre attention, monsieur.",
+                  "translation": {
+                    "en": "Thank you for your attention, sir.",
+                    "de": "Vielen Dank für Ihre Aufmerksamkeit, Herr Vorsitzender."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

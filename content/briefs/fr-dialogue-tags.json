@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-dialogue-tags",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "« Non », dit-il : les incises de dialogue",
+  "objective": {
+    "en": "Recognise and write dialogue tags with subject inversion: « Je viens », dit-elle ; « Pourquoi ? » a-t-il demandé ; « Non », répondit-il sèchement.",
+    "fr": "Reconnaître et écrire les incises de dialogue avec inversion du sujet : « Je viens », dit-elle ; « Pourquoi ? » a-t-il demandé.",
+    "de": "Incises im Dialog mit Subjektinversion erkennen und schreiben: « Je viens », dit-elle ; « Pourquoi ? » a-t-il demandé."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T00:41:03.448Z",
+    "inputHashes": { "outline": "41210eb72479197e4d52e55e13487d371b37f80c75e88bcc3bb70ed230e5d9c5" }
+  },
+  "kind": "grammar",
+  "topic": "syntax_and_sentence_structure",
+  "scopeBoundaries": {
+    "en": "Covers dialogue tags with an inverted subject after or inside a quotation, in simple and compound tenses, with their punctuation. Excludes indirect speech, the layout of whole dialogues (dashes, paragraphs) and inversion in direct questions.",
+    "fr": "Couvre les incises de dialogue à sujet inversé après ou dans une citation, aux temps simples et composés, avec leur ponctuation. Exclut le discours indirect, la mise en page des dialogues (tirets, alinéas) et l’inversion dans les questions directes.",
+    "de": "Behandelt Incises mit invertiertem Subjekt nach oder innerhalb eines Zitats, in einfachen und zusammengesetzten Zeiten, samt Zeichensetzung. Ausgeschlossen sind indirekte Rede, die Gestaltung ganzer Dialoge (Gedankenstriche, Absätze) und die Inversion in direkten Fragen."
+  },
+  "prerequisites": [
+    {
+      "en": "Passé composé and passé simple of common verbs of speech (dire, demander, répondre)",
+      "fr": "Le passé composé et le passé simple des verbes de parole courants (dire, demander, répondre)",
+      "de": "Passé composé und passé simple häufiger Verben des Sagens (dire, demander, répondre)"
+    },
+    {
+      "en": "Direct speech with guillemets and a colon",
+      "fr": "Le discours direct avec guillemets et deux-points",
+      "de": "Die direkte Rede mit Guillemets und Doppelpunkt"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-position",
+      "summary": {
+        "en": "The inverted incise follows or interrupts the quotation. When the verb comes before the quotation there is no inversion: Il dit : « Non. »",
+        "fr": "L’incise inversée suit ou interrompt la citation. Quand le verbe précède la citation, il n’y a pas d’inversion : Il dit : « Non. »",
+        "de": "Die invertierte Incise folgt dem Zitat oder unterbricht es. Steht das Verb vor dem Zitat, gibt es keine Inversion: Il dit : « Non. »"
+      }
+    },
+    {
+      "id": "rule-subject-inversion",
+      "summary": {
+        "en": "The subject follows the verb: a pronoun is joined by a hyphen (dit-il), a noun simply follows (dit Marie), and the verb agrees with it.",
+        "fr": "Le sujet suit le verbe : un pronom s’y rattache par un trait d’union (dit-il), un nom suit simplement (dit Marie), et le verbe s’accorde avec lui.",
+        "de": "Das Subjekt folgt dem Verb: Ein Pronomen wird mit Bindestrich angehängt (dit-il), ein Substantiv folgt einfach (dit Marie), und das Verb stimmt mit ihm überein."
+      }
+    },
+    {
+      "id": "rule-compound-t",
+      "summary": {
+        "en": "In compound tenses the auxiliary is inverted (a-t-il demandé, ont-ils répondu). A -t- is added after a verb ending in a vowel (murmura-t-il), not after a consonant (répondit-il).",
+        "fr": "Aux temps composés, l’auxiliaire est inversé (a-t-il demandé, ont-ils répondu). On ajoute -t- après un verbe terminé par une voyelle (murmura-t-il), pas après une consonne (répondit-il).",
+        "de": "In zusammengesetzten Zeiten wird das Hilfsverb invertiert (a-t-il demandé, ont-ils répondu). Nach einem Verb auf Vokal kommt -t- dazu (murmura-t-il), nach einem Konsonanten nicht (répondit-il)."
+      }
+    },
+    {
+      "id": "rule-punctuation",
+      "summary": {
+        "en": "A comma precedes the incise after a statement, none after a question or exclamation mark; the verb stays in lower case; an adverb of manner most often follows the subject.",
+        "fr": "Une virgule précède l’incise après une affirmation, aucune après un point d’interrogation ou d’exclamation ; le verbe reste en minuscule ; l’adverbe de manière suit le plus souvent le sujet.",
+        "de": "Nach einer Aussage steht vor der Incise ein Komma, nach Frage- oder Ausrufezeichen keines; das Verb bleibt kleingeschrieben; ein Adverb der Art und Weise steht meist nach dem Subjekt."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-incise",
+      "title": {
+        "en": "The incise after the quotation",
+        "fr": "L’incise après la citation",
+        "de": "Die Incise nach dem Zitat"
+      },
+      "ruleIds": ["rule-position", "rule-subject-inversion"],
+      "explanationPlan": {
+        "en": "Define the incise. Show the inversion after a quotation with a pronoun (dit-il) and with a noun (dit Marie). Contrast it with a verb placed before the quotation (Il dit : « Non. »). Show the incise cutting into a quotation.",
+        "fr": "Définir l’incise. Montrer l’inversion après une citation avec un pronom (dit-il) et avec un nom (dit Marie). L’opposer au verbe placé avant la citation (Il dit : « Non. »). Montrer l’incise au milieu d’une citation.",
+        "de": "Die Incise definieren. Die Inversion nach einem Zitat mit Pronomen (dit-il) und mit Substantiv (dit Marie) zeigen. Sie dem Verb vor dem Zitat gegenüberstellen (Il dit : « Non. »). Die Incise mitten im Zitat zeigen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "« Je viens », dit-elle.",
+          "translation": { "en": "“I’m coming,” she says.", "de": "„Ich komme“, sagt sie." }
+        },
+        {
+          "text": "« Non », répondit-il sèchement.",
+          "translation": {
+            "en": "“No,” he replied curtly.",
+            "de": "„Nein“, antwortete er schroff."
+          }
+        },
+        {
+          "text": "« Je crois, dit Paul, que tu as raison. »",
+          "translation": {
+            "en": "“I think,” said Paul, “that you’re right.”",
+            "de": "„Ich glaube“, sagte Paul, „dass du recht hast.“"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not add a pronoun after a noun subject: « Non », dit Marie, not « Non », Marie dit-elle.",
+          "fr": "N’ajoute pas de pronom après un nom sujet : « Non », dit Marie, et non « Non », Marie dit-elle.",
+          "de": "Setze nach einem Substantiv als Subjekt kein Pronomen: « Non », dit Marie, nicht « Non », Marie dit-elle."
+        },
+        {
+          "en": "Do not invert when the verb comes before the quotation: Il dit : « Non. », not Il dit-il : « Non. »",
+          "fr": "N’inverse pas quand le verbe précède la citation : Il dit : « Non. », et non Il dit-il : « Non. »",
+          "de": "Invertiere nicht, wenn das Verb vor dem Zitat steht: Il dit : « Non. », nicht Il dit-il : « Non. »"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-incise-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["rule-position", "rule-subject-inversion"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-incise-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-position", "rule-subject-inversion"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-incise-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-position", "rule-subject-inversion"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-tenses",
+      "title": {
+        "en": "Compound tenses, -t- and punctuation",
+        "fr": "Temps composés, -t- et ponctuation",
+        "de": "Zusammengesetzte Zeiten, -t- und Zeichensetzung"
+      },
+      "ruleIds": ["rule-compound-t", "rule-punctuation"],
+      "explanationPlan": {
+        "en": "Teach the inversion of the auxiliary in compound tenses (a-t-il demandé, ont-ils répondu). Explain when -t- is added (after a vowel) and when it is not. Then punctuation: comma after a statement, none after ? or !, lower-case verb, adverb after the subject.",
+        "fr": "Enseigner l’inversion de l’auxiliaire aux temps composés (a-t-il demandé, ont-ils répondu). Expliquer quand on ajoute -t- (après une voyelle) et quand on n’en met pas. Puis la ponctuation : virgule après une affirmation, aucune après ? ou !, verbe en minuscule, adverbe après le sujet.",
+        "de": "Die Inversion des Hilfsverbs in zusammengesetzten Zeiten vermitteln (a-t-il demandé, ont-ils répondu). Erklären, wann -t- eingefügt wird (nach Vokal) und wann nicht. Dann die Zeichensetzung: Komma nach Aussage, keines nach ? oder !, kleingeschriebenes Verb, Adverb nach dem Subjekt."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "« Pourquoi ? » a-t-il demandé.",
+          "translation": { "en": "“Why?” he asked.", "de": "„Warum?“, hat er gefragt." }
+        },
+        {
+          "text": "« Viens », murmura-t-elle.",
+          "translation": { "en": "“Come,” she whispered.", "de": "„Komm“, flüsterte sie." }
+        },
+        {
+          "text": "« Où est-il ? » a demandé Paul.",
+          "translation": {
+            "en": "“Where is he?” Paul asked.",
+            "de": "„Wo ist er?“, hat Paul gefragt."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not forget the -t- after a vowel: a-t-il demandé, not a-il demandé.",
+          "fr": "N’oublie pas le -t- après une voyelle : a-t-il demandé, et non a-il demandé.",
+          "de": "Vergiss das -t- nach einem Vokal nicht: a-t-il demandé, nicht a-il demandé."
+        },
+        {
+          "en": "Do not add -t- after a consonant: répondit-il, not répondit-t-il.",
+          "fr": "N’ajoute pas -t- après une consonne : répondit-il, et non répondit-t-il.",
+          "de": "Füge nach einem Konsonanten kein -t- ein: répondit-il, nicht répondit-t-il."
+        },
+        {
+          "en": "Do not start the incise with a capital letter after a question or exclamation mark.",
+          "fr": "Ne mets pas de majuscule au début de l’incise après un point d’interrogation ou d’exclamation.",
+          "de": "Beginne die Incise nach einem Frage- oder Ausrufezeichen nicht mit einem Großbuchstaben."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-tenses-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-compound-t", "rule-punctuation"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-tenses-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-compound-t", "rule-punctuation"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-tenses-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-compound-t", "rule-punctuation"],
+          "estimatedDurationS": 100
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "murmurer", "translations": { "en": "to murmur", "de": "flüstern" } },
+    { "infinitive": "s'exclamer", "translations": { "en": "to exclaim", "de": "ausrufen" } },
+    { "infinitive": "annoncer", "translations": { "en": "to announce", "de": "ankündigen" } },
+    { "infinitive": "protester", "translations": { "en": "to protest", "de": "protestieren" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-subject-inversion", "rule-compound-t", "rule-punctuation"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 200
+      },
+      {
+        "pageId": "exam-inversion",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-position", "rule-subject-inversion"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 200
+      },
+      {
+        "pageId": "exam-tenses",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-compound-t", "rule-punctuation"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 200
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

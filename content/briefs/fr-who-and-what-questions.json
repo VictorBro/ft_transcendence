@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-who-and-what-questions",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Les questions avec qui et qu'est-ce que",
+  "objective": {
+    "en": "Ask who a person is and what a thing is, then ask questions with qui and qu'est-ce que.",
+    "fr": "Demander qui est une personne et ce qu'est une chose, puis poser des questions avec qui et qu'est-ce que.",
+    "de": "Fragen, wer eine Person ist und was eine Sache ist, und Fragen mit qui und qu'est-ce que stellen."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T22:25:22.030Z",
+    "inputHashes": { "outline": "37e9791995239ef91ad1395a6ce826ce0f0b886a8d77384473258a367940c2af" }
+  },
+  "kind": "grammar",
+  "topic": "syntax_and_sentence_structure",
+  "scopeBoundaries": {
+    "en": "Covers Qui est-ce ?, Qu'est-ce que c'est ?, qui as the subject (Qui parle ?) and Qu'est-ce que + subject + verb. Excludes qu'est-ce qui, inversion and other question words.",
+    "fr": "Couvre Qui est-ce ?, Qu'est-ce que c'est ?, qui sujet (Qui parle ?) et Qu'est-ce que + sujet + verbe. Exclut qu'est-ce qui, l'inversion et les autres mots interrogatifs.",
+    "de": "Behandelt Qui est-ce ?, Qu'est-ce que c'est ?, qui als Subjekt (Qui parle ?) und Qu'est-ce que + Subjekt + Verb. Ausgeschlossen sind qu'est-ce qui, Inversion und andere Fragewörter."
+  },
+  "prerequisites": [
+    {
+      "en": "Subject pronouns and the present of regular -er verbs",
+      "fr": "Les pronoms sujets et le présent des verbes en -er",
+      "de": "Subjektpronomen und das Präsens regelmäßiger -er-Verben"
+    },
+    { "en": "c'est + noun", "fr": "c'est + nom", "de": "c'est + Nomen" }
+  ],
+  "rules": [
+    {
+      "id": "rule-identify",
+      "summary": {
+        "en": "Qui est-ce ? asks about a person, Qu'est-ce que c'est ? about a thing; the answer starts with C'est.",
+        "fr": "Qui est-ce ? porte sur une personne, Qu'est-ce que c'est ? sur une chose ; la réponse commence par C'est.",
+        "de": "Qui est-ce ? fragt nach einer Person, Qu'est-ce que c'est ? nach einer Sache; die Antwort beginnt mit C'est."
+      }
+    },
+    {
+      "id": "rule-qui-subject",
+      "summary": {
+        "en": "Qui as the subject is followed directly by the verb in the il form: Qui parle ?",
+        "fr": "Qui sujet est suivi directement du verbe à la forme de il : Qui parle ?",
+        "de": "Qui als Subjekt wird direkt vom Verb in der il-Form gefolgt: Qui parle ?"
+      }
+    },
+    {
+      "id": "rule-quest-ce-que",
+      "summary": {
+        "en": "Qu'est-ce que + subject + verb asks about a thing; que becomes qu' before il or elle.",
+        "fr": "Qu'est-ce que + sujet + verbe porte sur une chose ; que devient qu' devant il ou elle.",
+        "de": "Qu'est-ce que + Subjekt + Verb fragt nach einer Sache; que wird vor il oder elle zu qu'."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-identify",
+      "title": {
+        "en": "Who is it? What is it?",
+        "fr": "Qui est-ce ? Qu'est-ce que c'est ?",
+        "de": "Wer ist das? Was ist das?"
+      },
+      "ruleIds": ["rule-identify"],
+      "explanationPlan": {
+        "en": "Present Qui est-ce ? for a person and Qu'est-ce que c'est ? for a thing, and the answer with C'est.",
+        "fr": "Présenter Qui est-ce ? pour une personne et Qu'est-ce que c'est ? pour une chose, et la réponse avec C'est.",
+        "de": "Qui est-ce ? für eine Person und Qu'est-ce que c'est ? für eine Sache vorstellen, dazu die Antwort mit C'est."
+      },
+      "explanationDurationS": 90,
+      "examples": [
+        {
+          "text": "Qui est-ce ? C'est Paul.",
+          "translation": { "en": "Who is it? It's Paul.", "de": "Wer ist das? Das ist Paul." }
+        },
+        {
+          "text": "Qu'est-ce que c'est ? C'est un stylo.",
+          "translation": {
+            "en": "What is it? It's a pen.",
+            "de": "Was ist das? Das ist ein Stift."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not ask Qui est-ce ? about a thing: use Qu'est-ce que c'est ?",
+          "fr": "Ne demande pas Qui est-ce ? pour une chose : utilise Qu'est-ce que c'est ?",
+          "de": "Frag nicht Qui est-ce ? nach einer Sache: Nimm Qu'est-ce que c'est ?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-id-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-identify"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-id-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-identify"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-id-order",
+          "type": "grammar_word_order",
+          "itemCount": 2,
+          "ruleIds": ["rule-identify"],
+          "estimatedDurationS": 40
+        }
+      ]
+    },
+    {
+      "id": "block-qui",
+      "title": {
+        "en": "Qui as the subject: Qui parle ?",
+        "fr": "Qui sujet : Qui parle ?",
+        "de": "Qui als Subjekt: Qui parle ?"
+      },
+      "ruleIds": ["rule-qui-subject"],
+      "explanationPlan": {
+        "en": "Show that qui can be the subject, that the verb follows directly and takes the il form, and how to answer with the subject.",
+        "fr": "Montrer que qui peut être le sujet, que le verbe suit directement et prend la forme de il, et comment répondre avec le sujet.",
+        "de": "Zeigen, dass qui das Subjekt sein kann, dass das Verb direkt folgt und die il-Form hat, und wie man mit dem Subjekt antwortet."
+      },
+      "explanationDurationS": 90,
+      "examples": [
+        {
+          "text": "Qui parle ?",
+          "translation": { "en": "Who is speaking?", "de": "Wer spricht?" }
+        },
+        {
+          "text": "Qui habite ici ?",
+          "translation": { "en": "Who lives here?", "de": "Wer wohnt hier?" }
+        },
+        {
+          "text": "Qui aime le chocolat ?",
+          "translation": { "en": "Who likes chocolate?", "de": "Wer mag Schokolade?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not conjugate the verb with tu or vous after Qui: Qui parle ?, not Qui parles ?",
+          "fr": "Ne conjugue pas le verbe avec tu ou vous après Qui : Qui parle ?, pas Qui parles ?",
+          "de": "Konjugiere das Verb nach Qui nicht mit tu oder vous: Qui parle ?, nicht Qui parles ?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-qui-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-qui-subject"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-qui-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-qui-subject"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-qui-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-qui-subject"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-qe",
+      "title": {
+        "en": "Qu'est-ce que + subject + verb",
+        "fr": "Qu'est-ce que + sujet + verbe",
+        "de": "Qu'est-ce que + Subjekt + Verb"
+      },
+      "ruleIds": ["rule-quest-ce-que", "rule-qui-subject"],
+      "explanationPlan": {
+        "en": "Teach Qu'est-ce que + subject + verb for things, the elision qu'il / qu'elle, and contrast it with Qui parle ?",
+        "fr": "Enseigner Qu'est-ce que + sujet + verbe pour les choses, l'élision qu'il / qu'elle, et la comparer avec Qui parle ?",
+        "de": "Qu'est-ce que + Subjekt + Verb für Sachen vermitteln, dazu die Elision qu'il / qu'elle, im Kontrast zu Qui parle ?"
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "Qu'est-ce que tu aimes ?",
+          "translation": { "en": "What do you like?", "de": "Was magst du?" }
+        },
+        {
+          "text": "Qu'est-ce que vous mangez ?",
+          "translation": { "en": "What are you eating?", "de": "Was essen Sie?" }
+        },
+        {
+          "text": "Qu'est-ce qu'il mange ?",
+          "translation": { "en": "What is he eating?", "de": "Was isst er?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not write Qu'est-ce que il mange ? Before il or elle, que becomes qu'.",
+          "fr": "N'écris pas Qu'est-ce que il mange ? Devant il ou elle, que devient qu'.",
+          "de": "Schreib nicht Qu'est-ce que il mange ? Vor il oder elle wird que zu qu'."
+        },
+        {
+          "en": "After Qu'est-ce que the subject comes first: tu aimes, not aimes tu.",
+          "fr": "Après Qu'est-ce que, le sujet vient en premier : tu aimes, pas aimes tu.",
+          "de": "Nach Qu'est-ce que steht zuerst das Subjekt: tu aimes, nicht aimes tu."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-qe-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-quest-ce-que", "rule-qui-subject"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-qe-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-quest-ce-que"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-qe-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-quest-ce-que"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-identify",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-identify"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-gaps",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-qui-subject", "rule-quest-ce-que"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-qui-subject", "rule-quest-ce-que"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 110
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

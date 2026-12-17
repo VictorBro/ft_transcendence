@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 2,
+  "id": "de-asking-someone-to-repeat",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Nachfragen und buchstabieren lassen",
+  "objective": {
+    "en": "Say that you do not understand, and ask someone to repeat, to speak more slowly, to spell a word or to explain it.",
+    "fr": "Dire qu’on ne comprend pas, et demander de répéter, de parler plus lentement, d’épeler un mot ou de l’expliquer.",
+    "de": "Sagen, dass man etwas nicht versteht, und um Wiederholung, Erklärung oder Buchstabieren bitten."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T22:53:13.609Z",
+    "inputHashes": { "outline": "09f144f51c40eb4da42fab0620e3f684b8fc004dff4a50492f3e9c2a4d1d58de" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "In a German course, a participant talks to his teacher and asks for help when he does not understand.",
+    "fr": "Dans un cours d’allemand, un participant parle à son enseignante et demande de l’aide quand il ne comprend pas.",
+    "de": "Im Deutschkurs spricht ein Teilnehmer mit seiner Lehrerin und fragt nach, wenn er etwas nicht versteht."
+  },
+  "coverageNotes": {
+    "en": "Asking for a repetition (Wie bitte? Noch einmal, bitte.), asking someone to slow down (Langsamer, bitte.), saying that you do not understand (Ich verstehe das nicht.), asking for the spelling (Wie schreibt man das?) and for the meaning (Was heißt das?), and saying that you understand now (Jetzt verstehe ich.).",
+    "fr": "Demander de répéter (Wie bitte ? Noch einmal, bitte.), demander de parler plus lentement (Langsamer, bitte.), dire qu’on ne comprend pas (Ich verstehe das nicht.), demander comment ça s’écrit (Wie schreibt man das ?) et ce que ça veut dire (Was heißt das ?), et dire qu’on comprend maintenant (Jetzt verstehe ich.).",
+    "de": "Um Wiederholung bitten (Wie bitte? Noch einmal, bitte.), um langsameres Sprechen bitten (Langsamer, bitte.), sagen, dass man etwas nicht versteht (Ich verstehe das nicht.), nach der Schreibweise (Wie schreibt man das?) und nach der Bedeutung fragen (Was heißt das?) und sagen, dass man jetzt versteht (Jetzt verstehe ich.)."
+  },
+  "prerequisites": [
+    {
+      "en": "The alphabet and the numbers 0 to 20.",
+      "fr": "L’alphabet et les nombres de 0 à 20.",
+      "de": "Das Alphabet und die Zahlen von 0 bis 20."
+    }
+  ],
+  "roles": [
+    {
+      "id": "lehrerin",
+      "label": "die Lehrerin",
+      "translation": { "en": "the teacher", "fr": "l’enseignante" }
+    },
+    {
+      "id": "teilnehmer",
+      "label": "der Teilnehmer",
+      "translation": { "en": "the course participant", "fr": "le participant" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "wie-bitte",
+      "text": "Wie bitte?",
+      "openEnd": false,
+      "translations": { "en": ["Pardon?", "Sorry?"], "fr": ["Comment ?", "Pardon ?"] },
+      "explanation": {
+        "en": "Say it when you did not hear something well and want to hear it again. It is polite with Sie and with du.",
+        "fr": "Tu le dis quand tu n’as pas bien entendu et que tu veux réentendre la phrase. C’est poli avec Sie comme avec du.",
+        "de": "Du sagst es, wenn du etwas nicht gut gehört hast und es noch einmal hören möchtest. Es ist höflich, mit Sie und mit du."
+      },
+      "example": {
+        "text": "Wie bitte? Ich höre Sie nicht gut.",
+        "translation": {
+          "en": "Pardon? I can’t hear you well.",
+          "fr": "Comment ? Je ne vous entends pas bien."
+        }
+      }
+    },
+    {
+      "id": "noch-einmal",
+      "text": "Noch einmal, bitte.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Once more, please.", "Again, please."],
+        "fr": ["Encore une fois, s’il vous plaît.", "Encore une fois, s’il te plaît."]
+      },
+      "explanation": {
+        "en": "Asks someone to say it one more time. With bitte it is polite.",
+        "fr": "Pour demander de redire une fois de plus. Avec bitte, c’est poli.",
+        "de": "Damit bittest du jemanden, es noch einmal zu sagen. Mit bitte ist es höflich."
+      },
+      "example": {
+        "text": "Noch einmal, bitte. Wie ist Ihr Name?",
+        "translation": {
+          "en": "Once more, please. What is your name?",
+          "fr": "Encore une fois, s’il vous plaît. Quel est votre nom ?"
+        }
+      }
+    },
+    {
+      "id": "langsamer",
+      "text": "Langsamer, bitte.",
+      "openEnd": false,
+      "translations": {
+        "en": ["More slowly, please.", "Slower, please."],
+        "fr": ["Plus lentement, s’il vous plaît."]
+      },
+      "explanation": {
+        "en": "Asks someone who speaks too fast to slow down.",
+        "fr": "Pour demander à quelqu’un qui parle trop vite de ralentir.",
+        "de": "Damit bittest du jemanden, der zu schnell spricht, langsamer zu sprechen."
+      },
+      "example": {
+        "text": "Langsamer, bitte. Das ist zu schnell für mich.",
+        "translation": {
+          "en": "More slowly, please. That is too fast for me.",
+          "fr": "Plus lentement, s’il vous plaît. C’est trop vite pour moi."
+        }
+      }
+    },
+    {
+      "id": "ich-verstehe-nicht",
+      "text": "Ich verstehe das nicht.",
+      "openEnd": false,
+      "translations": { "en": ["I don’t understand that."], "fr": ["Je ne comprends pas ça."] },
+      "explanation": {
+        "en": "Says that you do not understand what was said or written. With Entschuldigung or Tut mir leid before it, it sounds more polite.",
+        "fr": "Pour dire que tu ne comprends pas ce qui a été dit ou écrit. Avec Entschuldigung ou Tut mir leid devant, c’est plus poli.",
+        "de": "Damit sagst du, dass du etwas Gesagtes oder Geschriebenes nicht verstehst. Mit Entschuldigung oder Tut mir leid davor klingt es höflicher."
+      },
+      "example": {
+        "text": "Entschuldigung, ich verstehe das nicht.",
+        "translation": {
+          "en": "Excuse me, I don’t understand that.",
+          "fr": "Excusez-moi, je ne comprends pas ça."
+        }
+      }
+    },
+    {
+      "id": "wie-schreibt-man-das",
+      "text": "Wie schreibt man das?",
+      "openEnd": false,
+      "translations": { "en": ["How do you spell that?"], "fr": ["Comment ça s’écrit ?"] },
+      "explanation": {
+        "en": "Asks how a word or a name is written. The other person can then spell it letter by letter.",
+        "fr": "Pour demander comment un mot ou un nom s’écrit. L’autre personne peut alors l’épeler lettre par lettre.",
+        "de": "Damit fragst du, wie ein Wort oder ein Name geschrieben wird. Die andere Person kann es dann Buchstabe für Buchstabe sagen."
+      },
+      "example": {
+        "text": "Das Wort ist neu. Wie schreibt man das?",
+        "translation": {
+          "en": "The word is new. How do you spell it?",
+          "fr": "Le mot est nouveau. Comment ça s’écrit ?"
+        }
+      }
+    },
+    {
+      "id": "was-heisst-das",
+      "text": "Was heißt das?",
+      "openEnd": false,
+      "translations": { "en": ["What does that mean?"], "fr": ["Qu’est-ce que ça veut dire ?"] },
+      "explanation": {
+        "en": "Asks for the meaning of a word or a sentence you do not know.",
+        "fr": "Pour demander le sens d’un mot ou d’une phrase que tu ne connais pas.",
+        "de": "Damit fragst du nach der Bedeutung eines Wortes oder Satzes, den du nicht kennst."
+      },
+      "example": {
+        "text": "Hausaufgabe? Was heißt das?",
+        "translation": {
+          "en": "Homework? What does that mean?",
+          "fr": "Hausaufgabe ? Qu’est-ce que ça veut dire ?"
+        }
+      }
+    },
+    {
+      "id": "jetzt-verstehe-ich",
+      "text": "Jetzt verstehe ich.",
+      "openEnd": false,
+      "translations": { "en": ["Now I understand."], "fr": ["Maintenant, je comprends."] },
+      "explanation": {
+        "en": "Says that you understand now, for example after an explanation.",
+        "fr": "Pour dire que tu comprends maintenant, par exemple après une explication.",
+        "de": "Damit sagst du, dass du jetzt verstehst, zum Beispiel nach einer Erklärung."
+      },
+      "example": {
+        "text": "Ah, danke! Jetzt verstehe ich.",
+        "translation": {
+          "en": "Ah, thanks! Now I understand.",
+          "fr": "Ah, merci ! Maintenant, je comprends."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

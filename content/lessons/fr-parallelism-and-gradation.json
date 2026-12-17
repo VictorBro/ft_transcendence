@@ -1,0 +1,1603 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-parallelism-and-gradation",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Parallélisme, gradation, rythme ternaire",
+  "objective": {
+    "en": "Build sentences paced by parallelism, gradation and the rule of three, and judge their effect in a speech: “I came, I saw, I conquered.”",
+    "fr": "Construire des phrases rythmées par le parallélisme, la gradation et le rythme ternaire, et mesurer leur effet dans un discours : « Je suis venu, j'ai vu, j'ai vaincu ».",
+    "de": "Sätze mit Parallelismus, Steigerung und Dreierrhythmus gestalten und ihre Wirkung in einer Rede einschätzen: „Ich kam, ich sah, ich siegte.“"
+  },
+  "estimatedMinutes": 26,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T08:41:03.176Z",
+    "inputHashes": {
+      "outline": "7232d8f422762c05950e01ae58abb9232f4881b37e59681fb6a4c3f43578a912",
+      "brief": "225cd1e464d4159811fef2a2591aaf390b7ce33564a3a5fed34480e1e0cbb37b"
+    }
+  },
+  "kind": "grammar",
+  "topic": "syntax_and_sentence_structure",
+  "steps": [
+    {
+      "id": "block-parallel-explanation",
+      "role": "explanation",
+      "blockId": "block-parallel",
+      "label": {
+        "en": "Parallelism: same construction, same function",
+        "fr": "Le parallélisme : même construction, même fonction",
+        "de": "Parallelismus: gleiche Konstruktion, gleiche Funktion"
+      },
+      "pages": [
+        {
+          "pageId": "block-parallel-explanation",
+          "estimatedDurationS": 150,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the explanation and the examples.",
+            "fr": "Lis l’explication et les exemples.",
+            "de": "Lies die Erklärung und die Beispiele."
+          },
+          "items": [
+            {
+              "type": "grammar_explanation",
+              "itemId": "block-parallel-explanation",
+              "ruleIds": ["rule-parallel"],
+              "heading": {
+                "en": "Parallelism: one idea, one construction",
+                "fr": "Le parallélisme : une idée, une construction",
+                "de": "Parallelismus: ein Gedanke, eine Konstruktion"
+              },
+              "text": {
+                "en": "**Parallelism** gives the same construction to elements that answer one another: same category, same preposition, same tense, same word order. The ear picks up the symmetry, and the idea stays in the memory.\n\n- Coordinate elements of the same kind: `Il aime lire et voyager.`, not `Il aime lire et le voyage.`\n- As a rule, repeat `à`, `de` and `en` before each term: `Il pense à ses amis et à sa famille.`\n- After `ni… ni…`, `non seulement… mais…` or `plus… plus…`, both members take the same form.\n\nParallelism serves eloquence: `Les uns lisent pour s'évader, les autres lisent pour comprendre.`",
+                "fr": "Le **parallélisme** donne la même construction à des éléments qui se répondent : même catégorie grammaticale, même préposition, même temps, même ordre des mots. L'oreille perçoit la symétrie, et l'idée se grave dans la mémoire.\n\n- Coordonne des éléments de même nature : `Il aime lire et voyager.` et non `Il aime lire et le voyage.`\n- Répète en principe `à`, `de` et `en` devant chaque terme : `Il pense à ses amis et à sa famille.`\n- Après `ni… ni…`, `non seulement… mais…` ou `plus… plus…`, les deux membres ont la même forme.\n\nLe parallélisme sert l'éloquence : `Les uns lisent pour s'évader, les autres lisent pour comprendre.`",
+                "de": "Der **Parallelismus** gibt Elementen, die einander antworten, dieselbe Konstruktion: gleiche Wortart, gleiche Präposition, gleiche Zeit, gleiche Wortstellung. Das Ohr nimmt die Symmetrie wahr, und der Gedanke bleibt im Gedächtnis.\n\n- Verbinde nur gleichartige Elemente: `Il aime lire et voyager.`, nicht `Il aime lire et le voyage.`\n- Wiederhole in der Regel `à`, `de` und `en` vor jedem Glied: `Il pense à ses amis et à sa famille.`\n- Nach `ni… ni…`, `non seulement… mais…` oder `plus… plus…` haben beide Glieder dieselbe Form.\n\nDer Parallelismus dient der Redekunst: `Les uns lisent pour s'évader, les autres lisent pour comprendre.`"
+              },
+              "formTable": [
+                {
+                  "subject": "même préposition",
+                  "form": "à… à…",
+                  "example": "Il pense à ses amis et à sa famille."
+                },
+                {
+                  "subject": "même pronom relatif",
+                  "form": "qui… qui…",
+                  "example": "C'est un homme qui écoute et qui comprend."
+                },
+                {
+                  "subject": "même adverbe corrélatif",
+                  "form": "plus… plus…",
+                  "example": "Plus on lit, plus on comprend."
+                }
+              ],
+              "examples": [
+                {
+                  "text": "Les uns lisent pour s'évader, les autres lisent pour comprendre.",
+                  "translation": {
+                    "en": "Some read to escape, others read to understand.",
+                    "de": "Die einen lesen, um zu entfliehen, die anderen lesen, um zu verstehen."
+                  }
+                },
+                {
+                  "text": "Il aimait la mer pour sa démesure et la montagne pour son silence.",
+                  "translation": {
+                    "en": "He loved the sea for its vastness and the mountain for its silence.",
+                    "de": "Er liebte das Meer wegen seiner Maßlosigkeit und das Gebirge wegen seiner Stille."
+                  }
+                },
+                {
+                  "text": "Elle n'a cherché ni la gloire ni la fortune.",
+                  "translation": {
+                    "en": "She sought neither glory nor fortune.",
+                    "de": "Sie hat weder Ruhm noch Reichtum gesucht."
+                  }
+                },
+                {
+                  "text": "Plus on lit, plus on comprend.",
+                  "translation": {
+                    "en": "The more you read, the more you understand.",
+                    "de": "Je mehr man liest, desto mehr versteht man."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-par-choice",
+      "role": "exercise",
+      "blockId": "block-parallel",
+      "label": {
+        "en": "Gaps with choices: parallel forms",
+        "fr": "Phrases à trous : formes parallèles",
+        "de": "Lücken mit Auswahl: parallele Formen"
+      },
+      "pages": [
+        {
+          "pageId": "ex-par-choice-1",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-par-choice-1",
+              "before": "Il pense à ses amis, à ses collègues et",
+              "after": "sa famille.",
+              "choices": [
+                { "choiceId": "c-1", "text": "à" },
+                { "choiceId": "c-2", "text": "de" },
+                { "choiceId": "c-3", "text": "en" },
+                { "choiceId": "c-4", "text": "sur" }
+              ],
+              "answerChoiceId": "c-1",
+              "hint": null,
+              "ruleIds": ["rule-parallel"],
+              "answerExplanation": {
+                "en": "Penser takes à here, so à is repeated before every term: the three parts stay parallel.",
+                "fr": "Penser se construit ici avec à : on répète à devant chaque terme, et les trois membres restent parallèles.",
+                "de": "Denken wird hier mit à konstruiert; à wird vor jedem Glied wiederholt, so bleiben die drei Teile parallel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-par-choice-2",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-par-choice-2",
+              "before": "C'est une cheffe qui écoute, qui tranche et",
+              "after": "assume.",
+              "choices": [
+                { "choiceId": "c-1", "text": "que" },
+                { "choiceId": "c-2", "text": "dont" },
+                { "choiceId": "c-3", "text": "qui" },
+                { "choiceId": "c-4", "text": "où" }
+              ],
+              "answerChoiceId": "c-3",
+              "hint": null,
+              "ruleIds": ["rule-parallel"],
+              "answerExplanation": {
+                "en": "The same relative pronoun, qui, introduces each verb of the series; que, dont and où do not fit.",
+                "fr": "Le même pronom relatif, qui, introduit chaque verbe de la série ; que, dont et où ne conviennent pas.",
+                "de": "Dasselbe Relativpronomen, qui, leitet jedes Verb der Reihe ein; que, dont und où passen nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-par-choice-3",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-par-choice-3",
+              "before": "Plus on le connaît,",
+              "after": "on l'estime : c'est un homme sans défaut.",
+              "choices": [
+                { "choiceId": "c-1", "text": "moins" },
+                { "choiceId": "c-2", "text": "plus" },
+                { "choiceId": "c-3", "text": "autant" },
+                { "choiceId": "c-4", "text": "aussi" }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": null,
+              "ruleIds": ["rule-parallel"],
+              "answerExplanation": {
+                "en": "Plus… plus… repeats the same adverb. The man has no faults, so the sense calls for plus, not moins.",
+                "fr": "« Plus… plus… » répète le même adverbe. L'homme est sans défaut : le sens appelle plus, non moins.",
+                "de": "Plus… plus… wiederholt dasselbe Adverb. Der Mann hat keine Fehler; der Sinn verlangt also plus, nicht moins."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-par-choice-4",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-par-choice-4",
+              "before": "Elle a promis de travailler davantage, de se taire quand il le faudrait et",
+              "after": ".",
+              "choices": [
+                { "choiceId": "c-1", "text": "de ne plus douter d'elle-même" },
+                { "choiceId": "c-2", "text": "qu'elle ne douterait plus d'elle-même" },
+                { "choiceId": "c-3", "text": "ne plus douter d'elle-même" },
+                { "choiceId": "c-4", "text": "en ne doutant plus d'elle-même" }
+              ],
+              "answerChoiceId": "c-1",
+              "hint": null,
+              "ruleIds": ["rule-parallel"],
+              "answerExplanation": {
+                "en": "Each promise is de + infinitive. The last one keeps the pattern: de ne plus douter.",
+                "fr": "Chaque promesse est construite en de + infinitif. La dernière garde le même moule : de ne plus douter.",
+                "de": "Jedes Versprechen steht als de + Infinitiv. Das letzte behält das Muster: de ne plus douter."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-par-spot",
+      "role": "exercise",
+      "blockId": "block-parallel",
+      "label": {
+        "en": "Error spotting: broken parallels",
+        "fr": "Repérer l’erreur : parallélisme rompu",
+        "de": "Fehler finden: gebrochener Parallelismus"
+      },
+      "pages": [
+        {
+          "pageId": "ex-par-spot-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Find the wrong word and correct it.",
+            "fr": "Trouve le mot faux et corrige-le.",
+            "de": "Finde das falsche Wort und korrigiere es."
+          },
+          "items": [
+            {
+              "type": "grammar_error_spotter",
+              "itemId": "ex-par-spot-1",
+              "tokens": [
+                { "tokenId": "t-1", "text": "Il" },
+                { "tokenId": "t-2", "text": "se" },
+                { "tokenId": "t-3", "text": "méfie" },
+                { "tokenId": "t-4", "text": "de" },
+                { "tokenId": "t-5", "text": "la" },
+                { "tokenId": "t-6", "text": "flatterie," },
+                { "tokenId": "t-7", "text": "de" },
+                { "tokenId": "t-8", "text": "l'orgueil" },
+                { "tokenId": "t-9", "text": "et" },
+                { "tokenId": "t-10", "text": "pour" },
+                { "tokenId": "t-11", "text": "l'argent." }
+              ],
+              "faultyTokenId": "t-10",
+              "correction": { "mode": "type", "accepted": { "answers": ["de"] }, "choices": [] },
+              "ruleIds": ["rule-parallel"],
+              "answerExplanation": {
+                "en": "Se méfier takes de. The third term wrongly switches to pour; de must be repeated.",
+                "fr": "Se méfier se construit avec de. Le troisième terme passe à tort à pour : il faut répéter de.",
+                "de": "Se méfier wird mit de konstruiert. Das dritte Glied wechselt fälschlich zu pour; de muss wiederholt werden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-par-spot-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Find the wrong word and correct it.",
+            "fr": "Trouve le mot faux et corrige-le.",
+            "de": "Finde das falsche Wort und korrigiere es."
+          },
+          "items": [
+            {
+              "type": "grammar_error_spotter",
+              "itemId": "ex-par-spot-2",
+              "tokens": [
+                { "tokenId": "t-1", "text": "Elle" },
+                { "tokenId": "t-2", "text": "poussa" },
+                { "tokenId": "t-3", "text": "la" },
+                { "tokenId": "t-4", "text": "porte," },
+                { "tokenId": "t-5", "text": "traversa" },
+                { "tokenId": "t-6", "text": "le" },
+                { "tokenId": "t-7", "text": "hall" },
+                { "tokenId": "t-8", "text": "et" },
+                { "tokenId": "t-9", "text": "monte" },
+                { "tokenId": "t-10", "text": "l'escalier." }
+              ],
+              "faultyTokenId": "t-9",
+              "correction": { "mode": "type", "accepted": { "answers": ["monta"] }, "choices": [] },
+              "ruleIds": ["rule-parallel"],
+              "answerExplanation": {
+                "en": "The first two verbs are in the passé simple. The third, in the present, breaks the series: monta.",
+                "fr": "Les deux premiers verbes sont au passé simple. Le troisième, au présent, rompt la série : monta.",
+                "de": "Die ersten beiden Verben stehen im passé simple. Das dritte im Präsens bricht die Reihe: monta."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-par-spot-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Find the wrong word and correct it.",
+            "fr": "Trouve le mot faux et corrige-le.",
+            "de": "Finde das falsche Wort und korrigiere es."
+          },
+          "items": [
+            {
+              "type": "grammar_error_spotter",
+              "itemId": "ex-par-spot-3",
+              "tokens": [
+                { "tokenId": "t-1", "text": "Autant" },
+                { "tokenId": "t-2", "text": "il" },
+                { "tokenId": "t-3", "text": "aime" },
+                { "tokenId": "t-4", "text": "parler," },
+                { "tokenId": "t-5", "text": "aussi" },
+                { "tokenId": "t-6", "text": "il" },
+                { "tokenId": "t-7", "text": "déteste" },
+                { "tokenId": "t-8", "text": "écouter." }
+              ],
+              "faultyTokenId": "t-5",
+              "correction": {
+                "mode": "type",
+                "accepted": { "answers": ["autant"] },
+                "choices": []
+              },
+              "ruleIds": ["rule-parallel"],
+              "answerExplanation": {
+                "en": "Autant… autant… repeats the same word: autant il déteste écouter.",
+                "fr": "« Autant… autant… » répète le même mot : autant il déteste écouter.",
+                "de": "Autant… autant… wiederholt dasselbe Wort: autant il déteste écouter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-par-spot-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Find the wrong word and correct it.",
+            "fr": "Trouve le mot faux et corrige-le.",
+            "de": "Finde das falsche Wort und korrigiere es."
+          },
+          "items": [
+            {
+              "type": "grammar_error_spotter",
+              "itemId": "ex-par-spot-4",
+              "tokens": [
+                { "tokenId": "t-1", "text": "Elle" },
+                { "tokenId": "t-2", "text": "compte" },
+                { "tokenId": "t-3", "text": "sur" },
+                { "tokenId": "t-4", "text": "son" },
+                { "tokenId": "t-5", "text": "talent," },
+                { "tokenId": "t-6", "text": "sur" },
+                { "tokenId": "t-7", "text": "son" },
+                { "tokenId": "t-8", "text": "travail" },
+                { "tokenId": "t-9", "text": "et" },
+                { "tokenId": "t-10", "text": "à" },
+                { "tokenId": "t-11", "text": "sa" },
+                { "tokenId": "t-12", "text": "chance." }
+              ],
+              "faultyTokenId": "t-10",
+              "correction": {
+                "mode": "select",
+                "accepted": { "answers": ["sur"] },
+                "choices": ["sur", "de", "en"]
+              },
+              "ruleIds": ["rule-parallel"],
+              "answerExplanation": {
+                "en": "Compter takes sur. The third term must repeat sur, not switch to à.",
+                "fr": "Compter se construit avec sur. Le troisième terme doit répéter sur et non passer à à.",
+                "de": "Compter wird mit sur konstruiert. Das dritte Glied muss sur wiederholen und darf nicht zu à wechseln."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-par-order",
+      "role": "exercise",
+      "blockId": "block-parallel",
+      "label": {
+        "en": "Word order: symmetrical sentences",
+        "fr": "Ordre des mots : phrases symétriques",
+        "de": "Wortstellung: symmetrische Sätze"
+      },
+      "pages": [
+        {
+          "pageId": "ex-par-order-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-par-order-1",
+              "tokens": [
+                { "tokenId": "p-4", "text": "plus" },
+                { "tokenId": "p-6", "text": "applaudissait." },
+                { "tokenId": "p-2", "text": "l'orateur" },
+                { "tokenId": "p-1", "text": "Plus" },
+                { "tokenId": "p-5", "text": "la salle" },
+                { "tokenId": "p-3", "text": "s'enflammait," }
+              ],
+              "acceptedOrders": [
+                ["p-1", "p-2", "p-3", "p-4", "p-5", "p-6"],
+                ["p-1", "p-5", "p-3", "p-4", "p-2", "p-6"]
+              ],
+              "ruleIds": ["rule-parallel"],
+              "answerExplanation": {
+                "en": "Plus… plus… opens both halves: the speaker catches fire first, then the room applauds.",
+                "fr": "« Plus… plus… » ouvre les deux membres : l'orateur s'enflamme d'abord, puis la salle applaudit.",
+                "de": "Plus… plus… eröffnet beide Hälften: Zuerst gerät der Redner in Fahrt, dann applaudiert der Saal."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-par-order-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-par-order-2",
+              "tokens": [
+                { "tokenId": "n-5", "text": "ne" },
+                { "tokenId": "n-4", "text": "la fatigue" },
+                { "tokenId": "n-7", "text": "arrêté." },
+                { "tokenId": "n-1", "text": "Ni" },
+                { "tokenId": "n-6", "text": "l'ont" },
+                { "tokenId": "n-3", "text": "ni" },
+                { "tokenId": "n-2", "text": "la peur" }
+              ],
+              "acceptedOrders": [
+                ["n-1", "n-2", "n-3", "n-4", "n-5", "n-6", "n-7"],
+                ["n-1", "n-4", "n-3", "n-2", "n-5", "n-6", "n-7"]
+              ],
+              "ruleIds": ["rule-parallel"],
+              "answerExplanation": {
+                "en": "Ni… ni… gives both members the same form, and ne comes before the verb: Ni la peur ni la fatigue ne l'ont arrêté.",
+                "fr": "« Ni… ni… » donne la même forme aux deux membres, et ne se place devant le verbe : Ni la peur ni la fatigue ne l'ont arrêté.",
+                "de": "Ni… ni… gibt beiden Gliedern dieselbe Form, und ne steht vor dem Verb: Ni la peur ni la fatigue ne l'ont arrêté."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block-gradation-explanation",
+      "role": "explanation",
+      "blockId": "block-gradation",
+      "label": {
+        "en": "Gradation: climbing or descending in intensity",
+        "fr": "La gradation : monter ou descendre en intensité",
+        "de": "Die Steigerung: Intensität auf- oder absteigend"
+      },
+      "pages": [
+        {
+          "pageId": "block-gradation-explanation",
+          "estimatedDurationS": 150,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the explanation and the examples.",
+            "fr": "Lis l’explication et les exemples.",
+            "de": "Lies die Erklärung und die Beispiele."
+          },
+          "items": [
+            {
+              "type": "grammar_explanation",
+              "itemId": "block-gradation-explanation",
+              "ruleIds": ["rule-gradation"],
+              "heading": {
+                "en": "Gradation: climbing (or descending) in intensity",
+                "fr": "La gradation : monter (ou descendre) en intensité",
+                "de": "Die Steigerung: Intensität auf- oder absteigend"
+              },
+              "text": {
+                "en": "A **gradation** arranges terms by rising intensity (the climax) or falling intensity. The slope must keep the same direction: a term that breaks the order kills the momentum, and the effect falls flat.\n\n- Rising: `Il était inquiet, puis angoissé, enfin terrorisé.`\n- To push further, use `voire`, `et même`, `sinon` or `pour ne pas dire`: `C'est audacieux, voire téméraire.`\n- The correlatives `non seulement… mais encore…` and the phrase `de plus en plus` announce a climb: `Il a non seulement menti, mais encore falsifié les comptes.`\n\nA falling gradation (`Ils étaient des milliers, puis des centaines, bientôt une poignée.`) gives an impression of decline or irony.",
+                "fr": "La **gradation** range les termes par intensité croissante (le climax) ou décroissante. La pente doit garder le même sens : un terme qui rompt l'ordre casse l'élan, et l'effet retombe.\n\n- Croissante : `Il était inquiet, puis angoissé, enfin terrorisé.`\n- Pour relancer l'intensité, emploie `voire`, `et même`, `sinon` ou `pour ne pas dire` : `C'est audacieux, voire téméraire.`\n- Les corrélatifs `non seulement… mais encore…` et la locution `de plus en plus` annoncent une montée : `Il a non seulement menti, mais encore falsifié les comptes.`\n\nUne gradation décroissante (`Ils étaient des milliers, puis des centaines, bientôt une poignée.`) donne une impression de déclin ou d'ironie.",
+                "de": "Eine **Steigerung** ordnet die Glieder nach wachsender (der Höhepunkt) oder abnehmender Intensität. Die Richtung muss gleich bleiben: Ein Glied, das die Ordnung bricht, nimmt der Reihe den Schwung, und die Wirkung verpufft.\n\n- Aufsteigend: `Il était inquiet, puis angoissé, enfin terrorisé.`\n- Um weiter zu steigern, nutze `voire`, `et même`, `sinon` oder `pour ne pas dire`: `C'est audacieux, voire téméraire.`\n- Die Korrelate `non seulement… mais encore…` und die Wendung `de plus en plus` kündigen einen Anstieg an: `Il a non seulement menti, mais encore falsifié les comptes.`\n\nEine absteigende Steigerung (`Ils étaient des milliers, puis des centaines, bientôt une poignée.`) erweckt den Eindruck von Schwund oder Ironie."
+              },
+              "formTable": [
+                {
+                  "subject": "voire",
+                  "form": "relance l'intensité",
+                  "example": "C'est audacieux, voire téméraire."
+                },
+                {
+                  "subject": "non seulement… mais encore…",
+                  "form": "annonce une montée",
+                  "example": "Il a non seulement menti, mais encore falsifié les comptes."
+                },
+                {
+                  "subject": "de plus en plus",
+                  "form": "marque la progression",
+                  "example": "Le bruit devenait de plus en plus fort."
+                }
+              ],
+              "examples": [
+                {
+                  "text": "Il était inquiet, puis angoissé, enfin terrorisé.",
+                  "translation": {
+                    "en": "He was worried, then anxious, finally terrified.",
+                    "de": "Er war besorgt, dann angsterfüllt, schließlich entsetzt."
+                  }
+                },
+                {
+                  "text": "C'est audacieux, voire téméraire.",
+                  "translation": {
+                    "en": "It is bold, even reckless.",
+                    "de": "Das ist kühn, ja sogar waghalsig."
+                  }
+                },
+                {
+                  "text": "Il a non seulement menti, mais encore falsifié les comptes.",
+                  "translation": {
+                    "en": "Not only did he lie, he even falsified the accounts.",
+                    "de": "Er hat nicht nur gelogen, sondern auch noch die Bilanzen gefälscht."
+                  }
+                },
+                {
+                  "text": "Ils étaient des milliers, puis des centaines, bientôt une poignée.",
+                  "translation": {
+                    "en": "They were thousands, then hundreds, soon a handful.",
+                    "de": "Es waren Tausende, dann Hunderte, bald eine Handvoll."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-grad-choice",
+      "role": "exercise",
+      "blockId": "block-gradation",
+      "label": {
+        "en": "Gaps with choices: climbing the scale",
+        "fr": "Phrases à trous : monter en intensité",
+        "de": "Lücken mit Auswahl: die Skala hinaufsteigen"
+      },
+      "pages": [
+        {
+          "pageId": "ex-grad-choice-1",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-grad-choice-1",
+              "before": "Au fil de la nuit, il était fatigué, puis épuisé, enfin",
+              "after": ".",
+              "choices": [
+                { "choiceId": "c-1", "text": "anéanti" },
+                { "choiceId": "c-2", "text": "las" },
+                { "choiceId": "c-3", "text": "somnolent" },
+                { "choiceId": "c-4", "text": "reposé" }
+              ],
+              "answerChoiceId": "c-1",
+              "hint": null,
+              "ruleIds": ["rule-gradation"],
+              "answerExplanation": {
+                "en": "Each term must go further than the last. Anéanti outdoes épuisé; las, somnolent and reposé make the series fall back.",
+                "fr": "Chaque terme doit aller plus loin que le précédent. Anéanti dépasse épuisé ; las, somnolent et reposé font retomber la série.",
+                "de": "Jedes Glied muss weiter gehen als das vorige. Anéanti übertrifft épuisé; las, somnolent und reposé lassen die Reihe abfallen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-grad-choice-2",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-grad-choice-2",
+              "before": "Cette décision est imprudente,",
+              "after": "dangereuse.",
+              "choices": [
+                { "choiceId": "c-1", "text": "soit" },
+                { "choiceId": "c-2", "text": "voire" },
+                { "choiceId": "c-3", "text": "or" },
+                { "choiceId": "c-4", "text": "tandis que" }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": null,
+              "ruleIds": ["rule-gradation"],
+              "answerExplanation": {
+                "en": "Voire pushes the intensity one step further: imprudent, even dangerous.",
+                "fr": "Voire relance l'intensité d'un cran : imprudente, voire dangereuse.",
+                "de": "Voire steigert die Intensität um eine Stufe: unvorsichtig, ja sogar gefährlich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-grad-choice-3",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-grad-choice-3",
+              "before": "Non seulement il a menti,",
+              "after": "il a falsifié les comptes.",
+              "choices": [
+                { "choiceId": "c-1", "text": "ou bien" },
+                { "choiceId": "c-2", "text": "mais encore" },
+                { "choiceId": "c-3", "text": "c'est pourquoi" },
+                { "choiceId": "c-4", "text": "tandis que" }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": null,
+              "ruleIds": ["rule-gradation"],
+              "answerExplanation": {
+                "en": "Non seulement is answered by mais encore, which announces something even stronger.",
+                "fr": "Non seulement appelle mais encore, qui annonce un fait plus fort encore.",
+                "de": "Non seulement verlangt mais encore, das etwas noch Stärkeres ankündigt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-grad-choice-4",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-grad-choice-4",
+              "before": "Ils étaient dix, puis cent, bientôt",
+              "after": ".",
+              "choices": [
+                { "choiceId": "c-1", "text": "une poignée" },
+                { "choiceId": "c-2", "text": "des milliers" },
+                { "choiceId": "c-3", "text": "trois" },
+                { "choiceId": "c-4", "text": "personne" }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": null,
+              "ruleIds": ["rule-gradation"],
+              "answerExplanation": {
+                "en": "The series climbs: dix, cent, des milliers. Une poignée, trois or personne would make it fall back.",
+                "fr": "La série monte : dix, cent, des milliers. Une poignée, trois ou personne la feraient retomber.",
+                "de": "Die Reihe steigt: dix, cent, des milliers. Une poignée, trois oder personne würden sie abfallen lassen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-grad-typing",
+      "role": "exercise",
+      "blockId": "block-gradation",
+      "label": {
+        "en": "Typed gaps: markers of gradation",
+        "fr": "Phrases à écrire : les marqueurs de gradation",
+        "de": "Lücken zum Schreiben: Steigerungssignale"
+      },
+      "pages": [
+        {
+          "pageId": "ex-grad-typing-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-grad-typing-1",
+              "before": "Cet architecte est brillant,",
+              "after": "génial.",
+              "accepted": {
+                "answers": ["voire", "même", "et même", "ou même", "sinon", "pour ne pas dire"]
+              },
+              "hint": {
+                "en": "A word that pushes the intensity one step further.",
+                "fr": "Un mot qui relance l'intensité d'un cran.",
+                "de": "Ein Wort, das die Intensität um eine Stufe steigert."
+              },
+              "ruleIds": ["rule-gradation"],
+              "answerExplanation": {
+                "en": "Voire, même, et même, sinon or pour ne pas dire push brillant towards génial.",
+                "fr": "Voire, même, et même, sinon ou pour ne pas dire font passer de brillant à génial.",
+                "de": "Voire, même, et même, sinon oder pour ne pas dire führen von brillant zu génial."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-grad-typing-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-grad-typing-2",
+              "before": "Plus les jours passaient,",
+              "after": "elle comprenait : bientôt, plus rien ne lui échappait.",
+              "accepted": { "answers": ["plus"] },
+              "hint": {
+                "en": "Repeat the adverb of the first member.",
+                "fr": "Reprends l'adverbe du premier membre.",
+                "de": "Wiederhole das Adverb des ersten Glieds."
+              },
+              "ruleIds": ["rule-gradation"],
+              "answerExplanation": {
+                "en": "Plus… plus…: the second member must climb like the first. Soon nothing escaped her, so plus.",
+                "fr": "« Plus… plus… » : le second membre doit monter comme le premier. Bientôt plus rien ne lui échappait : plus.",
+                "de": "Plus… plus…: Das zweite Glied muss wie das erste steigen. Bald entging ihr nichts mehr, also plus."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-grad-typing-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-grad-typing-3",
+              "before": "Depuis l'automne, les affaires allaient de mal en",
+              "after": ".",
+              "accepted": { "answers": ["pis", "pire"] },
+              "hint": {
+                "en": "A fixed phrase for a situation that keeps worsening.",
+                "fr": "Une locution figée pour une situation qui s'aggrave.",
+                "de": "Eine feste Wendung für eine Lage, die sich weiter verschlechtert."
+              },
+              "ruleIds": ["rule-gradation"],
+              "answerExplanation": {
+                "en": "A fixed phrase of worsening: de mal en pis. De mal en pire is also heard.",
+                "fr": "Locution figée de l'aggravation : de mal en pis. On entend aussi de mal en pire.",
+                "de": "Feste Wendung der Verschlechterung: de mal en pis. Man hört auch de mal en pire."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-grad-spot",
+      "role": "exercise",
+      "blockId": "block-gradation",
+      "label": {
+        "en": "Error spotting: the weak link",
+        "fr": "Repérer l’erreur : le maillon faible",
+        "de": "Fehler finden: das schwache Glied"
+      },
+      "pages": [
+        {
+          "pageId": "ex-grad-spot-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Find the wrong word and correct it.",
+            "fr": "Trouve le mot faux et corrige-le.",
+            "de": "Finde das falsche Wort und korrigiere es."
+          },
+          "items": [
+            {
+              "type": "grammar_error_spotter",
+              "itemId": "ex-grad-spot-1",
+              "tokens": [
+                { "tokenId": "t-1", "text": "À" },
+                { "tokenId": "t-2", "text": "mesure" },
+                { "tokenId": "t-3", "text": "que" },
+                { "tokenId": "t-4", "text": "l'orage" },
+                { "tokenId": "t-5", "text": "approchait," },
+                { "tokenId": "t-6", "text": "elle" },
+                { "tokenId": "t-7", "text": "était" },
+                { "tokenId": "t-8", "text": "inquiète," },
+                { "tokenId": "t-9", "text": "puis" },
+                { "tokenId": "t-10", "text": "effrayée," },
+                { "tokenId": "t-11", "text": "enfin" },
+                { "tokenId": "t-12", "text": "gênée" },
+                { "tokenId": "t-13", "text": "." }
+              ],
+              "faultyTokenId": "t-12",
+              "correction": {
+                "mode": "select",
+                "accepted": { "answers": ["paniquée"] },
+                "choices": ["paniquée", "soucieuse", "contrariée"]
+              },
+              "ruleIds": ["rule-gradation"],
+              "answerExplanation": {
+                "en": "Gênée is weaker than effrayée and breaks the climb as the storm approaches. Paniquée goes further.",
+                "fr": "Gênée est plus faible qu'effrayée et casse la montée à l'approche de l'orage. Paniquée va plus loin.",
+                "de": "Gênée ist schwächer als effrayée und bricht den Anstieg beim Nahen des Sturms. Paniquée geht weiter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-grad-spot-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Find the wrong word and correct it.",
+            "fr": "Trouve le mot faux et corrige-le.",
+            "de": "Finde das falsche Wort und korrigiere es."
+          },
+          "items": [
+            {
+              "type": "grammar_error_spotter",
+              "itemId": "ex-grad-spot-2",
+              "tokens": [
+                { "tokenId": "t-1", "text": "La" },
+                { "tokenId": "t-2", "text": "colère" },
+                { "tokenId": "t-3", "text": "montait" },
+                { "tokenId": "t-4", "text": ":" },
+                { "tokenId": "t-5", "text": "le" },
+                { "tokenId": "t-6", "text": "ministre" },
+                { "tokenId": "t-7", "text": "fut" },
+                { "tokenId": "t-8", "text": "critiqué," },
+                { "tokenId": "t-9", "text": "puis" },
+                { "tokenId": "t-10", "text": "dénoncé," },
+                { "tokenId": "t-11", "text": "enfin" },
+                { "tokenId": "t-12", "text": "contredit" },
+                { "tokenId": "t-13", "text": "." }
+              ],
+              "faultyTokenId": "t-12",
+              "correction": {
+                "mode": "type",
+                "accepted": { "answers": ["conspué", "vilipendé", "lynché"] },
+                "choices": []
+              },
+              "ruleIds": ["rule-gradation"],
+              "answerExplanation": {
+                "en": "Contredit is weaker than dénoncé and breaks the rising anger. Conspué goes further.",
+                "fr": "Contredit est plus faible que dénoncé et casse la montée de la colère. Conspué va plus loin.",
+                "de": "Contredit ist schwächer als dénoncé und bricht den Anstieg der Wut. Conspué geht weiter."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block-ternary-explanation",
+      "role": "explanation",
+      "blockId": "block-ternary",
+      "label": {
+        "en": "The rule of three and its cadence",
+        "fr": "Le rythme ternaire et sa cadence",
+        "de": "Der Dreierrhythmus und seine Kadenz"
+      },
+      "pages": [
+        {
+          "pageId": "block-ternary-explanation",
+          "estimatedDurationS": 180,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the explanation and the examples.",
+            "fr": "Lis l’explication et les exemples.",
+            "de": "Lies die Erklärung und die Beispiele."
+          },
+          "items": [
+            {
+              "type": "grammar_explanation",
+              "itemId": "block-ternary-explanation",
+              "ruleIds": ["rule-ternary", "rule-cadence"],
+              "heading": {
+                "en": "The rule of three and its cadence",
+                "fr": "Le rythme ternaire et sa cadence",
+                "de": "Der Dreierrhythmus und seine Kadenz"
+              },
+              "text": {
+                "en": "The **rule of three** gives the sentence three members of similar construction. Three terms suggest fullness; with two the sentence often feels short, and with four it risks becoming heavy.\n\n- Without a conjunction (asyndeton) the series moves fast: `Je suis venu, j'ai vu, j'ai vaincu.`\n- With `et` before the last term the series is steadier: `Elle a écouté, compris et décidé.`\n- With `et` repeated (polysyndeton) the series stretches out: `Et la pluie, et le vent, et la nuit.`\n\nThe **cadence** matters as much as the number: the last member is usually the longest or the strongest, and it closes the series: `Il a perdu son temps, son argent, et jusqu'à l'envie de recommencer.`",
+                "fr": "Le **rythme ternaire** donne à la phrase trois membres de construction voisine. Trois termes suggèrent la plénitude ; avec deux, la phrase paraît souvent courte, et avec quatre, elle risque de s'alourdir.\n\n- Sans conjonction (asyndète), la série file vite : `Je suis venu, j'ai vu, j'ai vaincu.`\n- Avec `et` devant le dernier terme, la série est plus posée : `Elle a écouté, compris et décidé.`\n- Avec `et` répété (polysyndète), la série s'étire : `Et la pluie, et le vent, et la nuit.`\n\nLa **cadence** compte autant que le nombre : le dernier membre est en général le plus long ou le plus fort, et il fait chute : `Il a perdu son temps, son argent, et jusqu'à l'envie de recommencer.`",
+                "de": "Der **Dreierrhythmus** gibt dem Satz drei Glieder ähnlicher Bauart. Drei Glieder wirken vollständig; bei zwei wirkt der Satz oft kurz, bei vier droht er schwerfällig zu werden.\n\n- Ohne Konjunktion (Asyndeton) läuft die Reihe schnell: `Je suis venu, j'ai vu, j'ai vaincu.`\n- Mit `et` vor dem letzten Glied wirkt die Reihe ruhiger: `Elle a écouté, compris et décidé.`\n- Mit wiederholtem `et` (Polysyndeton) zieht sich die Reihe in die Länge: `Et la pluie, et le vent, et la nuit.`\n\nDie **Kadenz** zählt so viel wie die Zahl: Das letzte Glied ist meist das längste oder stärkste und schließt die Reihe ab: `Il a perdu son temps, son argent, et jusqu'à l'envie de recommencer.`"
+              },
+              "formTable": [
+                {
+                  "subject": "asyndète",
+                  "form": "A, B, C",
+                  "example": "Je suis venu, j'ai vu, j'ai vaincu."
+                },
+                {
+                  "subject": "série posée",
+                  "form": "A, B et C",
+                  "example": "Elle a écouté, compris et décidé."
+                },
+                {
+                  "subject": "polysyndète",
+                  "form": "et A, et B, et C",
+                  "example": "Et la pluie, et le vent, et la nuit."
+                }
+              ],
+              "examples": [
+                {
+                  "text": "Je suis venu, j'ai vu, j'ai vaincu.",
+                  "translation": {
+                    "en": "I came, I saw, I conquered.",
+                    "de": "Ich kam, ich sah, ich siegte."
+                  }
+                },
+                {
+                  "text": "Elle a écouté, compris et décidé.",
+                  "translation": {
+                    "en": "She listened, understood and decided.",
+                    "de": "Sie hörte zu, verstand und entschied."
+                  }
+                },
+                {
+                  "text": "Et la pluie, et le vent, et la nuit.",
+                  "translation": {
+                    "en": "And the rain, and the wind, and the night.",
+                    "de": "Und der Regen, und der Wind, und die Nacht."
+                  }
+                },
+                {
+                  "text": "Il a perdu son temps, son argent, et jusqu'à l'envie de recommencer.",
+                  "translation": {
+                    "en": "He lost his time, his money, and even the wish to start again.",
+                    "de": "Er verlor seine Zeit, sein Geld und sogar die Lust, von vorn anzufangen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-ter-choice",
+      "role": "exercise",
+      "blockId": "block-ternary",
+      "label": {
+        "en": "Gaps with choices: three members",
+        "fr": "Phrases à trous : trois membres",
+        "de": "Lücken mit Auswahl: drei Glieder"
+      },
+      "pages": [
+        {
+          "pageId": "ex-ter-choice-1",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-ter-choice-1",
+              "before": "Elle est entrée, elle a posé son manteau,",
+              "after": ".",
+              "choices": [
+                { "choiceId": "c-1", "text": "elle s'est assise" },
+                { "choiceId": "c-2", "text": "s'asseoir" },
+                { "choiceId": "c-3", "text": "qu'elle s'est assise" },
+                { "choiceId": "c-4", "text": "assise" }
+              ],
+              "answerChoiceId": "c-1",
+              "hint": null,
+              "ruleIds": ["rule-ternary"],
+              "answerExplanation": {
+                "en": "The series keeps one construction, pronoun + passé composé, with commas and no conjunction.",
+                "fr": "La série garde une seule construction, pronom + passé composé, avec des virgules et sans conjonction.",
+                "de": "Die Reihe behält eine Konstruktion, Pronomen + passé composé, mit Kommas und ohne Konjunktion."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-ter-choice-2",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-ter-choice-2",
+              "before": "Elle était belle, intelligente et",
+              "after": ".",
+              "choices": [
+                { "choiceId": "c-1", "text": "drôle" },
+                { "choiceId": "c-2", "text": "drôles" },
+                { "choiceId": "c-3", "text": "drôlement" },
+                { "choiceId": "c-4", "text": "la drôlerie" }
+              ],
+              "answerChoiceId": "c-1",
+              "hint": null,
+              "ruleIds": ["rule-ternary"],
+              "answerExplanation": {
+                "en": "The third member is an adjective like the first two; a plural, an adverb or a noun would break the series.",
+                "fr": "Le troisième membre est un adjectif comme les deux premiers ; un pluriel, un adverbe ou un nom romprait la série.",
+                "de": "Das dritte Glied ist wie die ersten beiden ein Adjektiv; ein Plural, ein Adverb oder ein Nomen würde die Reihe brechen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-ter-choice-3",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-ter-choice-3",
+              "before": "La crise a ruiné les usines, les commerces et",
+              "after": ".",
+              "choices": [
+                { "choiceId": "c-1", "text": "quelques petites boutiques" },
+                { "choiceId": "c-2", "text": "des ateliers" },
+                { "choiceId": "c-3", "text": "les rêves de toute une génération" },
+                { "choiceId": "c-4", "text": "des magasins" }
+              ],
+              "answerChoiceId": "c-3",
+              "hint": {
+                "en": "Pick the closing member: the last one should be the strongest.",
+                "fr": "Choisis la chute : le dernier membre doit être le plus fort.",
+                "de": "Wähle den Schluss: Das letzte Glied soll das stärkste sein."
+              },
+              "ruleIds": ["rule-cadence"],
+              "answerExplanation": {
+                "en": "The last member must be the strongest: the dreams of a whole generation outweigh factories and shops.",
+                "fr": "Le dernier membre doit être le plus fort : les rêves de toute une génération pèsent plus que des usines et des commerces.",
+                "de": "Das letzte Glied muss das stärkste sein: Die Träume einer ganzen Generation wiegen schwerer als Fabriken und Geschäfte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-ter-choice-4",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-ter-choice-4",
+              "before": "Elle a tout sacrifié : son confort, ses amis, et jusqu'à",
+              "after": ".",
+              "choices": [
+                { "choiceId": "c-1", "text": "ses chaussettes" },
+                { "choiceId": "c-2", "text": "un parapluie" },
+                { "choiceId": "c-3", "text": "sa liberté de penser" },
+                { "choiceId": "c-4", "text": "son agenda" }
+              ],
+              "answerChoiceId": "c-3",
+              "hint": {
+                "en": "Pick the closing member: the last one should be the strongest.",
+                "fr": "Choisis la chute : le dernier membre doit être le plus fort.",
+                "de": "Wähle den Schluss: Das letzte Glied soll das stärkste sein."
+              },
+              "ruleIds": ["rule-cadence"],
+              "answerExplanation": {
+                "en": "Freedom of thought is the strongest sacrifice; socks, an umbrella or a diary make the series fall flat.",
+                "fr": "La liberté de penser est le sacrifice le plus fort ; des chaussettes, un parapluie ou un agenda font retomber la série.",
+                "de": "Die Gedankenfreiheit ist das stärkste Opfer; Socken, ein Regenschirm oder ein Terminkalender lassen die Reihe abfallen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-ter-order",
+      "role": "exercise",
+      "blockId": "block-ternary",
+      "label": {
+        "en": "Word order: series of three",
+        "fr": "Ordre des mots : séries de trois",
+        "de": "Wortstellung: Dreierreihen"
+      },
+      "pages": [
+        {
+          "pageId": "ex-ter-order-1",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-ter-order-1",
+              "tokens": [
+                { "tokenId": "a-5", "text": "demain" },
+                { "tokenId": "a-2", "text": "il a promis," },
+                { "tokenId": "a-6", "text": "il renoncera." },
+                { "tokenId": "a-3", "text": "aujourd'hui" },
+                { "tokenId": "a-1", "text": "Hier" },
+                { "tokenId": "a-4", "text": "il hésite," }
+              ],
+              "acceptedOrders": [["a-1", "a-2", "a-3", "a-4", "a-5", "a-6"]],
+              "ruleIds": ["rule-ternary"],
+              "answerExplanation": {
+                "en": "Each time marker goes with its tense: hier + passé composé, aujourd'hui + present, demain + future.",
+                "fr": "Chaque repère de temps va avec son temps verbal : hier + passé composé, aujourd'hui + présent, demain + futur.",
+                "de": "Jede Zeitangabe passt zu ihrer Zeitform: hier + passé composé, aujourd'hui + Präsens, demain + Futur."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-ter-order-2",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-ter-order-2",
+              "tokens": [
+                { "tokenId": "b-4", "text": "entra," },
+                { "tokenId": "b-6", "text": "derrière elle." },
+                { "tokenId": "b-2", "text": "ouvrit" },
+                { "tokenId": "b-5", "text": "referma" },
+                { "tokenId": "b-1", "text": "Elle" },
+                { "tokenId": "b-3", "text": "la porte," }
+              ],
+              "acceptedOrders": [["b-1", "b-2", "b-3", "b-4", "b-5", "b-6"]],
+              "ruleIds": ["rule-ternary"],
+              "answerExplanation": {
+                "en": "The verbs follow the real order of the actions: open, enter, close.",
+                "fr": "Les verbes suivent l'ordre réel des actions : ouvrir, entrer, refermer.",
+                "de": "Die Verben folgen der tatsächlichen Reihenfolge der Handlungen: öffnen, eintreten, schließen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-ter-order-3",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-ter-order-3",
+              "tokens": [
+                { "tokenId": "c-5", "text": "et" },
+                { "tokenId": "c-3", "text": "ont marché" },
+                { "tokenId": "c-7", "text": "au soir." },
+                { "tokenId": "c-1", "text": "Ils sont partis" },
+                { "tokenId": "c-4", "text": "toute la journée" },
+                { "tokenId": "c-6", "text": "sont arrivés" },
+                { "tokenId": "c-2", "text": "à l'aube," }
+              ],
+              "acceptedOrders": [["c-1", "c-2", "c-3", "c-4", "c-5", "c-6", "c-7"]],
+              "ruleIds": ["rule-ternary"],
+              "answerExplanation": {
+                "en": "Leaving at dawn, walking all day, arriving in the evening: the order of events, with et before the last member.",
+                "fr": "Partir à l'aube, marcher toute la journée, arriver le soir : l'ordre des événements, avec et devant le dernier membre.",
+                "de": "Im Morgengrauen aufbrechen, den ganzen Tag laufen, am Abend ankommen: die Reihenfolge der Ereignisse, mit et vor dem letzten Glied."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-ter-typing",
+      "role": "exercise",
+      "blockId": "block-ternary",
+      "label": {
+        "en": "Typed gaps: linking and closing a series",
+        "fr": "Phrases à écrire : relier et clore une série",
+        "de": "Lücken zum Schreiben: eine Reihe verbinden und abschließen"
+      },
+      "pages": [
+        {
+          "pageId": "ex-ter-typing-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-ter-typing-1",
+              "before": "Il a lu le contrat, compris ses clauses",
+              "after": "signé.",
+              "accepted": { "answers": ["et", "puis", "et puis"] },
+              "hint": {
+                "en": "The linking word placed before the last member.",
+                "fr": "Le mot de liaison placé devant le dernier membre.",
+                "de": "Das Bindewort vor dem letzten Glied."
+              },
+              "ruleIds": ["rule-ternary"],
+              "answerExplanation": {
+                "en": "The conjunction before the last member: et, or puis if the actions follow one another.",
+                "fr": "La conjonction devant le dernier membre : et, ou puis si les actions se suivent.",
+                "de": "Die Konjunktion vor dem letzten Glied: et, oder puis, wenn die Handlungen aufeinander folgen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-ter-typing-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-ter-typing-2",
+              "before": "Tout se mêlait : et les cris,",
+              "after": "les rires, et les chants.",
+              "accepted": { "answers": ["et"] },
+              "hint": {
+                "en": "Polysyndeton: the same linking word is repeated.",
+                "fr": "Polysyndète : le même mot de liaison se répète.",
+                "de": "Polysyndeton: Dasselbe Bindewort wird wiederholt."
+              },
+              "ruleIds": ["rule-ternary"],
+              "answerExplanation": {
+                "en": "In a polysyndeton, the same et is repeated before every member.",
+                "fr": "Dans une polysyndète, le même et se répète devant chaque membre.",
+                "de": "Im Polysyndeton wird dasselbe et vor jedem Glied wiederholt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-ter-typing-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-ter-typing-3",
+              "before": "Elle a tout donné : son temps, son énergie, et jusqu'à son dernier",
+              "after": ".",
+              "accepted": { "answers": ["souffle", "sou", "centime", "espoir"] },
+              "hint": {
+                "en": "The closing noun: the strongest term of the series.",
+                "fr": "Le nom final : le terme le plus fort de la série.",
+                "de": "Das abschließende Nomen: das stärkste Glied der Reihe."
+              },
+              "ruleIds": ["rule-cadence"],
+              "answerExplanation": {
+                "en": "The closing member is the strongest: son dernier souffle, sou, centime or espoir all end the series on a fall.",
+                "fr": "Le membre final est le plus fort : son dernier souffle, sou, centime ou espoir clôturent la série sur une chute.",
+                "de": "Das Schlussglied ist das stärkste: son dernier souffle, sou, centime oder espoir schließen die Reihe wirkungsvoll ab."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feedback",
+      "role": "feedback",
+      "blockId": null,
+      "label": { "en": "Your feedback", "fr": "Ton retour", "de": "Dein Feedback" },
+      "pages": [
+        {
+          "pageId": "feedback",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Continue to the final exam.",
+            "fr": "Passe à l’examen final.",
+            "de": "Weiter zur Abschlussprüfung."
+          },
+          "items": [{ "type": "production_feedback_placeholder", "itemId": "feedback" }]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "role": "exam",
+      "blockId": null,
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-gaps-a",
+          "estimatedDurationS": 120,
+          "timeLimitS": 200,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-gaps-a-1",
+              "before": "Il s'intéresse à la peinture, à la musique et",
+              "after": "l'architecture.",
+              "accepted": { "answers": ["à"] },
+              "hint": null,
+              "ruleIds": ["rule-parallel"],
+              "answerExplanation": {
+                "en": "S'intéresser takes à; à is repeated before each term.",
+                "fr": "S'intéresser se construit avec à ; on le répète devant chaque terme.",
+                "de": "S'intéresser wird mit à konstruiert; à wird vor jedem Glied wiederholt."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-gaps-a-2",
+              "before": "Non seulement le projet a été retardé,",
+              "after": "il a été abandonné.",
+              "accepted": {
+                "answers": ["mais", "mais encore", "mais aussi", "mais même", "mais en plus"]
+              },
+              "hint": null,
+              "ruleIds": ["rule-gradation"],
+              "answerExplanation": {
+                "en": "Non seulement is answered by mais (encore, aussi): the second member goes further.",
+                "fr": "Non seulement appelle mais (encore, aussi) : le second membre va plus loin.",
+                "de": "Non seulement verlangt mais (encore, aussi): Das zweite Glied geht weiter."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-gaps-a-3",
+              "before": "Il ouvrit le coffre, prit les bijoux et",
+              "after": "par la fenêtre. (s'enfuir)",
+              "accepted": { "answers": ["s'enfuit", "s’enfuit", "il s'enfuit", "il s’enfuit"] },
+              "hint": null,
+              "ruleIds": ["rule-parallel"],
+              "answerExplanation": {
+                "en": "The first two verbs are in the passé simple; the third follows in the same tense: s'enfuit.",
+                "fr": "Les deux premiers verbes sont au passé simple ; le troisième suit au même temps : s'enfuit.",
+                "de": "Die ersten beiden Verben stehen im passé simple; das dritte folgt in derselben Zeit: s'enfuit."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-gaps-a-4",
+              "before": "Cette réforme est maladroite,",
+              "after": "désastreuse.",
+              "accepted": {
+                "answers": [
+                  "voire",
+                  "même",
+                  "et même",
+                  "ou même",
+                  "sinon",
+                  "pour ne pas dire",
+                  "voire même"
+                ]
+              },
+              "hint": null,
+              "ruleIds": ["rule-gradation"],
+              "answerExplanation": {
+                "en": "Voire (or et même, sinon…) moves from maladroite to désastreuse: the intensity rises.",
+                "fr": "Voire (ou et même, sinon…) fait passer de maladroite à désastreuse : l'intensité monte.",
+                "de": "Voire (oder et même, sinon…) führt von maladroite zu désastreuse: Die Intensität steigt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-gaps-b",
+          "estimatedDurationS": 90,
+          "timeLimitS": 150,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-gaps-b-1",
+              "before": "Il a fermé la porte, éteint la lumière",
+              "after": "quitté la maison.",
+              "accepted": { "answers": ["et", "puis", "et puis", "enfin"] },
+              "hint": null,
+              "ruleIds": ["rule-ternary"],
+              "answerExplanation": {
+                "en": "A series of three actions: et (or puis) goes before the last member.",
+                "fr": "Série de trois actions : et (ou puis) se place devant le dernier membre.",
+                "de": "Reihe von drei Handlungen: et (oder puis) steht vor dem letzten Glied."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-gaps-b-2",
+              "before": "Elle est arrivée, elle a parlé, elle",
+              "after": "sans se retourner. (partir)",
+              "accepted": { "answers": ["est partie"] },
+              "hint": null,
+              "ruleIds": ["rule-ternary"],
+              "answerExplanation": {
+                "en": "Same construction in the three members, pronoun + passé composé: elle est partie, with the feminine agreement.",
+                "fr": "Même construction aux trois membres, pronom + passé composé : elle est partie, avec l'accord au féminin.",
+                "de": "Dieselbe Konstruktion in allen drei Gliedern, Pronomen + passé composé: elle est partie, mit weiblicher Angleichung."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-gaps-b-3",
+              "before": "Il a tout perdu : sa maison, son travail,",
+              "after": "jusqu'à son nom.",
+              "accepted": { "answers": ["et", "et même", "voire"] },
+              "hint": null,
+              "ruleIds": ["rule-cadence"],
+              "answerExplanation": {
+                "en": "The closing member is introduced by et jusqu'à (or et même jusqu'à): the strongest term comes last.",
+                "fr": "Le membre final est introduit par et jusqu'à (ou et même jusqu'à) : le terme le plus fort vient en dernier.",
+                "de": "Das Schlussglied wird mit et jusqu'à (oder et même jusqu'à) eingeleitet: Das stärkste Glied steht zuletzt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-order",
+          "estimatedDurationS": 105,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "exam-order-1",
+              "tokens": [
+                { "tokenId": "e-5", "text": "bientôt" },
+                { "tokenId": "e-2", "text": "elle riait," },
+                { "tokenId": "e-6", "text": "elle oubliera." },
+                { "tokenId": "e-3", "text": "aujourd'hui" },
+                { "tokenId": "e-1", "text": "Autrefois" },
+                { "tokenId": "e-4", "text": "elle pleure," }
+              ],
+              "acceptedOrders": [["e-1", "e-2", "e-3", "e-4", "e-5", "e-6"]],
+              "ruleIds": ["rule-parallel"],
+              "answerExplanation": {
+                "en": "Each time marker goes with its tense: autrefois + imperfect, aujourd'hui + present, bientôt + future.",
+                "fr": "Chaque repère de temps va avec son temps verbal : autrefois + imparfait, aujourd'hui + présent, bientôt + futur.",
+                "de": "Jede Zeitangabe passt zu ihrer Zeitform: autrefois + Imperfekt, aujourd'hui + Präsens, bientôt + Futur."
+              }
+            },
+            {
+              "type": "grammar_word_order",
+              "itemId": "exam-order-2",
+              "tokens": [
+                { "tokenId": "g-6", "text": "enfin" },
+                { "tokenId": "g-3", "text": "hésité," },
+                { "tokenId": "g-1", "text": "Il" },
+                { "tokenId": "g-7", "text": "renoncé." },
+                { "tokenId": "g-4", "text": "puis" },
+                { "tokenId": "g-2", "text": "a" },
+                { "tokenId": "g-5", "text": "douté," }
+              ],
+              "acceptedOrders": [
+                ["g-1", "g-2", "g-3", "g-4", "g-5", "g-6", "g-7"],
+                ["g-1", "g-2", "g-5", "g-4", "g-3", "g-6", "g-7"]
+              ],
+              "ruleIds": ["rule-gradation"],
+              "answerExplanation": {
+                "en": "Hesitating and doubting lead up to the strongest term, renoncé, which closes the series.",
+                "fr": "Hésiter et douter mènent au terme le plus fort, renoncé, qui clôt la série.",
+                "de": "Zögern und Zweifeln führen zum stärksten Glied, renoncé, das die Reihe abschließt."
+              }
+            },
+            {
+              "type": "grammar_word_order",
+              "itemId": "exam-order-3",
+              "tokens": [
+                { "tokenId": "h-4", "text": "et" },
+                { "tokenId": "h-2", "text": "pris son sac," },
+                { "tokenId": "h-5", "text": "quitté la ville." },
+                { "tokenId": "h-1", "text": "Elle a" },
+                { "tokenId": "h-3", "text": "fermé la porte" }
+              ],
+              "acceptedOrders": [["h-1", "h-2", "h-3", "h-4", "h-5"]],
+              "ruleIds": ["rule-ternary"],
+              "answerExplanation": {
+                "en": "Three actions in their natural order, with et before the last member: pris son sac, fermé la porte, quitté la ville.",
+                "fr": "Trois actions dans leur ordre naturel, avec et devant le dernier membre : pris son sac, fermé la porte, quitté la ville.",
+                "de": "Drei Handlungen in natürlicher Reihenfolge, mit et vor dem letzten Glied: pris son sac, fermé la porte, quitté la ville."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

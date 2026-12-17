@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-congratulating-and-sympathising",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Féliciter et consoler",
+  "objective": {
+    "en": "React to good or bad news: congratulate a friend, share their joy, sympathise and encourage them.",
+    "fr": "Réagir à une bonne ou à une mauvaise nouvelle : féliciter un ami, se réjouir pour lui, le consoler et l’encourager.",
+    "de": "Auf gute und schlechte Nachrichten reagieren: gratulieren, sich mitfreuen, Mitgefühl zeigen und Mut machen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T22:57:44.482Z",
+    "inputHashes": { "outline": "a6d8ca08b4754c88be2a6b2f4328080f3ac7746b0692cf491a03a93d95bc1c8b" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "Two friends, Julie and Marc, share good and bad news and react to it.",
+    "fr": "Deux amis, Julie et Marc, se racontent des bonnes et des mauvaises nouvelles et y réagissent.",
+    "de": "Zwei Freunde, Julie und Marc, erzählen sich gute und schlechte Nachrichten und reagieren darauf."
+  },
+  "coverageNotes": {
+    "en": "Good news: Félicitations !, Je suis content pour toi. Bad news: Je suis désolé, Pas de chance ! Comfort and encouragement: Ne t’inquiète pas, Bon courage ! Four everyday nouns (un examen, un permis, une fête, un accident) provide the situations.",
+    "fr": "Bonne nouvelle : Félicitations !, Je suis content pour toi. Mauvaise nouvelle : Je suis désolé, Pas de chance ! Réconfort et encouragement : Ne t’inquiète pas, Bon courage ! Quatre noms du quotidien (un examen, un permis, une fête, un accident) fournissent les situations.",
+    "de": "Gute Nachricht: Félicitations !, Je suis content pour toi. Schlechte Nachricht: Je suis désolé, Pas de chance ! Trost und Ermutigung: Ne t’inquiète pas, Bon courage ! Vier Alltagsnomen (un examen, un permis, une fête, un accident) liefern die Situationen."
+  },
+  "prerequisites": [],
+  "roles": [
+    { "id": "julie", "label": "Julie", "translation": { "en": "Julie", "de": "Julie" } },
+    { "id": "marc", "label": "Marc", "translation": { "en": "Marc", "de": "Marc" } }
+  ],
+  "expressions": [
+    {
+      "id": "felicitations",
+      "text": "Félicitations !",
+      "openEnd": false,
+      "translations": { "en": ["Congratulations!"], "de": ["Herzlichen Glückwunsch!"] },
+      "explanation": {
+        "en": "To congratulate someone on good news (an exam, a prize, a birth).",
+        "fr": "Pour féliciter quelqu’un après une bonne nouvelle (un examen, un prix, une naissance).",
+        "de": "Um jemandem zu einer guten Nachricht zu gratulieren (Prüfung, Preis, Geburt)."
+      },
+      "example": {
+        "text": "Tu as ton permis ? Félicitations !",
+        "translation": {
+          "en": "You’ve got your licence? Congratulations!",
+          "de": "Du hast deinen Führerschein? Herzlichen Glückwunsch!"
+        }
+      }
+    },
+    {
+      "id": "content-pour-toi",
+      "text": "Je suis content pour toi",
+      "openEnd": false,
+      "translations": { "en": ["I’m happy for you."], "de": ["Ich freue mich für dich."] },
+      "explanation": {
+        "en": "Shows that you share a friend’s joy. A man says content, a woman says contente.",
+        "fr": "Pour dire que tu partages la joie d’un ami. Un homme dit content, une femme dit contente.",
+        "de": "Zeigt, dass du dich mit einem Freund freust. Ein Mann sagt content, eine Frau sagt contente."
+      },
+      "example": {
+        "text": "Tu as trouvé un travail ? Je suis content pour toi !",
+        "translation": {
+          "en": "You’ve found a job? I’m happy for you!",
+          "de": "Du hast eine Arbeit gefunden? Ich freue mich für dich!"
+        }
+      }
+    },
+    {
+      "id": "bon-courage",
+      "text": "Bon courage !",
+      "openEnd": false,
+      "translations": {
+        "en": ["Hang in there!", "Good luck!"],
+        "de": ["Halt durch!", "Viel Erfolg!"]
+      },
+      "explanation": {
+        "en": "Encourages someone who faces something hard or tiring (an exam, a busy week).",
+        "fr": "Pour encourager quelqu’un qui doit faire quelque chose de difficile ou de fatigant (un examen, une semaine chargée).",
+        "de": "Um jemanden zu ermutigen, der etwas Schwieriges oder Anstrengendes vor sich hat (Prüfung, volle Woche)."
+      },
+      "example": {
+        "text": "Tu as beaucoup de travail cette semaine ? Bon courage !",
+        "translation": {
+          "en": "You have a lot of work this week? Hang in there!",
+          "de": "Du hast diese Woche viel Arbeit? Halt durch!"
+        }
+      }
+    },
+    {
+      "id": "desole",
+      "text": "Je suis désolé",
+      "openEnd": false,
+      "translations": { "en": ["I’m sorry."], "de": ["Es tut mir leid."] },
+      "explanation": {
+        "en": "Shows you feel sorry about someone’s bad news. A woman says désolée.",
+        "fr": "Pour dire que tu es triste d’une mauvaise nouvelle. Une femme dit désolée.",
+        "de": "Zeigt, dass dir eine schlechte Nachricht leidtut. Eine Frau sagt désolée."
+      },
+      "example": {
+        "text": "Tu as raté ton train ? Je suis désolé.",
+        "translation": {
+          "en": "You missed your train? I’m sorry.",
+          "de": "Du hast deinen Zug verpasst? Es tut mir leid."
+        }
+      }
+    },
+    {
+      "id": "pas-de-chance",
+      "text": "Pas de chance !",
+      "openEnd": false,
+      "translations": { "en": ["Bad luck!"], "de": ["So ein Pech!"] },
+      "explanation": {
+        "en": "Informal, for a small piece of bad luck: a closed shop, a missed bus.",
+        "fr": "Familier, pour un petit coup de malchance : un magasin fermé, un bus raté.",
+        "de": "Umgangssprachlich, für kleines Pech: ein geschlossenes Geschäft, ein verpasster Bus."
+      },
+      "example": {
+        "text": "Le magasin est fermé ? Pas de chance !",
+        "translation": {
+          "en": "The shop is closed? Bad luck!",
+          "de": "Das Geschäft ist geschlossen? So ein Pech!"
+        }
+      }
+    },
+    {
+      "id": "inquiete",
+      "text": "Ne t’inquiète pas",
+      "openEnd": false,
+      "translations": { "en": ["Don’t worry."], "de": ["Mach dir keine Sorgen."] },
+      "explanation": {
+        "en": "Calms a friend who is worried. It is often followed by ça va aller (it will be fine).",
+        "fr": "Pour calmer un ami qui s’inquiète. On ajoute souvent ça va aller.",
+        "de": "Beruhigt einen Freund, der sich Sorgen macht. Oft folgt ça va aller (es wird gut gehen)."
+      },
+      "example": {
+        "text": "Ne t’inquiète pas, ça va aller.",
+        "translation": {
+          "en": "Don’t worry, it’ll be fine.",
+          "de": "Mach dir keine Sorgen, das wird schon."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "examen",
+      "term": "examen",
+      "teachingForm": "un examen",
+      "translations": { "en": ["exam"], "de": ["Prüfung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un examen.",
+        "fr": "Nom masculin : un examen.",
+        "de": "Maskulines Nomen: un examen."
+      },
+      "example": {
+        "text": "Mon examen est demain.",
+        "translation": { "en": "My exam is tomorrow.", "de": "Meine Prüfung ist morgen." }
+      }
+    },
+    {
+      "id": "permis",
+      "term": "permis",
+      "teachingForm": "un permis",
+      "translations": { "en": ["driving licence"], "de": ["Führerschein"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un permis (short for un permis de conduire).",
+        "fr": "Nom masculin : un permis (pour un permis de conduire).",
+        "de": "Maskulines Nomen: un permis (kurz für un permis de conduire)."
+      },
+      "example": {
+        "text": "J’ai eu mon permis hier !",
+        "translation": {
+          "en": "I got my licence yesterday!",
+          "de": "Ich habe gestern meinen Führerschein bekommen!"
+        }
+      }
+    },
+    {
+      "id": "fete",
+      "term": "fête",
+      "teachingForm": "une fête",
+      "translations": { "en": ["party"], "de": ["Party"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une fête.",
+        "fr": "Nom féminin : une fête.",
+        "de": "Feminines Nomen: une fête."
+      },
+      "example": {
+        "text": "Il y a une fête chez Léa samedi.",
+        "translation": {
+          "en": "There’s a party at Léa’s on Saturday.",
+          "de": "Am Samstag gibt es eine Party bei Léa."
+        }
+      }
+    },
+    {
+      "id": "accident",
+      "term": "accident",
+      "teachingForm": "un accident",
+      "translations": { "en": ["accident"], "de": ["Unfall"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un accident.",
+        "fr": "Nom masculin : un accident.",
+        "de": "Maskulines Nomen: un accident."
+      },
+      "example": {
+        "text": "Mon frère a eu un accident de vélo.",
+        "translation": {
+          "en": "My brother had a bike accident.",
+          "de": "Mein Bruder hatte einen Fahrradunfall."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

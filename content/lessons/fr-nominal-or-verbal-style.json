@@ -1,0 +1,1480 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-nominal-or-verbal-style",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Style nominal ou style verbal : alléger une phrase lourde",
+  "objective": {
+    "en": "Choose the nominal or verbal style according to the type of text, and rewrite a heavy sentence to make it livelier.",
+    "fr": "Choisir le style nominal ou verbal selon le genre du texte et réécrire une phrase lourde pour la rendre plus vivante.",
+    "de": "Je nach Textsorte den Nominal- oder Verbalstil wählen und einen schwerfälligen Satz lebendiger umschreiben."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T08:18:20.629Z",
+    "inputHashes": {
+      "outline": "25b22e5fc3c9bc1883f75b8f53d61203f2c38a9aaf3602b0361c189d842a6631",
+      "brief": "8de25284cd98624010003fc786914e03e7dd60149ec123f5493ad5790e175b8d"
+    }
+  },
+  "kind": "grammar",
+  "topic": "information_structure_and_pragmatics",
+  "steps": [
+    {
+      "id": "block-genres-explanation",
+      "role": "explanation",
+      "blockId": "block-genres",
+      "label": {
+        "en": "Choosing the style that fits the text",
+        "fr": "Choisir le style qui convient au texte",
+        "de": "Den passenden Stil für den Text wählen"
+      },
+      "pages": [
+        {
+          "pageId": "block-genres-explanation",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the explanation and the examples.",
+            "fr": "Lis l’explication et les exemples.",
+            "de": "Lies die Erklärung und die Beispiele."
+          },
+          "items": [
+            {
+              "type": "grammar_explanation",
+              "itemId": "block-genres-explanation",
+              "ruleIds": ["rule-nominal-genre", "rule-verbal-genre"],
+              "heading": {
+                "en": "Nominal or verbal: it depends on the text",
+                "fr": "Nominal ou verbal : cela dépend du texte",
+                "de": "Nominal oder verbal: Das hängt vom Text ab"
+              },
+              "text": {
+                "en": "The **nominal style** expresses an action with a noun (`la hausse des prix`) and often drops the conjugated verb. It is dense, impersonal and quick to read: press headlines, titles, press releases, reports, notices. Example: `Hausse des prix : ouverture d'une enquête`.\n\nThe **verbal style** expresses the action with a verb (`les prix ont augmenté`) and names who acts. It is livelier and more precise about time and cause: narration, emails, speeches, spoken French, feature articles.\n\n- Choose the nominal style when the reader wants the information at a glance.\n- Choose the verbal style when you tell a story, explain or want to persuade.\n\nA long text that is entirely nominal often becomes heavy and abstract: verbs make it livelier.",
+                "fr": "Le **style nominal** exprime l'action par un nom (`la hausse des prix`) et supprime souvent le verbe conjugué. Il est dense, impersonnel et rapide à lire : titres de presse, intitulés, communiqués, comptes rendus, notices. Exemple : `Hausse des prix : ouverture d'une enquête`.\n\nLe **style verbal** exprime l'action par un verbe (`les prix ont augmenté`) et nomme celui qui agit. Il est plus vivant et plus précis sur le temps et la cause : récit, mail, discours, oral, article de fond.\n\n- Choisis le style nominal quand le lecteur cherche l'information d'un coup d'œil.\n- Choisis le style verbal quand tu racontes, expliques ou veux convaincre.\n\nUn texte long entièrement nominal devient souvent lourd et abstrait : les verbes le rendent plus vivant.",
+                "de": "Der **Nominalstil** drückt eine Handlung durch ein Nomen aus (`la hausse des prix`) und lässt oft das konjugierte Verb weg. Er ist dicht, unpersönlich und schnell zu lesen: Zeitungsüberschriften, Titel, Pressemitteilungen, Berichte, Hinweise. Beispiel: `Hausse des prix : ouverture d'une enquête`.\n\nDer **Verbalstil** drückt die Handlung durch ein Verb aus (`les prix ont augmenté`) und nennt, wer handelt. Er ist lebendiger und genauer bei Zeit und Grund: Erzählung, E-Mail, Rede, gesprochene Sprache, Hintergrundartikel.\n\n- Wähle den Nominalstil, wenn die Leserin oder der Leser die Information auf einen Blick sucht.\n- Wähle den Verbalstil, wenn du erzählst, erklärst oder überzeugen willst.\n\nEin langer, rein nominaler Text wird oft schwerfällig und abstrakt: Verben machen ihn lebendiger."
+              },
+              "formTable": [
+                {
+                  "subject": "Style nominal (titre)",
+                  "form": "Hausse des prix : ouverture d'une enquête",
+                  "example": null
+                },
+                {
+                  "subject": "Style verbal (récit)",
+                  "form": "Les prix ont augmenté et le parquet a ouvert une enquête.",
+                  "example": null
+                }
+              ],
+              "examples": [
+                {
+                  "text": "Hausse des prix : ouverture d'une enquête.",
+                  "translation": {
+                    "en": "Prices rise: inquiry opened.",
+                    "de": "Preisanstieg: Untersuchung eingeleitet."
+                  }
+                },
+                {
+                  "text": "Les prix ont augmenté et le parquet a ouvert une enquête.",
+                  "translation": {
+                    "en": "Prices went up and the public prosecutor's office opened an inquiry.",
+                    "de": "Die Preise sind gestiegen, und die Staatsanwaltschaft hat Ermittlungen eingeleitet."
+                  }
+                },
+                {
+                  "text": "Réunion du 12 mars : approbation du compte rendu.",
+                  "translation": {
+                    "en": "Meeting of 12 March: approval of the minutes.",
+                    "de": "Sitzung vom 12. März: Genehmigung des Protokolls."
+                  }
+                },
+                {
+                  "text": "Hier, le train est tombé en panne et nous avons dû rentrer à pied.",
+                  "translation": {
+                    "en": "Yesterday the train broke down and we had to walk home.",
+                    "de": "Gestern ist der Zug liegen geblieben, und wir mussten zu Fuß nach Hause gehen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-b1-choice",
+      "role": "exercise",
+      "blockId": "block-genres",
+      "label": {
+        "en": "Multiple-choice gaps 1",
+        "fr": "Phrases à trous à choix multiple 1",
+        "de": "Lücken mit Auswahl 1"
+      },
+      "pages": [
+        {
+          "pageId": "ex-b1-choice-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-b1-choice-1",
+              "before": "",
+              "after": ": trafic très perturbé jeudi",
+              "choices": [
+                { "choiceId": "c-1", "text": "Les cheminots ont voté la grève" },
+                { "choiceId": "c-2", "text": "Vote de la grève chez les cheminots" },
+                { "choiceId": "c-3", "text": "Les cheminots votent la grève" },
+                { "choiceId": "c-4", "text": "Parce que les cheminots votent la grève" }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": {
+                "en": "Newspaper headline: nominal style, no conjugated verb",
+                "fr": "Titre de presse : style nominal, sans verbe conjugué",
+                "de": "Zeitungsüberschrift: Nominalstil, ohne konjugiertes Verb"
+              },
+              "ruleIds": ["rule-nominal-genre"],
+              "answerExplanation": {
+                "en": "A headline uses nouns (vote de la grève) and no conjugated verb; the other choices all contain one.",
+                "fr": "Un titre de presse s'appuie sur des noms (vote de la grève) et évite le verbe conjugué ; les autres choix en contiennent un.",
+                "de": "Eine Überschrift stützt sich auf Nomen (vote de la grève) und vermeidet das konjugierte Verb; die anderen Optionen enthalten eines."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b1-choice-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-b1-choice-2",
+              "before": "Coucou Léa !",
+              "after": "On se voit samedi ?",
+              "choices": [
+                { "choiceId": "c-1", "text": "Fin de notre déménagement hier soir !" },
+                { "choiceId": "c-2", "text": "Achèvement du déménagement hier soir !" },
+                { "choiceId": "c-3", "text": "Déménagement enfin terminé hier soir !" },
+                {
+                  "choiceId": "c-4",
+                  "text": "Nous avons enfin terminé le déménagement hier soir !"
+                }
+              ],
+              "answerChoiceId": "c-4",
+              "hint": {
+                "en": "Message to a friend: verbal style, with a conjugated verb",
+                "fr": "Message à une amie : style verbal, avec un verbe conjugué",
+                "de": "Nachricht an eine Freundin: Verbalstil, mit konjugiertem Verb"
+              },
+              "ruleIds": ["rule-verbal-genre"],
+              "answerExplanation": {
+                "en": "To a friend you tell what happened with a subject and a verb: nous avons terminé.",
+                "fr": "À une amie, on raconte ce qui s'est passé avec un sujet et un verbe : nous avons terminé.",
+                "de": "Einer Freundin erzählst du mit Subjekt und Verb, was passiert ist: nous avons terminé."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b1-choice-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-b1-choice-3",
+              "before": "3.",
+              "after": "; levée de la séance à 18 h.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Nous avons adopté le budget à l'unanimité" },
+                {
+                  "choiceId": "c-2",
+                  "text": "On a voté le budget et tout le monde était d'accord"
+                },
+                { "choiceId": "c-3", "text": "Adoption du budget à l'unanimité" },
+                { "choiceId": "c-4", "text": "Le budget a été adopté à l'unanimité" }
+              ],
+              "answerChoiceId": "c-3",
+              "hint": {
+                "en": "Meeting minutes: nominal style, no conjugated verb",
+                "fr": "Compte rendu de réunion : style nominal, sans verbe conjugué",
+                "de": "Sitzungsprotokoll: Nominalstil, ohne konjugiertes Verb"
+              },
+              "ruleIds": ["rule-nominal-genre"],
+              "answerExplanation": {
+                "en": "Minutes condense each point into a noun group: adoption du budget. The other choices have a conjugated verb.",
+                "fr": "Un compte rendu condense chaque point en groupe nominal : adoption du budget. Les autres choix ont un verbe conjugué.",
+                "de": "Ein Protokoll fasst jeden Punkt in einer Nominalgruppe zusammen: adoption du budget. Die anderen Optionen haben ein konjugiertes Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b1-choice-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-b1-choice-4",
+              "before": "Chers collègues,",
+              "after": "et cela nous permet d'investir.",
+              "choices": [
+                { "choiceId": "c-1", "text": "la réduction de nos coûts de dix pour cent" },
+                { "choiceId": "c-2", "text": "nous avons réduit nos coûts de dix pour cent" },
+                { "choiceId": "c-3", "text": "une réduction de nos coûts de dix pour cent" },
+                { "choiceId": "c-4", "text": "réduction de nos coûts de dix pour cent" }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": {
+                "en": "Speech to colleagues: verbal style, naming who acts",
+                "fr": "Discours devant des collègues : style verbal, qui nomme celui qui agit",
+                "de": "Rede vor Kollegen: Verbalstil, der nennt, wer handelt"
+              },
+              "ruleIds": ["rule-verbal-genre"],
+              "answerExplanation": {
+                "en": "In a speech, a subject and a verb (nous avons réduit) show who acted and keep the sentence lively.",
+                "fr": "Dans un discours, un sujet et un verbe (nous avons réduit) montrent qui a agi et gardent la phrase vivante.",
+                "de": "In einer Rede zeigen Subjekt und Verb (nous avons réduit), wer gehandelt hat, und halten den Satz lebendig."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-b1-typing",
+      "role": "exercise",
+      "blockId": "block-genres",
+      "label": {
+        "en": "Typed gaps 1",
+        "fr": "Phrases à trous à écrire 1",
+        "de": "Lücken zum Schreiben 1"
+      },
+      "pages": [
+        {
+          "pageId": "ex-b1-typing-1",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-b1-typing-1",
+              "before": "",
+              "after": "du préfet : réactions de la classe politique",
+              "accepted": { "answers": ["Démission", "La démission"] },
+              "hint": {
+                "en": "Headline: put the verb « démissionner » into nominal style.",
+                "fr": "Titre de presse : mets le verbe « démissionner » au style nominal.",
+                "de": "Zeitungsüberschrift: Setze das Verb « démissionner » in den Nominalstil."
+              },
+              "ruleIds": ["rule-nominal-genre"],
+              "answerExplanation": {
+                "en": "Démissionner becomes the noun démission: Démission du préfet, with no conjugated verb.",
+                "fr": "Démissionner devient le nom démission : Démission du préfet, sans verbe conjugué.",
+                "de": "Aus démissionner wird das Nomen démission: Démission du préfet, ohne konjugiertes Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b1-typing-2",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-b1-typing-2",
+              "before": "Le prix du pain",
+              "after": "ce mois-ci.",
+              "accepted": { "answers": ["a augmenté"] },
+              "hint": {
+                "en": "Verbal style, passé composé: replace « l'augmentation du prix du pain » with the verb « augmenter ».",
+                "fr": "Style verbal, au passé composé : remplace « l'augmentation du prix du pain » par le verbe « augmenter ».",
+                "de": "Verbalstil, passé composé: Ersetze « l'augmentation du prix du pain » durch das Verb « augmenter »."
+              },
+              "ruleIds": ["rule-verbal-genre"],
+              "answerExplanation": {
+                "en": "The noun augmentation becomes a verb with its subject: le prix du pain a augmenté.",
+                "fr": "Le nom augmentation redevient un verbe avec son sujet : le prix du pain a augmenté.",
+                "de": "Das Nomen augmentation wird wieder zum Verb mit Subjekt: le prix du pain a augmenté."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b1-typing-3",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-b1-typing-3",
+              "before": "2.",
+              "after": "des risques",
+              "accepted": { "answers": ["Évaluation", "L'évaluation", "L’évaluation"] },
+              "hint": {
+                "en": "Report heading: put the verb « évaluer » into nominal style.",
+                "fr": "Intitulé de rapport : mets le verbe « évaluer » au style nominal.",
+                "de": "Titel in einem Bericht: Setze das Verb « évaluer » in den Nominalstil."
+              },
+              "ruleIds": ["rule-nominal-genre"],
+              "answerExplanation": {
+                "en": "A heading in a report is nominal: évaluer becomes évaluation (évaluation des risques).",
+                "fr": "Un intitulé de rapport est nominal : évaluer devient évaluation (évaluation des risques).",
+                "de": "Ein Titel in einem Bericht ist nominal: évaluer wird zu évaluation (évaluation des risques)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block-alleger-explanation",
+      "role": "explanation",
+      "blockId": "block-alleger",
+      "label": {
+        "en": "Lightening a heavy sentence",
+        "fr": "Alléger une phrase lourde",
+        "de": "Einen schwerfälligen Satz entlasten"
+      },
+      "pages": [
+        {
+          "pageId": "block-alleger-explanation",
+          "estimatedDurationS": 150,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the explanation and the examples.",
+            "fr": "Lis l’explication et les exemples.",
+            "de": "Lies die Erklärung und die Beispiele."
+          },
+          "items": [
+            {
+              "type": "grammar_explanation",
+              "itemId": "block-alleger-explanation",
+              "ruleIds": ["rule-verbe-plein", "rule-chaine-de"],
+              "heading": {
+                "en": "Finding the verb hidden in the noun",
+                "fr": "Retrouver le verbe caché dans le nom",
+                "de": "Das im Nomen versteckte Verb finden"
+              },
+              "text": {
+                "en": "A sentence is **heavy** when the action is hidden in an abstract noun, accompanied by a verb that says almost nothing (a **light verb**): `procéder à`, `effectuer`, `faire l'objet de`, `apporter une modification à`.\n\nTo lighten it, find the verb hidden in the noun: `procéder à la vérification de` becomes `vérifier`, `effectuer la réparation de` becomes `réparer`.\n\nAnother kind of heaviness is a chain of nouns linked by `de`: `la décision de l'abandon du projet par la direction`. Put back a subject that acts and verbs: `la direction a décidé d'abandonner le projet`.\n\n- First find who performs the action: that is the subject.\n- Then find the verb hidden in the noun and rebuild the sentence around it.\n\nA light verb is not a mistake: `prendre une décision` is correct. But in a heavy sentence, the full verb is often more direct.",
+                "fr": "Une phrase est **lourde** quand l'action est cachée dans un nom abstrait, accompagné d'un verbe qui ne dit presque rien (un **verbe support**) : `procéder à`, `effectuer`, `faire l'objet de`, `apporter une modification à`.\n\nPour l'alléger, cherche le verbe caché dans le nom : `procéder à la vérification de` devient `vérifier`, `effectuer la réparation de` devient `réparer`.\n\nUne autre lourdeur est la chaîne de noms reliés par `de` : `la décision de l'abandon du projet par la direction`. Remets un sujet qui agit et des verbes : `la direction a décidé d'abandonner le projet`.\n\n- Cherche d'abord qui fait l'action : ce sera le sujet.\n- Cherche ensuite le verbe caché dans le nom et rebâtis la phrase autour.\n\nUn verbe support n'est pas une faute : `prendre une décision` est correct. Mais dans une phrase lourde, le verbe plein est souvent plus direct.",
+                "de": "Ein Satz ist **schwerfällig**, wenn die Handlung in einem abstrakten Nomen steckt, begleitet von einem Verb, das fast nichts sagt (ein **Funktionsverb**): `procéder à`, `effectuer`, `faire l'objet de`, `apporter une modification à`.\n\nUm ihn zu entlasten, suche das im Nomen versteckte Verb: `procéder à la vérification de` wird zu `vérifier`, `effectuer la réparation de` wird zu `réparer`.\n\nEine andere Schwere ist eine Kette von Nomen, die mit `de` verbunden sind: `la décision de l'abandon du projet par la direction`. Setze wieder ein handelndes Subjekt und Verben ein: `la direction a décidé d'abandonner le projet`.\n\n- Suche zuerst, wer die Handlung ausführt: Das ist das Subjekt.\n- Suche dann das im Nomen versteckte Verb und baue den Satz darum neu auf.\n\nEin Funktionsverb ist kein Fehler: `prendre une décision` ist korrekt. Aber in einem schwerfälligen Satz ist das Vollverb oft direkter."
+              },
+              "formTable": [
+                {
+                  "subject": "procéder à la vérification de",
+                  "form": "vérifier",
+                  "example": "Le comptable a vérifié les comptes."
+                },
+                {
+                  "subject": "effectuer la réparation de",
+                  "form": "réparer",
+                  "example": "Le plombier a réparé la fuite."
+                },
+                {
+                  "subject": "apporter une modification à",
+                  "form": "modifier",
+                  "example": "Nous avons modifié le planning."
+                }
+              ],
+              "examples": [
+                {
+                  "text": "Le comptable a vérifié les comptes.",
+                  "translation": {
+                    "en": "The accountant checked the accounts.",
+                    "de": "Der Buchhalter hat die Konten geprüft."
+                  }
+                },
+                {
+                  "text": "La direction a décidé d'abandonner le projet.",
+                  "translation": {
+                    "en": "The management decided to abandon the project.",
+                    "de": "Die Geschäftsleitung hat beschlossen, das Projekt aufzugeben."
+                  }
+                },
+                {
+                  "text": "Nous avons modifié le planning.",
+                  "translation": {
+                    "en": "We changed the schedule.",
+                    "de": "Wir haben den Zeitplan geändert."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-b2-choice",
+      "role": "exercise",
+      "blockId": "block-alleger",
+      "label": {
+        "en": "Multiple-choice gaps 2",
+        "fr": "Phrases à trous à choix multiple 2",
+        "de": "Lücken mit Auswahl 2"
+      },
+      "pages": [
+        {
+          "pageId": "ex-b2-choice-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-b2-choice-1",
+              "before": "L'entreprise",
+              "after": "",
+              "choices": [
+                { "choiceId": "c-1", "text": "a effectué le licenciement de dix salariés." },
+                { "choiceId": "c-2", "text": "a mis en œuvre le licenciement de dix salariés." },
+                { "choiceId": "c-3", "text": "a licencié dix salariés." },
+                { "choiceId": "c-4", "text": "a prononcé le licenciement de dix salariés." }
+              ],
+              "answerChoiceId": "c-3",
+              "hint": {
+                "en": "Heavy sentence: « L'entreprise a procédé au licenciement de dix salariés. » Choose the lighter version, without a light verb.",
+                "fr": "Phrase lourde : « L'entreprise a procédé au licenciement de dix salariés. » Choisis la version allégée, sans verbe support.",
+                "de": "Schwerfälliger Satz: « L'entreprise a procédé au licenciement de dix salariés. » Wähle die leichtere Version ohne Funktionsverb."
+              },
+              "ruleIds": ["rule-verbe-plein"],
+              "answerExplanation": {
+                "en": "Licencier is the verb hidden in licenciement: l'entreprise a licencié dix salariés. The other choices keep a light verb.",
+                "fr": "Licencier est le verbe caché dans licenciement : l'entreprise a licencié dix salariés. Les autres choix gardent un verbe support.",
+                "de": "Licencier ist das in licenciement versteckte Verb: l'entreprise a licencié dix salariés. Die anderen Optionen behalten ein Funktionsverb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b2-choice-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-b2-choice-2",
+              "before": "Nous",
+              "after": "",
+              "choices": [
+                { "choiceId": "c-1", "text": "avons procédé à la modification du planning." },
+                { "choiceId": "c-2", "text": "avons effectué la modification du planning." },
+                { "choiceId": "c-3", "text": "avons apporté des modifications au planning." },
+                { "choiceId": "c-4", "text": "avons modifié le planning." }
+              ],
+              "answerChoiceId": "c-4",
+              "hint": {
+                "en": "Heavy sentence: « Nous avons apporté une modification au planning. » Choose the lighter version, without a light verb.",
+                "fr": "Phrase lourde : « Nous avons apporté une modification au planning. » Choisis la version allégée, sans verbe support.",
+                "de": "Schwerfälliger Satz: « Nous avons apporté une modification au planning. » Wähle die leichtere Version ohne Funktionsverb."
+              },
+              "ruleIds": ["rule-verbe-plein"],
+              "answerExplanation": {
+                "en": "Modifier is the verb hidden in modification: nous avons modifié le planning.",
+                "fr": "Modifier est le verbe caché dans modification : nous avons modifié le planning.",
+                "de": "Modifier ist das in modification versteckte Verb: nous avons modifié le planning."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b2-choice-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-b2-choice-3",
+              "before": "Les salariés",
+              "after": "",
+              "choices": [
+                { "choiceId": "c-1", "text": "critiquent cette règle." },
+                { "choiceId": "c-2", "text": "formulent de nombreuses critiques sur cette règle." },
+                { "choiceId": "c-3", "text": "émettent de nombreuses critiques sur cette règle." },
+                { "choiceId": "c-4", "text": "expriment de nombreuses critiques sur cette règle." }
+              ],
+              "answerChoiceId": "c-1",
+              "hint": {
+                "en": "Heavy sentence: « Cette règle fait l'objet de nombreuses critiques de la part des salariés. » Choose the lighter version, without a light verb.",
+                "fr": "Phrase lourde : « Cette règle fait l'objet de nombreuses critiques de la part des salariés. » Choisis la version allégée, sans verbe support.",
+                "de": "Schwerfälliger Satz: « Cette règle fait l'objet de nombreuses critiques de la part des salariés. » Wähle die leichtere Version ohne Funktionsverb."
+              },
+              "ruleIds": ["rule-verbe-plein"],
+              "answerExplanation": {
+                "en": "Critiquer is hidden in critiques, and les salariés, who act, become the subject: les salariés critiquent cette règle.",
+                "fr": "Critiquer est caché dans critiques, et les salariés, qui agissent, deviennent le sujet : les salariés critiquent cette règle.",
+                "de": "Critiquer steckt in critiques, und les salariés, die handeln, werden zum Subjekt: les salariés critiquent cette règle."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b2-choice-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-b2-choice-4",
+              "before": "La directrice",
+              "after": "",
+              "choices": [
+                {
+                  "choiceId": "c-1",
+                  "text": "a pris la décision de la suppression de la réunion de lundi."
+                },
+                { "choiceId": "c-2", "text": "a supprimé la réunion de lundi." },
+                { "choiceId": "c-3", "text": "a procédé à la suppression de la réunion de lundi." },
+                {
+                  "choiceId": "c-4",
+                  "text": "est à l'origine de la décision de supprimer la réunion de lundi."
+                }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": {
+                "en": "Heavy sentence: « La décision de la suppression de la réunion de lundi a été prise par la directrice. » Choose the most direct version.",
+                "fr": "Phrase lourde : « La décision de la suppression de la réunion de lundi a été prise par la directrice. » Choisis la version la plus directe.",
+                "de": "Schwerfälliger Satz: « La décision de la suppression de la réunion de lundi a été prise par la directrice. » Wähle die direkteste Version."
+              },
+              "ruleIds": ["rule-chaine-de"],
+              "answerExplanation": {
+                "en": "Supprimer is hidden in suppression, and la directrice becomes the subject: la directrice a supprimé la réunion.",
+                "fr": "Supprimer est caché dans suppression, et la directrice devient le sujet : la directrice a supprimé la réunion.",
+                "de": "Supprimer steckt in suppression, und la directrice wird zum Subjekt: la directrice a supprimé la réunion."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-b2-typing",
+      "role": "exercise",
+      "blockId": "block-alleger",
+      "label": {
+        "en": "Typed gaps 2",
+        "fr": "Phrases à trous à écrire 2",
+        "de": "Lücken zum Schreiben 2"
+      },
+      "pages": [
+        {
+          "pageId": "ex-b2-typing-1",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-b2-typing-1",
+              "before": "Elle",
+              "after": "la machine.",
+              "accepted": { "answers": ["a réparé"] },
+              "hint": {
+                "en": "Heavy sentence: « Elle a effectué la réparation de la machine. » Verb to type: réparer, passé composé.",
+                "fr": "Phrase lourde : « Elle a effectué la réparation de la machine. » Verbe à écrire : réparer, au passé composé.",
+                "de": "Schwerfälliger Satz: « Elle a effectué la réparation de la machine. » Zu schreibendes Verb: réparer, passé composé."
+              },
+              "ruleIds": ["rule-verbe-plein"],
+              "answerExplanation": {
+                "en": "Réparer is hidden in réparation: elle a réparé la machine.",
+                "fr": "Réparer est caché dans réparation : elle a réparé la machine.",
+                "de": "Réparer steckt in réparation: elle a réparé la machine."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b2-typing-2",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-b2-typing-2",
+              "before": "Les élèves",
+              "after": "leur projet.",
+              "accepted": { "answers": ["ont présenté"] },
+              "hint": {
+                "en": "Heavy sentence: « Les élèves ont fait la présentation de leur projet. » Verb to type: présenter, passé composé.",
+                "fr": "Phrase lourde : « Les élèves ont fait la présentation de leur projet. » Verbe à écrire : présenter, au passé composé.",
+                "de": "Schwerfälliger Satz: « Les élèves ont fait la présentation de leur projet. » Zu schreibendes Verb: présenter, passé composé."
+              },
+              "ruleIds": ["rule-verbe-plein"],
+              "answerExplanation": {
+                "en": "Présenter is hidden in présentation: les élèves ont présenté leur projet.",
+                "fr": "Présenter est caché dans présentation : les élèves ont présenté leur projet.",
+                "de": "Présenter steckt in présentation: les élèves ont présenté leur projet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b2-typing-3",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-b2-typing-3",
+              "before": "Le conseil",
+              "after": "l'impact du projet.",
+              "accepted": { "answers": ["a décidé d'étudier", "a décidé d’étudier"] },
+              "hint": {
+                "en": "Heavy sentence: « L'étude de l'impact du projet a été décidée par le conseil. » Verbs: décider (passé composé), then étudier (infinitive).",
+                "fr": "Phrase lourde : « L'étude de l'impact du projet a été décidée par le conseil. » Verbes : décider (passé composé) puis étudier (infinitif).",
+                "de": "Schwerfälliger Satz: « L'étude de l'impact du projet a été décidée par le conseil. » Verben: décider (passé composé), dann étudier (Infinitiv)."
+              },
+              "ruleIds": ["rule-chaine-de"],
+              "answerExplanation": {
+                "en": "The chain of nouns becomes a subject and two verbs: le conseil a décidé d'étudier l'impact du projet.",
+                "fr": "La chaîne de noms devient un sujet et deux verbes : le conseil a décidé d'étudier l'impact du projet.",
+                "de": "Die Nomenkette wird zu einem Subjekt und zwei Verben: le conseil a décidé d'étudier l'impact du projet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b2-typing-4",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-b2-typing-4",
+              "before": "L'équipe",
+              "after": "une solution au problème.",
+              "accepted": { "answers": ["cherche", "recherche"] },
+              "hint": {
+                "en": "Heavy sentence: « La recherche de la solution du problème est l'affaire de l'équipe. » Verb: chercher, present tense.",
+                "fr": "Phrase lourde : « La recherche de la solution du problème est l'affaire de l'équipe. » Verbe : chercher, au présent.",
+                "de": "Schwerfälliger Satz: « La recherche de la solution du problème est l'affaire de l'équipe. » Verb: chercher, Präsens."
+              },
+              "ruleIds": ["rule-chaine-de"],
+              "answerExplanation": {
+                "en": "The chain la recherche de la solution du problème becomes a verb with a subject: l'équipe cherche une solution au problème.",
+                "fr": "La chaîne la recherche de la solution du problème devient un verbe avec un sujet : l'équipe cherche une solution au problème.",
+                "de": "Die Kette la recherche de la solution du problème wird zu einem Verb mit Subjekt: l'équipe cherche une solution au problème."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-b2-order",
+      "role": "exercise",
+      "blockId": "block-alleger",
+      "label": { "en": "Word order 1", "fr": "Ordre des mots 1", "de": "Wortstellung 1" },
+      "pages": [
+        {
+          "pageId": "ex-b2-order-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-b2-order-1",
+              "tokens": [
+                { "tokenId": "t-1", "text": "factures" },
+                { "tokenId": "t-2", "text": "Le" },
+                { "tokenId": "t-3", "text": "vérifié" },
+                { "tokenId": "t-4", "text": "a" },
+                { "tokenId": "t-5", "text": "les" },
+                { "tokenId": "t-6", "text": "service" },
+                { "tokenId": "t-7", "text": "." }
+              ],
+              "acceptedOrders": [["t-2", "t-6", "t-4", "t-3", "t-5", "t-1", "t-7"]],
+              "ruleIds": ["rule-chaine-de"],
+              "answerExplanation": {
+                "en": "Subject, verb, object: le service a vérifié les factures. The verb says the action directly.",
+                "fr": "Sujet, verbe, complément : le service a vérifié les factures. Le verbe dit l'action directement.",
+                "de": "Subjekt, Verb, Objekt: le service a vérifié les factures. Das Verb nennt die Handlung direkt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b2-order-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-b2-order-2",
+              "tokens": [
+                { "tokenId": "u-1", "text": "proposition" },
+                { "tokenId": "u-2", "text": "Les" },
+                { "tokenId": "u-3", "text": "rejeté" },
+                { "tokenId": "u-4", "text": "du" },
+                { "tokenId": "u-5", "text": "ont" },
+                { "tokenId": "u-6", "text": "syndicats" },
+                { "tokenId": "u-7", "text": "la" },
+                { "tokenId": "u-8", "text": "gouvernement" },
+                { "tokenId": "u-9", "text": "." }
+              ],
+              "acceptedOrders": [["u-2", "u-6", "u-5", "u-3", "u-7", "u-1", "u-4", "u-8", "u-9"]],
+              "ruleIds": ["rule-chaine-de"],
+              "answerExplanation": {
+                "en": "The subject who acts comes first, then the verb: les syndicats ont rejeté la proposition du gouvernement.",
+                "fr": "Le sujet qui agit vient d'abord, puis le verbe : les syndicats ont rejeté la proposition du gouvernement.",
+                "de": "Das handelnde Subjekt steht zuerst, dann das Verb: les syndicats ont rejeté la proposition du gouvernement."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block-condenser-explanation",
+      "role": "explanation",
+      "blockId": "block-condenser",
+      "label": {
+        "en": "From subordinate clause to noun group",
+        "fr": "De la subordonnée au groupe nominal",
+        "de": "Vom Nebensatz zur Nominalgruppe"
+      },
+      "pages": [
+        {
+          "pageId": "block-condenser-explanation",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the explanation and the examples.",
+            "fr": "Lis l’explication et les exemples.",
+            "de": "Lies die Erklärung und die Beispiele."
+          },
+          "items": [
+            {
+              "type": "grammar_explanation",
+              "itemId": "block-condenser-explanation",
+              "ruleIds": ["rule-condenser", "rule-nominal-genre"],
+              "heading": {
+                "en": "From clause to noun group",
+                "fr": "De la subordonnée au groupe nominal",
+                "de": "Vom Nebensatz zur Nominalgruppe"
+              },
+              "text": {
+                "en": "To move to the nominal style, turn the subordinate clause into a noun group: the **conjunction** becomes a **preposition** and the verb becomes a noun.\n\n- `comme`, `parce que` → `en raison de`, `à cause de`: `Comme les routes sont bloquées` → `en raison du blocage des routes`.\n- `quand` → `lors de`: `Quand le directeur est parti` → `lors du départ du directeur`.\n- `si` → `en cas de`: `Si l'incendie se déclare` → `en cas d'incendie`.\n- `bien que` → `malgré`: `Bien qu'il ait plu` → `malgré la pluie`.\n\nThe subject of the verb becomes the complement of the noun: `les prix augmentent` → `l'augmentation des prix`. These forms are used in headlines, press releases and reports; in speech or in a story, rather keep the subordinate clause.",
+                "fr": "Pour passer au style nominal, transforme la subordonnée en groupe nominal : la **conjonction** devient une **préposition** et le verbe devient un nom.\n\n- `comme`, `parce que` → `en raison de`, `à cause de` : `Comme les routes sont bloquées` → `en raison du blocage des routes`.\n- `quand` → `lors de` : `Quand le directeur est parti` → `lors du départ du directeur`.\n- `si` → `en cas de` : `Si l'incendie se déclare` → `en cas d'incendie`.\n- `bien que` → `malgré` : `Bien qu'il ait plu` → `malgré la pluie`.\n\nLe sujet du verbe devient le complément du nom : `les prix augmentent` → `l'augmentation des prix`. On utilise ces formes dans les titres, les communiqués et les rapports ; à l'oral ou dans un récit, garde plutôt la subordonnée.",
+                "de": "Um in den Nominalstil zu wechseln, verwandle den Nebensatz in eine Nominalgruppe: Die **Konjunktion** wird zu einer **Präposition** und das Verb wird zu einem Nomen.\n\n- `comme`, `parce que` → `en raison de`, `à cause de`: `Comme les routes sont bloquées` → `en raison du blocage des routes`.\n- `quand` → `lors de`: `Quand le directeur est parti` → `lors du départ du directeur`.\n- `si` → `en cas de`: `Si l'incendie se déclare` → `en cas d'incendie`.\n- `bien que` → `malgré`: `Bien qu'il ait plu` → `malgré la pluie`.\n\nDas Subjekt des Verbs wird zur Ergänzung des Nomens: `les prix augmentent` → `l'augmentation des prix`. Diese Formen verwendet man in Überschriften, Pressemitteilungen und Berichten; in der gesprochenen Sprache oder in einer Erzählung behältst du lieber den Nebensatz."
+              },
+              "formTable": [
+                {
+                  "subject": "comme, parce que",
+                  "form": "en raison de, à cause de",
+                  "example": "En raison de travaux, la rue est fermée."
+                },
+                {
+                  "subject": "quand",
+                  "form": "lors de",
+                  "example": "Lors du départ du directeur, l'équipe a offert un cadeau."
+                },
+                {
+                  "subject": "si",
+                  "form": "en cas de",
+                  "example": "En cas d'incendie, ne pas prendre l'ascenseur."
+                },
+                {
+                  "subject": "bien que",
+                  "form": "malgré",
+                  "example": "Malgré la pluie, le match a eu lieu."
+                }
+              ],
+              "examples": [
+                {
+                  "text": "En raison de travaux, la rue est fermée.",
+                  "translation": {
+                    "en": "Because of roadworks, the street is closed.",
+                    "de": "Wegen Bauarbeiten ist die Straße gesperrt."
+                  }
+                },
+                {
+                  "text": "Lors du départ du directeur, l'équipe a offert un cadeau.",
+                  "translation": {
+                    "en": "When the director left, the team gave him a present.",
+                    "de": "Beim Abschied des Direktors hat das Team ein Geschenk überreicht."
+                  }
+                },
+                {
+                  "text": "En cas d'incendie, ne pas prendre l'ascenseur.",
+                  "translation": {
+                    "en": "In case of fire, do not use the lift.",
+                    "de": "Im Brandfall den Aufzug nicht benutzen."
+                  }
+                },
+                {
+                  "text": "Malgré la pluie, le match a eu lieu.",
+                  "translation": {
+                    "en": "Despite the rain, the match went ahead.",
+                    "de": "Trotz des Regens hat das Spiel stattgefunden."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-b3-choice",
+      "role": "exercise",
+      "blockId": "block-condenser",
+      "label": {
+        "en": "Multiple-choice gaps 3",
+        "fr": "Phrases à trous à choix multiple 3",
+        "de": "Lücken mit Auswahl 3"
+      },
+      "pages": [
+        {
+          "pageId": "ex-b3-choice-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-b3-choice-1",
+              "before": "",
+              "after": "l'annonce de la grève, les trains circulent.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Sans" },
+                { "choiceId": "c-2", "text": "Malgré" },
+                { "choiceId": "c-3", "text": "Faute de" },
+                { "choiceId": "c-4", "text": "Contre" }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": {
+                "en": "Verbal sentence: « Bien que la grève ait été annoncée, les trains circulent. » Choose the nominal version with the same meaning.",
+                "fr": "Phrase verbale : « Bien que la grève ait été annoncée, les trains circulent. » Choisis la version nominale de même sens.",
+                "de": "Verbalsatz: « Bien que la grève ait été annoncée, les trains circulent. » Wähle die nominale Version mit gleicher Bedeutung."
+              },
+              "ruleIds": ["rule-condenser"],
+              "answerExplanation": {
+                "en": "Bien que + verb (concession) becomes malgré + noun: malgré l'annonce de la grève.",
+                "fr": "Bien que + verbe (concession) devient malgré + nom : malgré l'annonce de la grève.",
+                "de": "Bien que + Verb (Einräumung) wird zu malgré + Nomen: malgré l'annonce de la grève."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b3-choice-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-b3-choice-2",
+              "before": "",
+              "after": "la fermeture du pont, la circulation est détournée.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Malgré" },
+                { "choiceId": "c-2", "text": "Contre" },
+                { "choiceId": "c-3", "text": "Sans" },
+                { "choiceId": "c-4", "text": "En raison de" }
+              ],
+              "answerChoiceId": "c-4",
+              "hint": {
+                "en": "Verbal sentence: « Comme le pont a été fermé, la circulation est détournée. » Choose the nominal version with the same meaning.",
+                "fr": "Phrase verbale : « Comme le pont a été fermé, la circulation est détournée. » Choisis la version nominale de même sens.",
+                "de": "Verbalsatz: « Comme le pont a été fermé, la circulation est détournée. » Wähle die nominale Version mit gleicher Bedeutung."
+              },
+              "ruleIds": ["rule-condenser"],
+              "answerExplanation": {
+                "en": "Comme + verb (cause) becomes en raison de + noun: en raison de la fermeture du pont.",
+                "fr": "Comme + verbe (cause) devient en raison de + nom : en raison de la fermeture du pont.",
+                "de": "Comme + Verb (Grund) wird zu en raison de + Nomen: en raison de la fermeture du pont."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b3-choice-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-b3-choice-3",
+              "before": "",
+              "after": "persistance du gel, la route sera fermée.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Malgré" },
+                { "choiceId": "c-2", "text": "Sans" },
+                { "choiceId": "c-3", "text": "Depuis" },
+                { "choiceId": "c-4", "text": "En cas de" }
+              ],
+              "answerChoiceId": "c-4",
+              "hint": {
+                "en": "Verbal sentence: « Si le gel persiste, la route sera fermée. » Choose the nominal version with the same meaning.",
+                "fr": "Phrase verbale : « Si le gel persiste, la route sera fermée. » Choisis la version nominale de même sens.",
+                "de": "Verbalsatz: « Si le gel persiste, la route sera fermée. » Wähle die nominale Version mit gleicher Bedeutung."
+              },
+              "ruleIds": ["rule-condenser"],
+              "answerExplanation": {
+                "en": "Si + verb (condition) becomes en cas de + noun: en cas de persistance du gel.",
+                "fr": "Si + verbe (condition) devient en cas de + nom : en cas de persistance du gel.",
+                "de": "Si + Verb (Bedingung) wird zu en cas de + Nomen: en cas de persistance du gel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b3-choice-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-b3-choice-4",
+              "before": "",
+              "after": "l'arrivée du directeur, les employés se sont levés.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Malgré" },
+                { "choiceId": "c-2", "text": "Faute de" },
+                { "choiceId": "c-3", "text": "Lors de" },
+                { "choiceId": "c-4", "text": "Contre" }
+              ],
+              "answerChoiceId": "c-3",
+              "hint": {
+                "en": "Verbal sentence: « Quand le directeur est arrivé, les employés se sont levés. » Choose the nominal version with the same meaning.",
+                "fr": "Phrase verbale : « Quand le directeur est arrivé, les employés se sont levés. » Choisis la version nominale de même sens.",
+                "de": "Verbalsatz: « Quand le directeur est arrivé, les employés se sont levés. » Wähle die nominale Version mit gleicher Bedeutung."
+              },
+              "ruleIds": ["rule-condenser"],
+              "answerExplanation": {
+                "en": "Quand + verb (time) becomes lors de + noun: lors de l'arrivée du directeur.",
+                "fr": "Quand + verbe (temps) devient lors de + nom : lors de l'arrivée du directeur.",
+                "de": "Quand + Verb (Zeit) wird zu lors de + Nomen: lors de l'arrivée du directeur."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-b3-typing",
+      "role": "exercise",
+      "blockId": "block-condenser",
+      "label": {
+        "en": "Typed gaps 3",
+        "fr": "Phrases à trous à écrire 3",
+        "de": "Lücken zum Schreiben 3"
+      },
+      "pages": [
+        {
+          "pageId": "ex-b3-typing-1",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-b3-typing-1",
+              "before": "Lors de la",
+              "after": "des négociations, les cours ont monté.",
+              "accepted": { "answers": ["reprise"] },
+              "hint": {
+                "en": "Verbal sentence: « Quand les négociations ont repris, les cours ont monté. » Nominalise « reprendre ».",
+                "fr": "Phrase verbale : « Quand les négociations ont repris, les cours ont monté. » Nominalise « reprendre ».",
+                "de": "Verbalsatz: « Quand les négociations ont repris, les cours ont monté. » Bilde das Nomen zu « reprendre »."
+              },
+              "ruleIds": ["rule-condenser"],
+              "answerExplanation": {
+                "en": "Quand + verb becomes lors de + noun; reprendre gives reprise: lors de la reprise des négociations.",
+                "fr": "Quand + verbe devient lors de + nom ; reprendre donne reprise : lors de la reprise des négociations.",
+                "de": "Quand + Verb wird zu lors de + Nomen; reprendre ergibt reprise: lors de la reprise des négociations."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b3-typing-2",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-b3-typing-2",
+              "before": "En cas d'",
+              "after": "du conflit, l'ONU interviendra.",
+              "accepted": { "answers": ["aggravation"] },
+              "hint": {
+                "en": "Verbal sentence: « Si le conflit s'aggrave, l'ONU interviendra. » Nominalise « s'aggraver ».",
+                "fr": "Phrase verbale : « Si le conflit s'aggrave, l'ONU interviendra. » Nominalise « s'aggraver ».",
+                "de": "Verbalsatz: « Si le conflit s'aggrave, l'ONU interviendra. » Bilde das Nomen zu « s'aggraver »."
+              },
+              "ruleIds": ["rule-condenser"],
+              "answerExplanation": {
+                "en": "Si + verb becomes en cas de + noun; s'aggraver gives aggravation: en cas d'aggravation du conflit.",
+                "fr": "Si + verbe devient en cas de + nom ; s'aggraver donne aggravation : en cas d'aggravation du conflit.",
+                "de": "Si + Verb wird zu en cas de + Nomen; s'aggraver ergibt aggravation: en cas d'aggravation du conflit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b3-typing-3",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-b3-typing-3",
+              "before": "Malgré la",
+              "after": "de la mairie, la colère persiste.",
+              "accepted": { "answers": ["réaction"] },
+              "hint": {
+                "en": "Verbal sentence: « Bien que la mairie ait réagi, la colère persiste. » Nominalise « réagir ».",
+                "fr": "Phrase verbale : « Bien que la mairie ait réagi, la colère persiste. » Nominalise « réagir ».",
+                "de": "Verbalsatz: « Bien que la mairie ait réagi, la colère persiste. » Bilde das Nomen zu « réagir »."
+              },
+              "ruleIds": ["rule-condenser"],
+              "answerExplanation": {
+                "en": "Bien que + verb becomes malgré + noun; réagir gives réaction: malgré la réaction de la mairie.",
+                "fr": "Bien que + verbe devient malgré + nom ; réagir donne réaction : malgré la réaction de la mairie.",
+                "de": "Bien que + Verb wird zu malgré + Nomen; réagir ergibt réaction: malgré la réaction de la mairie."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-b3-order",
+      "role": "exercise",
+      "blockId": "block-condenser",
+      "label": { "en": "Word order 2", "fr": "Ordre des mots 2", "de": "Wortstellung 2" },
+      "pages": [
+        {
+          "pageId": "ex-b3-order-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-b3-order-1",
+              "tokens": [
+                { "tokenId": "v-1", "text": "grève" },
+                { "tokenId": "v-2", "text": "trafic" },
+                { "tokenId": "v-3", "text": "En" },
+                { "tokenId": "v-4", "text": "perturbé" },
+                { "tokenId": "v-5", "text": "de" },
+                { "tokenId": "v-6", "text": "," },
+                { "tokenId": "v-7", "text": "cas" }
+              ],
+              "acceptedOrders": [["v-3", "v-7", "v-5", "v-1", "v-6", "v-2", "v-4"]],
+              "ruleIds": ["rule-condenser", "rule-nominal-genre"],
+              "answerExplanation": {
+                "en": "En cas de + noun replaces si + verb, and the headline needs no conjugated verb: en cas de grève, trafic perturbé.",
+                "fr": "En cas de + nom remplace si + verbe, et le titre se passe de verbe conjugué : en cas de grève, trafic perturbé.",
+                "de": "En cas de + Nomen ersetzt si + Verb, und die Überschrift kommt ohne konjugiertes Verb aus: en cas de grève, trafic perturbé."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-b3-order-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-b3-order-2",
+              "tokens": [
+                { "tokenId": "w-1", "text": "hausse" },
+                { "tokenId": "w-2", "text": "Après" },
+                { "tokenId": "w-3", "text": "d'affaires" },
+                { "tokenId": "w-4", "text": "la" },
+                { "tokenId": "w-5", "text": "du" },
+                { "tokenId": "w-6", "text": "fusion" },
+                { "tokenId": "w-7", "text": "," },
+                { "tokenId": "w-8", "text": "chiffre" }
+              ],
+              "acceptedOrders": [["w-2", "w-4", "w-6", "w-7", "w-1", "w-5", "w-8", "w-3"]],
+              "ruleIds": ["rule-condenser", "rule-nominal-genre"],
+              "answerExplanation": {
+                "en": "Après + noun replaces après que + verb, and the headline stays nominal: après la fusion, hausse du chiffre d'affaires.",
+                "fr": "Après + nom remplace après que + verbe, et le titre reste nominal : après la fusion, hausse du chiffre d'affaires.",
+                "de": "Après + Nomen ersetzt après que + Verb, und die Überschrift bleibt nominal: après la fusion, hausse du chiffre d'affaires."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feedback",
+      "role": "feedback",
+      "blockId": null,
+      "label": { "en": "Your feedback", "fr": "Ton retour", "de": "Dein Feedback" },
+      "pages": [
+        {
+          "pageId": "feedback",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Continue to the final exam.",
+            "fr": "Passe à l’examen final.",
+            "de": "Weiter zur Abschlussprüfung."
+          },
+          "items": [{ "type": "production_feedback_placeholder", "itemId": "feedback" }]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "role": "exam",
+      "blockId": null,
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-lourd",
+          "estimatedDurationS": 100,
+          "timeLimitS": 160,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-lourd-1",
+              "before": "Phrase lourde : La direction a procédé à l'embauche de trois stagiaires. Phrase vivante : La direction",
+              "after": "trois stagiaires. (embaucher)",
+              "accepted": { "answers": ["a embauché"] },
+              "hint": null,
+              "ruleIds": ["rule-verbe-plein", "rule-verbal-genre"],
+              "answerExplanation": {
+                "en": "Embaucher is hidden in embauche: la direction a embauché trois stagiaires.",
+                "fr": "Embaucher est caché dans embauche : la direction a embauché trois stagiaires.",
+                "de": "Embaucher steckt in embauche: la direction a embauché trois stagiaires."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-lourd-2",
+              "before": "Phrase lourde : Les ouvriers ont effectué la réparation du toit en mai. Phrase vivante : Les ouvriers",
+              "after": "le toit en mai. (réparer)",
+              "accepted": { "answers": ["ont réparé"] },
+              "hint": null,
+              "ruleIds": ["rule-verbe-plein"],
+              "answerExplanation": {
+                "en": "Réparer is hidden in réparation: les ouvriers ont réparé le toit.",
+                "fr": "Réparer est caché dans réparation : les ouvriers ont réparé le toit.",
+                "de": "Réparer steckt in réparation: les ouvriers ont réparé le toit."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-lourd-3",
+              "before": "Phrase lourde : La décision de la fermeture du site a été prise par la direction. Phrase vivante : La direction",
+              "after": "le site. (décider, fermer)",
+              "accepted": { "answers": ["a décidé de fermer"] },
+              "hint": null,
+              "ruleIds": ["rule-chaine-de", "rule-verbal-genre"],
+              "answerExplanation": {
+                "en": "The chain of nouns becomes a subject and two verbs: la direction a décidé de fermer le site.",
+                "fr": "La chaîne de noms devient un sujet et deux verbes : la direction a décidé de fermer le site.",
+                "de": "Die Nomenkette wird zu einem Subjekt und zwei Verben: la direction a décidé de fermer le site."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-lourd-4",
+              "before": "Phrase lourde : Le directeur a fait la proposition d'un nouvel horaire. Phrase vivante : Le directeur",
+              "after": "un nouvel horaire. (proposer)",
+              "accepted": { "answers": ["a proposé"] },
+              "hint": null,
+              "ruleIds": ["rule-verbe-plein"],
+              "answerExplanation": {
+                "en": "Proposer is hidden in proposition: le directeur a proposé un nouvel horaire.",
+                "fr": "Proposer est caché dans proposition : le directeur a proposé un nouvel horaire.",
+                "de": "Proposer steckt in proposition: le directeur a proposé un nouvel horaire."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-condenser",
+          "estimatedDurationS": 100,
+          "timeLimitS": 160,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-condenser-1",
+              "before": "Phrase verbale : Comme la production a baissé, l'entreprise a perdu des clients. Phrase nominale : En raison de la",
+              "after": "de la production, l'entreprise a perdu des clients. (baisser)",
+              "accepted": { "answers": ["baisse"] },
+              "hint": null,
+              "ruleIds": ["rule-condenser", "rule-nominal-genre"],
+              "answerExplanation": {
+                "en": "Comme + verb (cause) becomes en raison de + noun; baisser gives baisse.",
+                "fr": "Comme + verbe (cause) devient en raison de + nom ; baisser donne baisse.",
+                "de": "Comme + Verb (Grund) wird zu en raison de + Nomen; baisser ergibt baisse."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-condenser-2",
+              "before": "Phrase verbale : Si le client refuse le devis, nous renégocierons le prix. Phrase nominale : En cas de",
+              "after": "du devis par le client, nous renégocierons le prix. (refuser)",
+              "accepted": { "answers": ["refus"] },
+              "hint": null,
+              "ruleIds": ["rule-condenser"],
+              "answerExplanation": {
+                "en": "Si + verb becomes en cas de + noun; refuser gives refus.",
+                "fr": "Si + verbe devient en cas de + nom ; refuser donne refus.",
+                "de": "Si + Verb wird zu en cas de + Nomen; refuser ergibt refus."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-condenser-3",
+              "before": "Phrase verbale : Quand le musée a ouvert ses portes, une foule attendait. Phrase nominale : Lors de l'",
+              "after": "du musée, une foule attendait. (ouvrir)",
+              "accepted": { "answers": ["ouverture"] },
+              "hint": null,
+              "ruleIds": ["rule-condenser"],
+              "answerExplanation": {
+                "en": "Quand + verb becomes lors de + noun; ouvrir gives ouverture.",
+                "fr": "Quand + verbe devient lors de + nom ; ouvrir donne ouverture.",
+                "de": "Quand + Verb wird zu lors de + Nomen; ouvrir ergibt ouverture."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-condenser-4",
+              "before": "Phrase verbale : Bien que le prix ait augmenté, les ventes ont progressé. Phrase nominale : Malgré l'",
+              "after": "du prix, les ventes ont progressé. (augmenter)",
+              "accepted": { "answers": ["augmentation"] },
+              "hint": null,
+              "ruleIds": ["rule-condenser"],
+              "answerExplanation": {
+                "en": "Bien que + verb becomes malgré + noun; augmenter gives augmentation.",
+                "fr": "Bien que + verbe devient malgré + nom ; augmenter donne augmentation.",
+                "de": "Bien que + Verb wird zu malgré + Nomen; augmenter ergibt augmentation."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-titres",
+          "estimatedDurationS": 90,
+          "timeLimitS": 150,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "exam-titres-1",
+              "tokens": [
+                { "tokenId": "x-1", "text": "retour" },
+                { "tokenId": "x-2", "text": "Signature" },
+                { "tokenId": "x-3", "text": "calme" },
+                { "tokenId": "x-4", "text": "de" },
+                { "tokenId": "x-5", "text": ":" },
+                { "tokenId": "x-6", "text": "au" },
+                { "tokenId": "x-7", "text": "l'accord" }
+              ],
+              "acceptedOrders": [["x-2", "x-4", "x-7", "x-5", "x-1", "x-6", "x-3"]],
+              "ruleIds": ["rule-nominal-genre"],
+              "answerExplanation": {
+                "en": "A headline is nominal, with no conjugated verb: Signature de l'accord : retour au calme.",
+                "fr": "Un titre est nominal, sans verbe conjugué : Signature de l'accord : retour au calme.",
+                "de": "Eine Überschrift ist nominal, ohne konjugiertes Verb: Signature de l'accord : retour au calme."
+              }
+            },
+            {
+              "type": "grammar_word_order",
+              "itemId": "exam-titres-2",
+              "tokens": [
+                { "tokenId": "y-1", "text": "règlement" },
+                { "tokenId": "y-2", "text": "décidé" },
+                { "tokenId": "y-3", "text": "le" },
+                { "tokenId": "y-4", "text": "Le" },
+                { "tokenId": "y-5", "text": "de" },
+                { "tokenId": "y-6", "text": "comité" },
+                { "tokenId": "y-7", "text": "a" },
+                { "tokenId": "y-8", "text": "réformer" },
+                { "tokenId": "y-9", "text": "." }
+              ],
+              "acceptedOrders": [["y-4", "y-6", "y-7", "y-2", "y-5", "y-8", "y-3", "y-1", "y-9"]],
+              "ruleIds": ["rule-chaine-de"],
+              "answerExplanation": {
+                "en": "Subject who acts, then verbs: le comité a décidé de réformer le règlement.",
+                "fr": "Un sujet qui agit, puis des verbes : le comité a décidé de réformer le règlement.",
+                "de": "Ein handelndes Subjekt, dann Verben: le comité a décidé de réformer le règlement."
+              }
+            },
+            {
+              "type": "grammar_word_order",
+              "itemId": "exam-titres-3",
+              "tokens": [
+                { "tokenId": "z-1", "text": "circulation" },
+                { "tokenId": "z-2", "text": "la" },
+                { "tokenId": "z-3", "text": "Malgré" },
+                { "tokenId": "z-4", "text": "rétablie" },
+                { "tokenId": "z-5", "text": "," },
+                { "tokenId": "z-6", "text": "neige" },
+                { "tokenId": "z-7", "text": "sur" },
+                { "tokenId": "z-8", "text": "l'autoroute" }
+              ],
+              "acceptedOrders": [["z-3", "z-2", "z-6", "z-5", "z-1", "z-4", "z-7", "z-8"]],
+              "ruleIds": ["rule-condenser", "rule-nominal-genre"],
+              "answerExplanation": {
+                "en": "Malgré + noun replaces bien que + verb, and the headline stays nominal: Malgré la neige, circulation rétablie sur l'autoroute.",
+                "fr": "Malgré + nom remplace bien que + verbe, et le titre reste nominal : Malgré la neige, circulation rétablie sur l'autoroute.",
+                "de": "Malgré + Nomen ersetzt bien que + Verb, und die Überschrift bleibt nominal: Malgré la neige, circulation rétablie sur l'autoroute."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
