@@ -6,7 +6,7 @@
 > The claimed module this part defends: [Support for 2 additional browsers](../../../modules/browsers.md)
 > (Minor, 1 point).
 > The signup budget has its own page: [signup-budget.md](signup-budget.md).
-> Not mine: the console gate itself (VictorBro, #2), the CI split in 6 jobs and the Playwright image
+> Not mine: the console gate itself (VictorBro, #2), the CI split in 8 jobs and the Playwright image
 > (VictorBro, #198 and #200), `BROWSERS` and `make playwright-all` (VictorBro). Section 2 gives the
 > details.
 
@@ -72,7 +72,7 @@ examiner, so that a real mistake is still caught and a normal thing is not count
 | [e2e/support/routes.ts](../../../../e2e/support/routes.ts) | The list of pages the console gate visits. I added the lesson page. | team file; 6 lines mine (#192) |
 | [e2e/support/session.ts](../../../../e2e/support/session.ts) | Accounts for the tests (`signUp`, worker fixtures). Uses my signup budget. | team file; the budget calls mine (#169, #172, #192) |
 | [e2e/support/signup-budget.ts](../../../../e2e/support/signup-budget.ts), [e2e/tests/signup-budget.spec.ts](../../../../e2e/tests/signup-budget.spec.ts) | The signup and login budget, see [signup-budget.md](signup-budget.md). | mostly mine (#172, #169, #192) |
-| [.github/workflows/e2e.yml](../../../../.github/workflows/e2e.yml) | The CI workflow. I made it install and run the three browsers. | file by VictorBro; three engines mine (#169); today's 6-job matrix and Playwright image are VictorBro's (#189, #198, #200) |
+| [.github/workflows/e2e.yml](../../../../.github/workflows/e2e.yml) | The CI workflow. I made it install and run the three browsers. | file by VictorBro; three engines mine (#169); today's 8-job matrix and Playwright image are VictorBro's (#189, #198, #200) |
 | [.devcontainer/Dockerfile](../../../../.devcontainer/Dockerfile) | The system libraries the three browsers need, so `make` can run them in the devcontainer. | VictorBro's file; the list of libraries mine (#169), updated since |
 | [Makefile](../../../../Makefile), [compose.override.yml](../../../../compose.override.yml) | `playwright install` for the three browsers; the comment on the browser cache volume. | team files; one line each mine (#169). `BROWSERS ?= chromium` and `make playwright-all` came later (VictorBro) |
 | [README.md](../../../../README.md#browser-support) | The "Browser support" section. | I wrote the first version (#169); rewritten since by the team |
@@ -351,14 +351,16 @@ flowchart LR
   PR["pull request"] --> WF["e2e workflow"]
   WF --> C1["chromium, lesson"]
   WF --> C2["chromium, rest"]
+  WF --> C3["chromium, content"]
   WF --> F1["firefox, lesson"]
   WF --> F2["firefox, rest"]
   WF --> W1["webkit, lesson"]
-  WF --> W2["webkit, rest"]
-  C1 & C2 & F1 & F2 & W1 & W2 --> GATE["playwright (production stack): green only if all six pass"]
+  WF --> W2["webkit, rest 1"]
+  WF --> W3["webkit, rest 2"]
+  C1 & C2 & C3 & F1 & F2 & W1 & W2 & W3 --> GATE["playwright (production stack): green only if all eight pass"]
 ```
 
-The 6 jobs and the gate job are VictorBro's (#189, #198, #200). In #169 the three engines ran one
+The 8 jobs and the gate job are VictorBro's (#189, #198, #200). In #169 the three engines ran one
 after the other in one job.
 
 ---
@@ -427,7 +429,7 @@ then put back the provider from `.env` (VictorBro's Makefile logic).
 1. **What a browser engine is**, and why Firefox and WebKit are a real test (different code, not
    Chrome with another name). WebKit in Playwright is Safari's engine, not the Safari app.
 2. **Playwright projects, workers and fixtures.** One project per engine. Why we chose a fixed
-   2 workers and no retries.
+   2 workers (3 in CI) and no retries.
 3. **The console gate.** Why the subject cares about the console, what counts as a violation, and
    why every allowance is narrow and commented.
 4. **Asynchronous events in a browser.** Why you must wait before reading the console, and why

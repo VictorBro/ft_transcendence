@@ -283,7 +283,7 @@ test.describe('a grammar lesson', () => {
   });
 });
 
-test.describe('every French A1 grammar lesson', () => {
+test.describe('every French A1 grammar lesson', { tag: '@content' }, () => {
   // The renderers are the same in every engine: lesson.spec's first test
   // covers those, and here each lesson's items and matchers.
   test.skip(({ browserName }) => browserName !== 'chromium', 'Chromium covers the content');
@@ -405,7 +405,7 @@ test.describe('a vocabulary lesson with a voice', () => {
   });
 });
 
-test.describe('every French A1 vocabulary lesson', () => {
+test.describe('every French A1 vocabulary lesson', { tag: '@content' }, () => {
   test.skip(({ browserName }) => browserName !== 'chromium', 'Chromium covers the content');
   test.describe.configure({ timeout: 240_000 });
 
@@ -465,7 +465,7 @@ test.describe('a functions lesson', () => {
   });
 });
 
-test.describe('every French A1 functions lesson', () => {
+test.describe('every French A1 functions lesson', { tag: '@content' }, () => {
   test.skip(({ browserName }) => browserName !== 'chromium', 'Chromium covers the content');
   test.describe.configure({ timeout: 240_000 });
 
