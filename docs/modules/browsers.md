@@ -37,7 +37,7 @@ So the two additional browsers must also show no console errors or warnings.
 | --- | --- | --- |
 | At least 2 additional browsers | Firefox and WebKit (Safari's engine), next to Chromium. Playwright (the tool that drives a real browser in our tests) has one "project" per engine: `chromium` (Desktop Chrome), `firefox` (Desktop Firefox) and `webkit` (Desktop Safari). | [e2e/playwright.config.ts](../../e2e/playwright.config.ts) |
 | Fully supported | The app has fixes for things only one engine does (see "How it works"). The console gate (a test that fails on any console error or warning) runs on all three engines. Desktop browsers only, see [Limits and choices](#limits-and-choices). | [e2e/support/console-guard.ts](../../e2e/support/console-guard.ts), [e2e/tests/console.spec.ts](../../e2e/tests/console.spec.ts) |
-| Tested | Every spec file runs on all three engines in CI: 3 engines × 2 parts = 6 jobs, each on its own production stack. A final job, "playwright (production stack)", fails if any of the six did not pass. A few tests run on Chromium only, each with a `test.skip` that gives the reason (see [Limits and choices](#limits-and-choices)). | [.github/workflows/e2e.yml](../../.github/workflows/e2e.yml) |
+| Tested | Every spec file runs on all three engines in CI: 3 engines × 2 parts, with a third part on Chromium only and one WebKit part cut in two = 8 jobs, each on its own production stack. A final job, "playwright (production stack)", fails if any of the eight did not pass. A few tests run on Chromium only, each with a `test.skip` that gives the reason (see [Limits and choices](#limits-and-choices)). | [.github/workflows/e2e.yml](../../.github/workflows/e2e.yml) |
 | Documented, with the limits of each browser | The README has a "Browser support" section: which engines, how CI runs them, the tests that run on Chromium only (with a link to the list in [Limits and choices](#limits-and-choices)), how to run one engine, and the known limits (no speech voice, real mobile browsers not tested, the 360 px phone width checked on each engine). | [README.md](../../README.md#browser-support) |
 | Consistent UI/UX across browsers | The three engines get the same pages, the same styles and the same tests, with the same checks of what is on screen. The phone-width layout check also runs on each engine. | [e2e/tests/layout.spec.ts](../../e2e/tests/layout.spec.ts), [e2e/tests/layout-gate.spec.ts](../../e2e/tests/layout-gate.spec.ts) |
 
@@ -50,10 +50,14 @@ dropping the project."
 
 **In CI.** [.github/workflows/e2e.yml](../../.github/workflows/e2e.yml) runs on every pull request
 and on every push to `main`. Its matrix is `browser: [chromium, firefox, webkit]` × `part:
-[lesson, rest]`. `lesson.spec.ts` takes about half of the suite's time, so it is one part, and every
-other spec is the other part (`E2E_PART` in the config). Each job:
+[lesson, rest]`: the specs that play lessons, and every other spec (`E2E_PART` in the config). A third
+part, `content`, plays every French A1 lesson, on Chromium only. WebKit is the slowest engine, so its `rest`
+runs as two jobs (`--shard`). The API's rate limits are raised in
+these jobs, so no test waits for the next minute; the limits have their own tests in
+[apps/api/src/throttler](../../apps/api/src/throttler). Each job:
 
-1. starts the production stack (`compose.yml` + `compose.prod.yml`);
+1. starts the production stack (`compose.yml` + `compose.prod.yml`), without the monitoring services
+   outside `rest`;
 2. applies the migrations and loads the question bank (`make db-ready`);
 3. runs `./scripts/playwright-in-image.sh test --project=<browser>`.
 
@@ -105,8 +109,8 @@ without sound ([apps/web/components/lesson/kinds/functions.tsx](../../apps/web/c
 
 | Path | What it does |
 | --- | --- |
-| [e2e/playwright.config.ts](../../e2e/playwright.config.ts) | The three projects `chromium`, `firefox`, `webkit`; the `lesson`/`rest` split; 2 workers (1 for the restart run), no retries. |
-| [.github/workflows/e2e.yml](../../.github/workflows/e2e.yml) | The 6 jobs (3 engines × 2 parts) and the gate job "playwright (production stack)". |
+| [e2e/playwright.config.ts](../../e2e/playwright.config.ts) | The three projects `chromium`, `firefox`, `webkit`; the `lesson`/`rest`/`content` split; 2 workers, 3 in CI (1 for the restart run), no retries. |
+| [.github/workflows/e2e.yml](../../.github/workflows/e2e.yml) | The 8 jobs (3 engines × 2 parts, `content` on Chromium, and WebKit's `rest` in two) and the gate job "playwright (production stack)". |
 | [scripts/playwright-in-image.sh](../../scripts/playwright-in-image.sh) | Runs Playwright in its official image, which has the three browsers. |
 | [Makefile](../../Makefile) | `BROWSERS`, `make playwright`, `make playwright-all`, `make report`. |
 | [e2e/package.json](../../e2e/package.json) | `test:e2e`, `test:e2e:restart` and `browsers` (installs Chromium, Firefox and WebKit). |
@@ -122,9 +126,10 @@ without sound ([apps/web/components/lesson/kinds/functions.tsx](../../apps/web/c
    support". Then open [e2e/playwright.config.ts](../../e2e/playwright.config.ts) and show the
    three `projects`.
 2. **The CI.** On GitHub, open the Actions tab, workflow **e2e**, and the last run on `main`. Show
-   the six jobs `playwright (chromium, lesson)`, `playwright (chromium, rest)`,
+   the eight jobs `playwright (chromium, lesson)`, `playwright (chromium, rest)`,
+   `playwright (chromium, content)`,
    `playwright (firefox, lesson)`, `playwright (firefox, rest)`, `playwright (webkit, lesson)`,
-   `playwright (webkit, rest)`, and the gate `playwright (production stack)`, all green.
+   `playwright (webkit, rest 1)`, `playwright (webkit, rest 2)`, and the gate `playwright (production stack)`, all green.
 3. **The tests, run live.** Inside the devcontainer, with the stack up (after `make` or
    `make run`), and before the rest of the demo:
 

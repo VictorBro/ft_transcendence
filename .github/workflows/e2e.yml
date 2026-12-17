@@ -11,13 +11,13 @@ name: e2e
 #                 render real content, measured against a character floor.
 #
 # Every spec runs on Chromium, Firefox and WebKit (the additional browsers
-# minor), each browser as two jobs with a stack each: lesson.spec.ts alone is
-# about half of the suite's time, so it is one part and every other spec the
-# other (E2E_PART, see e2e/playwright.config.ts). Playwright's own --shard cuts
-# by test count in file order, which put nearly every slow test in one half.
-# The suite waits on POST /auth/signup, limited to 20 a minute per address, and
-# each stack keeps its own count (e2e/support/signup-budget.ts). The gate at the
-# end carries the check the ruleset requires.
+# minor), in parts with a job and a stack each: the specs that play lessons, and
+# the rest (E2E_PART, see e2e/playwright.config.ts). Chromium has a third part,
+# the tests that play every French A1 lesson, which the other engines skip.
+# WebKit, the slowest engine, runs the rest as two shards. Playwright's --shard
+# cuts by test count in file order: even there, but on the whole suite it put
+# nearly every slow test in one half. The gate at the end carries the check the
+# ruleset requires.
 # See ci.yml: once per PR, once when the squash merge lands on main.
 on:
   push:
@@ -33,7 +33,7 @@ concurrency:
 
 jobs:
   suite:
-    name: playwright (${{ matrix.browser }}, ${{ matrix.part }})
+    name: playwright (${{ matrix.browser }}, ${{ matrix.part }}${{ matrix.shard && format(' {0}', matrix.shard) || '' }})
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     strategy:
@@ -42,9 +42,21 @@ jobs:
       matrix:
         browser: [chromium, firefox, webkit]
         part: [lesson, rest]
+        exclude:
+          - browser: webkit
+            part: rest
+        include:
+          - browser: chromium
+            part: content
+          - browser: webkit
+            part: rest
+            shard: 1
+          - browser: webkit
+            part: rest
+            shard: 2
 
     env:
-      COMPOSE: docker compose -f compose.yml -f compose.prod.yml
+      COMPOSE: docker compose -f compose.yml -f compose.prod.yml -f .github/compose.e2e.yml
       E2E_BASE_URL: https://localhost
       # compose.prod.yml requires this rather than inheriting the dev fallback,
       # so a real deploy cannot sign cookies with a secret published in this repo.
@@ -53,9 +65,22 @@ jobs:
       # into .env locally; CI has no .env. The suite logs in with the password.
       GRAFANA_ADMIN_PASSWORD: ci-only-grafana-admin-password
       GRAFANA_SECRET_KEY: ci-only-grafana-secret-key
+      # Read by the api and by the suite. Every browser of a job is one address
+      # and each test plays at machine speed, so on the defaults the suite spent
+      # most of its time waiting for the next minute, and a test that ran out
+      # got the error screen. The limits have their own tests in apps/api. The
+      # learner's tutor limit keeps its default: discussion.spec.ts reaches it.
+      RATE_LIMIT_PER_MINUTE: "100000"
+      SIGNUP_LIMIT_PER_MINUTE: "100000"
+      LOGIN_LIMIT_PER_MINUTE: "100000"
+      SPEECH_LIMIT_PER_MINUTE: "100000"
+      LLM_DISCUSSION_GLOBAL_PER_MINUTE: "100000"
       E2E_PART: ${{ matrix.part }}
-      # The checks of the stack itself run in one job, not six: the stack is
-      # the same in every job, only the browser and the specs differ.
+      # Only `rest` opens Grafana (monitoring.spec.ts). The other parts start
+      # caddy and what it depends on: web, api, db and redis. Empty is all.
+      SERVICES: ${{ matrix.part != 'rest' && 'caddy' || '' }}
+      # The checks of the stack itself run in one job, not in each: the stack is
+      # the same in every `rest` job, only the browser differs.
       STACK_CHECKS: ${{ matrix.browser == 'chromium' && matrix.part == 'rest' }}
 
     steps:
@@ -66,17 +91,20 @@ jobs:
       # Playwright runs in its own image, which carries the browsers and their
       # system packages: nothing comes from the runner's apt mirror, which some
       # days took 20 minutes for WebKit's (scripts/playwright-in-image.sh).
-      # Pulled before the stack comes up, so no container idles meanwhile;
-      # --version also proves the image runs the mounted node_modules.
-      - name: Pull the Playwright image
-        run: ./scripts/playwright-in-image.sh --version
-
+      # Pulled while the stack builds; --version also proves the image runs the
+      # mounted node_modules.
+      #
       # No .env file. Every value in compose.yml is ${VAR:-default} except
-      # SESSION_SECRET and the Grafana keys, supplied above, so the stack comes
-      # up with the committed defaults, which is what an evaluator gets on a
-      # fresh clone via `make`.
-      - name: Start the production stack
-        run: $COMPOSE up -d --build --wait --wait-timeout 300
+      # SESSION_SECRET and the Grafana keys, supplied above, so but for the rate
+      # limits the stack comes up with the committed defaults, which is what
+      # an evaluator gets on a fresh clone via `make`.
+      - name: Start the production stack and pull the Playwright image
+        run: |
+          ./scripts/playwright-in-image.sh --version &
+          pull=$!
+          # Unquoted: no service named is every service.
+          $COMPOSE up -d --build --wait --wait-timeout 300 $SERVICES
+          wait "$pull"
 
       # --wait only proves the containers report healthy. This proves Caddy is
       # routing to them, which is a different failure and a much clearer one to
@@ -105,7 +133,7 @@ jobs:
       - name: Run the suite
         run: |
           pnpm --filter @ft/shared run build
-          ./scripts/playwright-in-image.sh test --project=${{ matrix.browser }}
+          ./scripts/playwright-in-image.sh test --project=${{ matrix.browser }} ${{ matrix.shard && format('--shard={0}/2', matrix.shard) || '' }}
 
       # --wait proves the containers run. This proves Prometheus scrapes every
       # target, evaluates every rule and has found Alertmanager. After the
@@ -127,7 +155,7 @@ jobs:
         if: env.STACK_CHECKS == 'true'
         run: ./scripts/playwright-in-image.sh test --project=chromium
         env:
-          COMPOSE_FILE: compose.yml:compose.prod.yml
+          COMPOSE_FILE: compose.yml:compose.prod.yml:.github/compose.e2e.yml
           E2E_RESTART: "1"
 
       # Container logs are the only way to tell an app bug from an
@@ -141,7 +169,7 @@ jobs:
         uses: actions/upload-artifact@v7.0.2
         with:
           # One per job: a run refuses two artifacts of the same name.
-          name: playwright-report-${{ matrix.browser }}-${{ matrix.part }}
+          name: playwright-report-${{ matrix.browser }}-${{ matrix.part }}${{ matrix.shard && format('-{0}', matrix.shard) || '' }}
           path: |
             e2e/playwright-report
             e2e/test-results

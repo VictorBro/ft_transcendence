@@ -1,0 +1,11 @@
+# On top of compose.yml and compose.prod.yml, in the e2e workflow only. Caddy is
+# published on 127.0.0.1, not on every address: some runners have a process of
+# their own on 127.0.0.2:443 (outbound-proxy), and publishing on every address
+# then fails with "address already in use". Not through HTTPS_PORT, which
+# Grafana's URL is built from.
+services:
+  caddy:
+    ports: !override
+      - "127.0.0.1:80:80"
+      - "127.0.0.1:443:443"
+      - "127.0.0.1:443:443/udp"

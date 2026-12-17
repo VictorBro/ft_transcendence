@@ -51,7 +51,7 @@ where the proof is.
 | Every change is checked before it can merge | Three workflows run on every pull request and again on `main` after the merge: `ci`, `e2e`, `hygiene`. A fourth, `images`, runs on every push to any branch, so its jobs show on the pull request too. A fifth, `devcontainer`, runs when the development container's files change. On pull request #212 that made 41 checks. | [`.github/workflows/`](../../.github/workflows) |
 | Nobody can skip the checks | A GitHub ruleset on `main`: no direct push, no force push, no deletion, squash merge only, 1 approving review, approvals dismissed on a new push, every review thread resolved, 19 named checks required and the branch up to date with `main`. The API reports `current_user_can_bypass: never`. | Ruleset `ci` (id 20536130), read with `gh api repos/VictorBro/ft_transcendence/rulesets/20536130` |
 | Tests run in the same environment as production | Unit tests and the NestJS Supertest suite run inside the `ci` stage of each app's Dockerfile, against real PostgreSQL and Redis containers | `unit-tests` job in [`ci.yml`](../../.github/workflows/ci.yml), `ci` stage in [`apps/api/Dockerfile`](../../apps/api/Dockerfile) and [`apps/web/Dockerfile`](../../apps/web/Dockerfile) |
-| Browser tests on the production build | The production compose stack starts in CI, then Playwright runs every spec on Chromium, Firefox and WebKit, in 6 parallel jobs | [`e2e.yml`](../../.github/workflows/e2e.yml) |
+| Browser tests on the production build | The production compose stack starts in CI, then Playwright runs every spec on Chromium, Firefox and WebKit, in 8 parallel jobs | [`e2e.yml`](../../.github/workflows/e2e.yml) |
 | The subject's rejection rules are checked by a machine | Zero console errors and warnings, real legal pages, no committed `.env` | [`e2e/tests/console.spec.ts`](../../e2e/tests/console.spec.ts), [`e2e/tests/legal.spec.ts`](../../e2e/tests/legal.spec.ts), `env-example` job in [`hygiene.yml`](../../.github/workflows/hygiene.yml) |
 | Clean history and no leaked secrets | gitleaks over the full history, commitlint on every commit, a pull request title check that renames bad titles, a Prisma migration drift check | [`hygiene.yml`](../../.github/workflows/hygiene.yml), [`scripts/pr-title.sh`](../../scripts/pr-title.sh), [`.github/commitlint.config.mjs`](../../.github/commitlint.config.mjs) |
 | Images for two processor types | 6 images (`api`, `web`, `tooling`, `prometheus`, `alertmanager`, `grafana`), each built natively on `amd64` and on `arm64`, then joined into one multi-arch image | [`images.yml`](../../.github/workflows/images.yml) |
@@ -282,7 +282,7 @@ checks that prove the pipeline itself does its job.
 | [`e2e/tests/smoke.spec.ts`](../../e2e/tests/smoke.spec.ts) | The production stack the pipeline started serves the app, the API and the health routes |
 | [`e2e/tests/restart.spec.ts`](../../e2e/tests/restart.spec.ts) | A real API restart under an open page, run once after the suite |
 | [`scripts/check-monitoring.sh`](../../scripts/check-monitoring.sh) | After the suite: Prometheus scrapes every target, every rule is healthy, Alertmanager is found |
-| `playwright (production stack)` in [`e2e.yml`](../../.github/workflows/e2e.yml) | Fails unless every one of the 6 browser jobs passed |
+| `playwright (production stack)` in [`e2e.yml`](../../.github/workflows/e2e.yml) | Fails unless every one of the 8 browser jobs passed |
 | "Inspect the published manifest" in [`images.yml`](../../.github/workflows/images.yml) | The multi-arch image exists under its new tag after the merge job |
 | [`devcontainer.yml`](../../.github/workflows/devcontainer.yml) | The development image builds, has the pinned Node and pnpm, and starts as root and as `node` |
 
@@ -344,8 +344,10 @@ it.
    read files stay native, since Docker adds nothing to them.
 5. **A browser suite that fits in the time.** Three browsers, each against its own
    production stack. Playwright's own `--shard` cuts by test count, which put almost
-   every slow test in one half. We split by file instead (`E2E_PART`: `lesson.spec.ts`
-   alone, then the rest; see [`e2e/playwright.config.ts`](../../e2e/playwright.config.ts)).
+   every slow test in one half, so only WebKit's `rest`, where it cuts evenly, uses it. We split by what the specs do instead (`E2E_PART`: the specs
+   that play lessons, the rest, and on Chromium every French A1 lesson; see
+   [`e2e/playwright.config.ts`](../../e2e/playwright.config.ts)). The jobs raise the API's rate
+   limits, or the suite spends most of its time waiting for the next minute. On the default limits:
    `POST /auth/signup` and `POST /auth/login` are rate limited per address, and every
    worker of a job reaches Caddy from the same address, so the workers share one budget
    and book each request in a shared log instead of racing into a `429`
@@ -353,7 +355,7 @@ it.
    installing WebKit's system packages from the runner's mirror sometimes took long
    enough to time the job out.
 6. **A required check that cannot lie.** In GitHub, a skipped job counts as passed. With
-   a matrix of 6 jobs, requiring each one by name is fragile. So one gate job runs
+   a matrix of 8 jobs, requiring each one by name is fragile. So one gate job runs
    `if: always()` and fails unless the whole matrix succeeded. The ruleset requires
    that job.
 7. **The supply chain.** In March 2026, 76 of the 77 tags of `aquasecurity/trivy-action`

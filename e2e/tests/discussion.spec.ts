@@ -97,6 +97,9 @@ test.describe('the discussion page', () => {
       if (n > 2) await box.fill(`Question ${n}`);
       await tutor.getByRole('button', { name: 'Send' }).click();
       await expect(answers).toHaveCount(n);
+      // The whole answer, not its first word: WebKit sometimes drops the text
+      // Playwright types while Stop turns back into Send.
+      await expect(tutor.getByRole('button', { name: 'Send' })).toBeVisible();
     }
     // The suggestions only start a discussion: the box carries it on.
     await expect(tutor.getByRole('button', { name: 'Explain my mistakes' })).toHaveCount(0);

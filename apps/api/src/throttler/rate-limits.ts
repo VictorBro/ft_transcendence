@@ -28,8 +28,8 @@ export const RATE_LIMITS = {
   perAccount: readLimit(process.env, 'RATE_LIMIT_PER_MINUTE', 100),
   /**
    * Signups a minute per address: each one writes a row and runs argon2. 20,
-   * not the 10 of #34, on purpose: the e2e suite queues far less, and it still
-   * tests the default the servers run.
+   * not the 10 of #34, on purpose: a local run of the e2e suite queues far less.
+   * CI raises it, with the other limits (see the e2e workflow).
    */
   signup: readLimit(process.env, 'SIGNUP_LIMIT_PER_MINUTE', 20),
   /**
