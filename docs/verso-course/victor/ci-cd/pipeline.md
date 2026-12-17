@@ -81,7 +81,7 @@ Matrix: `browser: [chromium, firefox, webkit]` x `part: [lesson, rest]`, `fail-f
 minutes per job. `lesson` runs the specs that play lessons, `rest` every other spec, and
 `content`, on Chromium only, every French A1 lesson (`E2E_PART` in
 [playwright.config.ts](../../../../e2e/playwright.config.ts)). The API's rate limits are raised, so
-no test waits for the next minute.
+no test waits for the next minute. WebKit's `rest` runs as two jobs, `--shard=1/2` and `--shard=2/2`.
 
 The steps of one job:
 

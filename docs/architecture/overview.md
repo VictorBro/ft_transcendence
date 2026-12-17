@@ -448,7 +448,7 @@ flowchart TB
         c5["package tests · build<br/>apps compile separately"]
     end
 
-    subgraph e2e["e2e.yml, two jobs per browser (lesson, rest), chromium also content"]
+    subgraph e2e["e2e.yml, two jobs per browser (lesson, rest), chromium also content, webkit rest in two"]
         e1["build prod images<br/>compose up"] --> e2["Playwright in its own image<br/>one engine, one part"] --> e3["console gate<br/>legal pages"] --> em["monitoring check<br/>every target up"] --> e4["API restart run"]
         e4 --> eg["gate<br/>playwright (production stack)"]
     end
@@ -468,7 +468,7 @@ flowchart TB
 
 Each engine gets two e2e jobs, each with its own stack: the specs that play
 lessons, and every other spec. Chromium has a third, `content`, which plays
-every French A1 lesson. The monitoring check and the API restart run once, in the Chromium
+every French A1 lesson, and WebKit's `rest` is cut in two. The monitoring check and the API restart run once, in the Chromium
 `rest` job, after its suite. The gate job carries the required check.
 
 Two of those checks are **subject rejection criteria**, which is why they run

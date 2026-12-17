@@ -75,7 +75,7 @@ checked twice.
   API Supertest suite (HTTP requests to the whole Nest app) on real Postgres and Redis. Then
   package tests and `build`.
 - **[`e2e.yml`](../../../../.github/workflows/e2e.yml).** 3 browsers x 2 parts (`lesson`, `rest`),
-  plus `content` on Chromium = 7 jobs. Each starts the production stack, waits for Caddy on `/healthz`, runs
+  plus `content` on Chromium and a second `rest` on WebKit = 8 jobs. Each starts the production stack, waits for Caddy on `/healthz`, runs
   `make db-ready`, then Playwright in its own image. Then the gate job (section 3).
 - **[`hygiene.yml`](../../../../.github/workflows/hygiene.yml).** What a reviewer cannot see in a
   diff: gitleaks (a secret scanner) over the full history, commitlint on every commit, the PR
@@ -102,7 +102,7 @@ migrations need that extension. Exit 2 means drift: the job fails ([more](pipeli
 
 ### 3. The gate job and the branch rules
 
-The ruleset requires one gate job, not the 7 browser jobs by name, so the matrix can change
+The ruleset requires one gate job, not the 8 browser jobs by name, so the matrix can change
 freely. A failed browser job would make GitHub skip a plain `needs:` job, and a skipped job counts
 as passed. So the gate has `if: always()`: it always runs, and fails unless all 6 passed:
 
@@ -331,7 +331,7 @@ Every pull request runs the pipeline. These checks prove it does its job:
 | [smoke.spec.ts](../../../../e2e/tests/smoke.spec.ts) | The stack serves the app through Caddy, and the JSON routes answer 200 |
 | [restart.spec.ts](../../../../e2e/tests/restart.spec.ts) | A real API restart under an open page |
 | [check-monitoring.sh](../../../../scripts/check-monitoring.sh) | Prometheus scrapes every target, every rule evaluates, Alertmanager is found |
-| Gate job in [e2e.yml](../../../../.github/workflows/e2e.yml) | Fails unless all 7 browser jobs passed |
+| Gate job in [e2e.yml](../../../../.github/workflows/e2e.yml) | Fails unless all 8 browser jobs passed |
 | "Inspect the published manifest" in [images.yml](../../../../.github/workflows/images.yml) | The multi-arch image exists under its new tag |
 
 ```sh

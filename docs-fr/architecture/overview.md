@@ -448,7 +448,7 @@ flowchart TB
         c5["tests des packages · build<br/>les apps compilent séparément"]
     end
 
-    subgraph e2e["e2e.yml, deux jobs par navigateur (lesson, rest), plus content sur Chromium"]
+    subgraph e2e["e2e.yml, deux jobs par navigateur (lesson, rest), plus content sur Chromium, rest de WebKit en deux"]
         e1["build des images prod<br/>compose up"] --> e2["Playwright dans sa propre image<br/>un moteur, une partie"] --> e3["contrôle de la console<br/>pages légales"] --> em["vérif du monitoring<br/>chaque cible up"] --> e4["passage avec redémarrage de l'API"]
         e4 --> eg["gate<br/>playwright (stack de production)"]
     end
@@ -467,7 +467,7 @@ flowchart TB
 ```
 
 Chaque moteur a deux jobs e2e, chacun avec sa propre stack : les specs qui jouent des leçons, et
-toutes les autres. Chromium en a un troisième, `content`, qui joue toutes les leçons de français A1. La vérif du monitoring et le passage avec redémarrage de l'API tournent une seule fois, dans le job Chromium
+toutes les autres. Chromium en a un troisième, `content`, qui joue toutes les leçons de français A1, et le `rest` de WebKit est coupé en deux. La vérif du monitoring et le passage avec redémarrage de l'API tournent une seule fois, dans le job Chromium
 `rest`, après sa suite. Le job gate porte le check obligatoire.
 
 Deux de ces checks sont des **critères de rejet du sujet**, c'est pourquoi ils tournent

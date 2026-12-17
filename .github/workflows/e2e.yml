@@ -14,9 +14,10 @@ name: e2e
 # minor), in parts with a job and a stack each: the specs that play lessons, and
 # the rest (E2E_PART, see e2e/playwright.config.ts). Chromium has a third part,
 # the tests that play every French A1 lesson, which the other engines skip.
-# Playwright's own --shard cuts by test count in file order, which put nearly
-# every slow test in one half. The gate at the end carries the check the ruleset
-# requires.
+# WebKit, the slowest engine, runs the rest as two shards. Playwright's --shard
+# cuts by test count in file order: even there, but on the whole suite it put
+# nearly every slow test in one half. The gate at the end carries the check the
+# ruleset requires.
 # See ci.yml: once per PR, once when the squash merge lands on main.
 on:
   push:
@@ -32,7 +33,7 @@ concurrency:
 
 jobs:
   suite:
-    name: playwright (${{ matrix.browser }}, ${{ matrix.part }})
+    name: playwright (${{ matrix.browser }}, ${{ matrix.part }}${{ matrix.shard && format(' {0}', matrix.shard) || '' }})
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     strategy:
@@ -41,9 +42,18 @@ jobs:
       matrix:
         browser: [chromium, firefox, webkit]
         part: [lesson, rest]
+        exclude:
+          - browser: webkit
+            part: rest
         include:
           - browser: chromium
             part: content
+          - browser: webkit
+            part: rest
+            shard: 1
+          - browser: webkit
+            part: rest
+            shard: 2
 
     env:
       COMPOSE: docker compose -f compose.yml -f compose.prod.yml
@@ -134,7 +144,7 @@ jobs:
       - name: Run the suite
         run: |
           pnpm --filter @ft/shared run build
-          ./scripts/playwright-in-image.sh test --project=${{ matrix.browser }}
+          ./scripts/playwright-in-image.sh test --project=${{ matrix.browser }} ${{ matrix.shard && format('--shard={0}/2', matrix.shard) || '' }}
 
       # --wait proves the containers run. This proves Prometheus scrapes every
       # target, evaluates every rule and has found Alertmanager. After the
@@ -170,7 +180,7 @@ jobs:
         uses: actions/upload-artifact@v7.0.2
         with:
           # One per job: a run refuses two artifacts of the same name.
-          name: playwright-report-${{ matrix.browser }}-${{ matrix.part }}
+          name: playwright-report-${{ matrix.browser }}-${{ matrix.part }}${{ matrix.shard && format('-{0}', matrix.shard) || '' }}
           path: |
             e2e/playwright-report
             e2e/test-results

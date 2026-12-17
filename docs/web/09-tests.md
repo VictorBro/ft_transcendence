@@ -561,7 +561,7 @@ How to run them:
 | Local, on the fixture tutor, then back on the provider `.env` names | `make test-e2e` (Chromium) or `make playwright-all` (three browsers) |
 | Local, stack already up | `make playwright` (Chromium); it refuses an api on a real LLM provider unless `E2E_REAL_LLM=1` |
 | Last report | `make report` (serves `e2e/playwright-report` on port 9323) |
-| GitHub | [e2e.yml](../../.github/workflows/e2e.yml): 3 browsers x 2 parts (the specs that play lessons, and the rest), plus `content` on chromium (every French A1 lesson), each on its own stack; the chromium "rest" job also runs `restart.spec.ts`; a final `playwright (production stack)` gate job |
+| GitHub | [e2e.yml](../../.github/workflows/e2e.yml): 3 browsers x 2 parts (the specs that play lessons, and the rest), plus `content` on chromium (every French A1 lesson), webkit's rest in two shards, each on its own stack; the chromium "rest" job also runs `restart.spec.ts`; a final `playwright (production stack)` gate job |
 
 On failure, CI uploads `e2e/playwright-report` and `e2e/test-results` (traces and screenshots).
 
