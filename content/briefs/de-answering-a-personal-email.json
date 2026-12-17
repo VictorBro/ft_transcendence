@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 2,
+  "id": "de-answering-a-personal-email",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine persönliche E-Mail beantworten",
+  "objective": {
+    "en": "Reply to a friend’s email, tell her your news and suggest meeting up.",
+    "fr": "Répondre à l’e-mail d’une amie, raconter ses nouvelles et proposer de se voir.",
+    "de": "Auf die E-Mail einer Freundin antworten, von sich erzählen und ein Treffen vorschlagen."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T10:34:18.470Z",
+    "inputHashes": { "outline": "427b4b745096d62ae990f7ed0d5e3bed32ecd877556ce1f03ade374f715fd08b" }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "situation": {
+    "en": "Mia replies to her friend Jana’s email, tells her news and suggests meeting up.",
+    "fr": "Mia répond à l’e-mail de son amie Jana, lui raconte ses nouvelles et lui propose de se voir.",
+    "de": "Mia antwortet ihrer Freundin Jana auf ihre E-Mail, erzählt von sich und schlägt ein Treffen vor."
+  },
+  "coverageNotes": {
+    "en": "Opening a reply (Danke für deine Nachricht), telling your own news (Bei mir gibt es auch Neues, Stell dir vor), suggesting a meeting (Wollen wir uns … treffen?), looking forward to it (Ich freue mich auf …) and closing an informal email (Liebe Grüße). Everything is written in the du register between friends.",
+    "fr": "Ouvrir une réponse (Danke für deine Nachricht), raconter ses propres nouvelles (Bei mir gibt es auch Neues, Stell dir vor), proposer un rendez-vous (Wollen wir uns … treffen ?), dire qu’on s’en réjouit (Ich freue mich auf …) et terminer un e-mail informel (Liebe Grüße). Tout est écrit au registre du entre amis.",
+    "de": "Eine Antwort eröffnen (Danke für deine Nachricht), von sich erzählen (Bei mir gibt es auch Neues, Stell dir vor), ein Treffen vorschlagen (Wollen wir uns … treffen?), sich auf etwas freuen (Ich freue mich auf …) und eine informelle E-Mail beenden (Liebe Grüße). Alles steht im du-Register unter Freunden."
+  },
+  "prerequisites": [],
+  "roles": [
+    { "id": "jana", "label": "Jana", "translation": { "en": "Jana", "fr": "Jana" } },
+    { "id": "mia", "label": "Mia", "translation": { "en": "Mia", "fr": "Mia" } }
+  ],
+  "expressions": [
+    {
+      "id": "danke-nachricht",
+      "text": "Danke für deine Nachricht",
+      "openEnd": false,
+      "translations": { "en": ["Thank you for your message"], "fr": ["Merci pour ton message"] },
+      "explanation": {
+        "en": "Opens your reply: you thank your friend for her message. Friendly and informal (du); to someone you address as Sie you say Danke für Ihre Nachricht.",
+        "fr": "Ouvre ta réponse : tu remercies ton amie pour son message. Ton amical (du) ; avec quelqu’un que tu vouvoies, on dit Danke für Ihre Nachricht.",
+        "de": "Eröffnet deine Antwort: Du bedankst dich bei deiner Freundin für ihre Nachricht. Freundlich und informell (du); bei Sie heißt es Danke für Ihre Nachricht."
+      },
+      "example": {
+        "text": "Liebe Anna, danke für deine Nachricht!",
+        "translation": {
+          "en": "Dear Anna, thank you for your message!",
+          "fr": "Chère Anna, merci pour ton message !"
+        }
+      }
+    },
+    {
+      "id": "neues",
+      "text": "Bei mir gibt es auch Neues",
+      "openEnd": false,
+      "translations": { "en": ["I have news too"], "fr": ["Moi aussi, j’ai des nouvelles"] },
+      "explanation": {
+        "en": "Introduces your own news after your friend has told hers. The word auch links it to her news.",
+        "fr": "Introduit tes propres nouvelles après que ton amie t’a raconté les siennes. Le mot auch les relie aux siennes.",
+        "de": "Leitet deine eigenen Neuigkeiten ein, nachdem deine Freundin von sich erzählt hat. Das Wort auch verbindet sie mit ihren Neuigkeiten."
+      },
+      "example": {
+        "text": "Bei mir gibt es auch Neues: Ich spiele jetzt Gitarre.",
+        "translation": {
+          "en": "I have news too: I’m playing the guitar now.",
+          "fr": "Moi aussi, j’ai des nouvelles : je joue de la guitare maintenant."
+        }
+      }
+    },
+    {
+      "id": "stell-dir-vor",
+      "text": "Stell dir vor",
+      "openEnd": true,
+      "translations": { "en": ["Just imagine"], "fr": ["Imagine-toi"] },
+      "explanation": {
+        "en": "Introduces surprising or exciting news. A comma follows, then your news: Stell dir vor, ich habe …",
+        "fr": "Introduit une nouvelle surprenante ou enthousiasmante. Une virgule suit, puis ta nouvelle : Stell dir vor, ich habe …",
+        "de": "Leitet überraschende oder aufregende Neuigkeiten ein. Danach folgt ein Komma und deine Neuigkeit: Stell dir vor, ich habe …"
+      },
+      "example": {
+        "text": "Stell dir vor, ich fahre im Sommer nach Wien!",
+        "translation": {
+          "en": "Just imagine, I’m going to Vienna in the summer!",
+          "fr": "Imagine-toi, je vais à Vienne cet été !"
+        }
+      }
+    },
+    {
+      "id": "wollen-wir",
+      "text": "Wollen wir uns",
+      "openEnd": true,
+      "translations": { "en": ["Shall we meet"], "fr": ["Et si on se voyait"] },
+      "explanation": {
+        "en": "Suggests a meeting. The verb (treffen, sehen) goes to the end of the sentence: Wollen wir uns im Juni treffen?",
+        "fr": "Pour proposer de se voir. Le verbe (treffen, sehen) va à la fin de la phrase : Wollen wir uns im Juni treffen ?",
+        "de": "Schlägt ein Treffen vor. Das Verb (treffen, sehen) steht am Satzende: Wollen wir uns im Juni treffen?"
+      },
+      "example": {
+        "text": "Wollen wir uns am Wochenende sehen?",
+        "translation": {
+          "en": "Shall we see each other at the weekend?",
+          "fr": "Et si on se voyait ce week-end ?"
+        }
+      }
+    },
+    {
+      "id": "freue-mich",
+      "text": "Ich freue mich auf",
+      "openEnd": true,
+      "translations": { "en": ["I’m looking forward to"], "fr": ["Je me réjouis de"] },
+      "explanation": {
+        "en": "Says what you are looking forward to. After auf comes the accusative: Ich freue mich auf deinen Besuch.",
+        "fr": "Dit ce dont tu te réjouis. Après auf vient l’accusatif : Ich freue mich auf deinen Besuch.",
+        "de": "Sagt, worauf du dich freust. Nach auf steht der Akkusativ: Ich freue mich auf deinen Besuch."
+      },
+      "example": {
+        "text": "Ich freue mich auf deinen Besuch.",
+        "translation": {
+          "en": "I’m looking forward to your visit.",
+          "fr": "Je me réjouis de ta visite."
+        }
+      }
+    },
+    {
+      "id": "liebe-gruesse",
+      "text": "Liebe Grüße",
+      "openEnd": false,
+      "translations": { "en": ["Best wishes"], "fr": ["Amicalement"] },
+      "explanation": {
+        "en": "Friendly closing of an email to a friend. A comma follows, then your name: Liebe Grüße, Mia.",
+        "fr": "Formule amicale à la fin d’un e-mail à un ami. Une virgule suit, puis ton prénom : Liebe Grüße, Mia.",
+        "de": "Freundlicher Gruß am Ende einer E-Mail an Freunde. Danach folgt ein Komma und dein Name: Liebe Grüße, Mia."
+      },
+      "example": {
+        "text": "Ich muss los. Liebe Grüße, Mia",
+        "translation": {
+          "en": "I have to go. Best wishes, Mia",
+          "fr": "Je dois y aller. Amicalement, Mia"
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

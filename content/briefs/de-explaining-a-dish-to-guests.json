@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 2,
+  "id": "de-explaining-a-dish-to-guests",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Gästen ein Gericht erklären",
+  "objective": {
+    "en": "Explain a dish from your region to guests, ask about their eating habits and offer an alternative.",
+    "fr": "Expliquer à des invités un plat de ta région, demander leurs habitudes alimentaires et proposer une alternative.",
+    "de": "Gästen ein Gericht aus der eigenen Region erklären, nach Essgewohnheiten fragen und eine Alternative anbieten."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T10:34:28.943Z",
+    "inputHashes": { "outline": "f3eae4d4fdf2da1f547160d63d83ffc345f1a58575ac5441455f2b73c13bef2f" }
+  },
+  "kind": "functions",
+  "theme": "food_and_drink",
+  "situation": {
+    "en": "A host explains a regional dish to a guest, asks about eating habits and offers an alternative.",
+    "fr": "Une hôtesse explique un plat régional à un invité, demande ses habitudes alimentaires et propose une alternative.",
+    "de": "Eine Gastgeberin erklärt einem Gast ein regionales Gericht, fragt nach Essgewohnheiten und bietet eine Alternative an."
+  },
+  "coverageNotes": {
+    "en": "The guest asks about the dish (Was ist das für ein Gericht?, Woraus besteht das?). The host explains its origin and how it is eaten (Das ist eine Spezialität aus …, Das isst man bei uns mit …), asks about eating habits (Isst du Fleisch?), offers an alternative (Ich kann auch etwas Vegetarisches kochen) and invites the guest to taste (Probier mal!). The words name what a dish is made of.",
+    "fr": "L’invité s’informe sur le plat (Was ist das für ein Gericht ?, Woraus besteht das ?). L’hôtesse explique son origine et comment on le mange (Das ist eine Spezialität aus …, Das isst man bei uns mit …), demande les habitudes alimentaires (Isst du Fleisch ?), propose une alternative (Ich kann auch etwas Vegetarisches kochen) et invite à goûter (Probier mal !). Les mots disent de quoi un plat est fait.",
+    "de": "Der Gast fragt nach dem Gericht (Was ist das für ein Gericht?, Woraus besteht das?). Die Gastgeberin erklärt Herkunft und Essweise (Das ist eine Spezialität aus …, Das isst man bei uns mit …), fragt nach Essgewohnheiten (Isst du Fleisch?), bietet eine Alternative an (Ich kann auch etwas Vegetarisches kochen) und lädt zum Probieren ein (Probier mal!). Die Wörter benennen, woraus ein Gericht besteht."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "gastgeberin",
+      "label": "die Gastgeberin",
+      "translation": { "en": "the host", "fr": "l’hôtesse" }
+    },
+    { "id": "gast", "label": "der Gast", "translation": { "en": "the guest", "fr": "l’invité" } }
+  ],
+  "expressions": [
+    {
+      "id": "was-ist-das",
+      "text": "Was ist das für ein Gericht?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What kind of dish is this?"],
+        "fr": ["C’est quel genre de plat ?"]
+      },
+      "explanation": {
+        "en": "A guest asks this about a dish he does not know. Was für ein + noun asks what kind of thing it is.",
+        "fr": "Un invité pose cette question sur un plat qu’il ne connaît pas. Was für ein + nom demande de quel genre de chose il s’agit.",
+        "de": "So fragt ein Gast nach einem Gericht, das er nicht kennt. Was für ein + Nomen fragt nach der Art."
+      },
+      "example": {
+        "text": "Hier riecht es gut! Was ist das für ein Gericht?",
+        "translation": {
+          "en": "It smells good here! What kind of dish is this?",
+          "fr": "Ça sent bon ici ! C’est quel genre de plat ?"
+        }
+      }
+    },
+    {
+      "id": "woraus-besteht",
+      "text": "Woraus besteht das?",
+      "openEnd": false,
+      "translations": { "en": ["What is it made of?"], "fr": ["De quoi est-ce composé ?"] },
+      "explanation": {
+        "en": "Asks what a dish is made of. Woraus is the question word for bestehen aus (to consist of).",
+        "fr": "Demande de quoi un plat est composé. Woraus est le mot interrogatif de bestehen aus (être composé de).",
+        "de": "Fragt, woraus ein Gericht besteht. Woraus ist das Fragewort zu bestehen aus."
+      },
+      "example": {
+        "text": "Das sieht lecker aus. Woraus besteht das?",
+        "translation": {
+          "en": "That looks tasty. What is it made of?",
+          "fr": "Ça a l’air bon. De quoi est-ce composé ?"
+        }
+      }
+    },
+    {
+      "id": "spezialitaet-aus",
+      "text": "Das ist eine Spezialität aus",
+      "openEnd": true,
+      "translations": { "en": ["That is a speciality from"], "fr": ["C’est une spécialité de"] },
+      "explanation": {
+        "en": "Introduces a dish with its region: aus + place (aus Schwaben, aus der Schweiz).",
+        "fr": "Présente un plat avec sa région : aus + lieu (aus Schwaben, aus der Schweiz).",
+        "de": "Stellt ein Gericht mit seiner Region vor: aus + Ort (aus Schwaben, aus der Schweiz)."
+      },
+      "example": {
+        "text": "Das ist eine Spezialität aus Schwaben.",
+        "translation": {
+          "en": "That is a speciality from Swabia.",
+          "fr": "C’est une spécialité de Souabe."
+        }
+      }
+    },
+    {
+      "id": "das-isst-man-mit",
+      "text": "Das isst man bei uns mit",
+      "openEnd": true,
+      "translations": {
+        "en": ["Where I live, people eat this with"],
+        "fr": ["Chez nous, on mange ça avec"]
+      },
+      "explanation": {
+        "en": "Says how a dish is traditionally eaten: man means people in general, bei uns means your region or your family.",
+        "fr": "Dit comment on mange traditionnellement un plat : man = on, bei uns = chez nous, dans ta région ou ta famille.",
+        "de": "Sagt, wie man ein Gericht traditionell isst: man meint die Leute allgemein, bei uns die eigene Region oder Familie."
+      },
+      "example": {
+        "text": "Das isst man bei uns mit Kartoffeln.",
+        "translation": {
+          "en": "Where I live, people eat this with potatoes.",
+          "fr": "Chez nous, on mange ça avec des pommes de terre."
+        }
+      }
+    },
+    {
+      "id": "isst-du-fleisch",
+      "text": "Isst du Fleisch?",
+      "openEnd": false,
+      "translations": { "en": ["Do you eat meat?"], "fr": ["Est-ce que tu manges de la viande ?"] },
+      "explanation": {
+        "en": "Asks about eating habits before you cook. With someone you address as Sie: Essen Sie Fleisch?",
+        "fr": "Pour demander les habitudes alimentaires avant de cuisiner. Avec une personne que tu vouvoies : Essen Sie Fleisch ?",
+        "de": "Fragt nach den Essgewohnheiten, bevor man kocht. Bei Personen, die man siezt: Essen Sie Fleisch?"
+      },
+      "example": {
+        "text": "Ich koche heute für dich. Isst du Fleisch?",
+        "translation": {
+          "en": "I’m cooking for you today. Do you eat meat?",
+          "fr": "Je cuisine pour toi aujourd’hui. Est-ce que tu manges de la viande ?"
+        }
+      }
+    },
+    {
+      "id": "etwas-vegetarisches",
+      "text": "Ich kann auch etwas Vegetarisches kochen",
+      "openEnd": false,
+      "translations": {
+        "en": ["I can also cook something vegetarian"],
+        "fr": ["Je peux aussi cuisiner quelque chose de végétarien"]
+      },
+      "explanation": {
+        "en": "Offers an alternative to guests who do not eat meat. After etwas the adjective becomes a noun: etwas Vegetarisches, etwas Süßes.",
+        "fr": "Propose une alternative aux invités qui ne mangent pas de viande. Après etwas, l’adjectif devient un nom : etwas Vegetarisches, etwas Süßes.",
+        "de": "Bietet Gästen eine Alternative an, die kein Fleisch essen. Nach etwas wird das Adjektiv zum Nomen: etwas Vegetarisches, etwas Süßes."
+      },
+      "example": {
+        "text": "Das Gulasch hat Fleisch, aber ich kann auch etwas Vegetarisches kochen.",
+        "translation": {
+          "en": "The goulash has meat, but I can also cook something vegetarian.",
+          "fr": "Le goulasch contient de la viande, mais je peux aussi cuisiner quelque chose de végétarien."
+        }
+      }
+    },
+    {
+      "id": "probier-mal",
+      "text": "Probier mal!",
+      "openEnd": false,
+      "translations": { "en": ["Try some!"], "fr": ["Goûte !"] },
+      "explanation": {
+        "en": "Invites a guest to taste. To someone you address as Sie: Probieren Sie mal!",
+        "fr": "Invite un invité à goûter. Avec une personne que tu vouvoies : Probieren Sie mal !",
+        "de": "Lädt einen Gast zum Probieren ein. Bei Personen, die man siezt: Probieren Sie mal!"
+      },
+      "example": {
+        "text": "Probier mal, die Soße ist selbst gemacht.",
+        "translation": {
+          "en": "Try some, the sauce is homemade.",
+          "fr": "Goûte, la sauce est faite maison."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "zutat",
+      "term": "Zutat",
+      "teachingForm": "die Zutat",
+      "translations": { "en": ["ingredient"], "fr": ["ingrédient"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Zutat. Plural: die Zutaten.",
+        "fr": "Nom féminin : die Zutat. Pluriel : die Zutaten.",
+        "de": "Feminines Nomen: die Zutat. Plural: die Zutaten."
+      },
+      "example": {
+        "text": "Welche Zutat fehlt noch?",
+        "translation": {
+          "en": "Which ingredient is still missing?",
+          "fr": "Quel ingrédient manque encore ?"
+        }
+      }
+    },
+    {
+      "id": "beilage",
+      "term": "Beilage",
+      "teachingForm": "die Beilage",
+      "translations": { "en": ["side dish"], "fr": ["accompagnement"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Beilage. Plural: die Beilagen.",
+        "fr": "Nom féminin : die Beilage. Pluriel : die Beilagen.",
+        "de": "Feminines Nomen: die Beilage. Plural: die Beilagen."
+      },
+      "example": {
+        "text": "Als Beilage gibt es Salat.",
+        "translation": {
+          "en": "There is salad as a side dish.",
+          "fr": "Comme accompagnement, il y a de la salade."
+        }
+      }
+    },
+    {
+      "id": "sosse",
+      "term": "Soße",
+      "teachingForm": "die Soße",
+      "translations": { "en": ["sauce"], "fr": ["sauce"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Soße. It is also spelled die Sauce.",
+        "fr": "Nom féminin : die Soße. On écrit aussi die Sauce.",
+        "de": "Feminines Nomen: die Soße. Man schreibt auch die Sauce."
+      },
+      "example": {
+        "text": "Die Soße ist ziemlich scharf.",
+        "translation": { "en": "The sauce is quite spicy.", "fr": "La sauce est assez épicée." }
+      }
+    },
+    {
+      "id": "gemuese",
+      "term": "Gemüse",
+      "teachingForm": "das Gemüse",
+      "translations": { "en": ["vegetables"], "fr": ["légumes"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Gemüse.",
+        "fr": "Nom neutre : das Gemüse.",
+        "de": "Neutrales Nomen: das Gemüse."
+      },
+      "example": {
+        "text": "Dazu kommt frisches Gemüse.",
+        "translation": {
+          "en": "Fresh vegetables come with it.",
+          "fr": "On y ajoute des légumes frais."
+        }
+      }
+    },
+    {
+      "id": "reis",
+      "term": "Reis",
+      "teachingForm": "der Reis",
+      "translations": { "en": ["rice"], "fr": ["riz"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Reis.",
+        "fr": "Nom masculin : der Reis.",
+        "de": "Maskulines Nomen: der Reis."
+      },
+      "example": {
+        "text": "Zum Fisch gibt es Reis.",
+        "translation": {
+          "en": "There is rice with the fish.",
+          "fr": "Avec le poisson, il y a du riz."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
