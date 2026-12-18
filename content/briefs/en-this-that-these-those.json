@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 2,
+  "id": "en-this-that-these-those",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "This, that, these, those",
+  "objective": {
+    "en": "Point to people and things near you with this and these, and further away with that and those, before a noun or on their own.",
+    "fr": "Montrer des personnes et des choses proches avec this et these, et plus éloignées avec that et those, devant un nom ou seuls.",
+    "de": "Auf Personen und Dinge in der Nähe mit this und these zeigen und auf weiter entfernte mit that und those, vor einem Nomen oder allein."
+  },
+  "estimatedMinutes": 14,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T16:32:54.434Z",
+    "inputHashes": { "outline": "986980a0012e412eb62f60a490e56c28afefcaca62e15b891c127914a491cbf9" }
+  },
+  "kind": "grammar",
+  "topic": "nouns_and_determiners",
+  "scopeBoundaries": {
+    "en": "Covers this, that, these and those for things you can point to, before a noun and on their own with be. Excludes this one and that one, time phrases such as this week, and that for ideas or events.",
+    "fr": "Couvre this, that, these et those pour ce qu'on peut montrer, devant un nom et seuls avec be. Exclut this one et that one, les expressions de temps comme this week et that pour des idées ou des événements.",
+    "de": "Behandelt this, that, these und those für Dinge, auf die man zeigen kann, vor einem Nomen und allein mit be. Ausgeschlossen sind this one und that one, Zeitangaben wie this week und that für Ideen oder Ereignisse."
+  },
+  "prerequisites": [
+    {
+      "en": "The verb be, with questions: is, are, What's…?",
+      "fr": "Le verbe be, avec les questions : is, are, What's…?",
+      "de": "Das Verb be, auch in Fragen: is, are, What's…?"
+    },
+    {
+      "en": "Regular and irregular plurals: books, children, people",
+      "fr": "Les pluriels réguliers et irréguliers : books, children, people",
+      "de": "Regelmäßige und unregelmäßige Plurale: books, children, people"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-near",
+      "summary": {
+        "en": "Near you: this with one person or thing, these with more than one (this bag, these bags).",
+        "fr": "Près de toi : this pour une personne ou une chose, these pour plusieurs (this bag, these bags).",
+        "de": "In deiner Nähe: this bei einer Person oder Sache, these bei mehreren (this bag, these bags)."
+      }
+    },
+    {
+      "id": "rule-far",
+      "summary": {
+        "en": "Further away: that with one person or thing, those with more than one (that bag, those bags).",
+        "fr": "Plus loin : that pour une personne ou une chose, those pour plusieurs (that bag, those bags).",
+        "de": "Weiter weg: that bei einer Person oder Sache, those bei mehreren (that bag, those bags)."
+      }
+    },
+    {
+      "id": "rule-alone",
+      "summary": {
+        "en": "The four words also stand on their own, without a noun: What's that? These are my books.",
+        "fr": "Les quatre mots s'emploient aussi seuls, sans nom : What's that? These are my books.",
+        "de": "Die vier Wörter stehen auch allein, ohne Nomen: What's that? These are my books."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-noun",
+      "title": {
+        "en": "Before a noun: this bag, those shoes",
+        "fr": "Devant un nom : this bag, those shoes",
+        "de": "Vor einem Nomen: this bag, those shoes"
+      },
+      "ruleIds": ["rule-near", "rule-far"],
+      "explanationPlan": {
+        "en": "Present the four words through two questions: near or further away, one or more than one? Link here to this and these, over there to that and those. Show that irregular plurals such as children and people take these and those.",
+        "fr": "Présenter les quatre mots à l'aide de deux questions : près ou plus loin, un seul ou plusieurs ? Associer here à this et these, over there à that et those. Montrer que les pluriels irréguliers comme children et people prennent these et those.",
+        "de": "Die vier Wörter mit zwei Fragen vorstellen: nah oder weiter weg, eins oder mehrere? here mit this und these verbinden, over there mit that und those. Zeigen, dass unregelmäßige Plurale wie children und people these und those verlangen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "This bag is from Italy.",
+          "translation": { "fr": "Ce sac vient d'Italie.", "de": "Diese Tasche ist aus Italien." }
+        },
+        {
+          "text": "These pens are for you.",
+          "translation": { "fr": "Ces stylos sont pour toi.", "de": "Diese Stifte sind für dich." }
+        },
+        {
+          "text": "That man over there is my teacher.",
+          "translation": {
+            "fr": "Cet homme là-bas est mon professeur.",
+            "de": "Der Mann da drüben ist mein Lehrer."
+          }
+        },
+        {
+          "text": "Those shoes are forty pounds.",
+          "translation": {
+            "fr": "Ces chaussures-là coûtent quarante livres.",
+            "de": "Die Schuhe da kosten vierzig Pfund."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not use this or that before a plural noun: these books, not this books.",
+          "fr": "N'emploie pas this ou that devant un nom pluriel : these books, pas this books.",
+          "de": "Benutze this oder that nicht vor einem Nomen im Plural: these books, nicht this books."
+        },
+        {
+          "en": "People is plural: those people, not that people.",
+          "fr": "People est un pluriel : those people, pas that people.",
+          "de": "People ist Plural: those people, nicht that people."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-noun-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-near", "rule-far"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-noun-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-near", "rule-far"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-noun-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-near", "rule-far"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "block-alone",
+      "title": {
+        "en": "On their own: What's that?",
+        "fr": "Seuls, sans nom : What's that?",
+        "de": "Allein, ohne Nomen: What's that?"
+      },
+      "ruleIds": ["rule-alone"],
+      "explanationPlan": {
+        "en": "Show the four words without a noun, with is after this and that and are after these and those. Present the questions What's this? and What are those? with answers in it and they, and This is… to introduce someone.",
+        "fr": "Montrer les quatre mots sans nom, avec is après this et that et are après these et those. Présenter les questions What's this? et What are those? avec des réponses en it et they, puis This is… pour présenter quelqu'un.",
+        "de": "Die vier Wörter ohne Nomen zeigen, mit is nach this und that und are nach these und those. Die Fragen What's this? und What are those? mit Antworten mit it und they vorstellen, dazu This is…, um jemanden vorzustellen."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "What's that? It's a pencil case.",
+          "translation": {
+            "fr": "Qu'est-ce que c'est, là-bas ? C'est une trousse.",
+            "de": "Was ist das da? Das ist ein Federmäppchen."
+          }
+        },
+        {
+          "text": "This is my friend Emma.",
+          "translation": { "fr": "Voici mon amie Emma.", "de": "Das ist meine Freundin Emma." }
+        },
+        {
+          "text": "These are my notebooks.",
+          "translation": { "fr": "Ce sont mes cahiers.", "de": "Das hier sind meine Hefte." }
+        },
+        {
+          "text": "Are those your shoes?",
+          "translation": {
+            "fr": "Ce sont tes chaussures, là-bas ?",
+            "de": "Sind das da deine Schuhe?"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Use are with these and those: These are my books, not These is my books.",
+          "fr": "Emploie are avec these et those : These are my books, pas These is my books.",
+          "de": "Benutze are mit these und those: These are my books, nicht These is my books."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-alone-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-alone"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-alone-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-alone"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-alone-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-alone"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [{ "infinitive": "look", "translations": { "fr": "regarder", "de": "schauen" } }],
+  "feedbackPlaceholder": { "estimatedDurationS": 15 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-noun",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-near", "rule-far"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-far", "rule-alone"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-alone",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-alone"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

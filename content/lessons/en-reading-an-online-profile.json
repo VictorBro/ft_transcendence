@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-an-online-profile",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading an online profile",
+  "objective": {
+    "en": "Read a short profile on a language exchange site and find the person’s name, age, home town, job, family and languages.",
+    "fr": "Lire un court profil sur un site d’échange linguistique et trouver le nom, l’âge, la ville d’origine, le métier, la famille et les langues de la personne.",
+    "de": "Ein kurzes Profil auf einer Sprachaustausch-Website lesen und Name, Alter, Heimatstadt, Beruf, Familie und Sprachen der Person finden."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T16:38:06.462Z",
+    "inputHashes": {
+      "outline": "21d3baebd9828c20ee9cdb02544de4d260d70748d19eccb256f4831ef1b788cb",
+      "brief": "24b549467b83e3111ea08ae5bf7cbee2ba54cc7efe876fc8bac4b2951f20fffe"
+    }
+  },
+  "kind": "reading",
+  "theme": "personal_identification",
+  "genre": "profile",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Hi, I’m Megan!",
+      "meta": ["Let’s Talk: language exchange", "Megan Price", "Age: 34"],
+      "paragraphs": [
+        "My home town is Cardiff, in Wales, but now I live in Bristol. I’m a nurse in a big hospital.",
+        "I’m married. My husband, Luca, is a teacher. We’ve got two children: Ben is six and Alice is four.",
+        "I speak two languages: English and Italian. I want to speak Spanish too. Are you from Spain? Write to me!"
+      ],
+      "highlights": [
+        { "keywordId": "home-town", "text": "home town" },
+        { "keywordId": "nurse", "text": "nurse" },
+        { "keywordId": "married", "text": "married" },
+        { "keywordId": "children", "text": "children" },
+        { "keywordId": "speak", "text": "speak" },
+        { "keywordId": "language", "text": "languages" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": null,
+      "meta": ["Callum Reid", "Age: 23"],
+      "paragraphs": [
+        "My home town is Glasgow, but I live in London. I’m a cook in a café.",
+        "I’ve got two sisters and a brother. I speak English and French, but I want to speak German."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["home-town", "nurse", "married", "children", "speak", "language"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["home-town", "nurse", "married", "children", "speak", "language"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 80,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 60
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why is Megan on this website?",
+              "options": [
+                { "optionId": "o1", "text": "To find a new job" },
+                { "optionId": "o2", "text": "To speak Spanish with people" },
+                { "optionId": "o3", "text": "To buy a house in Spain" },
+                { "optionId": "o4", "text": "To find a teacher for her children" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "It is a language exchange site, and Megan writes: I want to speak Spanish too.",
+                "fr": "C’est un site d’échange linguistique, et Megan écrit : I want to speak Spanish too.",
+                "de": "Es ist eine Sprachaustausch-Website, und Megan schreibt: I want to speak Spanish too."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-age",
+              "question": "Who is 34 years old?",
+              "options": [
+                { "optionId": "o1", "text": "Luca" },
+                { "optionId": "o2", "text": "Alice" },
+                { "optionId": "o3", "text": "Megan" },
+                { "optionId": "o4", "text": "Ben" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Age: 34 is under the name Megan Price. Ben is six and Alice is four; the profile does not give Luca’s age.",
+                "fr": "Age: 34 est sous le nom Megan Price. Ben a six ans et Alice quatre ; le profil ne donne pas l’âge de Luca.",
+                "de": "Age: 34 steht unter dem Namen Megan Price. Ben ist sechs und Alice vier; Lucas Alter steht nicht im Profil."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-home",
+              "question": "What is Megan’s home town?",
+              "options": [
+                { "optionId": "o1", "text": "Cardiff" },
+                { "optionId": "o2", "text": "London" },
+                { "optionId": "o3", "text": "Madrid" },
+                { "optionId": "o4", "text": "Bristol" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "My home town is Cardiff. Bristol is the city where she lives now.",
+                "fr": "My home town is Cardiff. Bristol est la ville où elle habite maintenant.",
+                "de": "My home town is Cardiff. Bristol ist die Stadt, in der sie jetzt wohnt."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-job",
+              "statement": "Megan is a teacher.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Megan is a nurse (I’m a nurse). Her husband, Luca, is a teacher.",
+                "fr": "Faux : Megan est infirmière (I’m a nurse). C’est son mari, Luca, qui est professeur.",
+                "de": "Falsch: Megan ist Krankenschwester (I’m a nurse). Ihr Mann Luca ist Lehrer."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-languages",
+              "question": "Megan writes: “I speak two languages.” What are they?",
+              "options": [
+                { "optionId": "o1", "text": "English and Spanish" },
+                { "optionId": "o2", "text": "Italian and Spanish" },
+                { "optionId": "o3", "text": "English and French" },
+                { "optionId": "o4", "text": "English and Italian" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "I speak two languages: English and Italian. Spanish is the language she wants to speak.",
+                "fr": "I speak two languages: English and Italian. L’espagnol est la langue qu’elle veut parler.",
+                "de": "I speak two languages: English and Italian. Spanisch ist die Sprache, die sie sprechen möchte."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Megan’s husband and children" },
+                { "pieceId": "p2", "text": "Megan’s home town" },
+                { "pieceId": "p5", "text": "Megan’s two languages" },
+                { "pieceId": "p1", "text": "Megan’s age" },
+                { "pieceId": "p3", "text": "Megan’s job" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "First the age (34), then the home town (Cardiff), the job (nurse), the family (Luca, Ben and Alice) and the languages (English and Italian).",
+                "fr": "D’abord l’âge (34), puis la ville d’origine (Cardiff), le métier (nurse), la famille (Luca, Ben et Alice) et les langues (English and Italian).",
+                "de": "Zuerst das Alter (34), dann die Heimatstadt (Cardiff), der Beruf (nurse), die Familie (Luca, Ben und Alice) und die Sprachen (English and Italian)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 130,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-person",
+              "question": "Who is the person in this profile?",
+              "options": [
+                { "optionId": "o1", "text": "Callum Reid, 32 years old" },
+                { "optionId": "o2", "text": "Colin Reid, 23 years old" },
+                { "optionId": "o3", "text": "Callum Reid, 23 years old" },
+                { "optionId": "o4", "text": "Colin Reid, 32 years old" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The name and the age are at the top: Callum Reid, Age: 23.",
+                "fr": "Le nom et l’âge sont en haut : Callum Reid, Age: 23.",
+                "de": "Name und Alter stehen oben: Callum Reid, Age: 23."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-home",
+              "statement": "Callum’s home town is London.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: My home town is Glasgow. London is where he lives now.",
+                "fr": "Faux : My home town is Glasgow. Londres est la ville où il habite maintenant.",
+                "de": "Falsch: My home town is Glasgow. In London wohnt er jetzt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-job",
+              "question": "What is Callum’s job?",
+              "options": [
+                { "optionId": "o1", "text": "He’s a waiter." },
+                { "optionId": "o2", "text": "He’s a cook." },
+                { "optionId": "o3", "text": "He’s a nurse." },
+                { "optionId": "o4", "text": "He’s a teacher." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Callum writes: I’m a cook in a café.",
+                "fr": "Callum écrit : I’m a cook in a café.",
+                "de": "Callum schreibt: I’m a cook in a café."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-family",
+              "question": "How many brothers and sisters has Callum got?",
+              "options": [
+                { "optionId": "o1", "text": "One brother and two sisters" },
+                { "optionId": "o2", "text": "Two brothers and one sister" },
+                { "optionId": "o3", "text": "One brother and one sister" },
+                { "optionId": "o4", "text": "Two brothers and two sisters" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "I’ve got two sisters and a brother: a brother means one brother.",
+                "fr": "I’ve got two sisters and a brother : a brother veut dire un seul frère.",
+                "de": "I’ve got two sisters and a brother: a brother heißt ein Bruder."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-languages",
+              "question": "Callum writes: “I speak … and …” What are the two languages?",
+              "options": [
+                { "optionId": "o1", "text": "English and German" },
+                { "optionId": "o2", "text": "French and German" },
+                { "optionId": "o3", "text": "English and Italian" },
+                { "optionId": "o4", "text": "English and French" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "I speak English and French. German is the language he wants to speak.",
+                "fr": "I speak English and French. L’allemand est la langue qu’il veut parler.",
+                "de": "I speak English and French. Deutsch ist die Sprache, die er sprechen möchte."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

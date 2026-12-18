@@ -1,0 +1,1645 @@
+{
+  "schemaVersion": 2,
+  "id": "en-claiming-compensation",
+  "lang": "en",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Claiming compensation for a cancelled flight",
+  "objective": {
+    "en": "Make a case for compensation after a cancelled flight, and say clearly what you will and won’t accept.",
+    "fr": "Défendre ta demande d’indemnisation après l’annulation d’un vol et dire clairement ce que tu acceptes ou refuses.",
+    "de": "Nach einem gestrichenen Flug eine Entschädigung fordern und klar sagen, was du akzeptierst und was nicht."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T16:52:43.581Z",
+    "inputHashes": {
+      "outline": "0a813e040cf7eae6bd56465d9960168c35de9136b764c0a08050107580320d03",
+      "brief": "cf26ea360ce66d16a0fac6f69c81ee659f59d35fb3f652091358dbb523e955e2"
+    }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["goodwill-gesture", "technical-fault", "reimburse", "expiry-date"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "claim",
+                "entitled",
+                "most-offer",
+                "not-acceptable",
+                "not-prepared",
+                "voucher-if",
+                "in-writing"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "agent",
+                  "text": "Good morning. How can I help you?",
+                  "translation": {
+                    "fr": "Bonjour. Comment puis-je vous aider ?",
+                    "de": "Guten Morgen. Wie kann ich Ihnen helfen?"
+                  },
+                  "note": {
+                    "en": "A standard opening at a service desk.",
+                    "fr": "Une formule d’accueil habituelle à un guichet.",
+                    "de": "Eine übliche Begrüßung am Schalter."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "passenger",
+                  "text": "Good morning. I’d like to claim compensation for my cancelled flight from Edinburgh to Lisbon.",
+                  "translation": {
+                    "fr": "Bonjour. Je voudrais demander une indemnisation pour mon vol annulé d’Édimbourg à Lisbonne.",
+                    "de": "Guten Morgen. Ich möchte eine Entschädigung für meinen gestrichenen Flug von Edinburgh nach Lissabon fordern."
+                  },
+                  "note": {
+                    "en": "She says what she wants at once and names the flight.",
+                    "fr": "Elle dit tout de suite ce qu’elle veut et précise le vol.",
+                    "de": "Sie sagt sofort, was sie will, und nennt den Flug."
+                  },
+                  "expressionIds": ["claim"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "agent",
+                  "text": "I’m sorry to hear that. When did you find out it had been cancelled?",
+                  "translation": {
+                    "fr": "J’en suis désolé. Quand avez-vous appris qu’il était annulé ?",
+                    "de": "Das tut mir leid. Wann haben Sie erfahren, dass er gestrichen wurde?"
+                  },
+                  "note": {
+                    "en": "How much notice you had affects your right to compensation.",
+                    "fr": "Le délai dans lequel on t’a prévenu influence ton droit à une indemnisation.",
+                    "de": "Wie früh du informiert wurdest, beeinflusst deinen Anspruch auf Entschädigung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "passenger",
+                  "text": "Two hours before departure, because of a technical fault. I believe I’m entitled to £350.",
+                  "translation": {
+                    "fr": "Deux heures avant le départ, à cause d’une panne technique. Je pense avoir droit à 350 £.",
+                    "de": "Zwei Stunden vor dem Abflug, wegen eines technischen Defekts. Ich glaube, ich habe Anspruch auf 350 £."
+                  },
+                  "note": {
+                    "en": "She gives the facts first, then the exact sum.",
+                    "fr": "Elle donne d’abord les faits, puis la somme exacte.",
+                    "de": "Sie nennt erst die Fakten, dann die genaue Summe."
+                  },
+                  "expressionIds": ["entitled"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "agent",
+                  "text": "I understand, but the most we can offer is a £100 voucher as a goodwill gesture.",
+                  "translation": {
+                    "fr": "Je comprends, mais le maximum que nous puissions proposer, c’est un bon de 100 £ à titre de geste commercial.",
+                    "de": "Ich verstehe, aber das Höchste, was wir anbieten können, ist ein Gutschein über 100 £ als Kulanzgeste."
+                  },
+                  "note": {
+                    "en": "Calling it a goodwill gesture suggests the airline owes her nothing.",
+                    "fr": "Parler de goodwill gesture laisse entendre que la compagnie ne lui doit rien.",
+                    "de": "Mit goodwill gesture deutet er an, dass die Fluggesellschaft ihr nichts schuldet."
+                  },
+                  "expressionIds": ["most-offer"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "passenger",
+                  "text": "I’m afraid that’s not acceptable. A technical fault doesn’t normally count as extraordinary circumstances.",
+                  "translation": {
+                    "fr": "Je regrette, mais ce n’est pas acceptable. Une panne technique n’est normalement pas considérée comme une circonstance extraordinaire.",
+                    "de": "Das ist leider nicht akzeptabel. Ein technischer Defekt gilt normalerweise nicht als außergewöhnlicher Umstand."
+                  },
+                  "note": {
+                    "en": "She refuses, then backs up her refusal with a reason.",
+                    "fr": "Elle refuse, puis justifie son refus.",
+                    "de": "Sie lehnt ab und begründet es dann."
+                  },
+                  "expressionIds": ["not-acceptable"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "agent",
+                  "text": "I see your point. We could reimburse your hotel bill as well.",
+                  "translation": {
+                    "fr": "Je comprends votre argument. Nous pourrions aussi rembourser votre note d’hôtel.",
+                    "de": "Ich verstehe Ihren Einwand. Wir könnten auch Ihre Hotelrechnung erstatten."
+                  },
+                  "note": {
+                    "en": "I see your point accepts an argument without fully agreeing.",
+                    "fr": "I see your point reconnaît un argument sans l’approuver entièrement.",
+                    "de": "I see your point erkennt ein Argument an, ohne ganz zuzustimmen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "passenger",
+                  "text": "Thank you, but that’s a separate matter. I’m not prepared to drop my claim.",
+                  "translation": {
+                    "fr": "Merci, mais c’est une autre question. Je ne suis pas disposée à renoncer à ma demande.",
+                    "de": "Danke, aber das ist eine andere Sache. Ich bin nicht bereit, meine Forderung fallen zu lassen."
+                  },
+                  "note": {
+                    "en": "To drop a claim is to stop asking for something.",
+                    "fr": "To drop a claim veut dire renoncer à une demande.",
+                    "de": "To drop a claim heißt, eine Forderung aufzugeben."
+                  },
+                  "expressionIds": ["not-prepared"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "agent",
+                  "text": "What if we gave you a £400 voucher instead of cash?",
+                  "translation": {
+                    "fr": "Et si nous vous donnions un bon de 400 £ au lieu d’argent ?",
+                    "de": "Und wenn wir Ihnen statt Geld einen Gutschein über 400 £ geben würden?"
+                  },
+                  "note": {
+                    "en": "What if + past form puts forward a new idea carefully.",
+                    "fr": "What if + forme du passé avance une nouvelle idée avec prudence.",
+                    "de": "What if + Vergangenheitsform bringt vorsichtig eine neue Idee ein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "passenger",
+                  "text": "I’d accept a voucher if it were worth £500 and had no expiry date.",
+                  "translation": {
+                    "fr": "J’accepterais un bon s’il valait 500 £ et n’avait pas de date d’expiration.",
+                    "de": "Ich würde einen Gutschein akzeptieren, wenn er 500 £ wert wäre und kein Ablaufdatum hätte."
+                  },
+                  "note": {
+                    "en": "After if, she uses past forms: were, had.",
+                    "fr": "Après if, elle emploie des formes du passé : were, had.",
+                    "de": "Nach if benutzt sie Vergangenheitsformen: were, had."
+                  },
+                  "expressionIds": ["voucher-if"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "agent",
+                  "text": "All right, I can agree to that.",
+                  "translation": {
+                    "fr": "Très bien, je peux accepter cela.",
+                    "de": "In Ordnung, dem kann ich zustimmen."
+                  },
+                  "note": {
+                    "en": "You agree to a proposal, but agree with a person.",
+                    "fr": "On dit agree to pour une proposition, mais agree with pour une personne.",
+                    "de": "Man sagt agree to bei einem Vorschlag, aber agree with bei einer Person."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "passenger",
+                  "text": "Good. Could you put that in writing, please?",
+                  "translation": {
+                    "fr": "Bien. Pourriez-vous me le confirmer par écrit, s’il vous plaît ?",
+                    "de": "Gut. Könnten Sie mir das bitte schriftlich geben?"
+                  },
+                  "note": {
+                    "en": "She makes sure she has proof of the agreement.",
+                    "fr": "Elle s’assure d’avoir une preuve de l’accord.",
+                    "de": "Sie sorgt dafür, dass sie einen Beleg für die Einigung hat."
+                  },
+                  "expressionIds": ["in-writing"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "agent",
+                  "text": "Of course. I’ll email you straight away.",
+                  "translation": {
+                    "fr": "Bien sûr. Je vous envoie un e-mail tout de suite.",
+                    "de": "Natürlich. Ich schicke Ihnen sofort eine E-Mail."
+                  },
+                  "note": {
+                    "en": "Straight away means immediately.",
+                    "fr": "Straight away veut dire immédiatement.",
+                    "de": "Straight away bedeutet sofort."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "passenger",
+                  "text": "Thank you for your help. Goodbye.",
+                  "translation": {
+                    "fr": "Merci de votre aide. Au revoir.",
+                    "de": "Danke für Ihre Hilfe. Auf Wiedersehen."
+                  },
+                  "note": {
+                    "en": "She was firm throughout, and she ends politely.",
+                    "fr": "Elle est restée ferme, et elle termine poliment.",
+                    "de": "Sie ist bestimmt geblieben und endet höflich."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "claim",
+                  "answerExplanation": {
+                    "en": "Claim compensation means ask for money you think you are owed.",
+                    "fr": "Claim compensation veut dire demander l’argent auquel tu penses avoir droit.",
+                    "de": "Claim compensation heißt, Geld zu fordern, das dir deiner Meinung nach zusteht."
+                  }
+                },
+                {
+                  "id": "entitled",
+                  "answerExplanation": {
+                    "en": "Be entitled to means have a right to.",
+                    "fr": "Be entitled to veut dire avoir droit à.",
+                    "de": "Be entitled to heißt Anspruch haben auf."
+                  }
+                },
+                {
+                  "id": "most-offer",
+                  "answerExplanation": {
+                    "en": "The most is the upper limit of the offer.",
+                    "fr": "The most indique la limite supérieure de l’offre.",
+                    "de": "The most nennt die Obergrenze des Angebots."
+                  }
+                },
+                {
+                  "id": "not-acceptable",
+                  "answerExplanation": {
+                    "en": "I’m afraid softens the refusal: it means “I’m sorry to say”.",
+                    "fr": "I’m afraid adoucit le refus : cela veut dire « je regrette ».",
+                    "de": "I’m afraid mildert die Ablehnung: Es bedeutet „leider“."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "not-prepared",
+                  "answerExplanation": {
+                    "en": "Here not prepared to means not willing to.",
+                    "fr": "Ici, not prepared to veut dire « pas disposé à ».",
+                    "de": "Not prepared to heißt hier „nicht gewillt“."
+                  }
+                },
+                {
+                  "id": "voucher-if",
+                  "answerExplanation": {
+                    "en": "I’d is short for I would here; if introduces your condition.",
+                    "fr": "Ici, I’d est la forme courte de I would ; if introduit ta condition.",
+                    "de": "I’d ist hier die Kurzform von I would; if leitet deine Bedingung ein."
+                  }
+                },
+                {
+                  "id": "in-writing",
+                  "answerExplanation": {
+                    "en": "In writing means in written form, such as a letter or an email.",
+                    "fr": "In writing veut dire par écrit, par exemple dans une lettre ou un e-mail.",
+                    "de": "In writing heißt schriftlich, zum Beispiel in einem Brief oder einer E-Mail."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "goodwill-gesture",
+                  "answerExplanation": {
+                    "en": "A company offers it to keep a customer happy.",
+                    "fr": "Une entreprise l’offre pour satisfaire un client.",
+                    "de": "Ein Unternehmen bietet sie an, um Kunden zufriedenzustellen."
+                  }
+                },
+                {
+                  "id": "technical-fault",
+                  "answerExplanation": {
+                    "en": "Something in a machine or its systems does not work properly.",
+                    "fr": "Un élément d’une machine ou de ses systèmes ne fonctionne pas correctement.",
+                    "de": "Etwas an einer Maschine oder ihren Systemen funktioniert nicht richtig."
+                  }
+                },
+                {
+                  "id": "reimburse",
+                  "answerExplanation": {
+                    "en": "To pay back money that someone has spent.",
+                    "fr": "Rendre à quelqu’un l’argent qu’il a dépensé.",
+                    "de": "Jemandem ausgegebenes Geld zurückzahlen."
+                  }
+                },
+                {
+                  "id": "expiry-date",
+                  "answerExplanation": {
+                    "en": "After this date the voucher is no longer valid.",
+                    "fr": "Après cette date, le bon n’est plus valable.",
+                    "de": "Nach diesem Datum ist der Gutschein nicht mehr gültig."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "claim",
+              "context": { "roleId": "agent", "text": "Good afternoon. What can I do for you?" },
+              "roleId": "passenger",
+              "before": "",
+              "after": "the cancellation of my flight to Oslo.",
+              "choiceExpressionIds": ["entitled", "claim", "not-prepared", "voucher-if"],
+              "answerExplanation": {
+                "en": "She opens her case: claim compensation for + the problem.",
+                "fr": "Elle présente sa demande : claim compensation for + le problème.",
+                "de": "Sie bringt ihre Forderung vor: claim compensation for + das Problem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "entitled",
+              "context": { "roleId": "agent", "text": "What exactly are you asking for?" },
+              "roleId": "passenger",
+              "before": "",
+              "after": "£350 in compensation, because you gave me only a day’s notice.",
+              "choiceExpressionIds": ["claim", "not-prepared", "voucher-if", "entitled"],
+              "answerExplanation": {
+                "en": "Entitled to is followed by what you have a right to: £350.",
+                "fr": "Entitled to est suivi de ce à quoi on a droit : £350.",
+                "de": "Nach entitled to steht das, worauf man Anspruch hat: £350."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "most-offer",
+              "context": {
+                "roleId": "passenger",
+                "text": "Is £200 in vouchers really your best offer?"
+              },
+              "roleId": "agent",
+              "before": "Yes, I’m sorry.",
+              "after": "£200 in vouchers.",
+              "choiceExpressionIds": ["most-offer", "claim", "not-prepared", "voucher-if"],
+              "answerExplanation": {
+                "en": "The agent states the airline’s limit.",
+                "fr": "L’agent annonce la limite de la compagnie.",
+                "de": "Der Mitarbeiter nennt die Obergrenze der Fluggesellschaft."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "not-acceptable",
+              "context": {
+                "roleId": "agent",
+                "text": "We can give you a £10 meal voucher, but nothing else."
+              },
+              "roleId": "passenger",
+              "before": "I spent the whole night at the airport.",
+              "after": "",
+              "choiceExpressionIds": ["most-offer", "voucher-if", "not-acceptable", "claim"],
+              "answerExplanation": {
+                "en": "She refuses the offer with a complete sentence. The other choices need something after them.",
+                "fr": "Elle refuse l’offre avec une phrase complète. Les autres choix demandent une suite.",
+                "de": "Sie lehnt das Angebot mit einem vollständigen Satz ab. Die anderen Ausdrücke brauchen eine Fortsetzung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "not-prepared",
+              "context": {
+                "roleId": "agent",
+                "text": "Could you wait another six weeks for an answer?"
+              },
+              "roleId": "passenger",
+              "before": "No, I’m sorry.",
+              "after": "wait that long.",
+              "choiceExpressionIds": ["claim", "not-prepared", "most-offer", "voucher-if"],
+              "answerExplanation": {
+                "en": "Not prepared to + base verb (wait) says what she refuses to do.",
+                "fr": "Not prepared to + base verbale (wait) dit ce qu’elle refuse de faire.",
+                "de": "Not prepared to + Grundform (wait) sagt, was sie ablehnt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "voucher-if",
+              "context": { "roleId": "agent", "text": "Would you take something other than cash?" },
+              "roleId": "passenger",
+              "before": "Possibly.",
+              "after": "it covered the full cost of my ticket.",
+              "choiceExpressionIds": ["voucher-if", "entitled", "claim", "not-prepared"],
+              "answerExplanation": {
+                "en": "If introduces her condition, with a past form: it covered.",
+                "fr": "If introduit sa condition, avec une forme du passé : it covered.",
+                "de": "If leitet ihre Bedingung ein, mit einer Vergangenheitsform: it covered."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "in-writing",
+              "context": {
+                "roleId": "agent",
+                "text": "We’ll pay £350 into your account by Friday."
+              },
+              "roleId": "passenger",
+              "before": "That’s good news.",
+              "after": "",
+              "choiceExpressionIds": ["not-acceptable", "claim", "most-offer", "in-writing"],
+              "answerExplanation": {
+                "en": "She is happy with the promise and wants written proof of it.",
+                "fr": "Elle est contente de la promesse et en veut une preuve écrite.",
+                "de": "Sie freut sich über die Zusage und möchte einen schriftlichen Beleg."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "claim",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’d" },
+                { "tokenId": "t2", "text": "like" },
+                { "tokenId": "t3", "text": "to claim" },
+                { "tokenId": "t4", "text": "compensation" },
+                { "tokenId": "t5", "text": "for" },
+                { "tokenId": "t6", "text": "my cancelled" },
+                { "tokenId": "t7", "text": "flight to Madrid." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Claim compensation comes first, then for + the problem.",
+                "fr": "D’abord claim compensation, puis for + le problème.",
+                "de": "Zuerst claim compensation, dann for + das Problem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "entitled",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I" },
+                { "tokenId": "t2", "text": "believe" },
+                { "tokenId": "t3", "text": "I’m" },
+                { "tokenId": "t4", "text": "entitled" },
+                { "tokenId": "t5", "text": "to" },
+                { "tokenId": "t6", "text": "a hotel" },
+                { "tokenId": "t7", "text": "room tonight." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "I believe opens the sentence; entitled to comes before what you have a right to.",
+                "fr": "I believe ouvre la phrase ; entitled to précède ce à quoi on a droit.",
+                "de": "I believe eröffnet den Satz; entitled to steht vor dem, worauf man Anspruch hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "most-offer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "The most" },
+                { "tokenId": "t2", "text": "we can" },
+                { "tokenId": "t3", "text": "offer" },
+                { "tokenId": "t4", "text": "is" },
+                { "tokenId": "t5", "text": "a seat" },
+                { "tokenId": "t6", "text": "on tomorrow’s" },
+                { "tokenId": "t7", "text": "flight." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The most we can offer is the subject; is and the offer follow.",
+                "fr": "The most we can offer est le sujet ; is et l’offre suivent.",
+                "de": "The most we can offer ist das Subjekt; danach kommen is und das Angebot."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "not-acceptable",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’m" },
+                { "tokenId": "t2", "text": "afraid" },
+                { "tokenId": "t3", "text": "that’s not" },
+                { "tokenId": "t4", "text": "acceptable" },
+                { "tokenId": "t5", "text": "after" },
+                { "tokenId": "t6", "text": "a ten-hour" },
+                { "tokenId": "t7", "text": "wait." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "I’m afraid + sentence for the refusal, then after + the problem.",
+                "fr": "I’m afraid + phrase pour le refus, puis after + le problème.",
+                "de": "I’m afraid + Satz für die Ablehnung, dann after + das Problem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "not-prepared",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’m" },
+                { "tokenId": "t2", "text": "not prepared" },
+                { "tokenId": "t3", "text": "to" },
+                { "tokenId": "t4", "text": "pay for" },
+                { "tokenId": "t5", "text": "another" },
+                { "tokenId": "t6", "text": "ticket." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Not prepared to is followed by the base verb: pay.",
+                "fr": "Not prepared to est suivi de la base verbale : pay.",
+                "de": "Nach not prepared to steht die Grundform: pay."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "voucher-if",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’d" },
+                { "tokenId": "t2", "text": "accept" },
+                { "tokenId": "t3", "text": "a voucher" },
+                { "tokenId": "t4", "text": "if" },
+                { "tokenId": "t5", "text": "you" },
+                { "tokenId": "t6", "text": "doubled" },
+                { "tokenId": "t7", "text": "its value." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "What you would accept comes first, then if + the condition.",
+                "fr": "D’abord ce que tu accepterais, puis if + la condition.",
+                "de": "Zuerst das, was du akzeptieren würdest, dann if + die Bedingung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "in-writing",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Great," },
+                { "tokenId": "t2", "text": "could" },
+                { "tokenId": "t3", "text": "you" },
+                { "tokenId": "t4", "text": "put that" },
+                { "tokenId": "t5", "text": "in" },
+                { "tokenId": "t6", "text": "writing," },
+                { "tokenId": "t7", "text": "please?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Accept first with Great, then ask: could you + verb … please?",
+                "fr": "Accepte d’abord avec Great, puis demande : could you + verbe … please?",
+                "de": "Erst mit Great zustimmen, dann bitten: could you + Verb … please?"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "claim",
+              "context": {
+                "roleId": "agent",
+                "text": "Welcome to customer services. How can I help?"
+              },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "I’m afraid that’s not acceptable." },
+                {
+                  "optionId": "o2",
+                  "text": "I’d like to claim compensation for a cancelled flight."
+                },
+                { "optionId": "o3", "text": "I’d accept a voucher if it were worth more." },
+                { "optionId": "o4", "text": "Yes, two hours before departure." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The agent asks why she has come, so she states her claim.",
+                "fr": "L’agent demande la raison de sa visite : elle présente sa demande.",
+                "de": "Der Mitarbeiter fragt nach ihrem Anliegen, also bringt sie ihre Forderung vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "entitled",
+              "context": { "roleId": "agent", "text": "And how much do you think we owe you?" },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "I’m not prepared to fly with you again." },
+                { "optionId": "o2", "text": "Could you put that in writing, please?" },
+                { "optionId": "o3", "text": "I believe I’m entitled to £220." },
+                { "optionId": "o4", "text": "The flight was about two hours long." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He asks for a sum, and only this reply gives one.",
+                "fr": "Il demande une somme, et seule cette réponse en donne une.",
+                "de": "Er fragt nach einer Summe, und nur diese Antwort nennt eine."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "most-offer",
+              "context": {
+                "roleId": "passenger",
+                "text": "Is there any chance of more than £150?"
+              },
+              "roleId": "agent",
+              "options": [
+                { "optionId": "o1", "text": "I’m sorry. The most we can offer is £150." },
+                { "optionId": "o2", "text": "I believe I’m entitled to £150." },
+                { "optionId": "o3", "text": "Yes, the flight was cancelled at noon." },
+                { "optionId": "o4", "text": "Your new flight leaves from gate 12." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She asks for more, and the agent says £150 is the limit.",
+                "fr": "Elle demande plus, et l’agent répond que 150 £ est la limite.",
+                "de": "Sie möchte mehr, und der Mitarbeiter sagt, dass 150 £ die Obergrenze sind."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "not-acceptable",
+              "context": {
+                "roleId": "agent",
+                "text": "We can’t give you any money, but here’s a voucher for a free coffee."
+              },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "Thank you. £350 is a fair amount." },
+                { "optionId": "o2", "text": "No, I haven’t cancelled my flight." },
+                { "optionId": "o3", "text": "Yes, I’d like to pay by card." },
+                { "optionId": "o4", "text": "A coffee? I’m afraid that’s not acceptable." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The offer is far too low, so she refuses it.",
+                "fr": "L’offre est bien trop faible : elle la refuse.",
+                "de": "Das Angebot ist viel zu niedrig, also lehnt sie es ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "not-prepared",
+              "context": {
+                "roleId": "agent",
+                "text": "Would you sign this form and give up your claim?"
+              },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "I gave up my seat to a friend." },
+                { "optionId": "o2", "text": "No, I’m not prepared to give up my claim." },
+                { "optionId": "o3", "text": "Yes, the form was cancelled this morning." },
+                { "optionId": "o4", "text": "No, the form is in English." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She refuses to do what he asks: not prepared to + verb.",
+                "fr": "Elle refuse de faire ce qu’il demande : not prepared to + verbe.",
+                "de": "Sie lehnt ab, worum er bittet: not prepared to + Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "voucher-if",
+              "context": {
+                "roleId": "agent",
+                "text": "How about £300 in vouchers instead of cash?"
+              },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "I’d like to claim compensation for the vouchers." },
+                { "optionId": "o2", "text": "Yes, I’ve lost my boarding pass." },
+                {
+                  "optionId": "o3",
+                  "text": "I’d accept a voucher if I could use it for any flight."
+                },
+                { "optionId": "o4", "text": "No, I paid for the taxi in cash." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She is open to the idea, but on one condition.",
+                "fr": "Elle est ouverte à l’idée, mais à une condition.",
+                "de": "Sie ist offen für die Idee, aber unter einer Bedingung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "in-writing",
+              "context": {
+                "roleId": "agent",
+                "text": "You have my word: we’ll pay you the full £350 next week."
+              },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "Thank you. Could you put that in writing, please?" },
+                { "optionId": "o2", "text": "No, I’m not prepared to pay you £350." },
+                { "optionId": "o3", "text": "Thank you. I paid it last week." },
+                { "optionId": "o4", "text": "I believe I’m entitled to your word." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "A spoken promise is hard to prove, so she asks for it in writing.",
+                "fr": "Une promesse orale est difficile à prouver : elle la demande par écrit.",
+                "de": "Eine mündliche Zusage ist schwer zu beweisen, also bittet sie um etwas Schriftliches."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-goodwill-gesture",
+              "wordId": "goodwill-gesture",
+              "prompt": { "fr": "geste commercial", "de": "Kulanzgeste" },
+              "accepted": {
+                "answers": [
+                  "goodwill gesture",
+                  "a goodwill gesture",
+                  "gesture of goodwill",
+                  "a gesture of goodwill"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Goodwill gesture; gesture of goodwill is also correct.",
+                "fr": "Goodwill gesture ; gesture of goodwill est aussi correct.",
+                "de": "Goodwill gesture; gesture of goodwill ist auch richtig."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-technical-fault",
+              "wordId": "technical-fault",
+              "prompt": { "fr": "panne technique (t… f…)", "de": "technischer Defekt (t… f…)" },
+              "accepted": {
+                "answers": [
+                  "technical fault",
+                  "a technical fault",
+                  "the technical fault",
+                  "technical failure",
+                  "a technical failure"
+                ]
+              },
+              "answerExplanation": {
+                "en": "A technical fault is a problem with a machine, such as a plane.",
+                "fr": "Un technical fault est un problème sur une machine, par exemple un avion.",
+                "de": "Ein technical fault ist ein Problem an einer Maschine, zum Beispiel an einem Flugzeug."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-reimburse",
+              "wordId": "reimburse",
+              "prompt": { "fr": "rembourser (des frais)", "de": "(Kosten) erstatten" },
+              "accepted": {
+                "answers": [
+                  "reimburse",
+                  "to reimburse",
+                  "refund",
+                  "to refund",
+                  "pay back",
+                  "to pay back",
+                  "repay",
+                  "to repay"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Reimburse is typical for costs someone has already paid.",
+                "fr": "Reimburse s’emploie typiquement pour des frais déjà payés.",
+                "de": "Reimburse ist typisch für Kosten, die jemand schon bezahlt hat."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-expiry-date",
+              "wordId": "expiry-date",
+              "prompt": {
+                "fr": "date d’expiration (d’un bon)",
+                "de": "Ablaufdatum (eines Gutscheins)"
+              },
+              "accepted": {
+                "answers": [
+                  "expiry date",
+                  "an expiry date",
+                  "the expiry date",
+                  "expiration date",
+                  "an expiration date",
+                  "the expiration date",
+                  "date of expiry"
+                ]
+              },
+              "answerExplanation": {
+                "en": "British English says expiry date; American English says expiration date.",
+                "fr": "L’anglais britannique dit expiry date ; l’anglais américain dit expiration date.",
+                "de": "Im britischen Englisch heißt es expiry date, im amerikanischen expiration date."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "claim",
+              "context": {
+                "roleId": "agent",
+                "text": "Good evening. What brings you to our desk?"
+              },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "I’d" },
+                { "tokenId": "t2", "text": "like to" },
+                { "tokenId": "t3", "text": "claim compensation" },
+                { "tokenId": "t4", "text": "for" },
+                { "tokenId": "t5", "text": "last night’s" },
+                { "tokenId": "t6", "text": "cancelled flight." },
+                { "tokenId": "t7", "text": "claiming compensation" },
+                { "tokenId": "t8", "text": "of" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "I’d like to + base verb (claim), and compensation for a problem.",
+                "fr": "I’d like to + base verbale (claim), et compensation for + un problème.",
+                "de": "I’d like to + Grundform (claim), und compensation for + ein Problem."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "most-offer",
+              "context": { "roleId": "passenger", "text": "Couldn’t you go any higher than £250?" },
+              "roleId": "agent",
+              "tokens": [
+                { "tokenId": "t1", "text": "Unfortunately," },
+                { "tokenId": "t2", "text": "the most" },
+                { "tokenId": "t3", "text": "we can" },
+                { "tokenId": "t4", "text": "offer" },
+                { "tokenId": "t5", "text": "is" },
+                { "tokenId": "t6", "text": "£250." },
+                { "tokenId": "t7", "text": "the more" },
+                { "tokenId": "t8", "text": "offering" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The most gives the limit, and can is followed by the base verb offer.",
+                "fr": "The most donne la limite, et can est suivi de la base verbale offer.",
+                "de": "The most nennt die Obergrenze, und nach can steht die Grundform offer."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "not-prepared",
+              "context": {
+                "roleId": "agent",
+                "text": "You could sleep here and fly tomorrow afternoon."
+              },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "I’m" },
+                { "tokenId": "t2", "text": "not prepared" },
+                { "tokenId": "t3", "text": "to" },
+                { "tokenId": "t4", "text": "spend" },
+                { "tokenId": "t5", "text": "the night" },
+                { "tokenId": "t6", "text": "at the airport." },
+                { "tokenId": "t7", "text": "spending" }
+              ],
+              "distractorTokenIds": ["t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Not prepared to takes the base verb: spend, not spending.",
+                "fr": "Not prepared to est suivi de la base verbale : spend, pas spending.",
+                "de": "Nach not prepared to steht die Grundform: spend, nicht spending."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "voucher-if",
+              "context": { "roleId": "agent", "text": "Would you consider £400 in vouchers?" },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "I’d" },
+                { "tokenId": "t2", "text": "accept" },
+                { "tokenId": "t3", "text": "a voucher" },
+                { "tokenId": "t4", "text": "if" },
+                { "tokenId": "t5", "text": "it" },
+                { "tokenId": "t6", "text": "were valid" },
+                { "tokenId": "t7", "text": "for two years." },
+                { "tokenId": "t8", "text": "would be valid" }
+              ],
+              "distractorTokenIds": ["t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "In this condition, if takes the past form were, not would be.",
+                "fr": "Dans cette condition, if est suivi de la forme du passé were, pas de would be.",
+                "de": "In dieser Bedingung steht nach if die Vergangenheitsform were, nicht would be."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "agent",
+                  "before": "Good afternoon. I understand your flight from Manchester to Athens was cancelled.",
+                  "translation": {
+                    "fr": "Bonjour. Si je comprends bien, votre vol de Manchester à Athènes a été annulé.",
+                    "de": "Guten Tag. Wie ich höre, wurde Ihr Flug von Manchester nach Athen gestrichen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "passenger",
+                  "before": "Yes, the night before departure.",
+                  "translation": {
+                    "fr": "Oui, la veille au soir du départ. Je pense avoir droit à 350 £ d’indemnisation.",
+                    "de": "Ja, am Abend vor dem Abflug. Ich glaube, ich habe Anspruch auf 350 £ Entschädigung."
+                  },
+                  "gap": {
+                    "gapId": "gap-entitled",
+                    "expressionId": "entitled",
+                    "accepted": {
+                      "answers": [
+                        "I believe I’m entitled to",
+                        "I believe I am entitled to",
+                        "I believe that I’m entitled to",
+                        "I believe that I am entitled to",
+                        "I think I’m entitled to",
+                        "I think I am entitled to",
+                        "I think that I’m entitled to",
+                        "I think that I am entitled to"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She states her right politely: I believe I’m entitled to + the sum.",
+                      "fr": "Elle affirme son droit poliment : I believe I’m entitled to + la somme.",
+                      "de": "Sie nennt höflich ihren Anspruch: I believe I’m entitled to + die Summe."
+                    }
+                  },
+                  "after": "£350 in compensation."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "agent",
+                  "before": "I’m sorry, but all I can give you is a £30 meal voucher.",
+                  "translation": {
+                    "fr": "Je suis désolé, mais je ne peux vous donner qu’un bon de repas de 30 £.",
+                    "de": "Es tut mir leid, aber ich kann Ihnen nur einen Essensgutschein über 30 £ geben."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "passenger",
+                  "before": "I had to pay for a hotel and a taxi.",
+                  "translation": {
+                    "fr": "J’ai dû payer un hôtel et un taxi. Je regrette, mais ce n’est pas acceptable.",
+                    "de": "Ich musste ein Hotel und ein Taxi bezahlen. Das ist leider nicht akzeptabel."
+                  },
+                  "gap": {
+                    "gapId": "gap-not-acceptable",
+                    "expressionId": "not-acceptable",
+                    "accepted": {
+                      "answers": [
+                        "I’m afraid that’s not acceptable",
+                        "I’m afraid that is not acceptable",
+                        "I am afraid that’s not acceptable",
+                        "I am afraid that is not acceptable",
+                        "I’m afraid that isn’t acceptable",
+                        "I’m sorry, but that’s not acceptable",
+                        "I’m afraid that’s unacceptable",
+                        "I’m sorry but that’s not acceptable"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She refuses firmly but politely: I’m afraid that’s not acceptable.",
+                      "fr": "Elle refuse fermement mais poliment : I’m afraid that’s not acceptable.",
+                      "de": "Sie lehnt bestimmt, aber höflich ab: I’m afraid that’s not acceptable."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "agent",
+                  "before": "We’ll reimburse those costs, of course. But could you drop your claim for compensation?",
+                  "translation": {
+                    "fr": "Nous rembourserons ces frais, bien sûr. Mais pourriez-vous renoncer à votre demande d’indemnisation ?",
+                    "de": "Diese Kosten erstatten wir natürlich. Aber könnten Sie Ihre Entschädigungsforderung fallen lassen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "passenger",
+                  "before": "No.",
+                  "translation": {
+                    "fr": "Non. Je ne suis pas disposée à y renoncer.",
+                    "de": "Nein. Ich bin nicht bereit, sie fallen zu lassen."
+                  },
+                  "gap": {
+                    "gapId": "gap-not-prepared",
+                    "expressionId": "not-prepared",
+                    "accepted": {
+                      "answers": [
+                        "I’m not prepared to",
+                        "I am not prepared to",
+                        "I’m not willing to",
+                        "I am not willing to",
+                        "I’m not ready to",
+                        "I am not ready to",
+                        "I’m unwilling to",
+                        "I am unwilling to"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She says what she refuses to do: I’m not prepared to + drop.",
+                      "fr": "Elle dit ce qu’elle refuse de faire : I’m not prepared to + drop.",
+                      "de": "Sie sagt, was sie ablehnt: I’m not prepared to + drop."
+                    }
+                  },
+                  "after": "drop it."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "agent",
+                  "before": "In that case, how about £400 in travel vouchers?",
+                  "translation": {
+                    "fr": "Dans ce cas, que diriez-vous de 400 £ en bons de voyage ?",
+                    "de": "Wie wäre es dann mit 400 £ in Reisegutscheinen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "passenger",
+                  "before": "",
+                  "translation": {
+                    "fr": "J’accepterais un bon s’il n’avait pas de date d’expiration.",
+                    "de": "Ich würde einen Gutschein akzeptieren, wenn er kein Ablaufdatum hätte."
+                  },
+                  "gap": {
+                    "gapId": "gap-voucher-if",
+                    "expressionId": "voucher-if",
+                    "accepted": {
+                      "answers": [
+                        "I’d accept a voucher if",
+                        "I would accept a voucher if",
+                        "I’d take a voucher if",
+                        "I would take a voucher if"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She sets a condition: I’d accept a voucher if + past form (had).",
+                      "fr": "Elle pose une condition : I’d accept a voucher if + forme du passé (had).",
+                      "de": "Sie stellt eine Bedingung: I’d accept a voucher if + Vergangenheitsform (had)."
+                    }
+                  },
+                  "after": "it had no expiry date."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "agent",
+                  "before": "That’s no problem. You’ll be able to use it whenever you like.",
+                  "translation": {
+                    "fr": "Pas de problème. Vous pourrez l’utiliser quand vous voudrez.",
+                    "de": "Das ist kein Problem. Sie können ihn einlösen, wann immer Sie möchten."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "passenger",
+                  "before": "Excellent.",
+                  "translation": {
+                    "fr": "Parfait. Pourriez-vous me le confirmer par écrit, s’il vous plaît ?",
+                    "de": "Ausgezeichnet. Könnten Sie mir das bitte schriftlich geben?"
+                  },
+                  "gap": {
+                    "gapId": "gap-in-writing",
+                    "expressionId": "in-writing",
+                    "accepted": {
+                      "answers": [
+                        "Could you put that in writing, please",
+                        "Could you put that in writing please",
+                        "Could you please put that in writing",
+                        "Could you put that in writing",
+                        "Could you put it in writing, please",
+                        "Could you confirm that in writing, please",
+                        "Can you put that in writing, please",
+                        "Could you give me that in writing, please"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for written proof: Could you put that in writing, please?",
+                      "fr": "Elle demande une preuve écrite : Could you put that in writing, please?",
+                      "de": "Sie bittet um einen schriftlichen Beleg: Could you put that in writing, please?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "agent",
+                  "before": "Certainly. You’ll have an email from me this afternoon.",
+                  "translation": {
+                    "fr": "Certainement. Vous recevrez un e-mail de ma part cet après-midi.",
+                    "de": "Selbstverständlich. Sie bekommen heute Nachmittag eine E-Mail von mir."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "passenger",
+                  "before": "Thank you. You’ve been very helpful.",
+                  "translation": {
+                    "fr": "Merci. Vous m’avez beaucoup aidée.",
+                    "de": "Danke. Sie haben mir sehr geholfen."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

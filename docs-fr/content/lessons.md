@@ -19,9 +19,9 @@ doit expliquer la boucle des leçons pendant l'évaluation.
 | Terme                              | Ce que c'est                                                                                            | Où ça vit                                                         | Combien aujourd'hui                                                           |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------------- |
 | **Entrée de plan** (outline entry) | Le plan d'une leçon : id, type, topic ou theme, titre provisoire, intention                             | `content/outlines/<lang>-<level>.json`, commité                   | 3 990 (1 330 par langue)                                                      |
-| **Leçon écrite** (authored lesson) | Les fichiers de la leçon : un brief, plus un fichier de contenu pour tous les types sauf le vocabulaire | `content/briefs/<id>.json`, `content/lessons/<id>.json`, commités | 432 briefs, 218 fichiers de contenu |
+| **Leçon écrite** (authored lesson) | Les fichiers de la leçon : un brief, plus un fichier de contenu pour tous les types sauf le vocabulaire | `content/briefs/<id>.json`, `content/lessons/<id>.json`, commités | 504 briefs, 255 fichiers de contenu |
 | **Leçon chargée** (seeded lesson)  | Une ligne `Lesson` par entrée de plan, écrite par `db:seed`                                             | Postgres                                                          | 3 990 : chaque entrée, écrite ou non                                          |
-| **Leçon prête** (ready lesson)     | Une leçon chargée dont les fichiers existent et passent `validateLesson` : `Lesson.ready = true`        | Postgres                                                          | 432 : les 24 premières par position de chacune des 18 paires langue et niveau |
+| **Leçon prête** (ready lesson)     | Une leçon chargée dont les fichiers existent et passent `validateLesson` : `Lesson.ready = true`        | Postgres                                                          | 504 : les 36 premières par position de chaque niveau d'anglais, les 24 premières de chaque niveau de français et d'allemand |
 
 **Tout ce qui est dans `content/` est écrit hors ligne et commité.** Le seed ne fait que le lire.
 Aucune leçon, aucun brief, aucun plan n'est généré à l'exécution, au moment du deploy ou dans
@@ -149,21 +149,28 @@ existe à chaque niveau des plans.
 
 ### Ce qui est prêt aujourd'hui
 
-24 leçons par langue et niveau sont écrites, les 24 premières entrées de chaque plan : 18 × 24 =
-**432 leçons prêtes**. Les leçons prêtes forment toujours le début de leur plan, sans trou (une
-vérification du §8 l'impose), donc « la prochaine leçon à écrire » est toujours la 25e, puis la 26e.
+**504 leçons prêtes** sont écrites. Les leçons prêtes forment toujours le début de leur plan, sans trou
+(une vérification du §8 l'impose), donc « la prochaine leçon à écrire » est toujours celle qui suit la
+dernière position prête :
+
+| Langue | A1 | A2 | B1 | B2 | C1 | C2 |
+| --- | --- | --- | --- | --- | --- | --- |
+| en | 36 | 36 | 36 | 36 | 36 | 36 |
+| fr | 24 | 24 | 24 | 24 | 24 | 24 |
+| de | 24 | 24 | 24 | 24 | 24 | 24 |
 
 | | Vocabulaire | Grammaire | Fonctions | Lecture | Toutes |
 | --- | --- | --- | --- | --- | --- |
-| Prêtes, les 18 niveaux | 214 | 120 | 50 | 48 | 432 |
+| Prêtes, les 18 niveaux | 249 | 133 | 60 | 62 | 504 |
 
 La répartition par niveau suit l'ordre de chaque plan, pas `KIND_COUNTS`. Les 18 niveaux ont des
-leçons de vocabulaire et de grammaire prêtes, 17 ont des fonctions (pas `fr` C2) et 15 ont de la
-lecture (pas `de` A1, `en` A1 ni `fr` C2). Un défi du jour qui demande un type n'est tiré que si le
+leçons de vocabulaire et de grammaire prêtes, 17 ont des fonctions (pas `fr` C2) et 16 ont de la
+lecture (pas `de` A1 ni `fr` C2). Un défi du jour qui demande un type n'est tiré que si le
 niveau a une leçon prête de ce type (#95).
 
 Les positions 1 à 12 viennent de #183, #184 et #185. Les positions 13 à 24 ont été écrites avec
 `lessons:author` sur Opus, avec la version de prompt `author-5`, puis relues comme le décrit le §8.
+Les positions 25 à 36 de l'anglais ont été écrites et relues de la même façon.
 
 **Le français A1** est le niveau de démo et celui où tous les tests e2e font l'onboarding. Ses
 douze premières leçons sont arrivées dans la PR #171 (#84) : dix copiées du prototype de leçon
@@ -491,7 +498,7 @@ Les vérifications attrapent les formes, pas les erreurs.
   leçon. Quand un guide aurait pu éviter l'erreur, corrige le guide dans la même PR.
 - **Les corrigés :** les validateurs ne peuvent pas savoir si un apprenant qui répond juste est
   compté juste, et la plupart des remarques des relectures sur les 216 premières leçons étaient
-  justement cela : une deuxième bonne réponse refusée par le corrigé. Les 432 leçons ont été relues
+  justement cela : une deuxième bonne réponse refusée par le corrigé. Les 504 leçons ont été relues
   niveau par niveau par des relecteurs (des modèles), qui ont essayé de mettre en défaut chaque item
   noté et vérifié la langue, les traductions, les faits et le niveau. Un éditeur a jugé et corrigé
   chaque remarque, un deuxième relecteur a vérifié chaque modification, et une dernière passe a

@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 2,
+  "id": "en-calling-a-company",
+  "lang": "en",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Calling a company",
+  "objective": {
+    "en": "Phone a company, ask for the right person, wait on the line and leave a clear message with a number to call back.",
+    "fr": "Téléphoner à une entreprise, demander la bonne personne, patienter et laisser un message clair avec un numéro de rappel.",
+    "de": "Bei einer Firma anrufen, nach der richtigen Person fragen, in der Leitung bleiben und eine klare Nachricht mit Rückrufnummer hinterlassen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T16:44:59.834Z",
+    "inputHashes": { "outline": "ff86e28e54073d8405c0b988d122cf53a2f3d0468097ee2772cf4bf3a206ba5a" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "A caller phones a company about a problem; the receptionist answers and takes a message.",
+    "fr": "Un homme téléphone à une entreprise au sujet d’un problème ; la réceptionniste répond et prend un message.",
+    "de": "Ein Anrufer meldet sich wegen eines Problems bei einer Firma; die Rezeptionistin nimmt ab und notiert eine Nachricht."
+  },
+  "coverageNotes": {
+    "en": "Getting through (Could you put me through to, I’ll hold), giving the reason (I’m calling about), leaving a message (Could you tell her that, Could she call me back on), and what the receptionist says (Who’s calling, please?, Can I take a message?, Let me read that back to you).",
+    "fr": "Joindre la bonne personne (Could you put me through to, I’ll hold), donner la raison (I’m calling about), laisser un message (Could you tell her that, Could she call me back on), et les phrases de la réceptionniste (Who’s calling, please?, Can I take a message?, Let me read that back to you).",
+    "de": "Sich verbinden lassen (Could you put me through to, I’ll hold), den Grund nennen (I’m calling about), eine Nachricht hinterlassen (Could you tell her that, Could she call me back on) und die Sätze der Rezeptionistin (Who’s calling, please?, Can I take a message?, Let me read that back to you)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "receptionist",
+      "label": "the receptionist",
+      "translation": { "fr": "la réceptionniste", "de": "die Rezeptionistin" }
+    },
+    {
+      "id": "caller",
+      "label": "the caller",
+      "translation": { "fr": "l’appelant", "de": "der Anrufer" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "put-me-through",
+      "text": "Could you put me through to",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Pourriez-vous me passer"],
+        "de": ["Könnten Sie mich verbinden mit"]
+      },
+      "explanation": {
+        "en": "A polite request to be connected: add a person, a department or an extension.",
+        "fr": "Une demande polie pour être mis en relation : ajoute une personne, un service ou un numéro de poste.",
+        "de": "Eine höfliche Bitte um Verbindung: Ergänze eine Person, eine Abteilung oder eine Durchwahl."
+      },
+      "example": {
+        "text": "Could you put me through to the manager, please?",
+        "translation": {
+          "fr": "Pourriez-vous me passer le responsable, s’il vous plaît ?",
+          "de": "Könnten Sie mich bitte mit dem Geschäftsführer verbinden?"
+        }
+      }
+    },
+    {
+      "id": "whos-calling",
+      "text": "Who’s calling, please?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["C’est de la part de qui, s’il vous plaît ?"],
+        "de": ["Wer spricht, bitte?"]
+      },
+      "explanation": {
+        "en": "The receptionist’s polite way to ask for your name. Answer with It’s or This is + your name.",
+        "fr": "La façon polie dont la réceptionniste demande ton nom. Réponds avec It’s ou This is + ton nom.",
+        "de": "So fragt die Rezeptionistin höflich nach deinem Namen. Antworte mit It’s oder This is + deinem Namen."
+      },
+      "example": {
+        "text": "I’ll see if he’s in. Who’s calling, please?",
+        "translation": {
+          "fr": "Je vais voir s’il est là. C’est de la part de qui, s’il vous plaît ?",
+          "de": "Ich sehe nach, ob er da ist. Wer spricht, bitte?"
+        }
+      }
+    },
+    {
+      "id": "calling-about",
+      "text": "I’m calling about",
+      "openEnd": true,
+      "translations": { "fr": ["J’appelle au sujet de"], "de": ["Ich rufe an wegen"] },
+      "explanation": {
+        "en": "Gives the reason for your call: I’m calling about + a noun.",
+        "fr": "Donne la raison de ton appel : I’m calling about + un nom.",
+        "de": "Nennt den Grund deines Anrufs: I’m calling about + Nomen."
+      },
+      "example": {
+        "text": "I’m calling about the job advert on your website.",
+        "translation": {
+          "fr": "J’appelle au sujet de l’offre d’emploi sur votre site.",
+          "de": "Ich rufe wegen der Stellenanzeige auf Ihrer Website an."
+        }
+      }
+    },
+    {
+      "id": "ill-hold",
+      "text": "I’ll hold.",
+      "openEnd": false,
+      "translations": { "fr": ["Je patiente."], "de": ["Ich bleibe dran."] },
+      "explanation": {
+        "en": "Says that you will wait on the line. The will form shows you are deciding now.",
+        "fr": "Dit que tu restes en ligne. La forme avec will montre que tu décides maintenant.",
+        "de": "Sagt, dass du in der Leitung bleibst. Die Form mit will zeigt, dass du es gerade entscheidest."
+      },
+      "example": {
+        "text": "I’m not in a hurry, so I’ll hold.",
+        "translation": {
+          "fr": "Je ne suis pas pressé, alors je patiente.",
+          "de": "Ich habe es nicht eilig, also bleibe ich dran."
+        }
+      }
+    },
+    {
+      "id": "take-a-message",
+      "text": "Can I take a message?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je peux prendre un message ?"],
+        "de": ["Kann ich etwas ausrichten?"]
+      },
+      "explanation": {
+        "en": "The receptionist offers to write down a message. The receptionist takes it; the caller leaves it.",
+        "fr": "La réceptionniste propose de noter un message. Elle le prend (take) ; toi, tu le laisses (leave).",
+        "de": "Die Rezeptionistin bietet an, eine Nachricht zu notieren. Sie nimmt sie auf (take), du hinterlässt sie (leave)."
+      },
+      "example": {
+        "text": "He’s away until Monday. Can I take a message?",
+        "translation": {
+          "fr": "Il est absent jusqu’à lundi. Je peux prendre un message ?",
+          "de": "Er ist bis Montag nicht da. Kann ich etwas ausrichten?"
+        }
+      }
+    },
+    {
+      "id": "tell-her-that",
+      "text": "Could you tell her that",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Pourriez-vous lui dire que"],
+        "de": ["Könnten Sie ihr ausrichten, dass"]
+      },
+      "explanation": {
+        "en": "Introduces your message for a woman; for a man, say him. A full sentence follows.",
+        "fr": "Introduit ton message pour une femme ; pour un homme, dis him. Une phrase complète suit.",
+        "de": "Leitet deine Nachricht an eine Frau ein; bei einem Mann sagst du him. Danach folgt ein ganzer Satz."
+      },
+      "example": {
+        "text": "Could you tell her that I’ve sent the documents?",
+        "translation": {
+          "fr": "Pourriez-vous lui dire que j’ai envoyé les documents ?",
+          "de": "Könnten Sie ihr ausrichten, dass ich die Unterlagen geschickt habe?"
+        }
+      }
+    },
+    {
+      "id": "call-me-back",
+      "text": "Could she call me back on",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Pourrait-elle me rappeler au"],
+        "de": ["Könnte sie mich zurückrufen unter"]
+      },
+      "explanation": {
+        "en": "Asks for a return call from a woman. In British English, on comes before the number.",
+        "fr": "Demande qu’une femme te rappelle. En anglais britannique, on met on devant le numéro.",
+        "de": "Bittet um den Rückruf einer Frau. Im britischen Englisch steht on vor der Nummer."
+      },
+      "example": {
+        "text": "Could she call me back on 07700 900177?",
+        "translation": {
+          "fr": "Pourrait-elle me rappeler au 07700 900177 ?",
+          "de": "Könnte sie mich unter 07700 900177 zurückrufen?"
+        }
+      }
+    },
+    {
+      "id": "read-that-back",
+      "text": "Let me read that back to you.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je vous relis ce que j’ai noté."],
+        "de": ["Ich lese Ihnen das noch einmal vor."]
+      },
+      "explanation": {
+        "en": "Used to check that the details written down are correct.",
+        "fr": "S’utilise pour vérifier que les informations notées sont exactes.",
+        "de": "Damit prüft man, ob die notierten Angaben stimmen."
+      },
+      "example": {
+        "text": "I’ve written it all down. Let me read that back to you.",
+        "translation": {
+          "fr": "J’ai tout noté. Je vous relis ce que j’ai noté.",
+          "de": "Ich habe alles aufgeschrieben. Ich lese Ihnen das noch einmal vor."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "extension",
+      "term": "extension",
+      "teachingForm": "extension",
+      "translations": { "fr": ["numéro de poste"], "de": ["Durchwahl"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The short number of one phone inside a company.",
+        "fr": "Le numéro court d’un téléphone à l’intérieur d’une entreprise.",
+        "de": "Die kurze Nummer eines Telefons innerhalb einer Firma."
+      },
+      "example": {
+        "text": "Her extension is 305.",
+        "translation": { "fr": "Son numéro de poste est le 305.", "de": "Ihre Durchwahl ist 305." }
+      }
+    },
+    {
+      "id": "switchboard",
+      "term": "switchboard",
+      "teachingForm": "switchboard",
+      "translations": { "fr": ["standard téléphonique"], "de": ["Telefonzentrale"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The place in a company where calls arrive and are passed on.",
+        "fr": "L’endroit d’une entreprise où les appels arrivent et sont transférés.",
+        "de": "Die Stelle in einer Firma, an der Anrufe ankommen und weitergeleitet werden."
+      },
+      "example": {
+        "text": "If you don’t know the direct number, ring the switchboard.",
+        "translation": {
+          "fr": "Si tu ne connais pas le numéro direct, appelle le standard téléphonique.",
+          "de": "Wenn du die direkte Nummer nicht kennst, ruf die Telefonzentrale an."
+        }
+      }
+    },
+    {
+      "id": "voicemail",
+      "term": "voicemail",
+      "teachingForm": "voicemail",
+      "translations": { "fr": ["messagerie vocale"], "de": ["Mailbox"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The system that records spoken messages when nobody answers.",
+        "fr": "Le système qui enregistre les messages vocaux quand personne ne répond.",
+        "de": "Das System, das gesprochene Nachrichten aufnimmt, wenn niemand abnimmt."
+      },
+      "example": {
+        "text": "I rang twice, but I got her voicemail.",
+        "translation": {
+          "fr": "J’ai appelé deux fois, mais je suis tombé sur sa messagerie vocale.",
+          "de": "Ich habe zweimal angerufen, aber es ging nur ihre Mailbox ran."
+        }
+      }
+    },
+    {
+      "id": "reference-number",
+      "term": "reference number",
+      "teachingForm": "reference number",
+      "translations": { "fr": ["numéro de référence"], "de": ["Referenznummer"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The number that helps a company find your order or file.",
+        "fr": "Le numéro qui aide une entreprise à retrouver ta commande ou ton dossier.",
+        "de": "Die Nummer, mit der eine Firma deine Bestellung oder Akte findet."
+      },
+      "example": {
+        "text": "The reference number is at the top of the letter.",
+        "translation": {
+          "fr": "Le numéro de référence est en haut de la lettre.",
+          "de": "Die Referenznummer steht oben auf dem Brief."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
