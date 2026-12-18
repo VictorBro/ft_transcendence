@@ -19,9 +19,9 @@ doit expliquer la boucle des leçons pendant l'évaluation.
 | Terme                              | Ce que c'est                                                                                            | Où ça vit                                                         | Combien aujourd'hui                                                           |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------------- |
 | **Entrée de plan** (outline entry) | Le plan d'une leçon : id, type, topic ou theme, titre provisoire, intention                             | `content/outlines/<lang>-<level>.json`, commité                   | 3 990 (1 330 par langue)                                                      |
-| **Leçon écrite** (authored lesson) | Les fichiers de la leçon : un brief, plus un fichier de contenu pour tous les types sauf le vocabulaire | `content/briefs/<id>.json`, `content/lessons/<id>.json`, commités | 564 briefs, 287 fichiers de contenu |
+| **Leçon écrite** (authored lesson) | Les fichiers de la leçon : un brief, plus un fichier de contenu pour tous les types sauf le vocabulaire | `content/briefs/<id>.json`, `content/lessons/<id>.json`, commités | 588 briefs, 297 fichiers de contenu |
 | **Leçon chargée** (seeded lesson)  | Une ligne `Lesson` par entrée de plan, écrite par `db:seed`                                             | Postgres                                                          | 3 990 : chaque entrée, écrite ou non                                          |
-| **Leçon prête** (ready lesson)     | Une leçon chargée dont les fichiers existent et passent `validateLesson` : `Lesson.ready = true`        | Postgres                                                          | 564 : le début de chacun des 18 plans langue et niveau, de 24 à 48 leçons (§2) |
+| **Leçon prête** (ready lesson)     | Une leçon chargée dont les fichiers existent et passent `validateLesson` : `Lesson.ready = true`        | Postgres                                                          | 588 : le début de chacun des 18 plans langue et niveau, de 24 à 48 leçons (§2) |
 
 **Tout ce qui est dans `content/` est écrit hors ligne et commité.** Le seed ne fait que le lire.
 Aucune leçon, aucun brief, aucun plan n'est généré à l'exécution, au moment du deploy ou dans
@@ -149,7 +149,7 @@ existe à chaque niveau des plans.
 
 ### Ce qui est prêt aujourd'hui
 
-**564 leçons prêtes** sont écrites. Les leçons prêtes forment toujours le début de leur plan, sans
+**588 leçons prêtes** sont écrites. Les leçons prêtes forment toujours le début de leur plan, sans
 trou (une vérification du §8 l'impose), donc « la prochaine leçon à écrire » est toujours celle qui
 suit la dernière position prête :
 
@@ -157,11 +157,11 @@ suit la dernière position prête :
 | --- | --- | --- | --- | --- | --- | --- |
 | en | 24 | 24 | 24 | 24 | 24 | 24 |
 | fr | 36 | 36 | 36 | 36 | 36 | 48 |
-| de | 36 | 36 | 36 | 36 | 24 | 24 |
+| de | 36 | 36 | 36 | 36 | 36 | 36 |
 
 | | Vocabulaire | Grammaire | Fonctions | Lecture | Toutes |
 | --- | --- | --- | --- | --- | --- |
-| Prêtes, les 18 niveaux | 277 | 161 | 65 | 61 | 564 |
+| Prêtes, les 18 niveaux | 291 | 164 | 67 | 66 | 588 |
 
 La répartition par niveau suit l'ordre de chaque plan, pas `KIND_COUNTS`. Les 18 niveaux ont des
 leçons de vocabulaire, de grammaire et de fonctions prêtes, et 16 ont de la lecture (pas `en` A1
