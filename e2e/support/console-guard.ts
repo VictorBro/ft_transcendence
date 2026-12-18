@@ -46,6 +46,29 @@ const IGNORED_REQUEST_FAILURES =
   /^(net::ERR_ABORTED|NS_BINDING_ABORTED|cancelled|Load request cancelled)$/;
 
 /**
+ * A Next.js prefetch that starts while its page is being left. WebKit blocks it
+ * before it goes out, and logs an error where the other engines say nothing:
+ * "Fetch API cannot load <url> due to access control checks." Playwright cuts
+ * that at the first colon, into the error's name and message. Any spec that
+ * navigates can meet it, since Next picks when it prefetches.
+ *
+ * Only for a prefetch (`_rsc`) of our own origin, where no access control
+ * applies: a fetch another origin refuses still fails the gate. Remove if WebKit
+ * stops logging it.
+ */
+const ORIGIN = new URL(process.env.E2E_BASE_URL ?? 'https://localhost').origin;
+
+function isPrefetchOfLeftPage(error: Error): boolean {
+  const scheme = /^Fetch API cannot load (https?)$/.exec(error.name)?.[1];
+  const rest = /^\/(\S+) due to access control checks\.$/.exec(error.message)?.[1];
+  if (!scheme || !rest) {
+    return false;
+  }
+  const url = new URL(`${scheme}://${rest}`);
+  return url.origin === ORIGIN && url.searchParams.has('_rsc');
+}
+
+/**
  * Every entry in ALLOWED_MESSAGES is justified by Grafana's bundle, so the
  * allowance holds on Grafana's pages only. The same warning on one of ours
  * still fails the gate.
@@ -118,7 +141,7 @@ export function watchConsole(page: Page): ConsoleViolation[] {
   });
 
   page.on('pageerror', (error: Error) => {
-    if (isAllowed(error.message, page)) {
+    if (isAllowed(error.message, page) || isPrefetchOfLeftPage(error)) {
       return;
     }
     violations.push({

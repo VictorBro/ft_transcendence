@@ -397,21 +397,14 @@ test.describe('the roadmap and lesson loop', () => {
       `${soonList.total} lesson`,
     );
 
-    expectSilent(violations);
-
-    // In a tab of its own: leaving the list would cancel the links it prefetches
-    // late, and WebKit logs each one as an error ("due to access control checks").
-    const missing = await page.context().newPage();
-    const missed = watchConsole(missing);
-    const response = await missing.goto(lessonPath(soon!.id));
+    const response = await page.goto(lessonPath(soon!.id));
     expect(response?.status()).toBe(404);
-    await expect(missing.getByRole('heading', { level: 1, name: 'Page not found' })).toBeVisible();
-    await settle(missing);
+    await expect(page.getByRole('heading', { level: 1, name: 'Page not found' })).toBeVisible();
+    await settle(page);
     // The document's own 404 is the status above working, not the page breaking.
     expectSilent(
-      missed.filter((violation) => !isExpectedDocumentFailure(violation, missing.url(), 404)),
+      violations.filter((violation) => !isExpectedDocumentFailure(violation, page.url(), 404)),
     );
-    await missing.close();
   });
 
   for (const kind of KINDS) {
