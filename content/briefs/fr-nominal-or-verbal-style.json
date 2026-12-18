@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-nominal-or-verbal-style",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Style nominal ou style verbal : alléger une phrase lourde",
+  "objective": {
+    "en": "Choose the nominal or verbal style according to the type of text, and rewrite a heavy sentence to make it livelier.",
+    "fr": "Choisir le style nominal ou verbal selon le genre du texte et réécrire une phrase lourde pour la rendre plus vivante.",
+    "de": "Je nach Textsorte den Nominal- oder Verbalstil wählen und einen schwerfälligen Satz lebendiger umschreiben."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T08:18:20.629Z",
+    "inputHashes": { "outline": "25b22e5fc3c9bc1883f75b8f53d61203f2c38a9aaf3602b0361c189d842a6631" }
+  },
+  "kind": "grammar",
+  "topic": "information_structure_and_pragmatics",
+  "scopeBoundaries": {
+    "en": "Covers the choice between nominal and verbal style by text type, replacing light verbs and chains of nouns with full verbs, and turning subordinate clauses into noun groups. Excludes literary stylistics.",
+    "fr": "Couvre le choix entre style nominal et verbal selon le genre, le remplacement des verbes supports et des chaînes de noms par des verbes pleins, et la transformation de subordonnées en groupes nominaux. Exclut la stylistique littéraire.",
+    "de": "Behandelt die Wahl zwischen Nominal- und Verbalstil je nach Textsorte, den Ersatz von Funktionsverben und Nomenketten durch Vollverben und die Umwandlung von Nebensätzen in Nominalgruppen. Ausgeschlossen ist die literarische Stilistik."
+  },
+  "prerequisites": [
+    {
+      "en": "Complex sentences with subordinate clauses (comme, quand, si, bien que)",
+      "fr": "Les phrases complexes avec subordonnées (comme, quand, si, bien que)",
+      "de": "Komplexe Sätze mit Nebensätzen (comme, quand, si, bien que)"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-nominal-genre",
+      "summary": {
+        "en": "The nominal style condenses information into noun groups without a conjugated verb: headlines, titles, minutes, notices.",
+        "fr": "Le style nominal condense l'information en groupes nominaux, sans verbe conjugué : titres de presse, intitulés, comptes rendus, notices.",
+        "de": "Der Nominalstil verdichtet Informationen in Nominalgruppen ohne konjugiertes Verb: Überschriften, Titel, Protokolle, Hinweise."
+      }
+    },
+    {
+      "id": "rule-verbal-genre",
+      "summary": {
+        "en": "The verbal style names who acts and shows time and cause: narration, emails, speeches, spoken French.",
+        "fr": "Le style verbal nomme celui qui agit et précise le temps et la cause : récit, mail, discours, oral.",
+        "de": "Der Verbalstil nennt, wer handelt, und zeigt Zeit und Grund: Erzählung, E-Mail, Rede, gesprochene Sprache."
+      }
+    },
+    {
+      "id": "rule-verbe-plein",
+      "summary": {
+        "en": "Replace a light verb plus an abstract noun (procéder à la vérification de) with a full verb (vérifier).",
+        "fr": "Remplacer un verbe support suivi d'un nom abstrait (procéder à la vérification de) par un verbe plein (vérifier).",
+        "de": "Ein Funktionsverb mit abstraktem Nomen (procéder à la vérification de) durch ein Vollverb (vérifier) ersetzen."
+      }
+    },
+    {
+      "id": "rule-chaine-de",
+      "summary": {
+        "en": "Undo a chain of nouns linked by de by restoring a subject who acts and verbs.",
+        "fr": "Défaire une chaîne de noms reliés par de en rétablissant un sujet qui agit et des verbes.",
+        "de": "Eine Kette von mit de verbundenen Nomen auflösen, indem ein handelndes Subjekt und Verben eingesetzt werden."
+      }
+    },
+    {
+      "id": "rule-condenser",
+      "summary": {
+        "en": "To go nominal, turn a subordinate clause into a preposition plus a noun: comme, parce que → en raison de; quand → lors de; si → en cas de; bien que → malgré.",
+        "fr": "Pour passer au nominal, transformer une subordonnée en préposition + nom : comme, parce que → en raison de ; quand → lors de ; si → en cas de ; bien que → malgré.",
+        "de": "Um nominal zu formulieren, einen Nebensatz in Präposition + Nomen umwandeln: comme, parce que → en raison de; quand → lors de; si → en cas de; bien que → malgré."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-genres",
+      "title": {
+        "en": "Choosing the style that fits the text",
+        "fr": "Choisir le style qui convient au texte",
+        "de": "Den passenden Stil für den Text wählen"
+      },
+      "ruleIds": ["rule-nominal-genre", "rule-verbal-genre"],
+      "explanationPlan": {
+        "en": "Define the nominal style (nouns, often no conjugated verb) and the verbal style (verbs, a subject who acts). Link each to its genres: headlines, titles, minutes and notices versus narration, emails, speeches and spoken French. Use Hausse des prix : ouverture d'une enquête as the model headline and warn that a long, entirely nominal text becomes heavy.",
+        "fr": "Définir le style nominal (noms, souvent sans verbe conjugué) et le style verbal (verbes, sujet qui agit). Associer chacun à ses genres : titres, intitulés, comptes rendus et notices d'un côté ; récit, mail, discours et oral de l'autre. Prendre Hausse des prix : ouverture d'une enquête comme titre modèle et prévenir qu'un long texte entièrement nominal devient lourd.",
+        "de": "Nominalstil (Nomen, oft ohne konjugiertes Verb) und Verbalstil (Verben, handelndes Subjekt) definieren. Jedem seine Textsorten zuordnen: Überschriften, Titel, Protokolle und Hinweise einerseits; Erzählung, E-Mail, Rede und gesprochene Sprache andererseits. Hausse des prix : ouverture d'une enquête als Modellüberschrift verwenden und darauf hinweisen, dass ein langer, rein nominaler Text schwerfällig wird."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Hausse des prix : ouverture d'une enquête.",
+          "translation": {
+            "en": "Prices rise: inquiry opened.",
+            "de": "Preisanstieg: Untersuchung eingeleitet."
+          }
+        },
+        {
+          "text": "Les prix ont augmenté et le parquet a ouvert une enquête.",
+          "translation": {
+            "en": "Prices went up and the public prosecutor's office opened an inquiry.",
+            "de": "Die Preise sind gestiegen, und die Staatsanwaltschaft hat Ermittlungen eingeleitet."
+          }
+        },
+        {
+          "text": "Réunion du 12 mars : approbation du compte rendu.",
+          "translation": {
+            "en": "Meeting of 12 March: approval of the minutes.",
+            "de": "Sitzung vom 12. März: Genehmigung des Protokolls."
+          }
+        },
+        {
+          "text": "Hier, le train est tombé en panne et nous avons dû rentrer à pied.",
+          "translation": {
+            "en": "Yesterday the train broke down and we had to walk home.",
+            "de": "Gestern ist der Zug liegen geblieben, und wir mussten zu Fuß nach Hause gehen."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Nominal does not mean better or more formal in every text: in an email or a story it feels cold.",
+          "fr": "Nominal ne veut pas dire meilleur ni plus soutenu partout : dans un mail ou un récit, il paraît froid.",
+          "de": "Nominal heißt nicht überall besser oder gehobener: In einer E-Mail oder Erzählung wirkt es kühl."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-b1-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-nominal-genre", "rule-verbal-genre"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-b1-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-nominal-genre", "rule-verbal-genre"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-alleger",
+      "title": {
+        "en": "Lightening a heavy sentence",
+        "fr": "Alléger une phrase lourde",
+        "de": "Einen schwerfälligen Satz entlasten"
+      },
+      "ruleIds": ["rule-verbe-plein", "rule-chaine-de"],
+      "explanationPlan": {
+        "en": "Explain that a heavy sentence hides the action in an abstract noun with a light verb (procéder à, effectuer, faire l'objet de). Show how to find the hidden verb and how to restore the subject who acts, including chains of nouns linked by de. Add that a light verb is not a mistake.",
+        "fr": "Expliquer qu'une phrase lourde cache l'action dans un nom abstrait accompagné d'un verbe support (procéder à, effectuer, faire l'objet de). Montrer comment retrouver le verbe caché et rétablir le sujet qui agit, y compris dans une chaîne de noms reliés par de. Préciser qu'un verbe support n'est pas une faute.",
+        "de": "Erklären, dass ein schwerfälliger Satz die Handlung in einem abstrakten Nomen mit Funktionsverb versteckt (procéder à, effectuer, faire l'objet de). Zeigen, wie man das versteckte Verb findet und das handelnde Subjekt wiederherstellt, auch bei Ketten von mit de verbundenen Nomen. Hinzufügen, dass ein Funktionsverb kein Fehler ist."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Le comptable a vérifié les comptes.",
+          "translation": {
+            "en": "The accountant checked the accounts.",
+            "de": "Der Buchhalter hat die Konten geprüft."
+          }
+        },
+        {
+          "text": "La direction a décidé d'abandonner le projet.",
+          "translation": {
+            "en": "The management decided to abandon the project.",
+            "de": "Die Geschäftsleitung hat beschlossen, das Projekt aufzugeben."
+          }
+        },
+        {
+          "text": "Nous avons modifié le planning.",
+          "translation": {
+            "en": "We changed the schedule.",
+            "de": "Wir haben den Zeitplan geändert."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not remove every light verb: prendre une décision is correct and natural.",
+          "fr": "Ne supprime pas tous les verbes supports : prendre une décision est correct et naturel.",
+          "de": "Entferne nicht jedes Funktionsverb: prendre une décision ist korrekt und natürlich."
+        },
+        {
+          "en": "Rebuilding the sentence can change the subject: check that the meaning stays the same.",
+          "fr": "Rebâtir la phrase peut changer le sujet : vérifie que le sens reste le même.",
+          "de": "Beim Umbauen des Satzes kann sich das Subjekt ändern: Prüfe, ob die Bedeutung gleich bleibt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-b2-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-verbe-plein", "rule-chaine-de"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-b2-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-verbe-plein", "rule-chaine-de"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-b2-order",
+          "type": "grammar_word_order",
+          "itemCount": 2,
+          "ruleIds": ["rule-chaine-de"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-condenser",
+      "title": {
+        "en": "From subordinate clause to noun group",
+        "fr": "De la subordonnée au groupe nominal",
+        "de": "Vom Nebensatz zur Nominalgruppe"
+      },
+      "ruleIds": ["rule-condenser", "rule-nominal-genre"],
+      "explanationPlan": {
+        "en": "Teach the passage from subordinate clause to noun group: comme and parce que → en raison de, quand → lors de, si → en cas de, bien que → malgré. Show that the verb becomes a noun and its subject a complement of the noun. Say that these forms belong to headlines, press releases and reports.",
+        "fr": "Enseigner le passage de la subordonnée au groupe nominal : comme et parce que → en raison de, quand → lors de, si → en cas de, bien que → malgré. Montrer que le verbe devient un nom et son sujet un complément du nom. Préciser que ces formes appartiennent aux titres, communiqués et rapports.",
+        "de": "Den Übergang vom Nebensatz zur Nominalgruppe vermitteln: comme und parce que → en raison de, quand → lors de, si → en cas de, bien que → malgré. Zeigen, dass das Verb zum Nomen und sein Subjekt zur Ergänzung des Nomens wird. Sagen, dass diese Formen in Überschriften, Pressemitteilungen und Berichte gehören."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "En raison de travaux, la rue est fermée.",
+          "translation": {
+            "en": "Because of roadworks, the street is closed.",
+            "de": "Wegen Bauarbeiten ist die Straße gesperrt."
+          }
+        },
+        {
+          "text": "Lors du départ du directeur, l'équipe a offert un cadeau.",
+          "translation": {
+            "en": "When the director left, the team gave him a present.",
+            "de": "Beim Abschied des Direktors hat das Team ein Geschenk überreicht."
+          }
+        },
+        {
+          "text": "En cas d'incendie, ne pas prendre l'ascenseur.",
+          "translation": {
+            "en": "In case of fire, do not use the lift.",
+            "de": "Im Brandfall den Aufzug nicht benutzen."
+          }
+        },
+        {
+          "text": "Malgré la pluie, le match a eu lieu.",
+          "translation": {
+            "en": "Despite the rain, the match went ahead.",
+            "de": "Trotz des Regens hat das Spiel stattgefunden."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Choose the preposition that keeps the logical link: malgré is not à cause de.",
+          "fr": "Choisis la préposition qui garde le lien logique : malgré n'est pas à cause de.",
+          "de": "Wähle die Präposition, die die logische Verbindung erhält: malgré ist nicht à cause de."
+        },
+        {
+          "en": "After en cas de, the noun usually has no article: en cas d'incendie.",
+          "fr": "Après en cas de, le nom n'a généralement pas d'article : en cas d'incendie.",
+          "de": "Nach en cas de hat das Nomen meist keinen Artikel: en cas d'incendie."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-b3-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-condenser"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-b3-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-condenser"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-b3-order",
+          "type": "grammar_word_order",
+          "itemCount": 2,
+          "ruleIds": ["rule-condenser", "rule-nominal-genre"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-lourd",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-verbe-plein", "rule-chaine-de", "rule-verbal-genre"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 160
+      },
+      {
+        "pageId": "exam-condenser",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-condenser", "rule-nominal-genre"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 160
+      },
+      {
+        "pageId": "exam-titres",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-nominal-genre", "rule-chaine-de", "rule-condenser"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 150
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

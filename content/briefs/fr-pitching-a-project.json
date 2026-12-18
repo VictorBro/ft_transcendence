@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-pitching-a-project",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Défendre un projet devant un jury",
+  "objective": {
+    "en": "Pitch a project to a panel: grab attention, set out the need, the solution and the resources, then state clearly what you expect from the jury.",
+    "fr": "Défendre un projet devant un jury : capter l’attention, exposer besoin, solution et moyens, puis dire clairement ce que l’on attend du jury.",
+    "de": "Ein Projekt vor einer Jury vorstellen: Aufmerksamkeit wecken, Bedarf, Lösung und Mittel darlegen und dann klar sagen, was man von der Jury erwartet."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T08:14:28.343Z",
+    "inputHashes": { "outline": "f18af8a77ee66ba94028f18a15fc598d6cd027e48e17cff8767da5eb1f1d1c5b" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "A project leader pitches her project to a panel of judges, who put questions to her.",
+    "fr": "Une porteuse de projet défend son projet devant un jury, qui lui pose des questions.",
+    "de": "Eine Projektleiterin stellt einem Gremium ihr Projekt vor; das Gremium stellt ihr Fragen."
+  },
+  "coverageNotes": {
+    "en": "The structure of a pitch: a figure as a hook (Aujourd’hui, une PME sur deux), the need (Le problème, c’est que), the solution first in general then in concrete terms (Notre solution consiste à, Concrètement, il s’agit de), the resources (Pour y parvenir, nous comptons sur) and the request to the jury (Ce que nous vous demandons, c’est). Answering the jury’s questions is left to the next lesson.",
+    "fr": "La structure d’un pitch : un chiffre en guise d’accroche (Aujourd’hui, une PME sur deux), le besoin (Le problème, c’est que), la solution d’abord en général puis concrètement (Notre solution consiste à, Concrètement, il s’agit de), les moyens (Pour y parvenir, nous comptons sur) et la demande au jury (Ce que nous vous demandons, c’est). Les réponses aux questions du jury relèvent de la leçon suivante.",
+    "de": "Der Aufbau eines Pitchs: eine Zahl als Einstieg (Aujourd’hui, une PME sur deux), der Bedarf (Le problème, c’est que), die Lösung erst allgemein, dann konkret (Notre solution consiste à, Concrètement, il s’agit de), die Mittel (Pour y parvenir, nous comptons sur) und die Bitte an die Jury (Ce que nous vous demandons, c’est). Das Beantworten der Jury-Fragen behandelt die nächste Lektion."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "porteuse",
+      "label": "la porteuse de projet",
+      "translation": { "en": "the project leader", "de": "die Projektleiterin" }
+    },
+    {
+      "id": "president",
+      "label": "le président du jury",
+      "translation": { "en": "the chair of the panel", "de": "der Juryvorsitzende" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "aujourdhui-une-pme",
+      "text": "Aujourd’hui, une PME sur deux",
+      "openEnd": true,
+      "translations": { "en": ["Today, one SME in two"], "de": ["Heute jedes zweite KMU"] },
+      "explanation": {
+        "en": "A hook: open with a striking figure to show that the problem is widespread. Follow it with a verb that states the difficulty.",
+        "fr": "Une accroche : ouvre avec un chiffre frappant pour montrer que le problème est répandu. Enchaîne avec un verbe qui dit la difficulté.",
+        "de": "Ein Einstieg: Beginne mit einer eindrucksvollen Zahl, um zu zeigen, dass das Problem weit verbreitet ist. Setze danach ein Verb, das die Schwierigkeit benennt."
+      },
+      "example": {
+        "text": "Aujourd’hui, une PME sur deux déclare avoir du mal à recruter.",
+        "translation": {
+          "en": "Today, one SME in two says it has trouble recruiting.",
+          "de": "Heute gibt jedes zweite KMU an, Schwierigkeiten bei der Personalsuche zu haben."
+        }
+      }
+    },
+    {
+      "id": "le-probleme",
+      "text": "Le problème, c’est que",
+      "openEnd": true,
+      "translations": { "en": ["The problem is that"], "de": ["Das Problem ist, dass"] },
+      "explanation": {
+        "en": "Names the need your project answers. It is followed by a full clause, with a subject and a verb.",
+        "fr": "Nomme le besoin auquel ton projet répond. Elle est suivie d’une proposition complète, avec un sujet et un verbe.",
+        "de": "Benennt den Bedarf, auf den dein Projekt antwortet. Danach folgt ein vollständiger Satz mit Subjekt und Verb."
+      },
+      "example": {
+        "text": "Le problème, c’est que les délais de paiement étranglent nos fournisseurs.",
+        "translation": {
+          "en": "The problem is that long payment terms are strangling our suppliers.",
+          "de": "Das Problem ist, dass die Zahlungsfristen unsere Zulieferer erdrosseln."
+        }
+      }
+    },
+    {
+      "id": "notre-solution",
+      "text": "Notre solution consiste à",
+      "openEnd": true,
+      "translations": { "en": ["Our solution is to"], "de": ["Unsere Lösung besteht darin,"] },
+      "explanation": {
+        "en": "Introduces the answer to the problem. Consiste à is followed by an infinitive.",
+        "fr": "Introduit la réponse au problème. Consiste à est suivi d’un infinitif.",
+        "de": "Leitet die Antwort auf das Problem ein. Nach consiste à folgt ein Infinitiv."
+      },
+      "example": {
+        "text": "Notre solution consiste à regrouper les demandes de dix communes.",
+        "translation": {
+          "en": "Our solution is to pool the requests of ten municipalities.",
+          "de": "Unsere Lösung besteht darin, die Anfragen von zehn Gemeinden zu bündeln."
+        }
+      }
+    },
+    {
+      "id": "concretement",
+      "text": "Concrètement, il s’agit de",
+      "openEnd": true,
+      "translations": { "en": ["In practical terms, it involves"], "de": ["Konkret geht es um"] },
+      "explanation": {
+        "en": "Turns the solution into something the jury can picture. It is followed by an infinitive, or by a noun with a number.",
+        "fr": "Transforme la solution en quelque chose que le jury peut se représenter. Elle est suivie d’un infinitif, ou d’un nom accompagné d’un chiffre.",
+        "de": "Macht die Lösung für die Jury vorstellbar. Danach folgt ein Infinitiv oder ein Nomen mit einer Zahl."
+      },
+      "example": {
+        "text": "Concrètement, il s’agit de former vingt apprentis dès septembre.",
+        "translation": {
+          "en": "In practical terms, it involves training twenty apprentices from September.",
+          "de": "Konkret geht es darum, ab September zwanzig Auszubildende auszubilden."
+        }
+      }
+    },
+    {
+      "id": "pour-y-parvenir",
+      "text": "Pour y parvenir, nous comptons sur",
+      "openEnd": true,
+      "translations": {
+        "en": ["To achieve this, we are counting on"],
+        "de": ["Um das zu erreichen, setzen wir auf"]
+      },
+      "explanation": {
+        "en": "Presents the means: partners, team, budget. The y takes up the goal you have just stated.",
+        "fr": "Présente les moyens : partenaires, équipe, budget. Le y reprend l’objectif que tu viens d’énoncer.",
+        "de": "Stellt die Mittel vor: Partner, Team, Budget. Das y greift das Ziel auf, das du gerade genannt hast."
+      },
+      "example": {
+        "text": "Pour y parvenir, nous comptons sur un partenariat avec la région.",
+        "translation": {
+          "en": "To achieve this, we are counting on a partnership with the region.",
+          "de": "Um das zu erreichen, setzen wir auf eine Partnerschaft mit der Region."
+        }
+      }
+    },
+    {
+      "id": "ce-que-nous-demandons",
+      "text": "Ce que nous vous demandons, c’est",
+      "openEnd": true,
+      "translations": {
+        "en": ["What we are asking of you is"],
+        "de": ["Worum wir Sie bitten, ist"]
+      },
+      "explanation": {
+        "en": "Names exactly what you expect from the jury: money, backing or a decision. Say it plainly, after the need, the solution and the means.",
+        "fr": "Nomme précisément ce que tu attends du jury : de l’argent, un soutien ou une décision. Dis-le simplement, après le besoin, la solution et les moyens.",
+        "de": "Benennt genau, was du von der Jury erwartest: Geld, Unterstützung oder eine Entscheidung. Sag es schlicht, nach Bedarf, Lösung und Mitteln."
+      },
+      "example": {
+        "text": "Ce que nous vous demandons, c’est un an pour faire nos preuves.",
+        "translation": {
+          "en": "What we are asking of you is one year to prove ourselves.",
+          "de": "Worum wir Sie bitten, ist ein Jahr, um uns zu bewähren."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

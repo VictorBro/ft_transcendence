@@ -177,7 +177,7 @@ d'autres ; dix les divise toutes exactement. Une fin compte qu'elle soit réussi
 finie deux fois dans la journée compte une seule fois. Rien ne compte les minutes, et `DailyStat` n'est pas construit.
 
 > **Question ouverte, pour l'équipe : combien de temps prend une leçon.** L'objectif compte les leçons avec
-> `LESSON_MINUTES = 10`, mais les 432 leçons prêtes sont prévues pour 8 à 37 minutes
+> `LESSON_MINUTES = 10`, mais les leçons prêtes sont prévues pour 8 à 37 minutes
 > (`estimatedMinutes`, médiane 18), donc les six leçons de l'objectif de 60 minutes peuvent prendre bien plus
 > d'une heure. Soit l'objectif
 > continue de compter 1, 3 ou 6 leçons et les minutes sont une étiquette approximative, soit le kit d'écriture
@@ -231,7 +231,7 @@ ne régénère rien et ne déplace aucune progression : la même liste de leçon
 plus lentement. Un programme par objectif voudrait dire trois copies de chaque niveau à générer et à relire, et un
 apprenant qui passe de 60 à 10 aurait besoin que ses leçons finies soient reportées sur une autre liste.
 Chaque langue a le même nombre d'entrées de plan par niveau, de 120 en A1 à 320 en C2 :
-3 990 lignes `Lesson` au total, dont **432 sont prêtes, les 24 premières de chaque langue et de chaque niveau**.
+3 990 lignes `Lesson` au total, dont **588 sont prêtes, le début du plan de chaque langue et de chaque niveau** ([content/lessons.md](../content/lessons.md) §2).
 Combien il y en a et comment elles sont réparties par type est dans [content/lessons.md](../content/lessons.md) §0 à §3, comment le
 seed fixe `ready` au §4, et comment elles sont écrites au §7.
 

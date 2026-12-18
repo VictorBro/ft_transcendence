@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-cafe-reviews",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Bewertungen eines Cafés lesen",
+  "objective": {
+    "en": "Read short online reviews of a café, find the praise and the criticism, and decide whether to go there.",
+    "fr": "Lire de courts avis en ligne sur un café, repérer les éloges et les critiques, et décider d’y aller ou non.",
+    "de": "Kurze Bewertungen eines Cafés mit Sternen lesen, Lob und Kritik finden und entscheiden, ob man hingeht."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T10:17:11.457Z",
+    "inputHashes": {
+      "outline": "34d439b3ea3a58a855d3e43bf45b5c4e9e68212eafeccfa8b1ff92d5672263f2",
+      "brief": "1b40b9744166fc07b1926fcc71e9b20bfe738e81edc5cf6e3bf4631483cccbc4"
+    }
+  },
+  "kind": "reading",
+  "theme": "food_and_drink",
+  "genre": "review",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Café Lindenblüte – Bewertungen",
+      "meta": ["Leipzig, Karl-Heine-Straße 12", "Durchschnitt: 4 von 5 Sternen", "Di–So 9–18 Uhr"],
+      "paragraphs": [
+        "★★★★★ Marie\nDer Kuchen ist super lecker! Die Kellnerin ist sehr freundlich. Ich empfehle den Apfelkuchen mit Sahne.",
+        "★★★★ Tom\nDer Kaffee schmeckt gut, aber der Service ist langsam. Ich warte 20 Minuten auf mein Frühstück. Das Café ist aber schön ruhig.",
+        "★★★ Eva\nDer Käsekuchen ist lecker, aber leider etwas teuer: Ein Stück kostet 4,80 €. Der Kaffee kostet 3,50 €. Das ist für mich zu viel.",
+        "★★★★ Karim\nMeine Freundin und ich sind oft hier. Die Torten sind frisch und der Preis ist okay. Am Wochenende ist es sehr voll."
+      ],
+      "highlights": [
+        { "keywordId": "service", "text": "Service" },
+        { "keywordId": "langsam", "text": "langsam" },
+        { "keywordId": "teuer", "text": "teuer" },
+        { "keywordId": "empfehlen", "text": "empfehle" },
+        { "keywordId": "freundlich", "text": "freundlich" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Café Mohnblume",
+      "meta": ["Dresden, Hauptstraße 5", "Durchschnitt: 3,5 von 5 Sternen"],
+      "paragraphs": [
+        "★★★★★ Jan\nDas Frühstück ist gut und nicht teuer: Brötchen, Ei und Kaffee kosten nur 6 €. Die Bedienung ist schnell und freundlich.",
+        "★★ Lisa\nLeider ist das Café sehr klein und voll. Wir warten 15 Minuten auf einen Tisch. Der Kaffee ist dann gut, aber der Kuchen ist trocken."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["service", "langsam", "teuer", "empfehlen", "freundlich"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["service", "langsam", "teuer", "empfehlen", "freundlich"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 90,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 70
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Warum liest man diese Bewertungen?",
+              "options": [
+                { "optionId": "o1", "text": "Man möchte einen Tisch reservieren." },
+                { "optionId": "o2", "text": "Man sucht ein Rezept für Apfelkuchen." },
+                { "optionId": "o3", "text": "Man will wissen, ob das Café gut ist." },
+                { "optionId": "o4", "text": "Man sucht einen Job im Café." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Reviews tell other people what the guests liked and what they did not, so that readers can decide whether to go.",
+                "fr": "Les avis disent aux autres ce que les clients ont aimé ou non, pour que les lecteurs décident d’y aller ou pas.",
+                "de": "Bewertungen sagen anderen, was den Gästen gefallen hat und was nicht. So können sie entscheiden, ob sie hingehen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-cake",
+              "question": "Was empfiehlt Marie?",
+              "options": [
+                { "optionId": "o1", "text": "Den Käsekuchen" },
+                { "optionId": "o2", "text": "Den Kaffee mit Milch" },
+                { "optionId": "o3", "text": "Den Apfelkuchen mit Sahne" },
+                { "optionId": "o4", "text": "Das Frühstück" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Marie writes: Ich empfehle den Apfelkuchen mit Sahne. The Käsekuchen is Eva’s cake.",
+                "fr": "Marie écrit : Ich empfehle den Apfelkuchen mit Sahne. Le Käsekuchen est le gâteau d’Eva.",
+                "de": "Marie schreibt: Ich empfehle den Apfelkuchen mit Sahne. Der Käsekuchen ist Evas Kuchen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-service",
+              "question": "Was ist für Tom ein Problem?",
+              "options": [
+                { "optionId": "o1", "text": "Der Kaffee schmeckt nicht." },
+                { "optionId": "o2", "text": "Das Café ist zu laut." },
+                { "optionId": "o3", "text": "Er wartet lange auf sein Frühstück." },
+                { "optionId": "o4", "text": "Der Kuchen ist zu teuer." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Tom writes: Ich warte 20 Minuten auf mein Frühstück. He likes the coffee, and for him the café is quiet.",
+                "fr": "Tom écrit : Ich warte 20 Minuten auf mein Frühstück. Il aime le café (la boisson), et pour lui l’endroit est calme.",
+                "de": "Tom schreibt: Ich warte 20 Minuten auf mein Frühstück. Der Kaffee schmeckt ihm gut, und das Café ist für ihn ruhig."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-price",
+              "question": "Wer findet das Café etwas teuer?",
+              "options": [
+                { "optionId": "o1", "text": "Marie" },
+                { "optionId": "o2", "text": "Tom" },
+                { "optionId": "o3", "text": "Karim" },
+                { "optionId": "o4", "text": "Eva" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Eva writes: lecker, aber leider etwas teuer. Karim thinks the price is fine (der Preis ist okay).",
+                "fr": "Eva écrit : lecker, aber leider etwas teuer. Karim trouve le prix correct (der Preis ist okay).",
+                "de": "Eva schreibt: lecker, aber leider etwas teuer. Karim findet den Preis in Ordnung (der Preis ist okay)."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-weekend",
+              "statement": "Am Wochenende ist das Café leer.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Karim writes Am Wochenende ist es sehr voll, so the café is very full.",
+                "fr": "Faux : Karim écrit Am Wochenende ist es sehr voll, donc il y a beaucoup de monde.",
+                "de": "Falsch: Karim schreibt Am Wochenende ist es sehr voll, das Café ist also sehr voll."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Eva findet das Café etwas teuer." },
+                { "pieceId": "p1", "text": "Marie findet den Kuchen super." },
+                { "pieceId": "p4", "text": "Karim sagt: Am Wochenende ist es voll." },
+                { "pieceId": "p2", "text": "Tom wartet lange auf sein Frühstück." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "The reviews come in this order: Marie (the cake), Tom (the waiting), Eva (the price), Karim (the weekend).",
+                "fr": "Les avis se suivent dans cet ordre : Marie (le gâteau), Tom (l’attente), Eva (le prix), Karim (le week-end).",
+                "de": "Die Bewertungen stehen in dieser Reihenfolge: Marie (der Kuchen), Tom (das Warten), Eva (der Preis), Karim (das Wochenende)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 138,
+          "timeLimitS": 210,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-price",
+              "question": "Was kostet das Frühstück bei Jan?",
+              "options": [
+                { "optionId": "o1", "text": "3,50 €" },
+                { "optionId": "o2", "text": "6 €" },
+                { "optionId": "o3", "text": "4,80 €" },
+                { "optionId": "o4", "text": "10 €" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Jan writes: Brötchen, Ei und Kaffee kosten nur 6 €.",
+                "fr": "Jan écrit : Brötchen, Ei und Kaffee kosten nur 6 €.",
+                "de": "Jan schreibt: Brötchen, Ei und Kaffee kosten nur 6 €."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-service",
+              "statement": "Jan findet die Bedienung langsam.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Jan writes Die Bedienung ist schnell und freundlich.",
+                "fr": "Faux : Jan écrit Die Bedienung ist schnell und freundlich.",
+                "de": "Falsch: Jan schreibt Die Bedienung ist schnell und freundlich."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-lisa",
+              "question": "Was findet Lisa nicht gut?",
+              "options": [
+                { "optionId": "o1", "text": "Der Kaffee schmeckt nicht." },
+                { "optionId": "o2", "text": "Die Kellner sind unfreundlich." },
+                { "optionId": "o3", "text": "Der Kuchen ist trocken." },
+                { "optionId": "o4", "text": "Das Frühstück kostet zu viel." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Lisa writes: der Kuchen ist trocken. She does not complain about the coffee, the staff or the price.",
+                "fr": "Lisa écrit : der Kuchen ist trocken. Elle ne se plaint ni du café (la boisson), ni du personnel, ni du prix.",
+                "de": "Lisa schreibt: der Kuchen ist trocken. Über den Kaffee, das Personal oder den Preis beschwert sie sich nicht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-wait",
+              "question": "Wie lange wartet Lisa auf einen Tisch?",
+              "options": [
+                { "optionId": "o1", "text": "20 Minuten" },
+                { "optionId": "o2", "text": "5 Minuten" },
+                { "optionId": "o3", "text": "eine halbe Stunde" },
+                { "optionId": "o4", "text": "15 Minuten" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Lisa writes: Wir warten 15 Minuten auf einen Tisch. 20 minutes is Tom’s wait in the other reviews.",
+                "fr": "Lisa écrit : Wir warten 15 Minuten auf einen Tisch. 20 minutes, c’est l’attente de Tom dans les autres avis.",
+                "de": "Lisa schreibt: Wir warten 15 Minuten auf einen Tisch. 20 Minuten wartet Tom in den anderen Bewertungen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-coffee",
+              "statement": "Lisa findet den Kaffee gut.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Lisa writes Der Kaffee ist dann gut, aber der Kuchen ist trocken.",
+                "fr": "Vrai : Lisa écrit Der Kaffee ist dann gut, aber der Kuchen ist trocken.",
+                "de": "Richtig: Lisa schreibt Der Kaffee ist dann gut, aber der Kuchen ist trocken."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

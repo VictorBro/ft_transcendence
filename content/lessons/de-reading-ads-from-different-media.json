@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-ads-from-different-media",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Anzeigen aus verschiedenen Medien lesen",
+  "objective": {
+    "en": "Read ads from a newspaper, a notice board and the internet and find the right ad for each person, or recognise that none fits.",
+    "fr": "Lire des annonces de journal, d’affichage et d’internet et trouver l’annonce qui convient à chaque personne, ou voir qu’aucune ne convient.",
+    "de": "Anzeigen aus Zeitung, Aushang und Internet lesen und für jede Person die passende Anzeige finden – oder erkennen, dass keine passt."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T10:27:50.185Z",
+    "inputHashes": {
+      "outline": "d0410ad2e1b07f0a40a271dcf5e68da49e35325d6af2b81e0ac1a957bc08ef40",
+      "brief": "3d719e8bb9b4a8342fbfa7eea43e6df9b6c1db1a47306c51b8b4f8790eb1ff21"
+    }
+  },
+  "kind": "reading",
+  "theme": "services",
+  "genre": "classified_ad",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Kleinanzeigen aus drei Medien",
+      "meta": ["Hilfe im Alltag: Angebote in der Stadt"],
+      "paragraphs": [
+        "Aus der Zeitung: Umzugshilfe\nUmzug? Wir helfen! Zwei Männer mit Transporter tragen Ihre Möbel, auch in den 4. Stock ohne Aufzug. Festpreis: 180 Euro für einen halben Tag. Anfahrt kostenlos. Auch am Wochenende. Tel. 0170 5551234 (Familie Kowalski)",
+        "Aushang im Supermarkt: Nachhilfe\nNachhilfe in Mathe und Physik! Ich bin Studentin und unterrichte Schüler der Klassen 7 bis 10. Wir treffen uns nach Vereinbarung bei Ihnen zu Hause oder in der Bibliothek. 18 Euro pro Stunde. Anrufen oder Zettel abreißen: 0176 4442211 (Lena Vogt)",
+        "Aus dem Internet: Reparaturservice\nDie Waschmaschine ist kaputt? Wir reparieren auch Geschirrspüler und Herde, meistens schon am nächsten Tag. Vor der Reparatur schicken wir Ihnen per E-Mail einen Kostenvoranschlag. Das ist kostenlos. Montag bis Freitag, 8 bis 17 Uhr. Elektro Maurer, Tel. 0221 778899",
+        "Aus der Zeitung: Fahrradwerkstatt\nFahrrad kaputt? Reifen, Bremsen, Licht: Wir reparieren alle Fahrräder in unserer Werkstatt in der Bahnhofstraße. Sie bringen das Rad, wir machen es fertig. Nur Dienstag bis Samstag. Radwerkstatt Berger, Tel. 0221 334455"
+      ],
+      "highlights": [
+        { "keywordId": "festpreis", "text": "Festpreis" },
+        { "keywordId": "anfahrt", "text": "Anfahrt" },
+        { "keywordId": "nachhilfe", "text": "Nachhilfe" },
+        { "keywordId": "nach-vereinbarung", "text": "nach Vereinbarung" },
+        { "keywordId": "kostenvoranschlag", "text": "Kostenvoranschlag" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Anzeigen aus der Stadt",
+      "meta": [],
+      "paragraphs": [
+        "Aus dem Internet: Reparaturservice\nIT-Service Lutz repariert Handys und Laptops, auch am Samstag von 9 bis 13 Uhr. Bringen Sie das Gerät in unser Geschäft in der Mühlenstraße. Die Reparatur dauert meistens zwei Tage.",
+        "Aushang an der Universität: Nachhilfe\nNachhilfe in Englisch und Französisch! Ich bin Lehrerin und bereite auch auf Prüfungen vor. Termine abends und samstags. 25 Euro pro Stunde. Bitte nur per E-Mail melden: ruth.roth@mailbox.example",
+        "Aus der Zeitung: Umzugshilfe\nStudenten helfen beim Umzug! Wir tragen Kisten und Möbel, haben aber kein Auto und keinen Transporter. Preis nach Vereinbarung. Tel. 0151 2223344"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "nachhilfe",
+                "kostenvoranschlag",
+                "nach-vereinbarung",
+                "festpreis",
+                "anfahrt"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "nachhilfe",
+                "kostenvoranschlag",
+                "nach-vereinbarung",
+                "festpreis",
+                "anfahrt"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 115,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 95
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "Was für ein Text ist das?",
+              "options": [
+                { "optionId": "o1", "text": "Ein Brief an eine Zeitung" },
+                { "optionId": "o2", "text": "Mehrere Kleinanzeigen aus verschiedenen Medien" },
+                { "optionId": "o3", "text": "Ein Zeitungsartikel über Handwerker" },
+                { "optionId": "o4", "text": "Eine E-Mail von einer Studentin" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The text has several short ads (Umzugshilfe, Nachhilfe, Reparaturservice…) from the newspaper, a notice board and the internet.",
+                "fr": "Le texte contient plusieurs petites annonces (Umzugshilfe, Nachhilfe, Reparaturservice…) du journal, d’un affichage et d’internet.",
+                "de": "Der Text besteht aus mehreren kurzen Anzeigen (Umzugshilfe, Nachhilfe, Reparaturservice …) aus Zeitung, Aushang und Internet."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-umzug",
+              "question": "Herr Brandt zieht um. Er wohnt im 4. Stock ohne Aufzug und möchte vorher den Preis wissen. Welche Anzeige passt?",
+              "options": [
+                { "optionId": "o1", "text": "Die Anzeige der Radwerkstatt Berger" },
+                { "optionId": "o2", "text": "Die Anzeige von Elektro Maurer" },
+                { "optionId": "o3", "text": "Die Anzeige von Familie Kowalski" },
+                { "optionId": "o4", "text": "Die Anzeige von Lena Vogt" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Familie Kowalski helps with moves, even to the 4th floor without a lift, and names a Festpreis: 180 Euro. The other ads offer repairs or tutoring.",
+                "fr": "La famille Kowalski aide à déménager, même au 4e étage sans ascenseur, et indique un Festpreis : 180 euros. Les autres annonces proposent des réparations ou des cours.",
+                "de": "Familie Kowalski hilft beim Umzug, auch in den 4. Stock ohne Aufzug, und nennt einen Festpreis: 180 Euro. Die anderen Anzeigen bieten Reparaturen oder Nachhilfe an."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-nachhilfe",
+              "question": "Frau Schmidts Tochter geht in die 9. Klasse und hat Probleme in Physik. Wo steht die passende Anzeige?",
+              "options": [
+                { "optionId": "o1", "text": "In einer Anzeige im Internet" },
+                { "optionId": "o2", "text": "Auf einem Aushang im Supermarkt" },
+                { "optionId": "o3", "text": "In der Zeitung" },
+                { "optionId": "o4", "text": "Es gibt keine passende Anzeige." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Lena Vogt offers Nachhilfe in maths and physics for classes 7 to 10 on a notice in the supermarket. The newspaper and internet ads are about moving and repairs.",
+                "fr": "Lena Vogt propose de la Nachhilfe en maths et en physique pour les classes 7 à 10 sur un affichage au supermarché. Les annonces du journal et d’internet parlent de déménagement et de réparations.",
+                "de": "Lena Vogt bietet am Aushang im Supermarkt Nachhilfe in Mathe und Physik für die Klassen 7 bis 10 an. Die Anzeigen in Zeitung und Internet betreffen Umzug und Reparaturen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-reparatur",
+              "question": "Frau Aydins Geschirrspüler ist kaputt. Was bekommt sie laut Anzeige von Elektro Maurer vor der Reparatur?",
+              "options": [
+                { "optionId": "o1", "text": "Einen Termin am Samstag" },
+                { "optionId": "o2", "text": "Ein Ersatzgerät für zwei Tage" },
+                { "optionId": "o3", "text": "Eine E-Mail mit dem Preis der Reparatur" },
+                { "optionId": "o4", "text": "Eine Rechnung per Post" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Vor der Reparatur schicken wir Ihnen per E-Mail einen Kostenvoranschlag: the price comes by e-mail before the repair. They work Monday to Friday only.",
+                "fr": "Vor der Reparatur schicken wir Ihnen per E-Mail einen Kostenvoranschlag : le prix arrive par e-mail avant la réparation. Ils travaillent seulement du lundi au vendredi.",
+                "de": "Vor der Reparatur schicken wir Ihnen per E-Mail einen Kostenvoranschlag: Der Preis kommt vor der Reparatur per E-Mail. Sie arbeiten nur von Montag bis Freitag."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-englisch",
+              "statement": "Herr Koç sucht Nachhilfe in Englisch für seinen Sohn. Eine der Anzeigen passt zu ihm.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the only tutoring ad offers maths and physics, not English. No ad fits Herr Koç.",
+                "fr": "Faux : la seule annonce de cours propose les maths et la physique, pas l’anglais. Aucune annonce ne convient à Herr Koç.",
+                "de": "Falsch: Die einzige Nachhilfe-Anzeige gilt für Mathe und Physik, nicht für Englisch. Für Herrn Koç passt keine Anzeige."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the ads in the order they appear in the text.",
+            "fr": "Remets les annonces dans l’ordre du texte.",
+            "de": "Bring die Anzeigen in die Reihenfolge, in der sie im Text stehen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Reparatur für Haushaltsgeräte" },
+                { "pieceId": "p1", "text": "Umzugshilfe mit Transporter" },
+                { "pieceId": "p4", "text": "Fahrräder in der Werkstatt" },
+                { "pieceId": "p2", "text": "Nachhilfe in Mathe und Physik" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "The order in the text: newspaper (moving help), supermarket notice (tutoring), internet (repair service), newspaper (bike workshop).",
+                "fr": "L’ordre du texte : journal (aide au déménagement), affichage au supermarché (cours), internet (dépannage), journal (atelier de vélos).",
+                "de": "So stehen sie im Text: Zeitung (Umzugshilfe), Aushang im Supermarkt (Nachhilfe), Internet (Reparaturservice), Zeitung (Fahrradwerkstatt)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 153,
+          "timeLimitS": 230,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-handy",
+              "question": "Frau Lorenz’ Handy ist kaputt. Sie arbeitet die ganze Woche und hat nur am Samstagvormittag Zeit. Welche Anzeige passt?",
+              "options": [
+                { "optionId": "o1", "text": "Die Anzeige der Studenten" },
+                { "optionId": "o2", "text": "Die Anzeige vom IT-Service Lutz" },
+                { "optionId": "o3", "text": "Die Anzeige von Frau Roth" },
+                { "optionId": "o4", "text": "Keine Anzeige passt." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "IT-Service Lutz repairs phones and is open on Saturday from 9 to 13 Uhr. The other ads are about moving and tutoring.",
+                "fr": "IT-Service Lutz répare les téléphones et ouvre le samedi de 9 h à 13 h. Les autres annonces concernent le déménagement et les cours.",
+                "de": "IT-Service Lutz repariert Handys und hat samstags von 9 bis 13 Uhr geöffnet. Die anderen Anzeigen betreffen Umzug und Nachhilfe."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-pruefung",
+              "question": "Jonas schreibt im Juni eine Prüfung in Französisch und möchte abends üben. Welche Anzeige passt?",
+              "options": [
+                { "optionId": "o1", "text": "Die Anzeige von Frau Roth" },
+                { "optionId": "o2", "text": "Die Anzeige vom IT-Service Lutz" },
+                { "optionId": "o3", "text": "Die Anzeige der Studenten" },
+                { "optionId": "o4", "text": "Keine Anzeige passt." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Frau Roth gives tutoring in English and French, prepares for exams and has appointments in the evening.",
+                "fr": "Frau Roth donne des cours d’anglais et de français, prépare aux examens et reçoit le soir.",
+                "de": "Frau Roth gibt Nachhilfe in Englisch und Französisch, bereitet auf Prüfungen vor und hat abends Termine."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-transporter",
+              "question": "Familie Demir zieht um und sucht jemanden mit einem Transporter. Kisten und Möbel tragen kann die Familie selbst. Welche Anzeige passt?",
+              "options": [
+                { "optionId": "o1", "text": "Die Anzeige der Studenten" },
+                { "optionId": "o2", "text": "Die Anzeige vom IT-Service Lutz" },
+                { "optionId": "o3", "text": "Die Anzeige von Frau Roth" },
+                { "optionId": "o4", "text": "Keine Anzeige passt." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The students help carry things, but they have no car and no van. So no ad fits this family.",
+                "fr": "Les étudiants aident à porter, mais ils n’ont ni voiture ni camionnette. Aucune annonce ne convient donc à cette famille.",
+                "de": "Die Studenten helfen beim Tragen, haben aber kein Auto und keinen Transporter. Für diese Familie passt also keine Anzeige."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-preis",
+              "question": "Was kostet eine Stunde Nachhilfe bei Frau Roth?",
+              "options": [
+                { "optionId": "o1", "text": "15 Euro" },
+                { "optionId": "o2", "text": "18 Euro" },
+                { "optionId": "o3", "text": "25 Euro" },
+                { "optionId": "o4", "text": "Der Preis ist nach Vereinbarung." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "25 Euro pro Stunde. Only the students’ ad says the price is nach Vereinbarung.",
+                "fr": "25 Euro pro Stunde. Seule l’annonce des étudiants dit que le prix est nach Vereinbarung.",
+                "de": "25 Euro pro Stunde. Nur bei den Studenten steht der Preis nach Vereinbarung."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-anruf",
+              "statement": "Wer Nachhilfe bei Frau Roth möchte, muss sie anrufen.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Bitte nur per E-Mail melden. There is no phone number in her ad.",
+                "fr": "Faux : Bitte nur per E-Mail melden. Son annonce ne contient pas de numéro de téléphone.",
+                "de": "Falsch: Bitte nur per E-Mail melden. In ihrer Anzeige steht keine Telefonnummer."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

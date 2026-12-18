@@ -1,0 +1,1373 @@
+{
+  "schemaVersion": 2,
+  "id": "de-asking-questions-at-a-flat-viewing",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Bei einer Wohnungsbesichtigung nachfragen",
+  "objective": {
+    "en": "Ask about the rent, the service charges and the move-in date at a flat viewing, and say that you want the flat.",
+    "fr": "Lors d’une visite d’appartement, demander le loyer, les charges et la date d’emménagement, et dire que tu veux l’appartement.",
+    "de": "Bei einer Wohnungsbesichtigung nach Miete, Nebenkosten und Einzug fragen und sagen, dass du die Wohnung nehmen möchtest."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T10:22:18.322Z",
+    "inputHashes": {
+      "outline": "96fb964ffe10e358b5506c717d1518c5f9e7e9685b485c892c8b52d5fd484428",
+      "brief": "827182ff29d91c66f85037a2efb449f615090314a40b9742d529130e8cdeef24"
+    }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["miete", "kaution", "mietvertrag", "schlafzimmer"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "ist-frei",
+                "wie-hoch-miete",
+                "wie-hoch-nebenkosten",
+                "ab-wann",
+                "gern-nehmen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "vermieter",
+                  "text": "Guten Tag, Frau Weber. Heute kommen viele Leute zur Besichtigung.",
+                  "translation": {
+                    "en": "Hello, Ms Weber. Lots of people are coming to the viewing today.",
+                    "fr": "Bonjour, madame Weber. Beaucoup de gens viennent à la visite aujourd’hui."
+                  },
+                  "note": {
+                    "en": "The landlord uses Sie with Ms Weber. Many people come, so she asks first.",
+                    "fr": "Le propriétaire dit Sie à Mme Weber. Beaucoup de gens viennent, donc elle pose d’abord sa question.",
+                    "de": "Der Vermieter sagt Sie zu Frau Weber. Es kommen viele Leute, darum fragt sie zuerst nach."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "interessentin",
+                  "text": "Guten Tag. Ist die Wohnung noch frei?",
+                  "translation": {
+                    "en": "Hello. Is the flat still available?",
+                    "fr": "Bonjour. L’appartement est-il encore libre ?"
+                  },
+                  "note": {
+                    "en": "A yes/no question: the verb ist comes first.",
+                    "fr": "Une question fermée : le verbe ist vient en premier.",
+                    "de": "Eine Ja-Nein-Frage: Das Verb ist steht am Anfang."
+                  },
+                  "expressionIds": ["ist-frei"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "vermieter",
+                  "text": "Ja, sie ist noch frei. Das Wohnzimmer ist hell, und das Schlafzimmer ist groß.",
+                  "translation": {
+                    "en": "Yes, it is still available. The living room is bright, and the bedroom is big.",
+                    "fr": "Oui, il est encore libre. Le salon est lumineux, et la chambre est grande."
+                  },
+                  "note": {
+                    "en": "Sie here means the flat: die Wohnung is feminine.",
+                    "fr": "Ici, sie désigne l’appartement : die Wohnung est féminin.",
+                    "de": "Sie bedeutet hier die Wohnung: Das Wort ist feminin."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "interessentin",
+                  "text": "Sehr schön. Wie hoch ist die Miete?",
+                  "translation": {
+                    "en": "Very nice. How much is the rent?",
+                    "fr": "Très bien. À combien s’élève le loyer ?"
+                  },
+                  "note": {
+                    "en": "Wie hoch ist … asks for an amount of money.",
+                    "fr": "Wie hoch ist … sert à demander un montant d’argent.",
+                    "de": "Wie hoch ist … fragt nach einem Geldbetrag."
+                  },
+                  "expressionIds": ["wie-hoch-miete"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "vermieter",
+                  "text": "Die Miete ist 780 Euro im Monat.",
+                  "translation": {
+                    "en": "The rent is 780 euros a month.",
+                    "fr": "Le loyer est de 780 euros par mois."
+                  },
+                  "note": {
+                    "en": "The landlord answers with the same words: Die Miete ist …",
+                    "fr": "Le propriétaire répond avec les mêmes mots : Die Miete ist …",
+                    "de": "Der Vermieter antwortet mit denselben Wörtern: Die Miete ist …"
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "interessentin",
+                  "text": "Und wie hoch sind die Nebenkosten?",
+                  "translation": {
+                    "en": "And how much are the service charges?",
+                    "fr": "Et à combien s’élèvent les charges ?"
+                  },
+                  "note": {
+                    "en": "Nebenkosten is plural, so the verb is sind, not ist.",
+                    "fr": "Nebenkosten est au pluriel, donc le verbe est sind, pas ist.",
+                    "de": "Nebenkosten ist Plural, deshalb steht sind und nicht ist."
+                  },
+                  "expressionIds": ["wie-hoch-nebenkosten"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "vermieter",
+                  "text": "Die Nebenkosten sind 150 Euro im Monat. Heizung und Wasser sind dabei.",
+                  "translation": {
+                    "en": "The service charges are 150 euros a month. Heating and water are included.",
+                    "fr": "Les charges sont de 150 euros par mois. Le chauffage et l’eau sont compris."
+                  },
+                  "note": {
+                    "en": "Dabei sein here means that something is included in the price.",
+                    "fr": "Dabei sein signifie ici que quelque chose est compris dans le prix.",
+                    "de": "Dabei sein bedeutet hier, dass etwas im Preis enthalten ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "interessentin",
+                  "text": "Gut. Ab wann kann man einziehen?",
+                  "translation": {
+                    "en": "Good. From when can you move in?",
+                    "fr": "Bien. À partir de quand peut-on emménager ?"
+                  },
+                  "note": {
+                    "en": "Ab wann asks for the earliest date. Einziehen goes at the end of the question.",
+                    "fr": "Ab wann demande la première date possible. Einziehen est à la fin de la question.",
+                    "de": "Ab wann fragt nach dem frühesten Datum. Einziehen steht am Ende der Frage."
+                  },
+                  "expressionIds": ["ab-wann"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "vermieter",
+                  "text": "Ab dem ersten Februar. Dann ist alles fertig.",
+                  "translation": {
+                    "en": "From the first of February. Then everything is ready.",
+                    "fr": "À partir du premier février. Alors tout sera prêt."
+                  },
+                  "note": {
+                    "en": "Dates use ordinal numbers: der erste Februar, ab dem ersten Februar.",
+                    "fr": "Les dates utilisent des nombres ordinaux : der erste Februar, ab dem ersten Februar.",
+                    "de": "Datumsangaben haben Ordnungszahlen: der erste Februar, ab dem ersten Februar."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "interessentin",
+                  "text": "Das passt gut. Ich möchte die Wohnung gern nehmen.",
+                  "translation": {
+                    "en": "That suits me well. I’d like to take the flat.",
+                    "fr": "Ça me convient bien. J’aimerais bien prendre l’appartement."
+                  },
+                  "note": {
+                    "en": "With this sentence she decides to rent the flat.",
+                    "fr": "Avec cette phrase, elle décide de louer l’appartement.",
+                    "de": "Mit diesem Satz entscheidet sie sich für die Wohnung."
+                  },
+                  "expressionIds": ["gern-nehmen"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "vermieter",
+                  "text": "Wunderbar! Ich schicke Ihnen morgen den Mietvertrag. Die Kaution beträgt zwei Monatsmieten.",
+                  "translation": {
+                    "en": "Wonderful! I’ll send you the tenancy agreement tomorrow. The deposit is two months’ rent.",
+                    "fr": "Parfait ! Je vous envoie demain le contrat de location. La caution est de deux mois de loyer."
+                  },
+                  "note": {
+                    "en": "The deposit is paid before moving in; Monatsmiete means one month’s rent.",
+                    "fr": "La caution se paie avant l’emménagement ; Monatsmiete veut dire le loyer d’un mois.",
+                    "de": "Die Kaution zahlt man vor dem Einzug; Monatsmiete ist die Miete für einen Monat."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "interessentin",
+                  "text": "Vielen Dank. Bis bald!",
+                  "translation": {
+                    "en": "Thank you very much. See you soon!",
+                    "fr": "Merci beaucoup. À bientôt !"
+                  },
+                  "note": {
+                    "en": "A friendly end to the conversation.",
+                    "fr": "Une fin aimable de la conversation.",
+                    "de": "Ein freundlicher Abschluss des Gesprächs."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "ist-frei",
+                  "answerExplanation": {
+                    "en": "Asks whether the flat is still available (frei = not yet rented).",
+                    "fr": "Pour demander si l’appartement est encore disponible (frei = pas encore loué).",
+                    "de": "Fragt, ob die Wohnung noch zu haben ist (frei = noch nicht vermietet)."
+                  }
+                },
+                {
+                  "id": "wie-hoch-miete",
+                  "answerExplanation": {
+                    "en": "Asks for the amount of the rent. Miete is singular, so the verb is ist.",
+                    "fr": "Pour demander le montant du loyer. Miete est au singulier, donc le verbe est ist.",
+                    "de": "Fragt nach dem Betrag der Miete. Miete ist Singular, deshalb steht ist."
+                  }
+                },
+                {
+                  "id": "wie-hoch-nebenkosten",
+                  "answerExplanation": {
+                    "en": "Asks about the extra costs. Nebenkosten is plural, so the verb is sind.",
+                    "fr": "Pour demander les frais en plus du loyer. Nebenkosten est au pluriel, donc le verbe est sind.",
+                    "de": "Fragt nach den Zusatzkosten. Nebenkosten ist Plural, deshalb steht sind."
+                  }
+                },
+                {
+                  "id": "ab-wann",
+                  "answerExplanation": {
+                    "en": "Asks from which date you can move in.",
+                    "fr": "Pour demander à partir de quelle date on peut emménager.",
+                    "de": "Fragt, ab welchem Datum man einziehen kann."
+                  }
+                },
+                {
+                  "id": "gern-nehmen",
+                  "answerExplanation": {
+                    "en": "Tells the landlord that you want to rent the flat.",
+                    "fr": "Pour dire au propriétaire que tu veux louer l’appartement.",
+                    "de": "Sagt dem Vermieter, dass du die Wohnung mieten willst."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "miete",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Miete.",
+                    "fr": "Nom féminin : die Miete.",
+                    "de": "Feminines Nomen: die Miete."
+                  }
+                },
+                {
+                  "id": "kaution",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Kaution.",
+                    "fr": "Nom féminin : die Kaution.",
+                    "de": "Feminines Nomen: die Kaution."
+                  }
+                },
+                {
+                  "id": "mietvertrag",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Mietvertrag.",
+                    "fr": "Nom masculin : der Mietvertrag.",
+                    "de": "Maskulines Nomen: der Mietvertrag."
+                  }
+                },
+                {
+                  "id": "schlafzimmer",
+                  "answerExplanation": {
+                    "en": "Neuter noun: das Schlafzimmer.",
+                    "fr": "Nom neutre : das Schlafzimmer.",
+                    "de": "Neutrales Nomen: das Schlafzimmer."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["miete", "kaution", "mietvertrag", "schlafzimmer"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "ist-frei",
+              "context": { "roleId": "vermieter", "text": "Müller, guten Tag." },
+              "roleId": "interessentin",
+              "before": "Guten Tag, Herr Müller. Ich rufe wegen der Anzeige an.",
+              "after": "Dann möchte ich sie gern ansehen.",
+              "choiceExpressionIds": ["ist-frei", "wie-hoch-miete", "ab-wann", "gern-nehmen"],
+              "answerExplanation": {
+                "en": "She first asks whether the flat is available; only then does Dann … make sense.",
+                "fr": "Elle demande d’abord si l’appartement est disponible ; ensuite seulement, Dann … a du sens.",
+                "de": "Sie fragt zuerst, ob die Wohnung frei ist; erst dann ergibt Dann … Sinn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "wie-hoch-miete",
+              "context": {
+                "roleId": "vermieter",
+                "text": "Die Wohnung ist noch frei, Sie können ab dem ersten Februar einziehen, und die Nebenkosten sind 150 Euro im Monat."
+              },
+              "roleId": "interessentin",
+              "before": "Gut.",
+              "after": "",
+              "choiceExpressionIds": [
+                "wie-hoch-miete",
+                "ist-frei",
+                "wie-hoch-nebenkosten",
+                "ab-wann"
+              ],
+              "answerExplanation": {
+                "en": "The landlord has already given the other information; only the rent is missing.",
+                "fr": "Le propriétaire a déjà donné les autres informations ; il ne manque que le loyer.",
+                "de": "Der Vermieter hat die anderen Angaben schon gemacht; nur die Miete fehlt noch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "wie-hoch-nebenkosten",
+              "context": {
+                "roleId": "vermieter",
+                "text": "Die Wohnung ist noch frei, die Miete ist 720 Euro, und Sie können ab dem ersten März einziehen. Heizung und Wasser kosten extra."
+              },
+              "roleId": "interessentin",
+              "before": "Verstehe.",
+              "after": "",
+              "choiceExpressionIds": [
+                "wie-hoch-nebenkosten",
+                "ist-frei",
+                "wie-hoch-miete",
+                "ab-wann"
+              ],
+              "answerExplanation": {
+                "en": "Availability, rent and move-in date are known; the extra costs are still open.",
+                "fr": "La disponibilité, le loyer et la date d’emménagement sont connus ; il reste les charges.",
+                "de": "Verfügbarkeit, Miete und Einzugstermin sind bekannt; die Nebenkosten fehlen noch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "ab-wann",
+              "context": {
+                "roleId": "vermieter",
+                "text": "Die Wohnung ist noch frei. Die Miete ist 690 Euro, und die Nebenkosten sind 130 Euro."
+              },
+              "roleId": "interessentin",
+              "before": "Danke.",
+              "after": "",
+              "choiceExpressionIds": [
+                "ab-wann",
+                "ist-frei",
+                "wie-hoch-miete",
+                "wie-hoch-nebenkosten"
+              ],
+              "answerExplanation": {
+                "en": "She already knows that the flat is free and what it costs; the move-in date is missing.",
+                "fr": "Elle sait déjà que l’appartement est libre et combien il coûte ; il manque la date d’emménagement.",
+                "de": "Sie weiß schon, dass die Wohnung frei ist und was sie kostet; der Einzugstermin fehlt noch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "gern-nehmen",
+              "context": {
+                "roleId": "vermieter",
+                "text": "Die Miete ist 750 Euro, die Nebenkosten sind 140 Euro, und Sie können ab dem ersten Mai einziehen. Passt das für Sie?"
+              },
+              "roleId": "interessentin",
+              "before": "Ja, das passt.",
+              "after": "",
+              "choiceExpressionIds": [
+                "gern-nehmen",
+                "wie-hoch-miete",
+                "wie-hoch-nebenkosten",
+                "ab-wann"
+              ],
+              "answerExplanation": {
+                "en": "All the information is given and it suits her, so she says that she wants the flat.",
+                "fr": "Toutes les informations sont données et elles lui conviennent ; elle dit donc qu’elle veut l’appartement.",
+                "de": "Alle Angaben sind da und sie passen ihr, also sagt sie, dass sie die Wohnung nehmen möchte."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "ist-frei",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Entschuldigung," },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "die Wohnung" },
+                { "tokenId": "t4", "text": "noch" },
+                { "tokenId": "t5", "text": "frei" },
+                { "tokenId": "t6", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t2", "t4", "t3", "t5", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "A yes/no question starts with the verb: ist.",
+                "fr": "Une question fermée commence par le verbe : ist.",
+                "de": "Eine Ja-Nein-Frage beginnt mit dem Verb: ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "wie-hoch-miete",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Hallo," },
+                { "tokenId": "t2", "text": "wie" },
+                { "tokenId": "t3", "text": "hoch" },
+                { "tokenId": "t4", "text": "ist" },
+                { "tokenId": "t5", "text": "die Miete" },
+                { "tokenId": "t6", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Question word first, then the verb: wie hoch ist die Miete?",
+                "fr": "Le mot interrogatif d’abord, puis le verbe : wie hoch ist die Miete ?",
+                "de": "Erst das Fragewort, dann das Verb: wie hoch ist die Miete?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "wie-hoch-nebenkosten",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Und" },
+                { "tokenId": "t2", "text": "wie" },
+                { "tokenId": "t3", "text": "hoch" },
+                { "tokenId": "t4", "text": "sind" },
+                { "tokenId": "t5", "text": "die Nebenkosten" },
+                { "tokenId": "t6", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Nebenkosten is plural, so the verb is sind.",
+                "fr": "Nebenkosten est au pluriel, donc le verbe est sind.",
+                "de": "Nebenkosten ist Plural, deshalb steht sind."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "ab-wann",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Noch eine Frage:" },
+                { "tokenId": "t2", "text": "ab wann" },
+                { "tokenId": "t3", "text": "kann" },
+                { "tokenId": "t4", "text": "man" },
+                { "tokenId": "t5", "text": "einziehen" },
+                { "tokenId": "t6", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After ab wann the verb comes second; einziehen goes to the end.",
+                "fr": "Après ab wann, le verbe est en deuxième position ; einziehen va à la fin.",
+                "de": "Nach ab wann steht das Verb an zweiter Stelle; einziehen steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "gern-nehmen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Danke," },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "möchte" },
+                { "tokenId": "t4", "text": "die Wohnung" },
+                { "tokenId": "t5", "text": "gern" },
+                { "tokenId": "t6", "text": "nehmen" },
+                { "tokenId": "t7", "text": "." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t1", "t2", "t3", "t5", "t4", "t6", "t7"],
+                ["t1", "t4", "t3", "t2", "t5", "t6", "t7"],
+                ["t1", "t5", "t3", "t2", "t4", "t6", "t7"]
+              ],
+              "answerExplanation": {
+                "en": "Möchte is the second word of the clause; nehmen goes to the end.",
+                "fr": "Möchte est le deuxième élément de la phrase ; nehmen va à la fin.",
+                "de": "Möchte steht an zweiter Stelle im Satz; nehmen steht am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "ist-frei",
+              "context": {
+                "roleId": "vermieter",
+                "text": "Müller, guten Tag. Was kann ich für Sie tun?"
+              },
+              "roleId": "interessentin",
+              "options": [
+                { "optionId": "o1", "text": "Guten Tag. Ist die Wohnung noch frei?" },
+                { "optionId": "o2", "text": "Danke, die Wohnung ist sehr schön." },
+                { "optionId": "o3", "text": "Die Miete ist 780 Euro im Monat." },
+                { "optionId": "o4", "text": "Ich unterschreibe den Mietvertrag morgen." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The landlord asks what she wants; she asks whether the flat is still available.",
+                "fr": "Le propriétaire demande ce qu’elle veut ; elle demande si l’appartement est encore disponible.",
+                "de": "Der Vermieter fragt, was sie möchte; sie fragt, ob die Wohnung noch frei ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "wie-hoch-miete",
+              "context": {
+                "roleId": "vermieter",
+                "text": "Die Wohnung hat zwei Zimmer, eine Küche und ein Bad."
+              },
+              "roleId": "interessentin",
+              "options": [
+                { "optionId": "o1", "text": "Sehr schön. Wie hoch ist die Miete?" },
+                { "optionId": "o2", "text": "Die Miete ist 780 Euro im Monat." },
+                { "optionId": "o3", "text": "Guten Tag, hier ist Frau Weber." },
+                { "optionId": "o4", "text": "Kommen Sie bitte herein!" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "After the description she asks about the rent. The other replies do not fit what she says or knows.",
+                "fr": "Après la description, elle demande le loyer. Les autres réponses ne conviennent pas à ce qu’elle dit ou sait.",
+                "de": "Nach der Beschreibung fragt sie nach der Miete. Die anderen Antworten passen nicht zu dem, was sie sagt oder weiß."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "wie-hoch-nebenkosten",
+              "context": { "roleId": "vermieter", "text": "Die Miete ist 780 Euro im Monat." },
+              "roleId": "interessentin",
+              "options": [
+                { "optionId": "o1", "text": "Danke. Und wie hoch sind die Nebenkosten?" },
+                { "optionId": "o2", "text": "Danke. Die Nebenkosten sind 150 Euro." },
+                { "optionId": "o3", "text": "Gern, kommen Sie herein." },
+                { "optionId": "o4", "text": "Guten Tag, hier ist Frau Weber." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She has the rent and now asks about the service charges.",
+                "fr": "Elle connaît le loyer et demande maintenant les charges.",
+                "de": "Sie kennt jetzt die Miete und fragt nun nach den Nebenkosten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "ab-wann",
+              "context": {
+                "roleId": "vermieter",
+                "text": "Die Wohnung ist noch frei. Die Miete ist 650 Euro, und die Nebenkosten sind 120 Euro."
+              },
+              "roleId": "interessentin",
+              "options": [
+                { "optionId": "o1", "text": "Gut. Ab wann kann man einziehen?" },
+                { "optionId": "o2", "text": "Gut. Ist die Wohnung noch frei?" },
+                { "optionId": "o3", "text": "Gut. Wie hoch ist die Miete?" },
+                { "optionId": "o4", "text": "Gut. Wie hoch sind die Nebenkosten?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The landlord has already answered the other three questions; the move-in date is still open.",
+                "fr": "Le propriétaire a déjà répondu aux trois autres questions ; la date d’emménagement reste ouverte.",
+                "de": "Der Vermieter hat die anderen drei Fragen schon beantwortet; der Einzugstermin ist noch offen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "gern-nehmen",
+              "context": { "roleId": "vermieter", "text": "Möchten Sie die Wohnung nehmen?" },
+              "roleId": "interessentin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, ich möchte die Wohnung gern nehmen." },
+                { "optionId": "o2", "text": "Ja, die Wohnung ist noch frei." },
+                { "optionId": "o3", "text": "Nein, danke. Die Nebenkosten sind 150 Euro." },
+                {
+                  "optionId": "o4",
+                  "text": "Hier ist der Mietvertrag. Bitte unterschreiben Sie hier."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The landlord asks whether she wants the flat, and she says yes.",
+                "fr": "Le propriétaire demande si elle veut l’appartement, et elle dit oui.",
+                "de": "Der Vermieter fragt, ob sie die Wohnung möchte, und sie sagt ja."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-miete",
+              "wordId": "miete",
+              "prompt": { "en": "rent (for a flat)", "fr": "le loyer" },
+              "accepted": { "answers": ["die Miete"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Miete.",
+                "fr": "Nom féminin : die Miete.",
+                "de": "Feminines Nomen: die Miete."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-kaution",
+              "wordId": "kaution",
+              "prompt": { "en": "security deposit", "fr": "la caution" },
+              "accepted": { "answers": ["die Kaution"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Kaution.",
+                "fr": "Nom féminin : die Kaution.",
+                "de": "Feminines Nomen: die Kaution."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-mietvertrag",
+              "wordId": "mietvertrag",
+              "prompt": { "en": "tenancy agreement", "fr": "le contrat de location" },
+              "accepted": { "answers": ["der Mietvertrag"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Mietvertrag.",
+                "fr": "Nom masculin : der Mietvertrag.",
+                "de": "Maskulines Nomen: der Mietvertrag."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-schlafzimmer",
+              "wordId": "schlafzimmer",
+              "prompt": { "en": "bedroom", "fr": "la chambre à coucher" },
+              "accepted": { "answers": ["das Schlafzimmer"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Schlafzimmer.",
+                "fr": "Nom neutre : das Schlafzimmer.",
+                "de": "Neutrales Nomen: das Schlafzimmer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "ist-frei",
+              "context": { "roleId": "vermieter", "text": "Hausverwaltung Müller, guten Abend." },
+              "roleId": "interessentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Guten Abend," },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "die Wohnung" },
+                { "tokenId": "t4", "text": "noch" },
+                { "tokenId": "t5", "text": "frei" },
+                { "tokenId": "t6", "text": "?" },
+                { "tokenId": "t7", "text": "sind" }
+              ],
+              "distractorTokenIds": ["t7"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t2", "t4", "t3", "t5", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "A yes/no question starts with the verb. There is one flat, so ist, not sind.",
+                "fr": "Une question fermée commence par le verbe. Il y a un seul appartement, donc ist et non sind.",
+                "de": "Eine Ja-Nein-Frage beginnt mit dem Verb. Es geht um eine Wohnung, also ist und nicht sind."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "wie-hoch-miete",
+              "context": {
+                "roleId": "vermieter",
+                "text": "Die Wohnung hat zwei Zimmer, eine Küche und ein Bad."
+              },
+              "roleId": "interessentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Verstehe." },
+                { "tokenId": "t2", "text": "Und" },
+                { "tokenId": "t3", "text": "wie" },
+                { "tokenId": "t4", "text": "hoch" },
+                { "tokenId": "t5", "text": "ist" },
+                { "tokenId": "t6", "text": "die Miete" },
+                { "tokenId": "t7", "text": "?" },
+                { "tokenId": "t8", "text": "sind" }
+              ],
+              "distractorTokenIds": ["t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Miete is singular, so the verb is ist, not sind.",
+                "fr": "Miete est au singulier, donc le verbe est ist et non sind.",
+                "de": "Miete ist Singular, deshalb steht ist und nicht sind."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "ab-wann",
+              "context": {
+                "roleId": "vermieter",
+                "text": "Die Wohnung ist noch frei, und die Miete ist 650 Euro im Monat."
+              },
+              "roleId": "interessentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Danke." },
+                { "tokenId": "t2", "text": "Und" },
+                { "tokenId": "t3", "text": "ab wann" },
+                { "tokenId": "t4", "text": "kann" },
+                { "tokenId": "t5", "text": "man" },
+                { "tokenId": "t6", "text": "einziehen" },
+                { "tokenId": "t7", "text": "?" },
+                { "tokenId": "t8", "text": "können" }
+              ],
+              "distractorTokenIds": ["t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "With man the verb is kann, not können.",
+                "fr": "Avec man, le verbe est kann et non können.",
+                "de": "Zu man gehört kann, nicht können."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "gern-nehmen",
+              "context": {
+                "roleId": "vermieter",
+                "text": "Das ist die ganze Wohnung. Wie finden Sie sie?"
+              },
+              "roleId": "interessentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sehr gut," },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "möchte" },
+                { "tokenId": "t4", "text": "die Wohnung" },
+                { "tokenId": "t5", "text": "gern" },
+                { "tokenId": "t6", "text": "nehmen" },
+                { "tokenId": "t7", "text": "." },
+                { "tokenId": "t8", "text": "möchten" }
+              ],
+              "distractorTokenIds": ["t8"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t1", "t2", "t3", "t5", "t4", "t6", "t7"],
+                ["t1", "t4", "t3", "t2", "t5", "t6", "t7"],
+                ["t1", "t5", "t3", "t2", "t4", "t6", "t7"]
+              ],
+              "answerExplanation": {
+                "en": "With ich the verb is möchte, not möchten.",
+                "fr": "Avec ich, le verbe est möchte et non möchten.",
+                "de": "Zu ich gehört möchte, nicht möchten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 176,
+          "timeLimitS": 264,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "vermieter",
+                  "before": "Guten Abend. Das ist die Wohnung im zweiten Stock.",
+                  "translation": {
+                    "en": "Good evening. This is the flat on the second floor.",
+                    "fr": "Bonsoir. Voici l’appartement au deuxième étage."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "interessentin",
+                  "before": "Guten Abend. Die Küche ist schön, und das Bad ist neu.",
+                  "translation": {
+                    "en": "Good evening. The kitchen is nice, and the bathroom is new.",
+                    "fr": "Bonsoir. La cuisine est belle, et la salle de bains est neuve."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "vermieter",
+                  "before": "Ja, das Bad ist neu. Haben Sie noch Fragen?",
+                  "translation": {
+                    "en": "Yes, the bathroom is new. Do you have any more questions?",
+                    "fr": "Oui, la salle de bains est neuve. Avez-vous encore des questions ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "interessentin",
+                  "before": "Ja, bitte.",
+                  "translation": {
+                    "en": "Yes, please. How much is the rent?",
+                    "fr": "Oui, s’il vous plaît. À combien s’élève le loyer ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "wie-hoch-miete",
+                    "accepted": {
+                      "answers": [
+                        "Wie hoch ist die Miete",
+                        "Wie hoch ist die Miete?",
+                        "Wie hoch ist die Miete ?"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for the rent: Wie hoch ist die Miete?",
+                      "fr": "Elle demande le loyer : Wie hoch ist die Miete ?",
+                      "de": "Sie fragt nach der Miete: Wie hoch ist die Miete?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "vermieter",
+                  "before": "Die Miete ist 720 Euro im Monat.",
+                  "translation": {
+                    "en": "The rent is 720 euros a month.",
+                    "fr": "Le loyer est de 720 euros par mois."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "interessentin",
+                  "before": "Noch etwas:",
+                  "translation": {
+                    "en": "One more thing: how much are the service charges?",
+                    "fr": "Encore une chose : à combien s’élèvent les charges ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "wie-hoch-nebenkosten",
+                    "accepted": {
+                      "answers": [
+                        "wie hoch sind die Nebenkosten",
+                        "Wie hoch sind die Nebenkosten",
+                        "wie hoch sind die Nebenkosten?",
+                        "wie hoch sind die Nebenkosten ?"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks about the service charges: wie hoch sind die Nebenkosten?",
+                      "fr": "Elle demande les charges : wie hoch sind die Nebenkosten ?",
+                      "de": "Sie fragt nach den Nebenkosten: wie hoch sind die Nebenkosten?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "vermieter",
+                  "before": "Die Nebenkosten sind 140 Euro. Heizung und Wasser sind dabei.",
+                  "translation": {
+                    "en": "The service charges are 140 euros. Heating and water are included.",
+                    "fr": "Les charges sont de 140 euros. Le chauffage et l’eau sont compris."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "interessentin",
+                  "before": "Das ist günstig.",
+                  "translation": {
+                    "en": "That is good value. From when can you move in?",
+                    "fr": "C’est avantageux. À partir de quand peut-on emménager ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "ab-wann",
+                    "accepted": {
+                      "answers": [
+                        "Ab wann kann man einziehen",
+                        "Ab wann kann man einziehen?",
+                        "Ab wann kann man einziehen ?",
+                        "Ab wann kann ich einziehen",
+                        "Ab wann kann ich einziehen?",
+                        "Ab wann kann ich einziehen ?"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for the move-in date: Ab wann kann man einziehen?",
+                      "fr": "Elle demande la date d’emménagement : Ab wann kann man einziehen ?",
+                      "de": "Sie fragt nach dem Einzugstermin: Ab wann kann man einziehen?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "vermieter",
+                  "before": "Ab dem ersten April. Dann ist die Wohnung fertig.",
+                  "translation": {
+                    "en": "From the first of April. Then the flat is ready.",
+                    "fr": "À partir du premier avril. Alors l’appartement est prêt."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "interessentin",
+                  "before": "Die Wohnung ist wirklich schön.",
+                  "translation": {
+                    "en": "The flat is really nice. I’d like to take the flat.",
+                    "fr": "L’appartement est vraiment beau. J’aimerais bien prendre l’appartement."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "gern-nehmen",
+                    "accepted": {
+                      "answers": [
+                        "Ich möchte die Wohnung gern nehmen",
+                        "Ich möchte gern die Wohnung nehmen",
+                        "Ich möchte die Wohnung nehmen",
+                        "Ich möchte die Wohnung gern nehmen.",
+                        "Ich möchte gern die Wohnung nehmen.",
+                        "Ich möchte die Wohnung nehmen."
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She decides: Ich möchte die Wohnung gern nehmen.",
+                      "fr": "Elle se décide : Ich möchte die Wohnung gern nehmen.",
+                      "de": "Sie entscheidet sich: Ich möchte die Wohnung gern nehmen."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "vermieter",
+                  "before": "Wunderbar! Ich schicke Ihnen morgen den Mietvertrag.",
+                  "translation": {
+                    "en": "Wonderful! I’ll send you the tenancy agreement tomorrow.",
+                    "fr": "Parfait ! Je vous envoie demain le contrat de location."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "interessentin",
+                  "before": "Vielen Dank. Auf Wiedersehen!",
+                  "translation": {
+                    "en": "Thank you very much. Goodbye!",
+                    "fr": "Merci beaucoup. Au revoir !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

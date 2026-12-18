@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-regular-noun-plurals",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Le pluriel des noms : -s et -x",
+  "objective": {
+    "en": "Form the plural of nouns with -s and -x (un gâteau, des gâteaux) and hear the plural in the article, because the final s or x is silent.",
+    "fr": "Former le pluriel des noms avec -s et -x (un gâteau, des gâteaux) et entendre le pluriel dans l'article, car le s ou le x final ne se prononce pas.",
+    "de": "Den Plural von Nomen mit -s und -x bilden (un gâteau, des gâteaux) und den Plural am Artikel hören, weil das End-s oder End-x stumm ist."
+  },
+  "estimatedMinutes": 13,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T22:15:58.686Z",
+    "inputHashes": { "outline": "7ec06c9c9d6503a0efcef1e9c87425beb5aa2b4d82e78bb0e7fe958bbaa5f8d5" }
+  },
+  "kind": "grammar",
+  "topic": "nouns_and_determiners",
+  "scopeBoundaries": {
+    "en": "Covers the regular plural with -s, the plural of nouns in -eau with -x, and the silent final s or x. Excludes plurals in -al/-aux, irregular plurals and nouns that do not change.",
+    "fr": "Couvre le pluriel régulier en -s, le pluriel des noms en -eau avec -x, et le s ou le x final muet. Exclut les pluriels en -al/-aux, les pluriels irréguliers et les noms qui ne changent pas.",
+    "de": "Behandelt den regelmäßigen Plural mit -s, den Plural der Nomen auf -eau mit -x und das stumme End-s oder End-x. Ausgeschlossen sind Plurale auf -al/-aux, unregelmäßige Plurale und unveränderliche Nomen."
+  },
+  "prerequisites": [
+    {
+      "en": "The articles le, la, les and un, une, des",
+      "fr": "Les articles le, la, les et un, une, des",
+      "de": "Die Artikel le, la, les und un, une, des"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-plural-s",
+      "summary": {
+        "en": "Most nouns form the plural by adding -s: un livre, des livres.",
+        "fr": "La plupart des noms font leur pluriel en -s : un livre, des livres.",
+        "de": "Die meisten Nomen bilden den Plural mit -s: un livre, des livres."
+      }
+    },
+    {
+      "id": "rule-plural-x",
+      "summary": {
+        "en": "Nouns ending in -eau take -x in the plural: un gâteau, des gâteaux.",
+        "fr": "Les noms en -eau prennent un -x au pluriel : un gâteau, des gâteaux.",
+        "de": "Nomen auf -eau bekommen im Plural ein -x: un gâteau, des gâteaux."
+      }
+    },
+    {
+      "id": "rule-silent-ending",
+      "summary": {
+        "en": "The final -s or -x is not pronounced: the plural is heard in the article (un / des, le / les).",
+        "fr": "Le -s ou le -x final ne se prononce pas : on entend le pluriel dans l'article (un / des, le / les).",
+        "de": "Das End-s oder End-x wird nicht gesprochen: Den Plural hört man am Artikel (un / des, le / les)."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-s",
+      "title": {
+        "en": "Plural with -s: un livre, des livres",
+        "fr": "Le pluriel en -s : un livre, des livres",
+        "de": "Plural mit -s: un livre, des livres"
+      },
+      "ruleIds": ["rule-plural-s", "rule-silent-ending"],
+      "explanationPlan": {
+        "en": "Show that most nouns add -s in the plural. Explain that the final -s is silent, so the plural is heard in the article: un / des, le / les, la / les. Remind the learner to write the -s.",
+        "fr": "Montrer que la plupart des noms ajoutent -s au pluriel. Expliquer que le -s final est muet : on entend le pluriel dans l'article (un / des, le / les, la / les). Rappeler d'écrire le -s.",
+        "de": "Zeigen, dass die meisten Nomen im Plural ein -s bekommen. Erklären, dass das End-s stumm ist und man den Plural am Artikel hört (un / des, le / les, la / les). Ans Schreiben des -s erinnern."
+      },
+      "explanationDurationS": 90,
+      "examples": [
+        {
+          "text": "Le stylo est rouge.",
+          "translation": { "en": "The pen is red.", "de": "Der Stift ist rot." }
+        },
+        {
+          "text": "Les stylos sont rouges.",
+          "translation": { "en": "The pens are red.", "de": "Die Stifte sind rot." }
+        },
+        {
+          "text": "J'ai deux chaises.",
+          "translation": { "en": "I have two chairs.", "de": "Ich habe zwei Stühle." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "You do not hear the -s, so do not forget to write it: deux chaises.",
+          "fr": "On n'entend pas le -s : n'oublie pas de l'écrire, deux chaises.",
+          "de": "Das -s hört man nicht, also vergiss nicht, es zu schreiben: deux chaises."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ea-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-plural-s", "rule-silent-ending"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ea-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-plural-s"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ea-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-plural-s", "rule-silent-ending"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-x",
+      "title": {
+        "en": "Plural with -x: un gâteau, des gâteaux",
+        "fr": "Le pluriel en -x : un gâteau, des gâteaux",
+        "de": "Plural mit -x: un gâteau, des gâteaux"
+      },
+      "ruleIds": ["rule-plural-x", "rule-silent-ending"],
+      "explanationPlan": {
+        "en": "Teach that nouns ending in -eau take -x in the plural: un gâteau, des gâteaux. The -x is silent too, so the learner listens to the article. Contrast with the ordinary -s plural.",
+        "fr": "Enseigner que les noms en -eau prennent un -x au pluriel : un gâteau, des gâteaux. Le -x est muet aussi : on écoute l'article. Comparer avec le pluriel ordinaire en -s.",
+        "de": "Vermitteln, dass Nomen auf -eau im Plural ein -x bekommen: un gâteau, des gâteaux. Auch das -x ist stumm, man achtet auf den Artikel. Mit dem normalen -s-Plural vergleichen."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "Le gâteau est bon.",
+          "translation": { "en": "The cake is good.", "de": "Der Kuchen ist gut." }
+        },
+        {
+          "text": "Les gâteaux sont bons.",
+          "translation": { "en": "The cakes are good.", "de": "Die Kuchen sind gut." }
+        },
+        {
+          "text": "Je regarde les bateaux.",
+          "translation": { "en": "I am looking at the boats.", "de": "Ich schaue die Boote an." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not write -eaus: the plural of gâteau is gâteaux.",
+          "fr": "N'écris pas -eaus : le pluriel de gâteau est gâteaux.",
+          "de": "Schreib nicht -eaus: Der Plural von gâteau ist gâteaux."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "eb-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-plural-x", "rule-silent-ending"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "eb-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-plural-x"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "eb-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-plural-x"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-s",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-plural-s"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      },
+      {
+        "pageId": "exam-x",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-plural-x"],
+        "estimatedDurationS": 45,
+        "timeLimitS": 80
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-plural-s", "rule-plural-x", "rule-silent-ending"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 160
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

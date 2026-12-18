@@ -175,7 +175,7 @@ others; ten divides all of them evenly. A finish counts pass or fail, from any l
 finished twice in a day counts once. Nothing tracks minutes, and `DailyStat` is not built.
 
 > **Open, for the team: how long a lesson takes.** The goal counts lessons at
-> `LESSON_MINUTES = 10`, but the 432 ready lessons are planned at 8 to 37 minutes
+> `LESSON_MINUTES = 10`, but the ready lessons are planned at 8 to 37 minutes
 > (`estimatedMinutes`, median 18), so the six lessons of the 60-minute goal can take well over an
 > hour. Either the
 > goal keeps counting 1, 3 or 6 lessons and the minutes are a rough label, or the authoring kit
@@ -229,7 +229,7 @@ regenerates nothing and moves no progress: the same list of lessons is simply wa
 slower. A syllabus per goal would mean three copies of every level to generate and review, and a
 learner dropping from 60 to 10 would need their finished lessons mapped onto a different list.
 Every language has the same number of outline entries per level, from 120 at A1 to 320 at C2:
-3,990 `Lesson` rows in all, of which **432 are ready, the first 24 of each language and level**.
+3,990 `Lesson` rows in all, of which **588 are ready, the head of each language and level outline** ([content/lessons.md](../content/lessons.md) §2).
 How many there are and how they are split by kind is in [content/lessons.md](../content/lessons.md) §0 to §3, how the
 seed sets `ready` in §4, and how they are written in §7.
 

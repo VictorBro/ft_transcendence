@@ -19,9 +19,9 @@ doit expliquer la boucle des leçons pendant l'évaluation.
 | Terme                              | Ce que c'est                                                                                            | Où ça vit                                                         | Combien aujourd'hui                                                           |
 | ---------------------------------- | ------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------------- |
 | **Entrée de plan** (outline entry) | Le plan d'une leçon : id, type, topic ou theme, titre provisoire, intention                             | `content/outlines/<lang>-<level>.json`, commité                   | 3 990 (1 330 par langue)                                                      |
-| **Leçon écrite** (authored lesson) | Les fichiers de la leçon : un brief, plus un fichier de contenu pour tous les types sauf le vocabulaire | `content/briefs/<id>.json`, `content/lessons/<id>.json`, commités | 432 briefs, 218 fichiers de contenu |
+| **Leçon écrite** (authored lesson) | Les fichiers de la leçon : un brief, plus un fichier de contenu pour tous les types sauf le vocabulaire | `content/briefs/<id>.json`, `content/lessons/<id>.json`, commités | 588 briefs, 297 fichiers de contenu |
 | **Leçon chargée** (seeded lesson)  | Une ligne `Lesson` par entrée de plan, écrite par `db:seed`                                             | Postgres                                                          | 3 990 : chaque entrée, écrite ou non                                          |
-| **Leçon prête** (ready lesson)     | Une leçon chargée dont les fichiers existent et passent `validateLesson` : `Lesson.ready = true`        | Postgres                                                          | 432 : les 24 premières par position de chacune des 18 paires langue et niveau |
+| **Leçon prête** (ready lesson)     | Une leçon chargée dont les fichiers existent et passent `validateLesson` : `Lesson.ready = true`        | Postgres                                                          | 588 : le début de chacun des 18 plans langue et niveau, de 24 à 48 leçons (§2) |
 
 **Tout ce qui est dans `content/` est écrit hors ligne et commité.** Le seed ne fait que le lire.
 Aucune leçon, aucun brief, aucun plan n'est généré à l'exécution, au moment du deploy ou dans
@@ -149,21 +149,28 @@ existe à chaque niveau des plans.
 
 ### Ce qui est prêt aujourd'hui
 
-24 leçons par langue et niveau sont écrites, les 24 premières entrées de chaque plan : 18 × 24 =
-**432 leçons prêtes**. Les leçons prêtes forment toujours le début de leur plan, sans trou (une
-vérification du §8 l'impose), donc « la prochaine leçon à écrire » est toujours la 25e, puis la 26e.
+**588 leçons prêtes** sont écrites. Les leçons prêtes forment toujours le début de leur plan, sans
+trou (une vérification du §8 l'impose), donc « la prochaine leçon à écrire » est toujours celle qui
+suit la dernière position prête :
+
+| Langue | A1 | A2 | B1 | B2 | C1 | C2 |
+| --- | --- | --- | --- | --- | --- | --- |
+| en | 24 | 24 | 24 | 24 | 24 | 24 |
+| fr | 36 | 36 | 36 | 36 | 36 | 48 |
+| de | 36 | 36 | 36 | 36 | 36 | 36 |
 
 | | Vocabulaire | Grammaire | Fonctions | Lecture | Toutes |
 | --- | --- | --- | --- | --- | --- |
-| Prêtes, les 18 niveaux | 214 | 120 | 50 | 48 | 432 |
+| Prêtes, les 18 niveaux | 291 | 164 | 67 | 66 | 588 |
 
 La répartition par niveau suit l'ordre de chaque plan, pas `KIND_COUNTS`. Les 18 niveaux ont des
-leçons de vocabulaire et de grammaire prêtes, 17 ont des fonctions (pas `fr` C2) et 15 ont de la
-lecture (pas `de` A1, `en` A1 ni `fr` C2). Un défi du jour qui demande un type n'est tiré que si le
+leçons de vocabulaire, de grammaire et de fonctions prêtes, et 16 ont de la lecture (pas `en` A1
+ni `fr` C2). Un défi du jour qui demande un type n'est tiré que si le
 niveau a une leçon prête de ce type (#95).
 
 Les positions 1 à 12 viennent de #183, #184 et #185. Les positions 13 à 24 ont été écrites avec
 `lessons:author` sur Opus, avec la version de prompt `author-5`, puis relues comme le décrit le §8.
+Les positions 25 à 36 du français et de l'allemand, et 37 à 48 du français C2, viennent de #257.
 
 **Le français A1** est le niveau de démo et celui où tous les tests e2e font l'onboarding. Ses
 douze premières leçons sont arrivées dans la PR #171 (#84) : dix copiées du prototype de leçon
@@ -303,7 +310,7 @@ pas de migration, et aucune ligne supprimée.
 
 | Qui lit                                                                                                  | Ce qui est utilisé                                                                                                    |
 | -------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| La proposition du jour et la progression du niveau (`plan()`, `levelProgress()` dans `roadmap.rules.ts`) | Seulement les leçons prêtes. Un cours de français A1 a `progress.total` 24, et 20 leçons réussies (80 %) le terminent |
+| La proposition du jour et la progression du niveau (`plan()`, `levelProgress()` dans `roadmap.rules.ts`) | Seulement les leçons prêtes. Un cours de français A1 a `progress.total` 36, et 29 leçons réussies (80 %) le terminent |
 | Les routes de tentative et la discussion (§10, §12)                                                      | Seulement les leçons prêtes : tout le reste donne 404 `lesson.notFound`                                               |
 | La page de toutes les leçons et `GET lessons`                                                            | Toutes les lignes. Une ligne pas prête a le statut `soon` et affiche "Coming soon" (« Bientôt »)                      |
 | Le défi du jour (#95)                                                                                    | Un défi de type seulement si le niveau a une leçon prête de ce type                                                   |
@@ -491,7 +498,7 @@ Les vérifications attrapent les formes, pas les erreurs.
   leçon. Quand un guide aurait pu éviter l'erreur, corrige le guide dans la même PR.
 - **Les corrigés :** les validateurs ne peuvent pas savoir si un apprenant qui répond juste est
   compté juste, et la plupart des remarques des relectures sur les 216 premières leçons étaient
-  justement cela : une deuxième bonne réponse refusée par le corrigé. Les 432 leçons ont été relues
+  justement cela : une deuxième bonne réponse refusée par le corrigé. Les 432 premières leçons ont été relues
   niveau par niveau par des relecteurs (des modèles), qui ont essayé de mettre en défaut chaque item
   noté et vérifié la langue, les traductions, les faits et le niveau. Un éditeur a jugé et corrigé
   chaque remarque, un deuxième relecteur a vérifié chaque modification, et une dernière passe a
