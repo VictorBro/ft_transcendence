@@ -83,7 +83,10 @@ question restocks would spend it. The devcontainer image has the system librarie
 
 - A navigation cancels the prefetches still open. Every engine reports this as a failed request:
   Chromium `net::ERR_ABORTED`, Firefox `NS_BINDING_ABORTED`, WebKit `cancelled` or
-  `Load request cancelled`. The gate ignores these four messages only.
+  `Load request cancelled`. For failed requests, the gate ignores these four messages only.
+- WebKit blocks a prefetch that starts while its page is being left, and reports it as an uncaught
+  error: `Fetch API cannot load … due to access control checks.` The gate ignores it only for a
+  Next.js prefetch (`_rsc` in the URL) of our own site. Any other blocked request still fails the test.
 - Three Firefox warnings are allowed, and only on `/grafana/` pages: they come from Grafana's own
   code, not ours. The same warning on one of our pages still fails the test.
 - `settle()` waits for the page to go quiet. Firefox sometimes never reports `networkidle`, so it
@@ -165,6 +168,7 @@ These ones matter most for this module:
 | [e2e/tests/console.spec.ts](../../e2e/tests/console.spec.ts) | Every route in `e2e/support/routes.ts`, signed out and signed in, and client-side navigation: no console error, no warning, no uncaught exception, no failed request. On all three engines. |
 | [e2e/tests/lesson.spec.ts](../../e2e/tests/lesson.spec.ts) | "plays from the lesson page to the results, which stay" and the other grammar lesson tests; "plays to the results in a browser with no voice" (vocabulary); "plays to the results in a browser with no voice, through Show the text" (functions). On all three engines. |
 | [e2e/tests/layout.spec.ts](../../e2e/tests/layout.spec.ts) | Every page of the route lists, and the placement pages, fit a 360 px wide phone screen, on each engine. |
+| [e2e/tests/console-gate.spec.ts](../../e2e/tests/console-gate.spec.ts) | The console gate itself: a prefetch that starts as its page is left passes on each engine. On WebKit, any other request blocked that way still fails. |
 | [e2e/tests/layout-gate.spec.ts](../../e2e/tests/layout-gate.spec.ts) | The phone-width check itself, on each engine. It sets `isMobile` except on Firefox, and checks WebKit's late viewport update. |
 | [e2e/tests/auth.spec.ts](../../e2e/tests/auth.spec.ts), [e2e/tests/course.spec.ts](../../e2e/tests/course.spec.ts), [e2e/tests/time-zone.spec.ts](../../e2e/tests/time-zone.spec.ts) | They wait for a redirect or a refresh to finish before the next page. Without that wait, Firefox and WebKit report the navigation as aborted or cancelled, which the console gate would catch. |
 | [e2e/tests/signup-budget.spec.ts](../../e2e/tests/signup-budget.spec.ts) | The waiting logic that keeps sign-ups under the rate limit: it waits out a 429 (too many requests) and stops after three. |
