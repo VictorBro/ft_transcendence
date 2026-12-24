@@ -1,0 +1,1580 @@
+{
+  "schemaVersion": 2,
+  "id": "en-rewording-to-remove-ambiguity",
+  "lang": "en",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "By late, we mean after nine: rewording to remove ambiguity",
+  "objective": {
+    "en": "Reword instructions, terms and sensitive messages so that they can be read in one way only.",
+    "fr": "Reformuler des consignes, des conditions et des messages délicats pour qu’ils n’aient qu’une seule lecture possible.",
+    "de": "Anweisungen, Bedingungen und heikle Nachrichten so umformulieren, dass sie nur eine Lesart zulassen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:20:16.617Z",
+    "inputHashes": {
+      "outline": "42f86f423a4ee91a487e04ea5d5ae0fa60b2c97d8bf8d8698c086b093ff10ead",
+      "brief": "0fcb99754fa5f724a05e9743533b61ff1f86bee045bf34a8709a00902b0b28f0"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "could-be-read-as",
+                "clearer-to-say",
+                "avoidance-of-doubt",
+                "applies-only-where",
+                "by-late-we-mean",
+                "up-to-and-including",
+                "whichever-comes-first",
+                "no-way-a-criticism"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "manager",
+                  "text": "Could you look over our hire terms before they go out? Two customers have already misread them.",
+                  "translation": {
+                    "fr": "Pourrais-tu relire nos conditions de location avant leur envoi ? Deux clients les ont déjà mal comprises.",
+                    "de": "Könntest du unsere Mietbedingungen durchsehen, bevor sie rausgehen? Zwei Kunden haben sie schon falsch verstanden."
+                  },
+                  "note": {
+                    "en": "To misread a text is to understand it wrongly.",
+                    "fr": "Misread a text, c’est mal comprendre un texte.",
+                    "de": "Misread a text heißt, einen Text falsch zu verstehen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "editor",
+                  "text": "Of course. Take ‘No music late at night’. This could be read as anything from ten o’clock to three in the morning.",
+                  "translation": {
+                    "fr": "Bien sûr. Prends « Pas de musique tard le soir ». Cela pourrait être compris comme n’importe quelle heure entre 22 heures et 3 heures du matin.",
+                    "de": "Natürlich. Nimm „Keine Musik spät am Abend“. Das könnte man als alles zwischen zehn Uhr abends und drei Uhr morgens verstehen."
+                  },
+                  "note": {
+                    "en": "She criticises the wording, not the person who wrote it.",
+                    "fr": "Elle critique la formulation, pas la personne qui l’a écrite.",
+                    "de": "Sie kritisiert die Formulierung, nicht die Person, die sie geschrieben hat."
+                  },
+                  "expressionIds": ["could-be-read-as"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "manager",
+                  "text": "Fair point. By late, we mean after nine o’clock. Should I just add that?",
+                  "translation": {
+                    "fr": "C’est juste. Par « tard », nous entendons après 21 heures. Est-ce que je l’ajoute, tout simplement ?",
+                    "de": "Stimmt. Mit „spät“ meinen wir nach 21 Uhr. Soll ich das einfach ergänzen?"
+                  },
+                  "note": {
+                    "en": "By + the vague word, we mean + the exact meaning.",
+                    "fr": "By + le mot vague, we mean + le sens exact.",
+                    "de": "By + das vage Wort, we mean + die genaue Bedeutung."
+                  },
+                  "expressionIds": ["by-late-we-mean"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "editor",
+                  "text": "I’d put the time in the rule itself. It would be clearer to say ‘No music after 9 p.m.’",
+                  "translation": {
+                    "fr": "Je mettrais l’heure dans la règle elle-même. Il serait plus clair de dire « Pas de musique après 21 heures ».",
+                    "de": "Ich würde die Uhrzeit in die Regel selbst schreiben. Es wäre klarer zu sagen: „Keine Musik nach 21 Uhr“."
+                  },
+                  "note": {
+                    "en": "An exact figure replaces the vague word altogether.",
+                    "fr": "Un chiffre exact remplace complètement le mot vague.",
+                    "de": "Eine genaue Angabe ersetzt das vage Wort ganz."
+                  },
+                  "expressionIds": ["clearer-to-say"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "manager",
+                  "text": "Done. And the £50 cleaning fee? People think everyone has to pay it.",
+                  "translation": {
+                    "fr": "C’est fait. Et les 50 livres de frais de ménage ? Les gens croient que tout le monde doit les payer.",
+                    "de": "Erledigt. Und die Reinigungsgebühr von 50 Pfund? Die Leute glauben, dass jeder sie zahlen muss."
+                  },
+                  "note": {
+                    "en": "The rule does not say in which cases it applies.",
+                    "fr": "La règle ne dit pas dans quels cas elle s’applique.",
+                    "de": "Die Regel sagt nicht, in welchen Fällen sie gilt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "editor",
+                  "text": "Then add a condition: ‘This applies only where the hall is left dirty.’",
+                  "translation": {
+                    "fr": "Alors ajoute une condition : « Cela ne s’applique que lorsque la salle est laissée sale. »",
+                    "de": "Dann ergänze eine Bedingung: „Dies gilt nur, wenn der Saal schmutzig hinterlassen wird.“"
+                  },
+                  "note": {
+                    "en": "Where means ‘in cases in which’ here.",
+                    "fr": "Ici, where signifie « dans les cas où ».",
+                    "de": "Where bedeutet hier „in Fällen, in denen“."
+                  },
+                  "expressionIds": ["applies-only-where"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "manager",
+                  "text": "Good. Next: ‘You may cancel free of charge until 1 May.’ Someone asked whether the first itself counts.",
+                  "translation": {
+                    "fr": "Bien. Ensuite : « Vous pouvez annuler sans frais jusqu’au 1er mai. » Quelqu’un a demandé si le 1er lui-même compte.",
+                    "de": "Gut. Weiter: „Sie können bis zum 1. Mai kostenlos stornieren.“ Jemand hat gefragt, ob der Erste selbst mitzählt."
+                  },
+                  "note": {
+                    "en": "Until can leave the last day open to argument.",
+                    "fr": "Until peut laisser planer un doute sur le dernier jour.",
+                    "de": "Until kann offenlassen, ob der letzte Tag dazugehört."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "editor",
+                  "text": "That’s the trouble with ‘until’. Write ‘up to and including 1 May’ and the question disappears.",
+                  "translation": {
+                    "fr": "C’est le problème avec « until ». Écris « jusqu’au 1er mai inclus » et la question ne se pose plus.",
+                    "de": "Das ist das Problem mit „until“. Schreib „bis einschließlich 1. Mai“, und die Frage stellt sich nicht mehr."
+                  },
+                  "note": {
+                    "en": "The last day now clearly counts.",
+                    "fr": "Le dernier jour compte désormais clairement.",
+                    "de": "Der letzte Tag zählt jetzt eindeutig mit."
+                  },
+                  "expressionIds": ["up-to-and-including"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "manager",
+                  "text": "We refund deposits when the keys come back or after seven days. It’s whichever comes first, but we never say so.",
+                  "translation": {
+                    "fr": "Nous remboursons les cautions au retour des clés ou après sept jours. C’est selon la première éventualité, mais nous ne le disons jamais.",
+                    "de": "Wir erstatten die Kaution, wenn die Schlüssel zurück sind, oder nach sieben Tagen. Je nachdem, was zuerst eintritt, aber wir sagen es nie."
+                  },
+                  "note": {
+                    "en": "With two limits, say which one counts.",
+                    "fr": "Quand il y a deux limites, dis laquelle compte.",
+                    "de": "Bei zwei Grenzen solltest du sagen, welche zählt."
+                  },
+                  "expressionIds": ["whichever-comes-first"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "editor",
+                  "text": "Then say so. And add a line on parking: ‘For the avoidance of doubt, the hire fee does not cover parking.’",
+                  "translation": {
+                    "fr": "Alors dis-le. Et ajoute une ligne sur le stationnement : « Afin d’éviter toute ambiguïté, le prix de la location ne comprend pas le stationnement. »",
+                    "de": "Dann sag es. Und ergänze eine Zeile zum Parken: „Um Missverständnisse auszuschließen: Die Miete umfasst das Parken nicht.“"
+                  },
+                  "note": {
+                    "en": "This formal phrase suits written terms; it would sound stiff in a chat.",
+                    "fr": "Cette formule convient à des conditions écrites ; elle paraîtrait guindée dans une conversation.",
+                    "de": "Diese förmliche Wendung passt zu schriftlichen Bedingungen; im Gespräch klänge sie steif."
+                  },
+                  "expressionIds": ["avoidance-of-doubt"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "manager",
+                  "text": "Last thing: my email to the volunteers about the missing keys. I’m worried they’ll feel accused.",
+                  "translation": {
+                    "fr": "Dernière chose : mon e-mail aux bénévoles au sujet des clés disparues. J’ai peur qu’ils se sentent accusés.",
+                    "de": "Noch etwas: meine E-Mail an die Freiwilligen wegen der fehlenden Schlüssel. Ich fürchte, sie fühlen sich beschuldigt."
+                  },
+                  "note": {
+                    "en": "A sensitive message can be misread just as a rule can.",
+                    "fr": "Un message délicat peut être mal compris, tout comme une règle.",
+                    "de": "Eine heikle Nachricht kann genauso falsch verstanden werden wie eine Regel."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "editor",
+                  "text": "Open with ‘This is in no way a criticism of the volunteers’, then say exactly what you need.",
+                  "translation": {
+                    "fr": "Commence par « Ce n’est en aucun cas une critique des bénévoles », puis dis exactement ce dont tu as besoin.",
+                    "de": "Beginne mit „Das ist in keiner Weise eine Kritik an den Freiwilligen“ und sag dann genau, was du brauchst."
+                  },
+                  "note": {
+                    "en": "In no way is stronger than not: it firmly rules out the hurtful reading.",
+                    "fr": "In no way est plus fort que not : il écarte fermement la lecture blessante.",
+                    "de": "In no way ist stärker als not: Es schließt die verletzende Lesart klar aus."
+                  },
+                  "expressionIds": ["no-way-a-criticism"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "could-be-read-as",
+                  "answerExplanation": {
+                    "en": "Points out a reading the writer did not intend.",
+                    "fr": "Signale une lecture que l’auteur n’a pas voulue.",
+                    "de": "Weist auf eine Lesart hin, die der Verfasser nicht wollte."
+                  }
+                },
+                {
+                  "id": "clearer-to-say",
+                  "answerExplanation": {
+                    "en": "Introduces a better wording.",
+                    "fr": "Introduit une meilleure formulation.",
+                    "de": "Leitet eine bessere Formulierung ein."
+                  }
+                },
+                {
+                  "id": "avoidance-of-doubt",
+                  "answerExplanation": {
+                    "en": "Formal: introduces a statement that rules out a misreading.",
+                    "fr": "Formel : introduit une phrase qui écarte une mauvaise lecture.",
+                    "de": "Förmlich: leitet eine Aussage ein, die eine Fehldeutung ausschließt."
+                  }
+                },
+                {
+                  "id": "applies-only-where",
+                  "answerExplanation": {
+                    "en": "Limits a rule to certain cases; where means ‘in cases in which’.",
+                    "fr": "Limite une règle à certains cas ; where signifie « dans les cas où ».",
+                    "de": "Beschränkt eine Regel auf bestimmte Fälle; where heißt „in Fällen, in denen“."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "by-late-we-mean",
+                  "answerExplanation": {
+                    "en": "Gives a vague word an exact meaning.",
+                    "fr": "Donne un sens exact à un mot vague.",
+                    "de": "Gibt einem vagen Wort eine genaue Bedeutung."
+                  }
+                },
+                {
+                  "id": "up-to-and-including",
+                  "answerExplanation": {
+                    "en": "The last day or item counts too.",
+                    "fr": "Le dernier jour ou élément compte aussi.",
+                    "de": "Der letzte Tag oder Punkt zählt mit."
+                  }
+                },
+                {
+                  "id": "whichever-comes-first",
+                  "answerExplanation": {
+                    "en": "Of two limits, the earlier one counts.",
+                    "fr": "De deux limites, c’est la première atteinte qui compte.",
+                    "de": "Von zwei Grenzen zählt die zuerst erreichte."
+                  }
+                },
+                {
+                  "id": "no-way-a-criticism",
+                  "answerExplanation": {
+                    "en": "Rules out a hurtful reading of a message.",
+                    "fr": "Écarte une lecture blessante d’un message.",
+                    "de": "Schließt eine verletzende Lesart einer Nachricht aus."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "could-be-read-as",
+              "context": {
+                "roleId": "manager",
+                "text": "The notice says ‘Children must be collected at six.’ What’s wrong with it?"
+              },
+              "roleId": "editor",
+              "before": "",
+              "after": "an order to arrive at six on the dot.",
+              "choiceExpressionIds": [
+                "could-be-read-as",
+                "avoidance-of-doubt",
+                "applies-only-where",
+                "by-late-we-mean"
+              ],
+              "answerExplanation": {
+                "en": "She names an unintended reading; the noun phrase an order follows as.",
+                "fr": "Elle signale une lecture non voulue ; le groupe nominal an order suit as.",
+                "de": "Sie nennt eine ungewollte Lesart; nach as steht die Nominalgruppe an order."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "clearer-to-say",
+              "context": {
+                "roleId": "manager",
+                "text": "‘Bring a small bag’ keeps causing arguments at the door."
+              },
+              "roleId": "editor",
+              "before": "",
+              "after": "‘Bring a bag no larger than 40 × 30 cm’.",
+              "choiceExpressionIds": [
+                "applies-only-where",
+                "clearer-to-say",
+                "up-to-and-including",
+                "by-late-we-mean"
+              ],
+              "answerExplanation": {
+                "en": "She proposes an exact wording in place of the vague word small.",
+                "fr": "Elle propose une formulation exacte à la place du mot vague small.",
+                "de": "Sie schlägt statt des vagen Wortes small eine genaue Formulierung vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "avoidance-of-doubt",
+              "context": {
+                "roleId": "editor",
+                "text": "Some customers think the £80 covers the sound system too."
+              },
+              "roleId": "manager",
+              "before": "Let’s add this:",
+              "after": ", the sound system costs extra.",
+              "choiceExpressionIds": [
+                "could-be-read-as",
+                "no-way-a-criticism",
+                "avoidance-of-doubt",
+                "applies-only-where"
+              ],
+              "answerExplanation": {
+                "en": "A comma and a full statement follow: it rules out the wrong reading.",
+                "fr": "Une virgule et une phrase complète suivent : elle écarte la mauvaise lecture.",
+                "de": "Es folgen ein Komma und eine vollständige Aussage: Sie schließt die falsche Lesart aus."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "applies-only-where",
+              "context": {
+                "roleId": "editor",
+                "text": "Does everybody have to pay the £10 key charge?"
+              },
+              "roleId": "manager",
+              "before": "No.",
+              "after": "the keys come back more than a day late.",
+              "choiceExpressionIds": [
+                "no-way-a-criticism",
+                "could-be-read-as",
+                "up-to-and-including",
+                "applies-only-where"
+              ],
+              "answerExplanation": {
+                "en": "He limits the charge to certain cases; a full clause follows where.",
+                "fr": "Il limite les frais à certains cas ; une proposition complète suit where.",
+                "de": "Er beschränkt die Gebühr auf bestimmte Fälle; nach where steht ein ganzer Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "by-late-we-mean",
+              "context": {
+                "roleId": "editor",
+                "text": "Your notice says ‘No late arrivals’, but what counts as late?"
+              },
+              "roleId": "manager",
+              "before": "",
+              "after": "more than fifteen minutes after the start time.",
+              "choiceExpressionIds": [
+                "by-late-we-mean",
+                "applies-only-where",
+                "no-way-a-criticism",
+                "avoidance-of-doubt"
+              ],
+              "answerExplanation": {
+                "en": "She asks what late means, so he defines the word.",
+                "fr": "Elle demande ce que late veut dire : il définit donc le mot.",
+                "de": "Sie fragt, was late bedeutet, also definiert er das Wort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "up-to-and-including",
+              "context": {
+                "roleId": "editor",
+                "text": "Can people still book on the last day of June?"
+              },
+              "roleId": "manager",
+              "before": "Yes, bookings are open",
+              "after": "30 June.",
+              "choiceExpressionIds": [
+                "whichever-comes-first",
+                "up-to-and-including",
+                "could-be-read-as",
+                "applies-only-where"
+              ],
+              "answerExplanation": {
+                "en": "The last day, 30 June, counts as well.",
+                "fr": "Le dernier jour, le 30 juin, compte aussi.",
+                "de": "Der letzte Tag, der 30. Juni, zählt mit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "whichever-comes-first",
+              "context": {
+                "roleId": "editor",
+                "text": "When does the hire end if the party finishes early?"
+              },
+              "roleId": "manager",
+              "before": "At midnight or when the last guest leaves,",
+              "after": ".",
+              "choiceExpressionIds": [
+                "up-to-and-including",
+                "by-late-we-mean",
+                "whichever-comes-first",
+                "applies-only-where"
+              ],
+              "answerExplanation": {
+                "en": "There are two possible limits, and the earlier one counts.",
+                "fr": "Il y a deux limites possibles, et c’est la première atteinte qui compte.",
+                "de": "Es gibt zwei mögliche Grenzen, und die zuerst erreichte zählt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "no-way-a-criticism",
+              "context": {
+                "roleId": "manager",
+                "text": "Amir has redrafted the safety notice twice. How do I ask for a third version without hurting him?"
+              },
+              "roleId": "editor",
+              "before": "Start like this:",
+              "after": "the two drafts you sent.",
+              "choiceExpressionIds": [
+                "avoidance-of-doubt",
+                "whichever-comes-first",
+                "applies-only-where",
+                "no-way-a-criticism"
+              ],
+              "answerExplanation": {
+                "en": "It rules out the reading that would hurt Amir; a noun phrase follows of.",
+                "fr": "Cela écarte la lecture qui blesserait Amir ; un groupe nominal suit of.",
+                "de": "Das schließt die Lesart aus, die Amir verletzen würde; nach of steht eine Nominalgruppe."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "could-be-read-as",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "This" },
+                { "tokenId": "t2", "text": "could be" },
+                { "tokenId": "t3", "text": "read as" },
+                { "tokenId": "t4", "text": "an admission" },
+                { "tokenId": "t5", "text": "of guilt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Could be read is passive; as introduces the possible reading.",
+                "fr": "Could be read est au passif ; as introduit la lecture possible.",
+                "de": "Could be read ist Passiv; as leitet die mögliche Lesart ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "clearer-to-say",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It would" },
+                { "tokenId": "t2", "text": "be clearer" },
+                { "tokenId": "t3", "text": "to say" },
+                { "tokenId": "t4", "text": "‘by noon’" },
+                { "tokenId": "t5", "text": "than ‘before lunch’." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The better wording follows to say; than introduces the vague one.",
+                "fr": "La meilleure formulation suit to say ; than introduit la formulation vague.",
+                "de": "Die bessere Formulierung folgt auf to say; than leitet die vage ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "avoidance-of-doubt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "For the avoidance" },
+                { "tokenId": "t2", "text": "of doubt," },
+                { "tokenId": "t3", "text": "pets" },
+                { "tokenId": "t4", "text": "are not" },
+                { "tokenId": "t5", "text": "allowed inside." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The fixed phrase opens the sentence; the clear statement follows the comma.",
+                "fr": "La formule figée ouvre la phrase ; l’énoncé clair suit la virgule.",
+                "de": "Die feste Wendung eröffnet den Satz; nach dem Komma folgt die klare Aussage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "applies-only-where",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "This applies" },
+                { "tokenId": "t2", "text": "only where" },
+                { "tokenId": "t3", "text": "the damage" },
+                { "tokenId": "t4", "text": "was caused" },
+                { "tokenId": "t5", "text": "on purpose." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Only stands next to where, so it clearly limits the condition.",
+                "fr": "Only est placé à côté de where : il limite donc clairement la condition.",
+                "de": "Only steht neben where und schränkt so eindeutig die Bedingung ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "by-late-we-mean",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "By late," },
+                { "tokenId": "t2", "text": "we mean" },
+                { "tokenId": "t3", "text": "after" },
+                { "tokenId": "t4", "text": "the doors" },
+                { "tokenId": "t5", "text": "have closed." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the word to define, then we mean and the exact meaning.",
+                "fr": "D’abord le mot à définir, puis we mean et le sens exact.",
+                "de": "Erst das zu definierende Wort, dann we mean und die genaue Bedeutung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "up-to-and-including",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "The sale" },
+                { "tokenId": "t2", "text": "runs" },
+                { "tokenId": "t3", "text": "up to" },
+                { "tokenId": "t4", "text": "and including" },
+                { "tokenId": "t5", "text": "Sunday." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The whole phrase stands directly before the last day.",
+                "fr": "La formule entière se place juste avant le dernier jour.",
+                "de": "Die ganze Wendung steht direkt vor dem letzten Tag."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "whichever-comes-first",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "The pass expires" },
+                { "tokenId": "t2", "text": "after a year" },
+                { "tokenId": "t3", "text": "or ten visits," },
+                { "tokenId": "t4", "text": "whichever" },
+                { "tokenId": "t5", "text": "comes first." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Name both limits first, then add whichever comes first.",
+                "fr": "Nomme d’abord les deux limites, puis ajoute whichever comes first.",
+                "de": "Nenne zuerst beide Grenzen und ergänze dann whichever comes first."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "no-way-a-criticism",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "This is" },
+                { "tokenId": "t2", "text": "in no way" },
+                { "tokenId": "t3", "text": "a criticism of" },
+                { "tokenId": "t4", "text": "the night shift’s" },
+                { "tokenId": "t5", "text": "work." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In no way follows is and makes the sentence negative.",
+                "fr": "In no way suit is et rend la phrase négative.",
+                "de": "In no way steht nach is und verneint den Satz."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "could-be-read-as",
+              "context": {
+                "roleId": "manager",
+                "text": "I’ve written ‘Your contract will be reviewed.’ Is that all right?"
+              },
+              "roleId": "editor",
+              "options": [
+                { "optionId": "o1", "text": "Yes, up to and including Friday." },
+                {
+                  "optionId": "o2",
+                  "text": "Not quite. This could be read as a warning that they’ll lose their job."
+                },
+                { "optionId": "o3", "text": "No. By late, we mean after eight." },
+                { "optionId": "o4", "text": "The contract or the review, whichever comes first." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks about the wording, and she points out an alarming reading.",
+                "fr": "Il l’interroge sur la formulation, et elle signale une lecture inquiétante.",
+                "de": "Er fragt nach der Formulierung, und sie weist auf eine beunruhigende Lesart hin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "clearer-to-say",
+              "context": { "roleId": "manager", "text": "How would you reword ‘Submit it soon’?" },
+              "roleId": "editor",
+              "options": [
+                { "optionId": "o1", "text": "This applies only where it was submitted late." },
+                { "optionId": "o2", "text": "For the avoidance of doubt, it has been submitted." },
+                {
+                  "optionId": "o3",
+                  "text": "It would be clearer to say ‘Submit it by 5 p.m. on Monday’."
+                },
+                { "optionId": "o4", "text": "This is in no way a criticism of Monday." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He wants a new wording, and she offers one with an exact deadline.",
+                "fr": "Il veut une autre formulation, et elle en propose une avec une échéance précise.",
+                "de": "Er möchte eine neue Formulierung, und sie bietet eine mit genauer Frist an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "avoidance-of-doubt",
+              "context": {
+                "roleId": "editor",
+                "text": "Readers may still think delivery is free. What will you add?"
+              },
+              "roleId": "manager",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "For the avoidance of doubt, delivery is charged separately."
+                },
+                { "optionId": "o2", "text": "By late, we mean after the delivery date." },
+                { "optionId": "o3", "text": "It would be clearer to say ‘free delivery’." },
+                { "optionId": "o4", "text": "This is in no way a criticism of our drivers." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The added sentence rules out the idea that delivery is free.",
+                "fr": "La phrase ajoutée écarte l’idée que la livraison est gratuite.",
+                "de": "Der ergänzte Satz schließt aus, dass die Lieferung kostenlos ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "applies-only-where",
+              "context": {
+                "roleId": "editor",
+                "text": "Can any member claim the travel allowance?"
+              },
+              "roleId": "manager",
+              "options": [
+                { "optionId": "o1", "text": "Yes. This is in no way a criticism of travel." },
+                { "optionId": "o2", "text": "No. By late, we mean after the last train." },
+                { "optionId": "o3", "text": "Yes. This could be read as a journey." },
+                {
+                  "optionId": "o4",
+                  "text": "No. This applies only where the journey is over fifty miles."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He limits the allowance to long journeys.",
+                "fr": "Il limite l’indemnité aux longs trajets.",
+                "de": "Er beschränkt die Pauschale auf lange Fahrten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "by-late-we-mean",
+              "context": {
+                "roleId": "editor",
+                "text": "You say late entries will be refused. Which entries are those, exactly?"
+              },
+              "roleId": "manager",
+              "options": [
+                { "optionId": "o1", "text": "This could be read as an entry form." },
+                { "optionId": "o2", "text": "By late, we mean after midnight on 3 March." },
+                {
+                  "optionId": "o3",
+                  "text": "For the avoidance of doubt, all entries are welcome."
+                },
+                { "optionId": "o4", "text": "This is in no way a criticism of the judges." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks what late covers, and he gives an exact limit.",
+                "fr": "Elle demande ce que late recouvre, et il donne une limite précise.",
+                "de": "Sie fragt, was late umfasst, und er nennt eine genaue Grenze."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "up-to-and-including",
+              "context": {
+                "roleId": "editor",
+                "text": "If the deadline is Friday, is Friday itself too late?"
+              },
+              "roleId": "manager",
+              "options": [
+                { "optionId": "o1", "text": "Yes, this could be read as a Friday." },
+                { "optionId": "o2", "text": "Yes, it would be clearer to say ‘soon’." },
+                { "optionId": "o3", "text": "No, we accept forms up to and including Friday." },
+                { "optionId": "o4", "text": "No, this is in no way a criticism of Friday." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Friday still counts, so a form sent that day is accepted.",
+                "fr": "Le vendredi compte encore : un formulaire envoyé ce jour-là est accepté.",
+                "de": "Der Freitag zählt noch mit, also wird ein Formular an diesem Tag angenommen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "whichever-comes-first",
+              "context": {
+                "roleId": "editor",
+                "text": "The trial ends after thirty days or a hundred uses. What if someone reaches one limit before the other?"
+              },
+              "roleId": "manager",
+              "options": [
+                { "optionId": "o1", "text": "It ends at whichever comes first." },
+                { "optionId": "o2", "text": "By late, we mean a hundred." },
+                { "optionId": "o3", "text": "This is in no way a criticism of the trial." },
+                { "optionId": "o4", "text": "This applies only where nobody signs up." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Of the two limits, the one reached earlier ends the trial.",
+                "fr": "Des deux limites, celle atteinte en premier met fin à l’essai.",
+                "de": "Von den beiden Grenzen beendet die zuerst erreichte die Testphase."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "no-way-a-criticism",
+              "context": {
+                "roleId": "manager",
+                "text": "I’m taking Priya off the project, but only because the money has run out. What should I stress?"
+              },
+              "roleId": "editor",
+              "options": [
+                { "optionId": "o1", "text": "Tell her: ‘This could be read as a promotion.’" },
+                {
+                  "optionId": "o2",
+                  "text": "Tell her: ‘This applies only where you perform badly.’"
+                },
+                { "optionId": "o3", "text": "Tell her: ‘By late, we mean next month.’" },
+                {
+                  "optionId": "o4",
+                  "text": "Tell her: ‘This is in no way a criticism of your performance.’"
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The reason is money, so the message must rule out any blame.",
+                "fr": "La raison est financière : le message doit donc écarter tout reproche.",
+                "de": "Der Grund ist das Geld, also muss die Nachricht jeden Vorwurf ausschließen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "by-late-we-mean",
+              "context": {
+                "roleId": "editor",
+                "text": "You charge extra for late returns. When exactly does ‘late’ begin?"
+              },
+              "roleId": "manager",
+              "tokens": [
+                { "tokenId": "t1", "text": "we mean" },
+                { "tokenId": "t2", "text": "For late," },
+                { "tokenId": "t3", "text": "the van is due." },
+                { "tokenId": "t4", "text": "By late," },
+                { "tokenId": "t5", "text": "we intend" },
+                { "tokenId": "t6", "text": "after noon on the day" }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t4", "t1", "t6", "t3"]],
+              "answerExplanation": {
+                "en": "The pattern is By + word, we mean + definition; for and intend do not fit it.",
+                "fr": "La structure est By + mot, we mean + définition ; for et intend n’y conviennent pas.",
+                "de": "Das Muster ist By + Wort, we mean + Definition; for und intend passen nicht hinein."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "whichever-comes-first",
+              "context": {
+                "roleId": "editor",
+                "text": "When does a resident’s parking permit lapse?"
+              },
+              "roleId": "manager",
+              "tokens": [
+                { "tokenId": "t1", "text": "whichever" },
+                { "tokenId": "t2", "text": "It lapses" },
+                { "tokenId": "t3", "text": "or when they move," },
+                { "tokenId": "t4", "text": "however" },
+                { "tokenId": "t5", "text": "comes first." },
+                { "tokenId": "t6", "text": "after a year" }
+              ],
+              "distractorTokenIds": ["t4"],
+              "acceptedOrders": [["t2", "t6", "t3", "t1", "t5"]],
+              "answerExplanation": {
+                "en": "Whichever refers to one of the two limits; however cannot be the subject of comes.",
+                "fr": "Whichever renvoie à l’une des deux limites ; however ne peut pas être le sujet de comes.",
+                "de": "Whichever bezieht sich auf eine der beiden Grenzen; however kann nicht Subjekt von comes sein."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "clearer-to-say",
+              "context": {
+                "roleId": "manager",
+                "text": "‘The meeting has been moved forward’ has confused half the team."
+              },
+              "roleId": "editor",
+              "tokens": [
+                { "tokenId": "t1", "text": "to say" },
+                { "tokenId": "t2", "text": "clearly" },
+                { "tokenId": "t3", "text": "It would be" },
+                { "tokenId": "t4", "text": "‘It now starts" },
+                { "tokenId": "t5", "text": "to tell" },
+                { "tokenId": "t6", "text": "clearer" },
+                { "tokenId": "t7", "text": "at two’." }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t3", "t6", "t1", "t4", "t7"]],
+              "answerExplanation": {
+                "en": "Be takes the adjective clearer, not an adverb; tell would need a person after it.",
+                "fr": "Be demande l’adjectif clearer, pas un adverbe ; tell devrait être suivi d’une personne.",
+                "de": "Nach be steht das Adjektiv clearer, kein Adverb; nach tell müsste eine Person stehen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "could-be-read-as",
+              "context": {
+                "roleId": "manager",
+                "text": "My email to Tess says ‘We need to talk about your future here.’ Is that a problem?"
+              },
+              "roleId": "editor",
+              "tokens": [
+                { "tokenId": "t1", "text": "a threat to dismiss her." },
+                { "tokenId": "t2", "text": "be reading as" },
+                { "tokenId": "t3", "text": "This could" },
+                { "tokenId": "t4", "text": "a threat to dismissing her." },
+                { "tokenId": "t6", "text": "be read as" }
+              ],
+              "distractorTokenIds": ["t2", "t4"],
+              "acceptedOrders": [["t3", "t6", "t1"]],
+              "answerExplanation": {
+                "en": "The passive be read is needed, and a threat takes to + infinitive: to dismiss.",
+                "fr": "Il faut le passif be read, et a threat se construit avec to + infinitif : to dismiss.",
+                "de": "Nötig ist das Passiv be read, und auf a threat folgt to + Infinitiv: to dismiss."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 176,
+          "timeLimitS": 264,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "manager",
+                  "before": "I’ve redrafted the bike hire terms. Is anything still unclear?",
+                  "translation": {
+                    "fr": "J’ai réécrit les conditions de location des vélos. Est-ce qu’il reste quelque chose de flou ?",
+                    "de": "Ich habe die Bedingungen für den Fahrradverleih neu geschrieben. Ist noch etwas unklar?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "editor",
+                  "before": "One thing. You say you deliver until 6 June. Is the sixth included?",
+                  "translation": {
+                    "fr": "Une chose. Vous dites que vous livrez jusqu’au 6 juin. Le 6 est-il compris ?",
+                    "de": "Eine Sache. Ihr schreibt, dass ihr bis zum 6. Juni liefert. Ist der Sechste dabei?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "manager",
+                  "before": "Yes, we deliver",
+                  "translation": {
+                    "fr": "Oui, nous livrons jusqu’au 6 juin inclus.",
+                    "de": "Ja, wir liefern bis einschließlich 6. Juni."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "up-to-and-including",
+                    "accepted": {
+                      "answers": [
+                        "up to and including",
+                        "up until and including",
+                        "until and including"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Up to and including makes it certain that 6 June counts.",
+                      "fr": "Up to and including indique clairement que le 6 juin compte.",
+                      "de": "Up to and including stellt klar, dass der 6. Juni mitzählt."
+                    }
+                  },
+                  "after": "6 June."
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "editor",
+                  "before": "Then write exactly that. And the £20 repair charge: does every customer pay it?",
+                  "translation": {
+                    "fr": "Alors écris exactement cela. Et les 20 livres de frais de réparation : est-ce que chaque client les paie ?",
+                    "de": "Dann schreib genau das. Und die Reparaturgebühr von 20 Pfund: Zahlt sie jeder Kunde?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "manager",
+                  "before": "No.",
+                  "translation": {
+                    "fr": "Non. Cela ne s’applique que lorsque le vélo est rendu endommagé.",
+                    "de": "Nein. Dies gilt nur, wenn das Rad beschädigt zurückkommt."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "applies-only-where",
+                    "accepted": {
+                      "answers": [
+                        "This applies only where",
+                        "This only applies where",
+                        "It applies only where",
+                        "It only applies where",
+                        "That applies only where",
+                        "That only applies where"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "This applies only where limits the charge to one case: a damaged bike.",
+                      "fr": "This applies only where limite les frais à un seul cas : un vélo endommagé.",
+                      "de": "This applies only where beschränkt die Gebühr auf einen Fall: ein beschädigtes Rad."
+                    }
+                  },
+                  "after": "the bike comes back damaged. (where)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "editor",
+                  "before": "Good. Customers also keep assuming that helmets are free.",
+                  "translation": {
+                    "fr": "Bien. Les clients supposent aussi sans cesse que les casques sont gratuits.",
+                    "de": "Gut. Die Kunden nehmen auch ständig an, dass Helme kostenlos sind."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "manager",
+                  "before": "I’ll add a formal line.",
+                  "translation": {
+                    "fr": "Je vais ajouter une phrase formelle. Afin d’éviter toute ambiguïté, les casques ne sont pas compris dans le prix.",
+                    "de": "Ich ergänze einen förmlichen Satz. Um Missverständnisse auszuschließen: Helme sind nicht im Preis enthalten."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "avoidance-of-doubt",
+                    "accepted": {
+                      "answers": [
+                        "For the avoidance of doubt",
+                        "For the avoidance of any doubt",
+                        "For the avoidance of all doubt",
+                        "To avoid doubt",
+                        "To avoid any doubt",
+                        "To avoid all doubt",
+                        "In order to avoid doubt",
+                        "In order to avoid any doubt"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "For the avoidance of doubt introduces the statement that rules out the wrong reading.",
+                      "fr": "For the avoidance of doubt introduit la phrase qui écarte la mauvaise lecture.",
+                      "de": "For the avoidance of doubt leitet die Aussage ein, die die falsche Lesart ausschließt."
+                    }
+                  },
+                  "after": ", helmets are not included in the price. (doubt)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "editor",
+                  "before": "That settles it. Was there anything else?",
+                  "translation": {
+                    "fr": "Voilà qui règle la question. Y avait-il autre chose ?",
+                    "de": "Damit ist das geklärt. Gab es noch etwas?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "manager",
+                  "before": "A message to Leo. Nina is taking over the workshop, but only because he’s moving away.",
+                  "translation": {
+                    "fr": "Un message à Leo. Nina reprend l’atelier, mais seulement parce qu’il déménage.",
+                    "de": "Eine Nachricht an Leo. Nina übernimmt die Werkstatt, aber nur, weil er wegzieht."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "editor",
+                  "before": "Then give him the reason and add this line.",
+                  "translation": {
+                    "fr": "Alors donne-lui la raison et ajoute cette phrase. Ce n’est en aucun cas une critique de la façon dont tu as géré l’atelier.",
+                    "de": "Dann nenn ihm den Grund und ergänze diesen Satz. Das ist in keiner Weise eine Kritik daran, wie du die Werkstatt geführt hast."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "no-way-a-criticism",
+                    "accepted": {
+                      "answers": [
+                        "This is in no way a criticism of",
+                        "This is in no way criticism of",
+                        "It is in no way a criticism of",
+                        "It’s in no way a criticism of",
+                        "That is in no way a criticism of",
+                        "That’s in no way a criticism of",
+                        "In no way is this a criticism of",
+                        "This is in no way meant as a criticism of"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "This is in no way a criticism of rules out the reading that Leo did a bad job.",
+                      "fr": "This is in no way a criticism of écarte l’idée que Leo a mal travaillé.",
+                      "de": "This is in no way a criticism of schließt die Lesart aus, dass Leo schlecht gearbeitet hat."
+                    }
+                  },
+                  "after": "how you’ve run the workshop. (no way)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "manager",
+                  "before": "Perfect. That leaves far less room for misunderstanding.",
+                  "translation": {
+                    "fr": "Parfait. Cela laisse beaucoup moins de place aux malentendus.",
+                    "de": "Perfekt. Das lässt viel weniger Raum für Missverständnisse."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "editor",
+                  "before": "Exactly. Send me the final version and I’ll read it once more.",
+                  "translation": {
+                    "fr": "Exactement. Envoie-moi la version finale et je la relirai une dernière fois.",
+                    "de": "Genau. Schick mir die Endfassung, dann lese ich sie noch einmal."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

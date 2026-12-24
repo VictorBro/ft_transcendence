@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-how-forecasts-are-made",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Einen Artikel über Wettervorhersagen lesen",
+  "objective": {
+    "en": "Read a specialist article on weather models and explain how forecasts are made, what a 70 per cent chance of rain means and why long-range forecasts are uncertain.",
+    "fr": "Lire un article spécialisé sur les modèles météo et expliquer comment naissent les prévisions, ce que signifie une probabilité de pluie de 70 % et pourquoi les prévisions à long terme sont incertaines.",
+    "de": "Einen Fachartikel über Wettermodelle lesen und erklären, wie Vorhersagen entstehen, was 70 Prozent Regenwahrscheinlichkeit bedeuten und warum langfristige Vorhersagen unsicher sind."
+  },
+  "estimatedMinutes": 12,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:52:16.989Z",
+    "inputHashes": { "outline": "b8bed73e8b400bc40e3f4c596efc7326007f8d06e743faaa2127dc8ecda622d3" }
+  },
+  "kind": "reading",
+  "theme": "weather",
+  "genre": "article",
+  "situation": {
+    "en": "A science journalist explains to newspaper readers what lies behind the figures in their weather app.",
+    "fr": "Une journaliste scientifique explique aux lecteurs d’un journal ce qui se cache derrière les chiffres de leur appli météo.",
+    "de": "Eine Wissenschaftsjournalistin erklärt den Lesern einer Zeitung, was hinter den Zahlen in ihrer Wetter-App steckt."
+  },
+  "readerTask": {
+    "en": "Follow how a forecast is made, interpret a 70 per cent chance of rain correctly and explain why forecasts become less certain over time.",
+    "fr": "Suivre la fabrication d’une prévision, interpréter correctement une probabilité de pluie de 70 % et expliquer pourquoi l’incertitude augmente avec le temps.",
+    "de": "Die Entstehung einer Vorhersage nachvollziehen, eine Regenwahrscheinlichkeit von 70 Prozent richtig deuten und erklären, warum die Unsicherheit mit der Zeit wächst."
+  },
+  "keywords": [
+    {
+      "id": "anfangszustand",
+      "term": "der Anfangszustand",
+      "translations": { "en": ["the initial state"], "fr": ["l’état initial"] },
+      "explanation": {
+        "en": "The state of the atmosphere from which the model starts calculating. From der Anfang (beginning) and der Zustand (state).",
+        "fr": "L’état de l’atmosphère à partir duquel le modèle commence à calculer. De der Anfang (début) et der Zustand (état).",
+        "de": "Der Zustand der Atmosphäre, von dem aus das Modell zu rechnen beginnt."
+      }
+    },
+    {
+      "id": "lueckenhaft",
+      "term": "lückenhaft",
+      "translations": { "en": ["patchy", "incomplete"], "fr": ["lacunaire", "incomplet"] },
+      "explanation": {
+        "en": "With gaps: something is missing. From die Lücke (gap); used of data, knowledge or memories.",
+        "fr": "Avec des lacunes : il manque quelque chose. De die Lücke (lacune) ; se dit de données, de connaissances ou de souvenirs.",
+        "de": "Mit Lücken, nicht vollständig: Man sagt es von Daten, Kenntnissen oder Erinnerungen."
+      }
+    },
+    {
+      "id": "maschenweite",
+      "term": "die Maschenweite",
+      "translations": {
+        "en": ["the grid spacing", "the mesh size"],
+        "fr": ["la taille de maille", "la largeur de maille"]
+      },
+      "explanation": {
+        "en": "The distance between neighbouring points of a grid or net. The smaller it is, the finer the detail a model can show.",
+        "fr": "La distance entre deux points voisins d’une grille ou d’un filet. Plus elle est petite, plus le modèle est détaillé.",
+        "de": "Der Abstand zwischen benachbarten Punkten eines Gitters oder Netzes. Je kleiner er ist, desto feiner ist das Modell."
+      }
+    },
+    {
+      "id": "naeherungsweise",
+      "term": "näherungsweise",
+      "translations": {
+        "en": ["approximately", "roughly"],
+        "fr": ["approximativement", "de manière approchée"]
+      },
+      "explanation": {
+        "en": "Not exactly, but close to the true value. A formal word, common in science and mathematics.",
+        "fr": "Pas exactement, mais proche de la valeur réelle. Mot soutenu, courant en sciences et en mathématiques.",
+        "de": "Nicht exakt, aber nahe am wahren Wert. Ein sachliches Wort, häufig in Wissenschaft und Mathematik."
+      }
+    },
+    {
+      "id": "sich-aufschaukeln",
+      "term": "sich aufschaukeln",
+      "translations": { "en": ["to build up", "to amplify"], "fr": ["s’amplifier"] },
+      "explanation": {
+        "en": "To grow stronger step by step, like a swing (die Schaukel) going higher and higher. Also used of conflicts and emotions.",
+        "fr": "Devenir de plus en plus fort, comme une balançoire (die Schaukel) qui monte toujours plus haut. Se dit aussi des conflits et des émotions.",
+        "de": "Schrittweise immer stärker werden, wie eine Schaukel, die höher und höher schwingt. Auch Konflikte können sich aufschaukeln."
+      }
+    },
+    {
+      "id": "kaffeesatzleserei",
+      "term": "die Kaffeesatzleserei",
+      "translations": {
+        "en": ["reading the tea leaves", "pure guesswork"],
+        "fr": ["la lecture dans le marc de café", "la pure spéculation"]
+      },
+      "explanation": {
+        "en": "A mocking word for predictions with no sound basis. Literally: reading coffee grounds.",
+        "fr": "Mot moqueur pour des prédictions sans fondement sérieux. Der Kaffeesatz est le marc de café.",
+        "de": "Spöttisch für Voraussagen ohne seriöse Grundlage. Der Kaffeesatz ist der Rest, der in der Tasse bleibt."
+      }
+    }
+  ],
+  "documents": {
+    "main": {
+      "targetWords": 500,
+      "contents": {
+        "en": "A newspaper science article: measurements are collected worldwide; gaps are filled by comparison with an earlier forecast to give the initial state; the model calculates step by step on a grid; Lorenz and chaos; ensembles; what a 70 per cent chance of rain does and does not mean; the limit of about two weeks and the modest aim of seasonal forecasts.",
+        "fr": "Un article scientifique de journal : des mesures sont recueillies dans le monde entier ; on les confronte à une prévision antérieure pour obtenir l’état initial ; le modèle calcule pas à pas sur une grille ; Lorenz et le chaos ; les ensembles ; ce que signifie ou non une probabilité de pluie de 70 % ; la limite d’environ deux semaines et le but modeste des prévisions saisonnières.",
+        "de": "Ein Wissenschaftsartikel aus der Zeitung: Weltweit werden Messwerte gesammelt; der Abgleich mit einer früheren Vorhersage ergibt den Anfangszustand; das Modell rechnet Schritt für Schritt auf einem Gitter; Lorenz und das Chaos; Ensembles; was 70 Prozent Regenwahrscheinlichkeit bedeuten und was nicht; die Grenze von etwa zwei Wochen und das bescheidene Ziel von Jahreszeitenprognosen."
+      }
+    },
+    "exam": {
+      "targetWords": 223,
+      "contents": {
+        "en": "An advice article on why weather apps contradict each other: different models and display rules, the difficulty of locating summer thunderstorms, nowcasting with radar and its weakness, false precision, and advice for mountain hikers.",
+        "fr": "Un article de conseils sur les contradictions entre applis météo : modèles et règles d’affichage différents, difficulté à localiser les orages d’été, prévision immédiate par radar et sa faiblesse, fausse précision et conseil aux randonneurs en montagne.",
+        "de": "Ein Ratgeberartikel darüber, warum Wetter-Apps einander widersprechen: verschiedene Modelle und Darstellungsregeln, schwer lokalisierbare Sommergewitter, Nowcasting per Radar und seine Schwäche, vorgetäuschte Genauigkeit und ein Rat für Bergtouren."
+      }
+    }
+  },
+  "skim": { "focus": "purpose" },
+  "detailQuestions": [
+    {
+      "id": "q-abgleich",
+      "type": "reading_choice",
+      "focus": {
+        "en": "Why measurements are compared with an earlier forecast",
+        "fr": "Pourquoi on confronte les mesures à une prévision antérieure",
+        "de": "Warum Messdaten mit einer früheren Vorhersage abgeglichen werden"
+      }
+    },
+    {
+      "id": "q-ensemble",
+      "type": "reading_true_false",
+      "focus": {
+        "en": "What diverging ensemble results mean",
+        "fr": "Ce que signifient des résultats d’ensemble divergents",
+        "de": "Was auseinanderlaufende Ensemble-Ergebnisse bedeuten"
+      }
+    },
+    {
+      "id": "q-regen",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The meaning of a 70 per cent chance of rain",
+        "fr": "Le sens d’une probabilité de pluie de 70 %",
+        "de": "Die Bedeutung von 70 Prozent Regenwahrscheinlichkeit"
+      }
+    },
+    {
+      "id": "q-grenze",
+      "type": "reading_choice",
+      "focus": {
+        "en": "Why long-range forecasts are uncertain",
+        "fr": "Pourquoi les prévisions à long terme sont incertaines",
+        "de": "Warum langfristige Vorhersagen unsicher sind"
+      }
+    }
+  ],
+  "exam": { "types": ["reading_choice", "reading_true_false"] },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

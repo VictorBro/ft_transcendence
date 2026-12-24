@@ -1,0 +1,1614 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-telling-a-joke",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "C’est l’histoire d’un type qui… : raconter une blague",
+  "objective": {
+    "en": "Tell a joke with the right rhythm, pauses and punchline, and save the moment with self-mockery when it falls flat.",
+    "fr": "Raconter une histoire drôle en soignant le rythme, les silences et la chute, et rattraper avec autodérision une blague qui tombe à plat.",
+    "de": "Einen Witz mit Rhythmus, Pausen und Pointe erzählen und die Lage mit Selbstironie retten, wenn er nicht zündet."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:32:44.589Z",
+    "inputHashes": {
+      "outline": "ff9e44f7a4a834a309ee5e799c0cd874a48e71df9f2e5fa1809d7bff3f14f8d6",
+      "brief": "5d779c443243b2f50d12b3adafb542f2a3f2e1b7505a7eceffe5731b83b30cb4"
+    }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["chute", "blanc", "bide", "digression"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": ["histoire", "arrete", "silence", "tac", "rate", "riez", "oral"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "amie",
+                  "text": "Allez, Hugo, raconte-nous une histoire drôle, toi qui en connais des centaines !",
+                  "translation": {
+                    "en": "Come on, Hugo, tell us a joke, you know hundreds of them!",
+                    "de": "Komm schon, Hugo, erzähl uns einen Witz, du kennst doch Hunderte!"
+                  },
+                  "note": {
+                    "en": "Une histoire drôle is a joke that you tell, with a beginning and a punchline.",
+                    "fr": "Une histoire drôle est une blague que l’on raconte, avec un début et une chute.",
+                    "de": "Une histoire drôle ist ein Witz, den man erzählt, mit Anfang und Pointe."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "conteur",
+                  "text": "D’accord. Arrête-moi si tu la connais.",
+                  "translation": {
+                    "en": "All right. Stop me if you know it.",
+                    "de": "Einverstanden. Stopp mich, wenn du ihn schon kennst."
+                  },
+                  "note": {
+                    "en": "A polite precaution, and a way of getting everyone’s attention.",
+                    "fr": "Une précaution polie, et une façon de capter l’attention.",
+                    "de": "Eine höfliche Vorsichtsmaßnahme und ein Mittel, Aufmerksamkeit zu wecken."
+                  },
+                  "expressionIds": ["arrete"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "amie",
+                  "text": "Vas-y, on t’écoute.",
+                  "translation": {
+                    "en": "Go on, we’re listening.",
+                    "de": "Leg los, wir hören dir zu."
+                  },
+                  "note": {
+                    "en": "The listener gives the go-ahead: the joke can start.",
+                    "fr": "L’auditrice donne le feu vert : la blague peut commencer.",
+                    "de": "Die Zuhörerin gibt grünes Licht: Der Witz kann beginnen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "conteur",
+                  "text": "C’est l’histoire d’un type qui va chez le médecin : « Docteur, j’ai des trous de mémoire. — Depuis quand ? »",
+                  "translation": {
+                    "en": "There’s this guy who goes to the doctor: “Doctor, I keep having memory lapses.” “Since when?”",
+                    "de": "Da ist so ein Typ, der zum Arzt geht: „Herr Doktor, ich habe Gedächtnislücken.“ – „Seit wann?“"
+                  },
+                  "note": {
+                    "en": "One sentence sets the scene. The present tense keeps it lively.",
+                    "fr": "Une phrase suffit à planter le décor. Le présent garde le récit vivant.",
+                    "de": "Ein Satz genügt für die Szene. Das Präsens hält die Erzählung lebendig."
+                  },
+                  "expressionIds": ["histoire"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "amie",
+                  "text": "Et qu’est-ce qu’il répond ?",
+                  "translation": {
+                    "en": "And what does he answer?",
+                    "de": "Und was antwortet er?"
+                  },
+                  "note": {
+                    "en": "The question shows that the suspense is working.",
+                    "fr": "La question montre que l’attente fonctionne.",
+                    "de": "Die Frage zeigt, dass die Spannung wirkt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "conteur",
+                  "text": "Et là, grand silence. Le type le regarde : « Depuis quand… quoi ? »",
+                  "translation": {
+                    "en": "And then, dead silence. The guy looks at him: “Since when… what?”",
+                    "de": "Und dann: Totenstille. Der Typ schaut ihn an: „Seit wann… was?“"
+                  },
+                  "note": {
+                    "en": "Hugo pauses twice: after silence, then just before quoi, the word that makes people laugh.",
+                    "fr": "Hugo fait deux pauses : après silence, puis juste avant quoi, le mot qui fait rire.",
+                    "de": "Hugo macht zwei Pausen: nach silence und direkt vor quoi, dem Wort, das zum Lachen bringt."
+                  },
+                  "expressionIds": ["silence"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "amie",
+                  "text": "Excellente ! Et tu as bien fait d’attendre avant la chute. Une autre !",
+                  "translation": {
+                    "en": "Brilliant! And you were right to wait before the punchline. Another one!",
+                    "de": "Hervorragend! Und es war gut, dass du vor der Pointe gewartet hast. Noch einen!"
+                  },
+                  "note": {
+                    "en": "Excellente is feminine because it describes la blague.",
+                    "fr": "Excellente est au féminin parce que l’adjectif qualifie la blague.",
+                    "de": "Excellente steht im Femininum, weil es sich auf la blague bezieht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "conteur",
+                  "text": "Au restaurant, un client s’écrie : « Garçon, il y a une mouche dans ma soupe ! » Et l’autre, du tac au tac : « Pas si fort, tout le monde va en vouloir une ! »",
+                  "translation": {
+                    "en": "In a restaurant, a customer cries out: “Waiter, there’s a fly in my soup!” And the other one, quick as a flash: “Not so loud, everyone will want one!”",
+                    "de": "Im Restaurant ruft ein Gast: „Herr Ober, in meiner Suppe ist eine Fliege!“ Und der andere, wie aus der Pistole geschossen: „Nicht so laut, sonst wollen alle eine!“"
+                  },
+                  "note": {
+                    "en": "No pause this time: the retort must come at once.",
+                    "fr": "Pas de pause cette fois : la réplique doit fuser.",
+                    "de": "Diesmal keine Pause: Die Antwort muss sofort kommen."
+                  },
+                  "expressionIds": ["tac"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "amie",
+                  "text": "Euh… On la connaissait tous, celle-là.",
+                  "translation": {
+                    "en": "Er… We all knew that one.",
+                    "de": "Äh… Den kannten wir alle schon."
+                  },
+                  "note": {
+                    "en": "Celle-là at the end of the sentence stresses that very joke.",
+                    "fr": "Celle-là, en fin de phrase, insiste sur cette blague précise.",
+                    "de": "Celle-là am Satzende betont genau diesen Witz."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "conteur",
+                  "text": "Ne riez pas tous en même temps. Tenez, une dernière : un type entre dans un café, et plouf !",
+                  "translation": {
+                    "en": "Don’t all laugh at once. Here, one last one: a guy walks into a café, and splash!",
+                    "de": "Lacht nicht alle auf einmal. Hier, ein letzter: Ein Typ geht in ein Café, und platsch!"
+                  },
+                  "note": {
+                    "en": "A pun on un café: the place, or the drink you could fall into.",
+                    "fr": "Un jeu de mots sur un café : le lieu, ou la boisson dans laquelle on tombe.",
+                    "de": "Ein Wortspiel mit un café: das Lokal oder der Kaffee, in den man fällt."
+                  },
+                  "expressionIds": ["riez"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "amie",
+                  "text": "Plouf ? Comment ça, plouf ?",
+                  "translation": {
+                    "en": "Splash? What do you mean, splash?",
+                    "de": "Platsch? Wieso platsch?"
+                  },
+                  "note": {
+                    "en": "Comment ça + a repeated word: you ask for an explanation. Bad sign for a joke!",
+                    "fr": "Comment ça + le mot répété : on demande une explication. Mauvais signe pour une blague !",
+                    "de": "Comment ça + wiederholtes Wort: Man bittet um eine Erklärung. Ein schlechtes Zeichen für einen Witz!"
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "conteur",
+                  "text": "Dans la tasse ! J’ai raté ma chute. Bon, elle est meilleure à l’oral.",
+                  "translation": {
+                    "en": "Into the cup! I messed up my punchline. Well, it’s better out loud.",
+                    "de": "In die Tasse! Ich habe meine Pointe vermasselt. Na ja, mündlich ist er besser."
+                  },
+                  "note": {
+                    "en": "He explains briefly, admits the failure, then makes fun of himself.",
+                    "fr": "Il explique brièvement, avoue son échec, puis se moque de lui-même.",
+                    "de": "Er erklärt kurz, gibt das Scheitern zu und nimmt sich dann selbst auf den Arm."
+                  },
+                  "expressionIds": ["rate", "oral"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "amie",
+                  "text": "Mais tu viens de nous la raconter à l’oral !",
+                  "translation": {
+                    "en": "But you’ve just told it to us out loud!",
+                    "de": "Aber du hast ihn uns doch gerade mündlich erzählt!"
+                  },
+                  "note": {
+                    "en": "She points out that the excuse is absurd: the rescue has worked.",
+                    "fr": "Elle relève l’absurdité de l’excuse : le rattrapage a fonctionné.",
+                    "de": "Sie weist auf die absurde Ausrede hin: Die Rettung ist gelungen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "conteur",
+                  "text": "Justement : imagine le désastre à l’écrit !",
+                  "translation": {
+                    "en": "Exactly: imagine the disaster in writing!",
+                    "de": "Eben: Stell dir das Desaster schriftlich vor!"
+                  },
+                  "note": {
+                    "en": "Justement turns the objection into an argument, and gets the last laugh.",
+                    "fr": "Justement retourne l’objection en argument et arrache un dernier rire.",
+                    "de": "Justement macht aus dem Einwand ein Argument und sorgt für den letzten Lacher."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "histoire",
+                  "answerExplanation": {
+                    "en": "The classic opening of a joke, followed by a verb in the present.",
+                    "fr": "L’ouverture classique d’une blague, suivie d’un verbe au présent.",
+                    "de": "Der klassische Witzanfang, gefolgt von einem Verb im Präsens."
+                  }
+                },
+                {
+                  "id": "arrete",
+                  "answerExplanation": {
+                    "en": "Said before starting; la stands for la blague.",
+                    "fr": "Se dit avant de commencer ; la reprend la blague.",
+                    "de": "Sagt man vor dem Erzählen; la steht für la blague."
+                  }
+                },
+                {
+                  "id": "silence",
+                  "answerExplanation": {
+                    "en": "Announces a silence in the story and builds suspense.",
+                    "fr": "Annonce un silence dans l’histoire et crée l’attente.",
+                    "de": "Kündigt eine Stille in der Geschichte an und erzeugt Spannung."
+                  }
+                },
+                {
+                  "id": "tac",
+                  "answerExplanation": {
+                    "en": "Du tac au tac: replying at once, without hesitating.",
+                    "fr": "Du tac au tac : en répondant aussitôt, sans hésiter.",
+                    "de": "Du tac au tac: sofort und ohne Zögern antworten."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "rate",
+                  "answerExplanation": {
+                    "en": "You admit that the ending was badly delivered.",
+                    "fr": "Tu avoues que la fin était mal amenée.",
+                    "de": "Du gibst zu, dass der Schluss misslungen ist."
+                  }
+                },
+                {
+                  "id": "riez",
+                  "answerExplanation": {
+                    "en": "Ironic: nobody is laughing.",
+                    "fr": "Ironique : personne ne rit.",
+                    "de": "Ironisch: Niemand lacht."
+                  }
+                },
+                {
+                  "id": "oral",
+                  "answerExplanation": {
+                    "en": "An excuse for a joke that falls flat; elle stands for la blague.",
+                    "fr": "Une excuse pour une blague qui tombe à plat ; elle reprend la blague.",
+                    "de": "Eine Ausrede für einen Witz, der nicht zündet; elle steht für la blague."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "chute",
+                  "answerExplanation": {
+                    "en": "The ending that triggers the laugh: une chute.",
+                    "fr": "La fin qui déclenche le rire : une chute.",
+                    "de": "Der Schluss, der das Lachen auslöst: une chute."
+                  }
+                },
+                {
+                  "id": "blanc",
+                  "answerExplanation": {
+                    "en": "A silence nobody wanted: un blanc.",
+                    "fr": "Un silence que personne n’a voulu : un blanc.",
+                    "de": "Eine ungewollte Stille: un blanc."
+                  }
+                },
+                {
+                  "id": "bide",
+                  "answerExplanation": {
+                    "en": "A complete failure, informal: un bide.",
+                    "fr": "Un échec complet, familier : un bide.",
+                    "de": "Ein völliger Misserfolg, umgangssprachlich: un bide."
+                  }
+                },
+                {
+                  "id": "digression",
+                  "answerExplanation": {
+                    "en": "A detour away from the story: une digression.",
+                    "fr": "Un détour qui éloigne du récit : une digression.",
+                    "de": "Ein Umweg weg von der Geschichte: une digression."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["chute", "blanc", "bide", "digression"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "histoire",
+              "context": { "roleId": "amie", "text": "Alors, tu nous la racontes, ta blague ?" },
+              "roleId": "conteur",
+              "before": "",
+              "after": "commande un café sans crème. Le serveur répond : « Désolé, on n’a plus de crème. Sans lait, ça vous va ? »",
+              "choiceExpressionIds": ["arrete", "histoire", "rate", "oral"],
+              "answerExplanation": {
+                "en": "The verb commande needs a subject: d’un type qui commande… The others are complete sentences.",
+                "fr": "Le verbe commande a besoin d’un sujet : d’un type qui commande… Les autres sont des phrases complètes.",
+                "de": "Das Verb commande braucht ein Subjekt: d’un type qui commande… Die anderen sind vollständige Sätze."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "arrete",
+              "context": { "roleId": "amie", "text": "Tu en as une bonne à nous raconter ?" },
+              "roleId": "conteur",
+              "before": "Oui, mais elle circule depuis des années.",
+              "after": "",
+              "choiceExpressionIds": ["silence", "tac", "arrete", "rate"],
+              "answerExplanation": {
+                "en": "The joke is old and not yet told: he checks that she does not know it.",
+                "fr": "La blague est vieille et pas encore racontée : il vérifie qu’elle ne la connaît pas.",
+                "de": "Der Witz ist alt und noch nicht erzählt: Er sichert sich ab, falls sie ihn kennt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "silence",
+              "context": { "roleId": "amie", "text": "Et alors, comment réagit la salle ?" },
+              "roleId": "conteur",
+              "before": "Le comique lâche sa meilleure réplique.",
+              "after": "On aurait entendu une mouche voler.",
+              "choiceExpressionIds": ["silence", "arrete", "histoire", "rate"],
+              "answerExplanation": {
+                "en": "On aurait entendu une mouche voler (you could have heard a pin drop) describes total silence.",
+                "fr": "On aurait entendu une mouche voler décrit un silence total.",
+                "de": "On aurait entendu une mouche voler (man hätte eine Stecknadel fallen hören) beschreibt völlige Stille."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "tac",
+              "context": {
+                "roleId": "amie",
+                "text": "Et l’élève, qu’est-ce qu’il trouve à dire ?"
+              },
+              "roleId": "conteur",
+              "before": "La maîtresse lui demande pourquoi il est en retard.",
+              "after": ": « À cause du panneau : École, ralentir ! »",
+              "choiceExpressionIds": ["histoire", "riez", "arrete", "tac"],
+              "answerExplanation": {
+                "en": "The pupil’s retort follows: Et l’autre, du tac au tac introduces it.",
+                "fr": "La réplique de l’élève suit : Et l’autre, du tac au tac l’introduit.",
+                "de": "Es folgt die Antwort des Schülers: Et l’autre, du tac au tac leitet sie ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "rate",
+              "context": {
+                "roleId": "amie",
+                "text": "Attends, tu nous as donné la fin avant le début !"
+              },
+              "roleId": "conteur",
+              "before": "Je sais, je sais.",
+              "after": "",
+              "choiceExpressionIds": ["tac", "rate", "histoire", "arrete"],
+              "answerExplanation": {
+                "en": "He gave the ending away too soon and admits it.",
+                "fr": "Il a dévoilé la fin trop tôt et le reconnaît.",
+                "de": "Er hat den Schluss zu früh verraten und gibt es zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "riez",
+              "context": { "roleId": "amie", "text": "Euh… C’était ça, la fin ?" },
+              "roleId": "conteur",
+              "before": "Eh oui, c’était ça.",
+              "after": "",
+              "choiceExpressionIds": ["arrete", "tac", "riez", "histoire"],
+              "answerExplanation": {
+                "en": "The joke is over and nobody laughs: he answers with irony. The others belong before or during a joke.",
+                "fr": "La blague est finie et personne ne rit : il répond par l’ironie. Les autres se disent avant ou pendant une blague.",
+                "de": "Der Witz ist zu Ende und niemand lacht: Er reagiert ironisch. Die anderen gehören vor oder in einen Witz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "oral",
+              "context": {
+                "roleId": "amie",
+                "text": "J’ai lu ta blague à mes collègues : personne n’a ri."
+              },
+              "roleId": "conteur",
+              "before": "",
+              "after": "Je vous la raconterai de vive voix.",
+              "choiceExpressionIds": ["oral", "histoire", "tac", "arrete"],
+              "answerExplanation": {
+                "en": "De vive voix (in person, out loud) echoes à l’oral.",
+                "fr": "De vive voix fait écho à à l’oral.",
+                "de": "De vive voix (persönlich, mündlich) greift à l’oral auf."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "histoire",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "C’est l’histoire" },
+                { "tokenId": "t2", "text": "d’un type" },
+                { "tokenId": "t3", "text": "qui" },
+                { "tokenId": "t4", "text": "demande l’heure" },
+                { "tokenId": "t5", "text": "à un horloger." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After qui comes the verb that starts the action.",
+                "fr": "Après qui vient le verbe qui lance l’action.",
+                "de": "Nach qui folgt das Verb, das die Handlung in Gang setzt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "arrete",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Arrête-moi" },
+                { "tokenId": "t2", "text": "si" },
+                { "tokenId": "t3", "text": "tu la connais," },
+                { "tokenId": "t4", "text": "mais" },
+                { "tokenId": "t5", "text": "elle me fait" },
+                { "tokenId": "t6", "text": "toujours rire." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the precaution, then mais and the reason for telling it anyway.",
+                "fr": "D’abord la précaution, puis mais et la raison de la raconter quand même.",
+                "de": "Erst die Absicherung, dann mais und der Grund, ihn trotzdem zu erzählen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "silence",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Le comique se tait," },
+                { "tokenId": "t2", "text": "et là," },
+                { "tokenId": "t3", "text": "grand silence" },
+                { "tokenId": "t4", "text": "dans toute" },
+                { "tokenId": "t5", "text": "la salle." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Et là marks the turning point; grand silence follows without a verb.",
+                "fr": "Et là marque le tournant ; grand silence suit, sans verbe.",
+                "de": "Et là markiert den Wendepunkt; grand silence folgt ohne Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "tac",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Et l’autre," },
+                { "tokenId": "t2", "text": "du tac au tac," },
+                { "tokenId": "t3", "text": "lui" },
+                { "tokenId": "t4", "text": "répond :" },
+                { "tokenId": "t5", "text": "« Moi non plus ! »" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Du tac au tac stands between commas, before the verb. In a quicker version, lui répond disappears.",
+                "fr": "Du tac au tac se place entre virgules, avant le verbe. Dans une version plus vive, lui répond disparaît.",
+                "de": "Du tac au tac steht zwischen Kommas vor dem Verb. In einer flotteren Version fällt lui répond weg."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "rate",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’ai raté" },
+                { "tokenId": "t2", "text": "ma chute," },
+                { "tokenId": "t3", "text": "mais" },
+                { "tokenId": "t4", "text": "avouez que" },
+                { "tokenId": "t5", "text": "le début" },
+                { "tokenId": "t6", "text": "était drôle." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "He admits the failure, then asks for a little credit with avouez que.",
+                "fr": "Il avoue son échec, puis réclame un peu d’indulgence avec avouez que.",
+                "de": "Er gibt das Scheitern zu und bittet dann mit avouez que um etwas Nachsicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "riez",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ne riez pas tous" },
+                { "tokenId": "t3", "text": "en même temps," },
+                { "tokenId": "t4", "text": "les voisins" },
+                { "tokenId": "t5", "text": "vont" },
+                { "tokenId": "t6", "text": "se plaindre." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Tous comes right after pas; the imaginary complaint reinforces the irony.",
+                "fr": "Tous vient juste après pas ; la plainte imaginaire renforce l’ironie.",
+                "de": "Tous steht direkt nach pas; die erfundene Beschwerde verstärkt die Ironie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "oral",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bon," },
+                { "tokenId": "t2", "text": "elle est" },
+                { "tokenId": "t3", "text": "meilleure" },
+                { "tokenId": "t4", "text": "à l’oral," },
+                { "tokenId": "t5", "text": "surtout avec" },
+                { "tokenId": "t6", "text": "l’accent." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Bon signals that you are moving on; the excuse follows.",
+                "fr": "Bon signale que tu passes à autre chose ; l’excuse suit.",
+                "de": "Bon signalisiert, dass du das Thema abschließt; dann folgt die Ausrede."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "histoire",
+              "context": { "roleId": "amie", "text": "À ton tour, Hugo : commence ta blague !" },
+              "roleId": "conteur",
+              "options": [
+                { "optionId": "o1", "text": "J’ai raté ma chute, désolé." },
+                {
+                  "optionId": "o2",
+                  "text": "C’est l’histoire d’un type qui tombe amoureux de son GPS."
+                },
+                { "optionId": "o3", "text": "Et l’autre, du tac au tac : « Moi aussi ! »" },
+                { "optionId": "o4", "text": "Ne riez pas tous en même temps." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She asks him to begin: he uses the classic opening.",
+                "fr": "Elle lui demande de commencer : il emploie l’ouverture classique.",
+                "de": "Sie bittet ihn anzufangen: Er benutzt den klassischen Einstieg."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "arrete",
+              "context": {
+                "roleId": "amie",
+                "text": "Tu sais, on a déjà entendu presque toutes tes blagues."
+              },
+              "roleId": "conteur",
+              "options": [
+                { "optionId": "o1", "text": "Et là, grand silence dans le cabinet du dentiste." },
+                { "optionId": "o2", "text": "Et l’autre, du tac au tac : « Jamais le lundi ! »" },
+                { "optionId": "o3", "text": "J’ai raté ma chute, comme prévu." },
+                { "optionId": "o4", "text": "Pas celle-ci, je crois. Arrête-moi si tu la connais." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She fears she already knows the joke: he invites her to stop him.",
+                "fr": "Elle craint de déjà connaître la blague : il l’invite à l’arrêter.",
+                "de": "Sie fürchtet, den Witz schon zu kennen: Er lädt sie ein, ihn zu stoppen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "silence",
+              "context": {
+                "roleId": "amie",
+                "text": "Et quand le juge lui demande son alibi, il dit quoi ?"
+              },
+              "roleId": "conteur",
+              "options": [
+                { "optionId": "o1", "text": "Rien. Et là, grand silence dans le tribunal." },
+                { "optionId": "o2", "text": "Arrête-moi si tu la connais." },
+                { "optionId": "o3", "text": "C’est l’histoire d’un type qui passe au tribunal." },
+                { "optionId": "o4", "text": "Bon, elle est meilleure à l’oral." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She asks what happens next: the accused says nothing, and the silence sets in.",
+                "fr": "Elle demande la suite : l’accusé ne dit rien, et le silence s’installe.",
+                "de": "Sie fragt, wie es weitergeht: Der Angeklagte sagt nichts, und es wird still."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "tac",
+              "context": {
+                "roleId": "amie",
+                "text": "Et le serveur, qu’est-ce qu’il répond au client ?"
+              },
+              "roleId": "conteur",
+              "options": [
+                { "optionId": "o1", "text": "Bon, elle est meilleure à l’oral." },
+                { "optionId": "o2", "text": "C’est l’histoire d’un serveur débordé." },
+                {
+                  "optionId": "o3",
+                  "text": "Et l’autre, du tac au tac : « La mouche est offerte par la maison ! »"
+                },
+                { "optionId": "o4", "text": "Arrête-moi si tu la connais." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She wants the waiter’s reply: only this option gives it.",
+                "fr": "Elle veut la réponse du serveur : seule cette option la donne.",
+                "de": "Sie will die Antwort des Kellners hören: Nur diese Option liefert sie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "rate",
+              "context": {
+                "roleId": "amie",
+                "text": "Tu as éclaté de rire avant la fin, on n’a rien compris !"
+              },
+              "roleId": "conteur",
+              "options": [
+                { "optionId": "o1", "text": "Et l’autre, du tac au tac : « Pas du tout ! »" },
+                { "optionId": "o2", "text": "C’est vrai, j’ai raté ma chute." },
+                { "optionId": "o3", "text": "Arrête-moi si tu la connais." },
+                { "optionId": "o4", "text": "C’est l’histoire d’un type qui rit tout seul." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She criticises the way he told the ending: he admits it.",
+                "fr": "Elle critique sa façon d’amener la fin : il le reconnaît.",
+                "de": "Sie kritisiert, wie er den Schluss erzählt hat: Er gibt es zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "riez",
+              "context": {
+                "roleId": "amie",
+                "text": "Dis donc, quel blanc ! Ta blague a fait un bide."
+              },
+              "roleId": "conteur",
+              "options": [
+                { "optionId": "o1", "text": "Arrête-moi si tu la connais." },
+                { "optionId": "o2", "text": "C’est l’histoire d’un type qui ne rit jamais." },
+                { "optionId": "o3", "text": "Et l’autre, du tac au tac : « Personne ! »" },
+                { "optionId": "o4", "text": "Surtout, ne riez pas tous en même temps !" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Nobody laughed: he pretends to calm the laughter.",
+                "fr": "Personne n’a ri : il fait semblant de calmer les rires.",
+                "de": "Niemand hat gelacht: Er tut so, als müsste er das Gelächter bremsen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "oral",
+              "context": {
+                "roleId": "amie",
+                "text": "Franchement, par SMS, ta blague ne fait rire personne."
+              },
+              "roleId": "conteur",
+              "options": [
+                { "optionId": "o1", "text": "Bon, elle est meilleure à l’oral, je t’assure." },
+                { "optionId": "o2", "text": "Et là, grand silence dans la salle d’attente." },
+                {
+                  "optionId": "o3",
+                  "text": "Et l’autre, du tac au tac : « Combien de messages ? »"
+                },
+                { "optionId": "o4", "text": "C’est l’histoire d’un type qui perd son téléphone." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She read it in a text message: he blames the written form.",
+                "fr": "Elle l’a lue par SMS : il accuse l’écrit.",
+                "de": "Sie hat ihn per SMS gelesen: Er schiebt es auf die schriftliche Form."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-chute",
+              "wordId": "chute",
+              "prompt": { "en": "a punchline (ch…)", "de": "eine Pointe (ch…)" },
+              "accepted": { "answers": ["une chute"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une chute.",
+                "fr": "Nom féminin : une chute.",
+                "de": "Feminines Nomen: une chute."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-blanc",
+              "wordId": "blanc",
+              "prompt": {
+                "en": "an awkward silence in a conversation (bl…)",
+                "de": "eine peinliche Stille im Gespräch (bl…)"
+              },
+              "accepted": { "answers": ["un blanc"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un blanc.",
+                "fr": "Nom masculin : un blanc.",
+                "de": "Maskulines Nomen: un blanc."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-bide",
+              "wordId": "bide",
+              "prompt": {
+                "en": "a flop (informal, bi…)",
+                "de": "ein Flop (umgangssprachlich, bi…)"
+              },
+              "accepted": { "answers": ["un bide"] },
+              "answerExplanation": {
+                "en": "Masculine noun, informal: un bide.",
+                "fr": "Nom masculin, familier : un bide.",
+                "de": "Maskulines Nomen, umgangssprachlich: un bide."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-digression",
+              "wordId": "digression",
+              "prompt": { "en": "a digression (dig…)", "de": "eine Abschweifung (dig…)" },
+              "accepted": { "answers": ["une digression"] },
+              "answerExplanation": {
+                "en": "Feminine noun, like other nouns in -ssion: une digression.",
+                "fr": "Nom féminin, comme d’autres noms en -ssion : une digression.",
+                "de": "Feminines Nomen, wie andere Nomen auf -ssion: une digression."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "histoire",
+              "context": {
+                "roleId": "amie",
+                "text": "Allez, lance-toi, toute la table t’écoute !"
+              },
+              "roleId": "conteur",
+              "tokens": [
+                { "tokenId": "t1", "text": "dont" },
+                { "tokenId": "t2", "text": "d’un type" },
+                { "tokenId": "t3", "text": "son parapluie." },
+                { "tokenId": "t4", "text": "C’est l’histoire" },
+                { "tokenId": "t5", "text": "qui" },
+                { "tokenId": "t6", "text": "perd" },
+                { "tokenId": "t7", "text": "que" }
+              ],
+              "distractorTokenIds": ["t1", "t7"],
+              "acceptedOrders": [["t4", "t2", "t5", "t6", "t3"]],
+              "answerExplanation": {
+                "en": "Type is the subject of perd, so the relative pronoun is qui, not que or dont.",
+                "fr": "Type est le sujet de perd : le pronom relatif est donc qui, et non que ou dont.",
+                "de": "Type ist Subjekt von perd, deshalb steht das Relativpronomen qui, nicht que oder dont."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "silence",
+              "context": {
+                "roleId": "amie",
+                "text": "Et quand le bijoutier annonce le prix de la bague ?"
+              },
+              "roleId": "conteur",
+              "tokens": [
+                { "tokenId": "t1", "text": "dans" },
+                { "tokenId": "t2", "text": "silencieux" },
+                { "tokenId": "t3", "text": "Et là," },
+                { "tokenId": "t4", "text": "la boutique." },
+                { "tokenId": "t5", "text": "grand silence" },
+                { "tokenId": "t6", "text": "au" }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t3", "t5", "t1", "t4"]],
+              "answerExplanation": {
+                "en": "Grand silence uses the noun, not the adjective silencieux; before la boutique, the preposition is dans.",
+                "fr": "Grand silence emploie le nom, et non l’adjectif silencieux ; devant la boutique, la préposition est dans.",
+                "de": "Grand silence enthält das Nomen, nicht das Adjektiv silencieux; vor la boutique steht die Präposition dans."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "tac",
+              "context": {
+                "roleId": "amie",
+                "text": "Et que répond le boulanger quand on lui demande si le pain est frais ?"
+              },
+              "roleId": "conteur",
+              "tokens": [
+                { "tokenId": "t1", "text": "au tac :" },
+                { "tokenId": "t2", "text": "en tac :" },
+                { "tokenId": "t3", "text": "hier ! »" },
+                { "tokenId": "t4", "text": "Et l’autre," },
+                { "tokenId": "t5", "text": "« Comme" },
+                { "tokenId": "t6", "text": "du tac" },
+                { "tokenId": "t7", "text": "de tic" }
+              ],
+              "distractorTokenIds": ["t2", "t7"],
+              "acceptedOrders": [["t4", "t6", "t1", "t5", "t3"]],
+              "answerExplanation": {
+                "en": "The expression is fixed: du tac au tac.",
+                "fr": "L’expression est figée : du tac au tac.",
+                "de": "Die Wendung ist fest: du tac au tac."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "oral",
+              "context": {
+                "roleId": "amie",
+                "text": "J’ai relu ta blague deux fois et je n’ai toujours pas ri."
+              },
+              "roleId": "conteur",
+              "tokens": [
+                { "tokenId": "t1", "text": "meilleur" },
+                { "tokenId": "t2", "text": "l’oral." },
+                { "tokenId": "t3", "text": "par" },
+                { "tokenId": "t4", "text": "Bon, elle est" },
+                { "tokenId": "t5", "text": "à" },
+                { "tokenId": "t6", "text": "meilleure" }
+              ],
+              "distractorTokenIds": ["t1", "t3"],
+              "acceptedOrders": [["t4", "t6", "t5", "t2"]],
+              "answerExplanation": {
+                "en": "Elle stands for la blague, so meilleure is feminine; you say à l’oral.",
+                "fr": "Elle reprend la blague, donc meilleure est au féminin ; on dit à l’oral.",
+                "de": "Elle steht für la blague, also ist meilleure feminin; man sagt à l’oral."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "amie",
+                  "before": "Hugo, une blague, vite, avant le dessert !",
+                  "translation": {
+                    "en": "Hugo, a joke, quick, before dessert!",
+                    "de": "Hugo, einen Witz, schnell, vor dem Nachtisch!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "conteur",
+                  "before": "Volontiers, Inès.",
+                  "translation": {
+                    "en": "Gladly, Inès. Stop me if you know it.",
+                    "de": "Gern, Inès. Stopp mich, wenn du ihn schon kennst."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "arrete",
+                    "accepted": {
+                      "answers": [
+                        "Arrête-moi si tu la connais",
+                        "Arrête-moi si tu la connais déjà",
+                        "Arrête-moi si tu connais celle-là",
+                        "Arrête-moi si tu connais celle-ci",
+                        "Arrête-moi si tu l’as déjà entendue"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He is speaking to Inès, so tu; la stands for la blague.",
+                      "fr": "Il s’adresse à Inès, donc tu ; la reprend la blague.",
+                      "de": "Er spricht mit Inès, also tu; la steht für la blague."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "amie",
+                  "before": "Promis. On t’écoute.",
+                  "translation": {
+                    "en": "I promise. We’re listening.",
+                    "de": "Versprochen. Wir hören dir zu."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "conteur",
+                  "before": "",
+                  "translation": {
+                    "en": "There’s this guy who walks into a bookshop and asks for a book on laziness. The bookseller tells him: “Second floor.”",
+                    "de": "Da ist so ein Typ, der in eine Buchhandlung geht und ein Buch über Faulheit verlangt. Der Buchhändler sagt zu ihm: „Zweiter Stock.“"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "histoire",
+                    "accepted": {
+                      "answers": [
+                        "C’est l’histoire d’un type qui",
+                        "C’est l’histoire d’un gars qui",
+                        "C’est l’histoire d’un mec qui",
+                        "C’est l’histoire d’un homme qui"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The classic opening of a joke, followed by a verb in the present.",
+                      "fr": "L’ouverture classique d’une blague, suivie d’un verbe au présent.",
+                      "de": "Der klassische Witzanfang, gefolgt von einem Verb im Präsens."
+                    }
+                  },
+                  "after": "entre dans une librairie et demande un livre sur la paresse. Le libraire lui dit : « Deuxième étage. »"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "amie",
+                  "before": "Et alors, il monte ?",
+                  "translation": { "en": "So, does he go up?", "de": "Und, geht er hoch?" },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "conteur",
+                  "before": "Penses-tu !",
+                  "translation": {
+                    "en": "Not at all! And the other one, quick as a flash: “Never mind, then.”",
+                    "de": "Von wegen! Und der andere, wie aus der Pistole geschossen: „Dann eben nicht.“"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "tac",
+                    "accepted": {
+                      "answers": ["Et l’autre, du tac au tac", "Et l’autre du tac au tac"]
+                    },
+                    "answerExplanation": {
+                      "en": "Du tac au tac introduces the instant retort, here the punchline.",
+                      "fr": "Du tac au tac introduit la réplique immédiate, ici la chute.",
+                      "de": "Du tac au tac leitet die blitzschnelle Antwort ein, hier die Pointe."
+                    }
+                  },
+                  "after": ": « Tant pis, alors. »"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "amie",
+                  "before": "Ah. C’est déjà fini ?",
+                  "translation": {
+                    "en": "Oh. Is it over already?",
+                    "de": "Ach. Ist er schon zu Ende?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "conteur",
+                  "before": "Eh oui, les amis.",
+                  "translation": {
+                    "en": "Yes, my friends. Don’t all laugh at once!",
+                    "de": "Tja, Freunde. Lacht nicht alle auf einmal!"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "riez",
+                    "accepted": {
+                      "answers": [
+                        "Ne riez pas tous en même temps",
+                        "Ne riez pas tous à la fois",
+                        "Ne rigolez pas tous en même temps",
+                        "Ne rigolez pas tous à la fois"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Ironic, and in the plural: he is speaking to the whole table.",
+                      "fr": "Ironique, et au pluriel : il s’adresse à toute la table.",
+                      "de": "Ironisch und im Plural: Er spricht zum ganzen Tisch."
+                    }
+                  },
+                  "after": "!"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "amie",
+                  "before": "On cherche encore ce qu’il y a de drôle.",
+                  "translation": {
+                    "en": "We’re still trying to work out what’s funny.",
+                    "de": "Wir suchen noch, was daran lustig ist."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "conteur",
+                  "before": "Je suis allé trop vite :",
+                  "translation": {
+                    "en": "I went too fast: I messed up my punchline.",
+                    "de": "Ich war zu schnell: Ich habe meine Pointe vermasselt."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "rate",
+                    "accepted": {
+                      "answers": [
+                        "j’ai raté ma chute",
+                        "J’ai raté ma chute",
+                        "j’ai raté la chute",
+                        "j’ai loupé ma chute",
+                        "j’ai loupé la chute"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He admits that he delivered the ending badly: j’ai raté ma chute.",
+                      "fr": "Il avoue avoir mal amené la fin : j’ai raté ma chute.",
+                      "de": "Er gibt zu, dass ihm der Schluss misslungen ist: j’ai raté ma chute."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "amie",
+                  "before": "Envoie-la-nous par écrit, on la relira à tête reposée.",
+                  "translation": {
+                    "en": "Send it to us in writing, we’ll reread it with a clear head.",
+                    "de": "Schick ihn uns schriftlich, wir lesen ihn noch einmal in Ruhe."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "conteur",
+                  "before": "Par écrit ?",
+                  "translation": {
+                    "en": "In writing? Well, it’s better out loud.",
+                    "de": "Schriftlich? Na ja, mündlich ist er besser."
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "oral",
+                    "accepted": {
+                      "answers": [
+                        "Bon, elle est meilleure à l’oral",
+                        "Bon elle est meilleure à l’oral",
+                        "Elle est meilleure à l’oral",
+                        "Bon, elle est mieux à l’oral"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The self-mocking excuse: he has just told it out loud, without success.",
+                      "fr": "L’excuse pleine d’autodérision : il vient de la raconter à l’oral, sans succès.",
+                      "de": "Die selbstironische Ausrede: Er hat ihn gerade mündlich erzählt, ohne Erfolg."
+                    }
+                  },
+                  "after": "."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

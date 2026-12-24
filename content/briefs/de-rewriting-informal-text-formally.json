@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 2,
+  "id": "de-rewriting-informal-text-formally",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Einen informellen Text in formelle Sprache übertragen",
+  "objective": {
+    "en": "Turn a casual group email into a formal notice from an institute, using fixed phrases to inform, give reasons, make requests and close.",
+    "fr": "Transformer un e-mail collectif familier en communiqué officiel d’un institut, avec des formules pour informer, justifier, demander et conclure.",
+    "de": "Eine lockere Rundmail in eine formelle Mitteilung übertragen: mit festen Wendungen informieren, begründen, um etwas bitten und abschließen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:38:07.475Z",
+    "inputHashes": { "outline": "681c35f23bbf0cb0639ca3cc86b79edca02903a7e6f7373122c59cee660f33f1" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "At a university institute, the secretary helps the intern turn his casual group email into a formal notice.",
+    "fr": "Dans un institut universitaire, la secrétaire aide le stagiaire à transformer son e-mail familier en communiqué officiel.",
+    "de": "An einem Universitätsinstitut hilft die Sekretärin dem Praktikanten, seine lockere Rundmail in eine formelle Mitteilung zu verwandeln."
+  },
+  "coverageNotes": {
+    "en": "The expressions follow the structure of a formal notice: announcing (Hiermit informieren wir Sie darüber, dass), giving a reason and a duration (aus organisatorischen Gründen, bis auf Weiteres), making a request (Wir möchten Sie bitten), naming a contact (Bitte wenden Sie sich an), apologising discreetly (Wir bitten um Ihr Verständnis.) and closing (Für Rückfragen stehen wir gern zur Verfügung.). In the exercises an informal sentence is usually the starting point.",
+    "fr": "Les expressions suivent la structure d’un communiqué : annoncer (Hiermit informieren wir Sie darüber, dass), donner une raison et une durée (aus organisatorischen Gründen, bis auf Weiteres), demander (Wir möchten Sie bitten), indiquer un contact (Bitte wenden Sie sich an), s’excuser discrètement (Wir bitten um Ihr Verständnis.) et conclure (Für Rückfragen stehen wir gern zur Verfügung.). Dans les exercices, le point de départ est le plus souvent une phrase familière.",
+    "de": "Die Wendungen folgen dem Aufbau einer formellen Mitteilung: ankündigen (Hiermit informieren wir Sie darüber, dass), Grund und Dauer nennen (aus organisatorischen Gründen, bis auf Weiteres), um etwas bitten (Wir möchten Sie bitten), eine Kontaktperson nennen (Bitte wenden Sie sich an), sich zurückhaltend entschuldigen (Wir bitten um Ihr Verständnis.) und abschließen (Für Rückfragen stehen wir gern zur Verfügung.). Ausgangspunkt der Übungen ist meist ein informeller Satz."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "sekretaerin",
+      "label": "die Sekretärin",
+      "translation": { "en": "the secretary", "fr": "la secrétaire" }
+    },
+    {
+      "id": "praktikant",
+      "label": "der Praktikant",
+      "translation": { "en": "the intern", "fr": "le stagiaire" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "hiermit-informieren",
+      "text": "Hiermit informieren wir Sie darüber, dass",
+      "openEnd": true,
+      "translations": {
+        "en": ["We hereby inform you that"],
+        "fr": ["Nous vous informons par la présente que"]
+      },
+      "explanation": {
+        "en": "Opens an official notice (Sie). After dass, the conjugated verb goes to the end.",
+        "fr": "Ouvre un communiqué officiel (Sie). Après dass, le verbe conjugué va à la fin.",
+        "de": "Leitet eine offizielle Mitteilung ein (Sie). Nach dass steht das konjugierte Verb am Ende."
+      },
+      "example": {
+        "text": "Hiermit informieren wir Sie darüber, dass das Institut am Freitag geschlossen bleibt.",
+        "translation": {
+          "en": "We hereby inform you that the institute will remain closed on Friday.",
+          "fr": "Nous vous informons par la présente que l’institut restera fermé vendredi."
+        }
+      }
+    },
+    {
+      "id": "organisatorische-gruende",
+      "text": "aus organisatorischen Gründen",
+      "openEnd": false,
+      "translations": {
+        "en": ["for organisational reasons"],
+        "fr": ["pour des raisons d’organisation"]
+      },
+      "explanation": {
+        "en": "Gives a neutral reason without going into detail: aus + dative plural.",
+        "fr": "Donne une raison neutre sans entrer dans les détails : aus + datif pluriel.",
+        "de": "Nennt einen neutralen Grund ohne Einzelheiten: aus + Dativ Plural."
+      },
+      "example": {
+        "text": "Aus organisatorischen Gründen beginnt die Vorlesung eine Stunde später.",
+        "translation": {
+          "en": "For organisational reasons, the lecture will begin an hour later.",
+          "fr": "Pour des raisons d’organisation, le cours magistral commencera une heure plus tard."
+        }
+      }
+    },
+    {
+      "id": "bis-auf-weiteres",
+      "text": "bis auf Weiteres",
+      "openEnd": false,
+      "translations": { "en": ["until further notice"], "fr": ["jusqu’à nouvel ordre"] },
+      "explanation": {
+        "en": "Says that something applies for now and that the end is still open. The spelling bis auf weiteres is also correct.",
+        "fr": "Indique qu’une mesure vaut pour l’instant et que la fin n’est pas fixée. L’orthographe bis auf weiteres est aussi correcte.",
+        "de": "Sagt, dass etwas vorerst gilt und das Ende noch offen ist. Auch die Schreibung bis auf weiteres ist richtig."
+      },
+      "example": {
+        "text": "Der Lesesaal bleibt bis auf Weiteres geschlossen.",
+        "translation": {
+          "en": "The reading room will remain closed until further notice.",
+          "fr": "La salle de lecture reste fermée jusqu’à nouvel ordre."
+        }
+      }
+    },
+    {
+      "id": "wir-moechten-sie-bitten",
+      "text": "Wir möchten Sie bitten",
+      "openEnd": true,
+      "translations": { "en": ["We would like to ask you"], "fr": ["Nous aimerions vous prier"] },
+      "explanation": {
+        "en": "Turns an order into a polite request (Sie). It is often followed by a comma and an infinitive with zu.",
+        "fr": "Transforme un ordre en demande polie (Sie). Une virgule et un infinitif avec zu suivent souvent.",
+        "de": "Macht aus einem Befehl eine höfliche Bitte (Sie). Oft folgen ein Komma und ein Infinitiv mit zu."
+      },
+      "example": {
+        "text": "Wir möchten Sie bitten, die Fenster nach der Sitzung zu schließen.",
+        "translation": {
+          "en": "We would like to ask you to close the windows after the meeting.",
+          "fr": "Nous aimerions vous prier de fermer les fenêtres après la réunion."
+        }
+      }
+    },
+    {
+      "id": "bitte-wenden",
+      "text": "Bitte wenden Sie sich an",
+      "openEnd": true,
+      "translations": { "en": ["Please contact"], "fr": ["Veuillez vous adresser à"] },
+      "explanation": {
+        "en": "Names the person or office responsible (Sie): sich wenden an + accusative.",
+        "fr": "Indique la personne ou le service compétent (Sie) : sich wenden an + accusatif.",
+        "de": "Nennt die zuständige Person oder Stelle (Sie): sich wenden an + Akkusativ."
+      },
+      "example": {
+        "text": "Bitte wenden Sie sich an das Sekretariat.",
+        "translation": {
+          "en": "Please contact the secretary’s office.",
+          "fr": "Veuillez vous adresser au secrétariat."
+        }
+      }
+    },
+    {
+      "id": "verstaendnis",
+      "text": "Wir bitten um Ihr Verständnis.",
+      "openEnd": false,
+      "translations": {
+        "en": ["We ask for your understanding."],
+        "fr": ["Nous vous remercions de votre compréhension."]
+      },
+      "explanation": {
+        "en": "A formal, restrained way to react to an inconvenience, where a casual email would say Sorry.",
+        "fr": "Façon formelle et discrète de réagir à un désagrément, là où un e-mail familier dirait Sorry.",
+        "de": "Formelle, zurückhaltende Reaktion auf Unannehmlichkeiten, wo in einer lockeren Mail Sorry stünde."
+      },
+      "example": {
+        "text": "Die Aufzüge sind außer Betrieb. Wir bitten um Ihr Verständnis.",
+        "translation": {
+          "en": "The lifts are out of order. We ask for your understanding.",
+          "fr": "Les ascenseurs sont hors service. Nous vous remercions de votre compréhension."
+        }
+      }
+    },
+    {
+      "id": "rueckfragen",
+      "text": "Für Rückfragen stehen wir gern zur Verfügung.",
+      "openEnd": false,
+      "translations": {
+        "en": ["We are happy to answer any queries."],
+        "fr": ["Nous restons volontiers à votre disposition pour toute question."]
+      },
+      "explanation": {
+        "en": "A common closing sentence before the formal sign-off. Gerne is also possible.",
+        "fr": "Phrase de conclusion courante avant la formule de politesse. Gerne est aussi possible.",
+        "de": "Üblicher Schlusssatz vor der Grußformel. Auch gerne ist möglich."
+      },
+      "example": {
+        "text": "Die Unterlagen finden Sie im Anhang. Für Rückfragen stehen wir gern zur Verfügung.",
+        "translation": {
+          "en": "You will find the documents attached. We are happy to answer any queries.",
+          "fr": "Vous trouverez les documents en pièce jointe. Nous restons volontiers à votre disposition pour toute question."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "schliessung",
+      "term": "Schließung",
+      "teachingForm": "die Schließung",
+      "translations": { "en": ["closure"], "fr": ["la fermeture"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun from schließen. Formal notices use it where a casual text says that something is zu.",
+        "fr": "Nom féminin formé sur schließen. Un communiqué l’emploie là où un texte familier dit que quelque chose est zu.",
+        "de": "Feminines Nomen zu schließen. Es steht in Mitteilungen, wo man locker sagt, dass etwas zu ist."
+      },
+      "example": {
+        "text": "Die Schließung der Bibliothek dauert zwei Wochen.",
+        "translation": {
+          "en": "The closure of the library will last two weeks.",
+          "fr": "La fermeture de la bibliothèque dure deux semaines."
+        }
+      }
+    },
+    {
+      "id": "aushang",
+      "term": "Aushang",
+      "teachingForm": "der Aushang",
+      "translations": { "en": ["notice (on a board)"], "fr": ["l’avis affiché"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a notice put up on a door or a board. The verb is aushängen.",
+        "fr": "Nom masculin : un avis affiché sur une porte ou un panneau. Le verbe est aushängen.",
+        "de": "Maskulines Nomen: eine Mitteilung an einer Tür oder einem Brett. Das Verb ist aushängen."
+      },
+      "example": {
+        "text": "Der Aushang hängt neben dem Eingang.",
+        "translation": {
+          "en": "The notice is up next to the entrance.",
+          "fr": "L’avis est affiché à côté de l’entrée."
+        }
+      }
+    },
+    {
+      "id": "anliegen",
+      "term": "Anliegen",
+      "teachingForm": "das Anliegen",
+      "translations": { "en": ["request, concern"], "fr": ["la requête"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: a formal word for the matter someone wants to have dealt with.",
+        "fr": "Nom neutre : mot soutenu pour l’affaire que quelqu’un souhaite voir traitée.",
+        "de": "Neutrales Nomen: formelles Wort für die Sache, um die sich jemand kümmern soll."
+      },
+      "example": {
+        "text": "Schildern Sie uns Ihr Anliegen bitte per E-Mail.",
+        "translation": {
+          "en": "Please describe your request to us by email.",
+          "fr": "Veuillez nous exposer votre requête par e-mail."
+        }
+      }
+    },
+    {
+      "id": "entfallen",
+      "term": "entfallen",
+      "teachingForm": "entfallen",
+      "translations": { "en": ["to be cancelled"], "fr": ["être annulé"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "The more formal counterpart of ausfallen for events that do not take place.",
+        "fr": "Équivalent plus formel de ausfallen pour ce qui n’a pas lieu.",
+        "de": "Formellere Entsprechung zu ausfallen, wenn etwas nicht stattfindet."
+      },
+      "example": {
+        "text": "Die Sprechstunden entfallen in dieser Woche.",
+        "translation": {
+          "en": "Office hours are cancelled this week.",
+          "fr": "Les permanences sont annulées cette semaine."
+        }
+      }
+    },
+    {
+      "id": "voruebergehend",
+      "term": "vorübergehend",
+      "teachingForm": "vorübergehend",
+      "translations": { "en": ["temporary"], "fr": ["temporaire"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Says that a state lasts only for a limited time. It can also be used as an adverb.",
+        "fr": "Indique qu’un état ne dure qu’un temps limité. S’emploie aussi comme adverbe.",
+        "de": "Sagt, dass ein Zustand nur eine begrenzte Zeit dauert. Auch als Adverb möglich."
+      },
+      "example": {
+        "text": "Der Haupteingang ist vorübergehend gesperrt.",
+        "translation": {
+          "en": "The main entrance is temporarily closed off.",
+          "fr": "L’entrée principale est temporairement condamnée."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

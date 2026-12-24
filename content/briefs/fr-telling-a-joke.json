@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-telling-a-joke",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "C’est l’histoire d’un type qui… : raconter une blague",
+  "objective": {
+    "en": "Tell a joke with the right rhythm, pauses and punchline, and save the moment with self-mockery when it falls flat.",
+    "fr": "Raconter une histoire drôle en soignant le rythme, les silences et la chute, et rattraper avec autodérision une blague qui tombe à plat.",
+    "de": "Einen Witz mit Rhythmus, Pausen und Pointe erzählen und die Lage mit Selbstironie retten, wenn er nicht zündet."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:32:44.589Z",
+    "inputHashes": { "outline": "ff9e44f7a4a834a309ee5e799c0cd874a48e71df9f2e5fa1809d7bff3f14f8d6" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "At a dinner with friends, Hugo tells jokes; his friend Inès listens and reacts for the whole table.",
+    "fr": "Lors d’un dîner entre amis, Hugo raconte des blagues ; son amie Inès écoute et réagit au nom de toute la table.",
+    "de": "Bei einem Abendessen unter Freunden erzählt Hugo Witze; seine Freundin Inès hört zu und reagiert für den ganzen Tisch."
+  },
+  "coverageNotes": {
+    "en": "Opening (C’est l’histoire d’un type qui, Arrête-moi si tu la connais), handling silence and the punchline (Et là, grand silence ; Et l’autre, du tac au tac), saving a joke that falls flat (J’ai raté ma chute, Ne riez pas tous en même temps, Bon, elle est meilleure à l’oral). Four nouns name what makes or breaks a joke.",
+    "fr": "Lancer l’histoire (C’est l’histoire d’un type qui, Arrête-moi si tu la connais), ménager le silence et la chute (Et là, grand silence ; Et l’autre, du tac au tac), rattraper une blague ratée (J’ai raté ma chute, Ne riez pas tous en même temps, Bon, elle est meilleure à l’oral). Quatre noms désignent ce qui fait ou défait une blague.",
+    "de": "Einstieg (C’est l’histoire d’un type qui, Arrête-moi si tu la connais), Umgang mit Stille und Pointe (Et là, grand silence ; Et l’autre, du tac au tac), Rettung eines misslungenen Witzes (J’ai raté ma chute, Ne riez pas tous en même temps, Bon, elle est meilleure à l’oral). Vier Nomen benennen, was einen Witz trägt oder scheitern lässt."
+  },
+  "prerequisites": [
+    {
+      "en": "Telling an anecdote in the present tense",
+      "fr": "Raconter une anecdote au présent",
+      "de": "Eine Anekdote im Präsens erzählen"
+    }
+  ],
+  "roles": [
+    {
+      "id": "conteur",
+      "label": "Hugo, le conteur",
+      "translation": { "en": "Hugo, the joke teller", "de": "Hugo, der Witzeerzähler" }
+    },
+    {
+      "id": "amie",
+      "label": "Inès, l’amie",
+      "translation": { "en": "Inès, the friend", "de": "Inès, die Freundin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "histoire",
+      "text": "C’est l’histoire d’un type qui",
+      "openEnd": true,
+      "translations": { "en": ["There’s this guy who"], "de": ["Da ist so ein Typ, der"] },
+      "explanation": {
+        "en": "The classic opening of a French joke, followed by a verb in the present. Type is informal; un homme is neutral.",
+        "fr": "L’ouverture classique d’une blague, suivie d’un verbe au présent. Type est familier ; un homme est neutre.",
+        "de": "Der klassische Einstieg in einen französischen Witz, gefolgt von einem Verb im Präsens. Type ist umgangssprachlich, un homme neutral."
+      },
+      "example": {
+        "text": "C’est l’histoire d’un type qui parle à son chien, et le chien lui répond.",
+        "translation": {
+          "en": "There’s this guy who talks to his dog, and the dog answers him.",
+          "de": "Da ist so ein Typ, der mit seinem Hund spricht, und der Hund antwortet ihm."
+        }
+      }
+    },
+    {
+      "id": "arrete",
+      "text": "Arrête-moi si tu la connais.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Stop me if you know it."],
+        "de": ["Stopp mich, wenn du ihn schon kennst."]
+      },
+      "explanation": {
+        "en": "Said before you start, to someone you call tu. La stands for la blague or l’histoire.",
+        "fr": "Se dit avant de commencer, à quelqu’un que tu tutoies. La reprend la blague ou l’histoire.",
+        "de": "Sagt man vor dem Erzählen zu jemandem, den man duzt. La steht für la blague oder l’histoire."
+      },
+      "example": {
+        "text": "Arrête-moi si tu la connais : c’est un fou qui repeint son plafond.",
+        "translation": {
+          "en": "Stop me if you know it: a madman is repainting his ceiling.",
+          "de": "Stopp mich, wenn du ihn schon kennst: Ein Verrückter streicht seine Decke."
+        }
+      }
+    },
+    {
+      "id": "silence",
+      "text": "Et là, grand silence.",
+      "openEnd": false,
+      "translations": { "en": ["And then, dead silence."], "de": ["Und dann: Totenstille."] },
+      "explanation": {
+        "en": "Announces a silence in the story. Really pause after it: the suspense prepares the punchline.",
+        "fr": "Annonce un silence dans l’histoire. Marque une vraie pause ensuite : l’attente prépare la chute.",
+        "de": "Kündigt eine Stille in der Geschichte an. Mach danach wirklich eine Pause: Die Spannung bereitet die Pointe vor."
+      },
+      "example": {
+        "text": "Le marié prend la parole. Et là, grand silence.",
+        "translation": {
+          "en": "The groom starts to speak. And then, dead silence.",
+          "de": "Der Bräutigam ergreift das Wort. Und dann: Totenstille."
+        }
+      }
+    },
+    {
+      "id": "tac",
+      "text": "Et l’autre, du tac au tac",
+      "openEnd": true,
+      "translations": {
+        "en": ["And the other one, quick as a flash"],
+        "de": ["Und der andere, wie aus der Pistole geschossen"]
+      },
+      "explanation": {
+        "en": "Introduces an instant retort, often the punchline. Leaving out the verb of speech speeds up the rhythm.",
+        "fr": "Introduit une réplique immédiate, souvent la chute. L’absence de verbe de parole accélère le rythme.",
+        "de": "Leitet eine blitzschnelle Antwort ein, oft die Pointe. Ohne Verb des Sagens wird der Rhythmus schneller."
+      },
+      "example": {
+        "text": "Et l’autre, du tac au tac : « Raison de plus ! »",
+        "translation": {
+          "en": "And the other one, quick as a flash: “All the more reason!”",
+          "de": "Und der andere, wie aus der Pistole geschossen: „Erst recht!“"
+        }
+      }
+    },
+    {
+      "id": "rate",
+      "text": "J’ai raté ma chute.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I messed up my punchline."],
+        "de": ["Ich habe meine Pointe vermasselt."]
+      },
+      "explanation": {
+        "en": "Admits that the ending was badly delivered. Owning up with a smile often saves the moment.",
+        "fr": "Reconnaît que la fin était mal amenée. L’avouer avec le sourire sauve souvent la situation.",
+        "de": "Gibt zu, dass der Schluss misslungen ist. Mit einem Lächeln eingestanden, rettet das oft die Lage."
+      },
+      "example": {
+        "text": "J’ai raté ma chute : j’ai ri avant tout le monde.",
+        "translation": {
+          "en": "I messed up my punchline: I laughed before everyone else.",
+          "de": "Ich habe meine Pointe vermasselt: Ich habe vor allen anderen gelacht."
+        }
+      }
+    },
+    {
+      "id": "riez",
+      "text": "Ne riez pas tous en même temps.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Don’t all laugh at once."],
+        "de": ["Lacht nicht alle auf einmal."]
+      },
+      "explanation": {
+        "en": "Ironic: said to a group when nobody is laughing. Riez is plural here, not a polite singular.",
+        "fr": "Ironique : se dit à un groupe quand personne ne rit. Riez est ici un pluriel, pas un vouvoiement.",
+        "de": "Ironisch: sagt man zu einer Gruppe, wenn niemand lacht. Riez ist hier Plural, keine Höflichkeitsform."
+      },
+      "example": {
+        "text": "Ne riez pas tous en même temps, je vais rougir !",
+        "translation": {
+          "en": "Don’t all laugh at once, I’ll blush!",
+          "de": "Lacht nicht alle auf einmal, ich werde noch rot!"
+        }
+      }
+    },
+    {
+      "id": "oral",
+      "text": "Bon, elle est meilleure à l’oral.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Well, it’s better out loud."],
+        "de": ["Na ja, mündlich ist er besser."]
+      },
+      "explanation": {
+        "en": "Excuses a joke that falls flat. Said just after telling it out loud, the excuse is absurd, and that is what makes people smile.",
+        "fr": "Excuse une blague qui tombe à plat. Dite juste après l’avoir racontée de vive voix, l’excuse est absurde, et c’est ce qui fait sourire.",
+        "de": "Entschuldigt einen Witz, der nicht zündet. Direkt nach dem mündlichen Erzählen ist die Ausrede absurd, und genau das bringt zum Schmunzeln."
+      },
+      "example": {
+        "text": "Bon, elle est meilleure à l’oral. Passons au fromage.",
+        "translation": {
+          "en": "Well, it’s better out loud. Let’s move on to the cheese.",
+          "de": "Na ja, mündlich ist er besser. Gehen wir zum Käse über."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "chute",
+      "term": "chute",
+      "teachingForm": "une chute",
+      "translations": { "en": ["punchline"], "de": ["Pointe"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: the last line of a joke, the one that triggers the laugh. Literally, a fall.",
+        "fr": "Nom féminin : la fin d’une blague, celle qui déclenche le rire. Au sens propre, l’action de tomber.",
+        "de": "Feminines Nomen: der Schluss eines Witzes, der das Lachen auslöst. Wörtlich: ein Sturz."
+      },
+      "example": {
+        "text": "Il rit toujours avant la chute.",
+        "translation": {
+          "en": "He always laughs before the punchline.",
+          "de": "Er lacht immer vor der Pointe."
+        }
+      }
+    },
+    {
+      "id": "blanc",
+      "term": "blanc",
+      "teachingForm": "un blanc",
+      "translations": { "en": ["awkward silence"], "de": ["peinliche Stille"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a silence nobody wanted in a conversation, unlike a pause you choose.",
+        "fr": "Nom masculin : un silence que personne n’a voulu dans une conversation, à la différence d’une pause choisie.",
+        "de": "Maskulines Nomen: eine ungewollte Stille im Gespräch, anders als eine bewusst gesetzte Pause."
+      },
+      "example": {
+        "text": "Il y a eu un blanc de dix secondes.",
+        "translation": {
+          "en": "There was an awkward silence for ten seconds.",
+          "de": "Es herrschte zehn Sekunden lang peinliche Stille."
+        }
+      }
+    },
+    {
+      "id": "bide",
+      "term": "bide",
+      "teachingForm": "un bide",
+      "translations": { "en": ["flop"], "de": ["Flop"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, informal: a complete failure with the audience. Faire un bide: to flop.",
+        "fr": "Nom masculin, familier : un échec complet auprès du public. On dit faire un bide.",
+        "de": "Maskulines Nomen, umgangssprachlich: ein völliger Misserfolg beim Publikum. Man sagt faire un bide."
+      },
+      "example": {
+        "text": "Ma blague a fait un bide.",
+        "translation": { "en": "My joke was a flop.", "de": "Mein Witz war ein Flop." }
+      }
+    },
+    {
+      "id": "digression",
+      "term": "digression",
+      "teachingForm": "une digression",
+      "translations": { "en": ["digression"], "de": ["Abschweifung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a detour away from the story. In a short joke, it can break the rhythm.",
+        "fr": "Nom féminin : un détour qui éloigne du récit. Dans une blague courte, elle peut casser le rythme.",
+        "de": "Feminines Nomen: ein Umweg, der von der Geschichte wegführt. In einem kurzen Witz kann er den Rhythmus zerstören."
+      },
+      "example": {
+        "text": "Une digression de trop, et le rythme est cassé.",
+        "translation": {
+          "en": "One digression too many, and the rhythm is broken.",
+          "de": "Eine Abschweifung zu viel, und der Rhythmus ist dahin."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

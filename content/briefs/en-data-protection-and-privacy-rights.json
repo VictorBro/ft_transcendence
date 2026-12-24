@@ -1,0 +1,775 @@
+{
+  "schemaVersion": 2,
+  "id": "en-data-protection-and-privacy-rights",
+  "lang": "en",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Opt out, redact, be forgotten: data protection and privacy rights",
+  "objective": {
+    "en": "Understand twelve key terms from privacy notices and data protection law.",
+    "fr": "Comprendre douze termes clés des politiques de confidentialité et du droit des données.",
+    "de": "Zwölf Schlüsselbegriffe aus Datenschutzhinweisen und Datenschutzrecht verstehen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:15:04.345Z",
+    "inputHashes": { "outline": "8c4a6b7c5874275e43dd08e9ebf19d50a9faf269a4c8f466504b10775315102f" }
+  },
+  "kind": "vocabulary",
+  "theme": "services",
+  "coverageNotes": {
+    "en": "The eight terms named in the outline (data controller, data subject, opt in, opt out, anonymise, retention period, right to be forgotten, subject access request) plus four that appear beside them in privacy notices: data processor, data portability, lawful basis and redact. Data breach is left out because the cybersecurity lesson teaches it.",
+    "fr": "Les huit termes cités dans le plan (data controller, data subject, opt in, opt out, anonymise, retention period, right to be forgotten, subject access request), plus quatre termes qui les accompagnent dans les politiques de confidentialité : data processor, data portability, lawful basis et redact. Data breach est écarté, car la leçon sur la cybersécurité l’enseigne.",
+    "de": "Die acht Begriffe aus der Gliederung (data controller, data subject, opt in, opt out, anonymise, retention period, right to be forgotten, subject access request) und vier, die in Datenschutzhinweisen neben ihnen stehen: data processor, data portability, lawful basis und redact. Data breach fehlt, weil die Lektion über Cybersicherheit den Begriff behandelt."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve terms, as the outline asks: enough to follow a privacy notice from start to finish.",
+    "fr": "Douze termes, comme le demande le plan : de quoi suivre une politique de confidentialité du début à la fin.",
+    "de": "Zwölf Begriffe, wie in der Gliederung vorgesehen: genug, um einen Datenschutzhinweis ganz zu verstehen."
+  },
+  "difficultyBalance": {
+    "en": "Five core terms met in everyday notices and seven demanding ones from data law.",
+    "fr": "Cinq termes de base, courants dans les avis de tous les jours, et sept termes exigeants du droit des données.",
+    "de": "Fünf Grundbegriffe aus alltäglichen Hinweisen und sieben anspruchsvolle aus dem Datenschutzrecht."
+  },
+  "prerequisites": [
+    {
+      "en": "Comfortable reading formal English, including simple legal texts.",
+      "fr": "Être à l’aise avec l’anglais formel, y compris des textes juridiques simples.",
+      "de": "Sicheres Lesen von formellem Englisch, auch von einfachen Rechtstexten."
+    }
+  ],
+  "groups": [
+    {
+      "id": "roles",
+      "label": { "en": "Who is who", "fr": "Qui est qui", "de": "Wer ist wer" },
+      "targetIds": ["data-controller", "data-processor", "data-subject"],
+      "introduction": {
+        "en": "Data law gives each party a **role**. The same company can play different roles in different situations.\n\n- `data controller`: decides why and how personal data is used\n- `data processor`: handles the data on the controller’s behalf\n- `data subject`: the living person the data is about\n\nWhen you fill in an online form, you are the third of these.",
+        "fr": "Le droit des données attribue un **rôle** à chacun. Une même entreprise peut jouer des rôles différents selon la situation.\n\n- `data controller` : décide pourquoi et comment les données personnelles sont utilisées\n- `data processor` : traite les données pour le compte du responsable\n- `data subject` : la personne vivante que les données concernent\n\nQuand tu remplis un formulaire en ligne, tu es dans le troisième cas.",
+        "de": "Das Datenschutzrecht gibt allen Beteiligten eine **Rolle**. Dasselbe Unternehmen kann je nach Situation verschiedene Rollen haben.\n\n- `data controller`: entscheidet, warum und wie personenbezogene Daten verwendet werden\n- `data processor`: verarbeitet die Daten im Auftrag des Verantwortlichen\n- `data subject`: die lebende Person, um deren Daten es geht\n\nWenn du ein Online-Formular ausfüllst, hast du die dritte Rolle."
+      }
+    },
+    {
+      "id": "rights",
+      "label": { "en": "Your rights", "fr": "Tes droits", "de": "Deine Rechte" },
+      "targetIds": ["subject-access-request", "right-to-be-forgotten", "data-portability"],
+      "introduction": {
+        "en": "These terms name what you can **ask an organisation to do** with your data.\n\n- `subject access request`: you ask for a copy of what it holds on you\n- `right to be forgotten`: you ask it to erase your data\n- `data portability`: you take your data with you to another service\n\nThese rights have **limits**: an organisation may, for example, have to keep some records by law.",
+        "fr": "Ces termes désignent ce que tu peux **demander à un organisme** de faire de tes données.\n\n- `subject access request` : tu demandes une copie de ce qu’il détient sur toi\n- `right to be forgotten` : tu lui demandes d’effacer tes données\n- `data portability` : tu emportes tes données vers un autre service\n\nCes droits ont des **limites** : la loi peut par exemple obliger un organisme à garder certains dossiers.",
+        "de": "Diese Begriffe benennen, was du von einer Organisation in Bezug auf deine Daten **verlangen kannst**.\n\n- `subject access request`: du verlangst eine Kopie dessen, was sie über dich gespeichert hat\n- `right to be forgotten`: du verlangst, dass sie deine Daten löscht\n- `data portability`: du nimmst deine Daten zu einem anderen Dienst mit\n\nDiese Rechte haben **Grenzen**: Eine Organisation kann zum Beispiel gesetzlich verpflichtet sein, manche Unterlagen aufzubewahren."
+      }
+    },
+    {
+      "id": "consent",
+      "label": {
+        "en": "Consent and legal grounds",
+        "fr": "Consentement et fondement légal",
+        "de": "Einwilligung und Rechtsgrundlage"
+      },
+      "targetIds": ["opt-in", "opt-out", "lawful-basis"],
+      "introduction": {
+        "en": "An organisation needs a **good legal reason** to use your data. Your consent is one such reason, but there are others, such as a contract.\n\n- `opt in`: you take action to say yes\n- `opt out`: you take action to say no\n- `lawful basis`: the legal ground for using the data\n\nThe two verbs are followed by **to** and **of**: `opt in to marketing emails`, `opt out of marketing emails`.",
+        "fr": "Un organisme a besoin d’une **bonne raison juridique** pour utiliser tes données. Ton consentement en est une, mais il y en a d’autres, comme un contrat.\n\n- `opt in` : tu fais une démarche pour dire oui\n- `opt out` : tu fais une démarche pour dire non\n- `lawful basis` : le fondement juridique de l’utilisation des données\n\nLes deux verbes se construisent avec **to** et **of** : `opt in to marketing emails`, `opt out of marketing emails`.",
+        "de": "Eine Organisation braucht einen **guten rechtlichen Grund**, um deine Daten zu nutzen. Deine Einwilligung ist einer, aber es gibt auch andere, etwa einen Vertrag.\n\n- `opt in`: du wirst aktiv, um Ja zu sagen\n- `opt out`: du wirst aktiv, um Nein zu sagen\n- `lawful basis`: der rechtliche Grund für die Nutzung der Daten\n\nAuf die beiden Verben folgen **to** und **of**: `opt in to marketing emails`, `opt out of marketing emails`."
+      }
+    },
+    {
+      "id": "handling",
+      "label": {
+        "en": "Keeping and hiding data",
+        "fr": "Conserver et masquer les données",
+        "de": "Daten aufbewahren und unkenntlich machen"
+      },
+      "targetIds": ["retention-period", "anonymise", "redact"],
+      "introduction": {
+        "en": "Privacy notices also explain **how long** data is kept and **how identities are protected**.\n\n- `retention period`: how long the data is kept\n- `anonymise`: change data so that nobody can be identified\n- `redact`: black out parts of a document before it is released\n\nThe first verb also has the spelling `anonymize`.",
+        "fr": "Les politiques de confidentialité expliquent aussi **combien de temps** les données sont gardées et **comment les identités sont protégées**.\n\n- `retention period` : le temps pendant lequel les données sont gardées\n- `anonymise` : modifier des données pour que personne ne soit identifiable\n- `redact` : noircir des passages d’un document avant de le communiquer\n\nLe premier verbe s’écrit aussi `anonymize`.",
+        "de": "Datenschutzhinweise erklären auch, **wie lange** Daten aufbewahrt werden und **wie Identitäten geschützt werden**.\n\n- `retention period`: wie lange die Daten aufbewahrt werden\n- `anonymise`: Daten so verändern, dass niemand identifizierbar ist\n- `redact`: Stellen in einem Dokument vor der Herausgabe schwärzen\n\nDas erste Verb hat auch die Schreibweise `anonymize`."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "data-controller",
+      "term": "data controller",
+      "translations": {
+        "fr": ["responsable du traitement", "responsable du traitement des données"],
+        "de": ["Verantwortlicher", "Datenverantwortlicher"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "data controller",
+      "examForms": ["data controller"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈdeɪtə kənˌtrəʊlə/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "The data controller must explain why it needs your date of birth.",
+        "translation": {
+          "fr": "Le responsable du traitement doit expliquer pourquoi il a besoin de ta date de naissance.",
+          "de": "Der Verantwortliche muss erklären, warum er dein Geburtsdatum braucht."
+        }
+      },
+      "ambiguityNote": {
+        "en": "A data controller is usually an organisation, not an employee who checks data.",
+        "fr": "Un data controller est le plus souvent un organisme, et non un employé qui contrôle des données.",
+        "de": "Ein data controller ist meist eine Organisation, nicht jemand, der Daten kontrolliert."
+      },
+      "explanation": {
+        "en": "The data controller decides why and how personal data is used.",
+        "fr": "Le data controller décide pourquoi et comment les données personnelles sont utilisées.",
+        "de": "Der data controller entscheidet, warum und wie personenbezogene Daten verwendet werden."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "responsable du traitement (data …)",
+        "de": "Verantwortlicher im Datenschutzrecht (data …)"
+      },
+      "gap": {
+        "before": "The airline decides why and how passenger details are used, so in law the airline is the ",
+        "after": ".",
+        "accepted": { "answers": ["data controller"] },
+        "referenceTargetIds": ["data-processor", "data-controller", "data-subject", "lawful-basis"],
+        "explanation": {
+          "en": "Deciding why and how data is used is what makes an organisation the data controller.",
+          "fr": "C’est le fait de décider pourquoi et comment les données sont utilisées qui fait d’un organisme le data controller.",
+          "de": "Wer entscheidet, warum und wie Daten verwendet werden, ist der data controller."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "data-controller",
+        "data-processor",
+        "data-subject",
+        "data-portability"
+      ]
+    },
+    {
+      "id": "data-processor",
+      "term": "data processor",
+      "translations": {
+        "fr": ["sous-traitant", "sous-traitant des données"],
+        "de": ["Auftragsverarbeiter"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "data processor",
+      "examForms": ["data processor"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈdeɪtə ˌprəʊsesə/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "The cloud provider is only a data processor: it stores the files for the hospital.",
+        "translation": {
+          "fr": "Le fournisseur de cloud n’est qu’un sous-traitant : il stocke les fichiers pour l’hôpital.",
+          "de": "Der Cloud-Anbieter ist nur Auftragsverarbeiter: Er speichert die Dateien für das Krankenhaus."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In data law this is a person or organisation, not a machine or a computer chip.",
+        "fr": "En droit des données, il s’agit d’une personne ou d’un organisme, pas d’une machine ni d’une puce.",
+        "de": "Im Datenschutzrecht ist das eine Person oder Organisation, keine Maschine und kein Chip."
+      },
+      "explanation": {
+        "en": "A data processor handles personal data on behalf of the controller.",
+        "fr": "Un data processor traite des données personnelles pour le compte du responsable du traitement.",
+        "de": "Ein data processor verarbeitet personenbezogene Daten im Auftrag des Verantwortlichen."
+      },
+      "genderExplanation": null,
+      "matchingLabel": {
+        "fr": "sous-traitant (qui traite les données)",
+        "de": "Auftragsverarbeiter"
+      },
+      "examPrompt": {
+        "fr": "sous-traitant qui traite les données (data …)",
+        "de": "Auftragsverarbeiter (data …)"
+      },
+      "gap": {
+        "before": "The payroll firm handles our staff records purely on our instructions, so it is merely our ",
+        "after": ".",
+        "accepted": { "answers": ["data processor"] },
+        "referenceTargetIds": [
+          "data-subject",
+          "data-controller",
+          "data-processor",
+          "retention-period"
+        ],
+        "explanation": {
+          "en": "The firm only follows instructions, so it is a data processor and does not decide how the data is used.",
+          "fr": "L’entreprise ne fait que suivre des instructions : c’est un data processor, elle ne décide pas de l’usage des données.",
+          "de": "Die Firma folgt nur Anweisungen: Sie ist ein data processor und entscheidet nicht über die Verwendung der Daten."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "data-subject",
+        "data-processor",
+        "data-portability",
+        "data-controller"
+      ]
+    },
+    {
+      "id": "data-subject",
+      "term": "data subject",
+      "translations": { "fr": ["personne concernée"], "de": ["betroffene Person", "Betroffener"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "data subject",
+      "examForms": ["data subject"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈdeɪtə ˌsʌbdʒɪkt/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Every data subject has the right to know how their information is used.",
+        "translation": {
+          "fr": "Toute personne concernée a le droit de savoir comment ses informations sont utilisées.",
+          "de": "Jede betroffene Person hat das Recht zu erfahren, wie ihre Informationen verwendet werden."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Here subject means a person, not a topic.",
+        "fr": "Ici, subject désigne une personne, et non un sujet dont on parle.",
+        "de": "Hier bezeichnet subject eine Person, kein Thema."
+      },
+      "explanation": {
+        "en": "The data subject is the living person that personal data is about.",
+        "fr": "Le data subject est la personne vivante que les données personnelles concernent.",
+        "de": "Das data subject ist die lebende Person, auf die sich personenbezogene Daten beziehen."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "personne concernée par les données (data …)",
+        "de": "betroffene Person im Datenschutzrecht (data …)"
+      },
+      "gap": {
+        "before": "The form must be signed by the ",
+        "after": ", that is, the person whose details we hold.",
+        "accepted": { "answers": ["data subject"] },
+        "referenceTargetIds": [
+          "data-controller",
+          "data-subject",
+          "subject-access-request",
+          "data-processor"
+        ],
+        "explanation": {
+          "en": "The person whose details are held is the data subject.",
+          "fr": "La personne dont on détient les données est le data subject.",
+          "de": "Die Person, deren Daten gespeichert sind, ist das data subject."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "subject-access-request",
+        "data-controller",
+        "data-subject",
+        "data-processor"
+      ]
+    },
+    {
+      "id": "subject-access-request",
+      "term": "subject access request",
+      "translations": {
+        "fr": ["demande d’accès aux données personnelles", "demande d’accès"],
+        "de": ["Auskunftsersuchen", "Auskunftsantrag"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "subject access request",
+      "examForms": ["subject access request"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌsʌbdʒɪkt ˈækses rɪˌkwest/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "She made a subject access request to see her personnel file.",
+        "translation": {
+          "fr": "Elle a fait une demande d’accès à ses données personnelles pour voir son dossier du personnel.",
+          "de": "Sie stellte ein Auskunftsersuchen, um ihre Personalakte einzusehen."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Often shortened to SAR. You make or submit one.",
+        "fr": "Souvent abrégé en SAR. On dit make ou submit a subject access request.",
+        "de": "Oft mit SAR abgekürzt. Man sagt make oder submit a subject access request."
+      },
+      "explanation": {
+        "en": "With a subject access request, you ask an organisation for the personal data it holds on you.",
+        "fr": "Avec une subject access request, tu demandes à un organisme les données personnelles qu’il détient sur toi.",
+        "de": "Mit einem subject access request verlangst du von einer Organisation die personenbezogenen Daten, die sie über dich hat."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "demande d’accès aux données personnelles (s… a… r…)",
+        "de": "Auskunftsersuchen zu den eigenen Daten (s… a… r…)"
+      },
+      "gap": {
+        "before": "I submitted a ",
+        "after": " to find out exactly what the company holds on me.",
+        "accepted": { "answers": ["subject access request"] },
+        "referenceTargetIds": [
+          "right-to-be-forgotten",
+          "data-portability",
+          "retention-period",
+          "subject-access-request"
+        ],
+        "explanation": {
+          "en": "You submit a subject access request to find out what data is held on you.",
+          "fr": "On envoie une subject access request pour savoir quelles données sont détenues sur soi.",
+          "de": "Man stellt einen subject access request, um zu erfahren, welche Daten über einen gespeichert sind."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "data-subject",
+        "subject-access-request",
+        "right-to-be-forgotten",
+        "retention-period"
+      ]
+    },
+    {
+      "id": "right-to-be-forgotten",
+      "term": "right to be forgotten",
+      "translations": { "fr": ["droit à l’oubli"], "de": ["Recht auf Vergessenwerden"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "right to be forgotten",
+      "examForms": ["right to be forgotten"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌraɪt tə bi fəˈɡɒtn/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "The right to be forgotten is not absolute: some records must be kept by law.",
+        "translation": {
+          "fr": "Le droit à l’oubli n’est pas absolu : la loi impose de conserver certains dossiers.",
+          "de": "Das Recht auf Vergessenwerden gilt nicht absolut: Manche Unterlagen müssen gesetzlich aufbewahrt werden."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Legal texts also call it the right to erasure.",
+        "fr": "Les textes juridiques parlent aussi de right to erasure (droit à l’effacement).",
+        "de": "In Rechtstexten heißt es auch right to erasure (Recht auf Löschung)."
+      },
+      "explanation": {
+        "en": "The right to be forgotten lets you ask for your personal data to be erased in certain cases.",
+        "fr": "Le right to be forgotten te permet de demander, dans certains cas, l’effacement de tes données personnelles.",
+        "de": "Mit dem right to be forgotten kannst du in bestimmten Fällen die Löschung deiner personenbezogenen Daten verlangen."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "droit à l’oubli (right to be …)",
+        "de": "Recht auf Vergessenwerden (right to be …)"
+      },
+      "gap": {
+        "before": "Invoking his ",
+        "after": ", he asked the search engine to remove links to reports of his old bankruptcy.",
+        "accepted": { "answers": ["right to be forgotten"] },
+        "referenceTargetIds": [
+          "subject-access-request",
+          "right-to-be-forgotten",
+          "lawful-basis",
+          "data-portability"
+        ],
+        "explanation": {
+          "en": "He wants old information removed, so he relies on the right to be forgotten.",
+          "fr": "Il veut faire supprimer d’anciennes informations : il s’appuie sur le right to be forgotten.",
+          "de": "Er will alte Informationen entfernen lassen und beruft sich daher auf das right to be forgotten."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "retention-period",
+        "lawful-basis",
+        "subject-access-request",
+        "right-to-be-forgotten"
+      ]
+    },
+    {
+      "id": "data-portability",
+      "term": "data portability",
+      "translations": {
+        "fr": ["portabilité des données"],
+        "de": ["Datenübertragbarkeit", "Datenportabilität"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "data portability",
+      "examForms": ["data portability"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌdeɪtə ˌpɔːtəˈbɪləti/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Data portability makes it easier to switch from one provider to another.",
+        "translation": {
+          "fr": "La portabilité des données permet de passer plus facilement d’un fournisseur à un autre.",
+          "de": "Datenübertragbarkeit erleichtert den Wechsel von einem Anbieter zu einem anderen."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Data portability means you can obtain your data in a reusable format and move it to another service.",
+        "fr": "La data portability te permet d’obtenir tes données dans un format réutilisable et de les transférer vers un autre service.",
+        "de": "Data portability bedeutet, dass du deine Daten in einem wiederverwendbaren Format erhalten und zu einem anderen Dienst mitnehmen kannst."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "portabilité des données (data …)",
+        "de": "Datenübertragbarkeit (data …)"
+      },
+      "gap": {
+        "before": "Thanks to ",
+        "after": ", I could transfer my playlists straight to a rival streaming service.",
+        "accepted": { "answers": ["data portability"] },
+        "referenceTargetIds": [
+          "data-portability",
+          "right-to-be-forgotten",
+          "subject-access-request",
+          "retention-period"
+        ],
+        "explanation": {
+          "en": "Moving your data from one service to another is data portability.",
+          "fr": "Transférer ses données d’un service à un autre, c’est la data portability.",
+          "de": "Daten von einem Dienst zu einem anderen mitzunehmen, ist data portability."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "data-processor",
+        "data-subject",
+        "data-portability",
+        "data-controller"
+      ]
+    },
+    {
+      "id": "opt-in",
+      "term": "opt in",
+      "translations": {
+        "fr": ["donner son accord explicite", "accepter expressément"],
+        "de": ["ausdrücklich zustimmen", "aktiv einwilligen"]
+      },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "opt in",
+      "examForms": ["opt in", "to opt in"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌɒpt ˈɪn/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Customers must opt in before we can send them marketing emails.",
+        "translation": {
+          "fr": "Les clients doivent donner leur accord explicite avant que nous puissions leur envoyer des e-mails publicitaires.",
+          "de": "Kunden müssen ausdrücklich zustimmen, bevor wir ihnen Werbe-E-Mails schicken dürfen."
+        }
+      },
+      "ambiguityNote": {
+        "en": "The verb is two words; the noun and adjective take a hyphen: an opt-in, an opt-in form.",
+        "fr": "Le verbe s’écrit en deux mots ; le nom et l’adjectif prennent un trait d’union : an opt-in, an opt-in form.",
+        "de": "Das Verb schreibt man in zwei Wörtern, Nomen und Adjektiv mit Bindestrich: an opt-in, an opt-in form."
+      },
+      "explanation": {
+        "en": "To opt in is to choose actively to take part or to agree. The opposite is opt out.",
+        "fr": "Opt in, c’est choisir activement de participer ou d’accepter. Le contraire est opt out.",
+        "de": "Opt in heißt, sich aktiv für etwas zu entscheiden oder zuzustimmen. Das Gegenteil ist opt out."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "donner son accord explicite (opt …)",
+        "de": "ausdrücklich zustimmen (opt …)"
+      },
+      "gap": {
+        "before": "The box is no longer ticked in advance: you will not receive our newsletter unless you actively ",
+        "after": ".",
+        "accepted": { "answers": ["opt in"] },
+        "referenceTargetIds": ["opt-out", "redact", "opt-in", "anonymise"],
+        "explanation": {
+          "en": "You get the newsletter only if you say yes, so you have to opt in.",
+          "fr": "Tu ne reçois la newsletter que si tu dis oui : il faut donc opt in.",
+          "de": "Du bekommst den Newsletter nur, wenn du Ja sagst, also musst du opt in wählen."
+        }
+      },
+      "listeningOptionTargetIds": ["opt-in", "opt-out", "redact", "anonymise"]
+    },
+    {
+      "id": "opt-out",
+      "term": "opt out",
+      "translations": {
+        "fr": ["refuser expressément", "se désinscrire"],
+        "de": ["widersprechen", "sich abmelden"]
+      },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "opt out",
+      "examForms": ["opt out", "to opt out"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌɒpt ˈaʊt/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "You can opt out of targeted advertising in your account settings.",
+        "translation": {
+          "fr": "Tu peux refuser la publicité ciblée dans les paramètres de ton compte.",
+          "de": "Du kannst personalisierter Werbung in deinen Kontoeinstellungen widersprechen."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Opt out is followed by of, opt in by to: opt out of tracking, opt in to tracking.",
+        "fr": "Opt out se construit avec of, opt in avec to : opt out of tracking, opt in to tracking.",
+        "de": "Auf opt out folgt of, auf opt in folgt to: opt out of tracking, opt in to tracking."
+      },
+      "explanation": {
+        "en": "To opt out is to choose actively not to take part, or to stop. The opposite is opt in.",
+        "fr": "Opt out, c’est choisir activement de ne pas participer, ou d’arrêter. Le contraire est opt in.",
+        "de": "Opt out heißt, sich aktiv gegen etwas zu entscheiden oder damit aufzuhören. Das Gegenteil ist opt in."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "refuser expressément, se désinscrire (opt …)",
+        "de": "der Nutzung widersprechen, sich abmelden (opt …)"
+      },
+      "gap": {
+        "before": "You are already on our mailing list, and we will keep sending you offers unless you ",
+        "after": ".",
+        "accepted": { "answers": ["opt out"] },
+        "referenceTargetIds": ["anonymise", "opt-in", "redact", "opt-out"],
+        "explanation": {
+          "en": "The offers continue until you say no, so you have to opt out.",
+          "fr": "Les offres continuent tant que tu ne dis pas non : il faut donc opt out.",
+          "de": "Die Angebote kommen weiter, bis du Nein sagst, also musst du opt out wählen."
+        }
+      },
+      "listeningOptionTargetIds": ["redact", "opt-in", "anonymise", "opt-out"]
+    },
+    {
+      "id": "lawful-basis",
+      "term": "lawful basis",
+      "translations": { "fr": ["base légale", "base juridique"], "de": ["Rechtsgrundlage"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "lawful basis",
+      "examForms": ["lawful basis"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌlɔːfl ˈbeɪsɪs/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Consent is not the only lawful basis for using personal data.",
+        "translation": {
+          "fr": "Le consentement n’est pas la seule base légale pour utiliser des données personnelles.",
+          "de": "Die Einwilligung ist nicht die einzige Rechtsgrundlage für die Nutzung personenbezogener Daten."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Legal basis is also used with the same meaning. The plural is lawful bases.",
+        "fr": "On dit aussi legal basis dans le même sens. Le pluriel est lawful bases.",
+        "de": "Auch legal basis wird in dieser Bedeutung verwendet. Der Plural lautet lawful bases."
+      },
+      "explanation": {
+        "en": "A lawful basis is the legal ground that allows an organisation to use personal data, such as consent or a contract.",
+        "fr": "Une lawful basis est le fondement juridique qui autorise un organisme à utiliser des données personnelles, comme le consentement ou un contrat.",
+        "de": "Eine lawful basis ist der rechtliche Grund, aus dem eine Organisation personenbezogene Daten nutzen darf, etwa eine Einwilligung oder ein Vertrag."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "fr": "base légale (lawf… b…)", "de": "Rechtsgrundlage (lawf… b…)" },
+      "gap": {
+        "before": "The company had no ",
+        "after": " for collecting the data: nobody had consented and no contract or law required it.",
+        "accepted": { "answers": ["lawful basis"] },
+        "referenceTargetIds": [
+          "retention-period",
+          "lawful-basis",
+          "data-subject",
+          "data-portability"
+        ],
+        "explanation": {
+          "en": "Without consent, a contract or another legal ground, there is no lawful basis for collecting data.",
+          "fr": "Sans consentement, contrat ou autre fondement juridique, il n’y a pas de lawful basis pour collecter des données.",
+          "de": "Ohne Einwilligung, Vertrag oder einen anderen rechtlichen Grund gibt es keine lawful basis für die Datenerhebung."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "right-to-be-forgotten",
+        "lawful-basis",
+        "retention-period",
+        "data-subject"
+      ]
+    },
+    {
+      "id": "retention-period",
+      "term": "retention period",
+      "translations": {
+        "fr": ["durée de conservation"],
+        "de": ["Speicherfrist", "Aufbewahrungsfrist", "Speicherdauer"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "retention period",
+      "examForms": ["retention period"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/rɪˈtenʃn ˌpɪəriəd/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "The retention period for job applications is six months.",
+        "translation": {
+          "fr": "La durée de conservation des candidatures est de six mois.",
+          "de": "Die Speicherfrist für Bewerbungen beträgt sechs Monate."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "The retention period is the length of time an organisation keeps data before deleting it.",
+        "fr": "La retention period est le temps pendant lequel un organisme garde des données avant de les supprimer.",
+        "de": "Die retention period ist die Zeit, in der eine Organisation Daten aufbewahrt, bevor sie sie löscht."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "durée de conservation des données (ret… p…)",
+        "de": "Speicherfrist für Daten (ret… p…)"
+      },
+      "gap": {
+        "before": "Once the six-year ",
+        "after": " has expired, the files are securely destroyed.",
+        "accepted": { "answers": ["retention period"] },
+        "referenceTargetIds": [
+          "subject-access-request",
+          "data-subject",
+          "retention-period",
+          "lawful-basis"
+        ],
+        "explanation": {
+          "en": "Files are kept for six years and then destroyed: that length of time is the retention period.",
+          "fr": "Les dossiers sont gardés six ans, puis détruits : cette durée est la retention period.",
+          "de": "Die Akten werden sechs Jahre aufbewahrt und dann vernichtet: Diese Zeit ist die retention period."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "lawful-basis",
+        "right-to-be-forgotten",
+        "retention-period",
+        "subject-access-request"
+      ]
+    },
+    {
+      "id": "anonymise",
+      "term": "anonymise",
+      "translations": { "fr": ["anonymiser"], "de": ["anonymisieren"] },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "anonymise",
+      "examForms": ["anonymise", "anonymize", "to anonymise", "to anonymize"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/əˈnɒnɪmaɪz/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "We anonymise all patient records before sharing them with researchers.",
+        "translation": {
+          "fr": "Nous anonymisons tous les dossiers des patients avant de les transmettre aux chercheurs.",
+          "de": "Wir anonymisieren alle Patientenakten, bevor wir sie an Forschende weitergeben."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Removing names is often not enough: other details may still identify someone.",
+        "fr": "Supprimer les noms ne suffit souvent pas : d’autres détails peuvent encore identifier quelqu’un.",
+        "de": "Namen zu entfernen reicht oft nicht: Andere Angaben können eine Person weiterhin erkennbar machen."
+      },
+      "explanation": {
+        "en": "To anonymise data is to change it so that nobody can be identified from it. Anonymize is also correct.",
+        "fr": "Anonymise, c’est modifier des données pour que personne ne soit identifiable. Anonymize est aussi correct.",
+        "de": "Anonymise heißt, Daten so zu verändern, dass niemand identifizierbar ist. Anonymize ist auch richtig."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "To ",
+        "after": " the survey results, the researchers merged all the answers into group totals that cannot be traced to anyone.",
+        "accepted": { "answers": ["anonymise", "anonymize"] },
+        "referenceTargetIds": ["redact", "anonymise", "opt-out", "opt-in"],
+        "explanation": {
+          "en": "Merging answers so that nobody can be traced is a way to anonymise data; to redact is to black out text.",
+          "fr": "Regrouper les réponses pour que personne ne soit identifiable, c’est anonymise ; redact, c’est noircir un texte.",
+          "de": "Antworten so zusammenzufassen, dass niemand erkennbar ist, heißt anonymise; redact heißt, Text zu schwärzen."
+        }
+      },
+      "listeningOptionTargetIds": ["opt-out", "anonymise", "opt-in", "redact"]
+    },
+    {
+      "id": "redact",
+      "term": "redact",
+      "translations": {
+        "fr": ["caviarder", "occulter", "noircir"],
+        "de": ["schwärzen", "unkenntlich machen"]
+      },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "redact",
+      "examForms": ["redact", "to redact"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/rɪˈdækt/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "The council had to redact the names of the complainants before publishing the letters.",
+        "translation": {
+          "fr": "La mairie a dû caviarder les noms des plaignants avant de publier les lettres.",
+          "de": "Die Gemeinde musste die Namen der Beschwerdeführer schwärzen, bevor sie die Briefe veröffentlichte."
+        }
+      },
+      "ambiguityNote": {
+        "en": "A false friend: redact does not mean to write or edit a text, unlike French rédiger or German redigieren.",
+        "fr": "Faux ami : redact ne veut pas dire « rédiger », qui se dit write ou draft.",
+        "de": "Falscher Freund: redact heißt nicht „redigieren“, das ist edit."
+      },
+      "explanation": {
+        "en": "To redact is to black out or remove confidential parts of a document before it is released.",
+        "fr": "Redact, c’est noircir ou retirer les passages confidentiels d’un document avant de le communiquer.",
+        "de": "Redact heißt, vertrauliche Stellen in einem Dokument vor der Herausgabe zu schwärzen oder zu entfernen."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "caviarder un passage confidentiel (red…)",
+        "de": "eine vertrauliche Stelle schwärzen (red…)"
+      },
+      "gap": {
+        "before": "Before releasing the report, please ",
+        "after": " paragraph four: cover it with solid black lines, but leave the rest legible.",
+        "accepted": { "answers": ["redact"] },
+        "referenceTargetIds": ["opt-in", "anonymise", "opt-out", "redact"],
+        "explanation": {
+          "en": "Covering part of a document with black lines is redacting it.",
+          "fr": "Couvrir de lignes noires une partie d’un document, c’est redact.",
+          "de": "Einen Teil eines Dokuments mit schwarzen Balken abzudecken, heißt redact."
+        }
+      },
+      "listeningOptionTargetIds": ["anonymise", "redact", "opt-out", "opt-in"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

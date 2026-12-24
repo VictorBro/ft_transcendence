@@ -1,0 +1,1535 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-correcting-in-public",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Au temps pour moi : rectifier une erreur en public",
+  "objective": {
+    "en": "Correct a mistake in front of an audience, your own or someone else’s, without anyone losing face.",
+    "fr": "Corriger une erreur devant un public, la tienne ou celle d’un autre, sans faire perdre la face à personne.",
+    "de": "Vor Publikum einen eigenen oder fremden Fehler berichtigen, ohne dass jemand das Gesicht verliert."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:09:51.556Z",
+    "inputHashes": {
+      "outline": "d33cdeaec8520960722f6c7b078bac2b913006d24433421a97f64cabc151d904",
+      "brief": "e3b9deb1721907c97fce9dbd3e6ebaad8e91e3a59d89e1670395c5b2a5ae79d3"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["coquille", "inexactitude", "contresens", "se-retracter"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "permettez",
+                "mal-exprime",
+                "sauf-erreur",
+                "voulu-dire",
+                "confusion",
+                "raison",
+                "au-temps"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "moderatrice",
+                  "text": "Merci pour cet exposé passionnant. Souhaitez-vous ajouter un mot avant les questions du public ?",
+                  "translation": {
+                    "en": "Thank you for that fascinating talk. Would you like to add a word before the audience’s questions?",
+                    "de": "Danke für diesen spannenden Vortrag. Möchten Sie vor den Fragen des Publikums noch etwas hinzufügen?"
+                  },
+                  "note": {
+                    "en": "The moderator gives the speaker a chance to clarify things himself.",
+                    "fr": "La modératrice donne au conférencier l’occasion de préciser lui-même ses propos.",
+                    "de": "Die Moderatorin gibt dem Redner Gelegenheit, selbst etwas klarzustellen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "conferencier",
+                  "text": "Oui. Je me suis mal exprimé tout à l’heure : l’ordonnance de Villers-Cotterêts visait les actes officiels, pas les conversations du peuple.",
+                  "translation": {
+                    "en": "Yes. I expressed myself badly earlier: the Ordinance of Villers-Cotterêts concerned official documents, not the people’s conversations.",
+                    "de": "Ja. Ich habe mich vorhin missverständlich ausgedrückt: Die Verordnung von Villers-Cotterêts betraf amtliche Urkunden, nicht die Gespräche des Volkes."
+                  },
+                  "note": {
+                    "en": "He blames his wording, not the listeners’ understanding.",
+                    "fr": "Il met en cause sa formulation, pas la compréhension du public.",
+                    "de": "Er gibt seiner Formulierung die Schuld, nicht dem Verständnis des Publikums."
+                  },
+                  "expressionIds": ["mal-exprime"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "moderatrice",
+                  "text": "La nuance est importante. Sauf erreur de ma part, ce texte date de 1539, et non de 1535.",
+                  "translation": {
+                    "en": "That is an important distinction. Unless I’m mistaken, this text dates from 1539, not 1535.",
+                    "de": "Das ist ein wichtiger Unterschied. Wenn ich mich nicht irre, stammt dieser Text von 1539 und nicht von 1535."
+                  },
+                  "note": {
+                    "en": "She corrects the date while allowing for a mistake of her own.",
+                    "fr": "Elle corrige la date tout en admettant qu’elle puisse se tromper.",
+                    "de": "Sie korrigiert das Datum und räumt dabei ein, dass sie sich irren könnte."
+                  },
+                  "expressionIds": ["sauf-erreur"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "conferencier",
+                  "text": "Vous avez raison de me reprendre. C’est bien 1539 : il y a une coquille sur ma diapositive.",
+                  "translation": {
+                    "en": "You’re right to correct me. It is indeed 1539: there is a typo on my slide.",
+                    "de": "Sie korrigieren mich zu Recht. Es ist tatsächlich 1539: Auf meiner Folie ist ein Tippfehler."
+                  },
+                  "note": {
+                    "en": "He accepts the correction, repeats the right date and explains the error briefly.",
+                    "fr": "Il accepte la correction, répète la bonne date et explique brièvement l’erreur.",
+                    "de": "Er nimmt die Korrektur an, wiederholt das richtige Datum und erklärt kurz den Fehler."
+                  },
+                  "expressionIds": ["raison"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "moderatrice",
+                  "text": "La confusion est fréquente. Et pour le premier Dictionnaire de l’Académie, vous avez sans doute voulu dire 1694, et non 1635 ?",
+                  "translation": {
+                    "en": "It’s a common mix-up. And for the Académie’s first dictionary, you probably meant 1694, not 1635?",
+                    "de": "Die Verwechslung kommt häufig vor. Und beim ersten Wörterbuch der Académie meinten Sie wahrscheinlich 1694 und nicht 1635?"
+                  },
+                  "note": {
+                    "en": "She reassures him first, then treats the second mistake as a slip.",
+                    "fr": "Elle le rassure d’abord, puis présente la seconde erreur comme un lapsus.",
+                    "de": "Sie beruhigt ihn zuerst und stellt den zweiten Fehler dann als Versprecher dar."
+                  },
+                  "expressionIds": ["confusion", "voulu-dire"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "conferencier",
+                  "text": "En effet, 1635, c’est la fondation de l’Académie. Au temps pour moi !",
+                  "translation": {
+                    "en": "Indeed, 1635 is when the Académie was founded. My mistake!",
+                    "de": "Stimmt, 1635 ist das Gründungsjahr der Académie. Mein Fehler!"
+                  },
+                  "note": {
+                    "en": "Au temps pour moi admits the mistake without dramatising it.",
+                    "fr": "Au temps pour moi reconnaît l’erreur sans la dramatiser.",
+                    "de": "Au temps pour moi gibt den Fehler zu, ohne ihn zu dramatisieren."
+                  },
+                  "expressionIds": ["au-temps"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "moderatrice",
+                  "text": "Cela nous aura permis de revoir deux grandes dates. Voyez-vous autre chose à préciser ?",
+                  "translation": {
+                    "en": "At least it has let us go over two major dates. Is there anything else you would like to clarify?",
+                    "de": "So konnten wir immerhin zwei wichtige Daten wiederholen. Möchten Sie noch etwas klarstellen?"
+                  },
+                  "note": {
+                    "en": "She turns the mistake into something useful for everyone.",
+                    "fr": "Elle transforme l’erreur en occasion d’apprendre pour tous.",
+                    "de": "Sie macht aus dem Fehler etwas Nützliches für alle."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "conferencier",
+                  "text": "Oui, permettez-moi de rectifier un point : la phrase sur la liberté d’expression que j’ai attribuée à Voltaire n’est pas de lui.",
+                  "translation": {
+                    "en": "Yes, allow me to correct one point: the sentence on freedom of speech that I attributed to Voltaire is not his.",
+                    "de": "Ja, gestatten Sie mir, einen Punkt richtigzustellen: Der Satz über die Meinungsfreiheit, den ich Voltaire zugeschrieben habe, stammt nicht von ihm."
+                  },
+                  "note": {
+                    "en": "He announces the correction, then gives it in one clear sentence.",
+                    "fr": "Il annonce la correction, puis la donne en une phrase claire.",
+                    "de": "Er kündigt die Berichtigung an und gibt sie dann in einem klaren Satz."
+                  },
+                  "expressionIds": ["permettez"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "moderatrice",
+                  "text": "Merci de votre franchise. Il n’est jamais trop tard pour corriger une inexactitude.",
+                  "translation": {
+                    "en": "Thank you for your frankness. It is never too late to correct an inaccuracy.",
+                    "de": "Danke für Ihre Offenheit. Es ist nie zu spät, eine Ungenauigkeit zu berichtigen."
+                  },
+                  "note": {
+                    "en": "Inexactitude is gentler than erreur or faute.",
+                    "fr": "Inexactitude est plus doux qu’erreur ou faute.",
+                    "de": "Inexactitude klingt milder als erreur oder faute."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "conferencier",
+                  "text": "Merci à vous, et merci au public de son indulgence.",
+                  "translation": {
+                    "en": "Thank you, and thanks to the audience for being so understanding.",
+                    "de": "Ich danke Ihnen, und danke an das Publikum für seine Nachsicht."
+                  },
+                  "note": {
+                    "en": "Thanking the audience closes the matter elegantly.",
+                    "fr": "Remercier le public clôt l’incident avec élégance.",
+                    "de": "Der Dank an das Publikum schließt die Sache elegant ab."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "permettez",
+                  "answerExplanation": {
+                    "en": "Rectifier un point means to correct one precise detail.",
+                    "fr": "Rectifier un point, c’est corriger un détail précis.",
+                    "de": "Rectifier un point heißt, ein bestimmtes Detail zu berichtigen."
+                  }
+                },
+                {
+                  "id": "mal-exprime",
+                  "answerExplanation": {
+                    "en": "Tout à l’heure refers here to a moment just past.",
+                    "fr": "Tout à l’heure renvoie ici à un moment qui vient de passer.",
+                    "de": "Tout à l’heure bezieht sich hier auf einen gerade vergangenen Moment."
+                  }
+                },
+                {
+                  "id": "sauf-erreur",
+                  "answerExplanation": {
+                    "en": "Sauf means except: barring an error on my part.",
+                    "fr": "Sauf signifie excepté : à moins que je ne me trompe.",
+                    "de": "Sauf bedeutet außer: es sei denn, der Irrtum liegt bei mir."
+                  }
+                },
+                {
+                  "id": "voulu-dire",
+                  "answerExplanation": {
+                    "en": "Vouloir dire means to mean; sans doute means probably.",
+                    "fr": "Vouloir dire renvoie à l’intention ; sans doute signifie probablement.",
+                    "de": "Vouloir dire heißt meinen; sans doute heißt wahrscheinlich."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "confusion",
+                  "answerExplanation": {
+                    "en": "Confusion here is the act of mixing two things up.",
+                    "fr": "La confusion, ici, c’est le fait de prendre une chose pour une autre.",
+                    "de": "Confusion ist hier das Verwechseln zweier Dinge."
+                  }
+                },
+                {
+                  "id": "raison",
+                  "answerExplanation": {
+                    "en": "Reprendre quelqu’un: to correct what someone says.",
+                    "fr": "Reprendre quelqu’un : corriger ce qu’il dit.",
+                    "de": "Reprendre quelqu’un: jemandes Worte korrigieren."
+                  }
+                },
+                {
+                  "id": "au-temps",
+                  "answerExplanation": {
+                    "en": "A set phrase for admitting your own mistake.",
+                    "fr": "Formule figée pour reconnaître sa propre erreur.",
+                    "de": "Feste Wendung, um einen eigenen Fehler zuzugeben."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "coquille",
+                  "answerExplanation": {
+                    "en": "A small typing or printing error.",
+                    "fr": "Petite erreur de frappe ou d’impression.",
+                    "de": "Ein kleiner Tipp- oder Druckfehler."
+                  }
+                },
+                {
+                  "id": "inexactitude",
+                  "answerExplanation": {
+                    "en": "From inexact: something that is not quite right.",
+                    "fr": "De inexact : ce qui n’est pas tout à fait juste.",
+                    "de": "Von inexact: etwas, das nicht ganz stimmt."
+                  }
+                },
+                {
+                  "id": "contresens",
+                  "answerExplanation": {
+                    "en": "Contre + sens: against the real meaning.",
+                    "fr": "Contre + sens : à l’opposé du vrai sens.",
+                    "de": "Contre + sens: gegen den wahren Sinn."
+                  }
+                },
+                {
+                  "id": "se-retracter",
+                  "answerExplanation": {
+                    "en": "To take back publicly what you said.",
+                    "fr": "Revenir sur ce qu’on a déclaré.",
+                    "de": "Zurücknehmen, was man erklärt hat."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["coquille", "inexactitude", "contresens"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "permettez",
+              "context": {
+                "roleId": "moderatrice",
+                "text": "Avez-vous quelque chose à ajouter avant de conclure ?"
+              },
+              "roleId": "conferencier",
+              "before": "Oui.",
+              "after": ": le chiffre que j’ai cité date de 2015, et non de 2020.",
+              "choiceExpressionIds": ["raison", "permettez", "sauf-erreur", "voulu-dire"],
+              "answerExplanation": {
+                "en": "Nobody has corrected him yet: he announces his own correction.",
+                "fr": "Personne ne l’a encore corrigé : il annonce lui-même sa rectification.",
+                "de": "Noch hat ihn niemand korrigiert: Er kündigt seine Berichtigung selbst an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "mal-exprime",
+              "context": {
+                "roleId": "moderatrice",
+                "text": "Vous affirmez donc que l’orthographe est inutile ?"
+              },
+              "roleId": "conferencier",
+              "before": "Non.",
+              "after": ": je voulais dire qu’elle évolue.",
+              "choiceExpressionIds": ["voulu-dire", "raison", "sauf-erreur", "mal-exprime"],
+              "answerExplanation": {
+                "en": "He was misunderstood and blames his own wording, then rephrases.",
+                "fr": "On l’a mal compris : il met en cause sa formulation, puis reformule.",
+                "de": "Er wurde missverstanden, gibt seiner Formulierung die Schuld und formuliert neu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "sauf-erreur",
+              "context": {
+                "roleId": "conferencier",
+                "text": "L’Étranger, d’Albert Camus, a paru en 1952."
+              },
+              "roleId": "moderatrice",
+              "before": "",
+              "after": ", ce roman a paru en 1942.",
+              "choiceExpressionIds": ["sauf-erreur", "mal-exprime", "raison", "voulu-dire"],
+              "answerExplanation": {
+                "en": "She corrects the date cautiously, without attacking him.",
+                "fr": "Elle corrige la date avec prudence, sans l’attaquer.",
+                "de": "Sie korrigiert das Datum vorsichtig, ohne ihn anzugreifen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "voulu-dire",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Victor Hugo a publié Les Misérables en 1962."
+              },
+              "roleId": "moderatrice",
+              "before": "",
+              "after": "1862 ?",
+              "choiceExpressionIds": ["permettez", "confusion", "voulu-dire", "au-temps"],
+              "answerExplanation": {
+                "en": "Only this expression can be followed directly by the right date; it treats the mistake as a slip.",
+                "fr": "Seule cette expression peut être suivie directement de la bonne date ; elle présente l’erreur comme un lapsus.",
+                "de": "Nur auf diesen Ausdruck kann hier direkt das richtige Datum folgen; er stellt den Fehler als Versprecher dar."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "confusion",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Je suis navré, j’ai confondu ces deux écrivains."
+              },
+              "roleId": "moderatrice",
+              "before": "Ne vous en faites pas.",
+              "after": ": ils portent le même prénom.",
+              "choiceExpressionIds": ["au-temps", "confusion", "mal-exprime", "raison"],
+              "answerExplanation": {
+                "en": "The mistake is his, not hers: she reassures him.",
+                "fr": "L’erreur vient de lui, pas d’elle : elle le rassure.",
+                "de": "Der Fehler liegt bei ihm, nicht bei ihr: Sie beruhigt ihn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "raison",
+              "context": {
+                "roleId": "moderatrice",
+                "text": "Pardonnez-moi, mais Molière est mort en 1673, pas en 1683."
+              },
+              "roleId": "conferencier",
+              "before": "",
+              "after": ", madame, et je vous en remercie.",
+              "choiceExpressionIds": ["confusion", "mal-exprime", "permettez", "raison"],
+              "answerExplanation": {
+                "en": "He thanks her for something she has done: correcting him.",
+                "fr": "Il la remercie de ce qu’elle vient de faire : le corriger.",
+                "de": "Er dankt ihr für das, was sie gerade getan hat: ihn zu korrigieren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "au-temps",
+              "context": {
+                "roleId": "moderatrice",
+                "text": "Sur votre diapositive, il manque un accent au mot « théâtre »."
+              },
+              "roleId": "conferencier",
+              "before": "En effet, je l’ai oublié.",
+              "after": "!",
+              "choiceExpressionIds": ["au-temps", "voulu-dire", "confusion", "sauf-erreur"],
+              "answerExplanation": {
+                "en": "He admits a small oversight of his own, lightly.",
+                "fr": "Il reconnaît avec légèreté un petit oubli de sa part.",
+                "de": "Er gibt locker ein kleines eigenes Versehen zu."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "permettez",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Avant de conclure," },
+                { "tokenId": "t2", "text": "permettez-moi" },
+                { "tokenId": "t3", "text": "de" },
+                { "tokenId": "t4", "text": "rectifier" },
+                { "tokenId": "t5", "text": "un point." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Permettre à quelqu’un de + infinitive; moi follows the imperative.",
+                "fr": "Permettre à quelqu’un de + infinitif ; moi suit l’impératif.",
+                "de": "Permettre à quelqu’un de + Infinitiv; moi steht nach dem Imperativ."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "mal-exprime",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "me suis" },
+                { "tokenId": "t3", "text": "mal" },
+                { "tokenId": "t4", "text": "exprimé" },
+                { "tokenId": "t5", "text": "tout à l’heure," },
+                { "tokenId": "t6", "text": "veuillez m’en excuser." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Mal stands between the auxiliary and the past participle.",
+                "fr": "Mal se place entre l’auxiliaire et le participe passé.",
+                "de": "Mal steht zwischen Hilfsverb und Partizip."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "sauf-erreur",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sauf" },
+                { "tokenId": "t2", "text": "erreur" },
+                { "tokenId": "t3", "text": "de ma part," },
+                { "tokenId": "t4", "text": "ce mot" },
+                { "tokenId": "t5", "text": "vient" },
+                { "tokenId": "t6", "text": "de l’arabe." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "In this set phrase, erreur has no article.",
+                "fr": "Dans cette formule figée, erreur n’a pas d’article.",
+                "de": "In dieser festen Wendung steht erreur ohne Artikel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "voulu-dire",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "avez sans doute" },
+                { "tokenId": "t3", "text": "voulu" },
+                { "tokenId": "t4", "text": "dire" },
+                { "tokenId": "t5", "text": "« subjonctif »." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Auxiliary + sans doute + voulu + dire, then the right word.",
+                "fr": "Auxiliaire + sans doute + voulu + dire, puis le mot juste.",
+                "de": "Hilfsverb + sans doute + voulu + dire, dann das richtige Wort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "confusion",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "La confusion" },
+                { "tokenId": "t2", "text": "est" },
+                { "tokenId": "t3", "text": "fréquente" },
+                { "tokenId": "t4", "text": "entre" },
+                { "tokenId": "t5", "text": "ces deux dates." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Entre introduces the two things that get mixed up.",
+                "fr": "Entre introduit les deux choses que l’on confond.",
+                "de": "Entre leitet die beiden verwechselten Dinge ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "raison",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous avez" },
+                { "tokenId": "t2", "text": "raison" },
+                { "tokenId": "t3", "text": "de" },
+                { "tokenId": "t4", "text": "me" },
+                { "tokenId": "t5", "text": "reprendre" },
+                { "tokenId": "t6", "text": "sur ce chiffre." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Avoir raison de + infinitive; me stands before the infinitive.",
+                "fr": "Avoir raison de + infinitif ; me se place devant l’infinitif.",
+                "de": "Avoir raison de + Infinitiv; me steht vor dem Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "au-temps",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Au temps" },
+                { "tokenId": "t2", "text": "pour moi," },
+                { "tokenId": "t3", "text": "j’ai" },
+                { "tokenId": "t4", "text": "confondu" },
+                { "tokenId": "t5", "text": "les deux auteurs." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First admit the mistake, then say what it was.",
+                "fr": "On reconnaît d’abord l’erreur, puis on dit laquelle.",
+                "de": "Erst den Fehler zugeben, dann sagen, worin er bestand."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "permettez",
+              "context": {
+                "roleId": "moderatrice",
+                "text": "Un dernier mot avant de nous quitter ?"
+              },
+              "roleId": "conferencier",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Vous avez raison de me reprendre, je corrige la date."
+                },
+                { "optionId": "o2", "text": "Rassurez-vous, la confusion est fréquente." },
+                {
+                  "optionId": "o3",
+                  "text": "Volontiers. Permettez-moi de rectifier un point : j’ai cité le mauvais auteur."
+                },
+                { "optionId": "o4", "text": "Vous avez sans doute voulu dire « demain » ?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She offers him the floor: he uses it to correct himself.",
+                "fr": "Elle lui offre la parole : il en profite pour se corriger.",
+                "de": "Sie erteilt ihm das Wort: Er nutzt es, um sich zu berichtigen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "mal-exprime",
+              "context": {
+                "roleId": "moderatrice",
+                "text": "Faut-il comprendre que vous jugez les dictionnaires inutiles ?"
+              },
+              "roleId": "conferencier",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Pas du tout. Je me suis mal exprimé tout à l’heure : je les consulte chaque jour."
+                },
+                { "optionId": "o2", "text": "Au temps pour moi, j’ai oublié un accent." },
+                { "optionId": "o3", "text": "Sauf erreur de ma part, vous êtes en avance." },
+                { "optionId": "o4", "text": "Je vous en prie, la confusion est fréquente." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He clears up the misunderstanding by blaming his wording.",
+                "fr": "Il dissipe le malentendu en mettant en cause sa formulation.",
+                "de": "Er räumt das Missverständnis aus, indem er seiner Formulierung die Schuld gibt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "sauf-erreur",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Le premier Dictionnaire de l’Académie date de 1794."
+              },
+              "roleId": "moderatrice",
+              "options": [
+                { "optionId": "o1", "text": "Vous avez raison de me reprendre, merci." },
+                { "optionId": "o2", "text": "Je me suis mal exprimée, veuillez m’excuser." },
+                { "optionId": "o3", "text": "Au temps pour moi, j’ai perdu mes notes." },
+                { "optionId": "o4", "text": "Sauf erreur de ma part, il date plutôt de 1694." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The date is wrong: she gives the right one cautiously.",
+                "fr": "La date est fausse : elle donne la bonne avec prudence.",
+                "de": "Das Datum ist falsch: Sie nennt vorsichtig das richtige."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "voulu-dire",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Le mot « chat » prend donc un x au pluriel."
+              },
+              "roleId": "moderatrice",
+              "options": [
+                { "optionId": "o1", "text": "Au temps pour moi, mon micro était coupé." },
+                { "optionId": "o2", "text": "Vous avez sans doute voulu dire un s ?" },
+                {
+                  "optionId": "o3",
+                  "text": "Permettez-moi de rectifier un point : je ne suis pas linguiste."
+                },
+                { "optionId": "o4", "text": "Je vous remercie de votre indulgence." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She corrects the letter and treats the mistake as a slip.",
+                "fr": "Elle corrige la lettre et présente l’erreur comme un lapsus.",
+                "de": "Sie korrigiert den Buchstaben und stellt den Fehler als Versprecher dar."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "confusion",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Excusez-moi, j’ai encore interverti ces deux noms."
+              },
+              "roleId": "moderatrice",
+              "options": [
+                { "optionId": "o1", "text": "Vous avez raison de me reprendre, j’ai eu tort." },
+                { "optionId": "o2", "text": "Au temps pour moi, je parlais trop vite." },
+                { "optionId": "o3", "text": "Il n’y a pas de mal, la confusion est fréquente." },
+                { "optionId": "o4", "text": "Sauf erreur de ma part, la salle est vide." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He apologises: she plays down his mistake.",
+                "fr": "Il s’excuse : elle minimise son erreur.",
+                "de": "Er entschuldigt sich: Sie spielt seinen Fehler herunter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "raison",
+              "context": {
+                "roleId": "moderatrice",
+                "text": "Pardon de vous interrompre : ce poème est de Verlaine, pas de Rimbaud."
+              },
+              "roleId": "conferencier",
+              "options": [
+                { "optionId": "o1", "text": "Volontiers, je répondrai à toutes vos questions." },
+                {
+                  "optionId": "o2",
+                  "text": "Vous avez raison de me reprendre : il est bien de Verlaine."
+                },
+                { "optionId": "o3", "text": "Il n’y a pas de mal, votre erreur est excusable." },
+                { "optionId": "o4", "text": "Vous avez sans doute voulu dire « roman » ?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He accepts the correction and repeats the right name.",
+                "fr": "Il accepte la correction et répète le bon nom.",
+                "de": "Er nimmt die Korrektur an und wiederholt den richtigen Namen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "au-temps",
+              "context": {
+                "roleId": "moderatrice",
+                "text": "Vous aviez oublié d’allumer votre micro, nous n’avons rien entendu."
+              },
+              "roleId": "conferencier",
+              "options": [
+                { "optionId": "o1", "text": "Au temps pour moi ! Je recommence ma phrase." },
+                { "optionId": "o2", "text": "La confusion est fréquente entre ces deux mots." },
+                { "optionId": "o3", "text": "Vous avez sans doute voulu dire « demain » ?" },
+                { "optionId": "o4", "text": "Sauf erreur de ma part, ce mot est masculin." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He admits his oversight and puts it right at once.",
+                "fr": "Il reconnaît son oubli et le répare aussitôt.",
+                "de": "Er gibt sein Versehen zu und behebt es sofort."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns. The first letters are given.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-coquille",
+              "wordId": "coquille",
+              "prompt": { "en": "typo (coq…)", "de": "Druckfehler (coq…)" },
+              "accepted": { "answers": ["une coquille"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une coquille.",
+                "fr": "Nom féminin : une coquille.",
+                "de": "Feminines Nomen: une coquille."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-inexactitude",
+              "wordId": "inexactitude",
+              "prompt": { "en": "inaccuracy (inex…)", "de": "Ungenauigkeit (inex…)" },
+              "accepted": { "answers": ["une inexactitude"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une inexactitude.",
+                "fr": "Nom féminin : une inexactitude.",
+                "de": "Feminines Nomen: une inexactitude."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-contresens",
+              "wordId": "contresens",
+              "prompt": {
+                "en": "misinterpretation of a text (contr…)",
+                "de": "Fehldeutung eines Textes (contr…)"
+              },
+              "accepted": { "answers": ["un contresens", "un contre-sens"] },
+              "answerExplanation": {
+                "en": "Masculine noun, with a final -s in the singular: un contresens.",
+                "fr": "Nom masculin, avec un -s final au singulier : un contresens.",
+                "de": "Maskulines Nomen, auch im Singular mit -s: un contresens."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-se-retracter",
+              "wordId": "se-retracter",
+              "prompt": {
+                "en": "to retract one’s statement (se rét…)",
+                "de": "seine Aussage widerrufen (se rét…)"
+              },
+              "accepted": { "answers": ["se rétracter"] },
+              "answerExplanation": {
+                "en": "Reflexive verb: se rétracter.",
+                "fr": "Verbe pronominal : se rétracter.",
+                "de": "Reflexives Verb: se rétracter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "permettez",
+              "context": {
+                "roleId": "moderatrice",
+                "text": "Souhaitez-vous revenir sur votre exposé ?"
+              },
+              "roleId": "conferencier",
+              "tokens": [
+                { "tokenId": "t1", "text": "à" },
+                { "tokenId": "t2", "text": "rectifier" },
+                { "tokenId": "t3", "text": "Permettez-moi" },
+                { "tokenId": "t4", "text": "un point de ma conclusion." },
+                { "tokenId": "t5", "text": "de" },
+                { "tokenId": "t6", "text": "rectifiant" }
+              ],
+              "distractorTokenIds": ["t1", "t6"],
+              "acceptedOrders": [["t3", "t5", "t2", "t4"]],
+              "answerExplanation": {
+                "en": "Permettre takes de + infinitive: Permettez-moi de rectifier.",
+                "fr": "Permettre se construit avec de + infinitif : Permettez-moi de rectifier.",
+                "de": "Permettre steht mit de + Infinitiv: Permettez-moi de rectifier."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "voulu-dire",
+              "context": {
+                "roleId": "conferencier",
+                "text": "Richelieu a fondé l’Académie française en 1735."
+              },
+              "roleId": "moderatrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "voulu" },
+                { "tokenId": "t2", "text": "êtes" },
+                { "tokenId": "t3", "text": "dire 1635 ?" },
+                { "tokenId": "t4", "text": "Vous" },
+                { "tokenId": "t5", "text": "vouloir" },
+                { "tokenId": "t6", "text": "avez sans doute" }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t4", "t6", "t1", "t3"]],
+              "answerExplanation": {
+                "en": "Vouloir forms its past with avoir + voulu: Vous avez sans doute voulu dire.",
+                "fr": "Vouloir forme son passé composé avec avoir + voulu : Vous avez sans doute voulu dire.",
+                "de": "Vouloir bildet das Perfekt mit avoir + voulu: Vous avez sans doute voulu dire."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "confusion",
+              "context": {
+                "roleId": "conferencier",
+                "text": "J’ai confondu « éminent » et « imminent », j’en suis désolé."
+              },
+              "roleId": "moderatrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "est" },
+                { "tokenId": "t2", "text": "Rassurez-vous, la" },
+                { "tokenId": "t3", "text": "confuse" },
+                { "tokenId": "t4", "text": "fréquente entre ces deux mots." },
+                { "tokenId": "t5", "text": "confusion" },
+                { "tokenId": "t6", "text": "sont" }
+              ],
+              "distractorTokenIds": ["t3", "t6"],
+              "acceptedOrders": [["t2", "t5", "t1", "t4"]],
+              "answerExplanation": {
+                "en": "The noun is la confusion, singular, so the verb is est.",
+                "fr": "Le nom est la confusion, au singulier : le verbe est donc est.",
+                "de": "Das Nomen ist la confusion, Singular, also steht das Verb est."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "mal-exprime",
+              "context": {
+                "roleId": "moderatrice",
+                "text": "Selon vous, le français serait donc en train de disparaître ?"
+              },
+              "roleId": "conferencier",
+              "tokens": [
+                { "tokenId": "t1", "text": "m’ai" },
+                { "tokenId": "t2", "text": "mal exprimé" },
+                { "tokenId": "t3", "text": "Je" },
+                { "tokenId": "t4", "text": "tout à l’heure : il se transforme." },
+                { "tokenId": "t5", "text": "me suis" },
+                { "tokenId": "t6", "text": "mauvais" }
+              ],
+              "distractorTokenIds": ["t1", "t6"],
+              "acceptedOrders": [["t3", "t5", "t2", "t4"]],
+              "answerExplanation": {
+                "en": "S’exprimer takes être, and the adverb is mal, not the adjective mauvais.",
+                "fr": "S’exprimer se conjugue avec être, et l’adverbe est mal, pas l’adjectif mauvais.",
+                "de": "S’exprimer steht mit être, und das Adverb ist mal, nicht das Adjektiv mauvais."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 180,
+          "timeLimitS": 270,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "moderatrice",
+                  "before": "Nous reprenons. Monsieur Lemaire, vous vouliez apporter une précision ?",
+                  "translation": {
+                    "en": "Let’s resume. Mr Lemaire, you wanted to clarify something?",
+                    "de": "Wir machen weiter. Herr Lemaire, Sie wollten etwas klarstellen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "conferencier",
+                  "before": "Oui.",
+                  "translation": {
+                    "en": "Yes. I expressed myself badly earlier: the Toubon Act does not ban English words from conversation.",
+                    "de": "Ja. Ich habe mich vorhin missverständlich ausgedrückt: Das Toubon-Gesetz verbietet englische Wörter im Gespräch nicht."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "mal-exprime",
+                    "accepted": {
+                      "answers": [
+                        "Je me suis mal exprimé tout à l’heure",
+                        "Tout à l’heure, je me suis mal exprimé"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He takes the misunderstanding upon himself: Je me suis mal exprimé tout à l’heure.",
+                      "fr": "Il prend le malentendu sur lui : Je me suis mal exprimé tout à l’heure.",
+                      "de": "Er nimmt das Missverständnis auf sich: Je me suis mal exprimé tout à l’heure."
+                    }
+                  },
+                  "after": ": la loi Toubon n’interdit pas les mots anglais dans la conversation. (s’exprimer, mal, tout à l’heure)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "moderatrice",
+                  "before": "Merci de le préciser.",
+                  "translation": {
+                    "en": "Thank you for clarifying that. Unless I’m mistaken, this Act dates from 1994, not 1984.",
+                    "de": "Danke für die Klarstellung. Wenn ich mich nicht irre, stammt dieses Gesetz von 1994 und nicht von 1984."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "sauf-erreur",
+                    "accepted": { "answers": ["Sauf erreur de ma part"] },
+                    "answerExplanation": {
+                      "en": "She corrects the date cautiously: Sauf erreur de ma part.",
+                      "fr": "Elle corrige la date avec prudence : Sauf erreur de ma part.",
+                      "de": "Sie korrigiert das Datum vorsichtig: Sauf erreur de ma part."
+                    }
+                  },
+                  "after": ", cette loi date de 1994, et non de 1984. (sauf, part)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "conferencier",
+                  "before": "",
+                  "translation": {
+                    "en": "You’re right to correct me: it is indeed 1994.",
+                    "de": "Sie korrigieren mich zu Recht: Es ist tatsächlich 1994."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "raison",
+                    "accepted": {
+                      "answers": [
+                        "Vous avez raison de me reprendre",
+                        "Vous avez bien raison de me reprendre",
+                        "Vous avez tout à fait raison de me reprendre",
+                        "Vous avez eu raison de me reprendre"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He accepts the correction: Vous avez raison de me reprendre.",
+                      "fr": "Il accepte la correction : Vous avez raison de me reprendre.",
+                      "de": "Er nimmt die Korrektur an: Vous avez raison de me reprendre."
+                    }
+                  },
+                  "after": ": c’est bien 1994. (avoir raison, reprendre)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "moderatrice",
+                  "before": "Je vous en prie. Vous avez aussi mentionné les rectifications orthographiques de 1992.",
+                  "translation": {
+                    "en": "Not at all. You also mentioned the spelling reforms of 1992.",
+                    "de": "Gern geschehen. Sie haben auch die Rechtschreibreform von 1992 erwähnt."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "conferencier",
+                  "before": "J’ai dit 1992 ? C’était en 1990, évidemment.",
+                  "translation": {
+                    "en": "Did I say 1992? It was in 1990, of course. My mistake!",
+                    "de": "Habe ich 1992 gesagt? Es war natürlich 1990. Mein Fehler!"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "au-temps",
+                    "accepted": { "answers": ["Au temps pour moi", "Autant pour moi"] },
+                    "answerExplanation": {
+                      "en": "He admits his slip: Au temps pour moi. The spelling autant pour moi is accepted too.",
+                      "fr": "Il reconnaît son erreur : Au temps pour moi. La graphie autant pour moi est aussi acceptée.",
+                      "de": "Er gibt seinen Fehler zu: Au temps pour moi. Auch die Schreibweise autant pour moi gilt."
+                    }
+                  },
+                  "after": "! (… pour moi)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "moderatrice",
+                  "before": "Ne vous inquiétez pas.",
+                  "translation": {
+                    "en": "Don’t worry. It’s a common mix-up, even among specialists.",
+                    "de": "Keine Sorge. Die Verwechslung kommt häufig vor, selbst unter Fachleuten."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "confusion",
+                    "accepted": {
+                      "answers": [
+                        "La confusion est fréquente",
+                        "Cette confusion est fréquente",
+                        "C’est une confusion fréquente",
+                        "Il s’agit d’une confusion fréquente",
+                        "La confusion est très fréquente",
+                        "C’est une confusion très fréquente"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She saves his face: La confusion est fréquente.",
+                      "fr": "Elle le ménage : La confusion est fréquente.",
+                      "de": "Sie wahrt sein Gesicht: La confusion est fréquente."
+                    }
+                  },
+                  "after": ", même chez les spécialistes. (confusion, fréquent)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "conferencier",
+                  "before": "Vous êtes indulgente. Je corrigerai aussi ma diapositive.",
+                  "translation": {
+                    "en": "You are very understanding. I’ll correct my slide as well.",
+                    "de": "Sie sind sehr nachsichtig. Ich werde auch meine Folie korrigieren."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "moderatrice",
+                  "before": "Parfait, nous l’enverrons ensuite aux participants.",
+                  "translation": {
+                    "en": "Perfect, we’ll then send it to the participants.",
+                    "de": "Sehr gut, wir schicken sie dann an die Teilnehmenden."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "conferencier",
+                  "before": "Ce sera fait dès ce soir. Merci de votre attention.",
+                  "translation": {
+                    "en": "It will be done this very evening. Thank you for your attention.",
+                    "de": "Das erledige ich noch heute Abend. Danke für Ihre Aufmerksamkeit."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

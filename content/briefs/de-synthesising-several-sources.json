@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 2,
+  "id": "de-synthesising-several-sources",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Mehrere Quellen zusammenführen",
+  "objective": {
+    "en": "Compare what several texts say, name contrasts and common ground, and combine them into a short overview.",
+    "fr": "Comparer ce que disent plusieurs textes, nommer les oppositions et les points communs, et en tirer une courte synthèse.",
+    "de": "Aussagen mehrerer Texte vergleichen, Gegensätze und Gemeinsamkeiten benennen und alles zu einem kurzen Überblick verbinden."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:42:44.450Z",
+    "inputHashes": { "outline": "79f09499fc7506ea571add0de95ce84feb2a7edc738493327e11cffe2e550188" }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "situation": {
+    "en": "In her office hour, a lecturer asks a student how the sources for his paper relate to each other.",
+    "fr": "Pendant sa permanence, une enseignante demande à un étudiant comment les sources de son travail se répondent.",
+    "de": "In der Sprechstunde fragt eine Dozentin einen Studenten, wie sich die Quellen für seine Hausarbeit zueinander verhalten."
+  },
+  "coverageNotes": {
+    "en": "Contrast (Während der erste Text …, stellt den Nutzen heraus), agreement (In einem Punkt stimmen beide überein, Beide Texte gehen davon aus, dass …, Dieser Befund deckt sich mit …), open questions (Umstritten bleibt, ob …) and the overview itself (Insgesamt ergibt sich folgendes Bild).",
+    "fr": "L’opposition (Während der erste Text …, stellt den Nutzen heraus), l’accord (In einem Punkt stimmen beide überein, Beide Texte gehen davon aus, dass …, Dieser Befund deckt sich mit …), les questions ouvertes (Umstritten bleibt, ob …) et la synthèse elle-même (Insgesamt ergibt sich folgendes Bild).",
+    "de": "Gegensatz (Während der erste Text …, stellt den Nutzen heraus), Übereinstimmung (In einem Punkt stimmen beide überein, Beide Texte gehen davon aus, dass …, Dieser Befund deckt sich mit …), offene Fragen (Umstritten bleibt, ob …) und der Überblick selbst (Insgesamt ergibt sich folgendes Bild)."
+  },
+  "prerequisites": [
+    {
+      "en": "Contrast clauses with während and verb-final word order.",
+      "fr": "Les subordonnées d’opposition avec während et le verbe en fin de proposition.",
+      "de": "Gegensätze mit während und die Endstellung des Verbs im Nebensatz."
+    }
+  ],
+  "roles": [
+    {
+      "id": "dozentin",
+      "label": "die Dozentin",
+      "translation": { "en": "the lecturer", "fr": "l’enseignante" }
+    },
+    {
+      "id": "student",
+      "label": "der Student",
+      "translation": { "en": "the student", "fr": "l’étudiant" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "waehrend-der-erste",
+      "text": "Während der erste Text",
+      "openEnd": true,
+      "translations": { "en": ["While the first text"], "fr": ["Alors que le premier texte"] },
+      "explanation": {
+        "en": "Opens a contrast between two sources. The verb goes to the end of this clause, and the main clause then starts with its verb: …, stellt der zweite … heraus. Neutral to formal.",
+        "fr": "Introduit une opposition entre deux sources. Le verbe va à la fin de cette proposition, puis la principale commence par son verbe : …, stellt der zweite … heraus. Neutre à soutenu.",
+        "de": "Leitet einen Gegensatz zwischen zwei Quellen ein. Das Verb steht am Ende des Nebensatzes, der Hauptsatz beginnt dann mit dem Verb: …, stellt der zweite … heraus. Neutral bis formell."
+      },
+      "example": {
+        "text": "Während der erste Text vor Risiken warnt, sieht der zweite vor allem Chancen.",
+        "translation": {
+          "en": "While the first text warns of risks, the second mainly sees opportunities.",
+          "fr": "Alors que le premier texte met en garde contre des risques, le second voit surtout des opportunités."
+        }
+      }
+    },
+    {
+      "id": "stellt-nutzen-heraus",
+      "text": "stellt den Nutzen heraus",
+      "openEnd": false,
+      "translations": { "en": ["highlights the benefits"], "fr": ["met en avant l’utilité"] },
+      "explanation": {
+        "en": "Says what a source emphasises. Herausstellen is separable: heraus goes to the end of the main clause. Suits formal writing.",
+        "fr": "Indique ce qu’une source souligne. Herausstellen est séparable : heraus va à la fin de la principale. Convient à l’écrit soutenu.",
+        "de": "Sagt, was eine Quelle hervorhebt. Herausstellen ist trennbar: heraus steht am Ende des Hauptsatzes. Passt in formelle Texte."
+      },
+      "example": {
+        "text": "Der zweite Beitrag stellt den Nutzen heraus, ohne die Kosten zu verschweigen.",
+        "translation": {
+          "en": "The second article highlights the benefits without concealing the costs.",
+          "fr": "Le second article met en avant l’utilité sans passer les coûts sous silence."
+        }
+      }
+    },
+    {
+      "id": "in-einem-punkt",
+      "text": "In einem Punkt stimmen beide überein",
+      "openEnd": false,
+      "translations": {
+        "en": ["On one point, both agree"],
+        "fr": ["Sur un point, les deux sont d’accord"]
+      },
+      "explanation": {
+        "en": "Names common ground between sources that otherwise differ. The shared point often follows after a colon.",
+        "fr": "Nomme un point commun entre des sources qui divergent par ailleurs. Ce point suit souvent après deux-points.",
+        "de": "Nennt eine Gemeinsamkeit von Quellen, die sich sonst unterscheiden. Der gemeinsame Punkt folgt oft nach einem Doppelpunkt."
+      },
+      "example": {
+        "text": "In einem Punkt stimmen beide überein: Es fehlt an Geld.",
+        "translation": {
+          "en": "On one point, both agree: there is a lack of money.",
+          "fr": "Sur un point, les deux sont d’accord : l’argent manque."
+        }
+      }
+    },
+    {
+      "id": "beide-gehen-davon-aus",
+      "text": "Beide Texte gehen davon aus, dass",
+      "openEnd": true,
+      "translations": {
+        "en": ["Both texts assume that"],
+        "fr": ["Les deux textes partent du principe que"]
+      },
+      "explanation": {
+        "en": "Names an assumption that the sources share. It does not say that the assumption is proven.",
+        "fr": "Nomme une hypothèse que les sources partagent. Cela ne dit pas que l’hypothèse est prouvée.",
+        "de": "Nennt eine Annahme, die die Quellen teilen. Damit ist nicht gesagt, dass die Annahme bewiesen ist."
+      },
+      "example": {
+        "text": "Beide Texte gehen davon aus, dass kleinere Klassen den Unterricht verbessern.",
+        "translation": {
+          "en": "Both texts assume that smaller classes improve teaching.",
+          "fr": "Les deux textes partent du principe que des classes plus petites améliorent l’enseignement."
+        }
+      }
+    },
+    {
+      "id": "befund-deckt-sich",
+      "text": "Dieser Befund deckt sich mit",
+      "openEnd": true,
+      "translations": {
+        "en": ["This finding is consistent with"],
+        "fr": ["Ce constat concorde avec"]
+      },
+      "explanation": {
+        "en": "Links a result to another source that confirms it. Mit takes the dative. Typical of academic style.",
+        "fr": "Relie un résultat à une autre source qui le confirme. Mit est suivi du datif. Typique du style universitaire.",
+        "de": "Verbindet ein Ergebnis mit einer anderen Quelle, die es bestätigt. Nach mit steht der Dativ. Typisch für den wissenschaftlichen Stil."
+      },
+      "example": {
+        "text": "Dieser Befund deckt sich mit den Ergebnissen früherer Studien.",
+        "translation": {
+          "en": "This finding is consistent with the results of earlier studies.",
+          "fr": "Ce constat concorde avec les résultats d’études antérieures."
+        }
+      }
+    },
+    {
+      "id": "umstritten-bleibt",
+      "text": "Umstritten bleibt, ob",
+      "openEnd": true,
+      "translations": {
+        "en": ["It remains disputed whether"],
+        "fr": ["La question reste controversée de savoir si"]
+      },
+      "explanation": {
+        "en": "Marks a question on which the sources do not agree. The verb goes to the end of the ob clause.",
+        "fr": "Signale une question sur laquelle les sources ne s’accordent pas. Le verbe va à la fin de la proposition avec ob.",
+        "de": "Markiert eine Frage, in der sich die Quellen nicht einig sind. Das Verb steht am Ende des ob-Satzes."
+      },
+      "example": {
+        "text": "Umstritten bleibt, ob sich die Investition langfristig lohnt.",
+        "translation": {
+          "en": "It remains disputed whether the investment pays off in the long term.",
+          "fr": "La question reste controversée de savoir si l’investissement est rentable à long terme."
+        }
+      }
+    },
+    {
+      "id": "folgendes-bild",
+      "text": "Insgesamt ergibt sich folgendes Bild",
+      "openEnd": false,
+      "translations": {
+        "en": ["Overall, the following picture emerges"],
+        "fr": ["Dans l’ensemble, le tableau suivant se dessine"]
+      },
+      "explanation": {
+        "en": "Introduces the overview drawn from all the sources. A colon usually follows, then the summary.",
+        "fr": "Introduit la synthèse tirée de toutes les sources. Deux-points suivent en général, puis le résumé.",
+        "de": "Leitet den Überblick aus allen Quellen ein. Danach folgt meist ein Doppelpunkt und dann die Zusammenfassung."
+      },
+      "example": {
+        "text": "Insgesamt ergibt sich folgendes Bild: Die Chancen überwiegen, doch die Kosten sind hoch.",
+        "translation": {
+          "en": "Overall, the following picture emerges: the opportunities predominate, but the costs are high.",
+          "fr": "Dans l’ensemble, le tableau suivant se dessine : les opportunités l’emportent, mais les coûts sont élevés."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "befund",
+      "term": "Befund",
+      "teachingForm": "der Befund",
+      "translations": { "en": ["finding"], "fr": ["constat"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a result established by a study; in medicine, the result of an examination.",
+        "fr": "Nom masculin : un résultat établi par une étude ; en médecine, le résultat d’un examen.",
+        "de": "Maskulines Nomen: ein Ergebnis, das eine Untersuchung feststellt; in der Medizin das Ergebnis einer ärztlichen Untersuchung."
+      },
+      "example": {
+        "text": "Der Befund überrascht selbst Fachleute.",
+        "translation": {
+          "en": "The finding surprises even experts.",
+          "fr": "Le constat surprend même les spécialistes."
+        }
+      }
+    },
+    {
+      "id": "schnittmenge",
+      "term": "Schnittmenge",
+      "teachingForm": "die Schnittmenge",
+      "translations": {
+        "en": ["overlap", "common ground"],
+        "fr": ["points communs", "intersection"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: originally the intersection of two sets in mathematics; figuratively, what two positions share.",
+        "fr": "Nom féminin : à l’origine, l’intersection de deux ensembles en mathématiques ; au figuré, ce que deux positions partagent.",
+        "de": "Feminines Nomen: ursprünglich ein Begriff der Mengenlehre; übertragen das, was zwei Positionen gemeinsam haben."
+      },
+      "example": {
+        "text": "Die Schnittmenge der beiden Positionen ist klein.",
+        "translation": {
+          "en": "The overlap between the two positions is small.",
+          "fr": "Les points communs entre les deux positions sont peu nombreux."
+        }
+      }
+    },
+    {
+      "id": "gewichtung",
+      "term": "Gewichtung",
+      "teachingForm": "die Gewichtung",
+      "translations": { "en": ["weighting"], "fr": ["pondération"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: how much importance an author gives to each point.",
+        "fr": "Nom féminin : l’importance qu’un auteur accorde à chaque point.",
+        "de": "Feminines Nomen: wie viel Bedeutung jemand den einzelnen Punkten gibt."
+      },
+      "example": {
+        "text": "Die Autoren unterscheiden sich vor allem in der Gewichtung der Argumente.",
+        "translation": {
+          "en": "The authors differ mainly in their weighting of the arguments.",
+          "fr": "Les auteurs se distinguent surtout par la pondération des arguments."
+        }
+      }
+    },
+    {
+      "id": "forschungsstand",
+      "term": "Forschungsstand",
+      "teachingForm": "der Forschungsstand",
+      "translations": { "en": ["state of research"], "fr": ["état de la recherche"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: what research currently knows about a question.",
+        "fr": "Nom masculin : ce que la recherche sait actuellement sur une question.",
+        "de": "Maskulines Nomen: das, was die Forschung zurzeit über eine Frage weiß."
+      },
+      "example": {
+        "text": "Der Überblick fasst den aktuellen Forschungsstand zusammen.",
+        "translation": {
+          "en": "The overview summarises the current state of research.",
+          "fr": "La synthèse résume l’état actuel de la recherche."
+        }
+      }
+    },
+    {
+      "id": "fazit",
+      "term": "Fazit",
+      "teachingForm": "das Fazit",
+      "translations": { "en": ["conclusion"], "fr": ["conclusion"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: the concluding result drawn from a text or discussion.",
+        "fr": "Nom neutre : le bilan que l’on tire à la fin d’un texte ou d’une discussion.",
+        "de": "Neutrales Nomen: das abschließende Ergebnis eines Textes oder einer Diskussion."
+      },
+      "example": {
+        "text": "Im Fazit führt sie die Ergebnisse aller Texte zusammen.",
+        "translation": {
+          "en": "In the conclusion, she brings together the results of all the texts.",
+          "fr": "Dans la conclusion, elle réunit les résultats de tous les textes."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

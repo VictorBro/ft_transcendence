@@ -1,0 +1,832 @@
+{
+  "schemaVersion": 2,
+  "id": "de-buying-property",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Immobilienkauf",
+  "objective": {
+    "en": "Name the key people, documents, costs and financing terms involved in buying property in Germany.",
+    "fr": "Nommer les personnes, les documents, les frais et les termes de financement liés à un achat immobilier en Allemagne.",
+    "de": "Die wichtigsten Personen, Dokumente, Kosten und Finanzierungsbegriffe beim Immobilienkauf in Deutschland nennen."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:06:21.940Z",
+    "inputHashes": { "outline": "55cecacf490c4df0e4107c0d03f1e126a5e8e8568550cb0d98c837835e2cf29f" }
+  },
+  "kind": "vocabulary",
+  "theme": "house_and_home",
+  "coverageNotes": {
+    "en": "All eight words of the outline are included: Grundstück, Notar, Notarin, Grundbuch, Grunderwerbsteuer, Baufinanzierung, Eigenkapital and Bausparvertrag. Six more complete the path from valuation to loan: Verkehrswert, beurkunden, Maklerprovision, Grundschuld, Tilgung and Zinsbindung.",
+    "fr": "Les huit mots du plan sont présents : Grundstück, Notar, Notarin, Grundbuch, Grunderwerbsteuer, Baufinanzierung, Eigenkapital et Bausparvertrag. Six autres complètent le parcours, de l’estimation au prêt : Verkehrswert, beurkunden, Maklerprovision, Grundschuld, Tilgung et Zinsbindung.",
+    "de": "Alle acht Wörter der Gliederung sind enthalten: Grundstück, Notar, Notarin, Grundbuch, Grunderwerbsteuer, Baufinanzierung, Eigenkapital und Bausparvertrag. Sechs weitere ergänzen den Weg von der Wertermittlung bis zum Kredit: Verkehrswert, beurkunden, Maklerprovision, Grundschuld, Tilgung und Zinsbindung."
+  },
+  "targetCount": 14,
+  "countRationale": {
+    "en": "Fourteen words, as the outline asks: eight for the purchase and six for the financing.",
+    "fr": "Quatorze mots, comme le demande le plan : huit pour l’achat et six pour le financement.",
+    "de": "Vierzehn Wörter, wie in der Gliederung vorgesehen: acht zum Kauf und sechs zur Finanzierung."
+  },
+  "difficultyBalance": {
+    "en": "Seven core words and seven demanding technical terms from law and banking.",
+    "fr": "Sept mots de base et sept termes techniques exigeants du droit et de la banque.",
+    "de": "Sieben Grundwörter und sieben anspruchsvolle Fachbegriffe aus Recht und Bankwesen."
+  },
+  "prerequisites": [],
+  "groups": [
+    {
+      "id": "kauf",
+      "label": {
+        "en": "Purchase, notary and costs",
+        "fr": "Achat, notaire et frais",
+        "de": "Kauf, Notariat und Kosten"
+      },
+      "targetIds": [
+        "grundstueck",
+        "verkehrswert",
+        "notar",
+        "notarin",
+        "beurkunden",
+        "grundbuch",
+        "grunderwerbsteuer",
+        "maklerprovision"
+      ],
+      "introduction": {
+        "en": "In Germany, a contract for the sale of property must be **notarised**. These words follow the purchase step by step:\n\n- What is being sold, and what is it worth? `das Grundstück`, `der Verkehrswert`\n- Who draws up the contract, and what do they do with it? `der Notar`, `die Notarin`, `beurkunden`\n- Where is the new owner registered? `das Grundbuch`\n- Which extra costs may arise? `die Grunderwerbsteuer`, `die Maklerprovision`\n\nIn a compound noun, the **last part** decides the gender: `das Buch`, so `das Grundbuch`.",
+        "fr": "En Allemagne, un contrat de vente immobilière doit être passé **devant notaire**. Ces mots suivent l’achat étape par étape :\n\n- Qu’est-ce qui est vendu, et combien cela vaut-il ? `das Grundstück`, `der Verkehrswert`\n- Qui rédige le contrat, et qu’en fait cette personne ? `der Notar`, `die Notarin`, `beurkunden`\n- Où le nouveau propriétaire est-il inscrit ? `das Grundbuch`\n- Quels frais peuvent s’ajouter ? `die Grunderwerbsteuer`, `die Maklerprovision`\n\nDans un nom composé, c’est le **dernier élément** qui donne le genre : `das Buch`, donc `das Grundbuch`.",
+        "de": "In Deutschland muss ein Kaufvertrag über eine Immobilie **notariell beurkundet** werden. Diese Wörter folgen dem Kauf Schritt für Schritt:\n\n- Was wird verkauft, und was ist es wert? `das Grundstück`, `der Verkehrswert`\n- Wer setzt den Vertrag auf, und was geschieht damit? `der Notar`, `die Notarin`, `beurkunden`\n- Wo wird die neue Eigentümerin oder der neue Eigentümer eingetragen? `das Grundbuch`\n- Welche Kosten können hinzukommen? `die Grunderwerbsteuer`, `die Maklerprovision`\n\nBei zusammengesetzten Nomen bestimmt der **letzte Teil** das Genus: `das Buch`, also `das Grundbuch`."
+      }
+    },
+    {
+      "id": "finanzierung",
+      "label": { "en": "Financing", "fr": "Financement", "de": "Finanzierung" },
+      "targetIds": [
+        "baufinanzierung",
+        "eigenkapital",
+        "bausparvertrag",
+        "grundschuld",
+        "tilgung",
+        "zinsbindung"
+      ],
+      "introduction": {
+        "en": "Most buyers need a loan. These words help you **talk to the bank**:\n\n- The whole arrangement: `die Baufinanzierung`\n- Your own money: `das Eigenkapital`, perhaps saved with `der Bausparvertrag`\n- The bank’s security: `die Grundschuld`\n- The terms of the loan: `die Tilgung`, `die Zinsbindung`\n\nNouns ending in **-ung** formed from verbs are feminine: `die Tilgung` comes from `tilgen`.",
+        "fr": "La plupart des acheteurs ont besoin d’un prêt. Ces mots t’aident à **parler avec la banque** :\n\n- Le montage dans son ensemble : `die Baufinanzierung`\n- Ton propre argent : `das Eigenkapital`, peut-être épargné grâce à `der Bausparvertrag`\n- La garantie de la banque : `die Grundschuld`\n- Les conditions du prêt : `die Tilgung`, `die Zinsbindung`\n\nLes noms en **-ung** formés sur un verbe sont féminins : `die Tilgung` vient de `tilgen`.",
+        "de": "Die meisten Käufer brauchen einen Kredit. Diese Wörter helfen dir beim **Gespräch mit der Bank**:\n\n- Das gesamte Vorhaben: `die Baufinanzierung`\n- Dein eigenes Geld: `das Eigenkapital`; beim Ansparen hilft vielleicht `der Bausparvertrag`\n- Die Sicherheit für die Bank: `die Grundschuld`\n- Die Bedingungen des Kredits: `die Tilgung`, `die Zinsbindung`\n\nVon Verben abgeleitete Nomen auf **-ung** sind feminin: `die Tilgung` kommt von `tilgen`."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "grundstueck",
+      "term": "Grundstück",
+      "translations": {
+        "en": ["plot of land", "plot", "piece of land"],
+        "fr": ["terrain", "parcelle"]
+      },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "singular",
+      "teachingForm": "das Grundstück",
+      "examForms": ["das Grundstück"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/das ˈɡʁʊntʃtʏk/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Das Grundstück liegt am Waldrand und ist 600 Quadratmeter groß.",
+        "translation": {
+          "en": "The plot of land is on the edge of the forest and measures 600 square metres.",
+          "fr": "Le terrain se trouve en bordure de forêt et mesure 600 mètres carrés."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Das Grundstück is a piece of land with fixed boundaries, with or without a building on it. It is written with an umlaut on the u.",
+        "fr": "Das Grundstück désigne un terrain aux limites définies, bâti ou non. Le mot s’écrit avec un umlaut (tréma) sur le u.",
+        "de": "Das Grundstück ist ein abgegrenztes Stück Land, bebaut oder unbebaut. Man schreibt es mit Umlaut: ü."
+      },
+      "genderExplanation": {
+        "en": "Grundstück is neuter, like its last part: das Stück.",
+        "fr": "Grundstück est neutre, comme son dernier élément : das Stück.",
+        "de": "Grundstück ist neutral wie sein letzter Teil: das Stück."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "plot of land (Grunds…)", "fr": "terrain (Grunds…)" },
+      "gap": {
+        "before": "Auf dem ",
+        "after": " steht noch kein Haus, aber die Baugenehmigung liegt schon vor.",
+        "accepted": { "answers": ["Grundstück"] },
+        "referenceTargetIds": ["grundstueck", "grundbuch", "notar", "eigenkapital"],
+        "explanation": {
+          "en": "A house is built on a plot of land, so Grundstück fits.",
+          "fr": "On construit une maison sur un terrain : c’est donc Grundstück.",
+          "de": "Ein Haus baut man auf einem Stück Land, also passt „Grundstück“."
+        }
+      },
+      "listeningOptionTargetIds": ["grundstueck", "grundbuch", "grundschuld", "grunderwerbsteuer"]
+    },
+    {
+      "id": "verkehrswert",
+      "term": "Verkehrswert",
+      "translations": { "en": ["market value"], "fr": ["valeur vénale", "valeur marchande"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Verkehrswert",
+      "examForms": ["der Verkehrswert"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ fɛɐ̯ˈkeːɐ̯sˌveːɐ̯t/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Der Verkehrswert des Hauses liegt deutlich unter dem geforderten Preis.",
+        "translation": {
+          "en": "The market value of the house is well below the asking price.",
+          "fr": "La valeur vénale de la maison est nettement inférieure au prix demandé."
+        }
+      },
+      "ambiguityNote": {
+        "en": "This word has nothing to do with road traffic: Verkehr here means trade, the buying and selling of goods.",
+        "fr": "Ce mot n’a rien à voir avec la circulation routière : Verkehr désigne ici les échanges commerciaux.",
+        "de": "Das Wort hat nichts mit dem Straßenverkehr zu tun: „Verkehr“ meint hier den Handel, also Kauf und Verkauf."
+      },
+      "explanation": {
+        "en": "Der Verkehrswert is the price a property would be expected to fetch on the open market.",
+        "fr": "Der Verkehrswert est le prix qu’un bien atteindrait normalement sur le marché.",
+        "de": "Der Verkehrswert ist der Preis, den eine Immobilie auf dem Markt voraussichtlich erzielen würde."
+      },
+      "genderExplanation": {
+        "en": "Verkehrswert is masculine, like its last part: der Wert.",
+        "fr": "Verkehrswert est masculin, comme son dernier élément : der Wert.",
+        "de": "Verkehrswert ist maskulin wie sein letzter Teil: der Wert."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "market value of a property (Verkeh…)",
+        "fr": "valeur vénale d’un bien immobilier (Verkeh…)"
+      },
+      "gap": {
+        "before": "Eine Gutachterin schätzt den ",
+        "after": " der Villa auf 900.000 Euro.",
+        "accepted": { "answers": ["Verkehrswert"] },
+        "referenceTargetIds": ["verkehrswert", "bausparvertrag", "notar", "grundbuch"],
+        "explanation": {
+          "en": "An expert estimates what the villa is worth: its Verkehrswert.",
+          "fr": "Une experte estime ce que vaut la villa : son Verkehrswert.",
+          "de": "Eine Gutachterin schätzt, was die Villa wert ist: ihren Verkehrswert."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "verkehrswert",
+        "bausparvertrag",
+        "grunderwerbsteuer",
+        "beurkunden"
+      ]
+    },
+    {
+      "id": "notar",
+      "term": "Notar",
+      "translations": { "en": ["notary"], "fr": ["notaire"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Notar",
+      "examForms": ["der Notar"],
+      "articleException": null,
+      "genderVariants": ["die Notarin"],
+      "pronunciation": "/deːɐ̯ noˈtaːɐ̯/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Der Notar erklärt den Käufern jeden Absatz des Vertrags.",
+        "translation": {
+          "en": "The notary explains every paragraph of the contract to the buyers.",
+          "fr": "Le notaire explique aux acheteurs chaque paragraphe du contrat."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Der Notar is the masculine form: a lawyer with a public office who draws up and notarises contracts. The stress is on the second syllable.",
+        "fr": "Der Notar est la forme masculine : un juriste investi d’une charge publique, qui rédige et authentifie des contrats. L’accent tonique est sur la deuxième syllabe.",
+        "de": "Der Notar ist die maskuline Form: ein Jurist mit öffentlichem Amt, der Verträge aufsetzt und beurkundet. Betont wird die zweite Silbe."
+      },
+      "genderExplanation": {
+        "en": "Der Notar is masculine; the feminine form is die Notarin.",
+        "fr": "Der Notar est masculin ; la forme féminine est die Notarin.",
+        "de": "Der Notar ist maskulin; die feminine Form lautet die Notarin."
+      },
+      "matchingLabel": { "en": "notary (man)", "fr": "notaire (homme)" },
+      "examPrompt": { "en": "notary (man)", "fr": "notaire (homme)" },
+      "gap": {
+        "before": "Der ",
+        "after": " liest den Kaufvertrag laut vor, bevor alle Beteiligten unterschreiben.",
+        "accepted": { "answers": ["Notar"] },
+        "referenceTargetIds": ["notar", "notarin", "verkehrswert", "grundbuch"],
+        "explanation": {
+          "en": "A person reads the contract aloud, and the article der calls for the masculine form Notar.",
+          "fr": "Une personne lit le contrat à voix haute, et l’article der demande la forme masculine Notar.",
+          "de": "Eine Person liest den Vertrag vor, und der Artikel „der“ verlangt die maskuline Form „Notar“."
+        }
+      },
+      "listeningOptionTargetIds": ["notar", "notarin", "tilgung", "grundbuch"]
+    },
+    {
+      "id": "notarin",
+      "term": "Notarin",
+      "translations": { "en": ["notary"], "fr": ["notaire"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Notarin",
+      "examForms": ["die Notarin"],
+      "articleException": null,
+      "genderVariants": ["der Notar"],
+      "pronunciation": "/diː noˈtaːʁɪn/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Die Notarin hat uns den Vertragsentwurf vorab geschickt.",
+        "translation": {
+          "en": "The notary sent us the draft contract in advance.",
+          "fr": "La notaire nous a envoyé le projet de contrat à l’avance."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Die Notarin is the feminine form of der Notar, formed with the ending -in.",
+        "fr": "Die Notarin est la forme féminine de der Notar, formée avec la terminaison -in.",
+        "de": "Die Notarin ist die feminine Form zu „der Notar“, gebildet mit der Endung -in."
+      },
+      "genderExplanation": {
+        "en": "Notarin is feminine: the ending -in marks a woman in this profession.",
+        "fr": "Notarin est féminin : la terminaison -in désigne une femme exerçant cette profession.",
+        "de": "Notarin ist feminin: Die Endung -in bezeichnet eine Frau in diesem Beruf."
+      },
+      "matchingLabel": { "en": "notary (woman)", "fr": "notaire (femme)" },
+      "examPrompt": { "en": "notary (woman)", "fr": "notaire (femme)" },
+      "gap": {
+        "before": "Die ",
+        "after": " berät beide Vertragsparteien neutral, denn sie darf keine Seite bevorzugen.",
+        "accepted": { "answers": ["Notarin"] },
+        "referenceTargetIds": ["notarin", "notar", "grundschuld", "maklerprovision"],
+        "explanation": {
+          "en": "A person gives advice, and die and sie call for the feminine form Notarin.",
+          "fr": "Une personne conseille les parties ; die et sie demandent la forme féminine Notarin.",
+          "de": "Eine Person berät, und „die“ und „sie“ verlangen die feminine Form „Notarin“."
+        }
+      },
+      "listeningOptionTargetIds": ["notarin", "notar", "zinsbindung", "maklerprovision"]
+    },
+    {
+      "id": "beurkunden",
+      "term": "beurkunden",
+      "translations": {
+        "en": ["to notarise", "to record officially"],
+        "fr": ["authentifier", "établir par acte notarié"]
+      },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "beurkunden",
+      "examForms": ["beurkunden"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/bəˈʔuːɐ̯ˌkʊndn̩/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Wir lassen den Kaufvertrag nächste Woche beurkunden.",
+        "translation": {
+          "en": "We are having the contract of sale notarised next week.",
+          "fr": "Nous faisons authentifier le contrat de vente la semaine prochaine."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Do not confuse it with beglaubigen, which confirms that a signature or a copy is genuine. Beurkunden covers the content of the whole contract.",
+        "fr": "Ne confonds pas ce verbe avec beglaubigen, qui certifie une signature ou une copie. Beurkunden porte sur le contenu de tout le contrat.",
+        "de": "Verwechsle es nicht mit „beglaubigen“: Damit bestätigt man die Echtheit einer Unterschrift oder Kopie. „Beurkunden“ betrifft den Inhalt des ganzen Vertrags."
+      },
+      "explanation": {
+        "en": "Beurkunden contains die Urkunde (official document): a notary records an agreement in an official deed.",
+        "fr": "Beurkunden contient die Urkunde (l’acte officiel) : un notaire consigne un accord dans un acte authentique.",
+        "de": "In „beurkunden“ steckt „die Urkunde“: Ein Notar hält eine Vereinbarung in einem amtlichen Dokument fest."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "to notarise a contract (beu…)",
+        "fr": "authentifier un contrat, en parlant d’un notaire (beu…)"
+      },
+      "gap": {
+        "before": "Ein Notar muss den Kaufvertrag für das Haus ",
+        "after": ", sonst ist er nicht gültig.",
+        "accepted": { "answers": ["beurkunden"] },
+        "referenceTargetIds": ["beurkunden", "tilgung", "grundbuch", "notarin"],
+        "explanation": {
+          "en": "After muss, the sentence needs an infinitive: beurkunden is the verb for what a notary does with the contract.",
+          "fr": "Après muss, il faut un infinitif : beurkunden est le verbe qui dit ce que le notaire fait du contrat.",
+          "de": "Nach „muss“ braucht der Satz einen Infinitiv: „beurkunden“ nennt, was ein Notar mit dem Vertrag macht."
+        }
+      },
+      "listeningOptionTargetIds": ["beurkunden", "baufinanzierung", "grundbuch", "zinsbindung"]
+    },
+    {
+      "id": "grundbuch",
+      "term": "Grundbuch",
+      "translations": { "en": ["land register"], "fr": ["livre foncier", "registre foncier"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "singular",
+      "teachingForm": "das Grundbuch",
+      "examForms": ["das Grundbuch"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/das ˈɡʁʊntbuːx/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Im Grundbuch steht, wem das Haus gehört.",
+        "translation": {
+          "en": "The land register states who owns the house.",
+          "fr": "Le livre foncier indique à qui appartient la maison."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Das Grundbuch is the official register of plots of land, their owners and the charges on them.",
+        "fr": "Das Grundbuch est le registre officiel des terrains, de leurs propriétaires et des charges qui les grèvent.",
+        "de": "Das Grundbuch ist das amtliche Verzeichnis der Grundstücke, ihrer Eigentümer und ihrer Belastungen."
+      },
+      "genderExplanation": {
+        "en": "Grundbuch is neuter, like its last part: das Buch.",
+        "fr": "Grundbuch est neutre, comme son dernier élément : das Buch.",
+        "de": "Grundbuch ist neutral wie sein letzter Teil: das Buch."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "land register (Gr…)", "fr": "livre foncier (Gr…)" },
+      "gap": {
+        "before": "Erst mit der Eintragung ins ",
+        "after": " wird die Käuferin Eigentümerin der Wohnung.",
+        "accepted": { "answers": ["Grundbuch"] },
+        "referenceTargetIds": ["grundbuch", "grundstueck", "eigenkapital", "grundschuld"],
+        "explanation": {
+          "en": "Ownership is entered in a register: Eintragung ins Grundbuch is the fixed expression.",
+          "fr": "La propriété est inscrite dans un registre : Eintragung ins Grundbuch est l’expression consacrée.",
+          "de": "Das Eigentum wird in ein Verzeichnis eingetragen: „Eintragung ins Grundbuch“ ist der feste Ausdruck."
+        }
+      },
+      "listeningOptionTargetIds": ["grundbuch", "grundstueck", "grundschuld", "beurkunden"]
+    },
+    {
+      "id": "grunderwerbsteuer",
+      "term": "Grunderwerbsteuer",
+      "translations": {
+        "en": ["property transfer tax", "land transfer tax"],
+        "fr": ["droits de mutation", "taxe sur les acquisitions immobilières"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Grunderwerbsteuer",
+      "examForms": ["die Grunderwerbsteuer", "die Grunderwerbssteuer"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈɡʁʊntʔɛɐ̯ˌvɛʁpʃtɔʏ̯ɐ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Die Höhe der Grunderwerbsteuer hängt vom Bundesland ab.",
+        "translation": {
+          "en": "The rate of property transfer tax depends on the federal state.",
+          "fr": "Le montant des droits de mutation dépend du Land."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Die Grunderwerbsteuer is due once, on purchase. Die Grundsteuer is paid regularly by the owner.",
+        "fr": "Die Grunderwerbsteuer se paie une fois, lors de l’achat. Die Grundsteuer est payée régulièrement par le propriétaire.",
+        "de": "Die Grunderwerbsteuer fällt einmal beim Kauf an. Die Grundsteuer zahlt der Eigentümer regelmäßig."
+      },
+      "explanation": {
+        "en": "Die Grunderwerbsteuer is made up of Grund (land), Erwerb (acquisition) and Steuer (tax). The spelling Grunderwerbssteuer also exists.",
+        "fr": "Die Grunderwerbsteuer se compose de Grund (terrain), Erwerb (acquisition) et Steuer (impôt). La graphie Grunderwerbssteuer existe aussi.",
+        "de": "Die Grunderwerbsteuer besteht aus Grund, Erwerb und Steuer. Auch die Schreibung „Grunderwerbssteuer“ kommt vor."
+      },
+      "genderExplanation": {
+        "en": "Grunderwerbsteuer is feminine, like its last part: die Steuer (tax).",
+        "fr": "Grunderwerbsteuer est féminin, comme son dernier élément : die Steuer (l’impôt).",
+        "de": "Grunderwerbsteuer ist feminin wie sein letzter Teil: die Steuer."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "property transfer tax, due on purchase (Grunde…)",
+        "fr": "droits de mutation, impôt dû lors de l’achat (Grunde…)"
+      },
+      "gap": {
+        "before": "Beim Hauskauf verlangt das Finanzamt einmalig die ",
+        "after": ".",
+        "accepted": { "answers": ["Grunderwerbsteuer", "Grunderwerbssteuer"] },
+        "referenceTargetIds": ["grunderwerbsteuer", "maklerprovision", "grundschuld", "tilgung"],
+        "explanation": {
+          "en": "The tax office collects taxes, so the word ending in -steuer fits.",
+          "fr": "Le Finanzamt perçoit les impôts : c’est donc le mot en -steuer qui convient.",
+          "de": "Das Finanzamt erhebt Steuern, also passt das Wort auf -steuer."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "grunderwerbsteuer",
+        "grundstueck",
+        "grundschuld",
+        "verkehrswert"
+      ]
+    },
+    {
+      "id": "maklerprovision",
+      "term": "Maklerprovision",
+      "translations": {
+        "en": ["estate agent's commission", "estate agent's fee"],
+        "fr": ["commission d’agence", "frais d’agence"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Maklerprovision",
+      "examForms": ["die Maklerprovision"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈmaːklɐpʁoviˌzi̯oːn/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Käufer und Verkäufer teilen sich die Maklerprovision.",
+        "translation": {
+          "en": "The buyer and the seller share the estate agent's commission.",
+          "fr": "L’acheteur et le vendeur se partagent la commission d’agence."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Provision is a false friend: in German it means a commission, not a supply or a clause.",
+        "fr": "Provision est un faux ami : en allemand, le mot désigne une commission, pas une réserve d’argent.",
+        "de": "„Provision“ ist ein falscher Freund: Im Deutschen ist damit eine Vermittlungsgebühr gemeint, kein Vorrat."
+      },
+      "explanation": {
+        "en": "Die Maklerprovision is the fee an estate agent (der Makler) receives for arranging a sale.",
+        "fr": "Die Maklerprovision est la somme que reçoit l’agent immobilier (der Makler) pour avoir négocié une vente.",
+        "de": "Die Maklerprovision ist die Gebühr, die ein Makler für die Vermittlung eines Kaufs erhält."
+      },
+      "genderExplanation": {
+        "en": "Maklerprovision is feminine, like its last part: die Provision.",
+        "fr": "Maklerprovision est féminin, comme son dernier élément : die Provision.",
+        "de": "Maklerprovision ist feminin wie sein letzter Teil: die Provision."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "estate agent's commission (Maklerp…)",
+        "fr": "commission d’agence (Maklerp…)"
+      },
+      "gap": {
+        "before": "Sie kauften die Wohnung ohne Vermittlung direkt von der Eigentümerin und sparten so die ",
+        "after": ".",
+        "accepted": { "answers": ["Maklerprovision"] },
+        "referenceTargetIds": ["maklerprovision", "grunderwerbsteuer", "notarin", "zinsbindung"],
+        "explanation": {
+          "en": "Without an agent, there is no agent's commission to pay. The tax is due even in a private sale.",
+          "fr": "Sans agence, il n’y a pas de commission à payer. L’impôt, lui, est dû même entre particuliers.",
+          "de": "Ohne Vermittlung fällt keine Maklerprovision an. Die Steuer wird auch beim Kauf von privat fällig."
+        }
+      },
+      "listeningOptionTargetIds": ["maklerprovision", "baufinanzierung", "notarin", "zinsbindung"]
+    },
+    {
+      "id": "baufinanzierung",
+      "term": "Baufinanzierung",
+      "translations": {
+        "en": ["property financing", "mortgage financing"],
+        "fr": ["financement immobilier"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Baufinanzierung",
+      "examForms": ["die Baufinanzierung"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈbaʊ̯finanˌtsiːʁʊŋ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Ohne solide Baufinanzierung solltest du keinen Kaufvertrag unterschreiben.",
+        "translation": {
+          "en": "You should not sign a contract of sale without sound property financing.",
+          "fr": "Sans financement immobilier solide, tu ne devrais pas signer de contrat de vente."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Despite the word Bau, it is also used for buying an existing house or flat, not just for building one.",
+        "fr": "Malgré le mot Bau, le terme s’emploie aussi pour l’achat d’un logement existant, pas seulement pour une construction.",
+        "de": "Trotz „Bau“ verwendet man das Wort auch für den Kauf einer bestehenden Immobilie, nicht nur für einen Neubau."
+      },
+      "explanation": {
+        "en": "Die Baufinanzierung is the financing used to build or buy a home, usually with a bank loan.",
+        "fr": "Die Baufinanzierung est le financement de la construction ou de l’achat d’un logement, en général avec un prêt bancaire.",
+        "de": "Die Baufinanzierung ist die Finanzierung eines Baus oder Immobilienkaufs, meist mit einem Bankkredit."
+      },
+      "genderExplanation": {
+        "en": "Baufinanzierung is feminine, like its last part: die Finanzierung.",
+        "fr": "Baufinanzierung est féminin, comme son dernier élément : die Finanzierung.",
+        "de": "Baufinanzierung ist feminin wie sein letzter Teil: die Finanzierung."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "property financing (Bauf…)", "fr": "financement immobilier (Bauf…)" },
+      "gap": {
+        "before": "Für ihre ",
+        "after": " vergleichen sie die Kreditangebote mehrerer Banken.",
+        "accepted": { "answers": ["Baufinanzierung"] },
+        "referenceTargetIds": [
+          "baufinanzierung",
+          "maklerprovision",
+          "notarin",
+          "grunderwerbsteuer"
+        ],
+        "explanation": {
+          "en": "Loan offers from banks are compared in order to finance a home: Baufinanzierung.",
+          "fr": "On compare des offres de prêt pour financer un logement : Baufinanzierung.",
+          "de": "Kreditangebote vergleicht man, um eine Immobilie zu finanzieren: „Baufinanzierung“."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "baufinanzierung",
+        "bausparvertrag",
+        "maklerprovision",
+        "zinsbindung"
+      ]
+    },
+    {
+      "id": "eigenkapital",
+      "term": "Eigenkapital",
+      "translations": {
+        "en": ["own funds", "equity", "own capital"],
+        "fr": ["apport personnel", "fonds propres"]
+      },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "singular",
+      "teachingForm": "das Eigenkapital",
+      "examForms": ["das Eigenkapital"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/das ˈaɪ̯ɡn̩kapiˌtaːl/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Je mehr Eigenkapital du hast, desto weniger musst du dir leihen.",
+        "translation": {
+          "en": "The more of your own funds you have, the less you have to borrow.",
+          "fr": "Plus ton apport personnel est élevé, moins tu dois emprunter."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Das Eigenkapital is the money buyers contribute themselves, as opposed to borrowed money (das Fremdkapital).",
+        "fr": "Das Eigenkapital est l’argent que l’acheteur apporte lui-même, par opposition à l’argent emprunté (das Fremdkapital).",
+        "de": "Das Eigenkapital ist das Geld, das Käufer selbst mitbringen, im Gegensatz zum geliehenen Fremdkapital."
+      },
+      "genderExplanation": {
+        "en": "Eigenkapital is neuter, like its last part: das Kapital.",
+        "fr": "Eigenkapital est neutre, comme son dernier élément : das Kapital.",
+        "de": "Eigenkapital ist neutral wie sein letzter Teil: das Kapital."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "own funds put towards a purchase (Eigenk…)",
+        "fr": "apport personnel (Eigenk…)"
+      },
+      "gap": {
+        "before": "Die Bank erwartet, dass wir 20 Prozent des Kaufpreises als ",
+        "after": " mitbringen, also aus eigenen Ersparnissen.",
+        "accepted": { "answers": ["Eigenkapital"] },
+        "referenceTargetIds": ["eigenkapital", "grundschuld", "tilgung", "zinsbindung"],
+        "explanation": {
+          "en": "Money from your own savings is Eigenkapital.",
+          "fr": "L’argent qui vient de tes propres économies, c’est l’Eigenkapital.",
+          "de": "Geld aus eigenen Ersparnissen ist Eigenkapital."
+        }
+      },
+      "listeningOptionTargetIds": ["eigenkapital", "notar", "verkehrswert", "bausparvertrag"]
+    },
+    {
+      "id": "bausparvertrag",
+      "term": "Bausparvertrag",
+      "translations": {
+        "en": ["building savings contract", "home savings contract"],
+        "fr": ["contrat d’épargne logement"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Bausparvertrag",
+      "examForms": ["der Bausparvertrag"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ ˈbaʊ̯ʃpaːɐ̯fɛɐ̯ˌtʁaːk/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Meine Eltern haben schon früh einen Bausparvertrag für mich abgeschlossen.",
+        "translation": {
+          "en": "My parents took out a building savings contract for me early on.",
+          "fr": "Mes parents ont souscrit très tôt un contrat d’épargne logement pour moi."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "With der Bausparvertrag, you first save money and can later receive a loan for a home on terms agreed in advance.",
+        "fr": "Avec der Bausparvertrag, tu épargnes d’abord, puis tu peux obtenir un prêt logement à des conditions fixées d’avance.",
+        "de": "Mit einem Bausparvertrag sparst du zuerst und kannst später ein Darlehen zu vorab vereinbarten Bedingungen bekommen."
+      },
+      "genderExplanation": {
+        "en": "Bausparvertrag is masculine, like its last part: der Vertrag.",
+        "fr": "Bausparvertrag est masculin, comme son dernier élément : der Vertrag.",
+        "de": "Bausparvertrag ist maskulin wie sein letzter Teil: der Vertrag."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "building savings contract (Baus…)",
+        "fr": "contrat d’épargne logement (Baus…)"
+      },
+      "gap": {
+        "before": "In ihren ",
+        "after": " zahlt sie jeden Monat 100 Euro ein, um später ein Darlehen für ein Haus zu bekommen.",
+        "accepted": { "answers": ["Bausparvertrag"] },
+        "referenceTargetIds": ["bausparvertrag", "verkehrswert", "notar", "grundbuch"],
+        "explanation": {
+          "en": "You pay monthly savings into a Bausparvertrag and can later receive a loan.",
+          "fr": "On verse une épargne mensuelle sur un Bausparvertrag et on peut ensuite obtenir un prêt.",
+          "de": "In einen Bausparvertrag zahlt man monatlich ein und kann später ein Darlehen bekommen."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "bausparvertrag",
+        "baufinanzierung",
+        "verkehrswert",
+        "eigenkapital"
+      ]
+    },
+    {
+      "id": "grundschuld",
+      "term": "Grundschuld",
+      "translations": { "en": ["land charge"], "fr": ["dette foncière"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Grundschuld",
+      "examForms": ["die Grundschuld"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈɡʁʊntʃʊlt/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Nach der letzten Rate ließ das Paar die Grundschuld löschen.",
+        "translation": {
+          "en": "After the last instalment, the couple had the land charge removed.",
+          "fr": "Après la dernière mensualité, le couple a fait radier la dette foncière."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In everyday language, people often say Hypothek (mortgage). German banks today mostly use the Grundschuld, which does not disappear automatically when the loan is repaid.",
+        "fr": "Dans la langue courante, on dit souvent Hypothek (hypothèque). Les banques allemandes utilisent surtout la Grundschuld, qui ne s’éteint pas automatiquement une fois le prêt remboursé.",
+        "de": "Im Alltag sagt man oft „Hypothek“. Deutsche Banken nutzen heute meist die Grundschuld, die mit der Rückzahlung des Kredits nicht automatisch erlischt."
+      },
+      "explanation": {
+        "en": "Die Grundschuld is a charge on a property that serves the bank as security for the loan.",
+        "fr": "Die Grundschuld est une charge qui grève un bien immobilier et sert de garantie à la banque pour le prêt.",
+        "de": "Die Grundschuld belastet ein Grundstück und dient der Bank als Sicherheit für den Kredit."
+      },
+      "genderExplanation": {
+        "en": "Grundschuld is feminine, like its last part: die Schuld.",
+        "fr": "Grundschuld est féminin, comme son dernier élément : die Schuld.",
+        "de": "Grundschuld ist feminin wie sein letzter Teil: die Schuld."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "land charge, the bank's security (Grundsch…)",
+        "fr": "dette foncière, garantie de la banque (Grundsch…)"
+      },
+      "gap": {
+        "before": "Als Sicherheit für das Darlehen lässt die Bank eine ",
+        "after": " ins Grundbuch eintragen.",
+        "accepted": { "answers": ["Grundschuld"] },
+        "referenceTargetIds": ["grundschuld", "tilgung", "zinsbindung", "maklerprovision"],
+        "explanation": {
+          "en": "The security entered in the land register for a loan is the Grundschuld.",
+          "fr": "La garantie inscrite au livre foncier pour un prêt est la Grundschuld.",
+          "de": "Die Sicherheit, die für ein Darlehen ins Grundbuch eingetragen wird, ist die Grundschuld."
+        }
+      },
+      "listeningOptionTargetIds": ["grundschuld", "grundstueck", "grundbuch", "tilgung"]
+    },
+    {
+      "id": "tilgung",
+      "term": "Tilgung",
+      "translations": {
+        "en": ["repayment", "loan repayment"],
+        "fr": ["remboursement", "amortissement"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Tilgung",
+      "examForms": ["die Tilgung"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈtɪlɡʊŋ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Bei einer höheren Tilgung bist du schneller schuldenfrei.",
+        "translation": {
+          "en": "With a higher repayment, you are free of debt sooner.",
+          "fr": "Avec un remboursement plus élevé, tu es plus vite libéré de tes dettes."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Die Tilgung reduces the debt itself. Interest (die Zinsen) is paid on top of it.",
+        "fr": "Die Tilgung réduit la dette elle-même. Les intérêts (die Zinsen) s’y ajoutent.",
+        "de": "Die Tilgung verringert die Schuld selbst. Die Zinsen kommen noch hinzu."
+      },
+      "explanation": {
+        "en": "Die Tilgung is the repayment of the borrowed sum, from the verb tilgen (to pay off).",
+        "fr": "Die Tilgung est le remboursement de la somme empruntée, du verbe tilgen (rembourser).",
+        "de": "Die Tilgung ist die Rückzahlung der geliehenen Summe, vom Verb „tilgen“."
+      },
+      "genderExplanation": {
+        "en": "Tilgung is feminine: it is formed from the verb tilgen with the ending -ung.",
+        "fr": "Tilgung est féminin : le nom est formé sur le verbe tilgen avec la terminaison -ung.",
+        "de": "Tilgung ist feminin: Das Nomen ist vom Verb „tilgen“ mit der Endung -ung abgeleitet."
+      },
+      "matchingLabel": {
+        "en": "repayment of the sum borrowed",
+        "fr": "remboursement de la somme empruntée"
+      },
+      "examPrompt": { "en": "repayment of a loan (Ti…)", "fr": "remboursement d’un prêt (Ti…)" },
+      "gap": {
+        "before": "Von der Monatsrate entfallen 600 Euro auf die Zinsen und 400 Euro auf die ",
+        "after": ".",
+        "accepted": { "answers": ["Tilgung"] },
+        "referenceTargetIds": ["tilgung", "grundschuld", "grunderwerbsteuer", "zinsbindung"],
+        "explanation": {
+          "en": "A monthly loan instalment typically consists of interest and Tilgung.",
+          "fr": "Une mensualité de prêt se compose généralement d’intérêts et de Tilgung.",
+          "de": "Eine monatliche Kreditrate besteht in der Regel aus Zinsen und Tilgung."
+        }
+      },
+      "listeningOptionTargetIds": ["tilgung", "zinsbindung", "grundschuld", "baufinanzierung"]
+    },
+    {
+      "id": "zinsbindung",
+      "term": "Zinsbindung",
+      "translations": {
+        "en": ["fixed-interest period", "fixed-rate period"],
+        "fr": ["période à taux fixe", "durée du taux fixe"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Zinsbindung",
+      "examForms": ["die Zinsbindung"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈtsɪnsˌbɪndʊŋ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Weil die Zinsen niedrig waren, wählten wir eine lange Zinsbindung.",
+        "translation": {
+          "en": "Because interest rates were low, we chose a long fixed-interest period.",
+          "fr": "Comme les taux étaient bas, nous avons choisi une longue période à taux fixe."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Die Zinsbindung is the period during which the interest rate on a loan is fixed.",
+        "fr": "Die Zinsbindung est la période pendant laquelle le taux d’intérêt d’un prêt reste fixe.",
+        "de": "Die Zinsbindung ist der Zeitraum, in dem der Zinssatz eines Kredits festgeschrieben ist."
+      },
+      "genderExplanation": {
+        "en": "Zinsbindung is feminine, like its last part: die Bindung.",
+        "fr": "Zinsbindung est féminin, comme son dernier élément : die Bindung.",
+        "de": "Zinsbindung ist feminin wie sein letzter Teil: die Bindung."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "fixed-interest period of a loan (Zinsb…ung)",
+        "fr": "période à taux fixe d’un prêt (Zinsb…ung)"
+      },
+      "gap": {
+        "before": "Bei einer ",
+        "after": " von zehn Jahren bleibt der Zinssatz in dieser Zeit unverändert.",
+        "accepted": { "answers": ["Zinsbindung"] },
+        "referenceTargetIds": ["zinsbindung", "grundschuld", "maklerprovision", "notarin"],
+        "explanation": {
+          "en": "The interest rate stays the same for ten years, so the word needed is Zinsbindung.",
+          "fr": "Le taux d’intérêt reste le même pendant dix ans : il faut donc Zinsbindung.",
+          "de": "Der Zinssatz bleibt zehn Jahre gleich, also passt „Zinsbindung“."
+        }
+      },
+      "listeningOptionTargetIds": ["zinsbindung", "tilgung", "baufinanzierung", "beurkunden"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
