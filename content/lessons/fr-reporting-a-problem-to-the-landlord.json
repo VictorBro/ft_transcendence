@@ -1,0 +1,1479 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reporting-a-problem-to-the-landlord",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Signaler une panne au propriétaire",
+  "objective": {
+    "en": "Call your landlord to report a breakdown, say how long it has lasted and ask for a repair.",
+    "fr": "Appeler son propriétaire pour signaler une panne, dire depuis quand elle dure et demander une intervention.",
+    "de": "Den Vermieter anrufen, eine Panne melden, sagen, seit wann sie besteht, und um eine Reparatur bitten."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:46:04.767Z",
+    "inputHashes": {
+      "outline": "079f6e42407585dd227baf0720616d80e31a476af53ca0ff3912a7a93cd4a3bc",
+      "brief": "9f745cb2c0d782fe3d891dc071b6784df6d77329473b2930feb241781cc62ac6"
+    }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["radiateur", "robinet", "serrure", "chaudiere"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "je-vous-appelle",
+                "ne-marche-plus",
+                "ca-dure-depuis",
+                "pourriez-envoyer",
+                "cest-urgent",
+                "je-men-occupe"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "proprietaire",
+                  "text": "Allô, bonjour !",
+                  "translation": { "en": "Hello, good morning!", "de": "Hallo, guten Tag!" },
+                  "note": {
+                    "en": "Allô is said on the phone.",
+                    "fr": "On dit allô au téléphone.",
+                    "de": "Allô sagt man am Telefon."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "locataire",
+                  "text": "Bonjour, monsieur. C’est madame Garnier, votre locataire.",
+                  "translation": {
+                    "en": "Good morning. It’s Mrs Garnier, your tenant.",
+                    "de": "Guten Tag. Hier ist Frau Garnier, Ihre Mieterin."
+                  },
+                  "note": {
+                    "en": "On the phone, C’est + your name says who is calling.",
+                    "fr": "Au téléphone, C’est + ton nom dit qui appelle.",
+                    "de": "Am Telefon sagt C’est + dein Name, wer anruft."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "proprietaire",
+                  "text": "Ah, bonjour, madame. Il y a un problème ?",
+                  "translation": {
+                    "en": "Ah, good morning. Is there a problem?",
+                    "de": "Ah, guten Tag. Gibt es ein Problem?"
+                  },
+                  "note": {
+                    "en": "The landlord asks why she is calling.",
+                    "fr": "Le propriétaire demande pourquoi elle appelle.",
+                    "de": "Der Vermieter fragt, warum sie anruft."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "locataire",
+                  "text": "Oui. Je vous appelle parce que le chauffage ne marche plus.",
+                  "translation": {
+                    "en": "Yes. I’m calling because the heating doesn’t work any more.",
+                    "de": "Ja. Ich rufe an, weil die Heizung nicht mehr funktioniert."
+                  },
+                  "note": {
+                    "en": "First the reason for the call, then the breakdown.",
+                    "fr": "D’abord la raison de l’appel, puis la panne.",
+                    "de": "Zuerst der Grund des Anrufs, dann die Panne."
+                  },
+                  "expressionIds": ["je-vous-appelle", "ne-marche-plus"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "proprietaire",
+                  "text": "Oh là là ! Depuis quand ?",
+                  "translation": { "en": "Oh dear! Since when?", "de": "Oje! Seit wann?" },
+                  "note": {
+                    "en": "Depuis quand ? asks when the problem started.",
+                    "fr": "Depuis quand ? demande quand le problème a commencé.",
+                    "de": "Depuis quand ? fragt, wann das Problem begonnen hat."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "locataire",
+                  "text": "Ça dure depuis lundi. Tous les radiateurs sont froids.",
+                  "translation": {
+                    "en": "It has been going on since Monday. All the radiators are cold.",
+                    "de": "Das geht schon seit Montag. Alle Heizkörper sind kalt."
+                  },
+                  "note": {
+                    "en": "The problem is not over, so dure is in the present.",
+                    "fr": "Le problème n’est pas fini, donc dure est au présent.",
+                    "de": "Das Problem ist nicht vorbei, deshalb steht dure im Präsens."
+                  },
+                  "expressionIds": ["ca-dure-depuis"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "proprietaire",
+                  "text": "Et vous avez de l’eau chaude ?",
+                  "translation": {
+                    "en": "And do you have hot water?",
+                    "de": "Und haben Sie warmes Wasser?"
+                  },
+                  "note": {
+                    "en": "He wants to understand the breakdown better.",
+                    "fr": "Il veut mieux comprendre la panne.",
+                    "de": "Er möchte die Panne besser verstehen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "locataire",
+                  "text": "Non, je n’ai plus d’eau chaude. C’est urgent, j’ai un bébé.",
+                  "translation": {
+                    "en": "No, I have no hot water left. It’s urgent, I have a baby.",
+                    "de": "Nein, ich habe kein warmes Wasser mehr. Es ist dringend, ich habe ein Baby."
+                  },
+                  "note": {
+                    "en": "Give a reason after C’est urgent: it helps.",
+                    "fr": "Donne une raison après C’est urgent : ça aide.",
+                    "de": "Nenne nach C’est urgent einen Grund: Das hilft."
+                  },
+                  "expressionIds": ["cest-urgent"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "proprietaire",
+                  "text": "Je comprends. C’est peut-être la chaudière.",
+                  "translation": {
+                    "en": "I understand. Maybe it’s the boiler.",
+                    "de": "Ich verstehe. Vielleicht ist es der Heizkessel."
+                  },
+                  "note": {
+                    "en": "Peut-être means he is not sure.",
+                    "fr": "Peut-être montre qu’il n’est pas sûr.",
+                    "de": "Peut-être zeigt, dass er nicht sicher ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "locataire",
+                  "text": "Est-ce que vous pourriez envoyer un technicien cette semaine ?",
+                  "translation": {
+                    "en": "Could you send a technician this week?",
+                    "de": "Könnten Sie diese Woche einen Techniker schicken?"
+                  },
+                  "note": {
+                    "en": "Pourriez is more polite than pouvez.",
+                    "fr": "Pourriez est plus poli que pouvez.",
+                    "de": "Pourriez ist höflicher als pouvez."
+                  },
+                  "expressionIds": ["pourriez-envoyer"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "proprietaire",
+                  "text": "Oui, bien sûr. Je m’en occupe ce matin.",
+                  "translation": {
+                    "en": "Yes, of course. I’ll take care of it this morning.",
+                    "de": "Ja, natürlich. Ich kümmere mich heute Vormittag darum."
+                  },
+                  "note": {
+                    "en": "He promises to act and says when.",
+                    "fr": "Il promet d’agir et dit quand.",
+                    "de": "Er verspricht zu handeln und sagt, wann."
+                  },
+                  "expressionIds": ["je-men-occupe"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "locataire",
+                  "text": "Merci beaucoup, monsieur. Bonne journée !",
+                  "translation": {
+                    "en": "Thank you very much. Have a nice day!",
+                    "de": "Vielen Dank. Einen schönen Tag noch!"
+                  },
+                  "note": {
+                    "en": "She thanks him and ends the call politely.",
+                    "fr": "Elle le remercie et termine l’appel poliment.",
+                    "de": "Sie bedankt sich und beendet das Gespräch höflich."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "je-vous-appelle",
+                  "answerExplanation": {
+                    "en": "Appeler is to call; parce que gives the reason.",
+                    "fr": "Appeler, c’est téléphoner ; parce que donne la raison.",
+                    "de": "Appeler heißt anrufen; parce que nennt den Grund."
+                  }
+                },
+                {
+                  "id": "ne-marche-plus",
+                  "answerExplanation": {
+                    "en": "Ne… plus says that something has stopped.",
+                    "fr": "Ne… plus dit qu’une chose a cessé.",
+                    "de": "Ne… plus sagt, dass etwas aufgehört hat."
+                  }
+                },
+                {
+                  "id": "ca-dure-depuis",
+                  "answerExplanation": {
+                    "en": "Depuis introduces the start or the length of the problem.",
+                    "fr": "Depuis introduit le début ou la durée du problème.",
+                    "de": "Depuis nennt den Beginn oder die Dauer des Problems."
+                  }
+                },
+                {
+                  "id": "pourriez-envoyer",
+                  "answerExplanation": {
+                    "en": "Vous pourriez makes the request polite; envoyer is to send.",
+                    "fr": "Vous pourriez rend la demande polie ; envoyer, c’est faire venir la personne chez toi.",
+                    "de": "Vous pourriez macht die Bitte höflich; envoyer heißt schicken."
+                  }
+                },
+                {
+                  "id": "cest-urgent",
+                  "answerExplanation": {
+                    "en": "The problem cannot wait.",
+                    "fr": "Le problème ne peut pas attendre.",
+                    "de": "Das Problem kann nicht warten."
+                  }
+                },
+                {
+                  "id": "je-men-occupe",
+                  "answerExplanation": {
+                    "en": "S’occuper de is to take care of something; en stands for the problem.",
+                    "fr": "On dit s’occuper de quelque chose ; en remplace le problème.",
+                    "de": "S’occuper de heißt sich um etwas kümmern; en steht für das Problem."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "radiateur",
+                  "answerExplanation": {
+                    "en": "Un radiateur heats one room.",
+                    "fr": "Un radiateur chauffe une pièce.",
+                    "de": "Un radiateur heizt ein Zimmer."
+                  }
+                },
+                {
+                  "id": "robinet",
+                  "answerExplanation": {
+                    "en": "Water comes out of un robinet.",
+                    "fr": "L’eau sort d’un robinet.",
+                    "de": "Aus un robinet kommt Wasser."
+                  }
+                },
+                {
+                  "id": "serrure",
+                  "answerExplanation": {
+                    "en": "You put the key in une serrure.",
+                    "fr": "On met la clé dans une serrure.",
+                    "de": "In une serrure steckt man den Schlüssel."
+                  }
+                },
+                {
+                  "id": "chaudiere",
+                  "answerExplanation": {
+                    "en": "Une chaudière heats the water for the radiators.",
+                    "fr": "Une chaudière chauffe l’eau des radiateurs.",
+                    "de": "Une chaudière erwärmt das Wasser für die Heizkörper."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["radiateur", "robinet", "serrure", "chaudiere"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "je-vous-appelle",
+              "context": { "roleId": "proprietaire", "text": "Bonjour, madame. Je vous écoute." },
+              "roleId": "locataire",
+              "before": "",
+              "after": "la porte d’entrée ne ferme plus.",
+              "choiceExpressionIds": [
+                "ca-dure-depuis",
+                "je-vous-appelle",
+                "pourriez-envoyer",
+                "ne-marche-plus"
+              ],
+              "answerExplanation": {
+                "en": "She gives the reason for her call: parce que + a whole sentence.",
+                "fr": "Elle donne la raison de son appel : parce que + une phrase complète.",
+                "de": "Sie nennt den Grund ihres Anrufs: parce que + ein ganzer Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "ne-marche-plus",
+              "context": { "roleId": "proprietaire", "text": "Quel est le problème, madame ?" },
+              "roleId": "locataire",
+              "before": "La chaudière",
+              "after": "depuis hier.",
+              "choiceExpressionIds": [
+                "je-vous-appelle",
+                "pourriez-envoyer",
+                "ca-dure-depuis",
+                "ne-marche-plus"
+              ],
+              "answerExplanation": {
+                "en": "After the subject la chaudière, a verb is needed: ne marche plus.",
+                "fr": "Après le sujet la chaudière, il faut un verbe : ne marche plus.",
+                "de": "Nach dem Subjekt la chaudière braucht man ein Verb: ne marche plus."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "ca-dure-depuis",
+              "context": {
+                "roleId": "proprietaire",
+                "text": "Vous avez cette fuite depuis longtemps ?"
+              },
+              "roleId": "locataire",
+              "before": "Oui.",
+              "after": "samedi matin.",
+              "choiceExpressionIds": [
+                "ca-dure-depuis",
+                "pourriez-envoyer",
+                "je-vous-appelle",
+                "ne-marche-plus"
+              ],
+              "answerExplanation": {
+                "en": "Samedi matin is the start of the problem, so depuis is needed.",
+                "fr": "Samedi matin est le début du problème, donc il faut depuis.",
+                "de": "Samedi matin ist der Beginn des Problems, also braucht man depuis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "pourriez-envoyer",
+              "context": {
+                "roleId": "proprietaire",
+                "text": "Je suis désolé pour cette fuite, madame."
+              },
+              "roleId": "locataire",
+              "before": "",
+              "after": "un plombier aujourd’hui ?",
+              "choiceExpressionIds": [
+                "je-vous-appelle",
+                "ca-dure-depuis",
+                "pourriez-envoyer",
+                "je-men-occupe"
+              ],
+              "answerExplanation": {
+                "en": "It is a question: she asks him to send a plumber.",
+                "fr": "C’est une question : elle lui demande d’envoyer un plombier.",
+                "de": "Es ist eine Frage: Sie bittet ihn, einen Klempner zu schicken."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "cest-urgent",
+              "context": {
+                "roleId": "proprietaire",
+                "text": "Je peux venir la semaine prochaine."
+              },
+              "roleId": "locataire",
+              "before": "Non, monsieur. Il y a de l’eau partout !",
+              "after": "",
+              "choiceExpressionIds": [
+                "ne-marche-plus",
+                "cest-urgent",
+                "je-vous-appelle",
+                "ca-dure-depuis"
+              ],
+              "answerExplanation": {
+                "en": "Next week is too late. The other expressions do not make a complete sentence here.",
+                "fr": "La semaine prochaine, c’est trop tard. Les autres expressions ne font pas une phrase complète ici.",
+                "de": "Nächste Woche ist zu spät. Die anderen Ausdrücke ergeben hier keinen vollständigen Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "je-men-occupe",
+              "context": {
+                "roleId": "locataire",
+                "text": "La serrure est cassée et je ne peux plus fermer ma porte."
+              },
+              "roleId": "proprietaire",
+              "before": "D’accord, madame.",
+              "after": "",
+              "choiceExpressionIds": [
+                "pourriez-envoyer",
+                "ca-dure-depuis",
+                "ne-marche-plus",
+                "je-men-occupe"
+              ],
+              "answerExplanation": {
+                "en": "The landlord promises to deal with the lock.",
+                "fr": "Le propriétaire promet de s’occuper de la serrure.",
+                "de": "Der Vermieter verspricht, sich um das Schloss zu kümmern."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "je-vous-appelle",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "appelle" },
+                { "tokenId": "t4", "text": "parce que" },
+                { "tokenId": "t5", "text": "la chaudière" },
+                { "tokenId": "t6", "text": "est" },
+                { "tokenId": "t7", "text": "en panne." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Vous stands before the verb: je vous appelle. The reason follows parce que.",
+                "fr": "Vous se place devant le verbe : je vous appelle. La raison suit parce que.",
+                "de": "Vous steht vor dem Verb: je vous appelle. Der Grund folgt nach parce que."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "ne-marche-plus",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Le radiateur" },
+                { "tokenId": "t2", "text": "du salon" },
+                { "tokenId": "t3", "text": "ne" },
+                { "tokenId": "t4", "text": "marche" },
+                { "tokenId": "t5", "text": "plus." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Ne and plus stand around the verb marche.",
+                "fr": "Ne et plus entourent le verbe marche.",
+                "de": "Ne und plus umschließen das Verb marche."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "ca-dure-depuis",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ça" },
+                { "tokenId": "t2", "text": "dure" },
+                { "tokenId": "t3", "text": "depuis" },
+                { "tokenId": "t4", "text": "une semaine." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Depuis comes just before the length of time.",
+                "fr": "Depuis se place juste avant la durée.",
+                "de": "Depuis steht direkt vor der Dauer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "pourriez-envoyer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Est-ce que" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "pourriez" },
+                { "tokenId": "t4", "text": "envoyer" },
+                { "tokenId": "t5", "text": "un électricien ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After Est-ce que: subject, pourriez, then the infinitive envoyer.",
+                "fr": "Après Est-ce que : le sujet, pourriez, puis l’infinitif envoyer.",
+                "de": "Nach Est-ce que: Subjekt, pourriez, dann der Infinitiv envoyer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "cest-urgent",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Venez vite," },
+                { "tokenId": "t2", "text": "monsieur," },
+                { "tokenId": "t3", "text": "c’est" },
+                { "tokenId": "t4", "text": "urgent." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "First the request, then the reason: c’est urgent.",
+                "fr": "D’abord la demande, puis la raison : c’est urgent.",
+                "de": "Zuerst die Bitte, dann der Grund: c’est urgent."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "je-men-occupe",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Oui, madame," },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "m’en" },
+                { "tokenId": "t4", "text": "occupe" },
+                { "tokenId": "t5", "text": "demain matin." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "M’en stands between je and the verb occupe.",
+                "fr": "M’en se place entre je et le verbe occupe.",
+                "de": "M’en steht zwischen je und dem Verb occupe."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "je-vous-appelle",
+              "context": {
+                "roleId": "proprietaire",
+                "text": "Allô, bonjour. Qui est à l’appareil ?"
+              },
+              "roleId": "locataire",
+              "options": [
+                { "optionId": "o1", "text": "Ça dure depuis hier soir." },
+                {
+                  "optionId": "o2",
+                  "text": "C’est madame Garnier. Je vous appelle parce que j’ai une fuite."
+                },
+                { "optionId": "o3", "text": "Oui, demain matin, c’est parfait." },
+                { "optionId": "o4", "text": "Non, la serrure n’est pas cassée." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks who is calling: she gives her name and her reason.",
+                "fr": "Il demande qui appelle : elle donne son nom et la raison.",
+                "de": "Er fragt, wer anruft: Sie nennt ihren Namen und den Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "ne-marche-plus",
+              "context": {
+                "roleId": "proprietaire",
+                "text": "Quel est le problème dans la salle de bains ?"
+              },
+              "roleId": "locataire",
+              "options": [
+                { "optionId": "o1", "text": "Depuis dimanche soir." },
+                { "optionId": "o2", "text": "Oui, je suis là demain." },
+                { "optionId": "o3", "text": "Merci beaucoup, monsieur." },
+                { "optionId": "o4", "text": "Le radiateur ne marche plus." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He asks what the problem is: she names the breakdown.",
+                "fr": "Il demande quel est le problème : elle dit quelle est la panne.",
+                "de": "Er fragt nach dem Problem: Sie nennt die Panne."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "ca-dure-depuis",
+              "context": {
+                "roleId": "proprietaire",
+                "text": "La chaudière est en panne depuis quand ?"
+              },
+              "roleId": "locataire",
+              "options": [
+                { "optionId": "o1", "text": "Ça dure depuis mercredi." },
+                { "optionId": "o2", "text": "Elle est dans la cuisine." },
+                { "optionId": "o3", "text": "Demain, à dix heures." },
+                { "optionId": "o4", "text": "Parce qu’il fait froid." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Depuis quand ? asks for the start of the problem: depuis mercredi.",
+                "fr": "Depuis quand ? demande le début du problème : depuis mercredi.",
+                "de": "Depuis quand ? fragt nach dem Beginn des Problems: depuis mercredi."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "pourriez-envoyer",
+              "context": {
+                "roleId": "proprietaire",
+                "text": "Vous avez une fuite ? Qu’est-ce que je peux faire pour vous ?"
+              },
+              "roleId": "locataire",
+              "options": [
+                { "optionId": "o1", "text": "Ça dure depuis ce matin." },
+                { "optionId": "o2", "text": "Le robinet est dans la cuisine." },
+                {
+                  "optionId": "o3",
+                  "text": "Est-ce que vous pourriez envoyer un plombier ce soir ?"
+                },
+                { "optionId": "o4", "text": "Je n’ai pas de radiateur." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He asks what he can do: she asks for a plumber.",
+                "fr": "Il demande ce qu’il peut faire : elle demande un plombier.",
+                "de": "Er fragt, was er tun kann: Sie bittet um einen Klempner."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "cest-urgent",
+              "context": {
+                "roleId": "proprietaire",
+                "text": "Est-ce que ça peut attendre lundi ?"
+              },
+              "roleId": "locataire",
+              "options": [
+                { "optionId": "o1", "text": "Non, elle est dans la cuisine." },
+                { "optionId": "o2", "text": "Non, c’est urgent. Je n’ai plus d’électricité." },
+                { "optionId": "o3", "text": "Depuis lundi dernier." },
+                { "optionId": "o4", "text": "Bonjour, c’est votre locataire." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks if it can wait: she says no and explains why.",
+                "fr": "Il demande si ça peut attendre : elle dit non et explique pourquoi.",
+                "de": "Er fragt, ob es warten kann: Sie sagt nein und erklärt, warum."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "je-men-occupe",
+              "context": {
+                "roleId": "locataire",
+                "text": "Est-ce que vous pourriez réparer la serrure aujourd’hui ?"
+              },
+              "roleId": "proprietaire",
+              "options": [
+                { "optionId": "o1", "text": "Depuis hier, madame." },
+                { "optionId": "o2", "text": "La serrure est sur la porte." },
+                { "optionId": "o3", "text": "Oui, vous êtes ma locataire." },
+                { "optionId": "o4", "text": "Oui, je m’en occupe cet après-midi." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks for a repair: he accepts and says when.",
+                "fr": "Elle demande une réparation : il accepte et dit quand.",
+                "de": "Sie bittet um eine Reparatur: Er sagt zu und nennt den Zeitpunkt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-radiateur",
+              "wordId": "radiateur",
+              "prompt": { "en": "radiator", "de": "Heizkörper" },
+              "accepted": { "answers": ["un radiateur", "le radiateur"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un radiateur.",
+                "fr": "Nom masculin : un radiateur.",
+                "de": "Maskulines Nomen: un radiateur."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-robinet",
+              "wordId": "robinet",
+              "prompt": { "en": "tap (for water)", "de": "Wasserhahn" },
+              "accepted": { "answers": ["un robinet", "le robinet"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un robinet.",
+                "fr": "Nom masculin : un robinet.",
+                "de": "Maskulines Nomen: un robinet."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-serrure",
+              "wordId": "serrure",
+              "prompt": {
+                "en": "lock (on a door, where the key goes)",
+                "de": "Türschloss (für den Schlüssel)"
+              },
+              "accepted": { "answers": ["une serrure", "la serrure"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une serrure.",
+                "fr": "Nom féminin : une serrure.",
+                "de": "Feminines Nomen: une serrure."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-chaudiere",
+              "wordId": "chaudiere",
+              "prompt": { "en": "boiler (for the central heating)", "de": "Heizkessel" },
+              "accepted": { "answers": ["une chaudière", "la chaudière"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une chaudière.",
+                "fr": "Nom féminin : une chaudière.",
+                "de": "Feminines Nomen: une chaudière."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "je-vous-appelle",
+              "context": {
+                "roleId": "proprietaire",
+                "text": "Bonjour, madame. Pourquoi est-ce que vous m’appelez ?"
+              },
+              "roleId": "locataire",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "appelle" },
+                { "tokenId": "t4", "text": "parce que" },
+                { "tokenId": "t5", "text": "le robinet" },
+                { "tokenId": "t6", "text": "est cassé." },
+                { "tokenId": "t7", "text": "appelez" },
+                { "tokenId": "t8", "text": "pourquoi" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The subject is je, so the verb is appelle. Pourquoi asks, parce que answers.",
+                "fr": "Le sujet est je, donc le verbe est appelle. Pourquoi pose la question, parce que y répond.",
+                "de": "Das Subjekt ist je, also heißt das Verb appelle. Pourquoi fragt, parce que antwortet."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "ne-marche-plus",
+              "context": {
+                "roleId": "proprietaire",
+                "text": "Qu’est-ce qui ne va pas dans la chambre ?"
+              },
+              "roleId": "locataire",
+              "tokens": [
+                { "tokenId": "t1", "text": "La lampe" },
+                { "tokenId": "t2", "text": "ne" },
+                { "tokenId": "t3", "text": "marche" },
+                { "tokenId": "t4", "text": "plus." },
+                { "tokenId": "t5", "text": "marchent" },
+                { "tokenId": "t6", "text": "rien." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "La lampe is singular: marche. Plus says that it has stopped; rien means nothing.",
+                "fr": "La lampe est au singulier : marche. Plus dit que c’est fini ; rien veut dire aucune chose.",
+                "de": "La lampe ist Singular: marche. Plus sagt, dass es aufgehört hat; rien heißt nichts."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "ca-dure-depuis",
+              "context": {
+                "roleId": "proprietaire",
+                "text": "Le chauffage est en panne depuis longtemps ?"
+              },
+              "roleId": "locataire",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ça" },
+                { "tokenId": "t2", "text": "dure" },
+                { "tokenId": "t3", "text": "depuis" },
+                { "tokenId": "t4", "text": "vendredi soir." },
+                { "tokenId": "t5", "text": "durent" },
+                { "tokenId": "t6", "text": "pendant" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Ça takes the singular verb dure. Depuis gives the start; pendant does not.",
+                "fr": "Avec ça, le verbe est au singulier : dure. Depuis donne le début ; pendant ne le donne pas.",
+                "de": "Nach ça steht das Verb im Singular: dure. Depuis nennt den Beginn, pendant nicht."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "pourriez-envoyer",
+              "context": {
+                "roleId": "proprietaire",
+                "text": "Encore une fuite, madame ? Qu’est-ce que je peux faire ?"
+              },
+              "roleId": "locataire",
+              "tokens": [
+                { "tokenId": "t1", "text": "Est-ce que vous" },
+                { "tokenId": "t3", "text": "pourriez" },
+                { "tokenId": "t4", "text": "envoyer" },
+                { "tokenId": "t5", "text": "un plombier ce matin ?" },
+                { "tokenId": "t6", "text": "pourrait" },
+                { "tokenId": "t7", "text": "envoyé" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "With vous: pourriez. After pourriez, the verb is in the infinitive: envoyer.",
+                "fr": "Avec vous : pourriez. Après pourriez, le verbe est à l’infinitif : envoyer.",
+                "de": "Mit vous: pourriez. Nach pourriez steht der Infinitiv: envoyer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 232,
+          "timeLimitS": 348,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "proprietaire",
+                  "before": "Allô, oui ?",
+                  "translation": { "en": "Hello, yes?", "de": "Hallo, ja?" },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "locataire",
+                  "before": "Bonjour, monsieur. C’est madame Lopez, du deuxième étage.",
+                  "translation": {
+                    "en": "Good morning. It’s Mrs Lopez, from the second floor.",
+                    "de": "Guten Tag. Hier ist Frau Lopez aus dem zweiten Stock."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "proprietaire",
+                  "before": "Bonjour, madame. Qu’est-ce qu’il y a ?",
+                  "translation": {
+                    "en": "Good morning. What’s the matter?",
+                    "de": "Guten Tag. Was gibt es?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "locataire",
+                  "before": "",
+                  "translation": {
+                    "en": "I’m calling because the boiler is making a strange noise.",
+                    "de": "Ich rufe an, weil der Heizkessel ein komisches Geräusch macht."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "je-vous-appelle",
+                    "accepted": { "answers": ["Je vous appelle parce que", "J’appelle parce que"] },
+                    "answerExplanation": {
+                      "en": "She gives the reason for her call: Je vous appelle parce que…",
+                      "fr": "Elle donne la raison de son appel : Je vous appelle parce que…",
+                      "de": "Sie nennt den Grund ihres Anrufs: Je vous appelle parce que…"
+                    }
+                  },
+                  "after": "la chaudière fait un bruit bizarre. (appeler, parce que)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "proprietaire",
+                  "before": "Ah bon ? Et les radiateurs sont chauds ?",
+                  "translation": {
+                    "en": "Really? And are the radiators hot?",
+                    "de": "Ach ja? Und sind die Heizkörper warm?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "locataire",
+                  "before": "Non, le chauffage",
+                  "translation": {
+                    "en": "No, the heating doesn’t work any more.",
+                    "de": "Nein, die Heizung funktioniert nicht mehr."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "ne-marche-plus",
+                    "accepted": { "answers": ["ne marche plus"] },
+                    "answerExplanation": {
+                      "en": "The heating worked before and has stopped: ne marche plus.",
+                      "fr": "Le chauffage marchait avant et c’est fini : ne marche plus.",
+                      "de": "Die Heizung hat vorher funktioniert und jetzt nicht mehr: ne marche plus."
+                    }
+                  },
+                  "after": ". (marcher)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "proprietaire",
+                  "before": "Depuis combien de temps ?",
+                  "translation": { "en": "For how long?", "de": "Seit wann denn?" },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "locataire",
+                  "before": "",
+                  "translation": {
+                    "en": "It has been going on since yesterday evening.",
+                    "de": "Das geht schon seit gestern Abend."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "ca-dure-depuis",
+                    "accepted": { "answers": ["Ça dure depuis", "Cela dure depuis"] },
+                    "answerExplanation": {
+                      "en": "The problem is still there: present tense + depuis.",
+                      "fr": "Le problème est toujours là : présent + depuis.",
+                      "de": "Das Problem besteht noch: Präsens + depuis."
+                    }
+                  },
+                  "after": "hier soir. (durer)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "proprietaire",
+                  "before": "Je peux venir samedi, si vous voulez.",
+                  "translation": {
+                    "en": "I can come on Saturday, if you like.",
+                    "de": "Ich kann am Samstag kommen, wenn Sie möchten."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "locataire",
+                  "before": "Samedi, c’est trop tard.",
+                  "translation": {
+                    "en": "Saturday is too late. It’s urgent: it’s twelve degrees in my flat!",
+                    "de": "Samstag ist zu spät. Es ist dringend: In meiner Wohnung sind es zwölf Grad!"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "cest-urgent",
+                    "accepted": { "answers": ["C’est urgent"] },
+                    "answerExplanation": {
+                      "en": "She says that the problem cannot wait: C’est urgent.",
+                      "fr": "Elle dit que le problème ne peut pas attendre : C’est urgent.",
+                      "de": "Sie sagt, dass das Problem nicht warten kann: C’est urgent."
+                    }
+                  },
+                  "after": ": il fait douze degrés chez moi ! (urgent)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "proprietaire",
+                  "before": "Douze degrés ? Je comprends, madame.",
+                  "translation": {
+                    "en": "Twelve degrees? I understand.",
+                    "de": "Zwölf Grad? Ich verstehe."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "locataire",
+                  "before": "",
+                  "translation": {
+                    "en": "Could you send a technician today?",
+                    "de": "Könnten Sie heute einen Techniker schicken?"
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "pourriez-envoyer",
+                    "accepted": {
+                      "answers": [
+                        "Est-ce que vous pourriez envoyer",
+                        "Pourriez-vous envoyer",
+                        "Vous pourriez envoyer",
+                        "Est-ce que vous pourriez m’envoyer",
+                        "Pourriez-vous m’envoyer",
+                        "Vous pourriez m’envoyer"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A polite request: vous pourriez + the infinitive envoyer.",
+                      "fr": "Une demande polie : vous pourriez + l’infinitif envoyer.",
+                      "de": "Eine höfliche Bitte: vous pourriez + der Infinitiv envoyer."
+                    }
+                  },
+                  "after": "un technicien aujourd’hui ? (pouvoir au conditionnel, envoyer)"
+                },
+                {
+                  "lineId": "exam-line-13",
+                  "roleId": "proprietaire",
+                  "before": "Oui, bien sûr,",
+                  "translation": {
+                    "en": "Yes, of course, I’ll take care of it right away.",
+                    "de": "Ja, natürlich, ich kümmere mich sofort darum."
+                  },
+                  "gap": {
+                    "gapId": "gap-13",
+                    "expressionId": "je-men-occupe",
+                    "accepted": {
+                      "answers": ["je m’en occupe", "je vais m’en occuper", "je m’en occuperai"]
+                    },
+                    "answerExplanation": {
+                      "en": "He promises to deal with it: je m’en occupe.",
+                      "fr": "Il promet de régler le problème : je m’en occupe.",
+                      "de": "Er verspricht, das Problem zu lösen: je m’en occupe."
+                    }
+                  },
+                  "after": "tout de suite. (s’en occuper)"
+                },
+                {
+                  "lineId": "exam-line-14",
+                  "roleId": "locataire",
+                  "before": "Merci, monsieur. Au revoir !",
+                  "translation": { "en": "Thank you. Goodbye!", "de": "Danke. Auf Wiederhören!" },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

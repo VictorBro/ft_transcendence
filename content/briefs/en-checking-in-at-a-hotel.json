@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 2,
+  "id": "en-checking-in-at-a-hotel",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Checking in at a hotel",
+  "objective": {
+    "en": "Check in at a hotel reception, give and spell your name, say how many nights you are staying and ask about breakfast.",
+    "fr": "Arriver à la réception d’un hôtel, donner et épeler ton nom, dire combien de nuits tu restes et demander l’heure du petit déjeuner.",
+    "de": "An der Hotelrezeption einchecken, deinen Namen nennen und buchstabieren, sagen, wie viele Nächte du bleibst, und nach dem Frühstück fragen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:28:36.440Z",
+    "inputHashes": { "outline": "e07f7c1a2bafb545ebbc74439df69e1f67518dd3cdad840ed936ab029e59e779" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "A guest arrives at a hotel in the evening; the receptionist checks him in.",
+    "fr": "Un client arrive à l’hôtel le soir ; la réceptionniste l’accueille.",
+    "de": "Ein Gast kommt abends im Hotel an; die Rezeptionistin checkt ihn ein."
+  },
+  "coverageNotes": {
+    "en": "Checking in (I’ve got a reservation), giving and spelling a name (My name is, How do you spell that?, It’s spelt), the number of nights (How many nights is it for?, It’s for) and breakfast (What time is breakfast?). The words stay away from the hotel vocabulary lesson.",
+    "fr": "Se présenter à la réception (I’ve got a reservation), donner et épeler son nom (My name is, How do you spell that?, It’s spelt), le nombre de nuits (How many nights is it for?, It’s for) et le petit déjeuner (What time is breakfast?). Les mots ne reprennent pas la leçon de vocabulaire sur l’hôtel.",
+    "de": "Einchecken (I’ve got a reservation), den Namen nennen und buchstabieren (My name is, How do you spell that?, It’s spelt), die Zahl der Nächte (How many nights is it for?, It’s for) und das Frühstück (What time is breakfast?). Die Wörter wiederholen nicht die Wortschatzlektion zum Hotel."
+  },
+  "prerequisites": [
+    {
+      "en": "The alphabet and spelling",
+      "fr": "L’alphabet et l’épellation",
+      "de": "Das Alphabet und Buchstabieren"
+    },
+    { "en": "Have got", "fr": "Have got", "de": "Have got" },
+    { "en": "Telling the time", "fr": "Dire l’heure", "de": "Die Uhrzeit" }
+  ],
+  "roles": [
+    {
+      "id": "receptionist",
+      "label": "the receptionist",
+      "translation": { "fr": "la réceptionniste", "de": "die Rezeptionistin" }
+    },
+    { "id": "guest", "label": "the guest", "translation": { "fr": "le client", "de": "der Gast" } }
+  ],
+  "expressions": [
+    {
+      "id": "ive-got-a-reservation",
+      "text": "I’ve got a reservation.",
+      "openEnd": false,
+      "translations": { "fr": ["J’ai une réservation."], "de": ["Ich habe eine Reservierung."] },
+      "explanation": {
+        "en": "Say this first at reception. It is polite and works in any hotel.",
+        "fr": "À dire en premier à la réception. C’est poli et ça marche dans tous les hôtels.",
+        "de": "Das sagst du zuerst an der Rezeption. Es ist höflich und passt in jedem Hotel."
+      },
+      "example": {
+        "text": "Hello. I’ve got a reservation for tonight.",
+        "translation": {
+          "fr": "Bonjour. J’ai une réservation pour ce soir.",
+          "de": "Guten Tag. Ich habe eine Reservierung für heute Abend."
+        }
+      }
+    },
+    {
+      "id": "my-name-is",
+      "text": "My name is",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je m’appelle", "Mon nom est"],
+        "de": ["Ich heiße", "Mein Name ist"]
+      },
+      "explanation": {
+        "en": "Gives your name: My name is + first name and surname.",
+        "fr": "Pour donner ton nom : My name is + prénom et nom de famille.",
+        "de": "Damit nennst du deinen Namen: My name is + Vorname und Nachname."
+      },
+      "example": {
+        "text": "My name is Julia Klein.",
+        "translation": { "fr": "Je m’appelle Julia Klein.", "de": "Ich heiße Julia Klein." }
+      }
+    },
+    {
+      "id": "how-do-you-spell-that",
+      "text": "How do you spell that?",
+      "openEnd": false,
+      "translations": { "fr": ["Comment ça s’écrit ?"], "de": ["Wie schreibt man das?"] },
+      "explanation": {
+        "en": "The receptionist asks for the letters of your name.",
+        "fr": "La réceptionniste demande les lettres de ton nom.",
+        "de": "Die Rezeptionistin fragt nach den Buchstaben deines Namens."
+      },
+      "example": {
+        "text": "Klein? How do you spell that?",
+        "translation": {
+          "fr": "Klein ? Comment ça s’écrit ?",
+          "de": "Klein? Wie schreibt man das?"
+        }
+      }
+    },
+    {
+      "id": "its-spelt",
+      "text": "It’s spelt",
+      "openEnd": true,
+      "translations": { "fr": ["Ça s’écrit"], "de": ["Das schreibt man"] },
+      "explanation": {
+        "en": "Spells your name: It’s spelt + the letters, one by one.",
+        "fr": "Pour épeler ton nom : It’s spelt + les lettres, une par une.",
+        "de": "Damit buchstabierst du deinen Namen: It’s spelt + die Buchstaben, einer nach dem anderen."
+      },
+      "example": {
+        "text": "It’s spelt K, L, E, I, N.",
+        "translation": {
+          "fr": "Ça s’écrit K, L, E, I, N.",
+          "de": "Das schreibt man K, L, E, I, N."
+        }
+      }
+    },
+    {
+      "id": "how-many-nights",
+      "text": "How many nights is it for?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["C’est pour combien de nuits ?"],
+        "de": ["Für wie viele Nächte ist das?"]
+      },
+      "explanation": {
+        "en": "The receptionist asks how long you are staying. For stands at the end.",
+        "fr": "La réceptionniste demande combien de temps tu restes. For se place à la fin.",
+        "de": "Die Rezeptionistin fragt, wie lange du bleibst. For steht am Ende."
+      },
+      "example": {
+        "text": "Thank you. How many nights is it for?",
+        "translation": {
+          "fr": "Merci. C’est pour combien de nuits ?",
+          "de": "Danke. Für wie viele Nächte ist das?"
+        }
+      }
+    },
+    {
+      "id": "its-for",
+      "text": "It’s for",
+      "openEnd": true,
+      "translations": { "fr": ["C’est pour"], "de": ["Es ist für"] },
+      "explanation": {
+        "en": "Says how long the reservation is: It’s for + number + night or nights.",
+        "fr": "Pour dire la durée de la réservation : It’s for + nombre + night ou nights.",
+        "de": "Damit sagst du, wie lange die Reservierung dauert: It’s for + Zahl + night oder nights."
+      },
+      "example": {
+        "text": "It’s for one night.",
+        "translation": { "fr": "C’est pour une nuit.", "de": "Es ist für eine Nacht." }
+      }
+    },
+    {
+      "id": "what-time-is-breakfast",
+      "text": "What time is breakfast?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["À quelle heure est le petit déjeuner ?"],
+        "de": ["Um wie viel Uhr gibt es Frühstück?"]
+      },
+      "explanation": {
+        "en": "Asks for the time of breakfast. There is no the before breakfast here.",
+        "fr": "Pour demander l’heure du petit déjeuner. Ici, pas de the devant breakfast.",
+        "de": "Damit fragst du nach der Frühstückszeit. Vor breakfast steht hier kein the."
+      },
+      "example": {
+        "text": "What time is breakfast, please?",
+        "translation": {
+          "fr": "À quelle heure est le petit déjeuner, s’il vous plaît ?",
+          "de": "Um wie viel Uhr gibt es Frühstück, bitte?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "reservation",
+      "term": "reservation",
+      "teachingForm": "reservation",
+      "translations": { "fr": ["réservation"], "de": ["Reservierung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A room that is kept for you. Booking means the same.",
+        "fr": "Une chambre gardée pour toi. Booking veut dire la même chose.",
+        "de": "Ein Zimmer, das für dich frei gehalten wird. Booking bedeutet dasselbe."
+      },
+      "example": {
+        "text": "The reservation is for two people.",
+        "translation": {
+          "fr": "La réservation est pour deux personnes.",
+          "de": "Die Reservierung ist für zwei Personen."
+        }
+      }
+    },
+    {
+      "id": "night",
+      "term": "night",
+      "teachingForm": "night",
+      "translations": { "fr": ["nuit"], "de": ["Nacht"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Hotels count your stay in nights: one night, two nights.",
+        "fr": "À l’hôtel, on compte le séjour en nuits : one night, two nights.",
+        "de": "Im Hotel zählt man den Aufenthalt in Nächten: one night, two nights."
+      },
+      "example": {
+        "text": "One night is eighty pounds.",
+        "translation": {
+          "fr": "Une nuit coûte quatre-vingts livres.",
+          "de": "Eine Nacht kostet achtzig Pfund."
+        }
+      }
+    },
+    {
+      "id": "key",
+      "term": "key",
+      "teachingForm": "key",
+      "translations": { "fr": ["clé"], "de": ["Schlüssel"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "It opens the door of your room. Plural: keys.",
+        "fr": "Elle ouvre la porte de ta chambre. Pluriel : keys.",
+        "de": "Damit öffnest du die Tür deines Zimmers. Plural: keys."
+      },
+      "example": {
+        "text": "This is the key to your room.",
+        "translation": {
+          "fr": "Voici la clé de votre chambre.",
+          "de": "Das ist der Schlüssel zu Ihrem Zimmer."
+        }
+      }
+    },
+    {
+      "id": "floor",
+      "term": "floor",
+      "teachingForm": "floor",
+      "translations": { "fr": ["étage"], "de": ["Etage", "Stock", "Stockwerk"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A level of a building. Use on: on the first floor.",
+        "fr": "Un niveau d’un bâtiment. On utilise on : on the first floor.",
+        "de": "Eine Ebene in einem Gebäude. Man sagt on: on the first floor."
+      },
+      "example": {
+        "text": "My room is on the first floor.",
+        "translation": {
+          "fr": "Ma chambre est au premier étage.",
+          "de": "Mein Zimmer ist in der ersten Etage."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

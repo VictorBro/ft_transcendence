@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-department-store-directory",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Die Informationstafel im Kaufhaus lesen",
+  "objective": {
+    "en": "Read the directory of a department store and find which department is on which floor, and where customer service, the tills and the toilets are.",
+    "fr": "Lire le panneau d’information d’un grand magasin et trouver à quel étage est chaque rayon, et où sont le service clientèle, les caisses et les toilettes.",
+    "de": "Die Informationstafel eines Kaufhauses lesen und finden, welche Abteilung in welchem Stockwerk ist und wo Kundenservice, Kasse und Toiletten sind."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:11:00.904Z",
+    "inputHashes": {
+      "outline": "d6670c4c8ffc6398d97bb689e07b114eb1d4dbf2701d56a3f5c51c02aee7dffc",
+      "brief": "c01083d6a5d34f9b1e6d4bc07b139f083720bf151ab80a64665b7159888f582a"
+    }
+  },
+  "kind": "reading",
+  "theme": "shopping",
+  "genre": "sign",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Kaufhaus Lindner: Wo finde ich was?",
+      "meta": ["Montag bis Samstag, 9:30–20:00 Uhr"],
+      "paragraphs": [
+        "3. Stock\nSpielwaren, Bücher, Schreibwaren\nRestaurant\nToiletten, Kasse",
+        "2. Stock\nHerrenmode, Sportkleidung, Sportschuhe\nKoffer und Taschen",
+        "1. Stock\nDamenmode, Kindermode\nKundenservice: Umtausch, Gutscheine\nKasse",
+        "Erdgeschoss\nParfüm, Kosmetik, Uhren und Schmuck\nMützen, Schals und Handschuhe\nInformation, Kasse",
+        "Untergeschoss\nLebensmittel, Getränke\nGeschirr, Töpfe und Lampen\nToiletten, Kasse\nEingang zum Parkhaus",
+        "Im 2. Stock gibt es keine Kasse. Bitte bezahlen Sie im 1. Stock.",
+        "Die Toiletten im 3. Stock sind heute geschlossen. Bitte benutzen Sie die Toiletten im Untergeschoss.",
+        "Sie finden eine Abteilung nicht? Unser Team an der Information hilft Ihnen gern."
+      ],
+      "highlights": [
+        { "keywordId": "stock", "text": "Stock" },
+        { "keywordId": "kundenservice", "text": "Kundenservice" },
+        { "keywordId": "kasse", "text": "Kasse" },
+        { "keywordId": "erdgeschoss", "text": "Erdgeschoss" },
+        { "keywordId": "untergeschoss", "text": "Untergeschoss" },
+        { "keywordId": "abteilung", "text": "Abteilung" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Kaufhaus am Markt: Information",
+      "meta": ["Heute bis 19:00 Uhr geöffnet"],
+      "paragraphs": [
+        "2. Stock\nMöbel, Lampen, Bettwäsche\nCafé, Toiletten",
+        "1. Stock\nDamenmode, Herrenmode, Schuhe\nKasse",
+        "Erdgeschoss\nTaschen, Schmuck, Bücher\nKundenservice, Kasse",
+        "Untergeschoss\nSpielwaren, Kindermode, Sport\nKasse",
+        "Sie kaufen Möbel? Bitte bezahlen Sie beim Kundenservice.",
+        "Der Aufzug ist heute kaputt. Bitte nehmen Sie die Treppe neben dem Eingang."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "untergeschoss",
+                "erdgeschoss",
+                "stock",
+                "abteilung",
+                "kundenservice",
+                "kasse"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "untergeschoss",
+                "erdgeschoss",
+                "stock",
+                "abteilung",
+                "kundenservice",
+                "kasse"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 90,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 70
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Warum hängt diese Tafel im Kaufhaus?",
+              "options": [
+                { "optionId": "o1", "text": "Sie informiert über billige Angebote." },
+                { "optionId": "o2", "text": "Sie zeigt, was in welchem Stockwerk ist." },
+                { "optionId": "o3", "text": "Sie sucht neue Verkäufer für das Kaufhaus." },
+                { "optionId": "o4", "text": "Sie zeigt den Weg zu anderen Geschäften." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The title asks Wo finde ich was? and the board lists the departments floor by floor. It gives no prices, no jobs and no other shops.",
+                "fr": "Le titre demande Wo finde ich was? et le panneau présente les rayons étage par étage. Il n’y a ni prix, ni offres d’emploi, ni autres magasins.",
+                "de": "Der Titel fragt: Wo finde ich was? Die Tafel nennt die Abteilungen Stock für Stock. Preise, Jobs oder andere Geschäfte stehen dort nicht."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-hats",
+              "question": "In welchem Stockwerk findest du Mützen und Schals?",
+              "options": [
+                { "optionId": "o1", "text": "Im Untergeschoss" },
+                { "optionId": "o2", "text": "Im 1. Stock" },
+                { "optionId": "o3", "text": "Im 2. Stock" },
+                { "optionId": "o4", "text": "Im Erdgeschoss" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Under Erdgeschoss the board says: Mützen, Schals und Handschuhe. The other clothes are on the 1st and 2nd floors.",
+                "fr": "Sous Erdgeschoss, on lit : Mützen, Schals und Handschuhe. Les autres vêtements sont au 1er et au 2e étage.",
+                "de": "Unter Erdgeschoss steht: Mützen, Schals und Handschuhe. Die andere Kleidung ist im 1. und 2. Stock."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-voucher",
+              "question": "Du hast eine Frage zu einem Gutschein. Wohin gehst du?",
+              "options": [
+                { "optionId": "o1", "text": "Zum Kundenservice im 1. Stock" },
+                { "optionId": "o2", "text": "Zum Kundenservice im Erdgeschoss" },
+                { "optionId": "o3", "text": "Zum Restaurant im 3. Stock" },
+                { "optionId": "o4", "text": "Zum Eingang vom Parkhaus" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Under 1. Stock you read: Kundenservice: Umtausch, Gutscheine. On the ground floor there is the information desk, not customer service.",
+                "fr": "Sous 1. Stock, on lit : Kundenservice: Umtausch, Gutscheine. Au rez-de-chaussée, il y a l’accueil (Information), pas le service clientèle.",
+                "de": "Unter 1. Stock steht: Kundenservice: Umtausch, Gutscheine. Im Erdgeschoss ist die Information, nicht der Kundenservice."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-pay",
+              "question": "Tim findet im 2. Stock eine Hose. Wo soll er bezahlen?",
+              "options": [
+                { "optionId": "o1", "text": "An der Kasse im 2. Stock" },
+                { "optionId": "o2", "text": "An der Kasse im 3. Stock" },
+                { "optionId": "o3", "text": "An der Kasse im 1. Stock" },
+                { "optionId": "o4", "text": "An der Kasse im Untergeschoss" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The notice says: Im 2. Stock gibt es keine Kasse. Bitte bezahlen Sie im 1. Stock.",
+                "fr": "L’avis dit : Im 2. Stock gibt es keine Kasse. Bitte bezahlen Sie im 1. Stock.",
+                "de": "Der Hinweis sagt: Im 2. Stock gibt es keine Kasse. Bitte bezahlen Sie im 1. Stock."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-toilets",
+              "statement": "Heute kann man die Toiletten im 3. Stock benutzen.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: there are toilets on the 3rd floor, but they are closed today (heute geschlossen). The ones in the basement are open.",
+                "fr": "Faux : il y a des toilettes au 3e étage, mais elles sont fermées aujourd’hui (heute geschlossen). Celles du sous-sol sont ouvertes.",
+                "de": "Falsch: Im 3. Stock gibt es Toiletten, aber sie sind heute geschlossen. Die Toiletten im Untergeschoss sind offen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "You take the lift from the basement up to the 3rd floor. Put the stops in order, from bottom to top.",
+            "fr": "Tu prends l’ascenseur du sous-sol jusqu’au 3e étage. Remets les arrêts dans l’ordre, de bas en haut.",
+            "de": "Du fährst mit dem Aufzug vom Untergeschoss bis in den 3. Stock. Ordne die Stopps von unten nach oben."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Hier kauft man ein Hemd für einen Mann." },
+                { "pieceId": "p2", "text": "Hier kauft man Parfüm und Uhren." },
+                { "pieceId": "p5", "text": "Hier kann man im Restaurant essen." },
+                { "pieceId": "p1", "text": "Hier kauft man Brot und Käse." },
+                { "pieceId": "p3", "text": "Hier kauft man ein Kleid für eine Frau." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Basement: Lebensmittel. Ground floor: Parfüm, Uhren. 1st floor: Damenmode. 2nd floor: Herrenmode. 3rd floor: Restaurant. The board starts at the top, so read it from the bottom.",
+                "fr": "Sous-sol : Lebensmittel. Rez-de-chaussée : Parfüm, Uhren. 1er étage : Damenmode. 2e étage : Herrenmode. 3e étage : Restaurant. Le panneau commence par le haut : lis-le donc de bas en haut.",
+                "de": "Untergeschoss: Lebensmittel. Erdgeschoss: Parfüm, Uhren. 1. Stock: Damenmode. 2. Stock: Herrenmode. 3. Stock: Restaurant. Die Tafel beginnt oben, also liest du sie hier von unten nach oben."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 136,
+          "timeLimitS": 205,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-toys",
+              "question": "Wo ist die Abteilung für Spielwaren?",
+              "options": [
+                { "optionId": "o1", "text": "Im Erdgeschoss" },
+                { "optionId": "o2", "text": "Im Untergeschoss" },
+                { "optionId": "o3", "text": "Im 1. Stock" },
+                { "optionId": "o4", "text": "Im 2. Stock" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Under Untergeschoss you read: Spielwaren, Kindermode, Sport.",
+                "fr": "Sous Untergeschoss, on lit : Spielwaren, Kindermode, Sport.",
+                "de": "Unter Untergeschoss steht: Spielwaren, Kindermode, Sport."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-furniture",
+              "question": "Frau Kaya kauft einen Tisch. Wo soll sie bezahlen?",
+              "options": [
+                { "optionId": "o1", "text": "An der Kasse im 1. Stock" },
+                { "optionId": "o2", "text": "An der Kasse im Untergeschoss" },
+                { "optionId": "o3", "text": "Im Café im 2. Stock" },
+                { "optionId": "o4", "text": "Beim Kundenservice im Erdgeschoss" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "A table is furniture (Möbel). The notice says: Bitte bezahlen Sie beim Kundenservice. Customer service is on the ground floor.",
+                "fr": "Une table est un meuble (Möbel). L’avis dit : Bitte bezahlen Sie beim Kundenservice. Le service clientèle est au rez-de-chaussée.",
+                "de": "Ein Tisch gehört zu den Möbeln. Der Hinweis sagt: Bitte bezahlen Sie beim Kundenservice. Der Kundenservice ist im Erdgeschoss."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-toilets",
+              "question": "In welchem Stockwerk sind die Toiletten?",
+              "options": [
+                { "optionId": "o1", "text": "Im 2. Stock" },
+                { "optionId": "o2", "text": "Im 1. Stock" },
+                { "optionId": "o3", "text": "Im Erdgeschoss" },
+                { "optionId": "o4", "text": "Im Untergeschoss" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Under 2. Stock you read: Café, Toiletten. No other floor lists toilets.",
+                "fr": "Sous 2. Stock, on lit : Café, Toiletten. Aucun autre étage n’indique de toilettes.",
+                "de": "Unter 2. Stock steht: Café, Toiletten. Bei den anderen Etagen stehen keine Toiletten."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-lift",
+              "statement": "Man kann heute mit dem Aufzug in den 2. Stock fahren.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Der Aufzug ist heute kaputt. Customers have to take the stairs (die Treppe).",
+                "fr": "Faux : Der Aufzug ist heute kaputt. Les clients doivent prendre l’escalier (die Treppe).",
+                "de": "Falsch: Der Aufzug ist heute kaputt. Die Kunden müssen die Treppe nehmen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-shoes",
+              "statement": "Schuhe und Herrenmode sind im gleichen Stockwerk.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: both are on the 1st floor: Damenmode, Herrenmode, Schuhe.",
+                "fr": "Vrai : les deux sont au 1er étage : Damenmode, Herrenmode, Schuhe.",
+                "de": "Richtig: Beides ist im 1. Stock: Damenmode, Herrenmode, Schuhe."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

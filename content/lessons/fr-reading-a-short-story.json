@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-a-short-story",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire une histoire courte",
+  "objective": {
+    "en": "Read a short story set in the past, tell the events from the setting, and sum up the ending in one sentence.",
+    "fr": "Lire une courte histoire au passé, séparer les événements du décor et résumer la fin en une phrase.",
+    "de": "Eine kurze Geschichte in der Vergangenheit lesen, Ereignisse und Hintergrund unterscheiden und das Ende in einem Satz zusammenfassen."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:56:21.679Z",
+    "inputHashes": {
+      "outline": "d0c102e6ef642d820afa56ed6cc3143a5bdb8a7f44bd7f5db1b6adc5a80f5914",
+      "brief": "662b70580266b750a3e8364e718a71d360c601314ac864ff43b5977bfd26b0d5"
+    }
+  },
+  "kind": "reading",
+  "theme": "free_time",
+  "genre": "other",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Un bruit dans la nuit",
+      "meta": ["par Nina Morel"],
+      "paragraphs": [
+        "C’était un soir de novembre. Il faisait nuit et il pleuvait. Julie était seule dans la vieille maison de sa grand-mère. Elle lisait dans le salon.",
+        "Tout à coup, elle a entendu un bruit dans la cuisine. Elle avait peur, mais elle a pris une lampe de poche et elle a ouvert la porte. La fenêtre était ouverte et il y avait de l’eau par terre.",
+        "Soudain, une ombre noire est passée devant elle. Julie a crié ! Puis elle a allumé la lumière et elle a regardé sous la table.",
+        "Un petit chat noir était là. Il était mouillé et il avait froid. Julie a ri. Elle a fermé la fenêtre et elle a donné un peu de poulet au chat. Cette nuit-là, il a dormi sur le lit de Julie."
+      ],
+      "highlights": [
+        { "keywordId": "il-faisait-nuit", "text": "Il faisait nuit" },
+        { "keywordId": "tout-a-coup", "text": "Tout à coup" },
+        { "keywordId": "un-bruit", "text": "un bruit" },
+        { "keywordId": "une-ombre", "text": "une ombre" },
+        { "keywordId": "crier", "text": "a crié" },
+        { "keywordId": "mouille", "text": "mouillé" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "La valise rouge",
+      "meta": [],
+      "paragraphs": [
+        "Il était sept heures du matin et il faisait froid. Sur le quai, Karim attendait son train. Il buvait un café.",
+        "Tout à coup, une femme est arrivée. Elle a posé sa valise rouge et elle a cherché son billet. Puis elle est montée dans le train, mais la valise était encore sur le quai !",
+        "Karim a crié, puis il a donné la valise à la femme. Elle a ri : « Merci ! »"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "il-faisait-nuit",
+                "tout-a-coup",
+                "un-bruit",
+                "une-ombre",
+                "crier",
+                "mouille"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "il-faisait-nuit",
+                "tout-a-coup",
+                "un-bruit",
+                "une-ombre",
+                "crier",
+                "mouille"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 115,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 95
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "Quel type de texte est-ce ?",
+              "options": [
+                { "optionId": "o1", "text": "Un article sur les chats" },
+                { "optionId": "o2", "text": "Une lettre à une grand-mère" },
+                { "optionId": "o3", "text": "Une histoire courte" },
+                { "optionId": "o4", "text": "Une annonce pour une maison" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "There is a title, an author, a character (Julie), a setting and events with a surprise: it is a short story.",
+                "fr": "Il y a un titre, une autrice, un personnage (Julie), un décor et des événements avec une surprise : c’est une histoire courte.",
+                "de": "Es gibt einen Titel, eine Autorin, eine Figur (Julie), einen Hintergrund und Ereignisse mit einer Überraschung: Es ist eine kurze Geschichte."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-setting",
+              "question": "Quel est le décor au début de l’histoire ?",
+              "options": [
+                { "optionId": "o1", "text": "Il neigeait et Julie dormait dans sa chambre." },
+                { "optionId": "o2", "text": "Il pleuvait et Julie lisait dans le salon." },
+                { "optionId": "o3", "text": "Il faisait beau et Julie était dans le jardin." },
+                { "optionId": "o4", "text": "Il faisait nuit et Julie mangeait dans la cuisine." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The first paragraph sets the scene in the imparfait: il pleuvait, elle lisait dans le salon.",
+                "fr": "Le premier paragraphe donne le décor à l’imparfait : il pleuvait, elle lisait dans le salon.",
+                "de": "Der erste Absatz beschreibt den Hintergrund im imparfait: il pleuvait, elle lisait dans le salon."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-alone",
+              "statement": "Ce soir-là, Julie était dans la maison avec sa grand-mère.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Julie était seule. It is her grandmother’s house, but her grandmother is not there.",
+                "fr": "Faux : Julie était seule. C’est la maison de sa grand-mère, mais sa grand-mère n’est pas là.",
+                "de": "Falsch: Julie était seule. Es ist das Haus ihrer Großmutter, aber die Großmutter ist nicht da."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-event",
+              "question": "Quelle phrase raconte un événement, et pas le décor ?",
+              "options": [
+                { "optionId": "o1", "text": "Une ombre noire est passée devant elle." },
+                { "optionId": "o2", "text": "La fenêtre était ouverte." },
+                { "optionId": "o3", "text": "Il y avait de l’eau par terre." },
+                { "optionId": "o4", "text": "Il faisait nuit." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Est passée is in the passé composé: something happens. Était, il y avait and il faisait are in the imparfait: they describe the setting.",
+                "fr": "Est passée est au passé composé : quelque chose arrive. Était, il y avait et il faisait sont à l’imparfait : ils décrivent le décor.",
+                "de": "Est passée steht im passé composé: Etwas passiert. Était, il y avait und il faisait stehen im imparfait: Sie beschreiben den Hintergrund."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-ending",
+              "question": "Quelle phrase résume la fin de l’histoire ?",
+              "options": [
+                { "optionId": "o1", "text": "Julie a vu un voleur et elle a appelé la police." },
+                { "optionId": "o2", "text": "Julie a eu peur du chat et elle est partie." },
+                {
+                  "optionId": "o3",
+                  "text": "Le chat est sorti par la fenêtre et Julie a dormi seule."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Julie a trouvé un petit chat et il est resté avec elle."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The shadow was a little cat. Julie gave it some chicken and it slept on her bed.",
+                "fr": "L’ombre était un petit chat. Julie lui a donné du poulet et il a dormi sur son lit.",
+                "de": "Der Schatten war eine kleine Katze. Julie gab ihr etwas Hähnchen und sie schlief auf Julies Bett."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What happens in the story? Put the events in order, from first to last.",
+            "fr": "Que se passe-t-il dans l’histoire ? Remets les événements dans l’ordre, du premier au dernier.",
+            "de": "Was passiert in der Geschichte? Bring die Ereignisse in die richtige Reihenfolge, vom ersten bis zum letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Une ombre est passée et Julie a crié." },
+                { "pieceId": "p5", "text": "Julie a donné du poulet au chat." },
+                { "pieceId": "p1", "text": "Julie a entendu un bruit." },
+                { "pieceId": "p4", "text": "Julie a regardé sous la table." },
+                { "pieceId": "p2", "text": "Julie a ouvert la porte." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "First the noise (Tout à coup…), then the door, then the shadow (Soudain…), then the table (Puis…), and finally the chicken for the cat. All these events are in the passé composé.",
+                "fr": "D’abord le bruit (Tout à coup…), ensuite la porte, puis l’ombre (Soudain…), puis la table (Puis…), et enfin le poulet pour le chat. Tous ces événements sont au passé composé.",
+                "de": "Zuerst das Geräusch (Tout à coup…), dann die Tür, dann der Schatten (Soudain…), dann der Tisch (Puis…) und zum Schluss das Hähnchen für die Katze. Alle diese Ereignisse stehen im passé composé."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 149,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-place",
+              "question": "Où était Karim au début de l’histoire ?",
+              "options": [
+                { "optionId": "o1", "text": "Dans un café" },
+                { "optionId": "o2", "text": "Dans le train" },
+                { "optionId": "o3", "text": "Sur le quai" },
+                { "optionId": "o4", "text": "Chez lui" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Sur le quai, Karim attendait son train. He was drinking a coffee, but he was not in a café.",
+                "fr": "Sur le quai, Karim attendait son train. Il buvait un café, mais il n’était pas dans un café.",
+                "de": "Sur le quai, Karim attendait son train. Er trank einen Kaffee, aber er war nicht in einem Café."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-setting",
+              "question": "Quelle phrase décrit le décor, et pas un événement ?",
+              "options": [
+                { "optionId": "o1", "text": "Une femme est arrivée." },
+                { "optionId": "o2", "text": "Il faisait froid." },
+                { "optionId": "o3", "text": "Elle a posé sa valise rouge." },
+                { "optionId": "o4", "text": "Karim a crié." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Il faisait froid is in the imparfait and describes the setting. The other three are events in the passé composé.",
+                "fr": "Il faisait froid est à l’imparfait et décrit le décor. Les trois autres phrases sont des événements au passé composé.",
+                "de": "Il faisait froid steht im imparfait und beschreibt den Hintergrund. Die drei anderen Sätze sind Ereignisse im passé composé."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-first",
+              "statement": "La femme était déjà sur le quai quand Karim est arrivé.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Karim attendait son train when, tout à coup, une femme est arrivée. Karim was there first.",
+                "fr": "Faux : Karim attendait son train et, tout à coup, une femme est arrivée. Karim était là en premier.",
+                "de": "Falsch: Karim attendait son train, und tout à coup, une femme est arrivée. Karim war zuerst da."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-forgot",
+              "question": "Qu’est-ce que la femme a oublié sur le quai ?",
+              "options": [
+                { "optionId": "o1", "text": "Sa valise" },
+                { "optionId": "o2", "text": "Son billet" },
+                { "optionId": "o3", "text": "Son café" },
+                { "optionId": "o4", "text": "Son téléphone" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She got on the train, mais la valise était encore sur le quai.",
+                "fr": "Elle est montée dans le train, mais la valise était encore sur le quai.",
+                "de": "Sie ist in den Zug gestiegen, mais la valise était encore sur le quai."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-ending",
+              "question": "Comment peut-on résumer la fin en une phrase ?",
+              "options": [
+                { "optionId": "o1", "text": "La femme est partie sans sa valise." },
+                { "optionId": "o2", "text": "Karim a gardé la valise de la femme." },
+                { "optionId": "o3", "text": "La femme a perdu son billet et elle a pleuré." },
+                { "optionId": "o4", "text": "Karim a rendu la valise et la femme a dit merci." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Karim a donné la valise à la femme, and she laughed and said: « Merci ! »",
+                "fr": "Karim a donné la valise à la femme, et elle a ri et a dit : « Merci ! »",
+                "de": "Karim a donné la valise à la femme, und sie lachte und sagte: « Merci ! »"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

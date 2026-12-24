@@ -1,0 +1,1468 @@
+{
+  "schemaVersion": 2,
+  "id": "de-asking-for-advice-at-the-pharmacy",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "In der Apotheke um Rat fragen",
+  "objective": {
+    "en": "Ask for something for your symptoms at the pharmacy, find out if you need a prescription, and ask how to take the medicine.",
+    "fr": "Demander un remède à la pharmacie, savoir s’il faut une ordonnance et demander comment prendre le médicament.",
+    "de": "In der Apotheke ein Mittel gegen Beschwerden verlangen, nach dem Rezept fragen und klären, wie man das Mittel nimmt."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:10:00.513Z",
+    "inputHashes": {
+      "outline": "16a6bb67597a0d3d2d187cd6d8fe148644ac72d12eb9b9b3e9167cf188be5ab6",
+      "brief": "63fabc931f05304f0ab63d738157c9208963cc8b959dd720933d78ae15e7c4fe"
+    }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["mittel", "tablette", "rezept", "nebenwirkung"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "haette-gern",
+                "seit-wann",
+                "empfehlen",
+                "brauche-rezept",
+                "wie-oft",
+                "vor-nach-essen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "apothekerin",
+                  "text": "Guten Tag! Was kann ich für Sie tun?",
+                  "translation": {
+                    "en": "Hello! What can I do for you?",
+                    "fr": "Bonjour ! Que puis-je faire pour vous ?"
+                  },
+                  "note": {
+                    "en": "A common, polite way to greet a customer.",
+                    "fr": "Une façon courante et polie d’accueillir un client.",
+                    "de": "So begrüßt man oft höflich einen Kunden."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "kunde",
+                  "text": "Guten Tag. Ich hätte gern etwas gegen Husten.",
+                  "translation": {
+                    "en": "Hello. I would like something for a cough.",
+                    "fr": "Bonjour. Je voudrais quelque chose contre la toux."
+                  },
+                  "note": {
+                    "en": "German says gegen (against) a symptom, where English says “for”.",
+                    "fr": "Comme en français, on dit gegen (contre) + le symptôme, mais ici sans article.",
+                    "de": "Nach gegen steht die Beschwerde, hier ohne Artikel: gegen Husten."
+                  },
+                  "expressionIds": ["haette-gern"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "apothekerin",
+                  "text": "Seit wann haben Sie den Husten?",
+                  "translation": {
+                    "en": "How long have you had the cough?",
+                    "fr": "Depuis quand avez-vous cette toux ?"
+                  },
+                  "note": {
+                    "en": "The cough is still there, so the verb is in the present: haben.",
+                    "fr": "La toux continue, donc le verbe est au présent : haben.",
+                    "de": "Der Husten ist noch da, deshalb steht das Verb im Präsens: haben."
+                  },
+                  "expressionIds": ["seit-wann"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "kunde",
+                  "text": "Seit drei Tagen. Was können Sie mir empfehlen?",
+                  "translation": {
+                    "en": "For three days. What can you recommend?",
+                    "fr": "Depuis trois jours. Que pouvez-vous me recommander ?"
+                  },
+                  "note": {
+                    "en": "Seit takes the dative: seit drei Tagen.",
+                    "fr": "Seit est suivi du datif : seit drei Tagen.",
+                    "de": "Nach seit steht der Dativ: seit drei Tagen."
+                  },
+                  "expressionIds": ["empfehlen"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "apothekerin",
+                  "text": "Diese Tabletten sind sehr gut. Sie helfen schnell.",
+                  "translation": {
+                    "en": "These tablets are very good. They work quickly.",
+                    "fr": "Ces comprimés sont très bien. Ils agissent vite."
+                  },
+                  "note": {
+                    "en": "Here, Sie means “they”: the tablets. It has a capital because it starts the sentence.",
+                    "fr": "Ici, Sie veut dire « ils » : les comprimés. La majuscule vient du début de phrase.",
+                    "de": "Sie steht hier für die Tabletten. Das Wort ist groß, weil es am Satzanfang steht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "kunde",
+                  "text": "Brauche ich ein Rezept?",
+                  "translation": {
+                    "en": "Do I need a prescription?",
+                    "fr": "Est-ce que j’ai besoin d’une ordonnance ?"
+                  },
+                  "note": {
+                    "en": "A yes-or-no question: the verb comes first.",
+                    "fr": "Une question à réponse oui ou non : le verbe est en première position.",
+                    "de": "Eine Ja-Nein-Frage: Das Verb steht am Anfang."
+                  },
+                  "expressionIds": ["brauche-rezept"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "apothekerin",
+                  "text": "Nein, für dieses Mittel brauchen Sie kein Rezept.",
+                  "translation": {
+                    "en": "No, you do not need a prescription for this remedy.",
+                    "fr": "Non, pour ce remède, vous n’avez pas besoin d’ordonnance."
+                  },
+                  "note": {
+                    "en": "The negative of ein Rezept is kein Rezept.",
+                    "fr": "La négation de ein Rezept est kein Rezept.",
+                    "de": "Die Verneinung von ein Rezept ist kein Rezept."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "kunde",
+                  "text": "Gut. Wie oft soll ich die Tabletten nehmen?",
+                  "translation": {
+                    "en": "Good. How often should I take the tablets?",
+                    "fr": "Bien. Combien de fois dois-je prendre les comprimés ?"
+                  },
+                  "note": {
+                    "en": "With soll, the verb nehmen goes to the end.",
+                    "fr": "Avec soll, le verbe nehmen va à la fin.",
+                    "de": "Mit soll steht das Verb nehmen am Ende."
+                  },
+                  "expressionIds": ["wie-oft"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "apothekerin",
+                  "text": "Dreimal am Tag, immer mit Wasser.",
+                  "translation": {
+                    "en": "Three times a day, always with water.",
+                    "fr": "Trois fois par jour, toujours avec de l’eau."
+                  },
+                  "note": {
+                    "en": "Number + mal says how many times: einmal, zweimal, dreimal.",
+                    "fr": "Nombre + mal indique combien de fois : einmal, zweimal, dreimal.",
+                    "de": "Zahl + mal sagt, wie oft: einmal, zweimal, dreimal."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "kunde",
+                  "text": "Vor oder nach dem Essen?",
+                  "translation": {
+                    "en": "Before or after meals?",
+                    "fr": "Avant ou après le repas ?"
+                  },
+                  "note": {
+                    "en": "A short question is enough here: the topic is clear.",
+                    "fr": "Une question courte suffit ici : le sujet est clair.",
+                    "de": "Eine kurze Frage reicht hier: Das Thema ist klar."
+                  },
+                  "expressionIds": ["vor-nach-essen"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "apothekerin",
+                  "text": "Nach dem Essen. Dann gibt es selten Nebenwirkungen.",
+                  "translation": {
+                    "en": "After meals. Then there are rarely side effects.",
+                    "fr": "Après le repas. Comme ça, il y a rarement des effets secondaires."
+                  },
+                  "note": {
+                    "en": "Nebenwirkungen is the plural of die Nebenwirkung.",
+                    "fr": "Nebenwirkungen est le pluriel de die Nebenwirkung.",
+                    "de": "Nebenwirkungen ist der Plural von die Nebenwirkung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "kunde",
+                  "text": "Vielen Dank für Ihre Hilfe. Auf Wiedersehen!",
+                  "translation": {
+                    "en": "Thank you very much for your help. Goodbye!",
+                    "fr": "Merci beaucoup pour votre aide. Au revoir !"
+                  },
+                  "note": {
+                    "en": "The customer thanks the pharmacist and says goodbye formally.",
+                    "fr": "Le client remercie la pharmacienne et prend congé de façon formelle.",
+                    "de": "Der Kunde bedankt sich und verabschiedet sich formell."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "haette-gern",
+                  "answerExplanation": {
+                    "en": "Ich hätte gern asks politely; gegen introduces the symptom.",
+                    "fr": "Ich hätte gern sert à demander poliment ; gegen introduit le symptôme.",
+                    "de": "Mit Ich hätte gern bittest du höflich; nach gegen steht die Beschwerde."
+                  }
+                },
+                {
+                  "id": "seit-wann",
+                  "answerExplanation": {
+                    "en": "Seit wann asks about the start of something that is still going on.",
+                    "fr": "Seit wann demande le début de quelque chose qui dure encore.",
+                    "de": "Seit wann fragt nach dem Beginn von etwas, das noch dauert."
+                  }
+                },
+                {
+                  "id": "empfehlen",
+                  "answerExplanation": {
+                    "en": "Empfehlen means to recommend; mir is the person who gets the advice.",
+                    "fr": "Empfehlen veut dire recommander ; mir est la personne qui reçoit le conseil.",
+                    "de": "Mir ist die Person, die den Rat bekommt: jemandem etwas empfehlen."
+                  }
+                },
+                {
+                  "id": "brauche-rezept",
+                  "answerExplanation": {
+                    "en": "Brauchen means to need; das Rezept is the prescription.",
+                    "fr": "Brauchen veut dire avoir besoin de ; das Rezept est l’ordonnance.",
+                    "de": "Das Rezept bekommst du vom Arzt; mit brauchen fragst du, ob es nötig ist."
+                  }
+                },
+                {
+                  "id": "wie-oft",
+                  "answerExplanation": {
+                    "en": "Wie oft asks how many times; soll ich asks for an instruction.",
+                    "fr": "Wie oft demande combien de fois ; soll ich demande une consigne.",
+                    "de": "Wie oft fragt nach der Häufigkeit; soll ich fragt nach einer Anweisung."
+                  }
+                },
+                {
+                  "id": "vor-nach-essen",
+                  "answerExplanation": {
+                    "en": "Vor means before, nach means after.",
+                    "fr": "Vor veut dire avant, nach veut dire après.",
+                    "de": "Vor heißt früher als das Essen, nach heißt später."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "mittel",
+                  "answerExplanation": {
+                    "en": "Das Mittel is a general word for something that helps: ein Mittel gegen Husten.",
+                    "fr": "Das Mittel est un mot général pour ce qui soulage : ein Mittel gegen Husten.",
+                    "de": "Das Mittel ist ein allgemeines Wort für etwas, das hilft: ein Mittel gegen Husten."
+                  }
+                },
+                {
+                  "id": "tablette",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Tablette, plural die Tabletten.",
+                    "fr": "Nom féminin : die Tablette, pluriel die Tabletten.",
+                    "de": "Feminines Nomen: die Tablette, Plural die Tabletten."
+                  }
+                },
+                {
+                  "id": "rezept",
+                  "answerExplanation": {
+                    "en": "At the pharmacy, das Rezept is the doctor’s prescription.",
+                    "fr": "À la pharmacie, das Rezept est l’ordonnance du médecin.",
+                    "de": "In der Apotheke ist das Rezept ein Dokument vom Arzt."
+                  }
+                },
+                {
+                  "id": "nebenwirkung",
+                  "answerExplanation": {
+                    "en": "Neben (beside) + Wirkung (effect): die Nebenwirkung.",
+                    "fr": "Neben (à côté) + Wirkung (effet) : die Nebenwirkung.",
+                    "de": "Neben + Wirkung: die Nebenwirkung."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["mittel", "tablette", "rezept", "nebenwirkung"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "haette-gern",
+              "context": {
+                "roleId": "apothekerin",
+                "text": "Guten Tag! Was kann ich für Sie tun?"
+              },
+              "roleId": "kunde",
+              "before": "Guten Tag.",
+              "after": "Halsschmerzen.",
+              "choiceExpressionIds": ["haette-gern", "wie-oft", "empfehlen", "brauche-rezept"],
+              "answerExplanation": {
+                "en": "The customer says what he wants: something for a sore throat.",
+                "fr": "Le client dit ce qu’il veut : quelque chose contre le mal de gorge.",
+                "de": "Der Kunde sagt, was er möchte: etwas gegen Halsschmerzen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "seit-wann",
+              "context": { "roleId": "kunde", "text": "Guten Tag. Mein Hals tut weh." },
+              "roleId": "apothekerin",
+              "before": "Das tut mir leid.",
+              "after": "die Schmerzen?",
+              "choiceExpressionIds": ["wie-oft", "seit-wann", "brauche-rezept", "empfehlen"],
+              "answerExplanation": {
+                "en": "The pharmacist asks how long he has had the pain.",
+                "fr": "La pharmacienne demande depuis quand il a mal.",
+                "de": "Die Apothekerin fragt, wann die Schmerzen angefangen haben."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "empfehlen",
+              "context": {
+                "roleId": "apothekerin",
+                "text": "Wir haben viele Mittel gegen Schnupfen."
+              },
+              "roleId": "kunde",
+              "before": "Ich kenne sie leider nicht.",
+              "after": "",
+              "choiceExpressionIds": ["vor-nach-essen", "seit-wann", "empfehlen", "haette-gern"],
+              "answerExplanation": {
+                "en": "He does not know the products, so he asks for a recommendation.",
+                "fr": "Il ne connaît pas les produits, donc il demande une recommandation.",
+                "de": "Er kennt die Mittel nicht, deshalb fragt er nach einer Empfehlung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "brauche-rezept",
+              "context": { "roleId": "apothekerin", "text": "Dieses Mittel ist sehr stark." },
+              "roleId": "kunde",
+              "before": "Ich war noch nicht beim Arzt.",
+              "after": "",
+              "choiceExpressionIds": ["wie-oft", "vor-nach-essen", "seit-wann", "brauche-rezept"],
+              "answerExplanation": {
+                "en": "He has not seen a doctor, so he asks about the prescription.",
+                "fr": "Il n’a pas vu de médecin, donc il pose la question de l’ordonnance.",
+                "de": "Er war nicht beim Arzt, deshalb fragt er nach dem Rezept."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "wie-oft",
+              "context": { "roleId": "apothekerin", "text": "Hier sind Ihre Tabletten." },
+              "roleId": "kunde",
+              "before": "Danke.",
+              "after": "die Tabletten nehmen?",
+              "choiceExpressionIds": ["wie-oft", "haette-gern", "seit-wann", "brauche-rezept"],
+              "answerExplanation": {
+                "en": "The infinitive nehmen at the end goes with soll.",
+                "fr": "L’infinitif nehmen à la fin va avec soll.",
+                "de": "Der Infinitiv nehmen am Ende gehört zu soll."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "vor-nach-essen",
+              "context": {
+                "roleId": "apothekerin",
+                "text": "Nehmen Sie die Tablette bitte mittags."
+              },
+              "roleId": "kunde",
+              "before": "Gut. Und wann genau?",
+              "after": "",
+              "choiceExpressionIds": ["brauche-rezept", "empfehlen", "vor-nach-essen", "seit-wann"],
+              "answerExplanation": {
+                "en": "Wann genau? asks for the exact moment: before or after the meal.",
+                "fr": "Wann genau? demande le moment exact : avant ou après le repas.",
+                "de": "Wann genau? fragt nach dem Zeitpunkt: vor oder nach dem Essen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "haette-gern",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "hätte" },
+                { "tokenId": "t3", "text": "gern" },
+                { "tokenId": "t4", "text": "etwas" },
+                { "tokenId": "t5", "text": "gegen Fieber." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The verb hätte is in second position, then gern, then what you want.",
+                "fr": "Le verbe hätte est en deuxième position, puis gern, puis ce que tu veux.",
+                "de": "Das Verb hätte steht auf Position 2, dann kommt gern, dann das, was du möchtest."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "seit-wann",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Seit wann" },
+                { "tokenId": "t2", "text": "haben" },
+                { "tokenId": "t3", "text": "Sie" },
+                { "tokenId": "t4", "text": "diese" },
+                { "tokenId": "t5", "text": "Schmerzen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Question words first, then the verb, then Sie.",
+                "fr": "D’abord les mots interrogatifs, puis le verbe, puis Sie.",
+                "de": "Zuerst die Fragewörter, dann das Verb, dann Sie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "empfehlen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Und was" },
+                { "tokenId": "t2", "text": "können" },
+                { "tokenId": "t3", "text": "Sie" },
+                { "tokenId": "t4", "text": "mir" },
+                { "tokenId": "t5", "text": "empfehlen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The modal verb können follows was; the infinitive empfehlen goes to the end.",
+                "fr": "Le verbe de modalité können suit was ; l’infinitif empfehlen va à la fin.",
+                "de": "Das Modalverb können steht nach was, der Infinitiv empfehlen am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "brauche-rezept",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Entschuldigung," },
+                { "tokenId": "t2", "text": "brauche" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "ein" },
+                { "tokenId": "t5", "text": "Rezept" },
+                { "tokenId": "t6", "text": "oder nicht?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After Entschuldigung, the yes-or-no question starts with the verb.",
+                "fr": "Après Entschuldigung, la question à réponse oui ou non commence par le verbe.",
+                "de": "Nach Entschuldigung beginnt die Ja-Nein-Frage mit dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "wie-oft",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie oft" },
+                { "tokenId": "t2", "text": "soll" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "das Mittel" },
+                { "tokenId": "t5", "text": "nehmen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Soll comes right after wie oft; nehmen goes to the end.",
+                "fr": "Soll vient juste après wie oft ; nehmen va à la fin.",
+                "de": "Soll steht direkt nach wie oft, nehmen steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "vor-nach-essen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Soll" },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "sie" },
+                { "tokenId": "t4", "text": "vor oder" },
+                { "tokenId": "t5", "text": "nach" },
+                { "tokenId": "t6", "text": "dem Essen" },
+                { "tokenId": "t7", "text": "nehmen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The pronoun sie (the tablet) comes right after ich; nehmen goes to the end.",
+                "fr": "Le pronom sie (le comprimé) vient juste après ich ; nehmen va à la fin.",
+                "de": "Das Pronomen sie (die Tablette) steht direkt nach ich, nehmen steht am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "haette-gern",
+              "context": {
+                "roleId": "apothekerin",
+                "text": "Guten Morgen! Wie kann ich Ihnen helfen?"
+              },
+              "roleId": "kunde",
+              "options": [
+                { "optionId": "o1", "text": "Dreimal am Tag, bitte." },
+                {
+                  "optionId": "o2",
+                  "text": "Guten Morgen. Ich hätte gern etwas gegen Kopfschmerzen."
+                },
+                { "optionId": "o3", "text": "Nein, nach dem Essen." },
+                { "optionId": "o4", "text": "Seit gestern Abend." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The pharmacist offers help, so the customer says what he needs.",
+                "fr": "La pharmacienne propose son aide, donc le client dit ce qu’il lui faut.",
+                "de": "Die Apothekerin bietet Hilfe an, also sagt der Kunde, was er braucht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "seit-wann",
+              "context": { "roleId": "kunde", "text": "Guten Tag. Ich habe starken Husten." },
+              "roleId": "apothekerin",
+              "options": [
+                { "optionId": "o1", "text": "Oh je. Seit wann haben Sie den Husten?" },
+                { "optionId": "o2", "text": "Zweimal am Tag, nach dem Essen." },
+                { "optionId": "o3", "text": "Ja, das ist mein Rezept." },
+                { "optionId": "o4", "text": "Das macht acht Euro." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The customer names his problem, so the pharmacist asks how long he has had it.",
+                "fr": "Le client dit son problème, donc la pharmacienne demande depuis quand il l’a.",
+                "de": "Der Kunde nennt sein Problem, also fragt die Apothekerin, seit wann er es hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "empfehlen",
+              "context": {
+                "roleId": "apothekerin",
+                "text": "Gegen Schnupfen haben wir drei Mittel."
+              },
+              "roleId": "kunde",
+              "options": [
+                { "optionId": "o1", "text": "Dreimal am Tag." },
+                { "optionId": "o2", "text": "Gute Besserung!" },
+                { "optionId": "o3", "text": "Seit drei Tagen." },
+                { "optionId": "o4", "text": "Was können Sie mir empfehlen?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "There are three products, so the customer asks which one is good.",
+                "fr": "Il y a trois produits, donc le client demande lequel est bien.",
+                "de": "Es gibt drei Mittel, also fragt der Kunde nach einer Empfehlung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "brauche-rezept",
+              "context": { "roleId": "apothekerin", "text": "Diese Tabletten sind sehr stark." },
+              "roleId": "kunde",
+              "options": [
+                { "optionId": "o1", "text": "Seit Montag." },
+                { "optionId": "o2", "text": "Zweimal am Tag." },
+                { "optionId": "o3", "text": "Brauche ich ein Rezept?" },
+                { "optionId": "o4", "text": "Gern. Gute Besserung!" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Strong tablets may need a prescription, so the customer asks.",
+                "fr": "Des comprimés forts peuvent demander une ordonnance, donc le client pose la question.",
+                "de": "Für starke Tabletten braucht man vielleicht ein Rezept, also fragt der Kunde."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "wie-oft",
+              "context": { "roleId": "apothekerin", "text": "Hier ist Ihr Mittel gegen Husten." },
+              "roleId": "kunde",
+              "options": [
+                { "optionId": "o1", "text": "Nein, seit gestern." },
+                { "optionId": "o2", "text": "Danke. Wie oft soll ich es nehmen?" },
+                { "optionId": "o3", "text": "Ich hätte gern etwas gegen Husten." },
+                { "optionId": "o4", "text": "Guten Tag. Seit wann haben Sie Husten?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He already has the remedy, so he asks how often to take it.",
+                "fr": "Il a déjà le remède, donc il demande combien de fois le prendre.",
+                "de": "Er hat das Mittel schon, also fragt er, wie oft er es nehmen soll."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "vor-nach-essen",
+              "context": {
+                "roleId": "apothekerin",
+                "text": "Nehmen Sie morgens und abends eine Tablette."
+              },
+              "roleId": "kunde",
+              "options": [
+                { "optionId": "o1", "text": "Vor oder nach dem Essen?" },
+                { "optionId": "o2", "text": "Wie oft soll ich sie nehmen?" },
+                { "optionId": "o3", "text": "Seit zwei Tagen." },
+                { "optionId": "o4", "text": "Ich hätte gern etwas gegen Fieber." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She has already said how often, so the open question is before or after meals.",
+                "fr": "Elle a déjà dit combien de fois ; il reste à savoir si c’est avant ou après le repas.",
+                "de": "Wie oft, hat sie schon gesagt. Offen ist noch: vor oder nach dem Essen?"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-mittel",
+              "wordId": "mittel",
+              "prompt": { "en": "remedy (Mi…)", "fr": "remède (Mi…)" },
+              "accepted": { "answers": ["das Mittel"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Mittel.",
+                "fr": "Nom neutre : das Mittel.",
+                "de": "Neutrales Nomen: das Mittel."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-tablette",
+              "wordId": "tablette",
+              "prompt": { "en": "tablet (Ta…)", "fr": "comprimé (Ta…)" },
+              "accepted": { "answers": ["die Tablette"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Tablette.",
+                "fr": "Nom féminin : die Tablette.",
+                "de": "Feminines Nomen: die Tablette."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-rezept",
+              "wordId": "rezept",
+              "prompt": { "en": "prescription (Re…)", "fr": "ordonnance (Re…)" },
+              "accepted": { "answers": ["das Rezept"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Rezept.",
+                "fr": "Nom neutre : das Rezept.",
+                "de": "Neutrales Nomen: das Rezept."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-nebenwirkung",
+              "wordId": "nebenwirkung",
+              "prompt": {
+                "en": "side effect of a medicine (Nebenw…)",
+                "fr": "effet secondaire d’un médicament (Nebenw…)"
+              },
+              "accepted": { "answers": ["die Nebenwirkung"] },
+              "answerExplanation": {
+                "en": "Feminine noun with the ending -ung: die Nebenwirkung.",
+                "fr": "Nom féminin avec la terminaison -ung : die Nebenwirkung.",
+                "de": "Feminines Nomen mit der Endung -ung: die Nebenwirkung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "haette-gern",
+              "context": { "roleId": "apothekerin", "text": "Guten Abend! Was darf es sein?" },
+              "roleId": "kunde",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "hätte" },
+                { "tokenId": "t3", "text": "gern etwas" },
+                { "tokenId": "t4", "text": "gegen" },
+                { "tokenId": "t5", "text": "Rückenschmerzen." },
+                { "tokenId": "t6", "text": "hättest" },
+                { "tokenId": "t7", "text": "von" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "With ich the form is hätte; a remedy is gegen a symptom.",
+                "fr": "Avec ich, la forme est hätte ; un remède est gegen un symptôme.",
+                "de": "Zu ich gehört hätte; ein Mittel ist gegen eine Beschwerde."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "seit-wann",
+              "context": { "roleId": "kunde", "text": "Guten Tag. Meine Augen tun weh." },
+              "roleId": "apothekerin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Seit" },
+                { "tokenId": "t2", "text": "wann" },
+                { "tokenId": "t3", "text": "haben" },
+                { "tokenId": "t4", "text": "Sie" },
+                { "tokenId": "t5", "text": "diese Probleme?" },
+                { "tokenId": "t6", "text": "Vor" },
+                { "tokenId": "t7", "text": "hat" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Seit wann asks about the start; with the polite Sie the verb is haben.",
+                "fr": "Seit wann demande le début ; avec le Sie de politesse, le verbe est haben.",
+                "de": "Seit wann fragt nach dem Beginn; zum höflichen Sie gehört haben."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "brauche-rezept",
+              "context": {
+                "roleId": "apothekerin",
+                "text": "Das hier ist ein starkes Mittel gegen Schmerzen."
+              },
+              "roleId": "kunde",
+              "tokens": [
+                { "tokenId": "t1", "text": "Brauche" },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "ein" },
+                { "tokenId": "t4", "text": "Rezept vom Arzt?" },
+                { "tokenId": "t5", "text": "Braucht" },
+                { "tokenId": "t6", "text": "eine" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With ich the form is brauche; Rezept is neuter, so it takes ein.",
+                "fr": "Avec ich, la forme est brauche ; Rezept est neutre, donc on dit ein.",
+                "de": "Zu ich gehört brauche; Rezept ist neutral, deshalb steht ein."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "vor-nach-essen",
+              "context": {
+                "roleId": "apothekerin",
+                "text": "Nehmen Sie das Mittel zweimal am Tag."
+              },
+              "roleId": "kunde",
+              "tokens": [
+                { "tokenId": "t1", "text": "Soll" },
+                { "tokenId": "t2", "text": "ich es" },
+                { "tokenId": "t3", "text": "vor oder nach" },
+                { "tokenId": "t4", "text": "dem Essen" },
+                { "tokenId": "t5", "text": "nehmen?" },
+                { "tokenId": "t6", "text": "das Essen" },
+                { "tokenId": "t7", "text": "nehme?" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Vor and nach take the dative here: dem Essen. With soll, the infinitive nehmen goes to the end.",
+                "fr": "Vor et nach sont suivis ici du datif : dem Essen. Avec soll, l’infinitif nehmen va à la fin.",
+                "de": "Vor und nach stehen hier mit Dativ: dem Essen. Mit soll steht der Infinitiv nehmen am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "apothekerin",
+                  "before": "Guten Morgen! Kann ich Ihnen helfen?",
+                  "translation": {
+                    "en": "Good morning! Can I help you?",
+                    "fr": "Bonjour ! Puis-je vous aider ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "kunde",
+                  "before": "Ja, bitte.",
+                  "translation": {
+                    "en": "Yes, please. I would like something for stomach ache.",
+                    "fr": "Oui, s’il vous plaît. Je voudrais quelque chose contre le mal de ventre."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "haette-gern",
+                    "accepted": {
+                      "answers": [
+                        "Ich hätte gern etwas gegen",
+                        "Ich hätte gerne etwas gegen",
+                        "Ich möchte etwas gegen",
+                        "Ich möchte gern etwas gegen",
+                        "Ich möchte gerne etwas gegen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks politely for a remedy: Ich hätte gern etwas gegen + symptom.",
+                      "fr": "Il demande poliment un remède : Ich hätte gern etwas gegen + symptôme.",
+                      "de": "Er verlangt höflich ein Mittel: Ich hätte gern etwas gegen + Beschwerde."
+                    }
+                  },
+                  "after": "Bauchschmerzen."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "apothekerin",
+                  "before": "Oh je.",
+                  "translation": {
+                    "en": "Oh dear. How long have you had the pain?",
+                    "fr": "Oh là là. Depuis quand avez-vous ces douleurs ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "seit-wann",
+                    "accepted": {
+                      "answers": [
+                        "Seit wann haben Sie",
+                        "Seit wann haben Sie denn",
+                        "Seit wann haben Sie schon",
+                        "Wie lange haben Sie schon",
+                        "Wie lange haben Sie",
+                        "Wie lange haben Sie denn schon"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks when the pain started: Seit wann haben Sie …?",
+                      "fr": "Elle demande quand les douleurs ont commencé : Seit wann haben Sie …?",
+                      "de": "Sie fragt nach dem Beginn der Schmerzen: Seit wann haben Sie …?"
+                    }
+                  },
+                  "after": "die Schmerzen?"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "kunde",
+                  "before": "Seit gestern Abend.",
+                  "translation": {
+                    "en": "Since yesterday evening. What can you recommend?",
+                    "fr": "Depuis hier soir. Que pouvez-vous me recommander ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "empfehlen",
+                    "accepted": {
+                      "answers": [
+                        "Was können Sie mir empfehlen",
+                        "Was können Sie empfehlen",
+                        "Was könnten Sie mir empfehlen",
+                        "Was könnten Sie empfehlen",
+                        "Was empfehlen Sie mir",
+                        "Was empfehlen Sie",
+                        "Was würden Sie mir empfehlen",
+                        "Was würden Sie empfehlen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks for advice: Was können Sie mir empfehlen?",
+                      "fr": "Il demande conseil : Was können Sie mir empfehlen?",
+                      "de": "Er fragt um Rat: Was können Sie mir empfehlen?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "apothekerin",
+                  "before": "Dieses Mittel hilft sehr gut. Es ist aber stark.",
+                  "translation": {
+                    "en": "This remedy works very well. But it is strong.",
+                    "fr": "Ce remède est très efficace. Mais il est fort."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "kunde",
+                  "before": "Ich habe keinen Arzttermin.",
+                  "translation": {
+                    "en": "I do not have a doctor’s appointment. Do I need a prescription?",
+                    "fr": "Je n’ai pas de rendez-vous chez le médecin. Est-ce que j’ai besoin d’une ordonnance ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "brauche-rezept",
+                    "accepted": {
+                      "answers": [
+                        "Brauche ich ein Rezept",
+                        "Brauche ich dafür ein Rezept",
+                        "Brauche ich dazu ein Rezept",
+                        "Brauche ich denn ein Rezept",
+                        "Benötige ich ein Rezept",
+                        "Benötige ich dafür ein Rezept"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks about the prescription: Brauche ich ein Rezept?",
+                      "fr": "Il pose la question de l’ordonnance : Brauche ich ein Rezept?",
+                      "de": "Er fragt nach dem Rezept: Brauche ich ein Rezept?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "apothekerin",
+                  "before": "Nein, das Mittel bekommen Sie auch ohne Arzt.",
+                  "translation": {
+                    "en": "No, you can also get this remedy without a doctor.",
+                    "fr": "Non, vous pouvez aussi avoir ce remède sans médecin."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "kunde",
+                  "before": "Sehr gut.",
+                  "translation": {
+                    "en": "Very good. How often should I take the remedy each day?",
+                    "fr": "Très bien. Combien de fois dois-je prendre le remède par jour ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "wie-oft",
+                    "accepted": {
+                      "answers": [
+                        "Wie oft soll ich",
+                        "Wie oft sollte ich",
+                        "Wie oft muss ich",
+                        "Wie häufig soll ich",
+                        "Wie häufig sollte ich",
+                        "Wie häufig muss ich"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks for the instructions: Wie oft soll ich … nehmen?",
+                      "fr": "Il demande les consignes : Wie oft soll ich … nehmen?",
+                      "de": "Er fragt nach der Anweisung: Wie oft soll ich … nehmen?"
+                    }
+                  },
+                  "after": "das Mittel am Tag nehmen?"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "apothekerin",
+                  "before": "Zweimal, morgens und abends.",
+                  "translation": {
+                    "en": "Twice, in the morning and in the evening.",
+                    "fr": "Deux fois, le matin et le soir."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "kunde",
+                  "before": "Und soll ich es",
+                  "translation": {
+                    "en": "And should I take it before or after meals?",
+                    "fr": "Et dois-je le prendre avant ou après le repas ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "vor-nach-essen",
+                    "accepted": {
+                      "answers": [
+                        "vor oder nach dem Essen",
+                        "vor dem Essen oder nach dem Essen",
+                        "vor dem Essen oder danach",
+                        "vor oder nach der Mahlzeit",
+                        "vor oder nach den Mahlzeiten"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks about the right moment: vor oder nach dem Essen.",
+                      "fr": "Il demande le bon moment : vor oder nach dem Essen.",
+                      "de": "Er fragt nach dem richtigen Zeitpunkt: vor oder nach dem Essen."
+                    }
+                  },
+                  "after": "nehmen?"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "apothekerin",
+                  "before": "Danach, bitte. Gute Besserung!",
+                  "translation": {
+                    "en": "Afterwards, please. Get well soon!",
+                    "fr": "Après, s’il vous plaît. Bon rétablissement !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "kunde",
+                  "before": "Vielen Dank! Auf Wiedersehen.",
+                  "translation": {
+                    "en": "Thank you very much! Goodbye.",
+                    "fr": "Merci beaucoup ! Au revoir."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

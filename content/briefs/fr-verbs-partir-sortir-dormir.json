@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-verbs-partir-sortir-dormir",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Partir, sortir, dormir au présent",
+  "objective": {
+    "en": "Conjugate partir, sortir and dormir in the present tense, dropping the last consonant of the stem in the singular.",
+    "fr": "Conjuguer partir, sortir et dormir au présent, sans la consonne finale du radical au singulier.",
+    "de": "Partir, sortir und dormir im Präsens konjugieren, im Singular ohne den letzten Konsonanten des Stamms."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:24:32.439Z",
+    "inputHashes": { "outline": "507036b6d83049ba99416a232b369c86354ca61f88ad514cf27fdb480ed9ef58" }
+  },
+  "kind": "grammar",
+  "topic": "verbs_morphology",
+  "scopeBoundaries": {
+    "en": "Covers the present tense of partir, sortir and dormir with all subject pronouns. Leaves out the passé composé, the imperative and other verbs of the same family (servir, sentir, mentir).",
+    "fr": "Couvre le présent de partir, sortir et dormir avec tous les pronoms sujets. Exclut le passé composé, l'impératif et les autres verbes de la même famille (servir, sentir, mentir).",
+    "de": "Behandelt das Präsens von partir, sortir und dormir mit allen Subjektpronomen. Nicht behandelt werden das Passé composé, der Imperativ und andere Verben derselben Gruppe (servir, sentir, mentir)."
+  },
+  "prerequisites": [
+    {
+      "en": "The subject pronouns: je, tu, il, elle, on, nous, vous, ils, elles",
+      "fr": "Les pronoms sujets : je, tu, il, elle, on, nous, vous, ils, elles",
+      "de": "Die Subjektpronomen: je, tu, il, elle, on, nous, vous, ils, elles"
+    },
+    {
+      "en": "The present tense of regular -er verbs",
+      "fr": "Le présent des verbes réguliers en -er",
+      "de": "Das Präsens der regelmäßigen Verben auf -er"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-singular",
+      "summary": {
+        "en": "In the singular the stem loses its last consonant, then takes -s, -s, -t: je pars, tu sors, il dort.",
+        "fr": "Au singulier, le radical perd sa consonne finale, puis prend -s, -s, -t : je pars, tu sors, il dort.",
+        "de": "Im Singular verliert der Stamm den letzten Konsonanten und bekommt -s, -s, -t: je pars, tu sors, il dort."
+      }
+    },
+    {
+      "id": "rule-plural",
+      "summary": {
+        "en": "In the plural the stem keeps its consonant and takes -ons, -ez, -ent: nous partons, vous dormez, ils sortent.",
+        "fr": "Au pluriel, le radical garde sa consonne et prend -ons, -ez, -ent : nous partons, vous dormez, ils sortent.",
+        "de": "Im Plural behält der Stamm seinen Konsonanten und bekommt -ons, -ez, -ent: nous partons, vous dormez, ils sortent."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-singular",
+      "title": {
+        "en": "The singular: je pars, tu sors, il dort",
+        "fr": "Le singulier : je pars, tu sors, il dort",
+        "de": "Der Singular: je pars, tu sors, il dort"
+      },
+      "ruleIds": ["rule-singular"],
+      "explanationPlan": {
+        "en": "Give the meaning of the three verbs. Show how to find the stem (part-, sort-, dorm-), drop its last consonant and add -s, -s, -t. Point out that the three singular forms sound the same.",
+        "fr": "Donner le sens des trois verbes. Montrer comment trouver le radical (part-, sort-, dorm-), enlever sa consonne finale et ajouter -s, -s, -t. Signaler que les trois formes du singulier se prononcent pareil.",
+        "de": "Die Bedeutung der drei Verben nennen. Zeigen, wie man den Stamm findet (part-, sort-, dorm-), den letzten Konsonanten streicht und -s, -s, -t anhängt. Darauf hinweisen, dass die drei Singularformen gleich klingen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Je pars à huit heures.",
+          "translation": { "en": "I leave at eight o'clock.", "de": "Ich gehe um acht Uhr los." }
+        },
+        {
+          "text": "Tu sors ce soir ?",
+          "translation": { "en": "Are you going out tonight?", "de": "Gehst du heute Abend aus?" }
+        },
+        {
+          "text": "Le bébé dort bien.",
+          "translation": { "en": "The baby sleeps well.", "de": "Das Baby schläft gut." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not keep the m of dormir in the singular: je dors, il dort.",
+          "fr": "Ne garde pas le m de dormir au singulier : je dors, il dort.",
+          "de": "Behalte das m von dormir im Singular nicht: je dors, il dort."
+        },
+        {
+          "en": "Je pars and il part sound the same but are spelt differently.",
+          "fr": "Je pars et il part se prononcent pareil, mais s'écrivent différemment.",
+          "de": "Je pars und il part klingen gleich, werden aber verschieden geschrieben."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-sg-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-singular"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-sg-typing",
+          "type": "grammar_pronoun_form_typing",
+          "itemCount": 2,
+          "ruleIds": ["rule-singular"],
+          "estimatedDurationS": 90
+        },
+        {
+          "id": "ex-sg-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-singular"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-plural",
+      "title": {
+        "en": "The plural: nous partons, vous dormez, ils sortent",
+        "fr": "Le pluriel : nous partons, vous dormez, ils sortent",
+        "de": "Der Plural: nous partons, vous dormez, ils sortent"
+      },
+      "ruleIds": ["rule-plural"],
+      "explanationPlan": {
+        "en": "Show that the consonant comes back in the plural, with -ons, -ez, -ent. Contrast il dort and ils dorment by ear. Point out that these verbs do not take -iss- like finir.",
+        "fr": "Montrer que la consonne revient au pluriel, avec -ons, -ez, -ent. Opposer à l'oreille il dort et ils dorment. Signaler que ces verbes ne prennent pas -iss- comme finir.",
+        "de": "Zeigen, dass der Konsonant im Plural zurückkommt, mit -ons, -ez, -ent. Il dort und ils dorment beim Hören vergleichen. Darauf hinweisen, dass diese Verben kein -iss- wie finir haben."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Nous partons en vacances.",
+          "translation": { "en": "We are going on holiday.", "de": "Wir fahren in den Urlaub." }
+        },
+        {
+          "text": "Vous dormez bien ?",
+          "translation": { "en": "Do you sleep well?", "de": "Schlaft ihr gut?" }
+        },
+        {
+          "text": "Ils sortent le samedi.",
+          "translation": { "en": "They go out on Saturdays.", "de": "Sie gehen samstags aus." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The ending -ent is silent, but the consonant before it is heard: ils partent.",
+          "fr": "La terminaison -ent est muette, mais on entend la consonne devant : ils partent.",
+          "de": "Die Endung -ent ist stumm, aber den Konsonanten davor hört man: ils partent."
+        },
+        {
+          "en": "No -iss- in the plural, unlike finir: nous finissons, but nous partons.",
+          "fr": "Pas de -iss- au pluriel, à la différence de finir : nous finissons, mais nous partons.",
+          "de": "Kein -iss- im Plural, anders als bei finir: nous finissons, aber nous partons."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-pl-persons",
+          "type": "grammar_person_matching",
+          "itemCount": 1,
+          "ruleIds": ["rule-singular", "rule-plural"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-pl-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-plural"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-pl-gap",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-plural"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-pl-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-plural"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "partir", "translations": { "en": "to leave", "de": "abfahren, losgehen" } },
+    {
+      "infinitive": "sortir",
+      "translations": { "en": "to go out", "de": "ausgehen, hinausgehen" }
+    },
+    { "infinitive": "dormir", "translations": { "en": "to sleep", "de": "schlafen" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-forms",
+        "type": "grammar_pronoun_form_typing",
+        "itemCount": 2,
+        "ruleIds": ["rule-singular", "rule-plural"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 140
+      },
+      {
+        "pageId": "exam-singular",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-singular"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 95
+      },
+      {
+        "pageId": "exam-plural",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-plural"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 95
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

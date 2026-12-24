@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-building-rules",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire le règlement d’un immeuble",
+  "objective": {
+    "en": "Read the rules displayed in the entrance hall of a block of flats and say what is allowed, forbidden or compulsory.",
+    "fr": "Lire le règlement affiché dans le hall d’un immeuble et dire ce qui est permis, interdit ou obligatoire.",
+    "de": "Die Hausordnung im Eingangsbereich eines Wohnhauses lesen und sagen, was erlaubt, verboten oder Pflicht ist."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:47:33.302Z",
+    "inputHashes": {
+      "outline": "a1ee05d031ac9b6a4e65a53774198324bbb979d40e9ab67c419de1631c26eddd",
+      "brief": "2452d8b0efc3c4d3d1c79aadecb0d43d05a88bb52cc0052d532aeca05703c3ac"
+    }
+  },
+  "kind": "reading",
+  "theme": "house_and_home",
+  "genre": "notice",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Règlement de l’immeuble",
+      "meta": ["Résidence Les Lilas, 12 rue Pasteur", "Affiché dans le hall le 1er septembre"],
+      "paragraphs": [
+        "Chers habitants, pour bien vivre ensemble, merci de respecter ces règles.",
+        "Entrée et escalier : il est interdit de fumer dans les parties communes (le hall, l’escalier et l’ascenseur). La porte d’entrée doit rester fermée, le jour et la nuit.",
+        "Vélos et poussettes : les vélos restent dans la cour. Ne les laissez pas dans le hall. Les poussettes sont autorisées sous l’escalier.",
+        "Bruit : pas de bruit après 22 h, s’il vous plaît. Vous faites une fête ? C’est permis le samedi jusqu’à minuit, mais il est obligatoire de prévenir les voisins.",
+        "Animaux : les chiens et les chats sont acceptés. Dans l’escalier et dans la cour, les chiens doivent être tenus en laisse.",
+        "Une question ? Écrivez à la gardienne, Mme Morel, ou passez la voir le matin."
+      ],
+      "highlights": [
+        { "keywordId": "interdit", "text": "il est interdit de" },
+        { "keywordId": "parties-communes", "text": "les parties communes" },
+        { "keywordId": "la-cour", "text": "la cour" },
+        { "keywordId": "permis", "text": "C’est permis" },
+        { "keywordId": "obligatoire", "text": "il est obligatoire de" },
+        { "keywordId": "prevenir", "text": "prévenir" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Le jardin de la résidence",
+      "meta": ["Résidence du Parc", "Le gardien, M. Petit"],
+      "paragraphs": [
+        "Le jardin est ouvert à tous les habitants de 8 h à 21 h.",
+        "Les enfants peuvent jouer au ballon, mais seulement l’après-midi. Il est interdit de faire un barbecue. Les pique-niques sont permis.",
+        "Après le repas, il est obligatoire de nettoyer la table. Les chiens ne sont pas acceptés dans le jardin."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "interdit",
+                "permis",
+                "obligatoire",
+                "parties-communes",
+                "la-cour",
+                "prevenir"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "interdit",
+                "permis",
+                "obligatoire",
+                "parties-communes",
+                "la-cour",
+                "prevenir"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 115,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 95
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "À quoi sert ce document ?",
+              "options": [
+                { "optionId": "o1", "text": "À inviter les voisins à une fête" },
+                { "optionId": "o2", "text": "À annoncer des travaux dans l’escalier" },
+                { "optionId": "o3", "text": "À donner les règles de vie de l’immeuble" },
+                { "optionId": "o4", "text": "À trouver un locataire pour un appartement" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The title is Règlement de l’immeuble, and the text says merci de respecter ces règles: it tells the residents the rules.",
+                "fr": "Le titre est Règlement de l’immeuble, et le texte dit merci de respecter ces règles : il donne les règles aux habitants.",
+                "de": "Der Titel ist Règlement de l’immeuble, und im Text steht merci de respecter ces règles: Er nennt den Bewohnern die Regeln."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-smoking",
+              "question": "D’après le règlement, où est-il interdit de fumer ?",
+              "options": [
+                { "optionId": "o1", "text": "Dans la rue" },
+                { "optionId": "o2", "text": "Dans l’ascenseur" },
+                { "optionId": "o3", "text": "Sur les balcons" },
+                { "optionId": "o4", "text": "Dans les appartements" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Smoking is forbidden dans les parties communes: the hall, the stairs and the lift (l’ascenseur). The text does not mention the other places.",
+                "fr": "Il est interdit de fumer dans les parties communes : le hall, l’escalier et l’ascenseur. Le texte ne parle pas des autres endroits.",
+                "de": "Rauchen ist dans les parties communes verboten: Eingangsbereich, Treppe und Aufzug (l’ascenseur). Die anderen Orte nennt der Text nicht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-bikes",
+              "question": "Où doit-on laisser son vélo ?",
+              "options": [
+                { "optionId": "o1", "text": "Dans la cour" },
+                { "optionId": "o2", "text": "Dans le hall" },
+                { "optionId": "o3", "text": "Sous l’escalier" },
+                { "optionId": "o4", "text": "Devant l’immeuble" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Les vélos restent dans la cour: in a set of rules, this simple present is an order. The space under the stairs is for pushchairs.",
+                "fr": "Les vélos restent dans la cour : dans un règlement, ce présent donne un ordre. Sous l’escalier, c’est la place des poussettes.",
+                "de": "Les vélos restent dans la cour: In einer Hausordnung ist dieses Präsens eine Anweisung. Unter der Treppe ist Platz für Kinderwagen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-party",
+              "statement": "Avant une fête, on doit parler ou écrire aux voisins pour les informer.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: il est obligatoire de prévenir les voisins means you have to let them know.",
+                "fr": "Vrai : il est obligatoire de prévenir les voisins, donc on doit les informer.",
+                "de": "Richtig: il est obligatoire de prévenir les voisins heißt, man muss ihnen Bescheid sagen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-allowed",
+              "question": "Qu’est-ce qui est permis dans l’immeuble ?",
+              "options": [
+                { "optionId": "o1", "text": "Laisser la porte d’entrée ouverte la nuit" },
+                { "optionId": "o2", "text": "Faire une fête le mardi jusqu’à minuit" },
+                { "optionId": "o3", "text": "Promener son chien sans laisse dans la cour" },
+                { "optionId": "o4", "text": "Avoir un chat dans son appartement" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Les chiens et les chats sont acceptés. But the door stays closed, parties until midnight are on Saturdays, and dogs must be on a lead in the courtyard.",
+                "fr": "Les chiens et les chats sont acceptés. Mais la porte reste fermée, les fêtes jusqu’à minuit sont le samedi, et les chiens sont en laisse dans la cour.",
+                "de": "Les chiens et les chats sont acceptés. Aber die Tür bleibt zu, Feiern bis Mitternacht sind samstags erlaubt, und Hunde müssen im Hof an die Leine."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Prévenir les voisins avant une fête" },
+                { "pieceId": "p5", "text": "Contacter la gardienne pour une question" },
+                { "pieceId": "p1", "text": "Fermer la porte d’entrée" },
+                { "pieceId": "p4", "text": "Tenir son chien en laisse" },
+                { "pieceId": "p2", "text": "Laisser son vélo dans la cour" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "The first word or words of each part help you: Entrée et escalier, Vélos et poussettes, Bruit, Animaux, and finally Une question ?",
+                "fr": "Les premiers mots de chaque partie t’aident : Entrée et escalier, Vélos et poussettes, Bruit, Animaux, et enfin Une question ?",
+                "de": "Die ersten Wörter jedes Abschnitts helfen dir: Entrée et escalier, Vélos et poussettes, Bruit, Animaux und zum Schluss Une question ?"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 143,
+          "timeLimitS": 215,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-hours",
+              "question": "Quand le jardin est-il ouvert ?",
+              "options": [
+                { "optionId": "o1", "text": "Seulement l’après-midi" },
+                { "optionId": "o2", "text": "Le jour et la nuit" },
+                { "optionId": "o3", "text": "De 8 h à 21 h" },
+                { "optionId": "o4", "text": "De 8 h à midi" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Le jardin est ouvert de 8 h à 21 h. Seulement l’après-midi is about ball games.",
+                "fr": "Le jardin est ouvert de 8 h à 21 h. Seulement l’après-midi, c’est pour jouer au ballon.",
+                "de": "Le jardin est ouvert de 8 h à 21 h. Seulement l’après-midi gilt für das Ballspielen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-ball",
+              "question": "À quel moment les enfants peuvent-ils jouer au ballon ?",
+              "options": [
+                { "optionId": "o1", "text": "Le matin" },
+                { "optionId": "o2", "text": "L’après-midi" },
+                { "optionId": "o3", "text": "Le soir" },
+                { "optionId": "o4", "text": "Le matin et l’après-midi" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Mais seulement l’après-midi: in the afternoon and at no other time.",
+                "fr": "Mais seulement l’après-midi : pas le matin et pas le soir.",
+                "de": "Mais seulement l’après-midi: nur am Nachmittag, nicht am Morgen und nicht am Abend."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-forbidden",
+              "question": "Qu’est-ce qui est interdit dans le jardin ?",
+              "options": [
+                { "optionId": "o1", "text": "Faire un barbecue" },
+                { "optionId": "o2", "text": "Faire un pique-nique" },
+                { "optionId": "o3", "text": "Jouer au ballon à 15 h" },
+                { "optionId": "o4", "text": "Venir à 20 h" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Il est interdit de faire un barbecue. Picnics are allowed, children can play in the afternoon, and the garden is open until 21 h.",
+                "fr": "Il est interdit de faire un barbecue. Les pique-niques sont permis, on peut jouer l’après-midi, et le jardin est ouvert jusqu’à 21 h.",
+                "de": "Il est interdit de faire un barbecue. Picknicks sind erlaubt, Kinder dürfen am Nachmittag spielen, und der Garten ist bis 21 Uhr offen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-meal",
+              "question": "Qu’est-ce qu’on doit faire après le repas ?",
+              "options": [
+                { "optionId": "o1", "text": "Prévenir le gardien" },
+                { "optionId": "o2", "text": "Fermer la porte du jardin" },
+                { "optionId": "o3", "text": "Ranger les chaises" },
+                { "optionId": "o4", "text": "Nettoyer la table" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Après le repas, il est obligatoire de nettoyer la table: you have to clean it. The text does not ask for the other things.",
+                "fr": "Après le repas, il est obligatoire de nettoyer la table. Le texte ne demande pas les autres choses.",
+                "de": "Après le repas, il est obligatoire de nettoyer la table: Man muss den Tisch sauber machen. Die anderen Dinge verlangt der Text nicht."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-dog",
+              "statement": "On peut venir dans le jardin avec son chien.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: les chiens ne sont pas acceptés dans le jardin, so dogs are not allowed there.",
+                "fr": "Faux : les chiens ne sont pas acceptés dans le jardin, donc c’est interdit.",
+                "de": "Falsch: les chiens ne sont pas acceptés dans le jardin, Hunde sind dort also verboten."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

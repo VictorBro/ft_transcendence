@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-product-page",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a product page online",
+  "objective": {
+    "en": "Read a product page on a shopping website, find the features, sizes, colours, price, delivery options and star rating, and compare the product with a cheaper model.",
+    "fr": "Lire une page produit sur un site d’achat, trouver les caractéristiques, tailles, couleurs, prix, options de livraison et note, et comparer le produit avec un modèle moins cher.",
+    "de": "Eine Produktseite in einem Onlineshop lesen, Merkmale, Größen, Farben, Preis, Lieferoptionen und Bewertung finden und das Produkt mit einem billigeren Modell vergleichen."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:55:20.967Z",
+    "inputHashes": {
+      "outline": "9f9c413b663edfa1b7ab8257bb6c4d362db41d654d798a55d2431e62872f5570",
+      "brief": "06929c8e3b98cdf387e1796bfad3928bf24ccbd12734d9ae3f2e02ff589c0483"
+    }
+  },
+  "kind": "reading",
+  "theme": "shopping",
+  "genre": "other",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Hillway City Backpack",
+      "meta": ["★ 4.6 out of 5 (212 reviews)", "£45.00"],
+      "paragraphs": [
+        "A light, strong backpack for work, school or a weekend away. It is waterproof, so your things stay dry in the rain.",
+        "Main features:\nA soft pocket for a laptop\nTwo side pockets for water bottles\nA five-year guarantee",
+        "Sizes: medium (20 litres) or large (30 litres)\nColours: black, dark green or red (red in medium only)",
+        "Delivery:\nStandard: £3.50, 3 to 5 days\nNext day: £6.95, order before 8 pm\nFree standard delivery on orders over £50",
+        "Looking for something cheaper?\nThe Hillway Basic costs £28 and has 4.1 stars (96 reviews). It is lighter than the City, but it is smaller (15 litres), it isn’t waterproof and it has no laptop pocket."
+      ],
+      "highlights": [
+        { "keywordId": "feature", "text": "features" },
+        { "keywordId": "waterproof", "text": "waterproof" },
+        { "keywordId": "pocket", "text": "pocket" },
+        { "keywordId": "guarantee", "text": "guarantee" },
+        { "keywordId": "delivery", "text": "Delivery" },
+        { "keywordId": "review", "text": "reviews" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Brightside Desk Lamp",
+      "meta": ["★ 4.3 out of 5 (87 reviews)", "£32.00"],
+      "paragraphs": [
+        "A small metal lamp for your desk. It has three light levels and a USB port to charge your phone.",
+        "Colours: white, black or yellow\nGuarantee: two years",
+        "Delivery: £2.99, or free if you collect it from our shop",
+        "Cheaper model: the Brightside Mini, £18. Same guarantee, but only one light level and no USB port."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["feature", "waterproof", "pocket", "guarantee", "delivery", "review"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["feature", "waterproof", "pocket", "guarantee", "delivery", "review"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 105,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 85
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "What kind of text is this?",
+              "options": [
+                { "optionId": "o1", "text": "An email from a customer to a shop" },
+                { "optionId": "o2", "text": "A page from an online shop" },
+                { "optionId": "o3", "text": "A blog post about a weekend away" },
+                { "optionId": "o4", "text": "A news article about a bag company" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The price, the stars, the sizes and colours and the delivery options show that this is a page from an online shop.",
+                "fr": "Le prix, les étoiles, les tailles, les couleurs et les options de livraison montrent que c’est une page d’une boutique en ligne.",
+                "de": "Preis, Sterne, Größen, Farben und Lieferoptionen zeigen: Das ist eine Seite aus einem Onlineshop."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-colour",
+              "question": "Ben wants the City backpack in large. Which colours can he choose?",
+              "options": [
+                { "optionId": "o1", "text": "Black, dark green or red" },
+                { "optionId": "o2", "text": "Dark green or red" },
+                { "optionId": "o3", "text": "Black or dark green" },
+                { "optionId": "o4", "text": "Only red" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The page says red in medium only, so there is no large red backpack. Black and dark green are left.",
+                "fr": "La page dit red in medium only : il n’y a donc pas de grand sac rouge. Il reste le noir et le vert foncé.",
+                "de": "Auf der Seite steht red in medium only, also gibt es keinen großen roten Rucksack. Es bleiben Schwarz und Dunkelgrün."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-delivery",
+              "question": "You order one City backpack and nothing else. How much is standard delivery?",
+              "options": [
+                { "optionId": "o1", "text": "£3.50" },
+                { "optionId": "o2", "text": "£6.95" },
+                { "optionId": "o3", "text": "£50" },
+                { "optionId": "o4", "text": "Nothing, it’s free" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Standard: £3.50. It is free only on orders over £50, and the backpack costs £45. £6.95 is for next day delivery.",
+                "fr": "Standard: £3.50. La livraison est gratuite seulement au-dessus de 50 £, et le sac coûte 45 £. £6.95 est le prix de la livraison le lendemain.",
+                "de": "Standard: £3.50. Kostenlos ist sie nur bei Bestellungen über 50 £, und der Rucksack kostet 45 £. £6.95 kostet die Lieferung am nächsten Tag."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-rating",
+              "statement": "The Basic has more stars than the City.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the City has 4.6 out of 5 and the Basic has 4.1 stars.",
+                "fr": "Faux : le City a 4,6 sur 5 (4.6 out of 5) et le Basic a 4,1 étoiles (4.1 stars).",
+                "de": "Falsch: Der City hat 4,6 von 5 (4.6 out of 5) und der Basic hat 4,1 Sterne (4.1 stars)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-compare",
+              "question": "The Basic is cheaper. What else is true about it?",
+              "options": [
+                { "optionId": "o1", "text": "It is bigger than the City." },
+                { "optionId": "o2", "text": "It has a pocket for a laptop." },
+                { "optionId": "o3", "text": "It keeps your things dry in the rain." },
+                { "optionId": "o4", "text": "It is lighter than the City." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "It is lighter than the City. But it is smaller, it isn’t waterproof and it has no laptop pocket.",
+                "fr": "It is lighter than the City : il est plus léger. Mais il est plus petit, il n’est pas imperméable et il n’a pas de poche pour ordinateur.",
+                "de": "It is lighter than the City: Er ist leichter. Aber er ist kleiner, nicht wasserdicht und hat kein Laptopfach."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "How much delivery costs" },
+                { "pieceId": "p2", "text": "The pockets and the guarantee" },
+                { "pieceId": "p5", "text": "A cheaper backpack" },
+                { "pieceId": "p1", "text": "Where you can use the backpack" },
+                { "pieceId": "p3", "text": "The sizes and colours" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "First the page says what the backpack is for (work, school or a weekend away), then come Main features, Sizes and Colours, Delivery, and at the end the cheaper model.",
+                "fr": "La page dit d’abord à quoi sert le sac (work, school or a weekend away), puis viennent Main features, Sizes et Colours, Delivery, et à la fin le modèle moins cher.",
+                "de": "Zuerst steht da, wofür der Rucksack ist (work, school or a weekend away), dann kommen Main features, Sizes und Colours, Delivery und am Ende das billigere Modell."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 144,
+          "timeLimitS": 220,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-price",
+              "question": "How much is the Brightside Desk Lamp, without delivery?",
+              "options": [
+                { "optionId": "o1", "text": "£2.99" },
+                { "optionId": "o2", "text": "£18.00" },
+                { "optionId": "o3", "text": "£32.00" },
+                { "optionId": "o4", "text": "£34.99" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The price at the top is £32.00. £18 is the Mini, £2.99 is delivery, and £34.99 is the lamp with delivery.",
+                "fr": "Le prix en haut est £32.00. £18 est le prix de la Mini, £2.99 celui de la livraison, et £34.99 celui de la lampe avec la livraison.",
+                "de": "Der Preis oben ist £32.00. £18 kostet die Mini, £2.99 die Lieferung und £34.99 die Lampe mit Lieferung."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-colour",
+              "question": "Anna wants to buy the Desk Lamp. Which colour can’t she choose?",
+              "options": [
+                { "optionId": "o1", "text": "Green" },
+                { "optionId": "o2", "text": "White" },
+                { "optionId": "o3", "text": "Yellow" },
+                { "optionId": "o4", "text": "Black" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Colours: white, black or yellow. Green is not in the list.",
+                "fr": "Colours: white, black or yellow. Le vert n’est pas dans la liste.",
+                "de": "Colours: white, black or yellow. Grün steht nicht in der Liste."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-delivery",
+              "question": "You don’t want to pay for delivery. What can you do?",
+              "options": [
+                { "optionId": "o1", "text": "Order before 8 pm" },
+                { "optionId": "o2", "text": "Collect the lamp from the shop" },
+                { "optionId": "o3", "text": "Spend more than £50" },
+                { "optionId": "o4", "text": "Wait two more days" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "It is free if you collect it from our shop. The page says nothing about the other three ideas.",
+                "fr": "C’est gratuit if you collect it from our shop, si tu vas la chercher au magasin. La page ne parle pas des trois autres idées.",
+                "de": "Es ist kostenlos, if you collect it from our shop, also wenn du sie im Laden abholst. Von den anderen drei Ideen steht nichts auf der Seite."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-rating",
+              "statement": "The Desk Lamp has more than four stars.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: it has 4.3 out of 5. The number 87 is the number of reviews.",
+                "fr": "Vrai : elle a 4,3 sur 5 (4.3 out of 5). Le nombre 87 est le nombre d’avis.",
+                "de": "Richtig: Sie hat 4,3 von 5 (4.3 out of 5). Die Zahl 87 ist die Anzahl der Bewertungen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-compare",
+              "question": "What is the same for the Desk Lamp and the Mini?",
+              "options": [
+                { "optionId": "o1", "text": "The price" },
+                { "optionId": "o2", "text": "The number of light levels" },
+                { "optionId": "o3", "text": "The USB port" },
+                { "optionId": "o4", "text": "The guarantee" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Same guarantee: two years for both lamps. The Mini is cheaper, has only one light level and has no USB port.",
+                "fr": "Same guarantee : deux ans pour les deux lampes. La Mini est moins chère, a un seul niveau de lumière et n’a pas de port USB.",
+                "de": "Same guarantee: zwei Jahre für beide Lampen. Die Mini ist billiger, hat nur eine Helligkeitsstufe und keinen USB-Anschluss."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

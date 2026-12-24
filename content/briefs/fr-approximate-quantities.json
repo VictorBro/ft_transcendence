@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-approximate-quantities",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Une dizaine, la moitié, la plupart",
+  "objective": {
+    "en": "Give an approximate quantity or a fraction: about ten, about a hundred, half, a third, a quarter, most people.",
+    "fr": "Donner une quantité approximative ou une fraction : une dizaine, une centaine, la moitié, un tiers, un quart, la plupart des gens.",
+    "de": "Eine ungefähre Menge oder einen Bruchteil angeben: etwa zehn, etwa hundert, die Hälfte, ein Drittel, ein Viertel, die meisten Leute."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:01:18.021Z",
+    "inputHashes": { "outline": "51cde8146dde847274392072d5742fa6d671d22dc34430bd429a3bbefcbb96c7" }
+  },
+  "kind": "grammar",
+  "topic": "comparison_and_quantity",
+  "scopeBoundaries": {
+    "en": "Covers nouns in -aine, la moitié, un tiers, un quart and la plupart. Leaves out un millier, demi, deux tiers, trois quarts and percentages.",
+    "fr": "Couvre les noms en -aine, la moitié, un tiers, un quart et la plupart. Exclut un millier, demi, deux tiers, trois quarts et les pourcentages.",
+    "de": "Behandelt die Nomen auf -aine, la moitié, un tiers, un quart und la plupart. Nicht behandelt: un millier, demi, deux tiers, trois quarts und Prozentangaben."
+  },
+  "prerequisites": [
+    { "en": "Numbers up to 100", "fr": "Les nombres jusqu'à 100", "de": "Die Zahlen bis 100" },
+    {
+      "en": "Contracted articles: de + le = du, de + les = des",
+      "fr": "Les articles contractés : de + le = du, de + les = des",
+      "de": "Die verschmolzenen Artikel: de + le = du, de + les = des"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-aine",
+      "summary": {
+        "en": "Number + -aine gives an approximate quantity, a feminine noun: une dizaine, une vingtaine, une centaine.",
+        "fr": "Nombre + -aine donne une quantité approximative, un nom féminin : une dizaine, une vingtaine, une centaine.",
+        "de": "Zahl + -aine ergibt eine ungefähre Menge, ein feminines Nomen: une dizaine, une vingtaine, une centaine."
+      }
+    },
+    {
+      "id": "rule-aine-de",
+      "summary": {
+        "en": "To give an approximate number of things, put de or d' before the noun, with no article: une dizaine de pommes, une dizaine d'amis.",
+        "fr": "Pour donner un nombre approximatif, on met de ou d' devant le nom, sans article : une dizaine de pommes, une dizaine d'amis.",
+        "de": "Bei einer ungefähren Anzahl steht de oder d' vor dem Nomen, ohne Artikel: une dizaine de pommes, une dizaine d'amis."
+      }
+    },
+    {
+      "id": "rule-fraction",
+      "summary": {
+        "en": "Fractions: la moitié (1/2), un tiers (1/3), un quart (1/4).",
+        "fr": "Les fractions : la moitié (1/2), un tiers (1/3), un quart (1/4).",
+        "de": "Bruchteile: la moitié (1/2), un tiers (1/3), un quart (1/4)."
+      }
+    },
+    {
+      "id": "rule-fraction-de",
+      "summary": {
+        "en": "For a part of something specific, use de + article or possessive: la moitié du gâteau, un quart des élèves, un tiers de son salaire.",
+        "fr": "Pour une partie d'une chose précise, on met de + article ou possessif : la moitié du gâteau, un quart des élèves, un tiers de son salaire.",
+        "de": "Für einen Teil von etwas Bestimmtem steht de + Artikel oder Possessivbegleiter: la moitié du gâteau, un quart des élèves, un tiers de son salaire."
+      }
+    },
+    {
+      "id": "rule-plupart",
+      "summary": {
+        "en": "La plupart des + plural noun + plural verb: la plupart des gens aiment. Fixed phrase: la plupart du temps.",
+        "fr": "La plupart des + nom pluriel + verbe au pluriel : la plupart des gens aiment. Expression figée : la plupart du temps.",
+        "de": "La plupart des + Nomen im Plural + Verb im Plural: la plupart des gens aiment. Feste Wendung: la plupart du temps."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-aine",
+      "title": {
+        "en": "About ten, about a hundred",
+        "fr": "Une dizaine, une centaine",
+        "de": "Etwa zehn, etwa hundert"
+      },
+      "ruleIds": ["rule-aine", "rule-aine-de"],
+      "explanationPlan": {
+        "en": "Show how -aine turns a number into an approximate quantity, note the spelling of dizaine, then the link with de or d' and no article.",
+        "fr": "Montrer comment -aine transforme un nombre en quantité approximative, signaler l'orthographe de dizaine, puis le lien avec de ou d' sans article.",
+        "de": "Zeigen, wie -aine aus einer Zahl eine ungefähre Menge macht, auf die Schreibung von dizaine hinweisen, dann die Verbindung mit de oder d' ohne Artikel."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "J'ai invité une dizaine d'amis.",
+          "translation": {
+            "en": "I invited about ten friends.",
+            "de": "Ich habe etwa zehn Freunde eingeladen."
+          }
+        },
+        {
+          "text": "Il y a une vingtaine de personnes dans la salle.",
+          "translation": {
+            "en": "There are about twenty people in the room.",
+            "de": "Im Saal sind etwa zwanzig Personen."
+          }
+        },
+        {
+          "text": "Le village a une centaine d'habitants.",
+          "translation": {
+            "en": "The village has about a hundred inhabitants.",
+            "de": "Das Dorf hat etwa hundert Einwohner."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Dix has an x, but dizaine has a z.",
+          "fr": "Dix s'écrit avec un x, mais dizaine avec un z.",
+          "de": "Dix schreibt man mit x, aber dizaine mit z."
+        },
+        {
+          "en": "Say une vingtaine de chats, not une vingtaine des chats, for about twenty cats.",
+          "fr": "Pour environ vingt chats, on dit une vingtaine de chats, pas une vingtaine des chats.",
+          "de": "Für etwa zwanzig Katzen sagt man une vingtaine de chats, nicht une vingtaine des chats."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-aine-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-aine", "rule-aine-de"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-aine-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-aine", "rule-aine-de"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-aine-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-aine", "rule-aine-de"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-fractions",
+      "title": {
+        "en": "Half, a third, a quarter",
+        "fr": "La moitié, un tiers, un quart",
+        "de": "Die Hälfte, ein Drittel, ein Viertel"
+      },
+      "ruleIds": ["rule-fraction", "rule-fraction-de"],
+      "explanationPlan": {
+        "en": "Present the three fractions, then de + article or possessive before the noun, with the contractions du and des.",
+        "fr": "Présenter les trois fractions, puis de + article ou possessif devant le nom, avec les contractions du et des.",
+        "de": "Die drei Bruchteile vorstellen, dann de + Artikel oder Possessivbegleiter vor dem Nomen, mit den Verschmelzungen du und des."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "J'ai mangé la moitié du gâteau.",
+          "translation": {
+            "en": "I ate half of the cake.",
+            "de": "Ich habe die Hälfte des Kuchens gegessen."
+          }
+        },
+        {
+          "text": "Un tiers de la classe apprend l'allemand.",
+          "translation": {
+            "en": "A third of the class is learning German.",
+            "de": "Ein Drittel der Klasse lernt Deutsch."
+          }
+        },
+        {
+          "text": "Un quart des élèves viennent à pied.",
+          "translation": {
+            "en": "A quarter of the pupils come on foot.",
+            "de": "Ein Viertel der Schüler kommt zu Fuß."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Un tiers ends in -s, even in the singular.",
+          "fr": "Un tiers prend un -s, même au singulier.",
+          "de": "Un tiers endet auf -s, auch im Singular."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-fraction-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-fraction", "rule-fraction-de"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-fraction-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-fraction", "rule-fraction-de"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-plupart",
+      "title": { "en": "Most people", "fr": "La plupart des gens", "de": "Die meisten Leute" },
+      "ruleIds": ["rule-plupart"],
+      "explanationPlan": {
+        "en": "Teach la plupart des + plural noun with a plural verb, la plupart de + possessive, and the fixed phrase la plupart du temps.",
+        "fr": "Enseigner la plupart des + nom pluriel avec un verbe au pluriel, la plupart de + possessif et l'expression la plupart du temps.",
+        "de": "La plupart des + Nomen im Plural mit Verb im Plural vermitteln, la plupart de + Possessivbegleiter und die feste Wendung la plupart du temps."
+      },
+      "explanationDurationS": 90,
+      "examples": [
+        {
+          "text": "La plupart des gens aiment le chocolat.",
+          "translation": {
+            "en": "Most people like chocolate.",
+            "de": "Die meisten Leute mögen Schokolade."
+          }
+        },
+        {
+          "text": "La plupart de mes amis habitent en ville.",
+          "translation": {
+            "en": "Most of my friends live in town.",
+            "de": "Die meisten meiner Freunde wohnen in der Stadt."
+          }
+        },
+        {
+          "text": "La plupart du temps, je mange à la maison.",
+          "translation": {
+            "en": "Most of the time, I eat at home.",
+            "de": "Meistens esse ich zu Hause."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "La plupart looks singular, but after la plupart des gens the verb is plural.",
+          "fr": "La plupart semble singulier, mais après la plupart des gens, le verbe est au pluriel.",
+          "de": "La plupart sieht nach Singular aus, aber nach la plupart des gens steht das Verb im Plural."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-plupart-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-plupart"],
+          "estimatedDurationS": 30
+        },
+        {
+          "id": "ex-plupart-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-plupart"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-plupart-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-plupart"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    {
+      "infinitive": "dépenser",
+      "translations": { "en": "to spend (money)", "de": "ausgeben (Geld)" }
+    },
+    { "infinitive": "participer", "translations": { "en": "to take part", "de": "teilnehmen" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-aine",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-aine", "rule-aine-de"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-fractions",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-fraction", "rule-fraction-de"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-plupart",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-plupart"],
+        "estimatedDurationS": 45,
+        "timeLimitS": 70
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-aine", "rule-aine-de", "rule-plupart"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 115
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

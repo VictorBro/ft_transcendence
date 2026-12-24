@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 2,
+  "id": "en-ordering-a-meal-in-a-restaurant",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Ordering a meal in a restaurant",
+  "objective": {
+    "en": "Order a meal in a restaurant, ask about a dish, say what you can’t eat and ask for the bill.",
+    "fr": "Commander un repas au restaurant, poser des questions sur un plat, dire ce que tu ne peux pas manger et demander l’addition.",
+    "de": "Im Restaurant ein Essen bestellen, nach einem Gericht fragen, sagen, was du nicht essen kannst, und um die Rechnung bitten."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:03:19.424Z",
+    "inputHashes": { "outline": "e37af8c8acc71cfaabb2c8ff674b9a21c5cdf160b309ff077e01f2f7e695ada3" }
+  },
+  "kind": "functions",
+  "theme": "food_and_drink",
+  "situation": {
+    "en": "A customer is having dinner with a friend in a restaurant; the waiter takes her order.",
+    "fr": "Une cliente dîne au restaurant avec une amie ; le serveur prend sa commande.",
+    "de": "Eine Frau isst mit einer Freundin im Restaurant zu Abend; der Kellner nimmt ihre Bestellung auf."
+  },
+  "coverageNotes": {
+    "en": "Ordering (I’ll have), asking about a dish (What’s in, Does it come with), saying what you can’t eat (I can’t eat, I’m allergic to), asking for the bill (Could we have), and the waiter’s question (Are you ready to order?).",
+    "fr": "Commander (I’ll have), poser des questions sur un plat (What’s in, Does it come with), dire ce qu’on ne peut pas manger (I can’t eat, I’m allergic to), demander l’addition (Could we have), et la question du serveur (Are you ready to order?).",
+    "de": "Bestellen (I’ll have), nach einem Gericht fragen (What’s in, Does it come with), sagen, was man nicht essen kann (I can’t eat, I’m allergic to), um die Rechnung bitten (Could we have) und die Frage des Kellners (Are you ready to order?)."
+  },
+  "prerequisites": [
+    {
+      "en": "Common food words, such as meat, fish and vegetables.",
+      "fr": "Les mots courants de la nourriture, comme la viande, le poisson et les légumes.",
+      "de": "Häufige Wörter für Lebensmittel wie Fleisch, Fisch und Gemüse."
+    }
+  ],
+  "roles": [
+    {
+      "id": "waiter",
+      "label": "the waiter",
+      "translation": { "fr": "le serveur", "de": "der Kellner" }
+    },
+    {
+      "id": "customer",
+      "label": "the customer",
+      "translation": { "fr": "la cliente", "de": "der Gast" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ready-to-order",
+      "text": "Are you ready to order?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Vous avez choisi ?", "Vous êtes prêts à commander ?"],
+        "de": ["Haben Sie schon gewählt?", "Möchten Sie bestellen?"]
+      },
+      "explanation": {
+        "en": "The waiter’s polite question before taking your order.",
+        "fr": "La question polie du serveur avant de prendre ta commande.",
+        "de": "Die höfliche Frage des Kellners, bevor er deine Bestellung aufnimmt."
+      },
+      "example": {
+        "text": "Are you ready to order, or do you need a minute?",
+        "translation": {
+          "fr": "Vous avez choisi, ou il vous faut une minute ?",
+          "de": "Haben Sie schon gewählt, oder brauchen Sie noch eine Minute?"
+        }
+      }
+    },
+    {
+      "id": "whats-in",
+      "text": "What’s in",
+      "openEnd": true,
+      "translations": { "fr": ["Qu’est-ce qu’il y a dans"], "de": ["Was ist in"] },
+      "explanation": {
+        "en": "Asks about the ingredients: What’s in + the dish.",
+        "fr": "Pour demander les ingrédients : What’s in + le plat.",
+        "de": "Fragt nach den Zutaten: What’s in + das Gericht."
+      },
+      "example": {
+        "text": "What’s in the pie?",
+        "translation": {
+          "fr": "Qu’est-ce qu’il y a dans la tourte ?",
+          "de": "Was ist in der Pastete?"
+        }
+      }
+    },
+    {
+      "id": "does-it-come-with",
+      "text": "Does it come with",
+      "openEnd": true,
+      "translations": { "fr": ["Est-ce que c’est servi avec"], "de": ["Wird das mit … serviert?"] },
+      "explanation": {
+        "en": "Asks what is served with a dish: Does it come with + food.",
+        "fr": "Pour demander ce qui accompagne un plat : Does it come with + un aliment.",
+        "de": "Fragt, was es zu einem Gericht dazu gibt: Does it come with + Essen."
+      },
+      "example": {
+        "text": "Does it come with chips?",
+        "translation": {
+          "fr": "Est-ce que c’est servi avec des frites ?",
+          "de": "Wird das mit Pommes serviert?"
+        }
+      }
+    },
+    {
+      "id": "ill-have",
+      "text": "I’ll have",
+      "openEnd": true,
+      "translations": { "fr": ["Je vais prendre", "Je prends"], "de": ["Ich nehme"] },
+      "explanation": {
+        "en": "A natural way to order: I’ll have + the dish. Add please to be polite.",
+        "fr": "Une façon naturelle de commander : I’ll have + le plat. Ajoute please pour être poli.",
+        "de": "Eine natürliche Art zu bestellen: I’ll have + das Gericht. Mit please ist es höflich."
+      },
+      "example": {
+        "text": "I’ll have the soup to start.",
+        "translation": {
+          "fr": "Je vais prendre la soupe en entrée.",
+          "de": "Ich nehme die Suppe als Vorspeise."
+        }
+      }
+    },
+    {
+      "id": "i-cant-eat",
+      "text": "I can’t eat",
+      "openEnd": true,
+      "translations": { "fr": ["Je ne peux pas manger de"], "de": ["Ich kann … nicht essen"] },
+      "explanation": {
+        "en": "Says which food is not possible for you, for any reason.",
+        "fr": "Pour dire quel aliment tu ne peux pas manger, quelle que soit la raison.",
+        "de": "Sagt, welches Essen für dich nicht geht, egal aus welchem Grund."
+      },
+      "example": {
+        "text": "I can’t eat cheese.",
+        "translation": {
+          "fr": "Je ne peux pas manger de fromage.",
+          "de": "Ich kann keinen Käse essen."
+        }
+      }
+    },
+    {
+      "id": "im-allergic-to",
+      "text": "I’m allergic to",
+      "openEnd": true,
+      "translations": { "fr": ["Je suis allergique à"], "de": ["Ich bin allergisch gegen"] },
+      "explanation": {
+        "en": "Tells the waiter about an allergy: allergic is followed by to.",
+        "fr": "Pour signaler une allergie au serveur : allergic est suivi de to.",
+        "de": "Informiert den Kellner über eine Allergie: Nach allergic steht to."
+      },
+      "example": {
+        "text": "I’m allergic to nuts.",
+        "translation": {
+          "fr": "Je suis allergique aux fruits à coque.",
+          "de": "Ich bin allergisch gegen Nüsse."
+        }
+      }
+    },
+    {
+      "id": "could-we-have",
+      "text": "Could we have",
+      "openEnd": true,
+      "translations": { "fr": ["Est-ce qu’on pourrait avoir"], "de": ["Könnten wir … haben?"] },
+      "explanation": {
+        "en": "A polite request for your table, for example for the bill. Add please at the end.",
+        "fr": "Une demande polie pour ta table, par exemple pour l’addition. Ajoute please à la fin.",
+        "de": "Eine höfliche Bitte für deinen Tisch, zum Beispiel um die Rechnung. Am Ende steht please."
+      },
+      "example": {
+        "text": "Could we have the bill, please?",
+        "translation": {
+          "fr": "Est-ce qu’on pourrait avoir l’addition, s’il vous plaît ?",
+          "de": "Könnten wir bitte die Rechnung haben?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "starter",
+      "term": "starter",
+      "teachingForm": "starter",
+      "translations": { "fr": ["entrée"], "de": ["Vorspeise"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The small dish you eat first.",
+        "fr": "Le petit plat que tu manges en premier.",
+        "de": "Das kleine Gericht, das du zuerst isst."
+      },
+      "example": {
+        "text": "I’d like a salad as a starter.",
+        "translation": {
+          "fr": "Je voudrais une salade en entrée.",
+          "de": "Ich hätte gern einen Salat als Vorspeise."
+        }
+      }
+    },
+    {
+      "id": "main-course",
+      "term": "main course",
+      "teachingForm": "main course",
+      "translations": { "fr": ["plat principal"], "de": ["Hauptgericht", "Hauptgang"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The biggest part of the meal, after the starter.",
+        "fr": "La partie la plus importante du repas, après l’entrée.",
+        "de": "Der größte Teil des Essens, nach der Vorspeise."
+      },
+      "example": {
+        "text": "My main course is chicken with rice.",
+        "translation": {
+          "fr": "Mon plat principal, c’est du poulet avec du riz.",
+          "de": "Mein Hauptgericht ist Hähnchen mit Reis."
+        }
+      }
+    },
+    {
+      "id": "side-dish",
+      "term": "side dish",
+      "teachingForm": "side dish",
+      "translations": { "fr": ["accompagnement"], "de": ["Beilage"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A small dish you eat with the main course, such as chips or salad.",
+        "fr": "Un petit plat que tu manges avec le plat principal, comme des frites ou une salade.",
+        "de": "Ein kleines Gericht zum Hauptgericht, zum Beispiel Pommes oder Salat."
+      },
+      "example": {
+        "text": "Rice is a good side dish with fish.",
+        "translation": {
+          "fr": "Le riz est un bon accompagnement pour le poisson.",
+          "de": "Reis ist eine gute Beilage zu Fisch."
+        }
+      }
+    },
+    {
+      "id": "nuts",
+      "term": "nuts",
+      "teachingForm": "nuts",
+      "translations": { "fr": ["fruits à coque", "noix"], "de": ["Nüsse"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Almonds and hazelnuts are nuts. One of them is a nut.",
+        "fr": "Les amandes et les noisettes sont des nuts. Au singulier : a nut.",
+        "de": "Mandeln und Haselnüsse sind nuts. Im Singular: a nut."
+      },
+      "example": {
+        "text": "Is there a cake without nuts?",
+        "translation": {
+          "fr": "Est-ce qu’il y a un gâteau sans fruits à coque ?",
+          "de": "Gibt es einen Kuchen ohne Nüsse?"
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

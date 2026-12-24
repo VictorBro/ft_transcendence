@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 2,
+  "id": "de-filling-in-a-form",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein Formular ausfüllen",
+  "objective": {
+    "en": "Fill in a registration form for a German course: name, address, date of birth and marital status, then sign it.",
+    "fr": "Remplir un formulaire d’inscription à un cours d’allemand : nom, adresse, date de naissance et situation de famille, puis signer.",
+    "de": "Ein Anmeldeformular für einen Deutschkurs ausfüllen: Name, Adresse, Geburtsdatum und Familienstand eintragen und unterschreiben."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:35:30.632Z",
+    "inputHashes": { "outline": "31f4e42421723d1e7c5fee176fcad6af3b23bdbd817cf4271cd9dc83a87f1c5e" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "A man registers for a German course at a language school; a member of staff helps him with the form.",
+    "fr": "Un homme s’inscrit à un cours d’allemand dans une école de langues ; une employée l’aide à remplir le formulaire.",
+    "de": "Ein Mann meldet sich in einer Sprachschule für einen Deutschkurs an; eine Mitarbeiterin hilft ihm mit dem Formular."
+  },
+  "coverageNotes": {
+    "en": "The six words are the fields of the form: surname, first name, street, postcode, place of residence, date of birth. The expressions cover filling in the form, asking what to write, giving the date of birth (also as 03.05.1990), ticking single or married, and signing.",
+    "fr": "Les six mots sont les champs du formulaire : nom de famille, prénom, rue, code postal, lieu de résidence, date de naissance. Les expressions servent à remplir le formulaire, demander quoi écrire, donner sa date de naissance (aussi sous la forme 03.05.1990), cocher célibataire ou marié et signer.",
+    "de": "Die sechs Wörter sind die Felder des Formulars: Familienname, Vorname, Straße, Postleitzahl, Wohnort, Geburtsdatum. Mit den Ausdrücken füllt man das Formular aus, fragt, was man schreibt, nennt das Geburtsdatum (auch als 03.05.1990), kreuzt ledig oder verheiratet an und unterschreibt."
+  },
+  "prerequisites": [
+    {
+      "en": "Ordinal numbers and dates",
+      "fr": "Les nombres ordinaux et la date",
+      "de": "Ordnungszahlen und Datum"
+    },
+    { "en": "The imperative with Sie", "fr": "L’impératif avec Sie", "de": "Der Imperativ mit Sie" }
+  ],
+  "roles": [
+    {
+      "id": "mitarbeiterin",
+      "label": "die Mitarbeiterin",
+      "translation": { "en": "the member of staff", "fr": "l’employée" }
+    },
+    {
+      "id": "teilnehmer",
+      "label": "der Teilnehmer",
+      "translation": { "en": "the course participant", "fr": "le participant" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "formular-ausfuellen",
+      "text": "Füllen Sie bitte das Formular aus.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Please fill in the form."],
+        "fr": ["Remplissez le formulaire, s’il vous plaît."]
+      },
+      "explanation": {
+        "en": "A polite request with Sie. The verb is ausfüllen: aus goes to the end.",
+        "fr": "Une demande polie avec Sie. Le verbe est ausfüllen : aus va à la fin.",
+        "de": "Eine höfliche Bitte mit Sie. Das Verb ist ausfüllen: aus steht am Ende."
+      },
+      "example": {
+        "text": "Füllen Sie bitte das Formular aus und warten Sie hier.",
+        "translation": {
+          "en": "Please fill in the form and wait here.",
+          "fr": "Remplissez le formulaire, s’il vous plaît, et attendez ici."
+        }
+      }
+    },
+    {
+      "id": "was-schreibe-ich",
+      "text": "Was schreibe ich hier?",
+      "openEnd": false,
+      "translations": { "en": ["What do I write here?"], "fr": ["Qu’est-ce que j’écris ici ?"] },
+      "explanation": {
+        "en": "Ask this when you do not understand a field of the form.",
+        "fr": "Pose cette question quand tu ne comprends pas un champ du formulaire.",
+        "de": "Das fragst du, wenn du ein Feld im Formular nicht verstehst."
+      },
+      "example": {
+        "text": "Entschuldigung, was schreibe ich hier?",
+        "translation": {
+          "en": "Excuse me, what do I write here?",
+          "fr": "Excusez-moi, qu’est-ce que j’écris ici ?"
+        }
+      }
+    },
+    {
+      "id": "geburtsdatum-ist",
+      "text": "Mein Geburtsdatum ist",
+      "openEnd": true,
+      "translations": { "en": ["My date of birth is"], "fr": ["Ma date de naissance est"] },
+      "explanation": {
+        "en": "Say the date with der: der 3. Mai 1990 (der dritte Mai). On the form you write 03.05.1990: day, month, year.",
+        "fr": "Dis la date avec der : der 3. Mai 1990 (der dritte Mai). Sur le formulaire, tu écris 03.05.1990 : jour, mois, année.",
+        "de": "Sag das Datum mit der: der 3. Mai 1990 (der dritte Mai). Im Formular schreibst du 03.05.1990: Tag, Monat, Jahr."
+      },
+      "example": {
+        "text": "Mein Geburtsdatum ist der 20. März 1995.",
+        "translation": {
+          "en": "My date of birth is 20 March 1995.",
+          "fr": "Ma date de naissance est le 20 mars 1995."
+        }
+      }
+    },
+    {
+      "id": "ledig-verheiratet",
+      "text": "Sind Sie ledig oder verheiratet?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Are you single or married?"],
+        "fr": ["Êtes-vous célibataire ou marié ?"]
+      },
+      "explanation": {
+        "en": "A formal question (Sie) about your marital status. Ledig means not married.",
+        "fr": "Une question formelle (Sie) sur ta situation de famille. Ledig veut dire célibataire.",
+        "de": "Eine formelle Frage (Sie) nach dem Familienstand. Ledig heißt: nicht verheiratet."
+      },
+      "example": {
+        "text": "Herr Sahin, sind Sie ledig oder verheiratet?",
+        "translation": {
+          "en": "Mr Sahin, are you single or married?",
+          "fr": "Monsieur Sahin, êtes-vous célibataire ou marié ?"
+        }
+      }
+    },
+    {
+      "id": "was-kreuze-ich-an",
+      "text": "Was kreuze ich an?",
+      "openEnd": false,
+      "translations": { "en": ["What do I tick?"], "fr": ["Qu’est-ce que je coche ?"] },
+      "explanation": {
+        "en": "Ask this when the form has boxes to tick. The verb is ankreuzen: an goes to the end.",
+        "fr": "Pose cette question quand il y a des cases à cocher. Le verbe est ankreuzen : an va à la fin.",
+        "de": "Das fragst du, wenn es im Formular Kästchen gibt. Das Verb ist ankreuzen: an steht am Ende."
+      },
+      "example": {
+        "text": "Ich bin verheiratet. Was kreuze ich an?",
+        "translation": {
+          "en": "I am married. What do I tick?",
+          "fr": "Je suis marié. Qu’est-ce que je coche ?"
+        }
+      }
+    },
+    {
+      "id": "unterschreiben-hier",
+      "text": "Unterschreiben Sie bitte hier.",
+      "openEnd": false,
+      "translations": { "en": ["Please sign here."], "fr": ["Signez ici, s’il vous plaît."] },
+      "explanation": {
+        "en": "A polite request with Sie: write your signature here. Unterschreiben stays in one piece.",
+        "fr": "Une demande polie avec Sie : mets ta signature ici. Unterschreiben reste en un seul mot.",
+        "de": "Eine höfliche Bitte mit Sie: Schreib hier deine Unterschrift. Unterschreiben bleibt zusammen."
+      },
+      "example": {
+        "text": "Unterschreiben Sie bitte hier unten.",
+        "translation": {
+          "en": "Please sign down here.",
+          "fr": "Signez ici, en bas, s’il vous plaît."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "familienname",
+      "term": "Familienname",
+      "teachingForm": "der Familienname",
+      "translations": { "en": ["surname", "family name", "last name"], "fr": ["nom de famille"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Familienname. Der Nachname means the same.",
+        "fr": "Nom masculin : der Familienname. Der Nachname veut dire la même chose.",
+        "de": "Maskulines Nomen: der Familienname. Der Nachname bedeutet das Gleiche."
+      },
+      "example": {
+        "text": "Mein Familienname ist Costa.",
+        "translation": { "en": "My surname is Costa.", "fr": "Mon nom de famille est Costa." }
+      }
+    },
+    {
+      "id": "vorname",
+      "term": "Vorname",
+      "teachingForm": "der Vorname",
+      "translations": { "en": ["first name"], "fr": ["prénom"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Vorname, like der Name.",
+        "fr": "Nom masculin : der Vorname, comme der Name.",
+        "de": "Maskulines Nomen: der Vorname, wie der Name."
+      },
+      "example": {
+        "text": "Mein Vorname ist Pablo.",
+        "translation": { "en": "My first name is Pablo.", "fr": "Mon prénom est Pablo." }
+      }
+    },
+    {
+      "id": "strasse",
+      "term": "Straße",
+      "teachingForm": "die Straße",
+      "translations": { "en": ["street"], "fr": ["rue"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Straße. In this field you also write the house number.",
+        "fr": "Nom féminin : die Straße. Dans ce champ, tu écris aussi le numéro de la maison.",
+        "de": "Feminines Nomen: die Straße. In dieses Feld schreibst du auch die Hausnummer."
+      },
+      "example": {
+        "text": "Die Straße heißt Gartenstraße.",
+        "translation": {
+          "en": "The street is called Gartenstraße.",
+          "fr": "La rue s’appelle Gartenstraße."
+        }
+      }
+    },
+    {
+      "id": "postleitzahl",
+      "term": "Postleitzahl",
+      "teachingForm": "die Postleitzahl",
+      "translations": { "en": ["postcode"], "fr": ["code postal"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Postleitzahl, like die Zahl. The short form is PLZ.",
+        "fr": "Nom féminin : die Postleitzahl, comme die Zahl. L’abréviation est PLZ.",
+        "de": "Feminines Nomen: die Postleitzahl, wie die Zahl. Die Abkürzung ist PLZ."
+      },
+      "example": {
+        "text": "Die Postleitzahl ist 50667.",
+        "translation": { "en": "The postcode is 50667.", "fr": "Le code postal est 50667." }
+      }
+    },
+    {
+      "id": "wohnort",
+      "term": "Wohnort",
+      "teachingForm": "der Wohnort",
+      "translations": { "en": ["place of residence"], "fr": ["lieu de résidence"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Wohnort, the town where you live.",
+        "fr": "Nom masculin : der Wohnort, la ville où tu habites.",
+        "de": "Maskulines Nomen: der Wohnort, die Stadt oder das Dorf, wo du wohnst."
+      },
+      "example": {
+        "text": "Mein Wohnort ist Köln.",
+        "translation": {
+          "en": "My place of residence is Cologne.",
+          "fr": "Mon lieu de résidence est Cologne."
+        }
+      }
+    },
+    {
+      "id": "geburtsdatum",
+      "term": "Geburtsdatum",
+      "teachingForm": "das Geburtsdatum",
+      "translations": { "en": ["date of birth"], "fr": ["date de naissance"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Geburtsdatum, like das Datum. It is the full date with the year.",
+        "fr": "Nom neutre : das Geburtsdatum, comme das Datum. C’est la date complète avec l’année.",
+        "de": "Neutrales Nomen: das Geburtsdatum, wie das Datum. Es ist das ganze Datum mit dem Jahr."
+      },
+      "example": {
+        "text": "Hier steht das Geburtsdatum: 03.05.1990.",
+        "translation": {
+          "en": "The date of birth is here: 03.05.1990.",
+          "fr": "La date de naissance est ici : 03.05.1990."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

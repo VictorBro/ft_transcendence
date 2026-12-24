@@ -1,0 +1,1562 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reporting-a-problem-in-a-hotel",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reporting a problem in a hotel",
+  "objective": {
+    "en": "Tell hotel reception about a problem with your room, say what doesn’t work or what is missing, and ask them to fix it.",
+    "fr": "Signaler à la réception de l’hôtel un problème dans ta chambre, dire ce qui ne marche pas ou ce qui manque, et demander une réparation.",
+    "de": "An der Hotelrezeption ein Problem mit deinem Zimmer melden, sagen, was nicht funktioniert oder fehlt, und um Reparatur bitten."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:09:18.477Z",
+    "inputHashes": {
+      "outline": "90ec0fb4114f634f2c6c2396f0b4eecd1c67782becfded12ef78654159f6183d",
+      "brief": "8957d3f66d1c62d28762622829a4be2ad516e5fc74e920a688c884b274871940"
+    }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["air-conditioning", "heating", "remote-control", "tap", "light-bulb"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "theres-a-problem-with",
+                "which-room",
+                "there-isnt-any",
+                "im-sorry-about-that",
+                "doesnt-work",
+                "could-someone",
+                "ill-send-someone"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "receptionist",
+                  "text": "Good evening, reception. How can I help you?",
+                  "translation": {
+                    "fr": "Bonsoir, la réception. Comment puis-je vous aider ?",
+                    "de": "Guten Abend, Rezeption. Wie kann ich Ihnen helfen?"
+                  },
+                  "note": {
+                    "en": "A typical way to answer the phone at a hotel.",
+                    "fr": "Une façon typique de répondre au téléphone dans un hôtel.",
+                    "de": "So meldet man sich im Hotel typischerweise am Telefon."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "guest",
+                  "text": "Hello. There’s a problem with our room.",
+                  "translation": {
+                    "fr": "Bonsoir. Il y a un problème avec notre chambre.",
+                    "de": "Guten Abend. Es gibt ein Problem mit unserem Zimmer."
+                  },
+                  "note": {
+                    "en": "Start with the general problem, then give the details.",
+                    "fr": "Commence par le problème en général, puis donne les détails.",
+                    "de": "Nenne erst das Problem allgemein, dann die Einzelheiten."
+                  },
+                  "expressionIds": ["theres-a-problem-with"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "receptionist",
+                  "text": "Oh dear. Which room are you in?",
+                  "translation": {
+                    "fr": "Oh là là. Vous êtes dans quelle chambre ?",
+                    "de": "Oje. In welchem Zimmer sind Sie?"
+                  },
+                  "note": {
+                    "en": "Oh dear shows that she is sorry to hear it.",
+                    "fr": "Oh dear montre qu’elle est désolée de l’apprendre.",
+                    "de": "Oh dear zeigt, dass sie das bedauert."
+                  },
+                  "expressionIds": ["which-room"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "guest",
+                  "text": "Room 214. There isn’t any hot water.",
+                  "translation": {
+                    "fr": "La chambre 214. Il n’y a pas d’eau chaude.",
+                    "de": "Zimmer 214. Es gibt kein warmes Wasser."
+                  },
+                  "note": {
+                    "en": "Water is uncountable, so we say there isn’t any.",
+                    "fr": "Water est indénombrable, donc on dit there isn’t any.",
+                    "de": "Water ist nicht zählbar, deshalb sagt man there isn’t any."
+                  },
+                  "expressionIds": ["there-isnt-any"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "receptionist",
+                  "text": "I’m sorry about that. Is everything else all right?",
+                  "translation": {
+                    "fr": "J’en suis désolée. Est-ce que tout le reste va bien ?",
+                    "de": "Das tut mir leid. Ist sonst alles in Ordnung?"
+                  },
+                  "note": {
+                    "en": "She says sorry, then asks about other problems.",
+                    "fr": "Elle s’excuse, puis demande s’il y a d’autres problèmes.",
+                    "de": "Sie entschuldigt sich und fragt dann nach weiteren Problemen."
+                  },
+                  "expressionIds": ["im-sorry-about-that"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "guest",
+                  "text": "No, it isn’t. The air conditioning doesn’t work and it’s very hot in here.",
+                  "translation": {
+                    "fr": "Non. La climatisation ne marche pas et il fait très chaud ici.",
+                    "de": "Nein. Die Klimaanlage funktioniert nicht und es ist sehr heiß hier drin."
+                  },
+                  "note": {
+                    "en": "Say what doesn’t work, then why it is a problem.",
+                    "fr": "Dis ce qui ne marche pas, puis pourquoi c’est un problème.",
+                    "de": "Sag, was nicht funktioniert, und dann, warum das ein Problem ist."
+                  },
+                  "expressionIds": ["doesnt-work"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "receptionist",
+                  "text": "I see. Have you got the remote control?",
+                  "translation": {
+                    "fr": "Je vois. Vous avez la télécommande ?",
+                    "de": "Ich verstehe. Haben Sie die Fernbedienung?"
+                  },
+                  "note": {
+                    "en": "I see means I understand.",
+                    "fr": "I see veut dire « je comprends ».",
+                    "de": "I see bedeutet „ich verstehe“."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "guest",
+                  "text": "Yes, but nothing happens. Could someone come and look at it?",
+                  "translation": {
+                    "fr": "Oui, mais il ne se passe rien. Quelqu’un pourrait venir voir ?",
+                    "de": "Ja, aber es passiert nichts. Könnte jemand kommen und sich das ansehen?"
+                  },
+                  "note": {
+                    "en": "The polite request comes after the problem.",
+                    "fr": "La demande polie vient après le problème.",
+                    "de": "Die höfliche Bitte kommt nach dem Problem."
+                  },
+                  "expressionIds": ["could-someone"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "receptionist",
+                  "text": "Of course. I’ll send someone in ten minutes.",
+                  "translation": {
+                    "fr": "Bien sûr. J’envoie quelqu’un dans dix minutes.",
+                    "de": "Natürlich. Ich schicke in zehn Minuten jemanden."
+                  },
+                  "note": {
+                    "en": "I’ll is used here for a promise.",
+                    "fr": "Ici, I’ll sert à faire une promesse.",
+                    "de": "I’ll drückt hier ein Versprechen aus."
+                  },
+                  "expressionIds": ["ill-send-someone"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "guest",
+                  "text": "That’s great. Thank you very much.",
+                  "translation": {
+                    "fr": "C’est parfait. Merci beaucoup.",
+                    "de": "Das ist super. Vielen Dank."
+                  },
+                  "note": {
+                    "en": "End the call with a friendly thank you.",
+                    "fr": "Termine l’appel par un merci aimable.",
+                    "de": "Beende das Gespräch mit einem freundlichen Dank."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "theres-a-problem-with",
+                  "answerExplanation": {
+                    "en": "There’s a problem with + the thing: it opens your report.",
+                    "fr": "There’s a problem with + la chose : pour commencer à expliquer.",
+                    "de": "There’s a problem with + die Sache: So beginnst du deine Meldung."
+                  }
+                },
+                {
+                  "id": "which-room",
+                  "answerExplanation": {
+                    "en": "The receptionist asks for your room number.",
+                    "fr": "La réceptionniste demande ton numéro de chambre.",
+                    "de": "Die Rezeptionistin fragt nach deiner Zimmernummer."
+                  }
+                },
+                {
+                  "id": "there-isnt-any",
+                  "answerExplanation": {
+                    "en": "Says that something is missing, such as hot water.",
+                    "fr": "Pour dire que quelque chose manque, comme l’eau chaude.",
+                    "de": "Sagt, dass etwas fehlt, zum Beispiel warmes Wasser."
+                  }
+                },
+                {
+                  "id": "im-sorry-about-that",
+                  "answerExplanation": {
+                    "en": "The receptionist says sorry for the problem.",
+                    "fr": "La réceptionniste s’excuse pour le problème.",
+                    "de": "Die Rezeptionistin entschuldigt sich für das Problem."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "doesnt-work",
+                  "answerExplanation": {
+                    "en": "Comes after the thing: The heating doesn’t work.",
+                    "fr": "Se place après la chose : The heating doesn’t work.",
+                    "de": "Steht nach der Sache: The heating doesn’t work."
+                  }
+                },
+                {
+                  "id": "could-someone",
+                  "answerExplanation": {
+                    "en": "The polite request for a repair.",
+                    "fr": "La demande polie de réparation.",
+                    "de": "Die höfliche Bitte um Reparatur."
+                  }
+                },
+                {
+                  "id": "ill-send-someone",
+                  "answerExplanation": {
+                    "en": "The receptionist promises that a person will come.",
+                    "fr": "La réceptionniste promet qu’une personne va venir.",
+                    "de": "Die Rezeptionistin verspricht, dass eine Person kommt."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "air-conditioning",
+                  "answerExplanation": {
+                    "en": "It makes a room cool.",
+                    "fr": "Elle rafraîchit une pièce.",
+                    "de": "Sie kühlt einen Raum."
+                  }
+                },
+                {
+                  "id": "heating",
+                  "answerExplanation": {
+                    "en": "It makes a room warm.",
+                    "fr": "Il chauffe une pièce.",
+                    "de": "Sie wärmt einen Raum."
+                  }
+                },
+                {
+                  "id": "remote-control",
+                  "answerExplanation": {
+                    "en": "You use it for the TV or the air conditioning.",
+                    "fr": "Tu l’utilises pour la télé ou la climatisation.",
+                    "de": "Du benutzt sie für den Fernseher oder die Klimaanlage."
+                  }
+                },
+                {
+                  "id": "tap",
+                  "answerExplanation": {
+                    "en": "Water comes out of it.",
+                    "fr": "L’eau en sort.",
+                    "de": "Daraus kommt Wasser."
+                  }
+                },
+                {
+                  "id": "light-bulb",
+                  "answerExplanation": {
+                    "en": "The part of a lamp that gives light.",
+                    "fr": "La partie de la lampe qui donne la lumière.",
+                    "de": "Der Teil der Lampe, der Licht gibt."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "theres-a-problem-with",
+              "context": { "roleId": "receptionist", "text": "Reception, good morning." },
+              "roleId": "guest",
+              "before": "Hello.",
+              "after": "the window in my room.",
+              "choiceExpressionIds": [
+                "theres-a-problem-with",
+                "there-isnt-any",
+                "ill-send-someone",
+                "which-room"
+              ],
+              "answerExplanation": {
+                "en": "The guest names the thing: There’s a problem with + the window.",
+                "fr": "Le client nomme la chose : There’s a problem with + the window.",
+                "de": "Der Gast nennt die Sache: There’s a problem with + the window."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "which-room",
+              "context": { "roleId": "guest", "text": "Hello. The heating doesn’t work." },
+              "roleId": "receptionist",
+              "before": "Oh dear.",
+              "after": "Is it 12 or 14?",
+              "choiceExpressionIds": [
+                "could-someone",
+                "which-room",
+                "theres-a-problem-with",
+                "doesnt-work"
+              ],
+              "answerExplanation": {
+                "en": "12 and 14 are room numbers, so she asks which room.",
+                "fr": "12 et 14 sont des numéros de chambre : elle demande donc quelle chambre.",
+                "de": "12 und 14 sind Zimmernummern, also fragt sie nach dem Zimmer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "there-isnt-any",
+              "context": {
+                "roleId": "receptionist",
+                "text": "Is everything all right in the bathroom?"
+              },
+              "roleId": "guest",
+              "before": "No.",
+              "after": "toilet paper.",
+              "choiceExpressionIds": [
+                "doesnt-work",
+                "which-room",
+                "there-isnt-any",
+                "could-someone"
+              ],
+              "answerExplanation": {
+                "en": "Something is missing: There isn’t any + toilet paper.",
+                "fr": "Quelque chose manque : There isn’t any + toilet paper.",
+                "de": "Etwas fehlt: There isn’t any + toilet paper."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "im-sorry-about-that",
+              "context": { "roleId": "guest", "text": "The shower is cold again." },
+              "roleId": "receptionist",
+              "before": "Oh no.",
+              "after": "I’ll call someone now.",
+              "choiceExpressionIds": [
+                "there-isnt-any",
+                "im-sorry-about-that",
+                "doesnt-work",
+                "theres-a-problem-with"
+              ],
+              "answerExplanation": {
+                "en": "She says sorry first. The other three need more words to make a sentence.",
+                "fr": "Elle s’excuse d’abord. Les trois autres ont besoin d’autres mots pour faire une phrase.",
+                "de": "Sie entschuldigt sich zuerst. Die anderen drei brauchen weitere Wörter für einen Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "doesnt-work",
+              "context": { "roleId": "receptionist", "text": "What’s the problem with the TV?" },
+              "roleId": "guest",
+              "before": "The remote control",
+              "after": ".",
+              "choiceExpressionIds": [
+                "there-isnt-any",
+                "im-sorry-about-that",
+                "which-room",
+                "doesnt-work"
+              ],
+              "answerExplanation": {
+                "en": "After the thing comes the verb: The remote control doesn’t work.",
+                "fr": "Après la chose vient le verbe : The remote control doesn’t work.",
+                "de": "Nach der Sache kommt das Verb: The remote control doesn’t work."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "could-someone",
+              "context": {
+                "roleId": "receptionist",
+                "text": "So the heating is on, but your room is cold."
+              },
+              "roleId": "guest",
+              "before": "Yes, it’s very cold.",
+              "after": "",
+              "choiceExpressionIds": [
+                "which-room",
+                "could-someone",
+                "there-isnt-any",
+                "doesnt-work"
+              ],
+              "answerExplanation": {
+                "en": "The guest asks politely for someone to check the heating.",
+                "fr": "Le client demande poliment que quelqu’un vérifie le chauffage.",
+                "de": "Der Gast bittet höflich, dass jemand die Heizung prüft."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "ill-send-someone",
+              "context": { "roleId": "guest", "text": "Could someone come and look at the tap?" },
+              "roleId": "receptionist",
+              "before": "Yes, of course.",
+              "after": "to your room now.",
+              "choiceExpressionIds": [
+                "theres-a-problem-with",
+                "there-isnt-any",
+                "im-sorry-about-that",
+                "ill-send-someone"
+              ],
+              "answerExplanation": {
+                "en": "She promises help: I’ll send someone + to your room.",
+                "fr": "Elle promet de l’aide : I’ll send someone + to your room.",
+                "de": "Sie verspricht Hilfe: I’ll send someone + to your room."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "theres-a-problem-with",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "There’s a" },
+                { "tokenId": "t2", "text": "problem" },
+                { "tokenId": "t3", "text": "with" },
+                { "tokenId": "t4", "text": "the light" },
+                { "tokenId": "t5", "text": "in our bathroom." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "There’s a problem with, then the thing, then the place.",
+                "fr": "There’s a problem with, puis la chose, puis le lieu.",
+                "de": "There’s a problem with, dann die Sache, dann der Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "which-room",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Which" },
+                { "tokenId": "t2", "text": "room" },
+                { "tokenId": "t3", "text": "are" },
+                { "tokenId": "t4", "text": "you" },
+                { "tokenId": "t5", "text": "in," },
+                { "tokenId": "t6", "text": "please?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Which room comes first, then are you; in comes after you.",
+                "fr": "Which room vient d’abord, puis are you ; in se place après you.",
+                "de": "Zuerst Which room, dann are you; in steht nach you."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "there-isnt-any",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "There" },
+                { "tokenId": "t2", "text": "isn’t" },
+                { "tokenId": "t3", "text": "any" },
+                { "tokenId": "t4", "text": "hot" },
+                { "tokenId": "t5", "text": "water" },
+                { "tokenId": "t6", "text": "in the shower." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "There isn’t any, then what is missing. Hot stands before water.",
+                "fr": "There isn’t any, puis ce qui manque. Hot se place avant water.",
+                "de": "There isn’t any, dann das, was fehlt. Hot steht vor water."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "im-sorry-about-that",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Oh no," },
+                { "tokenId": "t2", "text": "I’m" },
+                { "tokenId": "t3", "text": "sorry" },
+                { "tokenId": "t4", "text": "about" },
+                { "tokenId": "t5", "text": "that." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "I’m sorry, then about + the problem.",
+                "fr": "I’m sorry, puis about + le problème.",
+                "de": "I’m sorry, dann about + das Problem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "doesnt-work",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "The" },
+                { "tokenId": "t2", "text": "heating" },
+                { "tokenId": "t3", "text": "in" },
+                { "tokenId": "t4", "text": "our room" },
+                { "tokenId": "t5", "text": "doesn’t" },
+                { "tokenId": "t6", "text": "work." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the thing and where it is, then doesn’t work.",
+                "fr": "D’abord la chose et où elle est, puis doesn’t work.",
+                "de": "Zuerst die Sache und wo sie ist, dann doesn’t work."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "could-someone",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "someone" },
+                { "tokenId": "t3", "text": "come" },
+                { "tokenId": "t4", "text": "and" },
+                { "tokenId": "t5", "text": "look" },
+                { "tokenId": "t6", "text": "at it?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "In a question, could comes before someone.",
+                "fr": "Dans une question, could se place avant someone.",
+                "de": "In einer Frage steht could vor someone."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "ill-send-someone",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’ll" },
+                { "tokenId": "t2", "text": "send" },
+                { "tokenId": "t3", "text": "someone" },
+                { "tokenId": "t4", "text": "to your room" },
+                { "tokenId": "t5", "text": "in" },
+                { "tokenId": "t6", "text": "five minutes." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "I’ll send someone, then the place, then the time.",
+                "fr": "I’ll send someone, puis le lieu, puis le moment.",
+                "de": "I’ll send someone, dann der Ort, dann die Zeit."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "theres-a-problem-with",
+              "context": {
+                "roleId": "receptionist",
+                "text": "Good evening, reception. How can I help you?"
+              },
+              "roleId": "guest",
+              "options": [
+                { "optionId": "o1", "text": "I’m fine, thanks. And you?" },
+                { "optionId": "o2", "text": "Hello. There’s a problem with my shower." },
+                { "optionId": "o3", "text": "Yes, I can help you." },
+                { "optionId": "o4", "text": "You’re welcome. Goodbye." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She offers help, so the guest says what the problem is.",
+                "fr": "Elle propose son aide, donc le client dit quel est le problème.",
+                "de": "Sie bietet Hilfe an, also nennt der Gast das Problem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "which-room",
+              "context": { "roleId": "guest", "text": "Hello. Our TV doesn’t work." },
+              "roleId": "receptionist",
+              "options": [
+                { "optionId": "o1", "text": "Great. Enjoy the film!" },
+                { "optionId": "o2", "text": "No, thank you. I don’t watch TV." },
+                { "optionId": "o3", "text": "OK. Which room are you in?" },
+                { "optionId": "o4", "text": "Yes, I’d like a new TV, please." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "To help, she needs the room number.",
+                "fr": "Pour aider, elle a besoin du numéro de chambre.",
+                "de": "Um zu helfen, braucht sie die Zimmernummer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "there-isnt-any",
+              "context": { "roleId": "receptionist", "text": "What’s wrong with the bathroom?" },
+              "roleId": "guest",
+              "options": [
+                { "optionId": "o1", "text": "There isn’t any hot water." },
+                { "optionId": "o2", "text": "It’s next to the bedroom." },
+                { "optionId": "o3", "text": "Yes, I’d like a bath." },
+                { "optionId": "o4", "text": "It’s very nice, thank you." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "What’s wrong asks for the problem: no hot water.",
+                "fr": "What’s wrong demande quel est le problème : pas d’eau chaude.",
+                "de": "What’s wrong fragt nach dem Problem: kein warmes Wasser."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "im-sorry-about-that",
+              "context": { "roleId": "guest", "text": "The room is very cold and we can’t sleep." },
+              "roleId": "receptionist",
+              "options": [
+                { "optionId": "o1", "text": "That’s great. Sleep well!" },
+                { "optionId": "o2", "text": "Yes, it’s very hot today." },
+                { "optionId": "o3", "text": "You’re welcome. Good night." },
+                { "optionId": "o4", "text": "I’m sorry about that. I’ll come now." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The guest has a problem, so she says sorry and helps.",
+                "fr": "Le client a un problème, donc elle s’excuse et l’aide.",
+                "de": "Der Gast hat ein Problem, also entschuldigt sie sich und hilft."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "doesnt-work",
+              "context": { "roleId": "receptionist", "text": "Is the air conditioning on?" },
+              "roleId": "guest",
+              "options": [
+                { "optionId": "o1", "text": "Yes, it’s in my bag." },
+                { "optionId": "o2", "text": "No. It doesn’t work." },
+                { "optionId": "o3", "text": "No, I’m from Spain." },
+                { "optionId": "o4", "text": "Yes, I’d like one, please." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "It is not on, because it doesn’t work.",
+                "fr": "Elle n’est pas allumée, parce qu’elle ne marche pas.",
+                "de": "Sie ist nicht an, weil sie nicht funktioniert."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "could-someone",
+              "context": {
+                "roleId": "receptionist",
+                "text": "Is there still a problem with the heating?"
+              },
+              "roleId": "guest",
+              "options": [
+                { "optionId": "o1", "text": "Yes, it works very well now." },
+                { "optionId": "o2", "text": "No, I can’t find my key." },
+                { "optionId": "o3", "text": "Yes. Could someone come and look at it?" },
+                { "optionId": "o4", "text": "Yes, everything is fine, thanks." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The problem is still there, so the guest asks for help.",
+                "fr": "Le problème est toujours là, donc le client demande de l’aide.",
+                "de": "Das Problem besteht noch, also bittet der Gast um Hilfe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "ill-send-someone",
+              "context": {
+                "roleId": "guest",
+                "text": "Can someone help us with the light in our room?"
+              },
+              "roleId": "receptionist",
+              "options": [
+                { "optionId": "o1", "text": "Yes, I’ll send someone now." },
+                { "optionId": "o2", "text": "Yes, please. That’s very kind." },
+                { "optionId": "o3", "text": "Yes, my bag is very light." },
+                { "optionId": "o4", "text": "No, thank you. I’m not tired." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The guest asks for help and she promises to send a person.",
+                "fr": "Le client demande de l’aide et elle promet d’envoyer une personne.",
+                "de": "Der Gast bittet um Hilfe und sie verspricht, eine Person zu schicken."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-air-conditioning",
+              "wordId": "air-conditioning",
+              "prompt": { "fr": "climatisation", "de": "Klimaanlage" },
+              "accepted": {
+                "answers": [
+                  "air conditioning",
+                  "air-conditioning",
+                  "the air conditioning",
+                  "air con",
+                  "aircon",
+                  "AC",
+                  "air conditioner"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Air conditioning makes a room cool.",
+                "fr": "Air conditioning : elle rafraîchit une pièce.",
+                "de": "Air conditioning kühlt einen Raum."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-heating",
+              "wordId": "heating",
+              "prompt": {
+                "fr": "chauffage (pas le radiateur)",
+                "de": "Heizung (nicht der Heizkörper)"
+              },
+              "accepted": { "answers": ["heating", "the heating", "central heating"] },
+              "answerExplanation": {
+                "en": "Heating makes a room or a building warm.",
+                "fr": "Heating : il chauffe une pièce ou un bâtiment.",
+                "de": "Heating wärmt einen Raum oder ein Gebäude."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-remote-control",
+              "wordId": "remote-control",
+              "prompt": { "fr": "télécommande", "de": "Fernbedienung" },
+              "accepted": {
+                "answers": [
+                  "remote control",
+                  "a remote control",
+                  "the remote control",
+                  "remote",
+                  "a remote",
+                  "the remote",
+                  "remote-control"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Remote control, or just remote.",
+                "fr": "Remote control, ou simplement remote.",
+                "de": "Remote control oder einfach remote."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-tap",
+              "wordId": "tap",
+              "prompt": { "fr": "robinet", "de": "Wasserhahn" },
+              "accepted": {
+                "answers": [
+                  "tap",
+                  "a tap",
+                  "the tap",
+                  "water tap",
+                  "faucet",
+                  "a faucet",
+                  "the faucet"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Tap in British English, faucet in American English.",
+                "fr": "Tap en anglais britannique, faucet en anglais américain.",
+                "de": "Tap im britischen, faucet im amerikanischen Englisch."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-light-bulb",
+              "wordId": "light-bulb",
+              "prompt": { "fr": "ampoule (d’une lampe)", "de": "Glühbirne" },
+              "accepted": {
+                "answers": [
+                  "light bulb",
+                  "a light bulb",
+                  "the light bulb",
+                  "lightbulb",
+                  "a lightbulb",
+                  "light-bulb",
+                  "bulb",
+                  "a bulb"
+                ]
+              },
+              "answerExplanation": {
+                "en": "A light bulb gives the light in a lamp.",
+                "fr": "Light bulb : elle donne la lumière dans une lampe.",
+                "de": "Eine light bulb gibt das Licht in einer Lampe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "theres-a-problem-with",
+              "context": {
+                "roleId": "receptionist",
+                "text": "Reception, good afternoon. How can I help?"
+              },
+              "roleId": "guest",
+              "tokens": [
+                { "tokenId": "t1", "text": "Hello, there’s a" },
+                { "tokenId": "t2", "text": "problem" },
+                { "tokenId": "t3", "text": "with" },
+                { "tokenId": "t4", "text": "the tap in my bathroom." },
+                { "tokenId": "t5", "text": "problems" },
+                { "tokenId": "t6", "text": "of" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "After a, problem is singular, and the thing follows with.",
+                "fr": "Après a, problem est au singulier, et la chose vient après with.",
+                "de": "Nach a steht problem im Singular, und die Sache folgt auf with."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "which-room",
+              "context": {
+                "roleId": "guest",
+                "text": "Hello. There isn’t any soap in our bathroom."
+              },
+              "roleId": "receptionist",
+              "tokens": [
+                { "tokenId": "t1", "text": "Good evening. Which" },
+                { "tokenId": "t2", "text": "room" },
+                { "tokenId": "t3", "text": "are" },
+                { "tokenId": "t4", "text": "you in?" },
+                { "tokenId": "t5", "text": "is" },
+                { "tokenId": "t6", "text": "do" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With you, the form of be is are: Which room are you in?",
+                "fr": "Avec you, la forme de be est are : Which room are you in?",
+                "de": "Bei you heißt die Form von be are: Which room are you in?"
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "im-sorry-about-that",
+              "context": { "roleId": "guest", "text": "The light bulb in my room doesn’t work." },
+              "roleId": "receptionist",
+              "tokens": [
+                { "tokenId": "t1", "text": "Oh, I’m" },
+                { "tokenId": "t2", "text": "sorry" },
+                { "tokenId": "t3", "text": "about" },
+                { "tokenId": "t4", "text": "that, sir." },
+                { "tokenId": "t5", "text": "of" },
+                { "tokenId": "t6", "text": "am" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Sorry goes with about here, and I’m already contains am.",
+                "fr": "Ici, sorry s’emploie avec about, et I’m contient déjà am.",
+                "de": "Sorry steht hier mit about, und I’m enthält schon am."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "could-someone",
+              "context": {
+                "roleId": "receptionist",
+                "text": "So the air conditioning is on, but your room is still hot?"
+              },
+              "roleId": "guest",
+              "tokens": [
+                { "tokenId": "t1", "text": "Yes. Could" },
+                { "tokenId": "t2", "text": "someone" },
+                { "tokenId": "t3", "text": "come" },
+                { "tokenId": "t4", "text": "and look" },
+                { "tokenId": "t5", "text": "at it today?" },
+                { "tokenId": "t6", "text": "comes" },
+                { "tokenId": "t7", "text": "coming" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After could, the verb has no ending: come, not comes or coming.",
+                "fr": "Après could, le verbe n’a pas de terminaison : come, pas comes ni coming.",
+                "de": "Nach could hat das Verb keine Endung: come, nicht comes oder coming."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "guest",
+                  "before": "Good morning.",
+                  "translation": {
+                    "fr": "Bonjour. Il y a un problème avec notre douche.",
+                    "de": "Guten Morgen. Es gibt ein Problem mit unserer Dusche."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "theres-a-problem-with",
+                    "accepted": {
+                      "answers": [
+                        "There’s a problem with",
+                        "There is a problem with",
+                        "There’s an issue with",
+                        "There is an issue with",
+                        "There’s something wrong with",
+                        "There is something wrong with"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The guest names the thing: There’s a problem with our shower.",
+                      "fr": "Le client nomme la chose : There’s a problem with our shower.",
+                      "de": "Der Gast nennt die Sache: There’s a problem with our shower."
+                    }
+                  },
+                  "after": "our shower. (there)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "receptionist",
+                  "before": "Oh dear. What’s wrong with it?",
+                  "translation": {
+                    "fr": "Oh là là. Qu’est-ce qui ne va pas ?",
+                    "de": "Oje. Was stimmt damit nicht?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "guest",
+                  "before": "",
+                  "translation": {
+                    "fr": "Il n’y a pas d’eau chaude, seulement de l’eau froide.",
+                    "de": "Es gibt kein warmes Wasser, nur kaltes."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "there-isnt-any",
+                    "accepted": {
+                      "answers": [
+                        "There isn’t any",
+                        "There is not any",
+                        "There’s not any",
+                        "There’s no",
+                        "There is no"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Hot water is missing: There isn’t any (or There’s no) hot water.",
+                      "fr": "L’eau chaude manque : There isn’t any (ou There’s no) hot water.",
+                      "de": "Warmes Wasser fehlt: There isn’t any (oder There’s no) hot water."
+                    }
+                  },
+                  "after": "hot water, only cold. (there)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "receptionist",
+                  "before": "I see. Is everything else OK?",
+                  "translation": {
+                    "fr": "Je vois. Est-ce que tout le reste va bien ?",
+                    "de": "Ich verstehe. Ist sonst alles in Ordnung?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "guest",
+                  "before": "No. The heating",
+                  "translation": {
+                    "fr": "Non. Le chauffage ne marche pas et nous avons très froid.",
+                    "de": "Nein. Die Heizung funktioniert nicht und uns ist sehr kalt."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "doesnt-work",
+                    "accepted": {
+                      "answers": [
+                        "doesn’t work",
+                        "does not work",
+                        "isn’t working",
+                        "is not working"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The heating is one thing, so: doesn’t work (or isn’t working).",
+                      "fr": "The heating est au singulier, donc : doesn’t work (ou isn’t working).",
+                      "de": "The heating steht im Singular, also: doesn’t work (oder isn’t working)."
+                    }
+                  },
+                  "after": "and we’re very cold."
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "receptionist",
+                  "before": "That’s not good. Is it room 12?",
+                  "translation": {
+                    "fr": "Ce n’est pas bien. C’est la chambre 12 ?",
+                    "de": "Das ist nicht gut. Ist es Zimmer 12?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "guest",
+                  "before": "No, we’re in room 20. Can you help us?",
+                  "translation": {
+                    "fr": "Non, nous sommes dans la chambre 20. Vous pouvez nous aider ?",
+                    "de": "Nein, wir sind in Zimmer 20. Können Sie uns helfen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "receptionist",
+                  "before": "Of course.",
+                  "translation": {
+                    "fr": "Bien sûr. J’envoie quelqu’un dans la chambre 20 ce matin.",
+                    "de": "Natürlich. Ich schicke heute Morgen jemanden in Zimmer 20."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "ill-send-someone",
+                    "accepted": {
+                      "answers": [
+                        "I’ll send someone",
+                        "I will send someone",
+                        "I’ll send somebody",
+                        "I will send somebody"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She promises help: I’ll send someone to room 20.",
+                      "fr": "Elle promet de l’aide : I’ll send someone to room 20.",
+                      "de": "Sie verspricht Hilfe: I’ll send someone to room 20."
+                    }
+                  },
+                  "after": "to room 20 this morning. (will)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "guest",
+                  "before": "Thank you. We’re going out at ten.",
+                  "translation": {
+                    "fr": "Merci. Nous sortons à dix heures.",
+                    "de": "Danke. Wir gehen um zehn Uhr aus dem Haus."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "receptionist",
+                  "before": "No problem. Have a nice day!",
+                  "translation": {
+                    "fr": "Pas de problème. Bonne journée !",
+                    "de": "Kein Problem. Einen schönen Tag!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 2,
+  "id": "en-arranging-to-meet",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Arranging to meet",
+  "objective": {
+    "en": "Agree a time and place to meet a friend, then confirm or change the plan by message.",
+    "fr": "Convenir d’une heure et d’un lieu de rendez-vous avec un ami, puis confirmer ou changer le plan par message.",
+    "de": "Mit Freunden Zeit und Ort für ein Treffen ausmachen und den Plan per Nachricht bestätigen oder ändern."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:48:33.282Z",
+    "inputHashes": { "outline": "735d1f99bcf33331150ebd18dcdf35bb4e4760e6e23416ab6dd4100ffd3cf63d" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "Two friends, Emma and Jack, arrange by message when and where to meet, then change the plan.",
+    "fr": "Deux amis, Emma et Jack, conviennent par message d’une heure et d’un lieu, puis changent le plan.",
+    "de": "Zwei Freunde, Emma und Jack, machen per Nachricht Zeit und Ort aus und ändern dann den Plan."
+  },
+  "coverageNotes": {
+    "en": "Agreeing a time and place (What time shall we meet?, Where shall we meet?, Let’s say, That works for me), confirming (Are we still on for) and changing the plan (Can we make it … instead?, I’m running late). Four nouns name places to meet.",
+    "fr": "Convenir d’une heure et d’un lieu (What time shall we meet?, Where shall we meet?, Let’s say, That works for me), confirmer (Are we still on for) et changer le plan (Can we make it … instead?, I’m running late). Quatre noms désignent des lieux de rendez-vous.",
+    "de": "Zeit und Ort ausmachen (What time shall we meet?, Where shall we meet?, Let’s say, That works for me), bestätigen (Are we still on for) und den Plan ändern (Can we make it … instead?, I’m running late). Vier Nomen nennen Treffpunkte."
+  },
+  "prerequisites": [
+    { "en": "Telling the time", "fr": "Dire l’heure", "de": "Die Uhrzeit sagen" },
+    {
+      "en": "Inviting someone out",
+      "fr": "Inviter quelqu’un à sortir",
+      "de": "Jemanden einladen, etwas zu unternehmen"
+    }
+  ],
+  "roles": [
+    { "id": "emma", "label": "Emma", "translation": { "fr": "Emma", "de": "Emma" } },
+    { "id": "jack", "label": "Jack", "translation": { "fr": "Jack", "de": "Jack" } }
+  ],
+  "expressions": [
+    {
+      "id": "what-time",
+      "text": "What time shall we meet?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["À quelle heure on se retrouve ?"],
+        "de": ["Um wie viel Uhr treffen wir uns?"]
+      },
+      "explanation": {
+        "en": "Asks a friend to agree a time. Shall we asks for the other person’s idea.",
+        "fr": "Pour convenir d’une heure avec un ami. Shall we demande l’avis de l’autre.",
+        "de": "Damit machst du mit Freunden eine Uhrzeit aus. Shall we fragt nach dem Vorschlag des anderen."
+      },
+      "example": {
+        "text": "The film starts at nine. What time shall we meet?",
+        "translation": {
+          "fr": "Le film commence à neuf heures. À quelle heure on se retrouve ?",
+          "de": "Der Film fängt um neun an. Um wie viel Uhr treffen wir uns?"
+        }
+      }
+    },
+    {
+      "id": "where-meet",
+      "text": "Where shall we meet?",
+      "openEnd": false,
+      "translations": { "fr": ["Où est-ce qu’on se retrouve ?"], "de": ["Wo treffen wir uns?"] },
+      "explanation": {
+        "en": "Asks a friend to agree a place.",
+        "fr": "Pour convenir d’un lieu avec un ami.",
+        "de": "Damit machst du mit Freunden einen Ort aus."
+      },
+      "example": {
+        "text": "Six o’clock is fine. Where shall we meet?",
+        "translation": {
+          "fr": "Six heures, c’est bien. Où est-ce qu’on se retrouve ?",
+          "de": "Sechs Uhr ist gut. Wo treffen wir uns?"
+        }
+      }
+    },
+    {
+      "id": "lets-say",
+      "text": "Let’s say",
+      "openEnd": true,
+      "translations": { "fr": ["Disons"], "de": ["Sagen wir"] },
+      "explanation": {
+        "en": "Suggests a time or a place in a friendly way: Let’s say + seven, outside the station.",
+        "fr": "Pour proposer une heure ou un lieu de façon amicale : Let’s say + seven, outside the station.",
+        "de": "Damit schlägst du freundlich eine Zeit oder einen Ort vor: Let’s say + seven, outside the station."
+      },
+      "example": {
+        "text": "Let’s say seven outside the station.",
+        "translation": {
+          "fr": "Disons sept heures devant la gare.",
+          "de": "Sagen wir sieben Uhr vor dem Bahnhof."
+        }
+      }
+    },
+    {
+      "id": "works-for-me",
+      "text": "That works for me.",
+      "openEnd": false,
+      "translations": { "fr": ["Ça me va."], "de": ["Das passt mir."] },
+      "explanation": {
+        "en": "Says yes to a time, a day or a place. It is friendly and also fine at work.",
+        "fr": "Pour accepter une heure, un jour ou un lieu. C’est amical et convient aussi au travail.",
+        "de": "Damit nimmst du eine Zeit, einen Tag oder einen Ort an. Das ist freundlich und passt auch bei der Arbeit."
+      },
+      "example": {
+        "text": "Friday at six? That works for me.",
+        "translation": {
+          "fr": "Vendredi à six heures ? Ça me va.",
+          "de": "Freitag um sechs? Das passt mir."
+        }
+      }
+    },
+    {
+      "id": "make-it",
+      "text": "Can we make it",
+      "openEnd": true,
+      "translations": { "fr": ["On peut décaler à"], "de": ["Können wir es verlegen auf"] },
+      "explanation": {
+        "en": "Asks to change the time or day: Can we make it + the new time. You can add instead at the end.",
+        "fr": "Pour demander de changer l’heure ou le jour : Can we make it + la nouvelle heure. Tu peux ajouter instead à la fin.",
+        "de": "Damit bittest du um eine andere Zeit oder einen anderen Tag: Can we make it + die neue Zeit. Am Ende kannst du instead ergänzen."
+      },
+      "example": {
+        "text": "Can we make it half past instead?",
+        "translation": {
+          "fr": "On peut décaler à la demie ?",
+          "de": "Können wir es auf halb verlegen?"
+        }
+      }
+    },
+    {
+      "id": "still-on",
+      "text": "Are we still on for",
+      "openEnd": true,
+      "translations": { "fr": ["C’est toujours bon pour"], "de": ["Bleibt es bei"] },
+      "explanation": {
+        "en": "Checks that a plan has not changed: Are we still on for + the day or the event. Informal.",
+        "fr": "Pour vérifier qu’un plan n’a pas changé : Are we still on for + le jour ou l’événement. Informel.",
+        "de": "Damit fragst du, ob ein Plan noch gilt: Are we still on for + der Tag oder das Ereignis. Informell."
+      },
+      "example": {
+        "text": "Hi! Are we still on for Thursday?",
+        "translation": {
+          "fr": "Salut ! C’est toujours bon pour jeudi ?",
+          "de": "Hi! Bleibt es bei Donnerstag?"
+        }
+      }
+    },
+    {
+      "id": "running-late",
+      "text": "I’m running late.",
+      "openEnd": false,
+      "translations": { "fr": ["Je suis en retard."], "de": ["Ich verspäte mich."] },
+      "explanation": {
+        "en": "Tells someone that you will arrive after the agreed time. You do not have to be running!",
+        "fr": "Pour prévenir que tu arriveras après l’heure prévue. Tu n’es pas forcément en train de courir !",
+        "de": "Damit sagst du, dass du später als ausgemacht kommst. Du musst dabei nicht rennen!"
+      },
+      "example": {
+        "text": "Sorry, I’m running late. See you in ten minutes.",
+        "translation": {
+          "fr": "Désolé, je suis en retard. On se voit dans dix minutes.",
+          "de": "Tut mir leid, ich verspäte mich. Bis in zehn Minuten."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "entrance",
+      "term": "entrance",
+      "teachingForm": "entrance",
+      "translations": { "fr": ["entrée"], "de": ["Eingang"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The door or gate where you go into a place.",
+        "fr": "La porte par laquelle on entre dans un lieu.",
+        "de": "Die Tür oder das Tor, durch das man hineingeht."
+      },
+      "example": {
+        "text": "I’m at the main entrance of the museum.",
+        "translation": {
+          "fr": "Je suis à l’entrée principale du musée.",
+          "de": "Ich bin am Haupteingang des Museums."
+        }
+      }
+    },
+    {
+      "id": "corner",
+      "term": "corner",
+      "teachingForm": "corner",
+      "translations": { "fr": ["coin de rue", "coin"], "de": ["Ecke", "Straßenecke"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The place where two streets meet. We say on the corner.",
+        "fr": "L’endroit où deux rues se rejoignent. On dit on the corner.",
+        "de": "Die Stelle, wo zwei Straßen zusammentreffen. Man sagt on the corner."
+      },
+      "example": {
+        "text": "There’s a small café on the corner.",
+        "translation": {
+          "fr": "Il y a un petit café au coin de la rue.",
+          "de": "An der Ecke ist ein kleines Café."
+        }
+      }
+    },
+    {
+      "id": "fountain",
+      "term": "fountain",
+      "teachingForm": "fountain",
+      "translations": { "fr": ["fontaine"], "de": ["Springbrunnen"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Water goes up into the air here, often in a square or a park.",
+        "fr": "L’eau y jaillit, souvent sur une place ou dans un parc.",
+        "de": "Hier spritzt Wasser in die Luft, oft auf einem Platz oder in einem Park."
+      },
+      "example": {
+        "text": "The fountain is in the middle of the square.",
+        "translation": {
+          "fr": "La fontaine est au milieu de la place.",
+          "de": "Der Springbrunnen ist in der Mitte des Platzes."
+        }
+      }
+    },
+    {
+      "id": "meeting-point",
+      "term": "meeting point",
+      "teachingForm": "meeting point",
+      "translations": { "fr": ["point de rencontre"], "de": ["Treffpunkt"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A place where people agree to meet, for example in a big station.",
+        "fr": "Un endroit où l’on convient de se retrouver, par exemple dans une grande gare.",
+        "de": "Ein Ort, an dem man sich verabredet, zum Beispiel in einem großen Bahnhof."
+      },
+      "example": {
+        "text": "The meeting point is next to the ticket office.",
+        "translation": {
+          "fr": "Le point de rencontre est à côté du guichet.",
+          "de": "Der Treffpunkt ist neben dem Fahrkartenschalter."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

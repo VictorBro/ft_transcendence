@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 2,
+  "id": "de-nicht-sondern",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Nicht …, sondern …: Aussagen korrigieren",
+  "objective": {
+    "en": "Correct a statement with nicht or kein and sondern, and tell sondern apart from aber.",
+    "fr": "Corriger une affirmation avec nicht ou kein et sondern, et distinguer sondern de aber.",
+    "de": "Mit nicht oder kein und sondern eine Aussage korrigieren und sondern von aber unterscheiden."
+  },
+  "estimatedMinutes": 15,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:16:53.914Z",
+    "inputHashes": { "outline": "ef71de2189fa69989f0027813490d9a3ac193348ba07af1e56949531e42cd9d9" }
+  },
+  "kind": "grammar",
+  "topic": "negation",
+  "scopeBoundaries": {
+    "en": "Covers nicht/kein …, sondern … with nouns, places, times and adjectives, and the choice between sondern and aber. Excludes nicht nur …, sondern auch.",
+    "fr": "Couvre nicht/kein …, sondern … avec des noms, des lieux, des moments et des adjectifs, et le choix entre sondern et aber. Exclut nicht nur …, sondern auch.",
+    "de": "Behandelt nicht/kein …, sondern … mit Nomen, Orten, Zeiten und Adjektiven und die Wahl zwischen sondern und aber. Ohne nicht nur …, sondern auch."
+  },
+  "prerequisites": [
+    {
+      "en": "Negation with nicht and kein",
+      "fr": "La négation avec nicht et kein",
+      "de": "Verneinung mit nicht und kein"
+    },
+    {
+      "en": "The accusative: den, einen, keinen",
+      "fr": "L’accusatif : den, einen, keinen",
+      "de": "Der Akkusativ: den, einen, keinen"
+    },
+    { "en": "The conjunction aber", "fr": "La conjonction aber", "de": "Die Konjunktion aber" }
+  ],
+  "rules": [
+    {
+      "id": "rule-nicht-sondern",
+      "summary": {
+        "en": "nicht + wrong information, sondern + right information: nicht mein Bruder, sondern mein Vater.",
+        "fr": "nicht + information fausse, sondern + information juste : nicht mein Bruder, sondern mein Vater.",
+        "de": "nicht + falsche Information, sondern + richtige Information: nicht mein Bruder, sondern mein Vater."
+      }
+    },
+    {
+      "id": "rule-kein-sondern",
+      "summary": {
+        "en": "kein + noun, sondern + noun in the same case: keinen Tee, sondern Kaffee.",
+        "fr": "kein + nom, sondern + nom au même cas : keinen Tee, sondern Kaffee.",
+        "de": "kein + Nomen, sondern + Nomen im gleichen Kasus: keinen Tee, sondern Kaffee."
+      }
+    },
+    {
+      "id": "rule-sondern-aber",
+      "summary": {
+        "en": "sondern replaces negated information with the right one; aber adds a contrast, and both parts are true.",
+        "fr": "sondern remplace une information niée par la bonne ; aber ajoute un contraste, et les deux parties sont vraies.",
+        "de": "sondern ersetzt eine verneinte Information durch die richtige; aber nennt einen Gegensatz, und beide Teile stimmen."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-correct",
+      "title": {
+        "en": "Correcting with nicht/kein …, sondern",
+        "fr": "Corriger avec nicht/kein …, sondern",
+        "de": "Korrigieren mit nicht/kein …, sondern"
+      },
+      "ruleIds": ["rule-nicht-sondern", "rule-kein-sondern"],
+      "explanationPlan": {
+        "en": "Show the pattern: negation + wrong information, comma, sondern + right information. Recall when to use nicht and when kein. Show that the preposition and the case stay the same after sondern.",
+        "fr": "Montrer la structure : négation + information fausse, virgule, sondern + information juste. Rappeler quand employer nicht et quand employer kein. Montrer que la préposition et le cas restent les mêmes après sondern.",
+        "de": "Das Muster zeigen: Verneinung + falsche Information, Komma, sondern + richtige Information. Wiederholen, wann nicht und wann kein steht. Zeigen, dass Präposition und Kasus nach sondern gleich bleiben."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Das ist nicht mein Bruder, sondern mein Vater.",
+          "translation": {
+            "en": "That’s not my brother but my father.",
+            "fr": "Ce n’est pas mon frère, mais mon père."
+          }
+        },
+        {
+          "text": "Ich trinke keinen Tee, sondern Kaffee.",
+          "translation": {
+            "en": "I don’t drink tea, I drink coffee.",
+            "fr": "Je ne bois pas de thé, mais du café."
+          }
+        },
+        {
+          "text": "Lena wohnt nicht in Wien, sondern in Graz.",
+          "translation": {
+            "en": "Lena doesn’t live in Vienna but in Graz.",
+            "fr": "Lena n’habite pas à Vienne, mais à Graz."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not forget the comma before sondern.",
+          "fr": "N’oublie pas la virgule devant sondern.",
+          "de": "Vergiss das Komma vor sondern nicht."
+        },
+        {
+          "en": "Keep the case after sondern: Ich nehme keine Suppe, sondern einen Salat.",
+          "fr": "Garde le même cas après sondern : Ich nehme keine Suppe, sondern einen Salat.",
+          "de": "Behalte nach sondern den Kasus: Ich nehme keine Suppe, sondern einen Salat."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-correct-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht-sondern", "rule-kein-sondern"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-correct-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht-sondern", "rule-kein-sondern"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-correct-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht-sondern", "rule-kein-sondern"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-aber",
+      "title": { "en": "sondern or aber?", "fr": "sondern ou aber ?", "de": "sondern oder aber?" },
+      "ruleIds": ["rule-sondern-aber"],
+      "explanationPlan": {
+        "en": "Contrast sondern (the first information is wrong, the second replaces it) with aber (both parts are true). Show that aber can also follow a negation, so the meaning decides.",
+        "fr": "Opposer sondern (la première information est fausse, la seconde la remplace) à aber (les deux parties sont vraies). Montrer que aber peut aussi suivre une négation : c’est le sens qui décide.",
+        "de": "sondern (die erste Information ist falsch, die zweite ersetzt sie) und aber (beide Teile stimmen) vergleichen. Zeigen, dass aber auch nach einer Verneinung stehen kann: Die Bedeutung entscheidet."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Das Zimmer ist nicht klein, sondern groß.",
+          "translation": {
+            "en": "The room isn’t small but big.",
+            "fr": "La chambre n’est pas petite, mais grande."
+          }
+        },
+        {
+          "text": "Das Zimmer ist klein, aber hell.",
+          "translation": {
+            "en": "The room is small but bright.",
+            "fr": "La chambre est petite, mais claire."
+          }
+        },
+        {
+          "text": "Das Auto ist nicht neu, aber es fährt gut.",
+          "translation": {
+            "en": "The car isn’t new, but it runs well.",
+            "fr": "La voiture n’est pas neuve, mais elle roule bien."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "English but and French mais can be sondern or aber: ask yourself if the second part replaces the first.",
+          "fr": "Mais en français et but en anglais se traduisent par sondern ou aber : demande-toi si la seconde partie remplace la première.",
+          "de": "Englisch but und französisch mais können sondern oder aber heißen: Frag dich, ob der zweite Teil den ersten ersetzt."
+        },
+        {
+          "en": "A negation does not always lead to sondern: Das Auto ist nicht neu, aber es fährt gut.",
+          "fr": "Une négation n’entraîne pas toujours sondern : Das Auto ist nicht neu, aber es fährt gut.",
+          "de": "Nach einer Verneinung steht nicht immer sondern: Das Auto ist nicht neu, aber es fährt gut."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-aber-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-sondern-aber"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-aber-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-sondern-aber"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-aber-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-sondern-aber"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-nicht-sondern", "rule-kein-sondern"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 140
+      },
+      {
+        "pageId": "exam-negation",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-nicht-sondern", "rule-kein-sondern"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-aber",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-sondern-aber"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

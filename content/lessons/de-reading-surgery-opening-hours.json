@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-surgery-opening-hours",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Die Sprechzeiten einer Arztpraxis lesen",
+  "objective": {
+    "en": "Read the sign of a doctor’s surgery and find out when it is open and which number to dial when it is closed or in an emergency.",
+    "fr": "Lire le panneau d’un cabinet médical et trouver quand il est ouvert et quel numéro composer quand il est fermé ou en cas d’urgence.",
+    "de": "Das Schild einer Arztpraxis lesen und finden, wann sie geöffnet ist und welche Nummer man wählt, wenn sie geschlossen ist oder im Notfall."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:26:43.001Z",
+    "inputHashes": {
+      "outline": "bd4e3178d3859c2139896faf36d02c509bd6cbe838598649edcd26628acc1db2",
+      "brief": "b1c2182133a9e525065de3d2e14371091feb7f2b86e9416300f0712488975c63"
+    }
+  },
+  "kind": "reading",
+  "theme": "health",
+  "genre": "sign",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Hausarztpraxis Dr. Julia Brandt",
+      "meta": ["Lindenstraße 8, 1. Stock", "Telefon: 030 23125 014"],
+      "paragraphs": [
+        "Unsere Sprechzeiten\nMo bis Fr geöffnet: 8 bis 12 Uhr und 15 bis 18 Uhr\nMi nachmittags geschlossen\nSa und So geschlossen",
+        "Bitte machen Sie einen Termin.",
+        "Die Praxis ist geschlossen und Sie brauchen einen Arzt? Wählen Sie die 116 117.",
+        "Im Notfall wählen Sie sofort die 112!"
+      ],
+      "highlights": [
+        { "keywordId": "sprechzeiten", "text": "Sprechzeiten" },
+        { "keywordId": "geoeffnet", "text": "geöffnet" },
+        { "keywordId": "nachmittags", "text": "nachmittags" },
+        { "keywordId": "geschlossen", "text": "geschlossen" },
+        { "keywordId": "waehlen", "text": "Wählen" },
+        { "keywordId": "waehlen", "text": "wählen" },
+        { "keywordId": "notfall", "text": "Notfall" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Kinderarztpraxis Dr. Emre Aydin",
+      "meta": ["Gartenweg 3"],
+      "paragraphs": [
+        "Sprechzeiten\nMo bis Do: 9 bis 13 Uhr und 14 bis 17 Uhr\nFr: 9 bis 13 Uhr, nachmittags geschlossen",
+        "Praxis geschlossen? Wählen Sie die 116 117.\nIm Notfall: 112"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "sprechzeiten",
+                "geoeffnet",
+                "geschlossen",
+                "nachmittags",
+                "waehlen",
+                "notfall"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "sprechzeiten",
+                "geoeffnet",
+                "geschlossen",
+                "nachmittags",
+                "waehlen",
+                "notfall"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 70,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 50
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Welche Informationen gibt das Schild?",
+              "options": [
+                { "optionId": "o1", "text": "Öffnungszeiten und Preise einer Apotheke" },
+                { "optionId": "o2", "text": "Sprechzeiten und Telefonnummern für Patienten" },
+                { "optionId": "o3", "text": "Tipps gegen Fieber und Kopfschmerzen" },
+                { "optionId": "o4", "text": "Informationen über den Urlaub einer Ärztin" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The sign gives the Sprechzeiten of a doctor’s surgery and the numbers 116 117 and 112. It says nothing about prices, health tips or holidays.",
+                "fr": "Le panneau donne les Sprechzeiten d’un cabinet médical et les numéros 116 117 et 112. Il ne parle ni de prix, ni de conseils de santé, ni de vacances.",
+                "de": "Das Schild nennt die Sprechzeiten einer Arztpraxis und die Nummern 116 117 und 112. Preise, Gesundheitstipps oder Urlaub kommen nicht vor."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-monday",
+              "question": "Wann ist die Praxis am Montag geöffnet?",
+              "options": [
+                { "optionId": "o1", "text": "Nur von 8 bis 12 Uhr" },
+                { "optionId": "o2", "text": "Von 8 bis 18 Uhr ohne Pause" },
+                { "optionId": "o3", "text": "Von 8 bis 12 Uhr und von 15 bis 18 Uhr" },
+                { "optionId": "o4", "text": "Nur von 15 bis 18 Uhr" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Mo bis Fr means Monday to Friday: 8 bis 12 Uhr und 15 bis 18 Uhr. Between 12 and 15 the surgery is not open.",
+                "fr": "Mo bis Fr veut dire du lundi au vendredi : 8 bis 12 Uhr und 15 bis 18 Uhr. Entre 12 h et 15 h, le cabinet n’est pas ouvert.",
+                "de": "Mo bis Fr heißt Montag bis Freitag: 8 bis 12 Uhr und 15 bis 18 Uhr. Zwischen 12 und 15 Uhr ist die Praxis nicht geöffnet."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-wednesday",
+              "statement": "Am Mittwoch um 16 Uhr ist die Praxis geöffnet.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Mi nachmittags geschlossen. On Wednesday the surgery is open only in the morning, from 8 to 12.",
+                "fr": "Faux : Mi nachmittags geschlossen. Le mercredi, le cabinet est ouvert seulement le matin, de 8 h à 12 h.",
+                "de": "Falsch: Mi nachmittags geschlossen. Am Mittwoch ist die Praxis nur am Vormittag geöffnet, von 8 bis 12 Uhr."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-weekend",
+              "question": "Es ist Samstag. Jonas hat Fieber und braucht einen Arzt, aber es ist kein Notfall. Welche Nummer wählt er?",
+              "options": [
+                { "optionId": "o1", "text": "116 117" },
+                { "optionId": "o2", "text": "112" },
+                { "optionId": "o3", "text": "030 23125 014" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "On Saturday the surgery is closed, so its own number does not help. The sign says: Wählen Sie die 116 117. 112 is for emergencies.",
+                "fr": "Le samedi, le cabinet est fermé : son numéro n’aide pas. Le panneau dit : Wählen Sie die 116 117. Le 112 est pour les urgences.",
+                "de": "Am Samstag ist die Praxis geschlossen, ihre Nummer hilft also nicht. Auf dem Schild steht: Wählen Sie die 116 117. Die 112 ist für Notfälle."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-emergency",
+              "question": "Welche Nummer wählt man im Notfall?",
+              "options": [
+                { "optionId": "o1", "text": "030 23125 014" },
+                { "optionId": "o2", "text": "116 117" },
+                { "optionId": "o3", "text": "112" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Im Notfall wählen Sie sofort die 112! Sofort means at once.",
+                "fr": "Im Notfall wählen Sie sofort die 112! Sofort veut dire tout de suite.",
+                "de": "Im Notfall wählen Sie sofort die 112! Sofort heißt: jetzt, ohne zu warten."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the sign gives it, from top to bottom.",
+            "fr": "Remets les informations dans l’ordre du panneau, de haut en bas.",
+            "de": "Bring die Informationen in die Reihenfolge des Schildes, von oben nach unten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "die Nummer, wenn die Praxis geschlossen ist" },
+                { "pieceId": "p1", "text": "die Adresse der Praxis" },
+                { "pieceId": "p4", "text": "die Nummer für den Notfall" },
+                { "pieceId": "p2", "text": "die Tage und Uhrzeiten" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "The address (Lindenstraße 8) is at the top, then come the Sprechzeiten, then 116 117 for when the surgery is closed, and 112 for emergencies at the end.",
+                "fr": "L’adresse (Lindenstraße 8) est en haut, puis viennent les Sprechzeiten, ensuite le 116 117 quand le cabinet est fermé, et à la fin le 112 pour les urgences.",
+                "de": "Oben steht die Adresse (Lindenstraße 8), dann kommen die Sprechzeiten, danach die 116 117, wenn die Praxis geschlossen ist, und am Ende die 112 für den Notfall."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 129,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-morning",
+              "question": "Ab wann ist die Praxis am Montagvormittag geöffnet?",
+              "options": [
+                { "optionId": "o1", "text": "Ab 8 Uhr" },
+                { "optionId": "o2", "text": "Ab 9 Uhr" },
+                { "optionId": "o3", "text": "Ab 10 Uhr" },
+                { "optionId": "o4", "text": "Ab 11 Uhr" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Mo bis Do: 9 bis 13 Uhr. In the morning the surgery opens at 9.",
+                "fr": "Mo bis Do: 9 bis 13 Uhr. Le matin, le cabinet ouvre à 9 h.",
+                "de": "Mo bis Do: 9 bis 13 Uhr. Am Vormittag öffnet die Praxis um 9 Uhr."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-break",
+              "question": "Wann macht die Praxis am Dienstag Mittagspause?",
+              "options": [
+                { "optionId": "o1", "text": "Von 12 bis 13 Uhr" },
+                { "optionId": "o2", "text": "Von 12 bis 15 Uhr" },
+                { "optionId": "o3", "text": "Von 14 bis 17 Uhr" },
+                { "optionId": "o4", "text": "Von 13 bis 14 Uhr" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Tuesday is part of Mo bis Do: the surgery is open until 13 Uhr and again from 14 Uhr.",
+                "fr": "Le mardi fait partie de Mo bis Do : le cabinet est ouvert jusqu’à 13 h, puis de nouveau à partir de 14 h.",
+                "de": "Dienstag gehört zu Mo bis Do: Die Praxis ist bis 13 Uhr geöffnet und dann wieder ab 14 Uhr."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-friday",
+              "statement": "Am Freitag um 15 Uhr ist die Praxis geöffnet.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: on Friday the surgery is open from 9 to 13, then nachmittags geschlossen.",
+                "fr": "Faux : le vendredi, le cabinet est ouvert de 9 h à 13 h, puis nachmittags geschlossen.",
+                "de": "Falsch: Am Freitag ist die Praxis von 9 bis 13 Uhr geöffnet, dann heißt es: nachmittags geschlossen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-sunday",
+              "question": "Es ist Sonntag. Mia ist krank und braucht einen Arzt, aber es ist kein Notfall. Welche Nummer wählt ihre Mutter?",
+              "options": [
+                { "optionId": "o1", "text": "112" },
+                { "optionId": "o2", "text": "116 117" },
+                { "optionId": "o3", "text": "110" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Praxis geschlossen? Wählen Sie die 116 117. 112 is for emergencies, and 110 is the police number in Germany.",
+                "fr": "Praxis geschlossen? Wählen Sie die 116 117. Le 112 est pour les urgences, et le 110 est le numéro de la police en Allemagne.",
+                "de": "Praxis geschlossen? Wählen Sie die 116 117. Die 112 ist für Notfälle, und die 110 ist in Deutschland die Nummer der Polizei."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-emergency",
+              "statement": "Ein Kind ist sehr krank und es ist ein Notfall. Dann wählt man die 112.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: the sign says Im Notfall: 112.",
+                "fr": "Vrai : le panneau dit Im Notfall: 112.",
+                "de": "Richtig: Auf dem Schild steht Im Notfall: 112."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-sharing-a-childhood-memory",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Raconter un souvenir d’enfance",
+  "objective": {
+    "en": "Share a childhood memory in a few sentences (where you lived, who you played with, what you loved) and ask a friend what he was like as a child.",
+    "fr": "Raconter un souvenir d’enfance en quelques phrases (où on habitait, avec qui on jouait, ce qu’on adorait) et demander à un ami comment il était, petit.",
+    "de": "In ein paar Sätzen von der Kindheit erzählen (wo man wohnte, mit wem man spielte, was man liebte) und einen Freund fragen, wie er als Kind war."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:54:50.645Z",
+    "inputHashes": { "outline": "7da851232803f4e7a3a3e908f5fa91b281bb002095b04d628d99382c84b35923" }
+  },
+  "kind": "functions",
+  "theme": "personal_identification",
+  "situation": {
+    "en": "Two friends, Clara and Hugo, look at old photos and talk about their childhood.",
+    "fr": "Deux amis, Clara et Hugo, regardent de vieilles photos et parlent de leur enfance.",
+    "de": "Zwei Freunde, Clara und Hugo, sehen sich alte Fotos an und sprechen über ihre Kindheit."
+  },
+  "coverageNotes": {
+    "en": "Setting the time (Quand j’étais petit), saying where you lived (On habitait), who you played with (Je jouais avec) and what you loved (J’adorais), giving one memory (Mon plus beau souvenir, c’est), and asking the question back (Et toi, tu étais comment, petit ?).",
+    "fr": "Situer dans le temps (Quand j’étais petit), dire où on habitait (On habitait), avec qui on jouait (Je jouais avec) et ce qu’on adorait (J’adorais), donner un souvenir (Mon plus beau souvenir, c’est), et renvoyer la question (Et toi, tu étais comment, petit ?).",
+    "de": "Die Zeit angeben (Quand j’étais petit), sagen, wo man wohnte (On habitait), mit wem man spielte (Je jouais avec) und was man liebte (J’adorais), eine Erinnerung nennen (Mon plus beau souvenir, c’est) und die Frage zurückgeben (Et toi, tu étais comment, petit ?)."
+  },
+  "prerequisites": [
+    {
+      "en": "The forms of the imperfect and its use for past habits.",
+      "fr": "Les formes de l’imparfait et son emploi pour les habitudes du passé.",
+      "de": "Die Formen des Imparfait und sein Gebrauch für Gewohnheiten in der Vergangenheit."
+    },
+    {
+      "en": "The names of common children’s games.",
+      "fr": "Les noms des jeux d’enfants courants.",
+      "de": "Die Namen bekannter Kinderspiele."
+    }
+  ],
+  "roles": [
+    { "id": "clara", "label": "Clara", "translation": { "en": "Clara", "de": "Clara" } },
+    { "id": "hugo", "label": "Hugo", "translation": { "en": "Hugo", "de": "Hugo" } }
+  ],
+  "expressions": [
+    {
+      "id": "quand-jetais-petit",
+      "text": "Quand j’étais petit",
+      "openEnd": true,
+      "translations": { "en": ["When I was little"], "de": ["Als ich klein war"] },
+      "explanation": {
+        "en": "Opens a childhood memory. A man says petit, a woman says petite.",
+        "fr": "Pour commencer un souvenir d’enfance. Un homme dit petit, une femme dit petite.",
+        "de": "Leitet eine Kindheitserinnerung ein. Ein Mann sagt petit, eine Frau petite."
+      },
+      "example": {
+        "text": "Quand j’étais petit, je dormais chez ma tante le samedi.",
+        "translation": {
+          "en": "When I was little, I used to sleep at my aunt’s on Saturdays.",
+          "de": "Als ich klein war, habe ich samstags bei meiner Tante geschlafen."
+        }
+      }
+    },
+    {
+      "id": "on-habitait",
+      "text": "On habitait",
+      "openEnd": true,
+      "translations": {
+        "en": ["We lived", "We used to live"],
+        "de": ["Wir wohnten", "Wir haben gewohnt"]
+      },
+      "explanation": {
+        "en": "Says where your family lived. Here on means “we”; the verb ends in -ait.",
+        "fr": "Pour dire où ta famille habitait. Ici, on veut dire « nous » ; le verbe finit en -ait.",
+        "de": "Sagt, wo deine Familie wohnte. Hier heißt on „wir“; das Verb endet auf -ait."
+      },
+      "example": {
+        "text": "On habitait au-dessus d’une boulangerie.",
+        "translation": {
+          "en": "We lived above a bakery.",
+          "de": "Wir wohnten über einer Bäckerei."
+        }
+      }
+    },
+    {
+      "id": "je-jouais-avec",
+      "text": "Je jouais avec",
+      "openEnd": true,
+      "translations": {
+        "en": ["I played with", "I used to play with"],
+        "de": ["Ich spielte mit", "Ich habe gespielt mit"]
+      },
+      "explanation": {
+        "en": "Says who you played with: Je jouais avec + a person.",
+        "fr": "Pour dire avec qui tu jouais : Je jouais avec + une personne.",
+        "de": "Sagt, mit wem du gespielt hast: Je jouais avec + eine Person."
+      },
+      "example": {
+        "text": "Je jouais avec mes cousines dans le jardin.",
+        "translation": {
+          "en": "I used to play with my cousins in the garden.",
+          "de": "Ich spielte mit meinen Cousinen im Garten."
+        }
+      }
+    },
+    {
+      "id": "jadorais",
+      "text": "J’adorais",
+      "openEnd": true,
+      "translations": { "en": ["I loved"], "de": ["Ich liebte", "Ich mochte sehr"] },
+      "explanation": {
+        "en": "Says what you loved: J’adorais + a thing or a verb in the infinitive.",
+        "fr": "Pour dire ce que tu aimais beaucoup : J’adorais + une chose ou un verbe à l’infinitif.",
+        "de": "Sagt, was du sehr mochtest: J’adorais + eine Sache oder ein Verb im Infinitiv."
+      },
+      "example": {
+        "text": "J’adorais les gâteaux de ma grand-mère.",
+        "translation": {
+          "en": "I loved my grandmother’s cakes.",
+          "de": "Ich liebte die Kuchen meiner Großmutter."
+        }
+      }
+    },
+    {
+      "id": "mon-plus-beau-souvenir",
+      "text": "Mon plus beau souvenir, c’est",
+      "openEnd": true,
+      "translations": { "en": ["My best memory is"], "de": ["Meine schönste Erinnerung ist"] },
+      "explanation": {
+        "en": "Introduces the memory you like best: a place, a day, a person or a thing.",
+        "fr": "Pour présenter le souvenir que tu préfères : un lieu, un jour, une personne ou une chose.",
+        "de": "Führt deine liebste Erinnerung ein: einen Ort, einen Tag, eine Person oder eine Sache."
+      },
+      "example": {
+        "text": "Mon plus beau souvenir, c’est un été en Bretagne.",
+        "translation": {
+          "en": "My best memory is a summer in Brittany.",
+          "de": "Meine schönste Erinnerung ist ein Sommer in der Bretagne."
+        }
+      }
+    },
+    {
+      "id": "et-toi-petit",
+      "text": "Et toi, tu étais comment, petit ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["And you, what were you like as a child?"],
+        "de": ["Und du, wie warst du als Kind?"]
+      },
+      "explanation": {
+        "en": "Asks a friend about his childhood (tu, informal). To a woman, say petite.",
+        "fr": "Pour interroger un ami sur son enfance (tu, familier). À une femme, on dit petite.",
+        "de": "Fragt einen Freund nach seiner Kindheit (tu, informell). Zu einer Frau sagt man petite."
+      },
+      "example": {
+        "text": "Moi, j’étais timide. Et toi, tu étais comment, petit ?",
+        "translation": {
+          "en": "I was shy. And you, what were you like as a child?",
+          "de": "Ich war schüchtern. Und du, wie warst du als Kind?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "cabane",
+      "term": "cabane",
+      "teachingForm": "une cabane",
+      "translations": { "en": ["den", "hut"], "de": ["Hütte"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une cabane. Children build one in a garden or a tree.",
+        "fr": "Nom féminin : une cabane. Les enfants en construisent dans un jardin ou un arbre.",
+        "de": "Feminines Nomen: une cabane. Kinder bauen sie im Garten oder auf einem Baum."
+      },
+      "example": {
+        "text": "On avait une cabane dans le jardin.",
+        "translation": {
+          "en": "We had a den in the garden.",
+          "de": "Wir hatten eine Hütte im Garten."
+        }
+      }
+    },
+    {
+      "id": "gouter",
+      "term": "goûter",
+      "teachingForm": "un goûter",
+      "translations": { "en": ["afternoon snack"], "de": ["Nachmittagssnack"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un goûter. Children often have it after school.",
+        "fr": "Nom masculin : un goûter. Les enfants le prennent souvent après l’école.",
+        "de": "Maskulines Nomen: un goûter. Kinder essen ihn oft nach der Schule."
+      },
+      "example": {
+        "text": "À quatre heures, c’était le goûter.",
+        "translation": {
+          "en": "At four o’clock, it was time for the afternoon snack.",
+          "de": "Um vier Uhr gab es den Nachmittagssnack."
+        }
+      }
+    },
+    {
+      "id": "betise",
+      "term": "bêtise",
+      "teachingForm": "une bêtise",
+      "translations": { "en": ["silly thing"], "de": ["Dummheit"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une bêtise. A child who misbehaves fait des bêtises.",
+        "fr": "Nom féminin : une bêtise. Un enfant qui n’est pas sage fait des bêtises.",
+        "de": "Feminines Nomen: une bêtise. Ein Kind, das nicht brav ist, fait des bêtises."
+      },
+      "example": {
+        "text": "C’était une grosse bêtise !",
+        "translation": {
+          "en": "That was a really silly thing to do!",
+          "de": "Das war eine große Dummheit!"
+        }
+      }
+    },
+    {
+      "id": "doudou",
+      "term": "doudou",
+      "teachingForm": "un doudou",
+      "translations": { "en": ["cuddly toy", "comforter"], "de": ["Kuscheltier", "Schmusetuch"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un doudou. The soft toy or cloth a small child sleeps with.",
+        "fr": "Nom masculin : un doudou. La peluche ou le tissu avec lequel un petit enfant dort.",
+        "de": "Maskulines Nomen: un doudou. Das Stofftier oder Tuch, mit dem ein kleines Kind schläft."
+      },
+      "example": {
+        "text": "Je dormais toujours avec mon doudou.",
+        "translation": {
+          "en": "I always slept with my cuddly toy.",
+          "de": "Ich schlief immer mit meinem Kuscheltier."
+        }
+      }
+    },
+    {
+      "id": "sage",
+      "term": "sage",
+      "teachingForm": "sage",
+      "translations": { "en": ["well-behaved", "good"], "de": ["brav", "artig"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective with the same form for a boy and a girl: il est sage, elle est sage.",
+        "fr": "Adjectif avec la même forme pour un garçon et une fille : il est sage, elle est sage.",
+        "de": "Adjektiv mit derselben Form für Jungen und Mädchen: il est sage, elle est sage."
+      },
+      "example": {
+        "text": "À l’école, j’étais très sage.",
+        "translation": {
+          "en": "At school, I was very well-behaved.",
+          "de": "In der Schule war ich sehr brav."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

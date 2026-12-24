@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 2,
+  "id": "en-indefinite-pronouns",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Something, anyone, nobody, everywhere",
+  "objective": {
+    "en": "Use some-, any-, no- and every- words to talk about people, things and places, with only one negative in the sentence.",
+    "fr": "Utiliser les mots en some-, any-, no- et every- pour parler de personnes, de choses et de lieux, avec une seule négation dans la phrase.",
+    "de": "Wörter mit some-, any-, no- und every- für Personen, Dinge und Orte verwenden, mit nur einer Verneinung im Satz."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:02:36.488Z",
+    "inputHashes": { "outline": "4b251c97149dd378013837024aecca8f17775bf6674d4dcdc38731ee62db52b9" }
+  },
+  "kind": "grammar",
+  "topic": "pronouns",
+  "scopeBoundaries": {
+    "en": "Covers some-, any-, no- and every- with -one, -body, -thing and -where, the singular verb and the single negative. Leaves out any- meaning 'it doesn't matter which', else, and they/their after everyone.",
+    "fr": "Couvre some-, any-, no- et every- avec -one, -body, -thing et -where, le verbe au singulier et la négation unique. Exclut any- au sens de « n'importe lequel », else, et they/their après everyone.",
+    "de": "Behandelt some-, any-, no- und every- mit -one, -body, -thing und -where, das Verb im Singular und die einfache Verneinung. Nicht behandelt: any- im Sinn von „egal welcher“, else sowie they/their nach everyone."
+  },
+  "prerequisites": [
+    {
+      "en": "Some and any with nouns",
+      "fr": "Some et any avec des noms",
+      "de": "Some und any mit Nomen"
+    },
+    { "en": "No, none and not any", "fr": "No, none et not any", "de": "No, none und not any" },
+    {
+      "en": "Negatives and questions in the present and past simple",
+      "fr": "La négation et les questions au présent simple et au prétérit",
+      "de": "Verneinung und Fragen im Present Simple und Past Simple"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-endings",
+      "summary": {
+        "en": "The ending shows the meaning: -one and -body for people, -thing for things, -where for places.",
+        "fr": "La terminaison donne le sens : -one et -body pour les personnes, -thing pour les choses, -where pour les lieux.",
+        "de": "Die Endung zeigt die Bedeutung: -one und -body für Personen, -thing für Dinge, -where für Orte."
+      }
+    },
+    {
+      "id": "rule-every",
+      "summary": {
+        "en": "Every- words mean all the people, things or places, and take a singular verb: Everyone is here.",
+        "fr": "Les mots en every- désignent toutes les personnes, toutes les choses ou tous les lieux, avec un verbe au singulier : Everyone is here.",
+        "de": "Wörter mit every- meinen alle Personen, Dinge oder Orte und stehen mit einem Verb im Singular: Everyone is here."
+      }
+    },
+    {
+      "id": "rule-some-any",
+      "summary": {
+        "en": "Use some- in positive sentences and offers, any- after a negative verb and in most questions.",
+        "fr": "On utilise some- dans les phrases affirmatives et les offres, any- après un verbe négatif et dans la plupart des questions.",
+        "de": "Some- steht in positiven Sätzen und Angeboten, any- nach einem verneinten Verb und in den meisten Fragen."
+      }
+    },
+    {
+      "id": "rule-one-negative",
+      "summary": {
+        "en": "No- words are already negative, so the verb is positive: Nobody knows. I saw no one. = I didn't see anyone.",
+        "fr": "Les mots en no- sont déjà négatifs, donc le verbe est affirmatif : Nobody knows. I saw no one. = I didn't see anyone.",
+        "de": "Wörter mit no- sind schon negativ, deshalb ist das Verb positiv: Nobody knows. I saw no one. = I didn't see anyone."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-endings",
+      "title": {
+        "en": "People, things and places",
+        "fr": "Personnes, choses et lieux",
+        "de": "Personen, Dinge und Orte"
+      },
+      "ruleIds": ["rule-endings", "rule-every"],
+      "explanationPlan": {
+        "en": "Show the two parts of the words, the meaning of each ending, the difference between some- and every-, and the singular verb.",
+        "fr": "Montrer les deux parties des mots, le sens de chaque terminaison, la différence entre some- et every-, et le verbe au singulier.",
+        "de": "Die zwei Teile der Wörter, die Bedeutung jeder Endung, den Unterschied zwischen some- und every- und das Verb im Singular zeigen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Someone called.",
+          "translation": { "fr": "Quelqu'un a appelé.", "de": "Jemand hat angerufen." }
+        },
+        {
+          "text": "I can hear something.",
+          "translation": { "fr": "J'entends quelque chose.", "de": "Ich höre etwas." }
+        },
+        {
+          "text": "Everyone is here.",
+          "translation": { "fr": "Tout le monde est là.", "de": "Alle sind da." }
+        },
+        {
+          "text": "It's everywhere.",
+          "translation": { "fr": "Il y en a partout.", "de": "Es ist überall." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Everyone takes a singular verb: Everyone is here, not Everyone are here.",
+          "fr": "Everyone est suivi d'un verbe au singulier : Everyone is here, et non Everyone are here.",
+          "de": "Nach everyone steht das Verb im Singular: Everyone is here, nicht Everyone are here."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-end-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-endings", "rule-every"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-end-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-endings", "rule-every"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "block-some-any",
+      "title": {
+        "en": "Someone or anyone?",
+        "fr": "Someone ou anyone ?",
+        "de": "Someone oder anyone?"
+      },
+      "ruleIds": ["rule-some-any"],
+      "explanationPlan": {
+        "en": "Link the words to some and any: some- in positive sentences, any- in negatives and most questions, some- in offers and requests.",
+        "fr": "Faire le lien avec some et any : some- dans les phrases affirmatives, any- dans les négations et la plupart des questions, some- dans les offres et les demandes.",
+        "de": "An some und any anknüpfen: some- in positiven Sätzen, any- in Verneinungen und den meisten Fragen, some- in Angeboten und Bitten."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "I saw someone.",
+          "translation": { "fr": "J'ai vu quelqu'un.", "de": "Ich habe jemanden gesehen." }
+        },
+        {
+          "text": "I didn't see anyone.",
+          "translation": { "fr": "Je n'ai vu personne.", "de": "Ich habe niemanden gesehen." }
+        },
+        {
+          "text": "Is there anything in the fridge?",
+          "translation": {
+            "fr": "Est-ce qu'il y a quelque chose dans le frigo ?",
+            "de": "Ist etwas im Kühlschrank?"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "After n't, use any-: I didn't see anyone, not I didn't see someone.",
+          "fr": "Après n't, utilise any- : I didn't see anyone, et non I didn't see someone.",
+          "de": "Nach n't steht any-: I didn't see anyone, nicht I didn't see someone."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-sa-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-some-any"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-sa-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-some-any"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-sa-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-some-any"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-negative",
+      "title": {
+        "en": "Nobody knows: only one negative",
+        "fr": "Nobody knows : une seule négation",
+        "de": "Nobody knows: nur eine Verneinung"
+      },
+      "ruleIds": ["rule-one-negative"],
+      "explanationPlan": {
+        "en": "Explain that no- words are already negative and need a positive verb. Compare I saw no one with I didn't see anyone. Show no- as the subject.",
+        "fr": "Expliquer que les mots en no- sont déjà négatifs et demandent un verbe affirmatif. Comparer I saw no one et I didn't see anyone. Montrer no- comme sujet.",
+        "de": "Erklären, dass Wörter mit no- schon negativ sind und ein positives Verb brauchen. I saw no one mit I didn't see anyone vergleichen. No- als Subjekt zeigen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Nobody knows.",
+          "translation": { "fr": "Personne ne sait.", "de": "Niemand weiß es." }
+        },
+        {
+          "text": "I saw no one.",
+          "translation": { "fr": "Je n'ai vu personne.", "de": "Ich habe niemanden gesehen." }
+        },
+        {
+          "text": "There's nowhere to park.",
+          "translation": {
+            "fr": "Il n'y a nulle part où se garer.",
+            "de": "Man kann nirgendwo parken."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not use two negatives: I didn't see anybody, not I didn't see nobody.",
+          "fr": "N'utilise pas deux négations : I didn't see anybody, et non I didn't see nobody.",
+          "de": "Verwende keine zwei Verneinungen: I didn't see anybody, nicht I didn't see nobody."
+        },
+        {
+          "en": "No one is written as two words.",
+          "fr": "No one s'écrit en deux mots.",
+          "de": "No one schreibt man in zwei Wörtern."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-neg-persons",
+          "type": "grammar_person_matching",
+          "itemCount": 1,
+          "ruleIds": ["rule-every", "rule-some-any", "rule-one-negative"],
+          "estimatedDurationS": 72
+        },
+        {
+          "id": "ex-neg-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-one-negative"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-neg-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-one-negative"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-neg-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-one-negative"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-words",
+        "type": "grammar_gap_typing",
+        "itemCount": 6,
+        "ruleIds": ["rule-endings", "rule-every", "rule-some-any"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      },
+      {
+        "pageId": "exam-negative",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-one-negative"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-every", "rule-some-any", "rule-one-negative"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

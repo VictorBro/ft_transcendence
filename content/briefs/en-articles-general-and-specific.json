@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 2,
+  "id": "en-articles-general-and-specific",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "The or no article: I love music, the music in this film",
+  "objective": {
+    "en": "Use no article for things in general, the for specific ones, and no article in fixed phrases such as at home and by bus.",
+    "fr": "N'employer aucun article pour parler des choses en général, employer the pour des choses précises, et aucun article dans des expressions figées comme at home et by bus.",
+    "de": "Keinen Artikel für Dinge im Allgemeinen verwenden, the für bestimmte Dinge und keinen Artikel in festen Wendungen wie at home und by bus."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:04:14.004Z",
+    "inputHashes": { "outline": "5c72ffefd9ca761a454f297c26186b1246f484e0fc70ad072450247a8fa8ff99" }
+  },
+  "kind": "grammar",
+  "topic": "nouns_and_determiners",
+  "scopeBoundaries": {
+    "en": "Covers no article with plural and uncountable nouns in general statements, the for specific things, and common fixed phrases with no article. Leaves out a/an, articles with place names and the + singular for a whole species.",
+    "fr": "Couvre l'absence d'article avec les noms pluriels et indénombrables au sens général, the pour des choses précises et les expressions figées courantes sans article. Exclut a/an, les articles avec les noms de lieux et the + singulier pour une espèce entière.",
+    "de": "Behandelt Nomen im Plural und nicht zählbare Nomen ohne Artikel in allgemeinen Aussagen, the für Bestimmtes und häufige feste Wendungen ohne Artikel. Nicht behandelt: a/an, Artikel bei geografischen Namen und the + Singular für eine ganze Art."
+  },
+  "prerequisites": [
+    {
+      "en": "A or the: a cat, the cat",
+      "fr": "A ou the : a cat, the cat",
+      "de": "A oder the: a cat, the cat"
+    },
+    {
+      "en": "Countable and uncountable nouns",
+      "fr": "Les noms dénombrables et indénombrables",
+      "de": "Zählbare und nicht zählbare Nomen"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-general",
+      "summary": {
+        "en": "No article with plural and uncountable nouns for things in general: I love music.",
+        "fr": "Pas d'article avec les noms pluriels et indénombrables pour parler en général : I love music.",
+        "de": "Kein Artikel bei Nomen im Plural und nicht zählbaren Nomen, wenn etwas allgemein gemeint ist: I love music."
+      }
+    },
+    {
+      "id": "rule-specific",
+      "summary": {
+        "en": "The for specific things, when it is clear which ones: The music in this film is great.",
+        "fr": "The pour des choses précises, quand on sait lesquelles : The music in this film is great.",
+        "de": "The für bestimmte Dinge, wenn klar ist, welche gemeint sind: The music in this film is great."
+      }
+    },
+    {
+      "id": "rule-fixed-phrases",
+      "summary": {
+        "en": "No article in fixed phrases: at home, at work, in bed, go to bed, by bus, have breakfast.",
+        "fr": "Pas d'article dans des expressions figées : at home, at work, in bed, go to bed, by bus, have breakfast.",
+        "de": "Kein Artikel in festen Wendungen: at home, at work, in bed, go to bed, by bus, have breakfast."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-general-specific",
+      "title": {
+        "en": "In general or specific?",
+        "fr": "En général ou précis ?",
+        "de": "Allgemein oder bestimmt?"
+      },
+      "ruleIds": ["rule-general", "rule-specific"],
+      "explanationPlan": {
+        "en": "Contrast no article for things in general (plural and uncountable nouns) with the for specific things. Show that words after the noun or the situation tell us which ones.",
+        "fr": "Opposer l'absence d'article pour les choses en général (noms pluriels et indénombrables) et the pour des choses précises. Montrer que les mots après le nom ou la situation disent lesquelles.",
+        "de": "Kein Artikel für Dinge im Allgemeinen (Plural und nicht zählbare Nomen) und the für bestimmte Dinge gegenüberstellen. Zeigen, dass Wörter nach dem Nomen oder die Situation klarmachen, welche gemeint sind."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "I love music.",
+          "translation": { "fr": "J'adore la musique.", "de": "Ich liebe Musik." }
+        },
+        {
+          "text": "The music in this film is great.",
+          "translation": {
+            "fr": "La musique de ce film est géniale.",
+            "de": "Die Musik in diesem Film ist toll."
+          }
+        },
+        {
+          "text": "Cats sleep a lot.",
+          "translation": { "fr": "Les chats dorment beaucoup.", "de": "Katzen schlafen viel." }
+        },
+        {
+          "text": "Where are the keys?",
+          "translation": { "fr": "Où sont les clés ?", "de": "Wo sind die Schlüssel?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "French and sometimes German use an article for things in general; English does not: Life is beautiful.",
+          "fr": "Le français met un article pour parler en général, pas l'anglais : la vie est belle, mais Life is beautiful.",
+          "de": "Im Deutschen steht manchmal ein Artikel, wenn etwas allgemein gemeint ist, im Englischen nicht: Das Leben ist schön, aber Life is beautiful."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-gen-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 6,
+          "ruleIds": ["rule-general", "rule-specific"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-gen-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-general", "rule-specific"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-gen-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-general", "rule-specific"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-gen-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-general", "rule-specific"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-fixed",
+      "title": {
+        "en": "Fixed phrases: at home, by bus",
+        "fr": "Expressions figées : at home, by bus",
+        "de": "Feste Wendungen: at home, by bus"
+      },
+      "ruleIds": ["rule-fixed-phrases", "rule-specific"],
+      "explanationPlan": {
+        "en": "Present the common phrases with no article: places, go + place, by + transport, have + meal. Contrast by bus with the bus for one specific bus.",
+        "fr": "Présenter les expressions courantes sans article : lieux, go + lieu, by + transport, have + repas. Opposer by bus et the bus pour un bus précis.",
+        "de": "Die häufigen Wendungen ohne Artikel vorstellen: Orte, go + Ort, by + Verkehrsmittel, have + Mahlzeit. By bus und the bus für einen bestimmten Bus gegenüberstellen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "I'm at home.",
+          "translation": { "fr": "Je suis à la maison.", "de": "Ich bin zu Hause." }
+        },
+        {
+          "text": "We go to school by bus.",
+          "translation": {
+            "fr": "Nous allons à l'école en bus.",
+            "de": "Wir fahren mit dem Bus zur Schule."
+          }
+        },
+        {
+          "text": "The bus is late.",
+          "translation": { "fr": "Le bus est en retard.", "de": "Der Bus hat Verspätung." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Say go home, without to and without the.",
+          "fr": "On dit go home, sans to et sans the.",
+          "de": "Man sagt go home, ohne to und ohne the."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-fix-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-fixed-phrases", "rule-specific"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-fix-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-fixed-phrases"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-fix-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-fixed-phrases", "rule-specific"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-general-specific",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-general", "rule-specific"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-fixed",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-fixed-phrases", "rule-specific"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-general", "rule-specific", "rule-fixed-phrases"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

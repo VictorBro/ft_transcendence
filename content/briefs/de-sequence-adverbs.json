@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 2,
+  "id": "de-sequence-adverbs",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Zuerst, dann, danach, zum Schluss",
+  "objective": {
+    "en": "Put actions in order with zuerst, dann, danach and zum Schluss, and place the verb in position 2 after these words.",
+    "fr": "Mettre des actions dans l’ordre avec zuerst, dann, danach et zum Schluss, et placer le verbe en position 2 après ces mots.",
+    "de": "Handlungen mit zuerst, dann, danach und zum Schluss ordnen und nach diesen Wörtern das Verb auf Position 2 stellen."
+  },
+  "estimatedMinutes": 15,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:23:49.043Z",
+    "inputHashes": { "outline": "f3d54e7fcaadeb16ea7df74af975646e613b5d009455f4086b89fd0901c8c59d" }
+  },
+  "kind": "grammar",
+  "topic": "adverbs",
+  "scopeBoundaries": {
+    "en": "Covers zuerst, dann, danach and zum Schluss at the start of a main clause in the present tense. Excludes the perfect tense and subordinate clauses with nachdem and bevor.",
+    "fr": "Couvre zuerst, dann, danach et zum Schluss en tête de proposition principale au présent. Exclut le parfait et les subordonnées avec nachdem et bevor.",
+    "de": "Behandelt zuerst, dann, danach und zum Schluss am Anfang eines Hauptsatzes im Präsens. Ausgeschlossen sind das Perfekt und Nebensätze mit nachdem und bevor."
+  },
+  "prerequisites": [
+    {
+      "en": "Present tense of common verbs, including separable verbs and modal verbs",
+      "fr": "Le présent des verbes courants, y compris les verbes à particule séparable et les verbes de modalité",
+      "de": "Präsens häufiger Verben, auch trennbare Verben und Modalverben"
+    },
+    {
+      "en": "Inversion: the verb in position 2",
+      "fr": "L’inversion : le verbe en position 2",
+      "de": "Inversion: das Verb auf Position 2"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-sequence-words",
+      "summary": {
+        "en": "zuerst introduces the first action, zum Schluss the last one.",
+        "fr": "zuerst introduit la première action, zum Schluss la dernière.",
+        "de": "zuerst nennt die erste Handlung, zum Schluss die letzte."
+      }
+    },
+    {
+      "id": "rule-dann-danach",
+      "summary": {
+        "en": "dann and danach introduce the next action; unlike nach, danach stands without a noun.",
+        "fr": "dann et danach introduisent l’action suivante ; contrairement à nach, danach s’emploie sans nom.",
+        "de": "dann und danach nennen die nächste Handlung; anders als nach steht danach ohne Nomen."
+      }
+    },
+    {
+      "id": "rule-verb-second",
+      "summary": {
+        "en": "With a sequence word in position 1, the verb is in position 2 and the subject follows it: Dann gehe ich.",
+        "fr": "Avec un de ces mots en position 1, le verbe est en position 2 et le sujet le suit : Dann gehe ich.",
+        "de": "Steht eines dieser Wörter auf Position 1, steht das Verb auf Position 2 und das Subjekt danach: Dann gehe ich."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-words",
+      "title": {
+        "en": "First, next, last",
+        "fr": "D’abord, ensuite, à la fin",
+        "de": "Die Reihenfolge nennen"
+      },
+      "ruleIds": ["rule-sequence-words", "rule-dann-danach"],
+      "explanationPlan": {
+        "en": "Present the four expressions in the order of a morning routine. Show that dann and danach mean almost the same in a sequence. Contrast danach with nach plus noun.",
+        "fr": "Présenter les quatre expressions dans l’ordre d’une routine du matin. Montrer que dann et danach ont presque le même sens dans une suite d’actions. Opposer danach à nach suivi d’un nom.",
+        "de": "Die vier Ausdrücke in der Reihenfolge eines Morgens vorstellen. Zeigen, dass dann und danach in einer Abfolge fast das Gleiche bedeuten. danach von nach mit Nomen abgrenzen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Zuerst dusche ich, dann frühstücke ich.",
+          "translation": {
+            "en": "First I have a shower, then I have breakfast.",
+            "fr": "D’abord, je me douche, puis je prends mon petit-déjeuner."
+          }
+        },
+        {
+          "text": "Wir essen und danach trinken wir Kaffee.",
+          "translation": {
+            "en": "We eat and after that we drink coffee.",
+            "fr": "Nous mangeons et après, nous buvons du café."
+          }
+        },
+        {
+          "text": "Zum Schluss gehe ich ins Bett.",
+          "translation": { "en": "Finally, I go to bed.", "fr": "À la fin, je vais au lit." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not use nach alone for 'after that': say danach trinke ich Tee.",
+          "fr": "N’emploie pas nach seul pour « après cela » : dis danach trinke ich Tee.",
+          "de": "Benutze nach nicht allein: Es heißt danach trinke ich Tee."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-words-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-sequence-words", "rule-dann-danach"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-words-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-sequence-words", "rule-dann-danach"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-words-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-sequence-words", "rule-dann-danach"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-verb",
+      "title": {
+        "en": "The verb in position 2",
+        "fr": "Le verbe en position 2",
+        "de": "Das Verb auf Position 2"
+      },
+      "ruleIds": ["rule-verb-second"],
+      "explanationPlan": {
+        "en": "Show that the verb comes right after the sequence word and the subject after the verb. Point out that zum Schluss is one position, that und does not count, and that a separable prefix or infinitive goes to the end.",
+        "fr": "Montrer que le verbe suit directement le mot de succession et que le sujet vient après le verbe. Signaler que zum Schluss occupe une seule position, que und ne compte pas et que la particule ou l’infinitif va à la fin.",
+        "de": "Zeigen, dass das Verb direkt nach dem Wort für die Reihenfolge steht und das Subjekt nach dem Verb. Darauf hinweisen, dass zum Schluss eine Position ist, dass und nicht zählt und dass Vorsilbe oder Infinitiv am Ende steht."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Zuerst frühstücke ich, dann gehe ich zur Arbeit.",
+          "translation": {
+            "en": "First I have breakfast, then I go to work.",
+            "fr": "D’abord, je prends mon petit-déjeuner, puis je vais au travail."
+          }
+        },
+        {
+          "text": "Ich koche und danach essen wir.",
+          "translation": {
+            "en": "I cook and after that we eat.",
+            "fr": "Je cuisine et après, nous mangeons."
+          }
+        },
+        {
+          "text": "Zum Schluss trinken wir Tee.",
+          "translation": { "en": "Finally, we drink tea.", "fr": "À la fin, nous buvons du thé." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put the subject before the verb after dann: say dann gehe ich, not dann ich gehe.",
+          "fr": "Après dann, ne mets pas le sujet avant le verbe : dis dann gehe ich, et non dann ich gehe.",
+          "de": "Stell nach dann das Subjekt nicht vor das Verb: Es heißt dann gehe ich, nicht dann ich gehe."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-verb-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-verb-second"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-verb-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-verb-second"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-verb-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-verb-second"],
+          "estimatedDurationS": 80
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-words",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-sequence-words", "rule-dann-danach"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-verb",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-verb-second"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-verb-second"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

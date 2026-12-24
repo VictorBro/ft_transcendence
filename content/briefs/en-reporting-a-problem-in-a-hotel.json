@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reporting-a-problem-in-a-hotel",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reporting a problem in a hotel",
+  "objective": {
+    "en": "Tell hotel reception about a problem with your room, say what doesn’t work or what is missing, and ask them to fix it.",
+    "fr": "Signaler à la réception de l’hôtel un problème dans ta chambre, dire ce qui ne marche pas ou ce qui manque, et demander une réparation.",
+    "de": "An der Hotelrezeption ein Problem mit deinem Zimmer melden, sagen, was nicht funktioniert oder fehlt, und um Reparatur bitten."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:09:18.477Z",
+    "inputHashes": { "outline": "90ec0fb4114f634f2c6c2396f0b4eecd1c67782becfded12ef78654159f6183d" }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "situation": {
+    "en": "A hotel guest calls reception about problems in his room; the receptionist helps him.",
+    "fr": "Un client de l’hôtel appelle la réception pour des problèmes dans sa chambre ; la réceptionniste l’aide.",
+    "de": "Ein Hotelgast ruft wegen Problemen in seinem Zimmer die Rezeption an; die Rezeptionistin hilft ihm."
+  },
+  "coverageNotes": {
+    "en": "Reporting the problem (There’s a problem with, There isn’t any, doesn’t work), asking for a repair (Could someone come and look at it?), and the receptionist’s side (Which room are you in?, I’m sorry about that., I’ll send someone). The words name things in a room that often need fixing.",
+    "fr": "Signaler le problème (There’s a problem with, There isn’t any, doesn’t work), demander une réparation (Could someone come and look at it?), et les phrases de la réceptionniste (Which room are you in?, I’m sorry about that., I’ll send someone). Les mots nomment des choses de la chambre qui tombent souvent en panne.",
+    "de": "Das Problem melden (There’s a problem with, There isn’t any, doesn’t work), um Reparatur bitten (Could someone come and look at it?) und die Sätze der Rezeptionistin (Which room are you in?, I’m sorry about that., I’ll send someone). Die Wörter benennen Dinge im Zimmer, die oft repariert werden müssen."
+  },
+  "prerequisites": [
+    {
+      "en": "There isn’t and there aren’t with any",
+      "fr": "There isn’t et there aren’t avec any",
+      "de": "There isn’t und there aren’t mit any"
+    },
+    {
+      "en": "Present simple negative: doesn’t",
+      "fr": "Présent simple négatif : doesn’t",
+      "de": "Verneintes Present Simple: doesn’t"
+    }
+  ],
+  "roles": [
+    {
+      "id": "receptionist",
+      "label": "the receptionist",
+      "translation": { "fr": "la réceptionniste", "de": "die Rezeptionistin" }
+    },
+    { "id": "guest", "label": "the guest", "translation": { "fr": "le client", "de": "der Gast" } }
+  ],
+  "expressions": [
+    {
+      "id": "theres-a-problem-with",
+      "text": "There’s a problem with",
+      "openEnd": true,
+      "translations": { "fr": ["Il y a un problème avec"], "de": ["Es gibt ein Problem mit"] },
+      "explanation": {
+        "en": "A clear, polite way to start: There’s a problem with + the thing.",
+        "fr": "Une façon claire et polie de commencer : There’s a problem with + la chose.",
+        "de": "Ein klarer, höflicher Einstieg: There’s a problem with + die Sache."
+      },
+      "example": {
+        "text": "There’s a problem with the shower.",
+        "translation": {
+          "fr": "Il y a un problème avec la douche.",
+          "de": "Es gibt ein Problem mit der Dusche."
+        }
+      }
+    },
+    {
+      "id": "which-room",
+      "text": "Which room are you in?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Vous êtes dans quelle chambre ?", "Dans quelle chambre êtes-vous ?"],
+        "de": ["In welchem Zimmer sind Sie?"]
+      },
+      "explanation": {
+        "en": "The receptionist asks for your room number. The word in stays at the end.",
+        "fr": "La réceptionniste demande ton numéro de chambre. Le mot in reste à la fin.",
+        "de": "Die Rezeptionistin fragt nach deiner Zimmernummer. Das Wort in bleibt am Ende."
+      },
+      "example": {
+        "text": "Good morning. Which room are you in?",
+        "translation": {
+          "fr": "Bonjour. Vous êtes dans quelle chambre ?",
+          "de": "Guten Morgen. In welchem Zimmer sind Sie?"
+        }
+      }
+    },
+    {
+      "id": "there-isnt-any",
+      "text": "There isn’t any",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Il n’y a pas de", "Il n’y a pas d’"],
+        "de": ["Es gibt kein", "Es gibt keine", "Es gibt keinen"]
+      },
+      "explanation": {
+        "en": "Says that something is missing. Use it with uncountable nouns: water, soap, toilet paper.",
+        "fr": "Pour dire que quelque chose manque. S’emploie avec des noms indénombrables : water, soap, toilet paper.",
+        "de": "Sagt, dass etwas fehlt. Steht bei nicht zählbaren Nomen: water, soap, toilet paper."
+      },
+      "example": {
+        "text": "There isn’t any hot water in the bathroom.",
+        "translation": {
+          "fr": "Il n’y a pas d’eau chaude dans la salle de bains.",
+          "de": "Es gibt kein warmes Wasser im Bad."
+        }
+      }
+    },
+    {
+      "id": "im-sorry-about-that",
+      "text": "I’m sorry about that.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["J’en suis désolée.", "Je suis désolée.", "Je suis désolé."],
+        "de": ["Das tut mir leid."]
+      },
+      "explanation": {
+        "en": "The receptionist says sorry for the problem. It is polite and very common.",
+        "fr": "La réceptionniste s’excuse pour le problème. C’est poli et très courant.",
+        "de": "Die Rezeptionistin entschuldigt sich für das Problem. Das ist höflich und sehr üblich."
+      },
+      "example": {
+        "text": "Your room is cold? I’m sorry about that.",
+        "translation": {
+          "fr": "Votre chambre est froide ? J’en suis désolée.",
+          "de": "Ihr Zimmer ist kalt? Das tut mir leid."
+        }
+      }
+    },
+    {
+      "id": "doesnt-work",
+      "text": "doesn’t work",
+      "openEnd": false,
+      "translations": {
+        "fr": ["ne marche pas", "ne fonctionne pas"],
+        "de": ["funktioniert nicht", "geht nicht"]
+      },
+      "explanation": {
+        "en": "Say the thing first, then doesn’t work. For more than one thing, say don’t work.",
+        "fr": "Dis d’abord la chose, puis doesn’t work. Pour plusieurs choses, dis don’t work.",
+        "de": "Nenne zuerst die Sache, dann doesn’t work. Bei mehreren Sachen sagst du don’t work."
+      },
+      "example": {
+        "text": "The heating doesn’t work.",
+        "translation": {
+          "fr": "Le chauffage ne marche pas.",
+          "de": "Die Heizung funktioniert nicht."
+        }
+      }
+    },
+    {
+      "id": "could-someone",
+      "text": "Could someone come and look at it?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Quelqu’un pourrait venir voir ?", "Est-ce que quelqu’un pourrait venir voir ?"],
+        "de": ["Könnte jemand kommen und sich das ansehen?", "Könnte sich das jemand ansehen?"]
+      },
+      "explanation": {
+        "en": "A polite way to ask for a repair. Could is softer than can.",
+        "fr": "Une façon polie de demander une réparation. Could est plus doux que can.",
+        "de": "Eine höfliche Bitte um Reparatur. Could klingt weicher als can."
+      },
+      "example": {
+        "text": "The TV doesn’t work. Could someone come and look at it?",
+        "translation": {
+          "fr": "La télé ne marche pas. Quelqu’un pourrait venir voir ?",
+          "de": "Der Fernseher funktioniert nicht. Könnte jemand kommen und sich das ansehen?"
+        }
+      }
+    },
+    {
+      "id": "ill-send-someone",
+      "text": "I’ll send someone",
+      "openEnd": true,
+      "translations": {
+        "fr": ["J’envoie quelqu’un", "Je vais envoyer quelqu’un"],
+        "de": ["Ich schicke jemanden"]
+      },
+      "explanation": {
+        "en": "The receptionist promises help: I’ll send someone + where or when.",
+        "fr": "La réceptionniste promet de l’aide : I’ll send someone + où ou quand.",
+        "de": "Die Rezeptionistin verspricht Hilfe: I’ll send someone + wohin oder wann."
+      },
+      "example": {
+        "text": "I’ll send someone to your room now.",
+        "translation": {
+          "fr": "J’envoie quelqu’un dans votre chambre maintenant.",
+          "de": "Ich schicke jetzt jemanden auf Ihr Zimmer."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "air-conditioning",
+      "term": "air conditioning",
+      "teachingForm": "air conditioning",
+      "translations": { "fr": ["climatisation", "clim"], "de": ["Klimaanlage"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "It makes a room cool. Uncountable: the air conditioning.",
+        "fr": "Elle rafraîchit une pièce. Nom indénombrable : the air conditioning.",
+        "de": "Sie kühlt einen Raum. Nicht zählbar: the air conditioning."
+      },
+      "example": {
+        "text": "It’s hot in here. Is the air conditioning on?",
+        "translation": {
+          "fr": "Il fait chaud ici. La climatisation est allumée ?",
+          "de": "Es ist heiß hier drin. Ist die Klimaanlage an?"
+        }
+      }
+    },
+    {
+      "id": "heating",
+      "term": "heating",
+      "teachingForm": "heating",
+      "translations": { "fr": ["chauffage"], "de": ["Heizung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "It makes a room or a building warm. Uncountable: the heating.",
+        "fr": "Il chauffe une pièce ou un bâtiment. Nom indénombrable : the heating.",
+        "de": "Sie wärmt einen Raum oder ein Gebäude. Nicht zählbar: the heating."
+      },
+      "example": {
+        "text": "The heating is on, but I’m cold.",
+        "translation": {
+          "fr": "Le chauffage est allumé, mais j’ai froid.",
+          "de": "Die Heizung ist an, aber mir ist kalt."
+        }
+      }
+    },
+    {
+      "id": "remote-control",
+      "term": "remote control",
+      "teachingForm": "remote control",
+      "translations": { "fr": ["télécommande"], "de": ["Fernbedienung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "You use it for the TV or the air conditioning. People often just say remote.",
+        "fr": "Tu l’utilises pour la télé ou la climatisation. On dit souvent simplement remote.",
+        "de": "Du benutzt sie für den Fernseher oder die Klimaanlage. Oft sagt man einfach remote."
+      },
+      "example": {
+        "text": "The remote control is next to the TV.",
+        "translation": {
+          "fr": "La télécommande est à côté de la télé.",
+          "de": "Die Fernbedienung liegt neben dem Fernseher."
+        }
+      }
+    },
+    {
+      "id": "tap",
+      "term": "tap",
+      "teachingForm": "tap",
+      "translations": { "fr": ["robinet"], "de": ["Wasserhahn"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Water comes out of it. In American English it is a faucet.",
+        "fr": "L’eau en sort. En anglais américain, on dit faucet.",
+        "de": "Daraus kommt Wasser. Im amerikanischen Englisch heißt er faucet."
+      },
+      "example": {
+        "text": "The tap in the bathroom is very old.",
+        "translation": {
+          "fr": "Le robinet de la salle de bains est très vieux.",
+          "de": "Der Wasserhahn im Bad ist sehr alt."
+        }
+      }
+    },
+    {
+      "id": "light-bulb",
+      "term": "light bulb",
+      "teachingForm": "light bulb",
+      "translations": { "fr": ["ampoule"], "de": ["Glühbirne"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The part of a lamp that gives light. Two words: light bulb.",
+        "fr": "La partie de la lampe qui donne la lumière. En deux mots : light bulb.",
+        "de": "Der Teil der Lampe, der Licht gibt. Zwei Wörter: light bulb."
+      },
+      "example": {
+        "text": "We need a new light bulb for this lamp.",
+        "translation": {
+          "fr": "Il nous faut une nouvelle ampoule pour cette lampe.",
+          "de": "Wir brauchen eine neue Glühbirne für diese Lampe."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

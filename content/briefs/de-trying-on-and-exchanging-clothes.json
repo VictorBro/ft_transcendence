@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 2,
+  "id": "de-trying-on-and-exchanging-clothes",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Kleidung anprobieren und umtauschen",
+  "objective": {
+    "en": "Try on clothes in a shop, ask for another size, say that you will take something, and exchange an item.",
+    "fr": "Essayer des vêtements dans un magasin, demander une autre taille, dire que tu prends un article et échanger un achat.",
+    "de": "Im Geschäft Kleidung anprobieren, nach einer anderen Größe fragen, sagen, was du nimmst, und etwas umtauschen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:14:42.275Z",
+    "inputHashes": { "outline": "5bf6886479393fa140b49f88513daa511f5bdb6786c88dee31049492536aa901" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "A customer tries on a jacket in a clothes shop and exchanges a pair of trousers; the shop assistant helps her.",
+    "fr": "Une cliente essaie une veste dans un magasin de vêtements et échange un pantalon ; le vendeur l’aide.",
+    "de": "Eine Kundin probiert in einem Kleidungsgeschäft eine Jacke an und tauscht eine Hose um; der Verkäufer hilft ihr."
+  },
+  "coverageNotes": {
+    "en": "Trying on (Kann ich die Jacke anprobieren?), sizes (Welche Größe haben Sie?, Haben Sie die eine Nummer größer?), deciding (Die nehme ich.) and exchanging (Ich möchte die Hose umtauschen., Haben Sie den Kassenbon dabei?).",
+    "fr": "Essayer (Kann ich die Jacke anprobieren?), les tailles (Welche Größe haben Sie?, Haben Sie die eine Nummer größer?), se décider (Die nehme ich.) et échanger (Ich möchte die Hose umtauschen., Haben Sie den Kassenbon dabei?).",
+    "de": "Anprobieren (Kann ich die Jacke anprobieren?), Größen (Welche Größe haben Sie?, Haben Sie die eine Nummer größer?), sich entscheiden (Die nehme ich.) und umtauschen (Ich möchte die Hose umtauschen., Haben Sie den Kassenbon dabei?)."
+  },
+  "prerequisites": [
+    {
+      "en": "Clothes, sizes and materials",
+      "fr": "Les vêtements, les tailles et les matières",
+      "de": "Kleidung, Größen und Stoffe"
+    },
+    {
+      "en": "The stressed pronouns der, die, das",
+      "fr": "Les pronoms accentués der, die, das",
+      "de": "Die betonten Pronomen der, die, das"
+    }
+  ],
+  "roles": [
+    {
+      "id": "verkaeufer",
+      "label": "der Verkäufer",
+      "translation": { "en": "the shop assistant", "fr": "le vendeur" }
+    },
+    {
+      "id": "kundin",
+      "label": "die Kundin",
+      "translation": { "en": "the customer", "fr": "la cliente" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "jacke-anprobieren",
+      "text": "Kann ich die Jacke anprobieren?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Can I try on the jacket?", "Can I try the jacket on?"],
+        "fr": ["Je peux essayer la veste ?", "Est-ce que je peux essayer la veste ?"]
+      },
+      "explanation": {
+        "en": "Asks to try something on. Change the item as you need: Kann ich den Rock anprobieren?",
+        "fr": "Pour demander à essayer un vêtement. Change le nom selon tes besoins : Kann ich den Rock anprobieren?",
+        "de": "So fragst du, ob du etwas anprobieren kannst. Du kannst das Nomen wechseln: Kann ich den Rock anprobieren?"
+      },
+      "example": {
+        "text": "Entschuldigung, kann ich die Jacke anprobieren?",
+        "translation": {
+          "en": "Excuse me, can I try on the jacket?",
+          "fr": "Excusez-moi, je peux essayer la veste ?"
+        }
+      }
+    },
+    {
+      "id": "welche-groesse",
+      "text": "Welche Größe haben Sie?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What size are you?", "What size do you take?"],
+        "fr": ["Quelle taille faites-vous ?", "Vous faites quelle taille ?"]
+      },
+      "explanation": {
+        "en": "The assistant’s polite question about your size (Sie). German uses haben here.",
+        "fr": "La question polie du vendeur sur ta taille (Sie). L’allemand utilise ici haben.",
+        "de": "Die höfliche Frage nach deiner Größe (Sie). Man benutzt hier haben."
+      },
+      "example": {
+        "text": "Welche Größe haben Sie, 38 oder 40?",
+        "translation": {
+          "en": "What size are you, 38 or 40?",
+          "fr": "Quelle taille faites-vous, 38 ou 40 ?"
+        }
+      }
+    },
+    {
+      "id": "nummer-groesser",
+      "text": "Haben Sie die eine Nummer größer?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Do you have it one size bigger?", "Do you have it in a size larger?"],
+        "fr": ["Vous l’avez dans la taille au-dessus ?", "Vous l’avez une taille au-dessus ?"]
+      },
+      "explanation": {
+        "en": "Asks for the next size up. Die stands for die Jacke or die Hose; for der Rock you say den, for das Hemd das.",
+        "fr": "Pour demander la taille au-dessus. Die remplace die Jacke ou die Hose ; pour der Rock, on dit den, pour das Hemd, das.",
+        "de": "So fragst du nach der nächsten Größe. Die steht für die Jacke oder die Hose; bei der Rock sagst du den, bei das Hemd das."
+      },
+      "example": {
+        "text": "Die Hose ist zu eng. Haben Sie die eine Nummer größer?",
+        "translation": {
+          "en": "The trousers are too tight. Do you have them one size bigger?",
+          "fr": "Le pantalon est trop serré. Vous l’avez dans la taille au-dessus ?"
+        }
+      }
+    },
+    {
+      "id": "die-nehme-ich",
+      "text": "Die nehme ich.",
+      "openEnd": false,
+      "translations": { "en": ["I’ll take it."], "fr": ["Je la prends."] },
+      "explanation": {
+        "en": "Says that you want to buy the item. Die stands for a feminine noun such as die Jacke.",
+        "fr": "Pour dire que tu veux acheter l’article. Die remplace un nom féminin comme die Jacke.",
+        "de": "So sagst du, dass du etwas kaufen möchtest. Die steht für ein feminines Nomen wie die Jacke."
+      },
+      "example": {
+        "text": "Die Bluse ist toll. Die nehme ich.",
+        "translation": {
+          "en": "The blouse is great. I’ll take it.",
+          "fr": "Le chemisier est super. Je le prends."
+        }
+      }
+    },
+    {
+      "id": "hose-umtauschen",
+      "text": "Ich möchte die Hose umtauschen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’d like to exchange the trousers.", "I would like to exchange the trousers."],
+        "fr": ["Je voudrais échanger le pantalon."]
+      },
+      "explanation": {
+        "en": "Politely asks to exchange something you have bought. The verb umtauschen stands at the end.",
+        "fr": "Pour demander poliment à échanger un achat. Le verbe umtauschen se place à la fin.",
+        "de": "So bittest du höflich um einen Umtausch. Das Verb umtauschen steht am Ende."
+      },
+      "example": {
+        "text": "Guten Tag, ich möchte die Hose umtauschen.",
+        "translation": {
+          "en": "Hello, I’d like to exchange the trousers.",
+          "fr": "Bonjour, je voudrais échanger le pantalon."
+        }
+      }
+    },
+    {
+      "id": "kassenbon-dabei",
+      "text": "Haben Sie den Kassenbon dabei?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Do you have the receipt with you?"],
+        "fr": [
+          "Vous avez le ticket de caisse avec vous ?",
+          "Vous avez le ticket de caisse sur vous ?"
+        ]
+      },
+      "explanation": {
+        "en": "The assistant’s polite question when you want to exchange something (Sie). Dabeihaben means to have with you.",
+        "fr": "La question polie du vendeur quand tu veux échanger un article (Sie). Dabeihaben veut dire avoir sur soi.",
+        "de": "Die höfliche Frage des Verkäufers beim Umtausch (Sie). Dabeihaben heißt: etwas bei sich haben."
+      },
+      "example": {
+        "text": "Haben Sie den Kassenbon dabei? Dann geht es schnell.",
+        "translation": {
+          "en": "Do you have the receipt with you? Then it won’t take long.",
+          "fr": "Vous avez le ticket de caisse avec vous ? Alors ça ira vite."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "umkleidekabine",
+      "term": "Umkleidekabine",
+      "teachingForm": "die Umkleidekabine",
+      "translations": { "en": ["fitting room", "changing room"], "fr": ["cabine d’essayage"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, like die Kabine: die Umkleidekabine. You try clothes on there.",
+        "fr": "Nom féminin, comme die Kabine : die Umkleidekabine. On y essaie les vêtements.",
+        "de": "Feminines Nomen, wie die Kabine: die Umkleidekabine. Dort probierst du Kleidung an."
+      },
+      "example": {
+        "text": "Die Umkleidekabine ist frei.",
+        "translation": {
+          "en": "The fitting room is free.",
+          "fr": "La cabine d’essayage est libre."
+        }
+      }
+    },
+    {
+      "id": "kassenbon",
+      "term": "Kassenbon",
+      "teachingForm": "der Kassenbon",
+      "translations": { "en": ["receipt", "till receipt"], "fr": ["ticket de caisse"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, like der Bon: der Kassenbon. You get it at the till.",
+        "fr": "Nom masculin, comme der Bon : der Kassenbon. On le reçoit à la caisse.",
+        "de": "Maskulines Nomen, wie der Bon: der Kassenbon. Du bekommst ihn an der Kasse."
+      },
+      "example": {
+        "text": "Der Kassenbon ist in der Tasche.",
+        "translation": {
+          "en": "The receipt is in the bag.",
+          "fr": "Le ticket de caisse est dans le sac."
+        }
+      }
+    },
+    {
+      "id": "umtausch",
+      "term": "Umtausch",
+      "teachingForm": "der Umtausch",
+      "translations": {
+        "en": ["exchange (in a shop)", "exchange"],
+        "fr": ["échange (en magasin)", "échange"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Umtausch. It belongs to the verb umtauschen.",
+        "fr": "Nom masculin : der Umtausch. Il va avec le verbe umtauschen.",
+        "de": "Maskulines Nomen: der Umtausch. Es gehört zum Verb umtauschen."
+      },
+      "example": {
+        "text": "Der Umtausch ist bis Samstag möglich.",
+        "translation": {
+          "en": "Exchange is possible until Saturday.",
+          "fr": "L’échange est possible jusqu’à samedi."
+        }
+      }
+    },
+    {
+      "id": "etikett",
+      "term": "Etikett",
+      "teachingForm": "das Etikett",
+      "translations": {
+        "en": ["label (on clothes)", "label"],
+        "fr": ["étiquette (de vêtement)", "étiquette"]
+      },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Etikett. On clothes it often shows the size and the material.",
+        "fr": "Nom neutre : das Etikett. Sur un vêtement, elle indique souvent la taille et la matière.",
+        "de": "Neutrales Nomen: das Etikett. Bei Kleidung zeigt es oft die Größe und den Stoff."
+      },
+      "example": {
+        "text": "Die Größe steht auf dem Etikett.",
+        "translation": {
+          "en": "The size is on the label.",
+          "fr": "La taille est indiquée sur l’étiquette."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

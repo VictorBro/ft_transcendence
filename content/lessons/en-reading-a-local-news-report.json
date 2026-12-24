@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-local-news-report",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a short local news report",
+  "objective": {
+    "en": "Read a short local news report and find who, what, where and when, and what happens next.",
+    "fr": "Lire un court article de presse locale et trouver qui, quoi, où et quand, et ce qui se passe ensuite.",
+    "de": "Einen kurzen lokalen Zeitungsbericht lesen und herausfinden: wer, was, wo und wann, und wie es weitergeht."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:46:25.657Z",
+    "inputHashes": {
+      "outline": "06dbb00bff63dc8fdb635b50acbb505564b234490935b08a39f33e569ff826ef",
+      "brief": "524779919656cb2b81d6bce9dc060b08620533c09ffaa6e7adf093395db80644"
+    }
+  },
+  "kind": "reading",
+  "theme": "places",
+  "genre": "article",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Bridge Street closes for food festival",
+      "meta": ["Millbrook News", "Thursday 4 June", "By Helen Price"],
+      "paragraphs": [
+        "Bridge Street in Millbrook will be closed to cars this Saturday from 8 am to 7 pm. The reason is the town’s first street food festival.",
+        "Local chef Amir Shah had the idea last summer. “People here love good food, but we didn’t have a food festival,” he says. More than thirty cooks are coming, and visitors can try dishes from around the world. Entry is free.",
+        "The festival opens at 11 am with music from a school band. At 2 pm there is a cooking competition for children. The mayor will give the prizes at 4 pm.",
+        "Drivers have to use Park Road. Buses will stop outside the library, not in Bridge Street.",
+        "On Monday, the town council will meet and decide about a second festival next year."
+      ],
+      "highlights": [
+        { "keywordId": "closed", "text": "closed" },
+        { "keywordId": "local", "text": "Local" },
+        { "keywordId": "visitor", "text": "visitors" },
+        { "keywordId": "competition", "text": "competition" },
+        { "keywordId": "mayor", "text": "mayor" },
+        { "keywordId": "council", "text": "council" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Millbrook win in the rain",
+      "meta": ["Sports News", "Monday 12 October"],
+      "paragraphs": [
+        "Millbrook Town beat Weston Rovers 2–1 at Green Lane on Saturday afternoon. It rained all day, but 600 fans came to watch.",
+        "Weston scored first, but Ella Reed, 19, got two goals for Millbrook after half-time. “I was so tired, but so happy,” she said.",
+        "Millbrook’s next match is in Carford on Sunday 18 October. The team will travel by coach."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["closed", "local", "visitor", "competition", "mayor", "council"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["closed", "local", "visitor", "competition", "mayor", "council"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 100
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why did Helen Price write this text?",
+              "options": [
+                { "optionId": "o1", "text": "To find new cooks for a restaurant" },
+                { "optionId": "o2", "text": "To tell people about an event in their town" },
+                { "optionId": "o3", "text": "To describe her holiday in Millbrook" },
+                { "optionId": "o4", "text": "To say that a festival was bad" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "It is a news report. It tells people in Millbrook about Saturday’s festival and the closed road.",
+                "fr": "C’est un article de presse. Il informe les habitants de Millbrook sur le festival de samedi et la rue fermée.",
+                "de": "Es ist ein Zeitungsbericht. Er informiert die Leute in Millbrook über das Festival am Samstag und die gesperrte Straße."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-who",
+              "question": "Who had the idea for the festival?",
+              "options": [
+                { "optionId": "o1", "text": "The mayor" },
+                { "optionId": "o2", "text": "Helen Price" },
+                { "optionId": "o3", "text": "Amir Shah" },
+                { "optionId": "o4", "text": "A school band" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Local chef Amir Shah had the idea last summer. Helen Price wrote the report.",
+                "fr": "Local chef Amir Shah had the idea last summer. Helen Price a écrit l’article.",
+                "de": "Local chef Amir Shah had the idea last summer. Helen Price hat den Bericht geschrieben."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-when",
+              "question": "When can cars use Bridge Street again on Saturday?",
+              "options": [
+                { "optionId": "o1", "text": "After 11 am" },
+                { "optionId": "o2", "text": "After 2 pm" },
+                { "optionId": "o3", "text": "After 4 pm" },
+                { "optionId": "o4", "text": "After 7 pm" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The road is closed from 8 am to 7 pm. The other times are for the band, the competition and the prizes.",
+                "fr": "La rue est fermée from 8 am to 7 pm. Les autres heures sont celles du groupe, du concours et des prix.",
+                "de": "Die Straße ist from 8 am to 7 pm gesperrt. Die anderen Uhrzeiten gehören zur Band, zum Wettbewerb und zu den Preisen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-where",
+              "question": "Where will buses stop on Saturday?",
+              "options": [
+                { "optionId": "o1", "text": "Outside the library" },
+                { "optionId": "o2", "text": "In Bridge Street" },
+                { "optionId": "o3", "text": "Outside the school" },
+                { "optionId": "o4", "text": "Outside the town council" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Buses will stop outside the library, not in Bridge Street.",
+                "fr": "Buses will stop outside the library : devant la bibliothèque, pas dans Bridge Street.",
+                "de": "Buses will stop outside the library: vor der Bibliothek, nicht in der Bridge Street."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-next",
+              "statement": "The council will decide about a second festival on Saturday.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the council will meet and decide on Monday. Saturday is the day of the festival.",
+                "fr": "Faux : le conseil municipal se réunit et décide lundi (on Monday). Samedi, c’est le jour du festival.",
+                "de": "Falsch: Der Stadtrat trifft sich und entscheidet am Montag (on Monday). Samstag ist der Tag des Festivals."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What happens first, and what happens next? Put the events in order of time.",
+            "fr": "Que se passe-t-il d’abord, et ensuite ? Remets les événements dans l’ordre chronologique.",
+            "de": "Was passiert zuerst und was danach? Bring die Ereignisse in die zeitliche Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "The mayor gives the prizes." },
+                { "pieceId": "p2", "text": "Bridge Street closes to cars." },
+                { "pieceId": "p5", "text": "The town council meets." },
+                { "pieceId": "p1", "text": "Amir Shah has an idea." },
+                { "pieceId": "p3", "text": "A school band plays music." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "The idea came last summer. On Saturday the road closes at 8 am, the band plays at 11 am and the prizes are at 4 pm. The council meets on Monday. The report starts with the closed road, not with the idea.",
+                "fr": "L’idée date de l’été dernier (last summer). Samedi, la rue ferme à 8 h, le groupe joue à 11 h et les prix sont à 16 h. Le conseil se réunit lundi. L’article commence par la rue fermée, pas par l’idée.",
+                "de": "Die Idee kam letzten Sommer (last summer). Am Samstag schließt die Straße um 8 Uhr, die Band spielt um 11 Uhr, die Preise gibt es um 16 Uhr. Der Stadtrat trifft sich am Montag. Der Bericht beginnt mit der gesperrten Straße, nicht mit der Idee."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 147,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-who",
+              "question": "Who won the match on Saturday?",
+              "options": [
+                { "optionId": "o1", "text": "Weston Rovers" },
+                { "optionId": "o2", "text": "Millbrook Town" },
+                { "optionId": "o3", "text": "Carford" },
+                { "optionId": "o4", "text": "Nobody: it was 1–1" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Millbrook Town beat Weston Rovers 2–1. Beat means won against.",
+                "fr": "Millbrook Town beat Weston Rovers 2–1. Beat veut dire ici « a battu ».",
+                "de": "Millbrook Town beat Weston Rovers 2–1. Beat heißt hier „hat geschlagen“."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-where",
+              "question": "Where did the teams play on Saturday?",
+              "options": [
+                { "optionId": "o1", "text": "In Carford" },
+                { "optionId": "o2", "text": "In Bridge Street" },
+                { "optionId": "o3", "text": "At Park Road" },
+                { "optionId": "o4", "text": "At Green Lane" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The match was at Green Lane. Carford is the place of the next match.",
+                "fr": "Le match était at Green Lane. Carford est le lieu du prochain match.",
+                "de": "Das Spiel war at Green Lane. Carford ist der Ort des nächsten Spiels."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-weather",
+              "statement": "The weather was bad on the day of the match.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: it rained all day.",
+                "fr": "Vrai : it rained all day, il a plu toute la journée.",
+                "de": "Richtig: it rained all day, es hat den ganzen Tag geregnet."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-first-goal",
+              "statement": "Millbrook scored the first goal.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Weston scored first. Ella Reed got her two goals for Millbrook after half-time.",
+                "fr": "Faux : Weston scored first. Ella Reed a marqué ses deux buts pour Millbrook après la mi-temps.",
+                "de": "Falsch: Weston scored first. Ella Reed schoss ihre zwei Tore für Millbrook nach der Halbzeit."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-next",
+              "question": "When is Millbrook’s next match?",
+              "options": [
+                { "optionId": "o1", "text": "On Sunday 18 October" },
+                { "optionId": "o2", "text": "On Monday 12 October" },
+                { "optionId": "o3", "text": "On Saturday 17 October" },
+                { "optionId": "o4", "text": "On Monday 19 October" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The next match is in Carford on Sunday 18 October. Monday 12 October is the date of the report.",
+                "fr": "Le prochain match est à Carford, on Sunday 18 October. Monday 12 October est la date de l’article.",
+                "de": "Das nächste Spiel ist in Carford, on Sunday 18 October. Monday 12 October ist das Datum des Berichts."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

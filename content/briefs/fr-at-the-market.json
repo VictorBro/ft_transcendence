@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-at-the-market",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Faire ses achats au marché",
+  "objective": {
+    "en": "Shop at the market: say how much you want, answer the stallholder’s questions, finish your order and ask what you owe.",
+    "fr": "Acheter au marché : préciser la quantité, répondre aux questions du marchand, terminer ses achats et demander combien on doit.",
+    "de": "Auf dem Markt einkaufen: die Menge angeben, auf die Fragen des Händlers antworten, den Einkauf abschließen und fragen, was man schuldet."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:01:30.108Z",
+    "inputHashes": { "outline": "0c0303512d243002a99c4e9f81ce85b105d455d7d1ae7ee80aeb63ce8e4de1e5" }
+  },
+  "kind": "functions",
+  "theme": "food_and_drink",
+  "situation": {
+    "en": "A customer buys fruit and vegetables at a market stall; the stallholder serves her.",
+    "fr": "Une cliente achète des fruits et des légumes au marché ; le marchand la sert.",
+    "de": "Eine Kundin kauft auf dem Markt Obst und Gemüse; der Händler bedient sie."
+  },
+  "coverageNotes": {
+    "en": "Giving the quantity (Vous en voulez combien ?, Je vais en prendre…), answering the stallholder (Il y en a un peu plus, ça va ?, Et avec ceci ?), finishing (Ce sera tout.) and paying (Je vous dois combien ?). The words name market quantities, the basket and ripeness.",
+    "fr": "Préciser la quantité (Vous en voulez combien ?, Je vais en prendre…), répondre au marchand (Il y en a un peu plus, ça va ?, Et avec ceci ?), terminer (Ce sera tout.) et payer (Je vous dois combien ?). Les mots nomment des quantités du marché, le panier et la maturité des fruits.",
+    "de": "Die Menge angeben (Vous en voulez combien ?, Je vais en prendre…), dem Händler antworten (Il y en a un peu plus, ça va ?, Et avec ceci ?), abschließen (Ce sera tout.) und bezahlen (Je vous dois combien ?). Die Wörter benennen Mengen auf dem Markt, den Korb und die Reife."
+  },
+  "prerequisites": [
+    {
+      "en": "The pronoun en with quantities: J’en prends trois.",
+      "fr": "Le pronom en avec les quantités : J’en prends trois.",
+      "de": "Das Pronomen en bei Mengen: J’en prends trois."
+    },
+    {
+      "en": "The names of common fruit and vegetables.",
+      "fr": "Les noms des fruits et légumes courants.",
+      "de": "Die Namen gängiger Obst- und Gemüsesorten."
+    }
+  ],
+  "roles": [
+    {
+      "id": "marchand",
+      "label": "le marchand",
+      "translation": { "en": "the stallholder", "de": "der Händler" }
+    },
+    {
+      "id": "cliente",
+      "label": "la cliente",
+      "translation": { "en": "the customer", "de": "die Kundin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "vous-en-voulez-combien",
+      "text": "Vous en voulez combien ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How much would you like?", "How many would you like?"],
+        "de": ["Wie viel möchten Sie?", "Wie viele möchten Sie?"]
+      },
+      "explanation": {
+        "en": "The stallholder asks for the quantity (vous). En stands for the product: tomatoes, cherries…",
+        "fr": "Le marchand demande la quantité (vous). En remplace le produit : des tomates, des cerises…",
+        "de": "Der Händler fragt nach der Menge (vous). En steht für die Ware: Tomaten, Kirschen…"
+      },
+      "example": {
+        "text": "Les pêches sont très bonnes. Vous en voulez combien ?",
+        "translation": {
+          "en": "The peaches are very good. How many would you like?",
+          "de": "Die Pfirsiche sind sehr gut. Wie viele möchten Sie?"
+        }
+      }
+    },
+    {
+      "id": "je-vais-en-prendre",
+      "text": "Je vais en prendre",
+      "openEnd": true,
+      "translations": {
+        "en": ["I’ll take … (of it, of them)", "I’ll take", "I’ll have"],
+        "de": ["Ich nehme … (davon)", "Ich nehme", "Ich nehme davon"]
+      },
+      "explanation": {
+        "en": "Says how much you want: Je vais en prendre + a quantity (un kilo, trois). En stands for the product.",
+        "fr": "Pour dire la quantité : Je vais en prendre + une quantité (un kilo, trois). En remplace le produit.",
+        "de": "Damit gibst du die Menge an: Je vais en prendre + Menge (un kilo, trois). En steht für die Ware."
+      },
+      "example": {
+        "text": "Elles sont belles, vos cerises ! Je vais en prendre un demi-kilo.",
+        "translation": {
+          "en": "Your cherries look lovely! I’ll take half a kilo.",
+          "de": "Ihre Kirschen sehen schön aus! Ich nehme ein halbes Kilo."
+        }
+      }
+    },
+    {
+      "id": "un-peu-plus",
+      "text": "Il y en a un peu plus, ça va ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["It’s a little over, is that all right?", "It’s a bit over, is that OK?"],
+        "de": ["Darf es ein bisschen mehr sein?", "Es ist ein bisschen mehr, ist das in Ordnung?"]
+      },
+      "explanation": {
+        "en": "The scales show slightly more than you asked for. If you agree, answer Oui, ça va.",
+        "fr": "La balance indique un peu plus que ta demande. Si tu es d’accord, réponds Oui, ça va.",
+        "de": "Die Waage zeigt etwas mehr an, als du wolltest. Wenn du einverstanden bist, antworte Oui, ça va."
+      },
+      "example": {
+        "text": "Voilà vos haricots. Il y en a un peu plus, ça va ?",
+        "translation": {
+          "en": "Here are your beans. It’s a little over, is that all right?",
+          "de": "Hier sind Ihre Bohnen. Darf es ein bisschen mehr sein?"
+        }
+      }
+    },
+    {
+      "id": "et-avec-ceci",
+      "text": "Et avec ceci ?",
+      "openEnd": false,
+      "translations": { "en": ["Anything else?"], "de": ["Sonst noch etwas?"] },
+      "explanation": {
+        "en": "The stallholder asks if you want another product. You name it, or you say Ce sera tout.",
+        "fr": "Le marchand demande si tu veux un autre produit. Tu le nommes, ou tu dis Ce sera tout.",
+        "de": "Der Händler fragt, ob du noch etwas möchtest. Du nennst es oder sagst Ce sera tout."
+      },
+      "example": {
+        "text": "Voilà vos carottes. Et avec ceci ?",
+        "translation": {
+          "en": "Here are your carrots. Anything else?",
+          "de": "Hier sind Ihre Karotten. Sonst noch etwas?"
+        }
+      }
+    },
+    {
+      "id": "ce-sera-tout",
+      "text": "Ce sera tout.",
+      "openEnd": false,
+      "translations": {
+        "en": ["That’ll be all.", "That will be all."],
+        "de": ["Das wäre alles.", "Das ist alles."]
+      },
+      "explanation": {
+        "en": "Politely tells the stallholder that you have finished. Add merci to be friendly.",
+        "fr": "Pour dire poliment au marchand que tu as fini. Ajoute merci pour être aimable.",
+        "de": "Damit sagst du dem Händler höflich, dass du fertig bist. Mit merci klingt es freundlich."
+      },
+      "example": {
+        "text": "Non merci, ce sera tout pour aujourd’hui.",
+        "translation": {
+          "en": "No, thank you, that’ll be all for today.",
+          "de": "Nein danke, das wäre alles für heute."
+        }
+      }
+    },
+    {
+      "id": "je-vous-dois-combien",
+      "text": "Je vous dois combien ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How much do I owe you?"],
+        "de": ["Wie viel schulde ich Ihnen?", "Was schulde ich Ihnen?", "Wie viel bekommen Sie?"]
+      },
+      "explanation": {
+        "en": "Asks for the total when you are ready to pay (vous). The answer often starts with Ça fait…",
+        "fr": "Pour demander le total au moment de payer (vous). La réponse commence souvent par Ça fait…",
+        "de": "Damit fragst du beim Bezahlen nach der Gesamtsumme (vous). Die Antwort beginnt oft mit Ça fait…"
+      },
+      "example": {
+        "text": "Merci beaucoup. Je vous dois combien ?",
+        "translation": {
+          "en": "Thank you very much. How much do I owe you?",
+          "de": "Vielen Dank. Wie viel schulde ich Ihnen?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "botte",
+      "term": "botte",
+      "teachingForm": "une botte",
+      "translations": {
+        "en": ["bunch (of radishes)", "bunch"],
+        "de": ["Bund (Radieschen)", "Bund"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une botte de radis, de carottes. The vegetables are tied together.",
+        "fr": "Nom féminin : une botte de radis, de carottes. Les légumes sont attachés ensemble.",
+        "de": "Feminines Nomen: une botte de radis, de carottes. Das Gemüse ist zusammengebunden."
+      },
+      "example": {
+        "text": "Une botte de radis, s’il vous plaît.",
+        "translation": { "en": "A bunch of radishes, please.", "de": "Ein Bund Radieschen, bitte." }
+      }
+    },
+    {
+      "id": "barquette",
+      "term": "barquette",
+      "teachingForm": "une barquette",
+      "translations": {
+        "en": ["punnet (for strawberries)", "punnet"],
+        "de": ["Schale (für Erdbeeren)", "Schale"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une barquette de fraises. A small, light container for fruit.",
+        "fr": "Nom féminin : une barquette de fraises. Un petit récipient léger pour les fruits.",
+        "de": "Feminines Nomen: une barquette de fraises. Ein kleiner, leichter Behälter für Obst."
+      },
+      "example": {
+        "text": "Je prends une barquette de fraises.",
+        "translation": {
+          "en": "I’ll have a punnet of strawberries.",
+          "de": "Ich nehme eine Schale Erdbeeren."
+        }
+      }
+    },
+    {
+      "id": "panier",
+      "term": "panier",
+      "teachingForm": "un panier",
+      "translations": { "en": ["shopping basket", "basket"], "de": ["Einkaufskorb", "Korb"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un panier. You carry your shopping in it.",
+        "fr": "Nom masculin : un panier. Tu y mets tes achats.",
+        "de": "Maskulines Nomen: un panier. Darin trägst du deine Einkäufe."
+      },
+      "example": {
+        "text": "Elle met les légumes dans son panier.",
+        "translation": {
+          "en": "She puts the vegetables in her basket.",
+          "de": "Sie legt das Gemüse in ihren Korb."
+        }
+      }
+    },
+    {
+      "id": "mur",
+      "term": "mûr",
+      "teachingForm": "mûr",
+      "translations": { "en": ["ripe"], "de": ["reif"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective, with an accent circonflexe on the u: un melon mûr, une pêche mûre. Ready to eat.",
+        "fr": "Adjectif, avec un accent circonflexe sur le u : un melon mûr, une pêche mûre. Prêt à manger.",
+        "de": "Adjektiv, mit einem Accent circonflexe auf dem u: un melon mûr, une pêche mûre. Das Obst kann man jetzt essen."
+      },
+      "example": {
+        "text": "Ce melon est bien mûr.",
+        "translation": {
+          "en": "This melon is nice and ripe.",
+          "de": "Diese Melone ist schön reif."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

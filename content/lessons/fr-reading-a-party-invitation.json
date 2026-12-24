@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-a-party-invitation",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire une invitation",
+  "objective": {
+    "en": "Read an invitation to a party and find the occasion, the date, the time, the place, what to bring and how to reply.",
+    "fr": "Lire une invitation à une fête et trouver l’occasion, la date, l’heure, le lieu, ce qu’il faut apporter et comment répondre.",
+    "de": "Eine Einladung zu einer Party lesen und Anlass, Datum, Uhrzeit und Ort finden, und auch, was man mitbringt und wie man antwortet."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:22:12.975Z",
+    "inputHashes": {
+      "outline": "f8eb43534de3f0a15d600c8c946e0eddd23cd3c31b31b1dff44ae9c4ad0e84b9",
+      "brief": "2c7be1d5dcad01ab3e6d03f7785dfec6411051748ffba9a56085e7e443567b23"
+    }
+  },
+  "kind": "reading",
+  "theme": "relations",
+  "genre": "invitation",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Viens à ma fête !",
+      "meta": ["De : Inès", "Pour : Hugo"],
+      "paragraphs": [
+        "Cher Hugo,",
+        "J’ai 30 ans ! Pour mon anniversaire, je t’invite à une fête avec mes amis.",
+        "Date : samedi 14 juin\nHeure : 19 h\nLieu : chez moi, 8 rue des Lilas, à Nantes",
+        "J’ai les boissons et les pizzas. Apporte un dessert, s’il te plaît ! Après le repas, on danse dans le jardin.",
+        "Réponds-moi par SMS avant jeudi : 06 39 98 12 34.",
+        "À samedi !\nInès"
+      ],
+      "highlights": [
+        { "keywordId": "anniversaire", "text": "anniversaire" },
+        { "keywordId": "je-t-invite", "text": "je t’invite" },
+        { "keywordId": "fete", "text": "fête" },
+        { "keywordId": "chez-moi", "text": "chez moi" },
+        { "keywordId": "apporter", "text": "Apporte" },
+        { "keywordId": "repondre", "text": "Réponds" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": null,
+      "meta": ["De : Karim", "Pour : Julie"],
+      "paragraphs": [
+        "Chère Julie, j’ai un nouvel appartement ! Je t’invite à une fête vendredi 3 octobre, à 20 h.",
+        "C’est chez moi, 12 rue Pasteur, à Lille. Apporte une salade. Réponds-moi par mail avant mardi. Karim"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "anniversaire",
+                "je-t-invite",
+                "fete",
+                "chez-moi",
+                "apporter",
+                "repondre"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "anniversaire",
+                "je-t-invite",
+                "fete",
+                "chez-moi",
+                "apporter",
+                "repondre"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 80,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 60
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Inès écrit à Hugo. Pourquoi ?",
+              "options": [
+                { "optionId": "o1", "text": "Pour dire merci pour un cadeau" },
+                { "optionId": "o2", "text": "Pour inviter Hugo à son anniversaire" },
+                { "optionId": "o3", "text": "Pour annuler une fête" },
+                { "optionId": "o4", "text": "Pour demander l’adresse de Hugo" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Pour mon anniversaire, je t’invite à une fête: Inès is inviting Hugo, and the occasion is her birthday.",
+                "fr": "Pour mon anniversaire, je t’invite à une fête : Inès invite Hugo, et l’occasion est son anniversaire.",
+                "de": "Pour mon anniversaire, je t’invite à une fête: Inès lädt Hugo ein, und der Anlass ist ihr Geburtstag."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-when",
+              "question": "Quand est la fête d’Inès ?",
+              "options": [
+                { "optionId": "o1", "text": "jeudi 14 juin, à 19 h" },
+                { "optionId": "o2", "text": "samedi 30 juin, à 19 h" },
+                { "optionId": "o3", "text": "samedi 14 juin, à 19 h" },
+                { "optionId": "o4", "text": "samedi 14 juin, à 8 h" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Look at the lines Date and Heure: samedi 14 juin, 19 h. Jeudi is about the reply, 30 is Inès’s age and 8 is the number in the street.",
+                "fr": "Regarde les lignes Date et Heure : samedi 14 juin, 19 h. Jeudi, c’est pour la réponse, 30 est l’âge d’Inès et 8 est le numéro dans la rue.",
+                "de": "Schau auf die Zeilen Date und Heure: samedi 14 juin, 19 h. Jeudi gehört zur Antwort, 30 ist das Alter von Inès und 8 ist die Hausnummer."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-place",
+              "statement": "La fête est chez Hugo.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Inès writes chez moi, so the party is at Inès’s place, 8 rue des Lilas.",
+                "fr": "Faux : Inès écrit chez moi, donc la fête est chez Inès, 8 rue des Lilas.",
+                "de": "Falsch: Inès schreibt chez moi, also ist die Party bei Inès, 8 rue des Lilas."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-bring",
+              "question": "Qu’est-ce que Hugo apporte ?",
+              "options": [
+                { "optionId": "o1", "text": "Un dessert" },
+                { "optionId": "o2", "text": "Des boissons" },
+                { "optionId": "o3", "text": "Des pizzas" },
+                { "optionId": "o4", "text": "Une salade" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Apporte un dessert, s’il te plaît ! Inès already has the drinks and the pizzas, and the text says nothing about a salad.",
+                "fr": "Apporte un dessert, s’il te plaît ! Inès a déjà les boissons et les pizzas, et le texte ne parle pas de salade.",
+                "de": "Apporte un dessert, s’il te plaît ! Getränke und Pizzas hat Inès schon, und von einem Salat steht nichts im Text."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-reply",
+              "question": "Comment Hugo répond-il à Inès ?",
+              "options": [
+                { "optionId": "o1", "text": "Par mail, avant jeudi" },
+                { "optionId": "o2", "text": "Par SMS, samedi" },
+                { "optionId": "o3", "text": "Par lettre, avant jeudi" },
+                { "optionId": "o4", "text": "Par SMS, avant jeudi" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Réponds-moi par SMS avant jeudi: by text message, before Thursday. Samedi is the day of the party.",
+                "fr": "Réponds-moi par SMS avant jeudi. Samedi, c’est le jour de la fête.",
+                "de": "Réponds-moi par SMS avant jeudi: per SMS, vor Donnerstag. Samedi ist der Tag der Party."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Hugo says yes. What does he do? Put it in order, from first to last.",
+            "fr": "Hugo dit oui. Que fait-il ? Remets dans l’ordre, du premier au dernier.",
+            "de": "Hugo sagt Ja. Was macht er? Bring es in die Reihenfolge, vom Ersten bis zum Letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Hugo danse dans le jardin." },
+                { "pieceId": "p2", "text": "Hugo arrive chez Inès avec un dessert." },
+                { "pieceId": "p1", "text": "Hugo répond à Inès par SMS." },
+                { "pieceId": "p3", "text": "Hugo mange avec les amis d’Inès." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "First the reply (avant jeudi), then Hugo arrives on Saturday at 19 h, then the meal, then the dancing (Après le repas, on danse). The invitation gives the reply last, but it comes first.",
+                "fr": "D’abord la réponse (avant jeudi), puis Hugo arrive samedi à 19 h, puis le repas, puis la danse (Après le repas, on danse). L’invitation parle de la réponse à la fin, mais elle vient en premier.",
+                "de": "Zuerst die Antwort (avant jeudi), dann kommt Hugo am Samstag um 19 Uhr an, dann das Essen, dann das Tanzen (Après le repas, on danse). Die Einladung nennt die Antwort am Ende, aber sie kommt zuerst."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 130,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-occasion",
+              "question": "Pourquoi Karim fait-il une fête ?",
+              "options": [
+                { "optionId": "o1", "text": "C’est son anniversaire." },
+                { "optionId": "o2", "text": "Il a un nouveau travail." },
+                { "optionId": "o3", "text": "Il a un nouvel appartement." },
+                { "optionId": "o4", "text": "C’est l’anniversaire de Julie." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Karim writes: j’ai un nouvel appartement ! The new flat is the occasion.",
+                "fr": "Karim écrit : j’ai un nouvel appartement ! C’est l’occasion de la fête.",
+                "de": "Karim schreibt: j’ai un nouvel appartement ! Die neue Wohnung ist der Anlass."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-when",
+              "question": "Quand est la fête de Karim ?",
+              "options": [
+                { "optionId": "o1", "text": "vendredi 3 octobre, à 20 h" },
+                { "optionId": "o2", "text": "mardi 3 octobre, à 20 h" },
+                { "optionId": "o3", "text": "vendredi 12 octobre, à 20 h" },
+                { "optionId": "o4", "text": "vendredi 3 octobre, à 12 h" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Je t’invite à une fête vendredi 3 octobre, à 20 h. Mardi is about the reply and 12 is the number in the street.",
+                "fr": "Je t’invite à une fête vendredi 3 octobre, à 20 h. Mardi, c’est pour la réponse, et 12 est le numéro dans la rue.",
+                "de": "Je t’invite à une fête vendredi 3 octobre, à 20 h. Mardi gehört zur Antwort, und 12 ist die Hausnummer."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-place",
+              "statement": "La fête est chez Karim, à Lille.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Karim writes C’est chez moi, 12 rue Pasteur, à Lille.",
+                "fr": "Vrai : Karim écrit C’est chez moi, 12 rue Pasteur, à Lille.",
+                "de": "Richtig: Karim schreibt C’est chez moi, 12 rue Pasteur, à Lille."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-bring",
+              "question": "Qu’est-ce que Julie apporte ?",
+              "options": [
+                { "optionId": "o1", "text": "Un dessert" },
+                { "optionId": "o2", "text": "Une salade" },
+                { "optionId": "o3", "text": "Une pizza" },
+                { "optionId": "o4", "text": "Des boissons" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Karim asks: Apporte une salade.",
+                "fr": "Karim demande : Apporte une salade.",
+                "de": "Karim bittet: Apporte une salade."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-reply",
+              "question": "Comment Julie répond-elle à Karim ?",
+              "options": [
+                { "optionId": "o1", "text": "Par SMS, avant mardi" },
+                { "optionId": "o2", "text": "Par mail, vendredi" },
+                { "optionId": "o3", "text": "Par lettre, avant mardi" },
+                { "optionId": "o4", "text": "Par mail, avant mardi" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Réponds-moi par mail avant mardi: by email, before Tuesday. Vendredi is the day of the party.",
+                "fr": "Réponds-moi par mail avant mardi. Vendredi, c’est le jour de la fête.",
+                "de": "Réponds-moi par mail avant mardi: per E-Mail, vor Dienstag. Vendredi ist der Tag der Party."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

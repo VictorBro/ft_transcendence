@@ -1,0 +1,1403 @@
+{
+  "schemaVersion": 2,
+  "id": "en-asking-for-permission",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Asking for permission",
+  "objective": {
+    "en": "Ask for permission at work or in someone’s home, and say yes or no politely.",
+    "fr": "Demander la permission au travail ou chez quelqu’un, et dire oui ou non poliment.",
+    "de": "Bei der Arbeit oder bei jemandem zu Hause um Erlaubnis bitten und höflich Ja oder Nein sagen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:36:53.668Z",
+    "inputHashes": {
+      "outline": "aa69f787d6b67e87f4be9340a74c2fc10a45c0051cc498d60376a46599aa14e6",
+      "brief": "a483111e3b320eb151cee586793281a72770245e34dec3d6ad8231ffb452b8be"
+    }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["borrow", "charger", "password", "appointment"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "is-it-ok",
+                "could-i",
+                "go-ahead",
+                "thats-fine",
+                "not-right-now",
+                "im-afraid-not"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "manager",
+                  "text": "Come in, Leo! You can work here at the table today.",
+                  "translation": {
+                    "fr": "Entre, Leo ! Tu peux travailler ici, à la table, aujourd’hui.",
+                    "de": "Komm rein, Leo! Du kannst heute hier am Tisch arbeiten."
+                  },
+                  "note": {
+                    "en": "Kate gives permission with You can.",
+                    "fr": "Kate donne la permission avec You can.",
+                    "de": "Kate gibt die Erlaubnis mit You can."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "assistant",
+                  "text": "Thanks, Kate. Could I use your phone? I need to call a client.",
+                  "translation": {
+                    "fr": "Merci, Kate. Est-ce que je pourrais utiliser ton téléphone ? Je dois appeler un client.",
+                    "de": "Danke, Kate. Könnte ich dein Telefon benutzen? Ich muss einen Kunden anrufen."
+                  },
+                  "note": {
+                    "en": "Could I + base form. Leo also gives a reason: that is polite.",
+                    "fr": "Could I + base verbale. Leo donne aussi une raison : c’est poli.",
+                    "de": "Could I + Grundform. Leo nennt auch einen Grund: Das ist höflich."
+                  },
+                  "expressionIds": ["could-i"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "manager",
+                  "text": "Of course, go ahead. It’s next to the sofa.",
+                  "translation": {
+                    "fr": "Bien sûr, vas-y. Il est à côté du canapé.",
+                    "de": "Natürlich, mach nur. Es ist neben dem Sofa."
+                  },
+                  "note": {
+                    "en": "Go ahead means: do it now, it is no problem.",
+                    "fr": "Go ahead veut dire : fais-le maintenant, ce n’est pas un problème.",
+                    "de": "Go ahead bedeutet: Mach es jetzt, es ist kein Problem."
+                  },
+                  "expressionIds": ["go-ahead"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "assistant",
+                  "text": "Thank you. And could I borrow your charger?",
+                  "translation": {
+                    "fr": "Merci. Et est-ce que je pourrais emprunter ton chargeur ?",
+                    "de": "Danke. Und könnte ich mir dein Ladegerät ausleihen?"
+                  },
+                  "note": {
+                    "en": "Borrow: Leo wants to use it and give it back.",
+                    "fr": "Borrow : Leo veut l’utiliser et le rendre.",
+                    "de": "Borrow: Leo möchte es benutzen und zurückgeben."
+                  },
+                  "expressionIds": ["could-i"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "manager",
+                  "text": "Sorry, not right now. I need it for my laptop.",
+                  "translation": {
+                    "fr": "Désolée, pas maintenant. J’en ai besoin pour mon ordinateur portable.",
+                    "de": "Tut mir leid, jetzt gerade nicht. Ich brauche es für meinen Laptop."
+                  },
+                  "note": {
+                    "en": "A polite no: sorry first, then a short reason.",
+                    "fr": "Un non poli : d’abord sorry, puis une courte raison.",
+                    "de": "Ein höfliches Nein: erst sorry, dann ein kurzer Grund."
+                  },
+                  "expressionIds": ["not-right-now"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "assistant",
+                  "text": "No problem. Is it OK if I open the window?",
+                  "translation": {
+                    "fr": "Pas de problème. Ça va si j’ouvre la fenêtre ?",
+                    "de": "Kein Problem. Ist es in Ordnung, wenn ich das Fenster öffne?"
+                  },
+                  "note": {
+                    "en": "After Is it OK if I, the verb is in the present simple: open.",
+                    "fr": "Après Is it OK if I, le verbe est au présent simple : open.",
+                    "de": "Nach Is it OK if I steht das Verb im Present Simple: open."
+                  },
+                  "expressionIds": ["is-it-ok"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "manager",
+                  "text": "Yes, that’s fine. It’s very warm in here.",
+                  "translation": {
+                    "fr": "Oui, c’est bon. Il fait très chaud ici.",
+                    "de": "Ja, das ist in Ordnung. Es ist sehr warm hier drin."
+                  },
+                  "note": {
+                    "en": "That’s fine is a simple yes.",
+                    "fr": "That’s fine est un oui simple.",
+                    "de": "That’s fine ist ein einfaches Ja."
+                  },
+                  "expressionIds": ["thats-fine"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "assistant",
+                  "text": "Thanks. Could I take your laptop home tonight?",
+                  "translation": {
+                    "fr": "Merci. Est-ce que je pourrais emporter ton ordinateur portable chez moi ce soir ?",
+                    "de": "Danke. Könnte ich deinen Laptop heute Abend mit nach Hause nehmen?"
+                  },
+                  "note": {
+                    "en": "This is a bigger request, so Could I is a good choice.",
+                    "fr": "C’est une demande plus importante : Could I est donc un bon choix.",
+                    "de": "Das ist eine größere Bitte, deshalb passt Could I gut."
+                  },
+                  "expressionIds": ["could-i"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "manager",
+                  "text": "I’m afraid not. I have to work this evening.",
+                  "translation": {
+                    "fr": "Malheureusement non. Je dois travailler ce soir.",
+                    "de": "Leider nein. Ich muss heute Abend arbeiten."
+                  },
+                  "note": {
+                    "en": "I’m afraid not is softer than a simple No.",
+                    "fr": "I’m afraid not est plus doux qu’un simple No.",
+                    "de": "I’m afraid not klingt sanfter als ein einfaches No."
+                  },
+                  "expressionIds": ["im-afraid-not"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "assistant",
+                  "text": "I understand. And is it OK if I leave a bit early? I have an appointment.",
+                  "translation": {
+                    "fr": "Je comprends. Et ça va si je pars un peu plus tôt ? J’ai un rendez-vous.",
+                    "de": "Ich verstehe. Und ist es in Ordnung, wenn ich etwas früher gehe? Ich habe einen Termin."
+                  },
+                  "note": {
+                    "en": "A bit early means a little before the normal time.",
+                    "fr": "A bit early veut dire un peu avant l’heure normale.",
+                    "de": "A bit early heißt: ein wenig vor der normalen Zeit."
+                  },
+                  "expressionIds": ["is-it-ok"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "manager",
+                  "text": "Yes, that’s fine. When is it?",
+                  "translation": {
+                    "fr": "Oui, c’est bon. C’est à quelle heure ?",
+                    "de": "Ja, das ist in Ordnung. Wann ist er?"
+                  },
+                  "note": {
+                    "en": "It means the appointment.",
+                    "fr": "It désigne le rendez-vous.",
+                    "de": "It meint den Termin."
+                  },
+                  "expressionIds": ["thats-fine"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "assistant",
+                  "text": "At four o’clock. Thanks a lot, Kate!",
+                  "translation": {
+                    "fr": "À quatre heures. Merci beaucoup, Kate !",
+                    "de": "Um vier Uhr. Vielen Dank, Kate!"
+                  },
+                  "note": {
+                    "en": "Say thank you when you get permission.",
+                    "fr": "Dis merci quand on te donne la permission.",
+                    "de": "Bedank dich, wenn du die Erlaubnis bekommst."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "is-it-ok",
+                  "answerExplanation": {
+                    "en": "It asks for permission with if: Is it OK if I leave?",
+                    "fr": "On demande la permission avec if : Is it OK if I leave?",
+                    "de": "Man bittet mit if um Erlaubnis: Is it OK if I leave?"
+                  }
+                },
+                {
+                  "id": "could-i",
+                  "answerExplanation": {
+                    "en": "A polite question, followed by the base form.",
+                    "fr": "Une question polie, suivie de la base verbale.",
+                    "de": "Eine höfliche Frage, danach steht die Grundform."
+                  }
+                },
+                {
+                  "id": "go-ahead",
+                  "answerExplanation": {
+                    "en": "A warm yes: you can do it now.",
+                    "fr": "Un oui chaleureux : tu peux le faire maintenant.",
+                    "de": "Ein herzliches Ja: Du kannst es jetzt tun."
+                  }
+                },
+                {
+                  "id": "thats-fine",
+                  "answerExplanation": {
+                    "en": "A simple, friendly yes.",
+                    "fr": "Un oui simple et amical.",
+                    "de": "Ein einfaches, freundliches Ja."
+                  }
+                },
+                {
+                  "id": "not-right-now",
+                  "answerExplanation": {
+                    "en": "A polite no for this moment: right now means at this moment.",
+                    "fr": "Un non poli pour le moment : right now veut dire en ce moment.",
+                    "de": "Ein höfliches Nein für den Moment: right now heißt „jetzt gerade“."
+                  }
+                },
+                {
+                  "id": "im-afraid-not",
+                  "answerExplanation": {
+                    "en": "A polite no. I’m afraid means I’m sorry here.",
+                    "fr": "Un non poli. Ici, I’m afraid veut dire je regrette.",
+                    "de": "Ein höfliches Nein. I’m afraid heißt hier „es tut mir leid“."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "borrow",
+                  "answerExplanation": {
+                    "en": "You borrow something and give it back later.",
+                    "fr": "On prend quelque chose et on le rend plus tard.",
+                    "de": "Man nimmt etwas und gibt es später zurück."
+                  }
+                },
+                {
+                  "id": "charger",
+                  "answerExplanation": {
+                    "en": "It gives power to a phone or a laptop.",
+                    "fr": "Il recharge un téléphone ou un ordinateur portable.",
+                    "de": "Es lädt ein Handy oder einen Laptop auf."
+                  }
+                },
+                {
+                  "id": "password",
+                  "answerExplanation": {
+                    "en": "Pass + word: the secret word you type.",
+                    "fr": "Pass + word : le mot secret que tu tapes.",
+                    "de": "Pass + word: das geheime Wort, das du eingibst."
+                  }
+                },
+                {
+                  "id": "appointment",
+                  "answerExplanation": {
+                    "en": "A fixed time to see a doctor, for example.",
+                    "fr": "Une heure fixée pour voir un médecin, par exemple.",
+                    "de": "Eine feste Zeit, zum Beispiel beim Arzt."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "is-it-ok",
+              "context": {
+                "roleId": "manager",
+                "text": "The meeting is at five o’clock tomorrow."
+              },
+              "roleId": "assistant",
+              "before": "",
+              "after": "don’t come? I have an appointment.",
+              "choiceExpressionIds": ["is-it-ok", "could-i", "go-ahead", "thats-fine"],
+              "answerExplanation": {
+                "en": "Is it OK if I goes with don’t come. After Could I you need a base form, not don’t.",
+                "fr": "Is it OK if I va avec don’t come. Après Could I, il faut une base verbale, pas don’t.",
+                "de": "Is it OK if I passt zu don’t come. Nach Could I steht die Grundform, nicht don’t."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "could-i",
+              "context": { "roleId": "manager", "text": "Do you need anything, Leo?" },
+              "roleId": "assistant",
+              "before": "Yes, please.",
+              "after": "borrow a pen?",
+              "choiceExpressionIds": ["could-i", "thats-fine", "not-right-now", "im-afraid-not"],
+              "answerExplanation": {
+                "en": "Leo asks a question: Could I + borrow. The other three are answers.",
+                "fr": "Leo pose une question : Could I + borrow. Les trois autres sont des réponses.",
+                "de": "Leo stellt eine Frage: Could I + borrow. Die anderen drei sind Antworten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "go-ahead",
+              "context": { "roleId": "assistant", "text": "Could I use your bathroom, please?" },
+              "roleId": "manager",
+              "before": "",
+              "after": "It’s upstairs, on the right.",
+              "choiceExpressionIds": ["go-ahead", "not-right-now", "im-afraid-not", "is-it-ok"],
+              "answerExplanation": {
+                "en": "Kate tells him where it is, so she says yes.",
+                "fr": "Kate lui dit où elle se trouve : elle dit donc oui.",
+                "de": "Kate sagt ihm, wo es ist, also sagt sie Ja."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "thats-fine",
+              "context": { "roleId": "assistant", "text": "Is it OK if I start at ten tomorrow?" },
+              "roleId": "manager",
+              "before": "",
+              "after": "Ten o’clock is no problem for me.",
+              "choiceExpressionIds": ["thats-fine", "not-right-now", "im-afraid-not", "could-i"],
+              "answerExplanation": {
+                "en": "It is no problem for Kate, so the answer is yes.",
+                "fr": "Ce n’est pas un problème pour Kate : la réponse est donc oui.",
+                "de": "Für Kate ist es kein Problem, also ist die Antwort Ja."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "not-right-now",
+              "context": { "roleId": "assistant", "text": "Could I speak to you now?" },
+              "roleId": "manager",
+              "before": "",
+              "after": "I’m very busy, but I have time after lunch.",
+              "choiceExpressionIds": ["not-right-now", "go-ahead", "thats-fine", "is-it-ok"],
+              "answerExplanation": {
+                "en": "Kate is busy now but free later: not right now.",
+                "fr": "Kate est occupée maintenant, mais libre plus tard : not right now.",
+                "de": "Kate ist jetzt beschäftigt, hat aber später Zeit: not right now."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "im-afraid-not",
+              "context": { "roleId": "assistant", "text": "Is it OK if I take Friday off?" },
+              "roleId": "manager",
+              "before": "",
+              "after": "We have too much work on Friday.",
+              "choiceExpressionIds": ["im-afraid-not", "go-ahead", "thats-fine", "could-i"],
+              "answerExplanation": {
+                "en": "Too much work is a reason to say no.",
+                "fr": "Trop de travail, c’est une raison de dire non.",
+                "de": "Zu viel Arbeit ist ein Grund, Nein zu sagen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "is-it-ok",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Is" },
+                { "tokenId": "t2", "text": "it" },
+                { "tokenId": "t3", "text": "OK" },
+                { "tokenId": "t4", "text": "if I" },
+                { "tokenId": "t5", "text": "close" },
+                { "tokenId": "t6", "text": "the door?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Is it OK is the question; after if I comes the verb.",
+                "fr": "Is it OK forme la question ; après if I vient le verbe.",
+                "de": "Is it OK ist die Frage; nach if I kommt das Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "could-i",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "I" },
+                { "tokenId": "t3", "text": "borrow" },
+                { "tokenId": "t4", "text": "your" },
+                { "tokenId": "t5", "text": "umbrella?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In the question, Could comes before I, then the base form.",
+                "fr": "Dans la question, Could vient avant I, puis la base verbale.",
+                "de": "In der Frage steht Could vor I, dann kommt die Grundform."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "go-ahead",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Of course," },
+                { "tokenId": "t2", "text": "go" },
+                { "tokenId": "t3", "text": "ahead" },
+                { "tokenId": "t4", "text": "and" },
+                { "tokenId": "t5", "text": "sit down." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "You can add and + verb after go ahead.",
+                "fr": "Tu peux ajouter and + verbe après go ahead.",
+                "de": "Nach go ahead kannst du and + Verb anhängen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "thats-fine",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Yes," },
+                { "tokenId": "t2", "text": "that’s" },
+                { "tokenId": "t3", "text": "fine" },
+                { "tokenId": "t4", "text": "with" },
+                { "tokenId": "t5", "text": "me." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Fine with me means: I agree.",
+                "fr": "Fine with me veut dire : je suis d’accord.",
+                "de": "Fine with me heißt: Ich bin einverstanden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "not-right-now",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sorry," },
+                { "tokenId": "t2", "text": "not" },
+                { "tokenId": "t3", "text": "right" },
+                { "tokenId": "t4", "text": "now," },
+                { "tokenId": "t5", "text": "but maybe later." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Say sorry first, then not right now; but maybe later makes the no softer.",
+                "fr": "D’abord sorry, puis not right now ; but maybe later adoucit le non.",
+                "de": "Erst sorry, dann not right now; but maybe later macht das Nein sanfter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "im-afraid-not",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’m" },
+                { "tokenId": "t2", "text": "afraid" },
+                { "tokenId": "t3", "text": "not," },
+                { "tokenId": "t4", "text": "Leo." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Not comes after afraid; the name stands at the end.",
+                "fr": "Not vient après afraid ; le prénom est à la fin.",
+                "de": "Not steht nach afraid; der Name steht am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "is-it-ok",
+              "context": { "roleId": "manager", "text": "Are you too hot, Leo?" },
+              "roleId": "assistant",
+              "options": [
+                { "optionId": "o1", "text": "Yes, a bit. Is it OK if I open the door?" },
+                { "optionId": "o2", "text": "Of course, go ahead." },
+                { "optionId": "o3", "text": "I’m afraid not. I need it." },
+                { "optionId": "o4", "text": "Sorry, not right now." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Leo is hot, so he asks for permission to open the door.",
+                "fr": "Leo a chaud : il demande donc la permission d’ouvrir la porte.",
+                "de": "Leo ist es warm, deshalb bittet er um Erlaubnis, die Tür zu öffnen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "could-i",
+              "context": { "roleId": "manager", "text": "Is there a problem with your laptop?" },
+              "roleId": "assistant",
+              "options": [
+                { "optionId": "o1", "text": "Yes, that’s fine. Take it." },
+                { "optionId": "o2", "text": "Yes. Could I borrow your charger, please?" },
+                { "optionId": "o3", "text": "Of course, go ahead." },
+                { "optionId": "o4", "text": "Could I have some milk in my tea?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The laptop needs power, so he asks for the charger.",
+                "fr": "L’ordinateur n’a plus de batterie : il demande donc le chargeur.",
+                "de": "Der Laptop braucht Strom, deshalb fragt er nach dem Ladegerät."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "go-ahead",
+              "context": { "roleId": "assistant", "text": "Could I use your phone for a minute?" },
+              "roleId": "manager",
+              "options": [
+                { "optionId": "o1", "text": "Yes, that’s fine. See you on Monday!" },
+                { "optionId": "o2", "text": "I’m afraid not. The window is open." },
+                { "optionId": "o3", "text": "Of course, go ahead. It’s on the table." },
+                { "optionId": "o4", "text": "Could I use your phone, too?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Kate says yes and tells him where the phone is.",
+                "fr": "Kate dit oui et lui dit où est le téléphone.",
+                "de": "Kate sagt Ja und sagt ihm, wo das Telefon ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "thats-fine",
+              "context": { "roleId": "assistant", "text": "Is it OK if I leave at four today?" },
+              "roleId": "manager",
+              "options": [
+                { "optionId": "o1", "text": "Of course, go ahead. It’s in the kitchen." },
+                { "optionId": "o2", "text": "Sorry, not right now. I’m using it." },
+                { "optionId": "o3", "text": "I’m afraid not. It’s my charger." },
+                { "optionId": "o4", "text": "Yes, that’s fine. See you tomorrow!" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Leo wants to leave early: Kate says yes and goodbye.",
+                "fr": "Leo veut partir tôt : Kate dit oui et au revoir.",
+                "de": "Leo möchte früh gehen: Kate sagt Ja und verabschiedet sich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "not-right-now",
+              "context": { "roleId": "assistant", "text": "Could I borrow your laptop?" },
+              "roleId": "manager",
+              "options": [
+                { "optionId": "o1", "text": "Yes, that’s fine. You can leave at four." },
+                { "optionId": "o2", "text": "Sorry, not right now. I’m using it." },
+                { "optionId": "o3", "text": "Of course, go ahead. The bathroom is upstairs." },
+                { "optionId": "o4", "text": "I’m afraid not. We need you at the meeting." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Kate is using the laptop at this moment, so she says no for now.",
+                "fr": "Kate utilise l’ordinateur en ce moment : elle dit donc non pour l’instant.",
+                "de": "Kate benutzt den Laptop gerade, deshalb sagt sie im Moment Nein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "im-afraid-not",
+              "context": {
+                "roleId": "assistant",
+                "text": "Is it OK if I don’t come to the meeting?"
+              },
+              "roleId": "manager",
+              "options": [
+                { "optionId": "o1", "text": "I’m afraid not. We need you there." },
+                { "optionId": "o2", "text": "Sorry, not right now. I’m on the phone." },
+                { "optionId": "o3", "text": "Of course, go ahead. It’s next to the printer." },
+                { "optionId": "o4", "text": "Yes, that’s fine. You can borrow it." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Kate says no and gives a reason about the meeting: we need you there.",
+                "fr": "Kate dit non et donne une raison liée à la réunion : we need you there.",
+                "de": "Kate sagt Nein und nennt einen Grund, der zur Besprechung passt: we need you there."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-borrow",
+              "wordId": "borrow",
+              "prompt": {
+                "fr": "emprunter (un stylo à un collègue)",
+                "de": "sich etwas ausleihen (von einem Kollegen)"
+              },
+              "accepted": {
+                "answers": ["borrow", "to borrow", "borrow something", "to borrow something"]
+              },
+              "answerExplanation": {
+                "en": "You borrow something from a person and give it back.",
+                "fr": "On prend quelque chose à une personne et on le rend : borrow.",
+                "de": "Man nimmt etwas von einer Person und gibt es zurück: borrow."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-charger",
+              "wordId": "charger",
+              "prompt": { "fr": "chargeur (de téléphone)", "de": "Ladegerät (fürs Handy)" },
+              "accepted": {
+                "answers": ["charger", "a charger", "phone charger", "a phone charger"]
+              },
+              "answerExplanation": {
+                "en": "A charger gives power to your phone.",
+                "fr": "Un chargeur recharge ton téléphone : charger.",
+                "de": "Ein Ladegerät lädt dein Handy auf: charger."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-password",
+              "wordId": "password",
+              "prompt": { "fr": "mot de passe", "de": "Passwort" },
+              "accepted": { "answers": ["password", "a password"] },
+              "answerExplanation": {
+                "en": "Password is one word, with double s.",
+                "fr": "Password s’écrit en un mot, avec deux s.",
+                "de": "Password schreibt man zusammen, mit Doppel-s."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-appointment",
+              "wordId": "appointment",
+              "prompt": { "fr": "rendez-vous (chez le médecin)", "de": "Termin (beim Arzt)" },
+              "accepted": {
+                "answers": [
+                  "appointment",
+                  "an appointment",
+                  "doctor’s appointment",
+                  "a doctor’s appointment"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Appointment has double p: an appointment at the doctor’s.",
+                "fr": "Appointment prend deux p : an appointment at the doctor’s.",
+                "de": "Appointment hat ein Doppel-p: an appointment at the doctor’s."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "is-it-ok",
+              "context": { "roleId": "manager", "text": "You look very tired, Leo." },
+              "roleId": "assistant",
+              "tokens": [
+                { "tokenId": "t1", "text": "Is it" },
+                { "tokenId": "t2", "text": "OK" },
+                { "tokenId": "t3", "text": "if I" },
+                { "tokenId": "t4", "text": "go" },
+                { "tokenId": "t5", "text": "home now?" },
+                { "tokenId": "t6", "text": "going" },
+                { "tokenId": "t7", "text": "goes" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After if I the present simple is go, not going or goes.",
+                "fr": "Après if I, le présent simple est go, pas going ni goes.",
+                "de": "Nach if I heißt das Present Simple go, nicht going oder goes."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "could-i",
+              "context": { "roleId": "manager", "text": "The client is waiting for your call." },
+              "roleId": "assistant",
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "I" },
+                { "tokenId": "t3", "text": "use" },
+                { "tokenId": "t4", "text": "your" },
+                { "tokenId": "t5", "text": "phone, please?" },
+                { "tokenId": "t6", "text": "me" },
+                { "tokenId": "t7", "text": "using" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Could I + base form: use, not using. The subject is I, not me.",
+                "fr": "Could I + base verbale : use, pas using. Le sujet est I, pas me.",
+                "de": "Could I + Grundform: use, nicht using. Das Subjekt ist I, nicht me."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "thats-fine",
+              "context": { "roleId": "assistant", "text": "Is it OK if I work at home tomorrow?" },
+              "roleId": "manager",
+              "tokens": [
+                { "tokenId": "t1", "text": "Yes," },
+                { "tokenId": "t2", "text": "that’s" },
+                { "tokenId": "t3", "text": "fine, but" },
+                { "tokenId": "t4", "text": "call" },
+                { "tokenId": "t5", "text": "me at nine." },
+                { "tokenId": "t6", "text": "it" },
+                { "tokenId": "t7", "text": "calling" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "That’s has the verb is in it; it alone has no verb. The instruction is call me, not calling.",
+                "fr": "That’s contient le verbe is ; it seul n’a pas de verbe. La consigne est call me, pas calling.",
+                "de": "In that’s steckt das Verb is; it allein hat kein Verb. Die Aufforderung ist call me, nicht calling."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "im-afraid-not",
+              "context": { "roleId": "assistant", "text": "Could I take this computer home?" },
+              "roleId": "manager",
+              "tokens": [
+                { "tokenId": "t1", "text": "I’m" },
+                { "tokenId": "t2", "text": "afraid not," },
+                { "tokenId": "t3", "text": "because we" },
+                { "tokenId": "t4", "text": "need" },
+                { "tokenId": "t5", "text": "it here." },
+                { "tokenId": "t6", "text": "I’ve" },
+                { "tokenId": "t7", "text": "needs" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Afraid needs the verb be: I’m afraid not. With we the verb is need, without -s.",
+                "fr": "Afraid s’emploie avec be : I’m afraid not. Avec we, le verbe est need, sans -s.",
+                "de": "Afraid braucht das Verb be: I’m afraid not. Mit we heißt das Verb need, ohne -s."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 200,
+          "timeLimitS": 300,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "manager",
+                  "before": "Hi, Leo. Is everything all right?",
+                  "translation": {
+                    "fr": "Salut, Leo. Tout va bien ?",
+                    "de": "Hallo, Leo. Ist alles in Ordnung?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "assistant",
+                  "before": "Not really. My phone is dead.",
+                  "translation": {
+                    "fr": "Pas vraiment. Mon téléphone n’a plus de batterie. Est-ce que je pourrais utiliser ton chargeur ?",
+                    "de": "Nicht wirklich. Mein Handy ist leer. Könnte ich dein Ladegerät benutzen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "could-i",
+                    "accepted": { "answers": ["Could I", "Can I", "May I"] },
+                    "answerExplanation": {
+                      "en": "A polite question with the base form use: Could I use …?",
+                      "fr": "Une question polie avec la base verbale use : Could I use …?",
+                      "de": "Eine höfliche Frage mit der Grundform use: Could I use …?"
+                    }
+                  },
+                  "after": "use your charger?"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "manager",
+                  "before": "",
+                  "translation": {
+                    "fr": "Bien sûr, vas-y. Il est sur mon bureau.",
+                    "de": "Natürlich, mach nur. Es ist auf meinem Schreibtisch."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "go-ahead",
+                    "accepted": {
+                      "answers": [
+                        "Of course, go ahead",
+                        "Of course. Go ahead",
+                        "Of course! Go ahead",
+                        "Of course go ahead",
+                        "Yes, of course, go ahead",
+                        "Sure, go ahead",
+                        "Sure. Go ahead",
+                        "Certainly, go ahead"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Kate says yes warmly: Of course, go ahead.",
+                      "fr": "Kate dit oui chaleureusement : Of course, go ahead.",
+                      "de": "Kate sagt herzlich Ja: Of course, go ahead."
+                    }
+                  },
+                  "after": ". It’s on my desk."
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "assistant",
+                  "before": "Great, thank you.",
+                  "translation": {
+                    "fr": "Super, merci. Ça va si je fais aussi du café ?",
+                    "de": "Super, danke. Ist es in Ordnung, wenn ich auch Kaffee mache?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "is-it-ok",
+                    "accepted": {
+                      "answers": [
+                        "Is it OK if I",
+                        "Is it okay if I",
+                        "Is it ok if I",
+                        "Is it all right if I",
+                        "Is it alright if I",
+                        "Is it fine if I"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The question with if: Is it OK if I make …?",
+                      "fr": "La question avec if : Is it OK if I make …?",
+                      "de": "Die Frage mit if: Is it OK if I make …?"
+                    }
+                  },
+                  "after": "make some coffee, too?"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "manager",
+                  "before": "",
+                  "translation": {
+                    "fr": "Oui, c’est bon. Les tasses sont à côté de l’évier.",
+                    "de": "Ja, das ist in Ordnung. Die Tassen sind neben der Spüle."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "thats-fine",
+                    "accepted": {
+                      "answers": [
+                        "Yes, that’s fine",
+                        "Yes, that is fine",
+                        "Yes that’s fine",
+                        "Yes. That’s fine",
+                        "Yes, it’s fine",
+                        "Yes, it is fine",
+                        "Yes it’s fine"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A simple yes: Yes, that’s fine.",
+                      "fr": "Un oui simple : Yes, that’s fine.",
+                      "de": "Ein einfaches Ja: Yes, that’s fine."
+                    }
+                  },
+                  "after": ". The cups are next to the sink. (fine)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "assistant",
+                  "before": "Thanks. And could I talk to you about my holiday?",
+                  "translation": {
+                    "fr": "Merci. Et est-ce que je pourrais te parler de mes vacances ?",
+                    "de": "Danke. Und könnte ich mit dir über meinen Urlaub sprechen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "manager",
+                  "before": "",
+                  "translation": {
+                    "fr": "Désolée, pas maintenant. J’écris un e-mail.",
+                    "de": "Tut mir leid, jetzt gerade nicht. Ich schreibe eine E-Mail."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "not-right-now",
+                    "accepted": {
+                      "answers": [
+                        "Sorry, not right now",
+                        "Sorry not right now",
+                        "Sorry. Not right now",
+                        "Sorry, but not right now",
+                        "I’m sorry, not right now",
+                        "I am sorry, not right now",
+                        "I’m sorry, but not right now",
+                        "I’m sorry not right now"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Kate is busy at this moment: Sorry, not right now.",
+                      "fr": "Kate est occupée en ce moment : Sorry, not right now.",
+                      "de": "Kate ist gerade beschäftigt: Sorry, not right now."
+                    }
+                  },
+                  "after": ". I’m writing an email. (right)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "assistant",
+                  "before": "No problem. But can I have next week off?",
+                  "translation": {
+                    "fr": "Pas de problème. Mais est-ce que je peux prendre un congé la semaine prochaine ?",
+                    "de": "Kein Problem. Aber kann ich nächste Woche freihaben?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "manager",
+                  "before": "",
+                  "translation": {
+                    "fr": "Malheureusement non. Deux collègues sont en vacances la semaine prochaine.",
+                    "de": "Leider nein. Zwei Kollegen sind nächste Woche im Urlaub."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "im-afraid-not",
+                    "accepted": {
+                      "answers": [
+                        "I’m afraid not",
+                        "I am afraid not",
+                        "No, I’m afraid not",
+                        "No, I am afraid not"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A polite no with a reason: I’m afraid not.",
+                      "fr": "Un non poli avec une raison : I’m afraid not.",
+                      "de": "Ein höfliches Nein mit einem Grund: I’m afraid not."
+                    }
+                  },
+                  "after": ". Two colleagues are on holiday next week. (afraid)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "assistant",
+                  "before": "I understand. Thanks, Kate.",
+                  "translation": {
+                    "fr": "Je comprends. Merci, Kate.",
+                    "de": "Ich verstehe. Danke, Kate."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

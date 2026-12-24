@@ -1,0 +1,1488 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-buying-a-train-ticket",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Acheter un billet de train",
+  "objective": {
+    "en": "Buy a ticket at the counter: say where and when you are going, choose a single or a return, ask for the price and the platform.",
+    "fr": "Acheter un billet au guichet : dire sa destination, le jour et l’heure, choisir un aller simple ou un aller-retour, demander le prix et le quai.",
+    "de": "Am Schalter eine Fahrkarte kaufen: Ziel, Tag und Uhrzeit nennen, einfache Fahrt oder Hin- und Rückfahrt wählen, nach Preis und Bahnsteig fragen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:25:55.876Z",
+    "inputHashes": {
+      "outline": "f8e1af1cbaf3b10a8698de903134b01d7719daf64598c7b0dcbf793e435de80c",
+      "brief": "f7c7cc3ee103eaa16d65a6b1c6afdd955bd7a0ea540fb601fc623a99e7b8581f"
+    }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "billet-pour",
+                "partez-quand",
+                "je-pars",
+                "simple-ou-retour",
+                "aller-retour",
+                "combien",
+                "quel-quai"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "employe",
+                  "text": "Bonjour, madame.",
+                  "translation": { "en": "Hello, madam.", "de": "Guten Tag." },
+                  "note": {
+                    "en": "At the counter, people greet each other first.",
+                    "fr": "Au guichet, on se salue d’abord.",
+                    "de": "Am Schalter grüßt man sich zuerst."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "voyageuse",
+                  "text": "Bonjour, monsieur. Je voudrais un billet pour Bordeaux, s’il vous plaît.",
+                  "translation": {
+                    "en": "Hello. I would like a ticket to Bordeaux, please.",
+                    "de": "Guten Tag. Ich möchte eine Fahrkarte nach Bordeaux, bitte."
+                  },
+                  "note": {
+                    "en": "The destination comes after pour: un billet pour Bordeaux.",
+                    "fr": "La destination vient après pour : un billet pour Bordeaux.",
+                    "de": "Das Ziel steht nach pour: un billet pour Bordeaux."
+                  },
+                  "expressionIds": ["billet-pour"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "employe",
+                  "text": "Très bien. Vous partez quand ?",
+                  "translation": {
+                    "en": "Very good. When are you leaving?",
+                    "de": "Sehr gern. Wann fahren Sie?"
+                  },
+                  "note": {
+                    "en": "The clerk wants to know the day and the time.",
+                    "fr": "L’employé veut savoir le jour et l’heure.",
+                    "de": "Der Angestellte möchte Tag und Uhrzeit wissen."
+                  },
+                  "expressionIds": ["partez-quand"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "voyageuse",
+                  "text": "Je pars aujourd’hui, à dix heures.",
+                  "translation": {
+                    "en": "I’m leaving today, at ten o’clock.",
+                    "de": "Ich fahre heute um zehn Uhr."
+                  },
+                  "note": {
+                    "en": "First the day, then à + the time.",
+                    "fr": "D’abord le jour, puis à + l’heure.",
+                    "de": "Erst der Tag, dann à + Uhrzeit."
+                  },
+                  "expressionIds": ["je-pars"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "employe",
+                  "text": "D’accord. Aller simple ou aller-retour ?",
+                  "translation": {
+                    "en": "All right. Single or return?",
+                    "de": "In Ordnung. Einfach oder hin und zurück?"
+                  },
+                  "note": {
+                    "en": "In this short question, the clerk leaves out un.",
+                    "fr": "Dans cette question courte, l’employé ne dit pas un.",
+                    "de": "In dieser kurzen Frage lässt der Angestellte un weg."
+                  },
+                  "expressionIds": ["simple-ou-retour"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "voyageuse",
+                  "text": "Un aller-retour, s’il vous plaît. Le retour, c’est dimanche soir.",
+                  "translation": {
+                    "en": "A return ticket, please. The return is on Sunday evening.",
+                    "de": "Hin und zurück, bitte. Die Rückfahrt ist am Sonntagabend."
+                  },
+                  "note": {
+                    "en": "For a return ticket, also give the day you come back.",
+                    "fr": "Pour un aller-retour, donne aussi le jour du retour.",
+                    "de": "Bei Hin- und Rückfahrt nennst du auch den Tag der Rückfahrt."
+                  },
+                  "expressionIds": ["aller-retour"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "employe",
+                  "text": "Dimanche soir, il y a un train à dix-neuf heures.",
+                  "translation": {
+                    "en": "On Sunday evening, there is a train at 7 p.m.",
+                    "de": "Am Sonntagabend gibt es einen Zug um neunzehn Uhr."
+                  },
+                  "note": {
+                    "en": "Stations use the 24-hour clock: dix-neuf heures is 7 p.m.",
+                    "fr": "À la gare, on compte les heures jusqu’à vingt-quatre : dix-neuf heures, c’est sept heures du soir.",
+                    "de": "Am Bahnhof zählt man die Stunden bis vierundzwanzig: dix-neuf heures ist sieben Uhr abends."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "voyageuse",
+                  "text": "C’est parfait. Ça coûte combien ?",
+                  "translation": {
+                    "en": "That’s perfect. How much does it cost?",
+                    "de": "Das ist perfekt. Wie viel kostet das?"
+                  },
+                  "note": {
+                    "en": "In this everyday question, combien comes at the end.",
+                    "fr": "Dans cette question courante, combien est à la fin.",
+                    "de": "In dieser alltäglichen Frage steht combien am Ende."
+                  },
+                  "expressionIds": ["combien"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "employe",
+                  "text": "Quatre-vingts euros, madame.",
+                  "translation": { "en": "Eighty euros, madam.", "de": "Achtzig Euro." },
+                  "note": {
+                    "en": "The clerk gives the price of the whole journey, there and back.",
+                    "fr": "L’employé donne le prix de tout le voyage, aller et retour.",
+                    "de": "Der Angestellte nennt den Preis für die ganze Reise, hin und zurück."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "voyageuse",
+                  "text": "Voilà. Et ce matin, le train part de quel quai ?",
+                  "translation": {
+                    "en": "Here you are. And this morning, which platform does the train leave from?",
+                    "de": "Bitte schön. Und von welchem Bahnsteig fährt der Zug heute Morgen ab?"
+                  },
+                  "note": {
+                    "en": "Quai is masculine, so you say quel quai.",
+                    "fr": "Quai est masculin, donc on dit quel quai.",
+                    "de": "Quai ist maskulin, deshalb sagt man quel quai."
+                  },
+                  "expressionIds": ["quel-quai"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "employe",
+                  "text": "Du quai numéro trois. Voici votre billet. Bon voyage !",
+                  "translation": {
+                    "en": "From platform three. Here is your ticket. Have a good journey!",
+                    "de": "Von Bahnsteig drei. Hier ist Ihre Fahrkarte. Gute Reise!"
+                  },
+                  "note": {
+                    "en": "Bon voyage ! is a wish for someone who is leaving.",
+                    "fr": "On dit Bon voyage ! à une personne qui part.",
+                    "de": "Bon voyage ! wünscht man jemandem, der verreist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "voyageuse",
+                  "text": "Merci, monsieur. Au revoir !",
+                  "translation": { "en": "Thank you. Goodbye!", "de": "Danke. Auf Wiedersehen!" },
+                  "note": {
+                    "en": "She thanks him and says goodbye.",
+                    "fr": "Elle remercie et dit au revoir.",
+                    "de": "Sie bedankt und verabschiedet sich."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "billet-pour",
+                  "answerExplanation": {
+                    "en": "Un billet is a ticket; pour introduces the destination.",
+                    "fr": "Pour introduit la destination : un billet pour Lyon.",
+                    "de": "Un billet ist eine Fahrkarte; pour nennt das Ziel."
+                  }
+                },
+                {
+                  "id": "partez-quand",
+                  "answerExplanation": {
+                    "en": "Quand asks about the day or the time.",
+                    "fr": "Quand interroge sur le jour ou l’heure.",
+                    "de": "Quand fragt nach dem Tag oder der Uhrzeit."
+                  }
+                },
+                {
+                  "id": "je-pars",
+                  "answerExplanation": {
+                    "en": "Je pars is the je form of partir, to leave.",
+                    "fr": "Je pars est la forme de partir avec je.",
+                    "de": "Je pars ist die Form von partir mit je."
+                  }
+                },
+                {
+                  "id": "simple-ou-retour",
+                  "answerExplanation": {
+                    "en": "Aller simple is one way; aller-retour is there and back.",
+                    "fr": "Aller simple : tu pars seulement. Aller-retour : tu pars et tu reviens.",
+                    "de": "Aller simple ist nur hin; aller-retour ist hin und zurück."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "aller-retour",
+                  "answerExplanation": {
+                    "en": "Un aller-retour is a ticket there and back.",
+                    "fr": "Un aller-retour est un billet pour partir et revenir.",
+                    "de": "Un aller-retour ist eine Fahrkarte für Hin- und Rückfahrt."
+                  }
+                },
+                {
+                  "id": "combien",
+                  "answerExplanation": {
+                    "en": "Combien asks for the price here.",
+                    "fr": "Ici, combien demande le prix.",
+                    "de": "Combien fragt hier nach dem Preis."
+                  }
+                },
+                {
+                  "id": "quel-quai",
+                  "answerExplanation": {
+                    "en": "Le quai is the platform.",
+                    "fr": "Le quai est l’endroit où on monte dans le train.",
+                    "de": "Le quai ist der Bahnsteig."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "billet-pour",
+              "context": { "roleId": "employe", "text": "Bonjour, madame." },
+              "roleId": "voyageuse",
+              "before": "Bonjour.",
+              "after": "Marseille, s’il vous plaît.",
+              "choiceExpressionIds": ["je-pars", "billet-pour", "combien", "aller-retour"],
+              "answerExplanation": {
+                "en": "She names a town, so she needs un billet pour before it.",
+                "fr": "Elle donne le nom d’une ville : il faut un billet pour devant.",
+                "de": "Sie nennt eine Stadt, davor steht also un billet pour."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "partez-quand",
+              "context": {
+                "roleId": "voyageuse",
+                "text": "Bonjour. Je voudrais un billet pour Rennes."
+              },
+              "roleId": "employe",
+              "before": "Pour Rennes, d’accord.",
+              "after": "",
+              "choiceExpressionIds": ["combien", "aller-retour", "partez-quand", "je-pars"],
+              "answerExplanation": {
+                "en": "The clerk knows the town; now he asks when she is leaving.",
+                "fr": "L’employé connaît la ville ; il demande maintenant quand elle part.",
+                "de": "Der Angestellte kennt das Ziel; jetzt fragt er, wann sie fährt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "je-pars",
+              "context": { "roleId": "employe", "text": "Vous partez quand ?" },
+              "roleId": "voyageuse",
+              "before": "",
+              "after": "demain, à midi.",
+              "choiceExpressionIds": ["je-pars", "quel-quai", "partez-quand", "combien"],
+              "answerExplanation": {
+                "en": "She answers with the day and the time: Je pars demain, à midi.",
+                "fr": "Elle répond avec le jour et l’heure : Je pars demain, à midi.",
+                "de": "Sie antwortet mit Tag und Uhrzeit: Je pars demain, à midi."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "simple-ou-retour",
+              "context": {
+                "roleId": "voyageuse",
+                "text": "Je voudrais un billet pour Strasbourg. Je pars demain, à neuf heures."
+              },
+              "roleId": "employe",
+              "before": "Très bien, madame.",
+              "after": "",
+              "choiceExpressionIds": ["partez-quand", "quel-quai", "combien", "simple-ou-retour"],
+              "answerExplanation": {
+                "en": "She has already given the day and time; the clerk still needs the type of ticket.",
+                "fr": "Elle a déjà donné le jour et l’heure ; l’employé demande le type de billet.",
+                "de": "Tag und Uhrzeit hat sie schon genannt; der Angestellte fragt nach der Art der Fahrkarte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "aller-retour",
+              "context": { "roleId": "employe", "text": "Aller simple ou aller-retour ?" },
+              "roleId": "voyageuse",
+              "before": "",
+              "after": "Le retour, c’est lundi.",
+              "choiceExpressionIds": ["combien", "aller-retour", "je-pars", "partez-quand"],
+              "answerExplanation": {
+                "en": "She comes back on Monday, so she chooses a return ticket.",
+                "fr": "Elle revient lundi, donc elle choisit un aller-retour.",
+                "de": "Sie kommt am Montag zurück, also wählt sie Hin- und Rückfahrt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "combien",
+              "context": { "roleId": "employe", "text": "Voilà, un aller simple pour Toulouse." },
+              "roleId": "voyageuse",
+              "before": "Merci.",
+              "after": "",
+              "choiceExpressionIds": ["simple-ou-retour", "partez-quand", "combien", "je-pars"],
+              "answerExplanation": {
+                "en": "The ticket is ready; she asks for the price.",
+                "fr": "Le billet est prêt ; elle demande le prix.",
+                "de": "Die Fahrkarte ist fertig; sie fragt nach dem Preis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "quel-quai",
+              "context": {
+                "roleId": "employe",
+                "text": "Ça fait trente euros. Voici votre billet."
+              },
+              "roleId": "voyageuse",
+              "before": "Merci, monsieur.",
+              "after": "",
+              "choiceExpressionIds": ["quel-quai", "combien", "simple-ou-retour", "partez-quand"],
+              "answerExplanation": {
+                "en": "She already knows the price; now she needs the platform.",
+                "fr": "Elle connaît déjà le prix ; maintenant, elle cherche le quai.",
+                "de": "Den Preis kennt sie schon; jetzt braucht sie den Bahnsteig."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "billet-pour",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je voudrais" },
+                { "tokenId": "t2", "text": "un billet" },
+                { "tokenId": "t3", "text": "pour Dijon," },
+                { "tokenId": "t4", "text": "s’il vous plaît." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Je voudrais, then the ticket, then pour + the town.",
+                "fr": "Je voudrais, puis le billet, puis pour + la ville.",
+                "de": "Je voudrais, dann die Fahrkarte, dann pour + Stadt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "partez-quand",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Pour Paris," },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "partez" },
+                { "tokenId": "t4", "text": "quand ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Here quand comes at the end, after the verb.",
+                "fr": "Ici, quand est à la fin, après le verbe.",
+                "de": "Hier steht quand am Ende, nach dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "je-pars",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "pars" },
+                { "tokenId": "t3", "text": "mardi," },
+                { "tokenId": "t4", "text": "à onze heures." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Je pars, then the day, then the time.",
+                "fr": "Je pars, puis le jour, puis l’heure.",
+                "de": "Je pars, dann der Tag, dann die Uhrzeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "simple-ou-retour",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Un billet pour Metz." },
+                { "tokenId": "t2", "text": "Aller simple" },
+                { "tokenId": "t3", "text": "ou" },
+                { "tokenId": "t4", "text": "aller-retour ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Ou stands between the two types of ticket.",
+                "fr": "Ou se place entre les deux types de billet.",
+                "de": "Ou steht zwischen den beiden Arten von Fahrkarten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "aller-retour",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Un" },
+                { "tokenId": "t2", "text": "aller-retour," },
+                { "tokenId": "t3", "text": "s’il vous plaît," },
+                { "tokenId": "t4", "text": "monsieur." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "First the ticket, then the polite words.",
+                "fr": "D’abord le billet, puis les mots de politesse.",
+                "de": "Erst die Fahrkarte, dann die höflichen Worte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "combien",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Un aller-retour pour Tours," },
+                { "tokenId": "t2", "text": "ça" },
+                { "tokenId": "t3", "text": "coûte" },
+                { "tokenId": "t4", "text": "combien ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Name the ticket first, then ask ça coûte combien ?",
+                "fr": "Nomme d’abord le billet, puis demande ça coûte combien ?",
+                "de": "Nenne erst die Fahrkarte, dann frag ça coûte combien ?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "quel-quai",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Pour Nice," },
+                { "tokenId": "t2", "text": "le train" },
+                { "tokenId": "t3", "text": "part" },
+                { "tokenId": "t4", "text": "de quel quai ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The train, the verb part, then de quel quai ?",
+                "fr": "Le train, le verbe part, puis de quel quai ?",
+                "de": "Der Zug, das Verb part, dann de quel quai ?"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "billet-pour",
+              "context": { "roleId": "employe", "text": "Bonjour, madame. Vous désirez ?" },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "Vous partez quand ?" },
+                {
+                  "optionId": "o2",
+                  "text": "Je voudrais un billet pour Grenoble, s’il vous plaît."
+                },
+                { "optionId": "o3", "text": "Aller simple ou aller-retour ?" },
+                { "optionId": "o4", "text": "Du quai numéro cinq." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The clerk asks what she wants: she asks for a ticket.",
+                "fr": "L’employé demande ce qu’elle veut : elle demande un billet.",
+                "de": "Der Angestellte fragt, was sie möchte: Sie bittet um eine Fahrkarte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "partez-quand",
+              "context": {
+                "roleId": "voyageuse",
+                "text": "Bonjour, monsieur. Un aller simple pour Nantes, s’il vous plaît."
+              },
+              "roleId": "employe",
+              "options": [
+                { "optionId": "o1", "text": "Aller simple ou aller-retour ?" },
+                { "optionId": "o2", "text": "Je pars demain matin." },
+                { "optionId": "o3", "text": "Bonjour. Vous partez quand ?" },
+                { "optionId": "o4", "text": "Le train part de quel quai ?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She has already chosen a single, so the clerk asks when she is leaving.",
+                "fr": "Elle a déjà choisi un aller simple ; l’employé demande donc quand elle part.",
+                "de": "Die einfache Fahrt hat sie schon gewählt, also fragt der Angestellte, wann sie fährt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "je-pars",
+              "context": { "roleId": "employe", "text": "Vous partez quand, madame ?" },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "Je pars samedi, à quatorze heures." },
+                { "optionId": "o2", "text": "Je voudrais un aller simple." },
+                { "optionId": "o3", "text": "Soixante euros." },
+                { "optionId": "o4", "text": "Du quai numéro deux." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Quand asks for the day and the time.",
+                "fr": "Quand demande le jour et l’heure.",
+                "de": "Quand fragt nach Tag und Uhrzeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "simple-ou-retour",
+              "context": {
+                "roleId": "voyageuse",
+                "text": "Je voudrais un billet pour Lille, demain, à sept heures."
+              },
+              "roleId": "employe",
+              "options": [
+                { "optionId": "o1", "text": "Vous partez quand ?" },
+                { "optionId": "o2", "text": "Un aller-retour, s’il vous plaît." },
+                { "optionId": "o3", "text": "Ça coûte combien ?" },
+                { "optionId": "o4", "text": "D’accord. Aller simple ou aller-retour ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The clerk knows the town, the day and the time; he asks about the type of ticket.",
+                "fr": "L’employé connaît la ville, le jour et l’heure ; il demande le type de billet.",
+                "de": "Der Angestellte kennt Stadt, Tag und Uhrzeit; er fragt nach der Art der Fahrkarte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "aller-retour",
+              "context": {
+                "roleId": "employe",
+                "text": "C’est un aller simple ou un aller-retour ?"
+              },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "À huit heures et demie." },
+                {
+                  "optionId": "o2",
+                  "text": "Un aller-retour, s’il vous plaît. Le retour, c’est mardi."
+                },
+                { "optionId": "o3", "text": "Le train part de quel quai ?" },
+                { "optionId": "o4", "text": "Ça coûte combien ?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She chooses one of the two types of ticket.",
+                "fr": "Elle choisit un des deux types de billet.",
+                "de": "Sie wählt eine der beiden Arten von Fahrkarten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "combien",
+              "context": {
+                "roleId": "employe",
+                "text": "Voilà, madame, un aller-retour pour Avignon."
+              },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "Merci. Ça coûte combien ?" },
+                { "optionId": "o2", "text": "Vous partez quand ?" },
+                { "optionId": "o3", "text": "Aller simple ou aller-retour ?" },
+                { "optionId": "o4", "text": "Je voudrais un billet pour Avignon." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She has her ticket and asks what it costs.",
+                "fr": "Elle a son billet et demande le prix.",
+                "de": "Sie hat ihre Fahrkarte und fragt nach dem Preis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "quel-quai",
+              "context": {
+                "roleId": "employe",
+                "text": "Voici votre billet. Le train part dans dix minutes."
+              },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "Je pars demain." },
+                { "optionId": "o2", "text": "Aller simple ou aller-retour ?" },
+                { "optionId": "o3", "text": "Merci. Le train part de quel quai ?" },
+                { "optionId": "o4", "text": "Vous partez quand ?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The train is leaving soon, so she asks for the platform.",
+                "fr": "Le train part bientôt, donc elle demande le quai.",
+                "de": "Der Zug fährt bald ab, also fragt sie nach dem Bahnsteig."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "billet-pour",
+              "context": { "roleId": "employe", "text": "Bonjour, madame. Vous désirez ?" },
+              "roleId": "voyageuse",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "voudrais" },
+                { "tokenId": "t3", "text": "un billet" },
+                { "tokenId": "t4", "text": "pour" },
+                { "tokenId": "t5", "text": "Montpellier." },
+                { "tokenId": "t6", "text": "voudrait" },
+                { "tokenId": "t7", "text": "chez" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After je, voudrais ends in -s; the town comes after pour.",
+                "fr": "Après je, voudrais finit en -s ; la ville vient après pour.",
+                "de": "Nach je endet voudrais auf -s; die Stadt steht nach pour."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "partez-quand",
+              "context": {
+                "roleId": "voyageuse",
+                "text": "Un aller simple pour Angers, s’il vous plaît."
+              },
+              "roleId": "employe",
+              "tokens": [
+                { "tokenId": "t1", "text": "Un aller simple, d’accord. Vous" },
+                { "tokenId": "t2", "text": "partez" },
+                { "tokenId": "t3", "text": "quand ?" },
+                { "tokenId": "t4", "text": "partent" },
+                { "tokenId": "t5", "text": "qui ?" }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "With vous, partir becomes partez; quand asks about the time, qui about a person.",
+                "fr": "Avec vous, partir devient partez ; quand interroge sur le moment, qui sur une personne.",
+                "de": "Mit vous wird partir zu partez; quand fragt nach der Zeit, qui nach einer Person."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "je-pars",
+              "context": { "roleId": "employe", "text": "Vous partez quand ?" },
+              "roleId": "voyageuse",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "pars" },
+                { "tokenId": "t3", "text": "dimanche, à" },
+                { "tokenId": "t4", "text": "seize heures." },
+                { "tokenId": "t5", "text": "part" },
+                { "tokenId": "t6", "text": "partir" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With je, partir becomes pars, with -s.",
+                "fr": "Avec je, partir devient pars, avec -s.",
+                "de": "Mit je wird partir zu pars, mit -s."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-2",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "simple-ou-retour",
+              "context": {
+                "roleId": "voyageuse",
+                "text": "Je voudrais un billet pour Rouen. Je pars ce soir, à vingt heures."
+              },
+              "roleId": "employe",
+              "tokens": [
+                { "tokenId": "t1", "text": "Pour Rouen, très bien. Aller" },
+                { "tokenId": "t2", "text": "simple" },
+                { "tokenId": "t3", "text": "ou" },
+                { "tokenId": "t4", "text": "aller-retour ?" },
+                { "tokenId": "t5", "text": "où" },
+                { "tokenId": "t6", "text": "simples" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Ou without an accent gives a choice; où with an accent grave asks about a place. Simple is singular here.",
+                "fr": "Ou sans accent propose un choix ; où avec un accent grave interroge sur un lieu. Simple est ici au singulier.",
+                "de": "Ou ohne Akzent nennt eine Alternative; où mit Accent grave fragt nach einem Ort. Simple steht hier im Singular."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-5",
+              "expressionId": "combien",
+              "context": { "roleId": "employe", "text": "Voilà votre aller simple pour Reims." },
+              "roleId": "voyageuse",
+              "tokens": [
+                { "tokenId": "t1", "text": "Merci, monsieur. Ça" },
+                { "tokenId": "t2", "text": "coûte" },
+                { "tokenId": "t3", "text": "combien ?" },
+                { "tokenId": "t4", "text": "coûtes" },
+                { "tokenId": "t5", "text": "comment ?" }
+              ],
+              "distractorTokenIds": ["t4", "t5"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "After ça, coûte has no -s; combien asks for the price, comment asks how.",
+                "fr": "Après ça, coûte n’a pas de -s ; combien demande le prix, comment demande la manière.",
+                "de": "Nach ça hat coûte kein -s; combien fragt nach dem Preis, comment nach dem Wie."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-6",
+              "expressionId": "quel-quai",
+              "context": {
+                "roleId": "employe",
+                "text": "Le train pour Brest est à l’heure, madame."
+              },
+              "roleId": "voyageuse",
+              "tokens": [
+                { "tokenId": "t1", "text": "Et le train" },
+                { "tokenId": "t2", "text": "part" },
+                { "tokenId": "t3", "text": "de" },
+                { "tokenId": "t4", "text": "quel" },
+                { "tokenId": "t5", "text": "quai ?" },
+                { "tokenId": "t6", "text": "quelle" },
+                { "tokenId": "t7", "text": "pars" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Le train part, with -t; quai is masculine, so quel.",
+                "fr": "Le train part, avec -t ; quai est masculin, donc quel.",
+                "de": "Le train part, mit -t; quai ist maskulin, also quel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 236,
+          "timeLimitS": 354,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "employe",
+                  "before": "Bonjour, madame.",
+                  "translation": { "en": "Hello, madam.", "de": "Guten Tag." },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "voyageuse",
+                  "before": "Bonjour, monsieur.",
+                  "translation": {
+                    "en": "Hello. I would like a ticket to Annecy, please.",
+                    "de": "Guten Tag. Ich möchte eine Fahrkarte nach Annecy, bitte."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "billet-pour",
+                    "accepted": {
+                      "answers": [
+                        "Je voudrais un billet pour",
+                        "Je voudrais un billet de train pour",
+                        "Je voudrais acheter un billet pour",
+                        "J’aimerais un billet pour",
+                        "J’aimerais un billet de train pour",
+                        "J’aimerais acheter un billet pour",
+                        "Je souhaiterais un billet pour",
+                        "Je voudrais un ticket pour"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for a ticket and names the town: Je voudrais un billet pour Annecy.",
+                      "fr": "Elle demande un billet et donne la ville : Je voudrais un billet pour Annecy.",
+                      "de": "Sie bittet um eine Fahrkarte und nennt die Stadt: Je voudrais un billet pour Annecy."
+                    }
+                  },
+                  "after": "Annecy, s’il vous plaît."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "employe",
+                  "before": "D’accord.",
+                  "translation": {
+                    "en": "All right. When are you leaving?",
+                    "de": "In Ordnung. Wann fahren Sie?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "partez-quand",
+                    "accepted": {
+                      "answers": [
+                        "Vous partez quand",
+                        "Quand partez-vous",
+                        "Quand est-ce que vous partez",
+                        "Vous voulez partir quand",
+                        "Vous voyagez quand"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The clerk asks for the day and time: Vous partez quand ?",
+                      "fr": "L’employé demande le jour et l’heure : Vous partez quand ?",
+                      "de": "Der Angestellte fragt nach Tag und Uhrzeit: Vous partez quand ?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "voyageuse",
+                  "before": "",
+                  "translation": {
+                    "en": "I’m leaving today, at 3 p.m.",
+                    "de": "Ich fahre heute um fünfzehn Uhr."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "je-pars",
+                    "accepted": { "answers": ["Je pars", "Moi, je pars", "Je voyage"] },
+                    "answerExplanation": {
+                      "en": "She answers with the day and the time: Je pars aujourd’hui.",
+                      "fr": "Elle répond avec le jour et l’heure : Je pars aujourd’hui.",
+                      "de": "Sie antwortet mit Tag und Uhrzeit: Je pars aujourd’hui."
+                    }
+                  },
+                  "after": "aujourd’hui, à quinze heures."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "employe",
+                  "before": "Très bien.",
+                  "translation": {
+                    "en": "Very good. Single or return?",
+                    "de": "Sehr gern. Einfach oder hin und zurück?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "simple-ou-retour",
+                    "accepted": {
+                      "answers": [
+                        "Aller simple ou aller-retour",
+                        "Un aller simple ou un aller-retour",
+                        "Aller simple ou aller retour",
+                        "Un aller simple ou un aller retour",
+                        "Aller-retour ou aller simple",
+                        "Un aller-retour ou un aller simple",
+                        "C’est un aller simple ou un aller-retour",
+                        "Aller simple ou aller et retour"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The clerk asks about the type of ticket: Aller simple ou aller-retour ?",
+                      "fr": "L’employé demande le type de billet : Aller simple ou aller-retour ?",
+                      "de": "Der Angestellte fragt nach der Art der Fahrkarte: Aller simple ou aller-retour ?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "voyageuse",
+                  "before": "",
+                  "translation": {
+                    "en": "A return ticket, please. The return is on Wednesday morning.",
+                    "de": "Hin und zurück, bitte. Die Rückfahrt ist am Mittwochmorgen."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "aller-retour",
+                    "accepted": {
+                      "answers": [
+                        "Un aller-retour, s’il vous plaît",
+                        "Un aller-retour s’il vous plaît",
+                        "Un aller retour, s’il vous plaît",
+                        "Un aller retour s’il vous plaît",
+                        "Aller-retour, s’il vous plaît",
+                        "Aller-retour s’il vous plaît",
+                        "Un billet aller-retour, s’il vous plaît",
+                        "Un billet aller-retour s’il vous plaît"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She is coming back on Wednesday, so she takes a return: Un aller-retour, s’il vous plaît.",
+                      "fr": "Elle revient mercredi, donc elle prend un aller-retour : Un aller-retour, s’il vous plaît.",
+                      "de": "Sie kommt am Mittwoch zurück, also nimmt sie Hin- und Rückfahrt: Un aller-retour, s’il vous plaît."
+                    }
+                  },
+                  "after": ". Le retour, c’est mercredi matin."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "employe",
+                  "before": "Mercredi matin, il y a un train à neuf heures.",
+                  "translation": {
+                    "en": "On Wednesday morning, there is a train at nine o’clock.",
+                    "de": "Am Mittwochmorgen gibt es einen Zug um neun Uhr."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "voyageuse",
+                  "before": "Très bien, monsieur.",
+                  "translation": {
+                    "en": "Very good. How much does it cost?",
+                    "de": "Sehr gut. Wie viel kostet das?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "combien",
+                    "accepted": {
+                      "answers": [
+                        "Ça coûte combien",
+                        "Combien ça coûte",
+                        "C’est combien",
+                        "Ça fait combien",
+                        "Combien est-ce que ça coûte",
+                        "Cela coûte combien",
+                        "Combien cela coûte-t-il",
+                        "Combien coûte le billet"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for the price: Ça coûte combien ?",
+                      "fr": "Elle demande le prix : Ça coûte combien ?",
+                      "de": "Sie fragt nach dem Preis: Ça coûte combien ?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "employe",
+                  "before": "Quarante-cinq euros, madame.",
+                  "translation": { "en": "Forty-five euros, madam.", "de": "Fünfundvierzig Euro." },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "voyageuse",
+                  "before": "Voici ma carte.",
+                  "translation": {
+                    "en": "Here is my card. Which platform does the train leave from?",
+                    "de": "Hier ist meine Karte. Von welchem Bahnsteig fährt der Zug ab?"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "quel-quai",
+                    "accepted": {
+                      "answers": [
+                        "Le train part de quel quai",
+                        "De quel quai part le train",
+                        "De quel quai est-ce que le train part",
+                        "Le train part de quelle voie",
+                        "De quelle voie part le train",
+                        "Le train part sur quel quai",
+                        "Sur quel quai part le train",
+                        "De quel quai le train part-il"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for the platform: Le train part de quel quai ?",
+                      "fr": "Elle demande le quai : Le train part de quel quai ?",
+                      "de": "Sie fragt nach dem Bahnsteig: Le train part de quel quai ?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "employe",
+                  "before": "Du quai numéro six. Voici votre billet.",
+                  "translation": {
+                    "en": "From platform six. Here is your ticket.",
+                    "de": "Von Bahnsteig sechs. Hier ist Ihre Fahrkarte."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "voyageuse",
+                  "before": "Merci beaucoup. Bonne journée !",
+                  "translation": {
+                    "en": "Thank you very much. Have a nice day!",
+                    "de": "Vielen Dank. Einen schönen Tag!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

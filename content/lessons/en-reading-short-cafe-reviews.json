@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-short-cafe-reviews",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading short café reviews",
+  "objective": {
+    "en": "Read three short café reviews and decide which café suits each person by looking at price, food, opening times and atmosphere.",
+    "fr": "Lire trois courts avis sur des cafés et décider lequel convient à chaque personne selon les prix, la cuisine, les horaires et l’ambiance.",
+    "de": "Drei kurze Café-Bewertungen lesen und anhand von Preis, Essen, Öffnungszeiten und Atmosphäre entscheiden, welches Café zu wem passt."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:04:00.024Z",
+    "inputHashes": {
+      "outline": "3ff4b2aef8cb84d02605568bf06cbcd3b377b2a4cf1b102c8ed5a529a1f2541b",
+      "brief": "20e57300aa13dc9517ab763d28db8e7d829666283d573a6a8957bd8928c9821b"
+    }
+  },
+  "kind": "reading",
+  "theme": "food_and_drink",
+  "genre": "review",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Where to go for coffee: three reviews",
+      "meta": ["Reviews by Priya, Dan and Helen"],
+      "paragraphs": [
+        "The Blue Teapot\nThis is a small, cosy café with soft chairs and quiet music. I love reading here. The homemade cakes are delicious, but they aren't cheap: I paid £6 for a slice! It closes at 4 pm.\nPriya",
+        "Station Coffee\nIt's always busy and noisy, so don't come here to study. But the service is quick and a coffee is only £2. It opens at 6.30 am, so I stop here before work.\nDan",
+        "The Garden Café\nThis place is great for families. There's a children's menu and a big garden, and our kids loved the pizza. Prices are fair. It's closed on Mondays, and at weekends you need to book a table.\nHelen"
+      ],
+      "highlights": [
+        { "keywordId": "cosy", "text": "cosy" },
+        { "keywordId": "slice", "text": "slice" },
+        { "keywordId": "noisy", "text": "noisy" },
+        { "keywordId": "service", "text": "service" },
+        { "keywordId": "great-for-families", "text": "great for families" },
+        { "keywordId": "book-a-table", "text": "book a table" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Cafés by the sea",
+      "meta": ["Reviews by Maya, Oliver and Sue"],
+      "paragraphs": [
+        "Harbour Café\nThe fish soup is fresh and the view is lovely. It's expensive, but it's open until 10 pm.\nMaya",
+        "Rosie's\nThis tiny café is warm and cosy, and the cakes are homemade. It only takes cash.\nOliver",
+        "Beach Box\nIt's cheap and our children loved the games, but the music was very loud. It closes at 5 pm.\nSue"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "cosy",
+                "noisy",
+                "service",
+                "slice",
+                "great-for-families",
+                "book-a-table"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "cosy",
+                "noisy",
+                "service",
+                "slice",
+                "great-for-families",
+                "book-a-table"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 110,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 90
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why did Priya, Dan and Helen write these texts?",
+              "options": [
+                { "optionId": "o1", "text": "To find a job in a café" },
+                { "optionId": "o2", "text": "To help other people choose a café" },
+                { "optionId": "o3", "text": "To invite their friends for coffee" },
+                { "optionId": "o4", "text": "To explain how to make good coffee" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "These are reviews: each person says what is good and bad about a café, so readers can choose.",
+                "fr": "Ce sont des avis (reviews) : chacun dit ce qui est bien et moins bien dans un café, pour aider les lecteurs à choisir.",
+                "de": "Das sind Bewertungen (reviews): Jede Person sagt, was an einem Café gut und schlecht ist, damit andere wählen können."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-quiet",
+              "question": "Anna wants to sit in a quiet place and read her book. Which café is best for her?",
+              "options": [
+                { "optionId": "o1", "text": "Station Coffee" },
+                { "optionId": "o2", "text": "The Garden Café" },
+                { "optionId": "o3", "text": "The Blue Teapot" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The Blue Teapot is cosy, with soft chairs and quiet music, and Priya loves reading there. Station Coffee is noisy.",
+                "fr": "The Blue Teapot est douillet (cosy), avec quiet music, et Priya adore y lire. Station Coffee est bruyant (noisy).",
+                "de": "The Blue Teapot ist gemütlich (cosy), mit quiet music, und Priya liest dort sehr gern. Station Coffee ist laut (noisy)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-early",
+              "question": "Tom starts work early and wants a cheap coffee at 7 am. Which café is best for him?",
+              "options": [
+                { "optionId": "o1", "text": "Station Coffee" },
+                { "optionId": "o2", "text": "The Blue Teapot" },
+                { "optionId": "o3", "text": "The Garden Café" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Station Coffee opens at 6.30 am, the service is quick and a coffee is only £2.",
+                "fr": "Station Coffee ouvre à 6 h 30 (It opens at 6.30 am), le service est rapide et un café coûte seulement 2 £.",
+                "de": "Station Coffee öffnet um 6.30 Uhr (It opens at 6.30 am), die Bedienung ist schnell und ein Kaffee kostet nur 2 £."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-family",
+              "question": "Mr and Mrs Hill want to have lunch with their two small children. Which café is best for them?",
+              "options": [
+                { "optionId": "o1", "text": "The Blue Teapot" },
+                { "optionId": "o2", "text": "The Garden Café" },
+                { "optionId": "o3", "text": "Station Coffee" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The Garden Café is great for families: it has a children's menu and a big garden.",
+                "fr": "The Garden Café est great for families : il y a un menu enfant (a children's menu) et un grand jardin.",
+                "de": "The Garden Café ist great for families: Es gibt eine Kinderkarte (a children's menu) und einen großen Garten."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-monday",
+              "statement": "You can have lunch at The Garden Café on a Monday.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Helen writes It's closed on Mondays.",
+                "fr": "Faux : Helen écrit It's closed on Mondays, le café est fermé le lundi.",
+                "de": "Falsch: Helen schreibt It's closed on Mondays, das Café ist montags geschlossen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "You can get a coffee for £2." },
+                { "pieceId": "p5", "text": "The children enjoyed the pizza." },
+                { "pieceId": "p1", "text": "A piece of cake costs £6." },
+                { "pieceId": "p4", "text": "One café opens at 6.30 am." },
+                { "pieceId": "p2", "text": "One café closes at 4 pm." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Priya gives the price of the cake, then the closing time. Dan gives the price of a coffee, then the opening time. Helen writes about the pizza last.",
+                "fr": "Priya donne le prix du gâteau, puis l’heure de fermeture. Dan donne le prix d’un café, puis l’heure d’ouverture. Helen parle de la pizza à la fin.",
+                "de": "Priya nennt den Preis des Kuchens, dann die Schließzeit. Dan nennt den Preis für einen Kaffee, dann die Öffnungszeit. Helen schreibt zuletzt über die Pizza."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 147,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-evening",
+              "question": "Ben wants to have fish for dinner at 8 pm. Which café is best for him?",
+              "options": [
+                { "optionId": "o1", "text": "Beach Box" },
+                { "optionId": "o2", "text": "Harbour Café" },
+                { "optionId": "o3", "text": "Rosie's" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Harbour Café has fish soup and it's open until 10 pm. Beach Box closes at 5 pm.",
+                "fr": "Harbour Café propose de la soupe de poisson (fish soup) et il est ouvert jusqu’à 22 h (open until 10 pm). Beach Box ferme à 17 h.",
+                "de": "Harbour Café hat Fischsuppe (fish soup) und ist bis 22 Uhr geöffnet (open until 10 pm). Beach Box schließt um 17 Uhr."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-family",
+              "question": "Lucy has two young children and not much money. Which café is best for her?",
+              "options": [
+                { "optionId": "o1", "text": "Harbour Café" },
+                { "optionId": "o2", "text": "Rosie's" },
+                { "optionId": "o3", "text": "Beach Box" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Beach Box is cheap and Sue's children loved the games. Harbour Café is expensive.",
+                "fr": "Beach Box n’est pas cher (cheap) et les enfants de Sue ont adoré les jeux. Harbour Café est cher (expensive).",
+                "de": "Beach Box ist günstig (cheap) und Sues Kinder fanden die Spiele toll. Harbour Café ist teuer (expensive)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-cash",
+              "question": "How can you pay at Rosie's?",
+              "options": [
+                { "optionId": "o1", "text": "Only in cash" },
+                { "optionId": "o2", "text": "Only by card" },
+                { "optionId": "o3", "text": "In cash or by card" },
+                { "optionId": "o4", "text": "Only by phone" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Oliver writes It only takes cash, so you can't pay by card or by phone.",
+                "fr": "Oliver écrit It only takes cash : tu ne peux pas payer par carte ni avec ton téléphone.",
+                "de": "Oliver schreibt It only takes cash: Du kannst nicht mit Karte oder mit dem Handy bezahlen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-quiet",
+              "statement": "Beach Box is a good café for people who want a quiet place.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Sue says the music was very loud.",
+                "fr": "Faux : Sue dit que la musique était très forte (the music was very loud).",
+                "de": "Falsch: Sue sagt, dass die Musik sehr laut war (the music was very loud)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-problem",
+              "question": "What is the problem with Harbour Café for Maya?",
+              "options": [
+                { "optionId": "o1", "text": "The view" },
+                { "optionId": "o2", "text": "The soup" },
+                { "optionId": "o3", "text": "The opening times" },
+                { "optionId": "o4", "text": "The prices" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Maya writes It's expensive. She likes the soup and the view, and the café is open until late.",
+                "fr": "Maya écrit It's expensive : c’est cher. Elle aime la soupe et la vue, et le café est ouvert jusqu’à tard.",
+                "de": "Maya schreibt It's expensive: Es ist teuer. Suppe und Aussicht gefallen ihr, und das Café ist bis spät geöffnet."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

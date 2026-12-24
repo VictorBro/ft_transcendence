@@ -1,0 +1,1366 @@
+{
+  "schemaVersion": 2,
+  "id": "de-saying-what-you-think-and-why",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Sagen, wie man etwas findet",
+  "objective": {
+    "en": "Say what you think of a film, a book or music, give a short reason, and ask what the other person thinks.",
+    "fr": "Dire ce que tu penses d’un film, d’un livre ou d’une musique, donner une raison courte et demander l’avis de l’autre.",
+    "de": "Sagen, wie du einen Film, ein Buch oder Musik findest, das kurz begründen und nach der Meinung des anderen fragen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:00:56.813Z",
+    "inputHashes": {
+      "outline": "95d1def2d9b0a30f5867c628fd71c77c4fddeb5228c6f5471920a1c862aaa798",
+      "brief": "47df0be6167dd173df2fbc695052b694ed17c61c5d87280086c70bc361ed4951"
+    }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["ende", "geschichte", "spannend", "langweilig", "lustig"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "wie-findest-du",
+                "ich-finde",
+                "weil-er-so",
+                "gefaellt-mir-nicht-so",
+                "war-mir-zu",
+                "und-dir"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "mia",
+                  "text": "Ich kenne den neuen Film jetzt auch. Wie findest du ihn?",
+                  "translation": {
+                    "en": "I know the new film now too. What do you think of it?",
+                    "fr": "Je connais aussi le nouveau film maintenant. Comment le trouves-tu ?"
+                  },
+                  "note": {
+                    "en": "Der Film becomes ihn here, because finden takes the accusative.",
+                    "fr": "Der Film devient ici ihn, car finden demande l’accusatif.",
+                    "de": "Der Film wird hier zu ihn, denn finden braucht den Akkusativ."
+                  },
+                  "expressionIds": ["wie-findest-du"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "jonas",
+                  "text": "Ich finde den Film super, weil er so lustig ist.",
+                  "translation": {
+                    "en": "I think the film is great because it is so funny.",
+                    "fr": "Je trouve le film super parce qu’il est si drôle."
+                  },
+                  "note": {
+                    "en": "Opinion first, then the reason. After weil, the verb ist is at the end.",
+                    "fr": "D’abord l’avis, puis la raison. Après weil, le verbe ist est à la fin.",
+                    "de": "Erst die Meinung, dann der Grund. Nach weil steht das Verb ist am Ende."
+                  },
+                  "expressionIds": ["ich-finde", "weil-er-so"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "mia",
+                  "text": "Wirklich? Ich finde ihn ein bisschen langweilig.",
+                  "translation": {
+                    "en": "Really? I find it a bit boring.",
+                    "fr": "Vraiment ? Je le trouve un peu ennuyeux."
+                  },
+                  "note": {
+                    "en": "Ein bisschen makes the criticism softer.",
+                    "fr": "Ein bisschen rend la critique plus douce.",
+                    "de": "Ein bisschen macht die Kritik freundlicher."
+                  },
+                  "expressionIds": ["ich-finde"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "jonas",
+                  "text": "Warum denn? Die Geschichte ist doch spannend!",
+                  "translation": {
+                    "en": "Why? But the story is gripping!",
+                    "fr": "Pourquoi donc ? L’histoire est pourtant captivante !"
+                  },
+                  "note": {
+                    "en": "Denn makes the question sound friendly and interested.",
+                    "fr": "Denn rend la question amicale et intéressée.",
+                    "de": "Mit denn klingt die Frage freundlich und interessiert."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "mia",
+                  "text": "Ja, aber das Ende war mir zu traurig.",
+                  "translation": {
+                    "en": "Yes, but the ending was too sad for me.",
+                    "fr": "Oui, mais la fin était trop triste pour moi."
+                  },
+                  "note": {
+                    "en": "Mir shows that this is Mia’s personal opinion.",
+                    "fr": "Mir montre que c’est l’avis personnel de Mia.",
+                    "de": "Mir zeigt: Das ist Mias persönliche Meinung."
+                  },
+                  "expressionIds": ["war-mir-zu"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "jonas",
+                  "text": "Das stimmt. Und was liest du gerade?",
+                  "translation": {
+                    "en": "That’s true. And what are you reading at the moment?",
+                    "fr": "C’est vrai. Et qu’est-ce que tu lis en ce moment ?"
+                  },
+                  "note": {
+                    "en": "Das stimmt. shows that you agree.",
+                    "fr": "Das stimmt. montre que tu es d’accord.",
+                    "de": "Mit Das stimmt. zeigst du, dass du auch so denkst."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "mia",
+                  "text": "Einen Krimi. Aber das Buch gefällt mir nicht so.",
+                  "translation": {
+                    "en": "A crime novel. But I don’t like the book that much.",
+                    "fr": "Un roman policier. Mais le livre ne me plaît pas trop."
+                  },
+                  "note": {
+                    "en": "Nicht so is short for nicht so gut.",
+                    "fr": "Nicht so est la forme courte de nicht so gut.",
+                    "de": "Nicht so ist die kurze Form von nicht so gut."
+                  },
+                  "expressionIds": ["gefaellt-mir-nicht-so"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "jonas",
+                  "text": "Schade! Und die Musik hier im Café?",
+                  "translation": {
+                    "en": "What a pity! And the music here in the café?",
+                    "fr": "Dommage ! Et la musique ici, au café ?"
+                  },
+                  "note": {
+                    "en": "A short question with Und …? moves on to a new topic.",
+                    "fr": "Une question courte avec Und …? permet de passer à un autre sujet.",
+                    "de": "Mit einer kurzen Frage mit Und …? wechselst du das Thema."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "mia",
+                  "text": "Die gefällt mir sehr. Und dir?",
+                  "translation": {
+                    "en": "I like it a lot. And you?",
+                    "fr": "Elle me plaît beaucoup. Et toi ?"
+                  },
+                  "note": {
+                    "en": "Gefällt mir is followed by Und dir?, both in the dative.",
+                    "fr": "Après gefällt mir, on dit Und dir?, les deux au datif.",
+                    "de": "Nach gefällt mir sagt man Und dir?, beides im Dativ."
+                  },
+                  "expressionIds": ["und-dir"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "jonas",
+                  "text": "Mir auch. Ich finde die Sängerin toll!",
+                  "translation": {
+                    "en": "Me too. I think the singer is great!",
+                    "fr": "À moi aussi. Je trouve la chanteuse géniale !"
+                  },
+                  "note": {
+                    "en": "The answer to Und dir? is Mir auch, not Ich auch.",
+                    "fr": "À Und dir?, on répond Mir auch, et non Ich auch.",
+                    "de": "Auf Und dir? antwortet man Mir auch, nicht Ich auch."
+                  },
+                  "expressionIds": ["ich-finde"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "wie-findest-du",
+                  "answerExplanation": {
+                    "en": "A question to a friend: you ask for an opinion.",
+                    "fr": "Une question à un ami : tu demandes son avis.",
+                    "de": "Eine Frage an einen Freund: Du fragst nach seiner Meinung."
+                  }
+                },
+                {
+                  "id": "ich-finde",
+                  "answerExplanation": {
+                    "en": "You give your own opinion.",
+                    "fr": "Tu donnes ton propre avis.",
+                    "de": "Du sagst deine eigene Meinung."
+                  }
+                },
+                {
+                  "id": "weil-er-so",
+                  "answerExplanation": {
+                    "en": "Weil introduces the reason.",
+                    "fr": "Weil introduit la raison.",
+                    "de": "Weil nennt den Grund."
+                  }
+                },
+                {
+                  "id": "gefaellt-mir-nicht-so",
+                  "answerExplanation": {
+                    "en": "A gentle way to say that you don’t like something.",
+                    "fr": "Une façon douce de dire que quelque chose ne te plaît pas.",
+                    "de": "So sagst du freundlich, dass du etwas nicht magst."
+                  }
+                },
+                {
+                  "id": "war-mir-zu",
+                  "answerExplanation": {
+                    "en": "Zu + adjective means too much of something; mir means for me.",
+                    "fr": "Zu + adjectif veut dire trop ; mir veut dire pour moi.",
+                    "de": "Zu + Adjektiv heißt: mehr, als gut ist. Mir heißt: für mich."
+                  }
+                },
+                {
+                  "id": "und-dir",
+                  "answerExplanation": {
+                    "en": "You return the question after gefällt mir.",
+                    "fr": "Tu renvoies la question après gefällt mir.",
+                    "de": "Du gibst die Frage nach gefällt mir zurück."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "ende",
+                  "answerExplanation": {
+                    "en": "Neuter noun: das Ende.",
+                    "fr": "Nom neutre : das Ende.",
+                    "de": "Neutrales Nomen: das Ende."
+                  }
+                },
+                {
+                  "id": "geschichte",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Geschichte.",
+                    "fr": "Nom féminin : die Geschichte.",
+                    "de": "Feminines Nomen: die Geschichte."
+                  }
+                },
+                {
+                  "id": "spannend",
+                  "answerExplanation": {
+                    "en": "You want to know what happens next.",
+                    "fr": "Tu veux savoir la suite.",
+                    "de": "Du willst wissen, wie es weitergeht."
+                  }
+                },
+                {
+                  "id": "langweilig",
+                  "answerExplanation": {
+                    "en": "Not interesting at all.",
+                    "fr": "Pas du tout intéressant.",
+                    "de": "Gar nicht interessant."
+                  }
+                },
+                {
+                  "id": "lustig",
+                  "answerExplanation": {
+                    "en": "It makes you laugh.",
+                    "fr": "Ça te fait rire.",
+                    "de": "Du musst darüber lachen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            { "type": "function_gender_select", "itemId": "gender", "ids": ["ende", "geschichte"] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-page-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-1",
+              "expressionId": "wie-findest-du",
+              "context": { "roleId": "jonas", "text": "Ich habe heute das neue Album gehört." },
+              "roleId": "mia",
+              "before": "Schön!",
+              "after": "es?",
+              "choiceExpressionIds": [
+                "wie-findest-du",
+                "ich-finde",
+                "war-mir-zu",
+                "gefaellt-mir-nicht-so"
+              ],
+              "answerExplanation": {
+                "en": "The question mark shows it: Mia asks for his opinion.",
+                "fr": "Le point d’interrogation le montre : Mia demande son avis.",
+                "de": "Das Fragezeichen zeigt es: Mia fragt nach seiner Meinung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-2",
+              "expressionId": "ich-finde",
+              "context": { "roleId": "mia", "text": "Wie findest du die neue Serie?" },
+              "roleId": "jonas",
+              "before": "",
+              "after": "sie ziemlich langweilig.",
+              "choiceExpressionIds": ["war-mir-zu", "ich-finde", "weil-er-so", "wie-findest-du"],
+              "answerExplanation": {
+                "en": "Jonas gives his opinion: Ich finde + sie + adjective.",
+                "fr": "Jonas donne son avis : Ich finde + sie + adjectif.",
+                "de": "Jonas sagt seine Meinung: Ich finde + sie + Adjektiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-3",
+              "expressionId": "weil-er-so",
+              "context": { "roleId": "jonas", "text": "Warum magst du den Film?" },
+              "roleId": "mia",
+              "before": "Ich mag ihn,",
+              "after": "spannend ist.",
+              "choiceExpressionIds": [
+                "ich-finde",
+                "war-mir-zu",
+                "weil-er-so",
+                "gefaellt-mir-nicht-so"
+              ],
+              "answerExplanation": {
+                "en": "Warum asks for a reason, and ist at the end shows a clause with weil.",
+                "fr": "Warum demande une raison, et ist à la fin montre une subordonnée avec weil.",
+                "de": "Warum fragt nach dem Grund, und ist am Ende zeigt den Nebensatz mit weil."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-4",
+              "expressionId": "gefaellt-mir-nicht-so",
+              "context": { "roleId": "mia", "text": "Wie ist dein neues Buch?" },
+              "roleId": "jonas",
+              "before": "Na ja, es",
+              "after": ".",
+              "choiceExpressionIds": [
+                "war-mir-zu",
+                "und-dir",
+                "ich-finde",
+                "gefaellt-mir-nicht-so"
+              ],
+              "answerExplanation": {
+                "en": "The sentence ends after the gap. War mir zu would still need an adjective.",
+                "fr": "La phrase finit après le trou. Après war mir zu, il faudrait encore un adjectif.",
+                "de": "Der Satz endet nach der Lücke. Nach war mir zu fehlt noch ein Adjektiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-5",
+              "expressionId": "war-mir-zu",
+              "context": { "roleId": "jonas", "text": "Wie war das Konzert?" },
+              "roleId": "mia",
+              "before": "Nicht so gut. Die Musik",
+              "after": "laut.",
+              "choiceExpressionIds": ["weil-er-so", "war-mir-zu", "wie-findest-du", "ich-finde"],
+              "answerExplanation": {
+                "en": "Mia says what bothered her: war mir zu + adjective.",
+                "fr": "Mia dit ce qui l’a gênée : war mir zu + adjectif.",
+                "de": "Mia sagt, was sie gestört hat: war mir zu + Adjektiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-page-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-item-6",
+              "expressionId": "und-dir",
+              "context": { "roleId": "mia", "text": "Wie gefällt dir das Lied?" },
+              "roleId": "jonas",
+              "before": "Das Lied gefällt mir sehr.",
+              "after": "",
+              "choiceExpressionIds": ["wie-findest-du", "weil-er-so", "und-dir", "war-mir-zu"],
+              "answerExplanation": {
+                "en": "Jonas returns the question. The other expressions need more words after them.",
+                "fr": "Jonas renvoie la question. Après les autres expressions, il faut encore des mots.",
+                "de": "Jonas gibt die Frage zurück. Nach den anderen Ausdrücken fehlen noch Wörter."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "wie-findest-du",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie" },
+                { "tokenId": "t2", "text": "findest" },
+                { "tokenId": "t3", "text": "du" },
+                { "tokenId": "t4", "text": "die neue Serie?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Question word, verb, subject, then the thing.",
+                "fr": "Mot interrogatif, verbe, sujet, puis la chose.",
+                "de": "Fragewort, Verb, Subjekt, dann die Sache."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "ich-finde",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "finde" },
+                { "tokenId": "t3", "text": "die Geschichte" },
+                { "tokenId": "t4", "text": "sehr spannend." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Ich finde, then the thing, and the adjective at the end.",
+                "fr": "Ich finde, puis la chose, et l’adjectif à la fin.",
+                "de": "Ich finde, dann die Sache und am Ende das Adjektiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "weil-er-so",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Der Film gefällt mir," },
+                { "tokenId": "t2", "text": "weil" },
+                { "tokenId": "t3", "text": "er" },
+                { "tokenId": "t4", "text": "so" },
+                { "tokenId": "t5", "text": "lustig" },
+                { "tokenId": "t6", "text": "ist." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After weil comes the subject er, and ist goes to the end.",
+                "fr": "Après weil vient le sujet er, et ist va à la fin.",
+                "de": "Nach weil kommt das Subjekt er, und ist steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "gefaellt-mir-nicht-so",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Die Musik" },
+                { "tokenId": "t2", "text": "gefällt" },
+                { "tokenId": "t3", "text": "mir" },
+                { "tokenId": "t4", "text": "nicht" },
+                { "tokenId": "t5", "text": "so." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The thing comes first here, then gefällt mir, and nicht so at the end.",
+                "fr": "Ici, la chose vient d’abord, puis gefällt mir, et nicht so à la fin.",
+                "de": "Hier steht zuerst die Sache, dann gefällt mir und am Ende nicht so."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "war-mir-zu",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das Buch" },
+                { "tokenId": "t2", "text": "war" },
+                { "tokenId": "t3", "text": "mir" },
+                { "tokenId": "t4", "text": "zu" },
+                { "tokenId": "t5", "text": "lang." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Mir comes right after war, and zu stands before the adjective.",
+                "fr": "Mir vient juste après war, et zu se place devant l’adjectif.",
+                "de": "Mir steht direkt nach war, und zu steht vor dem Adjektiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "und-dir",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Die Band" },
+                { "tokenId": "t2", "text": "gefällt" },
+                { "tokenId": "t3", "text": "mir" },
+                { "tokenId": "t4", "text": "sehr." },
+                { "tokenId": "t5", "text": "Und" },
+                { "tokenId": "t6", "text": "dir?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First your opinion, then the question to the other person.",
+                "fr": "D’abord ton avis, puis la question à l’autre.",
+                "de": "Erst deine Meinung, dann die Frage an den anderen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "wie-findest-du",
+              "context": {
+                "roleId": "jonas",
+                "text": "Ich höre gerade das neue Lied von deiner Lieblingsband."
+              },
+              "roleId": "mia",
+              "options": [
+                { "optionId": "o1", "text": "Weil es so traurig ist." },
+                { "optionId": "o2", "text": "Und wie findest du es?" },
+                { "optionId": "o3", "text": "Das Buch war mir zu lang." },
+                { "optionId": "o4", "text": "Mir auch." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Jonas is listening to the song, so Mia asks for his opinion.",
+                "fr": "Jonas écoute la chanson, alors Mia demande son avis.",
+                "de": "Jonas hört das Lied, also fragt Mia nach seiner Meinung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "ich-finde",
+              "context": { "roleId": "mia", "text": "Wie findest du das Buch?" },
+              "roleId": "jonas",
+              "options": [
+                { "optionId": "o1", "text": "Ich finde ihn sehr lustig." },
+                { "optionId": "o2", "text": "Mir auch nicht." },
+                { "optionId": "o3", "text": "Ich finde es sehr spannend." },
+                { "optionId": "o4", "text": "Weil er so lustig ist." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Das Buch becomes es: Ich finde es + adjective.",
+                "fr": "Das Buch devient es : Ich finde es + adjectif.",
+                "de": "Das Buch wird zu es: Ich finde es + Adjektiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "weil-er-so",
+              "context": { "roleId": "jonas", "text": "Warum gefällt dir der Film?" },
+              "roleId": "mia",
+              "options": [
+                { "optionId": "o1", "text": "Weil er so schön ist." },
+                { "optionId": "o2", "text": "Weil er mir zu langweilig war." },
+                { "optionId": "o3", "text": "Ja, er gefällt mir." },
+                { "optionId": "o4", "text": "Ich finde das Buch gut." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Jonas asks why Mia likes the film, so she needs a positive reason.",
+                "fr": "Jonas demande pourquoi le film plaît à Mia : il faut une raison positive.",
+                "de": "Jonas fragt, warum Mia der Film gefällt. Sie braucht also einen positiven Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "gefaellt-mir-nicht-so",
+              "context": { "roleId": "mia", "text": "Gefällt dir das Buch?" },
+              "roleId": "jonas",
+              "options": [
+                { "optionId": "o1", "text": "Ja, es ist mir zu langweilig." },
+                { "optionId": "o2", "text": "Nein, er gefällt mir nicht so." },
+                { "optionId": "o3", "text": "Nein, ich finde es super." },
+                { "optionId": "o4", "text": "Nein, es gefällt mir nicht so." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Nein fits a negative opinion, and das Buch becomes es.",
+                "fr": "Nein va avec un avis négatif, et das Buch devient es.",
+                "de": "Nein passt zu einer negativen Meinung, und das Buch wird zu es."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "war-mir-zu",
+              "context": { "roleId": "jonas", "text": "Warum findest du das Ende nicht gut?" },
+              "roleId": "mia",
+              "options": [
+                { "optionId": "o1", "text": "Weil es so schön ist." },
+                { "optionId": "o2", "text": "Es war mir zu traurig." },
+                { "optionId": "o3", "text": "Ich finde es auch super." },
+                { "optionId": "o4", "text": "Und dir?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Mia says what she did not like about the ending.",
+                "fr": "Mia dit ce qui ne lui a pas plu dans la fin.",
+                "de": "Mia sagt, was ihr am Ende nicht gefallen hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "und-dir",
+              "context": { "roleId": "mia", "text": "Wie gefällt dir die Musik hier?" },
+              "roleId": "jonas",
+              "options": [
+                { "optionId": "o1", "text": "Er gefällt mir sehr. Und dir?" },
+                { "optionId": "o2", "text": "Sie gefällt mir sehr. Und mir?" },
+                { "optionId": "o3", "text": "Sie gefällt mir sehr. Und dir?" },
+                { "optionId": "o4", "text": "Weil sie so laut ist." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Die Musik becomes sie, and Und dir? asks Mia for her opinion.",
+                "fr": "Die Musik devient sie, et Und dir? demande l’avis de Mia.",
+                "de": "Die Musik wird zu sie, und Und dir? fragt nach Mias Meinung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns. The first letters are in brackets.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms. Les premières lettres sont entre parenthèses.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel. Die ersten Buchstaben stehen in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ende",
+              "wordId": "ende",
+              "prompt": { "en": "end of a film (E…)", "fr": "fin d’un film (E…)" },
+              "accepted": { "answers": ["das Ende"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Ende.",
+                "fr": "Nom neutre : das Ende.",
+                "de": "Neutrales Nomen: das Ende."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-geschichte",
+              "wordId": "geschichte",
+              "prompt": { "en": "story (G…)", "fr": "histoire (G…)" },
+              "accepted": { "answers": ["die Geschichte"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Geschichte.",
+                "fr": "Nom féminin : die Geschichte.",
+                "de": "Feminines Nomen: die Geschichte."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-spannend",
+              "wordId": "spannend",
+              "prompt": { "en": "gripping, exciting (sp…)", "fr": "captivant, palpitant (sp…)" },
+              "accepted": { "answers": ["spannend"] },
+              "answerExplanation": {
+                "en": "Spannend: you want to know what happens next.",
+                "fr": "Spannend : tu veux savoir la suite.",
+                "de": "Spannend: Du willst wissen, wie es weitergeht."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-langweilig",
+              "wordId": "langweilig",
+              "prompt": { "en": "boring (langw…)", "fr": "ennuyeux (langw…)" },
+              "accepted": { "answers": ["langweilig"] },
+              "answerExplanation": {
+                "en": "Langweilig: not interesting.",
+                "fr": "Langweilig : pas intéressant.",
+                "de": "Langweilig: nicht interessant."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-lustig",
+              "wordId": "lustig",
+              "prompt": { "en": "funny (lu…)", "fr": "drôle (lu…)" },
+              "accepted": { "answers": ["lustig"] },
+              "answerExplanation": {
+                "en": "Lustig: it makes you laugh.",
+                "fr": "Lustig : ça te fait rire.",
+                "de": "Lustig: Du musst darüber lachen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "wie-findest-du",
+              "context": { "roleId": "jonas", "text": "Ich kenne das Buch jetzt auch." },
+              "roleId": "mia",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie" },
+                { "tokenId": "t2", "text": "findest" },
+                { "tokenId": "t3", "text": "du" },
+                { "tokenId": "t4", "text": "das Ende?" },
+                { "tokenId": "t5", "text": "findet" },
+                { "tokenId": "t6", "text": "dir" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With du, finden becomes findest. The subject is du, not dir.",
+                "fr": "Avec du, finden devient findest. Le sujet est du, et non dir.",
+                "de": "Mit du wird finden zu findest. Das Subjekt ist du, nicht dir."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "weil-er-so",
+              "context": { "roleId": "mia", "text": "Warum findest du den Film gut?" },
+              "roleId": "jonas",
+              "tokens": [
+                { "tokenId": "t1", "text": "Weil" },
+                { "tokenId": "t2", "text": "er" },
+                { "tokenId": "t3", "text": "so spannend" },
+                { "tokenId": "t4", "text": "ist." },
+                { "tokenId": "t5", "text": "ihn" },
+                { "tokenId": "t6", "text": "hat." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The subject is er (der Film), and spannend goes with ist, at the end.",
+                "fr": "Le sujet est er (der Film), et spannend va avec ist, à la fin.",
+                "de": "Das Subjekt ist er (der Film), und zu spannend gehört ist, am Ende."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "gefaellt-mir-nicht-so",
+              "context": { "roleId": "jonas", "text": "Warum hörst du das Lied nie?" },
+              "roleId": "mia",
+              "tokens": [
+                { "tokenId": "t1", "text": "Es" },
+                { "tokenId": "t2", "text": "gefällt" },
+                { "tokenId": "t3", "text": "mir" },
+                { "tokenId": "t4", "text": "nicht so." },
+                { "tokenId": "t5", "text": "Er" },
+                { "tokenId": "t6", "text": "mich" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Das Lied becomes es, and gefallen takes the dative: mir, not mich.",
+                "fr": "Das Lied devient es, et gefallen demande le datif : mir, et non mich.",
+                "de": "Das Lied wird zu es, und gefallen braucht den Dativ: mir, nicht mich."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "war-mir-zu",
+              "context": { "roleId": "mia", "text": "Warum findest du den Film nicht gut?" },
+              "roleId": "jonas",
+              "tokens": [
+                { "tokenId": "t1", "text": "Die" },
+                { "tokenId": "t2", "text": "Geschichte" },
+                { "tokenId": "t3", "text": "war mir" },
+                { "tokenId": "t4", "text": "zu traurig." },
+                { "tokenId": "t5", "text": "war mich" },
+                { "tokenId": "t6", "text": "hat mir" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The adjective goes with war, and the person is in the dative: mir.",
+                "fr": "L’adjectif va avec war, et la personne est au datif : mir.",
+                "de": "Zum Adjektiv gehört war, und die Person steht im Dativ: mir."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 200,
+          "timeLimitS": 300,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. The translation and the words in brackets help you.",
+            "fr": "Complète chaque trou avec une expression de la leçon. La traduction et les mots entre parenthèses t’aident.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Die Übersetzung und die Wörter in Klammern helfen dir."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "mia",
+                  "before": "Jonas,",
+                  "translation": {
+                    "en": "Jonas, what do you think of the new crime film?",
+                    "fr": "Jonas, comment trouves-tu le nouveau film policier ?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-1",
+                    "expressionId": "wie-findest-du",
+                    "accepted": { "answers": ["wie findest du"] },
+                    "answerExplanation": {
+                      "en": "Mia asks for his opinion: wie findest du + accusative.",
+                      "fr": "Mia demande son avis : wie findest du + accusatif.",
+                      "de": "Mia fragt nach seiner Meinung: wie findest du + Akkusativ."
+                    }
+                  },
+                  "after": "den neuen Krimi? (finden)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "jonas",
+                  "before": "",
+                  "translation": {
+                    "en": "I think the film is great.",
+                    "fr": "Je trouve le film génial."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-2",
+                    "expressionId": "ich-finde",
+                    "accepted": { "answers": ["Ich finde"] },
+                    "answerExplanation": {
+                      "en": "Jonas gives his opinion: Ich finde den Film + adjective.",
+                      "fr": "Jonas donne son avis : Ich finde den Film + adjectif.",
+                      "de": "Jonas sagt seine Meinung: Ich finde den Film + Adjektiv."
+                    }
+                  },
+                  "after": "den Film toll. (finden)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "mia",
+                  "before": "Wirklich? Warum denn?",
+                  "translation": { "en": "Really? Why?", "fr": "Vraiment ? Pourquoi donc ?" },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "jonas",
+                  "before": "Er gefällt mir,",
+                  "translation": {
+                    "en": "I like it because it is so funny.",
+                    "fr": "Il me plaît parce qu’il est si drôle."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-4",
+                    "expressionId": "weil-er-so",
+                    "accepted": { "answers": ["weil er so", "weil der Film so", "weil der so"] },
+                    "answerExplanation": {
+                      "en": "The reason comes with weil; er stands for der Film.",
+                      "fr": "La raison vient avec weil ; er remplace der Film.",
+                      "de": "Der Grund kommt mit weil; er steht für der Film."
+                    }
+                  },
+                  "after": "lustig ist. (weil)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "mia",
+                  "before": "Na ja. Das Ende",
+                  "translation": {
+                    "en": "Well … The ending was too sad for me.",
+                    "fr": "Bof. La fin était trop triste pour moi."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-5",
+                    "expressionId": "war-mir-zu",
+                    "accepted": { "answers": ["war mir zu"] },
+                    "answerExplanation": {
+                      "en": "Mia says what bothered her: war mir zu + adjective.",
+                      "fr": "Mia dit ce qui l’a gênée : war mir zu + adjectif.",
+                      "de": "Mia sagt, was sie gestört hat: war mir zu + Adjektiv."
+                    }
+                  },
+                  "after": "traurig. (sein, mir)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "jonas",
+                  "before": "Das stimmt. Liest du gerade etwas?",
+                  "translation": {
+                    "en": "That’s true. Are you reading anything at the moment?",
+                    "fr": "C’est vrai. Tu lis quelque chose en ce moment ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "mia",
+                  "before": "Ja, aber das Buch",
+                  "translation": {
+                    "en": "Yes, but I don’t like the book that much.",
+                    "fr": "Oui, mais le livre ne me plaît pas trop."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-7",
+                    "expressionId": "gefaellt-mir-nicht-so",
+                    "accepted": {
+                      "answers": [
+                        "gefällt mir nicht so",
+                        "gefällt mir nicht so gut",
+                        "gefällt mir nicht so sehr",
+                        "gefällt mir nicht sehr",
+                        "gefällt mir nicht besonders",
+                        "gefällt mir nicht besonders gut"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Das Buch is the subject, and the person is in the dative: gefällt mir nicht so.",
+                      "fr": "Das Buch est le sujet, et la personne est au datif : gefällt mir nicht so.",
+                      "de": "Das Buch ist das Subjekt, und die Person steht im Dativ: gefällt mir nicht so."
+                    }
+                  },
+                  "after": ". (gefallen)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "jonas",
+                  "before": "Schade! Kennst du die neue Band aus Köln?",
+                  "translation": {
+                    "en": "What a pity! Do you know the new band from Cologne?",
+                    "fr": "Dommage ! Tu connais le nouveau groupe de Cologne ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "mia",
+                  "before": "Ja, sie gefällt mir gut.",
+                  "translation": {
+                    "en": "Yes, I like them. And you?",
+                    "fr": "Oui, il me plaît bien. Et toi ?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-9",
+                    "expressionId": "und-dir",
+                    "accepted": { "answers": ["Und dir", "Und dir?"] },
+                    "answerExplanation": {
+                      "en": "After gefällt mir you ask Und dir?, in the dative.",
+                      "fr": "Après gefällt mir, on demande Und dir?, au datif.",
+                      "de": "Nach gefällt mir fragt man Und dir?, im Dativ."
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "jonas",
+                  "before": "Mir auch! Die Sängerin singt so schön.",
+                  "translation": {
+                    "en": "Me too! The singer sings so beautifully.",
+                    "fr": "À moi aussi ! La chanteuse chante si bien."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

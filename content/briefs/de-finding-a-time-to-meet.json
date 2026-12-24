@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 2,
+  "id": "de-finding-a-time-to-meet",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Einen gemeinsamen Termin finden",
+  "objective": {
+    "en": "Find a time that suits everyone: ask when it suits, turn down a day, suggest another one and agree.",
+    "fr": "Trouver une date qui convient à tous : demander quand ça arrange, refuser un jour, en proposer un autre et se mettre d’accord.",
+    "de": "Einen Termin finden, der allen passt: nach der Zeit fragen, einen Tag ablehnen, einen anderen vorschlagen und sich einigen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:48:20.900Z",
+    "inputHashes": { "outline": "ffd325414a0602020b35d39f57fabdc3f30d3dfd8f6e8fb25452e4ba91ad9e05" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "Mia and Jonas are in the same study group. They check their calendars and look for a day that suits everyone.",
+    "fr": "Mia et Jonas sont dans le même groupe de travail. Ils regardent leur agenda et cherchent un jour qui convient à tous.",
+    "de": "Mia und Jonas sind in derselben Lerngruppe. Sie schauen in den Kalender und suchen einen Tag, der allen passt."
+  },
+  "coverageNotes": {
+    "en": "Asking when it suits (Wann passt es dir?), checking the calendar (Ich schaue mal in den Kalender.), turning down a day (geht bei mir leider nicht), suggesting another (Und Donnerstag?), agreeing with a limit (Ja, aber erst ab) and settling the day (Dann lass uns Donnerstag nehmen.).",
+    "fr": "Demander quand ça arrange (Wann passt es dir?), regarder l’agenda (Ich schaue mal in den Kalender.), refuser un jour (geht bei mir leider nicht), en proposer un autre (Und Donnerstag?), accepter avec une limite (Ja, aber erst ab) et fixer le jour (Dann lass uns Donnerstag nehmen.).",
+    "de": "Nach der passenden Zeit fragen (Wann passt es dir?), in den Kalender schauen (Ich schaue mal in den Kalender.), einen Tag ablehnen (geht bei mir leider nicht), einen anderen vorschlagen (Und Donnerstag?), mit Einschränkung zusagen (Ja, aber erst ab) und den Tag festlegen (Dann lass uns Donnerstag nehmen.)."
+  },
+  "prerequisites": [
+    {
+      "en": "Days of the week and times of day",
+      "fr": "Les jours de la semaine et l’heure",
+      "de": "Wochentage und Uhrzeiten"
+    },
+    {
+      "en": "Dative pronouns: mir, dir",
+      "fr": "Les pronoms au datif : mir, dir",
+      "de": "Dativpronomen: mir, dir"
+    }
+  ],
+  "roles": [
+    { "id": "mia", "label": "Mia", "translation": { "en": "Mia", "fr": "Mia" } },
+    { "id": "jonas", "label": "Jonas", "translation": { "en": "Jonas", "fr": "Jonas" } }
+  ],
+  "expressions": [
+    {
+      "id": "wann-passt-es-dir",
+      "text": "Wann passt es dir?",
+      "openEnd": false,
+      "translations": {
+        "en": ["When does it suit you?", "When suits you?"],
+        "fr": ["Quand est-ce que ça t’arrange ?", "Quand est-ce que ça te convient ?"]
+      },
+      "explanation": {
+        "en": "Asks a friend for a suitable time (informal, dir). With Sie you say: Wann passt es Ihnen?",
+        "fr": "Pour demander à un ami quand il est disponible (familier, dir). Avec Sie, on dit : Wann passt es Ihnen?",
+        "de": "So fragst du Freunde nach einer passenden Zeit (informell, dir). Mit Sie sagt man: Wann passt es Ihnen?"
+      },
+      "example": {
+        "text": "Ich möchte dich besuchen. Wann passt es dir?",
+        "translation": {
+          "en": "I’d like to visit you. When does it suit you?",
+          "fr": "J’aimerais te rendre visite. Quand est-ce que ça t’arrange ?"
+        }
+      }
+    },
+    {
+      "id": "in-den-kalender",
+      "text": "Ich schaue mal in den Kalender.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’ll just check my calendar.", "Let me check my calendar."],
+        "fr": ["Je regarde dans mon agenda.", "Je vais regarder dans mon agenda."]
+      },
+      "explanation": {
+        "en": "Gives you a moment to check whether you are free. Mal makes the sentence sound relaxed.",
+        "fr": "Pour gagner un moment et vérifier si tu es libre. Mal donne un ton détendu à la phrase.",
+        "de": "So hast du einen Moment Zeit und siehst nach, ob du frei bist. Mal macht den Satz locker."
+      },
+      "example": {
+        "text": "Einen Augenblick, ich schaue mal in den Kalender.",
+        "translation": {
+          "en": "One moment, I’ll just check my calendar.",
+          "fr": "Un instant, je regarde dans mon agenda."
+        }
+      }
+    },
+    {
+      "id": "geht-nicht",
+      "text": "geht bei mir leider nicht",
+      "openEnd": false,
+      "translations": {
+        "en": ["unfortunately doesn’t work for me", "doesn’t work for me, I’m afraid"],
+        "fr": ["ne me convient pas, malheureusement", "n’est malheureusement pas possible pour moi"]
+      },
+      "explanation": {
+        "en": "Turns down a day politely. Put the day in front: Dienstag geht bei mir leider nicht.",
+        "fr": "Pour refuser un jour poliment. Mets le jour devant : Dienstag geht bei mir leider nicht.",
+        "de": "So lehnst du einen Tag höflich ab. Der Tag steht davor: Dienstag geht bei mir leider nicht."
+      },
+      "example": {
+        "text": "Der Montag geht bei mir leider nicht.",
+        "translation": {
+          "en": "Monday unfortunately doesn’t work for me.",
+          "fr": "Lundi ne me convient pas, malheureusement."
+        }
+      }
+    },
+    {
+      "id": "und-donnerstag",
+      "text": "Und Donnerstag?",
+      "openEnd": false,
+      "translations": { "en": ["What about Thursday?", "And Thursday?"], "fr": ["Et jeudi ?"] },
+      "explanation": {
+        "en": "A short way to suggest another day: Und + day. You can use any day of the week.",
+        "fr": "Une façon courte de proposer un autre jour : Und + le jour. Tu peux utiliser n’importe quel jour de la semaine.",
+        "de": "So schlägst du kurz einen anderen Tag vor: Und + Tag. Du kannst jeden Wochentag einsetzen."
+      },
+      "example": {
+        "text": "Am Freitag arbeite ich. Und Donnerstag?",
+        "translation": {
+          "en": "I’m working on Friday. What about Thursday?",
+          "fr": "Vendredi, je travaille. Et jeudi ?"
+        }
+      }
+    },
+    {
+      "id": "erst-ab",
+      "text": "Ja, aber erst ab",
+      "openEnd": true,
+      "translations": { "en": ["Yes, but only from"], "fr": ["Oui, mais seulement à partir de"] },
+      "explanation": {
+        "en": "You accept, but not before a certain time: Ja, aber erst ab + time.",
+        "fr": "Tu acceptes, mais pas avant une certaine heure : Ja, aber erst ab + l’heure.",
+        "de": "Du sagst zu, aber nicht vor einer bestimmten Zeit: Ja, aber erst ab + Uhrzeit."
+      },
+      "example": {
+        "text": "Ja, aber erst ab fünf Uhr.",
+        "translation": {
+          "en": "Yes, but only from five o’clock.",
+          "fr": "Oui, mais seulement à partir de cinq heures."
+        }
+      }
+    },
+    {
+      "id": "dann-lass-uns",
+      "text": "Dann lass uns Donnerstag nehmen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Then let’s take Thursday.", "Let’s take Thursday, then."],
+        "fr": ["Alors prenons jeudi.", "Alors, on prend jeudi."]
+      },
+      "explanation": {
+        "en": "Settles the day. Lass uns is for one person you call du; the verb nehmen goes to the end.",
+        "fr": "Pour fixer le jour. On dit lass uns à une personne qu’on tutoie ; le verbe nehmen va à la fin.",
+        "de": "So legt ihr den Tag fest. Lass uns sagst du zu einer Person, die du duzt; das Verb nehmen steht am Ende."
+      },
+      "example": {
+        "text": "Alle haben Zeit? Dann lass uns Donnerstag nehmen.",
+        "translation": {
+          "en": "Everyone is free? Then let’s take Thursday.",
+          "fr": "Tout le monde est libre ? Alors prenons jeudi."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "vorschlag",
+      "term": "Vorschlag",
+      "teachingForm": "der Vorschlag",
+      "translations": { "en": ["suggestion", "proposal"], "fr": ["proposition", "suggestion"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Vorschlag, plural die Vorschläge.",
+        "fr": "Nom masculin : der Vorschlag, pluriel die Vorschläge.",
+        "de": "Maskulines Nomen: der Vorschlag, Plural die Vorschläge."
+      },
+      "example": {
+        "text": "Dein Vorschlag ist gut.",
+        "translation": { "en": "Your suggestion is good.", "fr": "Ta proposition est bonne." }
+      }
+    },
+    {
+      "id": "treffen",
+      "term": "Treffen",
+      "teachingForm": "das Treffen",
+      "translations": { "en": ["meeting", "get-together"], "fr": ["rencontre", "réunion"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Treffen, plural die Treffen.",
+        "fr": "Nom neutre : das Treffen, pluriel die Treffen.",
+        "de": "Neutrales Nomen: das Treffen, Plural die Treffen."
+      },
+      "example": {
+        "text": "Das Treffen ist am Montag.",
+        "translation": { "en": "The meeting is on Monday.", "fr": "La rencontre a lieu lundi." }
+      }
+    },
+    {
+      "id": "lerngruppe",
+      "term": "Lerngruppe",
+      "teachingForm": "die Lerngruppe",
+      "translations": { "en": ["study group"], "fr": ["groupe de travail", "groupe d’étude"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Lerngruppe, like die Gruppe.",
+        "fr": "Nom féminin en allemand : die Lerngruppe, comme die Gruppe.",
+        "de": "Feminines Nomen: die Lerngruppe, wie die Gruppe."
+      },
+      "example": {
+        "text": "Unsere Lerngruppe hat vier Personen.",
+        "translation": {
+          "en": "Our study group has four people.",
+          "fr": "Notre groupe de travail compte quatre personnes."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

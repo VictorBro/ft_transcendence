@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 2,
+  "id": "en-buying-clothes",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Buying clothes",
+  "objective": {
+    "en": "Buy clothes in a shop: ask for a size or a colour, try things on, say how they fit and decide.",
+    "fr": "Acheter des vêtements dans un magasin : demander une taille ou une couleur, essayer, dire si ça va et se décider.",
+    "de": "Kleidung im Geschäft kaufen: nach Größe oder Farbe fragen, anprobieren, sagen, wie etwas passt, und sich entscheiden."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:54:39.959Z",
+    "inputHashes": { "outline": "3f5b515910eb839cca8e440fba759a4442da2cdeb648a33875c54814ffa6ceaa" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "A customer is looking for clothes in a shop; the shop assistant helps her.",
+    "fr": "Une cliente cherche des vêtements dans un magasin ; le vendeur l’aide.",
+    "de": "Eine Kundin sucht in einem Geschäft Kleidung; der Verkäufer hilft ihr."
+  },
+  "coverageNotes": {
+    "en": "Asking for a size or a colour (Have you got this in …), trying on (Can I try it on?), saying how clothes fit (It’s too tight, It fits perfectly), deciding (I’ll take it), and the assistant’s questions (What size are you?, How does it fit?).",
+    "fr": "Demander une taille ou une couleur (Have you got this in …), essayer (Can I try it on?), dire comment un vêtement va (It’s too tight, It fits perfectly), se décider (I’ll take it), et les questions du vendeur (What size are you?, How does it fit?).",
+    "de": "Nach Größe oder Farbe fragen (Have you got this in …), anprobieren (Can I try it on?), sagen, wie etwas passt (It’s too tight, It fits perfectly), sich entscheiden (I’ll take it), dazu die Fragen des Verkäufers (What size are you?, How does it fit?)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "assistant",
+      "label": "the shop assistant",
+      "translation": { "fr": "le vendeur", "de": "der Verkäufer" }
+    },
+    {
+      "id": "customer",
+      "label": "the customer",
+      "translation": { "fr": "la cliente", "de": "die Kundin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "have-you-got",
+      "text": "Have you got this in",
+      "openEnd": true,
+      "translations": { "fr": ["Vous avez ça en"], "de": ["Haben Sie das in"] },
+      "explanation": {
+        "en": "Asks for another size or colour: Have you got this in + a medium, blue …",
+        "fr": "Pour demander une autre taille ou une autre couleur : Have you got this in + a medium, blue…",
+        "de": "Fragt nach einer anderen Größe oder Farbe: Have you got this in + a medium, blue …"
+      },
+      "example": {
+        "text": "I like this shirt. Have you got this in white?",
+        "translation": {
+          "fr": "J’aime bien cette chemise. Vous avez ça en blanc ?",
+          "de": "Mir gefällt dieses Hemd. Haben Sie das in Weiß?"
+        }
+      }
+    },
+    {
+      "id": "what-size",
+      "text": "What size are you?",
+      "openEnd": false,
+      "translations": { "fr": ["Quelle taille faites-vous ?"], "de": ["Welche Größe haben Sie?"] },
+      "explanation": {
+        "en": "The shop assistant asks for your size. English uses be here: I’m a medium.",
+        "fr": "Le vendeur demande ta taille. L’anglais utilise be ici : I’m a medium.",
+        "de": "Der Verkäufer fragt nach deiner Größe. Im Englischen steht hier be: I’m a medium."
+      },
+      "example": {
+        "text": "What size are you, small or medium?",
+        "translation": {
+          "fr": "Quelle taille faites-vous, S ou M ?",
+          "de": "Welche Größe haben Sie, S oder M?"
+        }
+      }
+    },
+    {
+      "id": "try-on",
+      "text": "Can I try it on?",
+      "openEnd": false,
+      "translations": { "fr": ["Je peux l’essayer ?"], "de": ["Kann ich es anprobieren?"] },
+      "explanation": {
+        "en": "Asks to put something on before you buy it. It goes between try and on.",
+        "fr": "Pour demander à essayer un vêtement avant de l’acheter. It se place entre try et on.",
+        "de": "Damit fragst du, ob du etwas vor dem Kauf anprobieren kannst. It steht zwischen try und on."
+      },
+      "example": {
+        "text": "This coat is nice. Can I try it on?",
+        "translation": {
+          "fr": "Ce manteau est joli. Je peux l’essayer ?",
+          "de": "Dieser Mantel ist schön. Kann ich ihn anprobieren?"
+        }
+      }
+    },
+    {
+      "id": "how-fit",
+      "text": "How does it fit?",
+      "openEnd": false,
+      "translations": { "fr": ["Ça va, la taille ?"], "de": ["Wie passt es?"] },
+      "explanation": {
+        "en": "The shop assistant asks if the size is right when you try something on.",
+        "fr": "Le vendeur demande si la taille est bonne quand tu essaies un vêtement.",
+        "de": "Der Verkäufer fragt bei der Anprobe, ob die Größe stimmt."
+      },
+      "example": {
+        "text": "How does it fit? Is it OK?",
+        "translation": {
+          "fr": "Ça va, la taille ? C’est bon ?",
+          "de": "Wie passt es? Ist es in Ordnung?"
+        }
+      }
+    },
+    {
+      "id": "too-tight",
+      "text": "It’s too tight.",
+      "openEnd": false,
+      "translations": { "fr": ["C’est trop serré."], "de": ["Es ist zu eng."] },
+      "explanation": {
+        "en": "Says that you need a bigger size. Too means more than is good.",
+        "fr": "Pour dire qu’il te faut une taille plus grande. Too veut dire « trop ».",
+        "de": "Damit sagst du, dass du eine größere Größe brauchst. Too heißt „zu“."
+      },
+      "example": {
+        "text": "I can’t wear this shirt. It’s too tight.",
+        "translation": {
+          "fr": "Je ne peux pas porter cette chemise. Elle est trop serrée.",
+          "de": "Ich kann dieses Hemd nicht tragen. Es ist zu eng."
+        }
+      }
+    },
+    {
+      "id": "fits-perfectly",
+      "text": "It fits perfectly.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Il me va parfaitement.", "C’est parfaitement à ma taille."],
+        "de": ["Es passt perfekt."]
+      },
+      "explanation": {
+        "en": "Says that the size is just right. Fit is about size, not about style.",
+        "fr": "Pour dire que la taille est parfaite. Fit parle de la taille, pas du style.",
+        "de": "Damit sagst du, dass die Größe genau stimmt. Bei fit geht es um die Größe, nicht um den Stil."
+      },
+      "example": {
+        "text": "I love this dress. It fits perfectly.",
+        "translation": {
+          "fr": "J’adore cette robe. Elle me va parfaitement.",
+          "de": "Ich liebe dieses Kleid. Es passt perfekt."
+        }
+      }
+    },
+    {
+      "id": "take-it",
+      "text": "I’ll take it.",
+      "openEnd": false,
+      "translations": { "fr": ["Je le prends."], "de": ["Ich nehme es."] },
+      "explanation": {
+        "en": "Tells the shop assistant that you want to buy it. Use I’ll for a decision you make now.",
+        "fr": "Pour dire au vendeur que tu veux l’acheter. Utilise I’ll pour une décision prise maintenant.",
+        "de": "Damit sagst du dem Verkäufer, dass du es kaufen möchtest. Nimm I’ll für eine Entscheidung in diesem Moment."
+      },
+      "example": {
+        "text": "It’s a good price. I’ll take it.",
+        "translation": {
+          "fr": "C’est un bon prix. Je le prends.",
+          "de": "Das ist ein guter Preis. Ich nehme es."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "size",
+      "term": "size",
+      "teachingForm": "size",
+      "translations": { "fr": ["taille"], "de": ["Größe"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "How big clothes are: small, medium, large.",
+        "fr": "La taille d’un vêtement : small, medium, large.",
+        "de": "Wie groß Kleidung ist: small, medium, large."
+      },
+      "example": {
+        "text": "What size is this T-shirt?",
+        "translation": {
+          "fr": "Ce tee-shirt est en quelle taille ?",
+          "de": "Welche Größe hat dieses T-Shirt?"
+        }
+      }
+    },
+    {
+      "id": "mirror",
+      "term": "mirror",
+      "teachingForm": "mirror",
+      "translations": { "fr": ["miroir"], "de": ["Spiegel"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "You look in it to see your new clothes.",
+        "fr": "Tu te regardes dedans pour voir tes nouveaux vêtements.",
+        "de": "Darin siehst du dich in deiner neuen Kleidung."
+      },
+      "example": {
+        "text": "There’s a mirror in the changing room.",
+        "translation": {
+          "fr": "Il y a un miroir dans la cabine d’essayage.",
+          "de": "In der Umkleidekabine ist ein Spiegel."
+        }
+      }
+    },
+    {
+      "id": "discount",
+      "term": "discount",
+      "teachingForm": "discount",
+      "translations": { "fr": ["réduction"], "de": ["Rabatt"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "With a discount you pay less than the normal price.",
+        "fr": "Avec une réduction, tu paies moins que le prix normal.",
+        "de": "Mit einem Rabatt zahlst du weniger als den normalen Preis."
+      },
+      "example": {
+        "text": "There’s a 20% discount on all the shoes.",
+        "translation": {
+          "fr": "Il y a une réduction de 20 % sur toutes les chaussures.",
+          "de": "Auf alle Schuhe gibt es 20 % Rabatt."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

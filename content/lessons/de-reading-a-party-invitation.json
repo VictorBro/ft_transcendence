@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-party-invitation",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Einladung zum Geburtstag lesen",
+  "objective": {
+    "en": "Read an invitation to a birthday party and find the occasion, the day, the time and the place, what to bring and when to reply by.",
+    "fr": "Lire une invitation à une fête d’anniversaire et trouver l’occasion, le jour, l’heure et le lieu, ce qu’il faut apporter et la date limite pour répondre.",
+    "de": "Eine Einladung zur Geburtstagsfeier lesen und finden: Anlass, Tag, Uhrzeit, Ort, was man mitbringt und bis wann man antwortet."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:34:08.077Z",
+    "inputHashes": {
+      "outline": "1fc040c7f36d18f4aa068578e974e87b4095a2196519f8266ed19872bac7352f",
+      "brief": "b3896017734ae2546bf4486123a1053ae7924840819c5f3b84e1a6039efb2914"
+    }
+  },
+  "kind": "reading",
+  "theme": "relations",
+  "genre": "invitation",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Einladung",
+      "meta": ["Von: Miriam", "An: Elif und Jonas"],
+      "paragraphs": [
+        "Liebe Elif, lieber Jonas,",
+        "ich werde 30! Das feiern wir!",
+        "Wann? Am Samstag, 14. Juni, um 18 Uhr\nWo? Bei mir im Garten, Lindenweg 8",
+        "Wir grillen und tanzen. Bitte bringt einen Salat oder Getränke mit. Die Torte backe ich, und Geschenke brauche ich nicht.",
+        "Bitte sagt bis Freitag, 6. Juni, Bescheid.",
+        "Ich freue mich auf euch!\nEure Miriam"
+      ],
+      "highlights": [
+        { "keywordId": "ich-werde-30", "text": "ich werde 30" },
+        { "keywordId": "bei-mir", "text": "Bei mir" },
+        { "keywordId": "mitbringen", "text": "bringt" },
+        { "keywordId": "mitbringen", "text": "mit" },
+        { "keywordId": "bescheid-sagen", "text": "sagt" },
+        { "keywordId": "bis-freitag", "text": "bis Freitag" },
+        { "keywordId": "bescheid-sagen", "text": "Bescheid" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Omas Geburtstag",
+      "meta": ["An: die ganze Familie"],
+      "paragraphs": [
+        "Oma wird 70! Wir feiern am Sonntag um 15 Uhr im Café Rosengarten.",
+        "Bitte bringt Fotos von Oma mit. Den Kuchen bestellen wir im Café.",
+        "Sagt bitte bis Mittwoch Bescheid!\nOnkel Peter"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "ich-werde-30",
+                "bei-mir",
+                "mitbringen",
+                "bis-freitag",
+                "bescheid-sagen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "ich-werde-30",
+                "bei-mir",
+                "mitbringen",
+                "bis-freitag",
+                "bescheid-sagen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 55
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Warum schreibt Miriam?",
+              "options": [
+                { "optionId": "o1", "text": "Sie dankt für ein Geschenk." },
+                { "optionId": "o2", "text": "Sie möchte mit Freunden Geburtstag feiern." },
+                { "optionId": "o3", "text": "Sie sucht ein Haus mit Garten." },
+                { "optionId": "o4", "text": "Sie kann nicht zu einer Party kommen." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Ich werde 30! Das feiern wir! Miriam is inviting her friends to her birthday party.",
+                "fr": "Ich werde 30! Das feiern wir! Miriam invite ses amis à sa fête d’anniversaire.",
+                "de": "Ich werde 30! Das feiern wir! Miriam lädt ihre Freunde zu ihrer Geburtstagsparty ein."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-when",
+              "question": "Wann beginnt die Party?",
+              "options": [
+                { "optionId": "o1", "text": "am Freitag um 18 Uhr" },
+                { "optionId": "o2", "text": "am Samstag um 14 Uhr" },
+                { "optionId": "o3", "text": "am Samstag um 18 Uhr" },
+                { "optionId": "o4", "text": "am Sonntag um 18 Uhr" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Look after Wann?: Am Samstag, 14. Juni, um 18 Uhr. The number 14 is the date, not the time.",
+                "fr": "Regarde après Wann? : Am Samstag, 14. Juni, um 18 Uhr. Le nombre 14 est la date, pas l’heure.",
+                "de": "Lies nach Wann?: Am Samstag, 14. Juni, um 18 Uhr. Die Zahl 14 ist das Datum, nicht die Uhrzeit."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-place",
+              "statement": "Miriam feiert im Restaurant.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Bei mir im Garten means in Miriam’s own garden, at Lindenweg 8.",
+                "fr": "Faux : Bei mir im Garten veut dire chez Miriam, dans son jardin, Lindenweg 8.",
+                "de": "Falsch: Bei mir im Garten heißt: bei Miriam zu Hause, im Lindenweg 8."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-bring",
+              "question": "Was bringen die Gäste mit?",
+              "options": [
+                { "optionId": "o1", "text": "einen Salat oder Getränke" },
+                { "optionId": "o2", "text": "eine Torte" },
+                { "optionId": "o3", "text": "ein Geschenk" },
+                { "optionId": "o4", "text": "Teller und Gläser" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Bitte bringt einen Salat oder Getränke mit. Miriam bakes the cake herself and does not need presents. The text says nothing about plates and glasses.",
+                "fr": "Bitte bringt einen Salat oder Getränke mit. Miriam fait le gâteau elle-même et n’a pas besoin de cadeaux. Le texte ne parle pas d’assiettes ni de verres.",
+                "de": "Bitte bringt einen Salat oder Getränke mit. Die Torte backt Miriam, und Geschenke braucht sie nicht. Von Tellern und Gläsern steht nichts im Text."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-reply",
+              "question": "Bis wann antworten Elif und Jonas?",
+              "options": [
+                { "optionId": "o1", "text": "bis Samstag, 14. Juni" },
+                { "optionId": "o2", "text": "bis Sonntag, 8. Juni" },
+                { "optionId": "o3", "text": "bis Montag, 2. Juni" },
+                { "optionId": "o4", "text": "bis Freitag, 6. Juni" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Bitte sagt bis Freitag, 6. Juni, Bescheid. Saturday 14 June is the day of the party.",
+                "fr": "Bitte sagt bis Freitag, 6. Juni, Bescheid. Le samedi 14 juin est le jour de la fête.",
+                "de": "Bitte sagt bis Freitag, 6. Juni, Bescheid. Samstag, 14. Juni, ist der Tag der Party."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Die Gäste bringen etwas zum Essen oder Trinken mit." },
+                { "pieceId": "p2", "text": "Die Party ist am Samstagabend." },
+                { "pieceId": "p5", "text": "Die Gäste sagen bis Freitag Bescheid." },
+                { "pieceId": "p1", "text": "Miriam wird 30 Jahre alt." },
+                { "pieceId": "p3", "text": "Die Adresse ist Lindenweg 8." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "First the occasion (ich werde 30), then the day and time (Wann?), the place (Wo?), what to bring (bringt … mit) and finally the reply (sagt … Bescheid).",
+                "fr": "D’abord l’occasion (ich werde 30), puis le jour et l’heure (Wann?), le lieu (Wo?), ce qu’il faut apporter (bringt … mit) et enfin la réponse (sagt … Bescheid).",
+                "de": "Zuerst der Anlass (ich werde 30), dann Tag und Uhrzeit (Wann?), der Ort (Wo?), das Mitbringen (bringt … mit) und zum Schluss die Antwort (sagt … Bescheid)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 130,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-occasion",
+              "question": "Was feiert die Familie?",
+              "options": [
+                { "optionId": "o1", "text": "Oma wird 70 Jahre alt." },
+                { "optionId": "o2", "text": "Onkel Peter wird 70 Jahre alt." },
+                { "optionId": "o3", "text": "Oma hat eine neue Wohnung." },
+                { "optionId": "o4", "text": "Onkel Peter hat ein neues Café." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Oma wird 70! It is Grandma’s birthday. Uncle Peter writes the invitation.",
+                "fr": "Oma wird 70! C’est l’anniversaire de mamie. Oncle Peter écrit l’invitation.",
+                "de": "Oma wird 70! Oma hat Geburtstag. Onkel Peter schreibt die Einladung."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-when",
+              "question": "Wann ist die Feier?",
+              "options": [
+                { "optionId": "o1", "text": "am Mittwoch um 15 Uhr" },
+                { "optionId": "o2", "text": "am Samstag um 15 Uhr" },
+                { "optionId": "o3", "text": "am Sonntag um 17 Uhr" },
+                { "optionId": "o4", "text": "am Sonntag um 15 Uhr" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Wir feiern am Sonntag um 15 Uhr. Mittwoch is the last day to reply.",
+                "fr": "Wir feiern am Sonntag um 15 Uhr. Mittwoch est le dernier jour pour répondre.",
+                "de": "Wir feiern am Sonntag um 15 Uhr. Mittwoch ist der letzte Tag für die Antwort."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-place",
+              "question": "Wo ist die Feier?",
+              "options": [
+                { "optionId": "o1", "text": "bei Oma zu Hause" },
+                { "optionId": "o2", "text": "im Café" },
+                { "optionId": "o3", "text": "bei Onkel Peter" },
+                { "optionId": "o4", "text": "im Park" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Wir feiern … im Café Rosengarten. Rosengarten is the name of the café.",
+                "fr": "Wir feiern … im Café Rosengarten. Rosengarten est le nom du café.",
+                "de": "Wir feiern … im Café Rosengarten. Rosengarten ist der Name des Cafés."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-bring",
+              "statement": "Die Gäste bringen einen Kuchen mit.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the guests bring photos (Bitte bringt Fotos von Oma mit). The cake is ordered at the café.",
+                "fr": "Faux : les invités apportent des photos (Bitte bringt Fotos von Oma mit). Le gâteau est commandé au café.",
+                "de": "Falsch: Die Gäste bringen Fotos mit (Bitte bringt Fotos von Oma mit). Den Kuchen bestellt man im Café."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-reply",
+              "question": "Bis wann sagen die Gäste Bescheid?",
+              "options": [
+                { "optionId": "o1", "text": "bis Sonntag" },
+                { "optionId": "o2", "text": "bis Freitag" },
+                { "optionId": "o3", "text": "bis Mittwoch" },
+                { "optionId": "o4", "text": "bis Montag" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Sagt bitte bis Mittwoch Bescheid! Sonntag is the day of the party.",
+                "fr": "Sagt bitte bis Mittwoch Bescheid! Sonntag est le jour de la fête.",
+                "de": "Sagt bitte bis Mittwoch Bescheid! Sonntag ist der Tag der Feier."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-cer-ger-yer-verbs",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Nous mangeons, nous commençons, je paie",
+  "objective": {
+    "en": "Conjugate verbs in -ger, -cer and -yer in the present tense: nous mangeons, nous commençons, je paie, j'envoie, nous nettoyons.",
+    "fr": "Conjuguer au présent les verbes en -ger, -cer et -yer : nous mangeons, nous commençons, je paie, j'envoie, nous nettoyons.",
+    "de": "Verben auf -ger, -cer und -yer im Präsens konjugieren: nous mangeons, nous commençons, je paie, j'envoie, nous nettoyons."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:05:22.098Z",
+    "inputHashes": { "outline": "3ff0f8b6287b88d02232a4a70bfc1a41cd4fe34b1460438a6058663b68c6b7ec" }
+  },
+  "kind": "grammar",
+  "topic": "verbs_morphology",
+  "scopeBoundaries": {
+    "en": "Covers the present tense of verbs in -ger, -cer, -ayer, -oyer and -uyer. Leaves out other tenses, verbs like acheter or appeler, and verbs followed by à or de + infinitive.",
+    "fr": "Couvre le présent des verbes en -ger, -cer, -ayer, -oyer et -uyer. Exclut les autres temps, les verbes comme acheter ou appeler, et les verbes suivis de à ou de + infinitif.",
+    "de": "Behandelt das Präsens der Verben auf -ger, -cer, -ayer, -oyer und -uyer. Nicht behandelt werden andere Zeiten, Verben wie acheter oder appeler und Verben mit à oder de + Infinitiv."
+  },
+  "prerequisites": [
+    {
+      "en": "The present tense of regular -er verbs",
+      "fr": "Le présent des verbes réguliers en -er",
+      "de": "Das Präsens der regelmäßigen Verben auf -er"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-ger",
+      "summary": {
+        "en": "Verbs in -ger keep the e before -ons: nous mangeons.",
+        "fr": "Les verbes en -ger gardent le e devant -ons : nous mangeons.",
+        "de": "Verben auf -ger behalten das e vor -ons: nous mangeons."
+      }
+    },
+    {
+      "id": "rule-cer",
+      "summary": {
+        "en": "Verbs in -cer take a cédille before -ons: nous commençons.",
+        "fr": "Les verbes en -cer prennent une cédille devant -ons : nous commençons.",
+        "de": "Verben auf -cer bekommen vor -ons eine Cédille: nous commençons."
+      }
+    },
+    {
+      "id": "rule-oyer-uyer",
+      "summary": {
+        "en": "In verbs in -oyer and -uyer, y becomes i before a silent e: j'envoie, ils essuient, but nous envoyons, vous essuyez.",
+        "fr": "Dans les verbes en -oyer et -uyer, y devient i devant un e muet : j'envoie, ils essuient, mais nous envoyons, vous essuyez.",
+        "de": "Bei Verben auf -oyer und -uyer wird y vor stummem e zu i: j'envoie, ils essuient, aber nous envoyons, vous essuyez."
+      }
+    },
+    {
+      "id": "rule-ayer",
+      "summary": {
+        "en": "Verbs in -ayer have two correct spellings before a silent e: je paie or je paye. Nous and vous keep the y: nous payons.",
+        "fr": "Les verbes en -ayer ont deux orthographes correctes devant un e muet : je paie ou je paye. Nous et vous gardent le y : nous payons.",
+        "de": "Verben auf -ayer haben vor stummem e zwei richtige Schreibweisen: je paie oder je paye. Bei nous und vous bleibt das y: nous payons."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-ger-cer",
+      "title": {
+        "en": "Verbs in -ger and -cer",
+        "fr": "Les verbes en -ger et -cer",
+        "de": "Verben auf -ger und -cer"
+      },
+      "ruleIds": ["rule-ger", "rule-cer"],
+      "explanationPlan": {
+        "en": "Show that the endings are regular and that only the nous form changes its spelling in the present, to keep the sound of the infinitive: mangeons, commençons.",
+        "fr": "Montrer que les terminaisons sont régulières et qu'au présent seule la forme de nous change d'orthographe, pour garder le son de l'infinitif : mangeons, commençons.",
+        "de": "Zeigen, dass die Endungen regelmäßig sind und im Präsens nur die nous-Form anders geschrieben wird, damit der Laut des Infinitivs bleibt: mangeons, commençons."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Nous mangeons à midi.",
+          "translation": { "en": "We eat at noon.", "de": "Wir essen um zwölf Uhr mittags." }
+        },
+        {
+          "text": "Nous commençons demain matin.",
+          "translation": { "en": "We start tomorrow morning.", "de": "Wir fangen morgen früh an." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not add a cédille before e: tu commences, vous commencez.",
+          "fr": "Ne mets pas de cédille devant e : tu commences, vous commencez.",
+          "de": "Setz vor e keine Cédille: tu commences, vous commencez."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-gc-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-ger", "rule-cer"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-gc-forms",
+          "type": "grammar_pronoun_form_typing",
+          "itemCount": 1,
+          "ruleIds": ["rule-ger", "rule-cer"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-gc-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-ger", "rule-cer"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-gc-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-ger", "rule-cer"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-yer",
+      "title": { "en": "Verbs in -yer", "fr": "Les verbes en -yer", "de": "Verben auf -yer" },
+      "ruleIds": ["rule-oyer-uyer", "rule-ayer"],
+      "explanationPlan": {
+        "en": "Contrast the forms with a silent e (je, tu, il, ils: y becomes i) with nous and vous (y stays). Point out that verbs in -ayer also allow the y everywhere: je paie or je paye.",
+        "fr": "Opposer les formes avec un e muet (je, tu, il, ils : y devient i) à nous et vous (y reste). Signaler que les verbes en -ayer acceptent aussi le y partout : je paie ou je paye.",
+        "de": "Die Formen mit stummem e (je, tu, il, ils: y wird i) den Formen mit nous und vous (y bleibt) gegenüberstellen. Darauf hinweisen, dass bei -ayer das y auch überall stehen darf: je paie oder je paye."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Je paie le café.",
+          "translation": { "en": "I'm paying for the coffee.", "de": "Ich bezahle den Kaffee." }
+        },
+        {
+          "text": "J'envoie un mail.",
+          "translation": { "en": "I'm sending an email.", "de": "Ich schicke eine E-Mail." }
+        },
+        {
+          "text": "Il essaie un manteau.",
+          "translation": { "en": "He is trying on a coat.", "de": "Er probiert einen Mantel an." }
+        },
+        {
+          "text": "Nous nettoyons le garage.",
+          "translation": { "en": "We are cleaning the garage.", "de": "Wir putzen die Garage." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The choice between i and y exists for je paie / je paye, but not for j'envoie or je nettoie.",
+          "fr": "Le choix entre i et y existe pour je paie / je paye, mais pas pour j'envoie ni je nettoie.",
+          "de": "Die Wahl zwischen i und y gibt es bei je paie / je paye, aber nicht bei j'envoie oder je nettoie."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-y-persons",
+          "type": "grammar_person_matching",
+          "itemCount": 1,
+          "ruleIds": ["rule-oyer-uyer"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-y-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-oyer-uyer", "rule-ayer"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-y-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-oyer-uyer", "rule-ayer"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-y-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-oyer-uyer", "rule-ayer"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "partager", "translations": { "en": "to share", "de": "teilen" } },
+    { "infinitive": "lancer", "translations": { "en": "to throw", "de": "werfen" } },
+    {
+      "infinitive": "effacer",
+      "translations": { "en": "to erase, to wipe off", "de": "löschen, wegwischen" }
+    },
+    { "infinitive": "remplacer", "translations": { "en": "to replace", "de": "ersetzen" } },
+    {
+      "infinitive": "essayer",
+      "translations": { "en": "to try, to try on", "de": "versuchen, anprobieren" }
+    },
+    { "infinitive": "envoyer", "translations": { "en": "to send", "de": "schicken" } },
+    { "infinitive": "nettoyer", "translations": { "en": "to clean", "de": "putzen" } },
+    {
+      "infinitive": "essuyer",
+      "translations": { "en": "to wipe, to dry", "de": "abwischen, abtrocknen" }
+    }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-forms",
+        "type": "grammar_pronoun_form_typing",
+        "itemCount": 1,
+        "ruleIds": ["rule-ger", "rule-cer", "rule-oyer-uyer", "rule-ayer"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 95
+      },
+      {
+        "pageId": "exam-ger-cer",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-ger", "rule-cer"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 95
+      },
+      {
+        "pageId": "exam-yer",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-oyer-uyer", "rule-ayer"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

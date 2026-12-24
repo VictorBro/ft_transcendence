@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 2,
+  "id": "de-demonstrative-dieser",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Dieser, diese, dieses",
+  "objective": {
+    "en": "Point to things and choose them with dieser, diese, dieses and diesen, using the endings of der, die, das.",
+    "fr": "Montrer et choisir des choses avec dieser, diese, dieses et diesen, avec les terminaisons de der, die, das.",
+    "de": "Mit dieser, diese, dieses und diesen auf etwas zeigen und auswählen, mit den Endungen von der, die, das."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:38:55.978Z",
+    "inputHashes": { "outline": "9ce75b1b27e17fc68afc58fecb2592297fb7b9b79cce5352322c93c5ce430164" }
+  },
+  "kind": "grammar",
+  "topic": "nouns_and_determiners",
+  "scopeBoundaries": {
+    "en": "Covers dieser before a noun in the nominative and accusative, singular and plural. Excludes the dative (diesem), the genitive, dieser without a noun, jener, welcher and adjective endings.",
+    "fr": "Couvre dieser devant un nom au nominatif et à l'accusatif, singulier et pluriel. Exclut le datif (diesem), le génitif, dieser sans nom, jener, welcher et les terminaisons de l'adjectif.",
+    "de": "Behandelt dieser vor einem Nomen im Nominativ und Akkusativ, Singular und Plural. Ausgeschlossen sind Dativ (diesem), Genitiv, dieser ohne Nomen, jener, welcher und Adjektivendungen."
+  },
+  "prerequisites": [
+    {
+      "en": "The gender of nouns: der, die, das",
+      "fr": "Le genre des noms : der, die, das",
+      "de": "Das Genus der Nomen: der, die, das"
+    },
+    {
+      "en": "The accusative with den, einen, keinen",
+      "fr": "L'accusatif avec den, einen, keinen",
+      "de": "Der Akkusativ mit den, einen, keinen"
+    },
+    {
+      "en": "Clothes and colours",
+      "fr": "Les vêtements et les couleurs",
+      "de": "Kleidung und Farben"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-nominative",
+      "summary": {
+        "en": "Nominative singular: der → dieser, die → diese, das → dieses.",
+        "fr": "Nominatif singulier : der → dieser, die → diese, das → dieses.",
+        "de": "Nominativ Singular: der → dieser, die → diese, das → dieses."
+      }
+    },
+    {
+      "id": "rule-plural",
+      "summary": {
+        "en": "Nominative plural: diese for all three genders (diese Schuhe).",
+        "fr": "Nominatif pluriel : diese pour les trois genres (diese Schuhe).",
+        "de": "Nominativ Plural: diese für alle drei Genera (diese Schuhe)."
+      }
+    },
+    {
+      "id": "rule-accusative",
+      "summary": {
+        "en": "Accusative: masculine singular den → diesen; diese (feminine and plural) and dieses (neuter) stay the same.",
+        "fr": "Accusatif : masculin singulier den → diesen ; diese (féminin et pluriel) et dieses (neutre) ne changent pas.",
+        "de": "Akkusativ: Maskulinum Singular den → diesen; diese (Femininum und Plural) und dieses (Neutrum) bleiben gleich."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-nominative",
+      "title": {
+        "en": "Pointing to something: dieser, diese, dieses",
+        "fr": "Montrer quelque chose : dieser, diese, dieses",
+        "de": "Auf etwas zeigen: dieser, diese, dieses"
+      },
+      "ruleIds": ["rule-nominative", "rule-plural"],
+      "explanationPlan": {
+        "en": "Show that dieser replaces the article and points to a particular thing. Derive the endings from der, die, das and show diese in the plural.",
+        "fr": "Montrer que dieser remplace l'article et désigne une chose précise. Déduire les terminaisons de der, die, das et présenter diese au pluriel.",
+        "de": "Zeigen, dass dieser den Artikel ersetzt und auf eine bestimmte Sache zeigt. Die Endungen von der, die, das ableiten und diese im Plural zeigen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Dieser Pullover ist schön.",
+          "translation": { "en": "This jumper is nice.", "fr": "Ce pull est beau." }
+        },
+        {
+          "text": "Diese Jacke ist warm.",
+          "translation": { "en": "This jacket is warm.", "fr": "Cette veste est chaude." }
+        },
+        {
+          "text": "Dieses Kleid ist neu.",
+          "translation": { "en": "This dress is new.", "fr": "Cette robe est neuve." }
+        },
+        {
+          "text": "Diese Schuhe sind teuer.",
+          "translation": { "en": "These shoes are expensive.", "fr": "Ces chaussures sont chères." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put the article and dieser together: dieser Pullover, not der dieser Pullover.",
+          "fr": "Ne mets pas l'article et dieser ensemble : dieser Pullover, et non der dieser Pullover.",
+          "de": "Setz Artikel und dieser nicht zusammen: dieser Pullover, nicht der dieser Pullover."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-nom-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-nominative", "rule-plural"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-nom-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-nominative", "rule-plural"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-nom-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-nominative", "rule-plural"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-accusative",
+      "title": {
+        "en": "Choosing something: diesen, diese, dieses",
+        "fr": "Choisir quelque chose : diesen, diese, dieses",
+        "de": "Etwas auswählen: diesen, diese, dieses"
+      },
+      "ruleIds": ["rule-accusative"],
+      "explanationPlan": {
+        "en": "Show the accusative after verbs such as nehmen, kaufen and möchten. Contrast dieser Rock (subject) with diesen Rock (object) and show that diese and dieses do not change.",
+        "fr": "Présenter l'accusatif après des verbes comme nehmen, kaufen et möchten. Opposer dieser Rock (sujet) et diesen Rock (objet) et montrer que diese et dieses ne changent pas.",
+        "de": "Den Akkusativ nach Verben wie nehmen, kaufen und möchten zeigen. Dieser Rock (Subjekt) und diesen Rock (Objekt) vergleichen und zeigen, dass diese und dieses gleich bleiben."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ich nehme diesen Rock und diese Schuhe.",
+          "translation": {
+            "en": "I'll take this skirt and these shoes.",
+            "fr": "Je prends cette jupe et ces chaussures."
+          }
+        },
+        {
+          "text": "Ich kaufe diese Hose.",
+          "translation": { "en": "I'm buying these trousers.", "fr": "J'achète ce pantalon." }
+        },
+        {
+          "text": "Möchtest du dieses Hemd?",
+          "translation": { "en": "Would you like this shirt?", "fr": "Tu voudrais cette chemise ?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not use dieser for a masculine object: Ich nehme diesen Rock, not Ich nehme dieser Rock.",
+          "fr": "N'emploie pas dieser pour un objet masculin : Ich nehme diesen Rock, et non Ich nehme dieser Rock.",
+          "de": "Verwende nicht dieser für ein maskulines Objekt: Ich nehme diesen Rock, nicht Ich nehme dieser Rock."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-acc-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-accusative"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-acc-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-accusative"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-acc-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-accusative"],
+          "estimatedDurationS": 120
+        },
+        {
+          "id": "ex-acc-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-accusative"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-nominative",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-nominative", "rule-plural"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-accusative",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-accusative"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 115
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-nominative", "rule-accusative"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 140
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

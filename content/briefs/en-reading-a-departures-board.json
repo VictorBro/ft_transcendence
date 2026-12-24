@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-departures-board",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a departures board and timetable",
+  "objective": {
+    "en": "Read a station departures board and a simple bus timetable and find the departure and arrival times, the platform, and which trains are on time, delayed or cancelled.",
+    "fr": "Lire un tableau des départs et un horaire de bus simple, et trouver les heures de départ et d’arrivée, le quai, et les trains à l’heure, retardés ou annulés.",
+    "de": "Eine Abfahrtstafel und einen einfachen Busfahrplan lesen und Abfahrt, Ankunft und Gleis finden, und welche Züge pünktlich oder verspätet sind oder ausfallen."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:24:25.674Z",
+    "inputHashes": { "outline": "cde280521a7ddab3bdc646ff09e13b30bf3c7d7bc22964c706484c52ca566218" }
+  },
+  "kind": "reading",
+  "theme": "travel",
+  "genre": "timetable",
+  "situation": {
+    "en": "It is Monday morning at York station. The departures board tells passengers about the next trains.",
+    "fr": "C’est lundi matin à la gare de York. Le tableau des départs informe les voyageurs sur les prochains trains.",
+    "de": "Es ist Montagmorgen am Bahnhof von York. Die Abfahrtstafel informiert die Reisenden über die nächsten Züge."
+  },
+  "readerTask": {
+    "en": "Find the times and the platform of each train, see which trains have a problem, and put the trains in the order they really leave.",
+    "fr": "Trouver les heures et le quai de chaque train, repérer les trains qui ont un problème et remettre les trains dans l’ordre réel de départ.",
+    "de": "Zeiten und Gleis jedes Zuges finden, erkennen, welche Züge ein Problem haben, und die Züge nach ihrer tatsächlichen Abfahrt ordnen."
+  },
+  "keywords": [
+    {
+      "id": "departure",
+      "term": "departure",
+      "translations": { "fr": ["le départ"], "de": ["die Abfahrt"] },
+      "explanation": {
+        "en": "When a train or bus leaves. The departures board shows the trains that leave the station.",
+        "fr": "Le moment où un train ou un bus part. Le departures board montre les trains qui partent de la gare.",
+        "de": "Wenn ein Zug oder Bus losfährt. Das departures board zeigt die Züge, die vom Bahnhof abfahren."
+      }
+    },
+    {
+      "id": "arrival",
+      "term": "arrival",
+      "translations": { "fr": ["l’arrivée"], "de": ["die Ankunft"] },
+      "explanation": {
+        "en": "When a train or bus gets to a place. It is the opposite of departure.",
+        "fr": "Le moment où un train ou un bus arrive quelque part. C’est le contraire de departure.",
+        "de": "Wenn ein Zug oder Bus an einem Ort ankommt. Es ist das Gegenteil von departure."
+      }
+    },
+    {
+      "id": "platform",
+      "term": "platform",
+      "translations": { "fr": ["le quai", "la voie"], "de": ["das Gleis", "der Bahnsteig"] },
+      "explanation": {
+        "en": "The place where you get on the train. It usually has a number: platform 3.",
+        "fr": "L’endroit où tu montes dans le train. Il a en général un numéro : platform 3.",
+        "de": "Der Ort, an dem du in den Zug einsteigst. Er hat meistens eine Nummer: platform 3."
+      }
+    },
+    {
+      "id": "on-time",
+      "term": "on time",
+      "translations": { "fr": ["à l’heure"], "de": ["pünktlich"] },
+      "explanation": {
+        "en": "Not late: the train leaves at the time on the board.",
+        "fr": "Pas en retard : le train part à l’heure indiquée sur le tableau.",
+        "de": "Nicht zu spät: Der Zug fährt zu der Zeit ab, die auf der Tafel steht."
+      }
+    },
+    {
+      "id": "delayed",
+      "term": "delayed",
+      "translations": { "fr": ["retardé", "en retard"], "de": ["verspätet"] },
+      "explanation": {
+        "en": "Late: the train still runs, but it leaves after the normal time.",
+        "fr": "En retard : le train circule, mais il part après l’heure normale.",
+        "de": "Zu spät: Der Zug fährt noch, aber später als geplant."
+      }
+    },
+    {
+      "id": "cancelled",
+      "term": "cancelled",
+      "translations": { "fr": ["annulé", "supprimé"], "de": ["fällt aus", "gestrichen"] },
+      "explanation": {
+        "en": "The train does not run. You need another train.",
+        "fr": "Le train ne circule pas. Il te faut un autre train.",
+        "de": "Der Zug fährt nicht. Du brauchst einen anderen Zug."
+      }
+    }
+  ],
+  "documents": {
+    "main": {
+      "targetWords": 60,
+      "contents": {
+        "en": "The departures board at York station on Monday at 09:50. London 10:05, platform 3, on time. Leeds 10:12, platform 5, delayed to 10:40. Manchester 10:20, cancelled; the next train is at 10:50 from platform 4. Edinburgh 10:30, platform 1, on time. Each train has an arrival time. A short message says sorry for the cancelled train.",
+        "fr": "Le tableau des départs de la gare de York, lundi à 09:50. Londres 10:05, quai 3, à l’heure. Leeds 10:12, quai 5, retardé à 10:40. Manchester 10:20, annulé ; le prochain train part à 10:50 du quai 4. Édimbourg 10:30, quai 1, à l’heure. Chaque train a une heure d’arrivée. Un court message présente des excuses pour le train annulé.",
+        "de": "Die Abfahrtstafel am Bahnhof von York, Montag um 09:50. London 10:05, Gleis 3, pünktlich. Leeds 10:12, Gleis 5, verspätet auf 10:40. Manchester 10:20 fällt aus; der nächste Zug fährt um 10:50 von Gleis 4. Edinburgh 10:30, Gleis 1, pünktlich. Jeder Zug hat eine Ankunftszeit. Eine kurze Nachricht entschuldigt sich für den Zugausfall."
+      }
+    },
+    "exam": {
+      "targetWords": 38,
+      "contents": {
+        "en": "The Saturday timetable of bus 20 from the station to the airport, platform B, with three departure and arrival times. Today the 14:00 bus is on time, the 14:30 bus is cancelled and the 15:00 bus leaves at 15:10.",
+        "fr": "L’horaire du samedi du bus 20, de la gare à l’aéroport, quai B, avec trois heures de départ et d’arrivée. Aujourd’hui, le bus de 14:00 est à l’heure, celui de 14:30 est annulé et celui de 15:00 part à 15:10.",
+        "de": "Der Samstagsfahrplan von Bus 20 vom Bahnhof zum Flughafen, Bussteig B, mit drei Abfahrts- und Ankunftszeiten. Heute ist der Bus um 14:00 pünktlich, der Bus um 14:30 fällt aus und der Bus um 15:00 fährt um 15:10 ab."
+      }
+    }
+  },
+  "skim": { "focus": "genre" },
+  "detailQuestions": [
+    {
+      "id": "q-platform",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The platform of the London train",
+        "fr": "Le quai du train pour Londres",
+        "de": "Das Gleis des Zuges nach London"
+      }
+    },
+    {
+      "id": "q-delay",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The new departure time of the delayed Leeds train",
+        "fr": "La nouvelle heure de départ du train retardé pour Leeds",
+        "de": "Die neue Abfahrtszeit des verspäteten Zuges nach Leeds"
+      }
+    },
+    {
+      "id": "q-arrival",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The arrival time of the Edinburgh train",
+        "fr": "L’heure d’arrivée du train pour Édimbourg",
+        "de": "Die Ankunftszeit des Zuges nach Edinburgh"
+      }
+    },
+    {
+      "id": "q-cancelled",
+      "type": "reading_true_false",
+      "focus": {
+        "en": "What happens to the 10:20 train to Manchester",
+        "fr": "Ce qui se passe avec le train de 10:20 pour Manchester",
+        "de": "Was mit dem Zug um 10:20 nach Manchester passiert"
+      }
+    }
+  ],
+  "exam": { "types": ["reading_choice", "reading_true_false"] },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

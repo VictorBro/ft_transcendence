@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reporting-a-problem-to-the-landlord",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Signaler une panne au propriétaire",
+  "objective": {
+    "en": "Call your landlord to report a breakdown, say how long it has lasted and ask for a repair.",
+    "fr": "Appeler son propriétaire pour signaler une panne, dire depuis quand elle dure et demander une intervention.",
+    "de": "Den Vermieter anrufen, eine Panne melden, sagen, seit wann sie besteht, und um eine Reparatur bitten."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:46:04.767Z",
+    "inputHashes": { "outline": "079f6e42407585dd227baf0720616d80e31a476af53ca0ff3912a7a93cd4a3bc" }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "situation": {
+    "en": "A tenant phones her landlord because something in her flat is broken.",
+    "fr": "Une locataire téléphone à son propriétaire parce qu’il y a une panne dans son appartement.",
+    "de": "Eine Mieterin ruft ihren Vermieter an, weil in ihrer Wohnung etwas kaputt ist."
+  },
+  "coverageNotes": {
+    "en": "Opening the call (Je vous appelle parce que), reporting the breakdown (ne marche plus), saying since when (Ça dure depuis), stressing the urgency (C’est urgent), asking for a repair (Est-ce que vous pourriez envoyer) and understanding the landlord’s promise (Je m’en occupe).",
+    "fr": "Commencer l’appel (Je vous appelle parce que), signaler la panne (ne marche plus), dire depuis quand (Ça dure depuis), insister sur l’urgence (C’est urgent), demander une intervention (Est-ce que vous pourriez envoyer) et comprendre la promesse du propriétaire (Je m’en occupe).",
+    "de": "Das Gespräch beginnen (Je vous appelle parce que), die Panne melden (ne marche plus), sagen, seit wann (Ça dure depuis), die Dringlichkeit betonen (C’est urgent), um eine Reparatur bitten (Est-ce que vous pourriez envoyer) und die Zusage des Vermieters verstehen (Je m’en occupe)."
+  },
+  "prerequisites": [
+    {
+      "en": "Words for breakdowns at home: une fuite, le chauffage, le plombier.",
+      "fr": "Les mots des pannes à la maison : une fuite, le chauffage, le plombier.",
+      "de": "Wörter für Pannen zu Hause: une fuite, le chauffage, le plombier."
+    },
+    {
+      "en": "The negation ne… plus.",
+      "fr": "La négation ne… plus.",
+      "de": "Die Verneinung ne… plus."
+    }
+  ],
+  "roles": [
+    {
+      "id": "locataire",
+      "label": "la locataire",
+      "translation": { "en": "the tenant", "de": "die Mieterin" }
+    },
+    {
+      "id": "proprietaire",
+      "label": "le propriétaire",
+      "translation": { "en": "the landlord", "de": "der Vermieter" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "je-vous-appelle",
+      "text": "Je vous appelle parce que",
+      "openEnd": true,
+      "translations": {
+        "en": ["I’m calling because", "I’m calling you because"],
+        "de": ["Ich rufe an, weil", "Ich rufe Sie an, weil"]
+      },
+      "explanation": {
+        "en": "Gives the reason for your call, politely (vous). Before a vowel, que becomes qu’: parce qu’il…",
+        "fr": "Donne la raison de ton appel, poliment (vous). Devant une voyelle, que devient qu’ : parce qu’il…",
+        "de": "Nennt höflich den Grund deines Anrufs (vous). Vor einem Vokal wird que zu qu’: parce qu’il…"
+      },
+      "example": {
+        "text": "Je vous appelle parce que la serrure est cassée.",
+        "translation": {
+          "en": "I’m calling because the lock is broken.",
+          "de": "Ich rufe an, weil das Schloss kaputt ist."
+        }
+      }
+    },
+    {
+      "id": "ne-marche-plus",
+      "text": "ne marche plus",
+      "openEnd": false,
+      "translations": {
+        "en": ["doesn’t work any more", "no longer works"],
+        "de": ["funktioniert nicht mehr", "geht nicht mehr"]
+      },
+      "explanation": {
+        "en": "Says that a device has stopped working: the device + ne marche plus.",
+        "fr": "Dit qu’un appareil a cessé de fonctionner : l’appareil + ne marche plus.",
+        "de": "Sagt, dass ein Gerät nicht mehr funktioniert: das Gerät + ne marche plus."
+      },
+      "example": {
+        "text": "Le chauffage ne marche plus depuis lundi.",
+        "translation": {
+          "en": "The heating hasn’t been working since Monday.",
+          "de": "Die Heizung funktioniert seit Montag nicht mehr."
+        }
+      }
+    },
+    {
+      "id": "ca-dure-depuis",
+      "text": "Ça dure depuis",
+      "openEnd": true,
+      "translations": {
+        "en": ["It has been going on since", "It has been going on for"],
+        "de": ["Das geht schon seit", "Das dauert schon seit"]
+      },
+      "explanation": {
+        "en": "Says when the problem started (depuis lundi) or how long it has lasted (depuis trois jours). The verb is in the present.",
+        "fr": "Dit quand le problème a commencé (depuis lundi) ou combien de temps il dure (depuis trois jours). Le verbe est au présent.",
+        "de": "Sagt, wann das Problem begonnen hat (depuis lundi) oder wie lange es schon dauert (depuis trois jours). Das Verb steht im Präsens."
+      },
+      "example": {
+        "text": "Ça dure depuis trois jours.",
+        "translation": {
+          "en": "It has been going on for three days.",
+          "de": "Das geht schon seit drei Tagen."
+        }
+      }
+    },
+    {
+      "id": "pourriez-envoyer",
+      "text": "Est-ce que vous pourriez envoyer",
+      "openEnd": true,
+      "translations": { "en": ["Could you send"], "de": ["Könnten Sie … schicken"] },
+      "explanation": {
+        "en": "A polite request (vous): add the person you need, such as un plombier.",
+        "fr": "Une demande polie (vous) : ajoute la personne qu’il te faut, par exemple un plombier.",
+        "de": "Eine höfliche Bitte (vous): Ergänze die Person, die du brauchst, zum Beispiel un plombier."
+      },
+      "example": {
+        "text": "Est-ce que vous pourriez envoyer un plombier demain ?",
+        "translation": {
+          "en": "Could you send a plumber tomorrow?",
+          "de": "Könnten Sie morgen einen Klempner schicken?"
+        }
+      }
+    },
+    {
+      "id": "cest-urgent",
+      "text": "C’est urgent.",
+      "openEnd": false,
+      "translations": { "en": ["It’s urgent."], "de": ["Es ist dringend."] },
+      "explanation": {
+        "en": "Says that the problem cannot wait. It fits formal and informal situations.",
+        "fr": "Dit que le problème ne peut pas attendre. On peut l’utiliser avec vous ou avec tu.",
+        "de": "Sagt, dass das Problem nicht warten kann. Es passt zu vous und zu tu."
+      },
+      "example": {
+        "text": "C’est urgent, il y a de l’eau partout.",
+        "translation": {
+          "en": "It’s urgent, there’s water everywhere.",
+          "de": "Es ist dringend, überall ist Wasser."
+        }
+      }
+    },
+    {
+      "id": "je-men-occupe",
+      "text": "Je m’en occupe.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’ll take care of it.", "I’ll deal with it."],
+        "de": ["Ich kümmere mich darum."]
+      },
+      "explanation": {
+        "en": "The landlord promises to deal with the problem. The present tense is used for the promise.",
+        "fr": "Le propriétaire promet de régler le problème. La promesse est au présent.",
+        "de": "Der Vermieter verspricht, das Problem zu lösen. Das Versprechen steht im Präsens."
+      },
+      "example": {
+        "text": "Ne vous inquiétez pas, je m’en occupe.",
+        "translation": {
+          "en": "Don’t worry, I’ll take care of it.",
+          "de": "Machen Sie sich keine Sorgen, ich kümmere mich darum."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "radiateur",
+      "term": "radiateur",
+      "teachingForm": "un radiateur",
+      "translations": { "en": ["radiator"], "de": ["Heizkörper"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un radiateur. It heats one room.",
+        "fr": "Nom masculin : un radiateur. Il chauffe une pièce.",
+        "de": "Maskulines Nomen: un radiateur. Er heizt ein Zimmer."
+      },
+      "example": {
+        "text": "Le radiateur de la chambre est froid.",
+        "translation": {
+          "en": "The radiator in the bedroom is cold.",
+          "de": "Der Heizkörper im Schlafzimmer ist kalt."
+        }
+      }
+    },
+    {
+      "id": "robinet",
+      "term": "robinet",
+      "teachingForm": "un robinet",
+      "translations": { "en": ["tap"], "de": ["Wasserhahn"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un robinet. Water comes out of it.",
+        "fr": "Nom masculin : un robinet. L’eau en sort.",
+        "de": "Maskulines Nomen: un robinet. Aus ihm kommt Wasser."
+      },
+      "example": {
+        "text": "Il y a une fuite sous le robinet.",
+        "translation": {
+          "en": "There’s a leak under the tap.",
+          "de": "Unter dem Wasserhahn ist ein Leck."
+        }
+      }
+    },
+    {
+      "id": "serrure",
+      "term": "serrure",
+      "teachingForm": "une serrure",
+      "translations": { "en": ["lock"], "de": ["Türschloss"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une serrure. You put the key in it.",
+        "fr": "Nom féminin : une serrure. On y met la clé.",
+        "de": "Feminines Nomen: une serrure. Man steckt den Schlüssel hinein."
+      },
+      "example": {
+        "text": "La serrure de la porte est cassée.",
+        "translation": {
+          "en": "The lock on the door is broken.",
+          "de": "Das Schloss an der Tür ist kaputt."
+        }
+      }
+    },
+    {
+      "id": "chaudiere",
+      "term": "chaudière",
+      "teachingForm": "une chaudière",
+      "translations": { "en": ["boiler"], "de": ["Heizkessel"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une chaudière. It heats the water for the radiators.",
+        "fr": "Nom féminin : une chaudière. Elle chauffe l’eau des radiateurs.",
+        "de": "Feminines Nomen: une chaudière. Sie erwärmt das Wasser für die Heizkörper."
+      },
+      "example": {
+        "text": "La chaudière est dans la cuisine.",
+        "translation": {
+          "en": "The boiler is in the kitchen.",
+          "de": "Der Heizkessel ist in der Küche."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

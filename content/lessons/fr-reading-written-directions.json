@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-written-directions",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire un itinéraire",
+  "objective": {
+    "en": "Read a short message that explains the way from one place to another, follow each step and find the destination.",
+    "fr": "Lire un court message qui explique le chemin d’un lieu à un autre, suivre chaque étape et trouver la destination.",
+    "de": "Eine kurze Nachricht mit einer Wegbeschreibung lesen, jedem Schritt folgen und das Ziel finden."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:35:53.357Z",
+    "inputHashes": {
+      "outline": "773e6e0bf4a1b39e122de5e0a0f103b5d224a32c04efda035216d1fee834159a",
+      "brief": "85afbe57c57aa71273dcf7939ce31b478ad1bcfe385b9619abe3b828df5ed276"
+    }
+  },
+  "kind": "reading",
+  "theme": "places",
+  "genre": "text_message",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": null,
+      "meta": ["Inès", "Samedi 11:20"],
+      "paragraphs": [
+        "Salut Marc ! Voici le chemin pour venir chez moi ce soir.",
+        "Sors du métro à la station Jean-Jaurès. Va tout droit et passe devant la boulangerie. Ensuite, prends la deuxième rue à gauche : c’est la rue des Lilas.",
+        "J’habite au numéro 12, en face de la poste. La porte est verte. Si tu es perdu, appelle-moi ! À ce soir, Inès"
+      ],
+      "highlights": [
+        { "keywordId": "le-chemin", "text": "le chemin" },
+        { "keywordId": "sortir-du-metro", "text": "Sors du métro" },
+        { "keywordId": "tout-droit", "text": "tout droit" },
+        { "keywordId": "la-deuxieme-rue", "text": "la deuxième rue" },
+        { "keywordId": "a-gauche", "text": "à gauche" },
+        { "keywordId": "en-face-de", "text": "en face de" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": null,
+      "meta": ["Karim", "Dimanche 10:05"],
+      "paragraphs": [
+        "Salut Julie ! On est au café Bellevue. Sors de la gare et prends la première rue à droite. Va tout droit jusqu’au parc.",
+        "Le café est en face du cinéma. On t’attend !"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "le-chemin",
+                "sortir-du-metro",
+                "tout-droit",
+                "la-deuxieme-rue",
+                "a-gauche",
+                "en-face-de"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "le-chemin",
+                "sortir-du-metro",
+                "tout-droit",
+                "la-deuxieme-rue",
+                "a-gauche",
+                "en-face-de"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 55
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Pourquoi Inès écrit-elle à Marc ?",
+              "options": [
+                { "optionId": "o1", "text": "Pour demander une adresse" },
+                { "optionId": "o2", "text": "Pour expliquer le chemin" },
+                { "optionId": "o3", "text": "Pour annuler un rendez-vous" },
+                { "optionId": "o4", "text": "Pour raconter sa journée" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Voici le chemin pour venir chez moi: Inès explains how to get to her home.",
+                "fr": "Voici le chemin pour venir chez moi : Inès explique comment aller chez elle.",
+                "de": "Voici le chemin pour venir chez moi: Inès erklärt, wie man zu ihr kommt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-start",
+              "question": "Où commence le chemin ?",
+              "options": [
+                { "optionId": "o1", "text": "À la boulangerie" },
+                { "optionId": "o2", "text": "À la poste" },
+                { "optionId": "o3", "text": "À la station de métro" },
+                { "optionId": "o4", "text": "À la gare" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The first step is: Sors du métro à la station Jean-Jaurès. The bakery and the post office come later.",
+                "fr": "La première étape est : Sors du métro à la station Jean-Jaurès. La boulangerie et la poste viennent après.",
+                "de": "Der erste Schritt ist: Sors du métro à la station Jean-Jaurès. Bäckerei und Post kommen später."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-street",
+              "question": "Quelle rue est-ce que Marc prend ?",
+              "options": [
+                { "optionId": "o1", "text": "La deuxième rue à gauche" },
+                { "optionId": "o2", "text": "La deuxième rue à droite" },
+                { "optionId": "o3", "text": "La première rue à gauche" },
+                { "optionId": "o4", "text": "La première rue à droite" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Inès writes: prends la deuxième rue à gauche. It is the rue des Lilas.",
+                "fr": "Inès écrit : prends la deuxième rue à gauche. C’est la rue des Lilas.",
+                "de": "Inès schreibt: prends la deuxième rue à gauche. Das ist die rue des Lilas."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-destination",
+              "question": "Où va Marc ce soir ?",
+              "options": [
+                { "optionId": "o1", "text": "À la poste" },
+                { "optionId": "o2", "text": "Au restaurant" },
+                { "optionId": "o3", "text": "À la boulangerie" },
+                { "optionId": "o4", "text": "Chez Inès" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Pour venir chez moi: the destination is Inès’s home. The bakery and the post office only help him find the way.",
+                "fr": "Pour venir chez moi : la destination est chez Inès. La boulangerie et la poste aident à trouver le chemin.",
+                "de": "Pour venir chez moi: Das Ziel ist bei Inès zu Hause. Bäckerei und Post helfen nur bei der Orientierung."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-opposite",
+              "statement": "La poste est en face de chez Inès.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: J’habite au numéro 12, en face de la poste.",
+                "fr": "Vrai : J’habite au numéro 12, en face de la poste.",
+                "de": "Richtig: J’habite au numéro 12, en face de la poste."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What does Marc do? Put the steps of the route in order.",
+            "fr": "Que fait Marc ? Remets les étapes du chemin dans l’ordre.",
+            "de": "Was macht Marc? Bring die Schritte des Weges in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Il prend la deuxième rue à gauche." },
+                { "pieceId": "p1", "text": "Il sort du métro." },
+                { "pieceId": "p4", "text": "Il arrive au numéro 12." },
+                { "pieceId": "p2", "text": "Il passe devant la boulangerie." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "First the metro (Sors du métro), then the bakery (passe devant la boulangerie), then the street (Ensuite, prends…), and at the end number 12.",
+                "fr": "D’abord le métro (Sors du métro), puis la boulangerie (passe devant la boulangerie), puis la rue (Ensuite, prends…), et à la fin le numéro 12.",
+                "de": "Zuerst die U-Bahn (Sors du métro), dann die Bäckerei (passe devant la boulangerie), dann die Straße (Ensuite, prends…) und am Ende Nummer 12."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 128,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-destination",
+              "question": "Quelle est la destination de Julie ?",
+              "options": [
+                { "optionId": "o1", "text": "Le cinéma" },
+                { "optionId": "o2", "text": "Le café Bellevue" },
+                { "optionId": "o3", "text": "La gare" },
+                { "optionId": "o4", "text": "Le parc" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Karim writes: On est au café Bellevue, and On t’attend ! His friends are waiting for Julie there.",
+                "fr": "Karim écrit : On est au café Bellevue, et On t’attend ! Julie va donc au café.",
+                "de": "Karim schreibt: On est au café Bellevue und On t’attend ! Dort wartet man auf Julie."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-start",
+              "question": "D’où part Julie ?",
+              "options": [
+                { "optionId": "o1", "text": "De la gare" },
+                { "optionId": "o2", "text": "Du parc" },
+                { "optionId": "o3", "text": "Du métro" },
+                { "optionId": "o4", "text": "Du cinéma" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The first step is: Sors de la gare.",
+                "fr": "La première étape est : Sors de la gare.",
+                "de": "Der erste Schritt ist: Sors de la gare."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-street",
+              "question": "Julie prend quelle rue ?",
+              "options": [
+                { "optionId": "o1", "text": "La première rue à gauche" },
+                { "optionId": "o2", "text": "La deuxième rue à gauche" },
+                { "optionId": "o3", "text": "La deuxième rue à droite" },
+                { "optionId": "o4", "text": "La première rue à droite" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Karim writes: prends la première rue à droite, the first street on the right.",
+                "fr": "Karim écrit : prends la première rue à droite.",
+                "de": "Karim schreibt: prends la première rue à droite, die erste Straße rechts."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-straight",
+              "statement": "Après la première rue à droite, Julie tourne à gauche pour aller au parc.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: she goes straight on. Va tout droit jusqu’au parc.",
+                "fr": "Faux : elle va tout droit. Va tout droit jusqu’au parc.",
+                "de": "Falsch: Sie geht geradeaus. Va tout droit jusqu’au parc."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-opposite",
+              "question": "Qu’est-ce qu’il y a en face du café ?",
+              "options": [
+                { "optionId": "o1", "text": "Une poste" },
+                { "optionId": "o2", "text": "Une boulangerie" },
+                { "optionId": "o3", "text": "Un cinéma" },
+                { "optionId": "o4", "text": "Une gare" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Le café est en face du cinéma: the cinema is opposite the café.",
+                "fr": "Le café est en face du cinéma : le cinéma est donc en face du café.",
+                "de": "Le café est en face du cinéma: Das Kino liegt gegenüber vom Café."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
