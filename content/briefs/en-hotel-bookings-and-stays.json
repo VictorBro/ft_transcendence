@@ -1,0 +1,680 @@
+{
+  "schemaVersion": 2,
+  "id": "en-hotel-bookings-and-stays",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Hotel bookings and stays",
+  "objective": {
+    "en": "Book a hotel stay, change it or cancel it, and understand the hotel's conditions.",
+    "fr": "Réserver un séjour à l’hôtel, le modifier ou l’annuler, et comprendre les conditions de l’hôtel.",
+    "de": "Einen Hotelaufenthalt buchen, ändern oder stornieren und die Bedingungen des Hotels verstehen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:13:22.389Z",
+    "inputHashes": { "outline": "6d674befbea4bb583b7b434e04674d82e975f922c2714e95fa1dc2592a078a3b" }
+  },
+  "kind": "vocabulary",
+  "theme": "travel",
+  "coverageNotes": {
+    "en": "The eight words of the outline, plus four that come up in most hotel bookings: deposit, fully booked, non-refundable and extend. The words for rooms and for arriving at reception belong to other lessons.",
+    "fr": "Les huit mots du plan, plus quatre mots courants dans les réservations d’hôtel : deposit, fully booked, non-refundable et extend. Le vocabulaire des chambres et de l’arrivée à la réception relève d’autres leçons.",
+    "de": "Die acht Wörter der Gliederung und vier weitere, die bei Hotelbuchungen häufig vorkommen: deposit, fully booked, non-refundable und extend. Wörter für Zimmer und für die Ankunft an der Rezeption gehören zu anderen Lektionen."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve words cover a stay from the first enquiry to the last day, in two groups of six.",
+    "fr": "Douze mots couvrent un séjour, de la première demande au dernier jour, en deux groupes de six.",
+    "de": "Zwölf Wörter decken einen Aufenthalt von der ersten Anfrage bis zum letzten Tag ab, in zwei Sechsergruppen."
+  },
+  "difficultyBalance": {
+    "en": "Seven core words and five demanding ones, which are longer or harder to spell.",
+    "fr": "Sept mots de base et cinq mots plus exigeants, plus longs ou plus difficiles à écrire.",
+    "de": "Sieben Grundwörter und fünf anspruchsvollere, die länger oder schwerer zu schreiben sind."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic hotel words: room, key, reception, night.",
+      "fr": "Les mots de base de l’hôtel : room, key, reception, night.",
+      "de": "Grundwörter rund ums Hotel: room, key, reception, night."
+    }
+  ],
+  "groups": [
+    {
+      "id": "making-a-booking",
+      "label": {
+        "en": "Making a booking",
+        "fr": "Faire une réservation",
+        "de": "Eine Buchung machen"
+      },
+      "targetIds": [
+        "reservation",
+        "availability",
+        "deposit",
+        "confirmation",
+        "booking-reference",
+        "fully-booked"
+      ],
+      "introduction": {
+        "en": "Before you book, you check the hotel's **availability**: are there free rooms on your dates? If there are none, the hotel is `fully booked`.\n\nThese combinations are useful:\n\n- `make a reservation`\n- `check availability`\n- `pay a deposit`\n- `receive a confirmation`\n\nThe confirmation usually contains your `booking reference`, a code that helps the hotel find your booking.",
+        "fr": "Avant de réserver, tu vérifies les **disponibilités** de l’hôtel : y a-t-il des chambres libres à tes dates ? S’il n’y en a pas, l’hôtel est `fully booked`.\n\nCes combinaisons sont utiles :\n\n- `make a reservation`\n- `check availability`\n- `pay a deposit`\n- `receive a confirmation`\n\nLa confirmation contient en général ta `booking reference`, un code qui aide l’hôtel à retrouver ta réservation.",
+        "de": "Vor dem Buchen prüfst du die **Verfügbarkeit**: Gibt es an deinen Reisedaten freie Zimmer? Wenn nicht, ist das Hotel `fully booked`.\n\nDiese Verbindungen sind nützlich:\n\n- `make a reservation`\n- `check availability`\n- `pay a deposit`\n- `receive a confirmation`\n\nDie Bestätigung enthält meistens deine `booking reference`, einen Code, mit dem das Hotel deine Buchung findet."
+      }
+    },
+    {
+      "id": "managing-your-stay",
+      "label": {
+        "en": "Managing your stay",
+        "fr": "Gérer ton séjour",
+        "de": "Den Aufenthalt verwalten"
+      },
+      "targetIds": [
+        "cancel",
+        "cancellation-fee",
+        "non-refundable",
+        "extend",
+        "early-check-in",
+        "late-check-out"
+      ],
+      "introduction": {
+        "en": "Plans change. If you `cancel` a booking, you may have to pay a `cancellation fee`. If the price is `non-refundable`, you **don't get your money back**.\n\nYou can also ask the hotel for more time:\n\n- `early check-in`: you get your room before the usual time.\n- `late check-out`: you leave your room after the usual time.\n- `extend your stay`: you stay for more nights.",
+        "fr": "Les projets changent. Si tu décides de `cancel` une réservation, tu devras peut-être payer une `cancellation fee`. Si le prix est `non-refundable`, **tu ne récupères pas ton argent**.\n\nTu peux aussi demander plus de temps à l’hôtel :\n\n- `early check-in` : tu as ta chambre avant l’heure habituelle.\n- `late check-out` : tu quittes ta chambre après l’heure habituelle.\n- `extend your stay` : tu restes des nuits supplémentaires.",
+        "de": "Pläne ändern sich. Wenn du eine Buchung stornierst (`cancel`), musst du vielleicht eine `cancellation fee` zahlen. Ist der Preis `non-refundable`, **bekommst du dein Geld nicht zurück**.\n\nDu kannst das Hotel auch um mehr Zeit bitten:\n\n- `early check-in`: Du bekommst dein Zimmer vor der üblichen Zeit.\n- `late check-out`: Du verlässt dein Zimmer nach der üblichen Zeit.\n- `extend your stay`: Du bleibst weitere Nächte."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "reservation",
+      "term": "reservation",
+      "translations": { "fr": ["réservation"], "de": ["Reservierung", "Buchung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "reservation",
+      "examForms": ["reservation"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌrezəˈveɪʃn/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "I have a reservation in the name of Clark.",
+        "translation": {
+          "fr": "J’ai une réservation au nom de Clark.",
+          "de": "Ich habe eine Reservierung auf den Namen Clark."
+        }
+      },
+      "ambiguityNote": {
+        "en": "For a hotel room, reservation and booking mean the same. Booking is very common in British English.",
+        "fr": "Pour une chambre d’hôtel, reservation et booking ont le même sens. Booking est très courant en anglais britannique.",
+        "de": "Bei einem Hotelzimmer bedeuten reservation und booking dasselbe. Booking ist im britischen Englisch sehr häufig."
+      },
+      "explanation": {
+        "en": "A reservation is an arrangement to keep a room for you. You make a reservation.",
+        "fr": "Une reservation, c’est l’accord par lequel l’hôtel te garde une chambre. On dit make a reservation, et le mot s’écrit sans accent.",
+        "de": "Eine reservation ist die Vereinbarung, dass ein Zimmer für dich freigehalten wird. Man sagt make a reservation."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "fr": "réservation (r…)", "de": "Reservierung (r…)" },
+      "gap": {
+        "before": "Hello, I'd like to make a ",
+        "after": " for two people for the first weekend in May.",
+        "accepted": { "answers": ["reservation"] },
+        "referenceTargetIds": [
+          "reservation",
+          "availability",
+          "booking-reference",
+          "cancellation-fee"
+        ],
+        "explanation": {
+          "en": "You make a reservation when you ask a hotel to keep a room for you.",
+          "fr": "On dit make a reservation quand on demande à un hôtel de garder une chambre.",
+          "de": "Man sagt make a reservation, wenn ein Hotel ein Zimmer freihalten soll."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "reservation",
+        "confirmation",
+        "cancellation-fee",
+        "availability"
+      ]
+    },
+    {
+      "id": "availability",
+      "term": "availability",
+      "translations": { "fr": ["disponibilité", "disponibilités"], "de": ["Verfügbarkeit"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "availability",
+      "examForms": ["availability"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/əˌveɪləˈbɪləti/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Let me check availability for those dates.",
+        "translation": {
+          "fr": "Je vérifie les disponibilités pour ces dates.",
+          "de": "Ich prüfe die Verfügbarkeit für diese Daten."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Availability tells you if rooms are free on your dates. It comes from the adjective available.",
+        "fr": "Availability indique s’il y a des chambres libres à tes dates. Le mot vient de l’adjectif available.",
+        "de": "Availability sagt dir, ob an deinen Reisedaten Zimmer frei sind. Das Wort kommt vom Adjektiv available."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "fr": "disponibilité (a…)", "de": "Verfügbarkeit (a…)" },
+      "gap": {
+        "before": "The website shows ",
+        "after": " for each night, so you can see when rooms are still free.",
+        "accepted": { "answers": ["availability"] },
+        "referenceTargetIds": ["availability", "deposit", "booking-reference", "early-check-in"],
+        "explanation": {
+          "en": "If you can see when rooms are free, the website shows availability.",
+          "fr": "Si tu peux voir quand des chambres sont libres, le site affiche les disponibilités : availability.",
+          "de": "Wenn du siehst, wann Zimmer frei sind, zeigt die Website die Verfügbarkeit: availability."
+        }
+      },
+      "listeningOptionTargetIds": ["availability", "reservation", "non-refundable", "confirmation"]
+    },
+    {
+      "id": "deposit",
+      "term": "deposit",
+      "translations": { "fr": ["acompte", "arrhes"], "de": ["Anzahlung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "deposit",
+      "examForms": ["deposit"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/dɪˈpɒzɪt/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "The hotel asks for a deposit of £40 when you book.",
+        "translation": {
+          "fr": "L’hôtel demande un acompte de 40 livres à la réservation.",
+          "de": "Das Hotel verlangt bei der Buchung eine Anzahlung von 40 Pfund."
+        }
+      },
+      "ambiguityNote": {
+        "en": "A deposit can also be money you get back at the end if nothing is damaged. In this lesson it is the first part of the price.",
+        "fr": "Deposit peut aussi désigner une caution, rendue à la fin si rien n’est abîmé. Dans cette leçon, c’est la première partie du prix.",
+        "de": "Deposit kann auch eine Kaution sein, die du zurückbekommst, wenn nichts beschädigt ist. In dieser Lektion ist es der erste Teil des Preises."
+      },
+      "explanation": {
+        "en": "Here, a deposit is the part of the price you pay first, when you book. You pay the rest later.",
+        "fr": "Ici, un deposit est la partie du prix que tu paies d’abord, à la réservation. Tu paies le reste plus tard.",
+        "de": "Hier ist ein deposit der Teil des Preises, den du zuerst zahlst, bei der Buchung. Den Rest zahlst du später."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "fr": "acompte (dep…)", "de": "Anzahlung (dep…)" },
+      "gap": {
+        "before": "We paid a 20% ",
+        "after": " when we booked and the rest of the money when we arrived.",
+        "accepted": { "answers": ["deposit"] },
+        "referenceTargetIds": ["deposit", "reservation", "confirmation", "booking-reference"],
+        "explanation": {
+          "en": "The first part of the price, paid when you book, is a deposit.",
+          "fr": "La première partie du prix, payée à la réservation, s’appelle a deposit.",
+          "de": "Der erste Teil des Preises, den man bei der Buchung zahlt, heißt a deposit."
+        }
+      },
+      "listeningOptionTargetIds": ["deposit", "extend", "cancel", "reservation"]
+    },
+    {
+      "id": "confirmation",
+      "term": "confirmation",
+      "translations": { "fr": ["confirmation"], "de": ["Bestätigung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "confirmation",
+      "examForms": ["confirmation"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌkɒnfəˈmeɪʃn/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "You will receive a confirmation by email.",
+        "translation": {
+          "fr": "Vous recevrez une confirmation par e-mail.",
+          "de": "Sie erhalten eine Bestätigung per E-Mail."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "A confirmation is a message that says your booking is definite. The verb is confirm.",
+        "fr": "Une confirmation est un message qui dit que ta réservation est définitive. Le verbe est confirm.",
+        "de": "Eine confirmation ist eine Nachricht, dass deine Buchung fest ist. Das Verb ist confirm."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "fr": "confirmation (con…)", "de": "Bestätigung (con…)" },
+      "gap": {
+        "before": "I've just had an email ",
+        "after": " from the hotel, so I know that our room is booked.",
+        "accepted": { "answers": ["confirmation"] },
+        "referenceTargetIds": ["confirmation", "deposit", "cancellation-fee", "availability"],
+        "explanation": {
+          "en": "The email says that the booking is definite, so it is a confirmation.",
+          "fr": "L’e-mail dit que la réservation est définitive : c’est une confirmation.",
+          "de": "Die E-Mail sagt, dass die Buchung fest ist, also ist sie eine confirmation."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "confirmation",
+        "reservation",
+        "cancellation-fee",
+        "availability"
+      ]
+    },
+    {
+      "id": "booking-reference",
+      "term": "booking reference",
+      "translations": {
+        "fr": ["numéro de réservation", "référence de réservation"],
+        "de": ["Buchungsnummer", "Buchungsreferenz"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "booking reference",
+      "examForms": ["booking reference"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈbʊkɪŋ ˌrefrəns/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Could you tell me your booking reference, please?",
+        "translation": {
+          "fr": "Pourriez-vous me donner votre numéro de réservation, s’il vous plaît ?",
+          "de": "Könnten Sie mir bitte Ihre Buchungsnummer nennen?"
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "A booking reference is the code of your booking. It can have letters as well as numbers.",
+        "fr": "Une booking reference est le code de ta réservation. Il peut contenir des lettres et des chiffres.",
+        "de": "Eine booking reference ist der Code deiner Buchung. Er kann Buchstaben und Ziffern enthalten."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "numéro de réservation (b… r…, deux mots)",
+        "de": "Buchungsnummer (b… r…, zwei Wörter)"
+      },
+      "gap": {
+        "before": "Can you give me your ",
+        "after": ", please? It's the code at the top of your email.",
+        "accepted": { "answers": ["booking reference"] },
+        "referenceTargetIds": ["booking-reference", "deposit", "availability", "cancellation-fee"],
+        "explanation": {
+          "en": "The code that identifies your booking is the booking reference.",
+          "fr": "Le code qui identifie ta réservation est la booking reference.",
+          "de": "Der Code, der deine Buchung kennzeichnet, ist die booking reference."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "booking-reference",
+        "fully-booked",
+        "reservation",
+        "non-refundable"
+      ]
+    },
+    {
+      "id": "fully-booked",
+      "term": "fully booked",
+      "translations": { "fr": ["complet"], "de": ["ausgebucht"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "number": null,
+      "teachingForm": "fully booked",
+      "examForms": ["fully booked"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌfʊli ˈbʊkt/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "The hotel is fully booked in August.",
+        "translation": {
+          "fr": "L’hôtel est complet en août.",
+          "de": "Das Hotel ist im August ausgebucht."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "If a hotel is fully booked, it has no free rooms. Fully has a double l.",
+        "fr": "Un hôtel fully booked n’a plus de chambre libre. Fully s’écrit avec deux l.",
+        "de": "Ein Hotel, das fully booked ist, hat keine freien Zimmer mehr. Fully schreibt man mit Doppel-l."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "complet, en parlant d’un hôtel (f… b…, deux mots)",
+        "de": "ausgebucht (f… b…, zwei Wörter)"
+      },
+      "gap": {
+        "before": "I'm sorry, but the hotel is ",
+        "after": " this weekend. There isn't a single room left.",
+        "accepted": { "answers": ["fully booked"] },
+        "referenceTargetIds": ["fully-booked", "non-refundable", "cancel", "extend"],
+        "explanation": {
+          "en": "There are no rooms left, so the hotel is fully booked.",
+          "fr": "Il ne reste aucune chambre : l’hôtel est fully booked.",
+          "de": "Es ist kein Zimmer mehr frei, also ist das Hotel fully booked."
+        }
+      },
+      "listeningOptionTargetIds": ["fully-booked", "booking-reference", "non-refundable", "deposit"]
+    },
+    {
+      "id": "cancel",
+      "term": "cancel",
+      "translations": { "fr": ["annuler"], "de": ["stornieren", "absagen"] },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "cancel",
+      "examForms": ["cancel", "to cancel"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈkænsl/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "You can cancel your booking online.",
+        "translation": {
+          "fr": "Vous pouvez annuler votre réservation en ligne.",
+          "de": "Sie können Ihre Buchung online stornieren."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "When you cancel a booking, you tell the hotel that you no longer want it. In British English, the past form is cancelled, with a double l.",
+        "fr": "Quand tu fais cancel, tu dis à l’hôtel que tu ne veux plus la réservation. En anglais britannique, le passé est cancelled, avec deux l.",
+        "de": "Mit cancel sagst du dem Hotel, dass du die Buchung nicht mehr willst. Im britischen Englisch heißt die Vergangenheit cancelled, mit Doppel-l."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "fr": "annuler (can…)", "de": "stornieren (can…)" },
+      "gap": {
+        "before": "My son was ill, so we had to ",
+        "after": " our trip and stay at home.",
+        "accepted": { "answers": ["cancel"] },
+        "referenceTargetIds": ["cancel", "extend", "fully-booked", "non-refundable"],
+        "explanation": {
+          "en": "They stayed at home, so they had to cancel the trip.",
+          "fr": "Ils sont restés chez eux : ils ont dû annuler le voyage, cancel.",
+          "de": "Sie sind zu Hause geblieben, also mussten sie die Reise absagen: cancel."
+        }
+      },
+      "listeningOptionTargetIds": ["cancel", "cancellation-fee", "confirmation", "extend"]
+    },
+    {
+      "id": "cancellation-fee",
+      "term": "cancellation fee",
+      "translations": {
+        "fr": ["frais d’annulation"],
+        "de": ["Stornogebühr", "Stornierungsgebühr"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "cancellation fee",
+      "examForms": ["cancellation fee"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌkænsəˈleɪʃn fiː/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "There is no cancellation fee before 1 June.",
+        "translation": {
+          "fr": "Il n’y a pas de frais d’annulation avant le 1er juin.",
+          "de": "Vor dem 1. Juni fällt keine Stornogebühr an."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "A cancellation fee is money you pay because you cancel. Cancellation has a double l.",
+        "fr": "Une cancellation fee est une somme que tu paies parce que tu annules. Cancellation s’écrit avec deux l.",
+        "de": "Eine cancellation fee ist Geld, das du zahlst, weil du stornierst. Cancellation schreibt man mit Doppel-l."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "frais d’annulation (c… f…, au singulier en anglais)",
+        "de": "Stornogebühr (c… f…, Singular)"
+      },
+      "gap": {
+        "before": "If you change your mind on the day you arrive, you'll have to pay a ",
+        "after": " of £50.",
+        "accepted": { "answers": ["cancellation fee"] },
+        "referenceTargetIds": [
+          "cancellation-fee",
+          "reservation",
+          "booking-reference",
+          "confirmation"
+        ],
+        "explanation": {
+          "en": "The money you pay because you cancel is a cancellation fee.",
+          "fr": "La somme que tu paies parce que tu annules est une cancellation fee.",
+          "de": "Das Geld, das du zahlst, weil du stornierst, ist eine cancellation fee."
+        }
+      },
+      "listeningOptionTargetIds": ["cancellation-fee", "cancel", "confirmation", "reservation"]
+    },
+    {
+      "id": "non-refundable",
+      "term": "non-refundable",
+      "translations": {
+        "fr": ["non remboursable"],
+        "de": ["nicht erstattungsfähig", "nicht erstattbar"]
+      },
+      "wordClass": "adjective",
+      "genders": [],
+      "number": null,
+      "teachingForm": "non-refundable",
+      "examForms": ["non-refundable", "nonrefundable"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌnɒn rɪˈfʌndəbl/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "This price is lower, but it is non-refundable.",
+        "translation": {
+          "fr": "Ce prix est plus bas, mais il est non remboursable.",
+          "de": "Dieser Preis ist niedriger, aber er ist nicht erstattungsfähig."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "If a price is non-refundable, the hotel does not give your money back when you cancel. A refund is money you get back.",
+        "fr": "Si un prix est non-refundable, l’hôtel ne te rend pas ton argent quand tu annules. Un refund est un remboursement.",
+        "de": "Ist ein Preis non-refundable, gibt dir das Hotel bei einer Stornierung dein Geld nicht zurück. Ein refund ist eine Rückerstattung."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "fr": "non remboursable (non-r…)", "de": "nicht erstattungsfähig (non-r…)" },
+      "gap": {
+        "before": "The cheapest rooms are ",
+        "after": ", so you won't get your money back if your plans change.",
+        "accepted": { "answers": ["non-refundable", "nonrefundable"] },
+        "referenceTargetIds": ["non-refundable", "fully-booked", "cancel", "extend"],
+        "explanation": {
+          "en": "You won't get your money back, so the rooms are non-refundable.",
+          "fr": "Tu ne récupères pas ton argent : les chambres sont non-refundable.",
+          "de": "Du bekommst dein Geld nicht zurück, also sind die Zimmer non-refundable."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "non-refundable",
+        "availability",
+        "fully-booked",
+        "booking-reference"
+      ]
+    },
+    {
+      "id": "extend",
+      "term": "extend",
+      "translations": { "fr": ["prolonger"], "de": ["verlängern"] },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "extend",
+      "examForms": ["extend", "to extend"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ɪkˈstend/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "We'd like to extend our stay by one night.",
+        "translation": {
+          "fr": "Nous aimerions prolonger notre séjour d’une nuit.",
+          "de": "Wir möchten unseren Aufenthalt um eine Nacht verlängern."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "When you extend your stay, you make it longer. Use by for the extra time: extend it by two nights.",
+        "fr": "Extend your stay, c’est rendre ton séjour plus long. On emploie by pour la durée ajoutée : extend it by two nights.",
+        "de": "Extend your stay heißt, dass du länger bleibst. Die zusätzliche Zeit steht mit by: extend it by two nights."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "prolonger, un séjour par exemple (ex…)",
+        "de": "verlängern, zum Beispiel einen Aufenthalt (ex…)"
+      },
+      "gap": {
+        "before": "We love it here! Could we ",
+        "after": " our stay and leave on Sunday instead of Friday?",
+        "accepted": { "answers": ["extend"] },
+        "referenceTargetIds": ["extend", "cancel", "fully-booked", "non-refundable"],
+        "explanation": {
+          "en": "They want to leave later, so they want to extend their stay.",
+          "fr": "Ils veulent partir plus tard, donc prolonger leur séjour : extend.",
+          "de": "Sie wollen später abreisen, also ihren Aufenthalt verlängern: extend."
+        }
+      },
+      "listeningOptionTargetIds": ["extend", "cancel", "deposit", "early-check-in"]
+    },
+    {
+      "id": "early-check-in",
+      "term": "early check-in",
+      "translations": { "fr": ["arrivée anticipée"], "de": ["früher Check-in"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "early check-in",
+      "examForms": ["early check-in"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌɜːli ˈtʃek ɪn/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Early check-in is possible from 11 a.m.",
+        "translation": {
+          "fr": "L’arrivée anticipée est possible à partir de 11 heures.",
+          "de": "Ein früher Check-in ist ab 11 Uhr möglich."
+        }
+      },
+      "ambiguityNote": {
+        "en": "The noun check-in has a hyphen. The verb has none: We'd like to check in early.",
+        "fr": "Le nom check-in prend un trait d’union. Le verbe n’en a pas : We'd like to check in early.",
+        "de": "Das Nomen check-in hat einen Bindestrich. Das Verb hat keinen: We'd like to check in early."
+      },
+      "explanation": {
+        "en": "With early check-in, you get your room before the usual time. The noun check-in has a hyphen.",
+        "fr": "Avec early check-in, tu as ta chambre avant l’heure habituelle. Le nom check-in prend un trait d’union.",
+        "de": "Mit early check-in bekommst du dein Zimmer vor der üblichen Zeit. Das Nomen check-in hat einen Bindestrich."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "arrivée anticipée à l’hôtel (e… ch…-…)",
+        "de": "früher Check-in (e… ch…-…)"
+      },
+      "gap": {
+        "before": "Our flight lands at 8 a.m., so we've asked for ",
+        "after": ". We'd like to have our room before noon.",
+        "accepted": { "answers": ["early check-in"] },
+        "referenceTargetIds": [
+          "early-check-in",
+          "late-check-out",
+          "cancellation-fee",
+          "booking-reference"
+        ],
+        "explanation": {
+          "en": "They arrive in the morning and want their room before the usual time: early check-in.",
+          "fr": "Ils arrivent le matin et veulent leur chambre avant l’heure habituelle : early check-in.",
+          "de": "Sie kommen morgens an und möchten ihr Zimmer vor der üblichen Zeit: early check-in."
+        }
+      },
+      "listeningOptionTargetIds": ["early-check-in", "late-check-out", "extend", "availability"]
+    },
+    {
+      "id": "late-check-out",
+      "term": "late check-out",
+      "translations": { "fr": ["départ tardif"], "de": ["später Check-out"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "late check-out",
+      "examForms": ["late check-out", "late checkout"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌleɪt ˈtʃek aʊt/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Late check-out costs £15 extra.",
+        "translation": {
+          "fr": "Le départ tardif coûte 15 livres de plus.",
+          "de": "Ein später Check-out kostet 15 Pfund extra."
+        }
+      },
+      "ambiguityNote": {
+        "en": "You will see both check-out and checkout for the noun. The verb is two words: We'd like to check out late.",
+        "fr": "Pour le nom, tu verras check-out et checkout. Le verbe s’écrit en deux mots : We'd like to check out late.",
+        "de": "Beim Nomen siehst du sowohl check-out als auch checkout. Das Verb schreibt man in zwei Wörtern: We'd like to check out late."
+      },
+      "explanation": {
+        "en": "With late check-out, you can leave your room after the usual time. The noun is written check-out or checkout.",
+        "fr": "Avec late check-out, tu peux quitter ta chambre après l’heure habituelle. Le nom s’écrit check-out ou checkout.",
+        "de": "Mit late check-out kannst du dein Zimmer nach der üblichen Zeit verlassen. Das Nomen schreibt man check-out oder checkout."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "départ tardif de l’hôtel (l… ch…)",
+        "de": "später Check-out (l… ch…)"
+      },
+      "gap": {
+        "before": "Our train home isn't until 5 p.m., so we've paid extra for ",
+        "after": ". We can keep our room until two.",
+        "accepted": { "answers": ["late check-out", "late checkout"] },
+        "referenceTargetIds": [
+          "late-check-out",
+          "early-check-in",
+          "cancellation-fee",
+          "booking-reference"
+        ],
+        "explanation": {
+          "en": "They can keep the room after the usual time on their last day: late check-out.",
+          "fr": "Ils peuvent garder la chambre après l’heure habituelle le dernier jour : late check-out.",
+          "de": "Sie können das Zimmer am letzten Tag über die übliche Zeit hinaus behalten: late check-out."
+        }
+      },
+      "listeningOptionTargetIds": ["late-check-out", "early-check-in", "fully-booked", "deposit"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

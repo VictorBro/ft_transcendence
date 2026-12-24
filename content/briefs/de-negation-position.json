@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 2,
+  "id": "de-negation-position",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Die Stellung von nicht",
+  "objective": {
+    "en": "Negate a whole sentence or just one part of it, and put nicht in the right place: Ich habe ihn nicht gesehen.",
+    "fr": "Nier toute la phrase ou une partie seulement, et mettre nicht à la bonne place : Ich habe ihn nicht gesehen.",
+    "de": "Den ganzen Satz oder nur einen Teil verneinen und nicht an die richtige Stelle setzen: Ich habe ihn nicht gesehen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:01:38.577Z",
+    "inputHashes": { "outline": "283cf8963e2d5ceb737f43d344bf991167b9e4242efa03498698f08dfa56c587" }
+  },
+  "kind": "grammar",
+  "topic": "negation",
+  "scopeBoundaries": {
+    "en": "Covers the position of nicht in sentence negation and in the negation of one part. Leaves out kein, weder … noch, and strengthened negation such as gar nicht.",
+    "fr": "Couvre la place de nicht quand on nie toute la phrase ou une partie. Laisse de côté kein, weder … noch et la négation renforcée comme gar nicht.",
+    "de": "Behandelt die Stellung von nicht bei der Verneinung des ganzen Satzes und eines Satzteils. Nicht behandelt werden kein, weder … noch und verstärkte Formen wie gar nicht."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic negation with nicht and kein",
+      "fr": "La négation de base avec nicht et kein",
+      "de": "Einfache Verneinung mit nicht und kein"
+    },
+    {
+      "en": "The perfect tense, modal verbs, separable verbs and subordinate clauses with weil and dass",
+      "fr": "Le parfait, les verbes de modalité, les verbes séparables et les subordonnées avec weil et dass",
+      "de": "Perfekt, Modalverben, trennbare Verben und Nebensätze mit weil und dass"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-after-pronouns",
+      "summary": {
+        "en": "When nicht negates the whole sentence, it normally comes after pronouns, definite objects and time words: Ich kenne ihn nicht.",
+        "fr": "Quand nicht nie toute la phrase, il se place normalement après les pronoms, les compléments d’objet définis et les mots de temps : Ich kenne ihn nicht.",
+        "de": "Verneint nicht den ganzen Satz, steht es normalerweise nach Pronomen, bestimmten Objekten und Zeitwörtern: Ich kenne ihn nicht."
+      }
+    },
+    {
+      "id": "rule-before-verb-part",
+      "summary": {
+        "en": "nicht comes before the last part of the verb: participle, infinitive or separable prefix.",
+        "fr": "nicht se place avant la dernière partie du verbe : participe, infinitif ou préfixe séparable.",
+        "de": "nicht steht vor dem letzten Verbteil: Partizip, Infinitiv oder trennbare Vorsilbe."
+      }
+    },
+    {
+      "id": "rule-before-complement",
+      "summary": {
+        "en": "nicht comes before an adjective that goes with sein and before a prepositional complement: nicht teuer, nicht nach Köln.",
+        "fr": "nicht se place avant l’adjectif employé avec sein et avant le complément prépositionnel du verbe : nicht teuer, nicht nach Köln.",
+        "de": "nicht steht vor dem Adjektiv bei sein und vor der Präpositionalergänzung: nicht teuer, nicht nach Köln."
+      }
+    },
+    {
+      "id": "rule-part",
+      "summary": {
+        "en": "To negate one part of the sentence, put nicht directly before that part: Nicht Paul hat angerufen, sondern Tom.",
+        "fr": "Pour nier une partie de la phrase, place nicht juste avant cette partie : Nicht Paul hat angerufen, sondern Tom.",
+        "de": "Um einen Satzteil zu verneinen, steht nicht direkt vor diesem Teil: Nicht Paul hat angerufen, sondern Tom."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-sentence",
+      "title": {
+        "en": "Negating the whole sentence",
+        "fr": "Nier toute la phrase",
+        "de": "Den ganzen Satz verneinen"
+      },
+      "ruleIds": ["rule-after-pronouns", "rule-before-verb-part"],
+      "explanationPlan": {
+        "en": "Show that nicht comes late in the sentence: after pronouns, definite objects and time words, but before a participle, infinitive or separable prefix. Add the subordinate clause.",
+        "fr": "Montrer que nicht arrive tard dans la phrase : après les pronoms, les objets définis et les mots de temps, mais avant un participe, un infinitif ou un préfixe séparable. Ajouter la subordonnée.",
+        "de": "Zeigen, dass nicht weit hinten im Satz steht: nach Pronomen, bestimmten Objekten und Zeitwörtern, aber vor Partizip, Infinitiv oder trennbarer Vorsilbe. Den Nebensatz ergänzen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Ich kenne ihn nicht.",
+          "translation": { "en": "I don't know him.", "fr": "Je ne le connais pas." }
+        },
+        {
+          "text": "Ich habe ihn nicht gesehen.",
+          "translation": { "en": "I haven't seen him.", "fr": "Je ne l’ai pas vu." }
+        },
+        {
+          "text": "Sie ruft heute nicht an.",
+          "translation": {
+            "en": "She isn't calling today.",
+            "fr": "Elle n’appelle pas aujourd’hui."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put nicht after the participle: Ich habe ihn nicht gesehen, not Ich habe ihn gesehen nicht.",
+          "fr": "Ne mets pas nicht après le participe : Ich habe ihn nicht gesehen, et non Ich habe ihn gesehen nicht.",
+          "de": "Setz nicht nicht hinter das Partizip: Ich habe ihn nicht gesehen, nicht Ich habe ihn gesehen nicht."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-s-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["rule-after-pronouns", "rule-before-verb-part"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-s-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-after-pronouns", "rule-before-verb-part"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-complement",
+      "title": {
+        "en": "Before adjectives and prepositional complements",
+        "fr": "Avant l’adjectif et le complément prépositionnel",
+        "de": "Vor Adjektiv und Präpositionalergänzung"
+      },
+      "ruleIds": ["rule-before-complement"],
+      "explanationPlan": {
+        "en": "Show that nicht comes before an adjective with sein and before a prepositional complement (fixed preposition, destination, place with wohnen), also when a participle follows. Pronouns still come first.",
+        "fr": "Montrer que nicht se place avant l’adjectif avec sein et avant le complément prépositionnel (préposition fixe, destination, lieu avec wohnen), même si un participe suit. Les pronoms restent devant.",
+        "de": "Zeigen, dass nicht vor dem Adjektiv bei sein und vor der Präpositionalergänzung steht (feste Präposition, Ziel, Ort bei wohnen), auch wenn ein Partizip folgt. Pronomen stehen weiterhin davor."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Das Hotel ist nicht teuer.",
+          "translation": { "en": "The hotel isn't expensive.", "fr": "L’hôtel n’est pas cher." }
+        },
+        {
+          "text": "Ich warte nicht auf den Bus.",
+          "translation": { "en": "I'm not waiting for the bus.", "fr": "Je n’attends pas le bus." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not split the preposition from its noun: nicht nach Köln, not nach nicht Köln.",
+          "fr": "Ne sépare pas la préposition de son nom : nicht nach Köln, et non nach nicht Köln.",
+          "de": "Trenn die Präposition nicht von ihrem Nomen: nicht nach Köln, nicht nach nicht Köln."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-c-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-before-complement"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-c-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-before-complement"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-c-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-before-complement"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "block-part",
+      "title": {
+        "en": "Negating one part of the sentence",
+        "fr": "Nier une partie de la phrase",
+        "de": "Einen Satzteil verneinen"
+      },
+      "ruleIds": ["rule-part"],
+      "explanationPlan": {
+        "en": "Contrast Ich habe ihn nicht gesehen with Ich habe nicht ihn gesehen, sondern seine Schwester. nicht stands directly before the part that is wrong; the correction often follows with sondern.",
+        "fr": "Opposer Ich habe ihn nicht gesehen et Ich habe nicht ihn gesehen, sondern seine Schwester. nicht est juste avant la partie fausse ; la correction suit souvent avec sondern.",
+        "de": "Ich habe ihn nicht gesehen mit Ich habe nicht ihn gesehen, sondern seine Schwester vergleichen. nicht steht direkt vor dem falschen Teil; die Korrektur folgt oft mit sondern."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Nicht Paul hat angerufen, sondern Tom.",
+          "translation": {
+            "en": "It wasn't Paul who called, but Tom.",
+            "fr": "Ce n’est pas Paul qui a appelé, mais Tom."
+          }
+        },
+        {
+          "text": "Ich habe nicht ihn gesehen, sondern seine Schwester.",
+          "translation": {
+            "en": "It wasn't him I saw, but his sister.",
+            "fr": "Ce n’est pas lui que j’ai vu, mais sa sœur."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A pronoun can follow nicht when it is stressed and contrasted: nicht ihn, sondern seine Schwester.",
+          "fr": "Un pronom peut suivre nicht s’il est accentué et mis en contraste : nicht ihn, sondern seine Schwester.",
+          "de": "Ein Pronomen kann nach nicht stehen, wenn es betont ist und einen Gegensatz bildet: nicht ihn, sondern seine Schwester."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-p-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-part"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-p-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-part"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    {
+      "infinitive": "sich beschweren",
+      "translations": { "en": "to complain", "fr": "se plaindre" }
+    },
+    {
+      "infinitive": "sich konzentrieren",
+      "translations": { "en": "to concentrate", "fr": "se concentrer" }
+    }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-sentence",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-after-pronouns", "rule-before-verb-part"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-complement",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-before-complement", "rule-after-pronouns"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-part",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-part"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 115
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-roadworks-notice",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Baustellenmeldung lesen",
+  "objective": {
+    "en": "Read a notice about roadworks and find which street is closed, for how long, where the diversion goes and which replacement buses run.",
+    "fr": "Lire un avis de travaux et trouver la rue fermée, la durée, l’itinéraire de déviation et les bus de remplacement.",
+    "de": "Eine Meldung über eine Baustelle lesen und gesperrte Straßen, Zeitraum, Umleitung und Ersatzverkehr finden."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:50:13.403Z",
+    "inputHashes": { "outline": "e258e9d593ca14704dd27c1440a06771c2de4d84d6d95693b7205698ff4f2e48" }
+  },
+  "kind": "reading",
+  "theme": "places",
+  "genre": "notice",
+  "situation": {
+    "en": "The roads department of a town informs residents, drivers and passengers about roadworks in Bahnhofstraße.",
+    "fr": "Le service de la voirie d’une ville informe les habitants, les automobilistes et les voyageurs de travaux dans la Bahnhofstraße.",
+    "de": "Das Tiefbauamt einer Stadt informiert Bewohner, Autofahrer und Fahrgäste über eine Baustelle in der Bahnhofstraße."
+  },
+  "readerTask": {
+    "en": "Find the closed section, the period, the diversion and the replacement transport.",
+    "fr": "Trouver le tronçon fermé, la période, la déviation et le transport de remplacement.",
+    "de": "Den gesperrten Abschnitt, den Zeitraum, die Umleitung und den Ersatzverkehr finden."
+  },
+  "keywords": [
+    {
+      "id": "vollsperrung",
+      "term": "die Vollsperrung",
+      "translations": {
+        "en": ["the full closure", "the complete road closure"],
+        "fr": ["la fermeture complète", "la fermeture totale"]
+      },
+      "explanation": {
+        "en": "The road is closed in both directions. It comes from voll and sperren (to close).",
+        "fr": "La route est fermée dans les deux sens. Le mot vient de voll et de sperren (fermer).",
+        "de": "Die Straße ist in beiden Richtungen gesperrt. Das Wort kommt von voll und sperren."
+      }
+    },
+    {
+      "id": "umleitung",
+      "term": "die Umleitung",
+      "translations": { "en": ["the diversion", "the detour"], "fr": ["la déviation"] },
+      "explanation": {
+        "en": "The other route you take when a road is closed. It is often shown on yellow signs.",
+        "fr": "L’autre itinéraire à suivre quand une route est fermée. Des panneaux jaunes l’indiquent souvent.",
+        "de": "Der andere Weg, den man nimmt, wenn eine Straße gesperrt ist. Oft zeigen ihn gelbe Schilder."
+      }
+    },
+    {
+      "id": "ersatzbus",
+      "term": "der Ersatzbus",
+      "translations": { "en": ["the replacement bus"], "fr": ["le bus de remplacement"] },
+      "explanation": {
+        "en": "A bus that runs instead of a train, a tram or the usual bus. The plural is die Ersatzbusse.",
+        "fr": "Un bus qui circule à la place d’un train, d’un tram ou du bus habituel. Au pluriel : die Ersatzbusse.",
+        "de": "Ein Bus, der anstelle von Zug, Straßenbahn oder normalem Bus fährt. Plural: die Ersatzbusse."
+      }
+    },
+    {
+      "id": "voraussichtlich",
+      "term": "voraussichtlich",
+      "translations": {
+        "en": ["probably", "expected to"],
+        "fr": ["probablement", "selon les prévisions"]
+      },
+      "explanation": {
+        "en": "This is the plan, but it is not certain. Notices often use it with dates.",
+        "fr": "C’est ce qui est prévu, mais ce n’est pas certain. On le lit souvent avec une date dans les avis.",
+        "de": "So ist es geplant, aber es ist nicht sicher. In Meldungen steht es oft bei einem Datum."
+      }
+    },
+    {
+      "id": "anwohner",
+      "term": "der Anwohner",
+      "translations": { "en": ["the local resident", "the resident"], "fr": ["le riverain"] },
+      "explanation": {
+        "en": "Someone who lives in the street in question. The plural is die Anwohner, the feminine die Anwohnerin.",
+        "fr": "Une personne qui habite dans la rue concernée. Au pluriel : die Anwohner, au féminin : die Anwohnerin.",
+        "de": "Jemand, der in der betreffenden Straße wohnt. Plural: die Anwohner, feminin: die Anwohnerin."
+      }
+    },
+    {
+      "id": "fahrbahn",
+      "term": "die Fahrbahn",
+      "translations": { "en": ["the carriageway", "the roadway"], "fr": ["la chaussée"] },
+      "explanation": {
+        "en": "The part of the road that vehicles drive on, not the pavement.",
+        "fr": "La partie de la route où roulent les véhicules, pas le trottoir.",
+        "de": "Der Teil der Straße, auf dem die Fahrzeuge fahren, nicht der Gehweg."
+      }
+    }
+  ],
+  "documents": {
+    "main": {
+      "targetWords": 190,
+      "contents": {
+        "en": "Notice from the town: Bahnhofstraße is fully closed between Marktplatz and Schillerstraße from Monday 12 April because of old water pipes; work is expected to last until 30 April; diversion via Ringstraße, Gartenstraße for residents only; tram 4 stops at Marktplatz, replacement buses to the main station; rules for pedestrians and cyclists.",
+        "fr": "Avis de la ville : la Bahnhofstraße est complètement fermée entre la Marktplatz et la Schillerstraße à partir du lundi 12 avril à cause de vieilles conduites d’eau ; travaux prévus jusqu’au 30 avril ; déviation par la Ringstraße, Gartenstraße réservée aux riverains ; le tram 4 s’arrête à la Marktplatz, bus de remplacement jusqu’à la gare centrale ; règles pour les piétons et les cyclistes.",
+        "de": "Meldung der Stadt: Vollsperrung der Bahnhofstraße zwischen Marktplatz und Schillerstraße ab Montag, 12. April, wegen alter Wasserleitungen; Arbeiten voraussichtlich bis 30. April; Umleitung über die Ringstraße, Gartenstraße nur für Anwohner; Linie 4 fährt nur bis zum Marktplatz, Ersatzbusse zum Hauptbahnhof; Regeln für Fußgänger und Radfahrer."
+      }
+    },
+    "exam": {
+      "targetWords": 100,
+      "contents": {
+        "en": "A bridge is closed to cars and buses for one weekend; diversion via the Südbrücke, lorries take the motorway; small replacement buses instead of line 12, one stop is not served; in bad weather the work is postponed by a week.",
+        "fr": "Un pont est fermé aux voitures et aux bus pendant un week-end ; déviation par le Südbrücke, les camions prennent l’autoroute ; petits bus de remplacement au lieu de la ligne 12, un arrêt n’est pas desservi ; en cas de mauvais temps, les travaux sont repoussés d’une semaine.",
+        "de": "Eine Brücke ist ein Wochenende lang für Autos und Busse gesperrt; Umleitung über die Südbrücke, Lastwagen nehmen die Autobahn; kleine Ersatzbusse statt der Linie 12, eine Haltestelle entfällt; bei schlechtem Wetter werden die Arbeiten um eine Woche verschoben."
+      }
+    }
+  },
+  "skim": { "focus": "purpose" },
+  "detailQuestions": [
+    {
+      "id": "q-section",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The closed section of the street",
+        "fr": "Le tronçon de rue fermé",
+        "de": "Der gesperrte Abschnitt der Straße"
+      }
+    },
+    {
+      "id": "q-period",
+      "type": "reading_choice",
+      "focus": {
+        "en": "How long the work lasts",
+        "fr": "La durée des travaux",
+        "de": "Die Dauer der Arbeiten"
+      }
+    },
+    {
+      "id": "q-diversion",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The route of the diversion",
+        "fr": "L’itinéraire de la déviation",
+        "de": "Der Weg der Umleitung"
+      }
+    },
+    {
+      "id": "q-ticket",
+      "type": "reading_true_false",
+      "focus": {
+        "en": "Tickets on the replacement bus",
+        "fr": "Les billets dans le bus de remplacement",
+        "de": "Fahrkarten im Ersatzbus"
+      }
+    }
+  ],
+  "exam": { "types": ["reading_choice", "reading_true_false"] },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

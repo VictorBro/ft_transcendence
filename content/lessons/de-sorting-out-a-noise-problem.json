@@ -1,0 +1,1577 @@
+{
+  "schemaVersion": 2,
+  "id": "de-sorting-out-a-noise-problem",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Mit Nachbarn ein Lärmproblem lösen",
+  "objective": {
+    "en": "Speak to a neighbour politely about noise, react to a complaint, and find a solution together.",
+    "fr": "Parler poliment d’un problème de bruit à un voisin, réagir à une plainte et trouver une solution ensemble.",
+    "de": "Nachbarn höflich auf Lärm ansprechen, auf eine Beschwerde reagieren und gemeinsam eine Lösung finden."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:40:35.203Z",
+    "inputHashes": {
+      "outline": "5d51e080971a5e2b05a0f9f40a6e16543270d21efde567c7870efc5ed50abdb9",
+      "brief": "a76a5ac9a0ff2c1ec202fe75bd7c3410577a3dc355bd2ad4c99dff885c0ba97f"
+    }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["zimmerlautstaerke", "kopfhoerer", "kompromiss", "hellhoerig"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "stoerung",
+                "musik-laut",
+                "nachtruhe",
+                "leiser-sein",
+                "nicht-bewusst",
+                "wie-waere-es",
+                "einverstanden"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "nachbarin",
+                  "text": "Guten Tag, Herr Yilmaz. Entschuldigen Sie die Störung.",
+                  "translation": {
+                    "en": "Hello, Mr Yilmaz. Sorry to disturb you.",
+                    "fr": "Bonjour, monsieur Yilmaz. Excusez-moi de vous déranger."
+                  },
+                  "note": {
+                    "en": "A greeting, the name and an apology make a friendly start.",
+                    "fr": "Une salutation, le nom et une excuse : un début aimable.",
+                    "de": "Gruß, Name und eine Entschuldigung: So beginnt das Gespräch freundlich."
+                  },
+                  "expressionIds": ["stoerung"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "nachbar",
+                  "text": "Guten Tag, Frau Brandt. Kein Problem, was gibt es denn?",
+                  "translation": {
+                    "en": "Hello, Ms Brandt. No problem, what is it?",
+                    "fr": "Bonjour, madame Brandt. Pas de problème, qu’est-ce qu’il y a ?"
+                  },
+                  "note": {
+                    "en": "Denn makes the question sound friendly and interested.",
+                    "fr": "Denn rend la question aimable et montre de l’intérêt.",
+                    "de": "Denn macht die Frage freundlich und zeigt Interesse."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "nachbarin",
+                  "text": "Die Musik war gestern sehr laut. Ich konnte bis eins nicht schlafen.",
+                  "translation": {
+                    "en": "The music was very loud yesterday. I couldn’t sleep until one.",
+                    "fr": "La musique était très forte hier. Je n’ai pas pu dormir avant une heure."
+                  },
+                  "note": {
+                    "en": "She describes the problem and its effect on her, without an accusation.",
+                    "fr": "Elle décrit le problème et ses conséquences pour elle, sans accuser.",
+                    "de": "Sie beschreibt das Problem und die Folge für sie, ohne Vorwurf."
+                  },
+                  "expressionIds": ["musik-laut"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "nachbar",
+                  "text": "Oh, das tut mir leid. Das war mir nicht bewusst.",
+                  "translation": {
+                    "en": "Oh, I’m sorry. I wasn’t aware of that.",
+                    "fr": "Oh, je suis désolé. Je ne m’en rendais pas compte."
+                  },
+                  "note": {
+                    "en": "He apologises first, then says that he did not know.",
+                    "fr": "Il s’excuse d’abord, puis dit qu’il ne le savait pas.",
+                    "de": "Er entschuldigt sich zuerst und sagt dann, dass er es nicht wusste."
+                  },
+                  "expressionIds": ["nicht-bewusst"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "nachbarin",
+                  "text": "Das Haus ist leider sehr hellhörig. Und ab 22 Uhr ist Nachtruhe.",
+                  "translation": {
+                    "en": "Unfortunately the building is very poorly soundproofed. And quiet hours start at 10 p.m.",
+                    "fr": "L’immeuble est malheureusement très mal insonorisé. Et à partir de 22 heures, il ne faut plus faire de bruit."
+                  },
+                  "note": {
+                    "en": "Blaming the building as well makes the reminder of the rule softer.",
+                    "fr": "Mentionner aussi l’immeuble adoucit le rappel de la règle.",
+                    "de": "Dass sie auch das Haus erwähnt, macht den Hinweis auf die Regel weicher."
+                  },
+                  "expressionIds": ["nachtruhe"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "nachbar",
+                  "text": "Sie haben recht. Gestern hatte ich Besuch, und wir haben die Zeit vergessen.",
+                  "translation": {
+                    "en": "You’re right. I had visitors yesterday, and we lost track of time.",
+                    "fr": "Vous avez raison. Hier, j’avais des invités et nous n’avons pas vu l’heure passer."
+                  },
+                  "note": {
+                    "en": "Sie haben recht shows that he takes the complaint seriously.",
+                    "fr": "Sie haben recht montre qu’il prend la plainte au sérieux.",
+                    "de": "Sie haben recht zeigt, dass er die Beschwerde ernst nimmt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "nachbarin",
+                  "text": "Das kann passieren. Aber ich gehe um zehn ins Bett. Könnten Sie dann leiser sein?",
+                  "translation": {
+                    "en": "These things happen. But I go to bed at ten. Could you be quieter then?",
+                    "fr": "Ça peut arriver. Mais je me couche à dix heures. Pourriez-vous faire moins de bruit à ce moment-là ?"
+                  },
+                  "note": {
+                    "en": "Dann means: from ten o’clock, when she goes to bed.",
+                    "fr": "Dann veut dire : à partir de dix heures, quand elle se couche.",
+                    "de": "Dann bedeutet hier: ab zehn Uhr, wenn sie ins Bett geht."
+                  },
+                  "expressionIds": ["leiser-sein"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "nachbar",
+                  "text": "Natürlich. Wie wäre es, wenn ich nach 22 Uhr einen Kopfhörer benutze?",
+                  "translation": {
+                    "en": "Of course. How about if I use headphones after 10 p.m.?",
+                    "fr": "Bien sûr. Et si j’utilisais un casque après 22 heures ?"
+                  },
+                  "note": {
+                    "en": "He suggests a solution. The verb benutze stands at the end.",
+                    "fr": "Il propose une solution. Le verbe benutze est à la fin.",
+                    "de": "Er schlägt eine Lösung vor. Das Verb benutze steht am Ende."
+                  },
+                  "expressionIds": ["wie-waere-es"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "nachbarin",
+                  "text": "Damit bin ich einverstanden. Und am Samstag dürfen Sie gern bis elf Musik hören.",
+                  "translation": {
+                    "en": "I’m happy with that. And on Saturdays you’re welcome to listen to music until eleven.",
+                    "fr": "Je suis d’accord avec ça. Et le samedi, vous pouvez sans problème écouter de la musique jusqu’à onze heures."
+                  },
+                  "note": {
+                    "en": "She accepts and offers something in return.",
+                    "fr": "Elle accepte et propose quelque chose en échange.",
+                    "de": "Sie stimmt zu und kommt ihm auch entgegen."
+                  },
+                  "expressionIds": ["einverstanden"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "nachbar",
+                  "text": "Das ist ein guter Kompromiss. Vielen Dank für Ihr Verständnis!",
+                  "translation": {
+                    "en": "That’s a good compromise. Thank you very much for your understanding!",
+                    "fr": "C’est un bon compromis. Merci beaucoup pour votre compréhension !"
+                  },
+                  "note": {
+                    "en": "Thanking the other person ends the conversation on good terms.",
+                    "fr": "Remercier l’autre permet de terminer la conversation en bons termes.",
+                    "de": "Mit einem Dank endet das Gespräch freundlich."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "stoerung",
+                  "answerExplanation": {
+                    "en": "Die Störung is the disturbance: you apologise for it at the door.",
+                    "fr": "Die Störung, c’est le dérangement : tu t’en excuses à la porte.",
+                    "de": "Für die Störung entschuldigst du dich an der Tür."
+                  }
+                },
+                {
+                  "id": "musik-laut",
+                  "answerExplanation": {
+                    "en": "Names the problem: laut means loud.",
+                    "fr": "Décrit le problème : laut veut dire fort, bruyant.",
+                    "de": "Nennt das Problem: laut ist das Gegenteil von leise."
+                  }
+                },
+                {
+                  "id": "nachtruhe",
+                  "answerExplanation": {
+                    "en": "Nacht (night) + Ruhe (quiet): the rule for the night.",
+                    "fr": "Nacht (nuit) + Ruhe (calme) : la règle pour la nuit.",
+                    "de": "Nacht + Ruhe: die Regel für die Nacht."
+                  }
+                },
+                {
+                  "id": "leiser-sein",
+                  "answerExplanation": {
+                    "en": "Leiser is the comparative of leise (quiet).",
+                    "fr": "Leiser est le comparatif de leise (silencieux).",
+                    "de": "Leiser ist der Komparativ von leise."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "nicht-bewusst",
+                  "answerExplanation": {
+                    "en": "Says that you did not know about the problem.",
+                    "fr": "Dit que tu ne savais pas qu’il y avait un problème.",
+                    "de": "Sagt, dass du nichts von dem Problem gewusst hast."
+                  }
+                },
+                {
+                  "id": "wie-waere-es",
+                  "answerExplanation": {
+                    "en": "Introduces a suggestion.",
+                    "fr": "Introduit une proposition.",
+                    "de": "Leitet einen Vorschlag ein."
+                  }
+                },
+                {
+                  "id": "einverstanden",
+                  "answerExplanation": {
+                    "en": "Accepts the solution that was suggested.",
+                    "fr": "Accepte la solution proposée.",
+                    "de": "Nimmt die vorgeschlagene Lösung an."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "zimmerlautstaerke",
+                  "answerExplanation": {
+                    "en": "Zimmer (room) + Lautstärke (volume): feminine, like die Lautstärke.",
+                    "fr": "Zimmer (pièce) + Lautstärke (volume) : féminin, comme die Lautstärke.",
+                    "de": "Zimmer + Lautstärke: feminin wie die Lautstärke."
+                  }
+                },
+                {
+                  "id": "kopfhoerer",
+                  "answerExplanation": {
+                    "en": "Kopf (head) + Hörer: masculine, der Kopfhörer.",
+                    "fr": "Kopf (tête) + Hörer : masculin, der Kopfhörer.",
+                    "de": "Kopf + Hörer: maskulin, der Kopfhörer."
+                  }
+                },
+                {
+                  "id": "kompromiss",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Kompromiss, with a K and -ss.",
+                    "fr": "Nom masculin : der Kompromiss, avec un K et -ss.",
+                    "de": "Maskulines Nomen: der Kompromiss, mit K und -ss."
+                  }
+                },
+                {
+                  "id": "hellhoerig",
+                  "answerExplanation": {
+                    "en": "Describes a building where sounds pass easily through the walls.",
+                    "fr": "Décrit un immeuble où les bruits passent facilement à travers les murs.",
+                    "de": "Beschreibt ein Haus, in dem Geräusche leicht durch die Wände gehen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["zimmerlautstaerke", "kopfhoerer", "kompromiss"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "stoerung",
+              "context": { "roleId": "nachbar", "text": "Ja, bitte? Wer ist da?" },
+              "roleId": "nachbarin",
+              "before": "Frau Brandt aus dem ersten Stock.",
+              "after": "Haben Sie kurz Zeit?",
+              "choiceExpressionIds": ["stoerung", "nicht-bewusst", "einverstanden", "wie-waere-es"],
+              "answerExplanation": {
+                "en": "She has just rung the bell, so she apologises for disturbing him.",
+                "fr": "Elle vient de sonner : elle s’excuse donc de le déranger.",
+                "de": "Sie hat gerade geklingelt, also entschuldigt sie sich für die Störung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "musik-laut",
+              "context": {
+                "roleId": "nachbar",
+                "text": "Guten Morgen, Frau Brandt! Sie sehen müde aus."
+              },
+              "roleId": "nachbarin",
+              "before": "Ja, leider.",
+              "after": "Ich habe kaum geschlafen.",
+              "choiceExpressionIds": [
+                "einverstanden",
+                "musik-laut",
+                "wie-waere-es",
+                "nicht-bewusst"
+              ],
+              "answerExplanation": {
+                "en": "She gives the reason why she hardly slept: the loud music.",
+                "fr": "Elle donne la raison pour laquelle elle a à peine dormi : la musique trop forte.",
+                "de": "Sie nennt den Grund, warum sie kaum geschlafen hat: die laute Musik."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "nachtruhe",
+              "context": {
+                "roleId": "nachbar",
+                "text": "Warum darf ich um elf Uhr abends nicht mehr Schlagzeug spielen?"
+              },
+              "roleId": "nachbarin",
+              "before": "Das steht in der Hausordnung:",
+              "after": "",
+              "choiceExpressionIds": ["stoerung", "nicht-bewusst", "nachtruhe", "musik-laut"],
+              "answerExplanation": {
+                "en": "The house rules contain a rule: quiet hours start at 10 p.m.",
+                "fr": "Le règlement de l’immeuble contient une règle : le calme à partir de 22 heures.",
+                "de": "In der Hausordnung steht eine Regel: die Nachtruhe ab 22 Uhr."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "leiser-sein",
+              "context": { "roleId": "nachbar", "text": "Wann gehen Sie denn abends ins Bett?" },
+              "roleId": "nachbarin",
+              "before": "Meistens um zehn.",
+              "after": "",
+              "choiceExpressionIds": ["nicht-bewusst", "einverstanden", "stoerung", "leiser-sein"],
+              "answerExplanation": {
+                "en": "She gives the time, then makes her request: dann means at ten.",
+                "fr": "Elle indique l’heure, puis fait sa demande : dann renvoie à dix heures.",
+                "de": "Sie nennt die Uhrzeit und bittet dann um Ruhe: dann heißt um zehn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "nicht-bewusst",
+              "context": {
+                "roleId": "nachbarin",
+                "text": "Man hört Ihre Waschmaschine nachts im ganzen Haus."
+              },
+              "roleId": "nachbar",
+              "before": "Wirklich?",
+              "after": "Ich wasche ab jetzt am Nachmittag.",
+              "choiceExpressionIds": ["nicht-bewusst", "leiser-sein", "musik-laut", "wie-waere-es"],
+              "answerExplanation": {
+                "en": "He is surprised: he did not know about the problem.",
+                "fr": "Il est surpris : il ne savait pas qu’il y avait un problème.",
+                "de": "Er ist überrascht: Er hat nichts von dem Problem gewusst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "wie-waere-es",
+              "context": {
+                "roleId": "nachbarin",
+                "text": "Ihr Sohn übt jeden Abend Trompete. Was können wir da machen?"
+              },
+              "roleId": "nachbar",
+              "before": "",
+              "after": "er nur noch bis 19 Uhr übt?",
+              "choiceExpressionIds": [
+                "nachtruhe",
+                "wie-waere-es",
+                "nicht-bewusst",
+                "einverstanden"
+              ],
+              "answerExplanation": {
+                "en": "He makes a suggestion, and the verb übt at the end needs wenn.",
+                "fr": "Il fait une proposition, et le verbe übt à la fin demande wenn.",
+                "de": "Er macht einen Vorschlag, und das Verb übt am Ende braucht wenn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "einverstanden",
+              "context": {
+                "roleId": "nachbar",
+                "text": "Ich höre abends nur noch leise Musik. Ist das für Sie in Ordnung?"
+              },
+              "roleId": "nachbarin",
+              "before": "Ja, danke.",
+              "after": "",
+              "choiceExpressionIds": ["nicht-bewusst", "stoerung", "einverstanden", "musik-laut"],
+              "answerExplanation": {
+                "en": "After Ja, danke she accepts his solution.",
+                "fr": "Après Ja, danke, elle accepte sa solution.",
+                "de": "Nach Ja, danke stimmt sie seiner Lösung zu."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "stoerung",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Entschuldigen" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "die" },
+                { "tokenId": "t4", "text": "Störung," },
+                { "tokenId": "t5", "text": "haben Sie" },
+                { "tokenId": "t6", "text": "kurz" },
+                { "tokenId": "t7", "text": "Zeit?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "First the apology, then the question.",
+                "fr": "D’abord l’excuse, puis la question.",
+                "de": "Erst die Entschuldigung, dann die Frage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "musik-laut",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Die Musik" },
+                { "tokenId": "t2", "text": "war" },
+                { "tokenId": "t3", "text": "gestern" },
+                { "tokenId": "t4", "text": "sehr" },
+                { "tokenId": "t5", "text": "laut," },
+                { "tokenId": "t6", "text": "besonders nach Mitternacht." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The verb war is in second position; gestern comes before sehr laut.",
+                "fr": "Le verbe war est en deuxième position ; gestern vient avant sehr laut.",
+                "de": "Das Verb war steht auf Position 2, gestern steht vor sehr laut."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "nachtruhe",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ab" },
+                { "tokenId": "t2", "text": "22 Uhr" },
+                { "tokenId": "t3", "text": "ist" },
+                { "tokenId": "t4", "text": "Nachtruhe," },
+                { "tokenId": "t5", "text": "auch" },
+                { "tokenId": "t6", "text": "am Wochenende." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The time comes first here, so ist follows it directly.",
+                "fr": "L’heure est ici en tête de phrase, donc ist la suit directement.",
+                "de": "Die Uhrzeit steht hier am Anfang, deshalb folgt direkt ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "leiser-sein",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das Baby" },
+                { "tokenId": "t2", "text": "schläft" },
+                { "tokenId": "t3", "text": "ab acht." },
+                { "tokenId": "t4", "text": "Könnten Sie" },
+                { "tokenId": "t5", "text": "dann" },
+                { "tokenId": "t6", "text": "leiser" },
+                { "tokenId": "t7", "text": "sein?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "First the time, then the request; the infinitive sein stands at the end.",
+                "fr": "D’abord l’heure, puis la demande ; l’infinitif sein est à la fin.",
+                "de": "Erst die Uhrzeit, dann die Bitte; der Infinitiv sein steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "nicht-bewusst",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "war" },
+                { "tokenId": "t3", "text": "mir" },
+                { "tokenId": "t4", "text": "nicht" },
+                { "tokenId": "t5", "text": "bewusst," },
+                { "tokenId": "t6", "text": "es tut mir" },
+                { "tokenId": "t7", "text": "leid." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The pronoun mir follows the verb; nicht stands before bewusst.",
+                "fr": "Le pronom mir suit le verbe ; nicht est devant bewusst.",
+                "de": "Das Pronomen mir folgt auf das Verb; nicht steht vor bewusst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "wie-waere-es",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie wäre es," },
+                { "tokenId": "t2", "text": "wenn" },
+                { "tokenId": "t3", "text": "wir" },
+                { "tokenId": "t4", "text": "feste" },
+                { "tokenId": "t5", "text": "Zeiten" },
+                { "tokenId": "t6", "text": "vereinbaren?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After wenn, the verb vereinbaren goes to the end.",
+                "fr": "Après wenn, le verbe vereinbaren va à la fin.",
+                "de": "Nach wenn steht das Verb vereinbaren am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "einverstanden",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Damit" },
+                { "tokenId": "t2", "text": "bin" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "einverstanden," },
+                { "tokenId": "t5", "text": "das ist" },
+                { "tokenId": "t6", "text": "ein guter" },
+                { "tokenId": "t7", "text": "Kompromiss." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Damit comes first, so the verb bin stands before ich.",
+                "fr": "Damit est en tête, donc le verbe bin est devant ich.",
+                "de": "Damit steht am Anfang, deshalb steht das Verb bin vor ich."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "stoerung",
+              "context": { "roleId": "nachbar", "text": "Ja, hallo? Wer klingelt da?" },
+              "roleId": "nachbarin",
+              "options": [
+                { "optionId": "o1", "text": "Damit bin ich einverstanden." },
+                {
+                  "optionId": "o2",
+                  "text": "Entschuldigen Sie die Störung, ich bin Ihre Nachbarin."
+                },
+                { "optionId": "o3", "text": "Das war mir nicht bewusst." },
+                { "optionId": "o4", "text": "Nein, am Wochenende nicht." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks who is there: she apologises and says who she is.",
+                "fr": "Il demande qui est là : elle s’excuse et dit qui elle est.",
+                "de": "Er fragt, wer da ist: Sie entschuldigt sich und sagt, wer sie ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "musik-laut",
+              "context": { "roleId": "nachbar", "text": "Warum sind Sie denn so müde?" },
+              "roleId": "nachbarin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, gern, um acht Uhr." },
+                { "optionId": "o2", "text": "Vielen Dank für Ihr Verständnis." },
+                { "optionId": "o3", "text": "Damit bin ich einverstanden." },
+                {
+                  "optionId": "o4",
+                  "text": "Die Musik war gestern sehr laut, ich war bis zwei wach."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Warum asks for a reason: the loud music kept her awake.",
+                "fr": "Warum demande une raison : la musique trop forte l’a empêchée de dormir.",
+                "de": "Warum fragt nach dem Grund: Wegen der lauten Musik war sie lange wach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "nachtruhe",
+              "context": {
+                "roleId": "nachbar",
+                "text": "Bis wann darf ich abends Klavier spielen?"
+              },
+              "roleId": "nachbarin",
+              "options": [
+                { "optionId": "o1", "text": "Bis zehn. Ab 22 Uhr ist Nachtruhe." },
+                { "optionId": "o2", "text": "Seit drei Jahren." },
+                { "optionId": "o3", "text": "Das war mir nicht bewusst." },
+                { "optionId": "o4", "text": "Die Musik war gestern sehr laut." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Bis wann asks for an end time: ten o’clock, because of the quiet hours.",
+                "fr": "Bis wann demande une heure limite : dix heures, à cause du calme nocturne.",
+                "de": "Bis wann fragt nach dem Ende: zehn Uhr, wegen der Nachtruhe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "leiser-sein",
+              "context": { "roleId": "nachbar", "text": "Ab wann schläft Ihre Tochter?" },
+              "roleId": "nachbarin",
+              "options": [
+                { "optionId": "o1", "text": "Im zweiten Stock. Entschuldigen Sie die Störung." },
+                { "optionId": "o2", "text": "Damit bin ich einverstanden." },
+                { "optionId": "o3", "text": "Ab sieben. Könnten Sie dann leiser sein?" },
+                { "optionId": "o4", "text": "Ja, sie spielt gern Klavier." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She gives the time and asks him to be quieter then.",
+                "fr": "Elle donne l’heure et lui demande de faire moins de bruit à ce moment-là.",
+                "de": "Sie nennt die Uhrzeit und bittet ihn, dann leiser zu sein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "nicht-bewusst",
+              "context": {
+                "roleId": "nachbarin",
+                "text": "Man hört Ihren Fernseher bis in mein Schlafzimmer."
+              },
+              "roleId": "nachbar",
+              "options": [
+                { "optionId": "o1", "text": "Könnten Sie dann leiser sein?" },
+                {
+                  "optionId": "o2",
+                  "text": "Oh, das war mir nicht bewusst. Ich mache ihn leiser."
+                },
+                { "optionId": "o3", "text": "Ja, er war sehr billig." },
+                { "optionId": "o4", "text": "Gern, ich komme um acht." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He did not know about the problem and offers to turn the television down.",
+                "fr": "Il ne savait pas qu’il y avait un problème et propose de baisser le son.",
+                "de": "Er hat nichts von dem Problem gewusst und will den Fernseher leiser machen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "wie-waere-es",
+              "context": {
+                "roleId": "nachbarin",
+                "text": "Ihre Kinder laufen morgens um sechs durch die Wohnung. Haben Sie eine Idee?"
+              },
+              "roleId": "nachbar",
+              "options": [
+                { "optionId": "o1", "text": "Nein, sie gehen zu Fuß zur Schule." },
+                { "optionId": "o2", "text": "Damit bin ich einverstanden." },
+                { "optionId": "o3", "text": "Ja, sie sind sechs und acht." },
+                { "optionId": "o4", "text": "Wie wäre es, wenn wir einen dicken Teppich kaufen?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks for an idea: he suggests a thick carpet.",
+                "fr": "Elle demande une idée : il propose un tapis épais.",
+                "de": "Sie fragt nach einer Idee: Er schlägt einen dicken Teppich vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "einverstanden",
+              "context": {
+                "roleId": "nachbar",
+                "text": "Wie wäre es, wenn ich nur bis 20 Uhr übe?"
+              },
+              "roleId": "nachbarin",
+              "options": [
+                { "optionId": "o1", "text": "Gut, damit bin ich einverstanden." },
+                { "optionId": "o2", "text": "Das war mir nicht bewusst." },
+                { "optionId": "o3", "text": "Seit gestern Abend." },
+                { "optionId": "o4", "text": "Entschuldigen Sie die Störung." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He makes a suggestion and she accepts it.",
+                "fr": "Il fait une proposition et elle l’accepte.",
+                "de": "Er macht einen Vorschlag, und sie nimmt ihn an."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zimmerlautstaerke",
+              "wordId": "zimmerlautstaerke",
+              "prompt": {
+                "en": "moderate indoor volume (Z…)",
+                "fr": "volume sonore modéré, qui ne dérange pas les voisins (Z…)"
+              },
+              "accepted": { "answers": ["die Zimmerlautstärke"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Zimmerlautstärke.",
+                "fr": "Nom féminin : die Zimmerlautstärke.",
+                "de": "Feminines Nomen: die Zimmerlautstärke."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-kopfhoerer",
+              "wordId": "kopfhoerer",
+              "prompt": { "en": "headphones (K…)", "fr": "casque audio (K…)" },
+              "accepted": { "answers": ["der Kopfhörer", "die Kopfhörer"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Kopfhörer; the plural is die Kopfhörer.",
+                "fr": "Nom masculin : der Kopfhörer ; au pluriel, die Kopfhörer.",
+                "de": "Maskulines Nomen: der Kopfhörer; Plural: die Kopfhörer."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-kompromiss",
+              "wordId": "kompromiss",
+              "prompt": { "en": "compromise (noun)", "fr": "compromis (nom)" },
+              "accepted": { "answers": ["der Kompromiss"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Kompromiss.",
+                "fr": "Nom masculin : der Kompromiss.",
+                "de": "Maskulines Nomen: der Kompromiss."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-hellhoerig",
+              "wordId": "hellhoerig",
+              "prompt": { "en": "poorly soundproofed (h…)", "fr": "mal insonorisé (h…)" },
+              "accepted": { "answers": ["hellhörig"] },
+              "answerExplanation": {
+                "en": "Adjective: hellhörig, for a building where you hear the neighbours.",
+                "fr": "Adjectif : hellhörig, pour un immeuble où l’on entend les voisins.",
+                "de": "Adjektiv: hellhörig, für ein Haus, in dem man die Nachbarn hört."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "leiser-sein",
+              "context": { "roleId": "nachbar", "text": "Stört Sie mein Klavier am Abend?" },
+              "roleId": "nachbarin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ab neun schon. Könnten" },
+                { "tokenId": "t2", "text": "Sie dann" },
+                { "tokenId": "t3", "text": "leiser" },
+                { "tokenId": "t4", "text": "sein?" },
+                { "tokenId": "t5", "text": "leisere" },
+                { "tokenId": "t6", "text": "haben?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Leiser has no ending after sein, and the fixed combination is leiser sein, not haben.",
+                "fr": "Avec sein, leiser ne prend pas de terminaison, et on dit leiser sein, pas haben.",
+                "de": "Mit sein hat leiser keine Endung, und es heißt leiser sein, nicht haben."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "nicht-bewusst",
+              "context": {
+                "roleId": "nachbarin",
+                "text": "Ihre Waschmaschine läuft oft mitten in der Nacht."
+              },
+              "roleId": "nachbar",
+              "tokens": [
+                { "tokenId": "t1", "text": "Oh, das" },
+                { "tokenId": "t2", "text": "war" },
+                { "tokenId": "t3", "text": "mir" },
+                { "tokenId": "t4", "text": "nicht bewusst." },
+                { "tokenId": "t5", "text": "mich" },
+                { "tokenId": "t6", "text": "hatte" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The expression uses sein and the dative: Das war mir nicht bewusst.",
+                "fr": "L’expression se construit avec sein et le datif : Das war mir nicht bewusst.",
+                "de": "Der Ausdruck steht mit sein und Dativ: Das war mir nicht bewusst."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "wie-waere-es",
+              "context": {
+                "roleId": "nachbarin",
+                "text": "Ihr Hund bellt, wenn er allein ist. Was schlagen Sie vor?"
+              },
+              "roleId": "nachbar",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie" },
+                { "tokenId": "t2", "text": "wäre es," },
+                { "tokenId": "t3", "text": "wenn" },
+                { "tokenId": "t4", "text": "meine Schwester" },
+                { "tokenId": "t5", "text": "auf ihn aufpasst?" },
+                { "tokenId": "t6", "text": "dass" },
+                { "tokenId": "t7", "text": "auf ihm aufpasst?" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The suggestion begins Wie wäre es, wenn; aufpassen auf takes the accusative: auf ihn.",
+                "fr": "La proposition commence par Wie wäre es, wenn ; aufpassen auf demande l’accusatif : auf ihn.",
+                "de": "Der Vorschlag beginnt mit Wie wäre es, wenn; aufpassen auf steht mit Akkusativ: auf ihn."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "einverstanden",
+              "context": {
+                "roleId": "nachbar",
+                "text": "Ich übe nur noch bis 20 Uhr Geige. Ist das in Ordnung?"
+              },
+              "roleId": "nachbarin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ja, damit" },
+                { "tokenId": "t2", "text": "bin" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "einverstanden." },
+                { "tokenId": "t5", "text": "habe" },
+                { "tokenId": "t6", "text": "mir" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Einverstanden goes with sein, and the person is the subject: ich.",
+                "fr": "Einverstanden s’emploie avec sein, et la personne est le sujet : ich.",
+                "de": "Einverstanden steht mit sein, und die Person ist das Subjekt: ich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 220,
+          "timeLimitS": 330,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. The words in brackets help you.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Les mots entre parenthèses t’aident.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Die Wörter in Klammern helfen dir."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "nachbarin",
+                  "before": "Guten Abend, Herr Yilmaz.",
+                  "translation": {
+                    "en": "Good evening, Mr Yilmaz. Sorry to disturb you.",
+                    "fr": "Bonsoir, monsieur Yilmaz. Excusez-moi de vous déranger."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "stoerung",
+                    "accepted": {
+                      "answers": [
+                        "Entschuldigen Sie die Störung",
+                        "Entschuldigen Sie bitte die Störung",
+                        "Bitte entschuldigen Sie die Störung",
+                        "Verzeihen Sie die Störung",
+                        "Verzeihen Sie bitte die Störung",
+                        "Bitte verzeihen Sie die Störung"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She apologises at the door: Entschuldigen Sie die Störung.",
+                      "fr": "Elle s’excuse à la porte : Entschuldigen Sie die Störung.",
+                      "de": "Sie entschuldigt sich an der Tür: Entschuldigen Sie die Störung."
+                    }
+                  },
+                  "after": ". (Sie, die Störung)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "nachbar",
+                  "before": "Guten Abend! Was kann ich für Sie tun?",
+                  "translation": {
+                    "en": "Good evening! What can I do for you?",
+                    "fr": "Bonsoir ! Que puis-je faire pour vous ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "nachbarin",
+                  "before": "",
+                  "translation": {
+                    "en": "The music was very loud yesterday, and my baby woke up.",
+                    "fr": "La musique était très forte hier, et mon bébé s’est réveillé."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "musik-laut",
+                    "accepted": {
+                      "answers": [
+                        "Die Musik war gestern sehr laut",
+                        "Gestern war die Musik sehr laut",
+                        "Die Musik war sehr laut gestern"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She names the problem: Die Musik war gestern sehr laut.",
+                      "fr": "Elle décrit le problème : Die Musik war gestern sehr laut.",
+                      "de": "Sie nennt das Problem: Die Musik war gestern sehr laut."
+                    }
+                  },
+                  "after": ", und mein Baby ist aufgewacht. (war)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "nachbar",
+                  "before": "Oh, das tut mir leid.",
+                  "translation": {
+                    "en": "Oh, I’m sorry. I wasn’t aware of that.",
+                    "fr": "Oh, je suis désolé. Je ne m’en rendais pas compte."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "nicht-bewusst",
+                    "accepted": {
+                      "answers": [
+                        "Das war mir nicht bewusst",
+                        "Mir war das nicht bewusst",
+                        "Das ist mir nicht bewusst gewesen",
+                        "Ich war mir dessen nicht bewusst",
+                        "Dessen war ich mir nicht bewusst"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He did not know about the problem: Das war mir nicht bewusst.",
+                      "fr": "Il ne savait pas qu’il y avait un problème : Das war mir nicht bewusst.",
+                      "de": "Er hat nichts von dem Problem gewusst: Das war mir nicht bewusst."
+                    }
+                  },
+                  "after": ". (bewusst)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "nachbarin",
+                  "before": "In der Hausordnung steht:",
+                  "translation": {
+                    "en": "The house rules say: quiet hours start at 10 p.m.",
+                    "fr": "Le règlement de l’immeuble dit : à partir de 22 heures, il ne faut plus faire de bruit."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "nachtruhe",
+                    "accepted": {
+                      "answers": [
+                        "Ab 22 Uhr ist Nachtruhe",
+                        "Nachtruhe ist ab 22 Uhr",
+                        "Die Nachtruhe ist ab 22 Uhr",
+                        "Ab 22:00 Uhr ist Nachtruhe",
+                        "Ab 22.00 Uhr ist Nachtruhe",
+                        "Ab zweiundzwanzig Uhr ist Nachtruhe",
+                        "Ab zehn Uhr abends ist Nachtruhe",
+                        "Ab zehn Uhr ist Nachtruhe"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She quotes the rule: Ab 22 Uhr ist Nachtruhe.",
+                      "fr": "Elle cite la règle : Ab 22 Uhr ist Nachtruhe.",
+                      "de": "Sie nennt die Regel: Ab 22 Uhr ist Nachtruhe."
+                    }
+                  },
+                  "after": ". (ab, ist, Nacht…)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "nachbar",
+                  "before": "Das stimmt. Und wann geht Ihr Baby ins Bett?",
+                  "translation": {
+                    "en": "That’s true. And when does your baby go to bed?",
+                    "fr": "C’est vrai. Et quand est-ce que votre bébé va au lit ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "nachbarin",
+                  "before": "Um sieben.",
+                  "translation": {
+                    "en": "At seven. Could you be quieter then?",
+                    "fr": "À sept heures. Pourriez-vous faire moins de bruit à ce moment-là ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "leiser-sein",
+                    "accepted": {
+                      "answers": [
+                        "Könnten Sie dann leiser sein",
+                        "Könnten Sie dann bitte leiser sein",
+                        "Könnten Sie bitte dann leiser sein",
+                        "Könnten Sie dann etwas leiser sein",
+                        "Könnten Sie dann ruhiger sein",
+                        "Könnten Sie dann bitte ruhiger sein"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She makes a polite request with könnten: Könnten Sie dann leiser sein?",
+                      "fr": "Elle fait une demande polie avec könnten : Könnten Sie dann leiser sein?",
+                      "de": "Sie bittet höflich mit könnten: Könnten Sie dann leiser sein?"
+                    }
+                  },
+                  "after": "? (könnten, dann, sein)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "nachbar",
+                  "before": "Ja, natürlich.",
+                  "translation": {
+                    "en": "Yes, of course. How about if I wear headphones in the evening?",
+                    "fr": "Oui, bien sûr. Et si je portais un casque le soir ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "wie-waere-es",
+                    "accepted": {
+                      "answers": [
+                        "Wie wäre es, wenn",
+                        "Wie wär’s, wenn",
+                        "Wie wär's, wenn",
+                        "Wie wär es, wenn",
+                        "Wie wäre das, wenn"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He suggests a solution: Wie wäre es, wenn … with the verb at the end.",
+                      "fr": "Il propose une solution : Wie wäre es, wenn … avec le verbe à la fin.",
+                      "de": "Er schlägt eine Lösung vor: Wie wäre es, wenn … mit dem Verb am Ende."
+                    }
+                  },
+                  "after": "ich abends Kopfhörer trage? (wie, wäre)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "nachbarin",
+                  "before": "Sehr gut,",
+                  "translation": {
+                    "en": "Very good, I’m happy with that.",
+                    "fr": "Très bien, je suis d’accord avec ça."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "einverstanden",
+                    "accepted": {
+                      "answers": ["damit bin ich einverstanden", "ich bin damit einverstanden"]
+                    },
+                    "answerExplanation": {
+                      "en": "She accepts his suggestion: damit bin ich einverstanden.",
+                      "fr": "Elle accepte sa proposition : damit bin ich einverstanden.",
+                      "de": "Sie nimmt seinen Vorschlag an: damit bin ich einverstanden."
+                    }
+                  },
+                  "after": ". (damit, einverstanden)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "nachbar",
+                  "before": "Schön, dass wir eine Lösung gefunden haben!",
+                  "translation": {
+                    "en": "I’m glad we’ve found a solution!",
+                    "fr": "Je suis content que nous ayons trouvé une solution !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

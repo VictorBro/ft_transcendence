@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 2,
+  "id": "en-articles-with-place-names-and-institutions",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "The Thames, Lake Geneva, in hospital: articles with places",
+  "objective": {
+    "en": "Choose the or no article with names of countries, streets, rivers, lakes and mountains, and with hospital, school, university and prison.",
+    "fr": "Choisir the ou l’absence d’article avec les noms de pays, de rues, de fleuves, de lacs et de montagnes, et avec hospital, school, university et prison.",
+    "de": "The oder keinen Artikel wählen: bei Namen von Ländern, Straßen, Flüssen, Seen und Bergen sowie bei hospital, school, university und prison."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:32:27.485Z",
+    "inputHashes": { "outline": "7b1d28245802e608ae0ca16fb0100b517797a28b07deb465ea89ffccba2b995a" }
+  },
+  "kind": "grammar",
+  "topic": "nouns_and_determiners",
+  "scopeBoundaries": {
+    "en": "Covers countries, towns, streets, rivers, seas, lakes, mountains, islands and four institutions, in British English. Leaves out names of hotels, museums and newspapers, and rare exceptions.",
+    "fr": "Couvre les pays, villes, rues, fleuves, mers, lacs, montagnes, îles et quatre institutions, en anglais britannique. Laisse de côté les hôtels, musées, journaux et les exceptions rares.",
+    "de": "Behandelt Länder, Städte, Straßen, Flüsse, Meere, Seen, Berge, Inseln und vier Institutionen im britischen Englisch. Ohne Hotels, Museen, Zeitungen und seltene Ausnahmen."
+  },
+  "prerequisites": [
+    {
+      "en": "The or no article with general and specific nouns: I love music, the music in this film",
+      "fr": "The ou pas d’article avec un sens général ou précis : I love music, the music in this film",
+      "de": "The oder kein Artikel bei allgemeiner und bestimmter Bedeutung: I love music, the music in this film"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-zero-places",
+      "summary": {
+        "en": "Most countries, continents, towns and streets take no article: France, London, Oxford Street.",
+        "fr": "La plupart des pays, continents, villes et rues n’ont pas d’article : France, London, Oxford Street.",
+        "de": "Die meisten Länder, Kontinente, Städte und Straßen stehen ohne Artikel: France, London, Oxford Street."
+      }
+    },
+    {
+      "id": "rule-the-countries",
+      "summary": {
+        "en": "Countries with Kingdom, States or Republic in the name, and plural names, take the: the UK, the US, the Netherlands.",
+        "fr": "Les pays dont le nom contient Kingdom, States ou Republic, et les noms au pluriel, prennent the : the UK, the US, the Netherlands.",
+        "de": "Länder mit Kingdom, States oder Republic im Namen und Namen im Plural haben the: the UK, the US, the Netherlands."
+      }
+    },
+    {
+      "id": "rule-the-geography",
+      "summary": {
+        "en": "Rivers, seas, oceans, mountain ranges and island groups take the: the Thames, the Atlantic, the Alps.",
+        "fr": "Les fleuves, mers, océans, chaînes de montagnes et archipels prennent the : the Thames, the Atlantic, the Alps.",
+        "de": "Flüsse, Meere, Ozeane, Gebirge und Inselgruppen haben the: the Thames, the Atlantic, the Alps."
+      }
+    },
+    {
+      "id": "rule-zero-single",
+      "summary": {
+        "en": "Single lakes, mountains and islands usually take no article: Lake Geneva, Ben Nevis, Sicily.",
+        "fr": "Un lac, une montagne ou une île seuls n’ont en général pas d’article : Lake Geneva, Ben Nevis, Sicily.",
+        "de": "Einzelne Seen, Berge und Inseln stehen meist ohne Artikel: Lake Geneva, Ben Nevis, Sicily."
+      }
+    },
+    {
+      "id": "rule-institution-zero",
+      "summary": {
+        "en": "No article when someone is a patient, pupil, student or prisoner there: in hospital, at university.",
+        "fr": "Pas d’article quand on y est patient, élève, étudiant ou détenu : in hospital, at university.",
+        "de": "Kein Artikel, wenn jemand dort Patient, Schüler, Student oder Häftling ist: in hospital, at university."
+      }
+    },
+    {
+      "id": "rule-institution-building",
+      "summary": {
+        "en": "Use the for a particular building, for example when you visit or work there: at the hospital, outside the school.",
+        "fr": "On met the pour un bâtiment précis, par exemple si on y est en visite ou au travail : at the hospital, outside the school.",
+        "de": "The steht für ein bestimmtes Gebäude, zum Beispiel bei Besuch oder Arbeit: at the hospital, outside the school."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-countries",
+      "title": {
+        "en": "Countries, towns and streets",
+        "fr": "Pays, villes et rues",
+        "de": "Länder, Städte und Straßen"
+      },
+      "ruleIds": ["rule-zero-places", "rule-the-countries"],
+      "explanationPlan": {
+        "en": "Show that most countries, towns and streets have no article, then the countries that take the: Kingdom, States, Republic and plural names.",
+        "fr": "Montrer que la plupart des pays, villes et rues n’ont pas d’article, puis les pays avec the : Kingdom, States, Republic et noms au pluriel.",
+        "de": "Zeigen, dass die meisten Länder, Städte und Straßen keinen Artikel haben, dann die Länder mit the: Kingdom, States, Republic und Namen im Plural."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "I was born in France.",
+          "translation": { "fr": "Je suis né en France.", "de": "Ich bin in Frankreich geboren." }
+        },
+        {
+          "text": "She works in the UK.",
+          "translation": {
+            "fr": "Elle travaille au Royaume-Uni.",
+            "de": "Sie arbeitet im Vereinigten Königreich."
+          }
+        },
+        {
+          "text": "We went shopping on Oxford Street.",
+          "translation": {
+            "fr": "Nous avons fait des achats dans Oxford Street.",
+            "de": "Wir waren in der Oxford Street einkaufen."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Don’t add the to an ordinary country name: France, not the France.",
+          "fr": "N’ajoute pas the à un nom de pays ordinaire : France, et non the France.",
+          "de": "Setz kein the vor einen gewöhnlichen Ländernamen: France, nicht the France."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-countries-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-zero-places", "rule-the-countries"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-countries-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-zero-places", "rule-the-countries"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-geography",
+      "title": {
+        "en": "Water, mountains and islands",
+        "fr": "Eau, montagnes et îles",
+        "de": "Gewässer, Berge und Inseln"
+      },
+      "ruleIds": ["rule-the-geography", "rule-zero-single"],
+      "explanationPlan": {
+        "en": "Contrast rivers, seas, ranges and island groups (the) with one lake, one mountain or one island (no article).",
+        "fr": "Opposer les fleuves, mers, chaînes et archipels (the) à un seul lac, une seule montagne ou une seule île (pas d’article).",
+        "de": "Flüsse, Meere, Gebirge und Inselgruppen (the) einem einzelnen See, Berg oder einer Insel (kein Artikel) gegenüberstellen."
+      },
+      "explanationDurationS": 110,
+      "examples": [
+        {
+          "text": "The Thames flows through London.",
+          "translation": {
+            "fr": "La Tamise traverse Londres.",
+            "de": "Die Themse fließt durch London."
+          }
+        },
+        {
+          "text": "We go skiing in the Alps.",
+          "translation": {
+            "fr": "Nous faisons du ski dans les Alpes.",
+            "de": "Wir fahren in den Alpen Ski."
+          }
+        },
+        {
+          "text": "They have a house near Lake Geneva.",
+          "translation": {
+            "fr": "Ils ont une maison près du lac Léman.",
+            "de": "Sie haben ein Haus in der Nähe des Genfer Sees."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A lake name with Lake has no article, but a river does: Lake Geneva, the Thames.",
+          "fr": "Un nom de lac avec Lake n’a pas d’article, mais un fleuve en a un : Lake Geneva, the Thames.",
+          "de": "Ein Seename mit Lake hat keinen Artikel, ein Fluss schon: Lake Geneva, the Thames."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-geography-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-the-geography", "rule-zero-single"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-geography-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-the-geography", "rule-zero-single"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-geography-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-the-geography", "rule-zero-single"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-institutions",
+      "title": {
+        "en": "Hospital, school, university, prison",
+        "fr": "Hospital, school, university, prison",
+        "de": "Hospital, school, university, prison"
+      },
+      "ruleIds": ["rule-institution-zero", "rule-institution-building"],
+      "explanationPlan": {
+        "en": "Contrast being a patient, pupil, student or prisoner (no article) with the building itself (the). Mention American in the hospital.",
+        "fr": "Opposer le fait d’être patient, élève, étudiant ou détenu (pas d’article) au bâtiment lui-même (the). Signaler l’américain in the hospital.",
+        "de": "Die Rolle als Patient, Schüler, Student oder Häftling (kein Artikel) dem Gebäude selbst (the) gegenüberstellen. Amerikanisches in the hospital erwähnen."
+      },
+      "explanationDurationS": 110,
+      "examples": [
+        {
+          "text": "My uncle is in hospital.",
+          "translation": {
+            "fr": "Mon oncle est hospitalisé.",
+            "de": "Mein Onkel liegt im Krankenhaus."
+          }
+        },
+        {
+          "text": "My brother is at university.",
+          "translation": { "fr": "Mon frère est à l’université.", "de": "Mein Bruder studiert." }
+        },
+        {
+          "text": "There is a café in the hospital.",
+          "translation": {
+            "fr": "Il y a un café dans l’hôpital.",
+            "de": "Im Krankenhaus gibt es ein Café."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "In British English a patient is in hospital; Americans say in the hospital.",
+          "fr": "En anglais britannique, un patient est in hospital ; les Américains disent in the hospital.",
+          "de": "Im britischen Englisch ist ein Patient in hospital; Amerikaner sagen in the hospital."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-institutions-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-institution-zero", "rule-institution-building"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-institutions-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-institution-zero", "rule-institution-building"],
+          "estimatedDurationS": 72
+        },
+        {
+          "id": "ex-institutions-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-institution-zero", "rule-institution-building"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-countries",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-zero-places", "rule-the-countries"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      },
+      {
+        "pageId": "exam-geography",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-the-geography", "rule-zero-single"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      },
+      {
+        "pageId": "exam-institutions",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-institution-zero", "rule-institution-building"],
+        "estimatedDurationS": 72,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": [
+          "rule-the-geography",
+          "rule-the-countries",
+          "rule-zero-places",
+          "rule-institution-zero"
+        ],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

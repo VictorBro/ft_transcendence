@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 2,
+  "id": "de-clarifying-a-letter-from-an-authority",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Fragen zu einem Brief vom Amt klären",
+  "objective": {
+    "en": "Find out at an advice centre what an official letter asks for: missing documents, the deadline and what happens if you miss it.",
+    "fr": "Clarifier dans un centre de conseil ce que demande une lettre officielle : documents manquants, délai et conséquences d’un retard.",
+    "de": "In einer Beratung klären, was ein Brief vom Amt verlangt: fehlende Unterlagen, die Frist und die Folgen, wenn man sie verpasst."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:34:31.511Z",
+    "inputHashes": { "outline": "245b9d112d800408ab16453daf8f78c297ee0b1f63aa2df7b5634fce13a36dc0" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "A man brings a letter from an authority to an advice centre; the adviser explains it to him.",
+    "fr": "Un homme apporte une lettre de l’administration dans un centre de conseil ; la conseillère la lui explique.",
+    "de": "Ein Mann bringt einen Brief vom Amt in eine Beratungsstelle; die Beraterin erklärt ihn."
+  },
+  "coverageNotes": {
+    "en": "Presenting the problem (Ich habe diesen Brief bekommen …), understanding what the letter says (In dem Brief steht, dass …), asking about missing documents, the deadline and the consequences, asking for more time, and checking that you have understood (Das heißt, ich muss …).",
+    "fr": "Présenter le problème (Ich habe diesen Brief bekommen …), comprendre ce que dit la lettre (In dem Brief steht, dass …), demander les documents manquants, le délai et les conséquences, demander plus de temps et vérifier qu’on a bien compris (Das heißt, ich muss …).",
+    "de": "Das Problem nennen (Ich habe diesen Brief bekommen …), den Inhalt verstehen (In dem Brief steht, dass …), nach fehlenden Unterlagen, Frist und Folgen fragen, um mehr Zeit bitten und prüfen, ob man alles verstanden hat (Das heißt, ich muss …)."
+  },
+  "prerequisites": [
+    {
+      "en": "Subordinate clauses with dass and wenn",
+      "fr": "Les subordonnées avec dass et wenn",
+      "de": "Nebensätze mit dass und wenn"
+    },
+    {
+      "en": "The verb lassen with an infinitive",
+      "fr": "Le verbe lassen avec un infinitif",
+      "de": "Das Verb lassen mit Infinitiv"
+    }
+  ],
+  "roles": [
+    {
+      "id": "beraterin",
+      "label": "die Beraterin",
+      "translation": { "en": "the adviser", "fr": "la conseillère" }
+    },
+    {
+      "id": "klient",
+      "label": "der Klient",
+      "translation": { "en": "the client", "fr": "l’usager" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "brief-bekommen",
+      "text": "Ich habe diesen Brief bekommen",
+      "openEnd": true,
+      "translations": {
+        "en": ["I have received this letter", "I received this letter", "I got this letter"],
+        "fr": ["J’ai reçu cette lettre"]
+      },
+      "explanation": {
+        "en": "Opens the conversation: you show the letter, then say what your problem is, often with und or aber.",
+        "fr": "Pour ouvrir la conversation : tu montres la lettre, puis tu dis quel est ton problème, souvent avec und ou aber.",
+        "de": "Damit beginnst du das Gespräch: Du zeigst den Brief und nennst dann dein Problem, oft mit und oder aber."
+      },
+      "example": {
+        "text": "Ich habe diesen Brief bekommen und verstehe ihn nicht ganz.",
+        "translation": {
+          "en": "I have received this letter and I don’t quite understand it.",
+          "fr": "J’ai reçu cette lettre et je ne la comprends pas tout à fait."
+        }
+      }
+    },
+    {
+      "id": "im-brief-steht",
+      "text": "In dem Brief steht, dass",
+      "openEnd": true,
+      "translations": {
+        "en": ["The letter says that", "It says in the letter that"],
+        "fr": ["Dans la lettre, il est écrit que", "La lettre dit que"]
+      },
+      "explanation": {
+        "en": "Reports what a letter says. After dass, the conjugated verb goes to the end.",
+        "fr": "Pour rapporter ce que dit une lettre. Après dass, le verbe conjugué va à la fin.",
+        "de": "So gibt man den Inhalt eines Briefs wieder. Nach dass steht das konjugierte Verb am Ende."
+      },
+      "example": {
+        "text": "In dem Brief steht, dass zwei Unterlagen fehlen.",
+        "translation": {
+          "en": "The letter says that two documents are missing.",
+          "fr": "Dans la lettre, il est écrit que deux documents manquent."
+        }
+      }
+    },
+    {
+      "id": "unterlagen-fehlen",
+      "text": "Welche Unterlagen fehlen noch?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Which documents are still missing?"],
+        "fr": ["Quels documents manquent encore ?"]
+      },
+      "explanation": {
+        "en": "Asks what you still have to send. Unterlagen are the papers an office needs from you.",
+        "fr": "Pour demander ce que tu dois encore envoyer. Les Unterlagen sont les papiers dont l’administration a besoin.",
+        "de": "So fragst du, was du noch schicken musst. Unterlagen sind die Papiere, die das Amt von dir braucht."
+      },
+      "example": {
+        "text": "Mein Antrag ist nicht vollständig? Welche Unterlagen fehlen noch?",
+        "translation": {
+          "en": "My application isn’t complete? Which documents are still missing?",
+          "fr": "Ma demande n’est pas complète ? Quels documents manquent encore ?"
+        }
+      }
+    },
+    {
+      "id": "bis-wann",
+      "text": "Bis wann muss ich",
+      "openEnd": true,
+      "translations": {
+        "en": ["By when do I have to", "By when must I"],
+        "fr": ["Jusqu’à quand est-ce que je dois", "Pour quand est-ce que je dois"]
+      },
+      "explanation": {
+        "en": "Asks for the last possible date. The second verb, in the infinitive, goes to the end.",
+        "fr": "Pour demander la dernière date possible. Le deuxième verbe, à l’infinitif, va à la fin.",
+        "de": "So fragst du nach dem letzten möglichen Datum. Das zweite Verb steht im Infinitiv am Ende."
+      },
+      "example": {
+        "text": "Bis wann muss ich das abgeben?",
+        "translation": {
+          "en": "By when do I have to hand that in?",
+          "fr": "Jusqu’à quand est-ce que je dois remettre cela ?"
+        }
+      }
+    },
+    {
+      "id": "was-passiert",
+      "text": "Was passiert, wenn ich",
+      "openEnd": true,
+      "translations": {
+        "en": ["What happens if I"],
+        "fr": ["Que se passe-t-il si je", "Qu’est-ce qui se passe si je"]
+      },
+      "explanation": {
+        "en": "Asks about the consequences. After wenn, the conjugated verb goes to the end.",
+        "fr": "Pour demander les conséquences. Après wenn, le verbe conjugué va à la fin.",
+        "de": "So fragst du nach den Folgen. Nach wenn steht das konjugierte Verb am Ende."
+      },
+      "example": {
+        "text": "Was passiert, wenn ich die Frist verpasse?",
+        "translation": {
+          "en": "What happens if I miss the deadline?",
+          "fr": "Que se passe-t-il si je dépasse le délai ?"
+        }
+      }
+    },
+    {
+      "id": "frist-verlaengern",
+      "text": "Kann ich die Frist verlängern lassen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Can I have the deadline extended?", "Can I get the deadline extended?"],
+        "fr": ["Est-ce que je peux faire prolonger le délai ?"]
+      },
+      "explanation": {
+        "en": "Asks for more time. With lassen you say that the office extends the deadline for you.",
+        "fr": "Pour demander plus de temps. Avec lassen, tu dis que c’est l’administration qui prolonge le délai pour toi.",
+        "de": "So fragst du nach mehr Zeit. Mit lassen sagst du: Das Amt verlängert die Frist für dich."
+      },
+      "example": {
+        "text": "Ich bin gerade krank. Kann ich die Frist verlängern lassen?",
+        "translation": {
+          "en": "I’m ill at the moment. Can I have the deadline extended?",
+          "fr": "Je suis malade en ce moment. Est-ce que je peux faire prolonger le délai ?"
+        }
+      }
+    },
+    {
+      "id": "das-heisst",
+      "text": "Das heißt, ich muss",
+      "openEnd": true,
+      "translations": {
+        "en": ["That means I have to", "So that means I have to"],
+        "fr": ["Cela veut dire que je dois", "Ça veut dire que je dois"]
+      },
+      "explanation": {
+        "en": "Repeats the information in your own words to check that you have understood it.",
+        "fr": "Pour répéter l’information avec tes propres mots et vérifier que tu as bien compris.",
+        "de": "Damit wiederholst du die Information in eigenen Worten und prüfst, ob du sie verstanden hast."
+      },
+      "example": {
+        "text": "Das heißt, ich muss eine Kopie schicken.",
+        "translation": {
+          "en": "That means I have to send a copy.",
+          "fr": "Cela veut dire que je dois envoyer une copie."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "frist",
+      "term": "Frist",
+      "teachingForm": "die Frist",
+      "translations": { "en": ["deadline", "time limit"], "fr": ["délai", "date limite"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Frist. It is the time you have to do something.",
+        "fr": "Nom féminin : die Frist. C’est le temps que tu as pour faire quelque chose.",
+        "de": "Feminines Nomen: die Frist. Das ist die Zeit, die du für etwas hast."
+      },
+      "example": {
+        "text": "Die Frist endet am 30. Juni.",
+        "translation": { "en": "The deadline is 30 June.", "fr": "Le délai se termine le 30 juin." }
+      }
+    },
+    {
+      "id": "nachweis",
+      "term": "Nachweis",
+      "teachingForm": "der Nachweis",
+      "translations": { "en": ["proof", "supporting document"], "fr": ["justificatif", "preuve"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Nachweis. It is a paper that proves something, such as your income.",
+        "fr": "Nom masculin : der Nachweis. C’est un papier qui prouve quelque chose, par exemple ton revenu.",
+        "de": "Maskulines Nomen: der Nachweis. Das ist ein Papier, das etwas beweist, zum Beispiel dein Einkommen."
+      },
+      "example": {
+        "text": "Das Amt braucht einen Nachweis über Ihr Einkommen.",
+        "translation": {
+          "en": "The office needs proof of your income.",
+          "fr": "L’administration a besoin d’un justificatif de vos revenus."
+        }
+      }
+    },
+    {
+      "id": "beratungsstelle",
+      "term": "Beratungsstelle",
+      "teachingForm": "die Beratungsstelle",
+      "translations": { "en": ["advice centre"], "fr": ["centre de conseil"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Beratungsstelle, like die Stelle. You can get advice there.",
+        "fr": "Nom féminin : die Beratungsstelle, comme die Stelle. On y reçoit des conseils.",
+        "de": "Feminines Nomen: die Beratungsstelle, wie die Stelle. Dort bekommst du Rat."
+      },
+      "example": {
+        "text": "Die Beratungsstelle hilft bei Briefen vom Amt.",
+        "translation": {
+          "en": "The advice centre helps with letters from the authorities.",
+          "fr": "Le centre de conseil aide pour les lettres de l’administration."
+        }
+      }
+    },
+    {
+      "id": "nachreichen",
+      "term": "nachreichen",
+      "teachingForm": "nachreichen",
+      "translations": {
+        "en": ["to submit later", "to hand in later"],
+        "fr": ["remettre plus tard", "envoyer plus tard"]
+      },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Separable verb: ich reiche den Vertrag nach. You send a paper that was missing from your application.",
+        "fr": "Verbe séparable : ich reiche den Vertrag nach. Tu envoies un papier qui manquait à ta demande.",
+        "de": "Trennbares Verb: ich reiche den Vertrag nach. Du schickst ein Papier, das bei deinem Antrag gefehlt hat."
+      },
+      "example": {
+        "text": "Sie können den Mietvertrag nächste Woche nachreichen.",
+        "translation": {
+          "en": "You can submit the tenancy agreement later, next week.",
+          "fr": "Vous pouvez remettre le contrat de location plus tard, la semaine prochaine."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

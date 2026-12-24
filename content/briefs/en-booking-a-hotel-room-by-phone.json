@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 2,
+  "id": "en-booking-a-hotel-room-by-phone",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Booking a hotel room by phone",
+  "objective": {
+    "en": "Book a hotel room by phone, make polite requests and check details such as the price, the name and the check-in time.",
+    "fr": "Réserver une chambre d’hôtel par téléphone, faire des demandes polies et vérifier des détails comme le prix, le nom et l’heure d’arrivée.",
+    "de": "Ein Hotelzimmer telefonisch buchen, höfliche Bitten äußern und Details wie Preis, Name und Check-in-Zeit klären."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:16:25.732Z",
+    "inputHashes": { "outline": "873142e66c91c6aeb767670a2977cabbfad8842a5c29d848992b633dfd4f79d6" }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "situation": {
+    "en": "A man phones a hotel to book a room; the receptionist takes his booking.",
+    "fr": "Un homme téléphone à un hôtel pour réserver une chambre ; la réceptionniste prend sa réservation.",
+    "de": "Ein Mann ruft in einem Hotel an, um ein Zimmer zu buchen; die Rezeptionistin nimmt seine Buchung auf."
+  },
+  "coverageNotes": {
+    "en": "Asking for a room (Do you have a double room, I’d like to book), polite requests (Would you mind spelling that?, Would it be possible to, Could you confirm that by email?) and checking the details (Does that include breakfast?). Three words that help on the phone: sea view, cot, expiry date.",
+    "fr": "Demander une chambre (Do you have a double room, I’d like to book), faire des demandes polies (Would you mind spelling that?, Would it be possible to, Could you confirm that by email?) et vérifier les détails (Does that include breakfast?). Trois mots utiles au téléphone : sea view, cot, expiry date.",
+    "de": "Nach einem Zimmer fragen (Do you have a double room, I’d like to book), höfliche Bitten (Would you mind spelling that?, Would it be possible to, Could you confirm that by email?) und Details klären (Does that include breakfast?). Drei nützliche Wörter am Telefon: sea view, cot, expiry date."
+  },
+  "prerequisites": [
+    {
+      "en": "Dates and the letters of the alphabet.",
+      "fr": "Les dates et les lettres de l’alphabet.",
+      "de": "Datumsangaben und die Buchstaben des Alphabets."
+    },
+    {
+      "en": "Verb + -ing after mind.",
+      "fr": "Le verbe en -ing après mind.",
+      "de": "Verb + -ing nach mind."
+    }
+  ],
+  "roles": [
+    {
+      "id": "receptionist",
+      "label": "the receptionist",
+      "translation": { "fr": "la réceptionniste", "de": "die Rezeptionistin" }
+    },
+    {
+      "id": "caller",
+      "label": "the caller",
+      "translation": { "fr": "l’appelant", "de": "der Anrufer" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "double-room",
+      "text": "Do you have a double room",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Avez-vous une chambre double"],
+        "de": ["Haben Sie ein Doppelzimmer"]
+      },
+      "explanation": {
+        "en": "Asks if a room for two is free. Add the date with on, or the length of stay with for.",
+        "fr": "Pour demander si une chambre pour deux est libre. Ajoute la date avec on, ou la durée avec for.",
+        "de": "Fragt, ob ein Zimmer für zwei frei ist. Ergänze das Datum mit on oder die Dauer mit for."
+      },
+      "example": {
+        "text": "Do you have a double room on the 3rd of June?",
+        "translation": {
+          "fr": "Avez-vous une chambre double le 3 juin ?",
+          "de": "Haben Sie am 3. Juni ein Doppelzimmer?"
+        }
+      }
+    },
+    {
+      "id": "like-to-book",
+      "text": "I’d like to book",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je voudrais réserver"],
+        "de": ["Ich möchte buchen", "Ich würde gern buchen"]
+      },
+      "explanation": {
+        "en": "The polite way to say you want to make a booking. I’d is short for I would.",
+        "fr": "La façon polie de dire que tu veux réserver. I’d est la forme courte de I would.",
+        "de": "So sagst du höflich, dass du buchen möchtest. I’d ist die Kurzform von I would."
+      },
+      "example": {
+        "text": "Hello, I’d like to book a single room for Friday.",
+        "translation": {
+          "fr": "Bonjour, je voudrais réserver une chambre simple pour vendredi.",
+          "de": "Guten Tag, ich möchte ein Einzelzimmer für Freitag buchen."
+        }
+      }
+    },
+    {
+      "id": "spelling",
+      "text": "Would you mind spelling that?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Cela vous dérangerait de l’épeler ?"],
+        "de": ["Würde es Ihnen etwas ausmachen, das zu buchstabieren?"]
+      },
+      "explanation": {
+        "en": "A very polite request. Would you mind takes a verb in -ing. To agree, you can say Not at all.",
+        "fr": "Une demande très polie. Would you mind est suivi d’un verbe en -ing. Pour accepter, tu peux dire Not at all.",
+        "de": "Eine sehr höfliche Bitte. Nach Would you mind steht ein Verb mit -ing. Zum Zustimmen kannst du Not at all sagen."
+      },
+      "example": {
+        "text": "Sorry, would you mind spelling that?",
+        "translation": {
+          "fr": "Pardon, cela vous dérangerait de l’épeler ?",
+          "de": "Entschuldigung, würde es Ihnen etwas ausmachen, das zu buchstabieren?"
+        }
+      }
+    },
+    {
+      "id": "possible",
+      "text": "Would it be possible to",
+      "openEnd": true,
+      "translations": { "fr": ["Serait-il possible de"], "de": ["Wäre es möglich"] },
+      "explanation": {
+        "en": "A polite way to ask for something special. After to, use the base form of the verb.",
+        "fr": "Une façon polie de demander quelque chose de particulier. Après to, mets le verbe à la base verbale.",
+        "de": "Eine höfliche Art, um etwas Besonderes zu bitten. Nach to steht die Grundform des Verbs."
+      },
+      "example": {
+        "text": "Would it be possible to have a quiet room?",
+        "translation": {
+          "fr": "Serait-il possible d’avoir une chambre calme ?",
+          "de": "Wäre es möglich, ein ruhiges Zimmer zu bekommen?"
+        }
+      }
+    },
+    {
+      "id": "breakfast",
+      "text": "Does that include breakfast?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Est-ce que le petit-déjeuner est compris ?"],
+        "de": ["Ist das Frühstück inbegriffen?"]
+      },
+      "explanation": {
+        "en": "Checks what you get for the price. That is the price you have just heard.",
+        "fr": "Pour vérifier ce que le prix comprend. That désigne le prix que tu viens d’entendre.",
+        "de": "Klärt, was im Preis enthalten ist. That ist der Preis, den du gerade gehört hast."
+      },
+      "example": {
+        "text": "So it’s £80 a night. Does that include breakfast?",
+        "translation": {
+          "fr": "Donc c’est 80 livres la nuit. Est-ce que le petit-déjeuner est compris ?",
+          "de": "Es kostet also 80 Pfund pro Nacht. Ist das Frühstück inbegriffen?"
+        }
+      }
+    },
+    {
+      "id": "confirm",
+      "text": "Could you confirm that by email?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Pourriez-vous me le confirmer par e-mail ?"],
+        "de": ["Könnten Sie das per E-Mail bestätigen?"]
+      },
+      "explanation": {
+        "en": "Asks politely for the details in writing. Could you is more polite than Can you.",
+        "fr": "Pour demander poliment les détails par écrit. Could you est plus poli que Can you.",
+        "de": "Bittet höflich um die Details in schriftlicher Form. Could you ist höflicher als Can you."
+      },
+      "example": {
+        "text": "Thanks. Could you confirm that by email?",
+        "translation": {
+          "fr": "Merci. Pourriez-vous me le confirmer par e-mail ?",
+          "de": "Danke. Könnten Sie das per E-Mail bestätigen?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "sea-view",
+      "term": "sea view",
+      "teachingForm": "sea view",
+      "translations": { "fr": ["vue sur la mer"], "de": ["Meerblick"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "You can see the sea from the window: a room with a sea view.",
+        "fr": "On voit la mer depuis la fenêtre : a room with a sea view.",
+        "de": "Man sieht vom Fenster aus das Meer: a room with a sea view."
+      },
+      "example": {
+        "text": "Rooms with a sea view cost more.",
+        "translation": {
+          "fr": "Les chambres avec vue sur la mer coûtent plus cher.",
+          "de": "Zimmer mit Meerblick kosten mehr."
+        }
+      }
+    },
+    {
+      "id": "cot",
+      "term": "cot",
+      "teachingForm": "cot",
+      "translations": { "fr": ["lit bébé"], "de": ["Babybett"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A small bed with high sides for a baby. This is the British word; Americans say crib.",
+        "fr": "Un petit lit à bords hauts pour un bébé. C’est le mot britannique ; les Américains disent crib.",
+        "de": "Ein kleines Bett mit hohen Seiten für ein Baby. Das ist das britische Wort; in den USA sagt man crib."
+      },
+      "example": {
+        "text": "We need a cot for our baby.",
+        "translation": {
+          "fr": "Nous avons besoin d’un lit bébé pour notre enfant.",
+          "de": "Wir brauchen ein Babybett für unser Kind."
+        }
+      }
+    },
+    {
+      "id": "expiry-date",
+      "term": "expiry date",
+      "teachingForm": "expiry date",
+      "translations": { "fr": ["date d’expiration"], "de": ["Ablaufdatum"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The date when a bank card stops being valid. Hotels often ask for it with the card number.",
+        "fr": "La date à laquelle une carte bancaire n’est plus valable. Les hôtels la demandent souvent avec le numéro de carte.",
+        "de": "Das Datum, ab dem eine Bankkarte nicht mehr gültig ist. Hotels fragen oft zusammen mit der Kartennummer danach."
+      },
+      "example": {
+        "text": "What’s the expiry date on your card?",
+        "translation": {
+          "fr": "Quelle est la date d’expiration de votre carte ?",
+          "de": "Was ist das Ablaufdatum Ihrer Karte?"
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

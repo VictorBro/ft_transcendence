@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-after-a-cancellation",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Vol annulé : demander des solutions",
+  "objective": {
+    "en": "After a cancelled flight, explain your situation, ask what your options are, check what is paid for and get it in writing.",
+    "fr": "Après un vol annulé, exposer ta situation, demander les options, vérifier ce qui est pris en charge et obtenir une preuve écrite.",
+    "de": "Nach einem annullierten Flug deine Lage schildern, nach Lösungen fragen, klären, was bezahlt wird, und es dir schriftlich geben lassen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:15:26.584Z",
+    "inputHashes": { "outline": "30075f8817f160f46c4de7ac746ad2ce0b7971c3ce117f0b5ebb7221d4670ff8" }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "situation": {
+    "en": "At the airport, a traveller whose flight has been cancelled talks to an airline agent at the counter.",
+    "fr": "À l’aéroport, une voyageuse dont le vol est annulé parle à un agent de la compagnie, au comptoir.",
+    "de": "Am Flughafen spricht eine Reisende, deren Flug annulliert wurde, am Schalter mit einem Mitarbeiter der Fluggesellschaft."
+  },
+  "coverageNotes": {
+    "en": "Explaining the situation (Mon vol a été annulé, Je dois absolument être…), asking for options (Quelles solutions vous me proposez ?, Il reste de la place…, Je peux me faire rembourser ?), checking the costs (L’hôtel est pris en charge ?) and asking for written proof (Vous pouvez me l’écrire ?).",
+    "fr": "Exposer la situation (Mon vol a été annulé, Je dois absolument être…), demander les options (Quelles solutions vous me proposez ?, Il reste de la place…, Je peux me faire rembourser ?), vérifier les frais (L’hôtel est pris en charge ?) et demander une preuve écrite (Vous pouvez me l’écrire ?).",
+    "de": "Die Lage schildern (Mon vol a été annulé, Je dois absolument être…), nach Möglichkeiten fragen (Quelles solutions vous me proposez ?, Il reste de la place…, Je peux me faire rembourser ?), die Kosten klären (L’hôtel est pris en charge ?) und um einen schriftlichen Nachweis bitten (Vous pouvez me l’écrire ?)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "agent",
+      "label": "l’agent",
+      "translation": { "en": "the airline agent", "de": "der Mitarbeiter" }
+    },
+    {
+      "id": "voyageuse",
+      "label": "la voyageuse",
+      "translation": { "en": "the traveller", "de": "die Reisende" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "vol-annule",
+      "text": "Mon vol a été annulé.",
+      "openEnd": false,
+      "translations": {
+        "en": ["My flight has been cancelled.", "My flight was cancelled."],
+        "de": ["Mein Flug wurde annulliert.", "Mein Flug ist annulliert worden."]
+      },
+      "explanation": {
+        "en": "States the problem at once. For a train: Mon train a été annulé.",
+        "fr": "Pour dire tout de suite le problème. Pour un train : Mon train a été annulé.",
+        "de": "Nennt sofort das Problem. Bei einem Zug: Mon train a été annulé."
+      },
+      "example": {
+        "text": "Mon vol a été annulé à cause de la neige.",
+        "translation": {
+          "en": "My flight has been cancelled because of the snow.",
+          "de": "Mein Flug wurde wegen des Schnees annulliert."
+        }
+      }
+    },
+    {
+      "id": "dois-etre",
+      "text": "Je dois absolument être",
+      "openEnd": true,
+      "translations": { "en": ["I absolutely have to be"], "de": ["Ich muss unbedingt … sein"] },
+      "explanation": {
+        "en": "Shows that it is urgent: add the place and the time.",
+        "fr": "Pour montrer l’urgence : ajoute le lieu et le moment.",
+        "de": "Zeigt, dass es dringend ist: Ergänze Ort und Zeit."
+      },
+      "example": {
+        "text": "Je dois absolument être à Rennes lundi matin.",
+        "translation": {
+          "en": "I absolutely have to be in Rennes on Monday morning.",
+          "de": "Ich muss unbedingt am Montagmorgen in Rennes sein."
+        }
+      }
+    },
+    {
+      "id": "solutions",
+      "text": "Quelles solutions vous me proposez ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What options can you offer me?"],
+        "de": ["Welche Lösungen können Sie mir anbieten?"]
+      },
+      "explanation": {
+        "en": "Asks for the options, in spoken French with vous. More formal: Quelles solutions me proposez-vous ?",
+        "fr": "Pour demander les options, à l’oral, avec vous. Plus soutenu : Quelles solutions me proposez-vous ?",
+        "de": "Fragt nach den Möglichkeiten, mündlich, mit vous. Formeller: Quelles solutions me proposez-vous ?"
+      },
+      "example": {
+        "text": "Je ne peux pas attendre. Quelles solutions vous me proposez ?",
+        "translation": {
+          "en": "I can’t wait. What options can you offer me?",
+          "de": "Ich kann nicht warten. Welche Lösungen können Sie mir anbieten?"
+        }
+      }
+    },
+    {
+      "id": "place",
+      "text": "Il reste de la place",
+      "openEnd": true,
+      "translations": { "en": ["There are still seats left"], "de": ["Es gibt noch freie Plätze"] },
+      "explanation": {
+        "en": "With a rising voice, it asks whether seats are left: Il reste de la place dans le train ?",
+        "fr": "Avec la voix qui monte, on demande s’il y a encore des sièges : Il reste de la place dans le train ?",
+        "de": "Mit steigender Stimme fragt man, ob noch Plätze frei sind: Il reste de la place dans le train ?"
+      },
+      "example": {
+        "text": "Il reste de la place dans le car de vingt heures ?",
+        "translation": {
+          "en": "Are there still seats left on the eight o’clock coach?",
+          "de": "Gibt es im Bus um zwanzig Uhr noch freie Plätze?"
+        }
+      }
+    },
+    {
+      "id": "hotel",
+      "text": "L’hôtel est pris en charge ?",
+      "openEnd": false,
+      "translations": { "en": ["Is the hotel covered?"], "de": ["Wird das Hotel übernommen?"] },
+      "explanation": {
+        "en": "Asks whether the company pays. Pris agrees with the noun: la nuit est prise en charge.",
+        "fr": "Pour demander si la compagnie paie. Pris s’accorde avec le nom : la nuit est prise en charge.",
+        "de": "Fragt, ob die Gesellschaft zahlt. Pris richtet sich nach dem Nomen: la nuit est prise en charge."
+      },
+      "example": {
+        "text": "Je pars demain. L’hôtel est pris en charge ?",
+        "translation": {
+          "en": "I’m leaving tomorrow. Is the hotel covered?",
+          "de": "Ich reise morgen ab. Wird das Hotel übernommen?"
+        }
+      }
+    },
+    {
+      "id": "rembourser",
+      "text": "Je peux me faire rembourser ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Can I get a refund?"],
+        "de": ["Kann ich mir das Geld erstatten lassen?"]
+      },
+      "explanation": {
+        "en": "Asks for your money back. Se faire + infinitive: someone else does it for you.",
+        "fr": "Pour demander à récupérer ton argent. Se faire + infinitif : quelqu’un d’autre le fait pour toi.",
+        "de": "Fragt nach der Rückzahlung. Se faire + Infinitiv: Jemand anders tut es für dich."
+      },
+      "example": {
+        "text": "Je ne pars plus. Je peux me faire rembourser ?",
+        "translation": {
+          "en": "I’m not going any more. Can I get a refund?",
+          "de": "Ich reise nicht mehr. Kann ich mir das Geld erstatten lassen?"
+        }
+      }
+    },
+    {
+      "id": "ecrire",
+      "text": "Vous pouvez me l’écrire ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Can you write that down for me?"],
+        "de": ["Können Sie mir das aufschreiben?"]
+      },
+      "explanation": {
+        "en": "Asks for written proof of a promise, with vous. The order is me, then l’, before the verb.",
+        "fr": "Pour obtenir une preuve écrite d’une promesse, avec vous. L’ordre : me, puis l’, avant le verbe.",
+        "de": "Bittet um einen schriftlichen Nachweis, mit vous. Reihenfolge: me, dann l’, vor dem Verb."
+      },
+      "example": {
+        "text": "C’est une bonne nouvelle. Vous pouvez me l’écrire ?",
+        "translation": {
+          "en": "That’s good news. Can you write that down for me?",
+          "de": "Das ist eine gute Nachricht. Können Sie mir das aufschreiben?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "comptoir",
+      "term": "comptoir",
+      "teachingForm": "un comptoir",
+      "translations": { "en": ["counter", "desk"], "de": ["Schalter"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: the airline’s desk at the airport.",
+        "fr": "Nom masculin : le bureau d’accueil de la compagnie, à l’aéroport.",
+        "de": "Maskulines Nomen: der Schalter der Fluggesellschaft am Flughafen."
+      },
+      "example": {
+        "text": "Il y a la queue devant le comptoir de la compagnie.",
+        "translation": {
+          "en": "There is a queue at the airline’s counter.",
+          "de": "Vor dem Schalter der Fluggesellschaft ist eine Schlange."
+        }
+      }
+    },
+    {
+      "id": "navette",
+      "term": "navette",
+      "teachingForm": "une navette",
+      "translations": { "en": ["shuttle", "shuttle bus"], "de": ["Shuttlebus", "Pendelbus"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a vehicle that goes back and forth, for example between airport and hotel.",
+        "fr": "Nom féminin : un véhicule qui fait des allers-retours, par exemple entre l’aéroport et l’hôtel.",
+        "de": "Feminines Nomen: ein Fahrzeug, das hin- und herfährt, zum Beispiel zwischen Flughafen und Hotel."
+      },
+      "example": {
+        "text": "La navette passe toutes les vingt minutes.",
+        "translation": {
+          "en": "The shuttle comes every twenty minutes.",
+          "de": "Der Shuttlebus kommt alle zwanzig Minuten."
+        }
+      }
+    },
+    {
+      "id": "bon-repas",
+      "term": "bon repas",
+      "teachingForm": "un bon repas",
+      "translations": { "en": ["meal voucher"], "de": ["Essensgutschein"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: here bon means voucher. In another context, un bon repas is a good meal.",
+        "fr": "Nom masculin : ici, un bon est un papier qui permet de manger sans payer. Ailleurs, un bon repas est un repas délicieux.",
+        "de": "Maskulines Nomen: Hier bedeutet bon Gutschein. In einem anderen Kontext ist un bon repas ein gutes Essen."
+      },
+      "example": {
+        "text": "La compagnie m’a donné un bon repas de quinze euros.",
+        "translation": {
+          "en": "The airline gave me a fifteen-euro meal voucher.",
+          "de": "Die Fluggesellschaft hat mir einen Essensgutschein über fünfzehn Euro gegeben."
+        }
+      }
+    },
+    {
+      "id": "attestation",
+      "term": "attestation",
+      "teachingForm": "une attestation",
+      "translations": { "en": ["certificate", "written confirmation"], "de": ["Bescheinigung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: an official paper that proves something, such as a cancellation.",
+        "fr": "Nom féminin : un papier officiel qui prouve quelque chose, par exemple une annulation.",
+        "de": "Feminines Nomen: ein offizielles Papier, das etwas nachweist, zum Beispiel eine Annullierung."
+      },
+      "example": {
+        "text": "Gardez cette attestation pour votre assurance.",
+        "translation": {
+          "en": "Keep this certificate for your insurance.",
+          "de": "Bewahren Sie diese Bescheinigung für Ihre Versicherung auf."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

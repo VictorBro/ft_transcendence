@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 2,
+  "id": "de-passing-on-a-message",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Nachricht weitergeben",
+  "objective": {
+    "en": "Take a message for someone and pass it on correctly: say who called, what the person said and what they asked.",
+    "fr": "Prendre un message pour quelqu’un et le transmettre correctement : dire qui a appelé, ce que la personne a dit et ce qu’elle a demandé.",
+    "de": "Eine Nachricht für jemanden entgegennehmen und richtig weitergeben: wer angerufen hat, was die Person gesagt und was sie gefragt hat."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:27:03.077Z",
+    "inputHashes": { "outline": "b97891f5ce895cfc6b614aca112540a596f94c0abe006f78a57a3d56a5f49623" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "At the office, Jana tells her colleague Tom about a phone call from Frau Lang and takes his answer for her.",
+    "fr": "Au bureau, Jana parle à son collègue Tom d’un appel de Frau Lang et prend sa réponse pour elle.",
+    "de": "Im Büro erzählt Jana ihrem Kollegen Tom von einem Anruf von Frau Lang und nimmt seine Antwort für sie entgegen."
+  },
+  "coverageNotes": {
+    "en": "Passing on a message: who called (hat angerufen), what the person says (lässt ausrichten, dass), what the person asked (hat gefragt, ob). Taking a message: asking what it was about, offering to pass something on, asking for it and promising it.",
+    "fr": "Transmettre un message : qui a appelé (hat angerufen), ce que la personne fait dire (lässt ausrichten, dass), ce qu’elle a demandé (hat gefragt, ob). Prendre un message : demander le sujet, proposer de transmettre, le demander et le promettre.",
+    "de": "Eine Nachricht weitergeben: wer angerufen hat (hat angerufen), was die Person mitteilt (lässt ausrichten, dass), was sie gefragt hat (hat gefragt, ob). Eine Nachricht entgegennehmen: nach dem Thema fragen, das Ausrichten anbieten, darum bitten und es versprechen."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "kollegin",
+      "label": "die Kollegin",
+      "translation": { "en": "the colleague (Jana)", "fr": "la collègue" }
+    },
+    {
+      "id": "kollege",
+      "label": "der Kollege",
+      "translation": { "en": "the colleague (Tom)", "fr": "le collègue" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "hat-angerufen",
+      "text": "hat angerufen",
+      "openEnd": false,
+      "translations": { "en": ["called", "phoned"], "fr": ["a appelé", "a téléphoné"] },
+      "explanation": {
+        "en": "Says who phoned. The name comes first: Frau Lang hat angerufen.",
+        "fr": "Dit qui a téléphoné. Le nom vient en premier : Frau Lang hat angerufen.",
+        "de": "Sagt, wer am Telefon war. Der Name steht zuerst: Frau Lang hat angerufen."
+      },
+      "example": {
+        "text": "Herr Weber hat angerufen.",
+        "translation": { "en": "Mr Weber called.", "fr": "M. Weber a appelé." }
+      }
+    },
+    {
+      "id": "worum-ging-es",
+      "text": "Worum ging es?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What was it about?"],
+        "fr": ["C’était à quel sujet ?", "De quoi s’agissait-il ?"]
+      },
+      "explanation": {
+        "en": "Asks for the topic of a call or conversation. The answer often starts with um: Um das Treffen.",
+        "fr": "Demande le sujet d’un appel ou d’une conversation. La réponse commence souvent par um : Um das Treffen.",
+        "de": "Fragt nach dem Thema eines Anrufs oder Gesprächs. Die Antwort beginnt oft mit um: Um das Treffen."
+      },
+      "example": {
+        "text": "Frau Lang war am Telefon? Worum ging es?",
+        "translation": {
+          "en": "Ms Lang was on the phone? What was it about?",
+          "fr": "Mme Lang était au téléphone ? C’était à quel sujet ?"
+        }
+      }
+    },
+    {
+      "id": "laesst-ausrichten",
+      "text": "lässt ausrichten, dass",
+      "openEnd": true,
+      "translations": { "en": ["asked me to tell you that"], "fr": ["te fait dire que"] },
+      "explanation": {
+        "en": "Passes on what another person wants you to know. After dass, the verb goes to the end.",
+        "fr": "Transmet ce qu’une autre personne veut te faire savoir. Après dass, le verbe va à la fin.",
+        "de": "Gibt weiter, was eine andere Person mitteilen will. Nach dass steht das Verb am Ende."
+      },
+      "example": {
+        "text": "Sie lässt ausrichten, dass sie später kommt.",
+        "translation": {
+          "en": "She asked me to tell you that she is coming later.",
+          "fr": "Elle te fait dire qu’elle viendra plus tard."
+        }
+      }
+    },
+    {
+      "id": "hat-gefragt-ob",
+      "text": "hat gefragt, ob",
+      "openEnd": true,
+      "translations": { "en": ["asked if", "asked whether"], "fr": ["a demandé si"] },
+      "explanation": {
+        "en": "Passes on a yes/no question. After ob, the verb goes to the end.",
+        "fr": "Transmet une question à laquelle on répond par oui ou non. Après ob, le verbe va à la fin.",
+        "de": "Gibt eine Ja-Nein-Frage weiter. Nach ob steht das Verb am Ende."
+      },
+      "example": {
+        "text": "Er hat gefragt, ob du morgen Zeit hast.",
+        "translation": {
+          "en": "He asked if you have time tomorrow.",
+          "fr": "Il a demandé si tu as le temps demain."
+        }
+      }
+    },
+    {
+      "id": "soll-ich-ihr",
+      "text": "Soll ich ihr etwas ausrichten?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Shall I give her a message?"],
+        "fr": ["Tu veux que je lui transmette un message ?"]
+      },
+      "explanation": {
+        "en": "Offers to pass on a message to a woman. For a man, say ihm instead of ihr.",
+        "fr": "Propose de transmettre un message à une femme. Pour un homme, on dit ihm au lieu de ihr.",
+        "de": "Bietet an, einer Frau eine Nachricht weiterzugeben. Bei einem Mann sagt man ihm statt ihr."
+      },
+      "example": {
+        "text": "Ich sehe Frau Lang heute. Soll ich ihr etwas ausrichten?",
+        "translation": {
+          "en": "I’m seeing Ms Lang today. Shall I give her a message?",
+          "fr": "Je vois Mme Lang aujourd’hui. Tu veux que je lui transmette un message ?"
+        }
+      }
+    },
+    {
+      "id": "kannst-du-ihr",
+      "text": "Kannst du ihr ausrichten, dass",
+      "openEnd": true,
+      "translations": { "en": ["Can you tell her that"], "fr": ["Peux-tu lui dire que"] },
+      "explanation": {
+        "en": "Asks someone you call du to pass on your message to a woman.",
+        "fr": "Demande à quelqu’un que tu tutoies de transmettre ton message à une femme.",
+        "de": "Bittet jemanden, den du duzt, einer Frau deine Nachricht weiterzugeben."
+      },
+      "example": {
+        "text": "Kannst du ihr ausrichten, dass ich krank bin?",
+        "translation": {
+          "en": "Can you tell her that I’m ill?",
+          "fr": "Peux-tu lui dire que je suis malade ?"
+        }
+      }
+    },
+    {
+      "id": "ich-richte-es-aus",
+      "text": "Ich richte es ihr aus.",
+      "openEnd": false,
+      "translations": { "en": ["I’ll pass it on to her."], "fr": ["Je le lui transmettrai."] },
+      "explanation": {
+        "en": "Promises to pass on the message. The verb ausrichten is separable: aus goes to the end.",
+        "fr": "Promet de transmettre le message. Le verbe ausrichten est séparable : aus va à la fin.",
+        "de": "Verspricht, die Nachricht weiterzugeben. Das Verb ausrichten ist trennbar: aus steht am Ende."
+      },
+      "example": {
+        "text": "Kein Problem. Ich richte es ihr aus.",
+        "translation": {
+          "en": "No problem. I’ll pass it on to her.",
+          "fr": "Pas de problème. Je le lui transmettrai."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "nachricht",
+      "term": "Nachricht",
+      "teachingForm": "die Nachricht",
+      "translations": { "en": ["message"], "fr": ["message"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Nachricht, plural die Nachrichten.",
+        "fr": "Nom féminin : die Nachricht, pluriel die Nachrichten.",
+        "de": "Feminines Nomen: die Nachricht, Plural die Nachrichten."
+      },
+      "example": {
+        "text": "Ich habe eine Nachricht für dich.",
+        "translation": { "en": "I have a message for you.", "fr": "J’ai un message pour toi." }
+      }
+    },
+    {
+      "id": "treffen",
+      "term": "Treffen",
+      "teachingForm": "das Treffen",
+      "translations": { "en": ["meeting"], "fr": ["réunion", "rencontre"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Treffen. The plural is the same: die Treffen.",
+        "fr": "Nom neutre : das Treffen. Le pluriel est identique : die Treffen.",
+        "de": "Neutrales Nomen: das Treffen. Der Plural ist gleich: die Treffen."
+      },
+      "example": {
+        "text": "Das Treffen beginnt um neun Uhr.",
+        "translation": {
+          "en": "The meeting starts at nine o’clock.",
+          "fr": "La réunion commence à neuf heures."
+        }
+      }
+    },
+    {
+      "id": "rueckruf",
+      "term": "Rückruf",
+      "teachingForm": "der Rückruf",
+      "translations": { "en": ["return call"], "fr": ["rappel téléphonique"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Rückruf. It belongs to the verb zurückrufen.",
+        "fr": "Nom masculin : der Rückruf. Il va avec le verbe zurückrufen.",
+        "de": "Maskulines Nomen: der Rückruf. Es gehört zum Verb zurückrufen."
+      },
+      "example": {
+        "text": "Frau Lang wartet auf deinen Rückruf.",
+        "translation": {
+          "en": "Ms Lang is waiting for you to call back.",
+          "fr": "Mme Lang attend que tu la rappelles."
+        }
+      }
+    },
+    {
+      "id": "ausfallen",
+      "term": "ausfallen",
+      "teachingForm": "ausfallen",
+      "translations": { "en": ["to be cancelled"], "fr": ["être annulé", "ne pas avoir lieu"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Separable verb for an event that does not take place: Das Treffen fällt aus.",
+        "fr": "Verbe séparable pour un événement qui n’a pas lieu : Das Treffen fällt aus.",
+        "de": "Trennbares Verb für etwas, das nicht stattfindet: Das Treffen fällt aus."
+      },
+      "example": {
+        "text": "Der Unterricht muss heute ausfallen.",
+        "translation": {
+          "en": "The lesson has to be cancelled today.",
+          "fr": "Le cours doit être annulé aujourd’hui."
+        }
+      }
+    },
+    {
+      "id": "zurueckrufen",
+      "term": "zurückrufen",
+      "teachingForm": "zurückrufen",
+      "translations": { "en": ["to call back"], "fr": ["rappeler"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Separable verb with the accusative: Ich rufe dich zurück.",
+        "fr": "Verbe séparable avec l’accusatif : Ich rufe dich zurück.",
+        "de": "Trennbares Verb mit Akkusativ: Ich rufe dich zurück."
+      },
+      "example": {
+        "text": "Kannst du mich später zurückrufen?",
+        "translation": {
+          "en": "Can you call me back later?",
+          "fr": "Peux-tu me rappeler plus tard ?"
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

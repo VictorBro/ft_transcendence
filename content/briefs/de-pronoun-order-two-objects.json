@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 2,
+  "id": "de-pronoun-order-two-objects",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Zwei Objekte: die Stellung der Pronomen",
+  "objective": {
+    "en": "Put two objects in the right order: pronoun before noun, and accusative pronoun before dative pronoun.",
+    "fr": "Placer deux compléments d’objet dans le bon ordre : le pronom avant le nom, et le pronom à l’accusatif avant le pronom au datif.",
+    "de": "Zwei Objekte richtig anordnen: Pronomen vor Nomen und Akkusativpronomen vor Dativpronomen."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:12:49.028Z",
+    "inputHashes": { "outline": "c96ef23c91a909091a8b34ced1228afb41b88f0d091dc232f477c373790103ea" }
+  },
+  "kind": "grammar",
+  "topic": "syntax_and_sentence_structure",
+  "scopeBoundaries": {
+    "en": "Covers the order of a dative and an accusative object after the verb, as nouns and as personal pronouns. Leaves out the position of adverbials, reflexive pronouns and emphatic word order.",
+    "fr": "Couvre l’ordre d’un objet au datif et d’un objet à l’accusatif après le verbe, noms ou pronoms personnels. Exclut la place des compléments circonstanciels, les pronoms réfléchis et l’ordre d’insistance.",
+    "de": "Behandelt die Reihenfolge von Dativ- und Akkusativobjekt nach dem Verb, als Nomen und als Personalpronomen. Ausgeschlossen sind die Stellung der Angaben, Reflexivpronomen und betonte Wortstellung."
+  },
+  "prerequisites": [
+    {
+      "en": "Personal pronouns in the accusative and dative",
+      "fr": "Les pronoms personnels à l’accusatif et au datif",
+      "de": "Personalpronomen im Akkusativ und Dativ"
+    },
+    {
+      "en": "Verbs with a dative and an accusative object: geben, zeigen, schicken",
+      "fr": "Les verbes avec un objet au datif et un objet à l’accusatif : geben, zeigen, schicken",
+      "de": "Verben mit Dativ- und Akkusativobjekt: geben, zeigen, schicken"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-two-nouns",
+      "summary": {
+        "en": "Two nouns: normally dative before accusative (Ich gebe dem Kind den Ball).",
+        "fr": "Deux noms : normalement le datif avant l’accusatif (Ich gebe dem Kind den Ball).",
+        "de": "Zwei Nomen: normalerweise Dativ vor Akkusativ (Ich gebe dem Kind den Ball)."
+      }
+    },
+    {
+      "id": "rule-pronoun-before-noun",
+      "summary": {
+        "en": "One pronoun and one noun: the personal pronoun comes first, whatever its case (Ich gebe ihn dem Kind. Ich gebe ihm den Ball).",
+        "fr": "Un pronom et un nom : le pronom personnel vient en premier, quel que soit son cas (Ich gebe ihn dem Kind. Ich gebe ihm den Ball).",
+        "de": "Ein Pronomen und ein Nomen: Das Personalpronomen steht zuerst, egal in welchem Kasus (Ich gebe ihn dem Kind. Ich gebe ihm den Ball)."
+      }
+    },
+    {
+      "id": "rule-two-pronouns",
+      "summary": {
+        "en": "Two personal pronouns: accusative before dative (Ich gebe ihn ihm).",
+        "fr": "Deux pronoms personnels : l’accusatif avant le datif (Ich gebe ihn ihm).",
+        "de": "Zwei Personalpronomen: Akkusativ vor Dativ (Ich gebe ihn ihm)."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-pronoun-noun",
+      "title": {
+        "en": "Pronoun before noun",
+        "fr": "Le pronom avant le nom",
+        "de": "Pronomen vor Nomen"
+      },
+      "ruleIds": ["rule-two-nouns", "rule-pronoun-before-noun"],
+      "explanationPlan": {
+        "en": "Recall the normal order of two nouns, dative before accusative. Then replace one noun at a time with a pronoun and show that the pronoun moves in front of the noun, whether it is accusative or dative.",
+        "fr": "Rappeler l’ordre normal de deux noms, datif avant accusatif. Remplacer ensuite un seul nom par un pronom et montrer que le pronom passe devant le nom, à l’accusatif comme au datif.",
+        "de": "Die normale Reihenfolge von zwei Nomen wiederholen, Dativ vor Akkusativ. Dann jeweils ein Nomen durch ein Pronomen ersetzen und zeigen, dass das Pronomen vor dem Nomen steht, im Akkusativ wie im Dativ."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ich gebe dem Kind den Ball.",
+          "translation": {
+            "en": "I give the child the ball.",
+            "fr": "Je donne le ballon à l’enfant."
+          }
+        },
+        {
+          "text": "Ich gebe ihn dem Kind.",
+          "translation": { "en": "I give it to the child.", "fr": "Je le donne à l’enfant." }
+        },
+        {
+          "text": "Ich gebe ihm den Ball.",
+          "translation": { "en": "I give him the ball.", "fr": "Je lui donne le ballon." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not leave the pronoun in the noun’s old place: not “Ich gebe dem Kind ihn”, but “Ich gebe ihn dem Kind”.",
+          "fr": "Ne laisse pas le pronom à l’ancienne place du nom : pas « Ich gebe dem Kind ihn », mais « Ich gebe ihn dem Kind ».",
+          "de": "Lass das Pronomen nicht am alten Platz des Nomens: nicht „Ich gebe dem Kind ihn“, sondern „Ich gebe ihn dem Kind“."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-pn-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-pronoun-before-noun"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-pn-order",
+          "type": "grammar_word_order",
+          "itemCount": 5,
+          "ruleIds": ["rule-two-nouns", "rule-pronoun-before-noun"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-pn-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-pronoun-before-noun"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-two-pronouns",
+      "title": {
+        "en": "Two pronouns: accusative before dative",
+        "fr": "Deux pronoms : l’accusatif avant le datif",
+        "de": "Zwei Pronomen: Akkusativ vor Dativ"
+      },
+      "ruleIds": ["rule-two-pronouns"],
+      "explanationPlan": {
+        "en": "Replace both nouns with personal pronouns: the accusative now comes before the dative, the reverse of the order with two nouns. Give the pairs of forms and show the order in a perfect sentence, a question and a sentence with inversion.",
+        "fr": "Remplacer les deux noms par des pronoms personnels : l’accusatif passe avant le datif, à l’inverse de l’ordre avec deux noms. Donner les paires de formes et montrer l’ordre au parfait, dans une question et avec inversion.",
+        "de": "Beide Nomen durch Personalpronomen ersetzen: Jetzt steht der Akkusativ vor dem Dativ, umgekehrt wie bei zwei Nomen. Die Formenpaare nennen und die Reihenfolge im Perfekt, in der Frage und bei Inversion zeigen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ich gebe ihn ihm.",
+          "translation": { "en": "I give it to him.", "fr": "Je le lui donne." }
+        },
+        {
+          "text": "Er hat es uns erzählt.",
+          "translation": { "en": "He told us about it.", "fr": "Il nous l’a raconté." }
+        },
+        {
+          "text": "Kannst du ihn mir zeigen?",
+          "translation": { "en": "Can you show it to me?", "fr": "Tu peux me le montrer ?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not keep the noun order (dative first) with two personal pronouns: not “Ich gebe ihm ihn”, but “Ich gebe ihn ihm”.",
+          "fr": "Ne garde pas l’ordre des noms (datif d’abord) avec deux pronoms personnels : pas « Ich gebe ihm ihn », mais « Ich gebe ihn ihm ».",
+          "de": "Behalte bei zwei Personalpronomen nicht die Reihenfolge der Nomen (Dativ zuerst): nicht „Ich gebe ihm ihn“, sondern „Ich gebe ihn ihm“."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-pp-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-two-pronouns"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-pp-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-two-pronouns"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-pp-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-two-pronouns"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-pp-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-two-pronouns"],
+          "estimatedDurationS": 80
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-one-pronoun",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-pronoun-before-noun"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-two-pronouns",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-two-pronouns"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 5,
+        "ruleIds": ["rule-two-nouns", "rule-pronoun-before-noun", "rule-two-pronouns"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

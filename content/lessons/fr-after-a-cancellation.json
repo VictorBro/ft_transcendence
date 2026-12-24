@@ -1,0 +1,1577 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-after-a-cancellation",
+  "lang": "fr",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Vol annulé : demander des solutions",
+  "objective": {
+    "en": "After a cancelled flight, explain your situation, ask what your options are, check what is paid for and get it in writing.",
+    "fr": "Après un vol annulé, exposer ta situation, demander les options, vérifier ce qui est pris en charge et obtenir une preuve écrite.",
+    "de": "Nach einem annullierten Flug deine Lage schildern, nach Lösungen fragen, klären, was bezahlt wird, und es dir schriftlich geben lassen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:15:26.584Z",
+    "inputHashes": {
+      "outline": "30075f8817f160f46c4de7ac746ad2ce0b7971c3ce117f0b5ebb7221d4670ff8",
+      "brief": "8496fa44a8e62434ae9ebd0da26c377903419ab9f59ec43a7e485a1d18bcc520"
+    }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["comptoir", "navette", "bon-repas", "attestation"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "vol-annule",
+                "dois-etre",
+                "solutions",
+                "place",
+                "hotel",
+                "rembourser",
+                "ecrire"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "agent",
+                  "text": "Bonsoir, madame. Je peux vous aider ?",
+                  "translation": {
+                    "en": "Good evening, madam. Can I help you?",
+                    "de": "Guten Abend. Kann ich Ihnen helfen?"
+                  },
+                  "note": {
+                    "en": "The agent and the traveller say vous to each other.",
+                    "fr": "L’agent et la voyageuse se vouvoient.",
+                    "de": "Der Mitarbeiter und die Reisende siezen sich."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "voyageuse",
+                  "text": "Bonsoir. Mon vol a été annulé et je ne sais pas quoi faire.",
+                  "translation": {
+                    "en": "Good evening. My flight has been cancelled and I don’t know what to do.",
+                    "de": "Guten Abend. Mein Flug wurde annulliert und ich weiß nicht, was ich tun soll."
+                  },
+                  "note": {
+                    "en": "She states the problem in one sentence.",
+                    "fr": "Elle expose le problème en une phrase.",
+                    "de": "Sie nennt das Problem in einem Satz."
+                  },
+                  "expressionIds": ["vol-annule"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "agent",
+                  "text": "Je suis désolé, c’est à cause de l’orage. Vous alliez où ?",
+                  "translation": {
+                    "en": "I’m sorry, it’s because of the storm. Where were you going?",
+                    "de": "Es tut mir leid, das liegt am Gewitter. Wohin wollten Sie?"
+                  },
+                  "note": {
+                    "en": "À cause de gives the cause of a problem.",
+                    "fr": "À cause de donne la cause d’un problème.",
+                    "de": "À cause de nennt die Ursache eines Problems."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "voyageuse",
+                  "text": "À Nantes. Je dois absolument être là-bas demain midi, pour un mariage. Quelles solutions vous me proposez ?",
+                  "translation": {
+                    "en": "To Nantes. I absolutely have to be there by noon tomorrow, for a wedding. What options can you offer me?",
+                    "de": "Nach Nantes. Ich muss unbedingt morgen Mittag dort sein, für eine Hochzeit. Welche Lösungen können Sie mir anbieten?"
+                  },
+                  "note": {
+                    "en": "She explains why it is urgent, then asks for the options.",
+                    "fr": "Elle explique l’urgence, puis demande les options.",
+                    "de": "Sie erklärt, warum es eilt, und fragt dann nach den Möglichkeiten."
+                  },
+                  "expressionIds": ["dois-etre", "solutions"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "agent",
+                  "text": "Vous pouvez partir demain matin ou demander un remboursement.",
+                  "translation": {
+                    "en": "You can leave tomorrow morning or ask for a refund.",
+                    "de": "Sie können morgen früh fliegen oder eine Erstattung verlangen."
+                  },
+                  "note": {
+                    "en": "Un remboursement is the noun from rembourser.",
+                    "fr": "Un remboursement est le nom qui vient de rembourser.",
+                    "de": "Un remboursement ist das Nomen zu rembourser."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "voyageuse",
+                  "text": "Demain matin ? Il reste de la place sur le premier vol ?",
+                  "translation": {
+                    "en": "Tomorrow morning? Are there still seats left on the first flight?",
+                    "de": "Morgen früh? Gibt es im ersten Flug noch freie Plätze?"
+                  },
+                  "note": {
+                    "en": "For a flight, you can say sur le vol or dans l’avion.",
+                    "fr": "On peut dire sur le vol ou dans l’avion.",
+                    "de": "Man kann sur le vol oder dans l’avion sagen."
+                  },
+                  "expressionIds": ["place"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "agent",
+                  "text": "Oui, il reste deux sièges. Il part à sept heures et arrive à huit heures et demie.",
+                  "translation": {
+                    "en": "Yes, there are two seats left. It leaves at seven and arrives at half past eight.",
+                    "de": "Ja, es sind noch zwei Plätze frei. Er startet um sieben und landet um halb neun."
+                  },
+                  "note": {
+                    "en": "Il reste does not change, even before a plural.",
+                    "fr": "Il reste ne change pas, même devant un pluriel.",
+                    "de": "Il reste bleibt gleich, auch vor einem Plural."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "voyageuse",
+                  "text": "Parfait, je le prends. Et pour cette nuit, l’hôtel est pris en charge ?",
+                  "translation": {
+                    "en": "Perfect, I’ll take it. And for tonight, is the hotel covered?",
+                    "de": "Perfekt, den nehme ich. Und für heute Nacht, wird das Hotel übernommen?"
+                  },
+                  "note": {
+                    "en": "She checks who pays before she goes to the hotel.",
+                    "fr": "Elle vérifie qui paie avant d’aller à l’hôtel.",
+                    "de": "Sie klärt, wer zahlt, bevor sie ins Hotel fährt."
+                  },
+                  "expressionIds": ["hotel"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "agent",
+                  "text": "Oui, madame. La navette vous attend devant la porte 4, et voici un bon repas.",
+                  "translation": {
+                    "en": "Yes, madam. The shuttle is waiting for you outside door 4, and here is a meal voucher.",
+                    "de": "Ja. Der Shuttlebus wartet vor Ausgang 4 auf Sie, und hier ist ein Essensgutschein."
+                  },
+                  "note": {
+                    "en": "Un bon repas is a voucher here, not a delicious meal.",
+                    "fr": "Un bon repas est ici un papier pour manger, pas un repas délicieux.",
+                    "de": "Un bon repas ist hier ein Gutschein, kein leckeres Essen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "voyageuse",
+                  "text": "Merci. Et si le vol de demain est annulé aussi, je peux me faire rembourser ?",
+                  "translation": {
+                    "en": "Thank you. And if tomorrow’s flight is cancelled too, can I get a refund?",
+                    "de": "Danke. Und wenn der Flug morgen auch annulliert wird, kann ich mir das Geld erstatten lassen?"
+                  },
+                  "note": {
+                    "en": "Si + present: she asks about a possible problem.",
+                    "fr": "Si + présent : elle pense à un problème possible.",
+                    "de": "Si + Präsens: Sie denkt an ein mögliches Problem."
+                  },
+                  "expressionIds": ["rembourser"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "agent",
+                  "text": "Oui, tout à fait. Vous aurez le choix entre un autre vol et le remboursement du billet.",
+                  "translation": {
+                    "en": "Yes, absolutely. You will have the choice between another flight and a refund of the ticket.",
+                    "de": "Ja, natürlich. Sie haben dann die Wahl zwischen einem anderen Flug und der Erstattung des Tickets."
+                  },
+                  "note": {
+                    "en": "Avoir le choix entre … et … presents two options.",
+                    "fr": "Avoir le choix entre … et … présente deux options.",
+                    "de": "Avoir le choix entre … et … stellt zwei Möglichkeiten vor."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "voyageuse",
+                  "text": "D’accord. Vous pouvez me l’écrire ? Je voudrais garder une preuve.",
+                  "translation": {
+                    "en": "All right. Can you write that down for me? I’d like to keep some proof.",
+                    "de": "In Ordnung. Können Sie mir das aufschreiben? Ich möchte einen Nachweis haben."
+                  },
+                  "note": {
+                    "en": "L’ stands for everything the agent has just promised.",
+                    "fr": "L’ remplace tout ce que l’agent vient de promettre.",
+                    "de": "L’ steht für alles, was der Mitarbeiter gerade zugesagt hat."
+                  },
+                  "expressionIds": ["ecrire"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "agent",
+                  "text": "Bien sûr. Je vous imprime une attestation tout de suite.",
+                  "translation": {
+                    "en": "Of course. I’ll print you a certificate right away.",
+                    "de": "Natürlich. Ich drucke Ihnen sofort eine Bescheinigung aus."
+                  },
+                  "note": {
+                    "en": "Une attestation is useful later, for example for your insurance.",
+                    "fr": "Une attestation est utile plus tard, par exemple pour ton assurance.",
+                    "de": "Une attestation ist später nützlich, zum Beispiel für deine Versicherung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "voyageuse",
+                  "text": "Merci beaucoup pour votre aide.",
+                  "translation": {
+                    "en": "Thank you very much for your help.",
+                    "de": "Vielen Dank für Ihre Hilfe."
+                  },
+                  "note": {
+                    "en": "Merci pour + noun says what you are grateful for.",
+                    "fr": "Merci pour + nom dit pourquoi on remercie.",
+                    "de": "Merci pour + Nomen sagt, wofür man dankt."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "vol-annule",
+                  "answerExplanation": {
+                    "en": "Annulé means cancelled: the flight will not leave.",
+                    "fr": "Annulé : le vol ne partira pas.",
+                    "de": "Annulé heißt annulliert: Der Flug startet nicht."
+                  }
+                },
+                {
+                  "id": "dois-etre",
+                  "answerExplanation": {
+                    "en": "Absolument makes the need stronger.",
+                    "fr": "Absolument renforce l’obligation.",
+                    "de": "Absolument verstärkt die Notwendigkeit."
+                  }
+                },
+                {
+                  "id": "solutions",
+                  "answerExplanation": {
+                    "en": "Proposer means to offer or suggest.",
+                    "fr": "Proposer, c’est offrir une possibilité.",
+                    "de": "Proposer heißt anbieten oder vorschlagen."
+                  }
+                },
+                {
+                  "id": "place",
+                  "answerExplanation": {
+                    "en": "Il reste says what is still available.",
+                    "fr": "Il reste dit ce qui est encore disponible.",
+                    "de": "Il reste sagt, was noch vorhanden ist."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "hotel",
+                  "answerExplanation": {
+                    "en": "Prendre en charge means to cover the cost here.",
+                    "fr": "Prendre en charge veut dire ici payer les frais.",
+                    "de": "Prendre en charge heißt hier, die Kosten zu übernehmen."
+                  }
+                },
+                {
+                  "id": "rembourser",
+                  "answerExplanation": {
+                    "en": "Se faire rembourser means to get your money back.",
+                    "fr": "Se faire rembourser, c’est récupérer son argent.",
+                    "de": "Se faire rembourser heißt, sein Geld zurückzubekommen."
+                  }
+                },
+                {
+                  "id": "ecrire",
+                  "answerExplanation": {
+                    "en": "Me l’écrire: write it for me.",
+                    "fr": "Me l’écrire : écrire cela pour moi.",
+                    "de": "Me l’écrire: es mir aufschreiben."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "comptoir",
+                  "answerExplanation": {
+                    "en": "Un comptoir is where you talk to the airline’s staff.",
+                    "fr": "Un comptoir est l’endroit où tu parles au personnel de la compagnie.",
+                    "de": "Am comptoir sprichst du mit dem Personal der Fluggesellschaft."
+                  }
+                },
+                {
+                  "id": "navette",
+                  "answerExplanation": {
+                    "en": "Une navette goes back and forth between two places.",
+                    "fr": "Une navette fait des allers-retours entre deux lieux.",
+                    "de": "Une navette fährt zwischen zwei Orten hin und her."
+                  }
+                },
+                {
+                  "id": "bon-repas",
+                  "answerExplanation": {
+                    "en": "Un bon is a voucher, so un bon repas is a meal voucher.",
+                    "fr": "Un bon donne droit à quelque chose : ici, à un repas.",
+                    "de": "Un bon ist ein Gutschein, also ist un bon repas ein Essensgutschein."
+                  }
+                },
+                {
+                  "id": "attestation",
+                  "answerExplanation": {
+                    "en": "Une attestation is an official written proof.",
+                    "fr": "Une attestation est une preuve écrite officielle.",
+                    "de": "Une attestation ist ein offizieller schriftlicher Nachweis."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["comptoir", "navette", "bon-repas", "attestation"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "vol-annule",
+              "context": { "roleId": "agent", "text": "Bonjour, madame. Quel est le problème ?" },
+              "roleId": "voyageuse",
+              "before": "Bonjour.",
+              "after": "",
+              "choiceExpressionIds": ["ecrire", "vol-annule", "hotel", "place"],
+              "answerExplanation": {
+                "en": "The agent asks what the problem is: she says that her flight has been cancelled.",
+                "fr": "L’agent demande quel est le problème : elle dit que son vol a été annulé.",
+                "de": "Der Mitarbeiter fragt nach dem Problem: Sie sagt, dass ihr Flug annulliert wurde."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "solutions",
+              "context": {
+                "roleId": "agent",
+                "text": "Il n’y a plus de vol pour Nantes ce soir, madame."
+              },
+              "roleId": "voyageuse",
+              "before": "Je comprends.",
+              "after": "Un autre vol, un train ?",
+              "choiceExpressionIds": ["solutions", "hotel", "ecrire", "dois-etre"],
+              "answerExplanation": {
+                "en": "Another flight and a train are examples of options.",
+                "fr": "Un autre vol et un train sont des exemples de solutions.",
+                "de": "Ein anderer Flug und ein Zug sind Beispiele für Lösungen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "dois-etre",
+              "context": { "roleId": "agent", "text": "Vous pouvez attendre jusqu’à jeudi ?" },
+              "roleId": "voyageuse",
+              "before": "Non, impossible.",
+              "after": "à Nantes mercredi soir.",
+              "choiceExpressionIds": ["rembourser", "solutions", "dois-etre", "hotel"],
+              "answerExplanation": {
+                "en": "She cannot wait: she says where she has to be, and when.",
+                "fr": "Elle ne peut pas attendre : elle dit où elle doit être, et quand.",
+                "de": "Sie kann nicht warten: Sie sagt, wo sie wann sein muss."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "place",
+              "context": { "roleId": "agent", "text": "Le prochain vol part à dix-huit heures." },
+              "roleId": "voyageuse",
+              "before": "",
+              "after": "dans cet avion ?",
+              "choiceExpressionIds": ["vol-annule", "ecrire", "solutions", "place"],
+              "answerExplanation": {
+                "en": "She asks whether there are seats left on this plane.",
+                "fr": "Elle demande s’il y a encore des sièges dans cet avion.",
+                "de": "Sie fragt, ob es in diesem Flugzeug noch freie Plätze gibt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "hotel",
+              "context": {
+                "roleId": "agent",
+                "text": "Vous ne pourrez partir que demain matin, madame."
+              },
+              "roleId": "voyageuse",
+              "before": "Je vais donc dormir ici.",
+              "after": "Ou je dois payer la chambre moi-même ?",
+              "choiceExpressionIds": ["ecrire", "hotel", "dois-etre", "solutions"],
+              "answerExplanation": {
+                "en": "She asks who pays for the room: the airline or herself.",
+                "fr": "Elle demande qui paie la chambre : la compagnie ou elle-même.",
+                "de": "Sie fragt, wer das Zimmer bezahlt: die Fluggesellschaft oder sie selbst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "rembourser",
+              "context": {
+                "roleId": "agent",
+                "text": "Le prochain vol part seulement dans trois jours."
+              },
+              "roleId": "voyageuse",
+              "before": "C’est trop tard, je ne pars plus.",
+              "after": "Le billet m’a coûté 180 euros.",
+              "choiceExpressionIds": ["rembourser", "place", "hotel", "vol-annule"],
+              "answerExplanation": {
+                "en": "She is giving up her trip and wants the price of the ticket back.",
+                "fr": "Elle renonce à son voyage et veut récupérer le prix du billet.",
+                "de": "Sie verzichtet auf die Reise und möchte den Ticketpreis zurückhaben."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "ecrire",
+              "context": {
+                "roleId": "agent",
+                "text": "La compagnie vous remboursera tous vos repas, madame."
+              },
+              "roleId": "voyageuse",
+              "before": "J’aimerais avoir une preuve.",
+              "after": "",
+              "choiceExpressionIds": ["solutions", "place", "ecrire", "dois-etre"],
+              "answerExplanation": {
+                "en": "To have proof, she asks the agent to write down his promise.",
+                "fr": "Pour avoir une preuve, elle demande à l’agent d’écrire sa promesse.",
+                "de": "Um einen Nachweis zu haben, bittet sie den Mitarbeiter, seine Zusage aufzuschreiben."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "vol-annule",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Excusez-moi," },
+                { "tokenId": "t2", "text": "mon vol" },
+                { "tokenId": "t3", "text": "a été" },
+                { "tokenId": "t4", "text": "annulé" },
+                { "tokenId": "t5", "text": "hier soir." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The passive: a été + past participle, then the time.",
+                "fr": "Le passif : a été + participe passé, puis le moment.",
+                "de": "Das Passiv: a été + Partizip, dann die Zeitangabe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "solutions",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Quelles" },
+                { "tokenId": "t2", "text": "solutions" },
+                { "tokenId": "t3", "text": "vous" },
+                { "tokenId": "t4", "text": "me" },
+                { "tokenId": "t5", "text": "proposez" },
+                { "tokenId": "t6", "text": "pour demain ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Quelles + noun, then the subject vous, the pronoun me and the verb.",
+                "fr": "Quelles + nom, puis le sujet vous, le pronom me et le verbe.",
+                "de": "Quelles + Nomen, dann das Subjekt vous, das Pronomen me und das Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "dois-etre",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "dois" },
+                { "tokenId": "t3", "text": "absolument être" },
+                { "tokenId": "t4", "text": "à Lille" },
+                { "tokenId": "t5", "text": "avant midi." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Je dois absolument être, then the place and the time.",
+                "fr": "Je dois absolument être, puis le lieu et le moment.",
+                "de": "Je dois absolument être, dann Ort und Zeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "place",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il" },
+                { "tokenId": "t2", "text": "reste" },
+                { "tokenId": "t3", "text": "de la place" },
+                { "tokenId": "t4", "text": "dans" },
+                { "tokenId": "t5", "text": "le train" },
+                { "tokenId": "t6", "text": "de nuit ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Il reste + what is left, then where.",
+                "fr": "Il reste + ce qui est disponible, puis le lieu.",
+                "de": "Il reste + was noch da ist, dann der Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "hotel",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Si je reste ici," },
+                { "tokenId": "t2", "text": "l’hôtel" },
+                { "tokenId": "t3", "text": "est" },
+                { "tokenId": "t4", "text": "pris" },
+                { "tokenId": "t5", "text": "en charge ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The condition with si comes first here, then the question.",
+                "fr": "La condition avec si vient ici en premier, puis la question.",
+                "de": "Die Bedingung mit si steht hier zuerst, dann folgt die Frage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "rembourser",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "peux" },
+                { "tokenId": "t3", "text": "me" },
+                { "tokenId": "t4", "text": "faire" },
+                { "tokenId": "t5", "text": "rembourser" },
+                { "tokenId": "t6", "text": "le billet ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Me stands before faire, and the second infinitive follows.",
+                "fr": "Me se place avant faire, puis vient le deuxième infinitif.",
+                "de": "Me steht vor faire, danach folgt der zweite Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "ecrire",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "pouvez" },
+                { "tokenId": "t3", "text": "me" },
+                { "tokenId": "t4", "text": "l’écrire" },
+                { "tokenId": "t5", "text": "sur ce papier," },
+                { "tokenId": "t6", "text": "s’il vous plaît ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The two pronouns, me then l’, stand before écrire.",
+                "fr": "Les deux pronoms, me puis l’, se placent avant écrire.",
+                "de": "Die beiden Pronomen, erst me, dann l’, stehen vor écrire."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "vol-annule",
+              "context": {
+                "roleId": "agent",
+                "text": "Bonjour, madame. Pourquoi êtes-vous encore à l’aéroport ?"
+              },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "Non, je n’ai pas de valise." },
+                { "optionId": "o2", "text": "Parce que mon vol a été annulé ce matin." },
+                { "optionId": "o3", "text": "Le repas coûte quinze euros." },
+                { "optionId": "o4", "text": "Oui, l’hôtel était très calme." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The question is pourquoi: she gives the reason.",
+                "fr": "La question est pourquoi : elle donne la raison.",
+                "de": "Die Frage ist pourquoi: Sie nennt den Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "solutions",
+              "context": {
+                "roleId": "agent",
+                "text": "Votre avion ne partira pas ce soir, madame."
+              },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "Parfait, j’arriverai donc ce soir." },
+                { "optionId": "o2", "text": "Merci, le repas était délicieux." },
+                { "optionId": "o3", "text": "Oui, je suis bien arrivée." },
+                { "optionId": "o4", "text": "Ah non ! Quelles solutions vous me proposez ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The plane is not leaving, so she asks for other options.",
+                "fr": "L’avion ne part pas : elle demande donc d’autres options.",
+                "de": "Das Flugzeug startet nicht, also fragt sie nach anderen Möglichkeiten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "dois-etre",
+              "context": { "roleId": "agent", "text": "Un départ vendredi, ça vous convient ?" },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "Non, je dois absolument être à Paris jeudi." },
+                { "optionId": "o2", "text": "Non, la navette est devant la porte." },
+                { "optionId": "o3", "text": "Oui, je suis partie hier." },
+                { "optionId": "o4", "text": "Oui, j’ai bien dormi à l’hôtel." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Friday is too late: she has to be in Paris on Thursday.",
+                "fr": "Vendredi, c’est trop tard : elle doit être à Paris jeudi.",
+                "de": "Freitag ist zu spät: Sie muss am Donnerstag in Paris sein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "place",
+              "context": { "roleId": "agent", "text": "Il y a aussi un vol à midi, madame." },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "Dommage, il n’y a donc aucun vol." },
+                { "optionId": "o2", "text": "Oui, j’ai déjà dormi là-bas." },
+                { "optionId": "o3", "text": "Très bien. Il reste de la place côté fenêtre ?" },
+                { "optionId": "o4", "text": "Non, ma valise n’est pas lourde." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She is interested in this flight and asks about the seats.",
+                "fr": "Ce vol l’intéresse : elle se renseigne sur les places.",
+                "de": "Der Flug interessiert sie: Sie erkundigt sich nach den Plätzen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "hotel",
+              "context": {
+                "roleId": "agent",
+                "text": "Vous allez devoir passer la nuit à Nice, madame."
+              },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "Super, je serai donc chez moi ce soir." },
+                { "optionId": "o2", "text": "Dans ce cas, l’hôtel est pris en charge ?" },
+                { "optionId": "o3", "text": "Merci, j’ai très bien dormi." },
+                { "optionId": "o4", "text": "Non, le vol dure une heure." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She has to stay the night, so she asks who pays for the hotel.",
+                "fr": "Elle doit passer la nuit sur place : elle demande qui paie l’hôtel.",
+                "de": "Sie muss über Nacht bleiben, also fragt sie, wer das Hotel bezahlt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "rembourser",
+              "context": {
+                "roleId": "agent",
+                "text": "Tous les vols sont complets jusqu’à dimanche."
+              },
+              "roleId": "voyageuse",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Alors je ne pars plus. Je peux me faire rembourser ?"
+                },
+                { "optionId": "o2", "text": "Très bien, je prends celui de ce soir." },
+                { "optionId": "o3", "text": "Oui, je suis arrivée dimanche dernier." },
+                { "optionId": "o4", "text": "Non, je n’ai pas faim, merci." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "There are no seats before Sunday: she gives up and asks for her money back.",
+                "fr": "Il n’y a pas de place avant dimanche : elle renonce et demande un remboursement.",
+                "de": "Vor Sonntag ist kein Platz frei: Sie verzichtet und möchte ihr Geld zurück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "ecrire",
+              "context": {
+                "roleId": "agent",
+                "text": "Vous avez droit à deux repas et à une nuit d’hôtel."
+              },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "Dommage, je n’ai donc droit à rien." },
+                { "optionId": "o2", "text": "Non, je ne suis jamais allée à Nice." },
+                { "optionId": "o3", "text": "Oui, le vol était à l’heure." },
+                {
+                  "optionId": "o4",
+                  "text": "Très bien. Vous pouvez me l’écrire, s’il vous plaît ?"
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The agent makes a promise: she asks for it in writing.",
+                "fr": "L’agent fait une promesse : elle la demande par écrit.",
+                "de": "Der Mitarbeiter sagt etwas zu: Sie möchte es schriftlich haben."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-comptoir",
+              "wordId": "comptoir",
+              "prompt": {
+                "en": "counter, desk at the airport (un c…)",
+                "de": "Schalter am Flughafen (un c…)"
+              },
+              "accepted": { "answers": ["un comptoir"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un comptoir.",
+                "fr": "Nom masculin : un comptoir.",
+                "de": "Maskulines Nomen: un comptoir."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-navette",
+              "wordId": "navette",
+              "prompt": {
+                "en": "shuttle between the airport and the hotel (une n…)",
+                "de": "Shuttlebus zwischen Flughafen und Hotel (une n…)"
+              },
+              "accepted": { "answers": ["une navette"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une navette.",
+                "fr": "Nom féminin : une navette.",
+                "de": "Feminines Nomen: une navette."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-bon-repas",
+              "wordId": "bon-repas",
+              "prompt": { "en": "meal voucher (un b…)", "de": "Essensgutschein (un b…)" },
+              "accepted": {
+                "answers": [
+                  "un bon repas",
+                  "un bon de repas",
+                  "un bon-repas",
+                  "un bon pour un repas"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Masculine noun: un bon (a voucher) + repas.",
+                "fr": "Nom masculin : un bon + repas.",
+                "de": "Maskulines Nomen: un bon (ein Gutschein) + repas."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-attestation",
+              "wordId": "attestation",
+              "prompt": {
+                "en": "certificate, official written proof (une a…)",
+                "de": "Bescheinigung (une a…)"
+              },
+              "accepted": { "answers": ["une attestation"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une attestation.",
+                "fr": "Nom féminin : une attestation.",
+                "de": "Feminines Nomen: une attestation."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "solutions",
+              "context": { "roleId": "agent", "text": "Le vol de ce soir est annulé, madame." },
+              "roleId": "voyageuse",
+              "tokens": [
+                { "tokenId": "t1", "text": "Quelles" },
+                { "tokenId": "t2", "text": "solutions" },
+                { "tokenId": "t3", "text": "vous" },
+                { "tokenId": "t4", "text": "me proposez à la place ?" },
+                { "tokenId": "t6", "text": "Quels" },
+                { "tokenId": "t7", "text": "proposez moi à la place ?" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Solution is feminine, so quelles; the pronoun me stands before the verb.",
+                "fr": "Solution est féminin, donc quelles ; le pronom me se place avant le verbe.",
+                "de": "Solution ist feminin, daher quelles; das Pronomen me steht vor dem Verb."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "place",
+              "context": {
+                "roleId": "agent",
+                "text": "Vous pouvez aussi prendre le train de dix-neuf heures."
+              },
+              "roleId": "voyageuse",
+              "tokens": [
+                { "tokenId": "t1", "text": "Il" },
+                { "tokenId": "t2", "text": "reste" },
+                { "tokenId": "t3", "text": "de la place en" },
+                { "tokenId": "t5", "text": "seconde ?" },
+                { "tokenId": "t6", "text": "restent" },
+                { "tokenId": "t7", "text": "de la place au" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t5"]],
+              "answerExplanation": {
+                "en": "Il reste stays singular, and you travel en seconde (second class).",
+                "fr": "Il reste est toujours au singulier, et on voyage en seconde.",
+                "de": "Il reste steht immer im Singular, und man reist en seconde (zweite Klasse)."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "rembourser",
+              "context": {
+                "roleId": "agent",
+                "text": "Le prochain vol part dans quatre jours, madame."
+              },
+              "roleId": "voyageuse",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "peux" },
+                { "tokenId": "t3", "text": "me faire" },
+                { "tokenId": "t4", "text": "rembourser le voyage ?" },
+                { "tokenId": "t5", "text": "se faire" },
+                { "tokenId": "t6", "text": "remboursé le voyage ?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With je the pronoun is me, and faire is followed by the infinitive rembourser.",
+                "fr": "Avec je, le pronom est me, et faire est suivi de l’infinitif rembourser.",
+                "de": "Zu je gehört das Pronomen me, und auf faire folgt der Infinitiv rembourser."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "ecrire",
+              "context": {
+                "roleId": "agent",
+                "text": "Vous recevrez l’argent dans sept jours, madame."
+              },
+              "roleId": "voyageuse",
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "pouvez" },
+                { "tokenId": "t3", "text": "me l’écrire dans" },
+                { "tokenId": "t5", "text": "un mail ?" },
+                { "tokenId": "t6", "text": "l’écrire me dans" },
+                { "tokenId": "t7", "text": "me lui écrire dans" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t5"]],
+              "answerExplanation": {
+                "en": "Both pronouns stand before the infinitive: me, then l’ for the thing to write.",
+                "fr": "Les deux pronoms se placent avant l’infinitif : me, puis l’ pour la chose à écrire.",
+                "de": "Beide Pronomen stehen vor dem Infinitiv: me, dann l’ für das, was aufgeschrieben wird."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets when there are any.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses quand il y en a.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern, wenn welche dastehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "agent",
+                  "before": "Bonjour, madame. Qu’est-ce qui vous arrive ?",
+                  "translation": {
+                    "en": "Hello, madam. What has happened?",
+                    "de": "Guten Tag. Was ist passiert?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "voyageuse",
+                  "before": "Bonjour.",
+                  "translation": {
+                    "en": "Hello. My flight was cancelled an hour ago.",
+                    "de": "Guten Tag. Mein Flug wurde vor einer Stunde annulliert."
+                  },
+                  "gap": {
+                    "gapId": "gap-a",
+                    "expressionId": "vol-annule",
+                    "accepted": {
+                      "answers": [
+                        "Mon vol a été annulé",
+                        "On a annulé mon vol",
+                        "Ils ont annulé mon vol",
+                        "Vous avez annulé mon vol",
+                        "Mon avion a été annulé"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She states the problem: Mon vol a été annulé.",
+                      "fr": "Elle expose le problème : Mon vol a été annulé.",
+                      "de": "Sie nennt das Problem: Mon vol a été annulé."
+                    }
+                  },
+                  "after": "il y a une heure."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "agent",
+                  "before": "Je suis désolé. Où devez-vous aller ?",
+                  "translation": {
+                    "en": "I’m sorry. Where do you have to go?",
+                    "de": "Das tut mir leid. Wohin müssen Sie?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "voyageuse",
+                  "before": "À Brest.",
+                  "translation": {
+                    "en": "To Brest. I absolutely have to be there tonight.",
+                    "de": "Nach Brest. Ich muss unbedingt heute Abend dort sein."
+                  },
+                  "gap": {
+                    "gapId": "gap-b",
+                    "expressionId": "dois-etre",
+                    "accepted": {
+                      "answers": ["Je dois absolument être", "Je dois être absolument"]
+                    },
+                    "answerExplanation": {
+                      "en": "She shows that it is urgent: Je dois absolument être + place and time.",
+                      "fr": "Elle montre l’urgence : Je dois absolument être + lieu et moment.",
+                      "de": "Sie zeigt, dass es eilt: Je dois absolument être + Ort und Zeit."
+                    }
+                  },
+                  "after": "là-bas ce soir. (devoir, absolument, être)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "agent",
+                  "before": "Ce soir, c’est impossible. Le prochain vol part demain à neuf heures.",
+                  "translation": {
+                    "en": "Tonight is impossible. The next flight leaves tomorrow at nine.",
+                    "de": "Heute Abend ist es unmöglich. Der nächste Flug geht morgen um neun Uhr."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "voyageuse",
+                  "before": "Et pour cette nuit,",
+                  "translation": {
+                    "en": "And for tonight, is the hotel covered?",
+                    "de": "Und für heute Nacht, wird das Hotel übernommen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-c",
+                    "expressionId": "hotel",
+                    "accepted": {
+                      "answers": [
+                        "l’hôtel est pris en charge",
+                        "est-ce que l’hôtel est pris en charge",
+                        "l’hôtel est-il pris en charge",
+                        "l’hôtel sera pris en charge",
+                        "est-ce que l’hôtel sera pris en charge",
+                        "l’hôtel sera-t-il pris en charge"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks whether the airline pays: l’hôtel est pris en charge ?",
+                      "fr": "Elle demande si la compagnie paie : l’hôtel est pris en charge ?",
+                      "de": "Sie fragt, ob die Fluggesellschaft zahlt: l’hôtel est pris en charge ?"
+                    }
+                  },
+                  "after": "? (être pris en charge)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "agent",
+                  "before": "Oui, et la navette est gratuite. Vous avez aussi droit à un bon repas.",
+                  "translation": {
+                    "en": "Yes, and the shuttle is free. You are also entitled to a meal voucher.",
+                    "de": "Ja, und der Shuttlebus ist kostenlos. Sie haben auch Anspruch auf einen Essensgutschein."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "voyageuse",
+                  "before": "Parfait.",
+                  "translation": {
+                    "en": "Perfect. Can you write that down for me?",
+                    "de": "Perfekt. Können Sie mir das aufschreiben?"
+                  },
+                  "gap": {
+                    "gapId": "gap-d",
+                    "expressionId": "ecrire",
+                    "accepted": {
+                      "answers": [
+                        "Vous pouvez me l’écrire",
+                        "Pouvez-vous me l’écrire",
+                        "Est-ce que vous pouvez me l’écrire",
+                        "Vous pourriez me l’écrire",
+                        "Pourriez-vous me l’écrire",
+                        "Est-ce que vous pourriez me l’écrire"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She wants written proof: Vous pouvez me l’écrire ?",
+                      "fr": "Elle veut une preuve écrite : Vous pouvez me l’écrire ?",
+                      "de": "Sie möchte einen schriftlichen Nachweis: Vous pouvez me l’écrire ?"
+                    }
+                  },
+                  "after": "? (pouvoir, me, l’, écrire)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "agent",
+                  "before": "Bien sûr. Voici une attestation avec toutes les informations.",
+                  "translation": {
+                    "en": "Of course. Here is a certificate with all the information.",
+                    "de": "Natürlich. Hier ist eine Bescheinigung mit allen Informationen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "voyageuse",
+                  "before": "Merci, c’est très gentil. Bonne journée !",
+                  "translation": {
+                    "en": "Thank you, that’s very kind. Have a nice day!",
+                    "de": "Danke, das ist sehr nett. Einen schönen Tag noch!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

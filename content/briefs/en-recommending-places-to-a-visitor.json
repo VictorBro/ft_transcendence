@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 2,
+  "id": "en-recommending-places-to-a-visitor",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "What should I see? Recommending places to a visitor",
+  "objective": {
+    "en": "Recommend places in your town to a visitor, say why they are worth seeing, and warn about places to avoid.",
+    "fr": "Recommander des lieux de ta ville à une visiteuse, dire pourquoi ils valent la visite et signaler ceux à éviter.",
+    "de": "Einer Besucherin Orte in deiner Stadt empfehlen, sagen, warum sie sich lohnen, und von anderen abraten."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:36:41.833Z",
+    "inputHashes": { "outline": "9291722f4431d31bc32e4adbdeedfa4cd6c757c70570239de593c4f94127b608" }
+  },
+  "kind": "functions",
+  "theme": "places",
+  "situation": {
+    "en": "Mia is spending a weekend in a town by the sea; her friend Tom, who lives there, tells her what to see.",
+    "fr": "Mia passe un week-end dans une ville au bord de la mer ; son ami Tom, qui y habite, lui dit quoi voir.",
+    "de": "Mia verbringt ein Wochenende in einer Stadt am Meer; ihr Freund Tom, der dort wohnt, sagt ihr, was sie sehen sollte."
+  },
+  "coverageNotes": {
+    "en": "Asking for a recommendation (What would you recommend?), recommending (You really must see, It’s well worth a visit, If you like …, try …), giving a reason (The best thing about it is) and advising against a place (I wouldn’t bother with, It’s a bit of a tourist trap).",
+    "fr": "Demander un conseil (What would you recommend?), recommander (You really must see, It’s well worth a visit, If you like …, try …), donner une raison (The best thing about it is) et déconseiller un lieu (I wouldn’t bother with, It’s a bit of a tourist trap).",
+    "de": "Um eine Empfehlung bitten (What would you recommend?), empfehlen (You really must see, It’s well worth a visit, If you like …, try …), einen Grund nennen (The best thing about it is) und von einem Ort abraten (I wouldn’t bother with, It’s a bit of a tourist trap)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "visitor",
+      "label": "the visitor",
+      "translation": { "fr": "la visiteuse", "de": "die Besucherin" }
+    },
+    {
+      "id": "local",
+      "label": "the local",
+      "translation": { "fr": "l’habitant du coin", "de": "der Einheimische" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "what-recommend",
+      "text": "What would you recommend?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Qu’est-ce que tu me conseilles ?", "Qu’est-ce que tu recommandes ?"],
+        "de": ["Was würdest du empfehlen?", "Was empfiehlst du?"]
+      },
+      "explanation": {
+        "en": "The visitor’s question to get advice. It is polite and works with friends and strangers.",
+        "fr": "La question de la visiteuse pour avoir un conseil. Elle est polie et convient avec des amis comme avec des inconnus.",
+        "de": "Mit dieser Frage bittet die Besucherin um einen Rat. Sie ist höflich und passt bei Freunden und Fremden."
+      },
+      "example": {
+        "text": "We’re here until Sunday. What would you recommend?",
+        "translation": {
+          "fr": "Nous sommes ici jusqu’à dimanche. Qu’est-ce que tu nous conseilles ?",
+          "de": "Wir sind bis Sonntag hier. Was würdest du empfehlen?"
+        }
+      }
+    },
+    {
+      "id": "must-see",
+      "text": "You really must see",
+      "openEnd": true,
+      "translations": { "fr": ["Tu dois absolument voir"], "de": ["Du musst unbedingt … sehen"] },
+      "explanation": {
+        "en": "A strong, friendly recommendation, not an order. The place comes straight after see.",
+        "fr": "Une recommandation forte et amicale, pas un ordre. Le lieu vient juste après see.",
+        "de": "Eine starke, freundliche Empfehlung, kein Befehl. Der Ort steht direkt nach see."
+      },
+      "example": {
+        "text": "You really must see the old town at night.",
+        "translation": {
+          "fr": "Tu dois absolument voir la vieille ville la nuit.",
+          "de": "Du musst unbedingt die Altstadt bei Nacht sehen."
+        }
+      }
+    },
+    {
+      "id": "well-worth",
+      "text": "It’s well worth a visit.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Ça vaut vraiment la visite.", "Ça vaut vraiment le détour."],
+        "de": ["Ein Besuch lohnt sich wirklich."]
+      },
+      "explanation": {
+        "en": "Says that a place is good enough to spend time on. Well makes worth stronger.",
+        "fr": "Dit qu’un lieu mérite qu’on y passe du temps. Well renforce worth.",
+        "de": "Sagt, dass ein Ort die Zeit wert ist. Well verstärkt worth."
+      },
+      "example": {
+        "text": "The abbey is quite far, but it’s well worth a visit.",
+        "translation": {
+          "fr": "L’abbaye est assez loin, mais elle vaut vraiment la visite.",
+          "de": "Die Abtei ist ziemlich weit weg, aber ein Besuch lohnt sich wirklich."
+        }
+      }
+    },
+    {
+      "id": "if-you-like",
+      "text": "If you like",
+      "openEnd": true,
+      "translations": { "fr": ["Si tu aimes"], "de": ["Wenn du … magst"] },
+      "explanation": {
+        "en": "Fits the advice to the visitor’s interests: If you like + interest, try + place.",
+        "fr": "Adapte le conseil aux goûts de la personne : If you like + centre d’intérêt, try + lieu.",
+        "de": "Passt den Rat an die Interessen der Person an: If you like + Interesse, try + Ort."
+      },
+      "example": {
+        "text": "If you like seafood, try the little restaurant on the beach.",
+        "translation": {
+          "fr": "Si tu aimes les fruits de mer, essaie le petit restaurant sur la plage.",
+          "de": "Wenn du Meeresfrüchte magst, probier das kleine Restaurant am Strand."
+        }
+      }
+    },
+    {
+      "id": "wouldnt-bother",
+      "text": "I wouldn’t bother with",
+      "openEnd": true,
+      "translations": {
+        "fr": ["À ta place, je ne perdrais pas mon temps avec"],
+        "de": ["Ich würde mir … sparen"]
+      },
+      "explanation": {
+        "en": "An informal way to say that a place is not worth the time or money.",
+        "fr": "Une façon familière de dire qu’un lieu ne vaut pas le temps ou l’argent.",
+        "de": "Eine umgangssprachliche Art zu sagen, dass ein Ort die Zeit oder das Geld nicht wert ist."
+      },
+      "example": {
+        "text": "I wouldn’t bother with the shopping centre.",
+        "translation": {
+          "fr": "À ta place, je ne perdrais pas mon temps avec le centre commercial.",
+          "de": "Ich würde mir das Einkaufszentrum sparen."
+        }
+      }
+    },
+    {
+      "id": "best-thing",
+      "text": "The best thing about it is",
+      "openEnd": true,
+      "translations": { "fr": ["Le mieux, c’est"], "de": ["Das Beste daran ist"] },
+      "explanation": {
+        "en": "Gives your main reason for liking a place. A noun or that + a sentence can follow.",
+        "fr": "Donne ta raison principale d’aimer un lieu. On peut continuer avec un nom ou avec that + une phrase.",
+        "de": "Nennt deinen Hauptgrund, warum du einen Ort magst. Danach kann ein Nomen oder that + ein Satz stehen."
+      },
+      "example": {
+        "text": "I love this café. The best thing about it is the terrace.",
+        "translation": {
+          "fr": "J’adore ce café. Le mieux, c’est la terrasse.",
+          "de": "Ich liebe dieses Café. Das Beste daran ist die Terrasse."
+        }
+      }
+    },
+    {
+      "id": "tourist-trap",
+      "text": "It’s a bit of a tourist trap.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["C’est un peu un piège à touristes."],
+        "de": ["Das ist ein bisschen eine Touristenfalle."]
+      },
+      "explanation": {
+        "en": "Warns that a place is made for tourists and costs too much. A bit of a softens the criticism.",
+        "fr": "Prévient qu’un lieu est fait pour les touristes et coûte trop cher. A bit of a adoucit la critique.",
+        "de": "Warnt, dass ein Ort für Touristen gemacht und zu teuer ist. A bit of a macht die Kritik milder."
+      },
+      "example": {
+        "text": "Don’t eat on the pier. It’s a bit of a tourist trap.",
+        "translation": {
+          "fr": "Ne mange pas sur la jetée. C’est un peu un piège à touristes.",
+          "de": "Iss nicht auf der Seebrücke. Das ist ein bisschen eine Touristenfalle."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "harbour",
+      "term": "harbour",
+      "teachingForm": "harbour",
+      "translations": { "fr": ["port"], "de": ["Hafen"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The safe area of water where boats stay. The American spelling is harbor.",
+        "fr": "La zone d’eau protégée où restent les bateaux. En anglais américain, on écrit harbor.",
+        "de": "Der geschützte Bereich im Wasser, wo Boote liegen. Im amerikanischen Englisch schreibt man harbor."
+      },
+      "example": {
+        "text": "We had lunch by the harbour.",
+        "translation": {
+          "fr": "Nous avons déjeuné près du port.",
+          "de": "Wir haben am Hafen zu Mittag gegessen."
+        }
+      }
+    },
+    {
+      "id": "viewpoint",
+      "term": "viewpoint",
+      "teachingForm": "viewpoint",
+      "translations": { "fr": ["point de vue"], "de": ["Aussichtspunkt"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Here, a high place where you can look out over the area.",
+        "fr": "Ici, un endroit en hauteur d’où l’on voit les environs.",
+        "de": "Hier ein hoch gelegener Ort, von dem man die Umgebung sieht."
+      },
+      "example": {
+        "text": "You can see the whole town from the viewpoint.",
+        "translation": {
+          "fr": "On voit toute la ville depuis le point de vue.",
+          "de": "Vom Aussichtspunkt sieht man die ganze Stadt."
+        }
+      }
+    },
+    {
+      "id": "side-street",
+      "term": "side street",
+      "teachingForm": "side street",
+      "translations": { "fr": ["rue transversale"], "de": ["Seitenstraße"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A smaller street that leads off a main street.",
+        "fr": "Une rue plus petite qui part d’une rue principale.",
+        "de": "Eine kleinere Straße, die von einer Hauptstraße abgeht."
+      },
+      "example": {
+        "text": "The bakery is in a quiet side street.",
+        "translation": {
+          "fr": "La boulangerie est dans une rue transversale calme.",
+          "de": "Die Bäckerei ist in einer ruhigen Seitenstraße."
+        }
+      }
+    },
+    {
+      "id": "entrance-fee",
+      "term": "entrance fee",
+      "teachingForm": "entrance fee",
+      "translations": { "fr": ["prix d’entrée"], "de": ["Eintrittspreis"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The money you pay to go into a museum or another sight.",
+        "fr": "L’argent que tu paies pour entrer dans un musée ou un autre lieu à visiter.",
+        "de": "Das Geld, das du für den Besuch eines Museums oder einer anderen Sehenswürdigkeit zahlst."
+      },
+      "example": {
+        "text": "The entrance fee is eight pounds.",
+        "translation": {
+          "fr": "Le prix d’entrée est de huit livres.",
+          "de": "Der Eintrittspreis beträgt acht Pfund."
+        }
+      }
+    },
+    {
+      "id": "hidden-gem",
+      "term": "hidden gem",
+      "teachingForm": "hidden gem",
+      "translations": { "fr": ["trésor caché"], "de": ["Geheimtipp"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A wonderful place that few people know about. A gem is a precious stone.",
+        "fr": "Un lieu merveilleux que peu de gens connaissent. Gem veut dire pierre précieuse.",
+        "de": "Ein wunderbarer Ort, den nur wenige kennen. Gem bedeutet Edelstein."
+      },
+      "example": {
+        "text": "This little garden is a hidden gem.",
+        "translation": {
+          "fr": "Ce petit jardin est un trésor caché.",
+          "de": "Dieser kleine Garten ist ein Geheimtipp."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

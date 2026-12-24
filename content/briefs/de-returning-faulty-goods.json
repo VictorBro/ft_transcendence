@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 2,
+  "id": "de-returning-faulty-goods",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein defektes Gerät reklamieren",
+  "objective": {
+    "en": "Return a faulty appliance to a shop, explain the problem and ask for an exchange, a repair or a refund.",
+    "fr": "Rapporter un appareil défectueux au magasin, expliquer le problème et demander un échange, une réparation ou un remboursement.",
+    "de": "Ein defektes Gerät im Geschäft reklamieren, das Problem erklären und Umtausch, Reparatur oder Erstattung verlangen."
+  },
+  "estimatedMinutes": 25,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T04:12:23.031Z",
+    "inputHashes": { "outline": "36e36203c8ad68eb335e3ba4a3f8b659cea66dd17888b5691deaf4a80de7abb2" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "A customer brings a faulty appliance back to the shop; the shop assistant looks for a solution with her.",
+    "fr": "Une cliente rapporte un appareil défectueux au magasin ; le vendeur cherche une solution avec elle.",
+    "de": "Eine Kundin bringt ein defektes Gerät ins Geschäft zurück; der Verkäufer sucht mit ihr eine Lösung."
+  },
+  "coverageNotes": {
+    "en": "Opening the complaint (Ich möchte etwas reklamieren), saying when the item was bought and what is wrong (letzte Woche gekauft, funktioniert nicht mehr), the shop assistant’s questions (Wo liegt denn das Problem?, Haben Sie den Kassenbon dabei?) and the three solutions: exchange, repair, refund.",
+    "fr": "Commencer la réclamation (Ich möchte etwas reklamieren), dire quand on a acheté l’appareil et ce qui ne va pas (letzte Woche gekauft, funktioniert nicht mehr), les questions du vendeur (Wo liegt denn das Problem?, Haben Sie den Kassenbon dabei?) et les trois solutions : échange, réparation, remboursement.",
+    "de": "Die Reklamation beginnen (Ich möchte etwas reklamieren), Kaufzeit und Defekt nennen (letzte Woche gekauft, funktioniert nicht mehr), die Fragen des Verkäufers (Wo liegt denn das Problem?, Haben Sie den Kassenbon dabei?) und die drei Lösungen: Umtausch, Reparatur, Erstattung."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "verkaeufer",
+      "label": "der Verkäufer",
+      "translation": { "en": "the shop assistant", "fr": "le vendeur" }
+    },
+    {
+      "id": "kundin",
+      "label": "die Kundin",
+      "translation": { "en": "the customer", "fr": "la cliente" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "etwas-reklamieren",
+      "text": "Ich möchte etwas reklamieren.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I would like to make a complaint about something I bought."],
+        "fr": ["Je voudrais faire une réclamation sur un article."]
+      },
+      "explanation": {
+        "en": "A polite, clear way to start when you bring a faulty item back to the shop.",
+        "fr": "Une façon polie et claire de commencer quand tu rapportes un article défectueux au magasin.",
+        "de": "Ein höflicher und klarer Anfang, wenn du defekte Ware ins Geschäft zurückbringst."
+      },
+      "example": {
+        "text": "Hallo, ich möchte etwas reklamieren.",
+        "translation": {
+          "en": "Hello, I would like to make a complaint about something I bought.",
+          "fr": "Bonjour, je voudrais faire une réclamation sur un article."
+        }
+      }
+    },
+    {
+      "id": "wo-problem",
+      "text": "Wo liegt denn das Problem?",
+      "openEnd": false,
+      "translations": { "en": ["What seems to be the problem?"], "fr": ["Quel est le problème ?"] },
+      "explanation": {
+        "en": "The shop assistant asks what is wrong. Denn makes the question sound friendlier.",
+        "fr": "Le vendeur demande ce qui ne va pas. Denn rend la question plus aimable.",
+        "de": "Der Verkäufer fragt, was nicht in Ordnung ist. Denn macht die Frage freundlicher."
+      },
+      "example": {
+        "text": "Guten Morgen! Wo liegt denn das Problem?",
+        "translation": {
+          "en": "Good morning! What seems to be the problem?",
+          "fr": "Bonjour ! Quel est le problème ?"
+        }
+      }
+    },
+    {
+      "id": "letzte-woche-gekauft",
+      "text": "letzte Woche gekauft",
+      "openEnd": false,
+      "translations": { "en": ["bought last week"], "fr": ["acheté la semaine dernière"] },
+      "explanation": {
+        "en": "Says when you bought the item: Ich habe ihn/sie/es letzte Woche gekauft. The participle stands at the end.",
+        "fr": "Pour dire quand tu as acheté l’article : Ich habe ihn/sie/es letzte Woche gekauft. Le participe est à la fin.",
+        "de": "So sagst du, wann du die Ware gekauft hast: Ich habe ihn/sie/es letzte Woche gekauft. Das Partizip steht am Ende."
+      },
+      "example": {
+        "text": "Diesen Mixer habe ich letzte Woche gekauft.",
+        "translation": {
+          "en": "I bought this blender last week.",
+          "fr": "J’ai acheté ce mixeur la semaine dernière."
+        }
+      }
+    },
+    {
+      "id": "funktioniert-nicht-mehr",
+      "text": "funktioniert nicht mehr",
+      "openEnd": false,
+      "translations": {
+        "en": ["no longer works", "doesn’t work any more"],
+        "fr": ["ne fonctionne plus", "ne marche plus"]
+      },
+      "explanation": {
+        "en": "Says that a device worked before but has stopped working.",
+        "fr": "Pour dire qu’un appareil marchait avant, mais ne marche plus.",
+        "de": "So sagst du, dass ein Gerät früher funktioniert hat, aber jetzt nicht mehr."
+      },
+      "example": {
+        "text": "Das Radio funktioniert nicht mehr.",
+        "translation": { "en": "The radio no longer works.", "fr": "La radio ne fonctionne plus." }
+      }
+    },
+    {
+      "id": "kassenbon-dabei",
+      "text": "Haben Sie den Kassenbon dabei?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Do you have the till receipt with you?"],
+        "fr": ["Avez-vous le ticket de caisse sur vous ?"]
+      },
+      "explanation": {
+        "en": "The shop assistant asks for proof of purchase, using the formal Sie. Etwas dabeihaben means to have something with you.",
+        "fr": "Le vendeur demande la preuve d’achat, avec le Sie de politesse. Etwas dabeihaben veut dire avoir quelque chose sur soi.",
+        "de": "Der Verkäufer fragt höflich mit Sie nach dem Nachweis für den Kauf. Etwas dabeihaben heißt: etwas bei sich haben."
+      },
+      "example": {
+        "text": "Guten Tag! Haben Sie den Kassenbon dabei?",
+        "translation": {
+          "en": "Hello! Do you have the till receipt with you?",
+          "fr": "Bonjour ! Avez-vous le ticket de caisse sur vous ?"
+        }
+      }
+    },
+    {
+      "id": "gegen-neues-umtauschen",
+      "text": "gegen ein neues Gerät umtauschen",
+      "openEnd": false,
+      "translations": {
+        "en": ["exchange for a new appliance"],
+        "fr": ["échanger contre un appareil neuf"]
+      },
+      "explanation": {
+        "en": "For an exchange: etwas gegen + accusative umtauschen.",
+        "fr": "Pour un échange : etwas gegen + accusatif umtauschen.",
+        "de": "Für einen Umtausch: etwas gegen + Akkusativ umtauschen."
+      },
+      "example": {
+        "text": "Ich möchte den Toaster gegen ein neues Gerät umtauschen.",
+        "translation": {
+          "en": "I would like to exchange the toaster for a new appliance.",
+          "fr": "Je voudrais échanger le grille-pain contre un appareil neuf."
+        }
+      }
+    },
+    {
+      "id": "reparieren-lassen",
+      "text": "reparieren lassen",
+      "openEnd": false,
+      "translations": { "en": ["have repaired", "get repaired"], "fr": ["faire réparer"] },
+      "explanation": {
+        "en": "Someone else does the repair: etwas reparieren lassen. After können, lassen stands at the end.",
+        "fr": "Quelqu’un d’autre fait la réparation : etwas reparieren lassen. Après können, lassen est à la fin.",
+        "de": "Eine andere Person macht die Reparatur: etwas reparieren lassen. Nach können steht lassen am Ende."
+      },
+      "example": {
+        "text": "Ich möchte mein Handy reparieren lassen.",
+        "translation": {
+          "en": "I would like to have my mobile repaired.",
+          "fr": "Je voudrais faire réparer mon portable."
+        }
+      }
+    },
+    {
+      "id": "geld-zurueck",
+      "text": "Ich hätte gern mein Geld zurück.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I would like my money back."],
+        "fr": ["Je voudrais être remboursée."]
+      },
+      "explanation": {
+        "en": "Asks for a refund. Ich hätte gern is polite but clear.",
+        "fr": "Pour demander un remboursement. Ich hätte gern est poli, mais clair.",
+        "de": "So verlangst du eine Erstattung. Ich hätte gern ist höflich, aber klar."
+      },
+      "example": {
+        "text": "Die Lampe ist kaputt. Ich hätte gern mein Geld zurück.",
+        "translation": {
+          "en": "The lamp is broken. I would like my money back.",
+          "fr": "La lampe est cassée. Je voudrais être remboursée."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "wasserkocher",
+      "term": "Wasserkocher",
+      "teachingForm": "der Wasserkocher",
+      "translations": {
+        "en": ["electric kettle", "kettle"],
+        "fr": ["bouilloire électrique", "bouilloire"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Wasserkocher. The device boils water.",
+        "fr": "Nom masculin : der Wasserkocher. L’appareil fait bouillir de l’eau.",
+        "de": "Maskulines Nomen: der Wasserkocher. Das Gerät kocht Wasser."
+      },
+      "example": {
+        "text": "Der Wasserkocher steht in der Küche.",
+        "translation": {
+          "en": "The kettle is in the kitchen.",
+          "fr": "La bouilloire est dans la cuisine."
+        }
+      }
+    },
+    {
+      "id": "kassenbon",
+      "term": "Kassenbon",
+      "teachingForm": "der Kassenbon",
+      "translations": { "en": ["till receipt", "receipt"], "fr": ["ticket de caisse"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Kassenbon. You get it at the till when you pay.",
+        "fr": "Nom masculin : der Kassenbon. Tu le reçois à la caisse quand tu paies.",
+        "de": "Maskulines Nomen: der Kassenbon. Du bekommst ihn an der Kasse, wenn du bezahlst."
+      },
+      "example": {
+        "text": "Ich finde den Kassenbon nicht mehr.",
+        "translation": {
+          "en": "I can’t find the till receipt any more.",
+          "fr": "Je ne trouve plus le ticket de caisse."
+        }
+      }
+    },
+    {
+      "id": "umtausch",
+      "term": "Umtausch",
+      "teachingForm": "der Umtausch",
+      "translations": { "en": ["exchange"], "fr": ["échange"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Umtausch, from the verb umtauschen.",
+        "fr": "Nom masculin : der Umtausch, du verbe umtauschen.",
+        "de": "Maskulines Nomen: der Umtausch, vom Verb umtauschen."
+      },
+      "example": {
+        "text": "Der Umtausch ist bis Samstag möglich.",
+        "translation": {
+          "en": "The exchange is possible until Saturday.",
+          "fr": "L’échange est possible jusqu’à samedi."
+        }
+      }
+    },
+    {
+      "id": "reparatur",
+      "term": "Reparatur",
+      "teachingForm": "die Reparatur",
+      "translations": { "en": ["repair"], "fr": ["réparation"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Reparatur, related to the verb reparieren.",
+        "fr": "Nom féminin : die Reparatur, de la même famille que le verbe reparieren.",
+        "de": "Feminines Nomen: die Reparatur, verwandt mit dem Verb reparieren."
+      },
+      "example": {
+        "text": "Die Reparatur dauert eine Woche.",
+        "translation": { "en": "The repair takes a week.", "fr": "La réparation dure une semaine." }
+      }
+    },
+    {
+      "id": "erstattung",
+      "term": "Erstattung",
+      "teachingForm": "die Erstattung",
+      "translations": { "en": ["refund"], "fr": ["remboursement"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Erstattung. You get your money back.",
+        "fr": "Nom féminin : die Erstattung. On te rend ton argent.",
+        "de": "Feminines Nomen: die Erstattung. Du bekommst dein Geld zurück."
+      },
+      "example": {
+        "text": "Die Erstattung kommt in drei Tagen auf Ihr Konto.",
+        "translation": {
+          "en": "The refund will be in your account in three days.",
+          "fr": "Le remboursement arrivera sur votre compte dans trois jours."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
