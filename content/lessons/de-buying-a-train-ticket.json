@@ -1,0 +1,1405 @@
+{
+  "schemaVersion": 2,
+  "id": "de-buying-a-train-ticket",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Fahrkarte kaufen",
+  "objective": {
+    "en": "Buy a train ticket at the counter, say whether you want a single or a return, and ask about the departure time and the platform.",
+    "fr": "Acheter un billet de train au guichet, dire si tu veux un aller simple ou un aller-retour, et demander l’heure de départ et la voie.",
+    "de": "Am Schalter eine Fahrkarte kaufen, einfach oder hin und zurück wählen und nach Abfahrt und Gleis fragen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:20:01.590Z",
+    "inputHashes": {
+      "outline": "263a8dd4b87686caec182d914d3e68b10ceaa979a794ebdaf24da9cd14122b44",
+      "brief": "be235ba0b01dab91375a6aa185ddab932db19fda3cb0e7716be114692ea7a863"
+    }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["schalter", "hinfahrt", "rueckfahrt"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "eine-fahrkarte-nach",
+                "einfach-oder",
+                "hin-und-zurueck",
+                "wann-faehrt",
+                "von-welchem-gleis",
+                "gute-reise"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "mitarbeiterin",
+                  "text": "Guten Tag! Wie kann ich Ihnen helfen?",
+                  "translation": {
+                    "en": "Hello! How can I help you?",
+                    "fr": "Bonjour ! Comment puis-je vous aider ?"
+                  },
+                  "note": {
+                    "en": "The clerk greets the customer politely, with the formal Ihnen.",
+                    "fr": "L’employée salue le client poliment, avec la forme de politesse Ihnen.",
+                    "de": "Die Mitarbeiterin grüßt höflich, mit der Sie-Form Ihnen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "kunde",
+                  "text": "Guten Tag! Eine Fahrkarte nach Köln, bitte.",
+                  "translation": {
+                    "en": "Hello! A ticket to Cologne, please.",
+                    "fr": "Bonjour ! Un billet pour Cologne, s’il vous plaît."
+                  },
+                  "note": {
+                    "en": "No verb is needed: ticket, city and bitte are enough.",
+                    "fr": "Pas besoin de verbe : le billet, la ville et bitte suffisent.",
+                    "de": "Du brauchst kein Verb: Fahrkarte, Stadt und bitte sind genug."
+                  },
+                  "expressionIds": ["eine-fahrkarte-nach"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "mitarbeiterin",
+                  "text": "Einfach oder hin und zurück?",
+                  "translation": {
+                    "en": "Single or return?",
+                    "fr": "Aller simple ou aller-retour ?"
+                  },
+                  "note": {
+                    "en": "Here einfach means one way.",
+                    "fr": "Ici, einfach veut dire aller simple.",
+                    "de": "Einfach heißt hier: nur die Hinfahrt."
+                  },
+                  "expressionIds": ["einfach-oder"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "kunde",
+                  "text": "Hin und zurück, bitte. Was kostet das?",
+                  "translation": {
+                    "en": "Return, please. How much is it?",
+                    "fr": "Un aller-retour, s’il vous plaît. Combien ça coûte ?"
+                  },
+                  "note": {
+                    "en": "He wants the outward and the return journey.",
+                    "fr": "Il veut le trajet aller et le trajet retour.",
+                    "de": "Er möchte die Hinfahrt und die Rückfahrt."
+                  },
+                  "expressionIds": ["hin-und-zurueck"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "mitarbeiterin",
+                  "text": "Das macht 58 Euro.",
+                  "translation": { "en": "That’s 58 euros.", "fr": "Ça fait 58 euros." },
+                  "note": {
+                    "en": "Das macht … gives the total price.",
+                    "fr": "Das macht … donne le prix total.",
+                    "de": "Das macht … nennt den ganzen Preis."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "kunde",
+                  "text": "Hier, bitte. Wann fährt der Zug?",
+                  "translation": {
+                    "en": "Here you are. When does the train leave?",
+                    "fr": "Voilà. Quand part le train ?"
+                  },
+                  "note": {
+                    "en": "He pays and asks for the departure time.",
+                    "fr": "Il paie et demande l’heure de départ.",
+                    "de": "Er bezahlt und fragt nach der Abfahrt."
+                  },
+                  "expressionIds": ["wann-faehrt"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "mitarbeiterin",
+                  "text": "Um 10.15 Uhr. Hier ist Ihre Fahrkarte.",
+                  "translation": {
+                    "en": "At 10.15. Here is your ticket.",
+                    "fr": "À 10 h 15. Voici votre billet."
+                  },
+                  "note": {
+                    "en": "um + time says when the train leaves.",
+                    "fr": "um + heure dit quand le train part.",
+                    "de": "um + Uhrzeit sagt, wann der Zug fährt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "kunde",
+                  "text": "Danke. Von welchem Gleis?",
+                  "translation": {
+                    "en": "Thank you. From which platform?",
+                    "fr": "Merci. De quelle voie ?"
+                  },
+                  "note": {
+                    "en": "The short form of: Von welchem Gleis fährt der Zug?",
+                    "fr": "La forme courte de : Von welchem Gleis fährt der Zug?",
+                    "de": "Die kurze Form von: Von welchem Gleis fährt der Zug?"
+                  },
+                  "expressionIds": ["von-welchem-gleis"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "mitarbeiterin",
+                  "text": "Von Gleis 7. Gute Reise!",
+                  "translation": {
+                    "en": "From platform 7. Have a good journey!",
+                    "fr": "De la voie 7. Bon voyage !"
+                  },
+                  "note": {
+                    "en": "Before a platform number there is no article: von Gleis 7.",
+                    "fr": "Devant le numéro de la voie, pas d’article : von Gleis 7.",
+                    "de": "Vor der Gleisnummer steht kein Artikel: von Gleis 7."
+                  },
+                  "expressionIds": ["gute-reise"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "kunde",
+                  "text": "Vielen Dank. Auf Wiedersehen!",
+                  "translation": {
+                    "en": "Thank you very much. Goodbye!",
+                    "fr": "Merci beaucoup. Au revoir !"
+                  },
+                  "note": {
+                    "en": "He thanks her and says goodbye formally.",
+                    "fr": "Il la remercie et dit au revoir de façon formelle.",
+                    "de": "Er dankt und verabschiedet sich formell."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "eine-fahrkarte-nach",
+                  "answerExplanation": {
+                    "en": "Eine Fahrkarte nach + city asks for a ticket.",
+                    "fr": "Eine Fahrkarte nach + ville : pour demander un billet.",
+                    "de": "Mit Eine Fahrkarte nach + Stadt verlangst du eine Fahrkarte."
+                  }
+                },
+                {
+                  "id": "einfach-oder",
+                  "answerExplanation": {
+                    "en": "With oder (or), the clerk offers two kinds of ticket.",
+                    "fr": "Avec oder (ou), l’employée propose deux sortes de billet.",
+                    "de": "Mit oder nennt die Mitarbeiterin zwei Möglichkeiten."
+                  }
+                },
+                {
+                  "id": "hin-und-zurueck",
+                  "answerExplanation": {
+                    "en": "hin is there, zurück is back.",
+                    "fr": "hin, c’est l’aller ; zurück, le retour.",
+                    "de": "hin ist die Fahrt zum Ziel, zurück die Fahrt nach Hause."
+                  }
+                },
+                {
+                  "id": "wann-faehrt",
+                  "answerExplanation": {
+                    "en": "Wann asks about the time.",
+                    "fr": "Wann demande quand.",
+                    "de": "Wann fragt nach der Zeit."
+                  }
+                },
+                {
+                  "id": "von-welchem-gleis",
+                  "answerExplanation": {
+                    "en": "Gleis is the platform or track of the train.",
+                    "fr": "Gleis, c’est la voie du train.",
+                    "de": "Am Gleis fährt der Zug ab."
+                  }
+                },
+                {
+                  "id": "gute-reise",
+                  "answerExplanation": {
+                    "en": "Reise is a journey: you wish someone a good one.",
+                    "fr": "Reise, c’est le voyage : tu souhaites un bon voyage.",
+                    "de": "Du wünschst jemandem eine gute Reise."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "schalter",
+                  "answerExplanation": {
+                    "en": "You can buy a ticket at the counter: am Schalter.",
+                    "fr": "Tu peux acheter un billet au guichet : am Schalter.",
+                    "de": "Am Schalter kannst du eine Fahrkarte kaufen."
+                  }
+                },
+                {
+                  "id": "hinfahrt",
+                  "answerExplanation": {
+                    "en": "hin (there) + Fahrt (journey).",
+                    "fr": "hin (aller) + Fahrt (trajet).",
+                    "de": "hin + Fahrt: die Fahrt zum Ziel."
+                  }
+                },
+                {
+                  "id": "rueckfahrt",
+                  "answerExplanation": {
+                    "en": "Rück- (back) + Fahrt (journey).",
+                    "fr": "Rück- (retour) + Fahrt (trajet).",
+                    "de": "Rück- + Fahrt: die Fahrt zurück."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["schalter", "hinfahrt", "rueckfahrt"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "eine-fahrkarte-nach",
+              "context": {
+                "roleId": "mitarbeiterin",
+                "text": "Guten Tag! Wohin möchten Sie fahren?"
+              },
+              "roleId": "kunde",
+              "before": "Guten Tag!",
+              "after": "Berlin, bitte.",
+              "choiceExpressionIds": [
+                "wann-faehrt",
+                "eine-fahrkarte-nach",
+                "einfach-oder",
+                "gute-reise"
+              ],
+              "answerExplanation": {
+                "en": "He names the city, so nach must come before it.",
+                "fr": "Il nomme la ville : il faut donc nach devant.",
+                "de": "Er nennt die Stadt, davor steht nach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "einfach-oder",
+              "context": { "roleId": "kunde", "text": "Ich möchte eine Fahrkarte nach München." },
+              "roleId": "mitarbeiterin",
+              "before": "Gern.",
+              "after": "",
+              "choiceExpressionIds": [
+                "einfach-oder",
+                "von-welchem-gleis",
+                "wann-faehrt",
+                "eine-fahrkarte-nach"
+              ],
+              "answerExplanation": {
+                "en": "The clerk needs to know which kind of ticket he wants.",
+                "fr": "L’employée doit savoir quel billet il veut.",
+                "de": "Die Mitarbeiterin muss wissen, welche Fahrkarte er möchte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "hin-und-zurueck",
+              "context": { "roleId": "mitarbeiterin", "text": "Möchten Sie auch die Rückfahrt?" },
+              "roleId": "kunde",
+              "before": "Ja.",
+              "after": "nach Kiel, bitte.",
+              "choiceExpressionIds": [
+                "gute-reise",
+                "eine-fahrkarte-nach",
+                "wann-faehrt",
+                "hin-und-zurueck"
+              ],
+              "answerExplanation": {
+                "en": "He also wants the return journey: hin und zurück.",
+                "fr": "Il veut aussi le retour : hin und zurück.",
+                "de": "Er möchte auch die Rückfahrt: hin und zurück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "wann-faehrt",
+              "context": {
+                "roleId": "mitarbeiterin",
+                "text": "Hier ist Ihre Fahrkarte nach Bremen."
+              },
+              "roleId": "kunde",
+              "before": "Danke.",
+              "after": "Um acht oder um neun Uhr?",
+              "choiceExpressionIds": [
+                "von-welchem-gleis",
+                "einfach-oder",
+                "wann-faehrt",
+                "eine-fahrkarte-nach"
+              ],
+              "answerExplanation": {
+                "en": "Um acht oder um neun Uhr is about the time, so he asks wann.",
+                "fr": "Um acht oder um neun Uhr parle de l’heure : il demande donc wann.",
+                "de": "Um acht oder um neun Uhr ist eine Zeit, also fragt er wann."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "von-welchem-gleis",
+              "context": { "roleId": "mitarbeiterin", "text": "Ihr Zug fährt um neun Uhr." },
+              "roleId": "kunde",
+              "before": "Danke.",
+              "after": "Von Gleis 3 oder von Gleis 4?",
+              "choiceExpressionIds": [
+                "von-welchem-gleis",
+                "wann-faehrt",
+                "hin-und-zurueck",
+                "einfach-oder"
+              ],
+              "answerExplanation": {
+                "en": "He knows the time; now he asks about the platform.",
+                "fr": "Il connaît l’heure ; maintenant, il demande la voie.",
+                "de": "Die Zeit weiß er schon; jetzt fragt er nach dem Gleis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "gute-reise",
+              "context": { "roleId": "kunde", "text": "Danke für die Hilfe. Auf Wiedersehen!" },
+              "roleId": "mitarbeiterin",
+              "before": "Auf Wiedersehen!",
+              "after": "",
+              "choiceExpressionIds": [
+                "einfach-oder",
+                "hin-und-zurueck",
+                "gute-reise",
+                "wann-faehrt"
+              ],
+              "answerExplanation": {
+                "en": "At the end, the clerk wishes him a good journey.",
+                "fr": "À la fin, l’employée lui souhaite un bon voyage.",
+                "de": "Am Ende wünscht die Mitarbeiterin eine gute Reise."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "eine-fahrkarte-nach",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Eine" },
+                { "tokenId": "t2", "text": "Fahrkarte" },
+                { "tokenId": "t3", "text": "nach" },
+                { "tokenId": "t4", "text": "Hamburg," },
+                { "tokenId": "t5", "text": "bitte." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the ticket, then nach + city, and bitte at the end.",
+                "fr": "D’abord le billet, puis nach + ville, et bitte à la fin.",
+                "de": "Zuerst die Fahrkarte, dann nach + Stadt und am Ende bitte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "einfach-oder",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Nach" },
+                { "tokenId": "t2", "text": "Dresden:" },
+                { "tokenId": "t3", "text": "einfach" },
+                { "tokenId": "t4", "text": "oder" },
+                { "tokenId": "t5", "text": "hin" },
+                { "tokenId": "t6", "text": "und" },
+                { "tokenId": "t7", "text": "zurück?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "oder stands between the two choices: einfach / hin und zurück.",
+                "fr": "oder se place entre les deux choix : einfach / hin und zurück.",
+                "de": "oder steht zwischen den zwei Möglichkeiten: einfach / hin und zurück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "hin-und-zurueck",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Nach" },
+                { "tokenId": "t2", "text": "Leipzig," },
+                { "tokenId": "t3", "text": "hin" },
+                { "tokenId": "t4", "text": "und" },
+                { "tokenId": "t5", "text": "zurück," },
+                { "tokenId": "t6", "text": "bitte." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The city first, then the fixed phrase hin und zurück.",
+                "fr": "D’abord la ville, puis l’expression figée hin und zurück.",
+                "de": "Zuerst die Stadt, dann der feste Ausdruck hin und zurück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "wann-faehrt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wann" },
+                { "tokenId": "t2", "text": "fährt" },
+                { "tokenId": "t3", "text": "der Zug" },
+                { "tokenId": "t4", "text": "nach" },
+                { "tokenId": "t5", "text": "Berlin?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After the question word wann comes the verb, then the subject.",
+                "fr": "Après le mot interrogatif wann vient le verbe, puis le sujet.",
+                "de": "Nach dem Fragewort wann kommt das Verb, dann das Subjekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "von-welchem-gleis",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Von" },
+                { "tokenId": "t2", "text": "welchem" },
+                { "tokenId": "t3", "text": "Gleis" },
+                { "tokenId": "t4", "text": "fährt" },
+                { "tokenId": "t5", "text": "der Zug?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Von welchem Gleis stays together; the verb follows it.",
+                "fr": "Von welchem Gleis reste ensemble ; le verbe vient après.",
+                "de": "Von welchem Gleis bleibt zusammen, danach kommt das Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "gute-reise",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Auf" },
+                { "tokenId": "t2", "text": "Wiedersehen" },
+                { "tokenId": "t3", "text": "und" },
+                { "tokenId": "t4", "text": "gute" },
+                { "tokenId": "t5", "text": "Reise!" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the goodbye, then the wish: gute Reise!",
+                "fr": "D’abord l’au revoir, puis le souhait : gute Reise!",
+                "de": "Zuerst der Abschied, dann der Wunsch: gute Reise!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "eine-fahrkarte-nach",
+              "context": {
+                "roleId": "mitarbeiterin",
+                "text": "Guten Tag! Wohin möchten Sie fahren?"
+              },
+              "roleId": "kunde",
+              "options": [
+                { "optionId": "o1", "text": "Um neun Uhr." },
+                { "optionId": "o2", "text": "Eine Fahrkarte nach Bonn, bitte." },
+                { "optionId": "o3", "text": "Gute Reise!" },
+                { "optionId": "o4", "text": "Von Gleis 2." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Wohin asks for the destination: nach Bonn.",
+                "fr": "Wohin demande la destination : nach Bonn.",
+                "de": "Wohin fragt nach dem Ziel: nach Bonn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "einfach-oder",
+              "context": { "roleId": "kunde", "text": "Eine Fahrkarte nach Stuttgart, bitte." },
+              "roleId": "mitarbeiterin",
+              "options": [
+                { "optionId": "o1", "text": "Von welchem Gleis?" },
+                { "optionId": "o2", "text": "Vielen Dank. Auf Wiedersehen!" },
+                { "optionId": "o3", "text": "Einfach oder hin und zurück?" },
+                { "optionId": "o4", "text": "Um zehn Uhr." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The clerk asks which kind of ticket he wants.",
+                "fr": "L’employée demande quel type de billet il veut.",
+                "de": "Die Mitarbeiterin fragt, welche Fahrkarte er möchte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "hin-und-zurueck",
+              "context": { "roleId": "mitarbeiterin", "text": "Einfach oder hin und zurück?" },
+              "roleId": "kunde",
+              "options": [
+                { "optionId": "o1", "text": "Hin und zurück, bitte." },
+                { "optionId": "o2", "text": "Um elf Uhr, bitte." },
+                { "optionId": "o3", "text": "Gute Reise!" },
+                { "optionId": "o4", "text": "Von Gleis 5, bitte." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He chooses one of the two tickets: hin und zurück.",
+                "fr": "Il choisit l’un des deux billets : hin und zurück.",
+                "de": "Er wählt eine der zwei Fahrkarten: hin und zurück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "wann-faehrt",
+              "context": {
+                "roleId": "mitarbeiterin",
+                "text": "Hier ist Ihre Fahrkarte nach Frankfurt."
+              },
+              "roleId": "kunde",
+              "options": [
+                { "optionId": "o1", "text": "Einfach oder hin und zurück?" },
+                { "optionId": "o2", "text": "Gern. Das macht 20 Euro." },
+                { "optionId": "o3", "text": "Gute Reise!" },
+                { "optionId": "o4", "text": "Danke. Wann fährt der Zug?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He has his ticket and asks for the time; the other lines belong to the clerk.",
+                "fr": "Il a son billet et demande l’heure ; les autres phrases sont celles de l’employée.",
+                "de": "Er hat die Fahrkarte und fragt nach der Zeit; die anderen Sätze sagt die Mitarbeiterin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "von-welchem-gleis",
+              "context": { "roleId": "mitarbeiterin", "text": "Ihr Zug fährt um 14 Uhr." },
+              "roleId": "kunde",
+              "options": [
+                { "optionId": "o1", "text": "Wann fährt der Zug?" },
+                { "optionId": "o2", "text": "Und von welchem Gleis?" },
+                { "optionId": "o3", "text": "Einfach, bitte." },
+                { "optionId": "o4", "text": "Nein, am Schalter." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She has just given the time, so he asks about the platform.",
+                "fr": "Elle vient de donner l’heure : il demande donc la voie.",
+                "de": "Die Zeit hat sie schon gesagt, also fragt er nach dem Gleis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "gute-reise",
+              "context": { "roleId": "kunde", "text": "Danke für die Fahrkarte. Auf Wiedersehen!" },
+              "roleId": "mitarbeiterin",
+              "options": [
+                { "optionId": "o1", "text": "Guten Tag! Wohin möchten Sie fahren?" },
+                { "optionId": "o2", "text": "Einfach oder hin und zurück?" },
+                { "optionId": "o3", "text": "Auf Wiedersehen! Gute Reise!" },
+                { "optionId": "o4", "text": "Hin und zurück, bitte." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He is leaving: she says goodbye and wishes him a good journey.",
+                "fr": "Il s’en va : elle dit au revoir et lui souhaite un bon voyage.",
+                "de": "Er geht: Sie verabschiedet sich und wünscht eine gute Reise."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 45,
+          "timeLimitS": 68,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-schalter",
+              "wordId": "schalter",
+              "prompt": {
+                "en": "counter (where you buy tickets at the station)",
+                "fr": "guichet (à la gare)"
+              },
+              "accepted": {
+                "answers": ["der Schalter", "der Fahrkartenschalter", "der Ticketschalter"]
+              },
+              "answerExplanation": {
+                "en": "Masculine noun: der Schalter.",
+                "fr": "Nom masculin : der Schalter.",
+                "de": "Maskulines Nomen: der Schalter."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-hinfahrt",
+              "wordId": "hinfahrt",
+              "prompt": { "en": "outward journey (by train)", "fr": "trajet aller (en train)" },
+              "accepted": { "answers": ["die Hinfahrt", "die Hinreise"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Hinfahrt.",
+                "fr": "Nom féminin en allemand : die Hinfahrt.",
+                "de": "Feminines Nomen: die Hinfahrt."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-rueckfahrt",
+              "wordId": "rueckfahrt",
+              "prompt": { "en": "return journey (by train)", "fr": "trajet retour (en train)" },
+              "accepted": { "answers": ["die Rückfahrt", "die Rückreise"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Rückfahrt, with an umlaut on the u.",
+                "fr": "Nom féminin en allemand : die Rückfahrt, avec un tréma (Umlaut) sur le u.",
+                "de": "Feminines Nomen: die Rückfahrt, mit Umlaut."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "eine-fahrkarte-nach",
+              "context": { "roleId": "mitarbeiterin", "text": "Guten Tag! Wohin fahren Sie?" },
+              "roleId": "kunde",
+              "tokens": [
+                { "tokenId": "t1", "text": "Eine" },
+                { "tokenId": "t2", "text": "Fahrkarte" },
+                { "tokenId": "t3", "text": "nach" },
+                { "tokenId": "t4", "text": "Wien, bitte." },
+                { "tokenId": "t5", "text": "Ein" },
+                { "tokenId": "t6", "text": "zu" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Fahrkarte is feminine (eine), and a city takes nach, not zu.",
+                "fr": "Fahrkarte est féminin (eine), et devant une ville on met nach, pas zu.",
+                "de": "Fahrkarte ist feminin (eine), und bei Städten steht nach, nicht zu."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "wann-faehrt",
+              "context": {
+                "roleId": "mitarbeiterin",
+                "text": "Hier ist Ihre Fahrkarte nach Salzburg."
+              },
+              "roleId": "kunde",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wann" },
+                { "tokenId": "t2", "text": "fährt" },
+                { "tokenId": "t3", "text": "der Zug nach Salzburg?" },
+                { "tokenId": "t5", "text": "Wer" },
+                { "tokenId": "t6", "text": "fahren" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "Wann asks about the time, wer about a person; with der Zug the verb is fährt.",
+                "fr": "Wann demande quand, wer demande qui ; avec der Zug, le verbe est fährt.",
+                "de": "Wann fragt nach der Zeit, wer nach einer Person; zu der Zug passt fährt."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "von-welchem-gleis",
+              "context": { "roleId": "mitarbeiterin", "text": "Der Zug fährt um acht Uhr." },
+              "roleId": "kunde",
+              "tokens": [
+                { "tokenId": "t1", "text": "Von" },
+                { "tokenId": "t2", "text": "welchem" },
+                { "tokenId": "t3", "text": "Gleis fährt er?" },
+                { "tokenId": "t6", "text": "welches" },
+                { "tokenId": "t7", "text": "welcher" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "von takes the dative: von welchem Gleis (das Gleis).",
+                "fr": "von demande le datif : von welchem Gleis (das Gleis).",
+                "de": "Nach von steht der Dativ: von welchem Gleis (das Gleis)."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "einfach-oder",
+              "context": { "roleId": "kunde", "text": "Eine Fahrkarte nach Zürich, bitte." },
+              "roleId": "mitarbeiterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Fahren Sie einfach" },
+                { "tokenId": "t3", "text": "oder" },
+                { "tokenId": "t4", "text": "hin und" },
+                { "tokenId": "t5", "text": "zurück?" },
+                { "tokenId": "t6", "text": "aber" },
+                { "tokenId": "t7", "text": "hier und" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "oder (or) offers a choice, and the fixed phrase is hin und zurück.",
+                "fr": "oder (ou) propose un choix, et l’expression figée est hin und zurück.",
+                "de": "oder nennt eine Wahl, und der feste Ausdruck heißt hin und zurück."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 200,
+          "timeLimitS": 300,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "mitarbeiterin",
+                  "before": "Guten Morgen! Wohin möchten Sie fahren?",
+                  "translation": {
+                    "en": "Good morning! Where would you like to go?",
+                    "fr": "Bonjour ! Où voulez-vous aller ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "kunde",
+                  "before": "Guten Morgen!",
+                  "translation": {
+                    "en": "Good morning! A ticket to Basel, please.",
+                    "fr": "Bonjour ! Un billet pour Bâle, s’il vous plaît."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "eine-fahrkarte-nach",
+                    "accepted": {
+                      "answers": [
+                        "Eine Fahrkarte nach",
+                        "Ein Ticket nach",
+                        "Einmal nach",
+                        "Eine Karte nach",
+                        "Einen Fahrschein nach",
+                        "Eine Zugfahrkarte nach"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Ticket + nach + city: Eine Fahrkarte nach Basel.",
+                      "fr": "Billet + nach + ville : Eine Fahrkarte nach Basel.",
+                      "de": "Fahrkarte + nach + Stadt: Eine Fahrkarte nach Basel."
+                    }
+                  },
+                  "after": "Basel, bitte."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "mitarbeiterin",
+                  "before": "Ja, gern.",
+                  "translation": {
+                    "en": "Yes, of course. Single or return?",
+                    "fr": "Oui, bien sûr. Aller simple ou aller-retour ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "einfach-oder",
+                    "accepted": {
+                      "answers": [
+                        "Einfach oder hin und zurück",
+                        "Einfache Fahrt oder hin und zurück",
+                        "Eine einfache Fahrt oder hin und zurück",
+                        "Nur hin oder hin und zurück",
+                        "Einfach oder Hin- und Rückfahrt",
+                        "Einfache Fahrt oder Hin- und Rückfahrt",
+                        "Nur Hinfahrt oder hin und zurück",
+                        "Nur Hinfahrt oder Hin- und Rückfahrt"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The clerk offers both tickets: Einfach oder hin und zurück?",
+                      "fr": "L’employée propose les deux billets : Einfach oder hin und zurück?",
+                      "de": "Die Mitarbeiterin nennt beide Fahrkarten: Einfach oder hin und zurück?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "kunde",
+                  "before": "",
+                  "translation": {
+                    "en": "Return, please. I’m coming back tomorrow.",
+                    "fr": "Un aller-retour, s’il vous plaît. Je reviens demain."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "hin-und-zurueck",
+                    "accepted": {
+                      "answers": [
+                        "Hin und zurück",
+                        "Einmal hin und zurück",
+                        "Hin- und Rückfahrt",
+                        "Eine Hin- und Rückfahrt",
+                        "Eine Rückfahrkarte",
+                        "Eine Hin- und Rückfahrkarte"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He is coming back tomorrow, so he needs hin und zurück.",
+                      "fr": "Il revient demain : il lui faut donc hin und zurück.",
+                      "de": "Er kommt morgen zurück, also braucht er hin und zurück."
+                    }
+                  },
+                  "after": ", bitte. Ich komme morgen zurück."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "mitarbeiterin",
+                  "before": "Gut. Das macht 90 Euro.",
+                  "translation": {
+                    "en": "Good. That’s 90 euros.",
+                    "fr": "Bien. Ça fait 90 euros."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "kunde",
+                  "before": "Bitte schön. Und",
+                  "translation": {
+                    "en": "Here you are. And when does the train leave?",
+                    "fr": "Voilà. Et quand part le train ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "wann-faehrt",
+                    "accepted": {
+                      "answers": [
+                        "wann fährt der Zug",
+                        "wann fährt der Zug ab",
+                        "wann geht der Zug",
+                        "um wie viel Uhr fährt der Zug",
+                        "um wie viel Uhr fährt der Zug ab",
+                        "um wie viel Uhr geht der Zug",
+                        "wann fährt der Zug los"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The answer is a time, so he asks: wann fährt der Zug?",
+                      "fr": "La réponse est une heure, il demande donc : wann fährt der Zug?",
+                      "de": "Die Antwort ist eine Uhrzeit, also fragt er: wann fährt der Zug?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "mitarbeiterin",
+                  "before": "Um 11.20 Uhr. Hier ist Ihre Fahrkarte.",
+                  "translation": {
+                    "en": "At 11.20. Here is your ticket.",
+                    "fr": "À 11 h 20. Voici votre billet."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "kunde",
+                  "before": "Danke.",
+                  "translation": {
+                    "en": "Thank you. From which platform does the train to Basel leave?",
+                    "fr": "Merci. De quelle voie part le train pour Bâle ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "von-welchem-gleis",
+                    "accepted": {
+                      "answers": ["Von welchem Gleis", "Auf welchem Gleis", "Von welchem Bahnsteig"]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks about the platform: Von welchem Gleis …?",
+                      "fr": "Il demande la voie : Von welchem Gleis …?",
+                      "de": "Er fragt nach dem Gleis: Von welchem Gleis …?"
+                    }
+                  },
+                  "after": "fährt der Zug nach Basel?"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "mitarbeiterin",
+                  "before": "Von Gleis 12.",
+                  "translation": {
+                    "en": "From platform 12. Have a good journey!",
+                    "fr": "De la voie 12. Bon voyage !"
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "gute-reise",
+                    "accepted": {
+                      "answers": [
+                        "Gute Reise",
+                        "Gute Fahrt",
+                        "Eine gute Reise",
+                        "Eine gute Fahrt",
+                        "Ich wünsche Ihnen eine gute Reise",
+                        "Ich wünsche Ihnen eine gute Fahrt",
+                        "Schöne Reise"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She wishes him a good journey: Gute Reise!",
+                      "fr": "Elle lui souhaite un bon voyage : Gute Reise!",
+                      "de": "Sie wünscht ihm eine gute Reise: Gute Reise!"
+                    }
+                  },
+                  "after": "!"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "kunde",
+                  "before": "Vielen Dank! Auf Wiedersehen!",
+                  "translation": {
+                    "en": "Thank you very much! Goodbye!",
+                    "fr": "Merci beaucoup ! Au revoir !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-a-restaurant-menu",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire la carte d’un restaurant",
+  "objective": {
+    "en": "Read the menu of a small restaurant and find the dishes, the drinks, the prices and what the set menu of the day includes.",
+    "fr": "Lire la carte d’un petit restaurant et trouver les plats, les boissons, les prix et ce que comprend la formule du jour.",
+    "de": "Die Karte eines kleinen Restaurants lesen und Gerichte, Getränke, Preise und den Inhalt des Tagesmenüs finden."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:00:54.986Z",
+    "inputHashes": {
+      "outline": "5747f3a173440e1901a03ed07fe85fb5be730b4439b07894f65b7c0a388b1c52",
+      "brief": "ce49622c34d88293debae78b39452077524d769a630d9d87167be3726c1579f8"
+    }
+  },
+  "kind": "reading",
+  "theme": "food_and_drink",
+  "genre": "menu",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Le Petit Jardin",
+      "meta": ["Restaurant", "12, rue des Fleurs"],
+      "paragraphs": [
+        "Formule du jour : 15 €\nEntrée + plat + dessert\n(boisson non comprise)",
+        "Entrées\nSoupe de légumes : 5 €\nSalade de tomates : 6 €",
+        "Plats\nPoulet frites : 11 €\nPoisson du jour et riz : 13 €\nOmelette au fromage : 9 €",
+        "Desserts\nTarte aux pommes : 5 €\nGlace au chocolat : 4 €",
+        "Boissons\nEau minérale : 3 €\nJus d’orange : 4 €\nCafé : 2 €"
+      ],
+      "highlights": [
+        { "keywordId": "la-formule", "text": "Formule" },
+        { "keywordId": "du-jour", "text": "du jour" },
+        { "keywordId": "l-entree", "text": "Entrée" },
+        { "keywordId": "le-plat", "text": "plat" },
+        { "keywordId": "la-boisson", "text": "boisson" },
+        { "keywordId": "compris", "text": "comprise" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Café du Port",
+      "meta": ["Carte du midi"],
+      "paragraphs": [
+        "Formule midi : 12 €\nPlat + dessert + café",
+        "Plats\nSteak frites : 10 €\nPâtes aux légumes : 9 €",
+        "Desserts\nGâteau au chocolat : 5 €\nSalade de fruits : 4 €",
+        "Boissons\nCafé : 2 €\nThé : 3 €\nLimonade : 4 €"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "la-formule",
+                "du-jour",
+                "l-entree",
+                "le-plat",
+                "la-boisson",
+                "compris"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "la-formule",
+                "du-jour",
+                "l-entree",
+                "le-plat",
+                "la-boisson",
+                "compris"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 70,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 50
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "Quel est ce document ?",
+              "options": [
+                { "optionId": "o1", "text": "Une liste de courses" },
+                { "optionId": "o2", "text": "La carte d’un restaurant" },
+                { "optionId": "o3", "text": "Une recette de cuisine" },
+                { "optionId": "o4", "text": "L’addition d’un client" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The headings Entrées, Plats, Desserts and Boissons, with a choice of dishes and prices, show that it is a restaurant menu.",
+                "fr": "Les titres Entrées, Plats, Desserts et Boissons, avec un choix de plats et des prix, montrent que c’est la carte d’un restaurant.",
+                "de": "Die Überschriften Entrées, Plats, Desserts und Boissons mit einer Auswahl an Gerichten und Preisen zeigen: Das ist eine Speisekarte."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-formula",
+              "question": "Que comprend la formule du jour ?",
+              "options": [
+                { "optionId": "o1", "text": "Une entrée, un plat et une boisson" },
+                { "optionId": "o2", "text": "Un plat, un dessert et une boisson" },
+                { "optionId": "o3", "text": "Une entrée, un plat et un dessert" },
+                { "optionId": "o4", "text": "Une entrée, un dessert et un café" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The menu says: Entrée + plat + dessert, for 15 €. The drink is not in this price.",
+                "fr": "La carte dit : Entrée + plat + dessert, pour 15 €. La boisson n’est pas dans ce prix.",
+                "de": "Auf der Karte steht: Entrée + plat + dessert, für 15 €. Das Getränk ist nicht in diesem Preis enthalten."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-price",
+              "question": "Combien coûte l’omelette au fromage ?",
+              "options": [
+                { "optionId": "o1", "text": "9 €" },
+                { "optionId": "o2", "text": "11 €" },
+                { "optionId": "o3", "text": "13 €" },
+                { "optionId": "o4", "text": "6 €" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Look under Plats: Omelette au fromage : 9 €. 11 € is the chicken and chips, 13 € the fish, 6 € the tomato salad.",
+                "fr": "Regarde sous Plats : Omelette au fromage : 9 €. 11 €, c’est le poulet frites, 13 € le poisson et 6 € la salade de tomates.",
+                "de": "Schau unter Plats: Omelette au fromage : 9 €. 11 € kostet das Hähnchen mit Pommes, 13 € der Fisch, 6 € der Tomatensalat."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-drink",
+              "question": "Quelle boisson est à 4 € ?",
+              "options": [
+                { "optionId": "o1", "text": "Le café" },
+                { "optionId": "o2", "text": "La glace au chocolat" },
+                { "optionId": "o3", "text": "L’eau minérale" },
+                { "optionId": "o4", "text": "Le jus d’orange" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Under Boissons: Jus d’orange : 4 €. The chocolate ice cream costs 4 € too, but it is a dessert.",
+                "fr": "Sous Boissons : Jus d’orange : 4 €. La glace au chocolat coûte aussi 4 €, mais c’est un dessert.",
+                "de": "Unter Boissons: Jus d’orange : 4 €. Das Schokoladeneis kostet auch 4 €, ist aber ein Dessert."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-included",
+              "statement": "La boisson n’est pas comprise dans la formule à 15 €.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: boisson non comprise means that you pay extra for the drink.",
+                "fr": "Vrai : boisson non comprise veut dire que tu paies la boisson en plus.",
+                "de": "Richtig: boisson non comprise heißt, dass du das Getränk extra bezahlst."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order of the menu, from top to bottom.",
+            "fr": "Remets les informations dans l’ordre de la carte, de haut en bas.",
+            "de": "Bring die Informationen in die Reihenfolge der Karte, von oben nach unten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "La tarte aux pommes" },
+                { "pieceId": "p2", "text": "La soupe de légumes" },
+                { "pieceId": "p5", "text": "L’eau minérale" },
+                { "pieceId": "p1", "text": "La formule à 15 €" },
+                { "pieceId": "p3", "text": "Le poulet frites" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "The set menu is at the top. Then the menu follows the meal: Entrées (soup), Plats (chicken), Desserts (tart). Boissons (water) come last.",
+                "fr": "La formule est en haut. Ensuite, la carte suit le repas : Entrées (la soupe), Plats (le poulet), Desserts (la tarte). Les Boissons (l’eau) sont à la fin.",
+                "de": "Das Menü steht ganz oben. Dann folgt die Karte dem Essen: Entrées (Suppe), Plats (Hähnchen), Desserts (Apfelkuchen). Die Boissons (Wasser) stehen am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 129,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-price",
+              "question": "Combien coûte la formule midi ?",
+              "options": [
+                { "optionId": "o1", "text": "10 €" },
+                { "optionId": "o2", "text": "12 €" },
+                { "optionId": "o3", "text": "15 €" },
+                { "optionId": "o4", "text": "9 €" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The first line says: Formule midi : 12 €. 10 € and 9 € are the prices of the main courses.",
+                "fr": "La première ligne dit : Formule midi : 12 €. 10 € et 9 € sont les prix des plats.",
+                "de": "In der ersten Zeile steht: Formule midi : 12 €. 10 € und 9 € sind die Preise der Hauptgerichte."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-includes",
+              "question": "Qu’est-ce qui est compris dans la formule midi ?",
+              "options": [
+                { "optionId": "o1", "text": "Un plat, un dessert et un café" },
+                { "optionId": "o2", "text": "Une entrée, un plat et un dessert" },
+                { "optionId": "o3", "text": "Un plat, un dessert et une limonade" },
+                { "optionId": "o4", "text": "Une entrée, un plat et un café" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Plat + dessert + café: here the coffee is in the price, but there is no starter.",
+                "fr": "Plat + dessert + café : ici, le café est dans le prix, mais il n’y a pas d’entrée.",
+                "de": "Plat + dessert + café: Hier ist der Kaffee im Preis enthalten, aber es gibt keine Vorspeise."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-dessert",
+              "question": "Quel dessert est à 4 € ?",
+              "options": [
+                { "optionId": "o1", "text": "Le gâteau au chocolat" },
+                { "optionId": "o2", "text": "La limonade" },
+                { "optionId": "o3", "text": "La salade de fruits" },
+                { "optionId": "o4", "text": "La tarte aux pommes" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Under Desserts: Salade de fruits : 4 €. La limonade costs 4 € too, but it is a drink.",
+                "fr": "Sous Desserts : Salade de fruits : 4 €. La limonade coûte aussi 4 €, mais c’est une boisson.",
+                "de": "Unter Desserts: Salade de fruits : 4 €. La limonade kostet auch 4 €, ist aber ein Getränk."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-no-meat",
+              "question": "Paul ne mange pas de viande. Quel plat choisit-il au Café du Port ?",
+              "options": [
+                { "optionId": "o1", "text": "Le steak frites" },
+                { "optionId": "o2", "text": "L’omelette au fromage" },
+                { "optionId": "o3", "text": "Le poulet frites" },
+                { "optionId": "o4", "text": "Les pâtes aux légumes" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Pâtes aux légumes is pasta with vegetables, without meat. The steak is meat; the omelette and the chicken are not on this menu.",
+                "fr": "Les pâtes aux légumes sont sans viande. Le steak est de la viande ; l’omelette et le poulet ne sont pas sur cette carte.",
+                "de": "Pâtes aux légumes sind Nudeln mit Gemüse, ohne Fleisch. Das Steak ist Fleisch; Omelett und Hähnchen stehen nicht auf dieser Karte."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-starters",
+              "statement": "Sur cette carte, il y a des entrées.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the menu has only Plats, Desserts and Boissons. La salade de fruits is a dessert.",
+                "fr": "Faux : la carte a seulement des Plats, des Desserts et des Boissons. La salade de fruits est un dessert.",
+                "de": "Falsch: Auf der Karte stehen nur Plats, Desserts und Boissons. La salade de fruits ist ein Dessert."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

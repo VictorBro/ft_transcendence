@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 2,
+  "id": "de-asking-the-way",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Nach dem Weg fragen",
+  "objective": {
+    "en": "Ask a passer-by the way, ask if it is far, and understand simple directions.",
+    "fr": "Demander ton chemin à un passant, demander si c’est loin et comprendre des indications simples.",
+    "de": "Passanten nach dem Weg fragen, fragen, ob es weit ist, und eine einfache Wegbeschreibung verstehen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:14:36.994Z",
+    "inputHashes": { "outline": "3cd8c648e17fdf98dd490018b6ef523052e91df06c915ceac5590db60d5b71d4" }
+  },
+  "kind": "functions",
+  "theme": "places",
+  "situation": {
+    "en": "A tourist asks a passer-by the way in the street.",
+    "fr": "Une touriste demande son chemin à un passant dans la rue.",
+    "de": "Eine Touristin fragt einen Passanten auf der Straße nach dem Weg."
+  },
+  "coverageNotes": {
+    "en": "Asking the way (Entschuldigung, wo ist …, Ich suche …), asking about the distance (Ist das weit?), understanding directions (Gehen Sie geradeaus, und dann links, Das ist ganz in der Nähe) and saying that you do not know the area (Ich bin nicht von hier).",
+    "fr": "Demander son chemin (Entschuldigung, wo ist …, Ich suche …), se renseigner sur la distance (Ist das weit?), comprendre des indications (Gehen Sie geradeaus, und dann links, Das ist ganz in der Nähe) et dire qu’on ne connaît pas le quartier (Ich bin nicht von hier).",
+    "de": "Nach dem Weg fragen (Entschuldigung, wo ist …, Ich suche …), nach der Entfernung fragen (Ist das weit?), eine Wegbeschreibung verstehen (Gehen Sie geradeaus, und dann links, Das ist ganz in der Nähe) und sagen, dass man sich nicht auskennt (Ich bin nicht von hier)."
+  },
+  "prerequisites": [
+    {
+      "en": "Places in town with their article: die Post, der Bahnhof, das Rathaus.",
+      "fr": "Les lieux de la ville avec leur article : die Post, der Bahnhof, das Rathaus.",
+      "de": "Orte in der Stadt mit Artikel: die Post, der Bahnhof, das Rathaus."
+    },
+    {
+      "en": "Direction words: links, rechts, geradeaus, weit.",
+      "fr": "Les mots de direction : links, rechts, geradeaus, weit.",
+      "de": "Richtungswörter: links, rechts, geradeaus, weit."
+    }
+  ],
+  "roles": [
+    {
+      "id": "touristin",
+      "label": "die Touristin",
+      "translation": { "en": "the tourist", "fr": "la touriste" }
+    },
+    {
+      "id": "passant",
+      "label": "der Passant",
+      "translation": { "en": "the passer-by", "fr": "le passant" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "wo-ist",
+      "text": "Entschuldigung, wo ist",
+      "openEnd": true,
+      "translations": { "en": ["Excuse me, where is"], "fr": ["Excusez-moi, où est"] },
+      "explanation": {
+        "en": "Stops a stranger politely and asks for a place: Entschuldigung, wo ist + the place with its article.",
+        "fr": "Pour aborder poliment un inconnu et demander un lieu : Entschuldigung, wo ist + le lieu avec son article.",
+        "de": "So sprichst du Fremde höflich an und fragst nach einem Ort: Entschuldigung, wo ist + Ort mit Artikel."
+      },
+      "example": {
+        "text": "Entschuldigung, wo ist die Bank?",
+        "translation": {
+          "en": "Excuse me, where is the bank?",
+          "fr": "Excusez-moi, où est la banque ?"
+        }
+      }
+    },
+    {
+      "id": "ich-suche",
+      "text": "Ich suche",
+      "openEnd": true,
+      "translations": { "en": ["I’m looking for", "I am looking for"], "fr": ["Je cherche"] },
+      "explanation": {
+        "en": "Says which place you want to find. The place is in the accusative: Ich suche den Park.",
+        "fr": "Pour dire quel lieu tu veux trouver. Le lieu est à l’accusatif : Ich suche den Park.",
+        "de": "So sagst du, welchen Ort du finden willst. Der Ort steht im Akkusativ: Ich suche den Park."
+      },
+      "example": {
+        "text": "Ich suche die Kirche.",
+        "translation": { "en": "I’m looking for the church.", "fr": "Je cherche l’église." }
+      }
+    },
+    {
+      "id": "ist-das-weit",
+      "text": "Ist das weit?",
+      "openEnd": false,
+      "translations": { "en": ["Is it far?"], "fr": ["C’est loin ?", "Est-ce que c’est loin ?"] },
+      "explanation": {
+        "en": "Asks about the distance. You can say it to anyone, formal or informal.",
+        "fr": "Pour te renseigner sur la distance. Tu peux le dire à tout le monde, de façon formelle ou non.",
+        "de": "So fragst du nach der Entfernung. Das passt formell und informell."
+      },
+      "example": {
+        "text": "Und das Museum? Ist das weit?",
+        "translation": { "en": "And the museum? Is it far?", "fr": "Et le musée ? C’est loin ?" }
+      }
+    },
+    {
+      "id": "gehen-sie-geradeaus",
+      "text": "Gehen Sie geradeaus",
+      "openEnd": false,
+      "translations": { "en": ["Go straight ahead", "Go straight on"], "fr": ["Allez tout droit"] },
+      "explanation": {
+        "en": "A direction for someone on foot, in the formal form with Sie: the verb first, then Sie.",
+        "fr": "Une indication pour quelqu’un à pied, à la forme polie avec Sie : d’abord le verbe, puis Sie.",
+        "de": "Eine Wegbeschreibung für jemanden zu Fuß, formell mit Sie: zuerst das Verb, dann Sie."
+      },
+      "example": {
+        "text": "Gehen Sie geradeaus. Da ist der Park.",
+        "translation": {
+          "en": "Go straight ahead. The park is there.",
+          "fr": "Allez tout droit. Le parc est là."
+        }
+      }
+    },
+    {
+      "id": "und-dann-links",
+      "text": "und dann links",
+      "openEnd": false,
+      "translations": {
+        "en": ["and then left"],
+        "fr": ["et ensuite à gauche", "et puis à gauche"]
+      },
+      "explanation": {
+        "en": "Adds the next step of the way. For the other side, say und dann rechts.",
+        "fr": "Ajoute l’étape suivante du chemin. Pour l’autre côté, on dit und dann rechts.",
+        "de": "Nennt den nächsten Schritt auf dem Weg. Für die andere Seite sagst du: und dann rechts."
+      },
+      "example": {
+        "text": "Gehen Sie rechts und dann links.",
+        "translation": {
+          "en": "Go right and then left.",
+          "fr": "Allez à droite et ensuite à gauche."
+        }
+      }
+    },
+    {
+      "id": "in-der-naehe",
+      "text": "Das ist ganz in der Nähe",
+      "openEnd": false,
+      "translations": {
+        "en": ["It’s very near here", "It’s very close by"],
+        "fr": ["C’est tout près"]
+      },
+      "explanation": {
+        "en": "Says that a place is not far. Learn in der Nähe as a fixed phrase; ganz makes it stronger.",
+        "fr": "Pour dire qu’un lieu n’est pas loin. Apprends in der Nähe comme une expression figée ; ganz la renforce.",
+        "de": "So sagst du, dass ein Ort nicht weit ist. Lerne in der Nähe als festen Ausdruck; ganz verstärkt ihn."
+      },
+      "example": {
+        "text": "Die Schule? Das ist ganz in der Nähe.",
+        "translation": {
+          "en": "The school? It’s very near here.",
+          "fr": "L’école ? C’est tout près."
+        }
+      }
+    },
+    {
+      "id": "nicht-von-hier",
+      "text": "Ich bin nicht von hier",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’m not from here", "I am not from here"],
+        "fr": ["Je ne suis pas d’ici"]
+      },
+      "explanation": {
+        "en": "Says that you do not know the area, when you ask the way or when someone asks you.",
+        "fr": "Pour dire que tu ne connais pas le quartier, quand tu demandes ton chemin ou quand on te le demande.",
+        "de": "So sagst du, dass du dich nicht auskennst: wenn du nach dem Weg fragst oder wenn dich jemand fragt."
+      },
+      "example": {
+        "text": "Tut mir leid, ich bin nicht von hier.",
+        "translation": {
+          "en": "I’m sorry, I’m not from here.",
+          "fr": "Je suis désolé, je ne suis pas d’ici."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "weg",
+      "term": "Weg",
+      "teachingForm": "der Weg",
+      "translations": { "en": ["way", "path"], "fr": ["chemin"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Weg.",
+        "fr": "Nom masculin : der Weg.",
+        "de": "Maskulines Nomen: der Weg."
+      },
+      "example": {
+        "text": "Der Weg ist einfach.",
+        "translation": { "en": "The way is easy.", "fr": "Le chemin est facile." }
+      }
+    },
+    {
+      "id": "stadtplan",
+      "term": "Stadtplan",
+      "teachingForm": "der Stadtplan",
+      "translations": {
+        "en": ["town map", "city map", "street map"],
+        "fr": ["plan de la ville", "plan de ville"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, from die Stadt and der Plan: der Stadtplan.",
+        "fr": "Nom masculin, formé de die Stadt et der Plan : der Stadtplan.",
+        "de": "Maskulines Nomen, aus die Stadt und der Plan: der Stadtplan."
+      },
+      "example": {
+        "text": "Ich habe einen Stadtplan.",
+        "translation": { "en": "I have a town map.", "fr": "J’ai un plan de la ville." }
+      }
+    },
+    {
+      "id": "zentrum",
+      "term": "Zentrum",
+      "teachingForm": "das Zentrum",
+      "translations": {
+        "en": ["town centre", "city centre", "centre"],
+        "fr": ["centre-ville", "centre"]
+      },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Zentrum. In the centre is im Zentrum.",
+        "fr": "Nom neutre : das Zentrum. Au centre se dit im Zentrum.",
+        "de": "Neutrales Nomen: das Zentrum. Auf die Frage wo sagst du: im Zentrum."
+      },
+      "example": {
+        "text": "Das Zentrum ist nicht weit.",
+        "translation": {
+          "en": "The town centre is not far.",
+          "fr": "Le centre-ville n’est pas loin."
+        }
+      }
+    },
+    {
+      "id": "bruecke",
+      "term": "Brücke",
+      "teachingForm": "die Brücke",
+      "translations": { "en": ["bridge"], "fr": ["pont"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Brücke. To cross it, you go über die Brücke.",
+        "fr": "Nom féminin : die Brücke. Pour la traverser, on va über die Brücke.",
+        "de": "Feminines Nomen: die Brücke. Du gehst über die Brücke."
+      },
+      "example": {
+        "text": "Gehen Sie über die Brücke.",
+        "translation": { "en": "Go over the bridge.", "fr": "Traversez le pont." }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

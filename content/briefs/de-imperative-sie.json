@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 2,
+  "id": "de-imperative-sie",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Der Imperativ mit Sie",
+  "objective": {
+    "en": "Make polite requests with the imperative for Sie: the verb comes first, then Sie, and a separable prefix goes to the end.",
+    "fr": "Formuler des demandes polies à l’impératif avec Sie : le verbe d’abord, puis Sie, et la particule séparable à la fin.",
+    "de": "Höfliche Aufforderungen mit dem Imperativ für Sie bilden: zuerst das Verb, dann Sie, die trennbare Vorsilbe am Ende."
+  },
+  "estimatedMinutes": 15,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:13:09.024Z",
+    "inputHashes": { "outline": "48dbd86bb147edef75e4907ae6a7c12ae32d3008c200ed4b15af9ca772dfdca8" }
+  },
+  "kind": "grammar",
+  "topic": "verbs_morphology",
+  "scopeBoundaries": {
+    "en": "Covers the imperative with Sie, with bitte and with separable verbs. Leaves out the imperative for du and ihr and requests with könnten or würden.",
+    "fr": "Couvre l’impératif avec Sie, avec bitte et avec les verbes séparables. Exclut l’impératif avec du et ihr et les demandes avec könnten ou würden.",
+    "de": "Behandelt den Imperativ mit Sie, mit bitte und mit trennbaren Verben. Nicht behandelt werden der Imperativ für du und ihr und Bitten mit könnten oder würden."
+  },
+  "prerequisites": [
+    {
+      "en": "The formal pronoun Sie and the present tense",
+      "fr": "Le pronom de politesse Sie et le présent",
+      "de": "Das höfliche Pronomen Sie und das Präsens"
+    },
+    {
+      "en": "Separable verbs in the present tense: ich rufe an",
+      "fr": "Les verbes séparables au présent : ich rufe an",
+      "de": "Trennbare Verben im Präsens: ich rufe an"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-verb-sie",
+      "summary": {
+        "en": "Imperative with Sie: verb in the -en form, then Sie: Warten Sie bitte. Bitte can also come before the verb.",
+        "fr": "Impératif avec Sie : verbe à la forme en -en, puis Sie : Warten Sie bitte. Bitte peut aussi précéder le verbe.",
+        "de": "Imperativ mit Sie: Verb in der Form auf -en, dann Sie: Warten Sie bitte. Bitte kann auch vor dem Verb stehen."
+      }
+    },
+    {
+      "id": "rule-separable",
+      "summary": {
+        "en": "With separable verbs, the prefix goes to the end: Rufen Sie mich an.",
+        "fr": "Avec les verbes séparables, la particule va à la fin : Rufen Sie mich an.",
+        "de": "Bei trennbaren Verben steht die Vorsilbe am Ende: Rufen Sie mich an."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-verb-sie",
+      "title": {
+        "en": "Verb first, then Sie",
+        "fr": "Le verbe d’abord, puis Sie",
+        "de": "Zuerst das Verb, dann Sie"
+      },
+      "ruleIds": ["rule-verb-sie"],
+      "explanationPlan": {
+        "en": "Show the form (infinitive plus Sie), the word order, the capital S and the place of bitte. Compare a request with a statement and a question. Name sein as an exception.",
+        "fr": "Montrer la forme (infinitif plus Sie), l’ordre des mots, la majuscule de Sie et la place de bitte. Comparer la demande avec une affirmation et une question. Signaler l’exception sein.",
+        "de": "Form (Infinitiv plus Sie), Wortstellung, großes S und die Stellung von bitte zeigen. Aufforderung mit Aussage und Frage vergleichen. Sein als Ausnahme nennen."
+      },
+      "explanationDurationS": 110,
+      "examples": [
+        {
+          "text": "Nehmen Sie Platz.",
+          "translation": { "en": "Take a seat.", "fr": "Asseyez-vous." }
+        },
+        {
+          "text": "Warten Sie bitte hier.",
+          "translation": { "en": "Please wait here.", "fr": "Attendez ici, s’il vous plaît." }
+        },
+        {
+          "text": "Bitte kommen Sie am Montag.",
+          "translation": { "en": "Please come on Monday.", "fr": "Venez lundi, s’il vous plaît." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not leave out Sie: Warten Sie bitte.",
+          "fr": "N’oublie pas Sie : Warten Sie bitte.",
+          "de": "Lass Sie nicht weg: Warten Sie bitte."
+        },
+        {
+          "en": "The vowel does not change: Nehmen Sie, not Nimm Sie.",
+          "fr": "La voyelle ne change pas : Nehmen Sie, et non Nimm Sie.",
+          "de": "Der Vokal wechselt nicht: Nehmen Sie, nicht Nimm Sie."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-verb-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-verb-sie"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-verb-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-verb-sie"],
+          "estimatedDurationS": 72
+        },
+        {
+          "id": "ex-verb-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-verb-sie"],
+          "estimatedDurationS": 88
+        }
+      ]
+    },
+    {
+      "id": "block-separable",
+      "title": {
+        "en": "Separable verbs: the prefix at the end",
+        "fr": "Verbes séparables : la particule à la fin",
+        "de": "Trennbare Verben: die Vorsilbe am Ende"
+      },
+      "ruleIds": ["rule-separable"],
+      "explanationPlan": {
+        "en": "Show how a separable verb splits: verb, Sie, other words, prefix. Use anrufen, hereinkommen and zumachen.",
+        "fr": "Montrer comment un verbe séparable se divise : verbe, Sie, autres mots, particule. Utiliser anrufen, hereinkommen et zumachen.",
+        "de": "Zeigen, wie sich ein trennbares Verb teilt: Verb, Sie, andere Wörter, Vorsilbe. Mit anrufen, hereinkommen und zumachen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Kommen Sie bitte herein.",
+          "translation": { "en": "Please come in.", "fr": "Entrez, s’il vous plaît." }
+        },
+        { "text": "Rufen Sie mich an.", "translation": { "en": "Call me.", "fr": "Appelez-moi." } },
+        {
+          "text": "Machen Sie bitte die Tür zu.",
+          "translation": {
+            "en": "Please close the door.",
+            "fr": "Fermez la porte, s’il vous plaît."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not keep the verb in one piece: Rufen Sie mich an, not Anrufen Sie mich.",
+          "fr": "Ne laisse pas le verbe en un seul mot : Rufen Sie mich an, et non Anrufen Sie mich.",
+          "de": "Lass das Verb nicht zusammen: Rufen Sie mich an, nicht Anrufen Sie mich."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-sep-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-separable"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-sep-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-separable"],
+          "estimatedDurationS": 72
+        },
+        {
+          "id": "ex-sep-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-separable"],
+          "estimatedDurationS": 88
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "warten", "translations": { "en": "to wait", "fr": "attendre" } },
+    { "infinitive": "öffnen", "translations": { "en": "to open", "fr": "ouvrir" } },
+    { "infinitive": "hereinkommen", "translations": { "en": "to come in", "fr": "entrer" } },
+    { "infinitive": "ausfüllen", "translations": { "en": "to fill in", "fr": "remplir" } },
+    {
+      "infinitive": "einsteigen",
+      "translations": { "en": "to get in, to get on", "fr": "monter (dans un véhicule)" }
+    },
+    {
+      "infinitive": "aussteigen",
+      "translations": { "en": "to get out, to get off", "fr": "descendre (d’un véhicule)" }
+    },
+    { "infinitive": "zumachen", "translations": { "en": "to close", "fr": "fermer" } },
+    { "infinitive": "anmachen", "translations": { "en": "to switch on", "fr": "allumer" } },
+    { "infinitive": "ausmachen", "translations": { "en": "to switch off", "fr": "éteindre" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-verb",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-verb-sie"],
+        "estimatedDurationS": 72,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-separable",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-separable"],
+        "estimatedDurationS": 72,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-verb-sie", "rule-separable"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

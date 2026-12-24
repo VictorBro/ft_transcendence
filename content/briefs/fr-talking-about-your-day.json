@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-talking-about-your-day",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Parler de sa journée",
+  "objective": {
+    "en": "Talk about your usual day: say when you get up, work and go to bed, say what you do at noon and in the evening, and ask a friend the same.",
+    "fr": "Raconter sa journée habituelle : dire à quelle heure on se lève, travaille et se couche, ce qu’on fait à midi et le soir, et poser ces questions à un ami.",
+    "de": "Vom eigenen Alltag erzählen: sagen, wann man aufsteht, arbeitet und schlafen geht, was man mittags und abends macht, und einen Freund danach fragen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:15:23.214Z",
+    "inputHashes": { "outline": "fcf5d333220b04183fec5ff1d18a9a0ade6aaa241a61c075efb0972af01905da" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "Two friends, Léa and Hugo, talk about their usual day.",
+    "fr": "Deux amis, Léa et Hugo, parlent de leur journée habituelle.",
+    "de": "Zwei Freunde, Léa und Hugo, sprechen über ihren Alltag."
+  },
+  "coverageNotes": {
+    "en": "Saying your times (Je me lève à, Je travaille de … à …, Je me couche vers), placing activities in the day (À midi, Le soir) and asking a friend (Tu te lèves à quelle heure ?, Qu’est-ce que tu fais … ?).",
+    "fr": "Dire ses horaires (Je me lève à, Je travaille de … à …, Je me couche vers), situer ses activités dans la journée (À midi, Le soir) et interroger un ami (Tu te lèves à quelle heure ?, Qu’est-ce que tu fais … ?).",
+    "de": "Uhrzeiten nennen (Je me lève à, Je travaille de … à …, Je me couche vers), Aktivitäten im Tag einordnen (À midi, Le soir) und einen Freund fragen (Tu te lèves à quelle heure ?, Qu’est-ce que tu fais … ?)."
+  },
+  "prerequisites": [
+    { "en": "Telling the time", "fr": "Dire l’heure", "de": "Die Uhrzeit sagen" },
+    {
+      "en": "Reflexive verbs in the present",
+      "fr": "Les verbes pronominaux au présent",
+      "de": "Reflexive Verben im Präsens"
+    },
+    {
+      "en": "Daily activities",
+      "fr": "Les activités de la journée",
+      "de": "Aktivitäten im Tagesablauf"
+    }
+  ],
+  "roles": [
+    { "id": "lea", "label": "Léa", "translation": { "en": "Léa", "de": "Léa" } },
+    { "id": "hugo", "label": "Hugo", "translation": { "en": "Hugo", "de": "Hugo" } }
+  ],
+  "expressions": [
+    {
+      "id": "tu-te-leves",
+      "text": "Tu te lèves à quelle heure ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What time do you get up?"],
+        "de": ["Um wie viel Uhr stehst du auf?"]
+      },
+      "explanation": {
+        "en": "Asks a friend when they get up (tu). With vous: Vous vous levez à quelle heure ?",
+        "fr": "Pour demander à un ami l’heure de son lever (tu). Avec vous : Vous vous levez à quelle heure ?",
+        "de": "Fragt einen Freund, wann er aufsteht (tu). Mit vous: Vous vous levez à quelle heure ?"
+      },
+      "example": {
+        "text": "Tu te lèves à quelle heure le lundi ?",
+        "translation": {
+          "en": "What time do you get up on Mondays?",
+          "de": "Um wie viel Uhr stehst du montags auf?"
+        }
+      }
+    },
+    {
+      "id": "je-me-leve",
+      "text": "Je me lève à",
+      "openEnd": true,
+      "translations": { "en": ["I get up at"], "de": ["Ich stehe auf um"] },
+      "explanation": {
+        "en": "Je me lève à + the time you get up.",
+        "fr": "Je me lève à + l’heure de ton lever.",
+        "de": "Je me lève à + die Uhrzeit, zu der du aufstehst."
+      },
+      "example": {
+        "text": "Je me lève à sept heures.",
+        "translation": { "en": "I get up at seven o’clock.", "de": "Ich stehe um sieben Uhr auf." }
+      }
+    },
+    {
+      "id": "je-travaille",
+      "text": "Je travaille de",
+      "openEnd": true,
+      "translations": { "en": ["I work from"], "de": ["Ich arbeite von"] },
+      "explanation": {
+        "en": "Gives your working hours: de + start, à + end.",
+        "fr": "Pour dire tes horaires : de + le début, à + la fin.",
+        "de": "Nennt deine Arbeitszeiten: de + Beginn, à + Ende."
+      },
+      "example": {
+        "text": "Je travaille de 9 h à 17 h.",
+        "translation": { "en": "I work from 9 am to 5 pm.", "de": "Ich arbeite von 9 bis 17 Uhr." }
+      }
+    },
+    {
+      "id": "a-midi",
+      "text": "À midi",
+      "openEnd": true,
+      "translations": { "en": ["At noon", "At midday"], "de": ["Mittags", "Um zwölf Uhr mittags"] },
+      "explanation": {
+        "en": "Says what you do in the middle of the day, for example for lunch.",
+        "fr": "Pour dire ce que tu fais au milieu de la journée, par exemple pour le déjeuner.",
+        "de": "Sagt, was du in der Mitte des Tages machst, zum Beispiel zum Mittagessen."
+      },
+      "example": {
+        "text": "À midi, je mange avec un collègue.",
+        "translation": {
+          "en": "At noon, I eat with a colleague.",
+          "de": "Mittags esse ich mit einem Kollegen."
+        }
+      }
+    },
+    {
+      "id": "quest-ce-que",
+      "text": "Qu’est-ce que tu fais",
+      "openEnd": true,
+      "translations": { "en": ["What do you do"], "de": ["Was machst du"] },
+      "explanation": {
+        "en": "Asks a friend about their activities (tu): add a moment, such as le soir.",
+        "fr": "Pour demander à un ami ses activités (tu) : ajoute un moment, comme le soir.",
+        "de": "Fragt einen Freund nach seinen Aktivitäten (tu): Ergänze einen Zeitpunkt, zum Beispiel le soir."
+      },
+      "example": {
+        "text": "Qu’est-ce que tu fais le soir ?",
+        "translation": { "en": "What do you do in the evening?", "de": "Was machst du abends?" }
+      }
+    },
+    {
+      "id": "le-soir",
+      "text": "Le soir",
+      "openEnd": true,
+      "translations": { "en": ["In the evening"], "de": ["Abends", "Am Abend"] },
+      "explanation": {
+        "en": "Le + part of the day tells a habit: le matin, le soir.",
+        "fr": "Le + un moment de la journée exprime une habitude : le matin, le soir.",
+        "de": "Le + Tageszeit drückt eine Gewohnheit aus: le matin, le soir."
+      },
+      "example": {
+        "text": "Le soir, je regarde un film.",
+        "translation": {
+          "en": "In the evening, I watch a film.",
+          "de": "Abends sehe ich einen Film."
+        }
+      }
+    },
+    {
+      "id": "je-me-couche",
+      "text": "Je me couche vers",
+      "openEnd": true,
+      "translations": { "en": ["I go to bed at around"], "de": ["Ich gehe ins Bett gegen"] },
+      "explanation": {
+        "en": "Je me couche + when you go to bed. Vers means the time is not exact.",
+        "fr": "Je me couche + l’heure de ton coucher. Vers indique une heure approximative.",
+        "de": "Je me couche + wann du ins Bett gehst. Vers bedeutet, dass die Uhrzeit ungefähr ist."
+      },
+      "example": {
+        "text": "Je me couche vers onze heures.",
+        "translation": {
+          "en": "I go to bed at around eleven o’clock.",
+          "de": "Ich gehe gegen elf Uhr ins Bett."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "journee",
+      "term": "journée",
+      "teachingForm": "une journée",
+      "translations": { "en": ["day"], "de": ["Tag"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une journée, the day from morning to evening.",
+        "fr": "Nom féminin : une journée, du matin au soir.",
+        "de": "Feminines Nomen: une journée, der Tag von morgens bis abends."
+      },
+      "example": {
+        "text": "Ma journée commence à sept heures.",
+        "translation": {
+          "en": "My day starts at seven o’clock.",
+          "de": "Mein Tag beginnt um sieben Uhr."
+        }
+      }
+    },
+    {
+      "id": "pause",
+      "term": "pause",
+      "teachingForm": "une pause",
+      "translations": { "en": ["break"], "de": ["Pause"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une pause. You say faire une pause.",
+        "fr": "Nom féminin : une pause. On dit faire une pause.",
+        "de": "Feminines Nomen: une pause. Man sagt faire une pause."
+      },
+      "example": {
+        "text": "Je fais une pause à dix heures.",
+        "translation": {
+          "en": "I take a break at ten o’clock.",
+          "de": "Ich mache um zehn Uhr eine Pause."
+        }
+      }
+    },
+    {
+      "id": "film",
+      "term": "film",
+      "teachingForm": "un film",
+      "translations": { "en": ["film"], "de": ["Film"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un film.",
+        "fr": "Nom masculin : un film.",
+        "de": "Maskulines Nomen: un film."
+      },
+      "example": {
+        "text": "Le film commence à vingt heures.",
+        "translation": {
+          "en": "The film starts at 8 pm.",
+          "de": "Der Film beginnt um zwanzig Uhr."
+        }
+      }
+    },
+    {
+      "id": "serie",
+      "term": "série",
+      "teachingForm": "une série",
+      "translations": { "en": ["TV series"], "de": ["Serie"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une série.",
+        "fr": "Nom féminin : une série.",
+        "de": "Feminines Nomen: une série."
+      },
+      "example": {
+        "text": "J’aime cette série.",
+        "translation": { "en": "I like this TV series.", "de": "Ich mag diese Serie." }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-asking-the-way",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Demander son chemin",
+  "objective": {
+    "en": "Ask a passer-by the way, understand simple directions and ask if a place is far.",
+    "fr": "Demander son chemin à un passant, comprendre une indication simple et demander si un lieu est loin.",
+    "de": "Einen Passanten nach dem Weg fragen, eine einfache Wegbeschreibung verstehen und fragen, ob ein Ort weit weg ist."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:17:31.407Z",
+    "inputHashes": { "outline": "fcc9998d354910d96645252f5de2919381a31873ba3a5902dcdacecd8024bfc9" }
+  },
+  "kind": "functions",
+  "theme": "places",
+  "situation": {
+    "en": "A tourist asks a passer-by the way in the street; he gives her directions.",
+    "fr": "Une touriste demande son chemin à un passant dans la rue ; il lui donne des indications.",
+    "de": "Eine Touristin fragt auf der Straße einen Passanten nach dem Weg; er beschreibt ihn ihr."
+  },
+  "coverageNotes": {
+    "en": "Asking the way (Où est, Je cherche), understanding directions (Vous allez tout droit, Vous tournez à gauche, linked with puis), asking about the distance and understanding the answer (C’est loin ?, C’est à cinq minutes à pied).",
+    "fr": "Demander son chemin (Où est, Je cherche), comprendre une indication (Vous allez tout droit, Vous tournez à gauche, avec puis), demander la distance et comprendre la réponse (C’est loin ?, C’est à cinq minutes à pied).",
+    "de": "Nach dem Weg fragen (Où est, Je cherche), eine Wegbeschreibung verstehen (Vous allez tout droit, Vous tournez à gauche, mit puis verbunden), nach der Entfernung fragen und die Antwort verstehen (C’est loin ?, C’est à cinq minutes à pied)."
+  },
+  "prerequisites": [
+    {
+      "en": "Places in town and direction words: la gare, la poste, à droite, à gauche, tout droit.",
+      "fr": "Les lieux de la ville et les mots de direction : la gare, la poste, à droite, à gauche, tout droit.",
+      "de": "Orte in der Stadt und Richtungswörter: la gare, la poste, à droite, à gauche, tout droit."
+    }
+  ],
+  "roles": [
+    {
+      "id": "touriste",
+      "label": "la touriste",
+      "translation": { "en": "the tourist", "de": "die Touristin" }
+    },
+    {
+      "id": "passant",
+      "label": "le passant",
+      "translation": { "en": "the passer-by", "de": "der Passant" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ou-est",
+      "text": "Où est",
+      "openEnd": true,
+      "translations": { "en": ["Where is"], "de": ["Wo ist"] },
+      "explanation": {
+        "en": "Asks where a place is: Où est + the place. With a stranger, start with Pardon.",
+        "fr": "Pour demander où se trouve un lieu : Où est + le lieu. Avec un inconnu, commence par Pardon.",
+        "de": "Fragt, wo ein Ort ist: Où est + Ort. Bei Fremden beginnst du mit Pardon."
+      },
+      "example": {
+        "text": "Pardon, où est la gare ?",
+        "translation": {
+          "en": "Excuse me, where is the station?",
+          "de": "Entschuldigung, wo ist der Bahnhof?"
+        }
+      }
+    },
+    {
+      "id": "je-cherche",
+      "text": "Je cherche",
+      "openEnd": true,
+      "translations": { "en": ["I’m looking for", "I am looking for"], "de": ["Ich suche"] },
+      "explanation": {
+        "en": "Another way to ask the way: Je cherche + the place. French uses no word for “for” here.",
+        "fr": "Une autre façon de demander son chemin : Je cherche + le lieu, sans préposition.",
+        "de": "Eine andere Art, nach dem Weg zu fragen: Je cherche + Ort, ohne Präposition."
+      },
+      "example": {
+        "text": "Bonjour, je cherche la poste, s’il vous plaît.",
+        "translation": {
+          "en": "Hello, I’m looking for the post office, please.",
+          "de": "Guten Tag, ich suche bitte die Post."
+        }
+      }
+    },
+    {
+      "id": "tout-droit",
+      "text": "Vous allez tout droit",
+      "openEnd": false,
+      "translations": {
+        "en": ["You go straight on", "You go straight ahead"],
+        "de": ["Sie gehen geradeaus"]
+      },
+      "explanation": {
+        "en": "A direction given politely (vous). Tout droit means straight on; à droite means right.",
+        "fr": "Une indication polie (vous). Ne confonds pas tout droit et à droite.",
+        "de": "Eine höfliche Wegbeschreibung (vous). Tout droit heißt geradeaus, à droite heißt rechts."
+      },
+      "example": {
+        "text": "Vous allez tout droit, puis à gauche.",
+        "translation": {
+          "en": "You go straight on, then left.",
+          "de": "Sie gehen geradeaus, dann links."
+        }
+      }
+    },
+    {
+      "id": "a-gauche",
+      "text": "Vous tournez à gauche",
+      "openEnd": false,
+      "translations": { "en": ["You turn left"], "de": ["Sie biegen links ab"] },
+      "explanation": {
+        "en": "Tells someone to change direction, politely (vous). For the other side: à droite.",
+        "fr": "Pour dire de changer de direction, poliment (vous). De l’autre côté : à droite.",
+        "de": "Sagt höflich, dass man die Richtung wechselt (vous). Für die andere Seite: à droite."
+      },
+      "example": {
+        "text": "Au feu, vous tournez à gauche.",
+        "translation": {
+          "en": "At the traffic lights, you turn left.",
+          "de": "An der Ampel biegen Sie links ab."
+        }
+      }
+    },
+    {
+      "id": "cest-loin",
+      "text": "C’est loin ?",
+      "openEnd": false,
+      "translations": { "en": ["Is it far?"], "de": ["Ist es weit?"] },
+      "explanation": {
+        "en": "Asks about the distance. Your voice goes up at the end.",
+        "fr": "Pour demander la distance. Ta voix monte à la fin.",
+        "de": "Fragt nach der Entfernung. Deine Stimme geht am Ende nach oben."
+      },
+      "example": {
+        "text": "Le musée, c’est loin ?",
+        "translation": { "en": "Is the museum far?", "de": "Ist das Museum weit?" }
+      }
+    },
+    {
+      "id": "a-pied",
+      "text": "C’est à cinq minutes à pied",
+      "openEnd": false,
+      "translations": {
+        "en": ["It’s five minutes on foot", "It’s a five-minute walk"],
+        "de": ["Es sind fünf Minuten zu Fuß"]
+      },
+      "explanation": {
+        "en": "Gives the distance in walking time: C’est à + the time + à pied.",
+        "fr": "Pour donner la distance en temps de marche : C’est à + la durée + à pied.",
+        "de": "Nennt die Entfernung als Gehzeit: C’est à + Dauer + à pied."
+      },
+      "example": {
+        "text": "La banque ? C’est à cinq minutes à pied.",
+        "translation": {
+          "en": "The bank? It’s five minutes on foot.",
+          "de": "Die Bank? Es sind fünf Minuten zu Fuß."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "plan",
+      "term": "plan",
+      "teachingForm": "un plan",
+      "translations": { "en": ["town map", "map"], "de": ["Stadtplan", "Plan"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un plan. It shows the streets of a town.",
+        "fr": "Nom masculin : un plan. Il montre les rues d’une ville.",
+        "de": "Maskulines Nomen: un plan. Er zeigt die Straßen einer Stadt."
+      },
+      "example": {
+        "text": "J’ai un plan de la ville.",
+        "translation": { "en": "I have a map of the town.", "de": "Ich habe einen Stadtplan." }
+      }
+    },
+    {
+      "id": "chemin",
+      "term": "chemin",
+      "teachingForm": "un chemin",
+      "translations": { "en": ["way", "path"], "de": ["Weg"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un chemin. Demander son chemin means to ask the way.",
+        "fr": "Nom masculin : un chemin. On dit : demander son chemin.",
+        "de": "Maskulines Nomen: un chemin. Demander son chemin heißt nach dem Weg fragen."
+      },
+      "example": {
+        "text": "Je demande mon chemin à un passant.",
+        "translation": {
+          "en": "I ask a passer-by the way.",
+          "de": "Ich frage einen Passanten nach dem Weg."
+        }
+      }
+    },
+    {
+      "id": "direction",
+      "term": "direction",
+      "teachingForm": "une direction",
+      "translations": { "en": ["direction"], "de": ["Richtung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une direction.",
+        "fr": "Nom féminin : une direction.",
+        "de": "Feminines Nomen: une direction."
+      },
+      "example": {
+        "text": "La gare est dans cette direction.",
+        "translation": {
+          "en": "The station is in this direction.",
+          "de": "Der Bahnhof ist in dieser Richtung."
+        }
+      }
+    },
+    {
+      "id": "coin",
+      "term": "coin",
+      "teachingForm": "un coin",
+      "translations": { "en": ["corner"], "de": ["Ecke"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un coin. Au coin de la rue means on the corner of the street.",
+        "fr": "Nom masculin : un coin. On dit : au coin de la rue.",
+        "de": "Maskulines Nomen: un coin. Au coin de la rue heißt an der Straßenecke."
+      },
+      "example": {
+        "text": "La banque est au coin de la rue.",
+        "translation": {
+          "en": "The bank is on the corner of the street.",
+          "de": "Die Bank ist an der Straßenecke."
+        }
+      }
+    },
+    {
+      "id": "entree",
+      "term": "entrée",
+      "teachingForm": "une entrée",
+      "translations": { "en": ["entrance"], "de": ["Eingang"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une entrée. Here, it is the way into a building or a park.",
+        "fr": "Nom féminin : une entrée. Ici, c’est la porte d’un bâtiment ou d’un parc.",
+        "de": "Feminines Nomen: une entrée. Hier ist es der Eingang eines Gebäudes oder Parks."
+      },
+      "example": {
+        "text": "L’entrée du musée est à droite.",
+        "translation": {
+          "en": "The museum entrance is on the right.",
+          "de": "Der Eingang des Museums ist rechts."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

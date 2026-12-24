@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-doctors-surgery-notice",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a notice at the doctor's",
+  "objective": {
+    "en": "Read the notice on a doctor's surgery door and find the opening hours, how to make an appointment and who to call when it is closed.",
+    "fr": "Lire l’affiche sur la porte d’un cabinet médical et trouver les horaires, comment prendre rendez-vous et qui appeler quand c’est fermé.",
+    "de": "Den Aushang an der Tür einer Arztpraxis lesen und die Öffnungszeiten finden, wie man einen Termin macht und wen man anruft, wenn geschlossen ist."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:58:03.665Z",
+    "inputHashes": {
+      "outline": "a04426e72452fb032b8a307a277afe907a18fdd744120ba8e2b86f4c90baf108",
+      "brief": "f94f2217c4a8edee62bddfe48ee2e6a200420edda3485ec7546902cdde11d843"
+    }
+  },
+  "kind": "reading",
+  "theme": "health",
+  "genre": "notice",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Park Road Surgery",
+      "meta": ["Information for patients"],
+      "paragraphs": [
+        "The surgery is open from Monday to Friday, 8 am to 6 pm.\nWe are closed on Saturday and Sunday.",
+        "Do you need an appointment? Call 01632 960418 or use our website.\nFor an appointment today, call at 8 am.",
+        "When we are closed, call 111. It is free, day and night.\nIn an emergency, call 999."
+      ],
+      "highlights": [
+        { "keywordId": "surgery", "text": "surgery" },
+        { "keywordId": "open", "text": "open" },
+        { "keywordId": "closed", "text": "closed" },
+        { "keywordId": "appointment", "text": "appointment" },
+        { "keywordId": "call", "text": "Call" },
+        { "keywordId": "call", "text": "call" },
+        { "keywordId": "emergency", "text": "emergency" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Hill Street Dental Surgery",
+      "meta": [],
+      "paragraphs": [
+        "We are open from Tuesday to Saturday, 9 am to 5 pm.\nClosed for lunch: 1 pm to 2 pm.",
+        "For an appointment, call 01632 960752 or come in.",
+        "When we are closed, call 111."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["surgery", "open", "closed", "appointment", "call", "emergency"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["surgery", "open", "closed", "appointment", "call", "emergency"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 55
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why is this notice on the door?",
+              "options": [
+                { "optionId": "o1", "text": "To say that the doctor is on holiday" },
+                { "optionId": "o2", "text": "To tell patients when to come and who to call" },
+                { "optionId": "o3", "text": "To find a new doctor for the surgery" },
+                { "optionId": "o4", "text": "To give the prices of medicines" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The notice gives the opening hours and the phone numbers. It is information for patients.",
+                "fr": "L’affiche donne les horaires et les numéros de téléphone. Ce sont des informations pour les patients (Information for patients).",
+                "de": "Der Aushang nennt die Öffnungszeiten und die Telefonnummern. Es sind Informationen für Patienten (Information for patients)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-hours",
+              "question": "When is the surgery open?",
+              "options": [
+                { "optionId": "o1", "text": "On Saturday at 10 am" },
+                { "optionId": "o2", "text": "On Friday at 7 pm" },
+                { "optionId": "o3", "text": "On Monday at 9 am" },
+                { "optionId": "o4", "text": "On Sunday at 2 pm" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The surgery is open from Monday to Friday, 8 am to 6 pm. At 7 pm it is closed, and it is closed on Saturday and Sunday.",
+                "fr": "Le cabinet est ouvert from Monday to Friday, 8 am to 6 pm (de 8 h à 18 h). À 19 h, il est fermé, et il est fermé le samedi et le dimanche.",
+                "de": "Die Praxis ist from Monday to Friday, 8 am to 6 pm geöffnet (8 bis 18 Uhr). Um 19 Uhr ist sie geschlossen, und am Samstag und Sonntag auch."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-appointment",
+              "question": "How can you make an appointment?",
+              "options": [
+                { "optionId": "o1", "text": "Call or use the website" },
+                { "optionId": "o2", "text": "Call 111" },
+                { "optionId": "o3", "text": "Write a letter" },
+                { "optionId": "o4", "text": "Send a text" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The notice says: Call 01632 960418 or use our website. 111 is the number for when the surgery is closed.",
+                "fr": "L’affiche dit : Call 01632 960418 or use our website. Le 111 est le numéro à appeler quand le cabinet est fermé.",
+                "de": "Auf dem Aushang steht: Call 01632 960418 or use our website. 111 ist die Nummer für die Zeit, wenn die Praxis geschlossen ist."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-closed",
+              "question": "It is Sunday. You are ill, but it is not an emergency. What number do you call?",
+              "options": [
+                { "optionId": "o1", "text": "999" },
+                { "optionId": "o2", "text": "01632 960418" },
+                { "optionId": "o3", "text": "111" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "On Sunday the surgery is closed: When we are closed, call 111. 999 is for an emergency.",
+                "fr": "Le dimanche, le cabinet est fermé : When we are closed, call 111. Le 999 est pour les urgences.",
+                "de": "Am Sonntag ist die Praxis geschlossen: When we are closed, call 111. 999 ist für Notfälle."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-emergency",
+              "statement": "In an emergency, you call 111.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: In an emergency, call 999. You call 111 when the surgery is closed and it is not an emergency.",
+                "fr": "Faux : In an emergency, call 999. Tu appelles le 111 quand le cabinet est fermé et que ce n’est pas une urgence.",
+                "de": "Falsch: In an emergency, call 999. Die 111 rufst du an, wenn die Praxis geschlossen ist und es kein Notfall ist."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "The number to call when the surgery is closed" },
+                { "pieceId": "p1", "text": "The opening hours" },
+                { "pieceId": "p4", "text": "The number to call in an emergency" },
+                { "pieceId": "p2", "text": "How to make an appointment" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "First the opening hours (open from Monday to Friday), then appointments (Do you need an appointment?), then 111 (When we are closed), and last 999 (In an emergency).",
+                "fr": "D’abord les horaires (open from Monday to Friday), puis les rendez-vous (Do you need an appointment?), puis le 111 (When we are closed) et enfin le 999 (In an emergency).",
+                "de": "Zuerst die Öffnungszeiten (open from Monday to Friday), dann die Termine (Do you need an appointment?), dann 111 (When we are closed) und zuletzt 999 (In an emergency)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 131,
+          "timeLimitS": 200,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-day",
+              "question": "Which day is the dental surgery closed?",
+              "options": [
+                { "optionId": "o1", "text": "Tuesday" },
+                { "optionId": "o2", "text": "Monday" },
+                { "optionId": "o3", "text": "Thursday" },
+                { "optionId": "o4", "text": "Friday" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "It is open from Tuesday to Saturday, so it is closed on Monday.",
+                "fr": "Il est ouvert from Tuesday to Saturday (du mardi au samedi), donc il est fermé le lundi.",
+                "de": "Sie ist from Tuesday to Saturday geöffnet (Dienstag bis Samstag), also ist sie am Montag geschlossen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-saturday",
+              "statement": "The dental surgery is open on Saturday at 10 am.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: it is open from Tuesday to Saturday, and it opens at 9 am.",
+                "fr": "Vrai : il est ouvert from Tuesday to Saturday, à partir de 9 h (9 am).",
+                "de": "Richtig: Sie ist from Tuesday to Saturday geöffnet, ab 9 Uhr (9 am)."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-lunch",
+              "statement": "The dental surgery is open at 1.30 pm.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: it is closed for lunch from 1 pm to 2 pm.",
+                "fr": "Faux : il est fermé pour le déjeuner de 13 h à 14 h (Closed for lunch: 1 pm to 2 pm).",
+                "de": "Falsch: Von 13 bis 14 Uhr ist Mittagspause (Closed for lunch: 1 pm to 2 pm)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-appointment",
+              "question": "How do you make an appointment with this dentist?",
+              "options": [
+                { "optionId": "o1", "text": "Use the website" },
+                { "optionId": "o2", "text": "Send an email" },
+                { "optionId": "o3", "text": "Send a text" },
+                { "optionId": "o4", "text": "Call or go to the surgery" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The notice says: call 01632 960752 or come in. It gives no website or email address.",
+                "fr": "L’affiche dit : call 01632 960752 or come in (appeler ou venir sur place). Elle ne donne ni site web ni adresse e-mail.",
+                "de": "Auf dem Aushang steht: call 01632 960752 or come in (anrufen oder vorbeikommen). Er nennt keine Website und keine E-Mail-Adresse."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-closed",
+              "question": "It is Sunday and you've got toothache. What number is on the notice for you?",
+              "options": [
+                { "optionId": "o1", "text": "111" },
+                { "optionId": "o2", "text": "999" },
+                { "optionId": "o3", "text": "01632 960752" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The dental surgery is closed on Sunday: When we are closed, call 111. The long number is for appointments.",
+                "fr": "Le cabinet dentaire est fermé le dimanche : When we are closed, call 111. Le numéro long sert à prendre rendez-vous.",
+                "de": "Die Zahnarztpraxis ist am Sonntag geschlossen: When we are closed, call 111. Die lange Nummer ist für Termine."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-ir-verbs-present",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Finir et choisir au présent",
+  "objective": {
+    "en": "Conjugate finir and choisir in the present tense with all subject pronouns, with -iss- in the plural: je finis, nous finissons, ils choisissent.",
+    "fr": "Conjuguer finir et choisir au présent avec tous les pronoms, avec -iss- au pluriel : je finis, nous finissons, ils choisissent.",
+    "de": "finir und choisir im Präsens mit allen Subjektpronomen konjugieren, mit -iss- im Plural: je finis, nous finissons, ils choisissent."
+  },
+  "estimatedMinutes": 15,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:53:08.750Z",
+    "inputHashes": { "outline": "0a501c644de4fe1d693bccdbc8a44ff288892e2c6c4b6f9754210218bf0ffab1" }
+  },
+  "kind": "grammar",
+  "topic": "verbs_morphology",
+  "scopeBoundaries": {
+    "en": "Covers the present tense of finir and choisir with all subject pronouns. Leaves out other -ir verbs, such as partir or venir, and all other tenses.",
+    "fr": "Couvre le présent de finir et choisir avec tous les pronoms sujets. Exclut les autres verbes en -ir, comme partir ou venir, et tous les autres temps.",
+    "de": "Behandelt das Präsens von finir und choisir mit allen Subjektpronomen. Andere Verben auf -ir, wie partir oder venir, und alle anderen Zeiten bleiben ausgeschlossen."
+  },
+  "prerequisites": [
+    {
+      "en": "Subject pronouns: je, tu, il, elle, on, nous, vous, ils, elles",
+      "fr": "Les pronoms sujets : je, tu, il, elle, on, nous, vous, ils, elles",
+      "de": "Subjektpronomen: je, tu, il, elle, on, nous, vous, ils, elles"
+    },
+    {
+      "en": "The present tense of -er verbs",
+      "fr": "Le présent des verbes en -er",
+      "de": "Das Präsens der Verben auf -er"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-singular",
+      "summary": {
+        "en": "Singular endings -is, -is, -it: je finis, tu finis, il/elle/on finit.",
+        "fr": "Terminaisons du singulier -is, -is, -it : je finis, tu finis, il/elle/on finit.",
+        "de": "Endungen im Singular -is, -is, -it: je finis, tu finis, il/elle/on finit."
+      }
+    },
+    {
+      "id": "rule-plural",
+      "summary": {
+        "en": "Plural with -iss-: nous finissons, vous finissez, ils/elles finissent.",
+        "fr": "Pluriel avec -iss- : nous finissons, vous finissez, ils/elles finissent.",
+        "de": "Plural mit -iss-: nous finissons, vous finissez, ils/elles finissent."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-singular",
+      "title": {
+        "en": "Singular: je finis, tu finis, il finit",
+        "fr": "Le singulier : je finis, tu finis, il finit",
+        "de": "Singular: je finis, tu finis, il finit"
+      },
+      "ruleIds": ["rule-singular"],
+      "explanationPlan": {
+        "en": "Show that finir and choisir share one pattern: remove -ir, add -is, -is, -it. Point out that the three forms sound the same and that on takes the il/elle form.",
+        "fr": "Montrer que finir et choisir suivent le même modèle : on enlève -ir et on ajoute -is, -is, -it. Signaler que les trois formes se prononcent pareil et que on prend la forme de il/elle.",
+        "de": "Zeigen, dass finir und choisir demselben Muster folgen: -ir weglassen, -is, -is, -it anhängen. Darauf hinweisen, dass die drei Formen gleich klingen und on die Form von il/elle hat."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Je finis mon travail.",
+          "translation": { "en": "I am finishing my work.", "de": "Ich mache meine Arbeit fertig." }
+        },
+        {
+          "text": "Tu choisis un livre ?",
+          "translation": { "en": "Are you choosing a book?", "de": "Suchst du ein Buch aus?" }
+        },
+        {
+          "text": "Le cours finit à midi.",
+          "translation": {
+            "en": "The lesson finishes at noon.",
+            "de": "Der Unterricht endet um zwölf Uhr mittags."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not write -t with je or tu: je finis, tu finis, but il finit.",
+          "fr": "N'écris pas -t avec je ou tu : je finis, tu finis, mais il finit.",
+          "de": "Schreib bei je und tu kein -t: je finis, tu finis, aber il finit."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-sg-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-singular"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-sg-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-singular"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-sg-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-singular"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-plural",
+      "title": {
+        "en": "Plural with -iss-: nous finissons, ils choisissent",
+        "fr": "Le pluriel avec -iss- : nous finissons, ils choisissent",
+        "de": "Plural mit -iss-: nous finissons, ils choisissent"
+      },
+      "ruleIds": ["rule-plural"],
+      "explanationPlan": {
+        "en": "Teach -iss- before the endings -ons, -ez, -ent. Contrast il finit with ils finissent: -ent is silent, but the s sound of -iss- is heard.",
+        "fr": "Enseigner -iss- devant les terminaisons -ons, -ez, -ent. Opposer il finit et ils finissent : -ent ne se prononce pas, mais on entend le son s de -iss-.",
+        "de": "-iss- vor den Endungen -ons, -ez, -ent vermitteln. il finit und ils finissent gegenüberstellen: -ent ist stumm, aber man hört den s-Laut von -iss-."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Nous finissons le travail à 18 heures.",
+          "translation": {
+            "en": "We finish work at 6 pm.",
+            "de": "Wir beenden die Arbeit um 18 Uhr."
+          }
+        },
+        {
+          "text": "Vous choisissez un film ?",
+          "translation": { "en": "Are you choosing a film?", "de": "Sucht ihr einen Film aus?" }
+        },
+        {
+          "text": "Elles finissent les exercices.",
+          "translation": {
+            "en": "They are finishing the exercises.",
+            "de": "Sie machen die Übungen fertig."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not forget -iss- in the plural: nous finissons, not nous finons.",
+          "fr": "N'oublie pas -iss- au pluriel : nous finissons, et non nous finons.",
+          "de": "Vergiss -iss- im Plural nicht: nous finissons, nicht nous finons."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-pl-persons",
+          "type": "grammar_person_matching",
+          "itemCount": 1,
+          "ruleIds": ["rule-singular", "rule-plural"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-pl-typing",
+          "type": "grammar_pronoun_form_typing",
+          "itemCount": 2,
+          "ruleIds": ["rule-plural"],
+          "estimatedDurationS": 90
+        },
+        {
+          "id": "ex-pl-gap",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-plural"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-pl-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-plural"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "finir", "translations": { "en": "to finish", "de": "beenden" } },
+    { "infinitive": "choisir", "translations": { "en": "to choose", "de": "wählen" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-forms",
+        "type": "grammar_pronoun_form_typing",
+        "itemCount": 2,
+        "ruleIds": ["rule-singular", "rule-plural"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 140
+      },
+      {
+        "pageId": "exam-singular",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-singular"],
+        "estimatedDurationS": 45,
+        "timeLimitS": 70
+      },
+      {
+        "pageId": "exam-plural",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-plural"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 95
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

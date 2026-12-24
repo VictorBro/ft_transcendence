@@ -1,0 +1,1354 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-asking-the-way",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Demander son chemin",
+  "objective": {
+    "en": "Ask a passer-by the way, understand simple directions and ask if a place is far.",
+    "fr": "Demander son chemin à un passant, comprendre une indication simple et demander si un lieu est loin.",
+    "de": "Einen Passanten nach dem Weg fragen, eine einfache Wegbeschreibung verstehen und fragen, ob ein Ort weit weg ist."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:17:31.407Z",
+    "inputHashes": {
+      "outline": "fcc9998d354910d96645252f5de2919381a31873ba3a5902dcdacecd8024bfc9",
+      "brief": "64cd1d55581252433546b2be0f2ab261f40a46ed5dbad08c15f7fa7e5e27602a"
+    }
+  },
+  "kind": "functions",
+  "theme": "places",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["plan", "chemin", "direction", "coin", "entree"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": ["ou-est", "je-cherche", "tout-droit", "a-gauche", "cest-loin", "a-pied"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "touriste",
+                  "text": "Pardon, monsieur. Où est la gare, s’il vous plaît ?",
+                  "translation": {
+                    "en": "Excuse me, sir. Where is the station, please?",
+                    "de": "Entschuldigung. Wo ist bitte der Bahnhof?"
+                  },
+                  "note": {
+                    "en": "Pardon politely gets a stranger’s attention.",
+                    "fr": "Pardon sert à aborder poliment un inconnu.",
+                    "de": "Mit Pardon sprichst du Fremde höflich an."
+                  },
+                  "expressionIds": ["ou-est"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "passant",
+                  "text": "La gare ? Vous allez tout droit, puis à gauche.",
+                  "translation": {
+                    "en": "The station? You go straight on, then left.",
+                    "de": "Der Bahnhof? Sie gehen geradeaus, dann links."
+                  },
+                  "note": {
+                    "en": "Puis links two steps: first straight on, then left.",
+                    "fr": "Puis relie deux étapes : d’abord tout droit, ensuite à gauche.",
+                    "de": "Puis verbindet zwei Schritte: erst geradeaus, dann links."
+                  },
+                  "expressionIds": ["tout-droit"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "touriste",
+                  "text": "Tout droit, puis à gauche. C’est loin ?",
+                  "translation": {
+                    "en": "Straight on, then left. Is it far?",
+                    "de": "Geradeaus, dann links. Ist es weit?"
+                  },
+                  "note": {
+                    "en": "Repeat the directions to check that you have understood.",
+                    "fr": "Répète l’indication pour vérifier que tu as bien compris.",
+                    "de": "Wiederhole die Beschreibung, um zu prüfen, ob du sie verstanden hast."
+                  },
+                  "expressionIds": ["cest-loin"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "passant",
+                  "text": "Non, madame. C’est à cinq minutes à pied.",
+                  "translation": {
+                    "en": "No, madam. It’s five minutes on foot.",
+                    "de": "Nein. Es sind fünf Minuten zu Fuß."
+                  },
+                  "note": {
+                    "en": "The distance is given as walking time, with à before the number.",
+                    "fr": "On donne la distance en temps de marche, avec à devant le nombre.",
+                    "de": "Die Entfernung wird als Gehzeit genannt, mit à vor der Zahl."
+                  },
+                  "expressionIds": ["a-pied"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "touriste",
+                  "text": "Très bien. Je cherche aussi la poste.",
+                  "translation": {
+                    "en": "Very good. I’m also looking for the post office.",
+                    "de": "Sehr gut. Ich suche auch die Post."
+                  },
+                  "note": {
+                    "en": "Je cherche + the place is another way to ask for directions.",
+                    "fr": "Je cherche + le lieu : une autre façon de demander son chemin.",
+                    "de": "Je cherche + Ort ist eine andere Art, nach dem Weg zu fragen."
+                  },
+                  "expressionIds": ["je-cherche"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "passant",
+                  "text": "Au feu, vous tournez à gauche. La poste est au coin de la rue.",
+                  "translation": {
+                    "en": "At the traffic lights, you turn left. The post office is on the corner of the street.",
+                    "de": "An der Ampel biegen Sie links ab. Die Post ist an der Straßenecke."
+                  },
+                  "note": {
+                    "en": "Au feu says where to turn.",
+                    "fr": "Au feu indique où tourner.",
+                    "de": "Au feu sagt, wo man abbiegt."
+                  },
+                  "expressionIds": ["a-gauche"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "touriste",
+                  "text": "C’est dans cette direction ?",
+                  "translation": {
+                    "en": "Is it in this direction?",
+                    "de": "Ist es in dieser Richtung?"
+                  },
+                  "note": {
+                    "en": "She points to the street to check.",
+                    "fr": "Elle montre la rue pour vérifier.",
+                    "de": "Sie zeigt auf die Straße, um sicherzugehen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "passant",
+                  "text": "Oui, madame. L’entrée est à droite.",
+                  "translation": {
+                    "en": "Yes, madam. The entrance is on the right.",
+                    "de": "Ja. Der Eingang ist rechts."
+                  },
+                  "note": {
+                    "en": "À droite can also say where something is.",
+                    "fr": "À droite peut aussi dire où est quelque chose.",
+                    "de": "À droite kann auch sagen, wo etwas ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "touriste",
+                  "text": "Merci beaucoup, monsieur. Bonne journée !",
+                  "translation": {
+                    "en": "Thank you very much, sir. Have a nice day!",
+                    "de": "Vielen Dank. Einen schönen Tag!"
+                  },
+                  "note": {
+                    "en": "Thank the person before you leave.",
+                    "fr": "Remercie la personne avant de partir.",
+                    "de": "Bedanke dich, bevor du gehst."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "passant",
+                  "text": "Je vous en prie. Au revoir, madame !",
+                  "translation": {
+                    "en": "You’re welcome. Goodbye, madam!",
+                    "de": "Gern geschehen. Auf Wiedersehen!"
+                  },
+                  "note": {
+                    "en": "Je vous en prie is a polite answer to merci.",
+                    "fr": "Je vous en prie est une réponse polie à merci.",
+                    "de": "Je vous en prie ist eine höfliche Antwort auf merci."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "ou-est",
+                  "answerExplanation": {
+                    "en": "Où asks about the place. It is written with an accent grave.",
+                    "fr": "Où interroge sur le lieu. Il s’écrit avec un accent grave.",
+                    "de": "Où fragt nach dem Ort. Es wird mit einem Accent grave geschrieben."
+                  }
+                },
+                {
+                  "id": "je-cherche",
+                  "answerExplanation": {
+                    "en": "Je cherche + the place you want to find.",
+                    "fr": "Je cherche + le lieu que tu veux trouver.",
+                    "de": "Je cherche + der Ort, den du finden willst."
+                  }
+                },
+                {
+                  "id": "tout-droit",
+                  "answerExplanation": {
+                    "en": "Tout droit means that you do not turn.",
+                    "fr": "Tout droit veut dire qu’on ne tourne pas.",
+                    "de": "Tout droit heißt, dass man nicht abbiegt."
+                  }
+                },
+                {
+                  "id": "a-gauche",
+                  "answerExplanation": {
+                    "en": "Tourner means to turn; à gauche is the left side.",
+                    "fr": "Tourner, c’est changer de direction ; à gauche est le contraire de à droite.",
+                    "de": "Tourner heißt abbiegen; à gauche ist die linke Seite."
+                  }
+                },
+                {
+                  "id": "cest-loin",
+                  "answerExplanation": {
+                    "en": "Loin means far; the question is about the distance.",
+                    "fr": "Loin parle de la distance : c’est le contraire de près.",
+                    "de": "Loin heißt weit; die Frage betrifft die Entfernung."
+                  }
+                },
+                {
+                  "id": "a-pied",
+                  "answerExplanation": {
+                    "en": "À pied means on foot.",
+                    "fr": "À pied veut dire en marchant.",
+                    "de": "À pied heißt zu Fuß."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "plan",
+                  "answerExplanation": {
+                    "en": "Un plan shows the streets of a town.",
+                    "fr": "Un plan montre les rues d’une ville.",
+                    "de": "Un plan zeigt die Straßen einer Stadt."
+                  }
+                },
+                {
+                  "id": "chemin",
+                  "answerExplanation": {
+                    "en": "Demander son chemin means to ask the way.",
+                    "fr": "On dit : demander son chemin.",
+                    "de": "Demander son chemin heißt nach dem Weg fragen."
+                  }
+                },
+                {
+                  "id": "direction",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une direction.",
+                    "fr": "Nom féminin : une direction.",
+                    "de": "Feminines Nomen: une direction."
+                  }
+                },
+                {
+                  "id": "coin",
+                  "answerExplanation": {
+                    "en": "Au coin de la rue means on the corner of the street.",
+                    "fr": "On dit : au coin de la rue.",
+                    "de": "Au coin de la rue heißt an der Straßenecke."
+                  }
+                },
+                {
+                  "id": "entree",
+                  "answerExplanation": {
+                    "en": "Une entrée is where you go in.",
+                    "fr": "Une entrée, c’est là où on entre.",
+                    "de": "Une entrée ist dort, wo man hineingeht."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 45,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["plan", "chemin", "direction", "coin", "entree"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "ou-est",
+              "context": { "roleId": "passant", "text": "Bonjour, madame." },
+              "roleId": "touriste",
+              "before": "Bonjour, monsieur.",
+              "after": "le musée, s’il vous plaît ?",
+              "choiceExpressionIds": ["tout-droit", "ou-est", "cest-loin", "a-gauche"],
+              "answerExplanation": {
+                "en": "She asks where the museum is: Où est + the place.",
+                "fr": "Elle demande où se trouve le musée : Où est + le lieu.",
+                "de": "Sie fragt, wo das Museum ist: Où est + Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "je-cherche",
+              "context": { "roleId": "passant", "text": "Bonjour, madame. Vous avez un plan ?" },
+              "roleId": "touriste",
+              "before": "Non, monsieur.",
+              "after": "la rue de la Gare.",
+              "choiceExpressionIds": ["a-gauche", "cest-loin", "je-cherche", "tout-droit"],
+              "answerExplanation": {
+                "en": "She says which street she wants to find: Je cherche + the place.",
+                "fr": "Elle dit quelle rue elle veut trouver : Je cherche + le lieu.",
+                "de": "Sie sagt, welche Straße sie finden will: Je cherche + Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "tout-droit",
+              "context": { "roleId": "touriste", "text": "Où est la gare, s’il vous plaît ?" },
+              "roleId": "passant",
+              "before": "La gare ?",
+              "after": ", puis à droite.",
+              "choiceExpressionIds": ["tout-droit", "ou-est", "je-cherche", "cest-loin"],
+              "answerExplanation": {
+                "en": "He gives the first step, then the second one with puis.",
+                "fr": "Il donne la première étape, puis la deuxième avec puis.",
+                "de": "Er nennt den ersten Schritt, dann den zweiten mit puis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "a-gauche",
+              "context": { "roleId": "touriste", "text": "Au carrefour, je vais tout droit ?" },
+              "roleId": "passant",
+              "before": "Non, madame.",
+              "after": ".",
+              "choiceExpressionIds": ["je-cherche", "cest-loin", "ou-est", "a-gauche"],
+              "answerExplanation": {
+                "en": "It is not straight on, so he tells her to turn.",
+                "fr": "Ce n’est pas tout droit, alors il lui dit de tourner.",
+                "de": "Es geht nicht geradeaus, also sagt er ihr, dass sie abbiegen soll."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "cest-loin",
+              "context": {
+                "roleId": "passant",
+                "text": "La banque ? Tout droit, puis à droite, madame."
+              },
+              "roleId": "touriste",
+              "before": "Merci, monsieur.",
+              "after": "",
+              "choiceExpressionIds": ["ou-est", "cest-loin", "a-gauche", "je-cherche"],
+              "answerExplanation": {
+                "en": "She knows the way and now asks about the distance.",
+                "fr": "Elle connaît le chemin et demande maintenant la distance.",
+                "de": "Sie kennt den Weg und fragt jetzt nach der Entfernung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "a-pied",
+              "context": { "roleId": "touriste", "text": "La poste, c’est loin ?" },
+              "roleId": "passant",
+              "before": "Non, madame.",
+              "after": ".",
+              "choiceExpressionIds": ["ou-est", "je-cherche", "a-pied", "cest-loin"],
+              "answerExplanation": {
+                "en": "He answers the question about distance with a walking time.",
+                "fr": "Il répond à la question sur la distance avec un temps de marche.",
+                "de": "Er beantwortet die Frage nach der Entfernung mit einer Gehzeit."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "ou-est",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Pardon," },
+                { "tokenId": "t2", "text": "où" },
+                { "tokenId": "t3", "text": "est" },
+                { "tokenId": "t4", "text": "le musée" },
+                { "tokenId": "t5", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Pardon comes first, then où est and the place.",
+                "fr": "Pardon vient d’abord, puis où est et le lieu.",
+                "de": "Zuerst Pardon, dann où est und der Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "je-cherche",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "cherche" },
+                { "tokenId": "t3", "text": "l’entrée" },
+                { "tokenId": "t4", "text": "du parc." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Je cherche, then what you want to find: l’entrée du parc.",
+                "fr": "Je cherche, puis ce que tu veux trouver : l’entrée du parc.",
+                "de": "Je cherche, dann das, was du finden willst: l’entrée du parc."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "tout-droit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "allez" },
+                { "tokenId": "t3", "text": "tout droit," },
+                { "tokenId": "t4", "text": "puis" },
+                { "tokenId": "t5", "text": "à droite." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First tout droit, then puis and the second direction.",
+                "fr": "D’abord tout droit, ensuite puis et la deuxième direction.",
+                "de": "Erst tout droit, dann puis und die zweite Richtung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "a-gauche",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Au carrefour," },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "tournez" },
+                { "tokenId": "t4", "text": "à gauche." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The place comes first here, then vous tournez and the direction.",
+                "fr": "Ici, le lieu vient d’abord, puis vous tournez et la direction.",
+                "de": "Hier steht zuerst der Ort, dann vous tournez und die Richtung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "cest-loin",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "La pharmacie," },
+                { "tokenId": "t2", "text": "c’est" },
+                { "tokenId": "t3", "text": "loin" },
+                { "tokenId": "t4", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Name the place first, then ask c’est loin ?",
+                "fr": "Nomme d’abord le lieu, puis demande c’est loin ?",
+                "de": "Nenne erst den Ort, dann frag c’est loin ?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "a-pied",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Le parc," },
+                { "tokenId": "t2", "text": "c’est" },
+                { "tokenId": "t3", "text": "à cinq" },
+                { "tokenId": "t4", "text": "minutes" },
+                { "tokenId": "t5", "text": "à pied." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "C’est à + the time, and à pied at the end.",
+                "fr": "C’est à + la durée, et à pied à la fin.",
+                "de": "C’est à + Dauer, und à pied am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "ou-est",
+              "context": { "roleId": "passant", "text": "Bonjour, madame !" },
+              "roleId": "touriste",
+              "options": [
+                { "optionId": "o1", "text": "Vous tournez à gauche." },
+                {
+                  "optionId": "o2",
+                  "text": "Bonjour, monsieur. Où est la banque, s’il vous plaît ?"
+                },
+                { "optionId": "o3", "text": "Non, c’est à cinq minutes à pied." },
+                { "optionId": "o4", "text": "C’est loin ?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She greets him back, then asks where the bank is.",
+                "fr": "Elle le salue, puis demande où est la banque.",
+                "de": "Sie grüßt zurück und fragt dann, wo die Bank ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "je-cherche",
+              "context": { "roleId": "passant", "text": "Vous cherchez la gare, madame ?" },
+              "roleId": "touriste",
+              "options": [
+                { "optionId": "o1", "text": "Vous allez tout droit." },
+                { "optionId": "o2", "text": "C’est au coin de la rue." },
+                { "optionId": "o3", "text": "Bonjour, madame." },
+                { "optionId": "o4", "text": "Non, monsieur. Je cherche la poste." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He asks if she is looking for the station; she corrects him with Je cherche.",
+                "fr": "Il demande si elle cherche la gare ; elle le corrige avec Je cherche.",
+                "de": "Er fragt, ob sie den Bahnhof sucht; sie korrigiert ihn mit Je cherche."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "tout-droit",
+              "context": { "roleId": "touriste", "text": "Pardon, où est la pharmacie ?" },
+              "roleId": "passant",
+              "options": [
+                { "optionId": "o1", "text": "Vous allez tout droit, puis à droite." },
+                { "optionId": "o2", "text": "Je cherche la gare." },
+                { "optionId": "o3", "text": "Merci beaucoup, monsieur." },
+                { "optionId": "o4", "text": "C’est loin ?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She asks the way, so he gives directions.",
+                "fr": "Elle demande son chemin, alors il donne une indication.",
+                "de": "Sie fragt nach dem Weg, also beschreibt er ihn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "a-gauche",
+              "context": { "roleId": "touriste", "text": "Au feu, je vais à droite ?" },
+              "roleId": "passant",
+              "options": [
+                { "optionId": "o1", "text": "Je cherche un plan." },
+                { "optionId": "o2", "text": "C’est à cinq minutes à pied." },
+                { "optionId": "o3", "text": "Non, vous tournez à gauche." },
+                { "optionId": "o4", "text": "Merci, au revoir." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She asks about the direction; he corrects it: left, not right.",
+                "fr": "Elle demande la direction ; il corrige : à gauche, pas à droite.",
+                "de": "Sie fragt nach der Richtung; er korrigiert: links, nicht rechts."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "cest-loin",
+              "context": { "roleId": "passant", "text": "La banque ? Vous allez tout droit." },
+              "roleId": "touriste",
+              "options": [
+                { "optionId": "o1", "text": "Vous tournez à gauche." },
+                { "optionId": "o2", "text": "Merci. C’est loin ?" },
+                { "optionId": "o3", "text": "Je vous en prie, madame." },
+                { "optionId": "o4", "text": "Non, c’est à cinq minutes à pied." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She thanks him for the directions and asks about the distance.",
+                "fr": "Elle le remercie pour l’indication et demande la distance.",
+                "de": "Sie bedankt sich für die Auskunft und fragt nach der Entfernung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "a-pied",
+              "context": { "roleId": "touriste", "text": "Le musée, c’est loin ?" },
+              "roleId": "passant",
+              "options": [
+                { "optionId": "o1", "text": "Oui, je cherche le musée." },
+                { "optionId": "o2", "text": "Merci, au revoir." },
+                { "optionId": "o3", "text": "Bonjour, madame. Où est le musée ?" },
+                { "optionId": "o4", "text": "Non, c’est à cinq minutes à pied." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The question is about distance, so he gives the walking time.",
+                "fr": "La question porte sur la distance, alors il donne le temps de marche.",
+                "de": "Die Frage betrifft die Entfernung, also nennt er die Gehzeit."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-plan",
+              "wordId": "plan",
+              "prompt": { "en": "town map (pl…)", "de": "Stadtplan (pl…)" },
+              "accepted": { "answers": ["un plan", "un plan de la ville", "un plan de ville"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un plan.",
+                "fr": "Nom masculin : un plan.",
+                "de": "Maskulines Nomen: un plan."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-chemin",
+              "wordId": "chemin",
+              "prompt": { "en": "way (ch…)", "de": "Weg (ch…)" },
+              "accepted": { "answers": ["un chemin"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un chemin.",
+                "fr": "Nom masculin : un chemin.",
+                "de": "Maskulines Nomen: un chemin."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-direction",
+              "wordId": "direction",
+              "prompt": { "en": "direction (di…)", "de": "Richtung (di…)" },
+              "accepted": { "answers": ["une direction"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une direction.",
+                "fr": "Nom féminin : une direction.",
+                "de": "Feminines Nomen: une direction."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-coin",
+              "wordId": "coin",
+              "prompt": { "en": "corner (co…)", "de": "Ecke (co…)" },
+              "accepted": { "answers": ["un coin", "un coin de rue"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un coin.",
+                "fr": "Nom masculin : un coin.",
+                "de": "Maskulines Nomen: un coin."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-entree",
+              "wordId": "entree",
+              "prompt": { "en": "entrance (en…)", "de": "Eingang (en…)" },
+              "accepted": { "answers": ["une entrée"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une entrée, with an accent aigu on the first e of -ée.",
+                "fr": "Nom féminin : une entrée, avec un accent aigu sur le premier e de -ée.",
+                "de": "Feminines Nomen: une entrée, mit Accent aigu auf dem ersten e von -ée."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "ou-est",
+              "context": { "roleId": "passant", "text": "Bonjour, madame." },
+              "roleId": "touriste",
+              "tokens": [
+                { "tokenId": "t1", "text": "Pardon, où" },
+                { "tokenId": "t2", "text": "est" },
+                { "tokenId": "t3", "text": "l’entrée du musée ?" },
+                { "tokenId": "t5", "text": "es" },
+                { "tokenId": "t6", "text": "sont" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "L’entrée is singular, so the verb is est.",
+                "fr": "L’entrée est au singulier, donc le verbe est est.",
+                "de": "L’entrée steht im Singular, deshalb heißt das Verb est."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "tout-droit",
+              "context": { "roleId": "touriste", "text": "Pardon, où est le parc ?" },
+              "roleId": "passant",
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "allez" },
+                { "tokenId": "t3", "text": "tout droit," },
+                { "tokenId": "t4", "text": "puis à droite au feu." },
+                { "tokenId": "t6", "text": "aller" },
+                { "tokenId": "t7", "text": "droite," }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With vous the verb is allez, and straight on is tout droit.",
+                "fr": "Avec vous, le verbe est allez, et on dit tout droit quand on ne tourne pas.",
+                "de": "Mit vous heißt das Verb allez, und geradeaus heißt tout droit."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "a-gauche",
+              "context": { "roleId": "touriste", "text": "Où est la banque, s’il vous plaît ?" },
+              "roleId": "passant",
+              "tokens": [
+                { "tokenId": "t1", "text": "Au pont, vous" },
+                { "tokenId": "t2", "text": "tournez" },
+                { "tokenId": "t3", "text": "à" },
+                { "tokenId": "t4", "text": "gauche." },
+                { "tokenId": "t5", "text": "tourne" },
+                { "tokenId": "t6", "text": "au" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With vous the verb ends in -ez: tournez. The direction is à gauche.",
+                "fr": "Avec vous, le verbe finit en -ez : tournez. La direction est à gauche.",
+                "de": "Mit vous endet das Verb auf -ez: tournez. Die Richtung ist à gauche."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "a-pied",
+              "context": { "roleId": "touriste", "text": "La gare, c’est loin ?" },
+              "roleId": "passant",
+              "tokens": [
+                { "tokenId": "t1", "text": "Non, la gare, c’est" },
+                { "tokenId": "t2", "text": "à cinq" },
+                { "tokenId": "t3", "text": "minutes à pied." },
+                { "tokenId": "t5", "text": "minute" },
+                { "tokenId": "t6", "text": "au pied." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "After cinq, minutes takes an -s. On foot is à pied.",
+                "fr": "Après cinq, minutes prend un -s. On dit à pied.",
+                "de": "Nach cinq bekommt minutes ein -s. Zu Fuß heißt à pied."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 184,
+          "timeLimitS": 276,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "touriste",
+                  "before": "Pardon, monsieur,",
+                  "translation": {
+                    "en": "Excuse me, sir, where is the pharmacy, please?",
+                    "de": "Entschuldigung, wo ist bitte die Apotheke?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "ou-est",
+                    "accepted": { "answers": ["où est", "où se trouve", "c’est où"] },
+                    "answerExplanation": {
+                      "en": "She asks for a place: où est + la pharmacie.",
+                      "fr": "Elle demande un lieu : où est + la pharmacie.",
+                      "de": "Sie fragt nach einem Ort: où est + la pharmacie."
+                    }
+                  },
+                  "after": "la pharmacie, s’il vous plaît ?"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "passant",
+                  "before": "La pharmacie ?",
+                  "translation": {
+                    "en": "The pharmacy? You go straight on, then right.",
+                    "de": "Die Apotheke? Sie gehen geradeaus, dann rechts."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "tout-droit",
+                    "accepted": {
+                      "answers": [
+                        "Vous allez tout droit",
+                        "Allez tout droit",
+                        "Vous continuez tout droit",
+                        "Continuez tout droit"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The first step is straight on: Vous allez tout droit.",
+                      "fr": "La première étape : Vous allez tout droit.",
+                      "de": "Der erste Schritt ist geradeaus: Vous allez tout droit."
+                    }
+                  },
+                  "after": ", puis à droite."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "touriste",
+                  "before": "À droite, d’accord. Et",
+                  "translation": {
+                    "en": "Right, OK. And is it far?",
+                    "de": "Rechts, okay. Und ist es weit?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "cest-loin",
+                    "accepted": {
+                      "answers": [
+                        "c’est loin",
+                        "c’est loin ?",
+                        "c’est loin?",
+                        "est-ce que c’est loin",
+                        "est-ce loin",
+                        "elle est loin",
+                        "est-elle loin",
+                        "est-ce qu’elle est loin"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks about the distance: c’est loin ?",
+                      "fr": "Elle demande la distance : c’est loin ?",
+                      "de": "Sie fragt nach der Entfernung: c’est loin ?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "passant",
+                  "before": "Non, pas du tout.",
+                  "translation": {
+                    "en": "No, not at all. It’s five minutes on foot.",
+                    "de": "Nein, gar nicht. Es sind fünf Minuten zu Fuß."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "a-pied",
+                    "accepted": {
+                      "answers": [
+                        "C’est à cinq minutes à pied",
+                        "C’est à 5 minutes à pied",
+                        "Elle est à cinq minutes à pied",
+                        "Elle est à 5 minutes à pied",
+                        "C’est cinq minutes à pied",
+                        "C’est 5 minutes à pied",
+                        "C’est à cinq minutes de marche",
+                        "C’est à 5 minutes de marche"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He gives the walking time: C’est à cinq minutes à pied.",
+                      "fr": "Il donne le temps de marche : C’est à cinq minutes à pied.",
+                      "de": "Er nennt die Gehzeit: C’est à cinq minutes à pied."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "touriste",
+                  "before": "Merci.",
+                  "translation": {
+                    "en": "Thank you. I’m also looking for a bank.",
+                    "de": "Danke. Ich suche auch eine Bank."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "je-cherche",
+                    "accepted": { "answers": ["Je cherche", "Je recherche"] },
+                    "answerExplanation": {
+                      "en": "She names another place she wants to find: Je cherche.",
+                      "fr": "Elle nomme un autre lieu qu’elle veut trouver : Je cherche.",
+                      "de": "Sie nennt einen weiteren Ort, den sie finden will: Je cherche."
+                    }
+                  },
+                  "after": "aussi une banque."
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "passant",
+                  "before": "Après la pharmacie,",
+                  "translation": {
+                    "en": "After the pharmacy, you turn left. The bank is on the corner of the street.",
+                    "de": "Nach der Apotheke biegen Sie links ab. Die Bank ist an der Straßenecke."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "a-gauche",
+                    "accepted": {
+                      "answers": [
+                        "vous tournez à gauche",
+                        "tournez à gauche",
+                        "vous prenez à gauche",
+                        "prenez à gauche"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He tells her to change direction: vous tournez à gauche.",
+                      "fr": "Il lui dit de changer de direction : vous tournez à gauche.",
+                      "de": "Er sagt ihr, dass sie die Richtung wechseln soll: vous tournez à gauche."
+                    }
+                  },
+                  "after": ". La banque est au coin de la rue."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "touriste",
+                  "before": "À gauche après la pharmacie. Merci beaucoup !",
+                  "translation": {
+                    "en": "Left after the pharmacy. Thank you very much!",
+                    "de": "Links nach der Apotheke. Vielen Dank!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "passant",
+                  "before": "Je vous en prie, madame. Bonne journée !",
+                  "translation": {
+                    "en": "You’re welcome, madam. Have a nice day!",
+                    "de": "Gern geschehen. Einen schönen Tag!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

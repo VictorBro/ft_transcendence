@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 2,
+  "id": "en-telling-a-doctor-what-is-wrong",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Telling a doctor what is wrong",
+  "objective": {
+    "en": "Tell a doctor or a chemist what is wrong and answer simple questions about how you feel.",
+    "fr": "Dire à un médecin ou à un pharmacien ce qui ne va pas et répondre à des questions simples sur ton état.",
+    "de": "Einem Arzt oder Apotheker sagen, was dir fehlt, und einfache Fragen zu deinem Befinden beantworten."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:59:06.916Z",
+    "inputHashes": { "outline": "3d231257629ed24d364d3964f1f406dec58d3ae266f11cdf192468a59e7eb04d" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "A patient is at the doctor’s; the doctor asks him what is wrong.",
+    "fr": "Un patient est chez la médecin ; elle lui demande ce qui ne va pas.",
+    "de": "Ein Patient ist bei der Ärztin; sie fragt ihn, was ihm fehlt."
+  },
+  "coverageNotes": {
+    "en": "Saying what is wrong (I feel ill, I’ve got a headache, My back hurts), understanding the doctor’s questions (What’s the matter?, Have you got a temperature?, Does it hurt here?) and answering (Yes, a little). The same sentences work with a chemist.",
+    "fr": "Dire ce qui ne va pas (I feel ill, I’ve got a headache, My back hurts), comprendre les questions du médecin (What’s the matter?, Have you got a temperature?, Does it hurt here?) et répondre (Yes, a little). Les mêmes phrases servent chez le pharmacien.",
+    "de": "Sagen, was einem fehlt (I feel ill, I’ve got a headache, My back hurts), die Fragen der Ärztin verstehen (What’s the matter?, Have you got a temperature?, Does it hurt here?) und antworten (Yes, a little). Dieselben Sätze passen auch in der Apotheke."
+  },
+  "prerequisites": [
+    { "en": "Parts of the body", "fr": "Les parties du corps", "de": "Körperteile" },
+    {
+      "en": "Headaches and colds",
+      "fr": "Maux de tête et rhumes",
+      "de": "Kopfschmerzen und Erkältungen"
+    }
+  ],
+  "roles": [
+    {
+      "id": "doctor",
+      "label": "the doctor",
+      "translation": { "fr": "la médecin", "de": "die Ärztin" }
+    },
+    {
+      "id": "patient",
+      "label": "the patient",
+      "translation": { "fr": "le patient", "de": "der Patient" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "whats-the-matter",
+      "text": "What’s the matter?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Qu’est-ce qui ne va pas ?"],
+        "de": ["Was fehlt Ihnen?", "Was ist los?"]
+      },
+      "explanation": {
+        "en": "A doctor or a chemist asks this to find out what is wrong. Friends say it too.",
+        "fr": "Un médecin ou un pharmacien pose cette question pour savoir ce qui ne va pas. On la pose aussi entre amis.",
+        "de": "So fragt ein Arzt oder Apotheker, was nicht stimmt. Auch Freunde fragen so."
+      },
+      "example": {
+        "text": "You don’t look well. What’s the matter?",
+        "translation": {
+          "fr": "Vous n’avez pas l’air bien. Qu’est-ce qui ne va pas ?",
+          "de": "Sie sehen nicht gut aus. Was fehlt Ihnen?"
+        }
+      }
+    },
+    {
+      "id": "i-feel-ill",
+      "text": "I feel ill.",
+      "openEnd": false,
+      "translations": { "fr": ["Je me sens malade."], "de": ["Ich fühle mich krank."] },
+      "explanation": {
+        "en": "Says in general that you are not well. Then you can give the details.",
+        "fr": "Dit en général que tu ne vas pas bien. Tu peux ensuite donner les détails.",
+        "de": "Sagt allgemein, dass es dir nicht gut geht. Danach kannst du Genaueres sagen."
+      },
+      "example": {
+        "text": "I’m in bed today. I feel ill.",
+        "translation": {
+          "fr": "Je suis au lit aujourd’hui. Je me sens malade.",
+          "de": "Ich bin heute im Bett. Ich fühle mich krank."
+        }
+      }
+    },
+    {
+      "id": "ive-got-a-headache",
+      "text": "I’ve got a headache.",
+      "openEnd": false,
+      "translations": { "fr": ["J’ai mal à la tête."], "de": ["Ich habe Kopfschmerzen."] },
+      "explanation": {
+        "en": "I’ve got + the problem. You can change the last words: I’ve got a cold.",
+        "fr": "I’ve got + le problème. Tu peux changer les derniers mots : I’ve got a cold.",
+        "de": "I’ve got + das Problem. Du kannst die letzten Wörter ändern: I’ve got a cold."
+      },
+      "example": {
+        "text": "I’m not very well. I’ve got a headache.",
+        "translation": {
+          "fr": "Je ne vais pas très bien. J’ai mal à la tête.",
+          "de": "Mir geht es nicht sehr gut. Ich habe Kopfschmerzen."
+        }
+      }
+    },
+    {
+      "id": "my-back-hurts",
+      "text": "My back hurts.",
+      "openEnd": false,
+      "translations": { "fr": ["J’ai mal au dos."], "de": ["Mein Rücken tut weh."] },
+      "explanation": {
+        "en": "My + part of the body + hurts. With a plural there is no -s: My feet hurt.",
+        "fr": "My + partie du corps + hurts. Au pluriel, il n’y a pas de -s : My feet hurt.",
+        "de": "My + Körperteil + hurts. Im Plural steht kein -s: My feet hurt."
+      },
+      "example": {
+        "text": "This chair is bad. My back hurts.",
+        "translation": {
+          "fr": "Cette chaise est mauvaise. J’ai mal au dos.",
+          "de": "Dieser Stuhl ist schlecht. Mein Rücken tut weh."
+        }
+      }
+    },
+    {
+      "id": "have-you-got-a-temperature",
+      "text": "Have you got a temperature?",
+      "openEnd": false,
+      "translations": { "fr": ["Vous avez de la fièvre ?"], "de": ["Haben Sie Fieber?"] },
+      "explanation": {
+        "en": "Asks if your body is too hot. Answer: Yes, I have. or No, I haven’t.",
+        "fr": "Demande si tu as de la fièvre. Réponds : Yes, I have. ou No, I haven’t.",
+        "de": "Fragt, ob du Fieber hast. Antworte: Yes, I have. oder No, I haven’t."
+      },
+      "example": {
+        "text": "Your face is red. Have you got a temperature?",
+        "translation": {
+          "fr": "Vous avez le visage rouge. Vous avez de la fièvre ?",
+          "de": "Ihr Gesicht ist rot. Haben Sie Fieber?"
+        }
+      }
+    },
+    {
+      "id": "does-it-hurt-here",
+      "text": "Does it hurt here?",
+      "openEnd": false,
+      "translations": { "fr": ["Ça fait mal ici ?"], "de": ["Tut es hier weh?"] },
+      "explanation": {
+        "en": "The doctor touches a place and asks this. After does, the verb is hurt, without -s.",
+        "fr": "Le médecin touche un endroit et pose cette question. Après does, le verbe est hurt, sans -s.",
+        "de": "Der Arzt berührt eine Stelle und fragt so. Nach does steht hurt ohne -s."
+      },
+      "example": {
+        "text": "This is your knee. Does it hurt here?",
+        "translation": {
+          "fr": "Voici votre genou. Ça fait mal ici ?",
+          "de": "Das ist Ihr Knie. Tut es hier weh?"
+        }
+      }
+    },
+    {
+      "id": "yes-a-little",
+      "text": "Yes, a little.",
+      "openEnd": false,
+      "translations": { "fr": ["Oui, un peu."], "de": ["Ja, ein bisschen.", "Ja, ein wenig."] },
+      "explanation": {
+        "en": "A short answer when something hurts, but not much.",
+        "fr": "Une réponse courte quand ça fait mal, mais pas beaucoup.",
+        "de": "Eine kurze Antwort, wenn etwas wehtut, aber nicht sehr."
+      },
+      "example": {
+        "text": "Does your hand hurt? – Yes, a little.",
+        "translation": {
+          "fr": "Vous avez mal à la main ? – Oui, un peu.",
+          "de": "Tut Ihre Hand weh? – Ja, ein bisschen."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

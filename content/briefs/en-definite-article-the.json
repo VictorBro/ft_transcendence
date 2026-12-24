@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 2,
+  "id": "en-definite-article-the",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "A or the: a cat, the cat",
+  "objective": {
+    "en": "Use a or an for something new or one of many, and the for something already known or the only one.",
+    "fr": "Utiliser a ou an pour une chose nouvelle ou une parmi d’autres, et the pour une chose déjà connue ou unique.",
+    "de": "A oder an für etwas Neues oder eines von vielen verwenden und the für etwas Bekanntes oder Einmaliges."
+  },
+  "estimatedMinutes": 14,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:53:36.802Z",
+    "inputHashes": { "outline": "84680cce9369456e76cdb7c35c580436ea209c144e37b6e48bdd4be7217d416b" }
+  },
+  "kind": "grammar",
+  "topic": "nouns_and_determiners",
+  "scopeBoundaries": {
+    "en": "Covers a/an for a first mention and for one of many (jobs included), and the for a known thing or the only one. Leaves out sentences without an article, some and any, and the with place names.",
+    "fr": "Couvre a/an pour une première mention et pour un élément parmi d’autres (métiers compris), et the pour une chose connue ou unique. Exclut l’absence d’article, some et any, et the avec les noms de lieux.",
+    "de": "Behandelt a/an bei der ersten Erwähnung und für eines von vielen (auch Berufe) sowie the für Bekanntes oder Einmaliges. Nicht behandelt: Sätze ohne Artikel, some und any, the bei geografischen Namen."
+  },
+  "prerequisites": [
+    {
+      "en": "A and an: a book, an apple",
+      "fr": "A et an : a book, an apple",
+      "de": "A und an: a book, an apple"
+    },
+    {
+      "en": "The verb be and have got: it's, I've got",
+      "fr": "Le verbe be et have got : it's, I've got",
+      "de": "Das Verb be und have got: it's, I've got"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-a-new",
+      "summary": {
+        "en": "Use a or an for something new, at the first mention: I've got a cat.",
+        "fr": "On utilise a ou an pour une chose nouvelle, à la première mention : I've got a cat.",
+        "de": "A oder an steht für etwas Neues, bei der ersten Erwähnung: I've got a cat."
+      }
+    },
+    {
+      "id": "rule-the-known",
+      "summary": {
+        "en": "Use the for something already known: The cat is black.",
+        "fr": "On utilise the pour une chose déjà connue : The cat is black.",
+        "de": "The steht für etwas, das schon bekannt ist: The cat is black."
+      }
+    },
+    {
+      "id": "rule-the-only",
+      "summary": {
+        "en": "Use the when there is only one, in the world or in the place: the sun, the kitchen.",
+        "fr": "On utilise the quand il n’y en a qu’un, dans le monde ou dans le lieu : the sun, the kitchen.",
+        "de": "The steht, wenn es nur eines gibt, auf der Welt oder am Ort: the sun, the kitchen."
+      }
+    },
+    {
+      "id": "rule-one-of-many",
+      "summary": {
+        "en": "Use a or an for one of many, and for jobs: a city, She's a doctor.",
+        "fr": "On utilise a ou an pour un élément parmi d’autres et pour les métiers : a city, She's a doctor.",
+        "de": "A oder an steht für eines von vielen und bei Berufen: a city, She's a doctor."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-known",
+      "title": {
+        "en": "First a, then the",
+        "fr": "D’abord a, ensuite the",
+        "de": "Erst a, dann the"
+      },
+      "ruleIds": ["rule-a-new", "rule-the-known"],
+      "explanationPlan": {
+        "en": "Show the move from a (first mention) to the (already known) with the cat example. Point out that the has one form for singular and plural, while a and an are for one thing.",
+        "fr": "Montrer le passage de a (première mention) à the (déjà connu) avec l’exemple du chat. Signaler que the a une seule forme au singulier et au pluriel, alors que a et an désignent une seule chose.",
+        "de": "Den Wechsel von a (erste Erwähnung) zu the (schon bekannt) am Beispiel der Katze zeigen. Darauf hinweisen, dass the im Singular und Plural gleich bleibt, während a und an für eine einzelne Sache stehen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "I've got a cat. The cat is black.",
+          "translation": {
+            "fr": "J’ai un chat. Le chat est noir.",
+            "de": "Ich habe eine Katze. Die Katze ist schwarz."
+          }
+        },
+        {
+          "text": "I've got a sandwich and an apple. The apple is green.",
+          "translation": {
+            "fr": "J’ai un sandwich et une pomme. La pomme est verte.",
+            "de": "Ich habe ein Sandwich und einen Apfel. Der Apfel ist grün."
+          }
+        },
+        {
+          "text": "He's got two dogs. The dogs are big.",
+          "translation": {
+            "fr": "Il a deux chiens. Les chiens sont grands.",
+            "de": "Er hat zwei Hunde. Die Hunde sind groß."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not repeat a for the same thing: I've got a cat. The cat is black.",
+          "fr": "Ne répète pas a pour la même chose : I've got a cat. The cat is black.",
+          "de": "Wiederhole a nicht für dieselbe Sache: I've got a cat. The cat is black."
+        },
+        {
+          "en": "The does not change in the plural: the cat, the cats.",
+          "fr": "The ne change pas au pluriel : the cat, the cats.",
+          "de": "The ändert sich im Plural nicht: the cat, the cats."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-known-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-a-new", "rule-the-known"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-known-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-a-new", "rule-the-known"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-known-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-a-new", "rule-the-known"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-only",
+      "title": {
+        "en": "The only one or one of many",
+        "fr": "Unique ou un parmi d’autres",
+        "de": "Einmalig oder eines von vielen"
+      },
+      "ruleIds": ["rule-the-only", "rule-one-of-many"],
+      "explanationPlan": {
+        "en": "Contrast the for the only one (the sun, the kitchen at home, the capital of France) with a or an for one of many (a city). Show that jobs take a or an in English.",
+        "fr": "Opposer the pour ce qui est unique (the sun, the kitchen à la maison, the capital of France) à a ou an pour un élément parmi d’autres (a city). Montrer que les métiers prennent a ou an en anglais.",
+        "de": "The für das Einzige (the sun, the kitchen zu Hause, the capital of France) und a oder an für eines von vielen (a city) gegenüberstellen. Zeigen, dass Berufe im Englischen a oder an haben."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "The sun is hot.",
+          "translation": { "fr": "Le soleil est chaud.", "de": "Die Sonne ist heiß." }
+        },
+        {
+          "text": "Paris is a city in France.",
+          "translation": {
+            "fr": "Paris est une ville de France.",
+            "de": "Paris ist eine Stadt in Frankreich."
+          }
+        },
+        {
+          "text": "Paris is the capital of France.",
+          "translation": {
+            "fr": "Paris est la capitale de la France.",
+            "de": "Paris ist die Hauptstadt von Frankreich."
+          }
+        },
+        {
+          "text": "She's a doctor.",
+          "translation": { "fr": "Elle est médecin.", "de": "Sie ist Ärztin." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not forget a or an before a job: She's a doctor.",
+          "fr": "N’oublie pas a ou an devant un métier : She's a doctor.",
+          "de": "Vergiss a oder an vor einem Beruf nicht: She's a doctor."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-only-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-the-only", "rule-one-of-many"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-only-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-the-only", "rule-one-of-many"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-only-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-the-only", "rule-one-of-many"],
+          "estimatedDurationS": 80
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-known",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-a-new", "rule-the-known"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-only",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-the-only", "rule-one-of-many"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-a-new", "rule-the-known", "rule-the-only", "rule-one-of-many"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

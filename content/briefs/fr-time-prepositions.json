@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-time-prepositions",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "À sept heures, en mai, le lundi",
+  "objective": {
+    "en": "Say when something happens with à + time, en + month or year, and le + day for a habit, as opposed to the day alone for one single day.",
+    "fr": "Dire quand avec à + heure, en + mois ou année, et le + jour pour une habitude, à la différence du jour sans article pour un seul jour.",
+    "de": "Sagen, wann etwas passiert: à + Uhrzeit, en + Monat oder Jahr, le + Tag für eine Gewohnheit, der Tag ohne Artikel für einen einzelnen Tag."
+  },
+  "estimatedMinutes": 14,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:13:46.990Z",
+    "inputHashes": { "outline": "abedd382ae7d5676ad49584e4cd179b13ce75ad76b400ea9001691e3e50d3541" }
+  },
+  "kind": "grammar",
+  "topic": "prepositions_and_case",
+  "scopeBoundaries": {
+    "en": "Covers à + clock time, en + month or year, le + day (habit) and the day alone (one day). Excludes seasons, durations, pendant, jusqu'à and à partir de.",
+    "fr": "Couvre à + heure, en + mois ou année, le + jour (habitude) et le jour seul (un seul jour). Exclut les saisons, la durée, pendant, jusqu'à et à partir de.",
+    "de": "Behandelt à + Uhrzeit, en + Monat oder Jahr, le + Tag (Gewohnheit) und den Tag allein (ein einzelner Tag). Ohne Jahreszeiten, Dauer, pendant, jusqu'à und à partir de."
+  },
+  "prerequisites": [
+    { "en": "Telling the time", "fr": "Dire l'heure", "de": "Die Uhrzeit sagen" },
+    {
+      "en": "The days of the week, the months and the date",
+      "fr": "Les jours de la semaine, les mois et la date",
+      "de": "Die Wochentage, die Monate und das Datum"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-a-time",
+      "summary": {
+        "en": "à + clock time: à sept heures, à midi.",
+        "fr": "à + heure : à sept heures, à midi.",
+        "de": "à + Uhrzeit: à sept heures, à midi."
+      }
+    },
+    {
+      "id": "rule-en-month-year",
+      "summary": {
+        "en": "en + month or year: en mai, en 2026.",
+        "fr": "en + mois ou année : en mai, en 2026.",
+        "de": "en + Monat oder Jahr: en mai, en 2026."
+      }
+    },
+    {
+      "id": "rule-le-habit",
+      "summary": {
+        "en": "le + day for a habit, every week: le lundi, je nage.",
+        "fr": "le + jour pour une habitude, toutes les semaines : le lundi, je nage.",
+        "de": "le + Tag für eine Gewohnheit, jede Woche: le lundi, je nage."
+      }
+    },
+    {
+      "id": "rule-single-day",
+      "summary": {
+        "en": "The day without an article for one single day: lundi, je vais à Lyon.",
+        "fr": "Le jour sans article pour un seul jour : lundi, je vais à Lyon.",
+        "de": "Der Tag ohne Artikel für einen einzelnen Tag: lundi, je vais à Lyon."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-a-en",
+      "title": {
+        "en": "The time, the month, the year: à and en",
+        "fr": "L'heure, le mois, l'année : à et en",
+        "de": "Uhrzeit, Monat, Jahr: à und en"
+      },
+      "ruleIds": ["rule-a-time", "rule-en-month-year"],
+      "explanationPlan": {
+        "en": "Present à before a clock time, including midi and minuit, then en before a month or a year. Point out that en has no article after it here, and that a full date takes le.",
+        "fr": "Présenter à devant l'heure, avec midi et minuit, puis en devant un mois ou une année. Montrer qu'il n'y a pas d'article après en ici et qu'une date complète prend le.",
+        "de": "à vor der Uhrzeit vorstellen, auch mit midi und minuit, dann en vor Monat oder Jahr. Zeigen, dass nach en hier kein Artikel steht und dass ein volles Datum le braucht."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "Je me lève à sept heures.",
+          "translation": {
+            "en": "I get up at seven o'clock.",
+            "de": "Ich stehe um sieben Uhr auf."
+          }
+        },
+        {
+          "text": "Mon anniversaire est en mai.",
+          "translation": { "en": "My birthday is in May.", "de": "Mein Geburtstag ist im Mai." }
+        },
+        {
+          "text": "Nous allons à Rome en 2026.",
+          "translation": {
+            "en": "We are going to Rome in 2026.",
+            "de": "Wir fahren 2026 nach Rom."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not forget the accent grave on à: a without an accent is a form of avoir.",
+          "fr": "N'oublie pas l'accent grave sur à : a sans accent est une forme d'avoir.",
+          "de": "Vergiss den Accent grave auf à nicht: a ohne Akzent ist eine Form von avoir."
+        },
+        {
+          "en": "A month alone takes en (en mai), but a full date takes le (le 4 mai).",
+          "fr": "Un mois seul prend en (en mai), mais une date complète prend le (le 4 mai).",
+          "de": "Ein Monat allein steht mit en (en mai), ein volles Datum mit le (le 4 mai)."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-ae-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-a-time", "rule-en-month-year"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-ae-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-a-time", "rule-en-month-year"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-ae-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-a-time", "rule-en-month-year"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "block-days",
+      "title": {
+        "en": "Every Monday or this Monday: le lundi, lundi",
+        "fr": "Tous les lundis ou un seul lundi : le lundi, lundi",
+        "de": "Jeden Montag oder ein Montag: le lundi, lundi"
+      },
+      "ruleIds": ["rule-le-habit", "rule-single-day"],
+      "explanationPlan": {
+        "en": "Contrast le lundi (a habit, every week) with lundi (one single day). Give helpful signals: toutes les semaines, demain, prochain. Mention that a full date takes le.",
+        "fr": "Opposer le lundi (une habitude, toutes les semaines) et lundi (un seul jour). Donner des indices : toutes les semaines, demain, prochain. Signaler qu'une date complète prend le.",
+        "de": "le lundi (Gewohnheit, jede Woche) und lundi (ein einzelner Tag) gegenüberstellen. Signale nennen: toutes les semaines, demain, prochain. Erwähnen, dass ein volles Datum le braucht."
+      },
+      "explanationDurationS": 110,
+      "examples": [
+        {
+          "text": "Le lundi, je nage.",
+          "translation": { "en": "On Mondays, I swim.", "de": "Montags schwimme ich." }
+        },
+        {
+          "text": "Lundi, je vais à Lyon.",
+          "translation": {
+            "en": "On Monday, I'm going to Lyon.",
+            "de": "Am Montag fahre ich nach Lyon."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not translate 'on' or put en before a day: say lundi or le lundi.",
+          "fr": "Ne mets pas en devant un jour : dis lundi ou le lundi.",
+          "de": "Übersetze 'am' nicht und setze kein en vor den Tag: Sag lundi oder le lundi."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-day-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-le-habit", "rule-single-day"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-day-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-le-habit", "rule-single-day"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-day-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-le-habit", "rule-single-day"],
+          "estimatedDurationS": 80
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "commencer", "translations": { "en": "to start", "de": "anfangen" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-a-en",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-a-time", "rule-en-month-year"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-days",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-le-habit", "rule-single-day"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-a-time", "rule-en-month-year", "rule-le-habit", "rule-single-day"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 2,
+  "id": "en-can-for-requests-and-permission",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Can I sit here? Requests and permission",
+  "objective": {
+    "en": "Ask for things and for help with can, ask if something is allowed, and answer politely: Yes, of course.",
+    "fr": "Demander quelque chose ou de l’aide avec can, demander si quelque chose est permis et répondre poliment : Yes, of course.",
+    "de": "Mit can um Dinge und um Hilfe bitten, fragen, ob etwas erlaubt ist, und höflich antworten: Yes, of course."
+  },
+  "estimatedMinutes": 15,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:11:16.585Z",
+    "inputHashes": { "outline": "55a86fe6b384a10e8faec9bc7a380279850841bd32a5bfb03866eed2e58effb0" }
+  },
+  "kind": "grammar",
+  "topic": "verb_usage",
+  "scopeBoundaries": {
+    "en": "Covers Can I have…?, Can you…?, Can I…? and short polite answers. Leaves out could, may and would like. Can for ability is already known.",
+    "fr": "Couvre Can I have…?, Can you…?, Can I…? et les réponses courtes et polies. Exclut could, may et would like. Can pour la capacité est déjà connu.",
+    "de": "Behandelt Can I have…?, Can you…?, Can I…? und kurze höfliche Antworten. Ohne could, may und would like. Can für Fähigkeiten ist schon bekannt."
+  },
+  "prerequisites": [
+    {
+      "en": "Can and can't + base form for ability",
+      "fr": "Can et can't + base verbale pour la capacité",
+      "de": "Can und can't + Grundform für Fähigkeiten"
+    },
+    {
+      "en": "Please, thank you and sorry",
+      "fr": "Please, thank you et sorry",
+      "de": "Please, thank you und sorry"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-ask-thing",
+      "summary": {
+        "en": "Ask for a thing with Can I have + noun: Can I have a coffee, please?",
+        "fr": "Demander une chose avec Can I have + nom : Can I have a coffee, please?",
+        "de": "Um eine Sache bitten mit Can I have + Nomen: Can I have a coffee, please?"
+      }
+    },
+    {
+      "id": "rule-ask-help",
+      "summary": {
+        "en": "Ask a person to do something with Can you + base form: Can you help me?",
+        "fr": "Demander à quelqu’un de faire quelque chose avec Can you + base verbale : Can you help me?",
+        "de": "Jemanden um etwas bitten mit Can you + Grundform: Can you help me?"
+      }
+    },
+    {
+      "id": "rule-permission",
+      "summary": {
+        "en": "Ask if something is allowed with Can I + base form: Can I sit here?",
+        "fr": "Demander si quelque chose est permis avec Can I + base verbale : Can I sit here?",
+        "de": "Fragen, ob etwas erlaubt ist, mit Can I + Grundform: Can I sit here?"
+      }
+    },
+    {
+      "id": "rule-answers",
+      "summary": {
+        "en": "Answer politely: Yes, of course. Yes, you can. Sorry, you can't.",
+        "fr": "Répondre poliment : Yes, of course. Yes, you can. Sorry, you can't.",
+        "de": "Höflich antworten: Yes, of course. Yes, you can. Sorry, you can't."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-requests",
+      "title": {
+        "en": "Asking for things and for help",
+        "fr": "Demander une chose ou de l’aide",
+        "de": "Um Dinge und um Hilfe bitten"
+      },
+      "ruleIds": ["rule-ask-thing", "rule-ask-help"],
+      "explanationPlan": {
+        "en": "Show Can I have + noun to ask for a thing and Can you + base form to ask a person for help. Can comes first, the verb has no to and no -s, and please makes the request polite.",
+        "fr": "Montrer Can I have + nom pour demander une chose et Can you + base verbale pour demander de l’aide. Can vient en premier, le verbe n’a ni to ni -s, et please rend la demande polie.",
+        "de": "Can I have + Nomen für Dinge und Can you + Grundform für Bitten um Hilfe zeigen. Can steht am Anfang, das Verb hat kein to und kein -s, und please macht die Bitte höflich."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Can I have a coffee, please?",
+          "translation": {
+            "fr": "Je peux avoir un café, s’il vous plaît ?",
+            "de": "Kann ich bitte einen Kaffee haben?"
+          }
+        },
+        {
+          "text": "Can you help me?",
+          "translation": { "fr": "Tu peux m’aider ?", "de": "Kannst du mir helfen?" }
+        },
+        {
+          "text": "Can you open the door, please?",
+          "translation": {
+            "fr": "Tu peux ouvrir la porte, s’il te plaît ?",
+            "de": "Kannst du bitte die Tür öffnen?"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "No to after can: Can you help me?, not Can you to help me?",
+          "fr": "Pas de to après can : Can you help me?, et non Can you to help me?",
+          "de": "Kein to nach can: Can you help me?, nicht Can you to help me?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-req-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-ask-thing", "rule-ask-help"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-req-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-ask-thing", "rule-ask-help"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-req-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-ask-thing", "rule-ask-help"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-permission",
+      "title": {
+        "en": "Asking if it is allowed, and answering",
+        "fr": "Demander la permission et répondre",
+        "de": "Um Erlaubnis fragen und antworten"
+      },
+      "ruleIds": ["rule-permission", "rule-answers"],
+      "explanationPlan": {
+        "en": "Show Can I + base form to ask if something is allowed. Give polite answers: Yes, of course. Yes, you can. Sorry, you can't. Point out that I in the question becomes you in the answer.",
+        "fr": "Montrer Can I + base verbale pour demander si quelque chose est permis. Donner des réponses polies : Yes, of course. Yes, you can. Sorry, you can't. Signaler que I dans la question devient you dans la réponse.",
+        "de": "Can I + Grundform zeigen, um nach Erlaubnis zu fragen. Höfliche Antworten geben: Yes, of course. Yes, you can. Sorry, you can't. Darauf hinweisen, dass I in der Frage in der Antwort zu you wird."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Can I sit here?",
+          "translation": { "fr": "Je peux m’asseoir ici ?", "de": "Kann ich mich hier hinsetzen?" }
+        },
+        {
+          "text": "Yes, of course.",
+          "translation": { "fr": "Oui, bien sûr.", "de": "Ja, natürlich." }
+        },
+        {
+          "text": "Can I borrow your pen?",
+          "translation": {
+            "fr": "Je peux emprunter ton stylo ?",
+            "de": "Kann ich mir deinen Stift ausleihen?"
+          }
+        },
+        {
+          "text": "Sorry, you can't park here.",
+          "translation": {
+            "fr": "Désolé, vous ne pouvez pas vous garer ici.",
+            "de": "Tut mir leid, Sie können hier nicht parken."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "No on its own can sound rude. Say sorry first: Sorry, you can't.",
+          "fr": "No tout seul peut sembler impoli. Dis d’abord sorry : Sorry, you can't.",
+          "de": "Ein bloßes No kann unhöflich klingen. Sag zuerst sorry: Sorry, you can't."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-perm-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-permission", "rule-answers"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-perm-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-permission", "rule-answers"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-perm-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-permission", "rule-answers"],
+          "estimatedDurationS": 80
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "borrow", "translations": { "fr": "emprunter", "de": "sich ausleihen" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-requests",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-ask-thing", "rule-ask-help"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-ask-thing", "rule-ask-help", "rule-permission", "rule-answers"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 130
+      },
+      {
+        "pageId": "exam-permission",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-permission", "rule-answers"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

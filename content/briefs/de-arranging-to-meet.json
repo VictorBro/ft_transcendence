@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 2,
+  "id": "de-arranging-to-meet",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Sich verabreden",
+  "objective": {
+    "en": "Invite a friend to do something in your free time, agree on a time, and accept or decline an invitation.",
+    "fr": "Inviter un ami à une activité de loisir, fixer l’heure, et accepter ou refuser une invitation.",
+    "de": "Einen Freund zu einer Freizeitaktivität einladen, nach der Uhrzeit fragen und zusagen oder absagen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:57:24.180Z",
+    "inputHashes": { "outline": "ebb1d6b2c963f028901275c225379958917122861707cd0504b688a20ae19580" }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "situation": {
+    "en": "Two friends, Lena and Tim, talk on the phone and arrange to meet.",
+    "fr": "Deux amis, Lena et Tim, se parlent au téléphone et fixent un rendez-vous.",
+    "de": "Zwei Freunde, Lena und Tim, telefonieren und verabreden sich."
+  },
+  "coverageNotes": {
+    "en": "Asking if someone is free (Hast du am Samstag Zeit?), suggesting an activity (Gehen wir …), accepting (Ja, gern!), asking the time (Um wie viel Uhr?), declining with a reason (Leider nicht. Da arbeite ich.). The words name four places or events to go to.",
+    "fr": "Demander si quelqu’un est libre (Hast du am Samstag Zeit?), proposer une activité (Gehen wir …), accepter (Ja, gern!), demander l’heure (Um wie viel Uhr?), refuser avec une raison (Leider nicht. Da arbeite ich.). Les mots nomment quatre lieux ou événements où aller.",
+    "de": "Fragen, ob jemand Zeit hat (Hast du am Samstag Zeit?), eine Aktivität vorschlagen (Gehen wir …), zusagen (Ja, gern!), nach der Uhrzeit fragen (Um wie viel Uhr?), mit Grund absagen (Leider nicht. Da arbeite ich.). Die Wörter nennen vier Ziele für die Freizeit."
+  },
+  "prerequisites": [
+    {
+      "en": "Days of the week and clock times with am and um.",
+      "fr": "Les jours de la semaine et l’heure avec am et um.",
+      "de": "Wochentage und Uhrzeiten mit am und um."
+    },
+    {
+      "en": "The accusative article den.",
+      "fr": "L’article den à l’accusatif.",
+      "de": "Der Artikel den im Akkusativ."
+    }
+  ],
+  "roles": [
+    { "id": "lena", "label": "Lena", "translation": { "en": "Lena", "fr": "Lena" } },
+    { "id": "tim", "label": "Tim", "translation": { "en": "Tim", "fr": "Tim" } }
+  ],
+  "expressions": [
+    {
+      "id": "hast-du-zeit",
+      "text": "Hast du am Samstag Zeit?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Do you have time on Saturday?", "Are you free on Saturday?"],
+        "fr": ["Tu as le temps samedi ?", "Tu es libre samedi ?"]
+      },
+      "explanation": {
+        "en": "Asks a friend if they are free (du). You can change the day: am Sonntag, am Montag.",
+        "fr": "Pour demander à un ami s’il est libre (du). Tu peux changer le jour : am Sonntag, am Montag.",
+        "de": "So fragst du einen Freund, ob er frei ist (du). Du kannst den Tag ändern: am Sonntag, am Montag."
+      },
+      "example": {
+        "text": "Hast du am Samstag Zeit? Ich gehe ins Kino.",
+        "translation": {
+          "en": "Do you have time on Saturday? I’m going to the cinema.",
+          "fr": "Tu as le temps samedi ? Je vais au cinéma."
+        }
+      }
+    },
+    {
+      "id": "gehen-wir",
+      "text": "Gehen wir",
+      "openEnd": true,
+      "translations": { "en": ["Shall we go"], "fr": ["On va"] },
+      "explanation": {
+        "en": "Suggests going somewhere together: Gehen wir + place, for example ins Kino or in den Park.",
+        "fr": "Pour proposer une sortie ensemble : Gehen wir + lieu, par exemple ins Kino ou in den Park.",
+        "de": "So schlägst du vor, zusammen wegzugehen: Gehen wir + Ort, zum Beispiel ins Kino oder in den Park."
+      },
+      "example": {
+        "text": "Gehen wir ins Konzert?",
+        "translation": { "en": "Shall we go to the concert?", "fr": "On va au concert ?" }
+      }
+    },
+    {
+      "id": "ja-gern",
+      "text": "Ja, gern!",
+      "openEnd": false,
+      "translations": {
+        "en": ["Yes, I’d love to!", "Yes, gladly!"],
+        "fr": ["Oui, avec plaisir !", "Oui, volontiers !"]
+      },
+      "explanation": {
+        "en": "Accepts an invitation in a friendly way. Ja, gerne! means the same.",
+        "fr": "Pour accepter une invitation gentiment. Ja, gerne! veut dire la même chose.",
+        "de": "So sagst du freundlich zu. Ja, gerne! bedeutet dasselbe."
+      },
+      "example": {
+        "text": "Ins Kino? Ja, gern!",
+        "translation": {
+          "en": "To the cinema? Yes, I’d love to!",
+          "fr": "Au cinéma ? Oui, avec plaisir !"
+        }
+      }
+    },
+    {
+      "id": "um-wie-viel-uhr",
+      "text": "Um wie viel Uhr?",
+      "openEnd": false,
+      "translations": { "en": ["At what time?", "What time?"], "fr": ["À quelle heure ?"] },
+      "explanation": {
+        "en": "Asks for the exact time. The answer also starts with um: Um acht Uhr.",
+        "fr": "Pour demander l’heure exacte. La réponse commence aussi par um : Um acht Uhr.",
+        "de": "So fragst du nach der genauen Uhrzeit. Die Antwort beginnt auch mit um: Um acht Uhr."
+      },
+      "example": {
+        "text": "Um wie viel Uhr treffen wir uns?",
+        "translation": {
+          "en": "At what time are we meeting?",
+          "fr": "À quelle heure est-ce qu’on se retrouve ?"
+        }
+      }
+    },
+    {
+      "id": "leider-nicht",
+      "text": "Leider nicht.",
+      "openEnd": false,
+      "translations": { "en": ["Unfortunately not."], "fr": ["Malheureusement non."] },
+      "explanation": {
+        "en": "Declines politely. It is friendly to give a reason after it.",
+        "fr": "Pour refuser poliment. C’est gentil d’ajouter une raison.",
+        "de": "So sagst du höflich ab. Es ist freundlich, danach einen Grund zu nennen."
+      },
+      "example": {
+        "text": "Leider nicht, ich bin in Hamburg.",
+        "translation": {
+          "en": "Unfortunately not, I’m in Hamburg.",
+          "fr": "Malheureusement non, je suis à Hambourg."
+        }
+      }
+    },
+    {
+      "id": "da-arbeite-ich",
+      "text": "Da arbeite ich.",
+      "openEnd": false,
+      "translations": { "en": ["I’m working then."], "fr": ["Je travaille à ce moment-là."] },
+      "explanation": {
+        "en": "Gives the reason why you can’t come. Da means at that time; the verb comes right after it.",
+        "fr": "Pour dire pourquoi tu ne peux pas venir. Da veut dire à ce moment-là ; le verbe vient juste après.",
+        "de": "So sagst du, warum du nicht kommen kannst. Da bedeutet hier: zu dieser Zeit. Das Verb steht direkt danach."
+      },
+      "example": {
+        "text": "Am Montag? Da arbeite ich.",
+        "translation": {
+          "en": "On Monday? I’m working then.",
+          "fr": "Lundi ? Je travaille à ce moment-là."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "museum",
+      "term": "Museum",
+      "teachingForm": "das Museum",
+      "translations": { "en": ["museum"], "fr": ["musée"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Museum. To go there: ins Museum gehen.",
+        "fr": "Nom neutre : das Museum. Pour y aller : ins Museum gehen.",
+        "de": "Neutrales Nomen: das Museum. Mit gehen: ins Museum gehen."
+      },
+      "example": {
+        "text": "Das Museum ist sehr groß.",
+        "translation": { "en": "The museum is very big.", "fr": "Le musée est très grand." }
+      }
+    },
+    {
+      "id": "zoo",
+      "term": "Zoo",
+      "teachingForm": "der Zoo",
+      "translations": { "en": ["zoo"], "fr": ["zoo"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Zoo. To go there: in den Zoo gehen.",
+        "fr": "Nom masculin : der Zoo. Pour y aller : in den Zoo gehen.",
+        "de": "Maskulines Nomen: der Zoo. Mit gehen: in den Zoo gehen."
+      },
+      "example": {
+        "text": "Wir gehen heute in den Zoo.",
+        "translation": {
+          "en": "We’re going to the zoo today.",
+          "fr": "Nous allons au zoo aujourd’hui."
+        }
+      }
+    },
+    {
+      "id": "park",
+      "term": "Park",
+      "teachingForm": "der Park",
+      "translations": { "en": ["park"], "fr": ["parc"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Park. To go there: in den Park gehen.",
+        "fr": "Nom masculin : der Park. Pour y aller : in den Park gehen.",
+        "de": "Maskulines Nomen: der Park. Mit gehen: in den Park gehen."
+      },
+      "example": {
+        "text": "Der Park ist schön.",
+        "translation": { "en": "The park is beautiful.", "fr": "Le parc est beau." }
+      }
+    },
+    {
+      "id": "party",
+      "term": "Party",
+      "teachingForm": "die Party",
+      "translations": { "en": ["party"], "fr": ["fête"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Party. To go there: auf die Party gehen.",
+        "fr": "Nom féminin : die Party. Pour y aller : auf die Party gehen.",
+        "de": "Feminines Nomen: die Party. Mit gehen: auf die Party gehen."
+      },
+      "example": {
+        "text": "Die Party ist am Freitag.",
+        "translation": { "en": "The party is on Friday.", "fr": "La fête est vendredi." }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

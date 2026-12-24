@@ -1,0 +1,1382 @@
+{
+  "schemaVersion": 2,
+  "id": "de-arranging-to-meet",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Sich verabreden",
+  "objective": {
+    "en": "Invite a friend to do something in your free time, agree on a time, and accept or decline an invitation.",
+    "fr": "Inviter un ami à une activité de loisir, fixer l’heure, et accepter ou refuser une invitation.",
+    "de": "Einen Freund zu einer Freizeitaktivität einladen, nach der Uhrzeit fragen und zusagen oder absagen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:57:24.180Z",
+    "inputHashes": {
+      "outline": "ebb1d6b2c963f028901275c225379958917122861707cd0504b688a20ae19580",
+      "brief": "adb3ff9fddb391762bb3281661a10c8e81959ee5d42e9b0883604ff3cc0c0d4e"
+    }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["museum", "zoo", "park", "party"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "hast-du-zeit",
+                "gehen-wir",
+                "ja-gern",
+                "um-wie-viel-uhr",
+                "leider-nicht",
+                "da-arbeite-ich"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "lena",
+                  "text": "Hallo Tim! Hast du am Samstag Zeit?",
+                  "translation": {
+                    "en": "Hi Tim! Do you have time on Saturday?",
+                    "fr": "Salut Tim ! Tu as le temps samedi ?"
+                  },
+                  "note": {
+                    "en": "Lena first asks if Tim is free. Zeit comes at the end.",
+                    "fr": "Lena demande d’abord si Tim est libre. Zeit est à la fin.",
+                    "de": "Lena fragt zuerst, ob Tim frei ist. Zeit steht am Ende."
+                  },
+                  "expressionIds": ["hast-du-zeit"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "tim",
+                  "text": "Am Samstag? Leider nicht, da arbeite ich.",
+                  "translation": {
+                    "en": "On Saturday? Unfortunately not, I’m working then.",
+                    "fr": "Samedi ? Malheureusement non, je travaille à ce moment-là."
+                  },
+                  "note": {
+                    "en": "Tim declines and gives a reason. Da stands for am Samstag.",
+                    "fr": "Tim refuse et donne une raison. Da remplace am Samstag.",
+                    "de": "Tim sagt ab und nennt einen Grund. Da steht für am Samstag."
+                  },
+                  "expressionIds": ["leider-nicht", "da-arbeite-ich"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "lena",
+                  "text": "Schade! Und am Sonntag?",
+                  "translation": {
+                    "en": "What a pity! And on Sunday?",
+                    "fr": "Dommage ! Et dimanche ?"
+                  },
+                  "note": {
+                    "en": "Schade! shows that you are a little disappointed.",
+                    "fr": "Schade! montre que tu es un peu déçu.",
+                    "de": "Mit Schade! zeigst du, dass du ein bisschen enttäuscht bist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "tim",
+                  "text": "Am Sonntag habe ich Zeit.",
+                  "translation": {
+                    "en": "On Sunday I have time.",
+                    "fr": "Dimanche, j’ai le temps."
+                  },
+                  "note": {
+                    "en": "The day comes first, so the verb comes before ich.",
+                    "fr": "Le jour est en tête, donc le verbe vient avant ich.",
+                    "de": "Der Tag steht am Anfang, also kommt das Verb vor ich."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "lena",
+                  "text": "Super! Gehen wir ins Kino?",
+                  "translation": {
+                    "en": "Great! Shall we go to the cinema?",
+                    "fr": "Super ! On va au cinéma ?"
+                  },
+                  "note": {
+                    "en": "Gehen wir + place makes a suggestion. Ins is short for in das.",
+                    "fr": "Gehen wir + lieu fait une proposition. Ins est la forme courte de in das.",
+                    "de": "Mit Gehen wir + Ort machst du einen Vorschlag. Ins ist kurz für in das."
+                  },
+                  "expressionIds": ["gehen-wir"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "tim",
+                  "text": "Ja, gern! Um wie viel Uhr?",
+                  "translation": {
+                    "en": "Yes, I’d love to! At what time?",
+                    "fr": "Oui, avec plaisir ! À quelle heure ?"
+                  },
+                  "note": {
+                    "en": "Tim accepts, then asks for the time.",
+                    "fr": "Tim accepte, puis demande l’heure.",
+                    "de": "Tim sagt zu und fragt dann nach der Uhrzeit."
+                  },
+                  "expressionIds": ["ja-gern", "um-wie-viel-uhr"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "lena",
+                  "text": "Um acht Uhr. Der Film beginnt um halb neun.",
+                  "translation": {
+                    "en": "At eight o’clock. The film starts at half past eight.",
+                    "fr": "À huit heures. Le film commence à huit heures et demie."
+                  },
+                  "note": {
+                    "en": "Halb neun is half past eight, not half past nine.",
+                    "fr": "Halb neun, c’est huit heures et demie, pas neuf heures et demie.",
+                    "de": "Halb neun ist 8:30 Uhr, nicht 9:30 Uhr."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "tim",
+                  "text": "Gut. Wo treffen wir uns?",
+                  "translation": {
+                    "en": "Good. Where shall we meet?",
+                    "fr": "Bien. Où est-ce qu’on se retrouve ?"
+                  },
+                  "note": {
+                    "en": "Asks for the meeting place.",
+                    "fr": "Pour demander le lieu du rendez-vous.",
+                    "de": "So fragst du nach dem Treffpunkt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "lena",
+                  "text": "Vor dem Kino.",
+                  "translation": { "en": "In front of the cinema.", "fr": "Devant le cinéma." },
+                  "note": {
+                    "en": "Learn vor dem Kino as a fixed phrase for now.",
+                    "fr": "Apprends vor dem Kino comme un bloc pour l’instant.",
+                    "de": "Lern vor dem Kino erst einmal als festen Ausdruck."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "tim",
+                  "text": "Super, bis Sonntag!",
+                  "translation": { "en": "Great, see you on Sunday!", "fr": "Super, à dimanche !" },
+                  "note": {
+                    "en": "Bis + day says goodbye until you meet again.",
+                    "fr": "Bis + jour : pour dire au revoir jusqu’au rendez-vous.",
+                    "de": "Mit bis + Tag verabschiedest du dich bis zum Treffen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "hast-du-zeit",
+                  "answerExplanation": {
+                    "en": "Zeit haben means to have time, to be free.",
+                    "fr": "Zeit haben veut dire avoir le temps, être libre.",
+                    "de": "Zeit haben bedeutet: frei sein."
+                  }
+                },
+                {
+                  "id": "gehen-wir",
+                  "answerExplanation": {
+                    "en": "Suggests going somewhere together: Gehen wir + place.",
+                    "fr": "Pour proposer une sortie : Gehen wir + lieu.",
+                    "de": "Ein Vorschlag: Gehen wir + Ort."
+                  }
+                },
+                {
+                  "id": "ja-gern",
+                  "answerExplanation": {
+                    "en": "Accepts an invitation in a friendly way.",
+                    "fr": "Pour accepter gentiment une invitation.",
+                    "de": "So sagst du freundlich zu."
+                  }
+                },
+                {
+                  "id": "um-wie-viel-uhr",
+                  "answerExplanation": {
+                    "en": "Asks for the exact time.",
+                    "fr": "Pour demander l’heure exacte.",
+                    "de": "So fragst du nach der genauen Uhrzeit."
+                  }
+                },
+                {
+                  "id": "leider-nicht",
+                  "answerExplanation": {
+                    "en": "Declines politely: leider means unfortunately.",
+                    "fr": "Pour refuser poliment : leider veut dire malheureusement.",
+                    "de": "So sagst du höflich ab: leider zeigt, dass es dir leidtut."
+                  }
+                },
+                {
+                  "id": "da-arbeite-ich",
+                  "answerExplanation": {
+                    "en": "Gives a reason: da means at that time.",
+                    "fr": "Pour donner une raison : da veut dire à ce moment-là.",
+                    "de": "Ein Grund: da bedeutet hier zu dieser Zeit."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "museum",
+                  "answerExplanation": {
+                    "en": "Neuter noun: das Museum.",
+                    "fr": "Nom neutre : das Museum.",
+                    "de": "Neutrales Nomen: das Museum."
+                  }
+                },
+                {
+                  "id": "zoo",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Zoo.",
+                    "fr": "Nom masculin : der Zoo.",
+                    "de": "Maskulines Nomen: der Zoo."
+                  }
+                },
+                {
+                  "id": "park",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Park.",
+                    "fr": "Nom masculin : der Park.",
+                    "de": "Maskulines Nomen: der Park."
+                  }
+                },
+                {
+                  "id": "party",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Party.",
+                    "fr": "Nom féminin : die Party.",
+                    "de": "Feminines Nomen: die Party."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["museum", "zoo", "park", "party"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "hast-du-zeit",
+              "context": { "roleId": "tim", "text": "Hallo Lena! Wie geht’s?" },
+              "roleId": "lena",
+              "before": "Gut, danke!",
+              "after": "Da ist eine Party.",
+              "choiceExpressionIds": ["hast-du-zeit", "ja-gern", "leider-nicht", "um-wie-viel-uhr"],
+              "answerExplanation": {
+                "en": "Lena wants to invite Tim, so she asks if he is free.",
+                "fr": "Lena veut inviter Tim : elle demande s’il est libre.",
+                "de": "Lena möchte Tim einladen und fragt, ob er Zeit hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "gehen-wir",
+              "context": { "roleId": "tim", "text": "Am Sonntag habe ich Zeit." },
+              "roleId": "lena",
+              "before": "Super!",
+              "after": "ins Museum?",
+              "choiceExpressionIds": [
+                "hast-du-zeit",
+                "gehen-wir",
+                "um-wie-viel-uhr",
+                "da-arbeite-ich"
+              ],
+              "answerExplanation": {
+                "en": "Before a place such as ins Museum, you suggest with Gehen wir.",
+                "fr": "Devant un lieu comme ins Museum, tu proposes avec Gehen wir.",
+                "de": "Vor einem Ort wie ins Museum machst du den Vorschlag mit Gehen wir."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "ja-gern",
+              "context": { "roleId": "lena", "text": "Gehen wir heute in den Park?" },
+              "roleId": "tim",
+              "before": "",
+              "after": "Ich habe Zeit.",
+              "choiceExpressionIds": ["leider-nicht", "da-arbeite-ich", "ja-gern", "gehen-wir"],
+              "answerExplanation": {
+                "en": "Tim has time, so he accepts.",
+                "fr": "Tim a le temps, donc il accepte.",
+                "de": "Tim hat Zeit, also sagt er zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "um-wie-viel-uhr",
+              "context": { "roleId": "lena", "text": "Gehen wir am Freitag ins Konzert?" },
+              "roleId": "tim",
+              "before": "Ja, super!",
+              "after": "Um sieben?",
+              "choiceExpressionIds": [
+                "leider-nicht",
+                "um-wie-viel-uhr",
+                "da-arbeite-ich",
+                "hast-du-zeit"
+              ],
+              "answerExplanation": {
+                "en": "Um sieben? is a time, so Tim is asking about the time.",
+                "fr": "Um sieben? est une heure : Tim parle donc de l’heure.",
+                "de": "Um sieben? ist eine Uhrzeit, also fragt Tim nach der Uhrzeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "leider-nicht",
+              "context": { "roleId": "lena", "text": "Gehen wir am Samstag ins Schwimmbad?" },
+              "roleId": "tim",
+              "before": "",
+              "after": "Ich habe keine Zeit.",
+              "choiceExpressionIds": ["ja-gern", "um-wie-viel-uhr", "gehen-wir", "leider-nicht"],
+              "answerExplanation": {
+                "en": "Tim has no time, so he declines politely.",
+                "fr": "Tim n’a pas le temps, donc il refuse poliment.",
+                "de": "Tim hat keine Zeit, also sagt er höflich ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "da-arbeite-ich",
+              "context": { "roleId": "lena", "text": "Hast du am Montag Zeit?" },
+              "roleId": "tim",
+              "before": "Nein, am Montag nicht.",
+              "after": "",
+              "choiceExpressionIds": ["da-arbeite-ich", "ja-gern", "gehen-wir", "um-wie-viel-uhr"],
+              "answerExplanation": {
+                "en": "After saying no, Tim gives his reason: he is working.",
+                "fr": "Après son refus, Tim donne la raison : il travaille.",
+                "de": "Nach dem Nein nennt Tim den Grund: Er arbeitet."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "hast-du-zeit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Hast" },
+                { "tokenId": "t2", "text": "du" },
+                { "tokenId": "t3", "text": "am Samstag" },
+                { "tokenId": "t4", "text": "Zeit," },
+                { "tokenId": "t5", "text": "Lena?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In a yes/no question the verb comes first: Hast du …?",
+                "fr": "Dans une question à réponse oui ou non, le verbe est en tête : Hast du …?",
+                "de": "In einer Ja-Nein-Frage steht das Verb am Anfang: Hast du …?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "gehen-wir",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Gehen" },
+                { "tokenId": "t2", "text": "wir" },
+                { "tokenId": "t3", "text": "am Sonntag" },
+                { "tokenId": "t4", "text": "in den" },
+                { "tokenId": "t5", "text": "Zoo?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Gehen wir comes first, then the day, then the place.",
+                "fr": "D’abord Gehen wir, puis le jour, puis le lieu.",
+                "de": "Zuerst Gehen wir, dann der Tag, dann der Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "ja-gern",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ja," },
+                { "tokenId": "t2", "text": "gern," },
+                { "tokenId": "t3", "text": "da" },
+                { "tokenId": "t4", "text": "habe" },
+                { "tokenId": "t5", "text": "ich" },
+                { "tokenId": "t6", "text": "Zeit." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First you accept, then you say why it works. After da comes the verb.",
+                "fr": "D’abord tu acceptes, puis tu dis pourquoi c’est possible. Après da vient le verbe.",
+                "de": "Zuerst sagst du zu, dann nennst du den Grund. Nach da kommt das Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "um-wie-viel-uhr",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Um" },
+                { "tokenId": "t2", "text": "wie viel" },
+                { "tokenId": "t3", "text": "Uhr" },
+                { "tokenId": "t4", "text": "beginnt" },
+                { "tokenId": "t5", "text": "der Film?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Um wie viel Uhr stays together; the verb follows it.",
+                "fr": "Um wie viel Uhr reste ensemble ; le verbe vient après.",
+                "de": "Um wie viel Uhr bleibt zusammen, danach kommt das Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "leider-nicht",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Leider" },
+                { "tokenId": "t2", "text": "nicht," },
+                { "tokenId": "t3", "text": "am Samstag" },
+                { "tokenId": "t4", "text": "arbeite" },
+                { "tokenId": "t5", "text": "ich." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First Leider nicht, then the reason. After am Samstag comes the verb.",
+                "fr": "D’abord Leider nicht, puis la raison. Après am Samstag vient le verbe.",
+                "de": "Zuerst Leider nicht, dann der Grund. Nach am Samstag kommt das Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "da-arbeite-ich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Am Samstag" },
+                { "tokenId": "t2", "text": "habe" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "keine Zeit," },
+                { "tokenId": "t5", "text": "da" },
+                { "tokenId": "t6", "text": "arbeite" },
+                { "tokenId": "t7", "text": "ich." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Da refers back to am Samstag, and the verb comes right after it.",
+                "fr": "Da reprend am Samstag, et le verbe vient juste après.",
+                "de": "Da steht für am Samstag, und das Verb kommt direkt danach."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "hast-du-zeit",
+              "context": { "roleId": "tim", "text": "Hallo Lena! Was machst du am Wochenende?" },
+              "roleId": "lena",
+              "options": [
+                { "optionId": "o1", "text": "Um acht Uhr." },
+                { "optionId": "o2", "text": "Ich gehe auf eine Party. Hast du am Samstag Zeit?" },
+                { "optionId": "o3", "text": "Ja, gern!" },
+                { "optionId": "o4", "text": "Leider nicht." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Tim asks about her plans: she names one and asks if he is free.",
+                "fr": "Tim demande ce qu’elle fait : elle parle de son projet et demande s’il est libre.",
+                "de": "Tim fragt nach ihren Plänen: Sie nennt einen und fragt, ob er Zeit hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "gehen-wir",
+              "context": { "roleId": "tim", "text": "Ja, am Samstag habe ich Zeit." },
+              "roleId": "lena",
+              "options": [
+                { "optionId": "o1", "text": "Super! Gehen wir in den Zoo?" },
+                { "optionId": "o2", "text": "Schade! Und am Sonntag?" },
+                { "optionId": "o3", "text": "Ja, gern!" },
+                { "optionId": "o4", "text": "Um neun Uhr." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Tim is free, so Lena can suggest an activity.",
+                "fr": "Tim est libre, donc Lena peut proposer une activité.",
+                "de": "Tim hat Zeit, also kann Lena etwas vorschlagen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "ja-gern",
+              "context": { "roleId": "lena", "text": "Gehen wir am Sonntag ins Museum?" },
+              "roleId": "tim",
+              "options": [
+                { "optionId": "o1", "text": "Um elf Uhr." },
+                { "optionId": "o2", "text": "Leider nicht, da habe ich Zeit." },
+                { "optionId": "o3", "text": "Ja, gern! Am Sonntag habe ich Zeit." },
+                { "optionId": "o4", "text": "Sehr gut, danke." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Tim accepts and says he is free. Leider nicht does not go with having time.",
+                "fr": "Tim accepte et dit qu’il est libre. Leider nicht ne va pas avec le fait d’avoir le temps.",
+                "de": "Tim sagt zu und hat Zeit. Leider nicht passt nicht zu da habe ich Zeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "um-wie-viel-uhr",
+              "context": { "roleId": "lena", "text": "Am Freitag ist die Party." },
+              "roleId": "tim",
+              "options": [
+                { "optionId": "o1", "text": "Ja, am Samstag." },
+                { "optionId": "o2", "text": "Gut, danke. Und dir?" },
+                { "optionId": "o3", "text": "Bis Sonntag!" },
+                { "optionId": "o4", "text": "Super! Um wie viel Uhr?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Tim knows the day, now he asks for the time.",
+                "fr": "Tim connaît le jour, maintenant il demande l’heure.",
+                "de": "Tim kennt den Tag, jetzt fragt er nach der Uhrzeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "leider-nicht",
+              "context": { "roleId": "lena", "text": "Hast du heute Zeit?" },
+              "roleId": "tim",
+              "options": [
+                { "optionId": "o1", "text": "Um sechs Uhr." },
+                { "optionId": "o2", "text": "Leider nicht, heute arbeite ich." },
+                { "optionId": "o3", "text": "Ja, gern, heute arbeite ich." },
+                { "optionId": "o4", "text": "Gut, danke." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Tim is working today, so he declines with Leider nicht.",
+                "fr": "Tim travaille aujourd’hui, donc il refuse avec Leider nicht.",
+                "de": "Tim arbeitet heute, also sagt er mit Leider nicht ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "da-arbeite-ich",
+              "context": { "roleId": "lena", "text": "Gehen wir am Samstag ins Kino?" },
+              "roleId": "tim",
+              "options": [
+                { "optionId": "o1", "text": "Schade, da arbeite ich." },
+                { "optionId": "o2", "text": "Schade, da habe ich Zeit." },
+                { "optionId": "o3", "text": "Danke, sehr gut." },
+                { "optionId": "o4", "text": "Ja, gern, bis Sonntag!" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Schade goes with a reason for saying no: Tim is working on Saturday.",
+                "fr": "Schade va avec une raison de refuser : Tim travaille samedi.",
+                "de": "Schade passt zu einem Grund für die Absage: Tim arbeitet am Samstag."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-museum",
+              "wordId": "museum",
+              "prompt": { "en": "museum", "fr": "musée" },
+              "accepted": { "answers": ["das Museum"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Museum.",
+                "fr": "Nom neutre : das Museum.",
+                "de": "Neutrales Nomen: das Museum."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zoo",
+              "wordId": "zoo",
+              "prompt": { "en": "zoo (Z…)", "fr": "zoo (Z…)" },
+              "accepted": { "answers": ["der Zoo"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Zoo.",
+                "fr": "Nom masculin : der Zoo.",
+                "de": "Maskulines Nomen: der Zoo."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-park",
+              "wordId": "park",
+              "prompt": { "en": "park", "fr": "parc" },
+              "accepted": { "answers": ["der Park"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Park.",
+                "fr": "Nom masculin : der Park.",
+                "de": "Maskulines Nomen: der Park."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-party",
+              "wordId": "party",
+              "prompt": { "en": "party (P…)", "fr": "fête (P…)" },
+              "accepted": { "answers": ["die Party"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Party.",
+                "fr": "Nom féminin : die Party.",
+                "de": "Feminines Nomen: die Party."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "gehen-wir",
+              "context": { "roleId": "tim", "text": "Am Sonntag habe ich Zeit." },
+              "roleId": "lena",
+              "tokens": [
+                { "tokenId": "t1", "text": "Gehen" },
+                { "tokenId": "t2", "text": "wir" },
+                { "tokenId": "t3", "text": "in den" },
+                { "tokenId": "t4", "text": "Park?" },
+                { "tokenId": "t5", "text": "ins" },
+                { "tokenId": "t6", "text": "Geht" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With wir the verb is gehen. Park is masculine: in den Park, not ins.",
+                "fr": "Avec wir, le verbe est gehen. Park est masculin : in den Park, pas ins.",
+                "de": "Mit wir heißt das Verb gehen. Park ist maskulin: in den Park, nicht ins."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "um-wie-viel-uhr",
+              "context": { "roleId": "lena", "text": "Die Party ist am Freitag." },
+              "roleId": "tim",
+              "tokens": [
+                { "tokenId": "t1", "text": "Um" },
+                { "tokenId": "t2", "text": "wie viel" },
+                { "tokenId": "t3", "text": "Uhr beginnt sie?" },
+                { "tokenId": "t5", "text": "Am" },
+                { "tokenId": "t6", "text": "Zeit beginnt sie?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3"]],
+              "answerExplanation": {
+                "en": "Clock times take um, days take am. The question is Um wie viel Uhr, with Uhr, not Zeit.",
+                "fr": "Um va avec l’heure, am avec les jours. La question est Um wie viel Uhr, avec Uhr et pas Zeit.",
+                "de": "Um steht bei Uhrzeiten, am bei Tagen. Die Frage heißt Um wie viel Uhr, mit Uhr, nicht mit Zeit."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "da-arbeite-ich",
+              "context": { "roleId": "lena", "text": "Hast du am Dienstag Zeit?" },
+              "roleId": "tim",
+              "tokens": [
+                { "tokenId": "t1", "text": "Leider nicht, da" },
+                { "tokenId": "t3", "text": "arbeite" },
+                { "tokenId": "t4", "text": "ich." },
+                { "tokenId": "t5", "text": "arbeitet" },
+                { "tokenId": "t6", "text": "Leider kein, da" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "You decline with Leider nicht. With ich the verb is arbeite.",
+                "fr": "On refuse avec Leider nicht. Avec ich, le verbe est arbeite.",
+                "de": "Du sagst mit Leider nicht ab. Mit ich heißt das Verb arbeite."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "ja-gern",
+              "context": { "roleId": "lena", "text": "Gehen wir am Mittwoch ins Theater?" },
+              "roleId": "tim",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ja, gern, am Mittwoch" },
+                { "tokenId": "t3", "text": "habe" },
+                { "tokenId": "t4", "text": "ich Zeit." },
+                { "tokenId": "t5", "text": "Ja, gern, um Mittwoch" },
+                { "tokenId": "t6", "text": "hast" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Days take am: am Mittwoch. With ich the verb is habe.",
+                "fr": "Les jours prennent am : am Mittwoch. Avec ich, le verbe est habe.",
+                "de": "Bei Tagen steht am: am Mittwoch. Mit ich heißt das Verb habe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "tim",
+                  "before": "Hallo Lena!",
+                  "translation": {
+                    "en": "Hi Lena! Do you have time on Saturday?",
+                    "fr": "Salut Lena ! Tu as le temps samedi ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "hast-du-zeit",
+                    "accepted": {
+                      "answers": [
+                        "Hast du am Samstag Zeit",
+                        "Hast du Samstag Zeit",
+                        "Hast du Zeit am Samstag",
+                        "Hast du am Sonnabend Zeit"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Tim asks if Lena is free: Hast du am Samstag Zeit?",
+                      "fr": "Tim demande si Lena est libre : Hast du am Samstag Zeit?",
+                      "de": "Tim fragt, ob Lena frei ist: Hast du am Samstag Zeit?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "lena",
+                  "before": "Am Samstag?",
+                  "translation": {
+                    "en": "On Saturday? Unfortunately not. I’m in Berlin then.",
+                    "fr": "Samedi ? Malheureusement non. Je suis à Berlin ce jour-là."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "leider-nicht",
+                    "accepted": {
+                      "answers": ["Leider nicht", "Leider nein", "Nein, leider nicht"]
+                    },
+                    "answerExplanation": {
+                      "en": "Lena is in Berlin, so she declines: Leider nicht.",
+                      "fr": "Lena est à Berlin, donc elle refuse : Leider nicht.",
+                      "de": "Lena ist in Berlin, also sagt sie ab: Leider nicht."
+                    }
+                  },
+                  "after": ". Da bin ich in Berlin."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "tim",
+                  "before": "Schade! Und am Sonntag?",
+                  "translation": {
+                    "en": "What a pity! And on Sunday?",
+                    "fr": "Dommage ! Et dimanche ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "lena",
+                  "before": "Ja, am Sonntag habe ich Zeit.",
+                  "translation": {
+                    "en": "Yes, on Sunday I have time.",
+                    "fr": "Oui, dimanche, j’ai le temps."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "tim",
+                  "before": "Sehr gut!",
+                  "translation": {
+                    "en": "Very good! Shall we go to the zoo?",
+                    "fr": "Très bien ! On va au zoo ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "gehen-wir",
+                    "accepted": { "answers": ["Gehen wir"] },
+                    "answerExplanation": {
+                      "en": "Tim suggests an activity: Gehen wir + place.",
+                      "fr": "Tim propose une activité : Gehen wir + lieu.",
+                      "de": "Tim schlägt etwas vor: Gehen wir + Ort."
+                    }
+                  },
+                  "after": "in den Zoo? (gehen)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "lena",
+                  "before": "",
+                  "translation": {
+                    "en": "Yes, I’d love to! I like the zoo.",
+                    "fr": "Oui, avec plaisir ! J’aime bien le zoo."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "ja-gern",
+                    "accepted": {
+                      "answers": [
+                        "Ja, gern",
+                        "Ja, gerne",
+                        "Ja gern",
+                        "Ja gerne",
+                        "Ja, sehr gern",
+                        "Ja, sehr gerne"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Lena likes the zoo and accepts: Ja, gern!",
+                      "fr": "Lena aime bien le zoo et accepte : Ja, gern!",
+                      "de": "Lena mag den Zoo und sagt zu: Ja, gern!"
+                    }
+                  },
+                  "after": "! Ich mag den Zoo."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "tim",
+                  "before": "Super! Wo treffen wir uns?",
+                  "translation": {
+                    "en": "Great! Where shall we meet?",
+                    "fr": "Super ! Où est-ce qu’on se retrouve ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "lena",
+                  "before": "Am Zoo.",
+                  "translation": {
+                    "en": "At the zoo. At what time?",
+                    "fr": "Au zoo. À quelle heure ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "um-wie-viel-uhr",
+                    "accepted": {
+                      "answers": [
+                        "Um wie viel Uhr",
+                        "Wann",
+                        "Um welche Uhrzeit",
+                        "Zu welcher Uhrzeit"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Tim answers with a time, so Lena asks: Um wie viel Uhr?",
+                      "fr": "Tim répond par une heure, donc Lena demande : Um wie viel Uhr?",
+                      "de": "Tim antwortet mit einer Uhrzeit, also fragt Lena: Um wie viel Uhr?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "tim",
+                  "before": "Um zehn Uhr. Und am Abend gehen wir ins Kino?",
+                  "translation": {
+                    "en": "At ten o’clock. And shall we go to the cinema in the evening?",
+                    "fr": "À dix heures. Et le soir, on va au cinéma ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "lena",
+                  "before": "Am Abend? Nein,",
+                  "translation": {
+                    "en": "In the evening? No, I’m working then.",
+                    "fr": "Le soir ? Non, je travaille à ce moment-là."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "da-arbeite-ich",
+                    "accepted": {
+                      "answers": [
+                        "da arbeite ich",
+                        "da muss ich arbeiten",
+                        "ich arbeite da",
+                        "dann arbeite ich",
+                        "ich arbeite dann"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Lena gives her reason: da arbeite ich. After da comes the verb.",
+                      "fr": "Lena donne sa raison : da arbeite ich. Après da vient le verbe.",
+                      "de": "Lena nennt den Grund: da arbeite ich. Nach da kommt das Verb."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "tim",
+                  "before": "Okay. Bis Sonntag, Lena!",
+                  "translation": {
+                    "en": "Okay. See you on Sunday, Lena!",
+                    "fr": "D’accord. À dimanche, Lena !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "lena",
+                  "before": "Bis Sonntag, Tim!",
+                  "translation": { "en": "See you on Sunday, Tim!", "fr": "À dimanche, Tim !" },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

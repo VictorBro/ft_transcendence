@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 2,
+  "id": "de-moegen-and-gern",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Mögen und gern",
+  "objective": {
+    "en": "Say what you like doing with a verb and gern, and what you like with mögen and a noun.",
+    "fr": "Dire ce qu’on aime faire avec un verbe et gern, et ce qu’on aime avec mögen et un nom.",
+    "de": "Mit Verb und gern sagen, was man gern tut, und mit mögen und einem Nomen, was man mag."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:53:55.314Z",
+    "inputHashes": { "outline": "f10615a8d69ddfc767c58a9d25d95ffd40b1229affa18f11f935adff18f9ced9" }
+  },
+  "kind": "grammar",
+  "topic": "adverbs",
+  "scopeBoundaries": {
+    "en": "Covers gern and nicht gern with a verb, and the present tense of mögen with a noun. Excludes möchten, lieber and am liebsten, and the negation of mögen.",
+    "fr": "Couvre gern et nicht gern avec un verbe, et le présent de mögen avec un nom. Exclut möchten, lieber et am liebsten, ainsi que la négation de mögen.",
+    "de": "Behandelt gern und nicht gern beim Verb und das Präsens von mögen mit Nomen. Ausgeschlossen sind möchten, lieber und am liebsten sowie die Verneinung von mögen."
+  },
+  "prerequisites": [
+    {
+      "en": "Regular verbs in the present tense",
+      "fr": "Les verbes réguliers au présent",
+      "de": "Regelmäßige Verben im Präsens"
+    },
+    { "en": "Negation with nicht", "fr": "La négation avec nicht", "de": "Verneinung mit nicht" }
+  ],
+  "rules": [
+    {
+      "id": "rule-gern",
+      "summary": {
+        "en": "Verb + gern says what someone likes doing: Ich schwimme gern.",
+        "fr": "Verbe + gern dit ce que quelqu’un aime faire : Ich schwimme gern.",
+        "de": "Verb + gern sagt, was jemand mit Freude tut: Ich schwimme gern."
+      }
+    },
+    {
+      "id": "rule-nicht-gern",
+      "summary": {
+        "en": "For the negative, nicht stands before gern: Er tanzt nicht gern.",
+        "fr": "À la forme négative, nicht se place devant gern : Er tanzt nicht gern.",
+        "de": "Bei der Verneinung steht nicht vor gern: Er tanzt nicht gern."
+      }
+    },
+    {
+      "id": "rule-moegen-forms",
+      "summary": {
+        "en": "Forms of mögen: ich mag, du magst, er/sie/es mag, wir mögen, ihr mögt, sie/Sie mögen.",
+        "fr": "Formes de mögen : ich mag, du magst, er/sie/es mag, wir mögen, ihr mögt, sie/Sie mögen.",
+        "de": "Formen von mögen: ich mag, du magst, er/sie/es mag, wir mögen, ihr mögt, sie/Sie mögen."
+      }
+    },
+    {
+      "id": "rule-moegen-noun",
+      "summary": {
+        "en": "Use mögen with a noun and gern with a verb: Ich mag Tennis. Ich spiele gern Tennis.",
+        "fr": "On emploie mögen avec un nom et gern avec un verbe : Ich mag Tennis. Ich spiele gern Tennis.",
+        "de": "Mögen steht mit einem Nomen, gern bei einem Verb: Ich mag Tennis. Ich spiele gern Tennis."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-gern",
+      "title": { "en": "Verb + gern", "fr": "Verbe + gern", "de": "Verb + gern" },
+      "ruleIds": ["rule-gern", "rule-nicht-gern"],
+      "explanationPlan": {
+        "en": "Show that German adds gern to the verb to say what someone likes doing. Show its place after the verb and before a noun or place, then nicht gern. Mention the variant gerne.",
+        "fr": "Montrer que l’allemand ajoute gern au verbe pour dire ce qu’on aime faire. Montrer sa place après le verbe et devant un nom ou un lieu, puis nicht gern. Mentionner la variante gerne.",
+        "de": "Zeigen, dass man gern zum Verb stellt, um zu sagen, was man mit Freude tut. Die Stellung nach dem Verb und vor Nomen oder Ort zeigen, dann nicht gern. Die Variante gerne nennen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ich schwimme gern.",
+          "translation": { "en": "I like swimming.", "fr": "J’aime nager." }
+        },
+        {
+          "text": "Er tanzt nicht gern.",
+          "translation": { "en": "He doesn’t like dancing.", "fr": "Il n’aime pas danser." }
+        },
+        {
+          "text": "Wir trinken gern Tee.",
+          "translation": { "en": "We like drinking tea.", "fr": "Nous aimons boire du thé." }
+        },
+        {
+          "text": "Spielst du gern Fußball?",
+          "translation": {
+            "en": "Do you like playing football?",
+            "fr": "Tu aimes jouer au football ?"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Say nicht gern, not kein gern.",
+          "fr": "On dit nicht gern, et non kein gern.",
+          "de": "Man sagt nicht gern, nicht kein gern."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-gern-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-gern", "rule-nicht-gern"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-gern-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-gern", "rule-nicht-gern"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-gern-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-gern", "rule-nicht-gern"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "block-moegen",
+      "title": { "en": "mögen + noun", "fr": "mögen + nom", "de": "mögen + Nomen" },
+      "ruleIds": ["rule-moegen-forms", "rule-moegen-noun"],
+      "explanationPlan": {
+        "en": "Give the present tense of mögen: a in the singular, ö in the plural, the same form for ich and er. Contrast mögen with a noun and gern with a verb.",
+        "fr": "Donner le présent de mögen : a au singulier, ö au pluriel, la même forme pour ich et er. Opposer mögen avec un nom et gern avec un verbe.",
+        "de": "Das Präsens von mögen zeigen: a im Singular, ö im Plural, gleiche Form für ich und er. Mögen mit Nomen und gern beim Verb gegenüberstellen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Ich mag Fußball.",
+          "translation": { "en": "I like football.", "fr": "J’aime le football." }
+        },
+        {
+          "text": "Magst du Tee?",
+          "translation": { "en": "Do you like tea?", "fr": "Tu aimes le thé ?" }
+        },
+        {
+          "text": "Er mag Musik.",
+          "translation": { "en": "He likes music.", "fr": "Il aime la musique." }
+        },
+        {
+          "text": "Wir mögen das Kino.",
+          "translation": { "en": "We like the cinema.", "fr": "Nous aimons le cinéma." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The er form has no -t: er mag.",
+          "fr": "La forme de er n’a pas de -t : er mag.",
+          "de": "Die Form für er hat kein -t: er mag."
+        },
+        {
+          "en": "Gern is not a verb: with only a noun, use mögen.",
+          "fr": "Gern n’est pas un verbe : avec un nom seul, emploie mögen.",
+          "de": "Gern ist kein Verb: Steht nur ein Nomen da, nimm mögen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-moegen-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-moegen-forms"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-moegen-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-moegen-forms"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-moegen-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["rule-moegen-forms", "rule-moegen-noun"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "mögen", "translations": { "en": "to like", "fr": "aimer (bien)" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 5,
+        "ruleIds": ["rule-gern", "rule-nicht-gern"],
+        "estimatedDurationS": 125,
+        "timeLimitS": 190
+      },
+      {
+        "pageId": "exam-forms",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-moegen-forms"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 115
+      },
+      {
+        "pageId": "exam-contrast",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-moegen-noun"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 95
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

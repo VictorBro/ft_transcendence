@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 2,
+  "id": "de-perfect-with-haben",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Das Perfekt mit haben",
+  "objective": {
+    "en": "Talk about the past with haben and a participle at the end of the sentence: Ich habe gekocht. Wir haben Pizza gegessen.",
+    "fr": "Parler du passé avec haben et le participe à la fin de la phrase : Ich habe gekocht. Wir haben Pizza gegessen.",
+    "de": "Mit haben und dem Partizip am Satzende über die Vergangenheit sprechen: Ich habe gekocht. Wir haben Pizza gegessen."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:20:11.074Z",
+    "inputHashes": { "outline": "933c82e54ac494c5bd6944d916e07461dd6e47e94d527d727ee908748cdbf49f" }
+  },
+  "kind": "grammar",
+  "topic": "verbs_morphology",
+  "scopeBoundaries": {
+    "en": "Covers the Perfekt with haben, participles in ge-...-t and common participles in ge-...-en. Excludes the Perfekt with sein, separable verbs and participles without ge-.",
+    "fr": "Couvre le Perfekt avec haben, les participes en ge-...-t et des participes courants en ge-...-en. Exclut le Perfekt avec sein, les verbes séparables et les participes sans ge-.",
+    "de": "Behandelt das Perfekt mit haben, Partizipien mit ge-...-t und häufige Partizipien mit ge-...-en. Ausgeschlossen sind das Perfekt mit sein, trennbare Verben und Partizipien ohne ge-."
+  },
+  "prerequisites": [
+    {
+      "en": "The verb haben in the present tense",
+      "fr": "Le verbe haben au présent",
+      "de": "Das Verb haben im Präsens"
+    },
+    {
+      "en": "Common everyday verbs and the accusative",
+      "fr": "Les verbes courants du quotidien et l’accusatif",
+      "de": "Häufige Alltagsverben und der Akkusativ"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-haben-end",
+      "summary": {
+        "en": "Perfekt = present tense of haben + participle at the end: Ich habe am Samstag gekocht.",
+        "fr": "Perfekt = haben au présent + participe à la fin : Ich habe am Samstag gekocht.",
+        "de": "Perfekt = haben im Präsens + Partizip am Ende: Ich habe am Samstag gekocht."
+      }
+    },
+    {
+      "id": "rule-ge-t",
+      "summary": {
+        "en": "Regular participles: ge- + stem + -t (gekocht), with -et after a stem in -t (gearbeitet).",
+        "fr": "Participes réguliers : ge- + radical + -t (gekocht), avec -et après un radical en -t (gearbeitet).",
+        "de": "Regelmäßige Partizipien: ge- + Stamm + -t (gekocht), mit -et nach einem Stamm auf -t (gearbeitet)."
+      }
+    },
+    {
+      "id": "rule-ge-en",
+      "summary": {
+        "en": "Some common verbs have a participle in ge-...-en, often with a new vowel: gegessen, getrunken, gelesen.",
+        "fr": "Certains verbes courants ont un participe en ge-...-en, souvent avec une autre voyelle : gegessen, getrunken, gelesen.",
+        "de": "Einige häufige Verben haben ein Partizip mit ge-...-en, oft mit neuem Vokal: gegessen, getrunken, gelesen."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-regular",
+      "title": {
+        "en": "haben + ge-...-t: Ich habe gekocht",
+        "fr": "haben + ge-...-t : Ich habe gekocht",
+        "de": "haben + ge-...-t: Ich habe gekocht"
+      },
+      "ruleIds": ["rule-haben-end", "rule-ge-t"],
+      "explanationPlan": {
+        "en": "Introduce the Perfekt: haben in position 2 (first in yes/no questions), participle at the end. Form regular participles with ge-...-t and show gearbeitet with -et.",
+        "fr": "Présenter le Perfekt : haben en position 2 (en tête dans les questions fermées), participe à la fin. Former les participes réguliers avec ge-...-t et montrer gearbeitet avec -et.",
+        "de": "Das Perfekt einführen: haben auf Position 2 (in Ja-Nein-Fragen am Anfang), Partizip am Ende. Regelmäßige Partizipien mit ge-...-t bilden und gearbeitet mit -et zeigen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Ich habe gekocht.",
+          "translation": { "en": "I cooked.", "fr": "J’ai cuisiné." }
+        },
+        {
+          "text": "Wir haben am Samstag Pizza gekauft.",
+          "translation": {
+            "en": "We bought pizza on Saturday.",
+            "fr": "Nous avons acheté de la pizza samedi."
+          }
+        },
+        {
+          "text": "Hast du Musik gehört?",
+          "translation": { "en": "Did you listen to music?", "fr": "Tu as écouté de la musique ?" }
+        },
+        {
+          "text": "Sie hat gestern gearbeitet.",
+          "translation": { "en": "She worked yesterday.", "fr": "Elle a travaillé hier." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put the participle straight after haben when there is more to say: Ich habe Pizza gekauft.",
+          "fr": "Ne mets pas le participe juste après haben quand il y a un complément : Ich habe Pizza gekauft.",
+          "de": "Stell das Partizip nicht direkt nach haben, wenn noch etwas dazukommt: Ich habe Pizza gekauft."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-t-persons",
+          "type": "grammar_person_matching",
+          "itemCount": 1,
+          "ruleIds": ["rule-haben-end"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-t-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-haben-end", "rule-ge-t"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-t-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-haben-end", "rule-ge-t"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-t-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-haben-end"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-irregular",
+      "title": {
+        "en": "Common verbs with ge-...-en: Wir haben gegessen",
+        "fr": "Verbes courants en ge-...-en : Wir haben gegessen",
+        "de": "Häufige Verben mit ge-...-en: Wir haben gegessen"
+      },
+      "ruleIds": ["rule-ge-en", "rule-haben-end"],
+      "explanationPlan": {
+        "en": "Present common participles in ge-...-en: gegessen, getrunken, gelesen, geschrieben, gesehen, geschlafen, gefunden, genommen. The vowel often changes, so learn them with the infinitive. The sentence pattern stays the same.",
+        "fr": "Présenter des participes courants en ge-...-en : gegessen, getrunken, gelesen, geschrieben, gesehen, geschlafen, gefunden, genommen. La voyelle change souvent : les apprendre avec l’infinitif. La structure de la phrase reste la même.",
+        "de": "Häufige Partizipien mit ge-...-en vorstellen: gegessen, getrunken, gelesen, geschrieben, gesehen, geschlafen, gefunden, genommen. Der Vokal ändert sich oft, deshalb mit dem Infinitiv lernen. Der Satzbau bleibt gleich."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Wir haben Nudeln gegessen.",
+          "translation": { "en": "We ate pasta.", "fr": "Nous avons mangé des pâtes." }
+        },
+        {
+          "text": "Er hat Kaffee getrunken.",
+          "translation": { "en": "He drank coffee.", "fr": "Il a bu du café." }
+        },
+        {
+          "text": "Ich habe die Zeitung gelesen.",
+          "translation": { "en": "I read the newspaper.", "fr": "J’ai lu le journal." }
+        },
+        {
+          "text": "Hast du gut geschlafen?",
+          "translation": { "en": "Did you sleep well?", "fr": "Tu as bien dormi ?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not add -t to these verbs: it is getrunken, not getrinkt.",
+          "fr": "N’ajoute pas -t à ces verbes : on dit getrunken, pas getrinkt.",
+          "de": "Häng an diese Verben kein -t an: Es heißt getrunken, nicht getrinkt."
+        },
+        {
+          "en": "The participle of essen has an extra g: gegessen.",
+          "fr": "Le participe de essen a un g de plus : gegessen.",
+          "de": "Das Partizip von essen hat ein zusätzliches g: gegessen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-en-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-ge-en", "rule-haben-end"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-en-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-ge-en", "rule-haben-end"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-en-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-haben-end"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-en-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-ge-en"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-regular",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-haben-end", "rule-ge-t"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      },
+      {
+        "pageId": "exam-irregular",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-haben-end", "rule-ge-en"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-haben-end"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

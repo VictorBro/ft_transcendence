@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 2,
+  "id": "en-welcoming-a-guest",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Welcoming a guest",
+  "objective": {
+    "en": "Welcome a visitor to your home, offer a seat and a drink, and show them the rooms.",
+    "fr": "Accueillir quelqu’un chez toi, lui proposer de s’asseoir et de boire quelque chose, et lui montrer les pièces.",
+    "de": "Einen Gast zu Hause begrüßen, ihm einen Platz und ein Getränk anbieten und ihm die Räume zeigen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:14:50.697Z",
+    "inputHashes": { "outline": "9751b19224d01146d3c84d53deba12148b96d021ef00d88e2723e5e0e1ae46b7" }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "situation": {
+    "en": "Anna welcomes her friend Tom to her home and shows him around.",
+    "fr": "Anna accueille son ami Tom chez elle et lui montre la maison.",
+    "de": "Anna empfängt ihren Freund Tom bei sich zu Hause und zeigt ihm das Haus."
+  },
+  "coverageNotes": {
+    "en": "Welcoming (Come in!, Make yourself at home.), offering a seat and a drink (Take a seat., Would you like …), showing the home (This is …, The bathroom is upstairs.). The words upstairs and downstairs help to say where rooms are.",
+    "fr": "Accueillir (Come in!, Make yourself at home.), proposer un siège et une boisson (Take a seat., Would you like …), montrer la maison (This is …, The bathroom is upstairs.). Les mots upstairs et downstairs aident à situer les pièces.",
+    "de": "Begrüßen (Come in!, Make yourself at home.), einen Platz und ein Getränk anbieten (Take a seat., Would you like …), das Haus zeigen (This is …, The bathroom is upstairs.). Mit upstairs und downstairs sagt man, wo die Räume sind."
+  },
+  "prerequisites": [
+    { "en": "Rooms of the home", "fr": "Les pièces de la maison", "de": "Die Räume im Haus" },
+    {
+      "en": "Offers with would you like",
+      "fr": "Proposer avec would you like",
+      "de": "Angebote mit would you like"
+    }
+  ],
+  "roles": [
+    {
+      "id": "host",
+      "label": "the host",
+      "translation": { "fr": "l’hôtesse", "de": "die Gastgeberin" }
+    },
+    { "id": "guest", "label": "the guest", "translation": { "fr": "l’invité", "de": "der Gast" } }
+  ],
+  "expressions": [
+    {
+      "id": "come-in",
+      "text": "Come in!",
+      "openEnd": false,
+      "translations": { "fr": ["Entre !", "Entrez !"], "de": ["Komm rein!", "Kommen Sie herein!"] },
+      "explanation": {
+        "en": "Say this at the door to invite someone into your home. It works with friends and in formal situations.",
+        "fr": "Se dit à la porte pour inviter quelqu’un à entrer. Convient avec un ami comme dans une situation formelle.",
+        "de": "Das sagst du an der Tür, um jemanden hereinzubitten. Es passt bei Freunden und in formellen Situationen."
+      },
+      "example": {
+        "text": "Hello, Sam. Come in!",
+        "translation": { "fr": "Bonjour, Sam. Entre !", "de": "Hallo, Sam. Komm rein!" }
+      }
+    },
+    {
+      "id": "take-a-seat",
+      "text": "Take a seat.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Assieds-toi.", "Asseyez-vous."],
+        "de": ["Setz dich.", "Nimm Platz.", "Setzen Sie sich."]
+      },
+      "explanation": {
+        "en": "A polite way to invite someone to sit down.",
+        "fr": "Une façon polie d’inviter quelqu’un à s’asseoir.",
+        "de": "Eine höfliche Art, jemandem einen Platz anzubieten."
+      },
+      "example": {
+        "text": "Take a seat on the sofa.",
+        "translation": { "fr": "Assieds-toi sur le canapé.", "de": "Setz dich auf das Sofa." }
+      }
+    },
+    {
+      "id": "would-you-like",
+      "text": "Would you like",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Tu voudrais", "Vous voudriez"],
+        "de": ["Möchtest du", "Möchten Sie"]
+      },
+      "explanation": {
+        "en": "Offers something politely: Would you like + a drink or food + question mark.",
+        "fr": "Pour proposer poliment : Would you like + une boisson ou un plat + point d’interrogation.",
+        "de": "So bietest du höflich etwas an: Would you like + Getränk oder Essen + Fragezeichen."
+      },
+      "example": {
+        "text": "Would you like a cup of tea?",
+        "translation": {
+          "fr": "Tu voudrais une tasse de thé ?",
+          "de": "Möchtest du eine Tasse Tee?"
+        }
+      }
+    },
+    {
+      "id": "this-is",
+      "text": "This is",
+      "openEnd": true,
+      "translations": { "fr": ["Voici", "C’est"], "de": ["Das ist"] },
+      "explanation": {
+        "en": "Shows a room to your guest: This is + the room.",
+        "fr": "Pour montrer une pièce à ton invité : This is + la pièce.",
+        "de": "So zeigst du deinem Gast einen Raum: This is + der Raum."
+      },
+      "example": {
+        "text": "This is the kitchen.",
+        "translation": { "fr": "Voici la cuisine.", "de": "Das ist die Küche." }
+      }
+    },
+    {
+      "id": "bathroom-upstairs",
+      "text": "The bathroom is upstairs.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["La salle de bains est en haut.", "La salle de bains est à l’étage."],
+        "de": ["Das Bad ist oben.", "Das Badezimmer ist oben."]
+      },
+      "explanation": {
+        "en": "Tells your guest where the bathroom is: the room + is + the place.",
+        "fr": "Pour dire à ton invité où est la salle de bains : la pièce + is + le lieu.",
+        "de": "So sagst du deinem Gast, wo das Bad ist: der Raum + is + der Ort."
+      },
+      "example": {
+        "text": "The bathroom is upstairs.",
+        "translation": { "fr": "La salle de bains est en haut.", "de": "Das Bad ist oben." }
+      }
+    },
+    {
+      "id": "make-yourself-at-home",
+      "text": "Make yourself at home.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Fais comme chez toi.", "Faites comme chez vous."],
+        "de": ["Fühl dich wie zu Hause.", "Fühlen Sie sich wie zu Hause."]
+      },
+      "explanation": {
+        "en": "A warm phrase that tells your guest to relax in your home.",
+        "fr": "Une phrase chaleureuse pour mettre ton invité à l’aise chez toi.",
+        "de": "Ein herzlicher Satz, damit sich dein Gast bei dir wohlfühlt."
+      },
+      "example": {
+        "text": "Make yourself at home.",
+        "translation": { "fr": "Fais comme chez toi.", "de": "Fühl dich wie zu Hause." }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "word-guest",
+      "term": "guest",
+      "teachingForm": "guest",
+      "translations": { "fr": ["invité", "invitée"], "de": ["Gast"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A person who visits your home. The word is the same for a man and a woman.",
+        "fr": "Une personne qui vient chez toi. Le mot est le même pour un homme et une femme.",
+        "de": "Eine Person, die dich zu Hause besucht. Das Wort ist für Mann und Frau gleich."
+      },
+      "example": {
+        "text": "Our guest is in the living room.",
+        "translation": {
+          "fr": "Notre invité est dans le salon.",
+          "de": "Unser Gast ist im Wohnzimmer."
+        }
+      }
+    },
+    {
+      "id": "cup-of-tea",
+      "term": "cup of tea",
+      "teachingForm": "cup of tea",
+      "translations": { "fr": ["tasse de thé"], "de": ["Tasse Tee"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A common drink to offer a guest in Britain. Put of between cup and tea.",
+        "fr": "Une boisson qu’on propose souvent à un invité en Grande-Bretagne. On met of entre cup et tea.",
+        "de": "Ein Getränk, das man Gästen in Großbritannien oft anbietet. Zwischen cup und tea steht of."
+      },
+      "example": {
+        "text": "A cup of tea, please.",
+        "translation": { "fr": "Une tasse de thé, s’il te plaît.", "de": "Eine Tasse Tee, bitte." }
+      }
+    },
+    {
+      "id": "upstairs",
+      "term": "upstairs",
+      "teachingForm": "upstairs",
+      "translations": { "fr": ["en haut", "à l’étage"], "de": ["oben", "nach oben"] },
+      "wordClass": "adverb",
+      "genders": [],
+      "explanation": {
+        "en": "On a higher floor of the house. Say is upstairs, without in or at.",
+        "fr": "À un étage plus haut de la maison. On dit is upstairs, sans in ni at.",
+        "de": "In einem höheren Stockwerk des Hauses. Man sagt is upstairs, ohne in oder at."
+      },
+      "example": {
+        "text": "My bedroom is upstairs.",
+        "translation": { "fr": "Ma chambre est en haut.", "de": "Mein Schlafzimmer ist oben." }
+      }
+    },
+    {
+      "id": "downstairs",
+      "term": "downstairs",
+      "teachingForm": "downstairs",
+      "translations": { "fr": ["en bas"], "de": ["unten", "nach unten"] },
+      "wordClass": "adverb",
+      "genders": [],
+      "explanation": {
+        "en": "On a lower floor of the house: the opposite of upstairs.",
+        "fr": "À un étage plus bas de la maison : le contraire de upstairs.",
+        "de": "In einem tieferen Stockwerk des Hauses: das Gegenteil von upstairs."
+      },
+      "example": {
+        "text": "The kitchen is downstairs.",
+        "translation": { "fr": "La cuisine est en bas.", "de": "Die Küche ist unten." }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

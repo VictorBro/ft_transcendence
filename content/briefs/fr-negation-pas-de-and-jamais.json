@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-negation-pas-de-and-jamais",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Pas de lait, jamais de café",
+  "objective": {
+    "en": "Replace un, une, des, du and de la with de after a negation, and say never with ne… jamais.",
+    "fr": "Remplacer un, une, des, du et de la par de après une négation, et dire ne… jamais.",
+    "de": "Un, une, des, du und de la nach einer Verneinung durch de ersetzen und mit ne… jamais „nie“ sagen."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:01:26.428Z",
+    "inputHashes": { "outline": "5cd23ee67bd1fec825955b2675173fef2925ea73d77a48a8df4f986e586f54ae" }
+  },
+  "kind": "grammar",
+  "topic": "negation",
+  "scopeBoundaries": {
+    "en": "Covers pas de, pas d' and ne… jamais in the present. The articles that stay (le, la, les; after être) are mentioned but not tested. Excludes ne… plus, ne… rien and the passé composé.",
+    "fr": "Couvre pas de, pas d' et ne… jamais au présent. Les articles qui restent (le, la, les ; après être) sont signalés mais pas évalués. Exclut ne… plus, ne… rien et le passé composé.",
+    "de": "Behandelt pas de, pas d' und ne… jamais im Präsens. Artikel, die bleiben (le, la, les; nach être), werden erwähnt, aber nicht geprüft. Ohne ne… plus, ne… rien und Passé composé."
+  },
+  "prerequisites": [
+    {
+      "en": "Negation with ne… pas",
+      "fr": "La négation avec ne… pas",
+      "de": "Die Verneinung mit ne… pas"
+    },
+    {
+      "en": "The articles un, une, des and du, de la, de l'",
+      "fr": "Les articles un, une, des et du, de la, de l'",
+      "de": "Die Artikel un, une, des und du, de la, de l'"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-pas-de",
+      "summary": {
+        "en": "After pas, the articles un, une, des, du, de la, de l' become de: il n'y a pas de lait.",
+        "fr": "Après pas, les articles un, une, des, du, de la, de l' deviennent de : il n'y a pas de lait.",
+        "de": "Nach pas werden die Artikel un, une, des, du, de la, de l' zu de: il n'y a pas de lait."
+      }
+    },
+    {
+      "id": "rule-d-apostrophe",
+      "summary": {
+        "en": "Before a vowel or a silent h, de becomes d': pas d'eau.",
+        "fr": "Devant une voyelle ou un h muet, de devient d' : pas d'eau.",
+        "de": "Vor einem Vokal oder stummem h wird de zu d': pas d'eau."
+      }
+    },
+    {
+      "id": "rule-ne-jamais",
+      "summary": {
+        "en": "Ne… jamais means never and goes around the verb: il ne travaille jamais.",
+        "fr": "Ne… jamais veut dire « zéro fois » et entoure le verbe : il ne travaille jamais.",
+        "de": "Ne… jamais bedeutet „nie“ und umschließt das Verb: il ne travaille jamais."
+      }
+    },
+    {
+      "id": "rule-jamais-de",
+      "summary": {
+        "en": "After jamais, as after pas, these articles become de or d': je ne bois jamais de café.",
+        "fr": "Après jamais, comme après pas, ces articles deviennent de ou d' : je ne bois jamais de café.",
+        "de": "Nach jamais werden diese Artikel wie nach pas zu de oder d': je ne bois jamais de café."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-pas-de",
+      "title": { "en": "Pas de, pas d'", "fr": "Pas de, pas d'", "de": "Pas de, pas d'" },
+      "ruleIds": ["rule-pas-de", "rule-d-apostrophe"],
+      "explanationPlan": {
+        "en": "Show that un, une, des, du, de la, de l' become de after pas, and d' before a vowel. Mention that le, la, les stay, and that the article stays after être.",
+        "fr": "Montrer que un, une, des, du, de la, de l' deviennent de après pas, et d' devant une voyelle. Signaler que le, la, les restent, et que l'article reste après être.",
+        "de": "Zeigen, dass un, une, des, du, de la, de l' nach pas zu de werden und vor Vokal zu d'. Erwähnen, dass le, la, les bleiben und der Artikel nach être bleibt."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Il n'y a pas de lait.",
+          "translation": { "en": "There is no milk.", "de": "Es gibt keine Milch." }
+        },
+        {
+          "text": "Je n'ai pas de voiture.",
+          "translation": { "en": "I don't have a car.", "de": "Ich habe kein Auto." }
+        },
+        {
+          "text": "Nous n'avons pas d'eau.",
+          "translation": { "en": "We don't have any water.", "de": "Wir haben kein Wasser." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not keep du after pas: pas de lait, not pas du lait.",
+          "fr": "Ne garde pas du après pas : pas de lait, et non pas du lait.",
+          "de": "Behalte du nach pas nicht bei: pas de lait, nicht pas du lait."
+        },
+        {
+          "en": "Le, la, les do not change: je n'aime pas le lait.",
+          "fr": "Le, la, les ne changent pas : je n'aime pas le lait.",
+          "de": "Le, la, les ändern sich nicht: je n'aime pas le lait."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-pas-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-pas-de", "rule-d-apostrophe"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-pas-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-pas-de", "rule-d-apostrophe"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-pas-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-pas-de", "rule-d-apostrophe"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-jamais",
+      "title": { "en": "Ne… jamais", "fr": "Ne… jamais", "de": "Ne… jamais" },
+      "ruleIds": ["rule-ne-jamais", "rule-jamais-de"],
+      "explanationPlan": {
+        "en": "Present ne… jamais around the verb, n' before a vowel, and de or d' after jamais. Point out that jamais takes the place of pas.",
+        "fr": "Présenter ne… jamais autour du verbe, n' devant une voyelle, et de ou d' après jamais. Préciser que jamais prend la place de pas.",
+        "de": "Ne… jamais um das Verb herum vorstellen, n' vor Vokal und de oder d' nach jamais. Darauf hinweisen, dass jamais an die Stelle von pas tritt."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Je ne bois jamais de café.",
+          "translation": { "en": "I never drink coffee.", "de": "Ich trinke nie Kaffee." }
+        },
+        {
+          "text": "Il ne travaille jamais.",
+          "translation": { "en": "He never works.", "de": "Er arbeitet nie." }
+        },
+        {
+          "text": "Elle n'est jamais malade.",
+          "translation": { "en": "She is never ill.", "de": "Sie ist nie krank." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not add pas to say never: je ne bois jamais de café.",
+          "fr": "N'ajoute pas pas pour dire jamais : je ne bois jamais de café.",
+          "de": "Füge kein pas hinzu, um „nie“ zu sagen: je ne bois jamais de café."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-jamais-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-ne-jamais", "rule-jamais-de"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-jamais-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-ne-jamais", "rule-jamais-de"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-jamais-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-ne-jamais", "rule-jamais-de"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [{ "infinitive": "acheter", "translations": { "en": "to buy", "de": "kaufen" } }],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-pas-de",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-pas-de", "rule-d-apostrophe"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-ne-jamais", "rule-jamais-de"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-jamais",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-ne-jamais", "rule-jamais-de"],
+        "estimatedDurationS": 125,
+        "timeLimitS": 190
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

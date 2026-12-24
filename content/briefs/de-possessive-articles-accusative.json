@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 2,
+  "id": "de-possessive-articles-accusative",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Possessivartikel im Akkusativ",
+  "objective": {
+    "en": "Use possessives in the accusative with the same endings as ein: -en in the masculine, no change elsewhere.",
+    "fr": "Employer les possessifs à l’accusatif avec les mêmes terminaisons que ein : -en au masculin, aucun changement ailleurs.",
+    "de": "Possessivartikel im Akkusativ wie ein bilden: mit -en im Maskulinum, sonst wie im Nominativ."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:04:43.737Z",
+    "inputHashes": { "outline": "0080f11246f548b0e9afa85d4c92394fefd9ace5b4038541defbffb5b7bb30c2" }
+  },
+  "kind": "grammar",
+  "topic": "nouns_and_determiners",
+  "scopeBoundaries": {
+    "en": "Covers mein, dein, sein, ihr, unser, euer and Ihr before a noun in the accusative. Excludes the dative, the genitive and possessives without a noun.",
+    "fr": "Couvre mein, dein, sein, ihr, unser, euer et Ihr devant un nom à l’accusatif. Exclut le datif, le génitif et les possessifs sans nom.",
+    "de": "Behandelt mein, dein, sein, ihr, unser, euer und Ihr vor einem Nomen im Akkusativ. Ausgeschlossen sind Dativ, Genitiv und Possessivpronomen ohne Nomen."
+  },
+  "prerequisites": [
+    {
+      "en": "The accusative with den, einen, keinen",
+      "fr": "L’accusatif avec den, einen, keinen",
+      "de": "Der Akkusativ mit den, einen, keinen"
+    },
+    {
+      "en": "Possessives in the nominative: mein, dein, sein, ihr, unser, euer, Ihr",
+      "fr": "Les possessifs au nominatif : mein, dein, sein, ihr, unser, euer, Ihr",
+      "de": "Possessivartikel im Nominativ: mein, dein, sein, ihr, unser, euer, Ihr"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-masculine",
+      "summary": {
+        "en": "Masculine accusative: the possessive takes -en, like einen: meinen Schlüssel.",
+        "fr": "Accusatif masculin : le possessif prend -en, comme einen : meinen Schlüssel.",
+        "de": "Akkusativ Maskulinum: Der Possessivartikel bekommt -en wie einen: meinen Schlüssel."
+      }
+    },
+    {
+      "id": "rule-nominative",
+      "summary": {
+        "en": "The masculine subject, and the noun after sein, stay in the nominative without an ending: Mein Schlüssel ist weg.",
+        "fr": "Le sujet masculin et le nom après sein restent au nominatif, sans terminaison : Mein Schlüssel ist weg.",
+        "de": "Das maskuline Subjekt und das Nomen nach sein bleiben im Nominativ ohne Endung: Mein Schlüssel ist weg."
+      }
+    },
+    {
+      "id": "rule-no-change",
+      "summary": {
+        "en": "Feminine and plural keep -e, neuter has no ending: meine Tasche, meine Eltern, mein Handy.",
+        "fr": "Le féminin et le pluriel gardent -e, le neutre n’a pas de terminaison : meine Tasche, meine Eltern, mein Handy.",
+        "de": "Femininum und Plural behalten -e, Neutrum hat keine Endung: meine Tasche, meine Eltern, mein Handy."
+      }
+    },
+    {
+      "id": "rule-unser-euer",
+      "summary": {
+        "en": "unser and euer take the same endings; euer normally loses an e before an ending: unseren, euren, eure.",
+        "fr": "unser et euer prennent les mêmes terminaisons ; euer perd normalement un e devant une terminaison : unseren, euren, eure.",
+        "de": "unser und euer haben die gleichen Endungen; euer verliert vor einer Endung normalerweise ein e: unseren, euren, eure."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-masculine",
+      "title": {
+        "en": "Masculine: meinen, deinen, seinen",
+        "fr": "Le masculin : meinen, deinen, seinen",
+        "de": "Maskulinum: meinen, deinen, seinen"
+      },
+      "ruleIds": ["rule-masculine", "rule-nominative"],
+      "explanationPlan": {
+        "en": "Start from einen and show that possessives take the same -en in the masculine accusative. Contrast the subject (Mein Schlüssel ist weg) with the object (Ich suche meinen Schlüssel).",
+        "fr": "Partir de einen et montrer que les possessifs prennent le même -en à l’accusatif masculin. Opposer le sujet (Mein Schlüssel ist weg) et l’objet (Ich suche meinen Schlüssel).",
+        "de": "Von einen ausgehen und zeigen, dass Possessivartikel im Akkusativ Maskulinum auch -en bekommen. Subjekt (Mein Schlüssel ist weg) und Objekt (Ich suche meinen Schlüssel) vergleichen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ich suche meinen Schlüssel.",
+          "translation": { "en": "I am looking for my key.", "fr": "Je cherche ma clé." }
+        },
+        {
+          "text": "Mein Schlüssel ist weg.",
+          "translation": { "en": "My key is gone.", "fr": "Ma clé a disparu." }
+        },
+        {
+          "text": "Er sucht seinen Rucksack.",
+          "translation": {
+            "en": "He is looking for his rucksack.",
+            "fr": "Il cherche son sac à dos."
+          }
+        },
+        {
+          "text": "Haben Sie Ihren Ausweis?",
+          "translation": {
+            "en": "Do you have your ID card?",
+            "fr": "Avez-vous votre carte d’identité ?"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not use -en for the subject: Mein Bruder ist Arzt, not Meinen Bruder.",
+          "fr": "Ne mets pas -en au sujet : Mein Bruder ist Arzt, et non Meinen Bruder.",
+          "de": "Benutze -en nicht beim Subjekt: Mein Bruder ist Arzt, nicht Meinen Bruder."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-masc-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-masculine", "rule-nominative"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-masc-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-masculine", "rule-nominative"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-masc-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-masculine", "rule-nominative"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-others",
+      "title": {
+        "en": "Feminine, neuter, plural; unser and euer",
+        "fr": "Féminin, neutre, pluriel ; unser et euer",
+        "de": "Femininum, Neutrum, Plural; unser und euer"
+      },
+      "ruleIds": ["rule-no-change", "rule-unser-euer"],
+      "explanationPlan": {
+        "en": "Show that feminine, neuter and plural forms are the same as in the nominative. Then apply all endings to unser and euer and point out the lost e in euren and eure.",
+        "fr": "Montrer que le féminin, le neutre et le pluriel sont identiques au nominatif. Appliquer ensuite les terminaisons à unser et euer et signaler le e perdu dans euren et eure.",
+        "de": "Zeigen, dass Femininum, Neutrum und Plural wie im Nominativ sind. Dann alle Endungen bei unser und euer anwenden und auf das fehlende e in euren und eure hinweisen."
+      },
+      "explanationDurationS": 140,
+      "examples": [
+        {
+          "text": "Hast du meine Telefonnummer?",
+          "translation": {
+            "en": "Do you have my phone number?",
+            "fr": "Tu as mon numéro de téléphone ?"
+          }
+        },
+        {
+          "text": "Sie sucht ihr Handy.",
+          "translation": {
+            "en": "She is looking for her mobile.",
+            "fr": "Elle cherche son portable."
+          }
+        },
+        {
+          "text": "Wir besuchen unseren Opa.",
+          "translation": {
+            "en": "We are visiting our grandpa.",
+            "fr": "Nous rendons visite à notre papi."
+          }
+        },
+        {
+          "text": "Ich mag euren Hund.",
+          "translation": { "en": "I like your dog.", "fr": "J’aime bien votre chien." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The -er in unser and euer is not an ending. The masculine accusative still needs -en: unseren Opa.",
+          "fr": "Le -er de unser et euer n’est pas une terminaison. L’accusatif masculin demande quand même -en : unseren Opa.",
+          "de": "Das -er in unser und euer ist keine Endung. Der Akkusativ Maskulinum braucht trotzdem -en: unseren Opa."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-other-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-no-change", "rule-unser-euer"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex-other-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-no-change", "rule-unser-euer"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-other-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-no-change", "rule-unser-euer"],
+          "estimatedDurationS": 100
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-masculine",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-masculine", "rule-nominative"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-others",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-no-change", "rule-unser-euer"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-masculine", "rule-no-change", "rule-unser-euer"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 110
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

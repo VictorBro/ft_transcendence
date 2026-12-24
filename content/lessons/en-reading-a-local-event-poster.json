@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-local-event-poster",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a poster for a local event",
+  "objective": {
+    "en": "Read a poster for a local event and find what it is, the day, the time, the place and the price.",
+    "fr": "Lire l’affiche d’un événement local et trouver de quoi il s’agit, le jour, l’heure, le lieu et le prix.",
+    "de": "Ein Plakat für eine Veranstaltung im Ort lesen und finden, was es ist, sowie Tag, Uhrzeit, Ort und Preis."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:51:46.551Z",
+    "inputHashes": {
+      "outline": "6d4db056ce1e6d6e3bc6c62cd40dd2cd7ab4b082fc8e4c3d8281039b2947156f",
+      "brief": "d17dd1ddb63ff73601fd9a1a81c2e28561ca924b8bcdf1102767dba9c5375396"
+    }
+  },
+  "kind": "reading",
+  "theme": "free_time",
+  "genre": "notice",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Summer Street Market",
+      "meta": ["Saturday 3 July", "10 am – 4 pm"],
+      "paragraphs": [
+        "Come to our street market! Buy fresh bread, fruit, flowers and old books.",
+        "Place: Green Street, next to the station\nMarket: free entry",
+        "Concert: 5 pm in the school hall\nTickets: adults £5, children £2",
+        "Buy your ticket at the door. Bring your friends!"
+      ],
+      "highlights": [
+        { "keywordId": "street-market", "text": "street market" },
+        { "keywordId": "place", "text": "Place" },
+        { "keywordId": "free-entry", "text": "free entry" },
+        { "keywordId": "hall", "text": "hall" },
+        { "keywordId": "adults", "text": "adults" },
+        { "keywordId": "at-the-door", "text": "at the door" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Park Fun Run",
+      "meta": ["Sunday 9 May"],
+      "paragraphs": [
+        "Run 3 km with your family and friends!",
+        "Start: 9.30 am at the park café\nAdults: £4, children: free",
+        "After the run: music and cakes in the school garden until 1 pm"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "street-market",
+                "place",
+                "free-entry",
+                "hall",
+                "adults",
+                "at-the-door"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "street-market",
+                "place",
+                "free-entry",
+                "hall",
+                "adults",
+                "at-the-door"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 65,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 45
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "What is this text?",
+              "options": [
+                { "optionId": "o1", "text": "A menu for a café" },
+                { "optionId": "o2", "text": "A poster for an event" },
+                { "optionId": "o3", "text": "An email from a friend" },
+                { "optionId": "o4", "text": "A timetable for trains" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "A big title, a day, times, a place and prices, and Come to our street market!: it is a poster for an event.",
+                "fr": "Un grand titre, un jour, des heures, un lieu et des prix, et Come to our street market! : c’est l’affiche d’un événement.",
+                "de": "Ein großer Titel, ein Tag, Uhrzeiten, ein Ort und Preise, dazu Come to our street market!: Das ist ein Plakat für eine Veranstaltung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-day",
+              "question": "What day is the market?",
+              "options": [
+                { "optionId": "o1", "text": "Friday" },
+                { "optionId": "o2", "text": "Sunday" },
+                { "optionId": "o3", "text": "Saturday" },
+                { "optionId": "o4", "text": "Thursday" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The day is under the title: Saturday 3 July.",
+                "fr": "Le jour est sous le titre : Saturday 3 July (samedi 3 juillet).",
+                "de": "Der Tag steht unter dem Titel: Saturday 3 July (Samstag, 3. Juli)."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-time",
+              "statement": "The market starts at 5 pm.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the market is from 10 am to 4 pm. 5 pm is the time of the concert. Am is before midday, pm is after midday.",
+                "fr": "Faux : le marché est ouvert de 10 am à 4 pm. 5 pm, c’est l’heure du concert. Am : avant midi ; pm : après midi.",
+                "de": "Falsch: Der Markt geht von 10 am bis 4 pm. Um 5 pm ist das Konzert. Am heißt vor 12 Uhr mittags, pm danach."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-place",
+              "question": "Where is the market?",
+              "options": [
+                { "optionId": "o1", "text": "In Green Street" },
+                { "optionId": "o2", "text": "In the school hall" },
+                { "optionId": "o3", "text": "In the station" },
+                { "optionId": "o4", "text": "In the park" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Place: Green Street, next to the station. It is near the station, not in it. The school hall is for the concert.",
+                "fr": "Place: Green Street, next to the station. C’est à côté de la gare, pas dedans. Le concert est dans le school hall.",
+                "de": "Place: Green Street, next to the station. Das ist neben dem Bahnhof, nicht darin. In der school hall ist das Konzert."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-price",
+              "question": "What is free?",
+              "options": [
+                { "optionId": "o1", "text": "The concert for adults" },
+                { "optionId": "o2", "text": "The concert for children" },
+                { "optionId": "o3", "text": "The bread and fruit" },
+                { "optionId": "o4", "text": "Entry to the market" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Market: free entry. The concert is £5 for adults and £2 for children, and you buy the bread and fruit.",
+                "fr": "Market: free entry. Le concert coûte 5 £ pour les adultes et 2 £ pour les enfants, et le pain et les fruits s’achètent (buy).",
+                "de": "Market: free entry. Das Konzert kostet 5 £ für Erwachsene und 2 £ für Kinder, und Brot und Obst kauft man (buy)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the poster gives it, from top to bottom.",
+            "fr": "Remets les informations dans l’ordre de l’affiche, de haut en bas.",
+            "de": "Bring die Informationen in die Reihenfolge des Plakats, von oben nach unten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "The place of the market" },
+                { "pieceId": "p1", "text": "The day of the market" },
+                { "pieceId": "p4", "text": "The prices for the concert" },
+                { "pieceId": "p2", "text": "Things to buy at the market" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "First the day (Saturday 3 July), then things to buy (bread, fruit, flowers, old books), then the place (Green Street), then the concert prices (adults £5, children £2).",
+                "fr": "D’abord le jour (Saturday 3 July), puis les choses à acheter (bread, fruit, flowers, old books), puis le lieu (Green Street), puis les prix du concert (adults £5, children £2).",
+                "de": "Zuerst der Tag (Saturday 3 July), dann die Dinge zum Kaufen (bread, fruit, flowers, old books), dann der Ort (Green Street), dann die Preise für das Konzert (adults £5, children £2)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 130,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-what",
+              "question": "What is the event?",
+              "options": [
+                { "optionId": "o1", "text": "A street market" },
+                { "optionId": "o2", "text": "A football match" },
+                { "optionId": "o3", "text": "A 3 km run" },
+                { "optionId": "o4", "text": "A cooking class" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The title is Park Fun Run, and the poster says Run 3 km. A fun run is a run for pleasure.",
+                "fr": "Le titre est Park Fun Run, et l’affiche dit Run 3 km. Une fun run est une course pour le plaisir.",
+                "de": "Der Titel ist Park Fun Run, und auf dem Plakat steht Run 3 km. Ein fun run ist ein Lauf zum Spaß."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-day",
+              "statement": "The event is on Saturday.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: it is on Sunday 9 May.",
+                "fr": "Faux : c’est le dimanche (Sunday 9 May).",
+                "de": "Falsch: Es ist am Sonntag (Sunday 9 May)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-time",
+              "question": "What time does the run start?",
+              "options": [
+                { "optionId": "o1", "text": "9.30 am" },
+                { "optionId": "o2", "text": "1 pm" },
+                { "optionId": "o3", "text": "9 am" },
+                { "optionId": "o4", "text": "3 pm" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Start: 9.30 am. The music and cakes are until 1 pm.",
+                "fr": "Start: 9.30 am. La musique et les gâteaux, c’est jusqu’à 1 pm (13 h).",
+                "de": "Start: 9.30 am. Musik und Kuchen gibt es bis 1 pm (13 Uhr)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-place",
+              "question": "Where does the run start?",
+              "options": [
+                { "optionId": "o1", "text": "In the school garden" },
+                { "optionId": "o2", "text": "At the park café" },
+                { "optionId": "o3", "text": "At the station" },
+                { "optionId": "o4", "text": "In the school hall" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Start: 9.30 am at the park café. The school garden is for the music and cakes after the run.",
+                "fr": "Start: 9.30 am at the park café. Le school garden, c’est pour la musique et les gâteaux après la course.",
+                "de": "Start: 9.30 am at the park café. Im school garden gibt es nach dem Lauf Musik und Kuchen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-price",
+              "question": "How much is the run for one adult and one child?",
+              "options": [
+                { "optionId": "o1", "text": "£8" },
+                { "optionId": "o2", "text": "£2" },
+                { "optionId": "o3", "text": "It’s free" },
+                { "optionId": "o4", "text": "£4" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Adults: £4, children: free. So one adult and one child pay £4 together.",
+                "fr": "Adults: £4, children: free. Un adulte et un enfant paient donc 4 £ ensemble.",
+                "de": "Adults: £4, children: free. Ein Erwachsener und ein Kind bezahlen also zusammen 4 £."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

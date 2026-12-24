@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 2,
+  "id": "en-asking-the-way",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Asking the way",
+  "objective": {
+    "en": "Ask a passer-by where a place is and if it is far, and understand a short answer.",
+    "fr": "Demander à un passant où se trouve un lieu et si c’est loin, et comprendre une réponse courte.",
+    "de": "Passanten fragen, wo ein Ort ist und ob es weit ist, und eine kurze Antwort verstehen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:08:20.268Z",
+    "inputHashes": { "outline": "9fcbcfa054460720d8a2de3c453a818f2cea15f3d864d88495d1ebdf05abb3d5" }
+  },
+  "kind": "functions",
+  "theme": "places",
+  "situation": {
+    "en": "A visitor is in a town she does not know; she asks a passer-by the way.",
+    "fr": "Une visiteuse est dans une ville qu’elle ne connaît pas ; elle demande son chemin à un passant.",
+    "de": "Eine Besucherin ist in einer fremden Stadt; sie fragt einen Passanten nach dem Weg."
+  },
+  "coverageNotes": {
+    "en": "Stopping someone politely (Excuse me), asking for a place (Is there a … near here?, Where’s the …?), asking about the distance (Is it far?), and understanding the short answer (It’s not far, It’s on the left, It’s on the right, next to).",
+    "fr": "Aborder quelqu’un poliment (Excuse me), demander un lieu (Is there a … near here?, Where’s the …?), demander la distance (Is it far?) et comprendre la réponse courte (It’s not far, It’s on the left, It’s on the right, next to).",
+    "de": "Jemanden höflich ansprechen (Excuse me), nach einem Ort fragen (Is there a … near here?, Where’s the …?), nach der Entfernung fragen (Is it far?) und die kurze Antwort verstehen (It’s not far, It’s on the left, It’s on the right, next to)."
+  },
+  "prerequisites": [
+    {
+      "en": "Places in town: bank, station, museum, park.",
+      "fr": "Les lieux de la ville : bank, station, museum, park.",
+      "de": "Orte in der Stadt: bank, station, museum, park."
+    }
+  ],
+  "roles": [
+    {
+      "id": "visitor",
+      "label": "the visitor",
+      "translation": { "fr": "la visiteuse", "de": "die Besucherin" }
+    },
+    {
+      "id": "passer-by",
+      "label": "the passer-by",
+      "translation": { "fr": "le passant", "de": "der Passant" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "excuse-me",
+      "text": "Excuse me",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Excusez-moi", "Excuse-moi", "Pardon"],
+        "de": ["Entschuldigung", "Entschuldigen Sie"]
+      },
+      "explanation": {
+        "en": "Say it first, to stop someone politely before your question.",
+        "fr": "À dire en premier, pour aborder quelqu’un poliment avant ta question.",
+        "de": "Das sagst du zuerst, um jemanden vor deiner Frage höflich anzusprechen."
+      },
+      "example": {
+        "text": "Excuse me, where’s the park?",
+        "translation": {
+          "fr": "Excusez-moi, où est le parc ?",
+          "de": "Entschuldigung, wo ist der Park?"
+        }
+      }
+    },
+    {
+      "id": "is-there-a",
+      "text": "Is there a",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Y a-t-il un", "Y a-t-il une", "Est-ce qu’il y a un", "Est-ce qu’il y a une"],
+        "de": ["Gibt es ein", "Gibt es eine", "Gibt es einen"]
+      },
+      "explanation": {
+        "en": "Asks if a place exists, often with near here at the end: Is there a bank near here?",
+        "fr": "Pour demander si un lieu existe, souvent avec near here à la fin : Is there a bank near here?",
+        "de": "Fragt, ob es einen Ort gibt, oft mit near here am Ende: Is there a bank near here?"
+      },
+      "example": {
+        "text": "Is there a bank near here?",
+        "translation": {
+          "fr": "Y a-t-il une banque près d’ici ?",
+          "de": "Gibt es hier in der Nähe eine Bank?"
+        }
+      }
+    },
+    {
+      "id": "wheres-the",
+      "text": "Where’s the",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Où est le", "Où est la", "Où est"],
+        "de": ["Wo ist der", "Wo ist die", "Wo ist das", "Wo ist"]
+      },
+      "explanation": {
+        "en": "Asks for the position of one particular place. Where’s is short for where is.",
+        "fr": "Pour demander où se trouve un lieu précis. Where’s est la forme courte de where is.",
+        "de": "Fragt, wo ein bestimmter Ort ist. Where’s ist die Kurzform von where is."
+      },
+      "example": {
+        "text": "Where’s the station?",
+        "translation": { "fr": "Où est la gare ?", "de": "Wo ist der Bahnhof?" }
+      }
+    },
+    {
+      "id": "is-it-far",
+      "text": "Is it far?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["C’est loin ?", "Est-ce que c’est loin ?", "Est-ce loin ?"],
+        "de": ["Ist es weit?", "Ist das weit?"]
+      },
+      "explanation": {
+        "en": "Asks about the distance. In the question, is comes before it.",
+        "fr": "Pour demander la distance. Dans la question, is se place avant it.",
+        "de": "Fragt nach der Entfernung. In der Frage steht is vor it."
+      },
+      "example": {
+        "text": "The museum? Is it far?",
+        "translation": { "fr": "Le musée ? C’est loin ?", "de": "Das Museum? Ist es weit?" }
+      }
+    },
+    {
+      "id": "its-not-far",
+      "text": "It’s not far",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Ce n’est pas loin"],
+        "de": ["Es ist nicht weit", "Das ist nicht weit"]
+      },
+      "explanation": {
+        "en": "Says that the place is near. It isn’t far means the same.",
+        "fr": "Pour dire que le lieu est proche. It isn’t far veut dire la même chose.",
+        "de": "Sagt, dass der Ort in der Nähe ist. It isn’t far bedeutet dasselbe."
+      },
+      "example": {
+        "text": "It’s not far. It’s near the park.",
+        "translation": {
+          "fr": "Ce n’est pas loin. C’est près du parc.",
+          "de": "Es ist nicht weit. Es ist in der Nähe des Parks."
+        }
+      }
+    },
+    {
+      "id": "on-the-left",
+      "text": "It’s on the left",
+      "openEnd": false,
+      "translations": {
+        "fr": ["C’est à gauche", "C’est sur la gauche"],
+        "de": ["Es ist links", "Es ist auf der linken Seite"]
+      },
+      "explanation": {
+        "en": "Gives the side: left. English uses on the here.",
+        "fr": "Indique le côté : la gauche. L’anglais emploie ici on the.",
+        "de": "Nennt die Seite: links. Im Englischen steht hier on the."
+      },
+      "example": {
+        "text": "The café? It’s on the left.",
+        "translation": { "fr": "Le café ? C’est à gauche.", "de": "Das Café? Es ist links." }
+      }
+    },
+    {
+      "id": "on-the-right",
+      "text": "It’s on the right",
+      "openEnd": false,
+      "translations": {
+        "fr": ["C’est à droite", "C’est sur la droite"],
+        "de": ["Es ist rechts", "Es ist auf der rechten Seite"]
+      },
+      "explanation": {
+        "en": "Gives the side: right. It is the opposite of on the left.",
+        "fr": "Indique le côté : la droite. C’est le contraire de on the left.",
+        "de": "Nennt die Seite: rechts. Es ist das Gegenteil von on the left."
+      },
+      "example": {
+        "text": "The post office? It’s on the right.",
+        "translation": { "fr": "La poste ? C’est à droite.", "de": "Die Post? Sie ist rechts." }
+      }
+    },
+    {
+      "id": "next-to",
+      "text": "next to",
+      "openEnd": true,
+      "translations": { "fr": ["à côté de"], "de": ["neben"] },
+      "explanation": {
+        "en": "Gives the place beside it: next to + the café.",
+        "fr": "Indique le lieu juste à côté : next to + the café.",
+        "de": "Nennt den Ort direkt daneben: next to + the café."
+      },
+      "example": {
+        "text": "The bank is next to the café.",
+        "translation": {
+          "fr": "La banque est à côté du café.",
+          "de": "Die Bank ist neben dem Café."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

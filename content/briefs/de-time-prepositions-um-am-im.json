@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 2,
+  "id": "de-time-prepositions-um-am-im",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Zeitangaben mit um, am und im",
+  "objective": {
+    "en": "Answer the question wann? with um for clock times, am for days and times of day, im for months, and in der Nacht.",
+    "fr": "Répondre à la question wann ? avec um pour l’heure, am pour les jours et les moments de la journée, im pour les mois, et in der Nacht.",
+    "de": "Auf die Frage wann? mit um für die Uhrzeit, am für Tage und Tageszeiten, im für Monate und mit in der Nacht antworten."
+  },
+  "estimatedMinutes": 15,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:49:27.764Z",
+    "inputHashes": { "outline": "c947dc21cb990fa07de10c00df8995ae15258a6d84679fa3eae98b2392ee57e0" }
+  },
+  "kind": "grammar",
+  "topic": "prepositions_and_case",
+  "scopeBoundaries": {
+    "en": "Covers um, am, im and in der Nacht with clock times, days, times of day and months. Excludes dates, seasons, years, seit/vor/in with durations, and time phrases at the start of a statement.",
+    "fr": "Couvre um, am, im et in der Nacht avec l’heure, les jours, les moments de la journée et les mois. Exclut les dates, les saisons, les années, seit/vor/in avec une durée et le complément de temps en tête de phrase.",
+    "de": "Behandelt um, am, im und in der Nacht bei Uhrzeiten, Tagen, Tageszeiten und Monaten. Nicht behandelt: Datum, Jahreszeiten, Jahreszahlen, seit/vor/in mit Zeitdauer und Zeitangaben am Satzanfang."
+  },
+  "prerequisites": [
+    {
+      "en": "Clock times: acht Uhr, halb vier, Viertel nach drei",
+      "fr": "L’heure : acht Uhr, halb vier, Viertel nach drei",
+      "de": "Uhrzeiten: acht Uhr, halb vier, Viertel nach drei"
+    },
+    {
+      "en": "Days of the week, times of day and months",
+      "fr": "Les jours de la semaine, les moments de la journée et les mois",
+      "de": "Wochentage, Tageszeiten und Monate"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-um",
+      "summary": {
+        "en": "um goes before a clock time: um acht Uhr, um halb vier.",
+        "fr": "um se place devant l’heure : um acht Uhr, um halb vier.",
+        "de": "um steht vor der Uhrzeit: um acht Uhr, um halb vier."
+      }
+    },
+    {
+      "id": "rule-am",
+      "summary": {
+        "en": "am goes before days and times of day: am Montag, am Abend.",
+        "fr": "am se place devant les jours et les moments de la journée : am Montag, am Abend.",
+        "de": "am steht vor Tagen und Tageszeiten: am Montag, am Abend."
+      }
+    },
+    {
+      "id": "rule-im",
+      "summary": {
+        "en": "im goes before months: im Juli, im Dezember.",
+        "fr": "im se place devant les mois : im Juli, im Dezember.",
+        "de": "im steht vor Monaten: im Juli, im Dezember."
+      }
+    },
+    {
+      "id": "rule-nacht",
+      "summary": {
+        "en": "With die Nacht you say in der Nacht, not am.",
+        "fr": "Avec die Nacht, on dit in der Nacht, et non am.",
+        "de": "Bei die Nacht sagt man in der Nacht, nicht am."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-um-am",
+      "title": {
+        "en": "um acht Uhr, am Montag, am Abend",
+        "fr": "um acht Uhr, am Montag, am Abend",
+        "de": "um acht Uhr, am Montag, am Abend"
+      },
+      "ruleIds": ["rule-um", "rule-am"],
+      "explanationPlan": {
+        "en": "Start from the question wann? Show um with clock times, then am with days and with times of day. Mention that am is short for an dem and that Uhr can be left out with a full hour.",
+        "fr": "Partir de la question wann ? Montrer um avec l’heure, puis am avec les jours et les moments de la journée. Signaler que am est la forme courte de an dem et qu’on peut omettre Uhr avec une heure pile.",
+        "de": "Von der Frage wann? ausgehen. um bei Uhrzeiten zeigen, dann am bei Tagen und Tageszeiten. Erwähnen, dass am die Kurzform von an dem ist und dass Uhr bei vollen Stunden wegfallen kann."
+      },
+      "explanationDurationS": 130,
+      "examples": [
+        {
+          "text": "Der Kurs beginnt um acht Uhr.",
+          "translation": {
+            "en": "The course starts at eight o’clock.",
+            "fr": "Le cours commence à huit heures."
+          }
+        },
+        {
+          "text": "Ich arbeite am Montag.",
+          "translation": { "en": "I’m working on Monday.", "fr": "Je travaille lundi." }
+        },
+        {
+          "text": "Wir lernen am Abend.",
+          "translation": { "en": "We study in the evening.", "fr": "Nous étudions le soir." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "English says in the evening, but German says am Abend.",
+          "fr": "Le français dit lundi sans préposition, mais l’allemand dit am Montag.",
+          "de": "Bei der Uhrzeit steht um, nicht am: um acht Uhr."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-um-am-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-um", "rule-am"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-um-am-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-um", "rule-am"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-um-am-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-um", "rule-am"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "block-im-nacht",
+      "title": {
+        "en": "im Juli, in der Nacht",
+        "fr": "im Juli, in der Nacht",
+        "de": "im Juli, in der Nacht"
+      },
+      "ruleIds": ["rule-im", "rule-nacht", "rule-am", "rule-um"],
+      "explanationPlan": {
+        "en": "Show im with months (short for in dem). Then contrast am Abend with in der Nacht: die Nacht is feminine. End with a summary of all four patterns.",
+        "fr": "Montrer im avec les mois (forme courte de in dem). Opposer ensuite am Abend et in der Nacht : die Nacht est féminin. Terminer par un résumé des quatre structures.",
+        "de": "im bei Monaten zeigen (Kurzform von in dem). Dann am Abend und in der Nacht gegenüberstellen: die Nacht ist feminin. Mit einer Übersicht über alle vier Muster enden."
+      },
+      "explanationDurationS": 140,
+      "examples": [
+        {
+          "text": "Wir fahren im Juli nach Rom.",
+          "translation": {
+            "en": "We’re going to Rome in July.",
+            "fr": "Nous allons à Rome en juillet."
+          }
+        },
+        {
+          "text": "Mein Bruder arbeitet in der Nacht.",
+          "translation": {
+            "en": "My brother works at night.",
+            "fr": "Mon frère travaille la nuit."
+          }
+        },
+        {
+          "text": "Der Kurs beginnt im März.",
+          "translation": { "en": "The course starts in March.", "fr": "Le cours commence en mars." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not say am Nacht: it is in der Nacht.",
+          "fr": "Ne dis pas am Nacht : on dit in der Nacht.",
+          "de": "Sag nicht am Nacht: Es heißt in der Nacht."
+        },
+        {
+          "en": "Do not mix up am and im: am Montag (day), im Mai (month).",
+          "fr": "Ne confonds pas am et im : am Montag (jour), im Mai (mois).",
+          "de": "Verwechsle am und im nicht: am Montag (Tag), im Mai (Monat)."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-im-nacht-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-im", "rule-nacht", "rule-am"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-im-nacht-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-im", "rule-nacht", "rule-um"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-im-nacht-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-im", "rule-nacht", "rule-um"],
+          "estimatedDurationS": 80
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "beginnen", "translations": { "en": "to begin, to start", "fr": "commencer" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-um-am",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-um", "rule-am"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-im-nacht",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-im", "rule-nacht"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-um", "rule-am", "rule-im", "rule-nacht"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 130
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

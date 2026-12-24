@@ -1,0 +1,647 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-streets-and-directions",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Les rues et les directions",
+  "objective": {
+    "en": "Name streets, landmarks and directions to find your way in town.",
+    "fr": "Nommer les rues, les repères et les directions pour s'orienter en ville.",
+    "de": "Straßen, Orientierungspunkte und Richtungen in der Stadt benennen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:13:51.117Z",
+    "inputHashes": { "outline": "d78de1dc2fffc4d94a2e5fa65a800ed4a1a047cff70fd4d5db6d673701bfb74e" }
+  },
+  "kind": "vocabulary",
+  "theme": "places",
+  "coverageNotes": {
+    "en": "The eleven words and phrases of the outline, plus \"un plan\", which you use to find your way. Asking the way in a full dialogue comes in a later lesson.",
+    "fr": "Les onze mots et expressions du plan de cours, plus « un plan », utile pour s'orienter. Demander son chemin dans un dialogue vient dans une autre leçon.",
+    "de": "Die elf Wörter und Ausdrücke der Gliederung sowie „un plan“, den man zur Orientierung braucht. Nach dem Weg fragen folgt in einer späteren Lektion."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve items: seven nouns for the town and five direction phrases, a manageable set at A1.",
+    "fr": "Douze éléments : sept noms pour la ville et cinq expressions de direction, une quantité adaptée au niveau A1.",
+    "de": "Zwölf Einträge: sieben Nomen für die Stadt und fünf Richtungsangaben, eine passende Menge für A1."
+  },
+  "difficultyBalance": {
+    "en": "Nine core items and three demanding ones: carrefour, feu and tout droit, which is easy to confuse with à droite.",
+    "fr": "Neuf éléments de base et trois plus difficiles : carrefour, feu et tout droit, facile à confondre avec à droite.",
+    "de": "Neun Grundwörter und drei schwierigere: carrefour, feu und tout droit, das man leicht mit à droite verwechselt."
+  },
+  "prerequisites": [
+    {
+      "en": "The articles un and une.",
+      "fr": "Les articles un et une.",
+      "de": "Die Artikel un und une."
+    },
+    {
+      "en": "The ordinals premier and deuxième.",
+      "fr": "Les ordinaux premier et deuxième.",
+      "de": "Die Ordnungszahlen premier und deuxième."
+    }
+  ],
+  "groups": [
+    {
+      "id": "ville",
+      "label": { "en": "In the street", "fr": "Dans la rue", "de": "Auf der Straße" },
+      "targetIds": ["rue", "avenue", "place", "pont", "carrefour", "feu", "plan"],
+      "introduction": {
+        "en": "These words name what you see in town. Three are **feminine**:\n\n- `une rue`: a street\n- `une avenue`: a wide street\n- `une place`: a square\n\nFour are **masculine**:\n\n- `un pont`: a bridge\n- `un carrefour`: a place where streets cross\n- `un feu`: a traffic light\n- `un plan`: a street map",
+        "fr": "Ces mots nomment ce que tu vois en ville. Trois sont **féminins** :\n\n- `une rue` : une voie bordée de maisons\n- `une avenue` : une grande rue large\n- `une place` : un espace ouvert dans la ville\n\nQuatre sont **masculins** :\n\n- `un pont` : pour passer sur une rivière\n- `un carrefour` : là où des rues se croisent\n- `un feu` : il est vert, orange ou rouge\n- `un plan` : le dessin des rues de la ville",
+        "de": "Diese Wörter benennen, was du in der Stadt siehst. Drei sind **feminin**:\n\n- `une rue`: eine Straße\n- `une avenue`: eine breite Straße\n- `une place`: ein Platz\n\nVier sind **maskulin**:\n\n- `un pont`: eine Brücke\n- `un carrefour`: eine Stelle, an der sich Straßen kreuzen\n- `un feu`: eine Ampel\n- `un plan`: ein Stadtplan"
+      }
+    },
+    {
+      "id": "directions",
+      "label": { "en": "Directions", "fr": "Les directions", "de": "Richtungen" },
+      "targetIds": ["a-droite", "a-gauche", "tout-droit", "premiere-rue", "deuxieme-rue"],
+      "introduction": {
+        "en": "To say **where to go**, use these phrases:\n\n- `à droite`: to the right\n- `à gauche`: to the left\n- `tout droit`: straight ahead\n\nTo say **which street**, count: `la première rue`, then `la deuxième rue`.\n\nListen to the end of the words: you hear the t in `à droite`, but not in `tout droit`.",
+        "fr": "Pour dire **où aller**, utilise ces expressions :\n\n- `à droite` : du côté droit\n- `à gauche` : du côté gauche\n- `tout droit` : sans tourner\n\nPour dire **quelle rue**, compte : `la première rue`, puis `la deuxième rue`.\n\nÉcoute la fin des mots : on entend le t dans `à droite`, mais pas dans `tout droit`.",
+        "de": "Um zu sagen, **wohin** man geht, benutzt du diese Ausdrücke:\n\n- `à droite`: nach rechts\n- `à gauche`: nach links\n- `tout droit`: geradeaus\n\nUm zu sagen, **welche Straße**, zählst du: `la première rue`, dann `la deuxième rue`.\n\nAchte auf das Wortende: Man hört das t in `à droite`, aber nicht in `tout droit`."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "rue",
+      "term": "rue",
+      "translations": { "en": ["street", "road"], "de": ["Straße"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une rue",
+      "examForms": ["une rue"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn ʁy/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Il y a un café dans la rue.",
+        "translation": {
+          "en": "There is a café in the street.",
+          "de": "Es gibt ein Café in der Straße."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Une rue is a street in a town or village.",
+        "fr": "Une rue est une voie dans une ville ou un village.",
+        "de": "Une rue ist eine Straße in einer Stadt oder einem Dorf."
+      },
+      "genderExplanation": {
+        "en": "Rue is feminine: une rue, la rue.",
+        "fr": "Rue est féminin : une rue, la rue.",
+        "de": "Rue ist feminin: une rue, la rue."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a street in a town (r…)", "de": "eine Straße in der Stadt (r…)" },
+      "gap": {
+        "before": "J'habite dans une petite ",
+        "after": " calme.",
+        "accepted": { "answers": ["rue"] },
+        "referenceTargetIds": ["rue", "carrefour", "pont", "feu"],
+        "explanation": {
+          "en": "You live in a street: dans une rue. The other three words are masculine and do not go with une petite.",
+          "fr": "On habite dans une rue. Les trois autres mots sont masculins et ne vont pas avec « une petite ».",
+          "de": "Man wohnt in einer Straße: dans une rue. Die drei anderen Wörter sind maskulin und passen nicht zu une petite."
+        }
+      },
+      "listeningOptionTargetIds": ["rue", "avenue", "feu", "place"]
+    },
+    {
+      "id": "avenue",
+      "term": "avenue",
+      "translations": { "en": ["avenue"], "de": ["Avenue", "Allee"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une avenue",
+      "examForms": ["une avenue"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn avny/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "L'avenue est grande et belle.",
+        "translation": {
+          "en": "The avenue is big and beautiful.",
+          "de": "Die Avenue ist groß und schön."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Une avenue is a wide street in a town. With the definite article, it is l'avenue.",
+        "fr": "Une avenue est une rue large dans une ville. Avec l'article défini, on dit l'avenue.",
+        "de": "Une avenue ist eine breite Straße in einer Stadt. Mit dem bestimmten Artikel heißt es l'avenue."
+      },
+      "genderExplanation": {
+        "en": "Avenue is feminine: une avenue. The article l' in l'avenue does not show the gender.",
+        "fr": "Avenue est féminin : une avenue. L'article l' dans l'avenue ne montre pas le genre.",
+        "de": "Avenue ist feminin: une avenue. Der Artikel l' in l'avenue zeigt das Genus nicht."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "an avenue", "de": "eine Avenue" },
+      "gap": {
+        "before": "À Paris, les Champs-Élysées sont une grande ",
+        "after": ".",
+        "accepted": { "answers": ["avenue"] },
+        "referenceTargetIds": ["avenue", "place", "pont", "carrefour"],
+        "explanation": {
+          "en": "The Champs-Élysées are a famous avenue in Paris, not a square, a bridge or a crossroads.",
+          "fr": "Les Champs-Élysées sont une célèbre avenue de Paris, pas une place, un pont ou un carrefour.",
+          "de": "Die Champs-Élysées sind eine berühmte Avenue in Paris, kein Platz, keine Brücke und keine Kreuzung."
+        }
+      },
+      "listeningOptionTargetIds": ["avenue", "rue", "place", "deuxieme-rue"]
+    },
+    {
+      "id": "place",
+      "term": "place",
+      "translations": { "en": ["square"], "de": ["Platz"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une place",
+      "examForms": ["une place"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn plas/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Les enfants jouent sur la place.",
+        "translation": {
+          "en": "The children are playing in the square.",
+          "de": "Die Kinder spielen auf dem Platz."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In French, un square is a small public garden. The open space in a town is une place.",
+        "fr": "Un square est un petit jardin public. L'espace ouvert dans la ville est une place.",
+        "de": "Un square ist auf Französisch ein kleiner öffentlicher Park. Der Platz in der Stadt heißt une place."
+      },
+      "explanation": {
+        "en": "Une place is an open space in a town, often with cafés or a market.",
+        "fr": "Une place est un espace ouvert dans la ville, souvent avec des cafés ou un marché.",
+        "de": "Une place ist ein offener Platz in der Stadt, oft mit Cafés oder einem Markt."
+      },
+      "genderExplanation": {
+        "en": "Place is feminine: une place, la place.",
+        "fr": "Place est féminin : une place, la place.",
+        "de": "Place ist feminin, anders als „der Platz“: une place, la place."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a square (open space in a town, pl…)",
+        "de": "ein Platz (in der Stadt, pl…)"
+      },
+      "gap": {
+        "before": "Le samedi, il y a un marché sur la ",
+        "after": " du village.",
+        "accepted": { "answers": ["place"] },
+        "referenceTargetIds": ["place", "pont", "carrefour", "avenue"],
+        "explanation": {
+          "en": "The market is in the square: sur la place. Pont and carrefour are masculine, and avenue takes l', not la.",
+          "fr": "Le marché est sur la place. Pont et carrefour sont masculins, et avenue prend l', pas la.",
+          "de": "Der Markt ist auf dem Platz: sur la place. Pont und carrefour sind maskulin, und avenue hat l', nicht la."
+        }
+      },
+      "listeningOptionTargetIds": ["place", "plan", "avenue", "pont"]
+    },
+    {
+      "id": "pont",
+      "term": "pont",
+      "translations": { "en": ["bridge"], "de": ["Brücke"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un pont",
+      "examForms": ["un pont"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ pɔ̃/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Le bus passe sur le pont.",
+        "translation": {
+          "en": "The bus goes over the bridge.",
+          "de": "Der Bus fährt über die Brücke."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Un pont is a bridge. The final t is silent.",
+        "fr": "Un pont permet de passer sur une rivière ou une route. On ne prononce pas le t final.",
+        "de": "Un pont ist eine Brücke. Das t am Ende spricht man nicht."
+      },
+      "genderExplanation": {
+        "en": "Pont is masculine: un pont, le pont.",
+        "fr": "Pont est masculin : un pont, le pont.",
+        "de": "Pont ist maskulin, anders als „die Brücke“: un pont, le pont."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a bridge", "de": "eine Brücke" },
+      "gap": {
+        "before": "Il y a un vieux ",
+        "after": " sur la rivière.",
+        "accepted": { "answers": ["pont"] },
+        "referenceTargetIds": ["pont", "plan", "feu", "carrefour"],
+        "explanation": {
+          "en": "What goes over a river is a bridge: un pont.",
+          "fr": "Sur une rivière, il y a un pont.",
+          "de": "Über einen Fluss führt eine Brücke: un pont."
+        }
+      },
+      "listeningOptionTargetIds": ["pont", "plan", "feu", "place"]
+    },
+    {
+      "id": "carrefour",
+      "term": "carrefour",
+      "translations": { "en": ["crossroads", "junction"], "de": ["Kreuzung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un carrefour",
+      "examForms": ["un carrefour"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ kaʁfuʁ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Au carrefour, tu vas à gauche.",
+        "translation": {
+          "en": "At the crossroads, you go left.",
+          "de": "An der Kreuzung gehst du nach links."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Carrefour with a capital letter is also the name of a chain of supermarkets.",
+        "fr": "Carrefour, avec une majuscule, est aussi le nom d'une chaîne de supermarchés.",
+        "de": "Carrefour ist auch der Name einer Supermarktkette."
+      },
+      "explanation": {
+        "en": "Un carrefour is a place where streets cross.",
+        "fr": "Un carrefour est un endroit où des rues se croisent.",
+        "de": "Un carrefour ist eine Stelle, an der sich Straßen kreuzen."
+      },
+      "genderExplanation": {
+        "en": "Carrefour is masculine: un carrefour, le carrefour.",
+        "fr": "Carrefour est masculin : un carrefour, le carrefour.",
+        "de": "Carrefour ist maskulin, anders als „die Kreuzung“: un carrefour, le carrefour."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a crossroads (car…)", "de": "eine Kreuzung (car…)" },
+      "gap": {
+        "before": "Ici, quatre rues se rencontrent : c'est un grand ",
+        "after": ".",
+        "accepted": { "answers": ["carrefour"] },
+        "referenceTargetIds": ["carrefour", "pont", "feu", "place"],
+        "explanation": {
+          "en": "The place where streets meet is un carrefour. Place is feminine, so it does not go with un grand.",
+          "fr": "L'endroit où des rues se rencontrent est un carrefour. Place est féminin et ne va pas avec « un grand ».",
+          "de": "Wo sich Straßen treffen, ist un carrefour. Place ist feminin und passt nicht zu un grand."
+        }
+      },
+      "listeningOptionTargetIds": ["carrefour", "feu", "pont", "tout-droit"]
+    },
+    {
+      "id": "feu",
+      "term": "feu",
+      "translations": { "en": ["traffic light", "traffic lights"], "de": ["Ampel"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un feu",
+      "examForms": ["un feu", "un feu rouge", "un feu tricolore"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ fø/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Le feu est vert.",
+        "translation": { "en": "The traffic light is green.", "de": "Die Ampel ist grün." }
+      },
+      "ambiguityNote": {
+        "en": "Feu also means fire. In the street, un feu is a traffic light.",
+        "fr": "Le feu, c'est aussi ce qui brûle. Dans la rue, un feu règle la circulation.",
+        "de": "Feu bedeutet auch Feuer. Auf der Straße ist un feu eine Ampel."
+      },
+      "explanation": {
+        "en": "In the street, un feu is a traffic light. People also say un feu rouge.",
+        "fr": "Dans la rue, un feu est vert, orange ou rouge. On dit aussi un feu rouge.",
+        "de": "Auf der Straße ist un feu eine Ampel. Man sagt auch un feu rouge."
+      },
+      "genderExplanation": {
+        "en": "Feu is masculine: un feu, le feu.",
+        "fr": "Feu est masculin : un feu, le feu.",
+        "de": "Feu ist maskulin, anders als „die Ampel“: un feu, le feu."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a traffic light (f…)", "de": "eine Ampel (f…)" },
+      "gap": {
+        "before": "Le ",
+        "after": " est rouge : la voiture s'arrête.",
+        "accepted": { "answers": ["feu"] },
+        "referenceTargetIds": ["feu", "pont", "carrefour", "plan"],
+        "explanation": {
+          "en": "The car stops because the traffic light is red: le feu est rouge.",
+          "fr": "La voiture s'arrête parce que le feu est rouge.",
+          "de": "Das Auto hält an, weil die Ampel rot ist: le feu est rouge."
+        }
+      },
+      "listeningOptionTargetIds": ["feu", "rue", "pont", "carrefour"]
+    },
+    {
+      "id": "plan",
+      "term": "plan",
+      "translations": { "en": ["street map", "map"], "de": ["Stadtplan", "Plan"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un plan",
+      "examForms": ["un plan", "un plan de ville", "un plan de la ville"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ plɑ̃/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Je cherche la rue sur le plan.",
+        "translation": {
+          "en": "I am looking for the street on the map.",
+          "de": "Ich suche die Straße auf dem Stadtplan."
+        }
+      },
+      "ambiguityNote": {
+        "en": "For a town, say un plan. For a country or a region, say une carte.",
+        "fr": "Pour une ville, on dit un plan. Pour un pays ou une région, on dit une carte.",
+        "de": "Bei einer Stadt sagt man un plan, bei einem Land oder einer Region une carte."
+      },
+      "explanation": {
+        "en": "Un plan shows the streets of a town. The final n is not pronounced as a separate sound: the vowel is nasal.",
+        "fr": "Un plan montre les rues d'une ville. À la fin, on entend une voyelle nasale.",
+        "de": "Un plan zeigt die Straßen einer Stadt. Am Ende hört man einen Nasalvokal, kein einzelnes n."
+      },
+      "genderExplanation": {
+        "en": "Plan is masculine: un plan, le plan.",
+        "fr": "Plan est masculin : un plan, le plan.",
+        "de": "Plan ist maskulin, wie „der Plan“: un plan, le plan."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a street map (pl…)", "de": "ein Stadtplan (pl…)" },
+      "gap": {
+        "before": "Je ne connais pas la ville, alors je regarde le ",
+        "after": " sur mon téléphone.",
+        "accepted": { "answers": ["plan"] },
+        "referenceTargetIds": ["plan", "pont", "feu", "carrefour"],
+        "explanation": {
+          "en": "To find your way in a town you do not know, you look at a map: le plan.",
+          "fr": "Pour s'orienter dans une ville inconnue, on regarde le plan.",
+          "de": "Um sich in einer fremden Stadt zu orientieren, schaut man auf den Stadtplan: le plan."
+        }
+      },
+      "listeningOptionTargetIds": ["plan", "pont", "place", "feu"]
+    },
+    {
+      "id": "a-droite",
+      "term": "à droite",
+      "translations": {
+        "en": ["to the right", "on the right", "right"],
+        "de": ["nach rechts", "rechts"]
+      },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "à droite",
+      "examForms": ["à droite", "sur la droite", "vers la droite"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/a dʁwat/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Au feu, tu vas à droite.",
+        "translation": {
+          "en": "At the traffic light, you go right.",
+          "de": "An der Ampel gehst du nach rechts."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Do not confuse à droite (to the right) with tout droit (straight ahead). You hear the t in droite.",
+        "fr": "Ne confonds pas à droite et tout droit (sans tourner). On entend le t dans droite.",
+        "de": "Verwechsle à droite (nach rechts) nicht mit tout droit (geradeaus). In droite hört man das t."
+      },
+      "explanation": {
+        "en": "À droite means to the right or on the right. The a has an accent grave, and you hear the t in droite.",
+        "fr": "À droite est le contraire de à gauche. Le a prend un accent grave et on entend le t de droite.",
+        "de": "À droite heißt nach rechts oder rechts. Das a hat einen Accent grave, und in droite hört man das t."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "en": "to the right / on the right", "de": "nach rechts / rechts" },
+      "gap": {
+        "before": "En France, on roule ",
+        "after": ".",
+        "accepted": { "answers": ["à droite", "sur la droite"] },
+        "referenceTargetIds": ["a-droite", "a-gauche", "premiere-rue", "deuxieme-rue"],
+        "explanation": {
+          "en": "In France, people drive on the right: à droite.",
+          "fr": "En France, les voitures roulent à droite.",
+          "de": "In Frankreich fährt man rechts: à droite."
+        }
+      },
+      "listeningOptionTargetIds": ["a-droite", "tout-droit", "a-gauche", "deuxieme-rue"]
+    },
+    {
+      "id": "a-gauche",
+      "term": "à gauche",
+      "translations": {
+        "en": ["to the left", "on the left", "left"],
+        "de": ["nach links", "links"]
+      },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "à gauche",
+      "examForms": ["à gauche", "sur la gauche", "vers la gauche"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/a ɡoʃ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "La gare est à gauche.",
+        "translation": { "en": "The station is on the left.", "de": "Der Bahnhof ist links." }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "À gauche means to the left or on the left. The a has an accent grave.",
+        "fr": "À gauche est le contraire de à droite. Le a prend un accent grave.",
+        "de": "À gauche heißt nach links oder links. Das a hat einen Accent grave."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "en": "to the left / on the left", "de": "nach links / links" },
+      "gap": {
+        "before": "En Angleterre, on roule ",
+        "after": ".",
+        "accepted": { "answers": ["à gauche", "sur la gauche"] },
+        "referenceTargetIds": ["a-gauche", "a-droite", "premiere-rue", "deuxieme-rue"],
+        "explanation": {
+          "en": "In England, people drive on the left: à gauche.",
+          "fr": "En Angleterre, les voitures roulent à gauche.",
+          "de": "In England fährt man links: à gauche."
+        }
+      },
+      "listeningOptionTargetIds": ["a-gauche", "a-droite", "tout-droit", "place"]
+    },
+    {
+      "id": "tout-droit",
+      "term": "tout droit",
+      "translations": { "en": ["straight ahead", "straight on"], "de": ["geradeaus"] },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "tout droit",
+      "examForms": ["tout droit"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/tu dʁwa/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Pour aller à la gare, c'est tout droit.",
+        "translation": {
+          "en": "To get to the station, it's straight ahead.",
+          "de": "Zum Bahnhof geht es geradeaus."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Tout droit means straight ahead, not to the right. The final t of droit is silent.",
+        "fr": "Tout droit veut dire « sans tourner », pas « à droite ». On ne prononce pas le t final de droit.",
+        "de": "Tout droit heißt geradeaus, nicht nach rechts. Das t am Ende von droit spricht man nicht."
+      },
+      "explanation": {
+        "en": "Tout droit means straight ahead, without turning. The final t of droit is silent.",
+        "fr": "Tout droit veut dire « sans tourner ». On ne prononce pas le t final de droit.",
+        "de": "Tout droit heißt geradeaus, ohne abzubiegen. Das t am Ende von droit spricht man nicht."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "en": "straight ahead (t…)", "de": "geradeaus (t…)" },
+      "gap": {
+        "before": "Tu ne tournes pas : tu vas ",
+        "after": " jusqu'au pont.",
+        "accepted": { "answers": ["tout droit"] },
+        "referenceTargetIds": ["tout-droit", "a-droite", "a-gauche", "premiere-rue"],
+        "explanation": {
+          "en": "If you do not turn, you go straight ahead: tout droit.",
+          "fr": "Si tu ne tournes pas, tu vas tout droit.",
+          "de": "Wenn du nicht abbiegst, gehst du geradeaus: tout droit."
+        }
+      },
+      "listeningOptionTargetIds": ["tout-droit", "a-droite", "a-gauche", "carrefour"]
+    },
+    {
+      "id": "premiere-rue",
+      "term": "première rue",
+      "translations": {
+        "en": ["the first street", "first street"],
+        "de": ["die erste Straße", "erste Straße"]
+      },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "la première rue",
+      "examForms": ["la première rue"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/la pʁəmjɛʁ ʁy/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Tu prends la première rue à gauche.",
+        "translation": {
+          "en": "You take the first street on the left.",
+          "de": "Du nimmst die erste Straße links."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Rue is feminine, so premier becomes première, with an accent grave and a final e.",
+        "fr": "Rue est féminin, donc premier devient première, avec un accent grave et un e final.",
+        "de": "Rue ist feminin, deshalb wird premier zu première, mit Accent grave und e am Ende."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the first street (in a town)",
+        "de": "die erste Straße (in der Stadt)"
+      },
+      "gap": {
+        "before": "Tu prends la ",
+        "after": " à droite, pas la deuxième.",
+        "accepted": { "answers": ["première rue", "première"] },
+        "referenceTargetIds": ["premiere-rue", "deuxieme-rue", "pont", "carrefour"],
+        "explanation": {
+          "en": "It is not the second street, so it is the first: la première rue.",
+          "fr": "Ce n'est pas la deuxième rue, donc c'est la première rue.",
+          "de": "Es ist nicht die zweite Straße, also die erste: la première rue."
+        }
+      },
+      "listeningOptionTargetIds": ["premiere-rue", "deuxieme-rue", "rue", "avenue"]
+    },
+    {
+      "id": "deuxieme-rue",
+      "term": "deuxième rue",
+      "translations": {
+        "en": ["the second street", "second street"],
+        "de": ["die zweite Straße", "zweite Straße"]
+      },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "la deuxième rue",
+      "examForms": ["la deuxième rue", "la seconde rue"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/la døzjɛm ʁy/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "L'hôtel est dans la deuxième rue à droite.",
+        "translation": {
+          "en": "The hotel is in the second street on the right.",
+          "de": "Das Hotel ist in der zweiten Straße rechts."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Deuxième comes from deux. It has an accent grave, and the x sounds like a z.",
+        "fr": "Deuxième vient de deux. Il prend un accent grave et le x se prononce comme un z.",
+        "de": "Deuxième kommt von deux. Es hat einen Accent grave, und das x klingt wie ein stimmhaftes s."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the second street (in a town)",
+        "de": "die zweite Straße (in der Stadt)"
+      },
+      "gap": {
+        "before": "Tu ne prends pas la première rue, tu prends la ",
+        "after": " à gauche.",
+        "accepted": { "answers": ["deuxième rue", "deuxième", "seconde rue", "seconde"] },
+        "referenceTargetIds": ["deuxieme-rue", "premiere-rue", "pont", "carrefour"],
+        "explanation": {
+          "en": "The sentence rules out the first street, so you take the second: la deuxième rue.",
+          "fr": "La phrase exclut la première rue, donc tu prends la deuxième rue.",
+          "de": "Der Satz schließt die erste Straße aus, also nimmst du die zweite: la deuxième rue."
+        }
+      },
+      "listeningOptionTargetIds": ["deuxieme-rue", "premiere-rue", "rue", "avenue"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

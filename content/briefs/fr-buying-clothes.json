@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-buying-clothes",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Acheter un vêtement",
+  "objective": {
+    "en": "Buy a piece of clothing: say what you are looking for, ask for a size, a colour and the price, try it on, then take it or say no.",
+    "fr": "Acheter un vêtement : dire ce que tu cherches, demander une taille, une couleur et le prix, essayer, puis accepter ou refuser.",
+    "de": "Ein Kleidungsstück kaufen: sagen, was du suchst, nach Größe, Farbe und Preis fragen, anprobieren und dann zusagen oder ablehnen."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:08:08.405Z",
+    "inputHashes": { "outline": "7c2aced4898bc76f8331160bab97a63ad6de11f2e6e5c3d618fd250020018a46" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "A customer is looking for clothes in a shop; the shop assistant helps him.",
+    "fr": "Un client cherche un vêtement dans un magasin ; la vendeuse l’aide.",
+    "de": "Ein Kunde sucht Kleidung in einem Geschäft; die Verkäuferin hilft ihm."
+  },
+  "coverageNotes": {
+    "en": "Saying what you want (Je cherche), size (Vous faites quelle taille ?, Je fais du), colour or size available (Vous l’avez en), trying on (Je peux l’essayer ?), price (Il coûte combien ?), deciding (Je le prends., Non, merci.). The garments bought are masculine, so le and il stay constant; the explanations mention the feminine.",
+    "fr": "Dire ce qu’on cherche (Je cherche), la taille (Vous faites quelle taille ?, Je fais du), la couleur ou la taille disponible (Vous l’avez en), essayer (Je peux l’essayer ?), le prix (Il coûte combien ?), décider (Je le prends., Non, merci.). Les vêtements achetés sont masculins, donc le et il ne changent pas ; les explications mentionnent le féminin.",
+    "de": "Sagen, was man sucht (Je cherche), Größe (Vous faites quelle taille ?, Je fais du), verfügbare Farbe oder Größe (Vous l’avez en), anprobieren (Je peux l’essayer ?), Preis (Il coûte combien ?), entscheiden (Je le prends., Non, merci.). Die gekauften Kleidungsstücke sind maskulin, daher bleiben le und il gleich; die Erklärungen nennen das Femininum."
+  },
+  "prerequisites": [
+    {
+      "en": "Clothes and colours",
+      "fr": "Les vêtements et les couleurs",
+      "de": "Kleidung und Farben"
+    },
+    { "en": "Numbers up to 100", "fr": "Les nombres jusqu’à 100", "de": "Die Zahlen bis 100" }
+  ],
+  "roles": [
+    {
+      "id": "vendeuse",
+      "label": "la vendeuse",
+      "translation": { "en": "the shop assistant", "de": "die Verkäuferin" }
+    },
+    {
+      "id": "client",
+      "label": "le client",
+      "translation": { "en": "the customer", "de": "der Kunde" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "je-cherche",
+      "text": "Je cherche",
+      "openEnd": true,
+      "translations": { "en": ["I’m looking for", "I am looking for"], "de": ["Ich suche"] },
+      "explanation": {
+        "en": "Says what you want to buy: Je cherche + the garment.",
+        "fr": "Pour dire ce que tu veux acheter : Je cherche + le vêtement.",
+        "de": "Damit sagst du, was du kaufen möchtest: Je cherche + das Kleidungsstück."
+      },
+      "example": {
+        "text": "Je cherche une robe pour ma sœur.",
+        "translation": {
+          "en": "I’m looking for a dress for my sister.",
+          "de": "Ich suche ein Kleid für meine Schwester."
+        }
+      }
+    },
+    {
+      "id": "quelle-taille",
+      "text": "Vous faites quelle taille ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What size are you?", "What size do you take?"],
+        "de": ["Welche Größe haben Sie?"]
+      },
+      "explanation": {
+        "en": "The shop assistant’s polite question about your size (vous).",
+        "fr": "La question polie de la vendeuse sur ta taille (vous).",
+        "de": "Die höfliche Frage der Verkäuferin nach deiner Größe (vous)."
+      },
+      "example": {
+        "text": "Bonjour, madame. Vous faites quelle taille ?",
+        "translation": {
+          "en": "Hello, madam. What size are you?",
+          "de": "Guten Tag. Welche Größe haben Sie?"
+        }
+      }
+    },
+    {
+      "id": "je-fais-du",
+      "text": "Je fais du",
+      "openEnd": true,
+      "translations": { "en": ["I’m a size", "I am a size"], "de": ["Ich habe Größe"] },
+      "explanation": {
+        "en": "Gives your size: Je fais du + the number.",
+        "fr": "Pour donner ta taille : Je fais du + le nombre.",
+        "de": "Damit nennst du deine Größe: Je fais du + die Zahl."
+      },
+      "example": {
+        "text": "Je fais du 38.",
+        "translation": { "en": "I’m a size 38.", "de": "Ich habe Größe 38." }
+      }
+    },
+    {
+      "id": "vous-lavez-en",
+      "text": "Vous l’avez en",
+      "openEnd": true,
+      "translations": { "en": ["Do you have it in"], "de": ["Haben Sie das in"] },
+      "explanation": {
+        "en": "Asks for another colour or size, politely (vous): Vous l’avez en bleu ? Vous l’avez en 40 ?",
+        "fr": "Pour demander une autre couleur ou une autre taille, poliment (vous) : Vous l’avez en bleu ? Vous l’avez en 40 ?",
+        "de": "Fragt höflich nach einer anderen Farbe oder Größe (vous): Vous l’avez en bleu ? Vous l’avez en 40 ?"
+      },
+      "example": {
+        "text": "Cette chemise est jolie. Vous l’avez en blanc ?",
+        "translation": {
+          "en": "This shirt is nice. Do you have it in white?",
+          "de": "Dieses Hemd ist hübsch. Haben Sie das in Weiß?"
+        }
+      }
+    },
+    {
+      "id": "je-peux-lessayer",
+      "text": "Je peux l’essayer ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Can I try it on?", "May I try it on?"],
+        "de": ["Kann ich das anprobieren?", "Darf ich das anprobieren?"]
+      },
+      "explanation": {
+        "en": "Asks to try on one garment. L’ works for a masculine or a feminine noun.",
+        "fr": "Pour demander à essayer un vêtement. L’ marche pour un nom masculin ou féminin.",
+        "de": "Damit bittest du, ein Kleidungsstück anzuprobieren. L’ passt für ein maskulines oder feminines Nomen."
+      },
+      "example": {
+        "text": "Ce pull est joli. Je peux l’essayer ?",
+        "translation": {
+          "en": "This jumper is nice. Can I try it on?",
+          "de": "Dieser Pullover ist hübsch. Kann ich ihn anprobieren?"
+        }
+      }
+    },
+    {
+      "id": "il-coute-combien",
+      "text": "Il coûte combien ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How much does it cost?", "How much is it?"],
+        "de": ["Wie viel kostet er?", "Was kostet er?"]
+      },
+      "explanation": {
+        "en": "Asks the price of a masculine item (un pull). For a feminine item (une robe): Elle coûte combien ?",
+        "fr": "Pour demander le prix d’un article masculin (un pull). Pour un article féminin (une robe) : Elle coûte combien ?",
+        "de": "Fragt nach dem Preis bei einem maskulinen Nomen (un pull). Bei einem femininen Nomen (une robe): Elle coûte combien ?"
+      },
+      "example": {
+        "text": "Ce chapeau, il coûte combien ?",
+        "translation": {
+          "en": "This hat, how much does it cost?",
+          "de": "Dieser Hut, wie viel kostet er?"
+        }
+      }
+    },
+    {
+      "id": "je-le-prends",
+      "text": "Je le prends.",
+      "openEnd": false,
+      "translations": { "en": ["I’ll take it."], "de": ["Ich nehme ihn."] },
+      "explanation": {
+        "en": "Says that you are buying a masculine item (un pull). For a feminine item (une robe): Je la prends.",
+        "fr": "Pour dire que tu achètes un article masculin (un pull). Pour un article féminin (une robe) : Je la prends.",
+        "de": "Damit sagst du, dass du etwas kaufst, bei einem maskulinen Nomen (un pull). Bei einem femininen Nomen (une robe): Je la prends."
+      },
+      "example": {
+        "text": "J’aime bien ce manteau. Je le prends.",
+        "translation": {
+          "en": "I like this coat. I’ll take it.",
+          "de": "Dieser Mantel gefällt mir. Ich nehme ihn."
+        }
+      }
+    },
+    {
+      "id": "non-merci",
+      "text": "Non, merci.",
+      "openEnd": false,
+      "translations": { "en": ["No, thank you.", "No, thanks."], "de": ["Nein, danke."] },
+      "explanation": {
+        "en": "Refuses politely. You can add a short reason.",
+        "fr": "Pour refuser poliment. Tu peux ajouter une petite raison.",
+        "de": "Damit lehnst du höflich ab. Du kannst einen kurzen Grund nennen."
+      },
+      "example": {
+        "text": "Non, merci. C’est trop cher.",
+        "translation": {
+          "en": "No, thank you. It’s too expensive.",
+          "de": "Nein, danke. Das ist zu teuer."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "taille",
+      "term": "taille",
+      "teachingForm": "une taille",
+      "translations": { "en": ["size"], "de": ["Größe"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une taille. It is the size of clothes.",
+        "fr": "Nom féminin : une taille. C’est la taille des vêtements.",
+        "de": "Feminines Nomen: une taille. Das ist die Kleidergröße."
+      },
+      "example": {
+        "text": "Vous avez une autre taille ?",
+        "translation": { "en": "Do you have another size?", "de": "Haben Sie eine andere Größe?" }
+      }
+    },
+    {
+      "id": "cabine",
+      "term": "cabine d’essayage",
+      "teachingForm": "une cabine d’essayage",
+      "translations": { "en": ["fitting room", "changing room"], "de": ["Umkleidekabine"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une cabine d’essayage. You try clothes on there.",
+        "fr": "Nom féminin : une cabine d’essayage. Tu y essaies les vêtements.",
+        "de": "Feminines Nomen: une cabine d’essayage. Dort probierst du Kleidung an."
+      },
+      "example": {
+        "text": "La cabine d’essayage est à gauche.",
+        "translation": {
+          "en": "The fitting room is on the left.",
+          "de": "Die Umkleidekabine ist links."
+        }
+      }
+    },
+    {
+      "id": "prix",
+      "term": "prix",
+      "teachingForm": "un prix",
+      "translations": { "en": ["price"], "de": ["Preis"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un prix. The final x is silent.",
+        "fr": "Nom masculin : un prix. Le x final ne se prononce pas.",
+        "de": "Maskulines Nomen: un prix. Das x am Ende ist stumm."
+      },
+      "example": {
+        "text": "Le prix est de trente euros.",
+        "translation": {
+          "en": "The price is thirty euros.",
+          "de": "Der Preis beträgt dreißig Euro."
+        }
+      }
+    },
+    {
+      "id": "miroir",
+      "term": "miroir",
+      "teachingForm": "un miroir",
+      "translations": { "en": ["mirror"], "de": ["Spiegel"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un miroir.",
+        "fr": "Nom masculin : un miroir.",
+        "de": "Maskulines Nomen: un miroir."
+      },
+      "example": {
+        "text": "Il y a un miroir dans la cabine.",
+        "translation": {
+          "en": "There is a mirror in the fitting room.",
+          "de": "In der Kabine gibt es einen Spiegel."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

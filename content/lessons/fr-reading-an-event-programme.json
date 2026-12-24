@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-an-event-programme",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire le programme d’un cinéma",
+  "objective": {
+    "en": "Read a cinema programme and find the title of the film, the day and time of the showing, the screen and the price of the ticket.",
+    "fr": "Lire le programme d’un cinéma et trouver le titre du film, le jour et l’heure de la séance, la salle et le prix du billet.",
+    "de": "Ein Kinoprogramm lesen und den Filmtitel, Tag und Uhrzeit der Vorstellung, den Saal und den Preis der Karte finden."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:18:52.337Z",
+    "inputHashes": {
+      "outline": "f6101e6f2c43b36be1cc5634e0dcd1822fea689141443feb76ab2baf4c065806",
+      "brief": "b8768437ca0fb4f337f9d94296cdde9a318c60a036a9a4602e023b96153a109b"
+    }
+  },
+  "kind": "reading",
+  "theme": "free_time",
+  "genre": "programme",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Cinéma Le Rex",
+      "meta": ["Programme de la semaine", "12, rue de la Gare"],
+      "paragraphs": [
+        "Les Voisins de Paul (comédie)\nMardi à 20 h 15, salle 3",
+        "Mon ami le loup (dessin animé)\nMercredi à 14 h 30, salle 1",
+        "Nuit blanche à Lyon (film policier)\nVendredi à 21 h, salle 2",
+        "Prix du billet : 9 €\nEnfants (moins de 14 ans) : 6 €",
+        "La salle ouvre 15 minutes avant la séance.\nLe cinéma est fermé le lundi."
+      ],
+      "highlights": [
+        { "keywordId": "la-salle", "text": "salle" },
+        { "keywordId": "le-dessin-anime", "text": "dessin animé" },
+        { "keywordId": "le-billet", "text": "billet" },
+        { "keywordId": "la-seance", "text": "séance" },
+        { "keywordId": "ferme", "text": "fermé" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Cinéma Lumière",
+      "meta": ["Samedi et dimanche"],
+      "paragraphs": [
+        "Un été à Nice (comédie)\nSamedi à 18 h 30, salle 2",
+        "Le Chat du roi (dessin animé)\nDimanche à 11 h, salle 4",
+        "Billet : 8 €\nMoins de 12 ans : 5 €"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["la-seance", "la-salle", "le-billet", "le-dessin-anime", "ferme"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["la-seance", "la-salle", "le-billet", "le-dessin-anime", "ferme"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 80,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 60
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "Quel est ce document ?",
+              "options": [
+                { "optionId": "o1", "text": "Un billet de cinéma" },
+                { "optionId": "o2", "text": "Le programme d’un cinéma" },
+                { "optionId": "o3", "text": "Un article sur un film" },
+                { "optionId": "o4", "text": "Une invitation au cinéma" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Programme de la semaine is at the top, then come several films with their days, times and prices. A ticket is for one showing.",
+                "fr": "En haut, on lit Programme de la semaine, puis il y a plusieurs films avec les jours, les heures et les prix. Un billet est pour une seule séance.",
+                "de": "Oben steht Programme de la semaine, dann kommen mehrere Filme mit Tagen, Uhrzeiten und Preisen. Eine Eintrittskarte gilt für eine einzige Vorstellung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-film",
+              "question": "Quel film passe mardi soir ?",
+              "options": [
+                { "optionId": "o1", "text": "Nuit blanche à Lyon" },
+                { "optionId": "o2", "text": "Mon ami le loup" },
+                { "optionId": "o3", "text": "Les Voisins de Paul" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Under Les Voisins de Paul you read: Mardi à 20 h 15. Un film passe means that a film is on.",
+                "fr": "Sous le titre Les Voisins de Paul, on lit : Mardi à 20 h 15. Un film passe veut dire qu’on peut le voir au cinéma.",
+                "de": "Unter Les Voisins de Paul steht: Mardi à 20 h 15. Un film passe heißt: Ein Film läuft."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-when",
+              "question": "Quand est la séance du dessin animé ?",
+              "options": [
+                { "optionId": "o1", "text": "mercredi à 14 h 30" },
+                { "optionId": "o2", "text": "mardi à 20 h 15" },
+                { "optionId": "o3", "text": "mercredi à 20 h 15" },
+                { "optionId": "o4", "text": "vendredi à 21 h" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The cartoon is Mon ami le loup: Mercredi à 14 h 30. 20 h 15 is the time of the comedy, on Tuesday.",
+                "fr": "Le dessin animé, c’est Mon ami le loup : Mercredi à 14 h 30. 20 h 15, c’est l’heure de la comédie, mardi.",
+                "de": "Der Zeichentrickfilm ist Mon ami le loup: Mercredi à 14 h 30. 20 h 15 ist die Uhrzeit der Komödie am Dienstag."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-room",
+              "question": "Dans quelle salle est le film policier ?",
+              "options": [
+                { "optionId": "o1", "text": "salle 1" },
+                { "optionId": "o2", "text": "salle 2" },
+                { "optionId": "o3", "text": "salle 3" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The crime film is Nuit blanche à Lyon: Vendredi à 21 h, salle 2. Salle 1 is for the cartoon, salle 3 for the comedy.",
+                "fr": "Le film policier, c’est Nuit blanche à Lyon : Vendredi à 21 h, salle 2. La salle 1 est pour le dessin animé, la salle 3 pour la comédie.",
+                "de": "Der Krimi ist Nuit blanche à Lyon: Vendredi à 21 h, salle 2. In Saal 1 läuft der Zeichentrickfilm, in Saal 3 die Komödie."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-price",
+              "statement": "Pour un enfant de 10 ans, le billet coûte 9 euros.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: a child of 10 is under 14 (moins de 14 ans), so the ticket costs 6 euros. 9 euros is the normal price.",
+                "fr": "Faux : un enfant de 10 ans a moins de 14 ans, alors le billet coûte 6 euros. 9 euros, c’est le prix normal.",
+                "de": "Falsch: Ein Kind von 10 Jahren ist unter 14 (moins de 14 ans), also kostet die Karte 6 Euro. 9 Euro ist der normale Preis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the programme gives it, from top to bottom.",
+            "fr": "Remets les informations dans l’ordre du programme, de haut en bas.",
+            "de": "Bring die Informationen in die Reihenfolge des Programms, von oben nach unten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Le prix du billet" },
+                { "pieceId": "p2", "text": "Le film avec un loup" },
+                { "pieceId": "p5", "text": "Le jour de fermeture du cinéma" },
+                { "pieceId": "p1", "text": "La comédie" },
+                { "pieceId": "p3", "text": "Le film policier" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "The three films come first, in the order of the week: mardi, mercredi, vendredi. Then come the prices, and at the end the day when the cinema is closed (fermé le lundi).",
+                "fr": "Les trois films sont en premier, dans l’ordre de la semaine : mardi, mercredi, vendredi. Puis il y a les prix, et à la fin le jour où le cinéma est fermé (fermé le lundi).",
+                "de": "Zuerst kommen die drei Filme in der Reihenfolge der Woche: mardi, mercredi, vendredi. Dann kommen die Preise und am Ende der Tag, an dem das Kino geschlossen ist (fermé le lundi)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 129,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-film",
+              "question": "Quel film passe dimanche ?",
+              "options": [
+                { "optionId": "o1", "text": "Un été à Nice" },
+                { "optionId": "o2", "text": "Les Voisins de Paul" },
+                { "optionId": "o3", "text": "Le Chat du roi" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Under Le Chat du roi you read: Dimanche à 11 h. Un été à Nice is on Saturday.",
+                "fr": "Sous le titre Le Chat du roi, on lit : Dimanche à 11 h. Un été à Nice passe samedi.",
+                "de": "Unter Le Chat du roi steht: Dimanche à 11 h. Un été à Nice läuft am Samstag."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-time",
+              "question": "À quelle heure est la comédie ?",
+              "options": [
+                { "optionId": "o1", "text": "11 h" },
+                { "optionId": "o2", "text": "18 h 30" },
+                { "optionId": "o3", "text": "20 h 30" },
+                { "optionId": "o4", "text": "18 h" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The comedy is Un été à Nice: Samedi à 18 h 30. 11 h is the time of the cartoon.",
+                "fr": "La comédie, c’est Un été à Nice : Samedi à 18 h 30. 11 h, c’est l’heure du dessin animé.",
+                "de": "Die Komödie ist Un été à Nice: Samedi à 18 h 30. 11 h ist die Uhrzeit des Zeichentrickfilms."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-room",
+              "question": "Dans quelle salle est le dessin animé ?",
+              "options": [
+                { "optionId": "o1", "text": "salle 4" },
+                { "optionId": "o2", "text": "salle 2" },
+                { "optionId": "o3", "text": "salle 5" },
+                { "optionId": "o4", "text": "salle 8" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Le Chat du roi (dessin animé): Dimanche à 11 h, salle 4. Salle 2 is for the comedy; 5 and 8 are prices.",
+                "fr": "Le Chat du roi (dessin animé) : Dimanche à 11 h, salle 4. La salle 2 est pour la comédie ; 5 et 8 sont des prix.",
+                "de": "Le Chat du roi (dessin animé): Dimanche à 11 h, salle 4. In Saal 2 läuft die Komödie; 5 und 8 sind Preise."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-price",
+              "question": "Combien coûte le billet pour un adulte ?",
+              "options": [
+                { "optionId": "o1", "text": "5 euros" },
+                { "optionId": "o2", "text": "12 euros" },
+                { "optionId": "o3", "text": "9 euros" },
+                { "optionId": "o4", "text": "8 euros" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Billet : 8 €. The price of 5 euros is for children under 12 (moins de 12 ans).",
+                "fr": "Billet : 8 €. Le prix de 5 euros est pour les enfants de moins de 12 ans.",
+                "de": "Billet : 8 €. Der Preis von 5 Euro gilt für Kinder unter 12 Jahren (moins de 12 ans)."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-morning",
+              "statement": "La séance du dessin animé est le matin.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: the cartoon is at 11 h, and 11 o’clock is in the morning.",
+                "fr": "Vrai : le dessin animé est à 11 h, et 11 h, c’est le matin.",
+                "de": "Richtig: Der Zeichentrickfilm läuft um 11 h, also am Vormittag."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

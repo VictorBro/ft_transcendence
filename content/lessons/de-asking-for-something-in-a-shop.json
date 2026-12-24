@@ -1,0 +1,1391 @@
+{
+  "schemaVersion": 2,
+  "id": "de-asking-for-something-in-a-shop",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Im Geschäft nach Produkten und Preisen fragen",
+  "objective": {
+    "en": "Ask for a product and its price in a shop, say how much you are taking, and finish your purchase.",
+    "fr": "Demander un produit et son prix dans un magasin, dire quelle quantité tu prends et terminer ton achat.",
+    "de": "Im Geschäft nach einem Produkt und seinem Preis fragen, sagen, wie viel du nimmst, und den Einkauf beenden."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:10:32.921Z",
+    "inputHashes": {
+      "outline": "7362a00d55cc4fc90b1a414a939e3e86d8a3ce3b45bf44ff85d7ed88bcafcaa9",
+      "brief": "5eb967573e11814c282a1054bfd8461f54b152376eb590c51f7b13270eac75f0"
+    }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["preis", "tuete", "kasse", "geld"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "kann-ich-helfen",
+                "haben-sie",
+                "was-kostet",
+                "ich-nehme",
+                "sonst-noch-etwas",
+                "das-ist-alles"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "verkaeufer",
+                  "text": "Guten Tag! Kann ich Ihnen helfen?",
+                  "translation": {
+                    "en": "Hello! Can I help you?",
+                    "fr": "Bonjour ! Je peux vous aider ?"
+                  },
+                  "note": {
+                    "en": "The shop assistant greets the customer and offers help.",
+                    "fr": "Le vendeur salue la cliente et propose son aide.",
+                    "de": "Der Verkäufer grüßt die Kundin und bietet Hilfe an."
+                  },
+                  "expressionIds": ["kann-ich-helfen"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "kundin",
+                  "text": "Guten Tag! Ja, bitte. Haben Sie Tomaten?",
+                  "translation": {
+                    "en": "Hello! Yes, please. Do you have any tomatoes?",
+                    "fr": "Bonjour ! Oui, s’il vous plaît. Avez-vous des tomates ?"
+                  },
+                  "note": {
+                    "en": "Haben Sie + product: here the plural Tomaten has no article.",
+                    "fr": "Haben Sie + produit : ici, le pluriel Tomaten n’a pas d’article.",
+                    "de": "Haben Sie + Produkt: Hier steht der Plural Tomaten ohne Artikel."
+                  },
+                  "expressionIds": ["haben-sie"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "verkaeufer",
+                  "text": "Ja, natürlich. Die Tomaten sind heute sehr frisch.",
+                  "translation": {
+                    "en": "Yes, of course. The tomatoes are very fresh today.",
+                    "fr": "Oui, bien sûr. Les tomates sont très fraîches aujourd’hui."
+                  },
+                  "note": {
+                    "en": "Natürlich means of course.",
+                    "fr": "Natürlich veut dire bien sûr.",
+                    "de": "Natürlich ist ein freundliches, klares Ja."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "kundin",
+                  "text": "Was kostet ein Kilo?",
+                  "translation": { "en": "How much is a kilo?", "fr": "Combien coûte un kilo ?" },
+                  "note": {
+                    "en": "She asks the price of one kilo: Was kostet + quantity.",
+                    "fr": "Elle demande le prix d’un kilo : Was kostet + quantité.",
+                    "de": "Sie fragt nach dem Preis für ein Kilo: Was kostet + Menge."
+                  },
+                  "expressionIds": ["was-kostet"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "verkaeufer",
+                  "text": "Ein Kilo kostet drei Euro.",
+                  "translation": {
+                    "en": "A kilo costs three euros.",
+                    "fr": "Un kilo coûte trois euros."
+                  },
+                  "note": {
+                    "en": "After a number, Euro has no -s: drei Euro.",
+                    "fr": "Après un nombre, Euro ne prend pas de -s : drei Euro.",
+                    "de": "Nach einer Zahl steht Euro ohne -s: drei Euro."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "kundin",
+                  "text": "Gut, ich nehme zwei Kilo.",
+                  "translation": {
+                    "en": "Good, I’ll take two kilos.",
+                    "fr": "Bien, je prends deux kilos."
+                  },
+                  "note": {
+                    "en": "She decides to buy. After a number, Kilo stays the same: zwei Kilo.",
+                    "fr": "Elle se décide. Après un nombre, Kilo ne change pas : zwei Kilo.",
+                    "de": "Sie entscheidet sich. Nach einer Zahl bleibt Kilo gleich: zwei Kilo."
+                  },
+                  "expressionIds": ["ich-nehme"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "verkaeufer",
+                  "text": "Zwei Kilo Tomaten, gern. Sonst noch etwas?",
+                  "translation": {
+                    "en": "Two kilos of tomatoes, certainly. Anything else?",
+                    "fr": "Deux kilos de tomates, très bien. Autre chose ?"
+                  },
+                  "note": {
+                    "en": "He repeats the order and asks whether she wants more.",
+                    "fr": "Il répète la commande et demande si elle veut autre chose.",
+                    "de": "Er wiederholt die Bestellung und fragt, ob sie noch mehr möchte."
+                  },
+                  "expressionIds": ["sonst-noch-etwas"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "kundin",
+                  "text": "Nein, das ist alles, danke.",
+                  "translation": {
+                    "en": "No, that’s all, thank you.",
+                    "fr": "Non, c’est tout, merci."
+                  },
+                  "note": {
+                    "en": "She does not want anything more.",
+                    "fr": "Elle ne veut rien d’autre.",
+                    "de": "Sie möchte nichts mehr."
+                  },
+                  "expressionIds": ["das-ist-alles"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "verkaeufer",
+                  "text": "Das macht sechs Euro. Brauchen Sie eine Tüte?",
+                  "translation": {
+                    "en": "That’s six euros. Do you need a bag?",
+                    "fr": "Ça fait six euros. Vous avez besoin d’un sac ?"
+                  },
+                  "note": {
+                    "en": "Das macht … gives the total.",
+                    "fr": "Das macht … donne le total.",
+                    "de": "Das macht … nennt den Preis für alles zusammen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "kundin",
+                  "text": "Nein, danke. Hier sind zehn Euro.",
+                  "translation": {
+                    "en": "No, thank you. Here are ten euros.",
+                    "fr": "Non, merci. Voici dix euros."
+                  },
+                  "note": {
+                    "en": "She pays with a ten-euro note.",
+                    "fr": "Elle paie avec un billet de dix euros.",
+                    "de": "Sie bezahlt mit einem Zehn-Euro-Schein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "verkaeufer",
+                  "text": "Danke. Und vier Euro zurück.",
+                  "translation": {
+                    "en": "Thank you. And four euros change.",
+                    "fr": "Merci. Et quatre euros de monnaie."
+                  },
+                  "note": {
+                    "en": "Zurück means back: he gives her the change.",
+                    "fr": "Zurück indique le retour : il lui rend la monnaie.",
+                    "de": "Zurück heißt hier: Er gibt ihr das Wechselgeld."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "kundin",
+                  "text": "Vielen Dank. Auf Wiedersehen!",
+                  "translation": {
+                    "en": "Thank you very much. Goodbye!",
+                    "fr": "Merci beaucoup. Au revoir !"
+                  },
+                  "note": {
+                    "en": "She thanks him and says goodbye politely.",
+                    "fr": "Elle remercie et dit au revoir poliment.",
+                    "de": "Sie bedankt sich und verabschiedet sich höflich."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "kann-ich-helfen",
+                  "answerExplanation": {
+                    "en": "Helfen means to help; Ihnen is the formal you.",
+                    "fr": "Helfen veut dire aider ; Ihnen est la forme de politesse (vous).",
+                    "de": "Mit helfen bietet der Verkäufer Hilfe an; Ihnen ist formell."
+                  }
+                },
+                {
+                  "id": "haben-sie",
+                  "answerExplanation": {
+                    "en": "Haben means to have: you ask whether the shop has the product.",
+                    "fr": "Haben veut dire avoir : tu demandes si le magasin a le produit.",
+                    "de": "Mit haben fragst du, ob es das Produkt im Geschäft gibt."
+                  }
+                },
+                {
+                  "id": "was-kostet",
+                  "answerExplanation": {
+                    "en": "Kosten means to cost: you ask the price.",
+                    "fr": "Kosten veut dire coûter : tu demandes le prix.",
+                    "de": "Mit kosten fragst du nach dem Preis."
+                  }
+                },
+                {
+                  "id": "ich-nehme",
+                  "answerExplanation": {
+                    "en": "Nehmen means to take: you say what you are buying.",
+                    "fr": "Nehmen veut dire prendre : tu dis ce que tu achètes.",
+                    "de": "Mit nehmen sagst du, was du kaufst."
+                  }
+                },
+                {
+                  "id": "sonst-noch-etwas",
+                  "answerExplanation": {
+                    "en": "Etwas means something: the shop assistant asks whether you want more.",
+                    "fr": "Etwas veut dire quelque chose : le vendeur demande si tu veux autre chose.",
+                    "de": "Der Verkäufer fragt, ob du noch etwas möchtest."
+                  }
+                },
+                {
+                  "id": "das-ist-alles",
+                  "answerExplanation": {
+                    "en": "Alles means everything: your shopping is complete.",
+                    "fr": "Alles veut dire tout : ton achat est terminé.",
+                    "de": "Mit alles sagst du, dass dein Einkauf fertig ist."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "preis",
+                  "answerExplanation": {
+                    "en": "Der Preis says how much something costs.",
+                    "fr": "Der Preis dit combien coûte une chose.",
+                    "de": "Der Preis sagt, wie viel etwas kostet."
+                  }
+                },
+                {
+                  "id": "tuete",
+                  "answerExplanation": {
+                    "en": "You carry your shopping in die Tüte.",
+                    "fr": "Tu portes tes achats dans die Tüte.",
+                    "de": "In der Tüte trägst du deinen Einkauf."
+                  }
+                },
+                {
+                  "id": "kasse",
+                  "answerExplanation": {
+                    "en": "You pay at die Kasse.",
+                    "fr": "Tu paies à die Kasse.",
+                    "de": "An der Kasse bezahlst du."
+                  }
+                },
+                {
+                  "id": "geld",
+                  "answerExplanation": {
+                    "en": "You pay with das Geld.",
+                    "fr": "Tu paies avec das Geld.",
+                    "de": "Mit Geld bezahlst du."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["preis", "tuete", "kasse", "geld"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "kann-ich-helfen",
+              "context": { "roleId": "kundin", "text": "Guten Morgen!" },
+              "roleId": "verkaeufer",
+              "before": "Guten Morgen!",
+              "after": "",
+              "choiceExpressionIds": [
+                "sonst-noch-etwas",
+                "kann-ich-helfen",
+                "das-ist-alles",
+                "ich-nehme"
+              ],
+              "answerExplanation": {
+                "en": "The customer has just come in, so the shop assistant offers help. Sonst noch etwas? comes later.",
+                "fr": "La cliente vient d’entrer, donc le vendeur propose son aide. Sonst noch etwas? vient plus tard.",
+                "de": "Die Kundin ist gerade gekommen, also bietet der Verkäufer Hilfe an. Sonst noch etwas? kommt später."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "haben-sie",
+              "context": { "roleId": "verkaeufer", "text": "Guten Tag! Kann ich Ihnen helfen?" },
+              "roleId": "kundin",
+              "before": "Ja, bitte.",
+              "after": "Kartoffeln?",
+              "choiceExpressionIds": ["haben-sie", "was-kostet", "ich-nehme", "das-ist-alles"],
+              "answerExplanation": {
+                "en": "She asks for a product: Haben Sie Kartoffeln? Was kostet does not go with the plural Kartoffeln.",
+                "fr": "Elle demande un produit : Haben Sie Kartoffeln? Was kostet ne va pas avec le pluriel Kartoffeln.",
+                "de": "Sie fragt nach einem Produkt: Haben Sie Kartoffeln? Was kostet passt nicht zum Plural Kartoffeln."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "was-kostet",
+              "context": { "roleId": "verkaeufer", "text": "Der Salat ist heute sehr frisch." },
+              "roleId": "kundin",
+              "before": "",
+              "after": "der Salat?",
+              "choiceExpressionIds": ["ich-nehme", "haben-sie", "was-kostet", "sonst-noch-etwas"],
+              "answerExplanation": {
+                "en": "She asks the price. After Haben Sie and Ich nehme it would be den Salat.",
+                "fr": "Elle demande le prix. Après Haben Sie et Ich nehme, ce serait den Salat.",
+                "de": "Sie fragt nach dem Preis. Nach Haben Sie und Ich nehme steht den Salat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "ich-nehme",
+              "context": { "roleId": "verkaeufer", "text": "Ein Kilo Birnen kostet vier Euro." },
+              "roleId": "kundin",
+              "before": "Gut.",
+              "after": "ein Kilo, bitte.",
+              "choiceExpressionIds": ["was-kostet", "das-ist-alles", "haben-sie", "ich-nehme"],
+              "answerExplanation": {
+                "en": "She knows the price and decides to buy: Ich nehme ein Kilo.",
+                "fr": "Elle connaît le prix et se décide : Ich nehme ein Kilo.",
+                "de": "Sie kennt den Preis und entscheidet sich: Ich nehme ein Kilo."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "sonst-noch-etwas",
+              "context": { "roleId": "kundin", "text": "Ich nehme ein Kilo Karotten, bitte." },
+              "roleId": "verkaeufer",
+              "before": "Ein Kilo Karotten, gern.",
+              "after": "",
+              "choiceExpressionIds": [
+                "kann-ich-helfen",
+                "sonst-noch-etwas",
+                "was-kostet",
+                "ich-nehme"
+              ],
+              "answerExplanation": {
+                "en": "She has already ordered something, so he asks whether she wants more.",
+                "fr": "Elle a déjà commandé quelque chose, donc il demande si elle veut autre chose.",
+                "de": "Sie hat schon etwas bestellt, also fragt er, ob sie noch mehr möchte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "das-ist-alles",
+              "context": { "roleId": "verkaeufer", "text": "Hier, bitte. Sonst noch etwas?" },
+              "roleId": "kundin",
+              "before": "Nein, danke.",
+              "after": "",
+              "choiceExpressionIds": [
+                "das-ist-alles",
+                "sonst-noch-etwas",
+                "kann-ich-helfen",
+                "was-kostet"
+              ],
+              "answerExplanation": {
+                "en": "She says no, so her shopping is complete: Das ist alles.",
+                "fr": "Elle dit non, donc son achat est terminé : Das ist alles.",
+                "de": "Sie sagt nein, also ist ihr Einkauf fertig: Das ist alles."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "kann-ich-helfen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Guten Abend!" },
+                { "tokenId": "t2", "text": "Kann" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "Ihnen" },
+                { "tokenId": "t5", "text": "helfen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Kann comes first in the question and helfen goes to the end.",
+                "fr": "Kann est au début de la question et helfen va à la fin.",
+                "de": "Kann steht am Anfang der Frage, helfen steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "haben-sie",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Haben" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "auch" },
+                { "tokenId": "t4", "text": "Bananen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "In this yes/no question the verb comes first: Haben Sie …?",
+                "fr": "Dans cette question à réponse oui ou non, le verbe est en premier : Haben Sie …?",
+                "de": "In dieser Ja-Nein-Frage steht das Verb am Anfang: Haben Sie …?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "was-kostet",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "kostet" },
+                { "tokenId": "t3", "text": "die" },
+                { "tokenId": "t4", "text": "Gurke?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The question word was comes first, then the verb kostet.",
+                "fr": "Le mot interrogatif was est en premier, puis vient le verbe kostet.",
+                "de": "Zuerst steht das Fragewort was, dann das Verb kostet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "ich-nehme",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "nehme" },
+                { "tokenId": "t3", "text": "drei" },
+                { "tokenId": "t4", "text": "Kilo" },
+                { "tokenId": "t5", "text": "Kartoffeln." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Number, quantity, product: drei Kilo Kartoffeln, with no word for of.",
+                "fr": "Nombre, quantité, produit : drei Kilo Kartoffeln, sans mot pour « de ».",
+                "de": "Zahl, Menge, Produkt: drei Kilo Kartoffeln."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "sonst-noch-etwas",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sehr gern." },
+                { "tokenId": "t2", "text": "Sonst" },
+                { "tokenId": "t3", "text": "noch" },
+                { "tokenId": "t4", "text": "etwas?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Sonst noch etwas? is a fixed question: learn it as one piece.",
+                "fr": "Sonst noch etwas? est une question toute faite : apprends-la en bloc.",
+                "de": "Sonst noch etwas? ist eine feste Frage: Lern sie als Ganzes."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "das-ist-alles",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Danke," },
+                { "tokenId": "t2", "text": "das" },
+                { "tokenId": "t3", "text": "ist" },
+                { "tokenId": "t4", "text": "alles." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "First the thanks, then das ist alles.",
+                "fr": "D’abord le remerciement, puis das ist alles.",
+                "de": "Zuerst der Dank, dann das ist alles."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "kann-ich-helfen",
+              "context": { "roleId": "kundin", "text": "Guten Tag!" },
+              "roleId": "verkaeufer",
+              "options": [
+                { "optionId": "o1", "text": "Das macht fünf Euro." },
+                { "optionId": "o2", "text": "Gern. Sonst noch etwas?" },
+                { "optionId": "o3", "text": "Guten Tag! Kann ich Ihnen helfen?" },
+                { "optionId": "o4", "text": "Ein Kilo kostet zwei Euro." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He returns the greeting and offers help.",
+                "fr": "Il répond à la salutation et propose son aide.",
+                "de": "Er grüßt zurück und bietet Hilfe an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "haben-sie",
+              "context": { "roleId": "verkaeufer", "text": "Guten Tag! Kann ich Ihnen helfen?" },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, bitte. Haben Sie Zwiebeln?" },
+                { "optionId": "o2", "text": "Danke. Hier sind zehn Euro." },
+                { "optionId": "o3", "text": "Gern. Sonst noch etwas?" },
+                { "optionId": "o4", "text": "Vielen Dank. Auf Wiedersehen!" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She accepts the help and asks for a product.",
+                "fr": "Elle accepte l’aide et demande un produit.",
+                "de": "Sie nimmt die Hilfe an und fragt nach einem Produkt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "was-kostet",
+              "context": { "roleId": "verkaeufer", "text": "Ja, wir haben Erdbeeren." },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Haben Sie Erdbeeren?" },
+                { "optionId": "o2", "text": "Gut. Was kostet ein Kilo?" },
+                { "optionId": "o3", "text": "Kann ich Ihnen helfen?" },
+                { "optionId": "o4", "text": "Ein Kilo kostet fünf Euro." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The shop has strawberries, so she asks the price next.",
+                "fr": "Le magasin a des fraises, donc elle demande ensuite le prix.",
+                "de": "Es gibt Erdbeeren, also fragt sie jetzt nach dem Preis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "ich-nehme",
+              "context": { "roleId": "verkaeufer", "text": "Ein Kilo Orangen kostet drei Euro." },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Was kostet ein Kilo Orangen?" },
+                { "optionId": "o2", "text": "Haben Sie Orangen?" },
+                { "optionId": "o3", "text": "Sonst noch etwas?" },
+                { "optionId": "o4", "text": "Gut, ich nehme ein Kilo." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She has heard the price and decides to buy.",
+                "fr": "Elle a entendu le prix et décide d’acheter.",
+                "de": "Sie hat den Preis gehört und entscheidet sich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "sonst-noch-etwas",
+              "context": { "roleId": "kundin", "text": "Ich nehme zwei Gurken, bitte." },
+              "roleId": "verkaeufer",
+              "options": [
+                { "optionId": "o1", "text": "Guten Tag! Kann ich Ihnen helfen?" },
+                { "optionId": "o2", "text": "Zwei Gurken, gern. Sonst noch etwas?" },
+                { "optionId": "o3", "text": "Nein, danke. Das ist alles." },
+                { "optionId": "o4", "text": "Haben Sie Gurken?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He repeats her order and asks whether she wants more.",
+                "fr": "Il répète sa commande et demande si elle veut autre chose.",
+                "de": "Er wiederholt die Bestellung und fragt, ob sie noch mehr möchte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "das-ist-alles",
+              "context": {
+                "roleId": "verkaeufer",
+                "text": "Hier sind die Äpfel. Sonst noch etwas?"
+              },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Kann ich Ihnen helfen?" },
+                { "optionId": "o2", "text": "Ja, ein Kilo kostet drei Euro." },
+                { "optionId": "o3", "text": "Nein, vielen Dank. Das ist alles." },
+                { "optionId": "o4", "text": "Guten Tag! Haben Sie Äpfel?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She does not want anything more and finishes her shopping.",
+                "fr": "Elle ne veut rien d’autre et termine son achat.",
+                "de": "Sie möchte nichts mehr und beendet den Einkauf."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-preis",
+              "wordId": "preis",
+              "prompt": { "en": "price", "fr": "prix" },
+              "accepted": { "answers": ["der Preis"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Preis.",
+                "fr": "Nom masculin : der Preis.",
+                "de": "Maskulines Nomen: der Preis."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-tuete",
+              "wordId": "tuete",
+              "prompt": { "en": "bag from the shop (Tü…)", "fr": "sac du magasin (Tü…)" },
+              "accepted": { "answers": ["die Tüte"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Tüte, with an umlaut on the u.",
+                "fr": "Nom féminin : die Tüte, avec un tréma (umlaut) sur le u.",
+                "de": "Feminines Nomen: die Tüte, mit Umlaut."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-kasse",
+              "wordId": "kasse",
+              "prompt": { "en": "checkout, till (K…)", "fr": "caisse, où l’on paie (K…)" },
+              "accepted": { "answers": ["die Kasse"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Kasse, with double s.",
+                "fr": "Nom féminin : die Kasse, avec deux s.",
+                "de": "Feminines Nomen: die Kasse, mit Doppel-s."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-geld",
+              "wordId": "geld",
+              "prompt": { "en": "money (G…)", "fr": "argent, pour payer (G…)" },
+              "accepted": { "answers": ["das Geld"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Geld.",
+                "fr": "Nom neutre : das Geld.",
+                "de": "Neutrales Nomen: das Geld."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "kann-ich-helfen",
+              "context": { "roleId": "kundin", "text": "Entschuldigung!" },
+              "roleId": "verkaeufer",
+              "tokens": [
+                { "tokenId": "t1", "text": "ich Sie" },
+                { "tokenId": "t2", "text": "helfen?" },
+                { "tokenId": "t3", "text": "Kann" },
+                { "tokenId": "t4", "text": "hilft?" },
+                { "tokenId": "t5", "text": "ich Ihnen" }
+              ],
+              "distractorTokenIds": ["t1", "t4"],
+              "acceptedOrders": [["t3", "t5", "t2"]],
+              "answerExplanation": {
+                "en": "Helfen goes with Ihnen, not Sie, and after kann the verb stays in the infinitive: helfen.",
+                "fr": "Helfen va avec Ihnen, pas avec Sie, et après kann le verbe reste à l’infinitif : helfen.",
+                "de": "Helfen steht mit Ihnen, nicht mit Sie, und nach kann steht der Infinitiv: helfen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "haben-sie",
+              "context": { "roleId": "verkaeufer", "text": "Guten Morgen! Kann ich Ihnen helfen?" },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Karotten?" },
+                { "tokenId": "t2", "text": "Hat" },
+                { "tokenId": "t3", "text": "Sie" },
+                { "tokenId": "t4", "text": "Haben" },
+                { "tokenId": "t5", "text": "Ihnen" }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t4", "t3", "t1"]],
+              "answerExplanation": {
+                "en": "The formal Sie takes haben: Haben Sie …? Ihnen cannot be the subject.",
+                "fr": "Avec le Sie de politesse, on dit haben : Haben Sie …? Ihnen ne peut pas être le sujet.",
+                "de": "Zum formellen Sie gehört haben: Haben Sie …? Ihnen kann nicht das Subjekt sein."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "was-kostet",
+              "context": { "roleId": "verkaeufer", "text": "Der Käse ist heute sehr gut." },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "kosten" },
+                { "tokenId": "t2", "text": "der" },
+                { "tokenId": "t3", "text": "Was" },
+                { "tokenId": "t4", "text": "Käse?" },
+                { "tokenId": "t5", "text": "Wie" },
+                { "tokenId": "t6", "text": "kostet" }
+              ],
+              "distractorTokenIds": ["t1", "t5"],
+              "acceptedOrders": [["t3", "t6", "t2", "t4"]],
+              "answerExplanation": {
+                "en": "Der Käse is singular, so the verb is kostet. The question starts with was, not with wie alone.",
+                "fr": "Der Käse est au singulier, donc le verbe est kostet. La question commence par was, pas par wie seul.",
+                "de": "Der Käse ist Singular, also heißt es kostet. Die Frage beginnt mit was, nicht mit wie allein."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "ich-nehme",
+              "context": { "roleId": "verkaeufer", "text": "Ein Kilo kostet zwei Euro." },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "vier" },
+                { "tokenId": "t2", "text": "nimmt" },
+                { "tokenId": "t3", "text": "Ich" },
+                { "tokenId": "t4", "text": "Kilo, bitte." },
+                { "tokenId": "t5", "text": "nehme" },
+                { "tokenId": "t6", "text": "nehmen" }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t3", "t5", "t1", "t4"]],
+              "answerExplanation": {
+                "en": "With ich the form is nehme; nimmt goes with er or sie, nehmen with wir or the formal Sie.",
+                "fr": "Avec ich, la forme est nehme ; nimmt va avec er ou sie, nehmen avec wir ou le Sie de politesse.",
+                "de": "Zu ich gehört nehme; nimmt passt zu er oder sie, nehmen zu wir oder zum formellen Sie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "verkaeufer",
+                  "before": "Guten Abend! Kann ich Ihnen helfen?",
+                  "translation": {
+                    "en": "Good evening! Can I help you?",
+                    "fr": "Bonsoir ! Je peux vous aider ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "kundin",
+                  "before": "Ja, bitte.",
+                  "translation": {
+                    "en": "Yes, please. Do you have any pears?",
+                    "fr": "Oui, s’il vous plaît. Avez-vous des poires ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "haben-sie",
+                    "accepted": { "answers": ["Haben Sie"] },
+                    "answerExplanation": {
+                      "en": "She asks for a product politely: Haben Sie Birnen?",
+                      "fr": "Elle demande un produit poliment : Haben Sie Birnen?",
+                      "de": "Sie fragt höflich nach einem Produkt: Haben Sie Birnen?"
+                    }
+                  },
+                  "after": "Birnen?"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "verkaeufer",
+                  "before": "Ja, natürlich. Die Birnen sind sehr gut.",
+                  "translation": {
+                    "en": "Yes, of course. The pears are very good.",
+                    "fr": "Oui, bien sûr. Les poires sont très bonnes."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "kundin",
+                  "before": "",
+                  "translation": {
+                    "en": "How much is a kilo of pears?",
+                    "fr": "Combien coûte un kilo de poires ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "was-kostet",
+                    "accepted": { "answers": ["Was kostet", "Wie viel kostet", "Wie teuer ist"] },
+                    "answerExplanation": {
+                      "en": "She asks the price of one kilo: Was kostet (or Wie viel kostet) ein Kilo Birnen?",
+                      "fr": "Elle demande le prix d’un kilo : Was kostet (ou Wie viel kostet) ein Kilo Birnen?",
+                      "de": "Sie fragt nach dem Preis für ein Kilo: Was kostet (oder Wie viel kostet) ein Kilo Birnen?"
+                    }
+                  },
+                  "after": "ein Kilo Birnen?"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "verkaeufer",
+                  "before": "Ein Kilo kostet drei Euro fünfzig.",
+                  "translation": {
+                    "en": "A kilo costs three euros fifty.",
+                    "fr": "Un kilo coûte trois euros cinquante."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "kundin",
+                  "before": "Gut,",
+                  "translation": {
+                    "en": "Good, I’ll take three kilos, please.",
+                    "fr": "Bien, je prends trois kilos, s’il vous plaît."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "ich-nehme",
+                    "accepted": { "answers": ["ich nehme"] },
+                    "answerExplanation": {
+                      "en": "She decides to buy: ich nehme + quantity. After the comma, ich has a small letter.",
+                      "fr": "Elle se décide : ich nehme + quantité. Après la virgule, ich prend une minuscule.",
+                      "de": "Sie entscheidet sich: ich nehme + Menge. Nach dem Komma schreibst du ich klein."
+                    }
+                  },
+                  "after": "drei Kilo, bitte."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "verkaeufer",
+                  "before": "Drei Kilo Birnen, gern.",
+                  "translation": {
+                    "en": "Three kilos of pears, certainly. Anything else?",
+                    "fr": "Trois kilos de poires, très bien. Autre chose ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "sonst-noch-etwas",
+                    "accepted": {
+                      "answers": ["Sonst noch etwas", "Sonst noch was", "Sonst etwas"]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks whether she wants more: Sonst noch etwas?",
+                      "fr": "Il demande si elle veut autre chose : Sonst noch etwas?",
+                      "de": "Er fragt, ob sie noch mehr möchte: Sonst noch etwas?"
+                    }
+                  },
+                  "after": "? (Sonst …)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "kundin",
+                  "before": "Nein, heute nicht.",
+                  "translation": {
+                    "en": "No, not today. That’s all.",
+                    "fr": "Non, pas aujourd’hui. C’est tout."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "das-ist-alles",
+                    "accepted": {
+                      "answers": [
+                        "Das ist alles",
+                        "Das wäre alles",
+                        "Das wär alles",
+                        "Das war alles",
+                        "Das wär’s",
+                        "Das wäre es",
+                        "Das war’s",
+                        "Das war es"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She finishes her shopping: Das ist alles.",
+                      "fr": "Elle termine son achat : Das ist alles.",
+                      "de": "Sie beendet ihren Einkauf: Das ist alles."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "verkaeufer",
+                  "before": "Das macht zehn Euro fünfzig.",
+                  "translation": {
+                    "en": "That’s ten euros fifty.",
+                    "fr": "Ça fait dix euros cinquante."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "kundin",
+                  "before": "Hier sind elf Euro. Ich brauche auch eine Tüte.",
+                  "translation": {
+                    "en": "Here are eleven euros. I also need a bag.",
+                    "fr": "Voici onze euros. J’ai aussi besoin d’un sac."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "verkaeufer",
+                  "before": "Gern. Hier ist die Tüte, und fünfzig Cent zurück.",
+                  "translation": {
+                    "en": "Certainly. Here is the bag, and fifty cents change.",
+                    "fr": "Très bien. Voici le sac, et cinquante centimes de monnaie."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "kundin",
+                  "before": "Vielen Dank und auf Wiedersehen!",
+                  "translation": {
+                    "en": "Thank you very much and goodbye!",
+                    "fr": "Merci beaucoup et au revoir !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

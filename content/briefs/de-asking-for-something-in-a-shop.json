@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 2,
+  "id": "de-asking-for-something-in-a-shop",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Im Geschäft nach Produkten und Preisen fragen",
+  "objective": {
+    "en": "Ask for a product and its price in a shop, say how much you are taking, and finish your purchase.",
+    "fr": "Demander un produit et son prix dans un magasin, dire quelle quantité tu prends et terminer ton achat.",
+    "de": "Im Geschäft nach einem Produkt und seinem Preis fragen, sagen, wie viel du nimmst, und den Einkauf beenden."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:10:32.921Z",
+    "inputHashes": { "outline": "7362a00d55cc4fc90b1a414a939e3e86d8a3ce3b45bf44ff85d7ed88bcafcaa9" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "A customer buys fruit and vegetables in a small shop; the shop assistant serves her.",
+    "fr": "Une cliente achète des fruits et des légumes dans un petit magasin ; le vendeur la sert.",
+    "de": "Eine Kundin kauft in einem kleinen Geschäft Obst und Gemüse; der Verkäufer bedient sie."
+  },
+  "coverageNotes": {
+    "en": "Asking for a product (Haben Sie …?), asking the price (Was kostet …?), deciding (Ich nehme …), finishing (Das ist alles.), and the shop assistant’s two usual questions (Kann ich Ihnen helfen?, Sonst noch etwas?).",
+    "fr": "Demander un produit (Haben Sie …?), demander le prix (Was kostet …?), se décider (Ich nehme …), terminer (Das ist alles.), et les deux questions habituelles du vendeur (Kann ich Ihnen helfen?, Sonst noch etwas?).",
+    "de": "Nach einem Produkt fragen (Haben Sie …?), nach dem Preis fragen (Was kostet …?), sich entscheiden (Ich nehme …), den Einkauf beenden (Das ist alles.) und die zwei üblichen Fragen des Verkäufers (Kann ich Ihnen helfen?, Sonst noch etwas?)."
+  },
+  "prerequisites": [
+    {
+      "en": "Fruit, vegetables and basic foods",
+      "fr": "Les fruits, les légumes et les aliments de base",
+      "de": "Obst, Gemüse und einfache Lebensmittel"
+    },
+    {
+      "en": "Numbers, prices and quantities",
+      "fr": "Les nombres, les prix et les quantités",
+      "de": "Zahlen, Preise und Mengen"
+    }
+  ],
+  "roles": [
+    {
+      "id": "verkaeufer",
+      "label": "der Verkäufer",
+      "translation": { "en": "the shop assistant", "fr": "le vendeur" }
+    },
+    {
+      "id": "kundin",
+      "label": "die Kundin",
+      "translation": { "en": "the customer", "fr": "la cliente" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "kann-ich-helfen",
+      "text": "Kann ich Ihnen helfen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Can I help you?"],
+        "fr": ["Je peux vous aider ?", "Puis-je vous aider ?"]
+      },
+      "explanation": {
+        "en": "The shop assistant’s polite question at the start. Ihnen is the formal you.",
+        "fr": "La question polie du vendeur au début. Ihnen est la forme de politesse (vous).",
+        "de": "Die höfliche Frage des Verkäufers am Anfang. Ihnen ist die formelle Anrede."
+      },
+      "example": {
+        "text": "Guten Tag, kann ich Ihnen helfen?",
+        "translation": { "en": "Hello, can I help you?", "fr": "Bonjour, je peux vous aider ?" }
+      }
+    },
+    {
+      "id": "haben-sie",
+      "text": "Haben Sie",
+      "openEnd": true,
+      "translations": { "en": ["Do you have"], "fr": ["Avez-vous", "Est-ce que vous avez"] },
+      "explanation": {
+        "en": "Asks for a product: Haben Sie + the product. Sie is the formal you.",
+        "fr": "Pour demander un produit : Haben Sie + le produit. Sie est la forme de politesse (vous).",
+        "de": "So fragst du nach einem Produkt: Haben Sie + Produkt. Sie ist die formelle Anrede."
+      },
+      "example": {
+        "text": "Haben Sie Brötchen?",
+        "translation": {
+          "en": "Do you have any bread rolls?",
+          "fr": "Avez-vous des petits pains ?"
+        }
+      }
+    },
+    {
+      "id": "was-kostet",
+      "text": "Was kostet",
+      "openEnd": true,
+      "translations": { "en": ["How much is", "How much does … cost"], "fr": ["Combien coûte"] },
+      "explanation": {
+        "en": "Asks the price of one thing or one quantity: Was kostet ein Kilo? For several things, say Was kosten.",
+        "fr": "Pour demander le prix d’une chose ou d’une quantité : Was kostet ein Kilo? Pour plusieurs choses, dis Was kosten.",
+        "de": "So fragst du nach dem Preis einer Sache oder Menge: Was kostet ein Kilo? Bei mehreren Sachen sagst du Was kosten."
+      },
+      "example": {
+        "text": "Was kostet das Brot?",
+        "translation": { "en": "How much is the bread?", "fr": "Combien coûte le pain ?" }
+      }
+    },
+    {
+      "id": "ich-nehme",
+      "text": "Ich nehme",
+      "openEnd": true,
+      "translations": { "en": ["I’ll take"], "fr": ["Je prends"] },
+      "explanation": {
+        "en": "Says what you are buying: Ich nehme + quantity or product.",
+        "fr": "Pour dire ce que tu achètes : Ich nehme + la quantité ou le produit.",
+        "de": "So sagst du, was du kaufst: Ich nehme + Menge oder Produkt."
+      },
+      "example": {
+        "text": "Ich nehme zwei Flaschen Wasser.",
+        "translation": {
+          "en": "I’ll take two bottles of water.",
+          "fr": "Je prends deux bouteilles d’eau."
+        }
+      }
+    },
+    {
+      "id": "sonst-noch-etwas",
+      "text": "Sonst noch etwas?",
+      "openEnd": false,
+      "translations": { "en": ["Anything else?"], "fr": ["Autre chose ?", "Et avec ceci ?"] },
+      "explanation": {
+        "en": "The shop assistant asks whether you want to buy more.",
+        "fr": "Le vendeur demande si tu veux acheter autre chose.",
+        "de": "Der Verkäufer fragt, ob du noch mehr kaufen möchtest."
+      },
+      "example": {
+        "text": "Hier ist der Käse. Sonst noch etwas?",
+        "translation": {
+          "en": "Here is the cheese. Anything else?",
+          "fr": "Voici le fromage. Autre chose ?"
+        }
+      }
+    },
+    {
+      "id": "das-ist-alles",
+      "text": "Das ist alles.",
+      "openEnd": false,
+      "translations": { "en": ["That’s all."], "fr": ["C’est tout."] },
+      "explanation": {
+        "en": "Says that you do not want anything more. Add danke to be friendly.",
+        "fr": "Pour dire que tu ne veux rien d’autre. Ajoute danke pour être aimable.",
+        "de": "So sagst du, dass du nichts mehr möchtest. Mit danke klingt es freundlich."
+      },
+      "example": {
+        "text": "Ich nehme das Brot. Das ist alles.",
+        "translation": {
+          "en": "I’ll take the bread. That’s all.",
+          "fr": "Je prends le pain. C’est tout."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "preis",
+      "term": "Preis",
+      "teachingForm": "der Preis",
+      "translations": { "en": ["price"], "fr": ["prix"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Preis, plural die Preise.",
+        "fr": "Nom masculin : der Preis, pluriel die Preise.",
+        "de": "Maskulines Nomen: der Preis, Plural die Preise."
+      },
+      "example": {
+        "text": "Der Preis ist gut.",
+        "translation": { "en": "The price is good.", "fr": "Le prix est bon." }
+      }
+    },
+    {
+      "id": "tuete",
+      "term": "Tüte",
+      "teachingForm": "die Tüte",
+      "translations": { "en": ["bag"], "fr": ["sac", "sachet"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Tüte, plural die Tüten. A paper or plastic bag from the shop.",
+        "fr": "Nom féminin : die Tüte, pluriel die Tüten. Un sac en papier ou en plastique du magasin.",
+        "de": "Feminines Nomen: die Tüte, Plural die Tüten. Sie ist aus Papier oder Plastik."
+      },
+      "example": {
+        "text": "Ich brauche eine Tüte.",
+        "translation": { "en": "I need a bag.", "fr": "J’ai besoin d’un sac." }
+      }
+    },
+    {
+      "id": "kasse",
+      "term": "Kasse",
+      "teachingForm": "die Kasse",
+      "translations": { "en": ["checkout", "till"], "fr": ["caisse"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Kasse, plural die Kassen. You pay there.",
+        "fr": "Nom féminin : die Kasse, pluriel die Kassen. C’est là que tu paies.",
+        "de": "Feminines Nomen: die Kasse, Plural die Kassen. Dort bezahlst du."
+      },
+      "example": {
+        "text": "Die Kasse ist dort.",
+        "translation": { "en": "The checkout is over there.", "fr": "La caisse est là-bas." }
+      }
+    },
+    {
+      "id": "geld",
+      "term": "Geld",
+      "teachingForm": "das Geld",
+      "translations": { "en": ["money"], "fr": ["argent"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Geld. In this meaning it is used in the singular.",
+        "fr": "Nom neutre : das Geld. Dans ce sens, il s’emploie au singulier.",
+        "de": "Neutrales Nomen: das Geld. In dieser Bedeutung steht es im Singular."
+      },
+      "example": {
+        "text": "Hier ist das Geld.",
+        "translation": { "en": "Here is the money.", "fr": "Voici l’argent." }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

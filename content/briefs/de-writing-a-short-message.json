@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 2,
+  "id": "de-writing-a-short-message",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine kurze Nachricht schreiben",
+  "objective": {
+    "en": "Write a short message to friends or family: greet, say that you are coming later, give a rough time and close warmly.",
+    "fr": "Écrire un court message à des amis ou à la famille : saluer, dire que tu arrives plus tard, donner une heure approximative et conclure.",
+    "de": "Freunden oder der Familie eine kurze Nachricht schreiben: grüßen, sagen, dass du später kommst, eine ungefähre Uhrzeit nennen und freundlich schließen."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:03:09.213Z",
+    "inputHashes": { "outline": "ce20a591e0f64fa53fde227a8ffa1a2158a000cc574d54a02a05d6ea8e8ddc91" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "Two friends, Ana and Tim, write each other short messages about dinner this evening.",
+    "fr": "Deux amis, Ana et Tim, s’écrivent de courts messages à propos du dîner de ce soir.",
+    "de": "Ana und Tim sind befreundet und schreiben sich kurze Nachrichten über das Abendessen heute."
+  },
+  "coverageNotes": {
+    "en": "The expressions follow the parts of a message: greeting (Hallo + name), thanks for a message, the news (Ich komme heute später), a rough time (so um), goodbye (Bis dann!) and closing (Liebe Grüße von + name). The model dialogue contains the complete message of the outline entry.",
+    "fr": "Les expressions suivent les parties d’un message : salutation (Hallo + prénom), remerciement, information (Ich komme heute später), heure approximative (so um), au revoir (Bis dann!) et formule finale (Liebe Grüße von + prénom). Le dialogue modèle contient le message complet du programme.",
+    "de": "Die Ausdrücke folgen den Teilen einer Nachricht: Anrede (Hallo + Name), Dank, Information (Ich komme heute später), ungefähre Uhrzeit (so um), Abschied (Bis dann!) und Gruß (Liebe Grüße von + Name). Der Modelldialog enthält die vollständige Nachricht aus dem Lehrplan."
+  },
+  "prerequisites": [
+    { "en": "Telling the time with um", "fr": "Dire l’heure avec um", "de": "Uhrzeiten mit um" },
+    {
+      "en": "Regular verbs in the present",
+      "fr": "Les verbes réguliers au présent",
+      "de": "Regelmäßige Verben im Präsens"
+    }
+  ],
+  "roles": [
+    { "id": "ana", "label": "Ana", "translation": { "en": "Ana", "fr": "Ana" } },
+    { "id": "tim", "label": "Tim", "translation": { "en": "Tim", "fr": "Tim" } }
+  ],
+  "expressions": [
+    {
+      "id": "hallo",
+      "text": "Hallo",
+      "openEnd": true,
+      "translations": { "en": ["Hello", "Hi"], "fr": ["Salut", "Bonjour"] },
+      "explanation": {
+        "en": "Starts a message to friends or family: Hallo + name + comma. After the comma you go on with a small letter, except for nouns and names.",
+        "fr": "Commence un message à des amis ou à la famille : Hallo + prénom + virgule. Après la virgule, on continue avec une minuscule, sauf pour les noms.",
+        "de": "So beginnt eine Nachricht an Freunde oder Familie: Hallo + Name + Komma. Nach dem Komma schreibst du klein weiter, außer bei Nomen und Namen."
+      },
+      "example": {
+        "text": "Hallo Lisa, wie geht es dir?",
+        "translation": { "en": "Hello Lisa, how are you?", "fr": "Salut Lisa, comment vas-tu ?" }
+      }
+    },
+    {
+      "id": "danke-nachricht",
+      "text": "Danke für deine Nachricht!",
+      "openEnd": false,
+      "translations": {
+        "en": ["Thanks for your message!", "Thank you for your message!"],
+        "fr": ["Merci pour ton message !"]
+      },
+      "explanation": {
+        "en": "A friendly start to an answer. Deine is informal (du).",
+        "fr": "Un début sympathique pour une réponse. Deine est informel (du).",
+        "de": "Ein freundlicher Anfang für eine Antwort. Deine ist informell (du)."
+      },
+      "example": {
+        "text": "Hallo Oma, danke für deine Nachricht!",
+        "translation": {
+          "en": "Hello Grandma, thanks for your message!",
+          "fr": "Bonjour mamie, merci pour ton message !"
+        }
+      }
+    },
+    {
+      "id": "komme-spaeter",
+      "text": "Ich komme heute später.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’m coming later today."],
+        "fr": ["J’arrive plus tard aujourd’hui."]
+      },
+      "explanation": {
+        "en": "Tells someone that you are coming later than planned.",
+        "fr": "Pour dire que tu arrives plus tard que prévu.",
+        "de": "Damit sagst du, dass du später kommst als geplant."
+      },
+      "example": {
+        "text": "Hallo Mama, ich komme heute später.",
+        "translation": {
+          "en": "Hello Mum, I’m coming later today.",
+          "fr": "Salut maman, j’arrive plus tard aujourd’hui."
+        }
+      }
+    },
+    {
+      "id": "so-um",
+      "text": "so um",
+      "openEnd": true,
+      "translations": { "en": ["at about", "around"], "fr": ["vers"] },
+      "explanation": {
+        "en": "Gives a rough time: so um sieben is about seven o’clock. It is informal.",
+        "fr": "Donne une heure approximative : so um sieben, c’est vers sept heures. C’est informel.",
+        "de": "Nennt eine ungefähre Uhrzeit: so um sieben ist ungefähr sieben Uhr. Das ist informell."
+      },
+      "example": {
+        "text": "Ich bin so um neun zu Hause.",
+        "translation": {
+          "en": "I’ll be at home at about nine.",
+          "fr": "Je serai à la maison vers neuf heures."
+        }
+      }
+    },
+    {
+      "id": "bis-dann",
+      "text": "Bis dann!",
+      "openEnd": false,
+      "translations": { "en": ["See you then!"], "fr": ["À tout à l’heure !", "À plus tard !"] },
+      "explanation": {
+        "en": "Says goodbye when you are going to meet again. It is informal.",
+        "fr": "Pour dire au revoir quand vous allez vous revoir. C’est informel.",
+        "de": "So verabschiedest du dich, wenn ihr euch wiederseht. Das ist informell."
+      },
+      "example": {
+        "text": "Ich komme um fünf. Bis dann!",
+        "translation": {
+          "en": "I’m coming at five. See you then!",
+          "fr": "J’arrive à cinq heures. À tout à l’heure !"
+        }
+      }
+    },
+    {
+      "id": "liebe-gruesse",
+      "text": "Liebe Grüße von",
+      "openEnd": true,
+      "translations": { "en": ["Love from", "Best wishes from"], "fr": ["Bises de"] },
+      "explanation": {
+        "en": "Closes a message to friends or family: Liebe Grüße von + your name.",
+        "fr": "Termine un message à des amis ou à la famille : Liebe Grüße von + ton prénom.",
+        "de": "So endet eine Nachricht an Freunde oder Familie: Liebe Grüße von + dein Name."
+      },
+      "example": {
+        "text": "Bis morgen! Liebe Grüße von Maria",
+        "translation": {
+          "en": "See you tomorrow! Love from Maria",
+          "fr": "À demain ! Bises de Maria"
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

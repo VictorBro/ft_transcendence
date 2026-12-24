@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-text-message",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Kurznachricht lesen",
+  "objective": {
+    "en": "Read a short message from a friend and find out when and where you are meeting and what she would like.",
+    "fr": "Lire un court message d’une amie et trouver quand et où on se retrouve, et ce qu’elle souhaite.",
+    "de": "Eine kurze Nachricht von einer Freundin lesen und finden, wann und wo man sich trifft und was sie möchte."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:59:24.761Z",
+    "inputHashes": {
+      "outline": "7ebf41495c32ea09f66012ec3e209b6d2c69e4039baeac44bda04dab605081ed",
+      "brief": "42cda68f38844023609c901cf0ed8e3f641d9cca86c50a5dfd2f53e355bf317e"
+    }
+  },
+  "kind": "reading",
+  "theme": "daily_life",
+  "genre": "text_message",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": null,
+      "meta": ["Lena", "Freitag, 14:20"],
+      "paragraphs": [
+        "Hallo Ana! Hast du heute Abend Zeit? Ich möchte ins Kino gehen. Treffen wir uns um sechs am Kino?",
+        "Oh, ich habe noch viel Arbeit im Büro! Ich komme etwas später, so um Viertel nach sechs. Kannst du bitte schon die Karten kaufen? Der Film beginnt um sieben.",
+        "Nach dem Film möchte ich noch eine Pizza essen. Kommst du mit? Bis dann! Liebe Grüße, Lena"
+      ],
+      "highlights": [
+        { "keywordId": "heute-abend", "text": "heute Abend" },
+        { "keywordId": "sich-treffen", "text": "Treffen wir uns" },
+        { "keywordId": "spaeter", "text": "später" },
+        { "keywordId": "die-karte", "text": "Karten" },
+        { "keywordId": "mitkommen", "text": "Kommst du mit" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": null,
+      "meta": ["Sofia", "Samstag, 10:05"],
+      "paragraphs": [
+        "Hallo Ben! Gehen wir morgen schwimmen? Treffen wir uns um elf am Bahnhof?",
+        "Mein Bus kommt etwas später, um zehn nach elf. Kannst du bitte Wasser mitbringen? Nach dem Schwimmen essen wir ein Eis! Bis morgen!"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["sich-treffen", "heute-abend", "spaeter", "die-karte", "mitkommen"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["sich-treffen", "heute-abend", "spaeter", "die-karte", "mitkommen"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 55
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Warum schreibt Lena an Ana?",
+              "options": [
+                { "optionId": "o1", "text": "Sie hat heute Abend keine Zeit." },
+                { "optionId": "o2", "text": "Sie möchte mit Ana ins Kino gehen." },
+                { "optionId": "o3", "text": "Sie möchte mit Ana im Büro arbeiten." },
+                { "optionId": "o4", "text": "Sie sagt danke für die Pizza." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Lena writes: Ich möchte ins Kino gehen. With Treffen wir uns…? she suggests meeting Ana.",
+                "fr": "Lena écrit : Ich möchte ins Kino gehen. Avec Treffen wir uns… ?, elle propose un rendez-vous à Ana.",
+                "de": "Lena schreibt: Ich möchte ins Kino gehen. Mit Treffen wir uns…? schlägt sie Ana ein Treffen vor."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-place",
+              "question": "Wo treffen sich Lena und Ana?",
+              "options": [
+                { "optionId": "o1", "text": "Im Büro" },
+                { "optionId": "o2", "text": "In der Pizzeria" },
+                { "optionId": "o3", "text": "Am Kino" },
+                { "optionId": "o4", "text": "Bei Lena zu Hause" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Lena asks: Treffen wir uns um sechs am Kino? The office (Büro) is where she is working.",
+                "fr": "Lena demande : Treffen wir uns um sechs am Kino ? Le bureau (Büro), c’est là où elle travaille.",
+                "de": "Lena fragt: Treffen wir uns um sechs am Kino? Im Büro arbeitet sie."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-time",
+              "question": "Wann kommt Lena zum Kino?",
+              "options": [
+                { "optionId": "o1", "text": "Um Viertel nach sechs" },
+                { "optionId": "o2", "text": "Um sechs" },
+                { "optionId": "o3", "text": "Um Viertel vor sechs" },
+                { "optionId": "o4", "text": "Um sieben" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "First she suggests six o’clock, but then she writes: Ich komme etwas später, so um Viertel nach sechs. The film starts at seven.",
+                "fr": "Elle propose d’abord six heures, mais elle écrit ensuite : Ich komme etwas später, so um Viertel nach sechs. À sept heures, le film commence.",
+                "de": "Zuerst schlägt sie sechs Uhr vor, aber dann schreibt sie: Ich komme etwas später, so um Viertel nach sechs. Um sieben beginnt der Film."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-request",
+              "question": "Was möchte Lena von Ana?",
+              "options": [
+                { "optionId": "o1", "text": "Ana kommt ins Büro." },
+                { "optionId": "o2", "text": "Ana kauft eine Pizza." },
+                { "optionId": "o3", "text": "Ana kommt etwas später." },
+                { "optionId": "o4", "text": "Ana kauft die Karten." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Kannst du bitte schon die Karten kaufen? is a polite request. It is Lena who is coming later, not Ana.",
+                "fr": "Kannst du bitte schon die Karten kaufen ? est une demande polie. C’est Lena qui arrive plus tard, pas Ana.",
+                "de": "Kannst du bitte schon die Karten kaufen? ist eine freundliche Bitte. Lena kommt später, nicht Ana."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-after",
+              "statement": "Lena möchte nach dem Film etwas essen.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Nach dem Film möchte ich noch eine Pizza essen.",
+                "fr": "Vrai : Nach dem Film möchte ich noch eine Pizza essen.",
+                "de": "Richtig: Nach dem Film möchte ich noch eine Pizza essen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What is the plan for this evening? Put it in order, from first to last.",
+            "fr": "Quel est le programme de ce soir ? Remets-le dans l’ordre, du premier au dernier.",
+            "de": "Was ist der Plan für heute Abend? Bring ihn in die richtige Reihenfolge, vom Ersten bis zum Letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Der Film beginnt." },
+                { "pieceId": "p1", "text": "Ana kauft schon die Karten." },
+                { "pieceId": "p4", "text": "Lena und Ana essen eine Pizza." },
+                { "pieceId": "p2", "text": "Lena kommt auch zum Kino." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "Ana buys the tickets while Lena is not there yet (schon). Lena comes at quarter past six, the film starts at seven, and the pizza is after the film (nach dem Film).",
+                "fr": "Ana achète les billets quand Lena n’est pas encore là (schon). Lena arrive à six heures et quart, le film commence à sept heures, et la pizza vient après le film (nach dem Film).",
+                "de": "Ana kauft die Karten, Lena ist noch nicht da (schon). Lena kommt um Viertel nach sechs, der Film beginnt um sieben, und die Pizza essen sie nach dem Film."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 131,
+          "timeLimitS": 200,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-day",
+              "question": "An welchem Tag möchte Sofia schwimmen gehen?",
+              "options": [
+                { "optionId": "o1", "text": "Am Freitag" },
+                { "optionId": "o2", "text": "Am Samstag" },
+                { "optionId": "o3", "text": "Am Sonntag" },
+                { "optionId": "o4", "text": "Am Montag" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Sofia writes on Saturday (Samstag) and says morgen, tomorrow: that is Sunday.",
+                "fr": "Sofia écrit samedi (Samstag) et dit morgen, demain : c’est donc dimanche.",
+                "de": "Sofia schreibt am Samstag und sagt morgen: Das ist Sonntag."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-place",
+              "question": "Wo treffen sich Sofia und Ben?",
+              "options": [
+                { "optionId": "o1", "text": "Am Bahnhof" },
+                { "optionId": "o2", "text": "Am Schwimmbad" },
+                { "optionId": "o3", "text": "Am Kino" },
+                { "optionId": "o4", "text": "Im Café" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Sofia asks: Treffen wir uns um elf am Bahnhof? They meet at the station and go swimming afterwards.",
+                "fr": "Sofia demande : Treffen wir uns um elf am Bahnhof ? Ils se retrouvent à la gare et vont nager ensuite.",
+                "de": "Sofia fragt: Treffen wir uns um elf am Bahnhof? Danach gehen sie schwimmen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-time",
+              "question": "Wann kommt Sofias Bus?",
+              "options": [
+                { "optionId": "o1", "text": "Um zehn" },
+                { "optionId": "o2", "text": "Um zehn vor elf" },
+                { "optionId": "o3", "text": "Um elf" },
+                { "optionId": "o4", "text": "Um zehn nach elf" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Mein Bus kommt etwas später, um zehn nach elf. Eleven o’clock is the time she suggests for meeting.",
+                "fr": "Mein Bus kommt etwas später, um zehn nach elf. Onze heures, c’est l’heure qu’elle propose pour le rendez-vous.",
+                "de": "Mein Bus kommt etwas später, um zehn nach elf. Elf Uhr ist die Uhrzeit, die sie für das Treffen vorschlägt."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-bring",
+              "statement": "Sofia bringt das Wasser mit.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Sofia asks Ben to bring it: Kannst du bitte Wasser mitbringen?",
+                "fr": "Faux : Sofia demande à Ben de l’apporter : Kannst du bitte Wasser mitbringen ?",
+                "de": "Falsch: Sofia bittet Ben: Kannst du bitte Wasser mitbringen?"
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-after",
+              "question": "Was ist der Plan für die Zeit nach dem Schwimmen?",
+              "options": [
+                { "optionId": "o1", "text": "Sie essen eine Pizza." },
+                { "optionId": "o2", "text": "Sie essen ein Eis." },
+                { "optionId": "o3", "text": "Sie gehen ins Kino." },
+                { "optionId": "o4", "text": "Sie trinken einen Kaffee." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Sofia writes: Nach dem Schwimmen essen wir ein Eis!",
+                "fr": "Sofia écrit : Nach dem Schwimmen essen wir ein Eis !",
+                "de": "Sofia schreibt: Nach dem Schwimmen essen wir ein Eis!"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
