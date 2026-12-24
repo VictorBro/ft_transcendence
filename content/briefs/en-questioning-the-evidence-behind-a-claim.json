@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 2,
+  "id": "en-questioning-the-evidence-behind-a-claim",
+  "lang": "en",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "On what basis? Questioning the evidence behind a claim",
+  "objective": {
+    "en": "Challenge the evidence behind a health claim with sharp but polite questions about its basis, its contradictions and other possible explanations.",
+    "fr": "Remettre en question les preuves d’une affirmation sur la santé par des questions incisives mais polies sur son fondement, ses contradictions et d’autres explications possibles.",
+    "de": "Die Belege für eine Gesundheitsbehauptung mit scharfen, aber höflichen Fragen nach Grundlage, Widersprüchen und anderen möglichen Erklärungen hinterfragen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:20:08.834Z",
+    "inputHashes": { "outline": "268167ca2d712a0b57a572c8dc353d6751dd42b28c6a98c0939bd524ff616e61" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "On a radio programme, an interviewer questions the author of a popular health book about his evidence.",
+    "fr": "Dans une émission de radio, une intervieweuse interroge l’auteur d’un livre de santé à succès sur ses preuves.",
+    "de": "In einer Radiosendung befragt eine Interviewerin den Autor eines beliebten Gesundheitsbuchs zu seinen Belegen."
+  },
+  "coverageNotes": {
+    "en": "The three questions of the outline entry (On what basis do you say that?, Isn’t it the case that …, How do you reconcile that with …) are joined by four moves that serve the same aim: a polite way into an objection (Correct me if I’m wrong, but …), a rival explanation (Have you ruled out the possibility that …), the strength of the evidence (How confident can we be that …) and openness to new evidence (What would it take to change your mind?).",
+    "fr": "Aux trois questions du programme (On what basis do you say that?, Isn’t it the case that …, How do you reconcile that with …) s’ajoutent quatre procédés qui servent le même but : introduire poliment une objection (Correct me if I’m wrong, but …), proposer une autre explication (Have you ruled out the possibility that …), interroger la solidité des preuves (How confident can we be that …) et l’ouverture à de nouvelles preuves (What would it take to change your mind?).",
+    "de": "Zu den drei Fragen des Lehrplans (On what basis do you say that?, Isn’t it the case that …, How do you reconcile that with …) kommen vier Mittel mit demselben Ziel: ein höflicher Einstieg in einen Einwand (Correct me if I’m wrong, but …), eine andere Erklärung (Have you ruled out the possibility that …), die Stärke der Belege (How confident can we be that …) und die Offenheit für neue Belege (What would it take to change your mind?)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "interviewer",
+      "label": "the interviewer",
+      "translation": { "fr": "l’intervieweuse", "de": "die Interviewerin" }
+    },
+    {
+      "id": "author",
+      "label": "the author",
+      "translation": { "fr": "l’auteur", "de": "der Autor" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "basis",
+      "text": "On what basis do you say that?",
+      "openEnd": false,
+      "translations": {
+        "fr": [
+          "Sur quoi vous fondez-vous pour dire cela ?",
+          "Sur quoi vous basez-vous pour dire cela ?"
+        ],
+        "de": ["Auf welcher Grundlage sagen Sie das?", "Worauf stützen Sie diese Aussage?"]
+      },
+      "explanation": {
+        "en": "Asks directly what a claim rests on. It is formal and neutral in wording, but a cold tone can make it sound like an accusation.",
+        "fr": "Demande directement sur quoi repose une affirmation. La formule est soutenue et neutre, mais un ton froid peut lui donner l’air d’une accusation.",
+        "de": "Fragt direkt, worauf eine Behauptung beruht. Die Formulierung ist förmlich und neutral, kann in kühlem Ton aber wie ein Vorwurf klingen."
+      },
+      "example": {
+        "text": "You say sugar makes children hyperactive. On what basis do you say that?",
+        "translation": {
+          "fr": "Vous dites que le sucre rend les enfants hyperactifs. Sur quoi vous fondez-vous pour dire cela ?",
+          "de": "Sie sagen, Zucker mache Kinder hyperaktiv. Auf welcher Grundlage sagen Sie das?"
+        }
+      }
+    },
+    {
+      "id": "case",
+      "text": "Isn’t it the case that",
+      "openEnd": true,
+      "translations": { "fr": ["N’est-il pas vrai que"], "de": ["Ist es nicht so, dass"] },
+      "explanation": {
+        "en": "Puts your own point as a question and invites the other person to admit it. A full clause follows.",
+        "fr": "Présente ton propre argument sous forme de question et invite l’autre à l’admettre. Une proposition complète suit.",
+        "de": "Kleidet dein eigenes Argument in eine Frage und lädt das Gegenüber ein, es zuzugeben. Es folgt ein vollständiger Satz."
+      },
+      "example": {
+        "text": "Isn’t it the case that most of these patients recover without treatment?",
+        "translation": {
+          "fr": "N’est-il pas vrai que la plupart de ces patients guérissent sans traitement ?",
+          "de": "Ist es nicht so, dass die meisten dieser Patienten ohne Behandlung gesund werden?"
+        }
+      }
+    },
+    {
+      "id": "reconcile",
+      "text": "How do you reconcile that with",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Comment conciliez-vous cela avec"],
+        "de": ["Wie vereinbaren Sie das mit", "Wie bringen Sie das in Einklang mit"]
+      },
+      "explanation": {
+        "en": "Points to a fact that seems to contradict the claim and asks how both can be true. A noun phrase follows with.",
+        "fr": "Signale un fait qui semble contredire l’affirmation et demande comment les deux peuvent être vrais. Un groupe nominal suit with.",
+        "de": "Verweist auf eine Tatsache, die der Behauptung zu widersprechen scheint, und fragt, wie beides stimmen kann. Nach with folgt eine Nominalgruppe."
+      },
+      "example": {
+        "text": "You say the diet is safe. How do you reconcile that with the side effects listed in your own report?",
+        "translation": {
+          "fr": "Vous dites que ce régime est sans danger. Comment conciliez-vous cela avec les effets secondaires énumérés dans votre propre rapport ?",
+          "de": "Sie sagen, die Diät sei sicher. Wie vereinbaren Sie das mit den Nebenwirkungen, die in Ihrem eigenen Bericht aufgeführt sind?"
+        }
+      }
+    },
+    {
+      "id": "correct-me",
+      "text": "Correct me if I’m wrong, but",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Corrigez-moi si je me trompe, mais"],
+        "de": ["Korrigieren Sie mich, wenn ich falschliege, aber"]
+      },
+      "explanation": {
+        "en": "Softens an objection by leaving room for a correction. A statement follows, sometimes with a question tag.",
+        "fr": "Adoucit une objection en laissant à l’autre la possibilité de corriger. Une affirmation suit, parfois avec un question tag.",
+        "de": "Mildert einen Einwand, indem es Raum für eine Korrektur lässt. Es folgt eine Aussage, manchmal mit Frageanhängsel."
+      },
+      "example": {
+        "text": "Correct me if I’m wrong, but the study had no control group.",
+        "translation": {
+          "fr": "Corrigez-moi si je me trompe, mais l’étude n’avait pas de groupe témoin.",
+          "de": "Korrigieren Sie mich, wenn ich falschliege, aber die Studie hatte keine Kontrollgruppe."
+        }
+      }
+    },
+    {
+      "id": "ruled-out",
+      "text": "Have you ruled out the possibility that",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Avez-vous écarté la possibilité que", "Avez-vous exclu la possibilité que"],
+        "de": ["Haben Sie die Möglichkeit ausgeschlossen, dass"]
+      },
+      "explanation": {
+        "en": "Suggests another explanation for a result without insisting that it is the right one. A full clause follows.",
+        "fr": "Suggère une autre explication d’un résultat sans affirmer que c’est la bonne. Une proposition complète suit.",
+        "de": "Bringt eine andere Erklärung für ein Ergebnis ins Spiel, ohne zu behaupten, dass sie stimmt. Es folgt ein vollständiger Satz."
+      },
+      "example": {
+        "text": "Have you ruled out the possibility that the improvement was a placebo effect?",
+        "translation": {
+          "fr": "Avez-vous écarté la possibilité que l’amélioration soit due à un effet placebo ?",
+          "de": "Haben Sie die Möglichkeit ausgeschlossen, dass die Besserung ein Placeboeffekt war?"
+        }
+      }
+    },
+    {
+      "id": "confident",
+      "text": "How confident can we be that",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Dans quelle mesure peut-on être sûr que"],
+        "de": ["Wie sicher können wir sein, dass"]
+      },
+      "explanation": {
+        "en": "Questions how far the evidence stretches. We makes it a shared problem rather than a personal attack.",
+        "fr": "Interroge la portée des preuves. We en fait un problème commun plutôt qu’une attaque personnelle.",
+        "de": "Fragt, wie weit die Belege reichen. We macht daraus ein gemeinsames Problem statt eines persönlichen Angriffs."
+      },
+      "example": {
+        "text": "How confident can we be that the results apply to older people?",
+        "translation": {
+          "fr": "Dans quelle mesure peut-on être sûr que les résultats s’appliquent aux personnes âgées ?",
+          "de": "Wie sicher können wir sein, dass die Ergebnisse auch für ältere Menschen gelten?"
+        }
+      }
+    },
+    {
+      "id": "change-mind",
+      "text": "What would it take to change your mind?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Que faudrait-il pour vous faire changer d’avis ?"],
+        "de": ["Was müsste passieren, damit Sie Ihre Meinung ändern?"]
+      },
+      "explanation": {
+        "en": "Tests whether any evidence could count against the claim. It is useful when every objection has been brushed aside.",
+        "fr": "Vérifie si une preuve quelconque pourrait infirmer l’affirmation. C’est utile quand toutes les objections ont été balayées.",
+        "de": "Prüft, ob überhaupt ein Beleg gegen die Behauptung sprechen könnte. Nützlich, wenn jeder Einwand abgetan wurde."
+      },
+      "example": {
+        "text": "You’ve dismissed every study I’ve mentioned. What would it take to change your mind?",
+        "translation": {
+          "fr": "Vous avez rejeté toutes les études que j’ai citées. Que faudrait-il pour vous faire changer d’avis ?",
+          "de": "Sie haben jede Studie verworfen, die ich genannt habe. Was müsste passieren, damit Sie Ihre Meinung ändern?"
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

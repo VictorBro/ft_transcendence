@@ -1,0 +1,1516 @@
+{
+  "schemaVersion": 2,
+  "id": "en-questioning-the-evidence-behind-a-claim",
+  "lang": "en",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "On what basis? Questioning the evidence behind a claim",
+  "objective": {
+    "en": "Challenge the evidence behind a health claim with sharp but polite questions about its basis, its contradictions and other possible explanations.",
+    "fr": "Remettre en question les preuves d’une affirmation sur la santé par des questions incisives mais polies sur son fondement, ses contradictions et d’autres explications possibles.",
+    "de": "Die Belege für eine Gesundheitsbehauptung mit scharfen, aber höflichen Fragen nach Grundlage, Widersprüchen und anderen möglichen Erklärungen hinterfragen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:20:08.834Z",
+    "inputHashes": {
+      "outline": "268167ca2d712a0b57a572c8dc353d6751dd42b28c6a98c0939bd524ff616e61",
+      "brief": "b01b54f1d2b3b54de723416bae1b6150a79b404daf7006fcaf04fa35af889411"
+    }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "basis",
+                "case",
+                "reconcile",
+                "correct-me",
+                "ruled-out",
+                "confident",
+                "change-mind"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "interviewer",
+                  "text": "Your book says cold showers keep colds away. On what basis do you say that?",
+                  "translation": {
+                    "fr": "Votre livre dit que les douches froides protègent du rhume. Sur quoi vous fondez-vous pour dire cela ?",
+                    "de": "In Ihrem Buch steht, kalte Duschen hielten Erkältungen fern. Auf welcher Grundlage sagen Sie das?"
+                  },
+                  "note": {
+                    "en": "She repeats the claim fairly before asking what it rests on.",
+                    "fr": "Elle reprend fidèlement l’affirmation avant de demander sur quoi elle repose.",
+                    "de": "Sie gibt die Behauptung fair wieder, bevor sie nach der Grundlage fragt."
+                  },
+                  "expressionIds": ["basis"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "author",
+                  "text": "On the basis of a survey of four thousand readers. Those who took cold showers reported far fewer colds.",
+                  "translation": {
+                    "fr": "Sur une enquête auprès de quatre mille lecteurs. Ceux qui prenaient des douches froides ont signalé beaucoup moins de rhumes.",
+                    "de": "Auf der Grundlage einer Umfrage unter viertausend Lesern. Wer kalt duschte, berichtete von deutlich weniger Erkältungen."
+                  },
+                  "note": {
+                    "en": "On the basis of … answers the question On what basis …?",
+                    "fr": "On the basis of … répond à la question On what basis …?",
+                    "de": "On the basis of … beantwortet die Frage On what basis …?"
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "interviewer",
+                  "text": "Correct me if I’m wrong, but your readers chose for themselves whether to take cold showers, didn’t they?",
+                  "translation": {
+                    "fr": "Corrigez-moi si je me trompe, mais vos lecteurs ont choisi eux-mêmes de prendre ou non des douches froides, n’est-ce pas ?",
+                    "de": "Korrigieren Sie mich, wenn ich falschliege, aber Ihre Leser haben selbst entschieden, ob sie kalt duschen, nicht wahr?"
+                  },
+                  "note": {
+                    "en": "The opening softens the point; the tag asks him to confirm it.",
+                    "fr": "Le début adoucit l’argument ; le question tag lui demande de le confirmer.",
+                    "de": "Der Einstieg mildert den Einwand; das Frageanhängsel bittet um Bestätigung."
+                  },
+                  "expressionIds": ["correct-me"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "author",
+                  "text": "They did, yes. Nobody was assigned to a group.",
+                  "translation": {
+                    "fr": "Oui, en effet. Personne n’a été affecté à un groupe.",
+                    "de": "Ja, das haben sie. Niemand wurde einer Gruppe zugeteilt."
+                  },
+                  "note": {
+                    "en": "He concedes the fact, which opens the way to her next question.",
+                    "fr": "Il admet le fait, ce qui ouvre la voie à la question suivante.",
+                    "de": "Er räumt die Tatsache ein und macht so den Weg für ihre nächste Frage frei."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "interviewer",
+                  "text": "Then isn’t it the case that healthier people are more likely to try it in the first place?",
+                  "translation": {
+                    "fr": "Dans ce cas, n’est-il pas vrai que les gens en meilleure santé sont au départ plus enclins à essayer ?",
+                    "de": "Ist es dann nicht so, dass gesündere Menschen es von vornherein eher ausprobieren?"
+                  },
+                  "note": {
+                    "en": "Her own argument, put as a question he is expected to accept.",
+                    "fr": "Son propre argument, présenté comme une question à laquelle on attend un oui.",
+                    "de": "Ihr eigenes Argument, als Frage formuliert, auf die sie ein Ja erwartet."
+                  },
+                  "expressionIds": ["case"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "author",
+                  "text": "Possibly, but the difference was striking: almost a third fewer colds.",
+                  "translation": {
+                    "fr": "C’est possible, mais la différence était frappante : presque un tiers de rhumes en moins.",
+                    "de": "Möglicherweise, aber der Unterschied war auffällig: fast ein Drittel weniger Erkältungen."
+                  },
+                  "note": {
+                    "en": "Possibly, but … gives a little ground and then holds the line.",
+                    "fr": "Possibly, but … cède un peu de terrain, puis maintient la position.",
+                    "de": "Possibly, but … gibt ein wenig nach und hält dann an der Position fest."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "interviewer",
+                  "text": "Have you ruled out the possibility that they simply noticed their colds less?",
+                  "translation": {
+                    "fr": "Avez-vous écarté la possibilité qu’ils aient simplement moins remarqué leurs rhumes ?",
+                    "de": "Haben Sie die Möglichkeit ausgeschlossen, dass sie ihre Erkältungen einfach weniger bemerkt haben?"
+                  },
+                  "note": {
+                    "en": "She offers a rival explanation without claiming that it is true.",
+                    "fr": "Elle propose une autre explication sans affirmer qu’elle est vraie.",
+                    "de": "Sie bietet eine andere Erklärung an, ohne zu behaupten, dass sie stimmt."
+                  },
+                  "expressionIds": ["ruled-out"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "author",
+                  "text": "Not entirely, but every other study I’ve seen points the same way.",
+                  "translation": {
+                    "fr": "Pas entièrement, mais toutes les autres études que j’ai vues vont dans le même sens.",
+                    "de": "Nicht ganz, aber jede andere Studie, die ich gesehen habe, weist in dieselbe Richtung."
+                  },
+                  "note": {
+                    "en": "To point the same way: to support the same conclusion.",
+                    "fr": "To point the same way : appuyer la même conclusion.",
+                    "de": "To point the same way: dieselbe Schlussfolgerung stützen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "interviewer",
+                  "text": "How do you reconcile that with last year’s trial, which found no difference at all?",
+                  "translation": {
+                    "fr": "Comment conciliez-vous cela avec l’essai de l’an dernier, qui n’a trouvé aucune différence ?",
+                    "de": "Wie vereinbaren Sie das mit der Studie vom letzten Jahr, die überhaupt keinen Unterschied fand?"
+                  },
+                  "note": {
+                    "en": "That refers to what he has just said; with introduces the awkward fact.",
+                    "fr": "That renvoie à ce qu’il vient de dire ; with introduit le fait gênant.",
+                    "de": "That bezieht sich auf das eben Gesagte; with führt die unbequeme Tatsache ein."
+                  },
+                  "expressionIds": ["reconcile"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "author",
+                  "text": "That trial lasted only three weeks. I suspect the benefits take longer to appear.",
+                  "translation": {
+                    "fr": "Cet essai n’a duré que trois semaines. Je soupçonne que les bienfaits mettent plus longtemps à apparaître.",
+                    "de": "Diese Studie dauerte nur drei Wochen. Ich vermute, dass sich die Vorteile erst später zeigen."
+                  },
+                  "note": {
+                    "en": "I suspect signals a guess, not a finding.",
+                    "fr": "I suspect annonce une supposition, pas un résultat.",
+                    "de": "I suspect kennzeichnet eine Vermutung, kein Ergebnis."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "interviewer",
+                  "text": "If the evidence is that mixed, how confident can we be that the showers make any difference?",
+                  "translation": {
+                    "fr": "Si les preuves sont à ce point contradictoires, dans quelle mesure peut-on être sûr que les douches changent quoi que ce soit ?",
+                    "de": "Wenn die Belege so uneinheitlich sind, wie sicher können wir dann sein, dass die Duschen überhaupt etwas bewirken?"
+                  },
+                  "note": {
+                    "en": "We includes the listeners, so the doubt sounds shared.",
+                    "fr": "We inclut les auditeurs : le doute paraît partagé.",
+                    "de": "We schließt die Zuhörer ein, sodass der Zweifel gemeinsam klingt."
+                  },
+                  "expressionIds": ["confident"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "author",
+                  "text": "Fairly confident, I’d say, though I’d welcome a larger trial.",
+                  "translation": {
+                    "fr": "Assez sûr, je dirais, même si un essai plus vaste serait le bienvenu.",
+                    "de": "Ziemlich sicher, würde ich sagen, auch wenn ich eine größere Studie begrüßen würde."
+                  },
+                  "note": {
+                    "en": "Fairly and I’d say both tone down his answer.",
+                    "fr": "Fairly et I’d say nuancent tous deux sa réponse.",
+                    "de": "Fairly und I’d say schwächen beide seine Antwort ab."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "interviewer",
+                  "text": "And if that trial found nothing either? What would it take to change your mind?",
+                  "translation": {
+                    "fr": "Et si cet essai ne trouvait rien non plus ? Que faudrait-il pour vous faire changer d’avis ?",
+                    "de": "Und wenn auch diese Studie nichts fände? Was müsste passieren, damit Sie Ihre Meinung ändern?"
+                  },
+                  "note": {
+                    "en": "She asks him to name the evidence that would count against him.",
+                    "fr": "Elle lui demande de préciser quelle preuve lui donnerait tort.",
+                    "de": "Sie bittet ihn zu benennen, welcher Beleg gegen ihn sprechen würde."
+                  },
+                  "expressionIds": ["change-mind"]
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "author",
+                  "text": "Two large, well-run trials with no effect. Then I’d rewrite the chapter.",
+                  "translation": {
+                    "fr": "Deux grands essais bien menés, sans aucun effet. Dans ce cas, je réécrirais le chapitre.",
+                    "de": "Zwei große, gut durchgeführte Studien ohne Effekt. Dann würde ich das Kapitel umschreiben."
+                  },
+                  "note": {
+                    "en": "A precise answer shows that he is open to evidence.",
+                    "fr": "Une réponse précise montre qu’il est ouvert aux preuves.",
+                    "de": "Eine genaue Antwort zeigt, dass er für Belege offen ist."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "basis",
+                  "answerExplanation": {
+                    "en": "Basis is what a claim rests on.",
+                    "fr": "Basis désigne ce sur quoi repose une affirmation.",
+                    "de": "Basis ist das, worauf eine Behauptung beruht."
+                  }
+                },
+                {
+                  "id": "case",
+                  "answerExplanation": {
+                    "en": "It is the case that means it is true that; the negative question expects a yes.",
+                    "fr": "It is the case that signifie « il est vrai que » ; la question négative attend un oui.",
+                    "de": "It is the case that heißt „es trifft zu, dass“; die verneinte Frage erwartet ein Ja."
+                  }
+                },
+                {
+                  "id": "reconcile",
+                  "answerExplanation": {
+                    "en": "To reconcile two things is to show how both can be true.",
+                    "fr": "To reconcile, c’est montrer comment deux choses peuvent être vraies à la fois.",
+                    "de": "To reconcile heißt hier zu zeigen, wie zwei Dinge zugleich stimmen können."
+                  }
+                },
+                {
+                  "id": "correct-me",
+                  "answerExplanation": {
+                    "en": "A polite way into an objection that leaves room for a correction.",
+                    "fr": "Une façon polie d’introduire une objection en acceptant d’être corrigé.",
+                    "de": "Ein höflicher Einstieg in einen Einwand, der Raum für eine Korrektur lässt."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "ruled-out",
+                  "answerExplanation": {
+                    "en": "To rule something out is to show that it is not the explanation.",
+                    "fr": "To rule something out, c’est montrer que ce n’est pas l’explication.",
+                    "de": "To rule something out heißt zu zeigen, dass etwas nicht die Erklärung ist."
+                  }
+                },
+                {
+                  "id": "confident",
+                  "answerExplanation": {
+                    "en": "Confident means sure here; the question is about the strength of the evidence.",
+                    "fr": "Confident signifie ici « sûr » ; la question porte sur la solidité des preuves.",
+                    "de": "Confident heißt hier „sicher“; gefragt wird nach der Stärke der Belege."
+                  }
+                },
+                {
+                  "id": "change-mind",
+                  "answerExplanation": {
+                    "en": "What would it take asks what would be needed for something to happen.",
+                    "fr": "What would it take demande ce qui serait nécessaire pour que quelque chose se produise.",
+                    "de": "What would it take fragt, was nötig wäre, damit etwas geschieht."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "basis",
+              "context": {
+                "roleId": "author",
+                "text": "Most headaches are caused by cheap pillows."
+              },
+              "roleId": "interviewer",
+              "before": "That’s a sweeping statement.",
+              "after": "Is there a study behind it?",
+              "choiceExpressionIds": ["case", "basis", "reconcile", "confident"],
+              "answerExplanation": {
+                "en": "She wants to know what the claim rests on. The other three need something after them to be complete.",
+                "fr": "Elle veut savoir sur quoi repose l’affirmation. Les trois autres expressions sont incomplètes sans une suite.",
+                "de": "Sie will wissen, worauf die Behauptung beruht. Die drei anderen sind ohne Fortsetzung unvollständig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "case",
+              "context": {
+                "roleId": "author",
+                "text": "Most of my readers’ back pain eased within six weeks of buying the cushion."
+              },
+              "roleId": "interviewer",
+              "before": "",
+              "after": "most back pain eases in that time anyway?",
+              "choiceExpressionIds": ["reconcile", "change-mind", "case", "basis"],
+              "answerExplanation": {
+                "en": "She puts her own point as a question, with a full clause after that. How do you reconcile that with needs a noun phrase; the other two are already complete questions.",
+                "fr": "Elle présente son argument sous forme de question, avec une proposition complète après that. How do you reconcile that with demande un groupe nominal ; les deux autres sont déjà des questions complètes.",
+                "de": "Sie stellt ihr Argument als Frage, mit einem ganzen Satz nach that. How do you reconcile that with verlangt eine Nominalgruppe; die beiden anderen sind schon vollständige Fragen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "reconcile",
+              "context": {
+                "roleId": "author",
+                "text": "The evidence for garlic tablets is overwhelming."
+              },
+              "roleId": "interviewer",
+              "before": "",
+              "after": "the two trials that found no benefit whatsoever?",
+              "choiceExpressionIds": ["reconcile", "case", "ruled-out", "confident"],
+              "answerExplanation": {
+                "en": "Only a noun phrase follows the gap, so it needs with. The other three end in that and need a full clause.",
+                "fr": "Seul un groupe nominal suit le trou : il faut with. Les trois autres finissent par that et demandent une proposition complète.",
+                "de": "Nach der Lücke steht nur eine Nominalgruppe, also braucht es with. Die drei anderen enden auf that und verlangen einen ganzen Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "correct-me",
+              "context": {
+                "roleId": "author",
+                "text": "Our own figures show that the patch cures migraine."
+              },
+              "roleId": "interviewer",
+              "before": "",
+              "after": "those figures have never been published, have they?",
+              "choiceExpressionIds": ["confident", "case", "ruled-out", "correct-me"],
+              "answerExplanation": {
+                "en": "The tag have they? belongs to a statement, and Correct me if I’m wrong, but introduces one. The other three already form questions.",
+                "fr": "Le question tag have they? suit une affirmation, et Correct me if I’m wrong, but en introduit une. Les trois autres forment déjà des questions.",
+                "de": "Das Anhängsel have they? gehört zu einer Aussage, und Correct me if I’m wrong, but leitet eine ein. Die drei anderen bilden schon Fragen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "ruled-out",
+              "context": {
+                "roleId": "author",
+                "text": "Everyone who drank the tea said they felt better."
+              },
+              "roleId": "interviewer",
+              "before": "",
+              "after": "they felt better because they expected to?",
+              "choiceExpressionIds": ["change-mind", "ruled-out", "basis", "reconcile"],
+              "answerExplanation": {
+                "en": "She raises another explanation, in a full clause after that. How do you reconcile that with needs a noun phrase; the other two are already complete questions.",
+                "fr": "Elle évoque une autre explication, dans une proposition complète après that. How do you reconcile that with demande un groupe nominal ; les deux autres sont déjà des questions complètes.",
+                "de": "Sie bringt eine andere Erklärung ins Spiel, als ganzen Satz nach that. How do you reconcile that with verlangt eine Nominalgruppe; die beiden anderen sind schon vollständige Fragen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "confident",
+              "context": { "roleId": "author", "text": "The extract shrank tumours in mice." },
+              "roleId": "interviewer",
+              "before": "Mice are not people, though.",
+              "after": "it will work in patients at all?",
+              "choiceExpressionIds": ["correct-me", "reconcile", "confident", "change-mind"],
+              "answerExplanation": {
+                "en": "She doubts that a result in mice carries over to patients. At all fits this open question, not a statement after Correct me if I’m wrong, but.",
+                "fr": "Elle doute qu’un résultat chez la souris vaille pour les patients. At all convient à cette question ouverte, pas à une affirmation après Correct me if I’m wrong, but.",
+                "de": "Sie bezweifelt, dass ein Ergebnis bei Mäusen auch für Patienten gilt. At all passt zu dieser offenen Frage, nicht zu einer Aussage nach Correct me if I’m wrong, but."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "change-mind",
+              "context": {
+                "roleId": "author",
+                "text": "I’m afraid I don’t find that trial convincing either."
+              },
+              "roleId": "interviewer",
+              "before": "You’ve now rejected three separate trials.",
+              "after": "",
+              "choiceExpressionIds": ["change-mind", "ruled-out", "case", "reconcile"],
+              "answerExplanation": {
+                "en": "He rejects every trial, so she asks what evidence he would accept. The other three need something after them.",
+                "fr": "Il rejette tous les essais : elle demande donc quelle preuve il accepterait. Les trois autres ont besoin d’une suite.",
+                "de": "Er verwirft jede Studie, also fragt sie, welchen Beleg er gelten ließe. Die drei anderen brauchen eine Fortsetzung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "basis",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "On" },
+                { "tokenId": "t2", "text": "what" },
+                { "tokenId": "t3", "text": "basis" },
+                { "tokenId": "t4", "text": "do" },
+                { "tokenId": "t5", "text": "you" },
+                { "tokenId": "t6", "text": "say" },
+                { "tokenId": "t7", "text": "that about" },
+                { "tokenId": "t8", "text": "red wine?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The preposition on opens the question, and do comes before the subject.",
+                "fr": "La préposition on ouvre la question, et do précède le sujet.",
+                "de": "Die Präposition on eröffnet die Frage, und do steht vor dem Subjekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "case",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Isn’t" },
+                { "tokenId": "t2", "text": "it" },
+                { "tokenId": "t3", "text": "the case" },
+                { "tokenId": "t4", "text": "that" },
+                { "tokenId": "t5", "text": "the placebo group" },
+                { "tokenId": "t6", "text": "improved" },
+                { "tokenId": "t7", "text": "just as much?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "After that, the clause keeps the order of a statement: subject, then verb.",
+                "fr": "Après that, la proposition garde l’ordre d’une affirmation : sujet, puis verbe.",
+                "de": "Nach that bleibt die Wortstellung einer Aussage: Subjekt, dann Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "reconcile",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "How" },
+                { "tokenId": "t2", "text": "do you" },
+                { "tokenId": "t3", "text": "reconcile" },
+                { "tokenId": "t4", "text": "that" },
+                { "tokenId": "t5", "text": "with" },
+                { "tokenId": "t6", "text": "your" },
+                { "tokenId": "t7", "text": "earlier" },
+                { "tokenId": "t8", "text": "findings?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The claim (that) comes first, then with and the fact that seems to contradict it.",
+                "fr": "D’abord l’affirmation (that), puis with et le fait qui semble la contredire.",
+                "de": "Zuerst die Behauptung (that), dann with und die Tatsache, die ihr zu widersprechen scheint."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "correct-me",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Correct me" },
+                { "tokenId": "t2", "text": "if" },
+                { "tokenId": "t3", "text": "I’m wrong," },
+                { "tokenId": "t4", "text": "but" },
+                { "tokenId": "t5", "text": "the trial" },
+                { "tokenId": "t6", "text": "was never" },
+                { "tokenId": "t7", "text": "finished." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The softener comes first; but then introduces the objection.",
+                "fr": "La formule d’atténuation vient d’abord ; but introduit ensuite l’objection.",
+                "de": "Zuerst kommt die abmildernde Formel, dann leitet but den Einwand ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "ruled-out",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Have you" },
+                { "tokenId": "t2", "text": "ruled out" },
+                { "tokenId": "t3", "text": "the possibility" },
+                { "tokenId": "t4", "text": "that" },
+                { "tokenId": "t5", "text": "the sample" },
+                { "tokenId": "t6", "text": "was" },
+                { "tokenId": "t7", "text": "too small?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Ruled out takes the possibility as its object, and that introduces the other explanation.",
+                "fr": "Ruled out a pour complément the possibility, et that introduit l’autre explication.",
+                "de": "Ruled out hat the possibility als Objekt, und that leitet die andere Erklärung ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "confident",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "How confident" },
+                { "tokenId": "t2", "text": "can we" },
+                { "tokenId": "t3", "text": "be" },
+                { "tokenId": "t4", "text": "that" },
+                { "tokenId": "t5", "text": "the data" },
+                { "tokenId": "t6", "text": "are" },
+                { "tokenId": "t7", "text": "reliable?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "How stays next to confident, and can comes before we.",
+                "fr": "How reste à côté de confident, et can précède we.",
+                "de": "How bleibt bei confident, und can steht vor we."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "change-mind",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "What would" },
+                { "tokenId": "t2", "text": "it" },
+                { "tokenId": "t3", "text": "take" },
+                { "tokenId": "t4", "text": "to change" },
+                { "tokenId": "t5", "text": "your mind" },
+                { "tokenId": "t6", "text": "about" },
+                { "tokenId": "t7", "text": "this diet?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "It take is followed by to + verb; about names the subject of the disagreement.",
+                "fr": "It take est suivi de to + verbe ; about indique le sujet du désaccord.",
+                "de": "Auf it take folgt to + Verb; about nennt das strittige Thema."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "basis",
+              "context": {
+                "roleId": "author",
+                "text": "Eating late at night is the main cause of insomnia."
+              },
+              "roleId": "interviewer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Correct me if I’m wrong, but you’ve just said that late meals help us sleep."
+                },
+                { "optionId": "o2", "text": "That’s news to me. On what basis do you say that?" },
+                {
+                  "optionId": "o3",
+                  "text": "How do you reconcile that with your view that late meals ruin our sleep?"
+                },
+                { "optionId": "o4", "text": "Why do you deny that late meals cause insomnia?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He makes a bold claim, so she asks what it rests on. The other replies misread what he said.",
+                "fr": "Il fait une affirmation audacieuse : elle demande sur quoi elle repose. Les autres réponses comprennent mal ses propos.",
+                "de": "Er stellt eine kühne Behauptung auf, also fragt sie nach der Grundlage. Die anderen Antworten missverstehen ihn."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "case",
+              "context": {
+                "roleId": "author",
+                "text": "Ninety per cent of the people who took our tablets were over their cold within a fortnight."
+              },
+              "roleId": "interviewer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "So why did the tablets fail in nine cases out of ten?"
+                },
+                {
+                  "optionId": "o2",
+                  "text": "How do you reconcile that with your claim that the tablets work?"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Correct me if I’m wrong, but you’re saying that hardly anyone recovered."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "But isn’t it the case that most colds clear up in that time without any tablets?"
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She points out that the recovery may owe nothing to the tablets. The other replies misread his figure or see a conflict where there is none.",
+                "fr": "Elle souligne que la guérison ne doit peut-être rien aux comprimés. Les autres réponses comprennent mal son chiffre ou voient une contradiction qui n’existe pas.",
+                "de": "Sie weist darauf hin, dass die Genesung vielleicht nicht an den Tabletten liegt. Die anderen Antworten missverstehen die Zahl oder sehen einen Widerspruch, den es nicht gibt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "reconcile",
+              "context": {
+                "roleId": "author",
+                "text": "Our programme works for everyone who tries it."
+              },
+              "roleId": "interviewer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "How do you reconcile that with the forty per cent who dropped out feeling worse?"
+                },
+                { "optionId": "o2", "text": "On what basis do you say that it never works?" },
+                {
+                  "optionId": "o3",
+                  "text": "Have you ruled out the possibility that it helps some people?"
+                },
+                { "optionId": "o4", "text": "So what would it take to convince you that it works?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The people who felt worse contradict everyone. The other replies treat him as if he doubted the programme.",
+                "fr": "Les personnes qui se sentaient plus mal contredisent everyone. Les autres réponses font comme s’il doutait du programme.",
+                "de": "Die Menschen, denen es schlechter ging, widersprechen everyone. Die anderen Antworten tun so, als zweifle er am Programm."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "correct-me",
+              "context": {
+                "roleId": "author",
+                "text": "We compared two hundred people before and after the treatment, and they all improved."
+              },
+              "roleId": "interviewer",
+              "options": [
+                { "optionId": "o1", "text": "On what basis do you say that nobody improved?" },
+                {
+                  "optionId": "o2",
+                  "text": "How do you reconcile that with your claim that they got better?"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Correct me if I’m wrong, but you had no untreated group to compare them with."
+                },
+                { "optionId": "o4", "text": "Why did you test the treatment on only two people?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She politely names a gap in the study: nobody went without the treatment. The other replies do not match what he said.",
+                "fr": "Elle signale poliment une lacune de l’étude : personne n’est resté sans traitement. Les autres réponses ne correspondent pas à ses propos.",
+                "de": "Sie benennt höflich eine Lücke der Studie: Niemand blieb unbehandelt. Die anderen Antworten passen nicht zu dem, was er gesagt hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "ruled-out",
+              "context": {
+                "roleId": "author",
+                "text": "After a month on the supplement, the volunteers had far more energy."
+              },
+              "roleId": "interviewer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "How confident can we be that the supplement made them so tired?"
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Have you ruled out the possibility that they were also sleeping more?"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Isn’t it the case that you gave them nothing at all?"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "What made you conclude that the supplement was draining them?"
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "More sleep could also explain the extra energy. The other replies contradict what he has just reported.",
+                "fr": "Un sommeil plus long pourrait aussi expliquer ce regain d’énergie. Les autres réponses contredisent ce qu’il vient de dire.",
+                "de": "Auch mehr Schlaf könnte die zusätzliche Energie erklären. Die anderen Antworten widersprechen dem, was er gerade berichtet hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "confident",
+              "context": {
+                "roleId": "author",
+                "text": "We tested the drink on eleven professional cyclists, and their blood pressure fell."
+              },
+              "roleId": "interviewer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "With so many thousands of volunteers, why do you still have doubts?"
+                },
+                {
+                  "optionId": "o2",
+                  "text": "On what basis do you say that their blood pressure rose?"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Correct me if I’m wrong, but you haven’t tested it on any athletes."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "With only eleven athletes, how confident can we be that it would help the rest of us?"
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "A small group of athletes says little about the general public. The other replies get the facts of the test wrong.",
+                "fr": "Un petit groupe de sportifs en dit peu sur le grand public. Les autres réponses se trompent sur les faits du test.",
+                "de": "Eine kleine Gruppe von Sportlern sagt wenig über die Allgemeinheit aus. Die anderen Antworten geben den Test falsch wieder."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "change-mind",
+              "context": {
+                "roleId": "author",
+                "text": "No trial, however large, will ever persuade me that the treatment doesn’t work."
+              },
+              "roleId": "interviewer",
+              "options": [
+                { "optionId": "o1", "text": "Then what would it take to change your mind?" },
+                {
+                  "optionId": "o2",
+                  "text": "So which trial persuaded you to give up on the treatment?"
+                },
+                { "optionId": "o3", "text": "Why are you so sure that it doesn’t work?" },
+                {
+                  "optionId": "o4",
+                  "text": "How do you reconcile that with your belief that the treatment works?"
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He rules out trials altogether, so she asks what could persuade him. The other replies miss the fact that he firmly believes in the treatment.",
+                "fr": "Il écarte d’emblée tout essai : elle demande donc ce qui pourrait le convaincre. Les autres réponses oublient qu’il croit fermement au traitement.",
+                "de": "Er lässt Studien grundsätzlich nicht gelten, also fragt sie, was ihn überzeugen könnte. Die anderen Antworten übersehen, dass er fest an die Behandlung glaubt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "correct-me",
+              "context": {
+                "roleId": "author",
+                "text": "Everyone in the trial lost weight on my diet."
+              },
+              "roleId": "interviewer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Correct me" },
+                { "tokenId": "t2", "text": "if" },
+                { "tokenId": "t3", "text": "I’m wrong," },
+                { "tokenId": "t4", "text": "but" },
+                { "tokenId": "t5", "text": "the trial" },
+                { "tokenId": "t6", "text": "lasted" },
+                { "tokenId": "t7", "text": "only ten days." },
+                { "tokenId": "t8", "text": "unless" },
+                { "tokenId": "t9", "text": "so" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The set phrase is Correct me if I’m wrong, but; unless and so do not belong in it.",
+                "fr": "La formule figée est Correct me if I’m wrong, but ; unless et so n’y ont pas leur place.",
+                "de": "Die feste Wendung lautet Correct me if I’m wrong, but; unless und so gehören nicht hinein."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "ruled-out",
+              "context": {
+                "roleId": "author",
+                "text": "People who wear the bracelet report less pain."
+              },
+              "roleId": "interviewer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Have you" },
+                { "tokenId": "t2", "text": "ruled out" },
+                { "tokenId": "t3", "text": "the possibility" },
+                { "tokenId": "t4", "text": "that they" },
+                { "tokenId": "t5", "text": "expected" },
+                { "tokenId": "t6", "text": "to feel better?" },
+                { "tokenId": "t7", "text": "ruled off" },
+                { "tokenId": "t8", "text": "of them" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "To exclude an explanation is to rule it out, not off; of them cannot be followed by expected here.",
+                "fr": "Écarter une explication se dit rule out, pas rule off ; of them ne peut pas être suivi de expected ici.",
+                "de": "Eine Erklärung ausschließen heißt rule out, nicht rule off; auf of them kann hier nicht expected folgen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "confident",
+              "context": {
+                "roleId": "author",
+                "text": "In the laboratory, the spray killed the virus within seconds."
+              },
+              "roleId": "interviewer",
+              "tokens": [
+                { "tokenId": "t1", "text": "How confident" },
+                { "tokenId": "t2", "text": "can we" },
+                { "tokenId": "t3", "text": "be" },
+                { "tokenId": "t4", "text": "that it" },
+                { "tokenId": "t5", "text": "works" },
+                { "tokenId": "t6", "text": "inside the body?" },
+                { "tokenId": "t7", "text": "we can" },
+                { "tokenId": "t8", "text": "of it" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "A direct question needs can before we, and a clause with a verb needs that, not of.",
+                "fr": "Une question directe demande can avant we, et une proposition avec un verbe demande that, pas of.",
+                "de": "Eine direkte Frage verlangt can vor we, und ein Nebensatz mit Verb verlangt that, nicht of."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "reconcile",
+              "context": {
+                "roleId": "author",
+                "text": "My remedy is completely free of side effects."
+              },
+              "roleId": "interviewer",
+              "tokens": [
+                { "tokenId": "t1", "text": "How" },
+                { "tokenId": "t2", "text": "do you" },
+                { "tokenId": "t3", "text": "reconcile" },
+                { "tokenId": "t4", "text": "that" },
+                { "tokenId": "t5", "text": "with" },
+                { "tokenId": "t6", "text": "the warning" },
+                { "tokenId": "t7", "text": "on the packet?" },
+                { "tokenId": "t8", "text": "reconciling" },
+                { "tokenId": "t9", "text": "between" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "After do you comes the base form, and the pattern is reconcile something with something.",
+                "fr": "Après do you vient la base verbale, et la construction est reconcile something with something.",
+                "de": "Nach do you steht die Grundform, und das Muster lautet reconcile something with something."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 176,
+          "timeLimitS": 264,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use all the words in brackets, exactly as they are given.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise tous les mots entre parenthèses, exactement tels quels.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende alle Wörter in Klammern genau so, wie sie dastehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "interviewer",
+                  "before": "Your new book claims that mushroom powder sharpens the memory.",
+                  "translation": {
+                    "fr": "Votre nouveau livre affirme que la poudre de champignon améliore la mémoire. Sur quoi vous fondez-vous pour dire cela ?",
+                    "de": "In Ihrem neuen Buch behaupten Sie, Pilzpulver verbessere das Gedächtnis. Auf welcher Grundlage sagen Sie das?"
+                  },
+                  "gap": {
+                    "gapId": "gap-basis",
+                    "expressionId": "basis",
+                    "accepted": {
+                      "answers": [
+                        "On what basis do you say that",
+                        "On what basis do you say this",
+                        "On what basis do you say so"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks what the claim rests on: On what basis do you say that?",
+                      "fr": "Elle demande sur quoi repose l’affirmation : On what basis do you say that?",
+                      "de": "Sie fragt, worauf die Behauptung beruht: On what basis do you say that?"
+                    }
+                  },
+                  "after": "? (on, basis, do, say)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "author",
+                  "before": "On my own research. We gave the powder to sixty pensioners, and fifty of them did better in a second memory test.",
+                  "translation": {
+                    "fr": "Sur mes propres recherches. Nous avons donné la poudre à soixante retraités, et cinquante d’entre eux ont mieux réussi un second test de mémoire.",
+                    "de": "Auf der Grundlage meiner eigenen Forschung. Wir haben das Pulver sechzig Rentnern gegeben, und fünfzig von ihnen schnitten in einem zweiten Gedächtnistest besser ab."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "interviewer",
+                  "before": "But",
+                  "translation": {
+                    "fr": "Mais n’est-il pas vrai que les gens réussissent généralement mieux un test la deuxième fois ?",
+                    "de": "Aber ist es nicht so, dass Menschen beim zweiten Mal in einem Test meist besser abschneiden?"
+                  },
+                  "gap": {
+                    "gapId": "gap-case",
+                    "expressionId": "case",
+                    "accepted": {
+                      "answers": [
+                        "isn’t it the case that",
+                        "isn’t it the case",
+                        "isn’t it also the case that",
+                        "isn’t it simply the case that",
+                        "is it not the case that"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She puts her own argument as a question: isn’t it the case that …",
+                      "fr": "Elle présente son propre argument sous forme de question : isn’t it the case that …",
+                      "de": "Sie stellt ihr eigenes Argument als Frage: isn’t it the case that …"
+                    }
+                  },
+                  "after": "people usually do better the second time they take a test? (isn’t, case)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "author",
+                  "before": "Some do. But an improvement on that scale can’t be explained by practice alone.",
+                  "translation": {
+                    "fr": "Certains, oui. Mais une amélioration de cette ampleur ne peut pas s’expliquer par le seul entraînement.",
+                    "de": "Manche schon. Aber eine Verbesserung in diesem Ausmaß lässt sich nicht allein durch Übung erklären."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "interviewer",
+                  "before": "",
+                  "translation": {
+                    "fr": "Comment conciliez-vous cela avec un essai récent dans lequel le groupe placebo s’est tout autant amélioré ?",
+                    "de": "Wie vereinbaren Sie das mit einer neueren Studie, in der sich die Placebogruppe genauso stark verbesserte?"
+                  },
+                  "gap": {
+                    "gapId": "gap-reconcile",
+                    "expressionId": "reconcile",
+                    "accepted": { "answers": ["How do you reconcile that with"] },
+                    "answerExplanation": {
+                      "en": "The trial seems to contradict him: How do you reconcile that with + noun phrase.",
+                      "fr": "L’essai semble le contredire : How do you reconcile that with + groupe nominal.",
+                      "de": "Die Studie scheint ihm zu widersprechen: How do you reconcile that with + Nominalgruppe."
+                    }
+                  },
+                  "after": "a recent trial in which the placebo group improved just as much? (how, do, reconcile, that)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "author",
+                  "before": "That trial used a much weaker dose, so I’m not persuaded by it.",
+                  "translation": {
+                    "fr": "Cet essai utilisait une dose beaucoup plus faible, il ne me convainc donc pas.",
+                    "de": "In dieser Studie wurde eine viel schwächere Dosis verwendet, daher überzeugt sie mich nicht."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "interviewer",
+                  "before": "And the American trial, which used the same dose as you and also found nothing?",
+                  "translation": {
+                    "fr": "Et l’essai américain, qui utilisait la même dose que vous et n’a rien trouvé non plus ?",
+                    "de": "Und die amerikanische Studie, die dieselbe Dosis verwendete wie Sie und ebenfalls nichts fand?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "author",
+                  "before": "I’m not persuaded by that one either. The volunteers were far too young.",
+                  "translation": {
+                    "fr": "Celui-là ne me convainc pas non plus. Les volontaires étaient bien trop jeunes.",
+                    "de": "Die überzeugt mich auch nicht. Die Freiwilligen waren viel zu jung."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "interviewer",
+                  "before": "You seem to have an answer to every study.",
+                  "translation": {
+                    "fr": "Vous semblez avoir réponse à toutes les études. Que faudrait-il pour vous faire changer d’avis ?",
+                    "de": "Sie scheinen auf jede Studie eine Antwort zu haben. Was müsste passieren, damit Sie Ihre Meinung ändern?"
+                  },
+                  "gap": {
+                    "gapId": "gap-change-mind",
+                    "expressionId": "change-mind",
+                    "accepted": {
+                      "answers": [
+                        "What would it take to change your mind",
+                        "What would it take for you to change your mind",
+                        "What would it take to make you change your mind",
+                        "What would it take to get you to change your mind",
+                        "What evidence would it take to change your mind",
+                        "What evidence would it take for you to change your mind",
+                        "What evidence would it take to make you change your mind"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He dismisses every study, so she asks what would persuade him: What would it take to change your mind?",
+                      "fr": "Il écarte toutes les études : elle demande donc ce qui le convaincrait : What would it take to change your mind?",
+                      "de": "Er tut jede Studie ab, also fragt sie, was ihn überzeugen würde: What would it take to change your mind?"
+                    }
+                  },
+                  "after": "? (what, would, take, change, mind)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "author",
+                  "before": "A large trial with people of seventy and over. If that found nothing, I’d admit I was wrong.",
+                  "translation": {
+                    "fr": "Un grand essai avec des personnes de soixante-dix ans et plus. S’il ne trouvait rien, j’admettrais que j’avais tort.",
+                    "de": "Eine große Studie mit Menschen ab siebzig. Wenn die nichts fände, würde ich zugeben, dass ich mich geirrt habe."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "interviewer",
+                  "before": "Then let’s hope somebody runs one. Thank you for answering my questions so frankly.",
+                  "translation": {
+                    "fr": "Alors espérons que quelqu’un en mènera un. Merci d’avoir répondu si franchement à mes questions.",
+                    "de": "Dann hoffen wir, dass jemand eine durchführt. Danke, dass Sie meine Fragen so offen beantwortet haben."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "author",
+                  "before": "Thank you. They were tough questions, but fair ones.",
+                  "translation": {
+                    "fr": "Merci à vous. C’étaient des questions difficiles, mais justes.",
+                    "de": "Ich danke Ihnen. Es waren harte, aber faire Fragen."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

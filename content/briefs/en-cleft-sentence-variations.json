@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 2,
+  "id": "en-cleft-sentence-variations",
+  "lang": "en",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "All I want, that's what, it was because: varying the focus",
+  "objective": {
+    "en": "Vary the focus of a sentence with all-clefts, reversed what-clefts and it-clefts on a reason or a time clause.",
+    "fr": "Varier la mise en relief avec all I want is, that's what et it was because / only when … that.",
+    "de": "Den Fokus eines Satzes variieren: mit all I want is, that's what und it was because / only when … that."
+  },
+  "estimatedMinutes": 25,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:17:12.729Z",
+    "inputHashes": { "outline": "7ef68ca8b3c2b11d90ec54e8dc281cfa6a41d8b347e3147bd9d499bd843b78b5" }
+  },
+  "kind": "grammar",
+  "topic": "information_structure_and_pragmatics",
+  "scopeBoundaries": {
+    "en": "Covers all-clefts, reversed what-clefts (that's what) and it-clefts on a reason or a time. Excludes basic it- and what-clefts on people and things, fronting and inversion.",
+    "fr": "Couvre les clivées avec all, les clivées inversées avec what (that's what) et les clivées avec it sur une cause ou un moment. Exclut les clivées de base sur une personne ou une chose, l'antéposition et l'inversion.",
+    "de": "Behandelt Spaltsätze mit all, umgekehrte what-Sätze (that's what) und it-Sätze mit Grund oder Zeitpunkt. Ausgeschlossen sind einfache Spaltsätze zu Personen und Dingen, Voranstellung und Inversion."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic cleft sentences: It was Anna who called. What I need is a rest.",
+      "fr": "Les phrases clivées de base : It was Anna who called. What I need is a rest.",
+      "de": "Einfache Spaltsätze: It was Anna who called. What I need is a rest."
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-all-cleft",
+      "summary": {
+        "en": "All (that) + clause + is/was + focus means 'the only thing': All I want is some peace.",
+        "fr": "All (that) + proposition + is/was + élément en relief signifie « la seule chose » : All I want is some peace.",
+        "de": "All (that) + Satz + is/was + Fokus bedeutet „das Einzige“: All I want is some peace."
+      }
+    },
+    {
+      "id": "rule-all-do",
+      "summary": {
+        "en": "After all … do, the focus is an infinitive, usually without to: All he did was smile.",
+        "fr": "Après all … do, l'élément en relief est un infinitif, le plus souvent sans to : All he did was smile.",
+        "de": "Nach all … do steht im Fokus ein Infinitiv, meist ohne to: All he did was smile."
+      }
+    },
+    {
+      "id": "rule-reversed-what",
+      "summary": {
+        "en": "A reversed what-cleft puts the focus first: That's what worries me. The cost is what worries me.",
+        "fr": "La clivée inversée met l'élément en relief au début : That's what worries me. The cost is what worries me.",
+        "de": "Der umgekehrte what-Satz stellt den Fokus an den Anfang: That's what worries me. The cost is what worries me."
+      }
+    },
+    {
+      "id": "rule-it-reason",
+      "summary": {
+        "en": "It + be + because (of) … + that puts the focus on a reason: It was because she lied that I left.",
+        "fr": "It + be + because (of) … + that met la cause en relief : It was because she lied that I left.",
+        "de": "It + be + because (of) … + that betont den Grund: It was because she lied that I left."
+      }
+    },
+    {
+      "id": "rule-it-time",
+      "summary": {
+        "en": "It + be + only when, only after or not until … + that puts the focus on a time, with normal word order after that.",
+        "fr": "It + be + only when, only after ou not until … + that met le moment en relief ; après that, l'ordre des mots est normal.",
+        "de": "It + be + only when, only after oder not until … + that betont den Zeitpunkt; nach that gilt die normale Wortstellung."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-all",
+      "title": {
+        "en": "The only thing: all I want is",
+        "fr": "La seule chose : all I want is",
+        "de": "Das Einzige: all I want is"
+      },
+      "ruleIds": ["rule-all-cleft", "rule-all-do"],
+      "explanationPlan": {
+        "en": "Show that an all-cleft limits the focus to one thing. Give the pattern, the optional that, the usual singular verb and the infinitive after do.",
+        "fr": "Montrer que la clivée avec all limite l'élément en relief à une seule chose. Donner la structure, le that facultatif, le verbe normalement au singulier et l'infinitif après do.",
+        "de": "Zeigen, dass der Spaltsatz mit all den Fokus auf eine Sache beschränkt. Muster, optionales that, das normalerweise singularische Verb und den Infinitiv nach do erklären."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "All I want is some peace.",
+          "translation": {
+            "fr": "Tout ce que je veux, c'est un peu de tranquillité.",
+            "de": "Ich will nur etwas Ruhe."
+          }
+        },
+        {
+          "text": "All he did was smile.",
+          "translation": { "fr": "Il n'a fait que sourire.", "de": "Er hat nur gelächelt." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put what after all: all I want or all that I want.",
+          "fr": "Ne mets pas what après all : all I want ou all that I want.",
+          "de": "Setz kein what nach all: all I want oder all that I want."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-all-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-all-cleft", "rule-all-do"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-all-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-all-cleft", "rule-all-do"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-all-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 2,
+          "ruleIds": ["rule-all-cleft", "rule-all-do"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-what",
+      "title": {
+        "en": "Focus first: that's what worries me",
+        "fr": "L'élément en relief d'abord : that's what worries me",
+        "de": "Fokus zuerst: that's what worries me"
+      },
+      "ruleIds": ["rule-reversed-what"],
+      "explanationPlan": {
+        "en": "Turn a what-cleft round so that the focus comes first. Show how that and this link back to what has just been said, and that the what-clause keeps statement order.",
+        "fr": "Retourner une clivée avec what pour placer l'élément en relief au début. Montrer que that et this renvoient à ce qui vient d'être dit et que la proposition en what garde l'ordre d'une affirmation.",
+        "de": "Einen what-Satz umdrehen, sodass der Fokus am Anfang steht. Zeigen, dass that und this an das eben Gesagte anknüpfen und der what-Satz die Wortstellung eines Aussagesatzes behält."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "That's what worries me.",
+          "translation": { "fr": "C'est ça qui m'inquiète.", "de": "Genau das macht mir Sorgen." }
+        },
+        {
+          "text": "A long holiday is what you need.",
+          "translation": {
+            "fr": "Ce sont de longues vacances qu'il te faut.",
+            "de": "Ein langer Urlaub ist das, was du brauchst."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not replace what with that or which: That's what worries me.",
+          "fr": "Ne remplace pas what par that ou which : That's what worries me.",
+          "de": "Ersetze what nicht durch that oder which: That's what worries me."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-what-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-reversed-what"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-what-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-reversed-what"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-what-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-reversed-what"],
+          "estimatedDurationS": 90
+        }
+      ]
+    },
+    {
+      "id": "block-it",
+      "title": {
+        "en": "Focus on a reason or a time: it was because … that",
+        "fr": "Mettre en relief une cause ou un moment : it was because … that",
+        "de": "Grund oder Zeitpunkt betonen: it was because … that"
+      },
+      "ruleIds": ["rule-it-reason", "rule-it-time"],
+      "explanationPlan": {
+        "en": "Extend the it-cleft to a whole clause of reason or time. Insist on that as the link, on because rather than as or since, and on normal word order after that.",
+        "fr": "Étendre la clivée avec it à toute une proposition de cause ou de temps. Insister sur that comme lien, sur because plutôt que as ou since, et sur l'ordre normal des mots après that.",
+        "de": "Den it-Satz auf einen ganzen Kausal- oder Temporalsatz ausweiten. Betonen: that als Verbindung, because statt as oder since und normale Wortstellung nach that."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "It was because she lied that I left.",
+          "translation": {
+            "fr": "C'est parce qu'elle a menti que je suis parti.",
+            "de": "Ich bin gegangen, weil sie gelogen hat."
+          }
+        },
+        {
+          "text": "It was only when I got home that I noticed the missing key.",
+          "translation": {
+            "fr": "C'est seulement en rentrant chez moi que j'ai remarqué que la clé manquait.",
+            "de": "Erst als ich nach Hause kam, bemerkte ich, dass der Schlüssel fehlte."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not link with why after because: It was because she lied that I left.",
+          "fr": "N'utilise pas why comme lien après because : It was because she lied that I left.",
+          "de": "Verbinde nach because nicht mit why: It was because she lied that I left."
+        },
+        {
+          "en": "Do not invert after that: It was only then that I understood.",
+          "fr": "Ne fais pas d'inversion après that : It was only then that I understood.",
+          "de": "Keine Inversion nach that: It was only then that I understood."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-it-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-it-reason", "rule-it-time"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-it-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-it-reason", "rule-it-time"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-it-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 2,
+          "ruleIds": ["rule-it-reason", "rule-it-time"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-it-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-it-reason", "rule-it-time"],
+          "estimatedDurationS": 90
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-all",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-all-cleft", "rule-all-do"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-focus",
+        "type": "grammar_gap_typing",
+        "itemCount": 6,
+        "ruleIds": ["rule-reversed-what", "rule-it-reason", "rule-it-time"],
+        "estimatedDurationS": 150,
+        "timeLimitS": 220
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-all-do", "rule-reversed-what", "rule-it-reason", "rule-it-time"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

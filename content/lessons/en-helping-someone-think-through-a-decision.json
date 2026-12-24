@@ -1,0 +1,1489 @@
+{
+  "schemaVersion": 2,
+  "id": "en-helping-someone-think-through-a-decision",
+  "lang": "en",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "What feels right to you? Supporting someone through a hard choice",
+  "objective": {
+    "en": "Support someone facing a hard decision about treatment: reflect their dilemma, invite their own view and reassure them without steering.",
+    "fr": "Soutenir une personne face à une décision médicale difficile : reformuler son dilemme, l’inviter à dire son avis et la rassurer sans l’influencer.",
+    "de": "Jemanden bei einer schweren Behandlungsentscheidung unterstützen: das Dilemma spiegeln, nach der eigenen Sicht fragen und beruhigen, ohne zu lenken."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:36:19.507Z",
+    "inputHashes": {
+      "outline": "84451cd65873897f98183b978eda43f33f8bb791e1ea0e4795408e43b25b9a5b",
+      "brief": "4b9bda936c80805f07d31fd4a2e1e662e36206fd48ccfaa1fb1583871573633a"
+    }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "weighing",
+                "torn",
+                "no-right",
+                "feels-right",
+                "words-in-mouth",
+                "talk-through",
+                "whatever"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "nurse",
+                  "text": "Come in, Mr Hale. You’ve had a lot to take in since Tuesday. What’s weighing on you most?",
+                  "translation": {
+                    "fr": "Entrez, monsieur Hale. Vous avez eu beaucoup de choses à assimiler depuis mardi. Qu’est-ce qui vous pèse le plus ?",
+                    "de": "Kommen Sie herein, Herr Hale. Sie mussten seit Dienstag viel verarbeiten. Was belastet Sie am meisten?"
+                  },
+                  "note": {
+                    "en": "She opens with a broad question instead of guessing the worry.",
+                    "fr": "Elle commence par une question ouverte au lieu de deviner l’inquiétude.",
+                    "de": "Sie beginnt mit einer offenen Frage, statt die Sorge zu erraten."
+                  },
+                  "expressionIds": ["weighing"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "patient",
+                  "text": "The operation itself. The surgeon was very clear, but I keep changing my mind.",
+                  "translation": {
+                    "fr": "L’opération elle-même. Le chirurgien a été très clair, mais je n’arrête pas de changer d’avis.",
+                    "de": "Die Operation selbst. Der Chirurg war sehr deutlich, aber ich ändere ständig meine Meinung."
+                  },
+                  "note": {
+                    "en": "Keep + -ing: something happens again and again.",
+                    "fr": "Keep + -ing : quelque chose se répète sans cesse.",
+                    "de": "Keep + -ing: Etwas geschieht immer wieder."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "nurse",
+                  "text": "It sounds as though you’re torn between having the valve replaced and staying on the tablets.",
+                  "translation": {
+                    "fr": "On dirait que vous êtes tiraillé entre le remplacement de la valve et la poursuite des comprimés.",
+                    "de": "Es klingt, als wären Sie hin- und hergerissen zwischen dem Klappenersatz und den Tabletten."
+                  },
+                  "note": {
+                    "en": "She names both options neutrally and favours neither.",
+                    "fr": "Elle nomme les deux options de façon neutre, sans en favoriser une.",
+                    "de": "Sie nennt beide Möglichkeiten neutral und bevorzugt keine."
+                  },
+                  "expressionIds": ["torn"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "patient",
+                  "text": "Exactly. One minute I want it over and done with, the next I can’t face it.",
+                  "translation": {
+                    "fr": "Exactement. Un instant je veux en finir, l’instant d’après je n’en ai pas le courage.",
+                    "de": "Genau. Im einen Moment will ich es hinter mir haben, im nächsten bringe ich es nicht über mich."
+                  },
+                  "note": {
+                    "en": "I can’t face it: I don’t feel strong enough to deal with it.",
+                    "fr": "I can’t face it : je ne me sens pas assez fort pour l’affronter.",
+                    "de": "I can’t face it: Ich fühle mich nicht stark genug dafür."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "nurse",
+                  "text": "That’s understandable. There’s no right or wrong answer here.",
+                  "translation": {
+                    "fr": "C’est compréhensible. Il n’y a pas de bonne ou de mauvaise réponse ici.",
+                    "de": "Das ist verständlich. Hier gibt es kein Richtig oder Falsch."
+                  },
+                  "note": {
+                    "en": "She accepts the feeling first, then takes the pressure off.",
+                    "fr": "Elle accueille d’abord l’émotion, puis enlève la pression.",
+                    "de": "Sie nimmt zuerst das Gefühl an und nimmt dann den Druck."
+                  },
+                  "expressionIds": ["no-right"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "patient",
+                  "text": "My daughter thinks there is. She’d have me in theatre tomorrow.",
+                  "translation": {
+                    "fr": "Ma fille pense que si. Elle me ferait opérer dès demain.",
+                    "de": "Meine Tochter sieht das anders. Sie würde mich morgen schon operieren lassen."
+                  },
+                  "note": {
+                    "en": "In British hospitals, theatre is the operating room.",
+                    "fr": "Dans les hôpitaux britanniques, theatre désigne le bloc opératoire.",
+                    "de": "In britischen Krankenhäusern bedeutet theatre Operationssaal."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "nurse",
+                  "text": "Let’s come back to her in a moment. What feels right to you?",
+                  "translation": {
+                    "fr": "Nous reviendrons à elle dans un instant. Qu’est-ce qui vous semble juste, à vous ?",
+                    "de": "Auf sie kommen wir gleich zurück. Was fühlt sich für Sie richtig an?"
+                  },
+                  "note": {
+                    "en": "The stress falls on you: his view, not his daughter’s.",
+                    "fr": "L’accent porte sur you : son avis à lui, pas celui de sa fille.",
+                    "de": "Die Betonung liegt auf you: seine Sicht, nicht die seiner Tochter."
+                  },
+                  "expressionIds": ["feels-right"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "patient",
+                  "text": "I honestly don’t know. I just don’t want to spend my last good years in waiting rooms.",
+                  "translation": {
+                    "fr": "Honnêtement, je ne sais pas. Je ne veux simplement pas passer mes dernières belles années dans des salles d’attente.",
+                    "de": "Ich weiß es ehrlich nicht. Ich will nur meine letzten guten Jahre nicht in Wartezimmern verbringen."
+                  },
+                  "note": {
+                    "en": "He says he doesn’t know, then reveals what matters to him.",
+                    "fr": "Il dit ne pas savoir, puis révèle ce qui compte pour lui.",
+                    "de": "Er sagt, er wisse es nicht, und verrät dann, was ihm wichtig ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "nurse",
+                  "text": "I don’t want to put words in your mouth, but is it your independence you’re afraid of losing?",
+                  "translation": {
+                    "fr": "Je ne veux pas vous faire dire ce que vous n’avez pas dit, mais est-ce votre indépendance que vous avez peur de perdre ?",
+                    "de": "Ich möchte Ihnen nichts in den Mund legen, aber ist es Ihre Unabhängigkeit, die Sie zu verlieren fürchten?"
+                  },
+                  "note": {
+                    "en": "She offers her interpretation as a question he can reject.",
+                    "fr": "Elle propose son interprétation sous forme de question, qu’il peut rejeter.",
+                    "de": "Sie bietet ihre Deutung als Frage an, die er verneinen kann."
+                  },
+                  "expressionIds": ["words-in-mouth"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "patient",
+                  "text": "Yes, that’s it. Nobody had put it quite like that.",
+                  "translation": {
+                    "fr": "Oui, c’est ça. Personne ne l’avait formulé ainsi.",
+                    "de": "Ja, das ist es. So hatte es noch niemand ausgedrückt."
+                  },
+                  "note": {
+                    "en": "Put it here means express it.",
+                    "fr": "Put it signifie ici l’exprimer.",
+                    "de": "Put it bedeutet hier: es ausdrücken."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "nurse",
+                  "text": "Would it help to talk through what the first few weeks would look like with each option?",
+                  "translation": {
+                    "fr": "Est-ce que cela vous aiderait de passer en revue à quoi ressembleraient les premières semaines avec chaque option ?",
+                    "de": "Würde es Ihnen helfen, gemeinsam durchzugehen, wie die ersten Wochen bei jeder Möglichkeit aussähen?"
+                  },
+                  "note": {
+                    "en": "With each option keeps the offer balanced.",
+                    "fr": "With each option garde la proposition équilibrée.",
+                    "de": "With each option hält das Angebot ausgewogen."
+                  },
+                  "expressionIds": ["talk-through"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "patient",
+                  "text": "It would, yes. But what if I say no in the end?",
+                  "translation": {
+                    "fr": "Oui, ça m’aiderait. Mais si je finis par dire non ?",
+                    "de": "Ja, das würde es. Aber was, wenn ich am Ende Nein sage?"
+                  },
+                  "note": {
+                    "en": "It would is short for It would help.",
+                    "fr": "It would est la forme courte de It would help.",
+                    "de": "It would ist die Kurzform von It would help."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "nurse",
+                  "text": "Whatever you decide, we’ll go on looking after you.",
+                  "translation": {
+                    "fr": "Quelle que soit votre décision, nous continuerons à nous occuper de vous.",
+                    "de": "Wie auch immer Sie sich entscheiden, wir kümmern uns weiter um Sie."
+                  },
+                  "note": {
+                    "en": "The support is promised for either choice.",
+                    "fr": "Le soutien est promis dans les deux cas.",
+                    "de": "Die Unterstützung gilt für beide Entscheidungen."
+                  },
+                  "expressionIds": ["whatever"]
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "patient",
+                  "text": "Thank you. That takes some of the pressure off.",
+                  "translation": {
+                    "fr": "Merci. Ça m’enlève un peu de pression.",
+                    "de": "Danke. Das nimmt mir etwas von dem Druck."
+                  },
+                  "note": {
+                    "en": "Take the pressure off: make a situation less stressful.",
+                    "fr": "Take the pressure off : rendre une situation moins stressante.",
+                    "de": "Take the pressure off: eine Situation weniger belastend machen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "weighing",
+                  "answerExplanation": {
+                    "en": "To weigh on someone is to worry them like a heavy load.",
+                    "fr": "To weigh on someone : peser sur quelqu’un, l’inquiéter.",
+                    "de": "To weigh on someone: jemanden wie eine Last bedrücken."
+                  }
+                },
+                {
+                  "id": "torn",
+                  "answerExplanation": {
+                    "en": "Torn between: pulled in two directions by two options.",
+                    "fr": "Torn between : tiraillé entre deux options.",
+                    "de": "Torn between: zwischen zwei Möglichkeiten hin- und hergerissen."
+                  }
+                },
+                {
+                  "id": "no-right",
+                  "answerExplanation": {
+                    "en": "Reassures someone who is afraid of choosing badly.",
+                    "fr": "Rassure quelqu’un qui a peur de mal choisir.",
+                    "de": "Beruhigt jemanden, der Angst vor der falschen Wahl hat."
+                  }
+                },
+                {
+                  "id": "feels-right",
+                  "answerExplanation": {
+                    "en": "Asks for the person’s own sense of what to do.",
+                    "fr": "Demande à la personne ce qu’elle ressent comme juste.",
+                    "de": "Fragt nach dem eigenen Gefühl der Person."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "words-in-mouth",
+                  "answerExplanation": {
+                    "en": "To put words in someone’s mouth is to claim they said or meant something they did not.",
+                    "fr": "To put words in someone’s mouth : faire dire à quelqu’un ce qu’il n’a pas dit.",
+                    "de": "To put words in someone’s mouth: jemandem etwas in den Mund legen, was er nicht gesagt hat."
+                  }
+                },
+                {
+                  "id": "talk-through",
+                  "answerExplanation": {
+                    "en": "To talk something through is to discuss it in detail.",
+                    "fr": "To talk something through : discuter de quelque chose en détail.",
+                    "de": "To talk something through: etwas im Einzelnen besprechen."
+                  }
+                },
+                {
+                  "id": "whatever",
+                  "answerExplanation": {
+                    "en": "Whatever means it makes no difference which choice is made.",
+                    "fr": "Whatever signifie que le choix fait n’y change rien.",
+                    "de": "Whatever bedeutet, dass es keine Rolle spielt, welche Wahl getroffen wird."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "weighing",
+              "context": {
+                "roleId": "patient",
+                "text": "I haven’t slept since I got the results. There’s so much going round in my head."
+              },
+              "roleId": "nurse",
+              "before": "That sounds exhausting.",
+              "after": "Is it the side effects, or something else?",
+              "choiceExpressionIds": ["feels-right", "weighing", "no-right", "talk-through"],
+              "answerExplanation": {
+                "en": "The follow-up question suggests a possible worry, so she is asking what troubles him most.",
+                "fr": "La question qui suit évoque une inquiétude possible : elle demande donc ce qui le tourmente le plus.",
+                "de": "Die Anschlussfrage nennt eine mögliche Sorge; sie fragt also, was ihn am meisten bedrückt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "torn",
+              "context": {
+                "roleId": "patient",
+                "text": "Part of me wants the surgery, and part of me wants to be left in peace."
+              },
+              "roleId": "nurse",
+              "before": "",
+              "after": "going ahead and leaving things as they are.",
+              "choiceExpressionIds": ["whatever", "words-in-mouth", "torn", "weighing"],
+              "answerExplanation": {
+                "en": "Between introduces the two options, joined by and.",
+                "fr": "Between introduit les deux options, reliées par and.",
+                "de": "Between leitet die zwei Möglichkeiten ein, die and verbindet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "no-right",
+              "context": {
+                "roleId": "patient",
+                "text": "Just tell me: which choice would be the correct one?"
+              },
+              "roleId": "nurse",
+              "before": "I’m afraid it isn’t that simple.",
+              "after": "Both options are medically sound.",
+              "choiceExpressionIds": ["no-right", "torn", "talk-through", "whatever"],
+              "answerExplanation": {
+                "en": "A complete sentence is needed here; the other three are sentence openings.",
+                "fr": "Il faut ici une phrase complète ; les trois autres sont des débuts de phrase.",
+                "de": "Hier braucht es einen vollständigen Satz; die drei anderen sind Satzanfänge."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "feels-right",
+              "context": {
+                "roleId": "patient",
+                "text": "My wife wants me to have it done, and my brother says I’d be mad to."
+              },
+              "roleId": "nurse",
+              "before": "Those are their views.",
+              "after": "After all, you’re the one who has to live with the decision.",
+              "choiceExpressionIds": ["words-in-mouth", "whatever", "torn", "feels-right"],
+              "answerExplanation": {
+                "en": "She turns from the family’s views to his own with a complete question; the others are sentence openings.",
+                "fr": "Elle passe de l’avis de la famille au sien avec une question complète ; les autres sont des débuts de phrase.",
+                "de": "Sie lenkt von der Sicht der Familie auf seine eigene, mit einer vollständigen Frage; die anderen sind Satzanfänge."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "talk-through",
+              "context": {
+                "roleId": "patient",
+                "text": "I can’t picture what dialysis at home would involve."
+              },
+              "roleId": "nurse",
+              "before": "",
+              "after": "a typical week, step by step?",
+              "choiceExpressionIds": ["torn", "talk-through", "whatever", "words-in-mouth"],
+              "answerExplanation": {
+                "en": "She offers to go over the details: talk through + noun.",
+                "fr": "Elle propose de passer les détails en revue : talk through + nom.",
+                "de": "Sie bietet an, die Einzelheiten durchzugehen: talk through + Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "words-in-mouth",
+              "context": {
+                "roleId": "patient",
+                "text": "It’s not the pain. It’s just… I don’t want the children doing everything for me."
+              },
+              "roleId": "nurse",
+              "before": "",
+              "after": "are you worried about becoming a burden?",
+              "choiceExpressionIds": ["talk-through", "torn", "words-in-mouth", "whatever"],
+              "answerExplanation": {
+                "en": "She voices something he has only hinted at, so she signals that it is her interpretation.",
+                "fr": "Elle exprime ce qu’il a seulement laissé entendre : elle signale donc que c’est son interprétation.",
+                "de": "Sie spricht aus, was er nur angedeutet hat, und zeigt deshalb, dass es ihre Deutung ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "whatever",
+              "context": {
+                "roleId": "patient",
+                "text": "I’m scared you’ll all give up on me if I turn the treatment down."
+              },
+              "roleId": "nurse",
+              "before": "",
+              "after": ", you’ll still have the same team around you.",
+              "choiceExpressionIds": ["whatever", "no-right", "talk-through", "torn"],
+              "answerExplanation": {
+                "en": "She promises support for either choice: Whatever you decide, + the promise.",
+                "fr": "Elle promet son soutien dans les deux cas : Whatever you decide, + la promesse.",
+                "de": "Sie verspricht Unterstützung bei jeder Wahl: Whatever you decide, + das Versprechen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "weighing",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Now that you’re home," },
+                { "tokenId": "t2", "text": "what’s" },
+                { "tokenId": "t3", "text": "weighing" },
+                { "tokenId": "t4", "text": "on you most?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The time clause comes first, then the question: weigh on + person.",
+                "fr": "La proposition de temps d’abord, puis la question : weigh on + personne.",
+                "de": "Zuerst der Nebensatz, dann die Frage: weigh on + Person."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "torn",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "It sounds" },
+                { "tokenId": "t2", "text": "as though" },
+                { "tokenId": "t3", "text": "you’re torn" },
+                { "tokenId": "t4", "text": "between" },
+                { "tokenId": "t5", "text": "hope" },
+                { "tokenId": "t6", "text": "and" },
+                { "tokenId": "t7", "text": "exhaustion." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "It sounds as though + clause, then between A and B.",
+                "fr": "It sounds as though + proposition, puis between A and B.",
+                "de": "It sounds as though + Satz, dann between A and B."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "no-right",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "There’s" },
+                { "tokenId": "t2", "text": "no right" },
+                { "tokenId": "t3", "text": "or wrong" },
+                { "tokenId": "t4", "text": "answer here," },
+                { "tokenId": "t5", "text": "only" },
+                { "tokenId": "t6", "text": "what suits you." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Right or wrong stands before the noun answer; the contrast with only follows.",
+                "fr": "Right or wrong se place devant le nom answer ; le contraste avec only suit.",
+                "de": "Right or wrong steht vor dem Nomen answer; danach folgt der Gegensatz mit only."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "feels-right",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "If you set the statistics aside," },
+                { "tokenId": "t2", "text": "what" },
+                { "tokenId": "t3", "text": "feels" },
+                { "tokenId": "t4", "text": "right" },
+                { "tokenId": "t5", "text": "to you?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "What is the subject, so the question needs no does: what feels right.",
+                "fr": "What est le sujet, donc la question se passe de does : what feels right.",
+                "de": "What ist das Subjekt, deshalb braucht die Frage kein does: what feels right."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "talk-through",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Would it" },
+                { "tokenId": "t2", "text": "help" },
+                { "tokenId": "t3", "text": "to talk through" },
+                { "tokenId": "t4", "text": "what" },
+                { "tokenId": "t5", "text": "happens" },
+                { "tokenId": "t6", "text": "afterwards?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Would it help + to talk through + a clause with what.",
+                "fr": "Would it help + to talk through + une proposition avec what.",
+                "de": "Would it help + to talk through + ein Nebensatz mit what."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "words-in-mouth",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I don’t want" },
+                { "tokenId": "t2", "text": "to put words" },
+                { "tokenId": "t3", "text": "in your mouth," },
+                { "tokenId": "t4", "text": "but" },
+                { "tokenId": "t5", "text": "you seem" },
+                { "tokenId": "t6", "text": "relieved." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The caution comes first; but introduces the interpretation.",
+                "fr": "La précaution vient d’abord ; but introduit l’interprétation.",
+                "de": "Zuerst kommt die Einschränkung; but leitet die Deutung ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "whatever",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Whatever" },
+                { "tokenId": "t2", "text": "you decide," },
+                { "tokenId": "t3", "text": "nobody here" },
+                { "tokenId": "t4", "text": "will" },
+                { "tokenId": "t5", "text": "judge you." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After whatever the order is subject + verb: you decide.",
+                "fr": "Après whatever, l’ordre est sujet + verbe : you decide.",
+                "de": "Nach whatever steht Subjekt + Verb: you decide."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "weighing",
+              "context": {
+                "roleId": "patient",
+                "text": "I’ve been awake every night this week, and I can’t say exactly why."
+              },
+              "roleId": "nurse",
+              "options": [
+                { "optionId": "o1", "text": "Good, so you’ve made up your mind." },
+                { "optionId": "o2", "text": "That sounds hard. What’s weighing on you most?" },
+                { "optionId": "o3", "text": "I’m glad you’re sleeping better." },
+                { "optionId": "o4", "text": "Then we’ll book the operation for Monday." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He can’t name the cause, so she helps him look for it. The other replies ignore or contradict what he said.",
+                "fr": "Il n’arrive pas à nommer la cause, alors elle l’aide à la chercher. Les autres réponses ignorent ou contredisent ses paroles.",
+                "de": "Er kann den Grund nicht nennen, also hilft sie ihm beim Suchen. Die anderen Antworten übergehen das Gesagte oder widersprechen ihm."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "torn",
+              "context": {
+                "roleId": "patient",
+                "text": "I’d love the pain to stop, but the thought of surgery terrifies me."
+              },
+              "roleId": "nurse",
+              "options": [
+                { "optionId": "o1", "text": "So the pain has stopped, then." },
+                { "optionId": "o2", "text": "It’s good that surgery holds no fears for you." },
+                { "optionId": "o3", "text": "So you’ve ruled surgery out for good." },
+                {
+                  "optionId": "o4",
+                  "text": "It sounds as though you’re torn between relief and fear."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She reflects both feelings. The other replies misreport what he said.",
+                "fr": "Elle reflète les deux sentiments. Les autres réponses déforment ses paroles.",
+                "de": "Sie spiegelt beide Gefühle. Die anderen Antworten geben das Gesagte falsch wieder."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "no-right",
+              "context": {
+                "roleId": "patient",
+                "text": "I’m terrified of making the wrong choice."
+              },
+              "roleId": "nurse",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "There’s no right or wrong answer here. Both paths are reasonable."
+                },
+                { "optionId": "o2", "text": "It’s good that you feel so sure." },
+                { "optionId": "o3", "text": "Yes, and you’d only have yourself to blame." },
+                { "optionId": "o4", "text": "I’m glad the choice doesn’t frighten you." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She eases his fear. The other replies either blame him or miss the fear altogether.",
+                "fr": "Elle apaise sa peur. Les autres réponses le culpabilisent ou passent à côté de sa peur.",
+                "de": "Sie nimmt ihm die Angst. Die anderen Antworten machen ihm Vorwürfe oder überhören die Angst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "feels-right",
+              "context": {
+                "roleId": "patient",
+                "text": "I’m tired of everyone telling me what they would do in my place."
+              },
+              "roleId": "nurse",
+              "options": [
+                { "optionId": "o1", "text": "Well, in your place, I’d start tomorrow." },
+                { "optionId": "o2", "text": "It’s a pity nobody has given you an opinion." },
+                { "optionId": "o3", "text": "And what feels right to you?" },
+                { "optionId": "o4", "text": "Then just do what most of them say." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He is tired of advice, so she asks for his own view. The other replies steer him or mishear him.",
+                "fr": "Il en a assez des conseils, alors elle lui demande son propre avis. Les autres réponses l’influencent ou le comprennent mal.",
+                "de": "Er hat genug von Ratschlägen, also fragt sie nach seiner Sicht. Die anderen Antworten lenken ihn oder verstehen ihn falsch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "talk-through",
+              "context": {
+                "roleId": "patient",
+                "text": "The leaflet says six weeks’ recovery, but I can’t imagine what that means day to day."
+              },
+              "roleId": "nurse",
+              "options": [
+                { "optionId": "o1", "text": "So you know exactly what to expect." },
+                {
+                  "optionId": "o2",
+                  "text": "Would it help to talk through those six weeks together?"
+                },
+                { "optionId": "o3", "text": "So the leaflet doesn’t mention recovery at all." },
+                { "optionId": "o4", "text": "Yes, you’ll be back to normal the same day." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He lacks a clear picture, so she offers to go over it. The other replies contradict him or the leaflet.",
+                "fr": "Il ne se représente pas bien la situation, alors elle propose d’en parler en détail. Les autres réponses le contredisent, lui ou la brochure.",
+                "de": "Ihm fehlt eine klare Vorstellung, also bietet sie an, alles durchzugehen. Die anderen Antworten widersprechen ihm oder der Broschüre."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "words-in-mouth",
+              "context": {
+                "roleId": "patient",
+                "text": "I keep saying I’m fine with stopping treatment, and then I burst into tears."
+              },
+              "roleId": "nurse",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "I don’t want to put words in your mouth, but perhaps part of you isn’t ready."
+                },
+                { "optionId": "o2", "text": "Good, then there’s nothing more to discuss." },
+                { "optionId": "o3", "text": "I’m pleased it doesn’t upset you." },
+                { "optionId": "o4", "text": "So you’ve never thought about stopping." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She gently names what his tears may mean. The other replies ignore the tears or his words.",
+                "fr": "Elle évoque avec douceur ce que ses larmes peuvent signifier. Les autres réponses ignorent ses larmes ou ses paroles.",
+                "de": "Sie spricht behutsam an, was seine Tränen bedeuten könnten. Die anderen Antworten übergehen die Tränen oder seine Worte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "whatever",
+              "context": {
+                "roleId": "patient",
+                "text": "Would you think less of me if I refused?"
+              },
+              "roleId": "nurse",
+              "options": [
+                { "optionId": "o1", "text": "Yes, so you’d better accept." },
+                { "optionId": "o2", "text": "Not at all. I’m glad you’ve accepted." },
+                { "optionId": "o3", "text": "That depends on what your family thinks." },
+                { "optionId": "o4", "text": "Not at all. Whatever you decide, I’ll respect it." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Her respect does not depend on his choice. The other replies put pressure on him or misunderstand him.",
+                "fr": "Son respect ne dépend pas du choix du patient. Les autres réponses lui mettent la pression ou le comprennent mal.",
+                "de": "Ihr Respekt hängt nicht von seiner Wahl ab. Die anderen Antworten setzen ihn unter Druck oder verstehen ihn falsch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "no-right",
+              "context": { "roleId": "patient", "text": "What would a sensible person choose?" },
+              "roleId": "nurse",
+              "tokens": [
+                { "tokenId": "t1", "text": "There’s" },
+                { "tokenId": "t2", "text": "no right or wrong" },
+                { "tokenId": "t3", "text": "answer here," },
+                { "tokenId": "t4", "text": "just different priorities." },
+                { "tokenId": "t5", "text": "There are" },
+                { "tokenId": "t6", "text": "It’s" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Answer is singular, so There are is wrong; It’s cannot say that something exists.",
+                "fr": "Answer est au singulier, donc There are est faux ; It’s ne peut pas exprimer l’existence.",
+                "de": "Answer steht im Singular, also ist There are falsch; It’s kann nicht ausdrücken, dass es etwas gibt."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "talk-through",
+              "context": {
+                "roleId": "patient",
+                "text": "I don’t know how I’d cope on my own after the operation."
+              },
+              "roleId": "nurse",
+              "tokens": [
+                { "tokenId": "t1", "text": "Would it" },
+                { "tokenId": "t2", "text": "help" },
+                { "tokenId": "t3", "text": "to talk" },
+                { "tokenId": "t4", "text": "through" },
+                { "tokenId": "t5", "text": "who could be" },
+                { "tokenId": "t6", "text": "there for you?" },
+                { "tokenId": "t7", "text": "helps" },
+                { "tokenId": "t8", "text": "to speak" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Would takes the base form help, and the phrasal verb is talk through, not speak through.",
+                "fr": "Would est suivi de la base verbale help, et le verbe à particule est talk through, pas speak through.",
+                "de": "Nach would steht die Grundform help, und das Phrasal Verb heißt talk through, nicht speak through."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "words-in-mouth",
+              "context": {
+                "roleId": "patient",
+                "text": "I suppose I’ll just go along with the consultant."
+              },
+              "roleId": "nurse",
+              "tokens": [
+                { "tokenId": "t1", "text": "I don’t want" },
+                { "tokenId": "t2", "text": "to put words" },
+                { "tokenId": "t3", "text": "in your mouth," },
+                { "tokenId": "t4", "text": "but you don’t" },
+                { "tokenId": "t5", "text": "sound convinced." },
+                { "tokenId": "t6", "text": "to say words" },
+                { "tokenId": "t7", "text": "from your mouth," }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The fixed idiom is put words in someone’s mouth.",
+                "fr": "L’expression figée est put words in someone’s mouth.",
+                "de": "Die feste Wendung lautet put words in someone’s mouth."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "feels-right",
+              "context": {
+                "roleId": "patient",
+                "text": "My son has very strong opinions about all this."
+              },
+              "roleId": "nurse",
+              "tokens": [
+                { "tokenId": "t1", "text": "I can imagine, but what" },
+                { "tokenId": "t2", "text": "feels" },
+                { "tokenId": "t3", "text": "right" },
+                { "tokenId": "t4", "text": "to you?" },
+                { "tokenId": "t5", "text": "feel" },
+                { "tokenId": "t6", "text": "rightly" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "What takes a singular verb here, and feel is followed by the adjective right, not an adverb.",
+                "fr": "What prend ici un verbe au singulier, et feel est suivi de l’adjectif right, pas d’un adverbe.",
+                "de": "What steht hier mit einem Verb im Singular, und auf feel folgt das Adjektiv right, kein Adverb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "nurse",
+                  "before": "Hello, Mr Osei. You asked to see me again about dialysis.",
+                  "translation": {
+                    "fr": "Bonjour, monsieur Osei. Vous avez demandé à me revoir au sujet de la dialyse.",
+                    "de": "Guten Tag, Herr Osei. Sie wollten mich wegen der Dialyse noch einmal sprechen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "patient",
+                  "before": "Yes. My head’s been spinning ever since the appointment.",
+                  "translation": {
+                    "fr": "Oui. J’ai la tête qui tourne depuis le rendez-vous, avec toutes ces questions.",
+                    "de": "Ja. Seit dem Termin schwirrt mir der Kopf."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "nurse",
+                  "before": "I’m not surprised.",
+                  "translation": {
+                    "fr": "Ça ne m’étonne pas. Qu’est-ce qui vous pèse le plus ?",
+                    "de": "Das wundert mich nicht. Was belastet Sie am meisten?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "weighing",
+                    "accepted": {
+                      "answers": [
+                        "What’s weighing on you most",
+                        "What is weighing on you most",
+                        "What’s weighing on you the most",
+                        "What is weighing on you the most",
+                        "What’s weighing most on you",
+                        "What is weighing most on you",
+                        "What’s weighing most heavily on you",
+                        "What is weighing most heavily on you"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She invites him to name his main worry: What’s weighing on you most?",
+                      "fr": "Elle l’invite à nommer sa principale inquiétude : What’s weighing on you most?",
+                      "de": "Sie lädt ihn ein, seine größte Sorge zu nennen: What’s weighing on you most?"
+                    }
+                  },
+                  "after": "? (weighing)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "patient",
+                  "before": "Being tied to a machine. Then again, I want to see my grandson grow up.",
+                  "translation": {
+                    "fr": "Être attaché à une machine. D’un autre côté, je veux voir grandir mon petit-fils.",
+                    "de": "An eine Maschine gebunden zu sein. Andererseits will ich meinen Enkel aufwachsen sehen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "nurse",
+                  "before": "",
+                  "translation": {
+                    "fr": "On dirait que vous êtes tiraillé entre votre liberté et plus de temps avec lui.",
+                    "de": "Es klingt, als wären Sie hin- und hergerissen zwischen Ihrer Freiheit und mehr Zeit mit ihm."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "torn",
+                    "accepted": {
+                      "answers": [
+                        "It sounds as though you’re torn between",
+                        "It sounds as though you are torn between",
+                        "It seems as though you’re torn between",
+                        "It seems as though you are torn between",
+                        "It looks as though you’re torn between",
+                        "It looks as though you are torn between",
+                        "Sounds as though you’re torn between",
+                        "Sounds as though you are torn between"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She reflects both sides of his dilemma: It sounds as though you’re torn between A and B.",
+                      "fr": "Elle reflète les deux côtés de son dilemme : It sounds as though you’re torn between A and B.",
+                      "de": "Sie spiegelt beide Seiten seines Dilemmas: It sounds as though you’re torn between A and B."
+                    }
+                  },
+                  "after": "your freedom and more time with him. (though)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "patient",
+                  "before": "That’s it exactly. I’m so afraid of getting it wrong.",
+                  "translation": {
+                    "fr": "C’est exactement ça. J’ai tellement peur de me tromper.",
+                    "de": "Genau so ist es. Ich habe solche Angst, mich falsch zu entscheiden."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "nurse",
+                  "before": "Please don’t be.",
+                  "translation": {
+                    "fr": "N’ayez pas peur. Il n’y a pas de bonne ou de mauvaise réponse ici.",
+                    "de": "Das brauchen Sie nicht. Hier gibt es kein Richtig oder Falsch."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "no-right",
+                    "accepted": {
+                      "answers": [
+                        "There’s no right or wrong answer here",
+                        "There is no right or wrong answer here",
+                        "There isn’t a right or wrong answer here",
+                        "There is not a right or wrong answer here",
+                        "There isn’t any right or wrong answer here",
+                        "There’s no wrong or right answer here",
+                        "There’s no right or wrong answer",
+                        "There is no right or wrong answer"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She takes away his fear of a mistake: There’s no right or wrong answer here.",
+                      "fr": "Elle lui enlève la peur de se tromper : There’s no right or wrong answer here.",
+                      "de": "Sie nimmt ihm die Angst vor einem Fehler: There’s no right or wrong answer here."
+                    }
+                  },
+                  "after": ". (answer)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "patient",
+                  "before": "My wife says she’d start straight away, and my doctor seems to agree.",
+                  "translation": {
+                    "fr": "Ma femme dit qu’elle commencerait tout de suite, et mon médecin semble d’accord.",
+                    "de": "Meine Frau sagt, sie würde sofort anfangen, und mein Arzt scheint das auch so zu sehen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "nurse",
+                  "before": "That’s how they see it.",
+                  "translation": {
+                    "fr": "C’est leur point de vue. Qu’est-ce qui vous semble juste, à vous ?",
+                    "de": "So sehen die beiden das. Was fühlt sich für Sie richtig an?"
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "feels-right",
+                    "accepted": {
+                      "answers": [
+                        "What feels right to you",
+                        "What feels right for you",
+                        "What feels like the right thing to you",
+                        "What feels like the right thing for you",
+                        "What feels like the right choice to you",
+                        "What feels like the right choice for you",
+                        "What feels like the right decision to you",
+                        "What feels like the right decision for you"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She turns from other people’s views to his own: What feels right to you?",
+                      "fr": "Elle passe de l’avis des autres au sien : What feels right to you?",
+                      "de": "Sie lenkt von der Sicht der anderen auf seine eigene: What feels right to you?"
+                    }
+                  },
+                  "after": "? (feels)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "patient",
+                  "before": "I’d like to think about it for longer, but I’m worried about letting them down.",
+                  "translation": {
+                    "fr": "J’aimerais y réfléchir plus longtemps, mais j’ai peur de les décevoir.",
+                    "de": "Ich würde gern länger darüber nachdenken, aber ich habe Angst, sie zu enttäuschen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "nurse",
+                  "before": "",
+                  "translation": {
+                    "fr": "Quelle que soit votre décision, je vous aiderai à la leur expliquer.",
+                    "de": "Wie auch immer Sie sich entscheiden, ich helfe Ihnen, es ihnen zu erklären."
+                  },
+                  "gap": {
+                    "gapId": "gap-11",
+                    "expressionId": "whatever",
+                    "accepted": {
+                      "answers": [
+                        "Whatever you decide",
+                        "Whatever you decide to do",
+                        "Whatever you may decide",
+                        "Whatever you might decide",
+                        "Whatever you decide on",
+                        "No matter what you decide",
+                        "No matter what you decide to do",
+                        "Whichever you decide"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Her help does not depend on his choice: Whatever you decide, …",
+                      "fr": "Son aide ne dépend pas du choix du patient : Whatever you decide, …",
+                      "de": "Ihre Hilfe hängt nicht von seiner Wahl ab: Whatever you decide, …"
+                    }
+                  },
+                  "after": ", I’ll help you explain it to them. (decide)"
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "patient",
+                  "before": "Thank you. I already feel a little lighter.",
+                  "translation": {
+                    "fr": "Merci. Je me sens déjà un peu plus léger.",
+                    "de": "Danke. Mir ist schon etwas leichter ums Herz."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 2,
+  "id": "de-talking-a-friend-out-of-a-risky-decision",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Einer Freundin ein riskantes Vorhaben ausreden",
+  "objective": {
+    "en": "Tactfully advise a friend against buying a dilapidated house: show understanding, name the risks and assure her of your support.",
+    "fr": "Déconseiller avec tact à une amie d’acheter une maison délabrée : montrer de la compréhension, nommer les risques et l’assurer de ton soutien.",
+    "de": "Einer Freundin taktvoll vom Kauf eines baufälligen Hauses abraten: Verständnis zeigen, Risiken benennen und ihr Rückhalt zusichern."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:34:21.347Z",
+    "inputHashes": { "outline": "6a4fc3a24db64478f00aba366b7bc0b5bb8795f73a0c92a2621192a09fff124b" }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "situation": {
+    "en": "Jana has fallen in love with a dilapidated house and wants to buy it; her friend Miriam tries to talk her out of it without hurting her.",
+    "fr": "Jana est tombée amoureuse d’une maison délabrée et veut l’acheter ; son amie Miriam essaie de l’en dissuader sans la blesser.",
+    "de": "Jana hat sich in ein baufälliges Haus verliebt und will es kaufen; ihre Freundin Miriam versucht, es ihr auszureden, ohne sie zu verletzen."
+  },
+  "coverageNotes": {
+    "en": "Showing understanding (Ich kann gut nachvollziehen), softening criticism (Sei mir nicht böse, Ich will dir das nicht madig machen, Ich sag dir das als Freundin), naming risks (Hast du bedacht, Nicht, dass du am Ende), slowing the decision down (Schlaf noch mal eine Nacht drüber) and promising support (Ich stehe zu dir, egal wie du dich entscheidest).",
+    "fr": "Montrer de la compréhension (Ich kann gut nachvollziehen), adoucir la critique (Sei mir nicht böse, Ich will dir das nicht madig machen, Ich sag dir das als Freundin), nommer les risques (Hast du bedacht, Nicht, dass du am Ende), freiner la décision (Schlaf noch mal eine Nacht drüber) et promettre son soutien (Ich stehe zu dir, egal wie du dich entscheidest).",
+    "de": "Verständnis zeigen (Ich kann gut nachvollziehen), Kritik abfedern (Sei mir nicht böse, Ich will dir das nicht madig machen, Ich sag dir das als Freundin), Risiken benennen (Hast du bedacht, Nicht, dass du am Ende), die Entscheidung bremsen (Schlaf noch mal eine Nacht drüber) und Rückhalt zusichern (Ich stehe zu dir, egal wie du dich entscheidest)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "freundin",
+      "label": "die Freundin",
+      "translation": { "en": "the friend", "fr": "l’amie" }
+    },
+    {
+      "id": "kaeuferin",
+      "label": "die Kaufinteressentin",
+      "translation": { "en": "the prospective buyer", "fr": "l’acheteuse potentielle" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "nachvollziehen",
+      "text": "Ich kann gut nachvollziehen",
+      "openEnd": true,
+      "translations": { "en": ["I can quite understand"], "fr": ["Je comprends tout à fait"] },
+      "explanation": {
+        "en": "Shows understanding before you raise doubts. A clause with dass, warum or wie often follows.",
+        "fr": "Montre de la compréhension avant d’exprimer des doutes. Souvent suivi d’une subordonnée avec dass, warum ou wie.",
+        "de": "Zeigt Verständnis, bevor du Zweifel äußerst. Oft folgt ein Nebensatz mit dass, warum oder wie."
+      },
+      "example": {
+        "text": "Ich kann gut nachvollziehen, warum dir der Garten gefällt.",
+        "translation": {
+          "en": "I can quite understand why you like the garden.",
+          "fr": "Je comprends tout à fait pourquoi le jardin te plaît."
+        }
+      }
+    },
+    {
+      "id": "nicht-boese",
+      "text": "Sei mir nicht böse",
+      "openEnd": true,
+      "translations": { "en": ["Don’t be cross with me"], "fr": ["Ne m’en veux pas"] },
+      "explanation": {
+        "en": "Softens an unwelcome opinion among friends (du). It is often followed by aber.",
+        "fr": "Adoucit un avis désagréable entre amis (du). Souvent suivi de aber.",
+        "de": "Federt unter Freunden eine unbequeme Meinung ab (du). Oft folgt aber."
+      },
+      "example": {
+        "text": "Sei mir nicht böse, aber ich würde das Haus nicht kaufen.",
+        "translation": {
+          "en": "Don’t be cross with me, but I wouldn’t buy the house.",
+          "fr": "Ne m’en veux pas, mais je n’achèterais pas cette maison."
+        }
+      }
+    },
+    {
+      "id": "madig-machen",
+      "text": "Ich will dir das nicht madig machen",
+      "openEnd": false,
+      "translations": {
+        "en": ["I don’t want to spoil it for you"],
+        "fr": ["Je ne veux pas t’en dégoûter"]
+      },
+      "explanation": {
+        "en": "Colloquial: jemandem etwas madig machen means to spoil someone’s pleasure in something by running it down.",
+        "fr": "Familier : jemandem etwas madig machen signifie gâcher à quelqu’un le plaisir d’une chose en la dénigrant.",
+        "de": "Umgangssprachlich: Wer jemandem etwas madig macht, verdirbt ihm die Freude daran, indem er es schlechtredet."
+      },
+      "example": {
+        "text": "Ich will dir das nicht madig machen, aber die Heizung ist uralt.",
+        "translation": {
+          "en": "I don’t want to spoil it for you, but the heating is ancient.",
+          "fr": "Je ne veux pas t’en dégoûter, mais le chauffage est très vieux."
+        }
+      }
+    },
+    {
+      "id": "bedacht",
+      "text": "Hast du bedacht",
+      "openEnd": true,
+      "translations": { "en": ["Have you considered"], "fr": ["As-tu pensé à"] },
+      "explanation": {
+        "en": "Points to a risk as a question instead of a reproach. A clause with was, wie or dass often follows.",
+        "fr": "Signale un risque sous forme de question plutôt que de reproche. Souvent suivi d’une subordonnée avec was, wie ou dass.",
+        "de": "Weist als Frage statt als Vorwurf auf ein Risiko hin. Oft folgt ein Nebensatz mit was, wie oder dass."
+      },
+      "example": {
+        "text": "Hast du bedacht, was die Sanierung kostet?",
+        "translation": {
+          "en": "Have you considered what the renovation will cost?",
+          "fr": "As-tu pensé à ce que coûte la rénovation ?"
+        }
+      }
+    },
+    {
+      "id": "nicht-dass",
+      "text": "Nicht, dass du am Ende",
+      "openEnd": true,
+      "translations": {
+        "en": ["I wouldn’t want you to end up"],
+        "fr": ["Il ne faudrait pas que tu finisses par"]
+      },
+      "explanation": {
+        "en": "Voices a worry about a bad outcome. The verb stands at the end: Nicht, dass du am Ende pleite bist.",
+        "fr": "Exprime la crainte d’une issue fâcheuse. Le verbe est à la fin : Nicht, dass du am Ende pleite bist.",
+        "de": "Drückt die Sorge vor einem schlechten Ausgang aus. Das Verb steht am Ende: Nicht, dass du am Ende pleite bist."
+      },
+      "example": {
+        "text": "Nicht, dass du am Ende den Kauf bereust.",
+        "translation": {
+          "en": "I wouldn’t want you to end up regretting the purchase.",
+          "fr": "Il ne faudrait pas que tu finisses par regretter cet achat."
+        }
+      }
+    },
+    {
+      "id": "als-freundin",
+      "text": "Ich sag dir das als Freundin.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’m telling you this as a friend."],
+        "fr": ["Je te dis ça en amie."]
+      },
+      "explanation": {
+        "en": "Makes clear that the criticism is well meant. Sag is the spoken form of sage; a man says als Freund.",
+        "fr": "Précise que la critique est bienveillante. Sag est la forme orale de sage ; un homme dit als Freund.",
+        "de": "Macht klar, dass die Kritik gut gemeint ist. Sag ist die gesprochene Form von sage; ein Mann sagt als Freund."
+      },
+      "example": {
+        "text": "Ich sag dir das als Freundin: Lass die Finger davon!",
+        "translation": {
+          "en": "I’m telling you this as a friend: don’t touch it!",
+          "fr": "Je te dis ça en amie : n’y touche pas !"
+        }
+      }
+    },
+    {
+      "id": "nacht-drueber",
+      "text": "Schlaf noch mal eine Nacht drüber.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Sleep on it first."],
+        "fr": ["Laisse passer une nuit avant de décider."]
+      },
+      "explanation": {
+        "en": "Advises a friend not to decide in haste (du). Drüber is the spoken form of darüber.",
+        "fr": "Conseille à une amie de ne pas décider à la hâte (du). Drüber est la forme orale de darüber.",
+        "de": "Rät einer Freundin, nichts zu überstürzen (du). Drüber ist die gesprochene Form von darüber."
+      },
+      "example": {
+        "text": "Unterschreib heute nichts. Schlaf noch mal eine Nacht drüber.",
+        "translation": {
+          "en": "Don’t sign anything today. Sleep on it first.",
+          "fr": "Ne signe rien aujourd’hui. Laisse passer une nuit avant de décider."
+        }
+      }
+    },
+    {
+      "id": "stehe-zu-dir",
+      "text": "Ich stehe zu dir, egal wie du dich entscheidest.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’ll stand by you, whatever you decide."],
+        "fr": ["Je serai là pour toi, quelle que soit ta décision."]
+      },
+      "explanation": {
+        "en": "Promises support and leaves the decision to your friend. Zu jemandem stehen means to stand by someone.",
+        "fr": "Promet ton soutien et laisse la décision à ton amie. Zu jemandem stehen signifie soutenir quelqu’un, lui rester fidèle.",
+        "de": "Sichert Rückhalt zu und überlässt der Freundin die Entscheidung. Zu jemandem stehen heißt, ihm beizustehen."
+      },
+      "example": {
+        "text": "Es ist dein Leben. Ich stehe zu dir, egal wie du dich entscheidest.",
+        "translation": {
+          "en": "It’s your life. I’ll stand by you, whatever you decide.",
+          "fr": "C’est ta vie. Je serai là pour toi, quelle que soit ta décision."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "hausschwamm",
+      "term": "Hausschwamm",
+      "teachingForm": "der Hausschwamm",
+      "translations": { "en": ["dry rot"], "fr": ["mérule"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a fungus that destroys timber in damp buildings.",
+        "fr": "Nom masculin : un champignon qui détruit le bois dans les bâtiments humides.",
+        "de": "Maskulines Nomen: ein Pilz, der in feuchten Gebäuden das Holz zerstört."
+      },
+      "example": {
+        "text": "In den Balken sitzt der Hausschwamm.",
+        "translation": {
+          "en": "There is dry rot in the beams.",
+          "fr": "La mérule s’est installée dans les poutres."
+        }
+      }
+    },
+    {
+      "id": "sanierungsstau",
+      "term": "Sanierungsstau",
+      "teachingForm": "der Sanierungsstau",
+      "translations": { "en": ["renovation backlog"], "fr": ["retard de rénovation"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: necessary renovation work that has been put off for years.",
+        "fr": "Nom masculin : des travaux de rénovation nécessaires, repoussés pendant des années.",
+        "de": "Maskulines Nomen: notwendige Sanierungen, die jahrelang aufgeschoben wurden."
+      },
+      "example": {
+        "text": "Der Sanierungsstau ist dem Haus deutlich anzusehen.",
+        "translation": {
+          "en": "The renovation backlog is plain to see in the house.",
+          "fr": "Le retard de rénovation de la maison saute aux yeux."
+        }
+      }
+    },
+    {
+      "id": "ruecklage",
+      "term": "Rücklage",
+      "teachingForm": "die Rücklage",
+      "translations": { "en": ["financial reserve"], "fr": ["réserve financière"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: money set aside for later expenses; often plural, die Rücklagen.",
+        "fr": "Nom féminin : de l’argent mis de côté pour des dépenses futures ; souvent au pluriel, die Rücklagen.",
+        "de": "Feminines Nomen: Geld, das für spätere Ausgaben zurückgelegt wird; oft im Plural, die Rücklagen."
+      },
+      "example": {
+        "text": "Ohne eine Rücklage solltest du kein altes Haus kaufen.",
+        "translation": {
+          "en": "You shouldn’t buy an old house without a financial reserve.",
+          "fr": "Tu ne devrais pas acheter une vieille maison sans réserve financière."
+        }
+      }
+    },
+    {
+      "id": "bauchgefuehl",
+      "term": "Bauchgefühl",
+      "teachingForm": "das Bauchgefühl",
+      "translations": { "en": ["gut feeling"], "fr": ["intuition"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: a judgement based on instinct rather than on reasons.",
+        "fr": "Nom neutre : un jugement fondé sur l’instinct plutôt que sur des raisons.",
+        "de": "Neutrales Nomen: ein Urteil, das auf Intuition statt auf Gründen beruht."
+      },
+      "example": {
+        "text": "Verlass dich nicht allein auf dein Bauchgefühl.",
+        "translation": {
+          "en": "Don’t rely on your gut feeling alone.",
+          "fr": "Ne te fie pas uniquement à ton intuition."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

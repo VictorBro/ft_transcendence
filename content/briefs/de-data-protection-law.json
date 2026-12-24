@@ -1,0 +1,812 @@
+{
+  "schemaVersion": 2,
+  "id": "de-data-protection-law",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Datenschutzrecht",
+  "objective": {
+    "en": "Understand and use twelve key terms of data protection law, from consent to data breaches.",
+    "fr": "Comprendre et employer douze termes clés du droit de la protection des données, du consentement à la violation de données.",
+    "de": "Zwölf zentrale Begriffe des Datenschutzrechts verstehen und verwenden, von der Einwilligung bis zur Datenpanne."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:43:44.591Z",
+    "inputHashes": { "outline": "6bb393a3ab1ade0d3bd56a545d1afb19e0f1be71200d0be6fc7703c9ba024f31" }
+  },
+  "kind": "vocabulary",
+  "theme": "services",
+  "coverageNotes": {
+    "en": "The lesson covers the six terms named in the outline and adds six that belong to the same field: two principles (Zweckbindung, Datenminimierung), the withdrawal of consent, processing on behalf of a controller, the supervisory authority and the administrative fine.",
+    "fr": "La leçon couvre les six termes cités dans le plan et en ajoute six du même domaine : deux principes (Zweckbindung, Datenminimierung), le retrait du consentement, la sous-traitance, l’autorité de contrôle et l’amende administrative.",
+    "de": "Die Lektion behandelt die sechs in der Gliederung genannten Begriffe und ergänzt sechs weitere aus demselben Gebiet: zwei Grundsätze (Zweckbindung, Datenminimierung), den Widerruf, die Auftragsverarbeitung, die Aufsichtsbehörde und das Bußgeld."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve terms in three groups of four: enough to follow a legal text, few enough to learn precisely.",
+    "fr": "Douze termes en trois groupes de quatre : assez pour suivre un texte juridique, assez peu pour les apprendre avec précision.",
+    "de": "Zwölf Begriffe in drei Vierergruppen: genug, um einem Rechtstext zu folgen, und wenig genug, um sie genau zu lernen."
+  },
+  "difficultyBalance": {
+    "en": "Seven core terms found in many privacy notices and five demanding technical terms.",
+    "fr": "Sept termes de base présents dans de nombreuses déclarations de confidentialité et cinq termes techniques exigeants.",
+    "de": "Sieben Grundbegriffe aus vielen Datenschutzerklärungen und fünf anspruchsvolle Fachbegriffe."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic legal vocabulary, for example from contract law.",
+      "fr": "Un vocabulaire juridique de base, par exemple celui du droit des contrats.",
+      "de": "Juristischer Grundwortschatz, zum Beispiel aus dem Vertragsrecht."
+    }
+  ],
+  "groups": [
+    {
+      "id": "grundsaetze",
+      "label": {
+        "en": "Foundations and principles",
+        "fr": "Fondements et principes",
+        "de": "Grundlagen und Grundsätze"
+      },
+      "targetIds": ["dsgvo", "personenbezogene-daten", "zweckbindung", "datenminimierung"],
+      "introduction": {
+        "en": "European data protection law rests on one regulation, and that regulation protects one kind of information. Two of its **principles** limit what may be done with it:\n\n- `die Datenschutz-Grundverordnung`: the EU regulation, usually shortened to `DSGVO`\n- `die personenbezogenen Daten`: information relating to an identified or identifiable person\n- `die Zweckbindung`: data is collected for specified purposes\n- `die Datenminimierung`: no more data than the purpose requires\n\nWithout an article, the adjective takes a different ending: `personenbezogene Daten`.",
+        "fr": "Le droit européen de la protection des données repose sur un règlement, et ce règlement protège un type d’informations. Deux de ses **principes** limitent ce que l’on peut en faire :\n\n- `die Datenschutz-Grundverordnung` : le règlement de l’UE, souvent abrégé en `DSGVO`\n- `die personenbezogenen Daten` : les informations se rapportant à une personne identifiée ou identifiable\n- `die Zweckbindung` : les données sont collectées pour des finalités déterminées\n- `die Datenminimierung` : pas plus de données que la finalité n’en exige\n\nSans article, l’adjectif prend une autre terminaison : `personenbezogene Daten`.",
+        "de": "Das europäische Datenschutzrecht beruht auf einer Verordnung, und diese schützt eine bestimmte Art von Informationen. Zwei ihrer **Grundsätze** begrenzen, was damit geschehen darf:\n\n- `die Datenschutz-Grundverordnung`: die EU-Verordnung, meist abgekürzt als `DSGVO`\n- `die personenbezogenen Daten`: Informationen über eine identifizierte oder identifizierbare Person\n- `die Zweckbindung`: Daten werden für festgelegte Zwecke erhoben\n- `die Datenminimierung`: nicht mehr Daten, als der Zweck erfordert\n\nOhne Artikel hat das Adjektiv eine andere Endung: `personenbezogene Daten`."
+      }
+    },
+    {
+      "id": "rechte",
+      "label": {
+        "en": "Consent and rights",
+        "fr": "Consentement et droits",
+        "de": "Einwilligung und Rechte"
+      },
+      "targetIds": ["einwilligung", "widerruf", "auskunftsrecht", "loeschung"],
+      "introduction": {
+        "en": "The people whose data is processed keep **control** over it in several ways:\n\n- `die Einwilligung`: you agree to the processing\n- `der Widerruf`: you take your consent back\n- `das Auskunftsrecht`: you may ask what is stored about you\n- `die Löschung`: your data is erased\n\nNotice the typical verbs: `eine Einwilligung erteilen`, `die Löschung verlangen`.",
+        "fr": "Les personnes dont les données sont traitées en gardent le **contrôle** de plusieurs façons :\n\n- `die Einwilligung` : tu acceptes le traitement\n- `der Widerruf` : tu retires ton consentement\n- `das Auskunftsrecht` : tu peux demander ce qui est enregistré sur toi\n- `die Löschung` : tes données sont effacées\n\nRemarque les verbes typiques : `eine Einwilligung erteilen`, `die Löschung verlangen`.",
+        "de": "Wessen Daten verarbeitet werden, der behält auf mehreren Wegen die **Kontrolle** darüber:\n\n- `die Einwilligung`: Du stimmst der Verarbeitung zu\n- `der Widerruf`: Du nimmst deine Einwilligung zurück\n- `das Auskunftsrecht`: Du darfst fragen, was über dich gespeichert ist\n- `die Löschung`: Deine Daten werden entfernt\n\nAchte auf die typischen Verben: `eine Einwilligung erteilen`, `die Löschung verlangen`."
+      }
+    },
+    {
+      "id": "pflichten",
+      "label": {
+        "en": "Duties and breaches",
+        "fr": "Obligations et violations",
+        "de": "Pflichten und Verstöße"
+      },
+      "targetIds": ["auftragsverarbeitung", "datenpanne", "aufsichtsbehoerde", "bussgeld"],
+      "introduction": {
+        "en": "Organisations that process data have **duties**, and breaking them can be expensive:\n\n- `die Auftragsverarbeitung`: a service provider processes data on someone else’s instructions\n- `die Datenpanne`: data is lost, stolen or disclosed\n- `die Aufsichtsbehörde`: the authority that monitors compliance\n- `das Bußgeld`: the fine it can impose\n\nTwo fixed combinations are worth learning: `eine Datenpanne melden` and `ein Bußgeld verhängen`.",
+        "fr": "Les organismes qui traitent des données ont des **obligations**, et les enfreindre peut coûter cher :\n\n- `die Auftragsverarbeitung` : un prestataire traite des données sur les instructions d’un autre\n- `die Datenpanne` : des données sont perdues, volées ou divulguées\n- `die Aufsichtsbehörde` : l’autorité qui veille au respect des règles\n- `das Bußgeld` : l’amende qu’elle peut infliger\n\nDeux combinaisons figées sont à retenir : `eine Datenpanne melden` et `ein Bußgeld verhängen`.",
+        "de": "Wer Daten verarbeitet, hat **Pflichten**, und Verstöße können teuer werden:\n\n- `die Auftragsverarbeitung`: Ein Dienstleister verarbeitet Daten nach den Weisungen eines anderen\n- `die Datenpanne`: Daten gehen verloren, werden gestohlen oder offengelegt\n- `die Aufsichtsbehörde`: die Behörde, die die Einhaltung der Regeln überwacht\n- `das Bußgeld`: die Geldbuße, die sie verhängen kann\n\nZwei feste Verbindungen solltest du dir merken: `eine Datenpanne melden` und `ein Bußgeld verhängen`."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "dsgvo",
+      "term": "Datenschutz-Grundverordnung",
+      "translations": {
+        "en": ["General Data Protection Regulation", "GDPR"],
+        "fr": ["règlement général sur la protection des données", "RGPD"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Datenschutz-Grundverordnung",
+      "examForms": [
+        "die Datenschutz-Grundverordnung",
+        "die Datenschutzgrundverordnung",
+        "die DSGVO",
+        "die DS-GVO"
+      ],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈdaːtn̩ʃʊt͡sˌɡʁʊntfɛɐ̯ˌʔɔʁdnʊŋ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Die Datenschutz-Grundverordnung gilt auch für kleine Vereine, die Mitgliederlisten führen.",
+        "translation": {
+          "en": "The General Data Protection Regulation also applies to small clubs that keep membership lists.",
+          "fr": "Le règlement général sur la protection des données s’applique aussi aux petites associations qui tiennent des listes de membres."
+        }
+      },
+      "ambiguityNote": {
+        "en": "The abbreviation DSGVO is also feminine: die DSGVO. The spelling DS-GVO occurs in legal texts too.",
+        "fr": "L’abréviation DSGVO est aussi féminine : die DSGVO. On trouve également la graphie DS-GVO dans les textes juridiques.",
+        "de": "Auch die Abkürzung ist feminin: die DSGVO. In juristischen Texten kommt außerdem die Schreibung DS-GVO vor."
+      },
+      "explanation": {
+        "en": "Die Datenschutz-Grundverordnung (DSGVO) is the EU regulation on data protection, known in English as the GDPR.",
+        "fr": "Die Datenschutz-Grundverordnung (DSGVO) est le règlement de l’UE sur la protection des données, en français le RGPD.",
+        "de": "Die Datenschutz-Grundverordnung (DSGVO) ist die EU-Verordnung zum Datenschutz."
+      },
+      "genderExplanation": {
+        "en": "The last part decides the gender: die Verordnung is feminine, as nouns formed with the suffix -ung are.",
+        "fr": "Le dernier élément détermine le genre : die Verordnung est féminin, comme les noms formés avec le suffixe -ung.",
+        "de": "Der letzte Bestandteil bestimmt das Genus: die Verordnung ist feminin, wie die Nomen mit dem Suffix -ung."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the General Data Protection Regulation (GDPR)",
+        "fr": "le règlement général sur la protection des données (RGPD)"
+      },
+      "gap": {
+        "before": "Als EU-Verordnung gilt die ",
+        "after": " seit dem 25. Mai 2018 unmittelbar in allen Mitgliedstaaten.",
+        "accepted": {
+          "answers": [
+            "Datenschutz-Grundverordnung",
+            "Datenschutzgrundverordnung",
+            "DSGVO",
+            "DS-GVO"
+          ]
+        },
+        "referenceTargetIds": ["zweckbindung", "dsgvo", "aufsichtsbehoerde", "einwilligung"],
+        "explanation": {
+          "en": "The sentence describes an EU regulation with a date of application: that is the Datenschutz-Grundverordnung.",
+          "fr": "La phrase décrit un règlement de l’UE avec sa date d’application : c’est la Datenschutz-Grundverordnung.",
+          "de": "Der Satz beschreibt eine EU-Verordnung und nennt den Beginn ihrer Geltung: Das ist die Datenschutz-Grundverordnung."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "dsgvo",
+        "datenminimierung",
+        "datenpanne",
+        "personenbezogene-daten"
+      ]
+    },
+    {
+      "id": "personenbezogene-daten",
+      "term": "personenbezogene Daten",
+      "translations": {
+        "en": ["personal data"],
+        "fr": ["données à caractère personnel", "données personnelles"]
+      },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "plural",
+      "teachingForm": "die personenbezogenen Daten",
+      "examForms": ["die personenbezogenen Daten"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː pɛʁˈzoːnənbəˌt͡soːɡənən ˈdaːtn̩/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Die personenbezogenen Daten der Kundschaft werden verschlüsselt gespeichert.",
+        "translation": {
+          "en": "The customers’ personal data is stored in encrypted form.",
+          "fr": "Les données à caractère personnel de la clientèle sont enregistrées sous forme chiffrée."
+        }
+      },
+      "ambiguityNote": {
+        "en": "The adjective ending changes: die personenbezogenen Daten with the article, but personenbezogene Daten without it.",
+        "fr": "La terminaison de l’adjectif change : die personenbezogenen Daten avec l’article, mais personenbezogene Daten sans article.",
+        "de": "Die Adjektivendung wechselt: die personenbezogenen Daten mit Artikel, aber personenbezogene Daten ohne Artikel."
+      },
+      "explanation": {
+        "en": "Die personenbezogenen Daten are all information relating to an identified or identifiable person. After die in the plural, the adjective ends in -en.",
+        "fr": "Die personenbezogenen Daten sont toutes les informations se rapportant à une personne identifiée ou identifiable. Après die au pluriel, l’adjectif se termine par -en.",
+        "de": "Die personenbezogenen Daten sind alle Informationen, die sich auf eine identifizierte oder identifizierbare Person beziehen. Nach dem Pluralartikel die endet das Adjektiv auf -en."
+      },
+      "genderExplanation": {
+        "en": "Daten is the plural of das Datum, a neuter noun. In the plural the article is die for every gender.",
+        "fr": "Daten est le pluriel de das Datum, un nom neutre. Au pluriel, l’article est die pour tous les genres.",
+        "de": "Daten ist der Plural von das Datum, einem Neutrum. Im Plural lautet der Artikel für jedes Genus die."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the personal data (plural; personenb… Daten)",
+        "fr": "les données à caractère personnel (pluriel ; personenb… Daten)"
+      },
+      "gap": {
+        "before": "Name, Anschrift und Kundennummer sind ",
+        "after": ", denn sie lassen sich einer bestimmten Person zuordnen.",
+        "accepted": { "answers": ["personenbezogene Daten"] },
+        "referenceTargetIds": ["bussgeld", "datenpanne", "personenbezogene-daten", "dsgvo"],
+        "explanation": {
+          "en": "Information that can be linked to a particular person is personal data. Without an article, the adjective ends in -e: personenbezogene Daten.",
+          "fr": "Les informations que l’on peut rattacher à une personne précise sont des données à caractère personnel. Sans article, l’adjectif se termine par -e : personenbezogene Daten.",
+          "de": "Angaben, die sich einer bestimmten Person zuordnen lassen, sind personenbezogen. Ohne Artikel endet das Adjektiv auf -e: personenbezogene Daten."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "datenpanne",
+        "personenbezogene-daten",
+        "datenminimierung",
+        "dsgvo"
+      ]
+    },
+    {
+      "id": "zweckbindung",
+      "term": "Zweckbindung",
+      "translations": { "en": ["purpose limitation"], "fr": ["limitation des finalités"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Zweckbindung",
+      "examForms": ["die Zweckbindung"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈt͡svɛkˌbɪndʊŋ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Die Zweckbindung verhindert, dass Gesundheitsdaten beliebig weiterverwendet werden.",
+        "translation": {
+          "en": "Purpose limitation prevents health data from being reused at will.",
+          "fr": "La limitation des finalités empêche que des données de santé soient réutilisées à volonté."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Zweckbindung concerns what the data is used for; Datenminimierung concerns how much data is collected.",
+        "fr": "Zweckbindung concerne l’usage que l’on fait des données ; Datenminimierung concerne la quantité de données collectées.",
+        "de": "Bei der Zweckbindung geht es darum, wofür Daten genutzt werden, bei der Datenminimierung darum, wie viele erhoben werden."
+      },
+      "explanation": {
+        "en": "Die Zweckbindung ties data to the purpose for which it was collected: Zweck means purpose, Bindung means tie.",
+        "fr": "Die Zweckbindung lie les données à la finalité pour laquelle elles ont été collectées : Zweck signifie but, Bindung signifie lien.",
+        "de": "Die Zweckbindung bindet Daten an den Zweck, für den sie erhoben wurden."
+      },
+      "genderExplanation": {
+        "en": "Der Zweck is masculine, but the last part decides: die Bindung is feminine, so it is die Zweckbindung.",
+        "fr": "Der Zweck est masculin, mais c’est le dernier élément qui compte : die Bindung est féminin, donc die Zweckbindung.",
+        "de": "Der Zweck ist maskulin, doch der letzte Bestandteil entscheidet: die Bindung ist feminin, also die Zweckbindung."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "purpose limitation (Zweckbi…)",
+        "fr": "la limitation des finalités (Zweckbi…)"
+      },
+      "gap": {
+        "before": "Daten, die für den Versand erhoben wurden, dürfen nicht einfach für Werbung genutzt werden: Das verbietet der Grundsatz der ",
+        "after": ".",
+        "accepted": { "answers": ["Zweckbindung"] },
+        "referenceTargetIds": [
+          "datenminimierung",
+          "loeschung",
+          "auftragsverarbeitung",
+          "zweckbindung"
+        ],
+        "explanation": {
+          "en": "The data is used for a different purpose from the original one, which conflicts with Zweckbindung. The amount of data is not the issue here.",
+          "fr": "Les données servent à une autre finalité que celle d’origine, ce qui est contraire à la Zweckbindung. La quantité de données n’est pas en cause ici.",
+          "de": "Die Daten werden für einen anderen als den ursprünglichen Zweck genutzt, was der Zweckbindung widerspricht. Um die Menge der Daten geht es hier nicht."
+        }
+      },
+      "listeningOptionTargetIds": ["einwilligung", "loeschung", "zweckbindung", "datenminimierung"]
+    },
+    {
+      "id": "datenminimierung",
+      "term": "Datenminimierung",
+      "translations": { "en": ["data minimisation"], "fr": ["minimisation des données"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Datenminimierung",
+      "examForms": ["die Datenminimierung"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈdaːtn̩miniˌmiːʁʊŋ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Im Sinne der Datenminimierung haben wir drei Felder aus dem Formular gestrichen.",
+        "translation": {
+          "en": "In the interests of data minimisation, we have removed three fields from the form.",
+          "fr": "Dans un souci de minimisation des données, nous avons supprimé trois champs du formulaire."
+        }
+      },
+      "ambiguityNote": {
+        "en": "You will also meet the older term Datensparsamkeit, which expresses a similar idea. The DSGVO uses Datenminimierung.",
+        "fr": "Tu rencontreras aussi le terme plus ancien Datensparsamkeit, qui exprime une idée proche. La DSGVO emploie Datenminimierung.",
+        "de": "Du begegnest auch dem älteren Begriff Datensparsamkeit, der etwas Ähnliches ausdrückt. Die DSGVO verwendet Datenminimierung."
+      },
+      "explanation": {
+        "en": "Die Datenminimierung is the principle that data must be limited to what is necessary for the purpose.",
+        "fr": "Die Datenminimierung est le principe selon lequel les données doivent être limitées à ce qui est nécessaire à la finalité.",
+        "de": "Die Datenminimierung ist der Grundsatz, dass Daten auf das für den Zweck notwendige Maß beschränkt sein müssen."
+      },
+      "genderExplanation": {
+        "en": "Minimierung is formed from the verb minimieren with the suffix -ung, so it is feminine: die Datenminimierung.",
+        "fr": "Minimierung est formé sur le verbe minimieren avec le suffixe -ung, il est donc féminin : die Datenminimierung.",
+        "de": "Minimierung ist mit dem Suffix -ung vom Verb minimieren abgeleitet und daher feminin: die Datenminimierung."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "data minimisation (Datenmi…)",
+        "fr": "la minimisation des données (Datenmi…)"
+      },
+      "gap": {
+        "before": "Für einen Newsletter genügt die E-Mail-Adresse; wer auch noch das Geburtsdatum verlangt, missachtet den Grundsatz der ",
+        "after": ".",
+        "accepted": { "answers": ["Datenminimierung"] },
+        "referenceTargetIds": [
+          "datenminimierung",
+          "zweckbindung",
+          "auftragsverarbeitung",
+          "loeschung"
+        ],
+        "explanation": {
+          "en": "More data is requested than the newsletter requires, which conflicts with Datenminimierung.",
+          "fr": "On demande plus de données que la newsletter n’en exige, ce qui est contraire à la Datenminimierung.",
+          "de": "Es werden mehr Daten verlangt, als der Newsletter erfordert. Das widerspricht der Datenminimierung."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "datenpanne",
+        "dsgvo",
+        "personenbezogene-daten",
+        "datenminimierung"
+      ]
+    },
+    {
+      "id": "einwilligung",
+      "term": "Einwilligung",
+      "translations": { "en": ["consent"], "fr": ["consentement"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Einwilligung",
+      "examForms": ["die Einwilligung"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈaɪ̯nˌvɪlɪɡʊŋ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Die Einwilligung muss freiwillig und in informierter Weise erteilt werden.",
+        "translation": {
+          "en": "Consent must be given freely and in an informed manner.",
+          "fr": "Le consentement doit être donné librement et de manière éclairée."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In German civil law, Einwilligung is consent given beforehand, whereas Genehmigung is approval given afterwards.",
+        "fr": "En droit civil allemand, Einwilligung désigne l’accord donné au préalable, tandis que Genehmigung désigne l’approbation donnée après coup.",
+        "de": "Im deutschen Zivilrecht ist die Einwilligung die vorherige Zustimmung, die Genehmigung dagegen die nachträgliche."
+      },
+      "explanation": {
+        "en": "Die Einwilligung is a person’s agreement to the processing of their data. The related verb is einwilligen (in + accusative).",
+        "fr": "Die Einwilligung est l’accord d’une personne au traitement de ses données. Le verbe correspondant est einwilligen (in + accusatif).",
+        "de": "Mit der Einwilligung stimmt eine Person der Verarbeitung ihrer Daten zu. Das Verb dazu ist einwilligen (in + Akkusativ)."
+      },
+      "genderExplanation": {
+        "en": "Einwilligung is formed from einwilligen with the suffix -ung, so it is feminine: die Einwilligung.",
+        "fr": "Einwilligung est formé sur einwilligen avec le suffixe -ung, il est donc féminin : die Einwilligung.",
+        "de": "Einwilligung ist mit dem Suffix -ung von einwilligen abgeleitet und daher feminin: die Einwilligung."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "consent to data processing (Einw…)",
+        "fr": "le consentement au traitement des données (Einw…)"
+      },
+      "gap": {
+        "before": "Porträtfotos der Beschäftigten veröffentlicht die Firma nur, wenn deren ausdrückliche ",
+        "after": " vorliegt.",
+        "accepted": { "answers": ["Einwilligung"] },
+        "referenceTargetIds": [
+          "auftragsverarbeitung",
+          "einwilligung",
+          "loeschung",
+          "aufsichtsbehoerde"
+        ],
+        "explanation": {
+          "en": "What the employees must expressly give before publication is their consent: ihre Einwilligung.",
+          "fr": "Ce que les employés doivent donner expressément avant la publication, c’est leur consentement : ihre Einwilligung.",
+          "de": "Was die Beschäftigten vor der Veröffentlichung ausdrücklich erteilen müssen, ist ihre Einwilligung."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "zweckbindung",
+        "einwilligung",
+        "loeschung",
+        "auftragsverarbeitung"
+      ]
+    },
+    {
+      "id": "widerruf",
+      "term": "Widerruf",
+      "translations": {
+        "en": ["withdrawal of consent", "withdrawal", "revocation"],
+        "fr": ["retrait du consentement", "retrait", "révocation"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Widerruf",
+      "examForms": ["der Widerruf"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ ˈviːdɐˌʁuːf/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Der Widerruf muss so einfach sein wie die Erteilung der Einwilligung.",
+        "translation": {
+          "en": "Withdrawing consent must be as easy as giving it.",
+          "fr": "Le retrait du consentement doit être aussi simple que le fait de le donner."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Do not confuse it with der Widerspruch: with a Widerruf you take back your own consent, with a Widerspruch you object to processing that does not rest on your consent.",
+        "fr": "Ne le confonds pas avec der Widerspruch : par un Widerruf, tu retires ton propre consentement ; par un Widerspruch, tu t’opposes à un traitement qui ne repose pas sur ton consentement.",
+        "de": "Verwechsle ihn nicht mit dem Widerspruch: Mit dem Widerruf nimmst du deine Einwilligung zurück, mit dem Widerspruch wendest du dich gegen eine Verarbeitung, die nicht auf deiner Einwilligung beruht."
+      },
+      "explanation": {
+        "en": "Der Widerruf is the act of taking back consent. It takes effect for the future. Widerruf is written with a simple i, not ie.",
+        "fr": "Der Widerruf est l’acte par lequel on retire son consentement. Il vaut pour l’avenir. Widerruf s’écrit avec un i simple, et non ie.",
+        "de": "Mit dem Widerruf nimmt man eine Einwilligung zurück. Er wirkt für die Zukunft. Widerruf schreibt man mit einfachem i, nicht mit ie."
+      },
+      "genderExplanation": {
+        "en": "Widerruf contains der Ruf, a masculine noun formed from the stem of rufen: der Widerruf.",
+        "fr": "Widerruf contient der Ruf, un nom masculin formé sur le radical de rufen : der Widerruf.",
+        "de": "In Widerruf steckt der Ruf, ein maskulines Nomen aus dem Stamm von rufen: der Widerruf."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the withdrawal of consent (Widerr…)",
+        "fr": "le retrait du consentement (Widerr…)"
+      },
+      "gap": {
+        "before": "Frau Seidel möchte den Newsletter nicht mehr bekommen; für den ",
+        "after": " ihrer Einwilligung genügt ein Klick.",
+        "accepted": { "answers": ["Widerruf"] },
+        "referenceTargetIds": ["bussgeld", "auskunftsrecht", "widerruf", "loeschung"],
+        "explanation": {
+          "en": "Frau Seidel takes back her consent: that is der Widerruf. The article den also calls for a masculine noun.",
+          "fr": "Frau Seidel retire son consentement : c’est der Widerruf. L’article den exige d’ailleurs un nom masculin.",
+          "de": "Frau Seidel nimmt ihre Einwilligung zurück: Das ist der Widerruf. Auch der Artikel den verlangt hier ein maskulines Nomen."
+        }
+      },
+      "listeningOptionTargetIds": ["widerruf", "auskunftsrecht", "bussgeld", "einwilligung"]
+    },
+    {
+      "id": "auskunftsrecht",
+      "term": "Auskunftsrecht",
+      "translations": { "en": ["right of access"], "fr": ["droit d’accès"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "singular",
+      "teachingForm": "das Auskunftsrecht",
+      "examForms": ["das Auskunftsrecht"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/das ˈaʊ̯skʊnft͡sˌʁɛçt/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Das Auskunftsrecht umfasst auch eine Kopie der gespeicherten Daten.",
+        "translation": {
+          "en": "The right of access also includes a copy of the stored data.",
+          "fr": "Le droit d’accès comprend aussi une copie des données enregistrées."
+        }
+      },
+      "ambiguityNote": {
+        "en": "English and French speak of access, German of information: die Auskunft is the information you receive on request.",
+        "fr": "Le français et l’anglais parlent d’accès, l’allemand de renseignement : die Auskunft est l’information que l’on reçoit sur demande.",
+        "de": "Das Englische und das Französische sprechen von Zugang, das Deutsche von Auskunft, also der Information, die man auf Anfrage erhält."
+      },
+      "explanation": {
+        "en": "Das Auskunftsrecht entitles you to know which of your data is being processed. A linking s stands between Auskunft and Recht.",
+        "fr": "Das Auskunftsrecht te permet de savoir lesquelles de tes données sont traitées. Un s de liaison se place entre Auskunft et Recht.",
+        "de": "Das Auskunftsrecht gibt dir Anspruch darauf, zu erfahren, welche deiner Daten verarbeitet werden. Zwischen Auskunft und Recht steht ein Fugen-s."
+      },
+      "genderExplanation": {
+        "en": "Die Auskunft is feminine, but the last part decides: das Recht is neuter, so it is das Auskunftsrecht.",
+        "fr": "Die Auskunft est féminin, mais c’est le dernier élément qui compte : das Recht est neutre, donc das Auskunftsrecht.",
+        "de": "Die Auskunft ist feminin, doch der letzte Bestandteil entscheidet: das Recht ist ein Neutrum, also das Auskunftsrecht."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the right of access to one’s own data (Auskunftsr…)",
+        "fr": "le droit d’accès à ses propres données (Auskunftsr…)"
+      },
+      "gap": {
+        "before": "Herr Brandt macht von seinem ",
+        "after": " Gebrauch und will wissen, welche Daten das Unternehmen über ihn gespeichert hat.",
+        "accepted": { "answers": ["Auskunftsrecht"] },
+        "referenceTargetIds": ["auskunftsrecht", "widerruf", "bussgeld", "loeschung"],
+        "explanation": {
+          "en": "Herr Brandt wants to know what is stored about him, so he exercises his Auskunftsrecht. The phrase is von einem Recht Gebrauch machen.",
+          "fr": "Herr Brandt veut savoir ce qui est enregistré sur lui : il exerce donc son Auskunftsrecht. L’expression est von einem Recht Gebrauch machen.",
+          "de": "Herr Brandt will wissen, was über ihn gespeichert ist, und übt daher sein Auskunftsrecht aus. Die Wendung lautet: von einem Recht Gebrauch machen."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "aufsichtsbehoerde",
+        "auftragsverarbeitung",
+        "auskunftsrecht",
+        "widerruf"
+      ]
+    },
+    {
+      "id": "loeschung",
+      "term": "Löschung",
+      "translations": { "en": ["erasure", "deletion"], "fr": ["effacement", "suppression"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Löschung",
+      "examForms": ["die Löschung"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈlœʃʊŋ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Die Löschung der Bewerbungsunterlagen erfolgt nach sechs Monaten.",
+        "translation": {
+          "en": "The application documents are deleted after six months.",
+          "fr": "L’effacement des dossiers de candidature a lieu au bout de six mois."
+        }
+      },
+      "ambiguityNote": {
+        "en": "The right to erasure is called das Recht auf Löschung. It has limits, for example where the law requires data to be kept.",
+        "fr": "Le droit à l’effacement s’appelle das Recht auf Löschung. Il a des limites, par exemple lorsque la loi impose de conserver des données.",
+        "de": "Der Anspruch heißt das Recht auf Löschung. Er hat Grenzen, zum Beispiel wenn das Gesetz eine Aufbewahrung vorschreibt."
+      },
+      "explanation": {
+        "en": "Die Löschung is the permanent removal of data. It comes from the verb löschen and is written with an o umlaut.",
+        "fr": "Die Löschung est la suppression définitive de données. Le nom vient du verbe löschen et s’écrit avec un o Umlaut (tréma).",
+        "de": "Die Löschung ist das endgültige Entfernen von Daten. Das Nomen kommt vom Verb löschen und wird mit Umlaut geschrieben."
+      },
+      "genderExplanation": {
+        "en": "Löschung is formed from löschen with the suffix -ung, so it is feminine: die Löschung.",
+        "fr": "Löschung est formé sur löschen avec le suffixe -ung, il est donc féminin : die Löschung.",
+        "de": "Löschung ist mit dem Suffix -ung von löschen abgeleitet und daher feminin: die Löschung."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the erasure of data (Lösch…ung)",
+        "fr": "l’effacement des données (Lösch…ung)"
+      },
+      "gap": {
+        "before": "Herr Yıldız hat sein Kundenkonto gekündigt und verlangt nun die ",
+        "after": " aller Daten, die nicht mehr benötigt werden.",
+        "accepted": { "answers": ["Löschung"] },
+        "referenceTargetIds": [
+          "einwilligung",
+          "datenminimierung",
+          "loeschung",
+          "auftragsverarbeitung"
+        ],
+        "explanation": {
+          "en": "Data that is no longer needed should disappear: Herr Yıldız demands die Löschung.",
+          "fr": "Les données devenues inutiles doivent disparaître : Herr Yıldız exige die Löschung.",
+          "de": "Nicht mehr benötigte Daten sollen verschwinden: Herr Yıldız verlangt die Löschung."
+        }
+      },
+      "listeningOptionTargetIds": ["loeschung", "zweckbindung", "einwilligung", "datenpanne"]
+    },
+    {
+      "id": "auftragsverarbeitung",
+      "term": "Auftragsverarbeitung",
+      "translations": {
+        "en": ["processing on behalf of a controller", "commissioned data processing"],
+        "fr": ["sous-traitance du traitement de données", "sous-traitance"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Auftragsverarbeitung",
+      "examForms": ["die Auftragsverarbeitung"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈaʊ̯ftʁaːksfɛɐ̯ˌʔaʁbaɪ̯tʊŋ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Für die Auftragsverarbeitung schließt die Praxis einen Vertrag mit dem Rechenzentrum.",
+        "translation": {
+          "en": "For processing on its behalf, the practice concludes a contract with the data centre.",
+          "fr": "Pour la sous-traitance du traitement des données, le cabinet conclut un contrat avec le centre de données."
+        }
+      },
+      "ambiguityNote": {
+        "en": "The service provider is the Auftragsverarbeiter (processor); the body that decides on purposes and means is the Verantwortliche (controller).",
+        "fr": "Le prestataire est l’Auftragsverarbeiter (sous-traitant) ; l’organisme qui décide des finalités et des moyens est le Verantwortliche (responsable du traitement).",
+        "de": "Der Dienstleister heißt Auftragsverarbeiter; wer über Zwecke und Mittel entscheidet, heißt Verantwortlicher."
+      },
+      "explanation": {
+        "en": "In die Auftragsverarbeitung, a service provider processes personal data on behalf of another body and on its instructions.",
+        "fr": "Dans die Auftragsverarbeitung, un prestataire traite des données personnelles pour le compte d’un autre organisme et selon ses instructions.",
+        "de": "Bei der Auftragsverarbeitung verarbeitet ein Dienstleister personenbezogene Daten im Auftrag und nach Weisung einer anderen Stelle."
+      },
+      "genderExplanation": {
+        "en": "Der Auftrag is masculine, but the last part decides: die Verarbeitung is feminine, so it is die Auftragsverarbeitung.",
+        "fr": "Der Auftrag est masculin, mais c’est le dernier élément qui compte : die Verarbeitung est féminin, donc die Auftragsverarbeitung.",
+        "de": "Der Auftrag ist maskulin, doch der letzte Bestandteil entscheidet: die Verarbeitung ist feminin, also die Auftragsverarbeitung."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "data processing on behalf of a controller (Auftragsv…)",
+        "fr": "la sous-traitance du traitement de données (Auftragsv…)"
+      },
+      "gap": {
+        "before": "Ein externer Dienstleister erstellt die Gehaltsabrechnungen streng nach Weisung des Arbeitgebers: Das ist ein typischer Fall von ",
+        "after": ".",
+        "accepted": { "answers": ["Auftragsverarbeitung"] },
+        "referenceTargetIds": ["zweckbindung", "datenpanne", "loeschung", "auftragsverarbeitung"],
+        "explanation": {
+          "en": "An outside company handles data on the employer’s instructions: that is Auftragsverarbeitung.",
+          "fr": "Une entreprise extérieure traite des données selon les instructions de l’employeur : c’est de l’Auftragsverarbeitung.",
+          "de": "Ein fremdes Unternehmen verarbeitet Daten nach Weisung des Arbeitgebers: Das ist Auftragsverarbeitung."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "auskunftsrecht",
+        "aufsichtsbehoerde",
+        "einwilligung",
+        "auftragsverarbeitung"
+      ]
+    },
+    {
+      "id": "datenpanne",
+      "term": "Datenpanne",
+      "translations": { "en": ["data breach"], "fr": ["violation de données", "fuite de données"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Datenpanne",
+      "examForms": ["die Datenpanne"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈdaːtn̩ˌpanə/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Durch die Datenpanne gelangten Tausende Passwörter ins Internet.",
+        "translation": {
+          "en": "As a result of the data breach, thousands of passwords ended up on the internet.",
+          "fr": "À cause de la violation de données, des milliers de mots de passe se sont retrouvés sur Internet."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Datenpanne is the common term. The DSGVO itself speaks of a Verletzung des Schutzes personenbezogener Daten.",
+        "fr": "Datenpanne est le terme courant. La DSGVO elle-même parle de Verletzung des Schutzes personenbezogener Daten.",
+        "de": "Datenpanne ist der gängige Ausdruck. Die DSGVO selbst spricht von einer Verletzung des Schutzes personenbezogener Daten."
+      },
+      "explanation": {
+        "en": "Die Datenpanne is an incident in which data is lost, stolen or disclosed without authorisation. Die Panne means mishap or breakdown.",
+        "fr": "Die Datenpanne est un incident au cours duquel des données sont perdues, volées ou divulguées sans autorisation. Die Panne signifie incident ou panne.",
+        "de": "Bei einer Datenpanne gehen Daten verloren, werden gestohlen oder unbefugt offengelegt."
+      },
+      "genderExplanation": {
+        "en": "The last part decides the gender: die Panne is feminine, so it is die Datenpanne.",
+        "fr": "Le dernier élément détermine le genre : die Panne est féminin, donc die Datenpanne.",
+        "de": "Der letzte Bestandteil bestimmt das Genus: die Panne ist feminin, also die Datenpanne."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the data breach (common term, Datenp…)",
+        "fr": "la violation de données (terme courant, Datenp…)"
+      },
+      "gap": {
+        "before": "Ein Laptop mit unverschlüsselten Patientendaten wurde gestohlen; die Klinik muss die ",
+        "after": " in der Regel binnen 72 Stunden melden.",
+        "accepted": { "answers": ["Datenpanne"] },
+        "referenceTargetIds": ["aufsichtsbehoerde", "datenpanne", "einwilligung", "zweckbindung"],
+        "explanation": {
+          "en": "The theft of unencrypted patient data is an incident that has to be reported: eine Datenpanne.",
+          "fr": "Le vol de données de patients non chiffrées est un incident à signaler : eine Datenpanne.",
+          "de": "Der Diebstahl unverschlüsselter Patientendaten ist ein Vorfall, der gemeldet werden muss: eine Datenpanne."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "datenminimierung",
+        "datenpanne",
+        "personenbezogene-daten",
+        "dsgvo"
+      ]
+    },
+    {
+      "id": "aufsichtsbehoerde",
+      "term": "Aufsichtsbehörde",
+      "translations": { "en": ["supervisory authority"], "fr": ["autorité de contrôle"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Aufsichtsbehörde",
+      "examForms": ["die Aufsichtsbehörde"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈaʊ̯fzɪçt͡sbəˌhøːɐ̯də/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Die Aufsichtsbehörde prüft, ob die Videoüberwachung im Parkhaus zulässig ist.",
+        "translation": {
+          "en": "The supervisory authority is examining whether the video surveillance in the car park is lawful.",
+          "fr": "L’autorité de contrôle examine si la vidéosurveillance du parking est licite."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Die Aufsichtsbehörde monitors compliance with data protection law. Die Aufsicht means supervision, die Behörde means authority.",
+        "fr": "Die Aufsichtsbehörde veille au respect du droit de la protection des données. Die Aufsicht signifie surveillance, die Behörde signifie autorité administrative.",
+        "de": "Die Aufsichtsbehörde überwacht die Einhaltung des Datenschutzrechts. Zwischen Aufsicht und Behörde steht ein Fugen-s."
+      },
+      "genderExplanation": {
+        "en": "The last part decides the gender: die Behörde is feminine, so it is die Aufsichtsbehörde.",
+        "fr": "Le dernier élément détermine le genre : die Behörde est féminin, donc die Aufsichtsbehörde.",
+        "de": "Der letzte Bestandteil bestimmt das Genus: die Behörde ist feminin, also die Aufsichtsbehörde."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the supervisory authority (Aufsichtsb…)",
+        "fr": "l’autorité de contrôle (Aufsichtsb…)"
+      },
+      "gap": {
+        "before": "Wer seine Datenschutzrechte verletzt sieht, kann sich bei der zuständigen ",
+        "after": " beschweren.",
+        "accepted": { "answers": ["Aufsichtsbehörde"] },
+        "referenceTargetIds": ["dsgvo", "auftragsverarbeitung", "datenpanne", "aufsichtsbehoerde"],
+        "explanation": {
+          "en": "You complain to a body that is responsible for the matter: die zuständige Aufsichtsbehörde.",
+          "fr": "On adresse une plainte à l’organisme compétent : die zuständige Aufsichtsbehörde.",
+          "de": "Man beschwert sich bei einer Stelle, die für den Fall zuständig ist: der Aufsichtsbehörde."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "auftragsverarbeitung",
+        "auskunftsrecht",
+        "aufsichtsbehoerde",
+        "bussgeld"
+      ]
+    },
+    {
+      "id": "bussgeld",
+      "term": "Bußgeld",
+      "translations": {
+        "en": ["administrative fine", "fine"],
+        "fr": ["amende administrative", "amende"]
+      },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "singular",
+      "teachingForm": "das Bußgeld",
+      "examForms": ["das Bußgeld"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/das ˈbuːsˌɡɛlt/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Das Bußgeld richtet sich unter anderem nach der Schwere des Verstoßes.",
+        "translation": {
+          "en": "The fine depends on, among other things, the seriousness of the infringement.",
+          "fr": "L’amende dépend notamment de la gravité de l’infraction."
+        }
+      },
+      "ambiguityNote": {
+        "en": "An authority can impose a Bußgeld. A Geldstrafe, by contrast, is a penalty under criminal law. The DSGVO uses the word Geldbuße for the Bußgeld.",
+        "fr": "Une autorité administrative peut infliger un Bußgeld. Une Geldstrafe, en revanche, est une peine de droit pénal. La DSGVO emploie le mot Geldbuße pour le Bußgeld.",
+        "de": "Ein Bußgeld kann eine Behörde verhängen. Die Geldstrafe ist dagegen eine Strafe des Strafrechts. Die DSGVO verwendet für das Bußgeld das Wort Geldbuße."
+      },
+      "explanation": {
+        "en": "Das Bußgeld is a fine that an authority can impose for an infringement. After the long u it is written with ß (Eszett).",
+        "fr": "Das Bußgeld est une amende qu’une autorité peut infliger pour une infraction. Après le u long, on écrit ß (Eszett).",
+        "de": "Das Bußgeld kann eine Behörde wegen eines Verstoßes verhängen. Nach dem langen u schreibt man ß (Eszett)."
+      },
+      "genderExplanation": {
+        "en": "Die Buße is feminine, but the last part decides: das Geld is neuter, so it is das Bußgeld.",
+        "fr": "Die Buße est féminin, mais c’est le dernier élément qui compte : das Geld est neutre, donc das Bußgeld.",
+        "de": "Die Buße ist feminin, doch der letzte Bestandteil entscheidet: das Geld ist ein Neutrum, also das Bußgeld."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the administrative fine (Bußg…)",
+        "fr": "l’amende administrative (Bußg…)"
+      },
+      "gap": {
+        "before": "Wegen wiederholter Verstöße verhängte die Behörde gegen den Konzern ein ",
+        "after": " in Millionenhöhe.",
+        "accepted": { "answers": ["Bußgeld"] },
+        "referenceTargetIds": ["auskunftsrecht", "bussgeld", "widerruf", "datenpanne"],
+        "explanation": {
+          "en": "An amount in the millions imposed by an authority is a fine: ein Bußgeld verhängen is a fixed combination.",
+          "fr": "Une somme de plusieurs millions infligée par une autorité est une amende : ein Bußgeld verhängen est une combinaison figée.",
+          "de": "Ein Betrag in Millionenhöhe, den eine Behörde verhängt, ist ein Bußgeld. Ein Bußgeld verhängen ist eine feste Verbindung."
+        }
+      },
+      "listeningOptionTargetIds": ["bussgeld", "widerruf", "auskunftsrecht", "loeschung"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 2,
+  "id": "de-calming-an-angry-customer",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Aufgebrachte Kundschaft beruhigen",
+  "objective": {
+    "en": "Calm an angry customer, show understanding without admitting fault too soon, and offer a remedy.",
+    "fr": "Calmer un client en colère, montrer de la compréhension sans reconnaître trop vite une faute et proposer une solution.",
+    "de": "Einen verärgerten Kunden beruhigen, Verständnis zeigen, ohne vorschnell Schuld einzugestehen, und Abhilfe anbieten."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:08:08.755Z",
+    "inputHashes": { "outline": "0f0689c330485aa6162564ca9909fec9fd2b67140f9c20210c8464c9972fb111" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "In an electrical shop, a furious customer complains about an espresso machine; the branch manager calms him down.",
+    "fr": "Dans un magasin d’électroménager, un client furieux se plaint d’une machine à expresso ; la gérante le calme.",
+    "de": "In einem Elektrogeschäft beschwert sich ein wütender Kunde über eine Espressomaschine; die Filialleiterin beruhigt ihn."
+  },
+  "coverageNotes": {
+    "en": "Letting the customer speak (Schildern Sie mir bitte in Ruhe), showing understanding (Ich kann Ihren Ärger gut nachvollziehen), regretting without admitting fault (Ich bedaure sehr, dass; Ohne der Prüfung vorgreifen zu wollen), promising action and offering a remedy (nachgehen, anbieten, gemeinsam eine Lösung finden).",
+    "fr": "Laisser parler le client (Schildern Sie mir bitte in Ruhe), montrer de la compréhension (Ich kann Ihren Ärger gut nachvollziehen), regretter sans reconnaître de faute (Ich bedaure sehr, dass ; Ohne der Prüfung vorgreifen zu wollen), promettre d’agir et proposer une solution (nachgehen, anbieten, gemeinsam eine Lösung finden).",
+    "de": "Den Kunden reden lassen (Schildern Sie mir bitte in Ruhe), Verständnis zeigen (Ich kann Ihren Ärger gut nachvollziehen), bedauern, ohne Schuld einzugestehen (Ich bedaure sehr, dass; Ohne der Prüfung vorgreifen zu wollen), Handeln zusagen und Abhilfe anbieten (nachgehen, anbieten, gemeinsam eine Lösung finden)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "filialleiterin",
+      "label": "die Filialleiterin",
+      "translation": { "en": "the branch manager", "fr": "la gérante du magasin" }
+    },
+    {
+      "id": "kunde",
+      "label": "der Kunde",
+      "translation": { "en": "the customer", "fr": "le client" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "schildern",
+      "text": "Schildern Sie mir bitte in Ruhe",
+      "openEnd": true,
+      "translations": {
+        "en": ["Please take your time and tell me"],
+        "fr": ["Expliquez-moi calmement, s’il vous plaît,"]
+      },
+      "explanation": {
+        "en": "Formal (Sie). Invites the customer to tell the whole story; a clause with was or wie often follows. In Ruhe means “without rushing” and does not tell him to calm down.",
+        "fr": "Formel (Sie). Invite le client à tout raconter ; une subordonnée avec was ou wie suit souvent. In Ruhe signifie « en prenant son temps » et n’ordonne pas au client de se calmer.",
+        "de": "Formell (Sie). Lädt den Kunden ein, alles zu erzählen; oft folgt ein Nebensatz mit was oder wie. In Ruhe heißt „ohne Eile“ und ist keine Aufforderung, sich zu beruhigen."
+      },
+      "example": {
+        "text": "Schildern Sie mir bitte in Ruhe, was Sie so verärgert hat.",
+        "translation": {
+          "en": "Please take your time and tell me what has annoyed you so much.",
+          "fr": "Expliquez-moi calmement, s’il vous plaît, ce qui vous a tant contrarié."
+        }
+      }
+    },
+    {
+      "id": "nachvollziehen",
+      "text": "Ich kann Ihren Ärger gut nachvollziehen",
+      "openEnd": false,
+      "translations": {
+        "en": ["I can well understand your annoyance"],
+        "fr": ["Je comprends tout à fait votre colère"]
+      },
+      "explanation": {
+        "en": "Formal (Sie). Acknowledges the feeling, not the accusation: you understand the anger without saying who is at fault.",
+        "fr": "Formel (Sie). Reconnaît l’émotion, pas l’accusation : tu comprends la colère sans dire à qui est la faute.",
+        "de": "Formell (Sie). Erkennt das Gefühl an, nicht den Vorwurf: Du verstehst den Ärger, ohne zu sagen, wer schuld ist."
+      },
+      "example": {
+        "text": "Ich kann Ihren Ärger gut nachvollziehen, Frau Berger.",
+        "translation": {
+          "en": "I can well understand your annoyance, Ms Berger.",
+          "fr": "Je comprends tout à fait votre colère, Madame Berger."
+        }
+      }
+    },
+    {
+      "id": "bedauern",
+      "text": "Ich bedaure sehr, dass",
+      "openEnd": true,
+      "translations": { "en": ["I very much regret that"], "fr": ["Je regrette vivement que"] },
+      "explanation": {
+        "en": "Formal. Regrets what the customer went through. Unlike Das war unser Fehler, it leaves open who is responsible.",
+        "fr": "Formel. Exprime le regret pour ce que le client a vécu. Contrairement à Das war unser Fehler, la formule ne dit pas qui est responsable.",
+        "de": "Formell. Bedauert, was der Kunde erlebt hat. Anders als Das war unser Fehler lässt es offen, wer verantwortlich ist."
+      },
+      "example": {
+        "text": "Ich bedaure sehr, dass Sie heute vergeblich gekommen sind.",
+        "translation": {
+          "en": "I very much regret that you have come here for nothing today.",
+          "fr": "Je regrette vivement que vous soyez venu pour rien aujourd’hui."
+        }
+      }
+    },
+    {
+      "id": "vorgreifen",
+      "text": "Ohne der Prüfung vorgreifen zu wollen",
+      "openEnd": true,
+      "translations": {
+        "en": ["Without wishing to pre-empt the inspection"],
+        "fr": ["Sans vouloir anticiper le résultat de l’examen"]
+      },
+      "explanation": {
+        "en": "Very formal. Signals that nothing is settled before the check is complete. Vorgreifen takes the dative; the main clause then starts with the verb.",
+        "fr": "Très formel. Signale que rien n’est établi avant la fin de l’examen. Vorgreifen demande le datif ; la principale commence ensuite par le verbe.",
+        "de": "Sehr formell. Signalisiert, dass vor Abschluss der Prüfung nichts feststeht. Vorgreifen verlangt den Dativ; der Hauptsatz beginnt danach mit dem Verb."
+      },
+      "example": {
+        "text": "Ohne der Prüfung vorgreifen zu wollen, sehe ich gute Chancen auf einen Umtausch.",
+        "translation": {
+          "en": "Without wishing to pre-empt the inspection, I see a good chance of an exchange.",
+          "fr": "Sans vouloir anticiper le résultat de l’examen, je vois de bonnes chances d’échange."
+        }
+      }
+    },
+    {
+      "id": "nachgehen",
+      "text": "Ich werde der Sache umgehend nachgehen",
+      "openEnd": false,
+      "translations": {
+        "en": ["I will look into the matter immediately"],
+        "fr": ["Je vais me pencher sur l’affaire sans tarder"]
+      },
+      "explanation": {
+        "en": "Formal. Promises an investigation, not a result. Nachgehen takes the dative: der Sache.",
+        "fr": "Formel. Promet une vérification, pas un résultat. Nachgehen demande le datif : der Sache.",
+        "de": "Formell. Verspricht eine Klärung, aber kein Ergebnis. Nachgehen verlangt den Dativ: der Sache."
+      },
+      "example": {
+        "text": "Ich werde der Sache umgehend nachgehen und Sie anrufen.",
+        "translation": {
+          "en": "I will look into the matter immediately and call you.",
+          "fr": "Je vais me pencher sur l’affaire sans tarder et vous appeler."
+        }
+      }
+    },
+    {
+      "id": "anbieten",
+      "text": "Was ich Ihnen anbieten kann, ist",
+      "openEnd": true,
+      "translations": {
+        "en": ["What I can offer you is"],
+        "fr": ["Ce que je peux vous proposer, c’est"]
+      },
+      "explanation": {
+        "en": "Formal (Sie). Turns the conversation from the problem to a concrete remedy. The offer follows in the nominative.",
+        "fr": "Formel (Sie). Fait passer la conversation du problème à une solution concrète. L’offre suit au nominatif.",
+        "de": "Formell (Sie). Lenkt das Gespräch vom Problem auf eine konkrete Abhilfe. Das Angebot folgt im Nominativ."
+      },
+      "example": {
+        "text": "Was ich Ihnen anbieten kann, ist eine Gutschrift.",
+        "translation": {
+          "en": "What I can offer you is a credit note.",
+          "fr": "Ce que je peux vous proposer, c’est un avoir."
+        }
+      }
+    },
+    {
+      "id": "loesung",
+      "text": "Lassen Sie uns gemeinsam eine Lösung finden",
+      "openEnd": false,
+      "translations": {
+        "en": ["Let’s find a solution together"],
+        "fr": ["Trouvons une solution ensemble"]
+      },
+      "explanation": {
+        "en": "Formal (Sie). Turns two opponents into partners. Lassen Sie uns + infinitive is a polite suggestion.",
+        "fr": "Formel (Sie). Transforme deux adversaires en partenaires. Lassen Sie uns + infinitif est une proposition polie.",
+        "de": "Formell (Sie). Macht aus Gegnern Partner. Lassen Sie uns + Infinitiv ist ein höflicher Vorschlag."
+      },
+      "example": {
+        "text": "Lassen Sie uns gemeinsam eine Lösung finden, statt uns zu streiten.",
+        "translation": {
+          "en": "Let’s find a solution together instead of arguing.",
+          "fr": "Trouvons une solution ensemble au lieu de nous disputer."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "unmut",
+      "term": "Unmut",
+      "teachingForm": "der Unmut",
+      "translations": { "en": ["displeasure"], "fr": ["mécontentement"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, elevated: der Unmut. Often in seinen Unmut äußern.",
+        "fr": "Nom masculin, soutenu : der Unmut. Souvent dans seinen Unmut äußern.",
+        "de": "Maskulines Nomen, gehoben: der Unmut. Oft in seinen Unmut äußern."
+      },
+      "example": {
+        "text": "Der Kunde äußerte lautstark seinen Unmut.",
+        "translation": {
+          "en": "The customer loudly voiced his displeasure.",
+          "fr": "Le client a bruyamment exprimé son mécontentement."
+        }
+      }
+    },
+    {
+      "id": "abhilfe",
+      "term": "Abhilfe",
+      "teachingForm": "die Abhilfe",
+      "translations": { "en": ["remedy"], "fr": ["remède"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Abhilfe. It removes a problem; often in Abhilfe schaffen.",
+        "fr": "Nom féminin : die Abhilfe. Elle met fin à un problème ; souvent dans Abhilfe schaffen.",
+        "de": "Feminines Nomen: die Abhilfe. Sie beseitigt ein Problem; oft in Abhilfe schaffen."
+      },
+      "example": {
+        "text": "Erst ein neues Gerät konnte Abhilfe schaffen.",
+        "translation": {
+          "en": "Only a new appliance could remedy the problem.",
+          "fr": "Seul un nouvel appareil a pu remédier au problème."
+        }
+      }
+    },
+    {
+      "id": "schuldeingestaendnis",
+      "term": "Schuldeingeständnis",
+      "teachingForm": "das Schuldeingeständnis",
+      "translations": { "en": ["admission of guilt"], "fr": ["aveu de culpabilité"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Schuldeingeständnis, from eine Schuld eingestehen.",
+        "fr": "Nom neutre : das Schuldeingeständnis, de eine Schuld eingestehen.",
+        "de": "Neutrales Nomen: das Schuldeingeständnis, von eine Schuld eingestehen."
+      },
+      "example": {
+        "text": "Bedauern ist noch kein Schuldeingeständnis.",
+        "translation": {
+          "en": "Expressing regret is not yet an admission of guilt.",
+          "fr": "Exprimer des regrets n’est pas encore un aveu de culpabilité."
+        }
+      }
+    },
+    {
+      "id": "entgegenkommen",
+      "term": "Entgegenkommen",
+      "teachingForm": "das Entgegenkommen",
+      "translations": { "en": ["accommodating attitude"], "fr": ["attitude conciliante"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun, formed from an infinitive: das Entgegenkommen.",
+        "fr": "Nom neutre, formé sur un infinitif : das Entgegenkommen.",
+        "de": "Neutrales Nomen, aus einem Infinitiv gebildet: das Entgegenkommen."
+      },
+      "example": {
+        "text": "Das Entgegenkommen der Filialleiterin überraschte den Kunden.",
+        "translation": {
+          "en": "The branch manager’s accommodating attitude surprised the customer.",
+          "fr": "L’attitude conciliante de la gérante a surpris le client."
+        }
+      }
+    },
+    {
+      "id": "besaenftigen",
+      "term": "besänftigen",
+      "teachingForm": "besänftigen",
+      "translations": { "en": ["to placate"], "fr": ["apaiser"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Verb with the accusative: jemanden besänftigen, to make someone less angry. It is related to sanft.",
+        "fr": "Verbe avec l’accusatif : jemanden besänftigen, rendre quelqu’un moins furieux. Il est apparenté à sanft.",
+        "de": "Verb mit Akkusativ: jemanden besänftigen, also seinen Zorn mildern. Es ist mit sanft verwandt."
+      },
+      "example": {
+        "text": "Es gelang ihr, den wütenden Kunden zu besänftigen.",
+        "translation": {
+          "en": "She managed to placate the furious customer.",
+          "fr": "Elle a réussi à apaiser le client furieux."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

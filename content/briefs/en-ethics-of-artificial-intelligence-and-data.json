@@ -1,0 +1,736 @@
+{
+  "schemaVersion": 2,
+  "id": "en-ethics-of-artificial-intelligence-and-data",
+  "lang": "en",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Deepfakes, black boxes, echo chambers: the ethics of AI and data",
+  "objective": {
+    "en": "Discuss the risks of artificial intelligence and data use with twelve precise terms.",
+    "fr": "Discuter des risques de l’intelligence artificielle et de l’usage des données avec douze termes précis.",
+    "de": "Mit zwölf präzisen Begriffen über die Risiken von künstlicher Intelligenz und Datennutzung diskutieren."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:37:07.620Z",
+    "inputHashes": { "outline": "f8532c770d1404e9543ed42799f699f86177a4e76ea5e4a75553ac235d068938" }
+  },
+  "kind": "vocabulary",
+  "theme": "daily_life",
+  "coverageNotes": {
+    "en": "The eight terms of the outline, plus four that the debate constantly calls for: disinformation (the deliberate counterpart of misinformation), training data, black box and accountability. Data protection rights and cybersecurity are left to their own lessons.",
+    "fr": "Les huit termes du plan, plus quatre dont le débat a constamment besoin : disinformation (le pendant délibéré de misinformation), training data, black box et accountability. Les droits liés aux données et la cybersécurité ont leurs propres leçons.",
+    "de": "Die acht Begriffe der Gliederung und vier weitere, die in der Debatte ständig gebraucht werden: disinformation (das absichtliche Gegenstück zu misinformation), training data, black box und accountability. Datenschutzrechte und Cybersicherheit haben eigene Lektionen."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve terms cover false content, the use of data and responsibility without overloading the lesson.",
+    "fr": "Douze termes couvrent les faux contenus, l’usage des données et la responsabilité sans surcharger la leçon.",
+    "de": "Zwölf Begriffe decken falsche Inhalte, Datennutzung und Verantwortung ab, ohne die Lektion zu überladen."
+  },
+  "difficultyBalance": {
+    "en": "Seven core terms and five demanding ones, whose meaning is abstract, figurative or easily confused.",
+    "fr": "Sept termes de base et cinq plus exigeants, au sens abstrait, figuré ou facile à confondre.",
+    "de": "Sieben Grundbegriffe und fünf anspruchsvolle, deren Bedeutung abstrakt, bildlich oder leicht zu verwechseln ist."
+  },
+  "prerequisites": [],
+  "groups": [
+    {
+      "id": "online-truth",
+      "label": {
+        "en": "Truth and falsehood online",
+        "fr": "Le vrai et le faux en ligne",
+        "de": "Wahres und Falsches im Netz"
+      },
+      "targetIds": [
+        "deepfake",
+        "misinformation",
+        "disinformation",
+        "echo-chamber",
+        "content-moderation"
+      ],
+      "introduction": {
+        "en": "These terms describe how false content spreads and what platforms do about it. The key contrast is **intent**:\n\n- `misinformation` is false or misleading, but the person sharing it may well believe it;\n- `disinformation` is spread deliberately, in order to deceive.\n\nA `deepfake` can serve either. An `echo chamber` helps false claims go unchallenged, while `content moderation` is the work of reviewing posts and removing harmful ones.",
+        "fr": "Ces termes décrivent la diffusion des faux contenus et la réaction des plateformes. Le contraste essentiel est **l’intention** :\n\n- `misinformation` : c’est faux ou trompeur, mais la personne qui le partage peut très bien y croire ;\n- `disinformation` : c’est diffusé délibérément, pour tromper.\n\nUn `deepfake` peut servir l’une ou l’autre. Une `echo chamber` permet aux affirmations fausses de circuler sans être contestées, tandis que la `content moderation` consiste à examiner les publications et à retirer celles qui sont nuisibles.",
+        "de": "Diese Begriffe beschreiben, wie sich falsche Inhalte verbreiten und was Plattformen dagegen tun. Der entscheidende Unterschied ist **die Absicht**:\n\n- `misinformation` ist falsch oder irreführend, aber wer sie teilt, glaubt vielleicht selbst daran;\n- `disinformation` wird gezielt verbreitet, um zu täuschen.\n\nEin `deepfake` kann beidem dienen. In einer `echo chamber` bleiben falsche Behauptungen leicht unwidersprochen, während `content moderation` bedeutet, Beiträge zu prüfen und schädliche zu entfernen."
+      }
+    },
+    {
+      "id": "data-use",
+      "label": {
+        "en": "What is done with our data",
+        "fr": "Ce qu’on fait de nos données",
+        "de": "Was mit unseren Daten geschieht"
+      },
+      "targetIds": ["facial-recognition", "data-mining", "training-data"],
+      "introduction": {
+        "en": "Many ethical questions begin with **data**: who collects it, and for what purpose?\n\n- `facial recognition` identifies people by their faces;\n- `data mining` looks for patterns in large sets of data;\n- `training data` is the material an AI system learns from.\n\nAll three are used without an article when you speak in general: “They rely on `data mining`.”",
+        "fr": "Beaucoup de questions éthiques commencent par les **données** : qui les collecte, et dans quel but ?\n\n- `facial recognition` : on identifie les gens à leur visage ;\n- `data mining` : on cherche des régularités dans de grands ensembles de données ;\n- `training data` : c’est la matière dont un système d’IA apprend.\n\nLes trois s’emploient sans article quand tu parles en général : « They rely on `data mining`. »",
+        "de": "Viele ethische Fragen beginnen bei den **Daten**: Wer sammelt sie, und wozu?\n\n- `facial recognition` erkennt Menschen an ihrem Gesicht;\n- `data mining` sucht in großen Datenmengen nach Mustern;\n- `training data` ist das Material, aus dem ein KI-System lernt.\n\nAlle drei stehen ohne Artikel, wenn du allgemein sprichst: „They rely on `data mining`.“"
+      }
+    },
+    {
+      "id": "fair-systems",
+      "label": {
+        "en": "Fairness and responsibility",
+        "fr": "Équité et responsabilité",
+        "de": "Fairness und Verantwortung"
+      },
+      "targetIds": ["algorithmic-bias", "black-box", "transparency", "accountability"],
+      "introduction": {
+        "en": "When a machine helps to decide who gets a loan or a job, two problems often come up: `algorithmic bias`, when the results are systematically unfair to a group, and the `black box`, a system whose reasoning nobody can see.\n\nCritics ask for **two remedies**:\n\n- `transparency`: being open about how the system works;\n- `accountability`: having someone who must answer for its decisions.",
+        "fr": "Quand une machine aide à décider qui obtient un prêt ou un emploi, deux problèmes reviennent souvent : `algorithmic bias`, quand les résultats sont systématiquement injustes pour un groupe, et la `black box`, un système dont personne ne voit le raisonnement.\n\nLes critiques réclament **deux remèdes** :\n\n- `transparency` : être ouvert sur le fonctionnement du système ;\n- `accountability` : avoir quelqu’un qui doit répondre de ses décisions.",
+        "de": "Wenn eine Maschine mitentscheidet, wer einen Kredit oder eine Stelle bekommt, tauchen oft zwei Probleme auf: `algorithmic bias`, wenn die Ergebnisse eine Gruppe systematisch benachteiligen, und die `black box`, ein System, dessen Entscheidungswege niemand einsehen kann.\n\nKritiker fordern **zwei Gegenmittel**:\n\n- `transparency`: offenlegen, wie das System funktioniert;\n- `accountability`: Jemand muss für seine Entscheidungen geradestehen."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "deepfake",
+      "term": "deepfake",
+      "translations": { "fr": ["hypertrucage", "deepfake"], "de": ["Deepfake"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "deepfake",
+      "examForms": ["deepfake", "deep fake"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈdiːpfeɪk/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "The actor sued the company over a deepfake that showed him advertising its pills.",
+        "translation": {
+          "fr": "L’acteur a poursuivi l’entreprise en justice pour un hypertrucage qui le montrait en train de faire la publicité de ses pilules.",
+          "de": "Der Schauspieler verklagte die Firma wegen eines Deepfakes, der ihn bei der Werbung für ihre Pillen zeigte."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "A deepfake is a video, image or recording made or altered with AI so that someone seems to do or say something they never did. The word blends deep learning and fake.",
+        "fr": "Un deepfake est une vidéo, une image ou un enregistrement créé ou modifié par IA pour faire croire que quelqu’un a fait ou dit quelque chose. Le mot combine deep learning et fake.",
+        "de": "Ein Deepfake ist ein mit KI erzeugtes oder verändertes Video, Bild oder Tondokument, in dem jemand scheinbar etwas tut oder sagt. Das Wort verbindet deep learning und fake."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "un hypertrucage (fausse vidéo réaliste d’une personne, créée par IA ; d…)",
+        "de": "täuschend echtes, mit KI erzeugtes Video einer Person (d…)"
+      },
+      "gap": {
+        "before": "The clip of the minister resigning turned out to be a ",
+        "after": ": her face and voice had been generated by software.",
+        "accepted": { "answers": ["deepfake", "deep fake"] },
+        "referenceTargetIds": ["deepfake", "black-box", "echo-chamber", "disinformation"],
+        "explanation": {
+          "en": "A clip with an artificially generated face and voice is a deepfake.",
+          "fr": "Un extrait dont le visage et la voix sont générés artificiellement est un deepfake.",
+          "de": "Ein Clip, in dem Gesicht und Stimme künstlich erzeugt sind, ist ein deepfake."
+        }
+      },
+      "listeningOptionTargetIds": ["deepfake", "black-box", "data-mining", "echo-chamber"]
+    },
+    {
+      "id": "misinformation",
+      "term": "misinformation",
+      "translations": {
+        "fr": ["mésinformation", "fausses informations"],
+        "de": ["Fehlinformation", "Fehlinformationen", "Falschinformation"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "misinformation",
+      "examForms": ["misinformation"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌmɪsɪnfəˈmeɪʃən/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Well-meaning parents shared misinformation about the new vaccine.",
+        "translation": {
+          "fr": "Des parents bien intentionnés ont partagé de fausses informations sur le nouveau vaccin.",
+          "de": "Wohlmeinende Eltern teilten Fehlinformationen über den neuen Impfstoff."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Some writers use misinformation for any false information, whatever the intent. When the contrast matters, disinformation is the deliberate kind.",
+        "fr": "Certains auteurs emploient misinformation pour toute information fausse, quelle que soit l’intention. Quand le contraste compte, disinformation désigne la version délibérée.",
+        "de": "Manche verwenden misinformation für jede falsche Information, unabhängig von der Absicht. Kommt es auf den Unterschied an, bezeichnet disinformation die absichtliche Form."
+      },
+      "explanation": {
+        "en": "Misinformation is false or misleading information, often shared by people who believe it. It is uncountable: a piece of misinformation.",
+        "fr": "Misinformation désigne des informations fausses ou trompeuses, souvent partagées par des gens qui y croient. Le nom est indénombrable : a piece of misinformation.",
+        "de": "Misinformation sind falsche oder irreführende Informationen, oft von Menschen geteilt, die daran glauben. Das Nomen ist unzählbar: a piece of misinformation."
+      },
+      "genderExplanation": null,
+      "matchingLabel": {
+        "fr": "mésinformation (souvent sans intention de tromper)",
+        "de": "Fehlinformation (oft ohne Täuschungsabsicht)"
+      },
+      "examPrompt": {
+        "fr": "la mésinformation (informations fausses, souvent partagées de bonne foi ; un seul mot, m…)",
+        "de": "Fehlinformation (oft in gutem Glauben geteilt; ein Wort, m…)"
+      },
+      "gap": {
+        "before": "The false rumour about the water supply was plain ",
+        "after": ", started by a resident who had honestly misread a notice.",
+        "accepted": { "answers": ["misinformation"] },
+        "referenceTargetIds": ["misinformation", "disinformation", "training-data", "transparency"],
+        "explanation": {
+          "en": "The resident made an honest mistake, so this is misinformation; disinformation would be deliberate.",
+          "fr": "L’habitant s’est trompé de bonne foi : c’est misinformation. Disinformation serait délibéré.",
+          "de": "Der Bewohner hat sich ehrlich geirrt, also misinformation; disinformation wäre Absicht."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "misinformation",
+        "disinformation",
+        "content-moderation",
+        "facial-recognition"
+      ]
+    },
+    {
+      "id": "disinformation",
+      "term": "disinformation",
+      "translations": { "fr": ["désinformation"], "de": ["Desinformation"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "disinformation",
+      "examForms": ["disinformation"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌdɪsɪnfəˈmeɪʃən/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "The report accuses the regime of funding a disinformation campaign before the election.",
+        "translation": {
+          "fr": "Le rapport accuse le régime d’avoir financé une campagne de désinformation avant l’élection.",
+          "de": "Der Bericht wirft dem Regime vor, vor der Wahl eine Desinformationskampagne finanziert zu haben."
+        }
+      },
+      "ambiguityNote": {
+        "en": "One letter separates it from misinformation, but disinformation implies an intention to deceive.",
+        "fr": "Une seule lettre le sépare de misinformation, mais disinformation suppose l’intention de tromper.",
+        "de": "Nur ein Buchstabe trennt es von misinformation, doch disinformation setzt eine Täuschungsabsicht voraus."
+      },
+      "explanation": {
+        "en": "Disinformation is false information spread on purpose to deceive people, for instance by a state or a pressure group.",
+        "fr": "Disinformation désigne des informations fausses diffusées exprès pour tromper, par exemple par un État ou un groupe de pression.",
+        "de": "Disinformation sind falsche Informationen, die gezielt zur Täuschung verbreitet werden, etwa von einem Staat oder einer Interessengruppe."
+      },
+      "genderExplanation": null,
+      "matchingLabel": {
+        "fr": "désinformation (délibérée, pour tromper)",
+        "de": "Desinformation (gezielte Täuschung)"
+      },
+      "examPrompt": {
+        "fr": "la désinformation (diffusée délibérément pour tromper ; d…)",
+        "de": "Desinformation (gezielt verbreitet, um zu täuschen; d…)"
+      },
+      "gap": {
+        "before": "The false story was no innocent mistake but ",
+        "after": ", planted by a foreign intelligence agency to sway the vote.",
+        "accepted": { "answers": ["disinformation"] },
+        "referenceTargetIds": ["disinformation", "misinformation", "deepfake", "algorithmic-bias"],
+        "explanation": {
+          "en": "The story was planted on purpose to influence voters, so it is disinformation, not an honest error.",
+          "fr": "L’histoire a été lancée exprès pour influencer les électeurs : c’est disinformation, pas une erreur de bonne foi.",
+          "de": "Die Geschichte wurde gezielt gestreut, um Wähler zu beeinflussen: Das ist disinformation, kein ehrlicher Irrtum."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "disinformation",
+        "misinformation",
+        "facial-recognition",
+        "content-moderation"
+      ]
+    },
+    {
+      "id": "echo-chamber",
+      "term": "echo chamber",
+      "translations": { "fr": ["chambre d’écho"], "de": ["Echokammer"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "echo chamber",
+      "examForms": ["echo chamber"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈekəʊ ˌtʃeɪmbə/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "The forum has turned into an echo chamber where doubters are shouted down.",
+        "translation": {
+          "fr": "Le forum est devenu une chambre d’écho où l’on fait taire les sceptiques à force de cris.",
+          "de": "Das Forum ist zu einer Echokammer geworden, in der Zweifler niedergebrüllt werden."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "In an echo chamber, people mostly meet opinions like their own, which come back to them like an echo and grow stronger.",
+        "fr": "Dans une echo chamber, on rencontre surtout des opinions semblables aux siennes, qui reviennent comme un écho et se renforcent.",
+        "de": "In einer echo chamber begegnet man vor allem Meinungen, die der eigenen gleichen; sie kommen wie ein Echo zurück und verstärken sich."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "la chambre d’écho (milieu où chacun n’entend guère que ses propres opinions)",
+        "de": "die Echokammer (Umfeld, in dem man fast nur die eigene Meinung hört)"
+      },
+      "gap": {
+        "before": "Everyone she follows shares her opinions, so her feed has become an ",
+        "after": " in which nobody ever challenges her.",
+        "accepted": { "answers": ["echo chamber"] },
+        "referenceTargetIds": ["echo-chamber", "black-box", "deepfake", "content-moderation"],
+        "explanation": {
+          "en": "A place where you hear only views like your own is an echo chamber.",
+          "fr": "Un espace où tu n’entends que des avis semblables au tien est une echo chamber.",
+          "de": "Ein Ort, an dem du nur Ansichten hörst, die deinen gleichen, ist eine echo chamber."
+        }
+      },
+      "listeningOptionTargetIds": ["echo-chamber", "black-box", "deepfake", "training-data"]
+    },
+    {
+      "id": "content-moderation",
+      "term": "content moderation",
+      "translations": {
+        "fr": ["modération des contenus", "modération de contenu"],
+        "de": ["Inhaltsmoderation", "Moderation von Inhalten"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "content moderation",
+      "examForms": ["content moderation"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈkɒntent ˌmɒdəˈreɪʃən/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Critics say that automated content moderation cannot recognise satire.",
+        "translation": {
+          "fr": "Selon ses détracteurs, la modération automatique des contenus est incapable de reconnaître la satire.",
+          "de": "Kritiker sagen, dass automatisierte Inhaltsmoderation Satire nicht erkennen kann."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Content moderation means checking what users post and removing or limiting what breaks the rules. Here content is stressed on its first syllable.",
+        "fr": "Content moderation consiste à contrôler ce que publient les utilisateurs et à retirer ou limiter ce qui enfreint les règles. Ici, content est accentué sur la première syllabe.",
+        "de": "Content moderation heißt, Beiträge von Nutzern zu prüfen und Regelwidriges zu entfernen oder einzuschränken. Content wird hier auf der ersten Silbe betont."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "la modération des contenus (deux mots : c… m…)",
+        "de": "die Moderation von Inhalten (zwei Wörter: c… m…)"
+      },
+      "gap": {
+        "before": "The platform cut back on ",
+        "after": ", and within weeks it was full of hate speech that would once have been taken down.",
+        "accepted": { "answers": ["content moderation"] },
+        "referenceTargetIds": [
+          "content-moderation",
+          "data-mining",
+          "facial-recognition",
+          "algorithmic-bias"
+        ],
+        "explanation": {
+          "en": "Taking down hate speech is part of content moderation, so less of it lets such posts spread.",
+          "fr": "Retirer les propos haineux relève de la content moderation : quand on la réduit, ces messages se répandent.",
+          "de": "Hassrede zu löschen gehört zur content moderation; wird sie zurückgefahren, breiten sich solche Beiträge aus."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "content-moderation",
+        "facial-recognition",
+        "misinformation",
+        "disinformation"
+      ]
+    },
+    {
+      "id": "facial-recognition",
+      "term": "facial recognition",
+      "translations": { "fr": ["reconnaissance faciale"], "de": ["Gesichtserkennung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "facial recognition",
+      "examForms": ["facial recognition"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌfeɪʃəl ˌrekəɡˈnɪʃən/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Several cities have banned the police from using facial recognition in public.",
+        "translation": {
+          "fr": "Plusieurs villes ont interdit à la police d’utiliser la reconnaissance faciale en public.",
+          "de": "Mehrere Städte haben der Polizei den Einsatz von Gesichtserkennung in der Öffentlichkeit verboten."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Facial recognition is technology that identifies people by comparing their faces with stored images.",
+        "fr": "Facial recognition désigne la technologie qui identifie les gens en comparant leur visage à des images enregistrées.",
+        "de": "Facial recognition ist eine Technik, die Menschen erkennt, indem sie ihr Gesicht mit gespeicherten Bildern vergleicht."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "la reconnaissance faciale (deux mots : f…al r…)",
+        "de": "die Gesichtserkennung (zwei Wörter: f…al r…)"
+      },
+      "gap": {
+        "before": "The stadium uses ",
+        "after": " to compare every fan’s face with a police watch list.",
+        "accepted": { "answers": ["facial recognition"] },
+        "referenceTargetIds": [
+          "facial-recognition",
+          "data-mining",
+          "content-moderation",
+          "misinformation"
+        ],
+        "explanation": {
+          "en": "Comparing faces with a list of known people is facial recognition.",
+          "fr": "Comparer des visages à une liste de personnes connues, c’est la facial recognition.",
+          "de": "Gesichter mit einer Liste bekannter Personen abzugleichen ist facial recognition."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "facial-recognition",
+        "content-moderation",
+        "misinformation",
+        "algorithmic-bias"
+      ]
+    },
+    {
+      "id": "data-mining",
+      "term": "data mining",
+      "translations": {
+        "fr": ["exploration de données", "fouille de données"],
+        "de": ["Data-Mining"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "data mining",
+      "examForms": ["data mining"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈdeɪtə ˌmaɪnɪŋ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Data mining allowed the insurer to predict which customers were likely to leave.",
+        "translation": {
+          "fr": "L’exploration de données a permis à l’assureur de prédire quels clients risquaient de partir.",
+          "de": "Durch Data-Mining konnte der Versicherer vorhersagen, welche Kunden wahrscheinlich abwandern würden."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Data mining is about finding patterns in data, not simply about collecting it.",
+        "fr": "Data mining consiste à trouver des régularités dans les données, pas simplement à les collecter.",
+        "de": "Beim data mining geht es darum, Muster in Daten zu finden, nicht bloß darum, sie zu sammeln."
+      },
+      "explanation": {
+        "en": "Data mining means searching large sets of data for useful patterns, as miners dig for something valuable.",
+        "fr": "Data mining consiste à chercher des régularités utiles dans de grands ensembles de données, comme des mineurs creusent pour trouver quelque chose de précieux.",
+        "de": "Data mining heißt, große Datenmengen nach nützlichen Mustern zu durchsuchen, so wie Bergleute nach etwas Wertvollem graben."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "l’exploration de données (recherche de régularités ; deux mots : d… m…)",
+        "de": "das automatische Durchsuchen großer Datenmengen nach Mustern (zwei Wörter: d… m…)"
+      },
+      "gap": {
+        "before": "Through ",
+        "after": ", the supermarket found hidden patterns in millions of loyalty card records.",
+        "accepted": { "answers": ["data mining"] },
+        "referenceTargetIds": [
+          "data-mining",
+          "facial-recognition",
+          "content-moderation",
+          "transparency"
+        ],
+        "explanation": {
+          "en": "Finding hidden patterns in millions of records is data mining.",
+          "fr": "Trouver des régularités cachées dans des millions d’enregistrements, c’est du data mining.",
+          "de": "In Millionen von Datensätzen verborgene Muster zu finden ist data mining."
+        }
+      },
+      "listeningOptionTargetIds": ["data-mining", "training-data", "deepfake", "algorithmic-bias"]
+    },
+    {
+      "id": "training-data",
+      "term": "training data",
+      "translations": { "fr": ["données d’entraînement"], "de": ["Trainingsdaten"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "training data",
+      "examForms": ["training data"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈtreɪnɪŋ ˌdeɪtə/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "The novelists discovered that their books had been used as training data without their consent.",
+        "translation": {
+          "fr": "Les romanciers ont découvert que leurs livres avaient servi de données d’entraînement sans leur consentement.",
+          "de": "Die Romanautoren entdeckten, dass ihre Bücher ohne ihre Zustimmung als Trainingsdaten verwendet worden waren."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Training data is the text, images or other material from which an AI system learns. In everyday use it usually takes a singular verb.",
+        "fr": "Training data désigne les textes, images ou autres matériaux dont un système d’IA apprend. Dans l’usage courant, le verbe est généralement au singulier.",
+        "de": "Training data sind Texte, Bilder oder anderes Material, aus dem ein KI-System lernt. Im Alltag steht das Verb meist im Singular."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "les données d’entraînement (deux mots : t… data)",
+        "de": "die Trainingsdaten (zwei Wörter: t… data)"
+      },
+      "gap": {
+        "before": "The chatbot picked up its sexist jokes from its ",
+        "after": ", which had been scraped from old internet forums.",
+        "accepted": { "answers": ["training data"] },
+        "referenceTargetIds": ["training-data", "algorithmic-bias", "black-box", "echo-chamber"],
+        "explanation": {
+          "en": "The material scraped from forums, from which the chatbot learned, is its training data.",
+          "fr": "Le contenu récupéré sur les forums, dont le chatbot a appris, constitue ses training data.",
+          "de": "Das aus Foren zusammengetragene Material, aus dem der Chatbot gelernt hat, sind seine training data."
+        }
+      },
+      "listeningOptionTargetIds": ["training-data", "data-mining", "transparency", "echo-chamber"]
+    },
+    {
+      "id": "algorithmic-bias",
+      "term": "algorithmic bias",
+      "translations": {
+        "fr": ["biais algorithmique"],
+        "de": ["algorithmische Verzerrung", "algorithmische Voreingenommenheit"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "algorithmic bias",
+      "examForms": ["algorithmic bias"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌælɡəˈrɪðmɪk ˈbaɪəs/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Algorithmic bias meant that applicants from poorer districts were refused loans more often.",
+        "translation": {
+          "fr": "À cause d’un biais algorithmique, les demandeurs des quartiers pauvres se voyaient plus souvent refuser un prêt.",
+          "de": "Wegen einer algorithmischen Verzerrung wurden Antragstellern aus ärmeren Vierteln häufiger Kredite verweigert."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Algorithmic bias is systematic unfairness in a computer system’s results, often inherited from the data it learned from.",
+        "fr": "Algorithmic bias désigne une injustice systématique dans les résultats d’un système informatique, souvent héritée des données dont il a appris.",
+        "de": "Algorithmic bias ist eine systematische Ungerechtigkeit in den Ergebnissen eines Computersystems, oft übernommen aus den Daten, aus denen es gelernt hat."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "le biais algorithmique (deux mots : a…ic b…)",
+        "de": "die algorithmische Verzerrung (zwei Wörter: a…ic b…)"
+      },
+      "gap": {
+        "before": "The recruitment software kept rejecting women with excellent CVs, a textbook case of ",
+        "after": ".",
+        "accepted": { "answers": ["algorithmic bias"] },
+        "referenceTargetIds": [
+          "algorithmic-bias",
+          "data-mining",
+          "misinformation",
+          "content-moderation"
+        ],
+        "explanation": {
+          "en": "Software that systematically disadvantages women shows algorithmic bias.",
+          "fr": "Un logiciel qui désavantage systématiquement les femmes présente un algorithmic bias.",
+          "de": "Software, die Frauen systematisch benachteiligt, zeigt algorithmic bias."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "algorithmic-bias",
+        "accountability",
+        "black-box",
+        "facial-recognition"
+      ]
+    },
+    {
+      "id": "black-box",
+      "term": "black box",
+      "translations": { "fr": ["boîte noire"], "de": ["Blackbox", "Black Box"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "black box",
+      "examForms": ["black box"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˌblæk ˈbɒks/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Doctors are reluctant to trust a black box that cannot justify its diagnosis.",
+        "translation": {
+          "fr": "Les médecins hésitent à se fier à une boîte noire incapable de justifier son diagnostic.",
+          "de": "Ärzte vertrauen ungern einer Blackbox, die ihre Diagnose nicht begründen kann."
+        }
+      },
+      "ambiguityNote": {
+        "en": "A black box is also the flight recorder of an aircraft. In debates about AI it means a system whose inner workings are hidden.",
+        "fr": "Black box désigne aussi l’enregistreur de vol d’un avion. Dans les débats sur l’IA, c’est un système dont le fonctionnement interne est caché.",
+        "de": "Black box heißt auch der Flugschreiber eines Flugzeugs. In KI-Debatten ist damit ein System gemeint, dessen Innenleben verborgen bleibt."
+      },
+      "explanation": {
+        "en": "A black box is a system whose results you can see but whose inner reasoning you cannot.",
+        "fr": "Une black box est un système dont on voit les résultats, mais pas le raisonnement interne.",
+        "de": "Eine black box ist ein System, dessen Ergebnisse man sieht, nicht aber den Weg dorthin."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "la boîte noire (système dont le fonctionnement interne reste caché)",
+        "de": "System, dessen Innenleben undurchschaubar bleibt (zwei Wörter: b… b…)"
+      },
+      "gap": {
+        "before": "Even its own developers can’t say how the system reaches its verdicts: it is a complete ",
+        "after": ".",
+        "accepted": { "answers": ["black box"] },
+        "referenceTargetIds": ["black-box", "echo-chamber", "deepfake", "accountability"],
+        "explanation": {
+          "en": "A system whose reasoning even its makers cannot explain is a black box.",
+          "fr": "Un système dont même les créateurs ne peuvent expliquer le raisonnement est une black box.",
+          "de": "Ein System, dessen Entscheidungsweg nicht einmal seine Entwickler erklären können, ist eine black box."
+        }
+      },
+      "listeningOptionTargetIds": ["black-box", "deepfake", "algorithmic-bias", "echo-chamber"]
+    },
+    {
+      "id": "transparency",
+      "term": "transparency",
+      "translations": { "fr": ["transparence"], "de": ["Transparenz"] },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "transparency",
+      "examForms": ["transparency"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/trænˈspærənsi/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "The new law demands transparency about when customers are talking to a machine.",
+        "translation": {
+          "fr": "La nouvelle loi exige de la transparence sur les moments où les clients parlent à une machine.",
+          "de": "Das neue Gesetz verlangt Transparenz darüber, wann Kunden mit einer Maschine sprechen."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Transparency means being open about how something works or how decisions are made, so that others can examine it.",
+        "fr": "Transparency signifie être ouvert sur le fonctionnement d’une chose ou la façon dont on décide, pour que d’autres puissent l’examiner.",
+        "de": "Transparency bedeutet, offenzulegen, wie etwas funktioniert oder wie entschieden wird, damit andere es prüfen können."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "fr": "la transparence (t…)", "de": "die Transparenz (t…)" },
+      "gap": {
+        "before": "Campaigners are calling for greater ",
+        "after": ", so that the public can see exactly how these systems work.",
+        "accepted": { "answers": ["transparency"] },
+        "referenceTargetIds": [
+          "transparency",
+          "facial-recognition",
+          "content-moderation",
+          "algorithmic-bias"
+        ],
+        "explanation": {
+          "en": "Letting the public see how a system works is transparency.",
+          "fr": "Permettre au public de voir comment fonctionne un système, c’est la transparency.",
+          "de": "Die Öffentlichkeit sehen zu lassen, wie ein System funktioniert, ist transparency."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "transparency",
+        "accountability",
+        "training-data",
+        "content-moderation"
+      ]
+    },
+    {
+      "id": "accountability",
+      "term": "accountability",
+      "translations": {
+        "fr": ["obligation de rendre des comptes", "responsabilité"],
+        "de": ["Rechenschaftspflicht", "Verantwortlichkeit"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "number": "singular",
+      "teachingForm": "accountability",
+      "examForms": ["accountability"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/əˌkaʊntəˈbɪləti/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "There can be no accountability if companies can simply blame the software.",
+        "translation": {
+          "fr": "Personne n’aura de comptes à rendre si les entreprises peuvent simplement accuser le logiciel.",
+          "de": "Es kann keine Rechenschaftspflicht geben, wenn Unternehmen einfach der Software die Schuld geben können."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Accountability is not accountancy, the profession of keeping accounts. It goes further than transparency: someone must also answer for what happens.",
+        "fr": "Accountability n’est pas la comptabilité (accountancy). Le mot va plus loin que transparency : quelqu’un doit aussi répondre de ce qui se passe.",
+        "de": "Accountability ist nicht die Buchhaltung (accountancy). Es geht weiter als transparency: Jemand muss auch für das Geschehene geradestehen."
+      },
+      "explanation": {
+        "en": "Accountability means that someone has to explain and answer for decisions and their consequences. The adjective is accountable.",
+        "fr": "Accountability signifie que quelqu’un doit expliquer les décisions et répondre de leurs conséquences. L’adjectif est accountable.",
+        "de": "Accountability bedeutet, dass jemand Entscheidungen erklären und für ihre Folgen einstehen muss. Das Adjektiv ist accountable."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "fr": "l’obligation de rendre des comptes (un seul mot, acc…)",
+        "de": "die Rechenschaftspflicht (ein Wort, acc…)"
+      },
+      "gap": {
+        "before": "The maker blames the programmers and the programmers blame the owner: there is no ",
+        "after": " for the accident, because nobody has to answer for it.",
+        "accepted": { "answers": ["accountability"] },
+        "referenceTargetIds": [
+          "accountability",
+          "training-data",
+          "facial-recognition",
+          "misinformation"
+        ],
+        "explanation": {
+          "en": "When nobody has to answer for the harm done, accountability is missing.",
+          "fr": "Quand personne ne doit répondre du dommage causé, c’est l’accountability qui manque.",
+          "de": "Wenn niemand für den Schaden geradestehen muss, fehlt es an accountability."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "accountability",
+        "transparency",
+        "algorithmic-bias",
+        "content-moderation"
+      ]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
