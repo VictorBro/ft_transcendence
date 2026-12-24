@@ -1101,13 +1101,15 @@ C'est la plus grosse. Son commentaire de doc explique les règles :
    fichier de contenu sans brief. Chacun de ces cas arrête le seed.
 3. **Valider les leçons écrites** : pour chaque brief, le lire (et son fichier de contenu s'il y en a un) et appeler
    `lessons.validateLesson` de `@ft/shared`. Si ça échoue, l'erreur liste chaque problème avec son chemin.
-   Si ça passe, la ligne prend le vrai titre, le résumé, le brief et le contenu, et `ready: true`.
-4. **Refuser les suppressions** : lire toutes les leçons de la base. Si l'une d'elles n'est dans aucun fichier, s'arrêter :
+   Si ça passe, la ligne prend le vrai titre, le résumé, le brief et le contenu, et `ready: true`. Ce
+   premier passage ne garde rien en mémoire : il garantit seulement qu'un mauvais fichier arrête le seed avant toute écriture.
+4. **Refuser les suppressions** : lire l'id de toutes les leçons de la base. Si l'une d'elles n'est dans aucun fichier, s'arrêter :
    « A shipped lesson is edited or moved, never deleted. » (une leçon publiée est modifiée ou déplacée, jamais supprimée). (Les ids qui commencent par `<lang>-test-` sont des restes
    de tests et sont ignorés.) Les résultats des apprenants pointent vers des ids de leçons, donc les ids doivent vivre pour toujours.
 5. **N'écrire que les changements** : comparer chaque ligne avec la ligne de la base grâce à `isDeepStrictEqual`
    (l'ordre des clés est ignoré, parce que JSONB ne le garde pas). Seules les lignes nouvelles ou modifiées sont écrites, donc un
-   deuxième lancement écrit 0 ligne et chaque `updatedAt` reste le même.
+   deuxième lancement écrit 0 ligne et chaque `updatedAt` reste le même. Ça se fait par lots de 100 leçons
+   (`LESSON_BATCH`, dans `writeLessons`) : les 3 990 avec leurs fichiers prennent 2 Go de mémoire, et le serveur en a 1.
 6. **Nettoyer les vieilles tentatives** : si le brief ou le contenu d'une leçon a changé, une tentative _non terminée_ a été construite
    à partir de l'ancienne version et pointerait vers des pages qui n'existent plus. Celles-là sont supprimées.
 

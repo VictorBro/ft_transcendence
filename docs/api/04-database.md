@@ -1099,13 +1099,15 @@ Step by step:
    content file with no brief. Any of these stops the seed.
 3. **Validate written lessons**: for each brief, read it (and its content file if there is one) and call
    `lessons.validateLesson` from `@ft/shared`. If it fails, the error lists every issue with its path.
-   If it passes, the row takes the real title, summary, brief and content, and `ready: true`.
-4. **Refuse deletions**: read every lesson in the database. If one is in no file, stop:
+   If it passes, the row takes the real title, summary, brief and content, and `ready: true`. This
+   first pass keeps nothing in memory: it only makes sure that a bad file stops the seed before any write.
+4. **Refuse deletions**: read the id of every lesson in the database. If one is in no file, stop:
    "A shipped lesson is edited or moved, never deleted." (Ids starting with `<lang>-test-` are test
    leftovers and are ignored.) Learners' results point to lesson ids, so ids must live forever.
 5. **Write only changes**: compare each row with the database row using `isDeepStrictEqual`
    (key order ignored, because JSONB does not keep it). Only new or changed rows are written, so a
-   second run writes 0 rows and every `updatedAt` stays the same.
+   second run writes 0 rows and every `updatedAt` stays the same. This goes 100 lessons at a time
+   (`LESSON_BATCH`, in `writeLessons`): all 3,990 with their files take 2 GB of memory, and the server has 1.
 6. **Clean old attempts**: if a lesson's brief or content changed, an *unfinished* attempt was built
    from the old version and would point to pages that no longer exist. Those are deleted.
 
@@ -1129,7 +1131,7 @@ Step by step:
 
 ```
 
-Again one transaction. `Prisma.DbNull` is how you say "SQL NULL" for a `Json?` column (a plain `null`
+One transaction per batch: a run cut short is finished by the next one. `Prisma.DbNull` is how you say "SQL NULL" for a `Json?` column (a plain `null`
 would be ambiguous with the JSON value `null`). The `LessonRow` type at the top keeps `content` as a
 normal `null` during the comparison, and only turns it into `DbNull` here, "or every run would see a change".
 
@@ -1156,7 +1158,7 @@ and the deploy's one-shot `migrate` service passes the key, the only service tha
 password fails before anything is written. It never prints the password.
 
 **Tests**: [test/seed.e2e-spec.ts](../../apps/api/test/seed.e2e-spec.ts) runs these functions
-against a real database: idempotent upserts, clear errors on bad files, `Restrict` on lessons with
+against a real database (the small lesson fixtures on one of their own): idempotent upserts, clear errors on bad files, `Restrict` on lessons with
 results, `ready` following the files, and the demo skip rules. Chapter 10 covers it.
 
 ---

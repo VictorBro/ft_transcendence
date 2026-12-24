@@ -287,9 +287,11 @@ entry, and the content file repeats the brief's `title` and `objective` word for
    parsed files, and `ready = true`.
 4. Refuses to run if the database holds a lesson that no outline has (spec fixtures with a
    `<lang>-test-` id excepted): a shipped lesson is edited or moved, never deleted.
-5. Writes only the rows that changed, in one transaction. A row whose brief or content changed
-   also loses its unfinished attempts in the same transaction, since their pages and answers point
-   into the old lesson. Finished attempts and results stay.
+5. Writes only the rows that changed, 100 lessons at a time with a transaction each: all of them in
+   memory at once take 2 GB, twice what the server has. A run cut short is finished by the next
+   one. A row whose brief or content changed also loses its unfinished attempts in the same
+   transaction, since their pages and answers point into the old lesson. Finished attempts and
+   results stay.
 
 It prints `seeded N lessons`, where N counts new or changed rows only, so a second run prints 0.
 

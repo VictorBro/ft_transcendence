@@ -296,9 +296,11 @@ Pour les leçons, `seedLessons` :
    et son `content` aux fichiers lus, et `ready = true`.
 4. Refuse de tourner si la base contient une leçon qu'aucun plan n'a (sauf les fixtures de spec avec
    un id `<lang>-test-`) : une leçon livrée est modifiée ou déplacée, jamais supprimée.
-5. N'écrit que les lignes qui ont changé, dans une seule transaction. Une ligne dont le brief ou le
-   contenu a changé perd aussi ses tentatives non finies dans la même transaction, car leurs pages
-   et leurs réponses pointent vers l'ancienne leçon. Les tentatives finies et les résultats restent.
+5. N'écrit que les lignes qui ont changé, par lots de 100 leçons avec une transaction chacun : toutes
+   en mémoire à la fois, elles prennent 2 Go, le double de ce qu'a le serveur. Un passage interrompu
+   est terminé par le suivant. Une ligne dont le brief ou le contenu a changé perd aussi ses
+   tentatives non finies dans la même transaction, car leurs pages et leurs réponses pointent vers
+   l'ancienne leçon. Les tentatives finies et les résultats restent.
 
 Il affiche `seeded N lessons`, où N compte seulement les lignes nouvelles ou modifiées, donc un
 deuxième passage affiche 0.

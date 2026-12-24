@@ -19,6 +19,12 @@ import { PrismaService } from '../src/prisma/prisma.service';
  */
 export const SEED_TRANSACTION = { maxWait: 60_000, timeout: 600_000 } as const;
 
+/**
+ * How many lessons the seed holds in memory at once. All 3,990 with their
+ * files take 2 GB, twice what the Oracle host has.
+ */
+const LESSON_BATCH = 100;
+
 // ============================================================================
 //  UTILS
 // ============================================================================
@@ -139,6 +145,8 @@ type LessonRow = Omit<Prisma.LessonCreateInput, 'content'> & {
  *   them. A written lesson is ready, a planned one is not.
  * - A bad file, or a lesson gone from the outlines, stops the seed before any write.
  * - Only new or changed rows are written. Returns their count: 0 on a second run.
+ * - The rows are written LESSON_BATCH at a time, a transaction each: a run cut short is finished by
+ *   the next one.
  */
 export async function seedLessons(contentDir: string, prisma: PrismaClient): Promise<number> {
   const outlinesDir = join(contentDir, 'outlines');
@@ -199,9 +207,12 @@ export async function seedLessons(contentDir: string, prisma: PrismaClient): Pro
     throw new Error(`Lesson files that no outline entry plans: ${strays.join(', ')}`);
   }
 
-  // 3. Apply the written lessons: once validated, a brief and its content give the row its title,
-  //    summary, brief and content, and make it ready.
-  for (const id of briefIds) {
+  const written = new Set(briefIds);
+  // A row with what its files say: once validated, they give it its title, summary, brief and
+  // content, and make it ready. A row without files comes back as it is.
+  const applyFiles = async (row: LessonRow): Promise<LessonRow> => {
+    const { id } = row;
+    if (!written.has(id)) return row;
     const brief = await readJson(join(briefsDir, `${id}.json`), `briefs/${id}.json`);
     const content = contentIds.has(id)
       ? await readJson(join(lessonsDir, `${id}.json`), `lessons/${id}.json`)
@@ -211,18 +222,22 @@ export async function seedLessons(contentDir: string, prisma: PrismaClient): Pro
       const issues = result.issues.map(({ path, message }) => `  ${path}: ${message}`);
       throw new Error(`Invalid lesson ${id}:\n${issues.join('\n')}`);
     }
-    Object.assign(rows.get(id)!, {
+    return {
+      ...row,
       title: result.title,
       summary: result.summary,
       brief: result.brief,
       content: result.content,
       ready: true,
-    });
-  }
+    };
+  };
+
+  // 3. Validate every written lesson before any write, one at a time and keeping none.
+  for (const row of rows.values()) await applyFiles(row);
 
   // 4. Forbid removals: a lesson in the database but in no outline stops the seed (test ids aside).
-  const existing = await prisma.lesson.findMany();
-  const removed = existing
+  const stored = await prisma.lesson.findMany({ select: { id: true, lang: true } });
+  const removed = stored
     .filter((lesson) => !rows.has(lesson.id) && !lesson.id.startsWith(`${lesson.lang}-test-`))
     .map((lesson) => lesson.id);
   if (removed.length > 0) {
@@ -232,18 +247,36 @@ export async function seedLessons(contentDir: string, prisma: PrismaClient): Pro
     );
   }
 
-  // 5. Keep only the new or changed rows, so a second run writes nothing.
+  // 5. Write the new or changed rows, batch by batch.
+  const all = [...rows.values()];
+  let count = 0;
+  for (let start = 0; start < all.length; start += LESSON_BATCH) {
+    const batch: LessonRow[] = [];
+    for (const row of all.slice(start, start + LESSON_BATCH)) batch.push(await applyFiles(row));
+    count += await writeLessons(batch, prisma);
+  }
+  return count;
+}
+
+/** Writes the rows that are new or differ from the database, in one transaction. Returns their count. */
+export async function writeLessons(rows: LessonRow[], prisma: PrismaClient): Promise<number> {
+  const existing = await prisma.lesson.findMany({
+    where: { id: { in: rows.map((row) => row.id) } },
+  });
   const existingById = new Map(existing.map((lesson) => [lesson.id, lesson]));
-  const writes = [...rows.values()].filter((row) => {
+
+  // Only the changed rows, so a second run writes nothing.
+  const writes = rows.filter((row) => {
     const current = existingById.get(row.id);
     if (current === undefined) return true;
     const { id: _id, updatedAt: _updatedAt, ...currentFields } = current;
     const { id: _rowId, ...rowFields } = row;
     return !isDeepStrictEqual(currentFields, rowFields);
   });
+  if (writes.length === 0) return 0;
 
-  // 6. Write in one transaction: the changed rows, and the deletion of the unfinished attempts of
-  //    every lesson whose brief or content changed, since they point into the old exercises.
+  // With them, the deletion of the unfinished attempts of every lesson whose brief or content
+  // changed, since they point into the old exercises.
   const edited = writes
     .filter((row) => {
       const current = existingById.get(row.id);
