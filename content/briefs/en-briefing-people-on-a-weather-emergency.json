@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 2,
+  "id": "en-briefing-people-on-a-weather-emergency",
+  "lang": "en",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Further updates will follow: briefing people on a weather emergency",
+  "objective": {
+    "en": "Brief a group calmly on a severe weather warning: say what is expected, give firm advice, reassure people and promise further news.",
+    "fr": "Informer calmement un groupe d’une alerte météo grave : annoncer l’évolution prévue, donner des consignes fermes, rassurer et promettre des nouvelles.",
+    "de": "Eine Gruppe ruhig über eine Unwetterwarnung informieren: die Entwicklung ankündigen, klare Ratschläge geben, beruhigen und weitere Informationen zusagen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:00:18.609Z",
+    "inputHashes": { "outline": "5e901581bdd5cdaaf660eaab95de12647a5cf6f5482552a41ee945af0972cf3c" }
+  },
+  "kind": "functions",
+  "theme": "weather",
+  "situation": {
+    "en": "In a village hall, the emergency coordinator briefs residents before a violent storm; one resident asks questions for the group.",
+    "fr": "Dans une salle des fêtes, la coordinatrice des secours informe les habitants avant une violente tempête ; un habitant pose des questions pour le groupe.",
+    "de": "In einem Gemeindesaal informiert die Krisenkoordinatorin die Anwohner vor einem heftigen Sturm; ein Anwohner stellt Fragen für die Gruppe."
+  },
+  "coverageNotes": {
+    "en": "The three phrases of the outline (Conditions are expected to worsen, We strongly advise against, Further updates will follow), plus what a calm briefing also needs: the current position (As things stand), reassurance (There is no cause for alarm), an absolute warning (Under no circumstances should you) and advice for doubtful cases (Please err on the side of caution).",
+    "fr": "Les trois formules du plan (Conditions are expected to worsen, We strongly advise against, Further updates will follow), et ce qu’exige aussi une annonce calme : la situation actuelle (As things stand), un message rassurant (There is no cause for alarm), une mise en garde absolue (Under no circumstances should you) et un conseil en cas de doute (Please err on the side of caution).",
+    "de": "Die drei Wendungen des Plans (Conditions are expected to worsen, We strongly advise against, Further updates will follow) und was eine ruhige Lagebesprechung außerdem braucht: den aktuellen Stand (As things stand), Beruhigung (There is no cause for alarm), eine unbedingte Warnung (Under no circumstances should you) und einen Rat für Zweifelsfälle (Please err on the side of caution)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "coordinator",
+      "label": "the emergency coordinator",
+      "translation": { "fr": "la coordinatrice des secours", "de": "die Krisenkoordinatorin" }
+    },
+    {
+      "id": "resident",
+      "label": "the resident",
+      "translation": { "fr": "l’habitant", "de": "der Anwohner" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "conditions-worsen",
+      "text": "Conditions are expected to worsen",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Les conditions devraient se dégrader"],
+        "de": ["Die Wetterlage wird sich voraussichtlich verschlechtern"]
+      },
+      "explanation": {
+        "en": "Gives a forecast in a calm, formal tone. The passive are expected to keeps the focus on the weather, not on the speaker. Add a time: overnight, by dawn.",
+        "fr": "Annonce une prévision sur un ton calme et formel. Le passif are expected to met l’accent sur la météo, pas sur la personne qui parle. Ajoute un moment : overnight, by dawn.",
+        "de": "Gibt eine Prognose ruhig und förmlich weiter. Das Passiv are expected to lenkt den Blick auf das Wetter, nicht auf die sprechende Person. Ergänze eine Zeitangabe: overnight, by dawn."
+      },
+      "example": {
+        "text": "Conditions are expected to worsen overnight.",
+        "translation": {
+          "fr": "Les conditions devraient se dégrader pendant la nuit.",
+          "de": "Die Wetterlage wird sich voraussichtlich über Nacht verschlechtern."
+        }
+      }
+    },
+    {
+      "id": "strongly-advise",
+      "text": "We strongly advise against",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Nous déconseillons fortement"],
+        "de": ["Wir raten dringend ab von"]
+      },
+      "explanation": {
+        "en": "Firm official advice, but not an order. A noun or an -ing form follows. All but essential travel means all travel except essential journeys.",
+        "fr": "Un conseil officiel ferme, mais pas un ordre. Il est suivi d’un nom ou d’une forme en -ing. All but essential travel signifie tous les déplacements sauf ceux qui sont essentiels.",
+        "de": "Ein nachdrücklicher offizieller Rat, aber kein Befehl. Danach steht ein Nomen oder eine -ing-Form. All but essential travel heißt: alle Fahrten außer den unbedingt notwendigen."
+      },
+      "example": {
+        "text": "We strongly advise against all but essential travel.",
+        "translation": {
+          "fr": "Nous déconseillons fortement tout déplacement non essentiel.",
+          "de": "Wir raten dringend von allen nicht unbedingt notwendigen Fahrten ab."
+        }
+      }
+    },
+    {
+      "id": "no-cause-for-alarm",
+      "text": "There is no cause for alarm",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Il n’y a pas lieu de s’alarmer"],
+        "de": ["Es besteht kein Grund zur Beunruhigung"]
+      },
+      "explanation": {
+        "en": "Formal reassurance. Follow it with a fact or a clear instruction, so that it does not sound dismissive.",
+        "fr": "Une formule rassurante et formelle. Fais-la suivre d’un fait ou d’une consigne claire, pour ne pas avoir l’air de minimiser le problème.",
+        "de": "Eine förmliche Beruhigung. Lass eine Tatsache oder eine klare Anweisung folgen, damit es nicht abwiegelnd klingt."
+      },
+      "example": {
+        "text": "There is no cause for alarm, but please stay indoors.",
+        "translation": {
+          "fr": "Il n’y a pas lieu de s’alarmer, mais restez à l’intérieur, s’il vous plaît.",
+          "de": "Es besteht kein Grund zur Beunruhigung, aber bleiben Sie bitte im Haus."
+        }
+      }
+    },
+    {
+      "id": "as-things-stand",
+      "text": "As things stand",
+      "openEnd": true,
+      "translations": { "fr": ["En l’état actuel des choses"], "de": ["Nach jetzigem Stand"] },
+      "explanation": {
+        "en": "Says what is true at this moment and hints that it may change. Useful when you cannot promise anything.",
+        "fr": "Dit ce qui est vrai en ce moment et laisse entendre que cela peut changer. Utile quand tu ne peux rien promettre.",
+        "de": "Sagt, was im Moment gilt, und deutet an, dass es sich ändern kann. Nützlich, wenn du nichts versprechen kannst."
+      },
+      "example": {
+        "text": "As things stand, the coast road is still open.",
+        "translation": {
+          "fr": "En l’état actuel des choses, la route côtière est encore ouverte.",
+          "de": "Nach jetzigem Stand ist die Küstenstraße noch offen."
+        }
+      }
+    },
+    {
+      "id": "under-no-circumstances",
+      "text": "Under no circumstances should you",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Vous ne devez en aucun cas"],
+        "de": ["Auf keinen Fall sollten Sie"]
+      },
+      "explanation": {
+        "en": "A very strong warning, for real danger. Because the negative phrase comes first, should stands before you.",
+        "fr": "Une mise en garde très forte, pour un vrai danger. Comme l’expression négative est en tête, should se place avant you.",
+        "de": "Eine sehr starke Warnung bei echter Gefahr. Weil der verneinte Ausdruck vorn steht, kommt should vor you."
+      },
+      "example": {
+        "text": "Under no circumstances should you drive through flood water.",
+        "translation": {
+          "fr": "Vous ne devez en aucun cas rouler dans une zone inondée.",
+          "de": "Auf keinen Fall sollten Sie durch Hochwasser fahren."
+        }
+      }
+    },
+    {
+      "id": "err-on-caution",
+      "text": "Please err on the side of caution",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Mieux vaut pécher par excès de prudence"],
+        "de": ["Gehen Sie bitte lieber auf Nummer sicher"]
+      },
+      "explanation": {
+        "en": "Asks people to choose the safer option when they are unsure. To err is a formal verb meaning to make a mistake.",
+        "fr": "Demande aux gens de choisir la solution la plus sûre en cas de doute. To err est un verbe formel qui signifie se tromper.",
+        "de": "Bittet darum, im Zweifel die sicherere Möglichkeit zu wählen. To err ist ein förmliches Verb und bedeutet sich irren."
+      },
+      "example": {
+        "text": "If in doubt, please err on the side of caution.",
+        "translation": {
+          "fr": "Dans le doute, mieux vaut pécher par excès de prudence.",
+          "de": "Im Zweifelsfall gehen Sie bitte lieber auf Nummer sicher."
+        }
+      }
+    },
+    {
+      "id": "further-updates",
+      "text": "Further updates will follow",
+      "openEnd": true,
+      "translations": {
+        "fr": ["D’autres informations suivront"],
+        "de": ["Weitere Informationen folgen"]
+      },
+      "explanation": {
+        "en": "Closes a briefing by promising more news. Formal; it is even more reassuring if you say when or how.",
+        "fr": "Termine une annonce en promettant d’autres nouvelles. Formel ; c’est encore plus rassurant si tu précises quand ou comment.",
+        "de": "Schließt eine Durchsage mit der Zusage weiterer Nachrichten ab. Förmlich; noch beruhigender wirkt es, wenn du sagst, wann oder wie."
+      },
+      "example": {
+        "text": "Further updates will follow as soon as we have them.",
+        "translation": {
+          "fr": "D’autres informations suivront dès que nous en aurons.",
+          "de": "Weitere Informationen folgen, sobald sie uns vorliegen."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

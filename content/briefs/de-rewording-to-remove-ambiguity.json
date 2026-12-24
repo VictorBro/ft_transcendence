@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 2,
+  "id": "de-rewording-to-remove-ambiguity",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Nur eine Lesart: Mehrdeutiges eindeutig umformulieren",
+  "objective": {
+    "en": "Reword instructions and agreements so that they allow only one reading: spot the ambiguity, narrow the scope, exclude cases and define vague words.",
+    "fr": "Reformuler des consignes et des accords pour qu’ils n’admettent qu’une lecture : repérer l’ambiguïté, limiter la portée, exclure des cas et définir les mots vagues.",
+    "de": "Anweisungen und Vereinbarungen so umformulieren, dass sie nur eine Lesart zulassen: Mehrdeutiges erkennen, eingrenzen, ausschließen und definieren."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:51:08.040Z",
+    "inputHashes": { "outline": "f68b871924b35a72254bbc9c8115372d02be8201a7e4fdb30a4b855d607e5883" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "The managing director of an online shop goes through her draft terms with a lawyer, who points out every ambiguous sentence.",
+    "fr": "La directrice d’une boutique en ligne relit son projet de conditions avec un juriste, qui relève chaque phrase ambiguë.",
+    "de": "Die Geschäftsführerin eines Onlineshops geht mit einem Juristen ihren Entwurf der Bedingungen durch; er weist auf jeden mehrdeutigen Satz hin."
+  },
+  "coverageNotes": {
+    "en": "Pointing out the ambiguity (Das lässt zwei Lesarten zu), rewording (Präziser ausgedrückt), limiting the scope (Das gilt nur für), excluding a case (ist damit nicht gemeint), defining a vague word (heißt hier) and naming the deciding criterion (Maßgeblich ist).",
+    "fr": "Signaler l’ambiguïté (Das lässt zwei Lesarten zu), reformuler (Präziser ausgedrückt), limiter la portée (Das gilt nur für), exclure un cas (ist damit nicht gemeint), définir un mot vague (heißt hier) et nommer le critère décisif (Maßgeblich ist).",
+    "de": "Auf Mehrdeutigkeit hinweisen (Das lässt zwei Lesarten zu), umformulieren (Präziser ausgedrückt), eingrenzen (Das gilt nur für), einen Fall ausschließen (ist damit nicht gemeint), ein vages Wort definieren (heißt hier) und das entscheidende Kriterium nennen (Maßgeblich ist)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "jurist",
+      "label": "der Jurist",
+      "translation": { "en": "the lawyer", "fr": "le juriste" }
+    },
+    {
+      "id": "chefin",
+      "label": "die Geschäftsführerin",
+      "translation": { "en": "the managing director", "fr": "la directrice" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "zwei-lesarten",
+      "text": "Das lässt zwei Lesarten zu.",
+      "openEnd": false,
+      "translations": {
+        "en": ["That can be read in two ways.", "That allows two readings."],
+        "fr": ["Cela peut se lire de deux façons.", "Cela admet deux lectures."]
+      },
+      "explanation": {
+        "en": "Points out that a wording is ambiguous, factually and without blaming anyone. The verb is zulassen (separable).",
+        "fr": "Signale qu’une formulation est ambiguë, de façon objective et sans accuser personne. Le verbe est zulassen (séparable).",
+        "de": "Weist sachlich und ohne Vorwurf darauf hin, dass eine Formulierung mehrdeutig ist. Das Verb ist zulassen (trennbar)."
+      },
+      "example": {
+        "text": "„Ich habe den Mann mit dem Fernglas gesehen.“ Das lässt zwei Lesarten zu.",
+        "translation": {
+          "en": "‘I saw the man with the binoculars.’ That can be read in two ways.",
+          "fr": "« J’ai vu l’homme avec les jumelles. » Cela peut se lire de deux façons."
+        }
+      }
+    },
+    {
+      "id": "praeziser",
+      "text": "Präziser ausgedrückt",
+      "openEnd": true,
+      "translations": {
+        "en": ["to put it more precisely", "more precisely"],
+        "fr": ["plus précisément", "pour le dire plus précisément"]
+      },
+      "explanation": {
+        "en": "Introduces the improved wording, often with a colon. Suits formal speech and writing.",
+        "fr": "Introduit la formulation améliorée, souvent avec deux-points. Convient à l’oral et à l’écrit formels.",
+        "de": "Leitet die bessere Formulierung ein, oft mit Doppelpunkt. Passt in formelle Gespräche und Texte."
+      },
+      "example": {
+        "text": "Präziser ausgedrückt: Die Frist endet am Freitag um 12 Uhr.",
+        "translation": {
+          "en": "To put it more precisely: the deadline is Friday at 12 noon.",
+          "fr": "Plus précisément : le délai expire vendredi à 12 heures."
+        }
+      }
+    },
+    {
+      "id": "gilt-nur",
+      "text": "Das gilt nur für",
+      "openEnd": true,
+      "translations": {
+        "en": ["this applies only to", "this only applies to"],
+        "fr": ["cela ne vaut que pour", "cela s’applique uniquement à"]
+      },
+      "explanation": {
+        "en": "Limits a rule to one group or case. Für takes the accusative.",
+        "fr": "Limite une règle à un groupe ou à un cas. Für est suivi de l’accusatif.",
+        "de": "Grenzt eine Regel auf eine Gruppe oder einen Fall ein. Nach für steht der Akkusativ."
+      },
+      "example": {
+        "text": "Das gilt nur für Bestellungen im Onlineshop.",
+        "translation": {
+          "en": "This applies only to orders in the online shop.",
+          "fr": "Cela ne vaut que pour les commandes dans la boutique en ligne."
+        }
+      }
+    },
+    {
+      "id": "nicht-gemeint",
+      "text": "ist damit nicht gemeint",
+      "openEnd": false,
+      "translations": {
+        "en": ["is not meant here", "is not meant by this"],
+        "fr": ["n’est pas visé ici", "n’est pas visé par là"]
+      },
+      "explanation": {
+        "en": "Excludes something a reader might wrongly include. The excluded thing is the subject: Der Versand ist damit nicht gemeint.",
+        "fr": "Exclut ce qu’un lecteur pourrait inclure à tort. La chose exclue est le sujet : Der Versand ist damit nicht gemeint.",
+        "de": "Schließt etwas aus, das man fälschlich mitlesen könnte. Das Ausgeschlossene ist das Subjekt: Der Versand ist damit nicht gemeint."
+      },
+      "example": {
+        "text": "Die Verpackung ist damit nicht gemeint.",
+        "translation": {
+          "en": "The packaging is not meant here.",
+          "fr": "L’emballage n’est pas visé ici."
+        }
+      }
+    },
+    {
+      "id": "heisst-hier",
+      "text": "heißt hier",
+      "openEnd": true,
+      "translations": { "en": ["here means"], "fr": ["signifie ici"] },
+      "explanation": {
+        "en": "Fixes the meaning of a vague word for this text. The definition follows after a colon.",
+        "fr": "Fixe le sens d’un mot vague pour ce texte. La définition suit après deux-points.",
+        "de": "Legt die Bedeutung eines vagen Wortes für diesen Text fest. Die Definition folgt nach einem Doppelpunkt."
+      },
+      "example": {
+        "text": "„Regelmäßig“ heißt hier: mindestens einmal pro Woche.",
+        "translation": {
+          "en": "‘Regularly’ here means at least once a week.",
+          "fr": "« Régulièrement » signifie ici : au moins une fois par semaine."
+        }
+      }
+    },
+    {
+      "id": "massgeblich",
+      "text": "Maßgeblich ist",
+      "openEnd": true,
+      "translations": {
+        "en": ["what counts is", "the deciding factor is"],
+        "fr": ["ce qui compte, c’est", "l’élément déterminant est"]
+      },
+      "explanation": {
+        "en": "Names the one criterion that decides when several are possible. Formal, common in contracts. The criterion is in the nominative.",
+        "fr": "Nomme le critère qui tranche quand plusieurs sont possibles. Formel, courant dans les contrats. Le critère est au nominatif.",
+        "de": "Nennt das Kriterium, das entscheidet, wenn mehrere infrage kommen. Formell, häufig in Verträgen. Das Kriterium steht im Nominativ."
+      },
+      "example": {
+        "text": "Maßgeblich ist das Datum des Poststempels.",
+        "translation": {
+          "en": "What counts is the date of the postmark.",
+          "fr": "Ce qui compte, c’est la date du cachet de la poste."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "lesart",
+      "term": "Lesart",
+      "teachingForm": "die Lesart",
+      "translations": { "en": ["reading", "interpretation"], "fr": ["lecture", "interprétation"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "One possible way of understanding a text. Feminine, like die Art; plural: die Lesarten.",
+        "fr": "Une façon possible de comprendre un texte. Féminin, comme die Art ; pluriel : die Lesarten.",
+        "de": "Eine mögliche Art, einen Text zu verstehen. Feminin wie die Art; Plural: die Lesarten."
+      },
+      "example": {
+        "text": "Nach dieser Lesart müssten auch Kinder den vollen Preis zahlen.",
+        "translation": {
+          "en": "On this reading, children too would have to pay the full price.",
+          "fr": "Selon cette lecture, les enfants aussi devraient payer plein tarif."
+        }
+      }
+    },
+    {
+      "id": "stichtag",
+      "term": "Stichtag",
+      "teachingForm": "der Stichtag",
+      "translations": { "en": ["cut-off date"], "fr": ["date de référence", "date butoir"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "The date that decides whether a rule applies. Masculine, like der Tag.",
+        "fr": "La date qui décide si une règle s’applique. Masculin, comme der Tag.",
+        "de": "Das Datum, das entscheidet, ob eine Regelung greift. Maskulin wie der Tag."
+      },
+      "example": {
+        "text": "Der Stichtag für die neue Regelung ist der 1. Januar.",
+        "translation": {
+          "en": "The cut-off date for the new rule is 1 January.",
+          "fr": "La date de référence pour la nouvelle règle est le 1er janvier."
+        }
+      }
+    },
+    {
+      "id": "schlupfloch",
+      "term": "Schlupfloch",
+      "teachingForm": "das Schlupfloch",
+      "translations": { "en": ["loophole"], "fr": ["faille"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "A gap in a rule that lets people get round it. Neuter, like das Loch; plural: die Schlupflöcher.",
+        "fr": "Une lacune dans une règle, qui permet de la contourner. Neutre, comme das Loch ; pluriel : die Schlupflöcher.",
+        "de": "Eine Lücke in einer Regel, durch die man sie umgehen kann. Neutrum wie das Loch; Plural: die Schlupflöcher."
+      },
+      "example": {
+        "text": "Die unklare Formulierung ist ein Schlupfloch für Betrüger.",
+        "translation": {
+          "en": "The unclear wording is a loophole for fraudsters.",
+          "fr": "La formulation floue est une faille pour les escrocs."
+        }
+      }
+    },
+    {
+      "id": "auslegen",
+      "term": "auslegen",
+      "teachingForm": "auslegen",
+      "translations": { "en": ["to interpret", "to construe"], "fr": ["interpréter"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "To work out the meaning of a text, especially a law or a contract. Separable: Man legt die Klausel eng aus.",
+        "fr": "Dégager le sens d’un texte, surtout d’une loi ou d’un contrat. Séparable : Man legt die Klausel eng aus.",
+        "de": "Den Sinn eines Textes bestimmen, besonders bei Gesetzen und Verträgen. Trennbar: Man legt die Klausel eng aus."
+      },
+      "example": {
+        "text": "Diese Klausel kann man so oder so auslegen.",
+        "translation": {
+          "en": "This clause can be interpreted one way or the other.",
+          "fr": "On peut interpréter cette clause d’une façon ou d’une autre."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

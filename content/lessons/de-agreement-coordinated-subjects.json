@@ -1,0 +1,1303 @@
+{
+  "schemaVersion": 2,
+  "id": "de-agreement-coordinated-subjects",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Du und ich, die Mehrheit der Befragten: Kongruenz des Verbs",
+  "objective": {
+    "en": "Choose the person and number of the verb after joined subjects (du und ich, weder er noch sie) and after expressions of quantity (die Mehrheit der Befragten).",
+    "fr": "Choisir la personne et le nombre du verbe après des sujets coordonnés (du und ich, weder er noch sie) et après une expression de quantité (die Mehrheit der Befragten).",
+    "de": "Person und Zahl des Verbs nach verbundenen Subjekten (du und ich, weder er noch sie) und nach Mengenangaben (die Mehrheit der Befragten) sicher wählen."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:24:23.412Z",
+    "inputHashes": {
+      "outline": "5c982433e4d2452498313fecceb4206ef08ba979173642cb2c51058e2d31a699",
+      "brief": "d9969b84963d54c7070b989449a79049b86b36f75a1f58223f754fa54273a0ff"
+    }
+  },
+  "kind": "grammar",
+  "topic": "agreement",
+  "steps": [
+    {
+      "id": "block-joined-explanation",
+      "role": "explanation",
+      "blockId": "block-joined",
+      "label": {
+        "en": "Joined subjects: und, oder, weder … noch",
+        "fr": "Sujets coordonnés : und, oder, weder … noch",
+        "de": "Verbundene Subjekte: und, oder, weder … noch"
+      },
+      "pages": [
+        {
+          "pageId": "block-joined-explanation",
+          "estimatedDurationS": 150,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the explanation and the examples.",
+            "fr": "Lis l’explication et les exemples.",
+            "de": "Lies die Erklärung und die Beispiele."
+          },
+          "items": [
+            {
+              "type": "grammar_explanation",
+              "itemId": "block-joined-explanation",
+              "ruleIds": ["rule-person", "rule-nearest", "rule-weder-noch"],
+              "heading": {
+                "en": "Which subject decides?",
+                "fr": "Quel sujet décide ?",
+                "de": "Welches Subjekt entscheidet?"
+              },
+              "text": {
+                "en": "With `und`, the subjects form a group. Replace the group with a pronoun and you have the verb form:\n\n- If `ich` is in the group, it becomes `wir`: `Du und ich haben recht.`\n- If `du` or `ihr` is joined to a third person, the group becomes `ihr`: `Du und Jonas habt euch geirrt.`\n\nWith `oder` and `nicht nur …, sondern auch`, there is no group: the verb follows the **nearest** subject, as in `Entweder er oder ich habe das Licht angelassen.`\n\nWith `weder … noch` and two singular third-person subjects, **both numbers** are correct: `Weder er noch sie hat angerufen.` or `Weder er noch sie haben angerufen.`",
+                "fr": "Avec `und`, les sujets forment un groupe. Remplace ce groupe par un pronom et tu as la forme du verbe :\n\n- Si `ich` est dans le groupe, celui-ci devient `wir` : `Du und ich haben recht.`\n- Si `du` ou `ihr` est relié à une 3e personne, le groupe devient `ihr` : `Du und Jonas habt euch geirrt.`\n\nAvec `oder` et `nicht nur …, sondern auch`, il n’y a pas de groupe : le verbe suit le sujet **le plus proche**, comme dans `Entweder er oder ich habe das Licht angelassen.`\n\nAvec `weder … noch` et deux sujets à la 3e personne du singulier, **les deux nombres** sont corrects : `Weder er noch sie hat angerufen.` ou `Weder er noch sie haben angerufen.`",
+                "de": "Bei `und` bilden die Subjekte eine Gruppe. Ersetze die Gruppe durch ein Pronomen, und du hast die Verbform:\n\n- Gehört `ich` zur Gruppe, wird sie zu `wir`: `Du und ich haben recht.`\n- Ist `du` oder `ihr` mit einer dritten Person verbunden, wird die Gruppe zu `ihr`: `Du und Jonas habt euch geirrt.`\n\nBei `oder` und `nicht nur …, sondern auch` entsteht keine Gruppe: Das Verb folgt dem **nächststehenden** Subjekt, wie in `Entweder er oder ich habe das Licht angelassen.`\n\nBei `weder … noch` und zwei Subjekten in der 3. Person Singular sind **beide Zahlen** richtig: `Weder er noch sie hat angerufen.` oder `Weder er noch sie haben angerufen.`"
+              },
+              "formTable": [
+                { "subject": "du und ich", "form": "haben", "example": "Du und ich haben recht." },
+                {
+                  "subject": "du und Jonas",
+                  "form": "habt",
+                  "example": "Du und Jonas habt euch geirrt."
+                },
+                {
+                  "subject": "entweder er oder ich",
+                  "form": "habe",
+                  "example": "Entweder er oder ich habe das Licht angelassen."
+                },
+                {
+                  "subject": "weder er noch sie",
+                  "form": "hat / haben",
+                  "example": "Weder er noch sie hat angerufen."
+                }
+              ],
+              "examples": [
+                {
+                  "text": "Du und ich haben recht.",
+                  "translation": {
+                    "en": "You and I are right.",
+                    "fr": "Toi et moi, nous avons raison."
+                  }
+                },
+                {
+                  "text": "Du und Jonas habt euch geirrt.",
+                  "translation": {
+                    "en": "You and Jonas were wrong.",
+                    "fr": "Jonas et toi, vous vous êtes trompés."
+                  }
+                },
+                {
+                  "text": "Entweder er oder ich habe das Licht angelassen.",
+                  "translation": {
+                    "en": "Either he or I left the light on.",
+                    "fr": "C’est lui ou moi qui ai laissé la lumière allumée."
+                  }
+                },
+                {
+                  "text": "Weder er noch sie hat angerufen.",
+                  "translation": {
+                    "en": "Neither he nor she has called.",
+                    "fr": "Ni lui ni elle n’a appelé."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-joined-choice",
+      "role": "exercise",
+      "blockId": "block-joined",
+      "label": {
+        "en": "Multiple-choice gaps 1",
+        "fr": "Phrases à trous à choix multiple 1",
+        "de": "Lücken mit Auswahl 1"
+      },
+      "pages": [
+        {
+          "pageId": "ex-joined-choice-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-joined-choice-1",
+              "before": "Meine Kollegin und ich",
+              "after": "uns in dieser Frage einig.",
+              "choices": [
+                { "choiceId": "c-1", "text": "bin" },
+                { "choiceId": "c-2", "text": "seid" },
+                { "choiceId": "c-3", "text": "sind" },
+                { "choiceId": "c-4", "text": "ist" }
+              ],
+              "answerChoiceId": "c-3",
+              "hint": null,
+              "ruleIds": ["rule-person"],
+              "answerExplanation": {
+                "en": "Meine Kollegin und ich = wir, so the form is sind; uns shows the same person.",
+                "fr": "Meine Kollegin und ich = wir, donc sind ; uns montre la même personne.",
+                "de": "Meine Kollegin und ich = wir, also sind; uns zeigt dieselbe Person."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-joined-choice-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-joined-choice-2",
+              "before": "Du und dein Bruder",
+              "after": "euch wirklich Mühe gegeben.",
+              "choices": [
+                { "choiceId": "c-1", "text": "habt" },
+                { "choiceId": "c-2", "text": "haben" },
+                { "choiceId": "c-3", "text": "hast" },
+                { "choiceId": "c-4", "text": "hat" }
+              ],
+              "answerChoiceId": "c-1",
+              "hint": null,
+              "ruleIds": ["rule-person"],
+              "answerExplanation": {
+                "en": "Du und dein Bruder = ihr, so the form is habt, matching euch.",
+                "fr": "Du und dein Bruder = ihr, donc habt, en accord avec euch.",
+                "de": "Du und dein Bruder = ihr, also habt, passend zu euch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-joined-choice-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-joined-choice-3",
+              "before": "Entweder du oder ich",
+              "after": "für diesen Fehler verantwortlich.",
+              "choices": [
+                { "choiceId": "c-1", "text": "bist" },
+                { "choiceId": "c-2", "text": "bin" },
+                { "choiceId": "c-3", "text": "ist" },
+                { "choiceId": "c-4", "text": "seid" }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": null,
+              "ruleIds": ["rule-nearest"],
+              "answerExplanation": {
+                "en": "With entweder … oder, the nearest subject decides: ich bin.",
+                "fr": "Avec entweder … oder, le sujet le plus proche décide : ich bin.",
+                "de": "Bei entweder … oder entscheidet das nächststehende Subjekt: ich bin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-joined-choice-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-joined-choice-4",
+              "before": "Nicht nur die Nachbarn, sondern auch ich",
+              "after": "von dem Lärm geweckt worden.",
+              "choices": [
+                { "choiceId": "c-1", "text": "sind" },
+                { "choiceId": "c-2", "text": "ist" },
+                { "choiceId": "c-3", "text": "seid" },
+                { "choiceId": "c-4", "text": "bin" }
+              ],
+              "answerChoiceId": "c-4",
+              "hint": null,
+              "ruleIds": ["rule-nearest"],
+              "answerExplanation": {
+                "en": "With nicht nur …, sondern auch, the verb follows the nearest subject, ich: bin. Sind would go with die Nachbarn.",
+                "fr": "Avec nicht nur …, sondern auch, le verbe suit le sujet le plus proche, ich : bin. Sind irait avec die Nachbarn.",
+                "de": "Bei nicht nur …, sondern auch folgt das Verb dem nächststehenden Subjekt ich: bin. Sind würde zu die Nachbarn passen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-joined-choice-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-joined-choice-5",
+              "before": "Weder der Vermieter noch die Mieterin",
+              "after": "zum Termin erschienen.",
+              "choices": [
+                { "choiceId": "c-1", "text": "seid" },
+                { "choiceId": "c-2", "text": "ist" },
+                { "choiceId": "c-3", "text": "bist" },
+                { "choiceId": "c-4", "text": "bin" }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": null,
+              "ruleIds": ["rule-weder-noch"],
+              "answerExplanation": {
+                "en": "Both subjects are third person singular, so ist is correct. The plural sind would be correct too, but it is not among the choices.",
+                "fr": "Les deux sujets sont à la 3e personne du singulier, donc ist est correct. Le pluriel sind le serait aussi, mais il ne figure pas parmi les choix.",
+                "de": "Beide Subjekte stehen in der 3. Person Singular, also ist ist richtig. Auch der Plural sind wäre richtig, steht aber nicht zur Wahl."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-joined-typing",
+      "role": "exercise",
+      "blockId": "block-joined",
+      "label": {
+        "en": "Typed gaps 1",
+        "fr": "Phrases à trous à écrire 1",
+        "de": "Lücken zum Schreiben 1"
+      },
+      "pages": [
+        {
+          "pageId": "ex-joined-typing-1",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-joined-typing-1",
+              "before": "Mein Mann und ich",
+              "after": "uns letztes Jahr ein Haus gekauft.",
+              "accepted": { "answers": ["haben"] },
+              "hint": {
+                "en": "haben, present indicative",
+                "fr": "haben, présent de l’indicatif",
+                "de": "haben, Indikativ Präsens"
+              },
+              "ruleIds": ["rule-person"],
+              "answerExplanation": {
+                "en": "Mein Mann und ich = wir: haben.",
+                "fr": "Mein Mann und ich = wir : haben.",
+                "de": "Mein Mann und ich = wir: haben."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-joined-typing-2",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-joined-typing-2",
+              "before": "Du und deine Kollegen",
+              "after": "euch gründlich verrechnet.",
+              "accepted": { "answers": ["habt"] },
+              "hint": {
+                "en": "haben, present indicative",
+                "fr": "haben, présent de l’indicatif",
+                "de": "haben, Indikativ Präsens"
+              },
+              "ruleIds": ["rule-person"],
+              "answerExplanation": {
+                "en": "Du und deine Kollegen = ihr: habt, matching euch.",
+                "fr": "Du und deine Kollegen = ihr : habt, en accord avec euch.",
+                "de": "Du und deine Kollegen = ihr: habt, passend zu euch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-joined-typing-3",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-joined-typing-3",
+              "before": "Weder die Direktorin noch ihr Stellvertreter",
+              "after": "sich bisher entschuldigt.",
+              "accepted": { "answers": ["hat", "haben"] },
+              "hint": {
+                "en": "haben, present indicative",
+                "fr": "haben, présent de l’indicatif",
+                "de": "haben, Indikativ Präsens"
+              },
+              "ruleIds": ["rule-weder-noch"],
+              "answerExplanation": {
+                "en": "With weder … noch and two singular subjects, hat and haben are both correct.",
+                "fr": "Avec weder … noch et deux sujets au singulier, hat et haben sont tous deux corrects.",
+                "de": "Bei weder … noch und zwei Subjekten im Singular sind hat und haben richtig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-joined-typing-4",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-joined-typing-4",
+              "before": "Entweder deine Eltern oder du",
+              "after": "den Vertrag unterschreiben.",
+              "accepted": { "answers": ["musst"] },
+              "hint": {
+                "en": "müssen, present indicative",
+                "fr": "müssen, présent de l’indicatif",
+                "de": "müssen, Indikativ Präsens"
+              },
+              "ruleIds": ["rule-nearest"],
+              "answerExplanation": {
+                "en": "With entweder … oder, the nearest subject decides: du musst.",
+                "fr": "Avec entweder … oder, le sujet le plus proche décide : du musst.",
+                "de": "Bei entweder … oder entscheidet das nächststehende Subjekt: du musst."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-joined-spot",
+      "role": "exercise",
+      "blockId": "block-joined",
+      "label": { "en": "Error spotting 1", "fr": "Repérer l’erreur 1", "de": "Fehler finden 1" },
+      "pages": [
+        {
+          "pageId": "ex-joined-spot-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Find the wrong word and correct it.",
+            "fr": "Trouve le mot faux et corrige-le.",
+            "de": "Finde das falsche Wort und korrigiere es."
+          },
+          "items": [
+            {
+              "type": "grammar_error_spotter",
+              "itemId": "ex-joined-spot-1",
+              "tokens": [
+                { "tokenId": "t-1", "text": "Meine" },
+                { "tokenId": "t-2", "text": "Schwester" },
+                { "tokenId": "t-3", "text": "und" },
+                { "tokenId": "t-4", "text": "ich" },
+                { "tokenId": "t-5", "text": "teile" },
+                { "tokenId": "t-6", "text": "uns" },
+                { "tokenId": "t-7", "text": "seit" },
+                { "tokenId": "t-8", "text": "Jahren" },
+                { "tokenId": "t-9", "text": "ein" },
+                { "tokenId": "t-10", "text": "Büro" },
+                { "tokenId": "t-11", "text": "." }
+              ],
+              "faultyTokenId": "t-5",
+              "correction": {
+                "mode": "select",
+                "accepted": { "answers": ["teilen"] },
+                "choices": ["teilt", "teilen", "teilst"]
+              },
+              "ruleIds": ["rule-person"],
+              "answerExplanation": {
+                "en": "Meine Schwester und ich = wir: teilen. Teile would go with ich alone.",
+                "fr": "Meine Schwester und ich = wir : teilen. Teile irait avec ich seul.",
+                "de": "Meine Schwester und ich = wir: teilen. Teile würde nur zu ich passen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-joined-spot-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Find the wrong word and correct it.",
+            "fr": "Trouve le mot faux et corrige-le.",
+            "de": "Finde das falsche Wort und korrigiere es."
+          },
+          "items": [
+            {
+              "type": "grammar_error_spotter",
+              "itemId": "ex-joined-spot-2",
+              "tokens": [
+                { "tokenId": "t-1", "text": "Du" },
+                { "tokenId": "t-2", "text": "und" },
+                { "tokenId": "t-3", "text": "deine" },
+                { "tokenId": "t-4", "text": "Schwester" },
+                { "tokenId": "t-5", "text": "hat" },
+                { "tokenId": "t-6", "text": "euch" },
+                { "tokenId": "t-7", "text": "wieder" },
+                { "tokenId": "t-8", "text": "gestritten" },
+                { "tokenId": "t-9", "text": "." }
+              ],
+              "faultyTokenId": "t-5",
+              "correction": {
+                "mode": "select",
+                "accepted": { "answers": ["habt"] },
+                "choices": ["haben", "hast", "habt"]
+              },
+              "ruleIds": ["rule-person"],
+              "answerExplanation": {
+                "en": "Du und deine Schwester = ihr: habt, matching euch.",
+                "fr": "Du und deine Schwester = ihr : habt, en accord avec euch.",
+                "de": "Du und deine Schwester = ihr: habt, passend zu euch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-joined-spot-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Find the wrong word and correct it.",
+            "fr": "Trouve le mot faux et corrige-le.",
+            "de": "Finde das falsche Wort und korrigiere es."
+          },
+          "items": [
+            {
+              "type": "grammar_error_spotter",
+              "itemId": "ex-joined-spot-3",
+              "tokens": [
+                { "tokenId": "t-1", "text": "Nicht" },
+                { "tokenId": "t-2", "text": "nur" },
+                { "tokenId": "t-3", "text": "du" },
+                { "tokenId": "t-4", "text": "," },
+                { "tokenId": "t-5", "text": "sondern" },
+                { "tokenId": "t-6", "text": "auch" },
+                { "tokenId": "t-7", "text": "ich" },
+                { "tokenId": "t-8", "text": "hast" },
+                { "tokenId": "t-9", "text": "einen" },
+                { "tokenId": "t-10", "text": "Fehler" },
+                { "tokenId": "t-11", "text": "gemacht" },
+                { "tokenId": "t-12", "text": "." }
+              ],
+              "faultyTokenId": "t-8",
+              "correction": {
+                "mode": "select",
+                "accepted": { "answers": ["habe"] },
+                "choices": ["habe", "habt", "hat"]
+              },
+              "ruleIds": ["rule-nearest"],
+              "answerExplanation": {
+                "en": "The nearest subject is ich, not du: ich habe.",
+                "fr": "Le sujet le plus proche est ich, et non du : ich habe.",
+                "de": "Das nächststehende Subjekt ist ich, nicht du: ich habe."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "block-quantity-explanation",
+      "role": "explanation",
+      "blockId": "block-quantity",
+      "label": {
+        "en": "Quantities: die Mehrheit, die Hälfte, zwei Drittel",
+        "fr": "Quantités : die Mehrheit, die Hälfte, zwei Drittel",
+        "de": "Mengenangaben: die Mehrheit, die Hälfte, zwei Drittel"
+      },
+      "pages": [
+        {
+          "pageId": "block-quantity-explanation",
+          "estimatedDurationS": 150,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the explanation and the examples.",
+            "fr": "Lis l’explication et les exemples.",
+            "de": "Lies die Erklärung und die Beispiele."
+          },
+          "items": [
+            {
+              "type": "grammar_explanation",
+              "itemId": "block-quantity-explanation",
+              "ruleIds": ["rule-quantity-plural", "rule-quantity-singular", "rule-quantity-number"],
+              "heading": {
+                "en": "Form or sense?",
+                "fr": "La forme ou le sens ?",
+                "de": "Form oder Sinn?"
+              },
+              "text": {
+                "en": "Check two things: the number of the quantity word and the number of the noun after it.\n\n- **Singular + plural**: both are correct. `Die Mehrheit der Befragten ist dagegen.` follows the form, `Die Mehrheit der Befragten sind dagegen.` follows the sense. The same goes for `die Hälfte`, `ein Teil`, `eine Reihe` and `eine Anzahl`.\n- **Singular + singular**: the verb is singular, even if many people are meant. `Die Mehrheit der Bevölkerung ist dagegen.`\n- **Plural + plural**: the verb is plural. `Zwei Drittel der Befragten sind dagegen.`\n\nIn formal texts, the singular is the safe choice in the first case.",
+                "fr": "Vérifie deux choses : le nombre du mot de quantité et celui du nom qui suit.\n\n- **Singulier + pluriel** : les deux sont corrects. `Die Mehrheit der Befragten ist dagegen.` suit la forme, `Die Mehrheit der Befragten sind dagegen.` suit le sens. Il en va de même pour `die Hälfte`, `ein Teil`, `eine Reihe` et `eine Anzahl`.\n- **Singulier + singulier** : le verbe est au singulier, même s’il s’agit de nombreuses personnes. `Die Mehrheit der Bevölkerung ist dagegen.`\n- **Pluriel + pluriel** : le verbe est au pluriel. `Zwei Drittel der Befragten sind dagegen.`\n\nDans un texte soutenu, le singulier est le choix le plus sûr dans le premier cas.",
+                "de": "Prüfe zwei Dinge: die Zahl des Mengenworts und die Zahl des folgenden Nomens.\n\n- **Singular + Plural**: Beides ist richtig. `Die Mehrheit der Befragten ist dagegen.` folgt der Form, `Die Mehrheit der Befragten sind dagegen.` folgt dem Sinn. Ebenso bei `die Hälfte`, `ein Teil`, `eine Reihe` und `eine Anzahl`.\n- **Singular + Singular**: Das Verb steht im Singular, auch wenn viele Menschen gemeint sind. `Die Mehrheit der Bevölkerung ist dagegen.`\n- **Plural + Plural**: Das Verb steht im Plural. `Zwei Drittel der Befragten sind dagegen.`\n\nIn formellen Texten ist im ersten Fall der Singular die sichere Wahl."
+              },
+              "formTable": [
+                {
+                  "subject": "die Mehrheit der Befragten",
+                  "form": "ist / sind",
+                  "example": "Die Mehrheit der Befragten ist dagegen."
+                },
+                {
+                  "subject": "die Mehrheit der Bevölkerung",
+                  "form": "ist",
+                  "example": "Die Mehrheit der Bevölkerung ist dagegen."
+                },
+                {
+                  "subject": "zwei Drittel der Befragten",
+                  "form": "sind",
+                  "example": "Zwei Drittel der Befragten sind dagegen."
+                }
+              ],
+              "examples": [
+                {
+                  "text": "Die Mehrheit der Befragten ist dagegen.",
+                  "translation": {
+                    "en": "The majority of those surveyed are against it.",
+                    "fr": "La majorité des personnes interrogées est contre."
+                  }
+                },
+                {
+                  "text": "Die Mehrheit der Bevölkerung ist dagegen.",
+                  "translation": {
+                    "en": "The majority of the population is against it.",
+                    "fr": "La majorité de la population est contre."
+                  }
+                },
+                {
+                  "text": "Zwei Drittel der Befragten sind dagegen.",
+                  "translation": {
+                    "en": "Two thirds of those surveyed are against it.",
+                    "fr": "Les deux tiers des personnes interrogées sont contre."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-quantity-choice",
+      "role": "exercise",
+      "blockId": "block-quantity",
+      "label": {
+        "en": "Multiple-choice gaps 2",
+        "fr": "Phrases à trous à choix multiple 2",
+        "de": "Lücken mit Auswahl 2"
+      },
+      "pages": [
+        {
+          "pageId": "ex-quantity-choice-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-quantity-choice-1",
+              "before": "Die Mehrheit der Bevölkerung",
+              "after": "die Reform ab.",
+              "choices": [
+                { "choiceId": "c-1", "text": "lehnen" },
+                { "choiceId": "c-2", "text": "lehnst" },
+                { "choiceId": "c-3", "text": "lehnt" },
+                { "choiceId": "c-4", "text": "ablehnt" }
+              ],
+              "answerChoiceId": "c-3",
+              "hint": null,
+              "ruleIds": ["rule-quantity-singular"],
+              "answerExplanation": {
+                "en": "Mehrheit and Bevölkerung are both singular, so the verb is singular: lehnt … ab.",
+                "fr": "Mehrheit et Bevölkerung sont au singulier, donc le verbe aussi : lehnt … ab.",
+                "de": "Mehrheit und Bevölkerung stehen im Singular, also auch das Verb: lehnt … ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-quantity-choice-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-quantity-choice-2",
+              "before": "Zwei Drittel der Abgeordneten",
+              "after": "für den Antrag gestimmt.",
+              "choices": [
+                { "choiceId": "c-1", "text": "haben" },
+                { "choiceId": "c-2", "text": "hat" },
+                { "choiceId": "c-3", "text": "habt" },
+                { "choiceId": "c-4", "text": "hast" }
+              ],
+              "answerChoiceId": "c-1",
+              "hint": null,
+              "ruleIds": ["rule-quantity-number"],
+              "answerExplanation": {
+                "en": "Zwei Drittel and der Abgeordneten are both plural: haben.",
+                "fr": "Zwei Drittel et der Abgeordneten sont tous deux au pluriel : haben.",
+                "de": "Zwei Drittel und der Abgeordneten stehen beide im Plural: haben."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-quantity-choice-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-quantity-choice-3",
+              "before": "Die Hälfte der Mitglieder",
+              "after": "gestern nicht erschienen.",
+              "choices": [
+                { "choiceId": "c-1", "text": "seid" },
+                { "choiceId": "c-2", "text": "bin" },
+                { "choiceId": "c-3", "text": "bist" },
+                { "choiceId": "c-4", "text": "ist" }
+              ],
+              "answerChoiceId": "c-4",
+              "hint": null,
+              "ruleIds": ["rule-quantity-plural"],
+              "answerExplanation": {
+                "en": "Ist follows the singular die Hälfte. The plural sind, by sense, would be correct too, but it is not among the choices.",
+                "fr": "Ist suit le singulier die Hälfte. Le pluriel sind, selon le sens, serait aussi correct, mais il ne figure pas parmi les choix.",
+                "de": "Ist folgt dem Singular die Hälfte. Auch der Plural sind nach dem Sinn wäre richtig, steht aber nicht zur Wahl."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-quantity-choice-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-quantity-choice-4",
+              "before": "Rund dreißig Prozent der Haushalte im Dorf",
+              "after": "über einen Glasfaseranschluss.",
+              "choices": [
+                { "choiceId": "c-1", "text": "verfügt" },
+                { "choiceId": "c-2", "text": "verfügen" },
+                { "choiceId": "c-3", "text": "verfügst" },
+                { "choiceId": "c-4", "text": "verfüge" }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": null,
+              "ruleIds": ["rule-quantity-number"],
+              "answerExplanation": {
+                "en": "Dreißig Prozent is plural and so is der Haushalte: verfügen.",
+                "fr": "Dreißig Prozent est un pluriel, der Haushalte aussi : verfügen.",
+                "de": "Dreißig Prozent ist Plural, der Haushalte ebenfalls: verfügen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-quantity-choice-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-quantity-choice-5",
+              "before": "Ein Teil der Ernte",
+              "after": "durch den Hagel vernichtet worden.",
+              "choices": [
+                { "choiceId": "c-1", "text": "sind" },
+                { "choiceId": "c-2", "text": "seid" },
+                { "choiceId": "c-3", "text": "ist" },
+                { "choiceId": "c-4", "text": "bist" }
+              ],
+              "answerChoiceId": "c-3",
+              "hint": null,
+              "ruleIds": ["rule-quantity-singular"],
+              "answerExplanation": {
+                "en": "Here der Ernte is genitive singular, not plural, so the verb is singular: ist.",
+                "fr": "Ici, der Ernte est un génitif singulier, pas un pluriel : le verbe est au singulier, ist.",
+                "de": "Der Ernte ist hier Genitiv Singular, kein Plural, also steht das Verb im Singular: ist."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-quantity-typing",
+      "role": "exercise",
+      "blockId": "block-quantity",
+      "label": {
+        "en": "Typed gaps 2",
+        "fr": "Phrases à trous à écrire 2",
+        "de": "Lücken zum Schreiben 2"
+      },
+      "pages": [
+        {
+          "pageId": "ex-quantity-typing-1",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-quantity-typing-1",
+              "before": "Eine Reihe von Fachleuten",
+              "after": "den Entwurf für unausgereift.",
+              "accepted": { "answers": ["hält", "halten"] },
+              "hint": {
+                "en": "halten, present indicative",
+                "fr": "halten, présent de l’indicatif",
+                "de": "halten, Indikativ Präsens"
+              },
+              "ruleIds": ["rule-quantity-plural"],
+              "answerExplanation": {
+                "en": "Hält follows eine Reihe, halten follows the sense (Fachleute): both are correct.",
+                "fr": "Hält suit eine Reihe, halten suit le sens (Fachleute) : les deux sont corrects.",
+                "de": "Hält folgt dem Singular eine Reihe, halten folgt dem Sinn (Fachleute): Beides ist richtig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-quantity-typing-2",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-quantity-typing-2",
+              "before": "Die Hälfte des Geldes",
+              "after": "noch immer.",
+              "accepted": { "answers": ["fehlt"] },
+              "hint": {
+                "en": "fehlen, present indicative",
+                "fr": "fehlen, présent de l’indicatif",
+                "de": "fehlen, Indikativ Präsens"
+              },
+              "ruleIds": ["rule-quantity-singular"],
+              "answerExplanation": {
+                "en": "Die Hälfte and des Geldes are both singular: fehlt.",
+                "fr": "Die Hälfte et des Geldes sont tous deux au singulier : fehlt.",
+                "de": "Die Hälfte und des Geldes stehen beide im Singular: fehlt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-quantity-typing-3",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-quantity-typing-3",
+              "before": "Drei Viertel der Teilnehmenden",
+              "after": "mit dem Ergebnis zufrieden.",
+              "accepted": { "answers": ["sind"] },
+              "hint": {
+                "en": "sein, present indicative",
+                "fr": "sein, présent de l’indicatif",
+                "de": "sein, Indikativ Präsens"
+              },
+              "ruleIds": ["rule-quantity-number"],
+              "answerExplanation": {
+                "en": "Drei Viertel and der Teilnehmenden are both plural: sind.",
+                "fr": "Drei Viertel et der Teilnehmenden sont tous deux au pluriel : sind.",
+                "de": "Drei Viertel und der Teilnehmenden stehen beide im Plural: sind."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-quantity-typing-4",
+          "estimatedDurationS": 20,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-quantity-typing-4",
+              "before": "Eine große Anzahl von Bewerbungen",
+              "after": "zu spät eingegangen.",
+              "accepted": { "answers": ["ist", "sind"] },
+              "hint": {
+                "en": "sein, present indicative",
+                "fr": "sein, présent de l’indicatif",
+                "de": "sein, Indikativ Präsens"
+              },
+              "ruleIds": ["rule-quantity-plural"],
+              "answerExplanation": {
+                "en": "Ist follows eine Anzahl, sind follows the plural Bewerbungen: both are correct.",
+                "fr": "Ist suit eine Anzahl, sind suit le pluriel Bewerbungen : les deux sont corrects.",
+                "de": "Ist folgt dem Singular eine Anzahl, sind folgt dem Plural Bewerbungen: Beides ist richtig."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-quantity-spot",
+      "role": "exercise",
+      "blockId": "block-quantity",
+      "label": { "en": "Error spotting 2", "fr": "Repérer l’erreur 2", "de": "Fehler finden 2" },
+      "pages": [
+        {
+          "pageId": "ex-quantity-spot-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Find the wrong word and correct it.",
+            "fr": "Trouve le mot faux et corrige-le.",
+            "de": "Finde das falsche Wort und korrigiere es."
+          },
+          "items": [
+            {
+              "type": "grammar_error_spotter",
+              "itemId": "ex-quantity-spot-1",
+              "tokens": [
+                { "tokenId": "t-1", "text": "Ein" },
+                { "tokenId": "t-2", "text": "Großteil" },
+                { "tokenId": "t-3", "text": "des" },
+                { "tokenId": "t-4", "text": "Vermögens" },
+                { "tokenId": "t-5", "text": "sind" },
+                { "tokenId": "t-6", "text": "bereits" },
+                { "tokenId": "t-7", "text": "ausgegeben" },
+                { "tokenId": "t-8", "text": "." }
+              ],
+              "faultyTokenId": "t-5",
+              "correction": {
+                "mode": "select",
+                "accepted": { "answers": ["ist"] },
+                "choices": ["seid", "ist", "bist"]
+              },
+              "ruleIds": ["rule-quantity-singular"],
+              "answerExplanation": {
+                "en": "Großteil and Vermögens are both singular: ist.",
+                "fr": "Großteil et Vermögens sont tous deux au singulier : ist.",
+                "de": "Großteil und Vermögens stehen beide im Singular: ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-quantity-spot-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Find the wrong word and correct it.",
+            "fr": "Trouve le mot faux et corrige-le.",
+            "de": "Finde das falsche Wort und korrigiere es."
+          },
+          "items": [
+            {
+              "type": "grammar_error_spotter",
+              "itemId": "ex-quantity-spot-2",
+              "tokens": [
+                { "tokenId": "t-1", "text": "Die" },
+                { "tokenId": "t-2", "text": "übrigen" },
+                { "tokenId": "t-3", "text": "zwei" },
+                { "tokenId": "t-4", "text": "Drittel" },
+                { "tokenId": "t-5", "text": "der" },
+                { "tokenId": "t-6", "text": "Stimmen" },
+                { "tokenId": "t-7", "text": "entfällt" },
+                { "tokenId": "t-8", "text": "auf" },
+                { "tokenId": "t-9", "text": "kleinere" },
+                { "tokenId": "t-10", "text": "Parteien" },
+                { "tokenId": "t-11", "text": "." }
+              ],
+              "faultyTokenId": "t-7",
+              "correction": {
+                "mode": "select",
+                "accepted": { "answers": ["entfallen"] },
+                "choices": ["entfallen", "entfällst", "entfalle"]
+              },
+              "ruleIds": ["rule-quantity-number"],
+              "answerExplanation": {
+                "en": "Die übrigen zwei Drittel and der Stimmen are both plural: entfallen.",
+                "fr": "Die übrigen zwei Drittel et der Stimmen sont tous deux au pluriel : entfallen.",
+                "de": "Die übrigen zwei Drittel und der Stimmen stehen beide im Plural: entfallen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "ex-quantity-spot-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Find the wrong word and correct it.",
+            "fr": "Trouve le mot faux et corrige-le.",
+            "de": "Finde das falsche Wort und korrigiere es."
+          },
+          "items": [
+            {
+              "type": "grammar_error_spotter",
+              "itemId": "ex-quantity-spot-3",
+              "tokens": [
+                { "tokenId": "t-1", "text": "Die" },
+                { "tokenId": "t-2", "text": "Hälfte" },
+                { "tokenId": "t-3", "text": "des" },
+                { "tokenId": "t-4", "text": "Personals" },
+                { "tokenId": "t-5", "text": "fehlen" },
+                { "tokenId": "t-6", "text": "heute" },
+                { "tokenId": "t-7", "text": "wegen" },
+                { "tokenId": "t-8", "text": "Krankheit" },
+                { "tokenId": "t-9", "text": "." }
+              ],
+              "faultyTokenId": "t-5",
+              "correction": {
+                "mode": "select",
+                "accepted": { "answers": ["fehlt"] },
+                "choices": ["fehle", "fehlst", "fehlt"]
+              },
+              "ruleIds": ["rule-quantity-singular"],
+              "answerExplanation": {
+                "en": "Personal means several people, but the noun is singular, like die Hälfte: fehlt.",
+                "fr": "Personal désigne plusieurs personnes, mais le nom est au singulier, comme die Hälfte : fehlt.",
+                "de": "Personal meint mehrere Menschen, steht aber wie die Hälfte im Singular: fehlt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feedback",
+      "role": "feedback",
+      "blockId": null,
+      "label": { "en": "Your feedback", "fr": "Ton retour", "de": "Dein Feedback" },
+      "pages": [
+        {
+          "pageId": "feedback",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Continue to the final exam.",
+            "fr": "Passe à l’examen final.",
+            "de": "Weiter zur Abschlussprüfung."
+          },
+          "items": [{ "type": "production_feedback_placeholder", "itemId": "feedback" }]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "role": "exam",
+      "blockId": null,
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-person",
+          "estimatedDurationS": 80,
+          "timeLimitS": 120,
+          "instructions": {
+            "en": "Type the verb in brackets in the right form, in the present indicative.",
+            "fr": "Écris le verbe entre parenthèses à la bonne forme, au présent de l’indicatif.",
+            "de": "Schreib das Verb in Klammern in der richtigen Form, im Indikativ Präsens."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-person-1",
+              "before": "Deine Mutter und ich",
+              "after": "uns große Sorgen um dich. (machen)",
+              "accepted": { "answers": ["machen"] },
+              "hint": null,
+              "ruleIds": ["rule-person"],
+              "answerExplanation": {
+                "en": "Deine Mutter und ich = wir: machen.",
+                "fr": "Deine Mutter und ich = wir : machen.",
+                "de": "Deine Mutter und ich = wir: machen."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-person-2",
+              "before": "Du und deine Freunde",
+              "after": "euch jederzeit bei uns melden. (können)",
+              "accepted": { "answers": ["könnt"] },
+              "hint": null,
+              "ruleIds": ["rule-person"],
+              "answerExplanation": {
+                "en": "Du und deine Freunde = ihr: könnt, matching euch.",
+                "fr": "Du und deine Freunde = ihr : könnt, en accord avec euch.",
+                "de": "Du und deine Freunde = ihr: könnt, passend zu euch."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-person-3",
+              "before": "Mein Nachbar und ich",
+              "after": "uns seit der Schulzeit. (kennen)",
+              "accepted": { "answers": ["kennen"] },
+              "hint": null,
+              "ruleIds": ["rule-person"],
+              "answerExplanation": {
+                "en": "Mein Nachbar und ich = wir: kennen.",
+                "fr": "Mein Nachbar und ich = wir : kennen.",
+                "de": "Mein Nachbar und ich = wir: kennen."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-person-4",
+              "before": "Ihr und eure Kinder",
+              "after": "euch bestimmt schon auf die Ferien. (freuen)",
+              "accepted": { "answers": ["freut"] },
+              "hint": null,
+              "ruleIds": ["rule-person"],
+              "answerExplanation": {
+                "en": "Ihr plus a third person stays ihr: freut, matching euch.",
+                "fr": "Ihr plus une 3e personne reste ihr : freut, en accord avec euch.",
+                "de": "Ihr plus eine dritte Person bleibt ihr: freut, passend zu euch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-nearest",
+          "estimatedDurationS": 80,
+          "timeLimitS": 120,
+          "instructions": {
+            "en": "Type the verb in brackets in the right form, in the present indicative.",
+            "fr": "Écris le verbe entre parenthèses à la bonne forme, au présent de l’indicatif.",
+            "de": "Schreib das Verb in Klammern in der richtigen Form, im Indikativ Präsens."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-nearest-1",
+              "before": "Entweder mein Bruder oder ich",
+              "after": "dir morgen beim Umzug. (helfen)",
+              "accepted": { "answers": ["helfe"] },
+              "hint": null,
+              "ruleIds": ["rule-nearest"],
+              "answerExplanation": {
+                "en": "With entweder … oder, the nearest subject decides: ich helfe.",
+                "fr": "Avec entweder … oder, le sujet le plus proche décide : ich helfe.",
+                "de": "Bei entweder … oder entscheidet das nächststehende Subjekt: ich helfe."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-nearest-2",
+              "before": "Nicht nur die Kinder, sondern auch du",
+              "after": "dringend Erholung. (brauchen)",
+              "accepted": { "answers": ["brauchst"] },
+              "hint": null,
+              "ruleIds": ["rule-nearest"],
+              "answerExplanation": {
+                "en": "The nearest subject is du: brauchst.",
+                "fr": "Le sujet le plus proche est du : brauchst.",
+                "de": "Das nächststehende Subjekt ist du: brauchst."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-nearest-3",
+              "before": "Weder die Ärztin noch der Pfleger",
+              "after": "an einen Zufall. (glauben)",
+              "accepted": { "answers": ["glaubt", "glauben"] },
+              "hint": null,
+              "ruleIds": ["rule-weder-noch"],
+              "answerExplanation": {
+                "en": "With weder … noch and two singular subjects, glaubt and glauben are both correct.",
+                "fr": "Avec weder … noch et deux sujets au singulier, glaubt et glauben sont tous deux corrects.",
+                "de": "Bei weder … noch und zwei Subjekten im Singular sind glaubt und glauben richtig."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-nearest-4",
+              "before": "Weder das Alter noch die Herkunft",
+              "after": "bei der Auswahl eine Rolle. (spielen)",
+              "accepted": { "answers": ["spielt", "spielen"] },
+              "hint": null,
+              "ruleIds": ["rule-weder-noch"],
+              "answerExplanation": {
+                "en": "Both subjects are singular, so with weder … noch spielt and spielen are both correct.",
+                "fr": "Les deux sujets sont au singulier : avec weder … noch, spielt et spielen sont tous deux corrects.",
+                "de": "Beide Subjekte stehen im Singular, bei weder … noch sind also spielt und spielen richtig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-quantity",
+          "estimatedDurationS": 100,
+          "timeLimitS": 150,
+          "instructions": {
+            "en": "Type the verb in brackets in the right form, in the present indicative.",
+            "fr": "Écris le verbe entre parenthèses à la bonne forme, au présent de l’indicatif.",
+            "de": "Schreib das Verb in Klammern in der richtigen Form, im Indikativ Präsens."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-quantity-1",
+              "before": "Die Mehrheit der Anwohner",
+              "after": "den Bau der Umgehungsstraße. (befürworten)",
+              "accepted": { "answers": ["befürwortet", "befürworten"] },
+              "hint": null,
+              "ruleIds": ["rule-quantity-plural"],
+              "answerExplanation": {
+                "en": "Befürwortet follows die Mehrheit, befürworten follows the plural Anwohner: both are correct.",
+                "fr": "Befürwortet suit die Mehrheit, befürworten suit le pluriel Anwohner : les deux sont corrects.",
+                "de": "Befürwortet folgt dem Singular die Mehrheit, befürworten folgt dem Plural Anwohner: Beides ist richtig."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-quantity-2",
+              "before": "Ein Großteil des Materials",
+              "after": "aus dem Ausland. (stammen)",
+              "accepted": { "answers": ["stammt"] },
+              "hint": null,
+              "ruleIds": ["rule-quantity-singular"],
+              "answerExplanation": {
+                "en": "Großteil and Materials are both singular: stammt.",
+                "fr": "Großteil et Materials sont tous deux au singulier : stammt.",
+                "de": "Großteil und Materials stehen beide im Singular: stammt."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-quantity-3",
+              "before": "Vier Fünftel der Studierenden",
+              "after": "neben dem Studium. (arbeiten)",
+              "accepted": { "answers": ["arbeiten"] },
+              "hint": null,
+              "ruleIds": ["rule-quantity-number"],
+              "answerExplanation": {
+                "en": "Vier Fünftel and der Studierenden are both plural: arbeiten.",
+                "fr": "Vier Fünftel et der Studierenden sont tous deux au pluriel : arbeiten.",
+                "de": "Vier Fünftel und der Studierenden stehen beide im Plural: arbeiten."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-quantity-4",
+              "before": "Eine Reihe von Fragen",
+              "after": "weiterhin offen. (bleiben)",
+              "accepted": { "answers": ["bleibt", "bleiben"] },
+              "hint": null,
+              "ruleIds": ["rule-quantity-plural"],
+              "answerExplanation": {
+                "en": "Bleibt follows eine Reihe, bleiben follows the plural Fragen: both are correct.",
+                "fr": "Bleibt suit eine Reihe, bleiben suit le pluriel Fragen : les deux sont corrects.",
+                "de": "Bleibt folgt dem Singular eine Reihe, bleiben folgt dem Plural Fragen: Beides ist richtig."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-quantity-5",
+              "before": "Die Hälfte der Klasse",
+              "after": "mit dem Bus zur Schule. (fahren)",
+              "accepted": { "answers": ["fährt"] },
+              "hint": null,
+              "ruleIds": ["rule-quantity-singular"],
+              "answerExplanation": {
+                "en": "Der Klasse is genitive singular, so the verb is singular: fährt, with an umlaut.",
+                "fr": "Der Klasse est un génitif singulier, donc le verbe est au singulier : fährt, avec un umlaut (tréma).",
+                "de": "Der Klasse ist Genitiv Singular, also steht das Verb im Singular: fährt, mit Umlaut."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

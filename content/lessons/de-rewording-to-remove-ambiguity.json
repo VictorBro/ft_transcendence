@@ -1,0 +1,1514 @@
+{
+  "schemaVersion": 2,
+  "id": "de-rewording-to-remove-ambiguity",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Nur eine Lesart: Mehrdeutiges eindeutig umformulieren",
+  "objective": {
+    "en": "Reword instructions and agreements so that they allow only one reading: spot the ambiguity, narrow the scope, exclude cases and define vague words.",
+    "fr": "Reformuler des consignes et des accords pour qu’ils n’admettent qu’une lecture : repérer l’ambiguïté, limiter la portée, exclure des cas et définir les mots vagues.",
+    "de": "Anweisungen und Vereinbarungen so umformulieren, dass sie nur eine Lesart zulassen: Mehrdeutiges erkennen, eingrenzen, ausschließen und definieren."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:51:08.040Z",
+    "inputHashes": {
+      "outline": "f68b871924b35a72254bbc9c8115372d02be8201a7e4fdb30a4b855d607e5883",
+      "brief": "abc51bb83b86e83b3638a10e8fc2f5498c5f6632182f9407ae4e0def99df9822"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["lesart", "stichtag", "schlupfloch", "auslegen"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "zwei-lesarten",
+                "praeziser",
+                "gilt-nur",
+                "nicht-gemeint",
+                "heisst-hier",
+                "massgeblich"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 176,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "jurist",
+                  "text": "In Ihrem Entwurf steht: „Neukunden und Stammkunden mit Kundenkarte erhalten zehn Prozent Rabatt.“ Das lässt zwei Lesarten zu.",
+                  "translation": {
+                    "en": "Your draft says: ‘New customers and regular customers with a loyalty card get a ten per cent discount.’ That can be read in two ways.",
+                    "fr": "Votre projet dit : « Les nouveaux clients et les clients réguliers avec carte de fidélité obtiennent dix pour cent de remise. » Cela peut se lire de deux façons."
+                  },
+                  "note": {
+                    "en": "He quotes the sentence first, then names the problem without blaming her.",
+                    "fr": "Il cite d’abord la phrase, puis nomme le problème sans l’accuser.",
+                    "de": "Er zitiert erst den Satz und benennt dann das Problem, ohne ihr einen Vorwurf zu machen."
+                  },
+                  "expressionIds": ["zwei-lesarten"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "chefin",
+                  "text": "Inwiefern? Die Karte haben doch nur die Stammkunden.",
+                  "translation": {
+                    "en": "In what way? Only the regular customers have the card, after all.",
+                    "fr": "En quoi ? Seuls les clients réguliers ont la carte, pourtant."
+                  },
+                  "note": {
+                    "en": "Inwiefern? asks for the exact reason; doch appeals to what she thinks is obvious.",
+                    "fr": "Inwiefern? demande la raison exacte ; doch renvoie à ce qui lui paraît évident.",
+                    "de": "Inwiefern? fragt nach dem genauen Grund; doch verweist auf das, was ihr selbstverständlich scheint."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "jurist",
+                  "text": "Das wissen Sie, aber nicht Ihre Leser. Man kann den Satz so auslegen, dass auch Neukunden die Karte brauchen.",
+                  "translation": {
+                    "en": "You know that, but your readers don’t. The sentence can be interpreted to mean that new customers need the card too.",
+                    "fr": "Vous le savez, mais pas vos lecteurs. On peut interpréter la phrase comme si les nouveaux clients aussi avaient besoin de la carte."
+                  },
+                  "note": {
+                    "en": "Mit Kundenkarte can refer to one noun or to both: a classic source of ambiguity.",
+                    "fr": "Mit Kundenkarte peut se rapporter à un seul nom ou aux deux : une source classique d’ambiguïté.",
+                    "de": "Mit Kundenkarte kann sich auf ein Nomen oder auf beide beziehen: eine klassische Quelle von Mehrdeutigkeit."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "chefin",
+                  "text": "Stimmt. Präziser ausgedrückt: Stammkunden mit Kundenkarte und alle Neukunden erhalten zehn Prozent.",
+                  "translation": {
+                    "en": "True. To put it more precisely: regular customers with a loyalty card and all new customers get ten per cent.",
+                    "fr": "C’est vrai. Plus précisément : les clients réguliers avec carte de fidélité et tous les nouveaux clients obtiennent dix pour cent."
+                  },
+                  "note": {
+                    "en": "Changing the order and adding alle removes the second reading.",
+                    "fr": "Changer l’ordre et ajouter alle élimine la seconde lecture.",
+                    "de": "Die neue Reihenfolge und das Wort alle beseitigen die zweite Lesart."
+                  },
+                  "expressionIds": ["praeziser"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "jurist",
+                  "text": "Gut. Weiter unten versprechen Sie einen Willkommensgutschein. Bekommen den alle?",
+                  "translation": {
+                    "en": "Good. Further down you promise a welcome voucher. Does everyone get it?",
+                    "fr": "Bien. Plus bas, vous promettez un bon de bienvenue. Tout le monde le reçoit ?"
+                  },
+                  "note": {
+                    "en": "The question tests how far the promise reaches.",
+                    "fr": "La question vérifie jusqu’où va la promesse.",
+                    "de": "Die Frage prüft, wie weit das Versprechen reicht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "chefin",
+                  "text": "Nein. Das gilt nur für Neukunden, also für Personen, die noch nie bei uns bestellt haben.",
+                  "translation": {
+                    "en": "No. This applies only to new customers, that is, people who have never ordered from us before.",
+                    "fr": "Non. Cela ne vaut que pour les nouveaux clients, c’est-à-dire les personnes qui n’ont encore jamais commandé chez nous."
+                  },
+                  "note": {
+                    "en": "She limits the group and defines it straight away with also.",
+                    "fr": "Elle limite le groupe et le définit aussitôt avec also.",
+                    "de": "Sie grenzt die Gruppe ein und definiert sie gleich mit also."
+                  },
+                  "expressionIds": ["gilt-nur"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "jurist",
+                  "text": "„Zehn Prozent auf die gesamte Bestellung“: Zählt da der Versand mit?",
+                  "translation": {
+                    "en": "‘Ten per cent off the entire order’: does that include delivery?",
+                    "fr": "« Dix pour cent sur toute la commande » : la livraison est-elle comprise ?"
+                  },
+                  "note": {
+                    "en": "Words like gesamt sound clear but often leave the limits open.",
+                    "fr": "Des mots comme gesamt semblent clairs, mais laissent souvent les limites ouvertes.",
+                    "de": "Wörter wie gesamt klingen klar, lassen die Grenzen aber oft offen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "chefin",
+                  "text": "Nein, der Versand ist damit nicht gemeint. Der Rabatt bezieht sich auf den Warenwert.",
+                  "translation": {
+                    "en": "No, delivery is not meant here. The discount refers to the value of the goods.",
+                    "fr": "Non, la livraison n’est pas visée ici. La remise porte sur la valeur des articles."
+                  },
+                  "note": {
+                    "en": "First she excludes the wrong reading, then she states the right one.",
+                    "fr": "Elle exclut d’abord la mauvaise lecture, puis énonce la bonne.",
+                    "de": "Erst schließt sie die falsche Lesart aus, dann nennt sie die richtige."
+                  },
+                  "expressionIds": ["nicht-gemeint"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "jurist",
+                  "text": "Dann schreiben Sie das auch so hinein. Und wann ist eine Lieferung „spät“?",
+                  "translation": {
+                    "en": "Then write it in just like that. And when is a delivery ‘late’?",
+                    "fr": "Alors écrivez-le ainsi. Et quand une livraison est-elle « tardive » ?"
+                  },
+                  "note": {
+                    "en": "Spät is relative: everyone imagines a different time.",
+                    "fr": "Spät est relatif : chacun imagine une heure différente.",
+                    "de": "Spät ist relativ: Jeder stellt sich eine andere Uhrzeit vor."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "chefin",
+                  "text": "„Spät“ heißt hier: nach 21 Uhr.",
+                  "translation": {
+                    "en": "‘Late’ here means after 9 p.m.",
+                    "fr": "« Tardive » signifie ici : après 21 heures."
+                  },
+                  "note": {
+                    "en": "A measurable value replaces the vague word.",
+                    "fr": "Une valeur mesurable remplace le mot vague.",
+                    "de": "Ein messbarer Wert ersetzt das vage Wort."
+                  },
+                  "expressionIds": ["heisst-hier"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "jurist",
+                  "text": "Bleibt noch „Bestellungen bis 31. März“. Zählt das Absenden oder der Eingang?",
+                  "translation": {
+                    "en": "That leaves ‘orders up to 31 March’. Does sending count, or receipt?",
+                    "fr": "Reste « commandes jusqu’au 31 mars ». Est-ce l’envoi qui compte ou la réception ?"
+                  },
+                  "note": {
+                    "en": "Bleibt noch … (without es) is a concise way to introduce the last point.",
+                    "fr": "Bleibt noch … (sans es) introduit le dernier point de façon concise.",
+                    "de": "Bleibt noch … (ohne es) leitet knapp den letzten Punkt ein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "chefin",
+                  "text": "Maßgeblich ist der Eingang bei uns. Der Stichtag ist der 31. März, 24 Uhr.",
+                  "translation": {
+                    "en": "What counts is receipt by us. The cut-off date is 31 March, midnight at the end of the day.",
+                    "fr": "Ce qui compte, c’est la réception chez nous. La date butoir est le 31 mars à minuit, en fin de journée."
+                  },
+                  "note": {
+                    "en": "24 Uhr is the end of the day, 0 Uhr the beginning.",
+                    "fr": "24 Uhr désigne la fin de la journée, 0 Uhr le début.",
+                    "de": "24 Uhr bezeichnet das Ende des Tages, 0 Uhr den Anfang."
+                  },
+                  "expressionIds": ["massgeblich"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "jurist",
+                  "text": "Damit ist auch das letzte Schlupfloch geschlossen.",
+                  "translation": {
+                    "en": "That closes the last loophole too.",
+                    "fr": "Voilà la dernière faille comblée, elle aussi."
+                  },
+                  "note": {
+                    "en": "Ein Schlupfloch schließen is a fixed combination.",
+                    "fr": "Ein Schlupfloch schließen est une combinaison figée.",
+                    "de": "Ein Schlupfloch schließen ist eine feste Verbindung."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "zwei-lesarten",
+                  "answerExplanation": {
+                    "en": "Zulassen means to allow: the wording allows two readings.",
+                    "fr": "Zulassen signifie admettre : la formulation admet deux lectures.",
+                    "de": "Zulassen heißt hier ermöglichen: Der Wortlaut ermöglicht zwei Lesarten."
+                  }
+                },
+                {
+                  "id": "praeziser",
+                  "answerExplanation": {
+                    "en": "Introduces the more exact wording.",
+                    "fr": "Introduit la formulation plus exacte.",
+                    "de": "Leitet die genauere Formulierung ein."
+                  }
+                },
+                {
+                  "id": "gilt-nur",
+                  "answerExplanation": {
+                    "en": "Gelten für means to apply to; nur sets the limit.",
+                    "fr": "Gelten für signifie s’appliquer à ; nur fixe la limite.",
+                    "de": "Gelten für nennt, wen die Regel betrifft; nur setzt die Grenze."
+                  }
+                },
+                {
+                  "id": "nicht-gemeint",
+                  "answerExplanation": {
+                    "en": "Excludes a case that could be read into the text.",
+                    "fr": "Exclut un cas que l’on pourrait lire dans le texte.",
+                    "de": "Schließt einen Fall aus, den man hineinlesen könnte."
+                  }
+                },
+                {
+                  "id": "heisst-hier",
+                  "answerExplanation": {
+                    "en": "Hier limits the definition to this text.",
+                    "fr": "Hier limite la définition à ce texte.",
+                    "de": "Hier beschränkt die Definition auf diesen Text."
+                  }
+                },
+                {
+                  "id": "massgeblich",
+                  "answerExplanation": {
+                    "en": "Maßgeblich means decisive: this criterion settles the matter.",
+                    "fr": "Maßgeblich signifie déterminant : ce critère tranche.",
+                    "de": "Maßgeblich bedeutet entscheidend: Dieses Kriterium gibt den Ausschlag."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "lesart",
+                  "answerExplanation": {
+                    "en": "Lesart: a way (Art) of reading (lesen) a text.",
+                    "fr": "Lesart : une manière (Art) de lire (lesen) un texte.",
+                    "de": "Lesart: eine Art, einen Text zu lesen."
+                  }
+                },
+                {
+                  "id": "stichtag",
+                  "answerExplanation": {
+                    "en": "The date that decides whether a rule applies.",
+                    "fr": "La date qui décide si une règle s’applique.",
+                    "de": "Das Datum, das entscheidet, ob eine Regelung greift."
+                  }
+                },
+                {
+                  "id": "schlupfloch",
+                  "answerExplanation": {
+                    "en": "Literally a hole to slip through (schlüpfen).",
+                    "fr": "Littéralement un trou par lequel on se glisse (schlüpfen).",
+                    "de": "Wörtlich ein Loch, durch das man schlüpft."
+                  }
+                },
+                {
+                  "id": "auslegen",
+                  "answerExplanation": {
+                    "en": "Used especially for laws, contracts and clauses.",
+                    "fr": "S’emploie surtout pour les lois, les contrats et les clauses.",
+                    "de": "Wird besonders bei Gesetzen, Verträgen und Klauseln verwendet."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["lesart", "stichtag", "schlupfloch"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "zwei-lesarten",
+              "context": {
+                "roleId": "chefin",
+                "text": "Im Entwurf steht: „Der Techniker prüft die Anlage mit der Kamera.“ Ist daran etwas unklar?"
+              },
+              "roleId": "jurist",
+              "before": "Ja.",
+              "after": "Ist die Kamera sein Werkzeug oder gehört sie zur Anlage?",
+              "choiceExpressionIds": ["zwei-lesarten", "praeziser", "gilt-nur", "massgeblich"],
+              "answerExplanation": {
+                "en": "The question that follows spells out the two readings.",
+                "fr": "La question qui suit détaille les deux lectures.",
+                "de": "Die Frage danach führt die beiden Lesarten aus."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "praeziser",
+              "context": {
+                "roleId": "jurist",
+                "text": "„Wir antworten zeitnah.“ Was soll sich ein Kunde darunter vorstellen?"
+              },
+              "roleId": "chefin",
+              "before": "Stimmt, das ist vage.",
+              "after": ": Wir antworten innerhalb von zwei Werktagen.",
+              "choiceExpressionIds": ["gilt-nur", "praeziser", "nicht-gemeint", "heisst-hier"],
+              "answerExplanation": {
+                "en": "A complete new wording follows the colon, so she introduces a rephrasing.",
+                "fr": "Une nouvelle formulation complète suit les deux-points : elle introduit donc une reformulation.",
+                "de": "Nach dem Doppelpunkt folgt ein ganzer neuer Satz: Sie leitet also eine Umformulierung ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "gilt-nur",
+              "context": {
+                "roleId": "jurist",
+                "text": "Können auch Geschäftskunden die Ware dreißig Tage lang zurückgeben?"
+              },
+              "roleId": "chefin",
+              "before": "Nein.",
+              "after": "Privatkunden.",
+              "choiceExpressionIds": ["massgeblich", "heisst-hier", "gilt-nur", "zwei-lesarten"],
+              "answerExplanation": {
+                "en": "She limits the right to one group: Das gilt nur für + group.",
+                "fr": "Elle limite le droit à un groupe : Das gilt nur für + groupe.",
+                "de": "Sie beschränkt das Recht auf eine Gruppe: Das gilt nur für + Gruppe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "nicht-gemeint",
+              "context": {
+                "roleId": "jurist",
+                "text": "„Auf alle Geräte gewähren wir drei Jahre Garantie.“ Auch auf das Zubehör?"
+              },
+              "roleId": "chefin",
+              "before": "Nein, das Zubehör",
+              "after": ".",
+              "choiceExpressionIds": [
+                "heisst-hier",
+                "massgeblich",
+                "zwei-lesarten",
+                "nicht-gemeint"
+              ],
+              "answerExplanation": {
+                "en": "Das Zubehör is the subject; the verb phrase excludes it.",
+                "fr": "Das Zubehör est le sujet ; le groupe verbal l’exclut.",
+                "de": "Das Zubehör ist das Subjekt; der Ausdruck schließt es aus."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "heisst-hier",
+              "context": {
+                "roleId": "jurist",
+                "text": "Sie schreiben „am Wochenende geschlossen“. Auch schon am Freitagnachmittag?"
+              },
+              "roleId": "chefin",
+              "before": "Nein, „Wochenende“",
+              "after": ": Samstag und Sonntag.",
+              "choiceExpressionIds": ["nicht-gemeint", "heisst-hier", "massgeblich", "gilt-nur"],
+              "answerExplanation": {
+                "en": "She defines the word: term + heißt hier + definition.",
+                "fr": "Elle définit le mot : terme + heißt hier + définition.",
+                "de": "Sie definiert das Wort: Begriff + heißt hier + Definition."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "massgeblich",
+              "context": {
+                "roleId": "jurist",
+                "text": "Die Kündigung muss bis zum 30. Juni erfolgen. Zählt das Absenden oder der Eingang?"
+              },
+              "roleId": "chefin",
+              "before": "",
+              "after": "der Eingang bei uns, nicht das Datum des Poststempels.",
+              "choiceExpressionIds": ["gilt-nur", "heisst-hier", "massgeblich", "nicht-gemeint"],
+              "answerExplanation": {
+                "en": "She names the deciding criterion; der Eingang is in the nominative.",
+                "fr": "Elle nomme le critère décisif ; der Eingang est au nominatif.",
+                "de": "Sie nennt das entscheidende Kriterium; der Eingang steht im Nominativ."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "zwei-lesarten",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "lässt" },
+                { "tokenId": "t3", "text": "zwei Lesarten" },
+                { "tokenId": "t4", "text": "zu," },
+                { "tokenId": "t5", "text": "die" },
+                { "tokenId": "t6", "text": "sich" },
+                { "tokenId": "t7", "text": "gegenseitig" },
+                { "tokenId": "t8", "text": "ausschließen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The prefix zu closes the main clause; the relative clause follows it.",
+                "fr": "Le préfixe zu ferme la principale ; la relative vient après.",
+                "de": "Die Vorsilbe zu schließt den Hauptsatz ab; danach folgt der Relativsatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "praeziser",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Präziser" },
+                { "tokenId": "t2", "text": "ausgedrückt:" },
+                { "tokenId": "t3", "text": "Der" },
+                { "tokenId": "t4", "text": "Rabatt" },
+                { "tokenId": "t5", "text": "endet" },
+                { "tokenId": "t6", "text": "am Sonntag" },
+                { "tokenId": "t7", "text": "um 18 Uhr." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "After the colon comes a complete main clause with the verb in second position.",
+                "fr": "Après les deux-points vient une principale complète, avec le verbe en deuxième position.",
+                "de": "Nach dem Doppelpunkt folgt ein vollständiger Hauptsatz mit dem Verb auf Position 2."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "gilt-nur",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "gilt" },
+                { "tokenId": "t3", "text": "nur" },
+                { "tokenId": "t4", "text": "für Kunden," },
+                { "tokenId": "t5", "text": "die" },
+                { "tokenId": "t6", "text": "noch nie" },
+                { "tokenId": "t7", "text": "bestellt" },
+                { "tokenId": "t8", "text": "haben." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Nur stands directly before the part it limits: für Kunden, die …",
+                "fr": "Nur se place juste avant l’élément qu’il limite : für Kunden, die …",
+                "de": "Nur steht direkt vor dem Teil, den es einschränkt: für Kunden, die …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "nicht-gemeint",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Die" },
+                { "tokenId": "t2", "text": "Montage vor Ort" },
+                { "tokenId": "t3", "text": "ist" },
+                { "tokenId": "t4", "text": "damit nicht" },
+                { "tokenId": "t5", "text": "gemeint." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The excluded thing comes first; the participle gemeint closes the sentence.",
+                "fr": "La chose exclue vient en premier ; le participe gemeint ferme la phrase.",
+                "de": "Das Ausgeschlossene steht vorn; das Partizip gemeint schließt den Satz ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "heisst-hier",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "„Zeitnah“" },
+                { "tokenId": "t2", "text": "heißt" },
+                { "tokenId": "t3", "text": "hier:" },
+                { "tokenId": "t4", "text": "innerhalb" },
+                { "tokenId": "t5", "text": "von" },
+                { "tokenId": "t6", "text": "drei" },
+                { "tokenId": "t7", "text": "Werktagen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "First the vague word, then heißt hier, then the measurable definition.",
+                "fr": "D’abord le mot vague, puis heißt hier, puis la définition mesurable.",
+                "de": "Erst das vage Wort, dann heißt hier, dann die messbare Definition."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "massgeblich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Maßgeblich" },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "der Preis" },
+                { "tokenId": "t4", "text": "am Tag" },
+                { "tokenId": "t5", "text": "der Bestellung." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Maßgeblich opens the sentence, so the subject der Preis follows the verb.",
+                "fr": "Maßgeblich ouvre la phrase, donc le sujet der Preis suit le verbe.",
+                "de": "Maßgeblich steht im Vorfeld, deshalb folgt das Subjekt der Preis nach dem Verb."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "zwei-lesarten",
+              "context": {
+                "roleId": "chefin",
+                "text": "„Das Angebot gilt für Jacken und Mäntel aus Wolle.“ So kann es stehen bleiben, oder?"
+              },
+              "roleId": "jurist",
+              "options": [
+                { "optionId": "o1", "text": "Nein, die Montage ist damit nicht gemeint." },
+                {
+                  "optionId": "o2",
+                  "text": "Nein. Das lässt zwei Lesarten zu: Müssen auch die Jacken aus Wolle sein?"
+                },
+                { "optionId": "o3", "text": "Nein, maßgeblich ist das Datum des Poststempels." },
+                { "optionId": "o4", "text": "Nein, „früh“ heißt hier: vor 8 Uhr." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Aus Wolle can refer to the coats alone or to both garments.",
+                "fr": "Aus Wolle peut se rapporter aux manteaux seuls ou aux deux vêtements.",
+                "de": "Aus Wolle kann sich auf die Mäntel allein oder auf beides beziehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "praeziser",
+              "context": {
+                "roleId": "jurist",
+                "text": "„Die Ware wird bald geliefert.“ Geht das auch genauer?"
+              },
+              "roleId": "chefin",
+              "options": [
+                { "optionId": "o1", "text": "Ja. Das gilt nur für Kunden mit Kundenkarte." },
+                { "optionId": "o2", "text": "Ja. Maßgeblich ist der Preis am Tag der Bestellung." },
+                { "optionId": "o3", "text": "Ja, die Lieferung ist damit nicht gemeint." },
+                {
+                  "optionId": "o4",
+                  "text": "Ja. Präziser ausgedrückt: Wir liefern innerhalb von fünf Werktagen."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He asks for a more exact wording; she replaces bald with a clear period.",
+                "fr": "Il demande une formulation plus exacte ; elle remplace bald par un délai clair.",
+                "de": "Er bittet um eine genauere Formulierung; sie ersetzt bald durch eine klare Frist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "gilt-nur",
+              "context": {
+                "roleId": "jurist",
+                "text": "Bekommen wirklich alle Kunden den Gutschein?"
+              },
+              "roleId": "chefin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Nein. Das gilt nur für Kunden, die den Newsletter abonniert haben."
+                },
+                { "optionId": "o2", "text": "Nein, „bald“ heißt hier: binnen einer Woche." },
+                { "optionId": "o3", "text": "Nein, maßgeblich ist die Uhrzeit des Anrufs." },
+                { "optionId": "o4", "text": "Nein, die Montage ist damit nicht gemeint." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks who gets the voucher; she names the only group.",
+                "fr": "Il demande qui reçoit le bon ; elle nomme le seul groupe concerné.",
+                "de": "Er fragt, wer den Gutschein bekommt; sie nennt die einzige Gruppe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "nicht-gemeint",
+              "context": {
+                "roleId": "jurist",
+                "text": "„Die Reparatur ist kostenlos.“ Müssen Sie dann auch die Anfahrt übernehmen?"
+              },
+              "roleId": "chefin",
+              "options": [
+                { "optionId": "o1", "text": "Nein, „kurzfristig“ heißt hier: am selben Tag." },
+                { "optionId": "o2", "text": "Nein, maßgeblich ist das Datum des Poststempels." },
+                {
+                  "optionId": "o3",
+                  "text": "Nein, die Anfahrt ist damit nicht gemeint. Die berechnen wir gesondert."
+                },
+                { "optionId": "o4", "text": "Nein. Präziser ausgedrückt: Wir öffnen um 9 Uhr." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She excludes the call-out from the free repair.",
+                "fr": "Elle exclut le déplacement de la réparation gratuite.",
+                "de": "Sie nimmt die Anfahrt von der kostenlosen Reparatur aus."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "heisst-hier",
+              "context": {
+                "roleId": "jurist",
+                "text": "Was verstehen Sie unter einer „kurzfristigen“ Absage?"
+              },
+              "roleId": "chefin",
+              "options": [
+                { "optionId": "o1", "text": "Das gilt nur für Neukunden." },
+                {
+                  "optionId": "o2",
+                  "text": "„Kurzfristig“ heißt hier: weniger als 24 Stunden vor dem Termin."
+                },
+                { "optionId": "o3", "text": "Der Versand ist damit nicht gemeint." },
+                { "optionId": "o4", "text": "Maßgeblich ist der Preis am Tag der Bestellung." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks for a definition, and she gives one with heißt hier.",
+                "fr": "Il demande une définition, et elle la donne avec heißt hier.",
+                "de": "Er fragt nach einer Definition, und sie gibt sie mit heißt hier."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "massgeblich",
+              "context": {
+                "roleId": "jurist",
+                "text": "Ihre Preise ändern sich täglich. Welcher wird dem Kunden berechnet?"
+              },
+              "roleId": "chefin",
+              "options": [
+                { "optionId": "o1", "text": "„Täglich“ heißt hier: von Montag bis Freitag." },
+                { "optionId": "o2", "text": "Der Preis ist damit nicht gemeint." },
+                { "optionId": "o3", "text": "Das gilt nur für Stammkunden." },
+                {
+                  "optionId": "o4",
+                  "text": "Maßgeblich ist der Preis zum Zeitpunkt der Bestellung."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Several prices are possible; she names the one that decides.",
+                "fr": "Plusieurs prix sont possibles ; elle nomme celui qui fait foi.",
+                "de": "Mehrere Preise kommen infrage; sie nennt den entscheidenden."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-lesart",
+              "wordId": "lesart",
+              "prompt": {
+                "en": "reading, possible interpretation of a text (Les…)",
+                "fr": "lecture, interprétation possible d’un texte (Les…)"
+              },
+              "accepted": { "answers": ["die Lesart"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Lesart, like die Art.",
+                "fr": "Nom féminin : die Lesart, comme die Art.",
+                "de": "Feminines Nomen: die Lesart, wie die Art."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-stichtag",
+              "wordId": "stichtag",
+              "prompt": {
+                "en": "cut-off date (Sti…)",
+                "fr": "date de référence, date butoir (Sti…)"
+              },
+              "accepted": { "answers": ["der Stichtag", "das Stichdatum"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Stichtag, like der Tag.",
+                "fr": "Nom masculin : der Stichtag, comme der Tag.",
+                "de": "Maskulines Nomen: der Stichtag, wie der Tag."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-schlupfloch",
+              "wordId": "schlupfloch",
+              "prompt": { "en": "loophole (Schl…)", "fr": "faille (dans une règle) (Schl…)" },
+              "accepted": { "answers": ["das Schlupfloch"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Schlupfloch, like das Loch.",
+                "fr": "Nom neutre : das Schlupfloch, comme das Loch.",
+                "de": "Neutrales Nomen: das Schlupfloch, wie das Loch."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-auslegen",
+              "wordId": "auslegen",
+              "prompt": {
+                "en": "to interpret, to construe (a clause) (ausl…)",
+                "fr": "interpréter (une clause) (ausl…)"
+              },
+              "accepted": { "answers": ["auslegen"] },
+              "answerExplanation": {
+                "en": "Auslegen is the usual verb for interpreting laws and contracts.",
+                "fr": "Auslegen est le verbe habituel pour interpréter lois et contrats.",
+                "de": "Auslegen ist das übliche Verb für das Deuten von Gesetzen und Verträgen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "zwei-lesarten",
+              "context": {
+                "roleId": "chefin",
+                "text": "„Kündigungen nehmen wir bis Dezember an.“ Ist das klar genug?"
+              },
+              "roleId": "jurist",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "lässt" },
+                { "tokenId": "t3", "text": "zwei Lesarten" },
+                { "tokenId": "t4", "text": "zu," },
+                { "tokenId": "t5", "text": "solange" },
+                { "tokenId": "t6", "text": "ein Datum" },
+                { "tokenId": "t7", "text": "fehlt." },
+                { "tokenId": "t8", "text": "lassen" },
+                { "tokenId": "t9", "text": "trotz" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Das takes the singular lässt. Trotz is a preposition and cannot introduce a clause; solange can.",
+                "fr": "Das demande le singulier lässt. Trotz est une préposition et ne peut pas introduire une subordonnée ; solange le peut.",
+                "de": "Zu das gehört der Singular lässt. Trotz ist eine Präposition und kann keinen Nebensatz einleiten, solange schon."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "nicht-gemeint",
+              "context": {
+                "roleId": "jurist",
+                "text": "„Zubehör inklusive.“ Umfasst das auch das Ladegerät?"
+              },
+              "roleId": "chefin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nein, das Ladegerät" },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "damit nicht" },
+                { "tokenId": "t4", "text": "gemeint." },
+                { "tokenId": "t5", "text": "hat" },
+                { "tokenId": "t6", "text": "meinen." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The charger is what is meant, so it takes sein + participle: ist … gemeint.",
+                "fr": "Le chargeur est la chose visée, d’où sein + participe : ist … gemeint.",
+                "de": "Das Ladegerät ist das Gemeinte, deshalb steht sein + Partizip: ist … gemeint."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "heisst-hier",
+              "context": {
+                "roleId": "jurist",
+                "text": "Sie versprechen „schnelle“ Hilfe. Woran kann man Sie messen?"
+              },
+              "roleId": "chefin",
+              "tokens": [
+                { "tokenId": "t1", "text": "„Schnell“" },
+                { "tokenId": "t2", "text": "heißt" },
+                { "tokenId": "t3", "text": "hier:" },
+                { "tokenId": "t4", "text": "binnen zwei Stunden" },
+                { "tokenId": "t5", "text": "nach" },
+                { "tokenId": "t6", "text": "dem Anruf." },
+                { "tokenId": "t7", "text": "heißen" },
+                { "tokenId": "t8", "text": "nachdem" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "One word is defined, so the verb is singular: heißt. Before a noun you need the preposition nach, not the conjunction nachdem.",
+                "fr": "On définit un seul mot, donc le verbe est au singulier : heißt. Devant un nom, il faut la préposition nach, pas la conjonction nachdem.",
+                "de": "Ein einzelnes Wort wird definiert, also Singular: heißt. Vor einem Nomen steht die Präposition nach, nicht die Konjunktion nachdem."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "massgeblich",
+              "context": {
+                "roleId": "jurist",
+                "text": "Und wenn die deutsche und die englische Fassung voneinander abweichen?"
+              },
+              "roleId": "chefin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Maßgeblich" },
+                { "tokenId": "t2", "text": "ist allein" },
+                { "tokenId": "t3", "text": "die" },
+                { "tokenId": "t4", "text": "deutsche" },
+                { "tokenId": "t5", "text": "Fassung." },
+                { "tokenId": "t6", "text": "sind allein" },
+                { "tokenId": "t7", "text": "deutschen" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Die deutsche Fassung is the subject: nominative singular, so ist and deutsche.",
+                "fr": "Die deutsche Fassung est le sujet : nominatif singulier, donc ist et deutsche.",
+                "de": "Die deutsche Fassung ist das Subjekt: Nominativ Singular, also ist und deutsche."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets in the right form.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses à la bonne forme.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern in der richtigen Form."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "jurist",
+                  "before": "Hier steht: „Wir reparieren Fahrräder und Roller mit Elektroantrieb.“",
+                  "translation": {
+                    "en": "It says here: ‘We repair bicycles and scooters with an electric motor.’ That can be read in two ways.",
+                    "fr": "Il est écrit ici : « Nous réparons les vélos et les trottinettes à moteur électrique. » Cela peut se lire de deux façons."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "zwei-lesarten",
+                    "accepted": {
+                      "answers": ["Das lässt zwei Lesarten zu", "Dies lässt zwei Lesarten zu"]
+                    },
+                    "answerExplanation": {
+                      "en": "Zulassen is separable: Das lässt zwei Lesarten zu.",
+                      "fr": "Zulassen est séparable : Das lässt zwei Lesarten zu.",
+                      "de": "Zulassen ist trennbar: Das lässt zwei Lesarten zu."
+                    }
+                  },
+                  "after": ". (das, zulassen, zwei Lesarten)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "chefin",
+                  "before": "Sie haben recht.",
+                  "translation": {
+                    "en": "You’re right. To put it more precisely: we repair scooters with an electric motor and bicycles of all kinds.",
+                    "fr": "Vous avez raison. Plus précisément : nous réparons les trottinettes à moteur électrique et les vélos de toutes sortes."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "praeziser",
+                    "accepted": {
+                      "answers": [
+                        "Präziser ausgedrückt",
+                        "Um es präziser auszudrücken",
+                        "Ich drücke es präziser aus",
+                        "Drücken wir es präziser aus"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Präziser ausgedrückt introduces the clearer wording.",
+                      "fr": "Präziser ausgedrückt introduit la formulation plus claire.",
+                      "de": "Präziser ausgedrückt leitet die klarere Formulierung ein."
+                    }
+                  },
+                  "after": ": Wir reparieren Roller mit Elektroantrieb und Fahrräder aller Art. (präziser, ausdrücken)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "jurist",
+                  "before": "Viel besser. Und die kostenlose Abholung: Kann die jeder nutzen?",
+                  "translation": {
+                    "en": "Much better. And the free collection: can anyone use it?",
+                    "fr": "Bien mieux. Et l’enlèvement gratuit : tout le monde peut-il en profiter ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "chefin",
+                  "before": "Nein.",
+                  "translation": {
+                    "en": "No. This applies only to customers with a service contract.",
+                    "fr": "Non. Cela ne vaut que pour les clients ayant un contrat d’entretien."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "gilt-nur",
+                    "accepted": {
+                      "answers": [
+                        "Das gilt nur für",
+                        "Dies gilt nur für",
+                        "Die gilt nur für",
+                        "Sie gilt nur für"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Gelten für + group; nur limits it: Das gilt nur für …",
+                      "fr": "Gelten für + groupe ; nur le limite : Das gilt nur für …",
+                      "de": "Gelten für + Gruppe; nur schränkt ein: Das gilt nur für …"
+                    }
+                  },
+                  "after": "Kunden mit Servicevertrag. (das, gelten, nur)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "jurist",
+                  "before": "Das gehört in den Text. Umfasst der Festpreis für „alle Arbeiten“ auch das Material?",
+                  "translation": {
+                    "en": "That belongs in the text. Does the fixed price for ‘all work’ also cover materials?",
+                    "fr": "Il faut l’écrire dans le texte. Le forfait pour « tous les travaux » comprend-il aussi le matériel ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "chefin",
+                  "before": "Nein, das Material",
+                  "translation": {
+                    "en": "No, the material is not meant here.",
+                    "fr": "Non, le matériel n’est pas visé ici."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "nicht-gemeint",
+                    "accepted": {
+                      "answers": ["ist damit nicht gemeint", "ist nicht damit gemeint"]
+                    },
+                    "answerExplanation": {
+                      "en": "She excludes the material: ist damit nicht gemeint.",
+                      "fr": "Elle exclut le matériel : ist damit nicht gemeint.",
+                      "de": "Sie schließt das Material aus: ist damit nicht gemeint."
+                    }
+                  },
+                  "after": ". (damit, gemeint)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "jurist",
+                  "before": "Und was ist eine „zügige“ Reparatur?",
+                  "translation": {
+                    "en": "And what is a ‘speedy’ repair?",
+                    "fr": "Et qu’est-ce qu’une réparation « rapide » ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "chefin",
+                  "before": "„Zügig“",
+                  "translation": {
+                    "en": "‘Speedy’ here means within five working days.",
+                    "fr": "« Rapide » signifie ici : en cinq jours ouvrables au plus."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "heisst-hier",
+                    "accepted": { "answers": ["heißt hier"] },
+                    "answerExplanation": {
+                      "en": "She fixes the meaning for this text: heißt hier.",
+                      "fr": "Elle fixe le sens pour ce texte : heißt hier.",
+                      "de": "Sie legt die Bedeutung für diesen Text fest: heißt hier."
+                    }
+                  },
+                  "after": ": innerhalb von fünf Werktagen. (heißen, hier)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "jurist",
+                  "before": "Ab wann läuft diese Frist: ab dem Auftrag oder ab der Abgabe des Fahrzeugs?",
+                  "translation": {
+                    "en": "When does this period start: from the order or from the handover of the vehicle?",
+                    "fr": "À partir de quand court ce délai : de la commande ou du dépôt du véhicule ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "chefin",
+                  "before": "",
+                  "translation": {
+                    "en": "What counts is the handover at the workshop.",
+                    "fr": "Ce qui compte, c’est le dépôt à l’atelier."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "massgeblich",
+                    "accepted": {
+                      "answers": [
+                        "Maßgeblich ist",
+                        "Maßgeblich ist hier",
+                        "Maßgeblich dafür ist",
+                        "Maßgeblich ist dabei"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She names the deciding criterion: Maßgeblich ist …",
+                      "fr": "Elle nomme le critère décisif : Maßgeblich ist …",
+                      "de": "Sie nennt das entscheidende Kriterium: Maßgeblich ist …"
+                    }
+                  },
+                  "after": "die Abgabe in der Werkstatt. (maßgeblich)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "jurist",
+                  "before": "Dann ist der Text jetzt wasserdicht.",
+                  "translation": {
+                    "en": "Then the text is now watertight.",
+                    "fr": "Alors le texte est maintenant inattaquable."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "chefin",
+                  "before": "Danke, so geht er in den Druck.",
+                  "translation": {
+                    "en": "Thank you, it will go to print like this.",
+                    "fr": "Merci, il part à l’impression tel quel."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

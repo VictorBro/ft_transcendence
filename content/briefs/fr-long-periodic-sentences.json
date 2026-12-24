@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-long-periodic-sentences",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Ce projet, dont on parle depuis dix ans… : maîtriser la phrase longue",
+  "objective": {
+    "en": "Build and read a long sentence without losing the reader: framed insertions, coordinated subordinate clauses and resumptions.",
+    "fr": "Construire et lire une phrase longue sans perdre le lecteur : incises encadrées, subordonnées en cascade et reprises.",
+    "de": "Einen langen Satz bauen und lesen, ohne den Leser zu verlieren: eingerahmte Einschübe, gereihte Nebensätze und Wiederaufnahmen."
+  },
+  "estimatedMinutes": 27,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T11:53:25.520Z",
+    "inputHashes": { "outline": "db3f4f91009f4606c9838ef8435d8ed199f2e73c090dbf906fcf244a1c48a0fe" }
+  },
+  "kind": "grammar",
+  "topic": "syntax_and_sentence_structure",
+  "scopeBoundaries": {
+    "en": "Covers insertions between subject and verb, coordinated relative and conjunctive clauses, and resumption by a noun or a summing word. Excludes semicolons, colons and brackets as tools, and the relative laquelle after a comma.",
+    "fr": "Couvre les insertions entre sujet et verbe, les relatives et conjonctives coordonnées, la reprise par un nom ou un mot récapitulatif. Exclut l'emploi du point-virgule, des deux-points et des parenthèses, et le relatif de liaison laquelle.",
+    "de": "Behandelt Einschübe zwischen Subjekt und Verb, gereihte Relativ- und Konjunktionalsätze, Wiederaufnahme durch ein Nomen oder ein zusammenfassendes Wort. Ohne Semikolon, Doppelpunkt, Klammern und das anknüpfende laquelle."
+  },
+  "prerequisites": [
+    {
+      "en": "Relative pronouns: qui, que, dont, où, auquel, à qui",
+      "fr": "Les pronoms relatifs : qui, que, dont, où, auquel, à qui",
+      "de": "Relativpronomen: qui, que, dont, où, auquel, à qui"
+    },
+    {
+      "en": "The present subjunctive and the passé simple",
+      "fr": "Le subjonctif présent et le passé simple",
+      "de": "Subjonctif présent und passé simple"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-frame",
+      "summary": {
+        "en": "An insertion between subject and verb is framed by two commas; without it, the sentence still stands.",
+        "fr": "Une insertion entre le sujet et le verbe est encadrée par deux virgules ; sans elle, la phrase tient encore.",
+        "de": "Ein Einschub zwischen Subjekt und Verb steht zwischen zwei Kommas; ohne ihn bleibt der Satz vollständig."
+      }
+    },
+    {
+      "id": "rule-core-verb",
+      "summary": {
+        "en": "After the insertion comes the main verb, which agrees with the head noun of the subject, not with the nearest noun.",
+        "fr": "Après l'insertion vient le verbe principal, accordé avec le nom noyau du sujet et non avec le nom le plus proche.",
+        "de": "Nach dem Einschub folgt das Hauptverb; es richtet sich nach dem Kern des Subjekts, nicht nach dem nächststehenden Nomen."
+      }
+    },
+    {
+      "id": "rule-own-function",
+      "summary": {
+        "en": "In a series of relative clauses, each pronoun is chosen according to its own clause: dont on parle et que personne n'a chiffré.",
+        "fr": "Dans une série de relatives, chaque pronom se choisit selon sa propre proposition : dont on parle et que personne n'a chiffré.",
+        "de": "In einer Reihe von Relativsätzen richtet sich jedes Pronomen nach seinem eigenen Satz: dont on parle et que personne n'a chiffré."
+      }
+    },
+    {
+      "id": "rule-repeat-que",
+      "summary": {
+        "en": "Que is repeated before each coordinated clause; it can also take over from quand, lorsque, comme or si.",
+        "fr": "On répète que devant chaque proposition coordonnée ; que peut aussi relayer quand, lorsque, comme ou si.",
+        "de": "Que wird vor jedem gereihten Nebensatz wiederholt; es kann auch quand, lorsque, comme oder si wiederaufnehmen."
+      }
+    },
+    {
+      "id": "rule-noun-resumption",
+      "summary": {
+        "en": "A noun, often without an article, sums up what precedes and carries a new relative clause: …, décision que nul n'attendait.",
+        "fr": "Un nom, souvent sans article, résume ce qui précède et porte une nouvelle relative : …, décision que nul n'attendait.",
+        "de": "Ein Nomen, oft ohne Artikel, fasst das Vorige zusammen und trägt einen neuen Relativsatz: …, décision que nul n'attendait."
+      }
+    },
+    {
+      "id": "rule-sum-up",
+      "summary": {
+        "en": "After a list, tout cela, rien, tous or autant de gathers the terms; the verb agrees with tout cela, rien or tous.",
+        "fr": "Après une énumération, tout cela, rien, tous ou autant de rassemble les termes ; le verbe s'accorde avec tout cela, rien ou tous.",
+        "de": "Nach einer Aufzählung bündeln tout cela, rien, tous oder autant de die Glieder; das Verb richtet sich nach tout cela, rien oder tous."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-thread",
+      "title": {
+        "en": "Keeping the main thread: subject, insertion, verb",
+        "fr": "Tenir le fil : sujet, insertion, verbe",
+        "de": "Den Faden halten: Subjekt, Einschub, Verb"
+      },
+      "ruleIds": ["rule-frame", "rule-core-verb"],
+      "explanationPlan": {
+        "en": "Show the skeleton of the long sentence: subject, framed insertion, main verb. Give the removal test, the two commas and agreement with the head noun.",
+        "fr": "Montrer le squelette de la phrase longue : sujet, insertion encadrée, verbe principal. Donner le test de suppression, les deux virgules et l'accord avec le nom noyau.",
+        "de": "Das Gerüst des langen Satzes zeigen: Subjekt, eingerahmter Einschub, Hauptverb. Weglassprobe, zwei Kommas und Kongruenz mit dem Kernnomen erklären."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Ce projet, dont on parle depuis dix ans et que personne n'a jamais chiffré, reste une promesse.",
+          "translation": {
+            "en": "This project, which has been talked about for ten years and which nobody has ever costed, remains a promise.",
+            "de": "Dieses Projekt, von dem man seit zehn Jahren spricht und dessen Kosten niemand je berechnet hat, bleibt ein Versprechen."
+          }
+        },
+        {
+          "text": "Les conclusions du rapport, si sévères qu'elles paraissent, sont justes.",
+          "translation": {
+            "en": "The report's conclusions, however harsh they may seem, are fair.",
+            "de": "Die Schlussfolgerungen des Berichts sind, so streng sie auch erscheinen mögen, zutreffend."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not forget the second comma, nor the main verb after a long relative clause.",
+          "fr": "N'oublie ni la seconde virgule, ni le verbe principal après une longue relative.",
+          "de": "Vergiss weder das zweite Komma noch das Hauptverb nach einem langen Relativsatz."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-thread-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-frame", "rule-core-verb"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-thread-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-core-verb"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-thread-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-frame"],
+          "estimatedDurationS": 90
+        }
+      ]
+    },
+    {
+      "id": "block-cascade",
+      "title": {
+        "en": "Cascading subordinate clauses",
+        "fr": "Les subordonnées en cascade",
+        "de": "Gereihte Nebensätze"
+      },
+      "ruleIds": ["rule-own-function", "rule-repeat-que"],
+      "explanationPlan": {
+        "en": "Explain that each coordinated relative has its own pronoun, that que is repeated in a series of clauses, and that it can replace quand, lorsque, comme or si.",
+        "fr": "Expliquer que chaque relative coordonnée a son propre pronom, que l'on répète que dans une série de complétives et qu'il peut relayer quand, lorsque, comme ou si.",
+        "de": "Erklären, dass jeder gereihte Relativsatz sein eigenes Pronomen hat, dass que in einer Reihe wiederholt wird und quand, lorsque, comme oder si vertreten kann."
+      },
+      "explanationDurationS": 180,
+      "examples": [
+        {
+          "text": "C'est un dossier dont elle connaît les failles et auquel elle a consacré des mois.",
+          "translation": {
+            "en": "It is a case whose weaknesses she knows and to which she has devoted months.",
+            "de": "Es ist ein Fall, dessen Schwachstellen sie kennt und dem sie Monate gewidmet hat."
+          }
+        },
+        {
+          "text": "Quand la séance fut levée et que la salle se vida, le silence devint pesant.",
+          "translation": {
+            "en": "When the session was adjourned and the room emptied, the silence grew heavy.",
+            "de": "Als die Sitzung geschlossen wurde und der Saal sich leerte, wurde die Stille drückend."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not copy the first relative pronoun automatically: check the construction of the second verb.",
+          "fr": "Ne recopie pas machinalement le premier relatif : vérifie la construction du second verbe.",
+          "de": "Übernimm nicht mechanisch das erste Relativpronomen: Prüfe die Konstruktion des zweiten Verbs."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-cascade-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-own-function", "rule-repeat-que"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-cascade-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-own-function", "rule-repeat-que"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-cascade-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-own-function", "rule-repeat-que"],
+          "estimatedDurationS": 90
+        }
+      ]
+    },
+    {
+      "id": "block-resume",
+      "title": {
+        "en": "Resuming to move forward",
+        "fr": "Reprendre pour mieux repartir",
+        "de": "Wiederaufnehmen und weiterführen"
+      },
+      "ruleIds": ["rule-noun-resumption", "rule-sum-up"],
+      "explanationPlan": {
+        "en": "Present the summarising noun followed by a relative clause, then the words that gather a list, with the agreement of the verb.",
+        "fr": "Présenter le nom qui résume suivi d'une relative, puis les mots qui rassemblent une énumération, avec l'accord du verbe.",
+        "de": "Das zusammenfassende Nomen mit Relativsatz vorstellen, dann die Wörter, die eine Aufzählung bündeln, mit der Kongruenz des Verbs."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Le conseil a rejeté le plan, décision que nul n'attendait.",
+          "translation": {
+            "en": "The board rejected the plan, a decision nobody was expecting.",
+            "de": "Der Rat hat den Plan abgelehnt, eine Entscheidung, die niemand erwartet hatte."
+          }
+        },
+        {
+          "text": "Le bruit, la chaleur, la foule, tout cela l'épuisait.",
+          "translation": {
+            "en": "The noise, the heat, the crowd, all of it exhausted him.",
+            "de": "Der Lärm, die Hitze, die Menschenmenge, all das erschöpfte ihn."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "After tout cela, the verb is singular, even if the list is plural.",
+          "fr": "Après tout cela, le verbe est au singulier, même si l'énumération est au pluriel.",
+          "de": "Nach tout cela steht das Verb im Singular, auch wenn die Aufzählung im Plural steht."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-resume-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-noun-resumption", "rule-sum-up"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-resume-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-noun-resumption", "rule-sum-up"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-resume-order",
+          "type": "grammar_word_order",
+          "itemCount": 2,
+          "ruleIds": ["rule-noun-resumption", "rule-sum-up"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-thread",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-core-verb"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 110
+      },
+      {
+        "pageId": "exam-cascade",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-own-function", "rule-repeat-que"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-resume",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-noun-resumption", "rule-sum-up"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-frame", "rule-noun-resumption"],
+        "estimatedDurationS": 90,
+        "timeLimitS": 135
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 2,
+  "id": "de-agreement-coordinated-subjects",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Du und ich, die Mehrheit der Befragten: Kongruenz des Verbs",
+  "objective": {
+    "en": "Choose the person and number of the verb after joined subjects (du und ich, weder er noch sie) and after expressions of quantity (die Mehrheit der Befragten).",
+    "fr": "Choisir la personne et le nombre du verbe après des sujets coordonnés (du und ich, weder er noch sie) et après une expression de quantité (die Mehrheit der Befragten).",
+    "de": "Person und Zahl des Verbs nach verbundenen Subjekten (du und ich, weder er noch sie) und nach Mengenangaben (die Mehrheit der Befragten) sicher wählen."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T12:24:23.412Z",
+    "inputHashes": { "outline": "5c982433e4d2452498313fecceb4206ef08ba979173642cb2c51058e2d31a699" }
+  },
+  "kind": "grammar",
+  "topic": "agreement",
+  "scopeBoundaries": {
+    "en": "Covers subjects joined by und, oder, nicht nur … sondern auch and weder … noch, and quantities with a noun. Leaves out weder … noch with different persons and plural fractions or percentages with a singular noun.",
+    "fr": "Traite les sujets reliés par und, oder, nicht nur … sondern auch et weder … noch, et les quantités suivies d’un nom. Laisse de côté weder … noch avec des personnes différentes et les fractions ou pourcentages au pluriel avec un nom singulier.",
+    "de": "Behandelt Subjekte mit und, oder, nicht nur … sondern auch und weder … noch sowie Mengenangaben mit Nomen. Ausgeklammert sind weder … noch mit verschiedenen Personen und Brüche oder Prozente im Plural mit einem Nomen im Singular."
+  },
+  "prerequisites": [
+    {
+      "en": "Two-part conjunctions: entweder … oder, nicht nur … sondern auch, weder … noch",
+      "fr": "Les conjonctions doubles : entweder … oder, nicht nur … sondern auch, weder … noch",
+      "de": "Zweiteilige Konjunktionen: entweder … oder, nicht nur … sondern auch, weder … noch"
+    },
+    {
+      "en": "The genitive, fractions and percentages",
+      "fr": "Le génitif, les fractions et les pourcentages",
+      "de": "Genitiv, Bruchzahlen und Prozentangaben"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-person",
+      "summary": {
+        "en": "With und, ich plus another person takes the wir form; du or ihr plus a third person takes the ihr form.",
+        "fr": "Avec und, ich plus une autre personne demande la forme de wir ; du ou ihr plus une 3e personne demande la forme de ihr.",
+        "de": "Bei und verlangt ich plus eine andere Person die wir-Form, du oder ihr plus eine dritte Person die ihr-Form."
+      }
+    },
+    {
+      "id": "rule-nearest",
+      "summary": {
+        "en": "With (entweder …) oder and nicht nur … sondern auch, the verb agrees with the nearest subject.",
+        "fr": "Avec (entweder …) oder et nicht nur … sondern auch, le verbe s’accorde avec le sujet le plus proche.",
+        "de": "Bei (entweder …) oder und nicht nur … sondern auch richtet sich das Verb nach dem nächststehenden Subjekt."
+      }
+    },
+    {
+      "id": "rule-weder-noch",
+      "summary": {
+        "en": "When weder … noch joins two singular third-person subjects, the verb may be singular or plural.",
+        "fr": "Quand weder … noch relie deux sujets à la 3e personne du singulier, le verbe peut être au singulier ou au pluriel.",
+        "de": "Verbindet weder … noch zwei Subjekte in der 3. Person Singular, kann das Verb im Singular oder im Plural stehen."
+      }
+    },
+    {
+      "id": "rule-quantity-plural",
+      "summary": {
+        "en": "After a singular quantity noun with a plural noun (die Mehrheit der Befragten), the verb may be singular or plural.",
+        "fr": "Après un nom de quantité singulier suivi d’un nom pluriel (die Mehrheit der Befragten), le verbe peut être au singulier ou au pluriel.",
+        "de": "Nach einem Mengenwort im Singular mit einem Nomen im Plural (die Mehrheit der Befragten) sind Singular und Plural möglich."
+      }
+    },
+    {
+      "id": "rule-quantity-singular",
+      "summary": {
+        "en": "If the quantity noun and the noun after it are both singular (die Mehrheit der Bevölkerung), the verb is singular.",
+        "fr": "Si le nom de quantité et le nom qui suit sont tous deux au singulier (die Mehrheit der Bevölkerung), le verbe est au singulier.",
+        "de": "Stehen Mengenwort und folgendes Nomen im Singular (die Mehrheit der Bevölkerung), steht das Verb im Singular."
+      }
+    },
+    {
+      "id": "rule-quantity-number",
+      "summary": {
+        "en": "After a plural fraction or percentage with a plural noun (zwei Drittel der Befragten), the verb is plural.",
+        "fr": "Après une fraction ou un pourcentage au pluriel suivi d’un nom pluriel (zwei Drittel der Befragten), le verbe est au pluriel.",
+        "de": "Nach einem Bruch oder einer Prozentangabe im Plural mit einem Nomen im Plural (zwei Drittel der Befragten) steht das Verb im Plural."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-joined",
+      "title": {
+        "en": "Joined subjects: und, oder, weder … noch",
+        "fr": "Sujets coordonnés : und, oder, weder … noch",
+        "de": "Verbundene Subjekte: und, oder, weder … noch"
+      },
+      "ruleIds": ["rule-person", "rule-nearest", "rule-weder-noch"],
+      "explanationPlan": {
+        "en": "Show which person wins with und, by replacing the subjects with wir or ihr. Contrast this with oder and nicht nur … sondern auch, where the nearest subject decides. Show that weder … noch allows singular and plural.",
+        "fr": "Montrer quelle personne l’emporte avec und, en remplaçant les sujets par wir ou ihr. Opposer ce cas à oder et nicht nur … sondern auch, où le sujet le plus proche décide. Montrer que weder … noch admet le singulier et le pluriel.",
+        "de": "Zeigen, welche Person sich bei und durchsetzt, indem man die Subjekte durch wir oder ihr ersetzt. Dem oder und nicht nur … sondern auch gegenüberstellen, wo das nächststehende Subjekt entscheidet. Zeigen, dass weder … noch Singular und Plural zulässt."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Du und ich haben recht.",
+          "translation": { "en": "You and I are right.", "fr": "Toi et moi, nous avons raison." }
+        },
+        {
+          "text": "Du und Jonas habt euch geirrt.",
+          "translation": {
+            "en": "You and Jonas were wrong.",
+            "fr": "Jonas et toi, vous vous êtes trompés."
+          }
+        },
+        {
+          "text": "Entweder er oder ich habe das Licht angelassen.",
+          "translation": {
+            "en": "Either he or I left the light on.",
+            "fr": "C’est lui ou moi qui ai laissé la lumière allumée."
+          }
+        },
+        {
+          "text": "Weder er noch sie hat angerufen.",
+          "translation": {
+            "en": "Neither he nor she has called.",
+            "fr": "Ni lui ni elle n’a appelé."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The reflexive pronoun follows the same person as the verb: du und Jonas habt euch geirrt.",
+          "fr": "Le pronom réfléchi suit la même personne que le verbe : du und Jonas habt euch geirrt.",
+          "de": "Das Reflexivpronomen folgt derselben Person wie das Verb: du und Jonas habt euch geirrt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-joined-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["rule-person", "rule-nearest", "rule-weder-noch"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-joined-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-person", "rule-nearest", "rule-weder-noch"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-joined-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-person", "rule-nearest"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-quantity",
+      "title": {
+        "en": "Quantities: die Mehrheit, die Hälfte, zwei Drittel",
+        "fr": "Quantités : die Mehrheit, die Hälfte, zwei Drittel",
+        "de": "Mengenangaben: die Mehrheit, die Hälfte, zwei Drittel"
+      },
+      "ruleIds": ["rule-quantity-plural", "rule-quantity-singular", "rule-quantity-number"],
+      "explanationPlan": {
+        "en": "Compare die Mehrheit der Befragten (singular by form, plural by sense), die Mehrheit der Bevölkerung (singular) and zwei Drittel der Befragten (plural). The learner checks two things: the number of the quantity word and that of the noun after it.",
+        "fr": "Comparer die Mehrheit der Befragten (singulier selon la forme, pluriel selon le sens), die Mehrheit der Bevölkerung (singulier) et zwei Drittel der Befragten (pluriel). L’élève vérifie deux choses : le nombre du mot de quantité et celui du nom qui suit.",
+        "de": "Die Mehrheit der Befragten (Singular nach der Form, Plural nach dem Sinn), die Mehrheit der Bevölkerung (Singular) und zwei Drittel der Befragten (Plural) vergleichen. Zu prüfen sind zwei Dinge: die Zahl des Mengenworts und die des folgenden Nomens."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Die Mehrheit der Befragten ist dagegen.",
+          "translation": {
+            "en": "The majority of those surveyed are against it.",
+            "fr": "La majorité des personnes interrogées est contre."
+          }
+        },
+        {
+          "text": "Die Mehrheit der Bevölkerung ist dagegen.",
+          "translation": {
+            "en": "The majority of the population is against it.",
+            "fr": "La majorité de la population est contre."
+          }
+        },
+        {
+          "text": "Zwei Drittel der Befragten sind dagegen.",
+          "translation": {
+            "en": "Two thirds of those surveyed are against it.",
+            "fr": "Les deux tiers des personnes interrogées sont contre."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Bevölkerung, Personal and Klasse mean many people, but they are singular nouns: the verb stays singular.",
+          "fr": "Bevölkerung, Personal et Klasse désignent plusieurs personnes, mais ce sont des noms au singulier : le verbe reste au singulier.",
+          "de": "Bevölkerung, Personal und Klasse meinen viele Menschen, stehen aber im Singular: Das Verb bleibt im Singular."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-quantity-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["rule-quantity-plural", "rule-quantity-singular", "rule-quantity-number"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-quantity-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-quantity-plural", "rule-quantity-singular", "rule-quantity-number"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-quantity-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-quantity-singular", "rule-quantity-number"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-person",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-person"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-nearest",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-nearest", "rule-weder-noch"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-quantity",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-quantity-plural", "rule-quantity-singular", "rule-quantity-number"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
