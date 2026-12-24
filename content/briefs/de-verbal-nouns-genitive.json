@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 2,
+  "id": "de-verbal-nouns-genitive",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Die Ankunft des Zuges: Genitiv nach Verbalnomen",
+  "objective": {
+    "en": "Turn a sentence into a noun phrase in which the subject or object becomes a genitive, or takes von when there is no article.",
+    "fr": "Transformer une phrase en groupe nominal où le sujet ou l’objet passe au génitif, ou prend von s’il n’y a pas d’article.",
+    "de": "Aus einem Satz eine Nominalgruppe machen, in der Subjekt oder Objekt zum Genitiv wird, ohne Artikel mit von."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:46:15.426Z",
+    "inputHashes": { "outline": "76656e0144c60a91df58379a9eae0bb25dbe5b943cd144eb3109b31c385343e1" }
+  },
+  "kind": "grammar",
+  "topic": "nouns_and_determiners",
+  "scopeBoundaries": {
+    "en": "Covers the genitive of the former subject or accusative object after a verbal noun, and von + dative without an article. Leaves out possessives (seine Ankunft), names and the change of adverbs into adjectives.",
+    "fr": "Couvre le génitif de l’ancien sujet ou objet à l’accusatif après un nom verbal, et von + datif sans article. Exclut les possessifs (seine Ankunft), les noms propres et le passage de l’adverbe à l’adjectif.",
+    "de": "Behandelt den Genitiv des früheren Subjekts oder Akkusativobjekts nach einem Verbalnomen und von + Dativ ohne Artikel. Nicht behandelt: Possessivartikel (seine Ankunft), Eigennamen, Adverbien, die zu Adjektiven werden."
+  },
+  "prerequisites": [
+    {
+      "en": "Genitive forms of articles and nouns: des Lehrers, der Tür",
+      "fr": "Les formes du génitif des articles et des noms : des Lehrers, der Tür",
+      "de": "Genitivformen von Artikeln und Nomen: des Lehrers, der Tür"
+    },
+    {
+      "en": "The n-declension and adjective endings in the genitive",
+      "fr": "La déclinaison faible (n-Deklination) et les terminaisons de l’adjectif au génitif",
+      "de": "Die n-Deklination und die Adjektivendungen im Genitiv"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-subject",
+      "summary": {
+        "en": "The subject of a verb without an accusative object becomes a genitive: Der Zug kommt an → die Ankunft des Zuges.",
+        "fr": "Le sujet d’un verbe sans objet à l’accusatif passe au génitif : Der Zug kommt an → die Ankunft des Zuges.",
+        "de": "Das Subjekt eines Verbs ohne Akkusativobjekt wird zum Genitiv: Der Zug kommt an → die Ankunft des Zuges."
+      }
+    },
+    {
+      "id": "rule-object",
+      "summary": {
+        "en": "The accusative object becomes a genitive: Man eröffnet das Museum → die Eröffnung des Museums.",
+        "fr": "L’objet à l’accusatif passe au génitif : Man eröffnet das Museum → die Eröffnung des Museums.",
+        "de": "Das Akkusativobjekt wird zum Genitiv: Man eröffnet das Museum → die Eröffnung des Museums."
+      }
+    },
+    {
+      "id": "rule-von",
+      "summary": {
+        "en": "A noun with no article or adjective takes von + dative: der Bau von Wohnungen. With an article or an adjective, the genitive is possible: der Bau neuer Wohnungen.",
+        "fr": "Un nom sans article ni adjectif prend von + datif : der Bau von Wohnungen. Avec un article ou un adjectif, le génitif est possible : der Bau neuer Wohnungen.",
+        "de": "Ein Nomen ohne Artikel und Adjektiv steht mit von + Dativ: der Bau von Wohnungen. Mit Artikel oder Adjektiv ist der Genitiv möglich: der Bau neuer Wohnungen."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-subject",
+      "title": {
+        "en": "The subject becomes a genitive",
+        "fr": "Le sujet passe au génitif",
+        "de": "Das Subjekt wird zum Genitiv"
+      },
+      "ruleIds": ["rule-subject"],
+      "explanationPlan": {
+        "en": "Show how the verb becomes a noun and its subject a genitive. Recall des + -s/-es, der, and the n-declension.",
+        "fr": "Montrer comment le verbe devient un nom et son sujet un génitif. Rappeler des + -s/-es, der et la déclinaison faible.",
+        "de": "Zeigen, wie das Verb zum Nomen und sein Subjekt zum Genitiv wird. An des + -s/-es, der und die n-Deklination erinnern."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Die Ankunft des Zuges verzögert sich.",
+          "translation": {
+            "en": "The arrival of the train is delayed.",
+            "fr": "L’arrivée du train est retardée."
+          }
+        },
+        {
+          "text": "Der Anstieg der Preise macht vielen Menschen Sorgen.",
+          "translation": {
+            "en": "The rise in prices worries many people.",
+            "fr": "La hausse des prix inquiète beaucoup de gens."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Nouns of the n-declension take -n or -en, not -s: des Zeugen.",
+          "fr": "Les noms de la déclinaison faible prennent -n ou -en, pas -s : des Zeugen.",
+          "de": "Nomen der n-Deklination haben -n oder -en, nicht -s: des Zeugen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-subject-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-subject"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-subject-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-subject"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-object",
+      "title": {
+        "en": "The object becomes a genitive",
+        "fr": "L’objet passe au génitif",
+        "de": "Das Objekt wird zum Genitiv"
+      },
+      "ruleIds": ["rule-object"],
+      "explanationPlan": {
+        "en": "Show that the accusative object becomes the genitive, that the doer follows with durch, and that an object with a preposition keeps it.",
+        "fr": "Montrer que l’objet à l’accusatif passe au génitif, que l’auteur de l’action suit avec durch et qu’un objet prépositionnel garde sa préposition.",
+        "de": "Zeigen, dass das Akkusativobjekt zum Genitiv wird, der Handelnde mit durch folgt und ein Objekt mit Präposition diese behält."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Die Eröffnung des Museums ist für Mai geplant.",
+          "translation": {
+            "en": "The opening of the museum is planned for May.",
+            "fr": "L’ouverture du musée est prévue pour mai."
+          }
+        },
+        {
+          "text": "Die Renovierung der Schule dauert ein Jahr.",
+          "translation": {
+            "en": "The renovation of the school is taking a year.",
+            "fr": "La rénovation de l’école dure un an."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "An object with a preposition does not become a genitive: die Suche nach dem Schlüssel.",
+          "fr": "Un objet prépositionnel ne passe pas au génitif : die Suche nach dem Schlüssel.",
+          "de": "Ein Objekt mit Präposition wird nicht zum Genitiv: die Suche nach dem Schlüssel."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-object-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-object"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-object-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-object"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-von",
+      "title": {
+        "en": "Without an article: von",
+        "fr": "Sans article : von",
+        "de": "Ohne Artikel: von"
+      },
+      "ruleIds": ["rule-von"],
+      "explanationPlan": {
+        "en": "Explain that a noun standing alone cannot show the genitive clearly and takes von + dative. Contrast with nouns that have an article or an adjective.",
+        "fr": "Expliquer qu’un nom seul ne peut pas marquer clairement le génitif et prend von + datif. Comparer avec les noms qui ont un article ou un adjectif.",
+        "de": "Erklären, dass ein Nomen allein den Genitiv nicht deutlich zeigen kann und mit von + Dativ steht. Mit Nomen mit Artikel oder Adjektiv vergleichen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Die Stadt fördert den Bau von Wohnungen.",
+          "translation": {
+            "en": "The city supports the building of flats.",
+            "fr": "La ville soutient la construction de logements."
+          }
+        },
+        {
+          "text": "Die Stadt fördert den Bau neuer Wohnungen.",
+          "translation": {
+            "en": "The city supports the building of new flats.",
+            "fr": "La ville soutient la construction de nouveaux logements."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not forget the dative plural -n after von: der Kauf von Büchern.",
+          "fr": "N’oublie pas le -n du datif pluriel après von : der Kauf von Büchern.",
+          "de": "Vergiss nach von das -n im Dativ Plural nicht: der Kauf von Büchern."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-von-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-von"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-von-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-von"],
+          "estimatedDurationS": 100
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-subject",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-subject"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-object",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-object"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-von",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-von"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-subject", "rule-object", "rule-von"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

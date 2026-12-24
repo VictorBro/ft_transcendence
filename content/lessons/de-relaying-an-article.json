@@ -1,0 +1,1623 @@
+{
+  "schemaVersion": 2,
+  "id": "de-relaying-an-article",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Den Inhalt eines Artikels wiedergeben",
+  "objective": {
+    "en": "Briefly relay a newspaper article to someone: its topic, the author’s opinion, her evidence and the conclusion.",
+    "fr": "Rendre compte brièvement d’un article de journal : le sujet, l’avis de l’auteure, ses preuves et la conclusion.",
+    "de": "Einen Zeitungsartikel für andere knapp wiedergeben: Thema, Meinung der Autorin, Belege und Fazit."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:54:21.783Z",
+    "inputHashes": {
+      "outline": "1ebc59d44ff8b5edc3362d86c3ec0479954230a3a352c809e5d5db9aba332f40",
+      "brief": "8bb814dddfcdcb703e8f78e5db9cd31a489d7366b6ff49988a7cc2ed99db95ec"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["these", "beleg", "kernaussage", "fazit"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "worum-geht-es",
+                "es-geht-um",
+                "autorin-meint",
+                "wie-begruendet",
+                "als-beleg",
+                "weist-darauf-hin",
+                "zusammenfassend"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "kollegin",
+                  "text": "Du bist ja ganz vertieft. Worum geht es in dem Artikel?",
+                  "translation": {
+                    "en": "You’re completely absorbed. What is the article about?",
+                    "fr": "Tu es complètement absorbé. De quoi parle l’article ?"
+                  },
+                  "note": {
+                    "en": "Worum geht es …? asks for the topic.",
+                    "fr": "Worum geht es … ? demande le sujet.",
+                    "de": "Worum geht es …? fragt nach dem Thema."
+                  },
+                  "expressionIds": ["worum-geht-es"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "kollege",
+                  "text": "In dem Artikel geht es um steigende Mieten.",
+                  "translation": {
+                    "en": "The article is about rising rents.",
+                    "fr": "L’article parle de la hausse des loyers."
+                  },
+                  "note": {
+                    "en": "Start with the topic: es geht um + accusative.",
+                    "fr": "Commence par le sujet : es geht um + accusatif.",
+                    "de": "Beginne mit dem Thema: es geht um + Akkusativ."
+                  },
+                  "expressionIds": ["es-geht-um"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "kollegin",
+                  "text": "Das Thema ist gerade überall. Und was ist die Kernaussage?",
+                  "translation": {
+                    "en": "That topic is everywhere at the moment. And what is the key message?",
+                    "fr": "Ce sujet est partout en ce moment. Et quel est le message principal ?"
+                  },
+                  "note": {
+                    "en": "Die Kernaussage is the most important statement of a text.",
+                    "fr": "Die Kernaussage est l’affirmation la plus importante d’un texte.",
+                    "de": "Die Kernaussage ist die wichtigste Aussage eines Textes."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "kollege",
+                  "text": "Die Autorin meint, die Städte müssten viel mehr bauen.",
+                  "translation": {
+                    "en": "The author thinks the cities ought to build much more.",
+                    "fr": "L’auteure estime que les villes devraient construire bien davantage."
+                  },
+                  "note": {
+                    "en": "Müssten is Konjunktiv II: he relays her opinion without making it his own.",
+                    "fr": "Müssten est au Konjunktiv II : il rapporte l’avis de l’auteure sans le reprendre à son compte.",
+                    "de": "Müssten ist Konjunktiv II: Er gibt ihre Meinung wieder, ohne sie zu seiner eigenen zu machen."
+                  },
+                  "expressionIds": ["autorin-meint"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "kollegin",
+                  "text": "Das fordern viele. Wie begründet sie das?",
+                  "translation": {
+                    "en": "Many people are calling for that. How does she justify that?",
+                    "fr": "Beaucoup de gens le réclament. Comment justifie-t-elle cela ?"
+                  },
+                  "note": {
+                    "en": "Das refers back to the opinion he has just relayed.",
+                    "fr": "Das renvoie à l’avis qu’il vient de rapporter.",
+                    "de": "Das bezieht sich auf die Meinung, die er gerade wiedergegeben hat."
+                  },
+                  "expressionIds": ["wie-begruendet"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "kollege",
+                  "text": "Sie weist darauf hin, dass in den Großstädten Tausende Wohnungen fehlen.",
+                  "translation": {
+                    "en": "She points out that thousands of flats are lacking in the big cities.",
+                    "fr": "Elle fait remarquer qu’il manque des milliers de logements dans les grandes villes."
+                  },
+                  "note": {
+                    "en": "Darauf announces the dass clause; hin stands at the end of the main clause.",
+                    "fr": "Darauf annonce la proposition en dass ; hin se place à la fin de la principale.",
+                    "de": "Darauf kündigt den dass-Satz an; hin steht am Ende des Hauptsatzes."
+                  },
+                  "expressionIds": ["weist-darauf-hin"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "kollegin",
+                  "text": "Hat sie dafür auch Zahlen?",
+                  "translation": {
+                    "en": "Does she have figures for that too?",
+                    "fr": "A-t-elle aussi des chiffres pour l’appuyer ?"
+                  },
+                  "note": {
+                    "en": "Dafür means: to support this claim.",
+                    "fr": "Dafür signifie ici : pour appuyer cette affirmation.",
+                    "de": "Dafür heißt hier: um diese Behauptung zu stützen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "kollege",
+                  "text": "Ja. Als Beleg nennt sie eine aktuelle Studie. Demnach steigen die Mieten seit Jahren.",
+                  "translation": {
+                    "en": "Yes. As evidence, she cites a recent study. According to it, rents have been rising for years.",
+                    "fr": "Oui. Comme preuve, elle cite une étude récente. Selon celle-ci, les loyers augmentent depuis des années."
+                  },
+                  "note": {
+                    "en": "Demnach means “according to it” and refers to the study.",
+                    "fr": "Demnach signifie « selon celle-ci » et renvoie à l’étude.",
+                    "de": "Demnach bezieht sich auf die Studie: nach dem, was dort steht."
+                  },
+                  "expressionIds": ["als-beleg"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "kollegin",
+                  "text": "Und welches Fazit zieht sie?",
+                  "translation": {
+                    "en": "And what conclusion does she draw?",
+                    "fr": "Et quelle conclusion en tire-t-elle ?"
+                  },
+                  "note": {
+                    "en": "Ein Fazit ziehen is a fixed combination.",
+                    "fr": "Ein Fazit ziehen est une combinaison figée.",
+                    "de": "Ein Fazit ziehen ist eine feste Verbindung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "kollege",
+                  "text": "Zusammenfassend lässt sich sagen, dass sie vor allem die Städte in der Pflicht sieht.",
+                  "translation": {
+                    "en": "To sum up, it can be said that she sees the cities above all as responsible.",
+                    "fr": "En résumé, on peut dire que, pour elle, c’est surtout aux villes d’agir."
+                  },
+                  "note": {
+                    "en": "Jemanden in der Pflicht sehen: to think that someone has to act.",
+                    "fr": "Jemanden in der Pflicht sehen : penser que c’est à quelqu’un d’agir.",
+                    "de": "Jemanden in der Pflicht sehen: finden, dass jemand handeln muss."
+                  },
+                  "expressionIds": ["zusammenfassend"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "kollegin",
+                  "text": "Danke! Dann muss ich den Text ja nicht mehr selbst lesen.",
+                  "translation": {
+                    "en": "Thanks! Then I don’t have to read the text myself any more.",
+                    "fr": "Merci ! Alors je n’ai plus besoin de lire le texte moi-même."
+                  },
+                  "note": {
+                    "en": "The particle ja shows that this follows from what he said.",
+                    "fr": "La particule ja montre que cela découle de ce qu’il a dit.",
+                    "de": "Die Partikel ja zeigt, dass sich das aus dem Gesagten ergibt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "kollege",
+                  "text": "Doch, lies ihn ruhig! Er ist wirklich gut geschrieben.",
+                  "translation": {
+                    "en": "No, do read it! It’s really well written.",
+                    "fr": "Si, lis-le donc ! Il est vraiment bien écrit."
+                  },
+                  "note": {
+                    "en": "Doch contradicts her negative sentence; ruhig makes the imperative encouraging.",
+                    "fr": "Doch contredit sa phrase négative ; ruhig rend l’impératif encourageant.",
+                    "de": "Doch widerspricht ihrem verneinten Satz; ruhig macht den Imperativ ermunternd."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "worum-geht-es",
+                  "answerExplanation": {
+                    "en": "Worum (um + was) asks for the topic.",
+                    "fr": "Worum (um + was) demande le sujet.",
+                    "de": "Worum (um + was) fragt nach dem Thema."
+                  }
+                },
+                {
+                  "id": "es-geht-um",
+                  "answerExplanation": {
+                    "en": "Es geht um + accusative names the topic.",
+                    "fr": "Es geht um + accusatif annonce le sujet.",
+                    "de": "Es geht um + Akkusativ nennt das Thema."
+                  }
+                },
+                {
+                  "id": "autorin-meint",
+                  "answerExplanation": {
+                    "en": "Meinen introduces the author’s opinion.",
+                    "fr": "Meinen introduit l’avis de l’auteure.",
+                    "de": "Meinen leitet die Meinung der Autorin ein."
+                  }
+                },
+                {
+                  "id": "wie-begruendet",
+                  "answerExplanation": {
+                    "en": "Begründen means to give reasons for something.",
+                    "fr": "Begründen signifie donner les raisons de quelque chose.",
+                    "de": "Begründen heißt, Gründe für etwas zu nennen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "als-beleg",
+                  "answerExplanation": {
+                    "en": "Der Beleg is what supports a claim, such as a study.",
+                    "fr": "Der Beleg est ce qui appuie une affirmation, par exemple une étude.",
+                    "de": "Der Beleg stützt eine Behauptung, zum Beispiel eine Studie."
+                  }
+                },
+                {
+                  "id": "weist-darauf-hin",
+                  "answerExplanation": {
+                    "en": "Hinweisen auf means to draw attention to something.",
+                    "fr": "Hinweisen auf signifie attirer l’attention sur quelque chose.",
+                    "de": "Hinweisen auf heißt, auf etwas aufmerksam zu machen."
+                  }
+                },
+                {
+                  "id": "zusammenfassend",
+                  "answerExplanation": {
+                    "en": "Zusammenfassen means to summarise; this phrase opens your summary.",
+                    "fr": "Zusammenfassen signifie résumer ; cette formule ouvre ton résumé.",
+                    "de": "Zusammenfassen heißt, das Wichtigste kurz zu sagen; so beginnt deine Zusammenfassung."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "these",
+                  "answerExplanation": {
+                    "en": "Die These is a claim that someone argues for.",
+                    "fr": "Die These est une affirmation que l’on défend.",
+                    "de": "Die These ist eine Behauptung, für die jemand argumentiert."
+                  }
+                },
+                {
+                  "id": "beleg",
+                  "answerExplanation": {
+                    "en": "Der Beleg supports a claim.",
+                    "fr": "Der Beleg appuie une affirmation.",
+                    "de": "Der Beleg stützt eine Behauptung."
+                  }
+                },
+                {
+                  "id": "kernaussage",
+                  "answerExplanation": {
+                    "en": "Der Kern is the core, die Aussage the statement.",
+                    "fr": "Der Kern est le noyau, die Aussage l’énoncé.",
+                    "de": "Der Kern ist das Wichtigste, die Aussage das Gesagte."
+                  }
+                },
+                {
+                  "id": "fazit",
+                  "answerExplanation": {
+                    "en": "Das Fazit sums up the result at the end.",
+                    "fr": "Das Fazit résume le résultat à la fin.",
+                    "de": "Das Fazit fasst am Ende das Ergebnis zusammen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["these", "beleg", "kernaussage", "fazit"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "worum-geht-es",
+              "context": {
+                "roleId": "kollege",
+                "text": "Ich habe gerade etwas Interessantes in der Zeitung gelesen."
+              },
+              "roleId": "kollegin",
+              "before": "Ach ja?",
+              "after": "",
+              "choiceExpressionIds": [
+                "worum-geht-es",
+                "wie-begruendet",
+                "als-beleg",
+                "weist-darauf-hin"
+              ],
+              "answerExplanation": {
+                "en": "She knows nothing about the text yet, so she asks for the topic first.",
+                "fr": "Elle ne sait encore rien du texte : elle demande donc d’abord le sujet.",
+                "de": "Sie weiß noch nichts über den Text, also fragt sie zuerst nach dem Thema."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "es-geht-um",
+              "context": { "roleId": "kollegin", "text": "Wovon handelt der Text denn?" },
+              "roleId": "kollege",
+              "before": "",
+              "after": "die Frage, ob Homeoffice krank macht.",
+              "choiceExpressionIds": [
+                "als-beleg",
+                "es-geht-um",
+                "weist-darauf-hin",
+                "zusammenfassend"
+              ],
+              "answerExplanation": {
+                "en": "She asks for the topic: es geht um + accusative (die Frage).",
+                "fr": "Elle demande le sujet : es geht um + accusatif (die Frage).",
+                "de": "Sie fragt nach dem Thema: es geht um + Akkusativ (die Frage)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "autorin-meint",
+              "context": {
+                "roleId": "kollegin",
+                "text": "Und welche Meinung vertritt die Autorin?"
+              },
+              "roleId": "kollege",
+              "before": "",
+              "after": ", Homeoffice sei gut für die Konzentration.",
+              "choiceExpressionIds": ["es-geht-um", "als-beleg", "autorin-meint", "wie-begruendet"],
+              "answerExplanation": {
+                "en": "Meinen introduces her opinion; the Konjunktiv I sei marks it as reported.",
+                "fr": "Meinen introduit son avis ; le Konjunktiv I sei montre qu’il est rapporté.",
+                "de": "Meinen leitet ihre Meinung ein; der Konjunktiv I sei zeigt, dass sie wiedergegeben wird."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "wie-begruendet",
+              "context": {
+                "roleId": "kollege",
+                "text": "In dem Artikel geht es um Schulnoten. Die Autorin meint, man müsse sie abschaffen."
+              },
+              "roleId": "kollegin",
+              "before": "Das ist ja radikal!",
+              "after": "",
+              "choiceExpressionIds": ["worum-geht-es", "als-beleg", "es-geht-um", "wie-begruendet"],
+              "answerExplanation": {
+                "en": "She already knows the topic and the opinion; now she wants the reasons.",
+                "fr": "Elle connaît déjà le sujet et l’avis ; elle veut maintenant les raisons.",
+                "de": "Thema und Meinung kennt sie schon; jetzt will sie die Gründe wissen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "als-beleg",
+              "context": { "roleId": "kollegin", "text": "Gibt es denn Zahlen, die das stützen?" },
+              "roleId": "kollege",
+              "before": "Ja.",
+              "after": "eine Umfrage unter tausend Lehrkräften.",
+              "choiceExpressionIds": [
+                "weist-darauf-hin",
+                "zusammenfassend",
+                "als-beleg",
+                "wie-begruendet"
+              ],
+              "answerExplanation": {
+                "en": "A survey is evidence; nennen takes the accusative (eine Umfrage).",
+                "fr": "Un sondage est une preuve ; nennen demande l’accusatif (eine Umfrage).",
+                "de": "Eine Umfrage ist ein Beleg; nennen steht mit Akkusativ (eine Umfrage)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "weist-darauf-hin",
+              "context": { "roleId": "kollegin", "text": "Welches Argument führt sie an?" },
+              "roleId": "kollege",
+              "before": "",
+              "after": ", dass Kinder ohne Notendruck lieber lernen.",
+              "choiceExpressionIds": [
+                "weist-darauf-hin",
+                "es-geht-um",
+                "als-beleg",
+                "wie-begruendet"
+              ],
+              "answerExplanation": {
+                "en": "Darauf announces the dass clause with her argument.",
+                "fr": "Darauf annonce la proposition en dass qui contient son argument.",
+                "de": "Darauf kündigt den dass-Satz mit ihrem Argument an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "zusammenfassend",
+              "context": {
+                "roleId": "kollegin",
+                "text": "Kannst du mir den ganzen Text in einem Satz wiedergeben?"
+              },
+              "roleId": "kollege",
+              "before": "Klar.",
+              "after": ", dass die Autorin Schulnoten für überholt hält.",
+              "choiceExpressionIds": [
+                "autorin-meint",
+                "zusammenfassend",
+                "es-geht-um",
+                "als-beleg"
+              ],
+              "answerExplanation": {
+                "en": "She asks for a summary. Die Autorin is already named in the dass clause.",
+                "fr": "Elle demande un résumé. Die Autorin figure déjà dans la proposition en dass.",
+                "de": "Sie bittet um eine Zusammenfassung. Die Autorin steht schon im dass-Satz."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "worum-geht-es",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sag mal," },
+                { "tokenId": "t2", "text": "worum" },
+                { "tokenId": "t3", "text": "geht" },
+                { "tokenId": "t4", "text": "es" },
+                { "tokenId": "t5", "text": "in dem Artikel?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After the question word worum comes the verb, then es.",
+                "fr": "Après le mot interrogatif worum vient le verbe, puis es.",
+                "de": "Nach dem Fragewort worum kommt das Verb, dann es."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "es-geht-um",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "In dem Artikel" },
+                { "tokenId": "t2", "text": "geht" },
+                { "tokenId": "t3", "text": "es" },
+                { "tokenId": "t4", "text": "um" },
+                { "tokenId": "t5", "text": "den Mangel an Lehrkräften." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In dem Artikel fills position 1, so the verb geht comes next and es follows it.",
+                "fr": "In dem Artikel occupe la première position : le verbe geht vient ensuite, puis es.",
+                "de": "In dem Artikel steht auf Position 1, danach kommen das Verb geht und es."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "autorin-meint",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Die Autorin" },
+                { "tokenId": "t2", "text": "meint," },
+                { "tokenId": "t3", "text": "die Klassen" },
+                { "tokenId": "t4", "text": "seien" },
+                { "tokenId": "t5", "text": "zu groß." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Without dass, the verb seien stays in position 2 of the reported sentence.",
+                "fr": "Sans dass, le verbe seien reste en deuxième position dans la phrase rapportée.",
+                "de": "Ohne dass bleibt das Verb seien im wiedergegebenen Satz auf Position 2."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "wie-begruendet",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Interessant, aber" },
+                { "tokenId": "t2", "text": "wie" },
+                { "tokenId": "t3", "text": "begründet" },
+                { "tokenId": "t4", "text": "sie" },
+                { "tokenId": "t5", "text": "das?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Question word, verb, subject sie, object das.",
+                "fr": "Mot interrogatif, verbe, sujet sie, complément das.",
+                "de": "Fragewort, Verb, Subjekt sie, Objekt das."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "als-beleg",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Als Beleg" },
+                { "tokenId": "t2", "text": "nennt" },
+                { "tokenId": "t3", "text": "sie" },
+                { "tokenId": "t4", "text": "einen Bericht" },
+                { "tokenId": "t5", "text": "des Ministeriums." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Als Beleg fills position 1, so the subject sie follows the verb.",
+                "fr": "Als Beleg occupe la première position : le sujet sie suit donc le verbe.",
+                "de": "Als Beleg steht auf Position 1, deshalb folgt das Subjekt sie dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "weist-darauf-hin",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sie" },
+                { "tokenId": "t2", "text": "weist" },
+                { "tokenId": "t3", "text": "darauf" },
+                { "tokenId": "t4", "text": "hin," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "viele Stunden" },
+                { "tokenId": "t7", "text": "ausfallen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Hin closes the main clause; in the dass clause the verb comes last.",
+                "fr": "Hin ferme la principale ; dans la proposition en dass, le verbe est à la fin.",
+                "de": "Hin schließt den Hauptsatz; im dass-Satz steht das Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "zusammenfassend",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Zusammenfassend" },
+                { "tokenId": "t2", "text": "lässt" },
+                { "tokenId": "t3", "text": "sich" },
+                { "tokenId": "t4", "text": "sagen," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "überall Lehrkräfte" },
+                { "tokenId": "t7", "text": "fehlen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Lässt is in position 2, the infinitive sagen closes the main clause.",
+                "fr": "Lässt est en deuxième position, l’infinitif sagen ferme la principale.",
+                "de": "Lässt steht auf Position 2, der Infinitiv sagen schließt den Hauptsatz."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "worum-geht-es",
+              "context": {
+                "roleId": "kollege",
+                "text": "Heute steht etwas Spannendes in der Zeitung."
+              },
+              "roleId": "kollegin",
+              "options": [
+                { "optionId": "o1", "text": "Wie begründet sie das?" },
+                { "optionId": "o2", "text": "Erzähl! Worum geht es in dem Artikel?" },
+                { "optionId": "o3", "text": "Als Beleg nennt sie die Zeitung." },
+                {
+                  "optionId": "o4",
+                  "text": "Zusammenfassend lässt sich sagen, dass sie recht hat."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He has not said anything about the content yet, so she asks for the topic.",
+                "fr": "Il n’a encore rien dit du contenu : elle demande donc le sujet.",
+                "de": "Er hat noch nichts über den Inhalt gesagt, also fragt sie nach dem Thema."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "es-geht-um",
+              "context": { "roleId": "kollegin", "text": "Was ist denn das Thema?" },
+              "roleId": "kollege",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "In dem Artikel geht es um den Verkehr in der Innenstadt."
+                },
+                { "optionId": "o2", "text": "Als Beleg nennt sie eine Verkehrszählung." },
+                { "optionId": "o3", "text": "Ja, sie nennt konkrete Zahlen." },
+                { "optionId": "o4", "text": "Den Artikel hat eine Autorin aus Wien geschrieben." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Es geht um names the topic she asks for.",
+                "fr": "Es geht um annonce le sujet qu’elle demande.",
+                "de": "Es geht um nennt das Thema, nach dem sie fragt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "autorin-meint",
+              "context": { "roleId": "kollegin", "text": "Welche Position vertritt die Autorin?" },
+              "roleId": "kollege",
+              "options": [
+                { "optionId": "o1", "text": "In dem Artikel geht es um das Stadtzentrum." },
+                { "optionId": "o2", "text": "Als Beleg nennt sie Messungen der Stadt." },
+                { "optionId": "o3", "text": "Der Artikel steht auf der dritten Seite." },
+                {
+                  "optionId": "o4",
+                  "text": "Die Autorin meint, Autos hätten im Zentrum nichts zu suchen."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Only this reply gives an opinion; the others give the topic, the evidence or the page.",
+                "fr": "Seule cette réponse donne un avis ; les autres donnent le sujet, la preuve ou la page.",
+                "de": "Nur diese Antwort nennt eine Meinung; die anderen nennen Thema, Beleg oder Seite."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "wie-begruendet",
+              "context": {
+                "roleId": "kollege",
+                "text": "Die Autorin meint, Parken müsse deutlich teurer werden."
+              },
+              "roleId": "kollegin",
+              "options": [
+                { "optionId": "o1", "text": "Als Beleg nennt sie die Parkgebühren." },
+                { "optionId": "o2", "text": "Wann hast du dort geparkt?" },
+                { "optionId": "o3", "text": "Aha. Wie begründet sie das?" },
+                { "optionId": "o4", "text": "In dem Artikel geht es um Parkplätze." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "After an opinion, she asks for the reasons.",
+                "fr": "Après un avis, elle demande les raisons.",
+                "de": "Nach einer Meinung fragt sie nach den Gründen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "als-beleg",
+              "context": { "roleId": "kollegin", "text": "Womit belegt sie das?" },
+              "roleId": "kollege",
+              "options": [
+                { "optionId": "o1", "text": "Die Autorin meint, das sei ungerecht." },
+                { "optionId": "o2", "text": "Als Beleg nennt sie Messungen aus drei Städten." },
+                {
+                  "optionId": "o3",
+                  "text": "Zusammenfassend lässt sich sagen, dass sie dagegen ist."
+                },
+                { "optionId": "o4", "text": "In dem Artikel geht es um drei Städte." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Womit belegt sie das? asks for the evidence: the measurements.",
+                "fr": "Womit belegt sie das ? demande la preuve : les mesures.",
+                "de": "Womit belegt sie das? fragt nach dem Beleg: den Messungen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "weist-darauf-hin",
+              "context": {
+                "roleId": "kollegin",
+                "text": "Nennt sie auch Nachteile für die Geschäfte?"
+              },
+              "roleId": "kollege",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ja, sie weist darauf hin, dass manche Läden Kunden verlieren."
+                },
+                { "optionId": "o2", "text": "Ja, sie hält Autos im Zentrum für überflüssig." },
+                { "optionId": "o3", "text": "Ja, in dem Artikel geht es um den Verkehr." },
+                { "optionId": "o4", "text": "Nein, als Beleg nennt sie eine Umfrage." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Losing customers is a disadvantage for shops; the other replies name none.",
+                "fr": "Perdre des clients est un inconvénient pour les magasins ; les autres réponses n’en citent aucun.",
+                "de": "Kunden zu verlieren ist ein Nachteil für Läden; die anderen Antworten nennen keinen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "zusammenfassend",
+              "context": {
+                "roleId": "kollegin",
+                "text": "Kannst du das Ganze noch mal kurz auf den Punkt bringen?"
+              },
+              "roleId": "kollege",
+              "options": [
+                { "optionId": "o1", "text": "Als Beleg nennt sie eine Umfrage unter Händlern." },
+                { "optionId": "o2", "text": "Sie ist Journalistin und lebt in Hamburg." },
+                { "optionId": "o3", "text": "Der Artikel ist gestern erschienen." },
+                {
+                  "optionId": "o4",
+                  "text": "Zusammenfassend lässt sich sagen, dass sie eine autofreie Innenstadt fordert."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Etwas auf den Punkt bringen means to say the essential briefly: he sums up.",
+                "fr": "Etwas auf den Punkt bringen signifie dire l’essentiel en peu de mots : il résume.",
+                "de": "Etwas auf den Punkt bringen heißt, das Wesentliche kurz zu sagen: Er fasst zusammen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-these",
+              "wordId": "these",
+              "prompt": {
+                "en": "thesis (a claim someone argues for; Th…)",
+                "fr": "thèse (affirmation que l’on défend ; Th…)"
+              },
+              "accepted": { "answers": ["die These"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die These.",
+                "fr": "Nom féminin : die These.",
+                "de": "Feminines Nomen: die These."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-beleg",
+              "wordId": "beleg",
+              "prompt": {
+                "en": "piece of evidence (supporting a claim; Bel…)",
+                "fr": "élément de preuve (à l’appui d’une affirmation ; Bel…)"
+              },
+              "accepted": { "answers": ["der Beleg"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Beleg.",
+                "fr": "Nom masculin : der Beleg.",
+                "de": "Maskulines Nomen: der Beleg."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-kernaussage",
+              "wordId": "kernaussage",
+              "prompt": {
+                "en": "key message (of a text; Kerna…)",
+                "fr": "message principal (d’un texte ; Kerna…)"
+              },
+              "accepted": { "answers": ["die Kernaussage"] },
+              "answerExplanation": {
+                "en": "Feminine noun, like die Aussage: die Kernaussage.",
+                "fr": "Nom féminin, comme die Aussage : die Kernaussage.",
+                "de": "Feminines Nomen wie die Aussage: die Kernaussage."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-fazit",
+              "wordId": "fazit",
+              "prompt": {
+                "en": "conclusion (summing up the result; Fa…)",
+                "fr": "conclusion (qui résume le résultat ; Fa…)"
+              },
+              "accepted": { "answers": ["das Fazit"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Fazit.",
+                "fr": "Nom neutre : das Fazit.",
+                "de": "Neutrales Nomen: das Fazit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "es-geht-um",
+              "context": { "roleId": "kollegin", "text": "Was liest du da gerade?" },
+              "roleId": "kollege",
+              "tokens": [
+                { "tokenId": "t1", "text": "In dem Artikel" },
+                { "tokenId": "t2", "text": "geht" },
+                { "tokenId": "t3", "text": "es" },
+                { "tokenId": "t4", "text": "um" },
+                { "tokenId": "t5", "text": "Handys an Schulen." },
+                { "tokenId": "t6", "text": "handelt" },
+                { "tokenId": "t7", "text": "über" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The fixed phrase is es geht um. Handeln would need another construction, and über does not go with es geht here.",
+                "fr": "La formule figée est es geht um. Handeln demanderait une autre construction, et über ne va pas avec es geht ici.",
+                "de": "Die feste Wendung heißt es geht um. Handeln bräuchte eine andere Konstruktion, und über passt hier nicht zu es geht."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "autorin-meint",
+              "context": {
+                "roleId": "kollegin",
+                "text": "Und welchen Standpunkt vertritt die Autorin?"
+              },
+              "roleId": "kollege",
+              "tokens": [
+                { "tokenId": "t1", "text": "Die Autorin" },
+                { "tokenId": "t2", "text": "meint," },
+                { "tokenId": "t3", "text": "Handys" },
+                { "tokenId": "t4", "text": "gehörten" },
+                { "tokenId": "t5", "text": "nicht in den Unterricht." },
+                { "tokenId": "t6", "text": "dass" },
+                { "tokenId": "t7", "text": "gehöre" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Handys is plural, so gehörten. With dass, the verb would have to come at the very end.",
+                "fr": "Handys est au pluriel, donc gehörten. Avec dass, le verbe devrait être tout à la fin.",
+                "de": "Handys ist Plural, also gehörten. Mit dass müsste das Verb ganz am Ende stehen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "als-beleg",
+              "context": { "roleId": "kollegin", "text": "Worauf stützt sie sich dabei?" },
+              "roleId": "kollege",
+              "tokens": [
+                { "tokenId": "t1", "text": "Als Beleg" },
+                { "tokenId": "t2", "text": "nennt" },
+                { "tokenId": "t3", "text": "sie" },
+                { "tokenId": "t4", "text": "eine Studie aus Schweden." },
+                { "tokenId": "t5", "text": "gibt" },
+                { "tokenId": "t6", "text": "ihn" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "You cite evidence with nennen. The subject is sie, the author.",
+                "fr": "On cite une preuve avec nennen. Le sujet est sie, l’auteure.",
+                "de": "Einen Beleg nennt man. Das Subjekt ist sie, die Autorin."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "weist-darauf-hin",
+              "context": { "roleId": "kollegin", "text": "Was schreibt sie über die Eltern?" },
+              "roleId": "kollege",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sie" },
+                { "tokenId": "t2", "text": "weist" },
+                { "tokenId": "t3", "text": "darauf" },
+                { "tokenId": "t4", "text": "hin," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "viele Eltern ein Verbot" },
+                { "tokenId": "t7", "text": "begrüßen." },
+                { "tokenId": "t8", "text": "daran" },
+                { "tokenId": "t9", "text": "zeigt" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The verb is hinweisen auf, so weist … darauf hin; daran and zeigt do not go with hin.",
+                "fr": "Le verbe est hinweisen auf, donc weist … darauf hin ; daran et zeigt ne vont pas avec hin.",
+                "de": "Das Verb heißt hinweisen auf, also weist … darauf hin; daran und zeigt passen nicht zu hin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "kollege",
+                  "before": "Den Text auf Seite fünf solltest du unbedingt lesen!",
+                  "translation": {
+                    "en": "You really should read the text on page five!",
+                    "fr": "Tu devrais absolument lire le texte de la page cinq !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "kollegin",
+                  "before": "Ich habe leider keine Zeit.",
+                  "translation": {
+                    "en": "Unfortunately I don’t have time. What is the article about?",
+                    "fr": "Malheureusement, je n’ai pas le temps. De quoi parle l’article ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "worum-geht-es",
+                    "accepted": {
+                      "answers": [
+                        "Worum geht es in dem Artikel",
+                        "Worum geht’s in dem Artikel",
+                        "Worum geht es denn in dem Artikel",
+                        "Worum geht’s denn in dem Artikel",
+                        "Worum geht es in dem Artikel denn",
+                        "Und worum geht es in dem Artikel"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for the topic: Worum geht es in dem Artikel?",
+                      "fr": "Elle demande le sujet : Worum geht es in dem Artikel?",
+                      "de": "Sie fragt nach dem Thema: Worum geht es in dem Artikel?"
+                    }
+                  },
+                  "after": "? (worum, gehen, in dem Artikel)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "kollege",
+                  "before": "",
+                  "translation": {
+                    "en": "The article is about the four-day week.",
+                    "fr": "L’article parle de la semaine de quatre jours."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "es-geht-um",
+                    "accepted": {
+                      "answers": [
+                        "In dem Artikel geht es um",
+                        "In dem Artikel geht’s um",
+                        "Es geht in dem Artikel um"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Es geht um + accusative names the topic: In dem Artikel geht es um die Vier-Tage-Woche.",
+                      "fr": "Es geht um + accusatif annonce le sujet : In dem Artikel geht es um die Vier-Tage-Woche.",
+                      "de": "Es geht um + Akkusativ nennt das Thema: In dem Artikel geht es um die Vier-Tage-Woche."
+                    }
+                  },
+                  "after": "die Vier-Tage-Woche. (in dem Artikel, gehen)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "kollegin",
+                  "before": "Und was hält die Autorin davon?",
+                  "translation": {
+                    "en": "And what does the author think of it?",
+                    "fr": "Et qu’en pense l’auteure ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "kollege",
+                  "before": "Ihre These ist, dass alle Betriebe das Modell testen sollten.",
+                  "translation": {
+                    "en": "Her thesis is that all companies should try out the model.",
+                    "fr": "Sa thèse est que toutes les entreprises devraient tester ce modèle."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "kollegin",
+                  "before": "Das klingt ja mutig!",
+                  "translation": {
+                    "en": "That sounds bold! How does she justify that?",
+                    "fr": "Voilà qui est audacieux ! Comment justifie-t-elle cela ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "wie-begruendet",
+                    "accepted": {
+                      "answers": [
+                        "Wie begründet sie das",
+                        "Wie begründet sie das denn",
+                        "Wie begründet sie denn das",
+                        "Wie begründet sie dies",
+                        "Wie begründet sie es",
+                        "Und wie begründet sie das",
+                        "Womit begründet sie das",
+                        "Wie begründet die Autorin das"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for the reasons: Wie begründet sie das?",
+                      "fr": "Elle demande les raisons : Wie begründet sie das?",
+                      "de": "Sie fragt nach den Gründen: Wie begründet sie das?"
+                    }
+                  },
+                  "after": "? (begründen)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "kollege",
+                  "before": "Ausgeruhte Beschäftigte machten weniger Fehler, schreibt sie.",
+                  "translation": {
+                    "en": "Rested employees make fewer mistakes, she writes.",
+                    "fr": "Les employés reposés font moins d’erreurs, écrit-elle."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "kollegin",
+                  "before": "Kann sie das auch beweisen?",
+                  "translation": {
+                    "en": "Can she prove that too?",
+                    "fr": "Peut-elle aussi le prouver ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "kollege",
+                  "before": "Ich denke schon.",
+                  "translation": {
+                    "en": "I think so. As evidence, she cites a trial with sixty companies.",
+                    "fr": "Je pense que oui. Comme preuve, elle cite un essai mené avec soixante entreprises."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "als-beleg",
+                    "accepted": {
+                      "answers": [
+                        "Als Beleg nennt sie",
+                        "Sie nennt als Beleg",
+                        "Als Beleg dafür nennt sie",
+                        "Als Beleg nennt sie dafür",
+                        "Als Beleg hierfür nennt sie",
+                        "Als Beleg nennt die Autorin",
+                        "Die Autorin nennt als Beleg",
+                        "Sie nennt als Beleg dafür"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The trial supports her claim: Als Beleg nennt sie + accusative.",
+                      "fr": "L’essai appuie son affirmation : Als Beleg nennt sie + accusatif.",
+                      "de": "Der Versuch stützt ihre Behauptung: Als Beleg nennt sie + Akkusativ."
+                    }
+                  },
+                  "after": "einen Versuch mit sechzig Firmen. (der Beleg, nennen)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "kollegin",
+                  "before": "Und was heißt das nun alles in allem?",
+                  "translation": {
+                    "en": "And what does that mean, all in all?",
+                    "fr": "Et qu’est-ce que cela signifie, au bout du compte ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "kollege",
+                  "before": "",
+                  "translation": {
+                    "en": "To sum up, it can be said that the model pays off for many companies.",
+                    "fr": "En résumé, on peut dire que le modèle est rentable pour beaucoup d’entreprises."
+                  },
+                  "gap": {
+                    "gapId": "gap-11",
+                    "expressionId": "zusammenfassend",
+                    "accepted": {
+                      "answers": [
+                        "Zusammenfassend lässt sich sagen",
+                        "Zusammenfassend lässt sich also sagen",
+                        "Es lässt sich zusammenfassend sagen",
+                        "Zusammenfassend lässt sich somit sagen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He opens his summary with Zusammenfassend lässt sich sagen, followed by a dass clause.",
+                      "fr": "Il ouvre son résumé avec Zusammenfassend lässt sich sagen, suivi d’une proposition en dass.",
+                      "de": "Er leitet seine Zusammenfassung mit Zusammenfassend lässt sich sagen ein, dann folgt ein dass-Satz."
+                    }
+                  },
+                  "after": ", dass sich das Modell für viele Betriebe lohnt. (zusammenfassend, sich lassen, sagen)"
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "kollegin",
+                  "before": "Das überzeugt mich. Den Artikel zeige ich gleich der Chefin!",
+                  "translation": {
+                    "en": "That convinces me. I’ll show the article to the boss right away!",
+                    "fr": "Cela me convainc. Je vais tout de suite montrer l’article à la cheffe !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

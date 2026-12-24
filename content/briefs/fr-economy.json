@@ -1,0 +1,714 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-economy",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Croissance, inflation, récession",
+  "objective": {
+    "en": "Follow the economic news using twelve key words, from growth to interest rates.",
+    "fr": "Comprendre l’actualité économique avec douze mots clés, de la croissance aux taux d’intérêt.",
+    "de": "Wirtschaftsnachrichten mit zwölf Schlüsselwörtern verstehen, vom Wachstum bis zum Zinssatz."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:11:24.789Z",
+    "inputHashes": { "outline": "1011fbc0f381445a1365f7e64863b6e3646888e9348f5babcbbac6af50d0c407" }
+  },
+  "kind": "vocabulary",
+  "theme": "daily_life",
+  "coverageNotes": {
+    "en": "The eight words of the outline (growth, inflation, recession, GDP, debt, deficit, purchasing power, interest rates) and four that often come with them in the news: economic climate, recovery, surplus and austerity.",
+    "fr": "Les huit mots du plan (croissance, inflation, récession, PIB, dette, déficit, pouvoir d’achat, taux d’intérêt) et quatre mots qui les accompagnent souvent dans l’actualité : conjoncture, reprise, excédent et austérité.",
+    "de": "Die acht Wörter der Gliederung (Wachstum, Inflation, Rezession, BIP, Schulden, Defizit, Kaufkraft, Zinssätze) und vier, die in den Nachrichten oft dazukommen: Konjunktur, Aufschwung, Überschuss und Sparpolitik."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve words, as the outline asks: enough to follow a short news item on the economy.",
+    "fr": "Douze mots, comme le demande le plan : assez pour suivre une brève économique.",
+    "de": "Zwölf Wörter, wie in der Gliederung verlangt: genug, um einer kurzen Wirtschaftsmeldung zu folgen."
+  },
+  "difficultyBalance": {
+    "en": "Eight core words from the outline and four more demanding ones: conjoncture, reprise, excédent, austérité.",
+    "fr": "Huit mots de base tirés du plan et quatre mots plus exigeants : conjoncture, reprise, excédent, austérité.",
+    "de": "Acht Grundwörter aus der Gliederung und vier anspruchsvollere: conjoncture, reprise, excédent, austérité."
+  },
+  "prerequisites": [],
+  "groups": [
+    {
+      "id": "activity",
+      "label": {
+        "en": "Economic activity",
+        "fr": "L’activité économique",
+        "de": "Die Wirtschaftstätigkeit"
+      },
+      "targetIds": ["croissance", "pib", "conjoncture", "recession", "reprise"],
+      "introduction": {
+        "en": "To know how a country’s economy is doing, the news often starts with **one figure**: `le PIB`, the value of everything produced in the country in a year.\n\n- When it rises, that is `la croissance`.\n- When it falls for several months, people speak of `une récession`.\n- When activity picks up again after a crisis, that is `une reprise`.\n\nThe general state of the economy at a given moment is called `la conjoncture`: it can be good or bad.",
+        "fr": "Pour savoir comment va l’économie d’un pays, l’actualité part souvent d’**un chiffre** : `le PIB`, la valeur de tout ce qui est produit dans le pays en un an.\n\n- Quand il augmente, c’est `la croissance`.\n- Quand il baisse pendant plusieurs mois, on parle d’`une récession`.\n- Quand l’activité repart après une crise, c’est `une reprise`.\n\nL’état général de l’économie à un moment donné s’appelle `la conjoncture` : elle peut être bonne ou mauvaise.",
+        "de": "Wie es der Wirtschaft eines Landes geht, zeigen die Nachrichten oft mit **einer Zahl**: `le PIB`, der Wert von allem, was in einem Jahr im Land produziert wird.\n\n- Wenn es steigt, ist das `la croissance`.\n- Wenn es mehrere Monate lang sinkt, spricht man von `une récession`.\n- Wenn es nach einer Krise wieder aufwärtsgeht, ist das `une reprise`.\n\nDie allgemeine Lage der Wirtschaft zu einem bestimmten Zeitpunkt heißt `la conjoncture`: Sie kann gut oder schlecht sein."
+      }
+    },
+    {
+      "id": "prices",
+      "label": { "en": "Prices and money", "fr": "Les prix et l’argent", "de": "Preise und Geld" },
+      "targetIds": ["inflation", "pouvoir-achat", "taux-interet"],
+      "introduction": {
+        "en": "These three words affect **everyday life** directly:\n\n- `l’inflation`: prices in general go up.\n- `le pouvoir d’achat`: what you can buy with your income. It falls when prices rise faster than wages.\n- `un taux d’intérêt`: the percentage you pay when you borrow money.\n\nCentral banks often raise rates to slow down price rises.",
+        "fr": "Ces trois mots touchent directement **la vie quotidienne** :\n\n- `l’inflation` : les prix en général augmentent.\n- `le pouvoir d’achat` : ce que tu peux acheter avec tes revenus. Il baisse quand les prix montent plus vite que les salaires.\n- `un taux d’intérêt` : le pourcentage que tu paies quand tu empruntes de l’argent.\n\nLes banques centrales relèvent souvent les taux pour freiner la hausse des prix.",
+        "de": "Diese drei Wörter betreffen direkt **den Alltag**:\n\n- `l’inflation`: Die Preise steigen allgemein.\n- `le pouvoir d’achat`: was du mit deinem Einkommen kaufen kannst. Diese Kaufkraft sinkt, wenn die Preise schneller steigen als die Löhne.\n- `un taux d’intérêt`: der Prozentsatz, den du zahlst, wenn du Geld leihst.\n\nZentralbanken erhöhen oft die Zinsen, um den Preisanstieg zu bremsen."
+      }
+    },
+    {
+      "id": "public-finances",
+      "label": {
+        "en": "Public finances",
+        "fr": "Les finances publiques",
+        "de": "Die Staatsfinanzen"
+      },
+      "targetIds": ["dette", "deficit", "excedent", "austerite"],
+      "introduction": {
+        "en": "A state’s budget compares **what comes in** and **what goes out**.\n\n- It spends more than it receives: `un déficit`.\n- It receives more than it spends: `un excédent`.\n- It owes money it has borrowed: `une dette`.\n\nTo balance its accounts, a government may cut spending or raise taxes. When these measures are harsh, people speak of `l’austérité`.",
+        "fr": "Le budget d’un État compare **ce qui entre** et **ce qui sort**.\n\n- Il dépense plus qu’il ne reçoit : `un déficit`.\n- Il reçoit plus qu’il ne dépense : `un excédent`.\n- Il doit de l’argent qu’il a emprunté : `une dette`.\n\nPour équilibrer ses comptes, un gouvernement peut réduire les dépenses ou augmenter les impôts. Quand ces mesures sont dures, on parle de `l’austérité`.",
+        "de": "Der Haushalt eines Staates vergleicht **die Einnahmen** und **die Ausgaben**.\n\n- Er gibt mehr aus, als er einnimmt: `un déficit`.\n- Er nimmt mehr ein, als er ausgibt: `un excédent`.\n- Er schuldet Geld, das er geliehen hat: `une dette`.\n\nUm den Haushalt auszugleichen, kann eine Regierung Ausgaben kürzen oder Steuern erhöhen. Wenn diese Maßnahmen hart sind, spricht man von `l’austérité`."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "croissance",
+      "term": "croissance",
+      "translations": {
+        "en": ["growth", "economic growth"],
+        "de": ["Wachstum", "Wirtschaftswachstum"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "la croissance",
+      "examForms": ["la croissance"],
+      "articleException": {
+        "en": "In the economic sense, this noun is normally used with the definite article: la croissance.",
+        "fr": "Au sens économique, ce nom s’emploie normalement avec l’article défini : la croissance.",
+        "de": "Im wirtschaftlichen Sinn steht dieses Nomen normalerweise mit dem bestimmten Artikel: la croissance."
+      },
+      "genderVariants": [],
+      "pronunciation": "/la kʁwasɑ̃s/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "La croissance devrait atteindre 1 % cette année.",
+        "translation": {
+          "en": "Growth is expected to reach 1% this year.",
+          "de": "Das Wachstum dürfte dieses Jahr 1 % erreichen."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "La croissance is the increase in what a country produces. It is written with a double s and ends in -ance.",
+        "fr": "La croissance, c’est l’augmentation de ce qu’un pays produit. Le mot s’écrit avec deux s et se termine par -ance.",
+        "de": "La croissance ist die Zunahme dessen, was ein Land produziert. Das Wort schreibt man mit Doppel-s und der Endung -ance."
+      },
+      "genderExplanation": {
+        "en": "Croissance is feminine, like most nouns in -ance: la croissance.",
+        "fr": "Croissance est féminin, comme la plupart des noms en -ance : la croissance.",
+        "de": "Croissance ist feminin, wie die meisten Nomen auf -ance: la croissance."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "growth of the economy (one noun in c…, with the definite article)",
+        "de": "das Wachstum der Wirtschaft (ein Nomen mit c…, mit bestimmtem Artikel)"
+      },
+      "gap": {
+        "before": "Le pays a produit 2 % de richesses de plus que l’an dernier : la ",
+        "after": " est donc de 2 %.",
+        "accepted": { "answers": ["croissance"] },
+        "referenceTargetIds": ["recession", "croissance", "dette", "conjoncture"],
+        "explanation": {
+          "en": "The country produced more than the year before: that is growth, la croissance.",
+          "fr": "Le pays a produit plus que l’année d’avant : c’est la croissance.",
+          "de": "Das Land hat mehr produziert als im Vorjahr: Das ist Wachstum, la croissance."
+        }
+      },
+      "listeningOptionTargetIds": ["croissance", "recession", "conjoncture", "reprise"]
+    },
+    {
+      "id": "pib",
+      "term": "PIB",
+      "translations": {
+        "en": ["GDP", "gross domestic product"],
+        "de": ["BIP", "Bruttoinlandsprodukt"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "le PIB",
+      "examForms": ["le PIB"],
+      "articleException": {
+        "en": "A country has one GDP, so the definite article is the usual one: le PIB.",
+        "fr": "Un pays a un seul PIB : on emploie donc d’habitude l’article défini, le PIB.",
+        "de": "Ein Land hat ein einziges BIP, daher steht gewöhnlich der bestimmte Artikel: le PIB."
+      },
+      "genderVariants": [],
+      "pronunciation": "/lə pe i be/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Le PIB de la France a légèrement augmenté.",
+        "translation": {
+          "en": "France’s GDP has risen slightly.",
+          "de": "Das BIP Frankreichs ist leicht gestiegen."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "PIB stands for produit intérieur brut. You say the three letters one by one: P-I-B.",
+        "fr": "PIB est le sigle de « produit intérieur brut ». On prononce les trois lettres une par une : P-I-B.",
+        "de": "PIB ist die Abkürzung von produit intérieur brut. Man spricht die drei Buchstaben einzeln: P-I-B."
+      },
+      "genderExplanation": {
+        "en": "PIB is masculine because its main word, produit, is masculine: le PIB.",
+        "fr": "PIB est masculin parce que son mot principal, « produit », est masculin : le PIB.",
+        "de": "PIB ist maskulin, weil das Hauptwort produit maskulin ist: le PIB."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "GDP (the abbreviation, with the definite article)",
+        "de": "das BIP (die Abkürzung, mit bestimmtem Artikel)"
+      },
+      "gap": {
+        "before": "Pour mesurer toutes les richesses produites dans le pays en un an, on calcule le ",
+        "after": ".",
+        "accepted": { "answers": ["PIB"] },
+        "referenceTargetIds": ["deficit", "pouvoir-achat", "pib", "taux-interet"],
+        "explanation": {
+          "en": "The value of everything a country produces in a year is its GDP, le PIB.",
+          "fr": "La valeur de tout ce qu’un pays produit en un an, c’est le PIB.",
+          "de": "Der Wert von allem, was ein Land in einem Jahr produziert, ist das BIP, le PIB."
+        }
+      },
+      "listeningOptionTargetIds": ["deficit", "pib", "reprise", "dette"]
+    },
+    {
+      "id": "conjoncture",
+      "term": "conjoncture",
+      "translations": {
+        "en": ["economic climate", "economic situation"],
+        "de": ["Konjunktur", "Wirtschaftslage"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "la conjoncture",
+      "examForms": ["la conjoncture"],
+      "articleException": {
+        "en": "The word refers to the situation at a given moment, so it usually takes the definite article: la conjoncture.",
+        "fr": "Le mot désigne la situation à un moment donné : il prend d’habitude l’article défini, la conjoncture.",
+        "de": "Das Wort bezeichnet die Lage zu einem bestimmten Zeitpunkt und steht daher meist mit dem bestimmten Artikel: la conjoncture."
+      },
+      "genderVariants": [],
+      "pronunciation": "/la kɔ̃ʒɔ̃ktyʁ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "La conjoncture est difficile pour les petites entreprises.",
+        "translation": {
+          "en": "The economic climate is difficult for small businesses.",
+          "de": "Die Konjunktur ist für kleine Unternehmen schwierig."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Do not confuse conjoncture (the economic climate) with conjecture (a guess).",
+        "fr": "Ne confonds pas « conjoncture » (la situation économique) et « conjecture » (une supposition).",
+        "de": "Verwechsle conjoncture (die Wirtschaftslage) nicht mit conjecture (eine Vermutung)."
+      },
+      "explanation": {
+        "en": "La conjoncture is the state of the economy at a given moment. The sound on is heard twice: con-jonc-ture.",
+        "fr": "La conjoncture, c’est l’état de l’économie à un moment donné. On entend deux fois le son « on » : con-jonc-ture.",
+        "de": "La conjoncture ist die Lage der Wirtschaft zu einem bestimmten Zeitpunkt. Den Laut on hört man zweimal: con-jonc-ture."
+      },
+      "genderExplanation": {
+        "en": "Conjoncture is feminine, like most nouns in -ture: la conjoncture.",
+        "fr": "Conjoncture est féminin, comme la plupart des noms en -ture : la conjoncture.",
+        "de": "Conjoncture ist feminin, wie die meisten Nomen auf -ture: la conjoncture."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the economic climate (one noun in conj…, with the definite article)",
+        "de": "die Konjunktur (ein Nomen mit conj…, mit bestimmtem Artikel)"
+      },
+      "gap": {
+        "before": "Les entreprises embauchent quand la ",
+        "after": " est bonne et attendent quand elle est mauvaise.",
+        "accepted": { "answers": ["conjoncture"] },
+        "referenceTargetIds": ["conjoncture", "dette", "recession", "inflation"],
+        "explanation": {
+          "en": "What can be good or bad for business is the economic climate, la conjoncture.",
+          "fr": "Ce qui peut être bon ou mauvais pour les entreprises, c’est la situation économique : la conjoncture.",
+          "de": "Was für Unternehmen gut oder schlecht sein kann, ist die Wirtschaftslage: la conjoncture."
+        }
+      },
+      "listeningOptionTargetIds": ["recession", "croissance", "inflation", "conjoncture"]
+    },
+    {
+      "id": "recession",
+      "term": "récession",
+      "translations": { "en": ["recession"], "de": ["Rezession"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une récession",
+      "examForms": ["une récession"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn ʁesesjɔ̃/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Les économistes craignent une récession l’an prochain.",
+        "translation": {
+          "en": "Economists fear a recession next year.",
+          "de": "Ökonomen befürchten für nächstes Jahr eine Rezession."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Une récession is a period when economic activity falls. The first e has an accent aigu, and the word ends in -ssion.",
+        "fr": "Une récession est une période où l’activité économique recule. Le premier e porte un accent aigu et le mot se termine par -ssion.",
+        "de": "Une récession ist eine Zeit, in der die Wirtschaftsleistung sinkt. Das erste e hat einen Accent aigu, und das Wort endet auf -ssion."
+      },
+      "genderExplanation": {
+        "en": "Récession is feminine, like nouns in -ssion in general: une récession.",
+        "fr": "Récession est féminin, comme les noms en -ssion en général : une récession.",
+        "de": "Récession ist feminin, wie Nomen auf -ssion im Allgemeinen: une récession."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a recession", "de": "eine Rezession" },
+      "gap": {
+        "before": "Le PIB recule depuis plusieurs trimestres : le pays est entré en ",
+        "after": ".",
+        "accepted": { "answers": ["récession"] },
+        "referenceTargetIds": ["reprise", "croissance", "excedent", "recession"],
+        "explanation": {
+          "en": "When GDP falls for several quarters, the country is in recession: en récession.",
+          "fr": "Quand le PIB recule pendant plusieurs trimestres, le pays est en récession.",
+          "de": "Wenn das BIP mehrere Quartale lang sinkt, ist das Land in einer Rezession: en récession."
+        }
+      },
+      "listeningOptionTargetIds": ["reprise", "recession", "inflation", "croissance"]
+    },
+    {
+      "id": "reprise",
+      "term": "reprise",
+      "translations": { "en": ["recovery", "upturn"], "de": ["Aufschwung", "Erholung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une reprise",
+      "examForms": ["une reprise"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn ʁəpʁiz/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Après la crise, le pays connaît une reprise rapide.",
+        "translation": {
+          "en": "After the crisis, the country is seeing a rapid recovery.",
+          "de": "Nach der Krise erlebt das Land einen raschen Aufschwung."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Outside economics, reprise can also mean starting something again: la reprise du travail.",
+        "fr": "Hors de l’économie, « reprise » peut aussi désigner le fait de recommencer : la reprise du travail.",
+        "de": "Außerhalb der Wirtschaft kann reprise auch die Wiederaufnahme bedeuten: la reprise du travail."
+      },
+      "explanation": {
+        "en": "Une reprise is when activity picks up again after a crisis. The word is related to the verb reprendre.",
+        "fr": "Une reprise, c’est quand l’activité repart après une crise. Le mot est lié au verbe « reprendre ».",
+        "de": "Une reprise ist, wenn die Wirtschaft nach einer Krise wieder anzieht. Das Wort ist mit dem Verb reprendre verwandt."
+      },
+      "genderExplanation": {
+        "en": "Reprise is feminine, like prise and surprise: une reprise.",
+        "fr": "Reprise est féminin, comme « prise » et « surprise » : une reprise.",
+        "de": "Reprise ist feminin, wie prise und surprise: une reprise."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a recovery of the economy (one noun in rep…)",
+        "de": "ein Aufschwung nach einer Krise (ein Nomen mit rep…)"
+      },
+      "gap": {
+        "before": "Après deux ans de crise, les usines tournent de nouveau et embauchent : c’est enfin la ",
+        "after": ".",
+        "accepted": { "answers": ["reprise"] },
+        "referenceTargetIds": ["dette", "reprise", "inflation", "recession"],
+        "explanation": {
+          "en": "Activity is picking up again after a crisis: that is the recovery, la reprise.",
+          "fr": "L’activité repart après une crise : c’est la reprise.",
+          "de": "Nach einer Krise geht es wieder aufwärts: Das ist der Aufschwung, la reprise."
+        }
+      },
+      "listeningOptionTargetIds": ["dette", "recession", "reprise", "croissance"]
+    },
+    {
+      "id": "inflation",
+      "term": "inflation",
+      "translations": { "en": ["inflation"], "de": ["Inflation"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "l’inflation",
+      "examForms": ["l’inflation", "l'inflation"],
+      "articleException": {
+        "en": "This noun usually refers to a general phenomenon and takes the definite article: l’inflation.",
+        "fr": "Ce nom désigne en général un phénomène global et prend l’article défini : l’inflation.",
+        "de": "Dieses Nomen bezeichnet meist ein allgemeines Phänomen und steht mit dem bestimmten Artikel: l’inflation."
+      },
+      "genderVariants": [],
+      "pronunciation": "/lɛ̃flasjɔ̃/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "L’inflation inquiète beaucoup de familles.",
+        "translation": {
+          "en": "Inflation worries many families.",
+          "de": "Die Inflation beunruhigt viele Familien."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "L’inflation is a general rise in prices. La becomes l’ before a vowel, and -tion is pronounced like “syon”.",
+        "fr": "L’inflation, c’est la hausse générale des prix. « La » devient « l’ » devant une voyelle et -tion se prononce « sion ».",
+        "de": "L’inflation ist der allgemeine Preisanstieg. La wird vor einem Vokal zu l’, und -tion spricht man mit einem s-Laut."
+      },
+      "genderExplanation": {
+        "en": "Inflation is feminine, like most nouns in -tion. The article l’ hides it, but you say une inflation élevée.",
+        "fr": "Inflation est féminin, comme la plupart des noms en -tion. L’article « l’ » le cache, mais on dit « une inflation élevée ».",
+        "de": "Inflation ist feminin, wie die meisten Nomen auf -tion. Der Artikel l’ verbirgt es, aber man sagt une inflation élevée."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "inflation (one noun in i…, with the definite article)",
+        "de": "die Inflation (ein Nomen mit i…, mit bestimmtem Artikel)"
+      },
+      "gap": {
+        "before": "En un an, presque tous les prix ont augmenté : l’",
+        "after": " atteint 5 %.",
+        "accepted": { "answers": ["inflation"] },
+        "referenceTargetIds": ["austerite", "croissance", "inflation", "excedent"],
+        "explanation": {
+          "en": "When prices in general go up, that is inflation: l’inflation.",
+          "fr": "Quand les prix en général augmentent, c’est l’inflation.",
+          "de": "Wenn die Preise allgemein steigen, ist das Inflation: l’inflation."
+        }
+      },
+      "listeningOptionTargetIds": ["inflation", "austerite", "recession", "excedent"]
+    },
+    {
+      "id": "pouvoir-achat",
+      "term": "pouvoir d’achat",
+      "translations": {
+        "en": ["purchasing power", "spending power", "buying power"],
+        "de": ["Kaufkraft"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "le pouvoir d’achat",
+      "examForms": ["le pouvoir d’achat", "le pouvoir d'achat"],
+      "articleException": {
+        "en": "This set expression is normally used with the definite article: le pouvoir d’achat.",
+        "fr": "Cette expression figée s’emploie normalement avec l’article défini : le pouvoir d’achat.",
+        "de": "Dieser feste Ausdruck steht normalerweise mit dem bestimmten Artikel: le pouvoir d’achat."
+      },
+      "genderVariants": [],
+      "pronunciation": "/lə puvwaʁ daʃa/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Le pouvoir d’achat des retraités a baissé.",
+        "translation": {
+          "en": "Pensioners’ purchasing power has fallen.",
+          "de": "Die Kaufkraft der Rentner ist gesunken."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Le pouvoir d’achat is what people can buy with their income. Achat comes from acheter; its final t is silent.",
+        "fr": "Le pouvoir d’achat, c’est ce qu’on peut acheter avec ses revenus. « Achat » est lié à « acheter » ; son t final ne se prononce pas.",
+        "de": "Le pouvoir d’achat ist das, was man mit seinem Einkommen kaufen kann. Achat gehört zu acheter; das t am Ende ist stumm."
+      },
+      "genderExplanation": {
+        "en": "The main word, pouvoir, is masculine: le pouvoir d’achat.",
+        "fr": "Le mot principal, « pouvoir », est masculin : le pouvoir d’achat.",
+        "de": "Das Hauptwort pouvoir ist maskulin: le pouvoir d’achat."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "purchasing power (with the definite article)",
+        "de": "die Kaufkraft (mit bestimmtem Artikel)"
+      },
+      "gap": {
+        "before": "Les prix montent, mais pas les salaires : les ménages perdent du ",
+        "after": ".",
+        "accepted": { "answers": ["pouvoir d’achat", "pouvoir d'achat"] },
+        "referenceTargetIds": ["pouvoir-achat", "pib", "taux-interet", "deficit"],
+        "explanation": {
+          "en": "With the same wages and higher prices, households can buy less: they lose purchasing power.",
+          "fr": "Avec les mêmes salaires et des prix plus hauts, les ménages peuvent acheter moins : ils perdent du pouvoir d’achat.",
+          "de": "Bei gleichen Löhnen und höheren Preisen können die Haushalte weniger kaufen: Sie verlieren Kaufkraft."
+        }
+      },
+      "listeningOptionTargetIds": ["taux-interet", "pib", "pouvoir-achat", "deficit"]
+    },
+    {
+      "id": "taux-interet",
+      "term": "taux d’intérêt",
+      "translations": { "en": ["interest rate"], "de": ["Zinssatz", "Zins"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un taux d’intérêt",
+      "examForms": ["un taux d’intérêt", "un taux d'intérêt"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ to dɛ̃teʁɛ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Ma banque me propose un taux d’intérêt de 3 %.",
+        "translation": {
+          "en": "My bank is offering me an interest rate of 3%.",
+          "de": "Meine Bank bietet mir einen Zinssatz von 3 % an."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Taux is the same in the singular and the plural: un taux d’intérêt, les taux d’intérêt.",
+        "fr": "« Taux » ne change pas au pluriel : un taux d’intérêt, les taux d’intérêt.",
+        "de": "Taux bleibt im Plural gleich: un taux d’intérêt, les taux d’intérêt."
+      },
+      "explanation": {
+        "en": "Un taux d’intérêt is the percentage paid on borrowed money. Intérêt has an accent aigu, then an accent circonflexe; the x of taux is silent.",
+        "fr": "Un taux d’intérêt est le pourcentage payé sur l’argent emprunté. « Intérêt » prend un accent aigu, puis un accent circonflexe ; le x de « taux » est muet.",
+        "de": "Un taux d’intérêt ist der Prozentsatz, den man für geliehenes Geld zahlt. Intérêt hat erst einen Accent aigu, dann einen Accent circonflexe; das x von taux ist stumm."
+      },
+      "genderExplanation": {
+        "en": "The main word, taux, is masculine: un taux d’intérêt.",
+        "fr": "Le mot principal, « taux », est masculin : un taux d’intérêt.",
+        "de": "Das Hauptwort taux ist maskulin: un taux d’intérêt."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "an interest rate (the full expression)",
+        "de": "ein Zinssatz (der vollständige Ausdruck)"
+      },
+      "gap": {
+        "before": "La banque nous prête 10 000 euros à un ",
+        "after": " de 3 %.",
+        "accepted": { "answers": ["taux d’intérêt", "taux d'intérêt"] },
+        "referenceTargetIds": ["excedent", "taux-interet", "deficit", "pib"],
+        "explanation": {
+          "en": "The percentage you pay on a loan is the interest rate, le taux d’intérêt.",
+          "fr": "Le pourcentage que tu paies sur un prêt, c’est le taux d’intérêt.",
+          "de": "Der Prozentsatz, den du für einen Kredit zahlst, ist der Zinssatz, le taux d’intérêt."
+        }
+      },
+      "listeningOptionTargetIds": ["excedent", "taux-interet", "deficit", "pouvoir-achat"]
+    },
+    {
+      "id": "dette",
+      "term": "dette",
+      "translations": { "en": ["debt"], "de": ["Schulden", "Verschuldung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une dette",
+      "examForms": ["une dette"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn dɛt/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "La dette publique continue d’augmenter.",
+        "translation": {
+          "en": "Public debt continues to rise.",
+          "de": "Die Staatsverschuldung steigt weiter."
+        }
+      },
+      "ambiguityNote": {
+        "en": "The deficit is what is missing in one year’s budget; the debt is all the money still owed.",
+        "fr": "Le déficit, c’est ce qui manque dans le budget d’une année ; la dette, c’est tout l’argent qui reste dû.",
+        "de": "Das Defizit ist das, was im Haushalt eines Jahres fehlt; die Schulden sind das gesamte Geld, das man noch zurückzahlen muss."
+      },
+      "explanation": {
+        "en": "Une dette is money that is owed. The word has a double t, and both the e before it and the t are clearly heard.",
+        "fr": "Une dette, c’est de l’argent que l’on doit. Le mot s’écrit avec deux t, et on entend bien le son « t » à la fin.",
+        "de": "Une dette ist Geld, das man schuldet. Das Wort schreibt man mit Doppel-t, und den t-Laut am Ende hört man deutlich."
+      },
+      "genderExplanation": {
+        "en": "Dette is feminine, like most nouns in -ette: une dette.",
+        "fr": "Dette est féminin, comme la plupart des noms en -ette : une dette.",
+        "de": "Dette ist feminin, wie die meisten Nomen auf -ette: une dette."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a debt", "de": "eine Geldschuld" },
+      "gap": {
+        "before": "L’État a emprunté pendant des années et doit maintenant rembourser sa ",
+        "after": ".",
+        "accepted": { "answers": ["dette"] },
+        "referenceTargetIds": ["croissance", "conjoncture", "reprise", "dette"],
+        "explanation": {
+          "en": "What you pay back after borrowing is a debt: une dette.",
+          "fr": "Ce qu’on rembourse après avoir emprunté, c’est une dette.",
+          "de": "Was man zurückzahlt, nachdem man Geld geliehen hat, sind Schulden: une dette."
+        }
+      },
+      "listeningOptionTargetIds": ["deficit", "reprise", "pib", "dette"]
+    },
+    {
+      "id": "deficit",
+      "term": "déficit",
+      "translations": { "en": ["deficit"], "de": ["Defizit"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un déficit",
+      "examForms": ["un déficit"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ defisit/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Le gouvernement prévoit un déficit plus faible que l’an dernier.",
+        "translation": {
+          "en": "The government is forecasting a smaller deficit than last year.",
+          "de": "Die Regierung rechnet mit einem geringeren Defizit als letztes Jahr."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Un déficit means that more is spent than received. The e has an accent aigu, and the final t is pronounced.",
+        "fr": "Un déficit, c’est quand on dépense plus qu’on ne reçoit. Le e porte un accent aigu et le t final se prononce.",
+        "de": "Un déficit bedeutet, dass mehr ausgegeben als eingenommen wird. Das e hat einen Accent aigu, und das t am Ende wird gesprochen."
+      },
+      "genderExplanation": {
+        "en": "Déficit is masculine: un déficit, un déficit important.",
+        "fr": "Déficit est masculin : un déficit, un déficit important.",
+        "de": "Déficit ist maskulin: un déficit, un déficit important."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a deficit", "de": "ein Defizit" },
+      "gap": {
+        "before": "Cette année, l’État a dépensé plus qu’il n’a reçu : son budget est en ",
+        "after": ".",
+        "accepted": { "answers": ["déficit"] },
+        "referenceTargetIds": ["excedent", "reprise", "deficit", "croissance"],
+        "explanation": {
+          "en": "Spending is higher than income, so the budget is in deficit: en déficit.",
+          "fr": "Les dépenses dépassent les recettes : le budget est en déficit.",
+          "de": "Die Ausgaben sind höher als die Einnahmen: Der Haushalt ist im Defizit, en déficit."
+        }
+      },
+      "listeningOptionTargetIds": ["deficit", "excedent", "dette", "pib"]
+    },
+    {
+      "id": "excedent",
+      "term": "excédent",
+      "translations": { "en": ["surplus"], "de": ["Überschuss"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un excédent",
+      "examForms": ["un excédent"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃n ɛksedɑ̃/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Grâce à ses exportations, le pays affiche un excédent commercial.",
+        "translation": {
+          "en": "Thanks to its exports, the country is showing a trade surplus.",
+          "de": "Dank seiner Exporte weist das Land einen Handelsüberschuss auf."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Un excédent is the opposite of un déficit: more comes in than goes out. The second e has an accent aigu, and the final t is silent.",
+        "fr": "Un excédent est le contraire d’un déficit : il entre plus d’argent qu’il n’en sort. Le deuxième e porte un accent aigu et le t final est muet.",
+        "de": "Un excédent ist das Gegenteil von un déficit: Es kommt mehr Geld herein, als hinausgeht. Das zweite e hat einen Accent aigu, und das t am Ende ist stumm."
+      },
+      "genderExplanation": {
+        "en": "Excédent is masculine, like accident: un excédent.",
+        "fr": "Excédent est masculin, comme « accident » : un excédent.",
+        "de": "Excédent ist maskulin, wie accident: un excédent."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a surplus in a budget (one noun in excé…)",
+        "de": "ein Überschuss im Haushalt (ein Nomen mit excé…)"
+      },
+      "gap": {
+        "before": "La commune a reçu plus d’argent qu’elle n’en a dépensé : son budget est en ",
+        "after": ".",
+        "accepted": { "answers": ["excédent"] },
+        "referenceTargetIds": ["recession", "excedent", "pib", "deficit"],
+        "explanation": {
+          "en": "Income is higher than spending, so the budget is in surplus: en excédent.",
+          "fr": "Les recettes dépassent les dépenses : le budget est en excédent.",
+          "de": "Die Einnahmen sind höher als die Ausgaben: Der Haushalt ist im Überschuss, en excédent."
+        }
+      },
+      "listeningOptionTargetIds": ["austerite", "deficit", "excedent", "inflation"]
+    },
+    {
+      "id": "austerite",
+      "term": "austérité",
+      "translations": { "en": ["austerity"], "de": ["Sparpolitik", "Austerität"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "l’austérité",
+      "examForms": ["l’austérité", "l'austérité"],
+      "articleException": {
+        "en": "This abstract noun is normally used with the definite article: l’austérité.",
+        "fr": "Ce nom abstrait s’emploie normalement avec l’article défini : l’austérité.",
+        "de": "Dieses abstrakte Nomen steht normalerweise mit dem bestimmten Artikel: l’austérité."
+      },
+      "genderVariants": [],
+      "pronunciation": "/losteʁite/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Des milliers de personnes ont manifesté contre l’austérité.",
+        "translation": {
+          "en": "Thousands of people demonstrated against austerity.",
+          "de": "Tausende Menschen haben gegen die Sparpolitik demonstriert."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "L’austérité is a harsh policy of cutting spending or raising taxes. The word starts with au, and both e’s have an accent aigu.",
+        "fr": "L’austérité est une politique dure de baisse des dépenses ou de hausse des impôts. Le mot commence par « au » et les deux e portent un accent aigu.",
+        "de": "L’austérité ist eine harte Politik der Ausgabenkürzungen oder Steuererhöhungen. Das Wort beginnt mit au, und beide e haben einen Accent aigu."
+      },
+      "genderExplanation": {
+        "en": "Austérité is feminine, like most abstract nouns in -té. The article l’ hides it, but you say une austérité excessive.",
+        "fr": "Austérité est féminin, comme la plupart des noms abstraits en -té. L’article « l’ » le cache, mais on dit « une austérité excessive ».",
+        "de": "Austérité ist feminin, wie die meisten abstrakten Nomen auf -té. Der Artikel l’ verbirgt es, aber man sagt une austérité excessive."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "austerity (one noun in au…, with the definite article)",
+        "de": "die Sparpolitik (ein Nomen mit au…, mit bestimmtem Artikel)"
+      },
+      "gap": {
+        "before": "Le gouvernement gèle les salaires des fonctionnaires et réduit les aides : c’est une politique d’",
+        "after": ".",
+        "accepted": { "answers": ["austérité"] },
+        "referenceTargetIds": ["inflation", "reprise", "excedent", "austerite"],
+        "explanation": {
+          "en": "Freezing wages and cutting benefits to save money is a policy of austerity: une politique d’austérité.",
+          "fr": "Geler les salaires et réduire les aides pour faire des économies, c’est une politique d’austérité.",
+          "de": "Löhne einfrieren und Hilfen kürzen, um zu sparen, das ist Sparpolitik: une politique d’austérité."
+        }
+      },
+      "listeningOptionTargetIds": ["inflation", "austerite", "excedent", "taux-interet"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

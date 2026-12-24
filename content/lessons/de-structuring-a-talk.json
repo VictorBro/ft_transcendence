@@ -1,0 +1,1676 @@
+{
+  "schemaVersion": 2,
+  "id": "de-structuring-a-talk",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Einen Vortrag gliedern",
+  "objective": {
+    "en": "Structure a longer talk clearly and guide the audience through it, from the outline to the summary.",
+    "fr": "Structurer clairement un exposé assez long et guider le public d’une partie à l’autre, du plan au résumé.",
+    "de": "Einen längeren Vortrag klar gliedern und das Publikum von der Gliederung bis zur Zusammenfassung durch die Teile führen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:20:29.540Z",
+    "inputHashes": {
+      "outline": "fed4dddb17fe230a4a8e15aa1269bd3094fcbbf0194eb7bc7964f0e453fd86c9",
+      "brief": "b93370dc0483af1f7e8c18646f02b6db1ab67e81386bd95cd8a87961f6077118"
+    }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["gliederung", "folie", "diagramm", "ueberblick"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "drei-teile",
+                "im-ersten-teil",
+                "damit-zum",
+                "hier-sehen",
+                "wie-erwaehnt",
+                "darauf-zurueck",
+                "zum-schluss"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "seminarleiter",
+                  "text": "Frau Yilmaz, Sie sprechen heute über Nebenjobs im Studium. Wie ist Ihr Vortrag aufgebaut?",
+                  "translation": {
+                    "en": "Ms Yilmaz, you are speaking today about part-time jobs at university. How is your talk structured?",
+                    "fr": "Madame Yilmaz, vous parlez aujourd’hui des petits boulots pendant les études. Comment votre exposé est-il construit ?"
+                  },
+                  "note": {
+                    "en": "Aufgebaut sein asks about the structure of a talk or a text.",
+                    "fr": "Aufgebaut sein sert à parler de la structure d’un exposé ou d’un texte.",
+                    "de": "Mit aufgebaut sein spricht man über die Struktur eines Vortrags oder Textes."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "referentin",
+                  "text": "Guten Morgen! Mein Vortrag hat drei Teile. Die Gliederung auf dieser Folie gibt Ihnen einen Überblick.",
+                  "translation": {
+                    "en": "Good morning! My talk has three parts. The outline on this slide gives you an overview.",
+                    "fr": "Bonjour ! Mon exposé comporte trois parties. Le plan sur cette diapositive vous donne une vue d’ensemble."
+                  },
+                  "note": {
+                    "en": "She announces the number of parts first, so that everyone can follow.",
+                    "fr": "Elle annonce d’abord le nombre de parties pour que tout le monde puisse suivre.",
+                    "de": "Sie nennt zuerst die Zahl der Teile, damit alle folgen können."
+                  },
+                  "expressionIds": ["drei-teile"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "seminarleiter",
+                  "text": "Sehr übersichtlich. Womit fangen Sie an?",
+                  "translation": {
+                    "en": "Very clear. What are you starting with?",
+                    "fr": "C’est très clair. Par quoi commencez-vous ?"
+                  },
+                  "note": {
+                    "en": "Anfangen takes mit, so the question word is womit.",
+                    "fr": "Anfangen se construit avec mit, d’où le mot interrogatif womit.",
+                    "de": "Anfangen steht mit der Präposition mit, deshalb fragt man womit."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "referentin",
+                  "text": "Im ersten Teil geht es um die Gründe: Warum arbeiten so viele Studierende?",
+                  "translation": {
+                    "en": "The first part is about the reasons: why do so many students work?",
+                    "fr": "La première partie porte sur les raisons : pourquoi tant d’étudiants travaillent-ils ?"
+                  },
+                  "note": {
+                    "en": "A question after the topic makes the audience curious.",
+                    "fr": "Une question après le thème éveille la curiosité du public.",
+                    "de": "Eine Frage nach dem Thema macht das Publikum neugierig."
+                  },
+                  "expressionIds": ["im-ersten-teil"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "seminarleiter",
+                  "text": "Und was sagt Ihre Umfrage dazu?",
+                  "translation": {
+                    "en": "And what does your survey say about that?",
+                    "fr": "Et que dit votre enquête à ce sujet ?"
+                  },
+                  "note": {
+                    "en": "Dazu means on this topic here.",
+                    "fr": "Dazu signifie ici à ce sujet.",
+                    "de": "Dazu bedeutet hier: zu diesem Thema."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "referentin",
+                  "text": "Hier sehen Sie die Zahlen in einem Diagramm. Die meisten Befragten brauchen das Geld für die Miete.",
+                  "translation": {
+                    "en": "Here you can see the figures in a chart. Most of those surveyed need the money for their rent.",
+                    "fr": "Vous voyez ici les chiffres dans un diagramme. La plupart des personnes interrogées ont besoin de cet argent pour leur loyer."
+                  },
+                  "note": {
+                    "en": "She shows the figures, then says at once what they mean.",
+                    "fr": "Elle montre les chiffres, puis dit tout de suite ce qu’ils signifient.",
+                    "de": "Sie zeigt die Zahlen und sagt sofort, was sie bedeuten."
+                  },
+                  "expressionIds": ["hier-sehen"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "seminarleiter",
+                  "text": "Leiden darunter nicht die Noten?",
+                  "translation": {
+                    "en": "Don’t their marks suffer as a result?",
+                    "fr": "Les notes n’en souffrent-elles pas ?"
+                  },
+                  "note": {
+                    "en": "The question comes too early: it belongs to the second part.",
+                    "fr": "La question arrive trop tôt : elle concerne la deuxième partie.",
+                    "de": "Die Frage kommt zu früh: Sie gehört in den zweiten Teil."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "referentin",
+                  "text": "Eine gute Frage. Darauf komme ich später zurück.",
+                  "translation": {
+                    "en": "A good question. I’ll come back to that later.",
+                    "fr": "Bonne question. J’y reviendrai plus tard."
+                  },
+                  "note": {
+                    "en": "She values the question but keeps to her outline.",
+                    "fr": "Elle salue la question, mais garde son plan.",
+                    "de": "Sie lobt die Frage, bleibt aber bei ihrer Gliederung."
+                  },
+                  "expressionIds": ["darauf-zurueck"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "seminarleiter",
+                  "text": "Einverstanden. Dann machen Sie bitte weiter.",
+                  "translation": {
+                    "en": "Agreed. Then please carry on.",
+                    "fr": "D’accord. Alors continuez, je vous prie."
+                  },
+                  "note": {
+                    "en": "Weitermachen is separable: machen Sie … weiter.",
+                    "fr": "Weitermachen est séparable : machen Sie … weiter.",
+                    "de": "Weitermachen ist trennbar: machen Sie … weiter."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "referentin",
+                  "text": "Damit komme ich zum zweiten Punkt: den Folgen. Wie bereits erwähnt, arbeiten viele für die Miete. Ihnen fehlt oft die Zeit zum Lernen.",
+                  "translation": {
+                    "en": "That brings me to the second point: the consequences. As already mentioned, many work to pay the rent. They often lack the time to study.",
+                    "fr": "J’en viens ainsi au deuxième point : les conséquences. Comme je l’ai déjà mentionné, beaucoup travaillent pour payer leur loyer. Ils manquent souvent de temps pour étudier."
+                  },
+                  "note": {
+                    "en": "Zum takes the dative, so den Folgen after the colon is dative too.",
+                    "fr": "Zum demande le datif ; den Folgen, après les deux-points, est donc aussi au datif.",
+                    "de": "Zum verlangt den Dativ, deshalb steht auch den Folgen nach dem Doppelpunkt im Dativ."
+                  },
+                  "expressionIds": ["damit-zum", "wie-erwaehnt"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "seminarleiter",
+                  "text": "Das beantwortet meine Frage von vorhin. Und der dritte Teil?",
+                  "translation": {
+                    "en": "That answers my question from earlier. And the third part?",
+                    "fr": "Cela répond à ma question de tout à l’heure. Et la troisième partie ?"
+                  },
+                  "note": {
+                    "en": "Von vorhin refers to a moment shortly before.",
+                    "fr": "Von vorhin renvoie à un moment peu avant.",
+                    "de": "Von vorhin verweist auf einen Moment kurz davor."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "referentin",
+                  "text": "Darin stelle ich zwei Lösungen vor: mehr Stipendien und flexiblere Kurszeiten.",
+                  "translation": {
+                    "en": "In it I present two solutions: more scholarships and more flexible course times.",
+                    "fr": "J’y présente deux solutions : davantage de bourses et des horaires de cours plus souples."
+                  },
+                  "note": {
+                    "en": "Darin refers to the third part.",
+                    "fr": "Darin renvoie à la troisième partie.",
+                    "de": "Darin bezieht sich auf den dritten Teil."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "seminarleiter",
+                  "text": "Interessante Vorschläge. Was sollten wir uns merken?",
+                  "translation": {
+                    "en": "Interesting suggestions. What should we remember?",
+                    "fr": "Des propositions intéressantes. Que devrions-nous retenir ?"
+                  },
+                  "note": {
+                    "en": "Sich etwas merken means to keep something in mind.",
+                    "fr": "Sich etwas merken signifie retenir quelque chose.",
+                    "de": "Sich etwas merken bedeutet: etwas im Gedächtnis behalten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "referentin",
+                  "text": "Zum Schluss fasse ich zusammen: Viele müssen arbeiten, und die Hochschulen sollten darauf Rücksicht nehmen.",
+                  "translation": {
+                    "en": "To finish, I’ll summarise: many have to work, and universities should take that into account.",
+                    "fr": "Pour finir, je résume : beaucoup doivent travailler, et les établissements devraient en tenir compte."
+                  },
+                  "note": {
+                    "en": "The summary is short: one result and one demand.",
+                    "fr": "Le résumé est court : un résultat et une demande.",
+                    "de": "Die Zusammenfassung ist kurz: ein Ergebnis und eine Forderung."
+                  },
+                  "expressionIds": ["zum-schluss"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "drei-teile",
+                  "answerExplanation": {
+                    "en": "Announces the structure at the start of the talk.",
+                    "fr": "Annonce le plan au début de l’exposé.",
+                    "de": "Kündigt am Anfang des Vortrags den Aufbau an."
+                  }
+                },
+                {
+                  "id": "im-ersten-teil",
+                  "answerExplanation": {
+                    "en": "Es geht um names the topic: it is about …",
+                    "fr": "Es geht um présente le thème : il s’agit de …",
+                    "de": "Es geht um nennt das Thema."
+                  }
+                },
+                {
+                  "id": "damit-zum",
+                  "answerExplanation": {
+                    "en": "Leads from one part to the next.",
+                    "fr": "Fait passer d’une partie à la suivante.",
+                    "de": "Leitet von einem Teil zum nächsten über."
+                  }
+                },
+                {
+                  "id": "hier-sehen",
+                  "answerExplanation": {
+                    "en": "Points the audience to something on the screen.",
+                    "fr": "Attire l’attention du public sur ce qui est à l’écran.",
+                    "de": "Lenkt den Blick des Publikums auf die Leinwand."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "wie-erwaehnt",
+                  "answerExplanation": {
+                    "en": "Refers back: bereits means already.",
+                    "fr": "Renvoie à ce qui précède : bereits signifie déjà.",
+                    "de": "Verweist zurück: bereits bedeutet schon."
+                  }
+                },
+                {
+                  "id": "darauf-zurueck",
+                  "answerExplanation": {
+                    "en": "Refers forward: the topic will come up again later.",
+                    "fr": "Renvoie à la suite : le thème sera repris plus tard.",
+                    "de": "Verweist nach vorn: Das Thema kommt später noch einmal."
+                  }
+                },
+                {
+                  "id": "zum-schluss",
+                  "answerExplanation": {
+                    "en": "Zusammenfassen means to summarise; zum Schluss means at the end.",
+                    "fr": "Zusammenfassen signifie résumer ; zum Schluss signifie à la fin.",
+                    "de": "Zusammenfassen heißt: das Wichtigste kurz wiederholen; zum Schluss heißt: am Ende."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "gliederung",
+                  "answerExplanation": {
+                    "en": "Die Gliederung lists the parts of a talk in order.",
+                    "fr": "Die Gliederung présente les parties d’un exposé dans l’ordre.",
+                    "de": "Die Gliederung nennt die Teile eines Vortrags der Reihe nach."
+                  }
+                },
+                {
+                  "id": "folie",
+                  "answerExplanation": {
+                    "en": "Die Folie is one page of a presentation.",
+                    "fr": "Die Folie est une page d’une présentation.",
+                    "de": "Die Folie ist eine Seite einer Präsentation."
+                  }
+                },
+                {
+                  "id": "diagramm",
+                  "answerExplanation": {
+                    "en": "Das Diagramm shows figures as a drawing.",
+                    "fr": "Das Diagramm présente des chiffres sous forme de dessin.",
+                    "de": "Das Diagramm stellt Zahlen als Zeichnung dar."
+                  }
+                },
+                {
+                  "id": "ueberblick",
+                  "answerExplanation": {
+                    "en": "Der Überblick gives a short general picture.",
+                    "fr": "Der Überblick donne une courte présentation générale.",
+                    "de": "Der Überblick stellt etwas kurz und allgemein dar."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["gliederung", "folie", "diagramm", "ueberblick"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "drei-teile",
+              "context": {
+                "roleId": "seminarleiter",
+                "text": "Wie haben Sie Ihr Thema gegliedert?"
+              },
+              "roleId": "referentin",
+              "before": "",
+              "after": "Danach bleibt Zeit für Fragen.",
+              "choiceExpressionIds": ["im-ersten-teil", "drei-teile", "hier-sehen", "damit-zum"],
+              "answerExplanation": {
+                "en": "He asks about the structure, and a complete sentence is needed before Danach.",
+                "fr": "Il demande le plan, et il faut une phrase complète avant Danach.",
+                "de": "Er fragt nach dem Aufbau, und vor Danach muss ein vollständiger Satz stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "im-ersten-teil",
+              "context": { "roleId": "seminarleiter", "text": "Womit beginnen Sie?" },
+              "roleId": "referentin",
+              "before": "",
+              "after": "die Kosten eines Auslandssemesters.",
+              "choiceExpressionIds": ["damit-zum", "zum-schluss", "im-ersten-teil", "wie-erwaehnt"],
+              "answerExplanation": {
+                "en": "She names the topic of the first part: es geht um + accusative.",
+                "fr": "Elle présente le thème de la première partie : es geht um + accusatif.",
+                "de": "Sie nennt das Thema des ersten Teils: es geht um + Akkusativ."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "damit-zum",
+              "context": {
+                "roleId": "seminarleiter",
+                "text": "Zu den Kosten habe ich keine Fragen mehr."
+              },
+              "roleId": "referentin",
+              "before": "Gut.",
+              "after": "zweiten Teil: der Finanzierung.",
+              "choiceExpressionIds": ["damit-zum", "hier-sehen", "im-ersten-teil", "zum-schluss"],
+              "answerExplanation": {
+                "en": "One topic is finished, the next one starts: zum zweiten Teil.",
+                "fr": "Un thème est terminé, le suivant commence : zum zweiten Teil.",
+                "de": "Ein Thema ist abgeschlossen, das nächste beginnt: zum zweiten Teil."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "hier-sehen",
+              "context": { "roleId": "seminarleiter", "text": "Haben Sie dazu auch Zahlen?" },
+              "roleId": "referentin",
+              "before": "Ja, natürlich.",
+              "after": "ein Diagramm mit den Ergebnissen.",
+              "choiceExpressionIds": ["darauf-zurueck", "damit-zum", "zum-schluss", "hier-sehen"],
+              "answerExplanation": {
+                "en": "She shows the figures: Hier sehen Sie + accusative.",
+                "fr": "Elle montre les chiffres : Hier sehen Sie + accusatif.",
+                "de": "Sie zeigt die Zahlen: Hier sehen Sie + Akkusativ."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "wie-erwaehnt",
+              "context": {
+                "roleId": "seminarleiter",
+                "text": "Wie viele Personen haben Sie noch mal befragt?"
+              },
+              "roleId": "referentin",
+              "before": "",
+              "after": ", waren es 200 Studierende.",
+              "choiceExpressionIds": ["drei-teile", "wie-erwaehnt", "damit-zum", "hier-sehen"],
+              "answerExplanation": {
+                "en": "Noch mal shows that she has already given the number, so she refers back.",
+                "fr": "Noch mal montre qu’elle a déjà donné le nombre : elle y renvoie donc.",
+                "de": "Noch mal zeigt, dass sie die Zahl schon genannt hat. Darauf verweist sie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "darauf-zurueck",
+              "context": {
+                "roleId": "seminarleiter",
+                "text": "Wie lange dauert denn die Anerkennung der Kurse?"
+              },
+              "roleId": "referentin",
+              "before": "Das erkläre ich im dritten Teil.",
+              "after": "",
+              "choiceExpressionIds": [
+                "hier-sehen",
+                "im-ersten-teil",
+                "darauf-zurueck",
+                "damit-zum"
+              ],
+              "answerExplanation": {
+                "en": "The answer comes in the third part, so she puts the question off.",
+                "fr": "La réponse viendra dans la troisième partie : elle remet donc la question à plus tard.",
+                "de": "Die Antwort kommt erst im dritten Teil, deshalb verschiebt sie die Frage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "zum-schluss",
+              "context": {
+                "roleId": "seminarleiter",
+                "text": "Uns bleiben nur noch zwei Minuten."
+              },
+              "roleId": "referentin",
+              "before": "Kein Problem.",
+              "after": ", was Sie sich merken sollten.",
+              "choiceExpressionIds": ["zum-schluss", "im-ersten-teil", "wie-erwaehnt", "damit-zum"],
+              "answerExplanation": {
+                "en": "Time is nearly up, so she sums up: zusammenfassen, was …",
+                "fr": "Le temps est presque écoulé, elle résume donc : zusammenfassen, was …",
+                "de": "Die Zeit ist fast um, deshalb fasst sie zusammen: zusammenfassen, was …"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "drei-teile",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mein Vortrag" },
+                { "tokenId": "t2", "text": "hat" },
+                { "tokenId": "t3", "text": "drei Teile" },
+                { "tokenId": "t4", "text": "und dauert" },
+                { "tokenId": "t5", "text": "20 Minuten." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The subject comes first, then the verb hat; und adds a second verb.",
+                "fr": "Le sujet vient d’abord, puis le verbe hat ; und ajoute un second verbe.",
+                "de": "Zuerst steht das Subjekt, dann das Verb hat; und verbindet es mit einem zweiten Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "im-ersten-teil",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Im ersten Teil" },
+                { "tokenId": "t2", "text": "geht" },
+                { "tokenId": "t3", "text": "es" },
+                { "tokenId": "t4", "text": "um" },
+                { "tokenId": "t5", "text": "die Folgen" },
+                { "tokenId": "t6", "text": "der Digitalisierung." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After Im ersten Teil the verb comes second, then es.",
+                "fr": "Après Im ersten Teil, le verbe est en deuxième position, puis vient es.",
+                "de": "Nach Im ersten Teil steht das Verb auf Position 2, danach folgt es."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "damit-zum",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Damit" },
+                { "tokenId": "t2", "text": "komme" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "zum" },
+                { "tokenId": "t5", "text": "dritten Punkt" },
+                { "tokenId": "t6", "text": "meines Vortrags." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Damit stands first, so ich follows the verb.",
+                "fr": "Damit est en tête, donc ich suit le verbe.",
+                "de": "Damit steht am Anfang, deshalb folgt ich nach dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "hier-sehen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Hier" },
+                { "tokenId": "t2", "text": "sehen" },
+                { "tokenId": "t3", "text": "Sie" },
+                { "tokenId": "t4", "text": "die wichtigsten Ergebnisse" },
+                { "tokenId": "t5", "text": "unserer Umfrage." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Hier stands first, then the verb and Sie; the genitive follows its noun.",
+                "fr": "Hier est en tête, puis viennent le verbe et Sie ; le génitif suit son nom.",
+                "de": "Hier steht am Anfang, dann folgen das Verb und Sie; der Genitiv steht nach seinem Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "wie-erwaehnt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie" },
+                { "tokenId": "t2", "text": "bereits" },
+                { "tokenId": "t3", "text": "erwähnt," },
+                { "tokenId": "t4", "text": "ist" },
+                { "tokenId": "t5", "text": "die Zahl der Studierenden" },
+                { "tokenId": "t6", "text": "gestiegen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Wie bereits erwähnt takes the first position, so the verb ist follows directly.",
+                "fr": "Wie bereits erwähnt occupe la première position, donc le verbe ist suit directement.",
+                "de": "Wie bereits erwähnt besetzt Position 1, deshalb folgt direkt das Verb ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "darauf-zurueck",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Gute Frage!" },
+                { "tokenId": "t2", "text": "Darauf" },
+                { "tokenId": "t3", "text": "komme" },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "später" },
+                { "tokenId": "t6", "text": "zurück." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t2", "t3", "t4", "t5", "t6", "t1"]
+              ],
+              "answerExplanation": {
+                "en": "Zurückkommen is separable: zurück goes to the end.",
+                "fr": "Zurückkommen est séparable : zurück va à la fin.",
+                "de": "Zurückkommen ist trennbar: zurück steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "zum-schluss",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Zum Schluss" },
+                { "tokenId": "t2", "text": "fasse" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "zusammen," },
+                { "tokenId": "t5", "text": "was" },
+                { "tokenId": "t6", "text": "wirklich" },
+                { "tokenId": "t7", "text": "wichtig ist." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Zusammen closes the main clause; in the was clause the verb goes to the end.",
+                "fr": "Zusammen ferme la principale ; dans la proposition avec was, le verbe va à la fin.",
+                "de": "Zusammen schließt den Hauptsatz ab; im Nebensatz mit was steht das Verb am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "drei-teile",
+              "context": {
+                "roleId": "seminarleiter",
+                "text": "Könnten Sie uns kurz sagen, wie Ihr Vortrag aufgebaut ist?"
+              },
+              "roleId": "referentin",
+              "options": [
+                { "optionId": "o1", "text": "Hier sehen Sie die Kosten pro Semester." },
+                { "optionId": "o2", "text": "Gern. Mein Vortrag hat drei Teile." },
+                { "optionId": "o3", "text": "Wie bereits erwähnt, haben alle bestanden." },
+                { "optionId": "o4", "text": "Damit komme ich zum letzten Punkt." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks about the structure, so she names the number of parts.",
+                "fr": "Il demande le plan : elle indique donc le nombre de parties.",
+                "de": "Er fragt nach dem Aufbau, also nennt sie die Zahl der Teile."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "im-ersten-teil",
+              "context": { "roleId": "seminarleiter", "text": "Und worüber sprechen Sie zuerst?" },
+              "roleId": "referentin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Zum Schluss fasse ich zusammen, was wir gelernt haben."
+                },
+                { "optionId": "o2", "text": "Mein Vortrag dauert eine halbe Stunde." },
+                { "optionId": "o3", "text": "Vielen Dank, das war mein Vortrag." },
+                {
+                  "optionId": "o4",
+                  "text": "Im ersten Teil geht es um die Geschichte unserer Hochschule."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Zuerst asks for the first topic: Im ersten Teil geht es um …",
+                "fr": "Zuerst demande le premier thème : Im ersten Teil geht es um …",
+                "de": "Zuerst fragt nach dem ersten Thema: Im ersten Teil geht es um …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "damit-zum",
+              "context": {
+                "roleId": "seminarleiter",
+                "text": "Der erste Punkt ist jetzt klar. Wie geht es weiter?"
+              },
+              "roleId": "referentin",
+              "options": [
+                { "optionId": "o1", "text": "Damit komme ich zum zweiten Punkt: den Prüfungen." },
+                { "optionId": "o2", "text": "Im ersten Teil geht es um die Kosten." },
+                { "optionId": "o3", "text": "Guten Morgen und herzlich willkommen!" },
+                { "optionId": "o4", "text": "Wie bereits erwähnt, war das im Mai." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The first point is finished, so she moves on to the second.",
+                "fr": "Le premier point est terminé : elle passe donc au deuxième.",
+                "de": "Der erste Punkt ist abgeschlossen, also geht sie zum zweiten über."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "hier-sehen",
+              "context": {
+                "roleId": "seminarleiter",
+                "text": "Können Sie uns die Entwicklung auch grafisch zeigen?"
+              },
+              "roleId": "referentin",
+              "options": [
+                { "optionId": "o1", "text": "Ja. Mein Vortrag hat drei Teile." },
+                { "optionId": "o2", "text": "Gern. Im ersten Teil geht es um die Lehrkräfte." },
+                {
+                  "optionId": "o3",
+                  "text": "Ja. Hier sehen Sie ein Diagramm mit den Zahlen seit 2010."
+                },
+                { "optionId": "o4", "text": "Ja. Damit komme ich zum Ende meines Vortrags." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He wants to see the development, so she shows a chart.",
+                "fr": "Il veut voir l’évolution : elle montre donc un diagramme.",
+                "de": "Er möchte die Entwicklung sehen, also zeigt sie ein Diagramm."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "wie-erwaehnt",
+              "context": {
+                "roleId": "seminarleiter",
+                "text": "Entschuldigung, wann hat die Umfrage noch mal stattgefunden?"
+              },
+              "roleId": "referentin",
+              "options": [
+                { "optionId": "o1", "text": "Wie bereits erwähnt, waren es 300 Personen." },
+                { "optionId": "o2", "text": "Wie bereits erwähnt, war das im Mai." },
+                { "optionId": "o3", "text": "Hier sehen Sie die Namen der Hochschulen." },
+                { "optionId": "o4", "text": "Damit komme ich zum dritten Teil." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Wann asks for a time: im Mai. The number of people does not answer it.",
+                "fr": "Wann demande un moment : im Mai. Le nombre de personnes ne répond pas à la question.",
+                "de": "Wann fragt nach der Zeit: im Mai. Die Zahl der Personen beantwortet die Frage nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "darauf-zurueck",
+              "context": {
+                "roleId": "seminarleiter",
+                "text": "Darf ich kurz unterbrechen? Was kostet das alles?"
+              },
+              "roleId": "referentin",
+              "options": [
+                { "optionId": "o1", "text": "Die Umfrage war im Mai." },
+                { "optionId": "o2", "text": "Zum Schluss danke ich meinem Team." },
+                { "optionId": "o3", "text": "Das haben wir in Leipzig gemacht." },
+                {
+                  "optionId": "o4",
+                  "text": "Die Kosten sind Thema im dritten Teil. Darauf komme ich später zurück."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The question is about the costs; she puts it off until the third part.",
+                "fr": "La question porte sur les coûts ; elle la remet à la troisième partie.",
+                "de": "Die Frage betrifft die Kosten; sie verschiebt sie auf den dritten Teil."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "zum-schluss",
+              "context": {
+                "roleId": "seminarleiter",
+                "text": "Können Sie das Wichtigste noch einmal kurz nennen?"
+              },
+              "roleId": "referentin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Natürlich. Zum Schluss fasse ich zusammen: Das Projekt war ein Erfolg."
+                },
+                { "optionId": "o2", "text": "Natürlich. Mein Vortrag hat drei Teile." },
+                { "optionId": "o3", "text": "Gern. Zuerst stelle ich mich vor." },
+                { "optionId": "o4", "text": "Gern. Damit komme ich zum ersten Punkt." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks for the main message again, so she gives a summary.",
+                "fr": "Il demande de rappeler l’essentiel : elle fait donc un résumé.",
+                "de": "Er möchte das Wichtigste noch einmal hören, also fasst sie zusammen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-gliederung",
+              "wordId": "gliederung",
+              "prompt": { "en": "outline of a talk (Gl…)", "fr": "plan d’un exposé (Gl…)" },
+              "accepted": { "answers": ["die Gliederung"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Gliederung. Nouns in -ung are feminine.",
+                "fr": "Nom féminin : die Gliederung. Les noms formés avec -ung sont féminins.",
+                "de": "Feminines Nomen: die Gliederung. Nomen mit der Endung -ung sind feminin."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-folie",
+              "wordId": "folie",
+              "prompt": {
+                "en": "slide in a presentation (F…)",
+                "fr": "diapositive d’une présentation (F…)"
+              },
+              "accepted": { "answers": ["die Folie"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Folie.",
+                "fr": "Nom féminin : die Folie.",
+                "de": "Feminines Nomen: die Folie."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-diagramm",
+              "wordId": "diagramm",
+              "prompt": {
+                "en": "chart that shows figures (Di…)",
+                "fr": "diagramme qui présente des chiffres (Di…)"
+              },
+              "accepted": { "answers": ["das Diagramm"] },
+              "answerExplanation": {
+                "en": "Neuter noun, with double m: das Diagramm.",
+                "fr": "Nom neutre, avec deux m : das Diagramm.",
+                "de": "Neutrales Nomen, mit Doppel-m: das Diagramm."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ueberblick",
+              "wordId": "ueberblick",
+              "prompt": { "en": "overview (Ü…)", "fr": "vue d’ensemble (Ü…)" },
+              "accepted": { "answers": ["der Überblick", "die Übersicht"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Überblick. Die Übersicht is also correct.",
+                "fr": "Nom masculin : der Überblick. Die Übersicht est aussi correct.",
+                "de": "Maskulines Nomen: der Überblick. Die Übersicht ist auch richtig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "drei-teile",
+              "context": {
+                "roleId": "seminarleiter",
+                "text": "Was erwartet uns heute in Ihrem Vortrag?"
+              },
+              "roleId": "referentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Meine" },
+                { "tokenId": "t2", "text": "drei" },
+                { "tokenId": "t3", "text": "Mein" },
+                { "tokenId": "t4", "text": "haben" },
+                { "tokenId": "t5", "text": "Teile mit je einem Beispiel." },
+                { "tokenId": "t6", "text": "Vortrag" },
+                { "tokenId": "t7", "text": "hat" }
+              ],
+              "distractorTokenIds": ["t1", "t4"],
+              "acceptedOrders": [["t3", "t6", "t7", "t2", "t5"]],
+              "answerExplanation": {
+                "en": "Vortrag is masculine singular: mein Vortrag hat.",
+                "fr": "Vortrag est masculin singulier : mein Vortrag hat.",
+                "de": "Vortrag ist maskulin und steht im Singular: mein Vortrag hat."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "hier-sehen",
+              "context": {
+                "roleId": "seminarleiter",
+                "text": "Wie hat sich die Zahl der Anmeldungen entwickelt?"
+              },
+              "roleId": "referentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "die Zahlen" },
+                { "tokenId": "t2", "text": "siehst" },
+                { "tokenId": "t3", "text": "Hier" },
+                { "tokenId": "t4", "text": "der letzten fünf Jahre." },
+                { "tokenId": "t5", "text": "Sie" },
+                { "tokenId": "t6", "text": "den Zahlen" },
+                { "tokenId": "t7", "text": "sehen" }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t3", "t7", "t5", "t1", "t4"]],
+              "answerExplanation": {
+                "en": "Sie takes sehen, and sehen takes the accusative: die Zahlen.",
+                "fr": "Avec Sie, on dit sehen, et sehen demande l’accusatif : die Zahlen.",
+                "de": "Zu Sie gehört sehen, und sehen verlangt den Akkusativ: die Zahlen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "wie-erwaehnt",
+              "context": {
+                "roleId": "seminarleiter",
+                "text": "Warum fehlen in Ihrer Umfrage die Erstsemester?"
+              },
+              "roleId": "referentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "haben" },
+                { "tokenId": "t2", "text": "Als" },
+                { "tokenId": "t3", "text": "bereits erwähnt," },
+                { "tokenId": "t4", "text": "wir" },
+                { "tokenId": "t5", "text": "hat" },
+                { "tokenId": "t6", "text": "Wie" },
+                { "tokenId": "t7", "text": "nur Masterstudierende befragt." }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t6", "t3", "t1", "t4", "t7"]],
+              "answerExplanation": {
+                "en": "The fixed phrase starts with wie, and wir takes haben.",
+                "fr": "L’expression figée commence par wie, et avec wir, on dit haben.",
+                "de": "Die feste Wendung beginnt mit wie, und zu wir gehört haben."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "darauf-zurueck",
+              "context": { "roleId": "seminarleiter", "text": "Und wer soll das alles bezahlen?" },
+              "roleId": "referentin",
+              "tokens": [
+                { "tokenId": "t1", "text": "ich" },
+                { "tokenId": "t2", "text": "Daran" },
+                { "tokenId": "t3", "text": "später zurück," },
+                { "tokenId": "t4", "text": "Darauf" },
+                { "tokenId": "t5", "text": "wenn es um die Kosten geht." },
+                { "tokenId": "t6", "text": "komme" },
+                { "tokenId": "t7", "text": "Dazu" }
+              ],
+              "distractorTokenIds": ["t2", "t7"],
+              "acceptedOrders": [["t4", "t6", "t1", "t3", "t5"]],
+              "answerExplanation": {
+                "en": "Zurückkommen takes auf, so the right word is darauf, not daran or dazu.",
+                "fr": "Zurückkommen se construit avec auf : il faut donc darauf, et non daran ou dazu.",
+                "de": "Zurückkommen steht mit auf, deshalb heißt es darauf und nicht daran oder dazu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 232,
+          "timeLimitS": 348,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "seminarleiter",
+                  "before": "Frau Novak, Sie sprechen heute über das Fernstudium. Womit fangen Sie an?",
+                  "translation": {
+                    "en": "Ms Novak, you are speaking today about distance learning. What are you starting with?",
+                    "fr": "Madame Novak, vous parlez aujourd’hui des études à distance. Par quoi commencez-vous ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "referentin",
+                  "before": "Guten Tag!",
+                  "translation": {
+                    "en": "Hello! The first part is about the advantages of distance learning.",
+                    "fr": "Bonjour ! La première partie porte sur les avantages des études à distance."
+                  },
+                  "gap": {
+                    "gapId": "gap-im-ersten-teil",
+                    "expressionId": "im-ersten-teil",
+                    "accepted": {
+                      "answers": [
+                        "Im ersten Teil geht es um",
+                        "Im 1. Teil geht es um",
+                        "Es geht im ersten Teil um",
+                        "Es geht im 1. Teil um"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She names the topic of the first part: Im ersten Teil geht es um + accusative.",
+                      "fr": "Elle présente le thème de la première partie : Im ersten Teil geht es um + accusatif.",
+                      "de": "Sie nennt das Thema des ersten Teils: Im ersten Teil geht es um + Akkusativ."
+                    }
+                  },
+                  "after": "die Vorteile des Fernstudiums. (im, Teil, es geht um)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "seminarleiter",
+                  "before": "Welche Vorteile nennen die Befragten denn am häufigsten?",
+                  "translation": {
+                    "en": "Which advantages do those surveyed mention most often?",
+                    "fr": "Quels avantages les personnes interrogées citent-elles le plus souvent ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "referentin",
+                  "before": "",
+                  "translation": {
+                    "en": "Here you can see the answers: flexibility is right at the top.",
+                    "fr": "Vous voyez ici les réponses : la flexibilité arrive en tête."
+                  },
+                  "gap": {
+                    "gapId": "gap-hier-sehen",
+                    "expressionId": "hier-sehen",
+                    "accepted": { "answers": ["Hier sehen Sie", "Sie sehen hier"] },
+                    "answerExplanation": {
+                      "en": "She points to the slide: Hier sehen Sie. Sie sehen hier is also correct.",
+                      "fr": "Elle montre la diapositive : Hier sehen Sie. Sie sehen hier est aussi correct.",
+                      "de": "Sie zeigt auf die Folie: Hier sehen Sie. Sie sehen hier ist auch richtig."
+                    }
+                  },
+                  "after": "die Antworten: Flexibilität steht ganz oben. (hier, sehen, Sie)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "seminarleiter",
+                  "before": "Brechen nicht viele ihr Fernstudium ab?",
+                  "translation": {
+                    "en": "Don’t many people drop out of distance learning?",
+                    "fr": "N’y a-t-il pas beaucoup de gens qui abandonnent leurs études à distance ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "referentin",
+                  "before": "Dazu habe ich eine eigene Folie.",
+                  "translation": {
+                    "en": "I have a separate slide on that. I’ll come back to that later.",
+                    "fr": "J’ai une diapositive spéciale à ce sujet. J’y reviendrai plus tard."
+                  },
+                  "gap": {
+                    "gapId": "gap-darauf",
+                    "expressionId": "darauf-zurueck",
+                    "accepted": {
+                      "answers": [
+                        "Darauf komme ich später zurück",
+                        "Darauf komme ich später noch zurück",
+                        "Darauf komme ich später noch einmal zurück",
+                        "Darauf komme ich später noch mal zurück",
+                        "Darauf werde ich später zurückkommen",
+                        "Darauf werde ich später noch zurückkommen",
+                        "Darauf werde ich später noch einmal zurückkommen",
+                        "Darauf komme ich dann später zurück"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She puts the question off: Darauf komme ich später zurück.",
+                      "fr": "Elle remet la question à plus tard : Darauf komme ich später zurück.",
+                      "de": "Sie verschiebt die Frage: Darauf komme ich später zurück."
+                    }
+                  },
+                  "after": ". (Darauf …, später, zurückkommen)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "seminarleiter",
+                  "before": "Gut, dann warte ich noch.",
+                  "translation": {
+                    "en": "Fine, then I’ll wait.",
+                    "fr": "Bien, alors je patiente."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "referentin",
+                  "before": "Die Vorteile kennen Sie jetzt.",
+                  "translation": {
+                    "en": "You now know the advantages. That brings me to the second part: the difficulties.",
+                    "fr": "Vous connaissez maintenant les avantages. J’en viens ainsi à la deuxième partie : les difficultés."
+                  },
+                  "gap": {
+                    "gapId": "gap-damit",
+                    "expressionId": "damit-zum",
+                    "accepted": {
+                      "answers": [
+                        "Damit komme ich zum",
+                        "Damit komme ich nun zum",
+                        "Damit komme ich jetzt zum",
+                        "Ich komme damit zum"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She moves on to the next part: Damit komme ich zum + dative.",
+                      "fr": "Elle passe à la partie suivante : Damit komme ich zum + datif.",
+                      "de": "Sie leitet zum nächsten Teil über: Damit komme ich zum + Dativ."
+                    }
+                  },
+                  "after": "zweiten Teil: den Schwierigkeiten. (damit, ich, kommen)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "seminarleiter",
+                  "before": "Also zu der Frage, warum manche abbrechen?",
+                  "translation": {
+                    "en": "So to the question of why some people drop out?",
+                    "fr": "Donc à la question de savoir pourquoi certains abandonnent ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "referentin",
+                  "before": "Genau. Vielen fehlt neben dem Beruf einfach die Zeit.",
+                  "translation": {
+                    "en": "Exactly. Many simply don’t have the time alongside their job.",
+                    "fr": "Exactement. Beaucoup manquent tout simplement de temps à côté de leur travail."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "seminarleiter",
+                  "before": "Warum entscheiden sich trotzdem so viele dafür?",
+                  "translation": {
+                    "en": "Why do so many people choose it all the same?",
+                    "fr": "Pourquoi tant de gens font-ils quand même ce choix ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "referentin",
+                  "before": "",
+                  "translation": {
+                    "en": "As already mentioned, flexibility is what counts most for the majority.",
+                    "fr": "Comme je l’ai déjà mentionné, c’est surtout la flexibilité qui compte pour la plupart."
+                  },
+                  "gap": {
+                    "gapId": "gap-wie-erwaehnt",
+                    "expressionId": "wie-erwaehnt",
+                    "accepted": {
+                      "answers": [
+                        "Wie bereits erwähnt",
+                        "Wie ich bereits erwähnt habe",
+                        "Wie ich bereits erwähnte",
+                        "Wie ich bereits erwähnt hatte",
+                        "Wie bereits erwähnt wurde",
+                        "Wie vorhin bereits erwähnt",
+                        "Wie bereits vorhin erwähnt"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She has already named flexibility, so she refers back: Wie bereits erwähnt.",
+                      "fr": "Elle a déjà cité la flexibilité, elle y renvoie donc : Wie bereits erwähnt.",
+                      "de": "Sie hat die Flexibilität schon genannt und verweist darauf zurück: Wie bereits erwähnt."
+                    }
+                  },
+                  "after": ", zählt für die meisten vor allem die Flexibilität. (wie, bereits, erwähnen)"
+                },
+                {
+                  "lineId": "exam-line-13",
+                  "roleId": "seminarleiter",
+                  "before": "Wir müssen langsam zum Ende kommen.",
+                  "translation": {
+                    "en": "We need to start wrapping up.",
+                    "fr": "Il va bientôt falloir conclure."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-14",
+                  "roleId": "referentin",
+                  "before": "Gern.",
+                  "translation": {
+                    "en": "Of course. To finish, I’ll summarise: distance learning is flexible but takes a lot of discipline.",
+                    "fr": "Volontiers. Pour finir, je résume : les études à distance sont flexibles, mais demandent beaucoup de discipline."
+                  },
+                  "gap": {
+                    "gapId": "gap-zum-schluss",
+                    "expressionId": "zum-schluss",
+                    "accepted": {
+                      "answers": [
+                        "Zum Schluss fasse ich zusammen",
+                        "Zum Schluss fasse ich kurz zusammen",
+                        "Zum Schluss fasse ich noch einmal zusammen",
+                        "Zum Schluss fasse ich noch einmal kurz zusammen",
+                        "Zum Schluss fasse ich noch mal zusammen",
+                        "Zum Schluss fasse ich nun zusammen",
+                        "Zum Schluss fasse ich jetzt zusammen",
+                        "Ich fasse zum Schluss zusammen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She introduces the summary: Zum Schluss fasse ich zusammen.",
+                      "fr": "Elle introduit le résumé : Zum Schluss fasse ich zusammen.",
+                      "de": "Sie leitet die Zusammenfassung ein: Zum Schluss fasse ich zusammen."
+                    }
+                  },
+                  "after": ": Ein Fernstudium ist flexibel, verlangt aber viel Disziplin. (zum Schluss, fasse, zusammen)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

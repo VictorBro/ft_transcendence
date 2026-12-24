@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-writing-a-formal-complaint",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Écrire une lettre de réclamation",
+  "objective": {
+    "en": "Write a formal complaint that sets out the facts, your rights, a precise request and a deadline.",
+    "fr": "Rédiger une réclamation formelle avec les faits, tes droits, une demande précise et un délai.",
+    "de": "Eine förmliche Beschwerde mit Sachverhalt, Rechten, genauer Forderung und Frist verfassen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:16:31.028Z",
+    "inputHashes": { "outline": "e9fc1c68dab676d6fad135bd39bc9bcbd0f2186a9b794f425951189c13ca14f1" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "A dissatisfied customer drafts her letter of complaint with an adviser from a consumer association.",
+    "fr": "Une cliente mécontente rédige sa lettre de réclamation avec le conseiller d’une association de consommateurs.",
+    "de": "Eine unzufriedene Kundin verfasst mit dem Berater eines Verbraucherverbands ihren Beschwerdebrief."
+  },
+  "coverageNotes": {
+    "en": "Subject (Je vous écris au sujet de), facts (J’ai le regret de constater que, Malgré mes relances), rights (Conformément à l’article), request (Je vous demande de bien vouloir, Je vous mets en demeure de), deadline and consequences (Sans réponse de votre part, Je me réserve le droit de).",
+    "fr": "Objet (Je vous écris au sujet de), faits (J’ai le regret de constater que, Malgré mes relances), droits (Conformément à l’article), demande (Je vous demande de bien vouloir, Je vous mets en demeure de), délai et suites (Sans réponse de votre part, Je me réserve le droit de).",
+    "de": "Betreff (Je vous écris au sujet de), Sachverhalt (J’ai le regret de constater que, Malgré mes relances), Rechte (Conformément à l’article), Forderung (Je vous demande de bien vouloir, Je vous mets en demeure de), Frist und Folgen (Sans réponse de votre part, Je me réserve le droit de)."
+  },
+  "prerequisites": [
+    {
+      "en": "Making a simple complaint in a shop or by email.",
+      "fr": "Faire une réclamation simple en magasin ou par mail.",
+      "de": "Eine einfache Reklamation im Geschäft oder per E-Mail."
+    }
+  ],
+  "roles": [
+    {
+      "id": "conseiller",
+      "label": "le conseiller",
+      "translation": { "en": "the adviser", "de": "der Berater" }
+    },
+    {
+      "id": "cliente",
+      "label": "la cliente",
+      "translation": { "en": "the customer", "de": "die Kundin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "au-sujet",
+      "text": "Je vous écris au sujet de",
+      "openEnd": true,
+      "translations": { "en": ["I am writing to you about"], "de": ["Ich schreibe Ihnen wegen"] },
+      "explanation": {
+        "en": "Opens a formal letter (vous) and states its subject. De + le becomes du: au sujet du colis.",
+        "fr": "Ouvre une lettre formelle (vous) et annonce son objet. De + le devient du : au sujet du colis.",
+        "de": "Eröffnet einen förmlichen Brief (vous) und nennt das Thema. De + le wird zu du: au sujet du colis."
+      },
+      "example": {
+        "text": "Je vous écris au sujet de ma facture de janvier.",
+        "translation": {
+          "en": "I am writing to you about my January invoice.",
+          "de": "Ich schreibe Ihnen wegen meiner Rechnung vom Januar."
+        }
+      }
+    },
+    {
+      "id": "regret",
+      "text": "J’ai le regret de constater que",
+      "openEnd": true,
+      "translations": {
+        "en": ["I regret to note that"],
+        "de": ["Leider muss ich feststellen, dass"]
+      },
+      "explanation": {
+        "en": "Introduces the facts in a formal, controlled tone. The indicative follows.",
+        "fr": "Introduit les faits sur un ton formel et maîtrisé. On continue avec l’indicatif.",
+        "de": "Leitet den Sachverhalt förmlich und beherrscht ein. Danach steht der Indikativ."
+      },
+      "example": {
+        "text": "J’ai le regret de constater que le produit est défectueux.",
+        "translation": {
+          "en": "I regret to note that the product is faulty.",
+          "de": "Leider muss ich feststellen, dass das Produkt defekt ist."
+        }
+      }
+    },
+    {
+      "id": "relances",
+      "text": "Malgré mes relances",
+      "openEnd": true,
+      "translations": { "en": ["Despite my reminders"], "de": ["Trotz meiner Nachfragen"] },
+      "explanation": {
+        "en": "Shows that you have already contacted the company again, without success. Une relance is a follow-up message or call.",
+        "fr": "Montre que tu as déjà recontacté l’entreprise, sans succès. Une relance est un nouveau message ou un nouvel appel.",
+        "de": "Zeigt, dass du schon erfolglos nachgehakt hast. Une relance ist eine erneute Nachricht oder ein erneuter Anruf."
+      },
+      "example": {
+        "text": "Malgré mes relances, je n’ai reçu aucun remboursement.",
+        "translation": {
+          "en": "Despite my reminders, I have not received any refund.",
+          "de": "Trotz meiner Nachfragen habe ich keine Rückerstattung erhalten."
+        }
+      }
+    },
+    {
+      "id": "article",
+      "text": "Conformément à l’article",
+      "openEnd": true,
+      "translations": { "en": ["In accordance with article"], "de": ["Gemäß Artikel"] },
+      "explanation": {
+        "en": "Cites the law that gives you a right. Add the number of the article and the name of the code.",
+        "fr": "Cite la loi qui te donne un droit. Ajoute le numéro de l’article et le nom du code.",
+        "de": "Nennt das Gesetz, das dir ein Recht gibt. Ergänze die Nummer des Artikels und den Namen des Gesetzbuchs."
+      },
+      "example": {
+        "text": "Conformément à l’article L217-3 du Code de la consommation, le produit doit être conforme au contrat.",
+        "translation": {
+          "en": "In accordance with article L217-3 of the Consumer Code, the product must conform to the contract.",
+          "de": "Gemäß Artikel L217-3 des Verbrauchergesetzbuchs muss das Produkt dem Vertrag entsprechen."
+        }
+      }
+    },
+    {
+      "id": "demande",
+      "text": "Je vous demande de bien vouloir",
+      "openEnd": true,
+      "translations": { "en": ["I would ask you to"], "de": ["Ich bitte Sie"] },
+      "explanation": {
+        "en": "Makes a firm but courteous request (vous). An infinitive follows.",
+        "fr": "Formule une demande ferme mais courtoise (vous). On continue avec un infinitif.",
+        "de": "Formuliert eine bestimmte, aber höfliche Bitte (vous). Danach steht ein Infinitiv."
+      },
+      "example": {
+        "text": "Je vous demande de bien vouloir réparer mon téléphone.",
+        "translation": {
+          "en": "I would ask you to repair my phone.",
+          "de": "Ich bitte Sie, mein Telefon zu reparieren."
+        }
+      }
+    },
+    {
+      "id": "demeure",
+      "text": "Je vous mets en demeure de",
+      "openEnd": true,
+      "translations": {
+        "en": ["I formally require you to"],
+        "de": ["Ich fordere Sie förmlich auf"]
+      },
+      "explanation": {
+        "en": "A legal, much harsher demand (vous), often sent when a first letter has had no effect. An infinitive follows.",
+        "fr": "Une exigence juridique, bien plus dure (vous), souvent envoyée quand une première lettre est restée sans effet. On continue avec un infinitif.",
+        "de": "Eine rechtliche, viel schärfere Forderung (vous), oft nach einem ersten wirkungslosen Brief. Danach steht ein Infinitiv."
+      },
+      "example": {
+        "text": "Je vous mets en demeure de respecter le contrat.",
+        "translation": {
+          "en": "I formally require you to honour the contract.",
+          "de": "Ich fordere Sie förmlich auf, den Vertrag einzuhalten."
+        }
+      }
+    },
+    {
+      "id": "sans-reponse",
+      "text": "Sans réponse de votre part",
+      "openEnd": true,
+      "translations": {
+        "en": ["If I do not hear from you"],
+        "de": ["Sollte ich keine Antwort von Ihnen erhalten"]
+      },
+      "explanation": {
+        "en": "Sets a deadline (vous): add sous + a length of time or avant + a date, then say what you will do.",
+        "fr": "Fixe un délai (vous) : ajoute sous + une durée ou avant + une date, puis annonce ce que tu feras.",
+        "de": "Setzt eine Frist (vous): Ergänze sous + Zeitraum oder avant + Datum und sag dann, was du tun wirst."
+      },
+      "example": {
+        "text": "Sans réponse de votre part sous quinze jours, je contacterai un avocat.",
+        "translation": {
+          "en": "If I do not hear from you within a fortnight, I will contact a lawyer.",
+          "de": "Sollte ich binnen vierzehn Tagen keine Antwort von Ihnen erhalten, werde ich einen Anwalt einschalten."
+        }
+      }
+    },
+    {
+      "id": "droit",
+      "text": "Je me réserve le droit de",
+      "openEnd": true,
+      "translations": { "en": ["I reserve the right to"], "de": ["Ich behalte mir das Recht vor"] },
+      "explanation": {
+        "en": "Announces a possible next step, such as legal action, without committing you to it. An infinitive follows.",
+        "fr": "Annonce une suite possible, par exemple en justice, sans t’y engager. On continue avec un infinitif.",
+        "de": "Kündigt einen möglichen nächsten Schritt an, etwa vor Gericht, ohne dich festzulegen. Danach steht ein Infinitiv."
+      },
+      "example": {
+        "text": "Je me réserve le droit de résilier le contrat.",
+        "translation": {
+          "en": "I reserve the right to terminate the contract.",
+          "de": "Ich behalte mir das Recht vor, den Vertrag zu kündigen."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "mise-en-demeure",
+      "term": "mise en demeure",
+      "teachingForm": "une mise en demeure",
+      "translations": { "en": ["formal notice"], "de": ["förmliche Mahnung", "Inverzugsetzung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a letter that formally demands that someone meet an obligation.",
+        "fr": "Nom féminin : une lettre qui exige formellement que quelqu’un respecte une obligation.",
+        "de": "Feminines Nomen: ein Schreiben, das förmlich die Erfüllung einer Pflicht verlangt."
+      },
+      "example": {
+        "text": "Le vendeur a reçu une mise en demeure.",
+        "translation": {
+          "en": "The seller has received a formal notice.",
+          "de": "Der Verkäufer hat eine förmliche Mahnung erhalten."
+        }
+      }
+    },
+    {
+      "id": "accuse-reception",
+      "term": "accusé de réception",
+      "teachingForm": "un accusé de réception",
+      "translations": {
+        "en": ["acknowledgement of receipt"],
+        "de": ["Empfangsbestätigung", "Rückschein"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: it proves that your letter has arrived.",
+        "fr": "Nom masculin : il prouve que ta lettre est bien arrivée.",
+        "de": "Maskulines Nomen: Er beweist, dass dein Brief angekommen ist."
+      },
+      "example": {
+        "text": "J’ai demandé un accusé de réception.",
+        "translation": {
+          "en": "I asked for an acknowledgement of receipt.",
+          "de": "Ich habe eine Empfangsbestätigung verlangt."
+        }
+      }
+    },
+    {
+      "id": "piece-jointe",
+      "term": "pièce jointe",
+      "teachingForm": "une pièce jointe",
+      "translations": { "en": ["attachment", "enclosure"], "de": ["Anlage", "Anhang"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a document sent with a letter or an email.",
+        "fr": "Nom féminin : un document envoyé avec une lettre ou un mail.",
+        "de": "Feminines Nomen: ein Dokument, das einem Brief oder einer E-Mail beiliegt."
+      },
+      "example": {
+        "text": "La facture est en pièce jointe.",
+        "translation": {
+          "en": "The invoice is attached.",
+          "de": "Die Rechnung liegt als Anlage bei."
+        }
+      }
+    },
+    {
+      "id": "dedommagement",
+      "term": "dédommagement",
+      "teachingForm": "un dédommagement",
+      "translations": { "en": ["compensation"], "de": ["Entschädigung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: what you receive to make up for a loss or damage.",
+        "fr": "Nom masculin : ce que tu reçois pour compenser une perte ou un dommage.",
+        "de": "Maskulines Nomen: was du als Ausgleich für einen Verlust oder Schaden bekommst."
+      },
+      "example": {
+        "text": "Elle a obtenu un dédommagement de 50 euros.",
+        "translation": {
+          "en": "She obtained compensation of 50 euros.",
+          "de": "Sie hat eine Entschädigung von 50 Euro erhalten."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

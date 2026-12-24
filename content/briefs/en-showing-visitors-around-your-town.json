@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 2,
+  "id": "en-showing-visitors-around-your-town",
+  "lang": "en",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Showing visitors around your town",
+  "objective": {
+    "en": "Show a visitor around your town: point out the sights, give some background, tell local stories and suggest where to go next.",
+    "fr": "Faire visiter ta ville : montrer les curiosités, donner un peu d’histoire, raconter les légendes locales et proposer la suite de la visite.",
+    "de": "Besuch durch deine Stadt führen: Sehenswürdigkeiten zeigen, Hintergründe und Geschichten erzählen und das nächste Ziel vorschlagen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:55:00.293Z",
+    "inputHashes": { "outline": "9c16d5117898758215618aedd14711d2492a472b863b203772e5233cdedb5586" }
+  },
+  "kind": "functions",
+  "theme": "places",
+  "situation": {
+    "en": "A local woman shows a friend from another country around her town.",
+    "fr": "Une habitante fait visiter sa ville à un ami venu de l’étranger.",
+    "de": "Eine Einheimische zeigt einem Freund aus dem Ausland ihre Stadt."
+  },
+  "coverageNotes": {
+    "en": "Pointing out sights (On your left you can see), giving background (It was built in, It used to be, It’s best known for), passing on local stories (It’s said to be, The story goes that), moving on (Let’s head over to) and the visitor’s question (What’s the story behind). Four words support the stories and descriptions.",
+    "fr": "Montrer les curiosités (On your left you can see), donner le contexte (It was built in, It used to be, It’s best known for), raconter les histoires locales (It’s said to be, The story goes that), continuer la visite (Let’s head over to) et la question du visiteur (What’s the story behind). Quatre mots complètent les récits et les descriptions.",
+    "de": "Sehenswürdigkeiten zeigen (On your left you can see), Hintergründe nennen (It was built in, It used to be, It’s best known for), Geschichten weitergeben (It’s said to be, The story goes that), weitergehen (Let’s head over to) und die Frage des Besuchers (What’s the story behind). Vier Wörter ergänzen die Geschichten und Beschreibungen."
+  },
+  "prerequisites": [
+    {
+      "en": "The past simple passive: it was built.",
+      "fr": "Le passif au prétérit : it was built.",
+      "de": "Das Passiv im Simple Past: it was built."
+    },
+    {
+      "en": "Used to for past states.",
+      "fr": "Used to pour un état passé.",
+      "de": "Used to für frühere Zustände."
+    }
+  ],
+  "roles": [
+    {
+      "id": "local",
+      "label": "the local",
+      "translation": { "fr": "l’habitante", "de": "die Einheimische" }
+    },
+    {
+      "id": "visitor",
+      "label": "the visitor",
+      "translation": { "fr": "le visiteur", "de": "der Besucher" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "on-your-left",
+      "text": "On your left you can see",
+      "openEnd": true,
+      "translations": {
+        "fr": [
+          "Sur ta gauche, tu peux voir",
+          "Sur votre gauche, vous pouvez voir",
+          "À gauche, on peut voir"
+        ],
+        "de": ["Links kannst du … sehen", "Links siehst du", "Links sehen Sie"]
+      },
+      "explanation": {
+        "en": "Points out a sight as you walk or drive past. Neutral: it suits friends and tour groups. For the other side, say On your right.",
+        "fr": "Pour montrer un lieu en passant devant. Neutre : convient avec des amis comme avec un groupe. Pour l’autre côté, on dit On your right.",
+        "de": "Damit zeigst du im Vorbeigehen oder Vorbeifahren auf etwas. Neutral: passt bei Freunden und bei Gruppen. Für die andere Seite sagt man On your right."
+      },
+      "example": {
+        "text": "On your left you can see the cathedral and its tall spire.",
+        "translation": {
+          "fr": "Sur ta gauche, tu peux voir la cathédrale et sa haute flèche.",
+          "de": "Links kannst du die Kathedrale und ihre hohe Turmspitze sehen."
+        }
+      }
+    },
+    {
+      "id": "it-was-built-in",
+      "text": "It was built in",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Il a été construit en", "Elle a été construite en", "Il a été construit dans"],
+        "de": ["Es wurde … erbaut", "Es wurde … gebaut"]
+      },
+      "explanation": {
+        "en": "Gives the age of a building: add a year (1850) or a period (the 1800s). Neutral.",
+        "fr": "Pour donner l’âge d’un bâtiment : ajoute une année (1850) ou une période (the 1800s). Neutre.",
+        "de": "Nennt das Alter eines Gebäudes: Ergänze ein Jahr (1850) oder einen Zeitraum (the 1800s). Neutral."
+      },
+      "example": {
+        "text": "It was built in the 1800s as a private home.",
+        "translation": {
+          "fr": "Il a été construit au XIXe siècle comme résidence privée.",
+          "de": "Es wurde im 19. Jahrhundert als Privathaus erbaut."
+        }
+      }
+    },
+    {
+      "id": "its-said-to-be",
+      "text": "It’s said to be",
+      "openEnd": true,
+      "translations": {
+        "fr": ["On dit que c’est", "Il paraît que c’est"],
+        "de": ["Es soll … sein", "Man sagt, es sei"]
+      },
+      "explanation": {
+        "en": "Passes on what people say about a place without promising that it is true. An adjective or a noun follows.",
+        "fr": "Pour rapporter ce qu’on dit d’un lieu sans garantir que c’est vrai. Un adjectif ou un nom suit.",
+        "de": "Gibt weiter, was man über einen Ort sagt, ohne dafür zu garantieren. Danach steht ein Adjektiv oder ein Nomen."
+      },
+      "example": {
+        "text": "Don’t go in at night! It’s said to be haunted.",
+        "translation": {
+          "fr": "N’y entre pas la nuit ! On dit que c’est hanté.",
+          "de": "Geh nachts nicht hinein! Dort soll es spuken."
+        }
+      }
+    },
+    {
+      "id": "lets-head-over-to",
+      "text": "Let’s head over to",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Dirigeons-nous vers", "Allons vers", "On va vers"],
+        "de": ["Gehen wir rüber zu", "Lass uns rüber zu … gehen"]
+      },
+      "explanation": {
+        "en": "Suggests moving on to the next place. Friendly and fairly informal.",
+        "fr": "Pour proposer d’aller au lieu suivant. Amical et plutôt familier.",
+        "de": "Schlägt vor, zum nächsten Ort weiterzugehen. Freundlich und eher locker."
+      },
+      "example": {
+        "text": "Let’s head over to the harbour before it gets dark.",
+        "translation": {
+          "fr": "Dirigeons-nous vers le port avant qu’il fasse nuit.",
+          "de": "Gehen wir rüber zum Hafen, bevor es dunkel wird."
+        }
+      }
+    },
+    {
+      "id": "it-used-to-be",
+      "text": "It used to be",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Avant, c’était", "Autrefois, c’était"],
+        "de": ["Früher war es", "Es war früher"]
+      },
+      "explanation": {
+        "en": "Says what a place was in the past but is no longer.",
+        "fr": "Pour dire ce qu’un lieu était autrefois et n’est plus aujourd’hui.",
+        "de": "Sagt, was ein Ort früher war und heute nicht mehr ist."
+      },
+      "example": {
+        "text": "It used to be a prison, but now it’s a hotel.",
+        "translation": {
+          "fr": "Avant, c’était une prison, mais maintenant c’est un hôtel.",
+          "de": "Früher war es ein Gefängnis, aber jetzt ist es ein Hotel."
+        }
+      }
+    },
+    {
+      "id": "the-story-goes-that",
+      "text": "The story goes that",
+      "openEnd": true,
+      "translations": {
+        "fr": ["L’histoire raconte que", "On raconte que", "La légende raconte que"],
+        "de": ["Man erzählt sich, dass", "Der Geschichte nach"]
+      },
+      "explanation": {
+        "en": "Introduces a local legend or story. A full sentence with a subject and a verb follows.",
+        "fr": "Pour introduire une légende ou une histoire locale. Une phrase complète, avec sujet et verbe, suit.",
+        "de": "Leitet eine Legende oder Geschichte aus dem Ort ein. Danach folgt ein ganzer Satz mit Subjekt und Verb."
+      },
+      "example": {
+        "text": "The story goes that a king once hid in this cellar.",
+        "translation": {
+          "fr": "L’histoire raconte qu’un roi s’est un jour caché dans cette cave.",
+          "de": "Man erzählt sich, dass sich einmal ein König in diesem Keller versteckte."
+        }
+      }
+    },
+    {
+      "id": "its-best-known-for",
+      "text": "It’s best known for",
+      "openEnd": true,
+      "translations": {
+        "fr": [
+          "C’est surtout connu pour",
+          "Il est surtout connu pour",
+          "Elle est surtout connue pour"
+        ],
+        "de": ["Es ist vor allem bekannt für", "Es ist am bekanntesten für"]
+      },
+      "explanation": {
+        "en": "Names the thing that makes a place famous. A noun follows for.",
+        "fr": "Pour nommer ce qui rend un lieu célèbre. Un nom suit for.",
+        "de": "Nennt das, was einen Ort berühmt macht. Nach for steht ein Nomen."
+      },
+      "example": {
+        "text": "It’s best known for its Christmas market.",
+        "translation": {
+          "fr": "C’est surtout connu pour son marché de Noël.",
+          "de": "Es ist vor allem für seinen Weihnachtsmarkt bekannt."
+        }
+      }
+    },
+    {
+      "id": "whats-the-story-behind",
+      "text": "What’s the story behind",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Quelle est l’histoire de", "Quelle histoire se cache derrière"],
+        "de": ["Welche Geschichte steckt hinter", "Was steckt hinter"]
+      },
+      "explanation": {
+        "en": "The visitor’s question about the origin of something unusual: a name, a statue, a custom. Friendly and curious.",
+        "fr": "La question du visiteur sur l’origine d’une chose insolite : un nom, une statue, une coutume. Ton amical et curieux.",
+        "de": "Die Frage des Besuchers nach der Herkunft von etwas Ungewöhnlichem: einem Namen, einer Statue, einem Brauch. Freundlich und neugierig."
+      },
+      "example": {
+        "text": "What’s the story behind that statue?",
+        "translation": {
+          "fr": "Quelle est l’histoire de cette statue ?",
+          "de": "Welche Geschichte steckt hinter dieser Statue?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "haunted",
+      "term": "haunted",
+      "teachingForm": "haunted",
+      "translations": { "fr": ["hanté"], "de": ["von Geistern heimgesucht"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: a haunted place is one where people believe there are ghosts.",
+        "fr": "Adjectif : dans un lieu haunted, on croit qu’il y a des fantômes.",
+        "de": "Adjektiv: An einem Ort, der haunted ist, soll es Geister geben."
+      },
+      "example": {
+        "text": "Some people believe the old theatre is haunted.",
+        "translation": {
+          "fr": "Certains croient que le vieux théâtre est hanté.",
+          "de": "Manche glauben, dass es in dem alten Theater spukt."
+        }
+      }
+    },
+    {
+      "id": "cobbled",
+      "term": "cobbled",
+      "teachingForm": "cobbled",
+      "translations": { "fr": ["pavé (à l’ancienne)", "pavé"], "de": ["mit Kopfsteinpflaster"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: a cobbled street has a surface of small, rounded stones.",
+        "fr": "Adjectif : une rue cobbled est couverte de petites pierres arrondies.",
+        "de": "Adjektiv: Eine Straße, die cobbled ist, ist mit kleinen, runden Steinen gepflastert."
+      },
+      "example": {
+        "text": "We walked down a narrow cobbled street.",
+        "translation": {
+          "fr": "Nous avons descendu une étroite rue pavée.",
+          "de": "Wir gingen eine enge Straße mit Kopfsteinpflaster entlang."
+        }
+      }
+    },
+    {
+      "id": "spire",
+      "term": "spire",
+      "teachingForm": "spire",
+      "translations": {
+        "fr": ["flèche (d’une église)", "flèche"],
+        "de": ["Kirchturmspitze", "Turmspitze"]
+      },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Noun: the tall, pointed top of a church tower.",
+        "fr": "Nom : la partie haute et pointue d’un clocher.",
+        "de": "Nomen: die hohe, spitze Bekrönung eines Kirchturms."
+      },
+      "example": {
+        "text": "You can see the spire from miles away.",
+        "translation": {
+          "fr": "On voit la flèche à des kilomètres.",
+          "de": "Man sieht die Kirchturmspitze schon von Weitem."
+        }
+      }
+    },
+    {
+      "id": "merchant",
+      "term": "merchant",
+      "teachingForm": "merchant",
+      "translations": { "fr": ["marchand", "négociant"], "de": ["Kaufmann", "Händler"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Noun: a person who bought and sold goods in large quantities, a common word in stories about old towns.",
+        "fr": "Nom : une personne qui achetait et vendait des marchandises en grande quantité ; mot fréquent dans l’histoire des vieilles villes.",
+        "de": "Nomen: jemand, der Waren in großen Mengen kaufte und verkaufte; ein häufiges Wort in Geschichten über alte Städte."
+      },
+      "example": {
+        "text": "A rich merchant once lived in this house.",
+        "translation": {
+          "fr": "Un riche marchand a autrefois vécu dans cette maison.",
+          "de": "In diesem Haus wohnte einst ein reicher Kaufmann."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

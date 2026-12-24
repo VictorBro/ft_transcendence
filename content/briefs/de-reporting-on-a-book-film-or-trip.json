@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reporting-on-a-book-film-or-trip",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Von einem Buch, Film oder einer Reise berichten",
+  "objective": {
+    "en": "Report in detail on a book, a film or a trip, describe your impressions and justify a recommendation.",
+    "fr": "Parler en détail d’un livre, d’un film ou d’un voyage, décrire tes impressions et justifier une recommandation.",
+    "de": "Ausführlich von einem Buch, Film oder einer Reise berichten, Eindrücke schildern und eine Empfehlung begründen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:09:42.756Z",
+    "inputHashes": { "outline": "cfc8a781a05635f1947c7900e96572c182231917c705f4a61c1b3401b36ec13c" }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "situation": {
+    "en": "Two colleagues chat in their lunch break: she tells him about a trip, a film and a book, and he asks questions.",
+    "fr": "Deux collègues discutent pendant la pause de midi : elle lui parle d’un voyage, d’un film et d’un livre, et il pose des questions.",
+    "de": "Zwei Kollegen unterhalten sich in der Mittagspause: Sie berichtet von einer Reise, einem Film und einem Buch, und er fragt nach."
+  },
+  "coverageNotes": {
+    "en": "Saying what a story is about (Darin geht es um), describing impressions, good and bad (Am meisten beeindruckt hat mich, Ich hatte mir mehr davon versprochen, Es hat sich auf jeden Fall gelohnt), giving reasons (Das liegt vor allem daran, dass) and recommending (kommt voll auf seine Kosten, Ich kann den Film nur empfehlen).",
+    "fr": "Dire de quoi parle une histoire (Darin geht es um), décrire des impressions, bonnes et mauvaises (Am meisten beeindruckt hat mich, Ich hatte mir mehr davon versprochen, Es hat sich auf jeden Fall gelohnt), donner des raisons (Das liegt vor allem daran, dass) et recommander (kommt voll auf seine Kosten, Ich kann den Film nur empfehlen).",
+    "de": "Den Inhalt nennen (Darin geht es um), gute und schlechte Eindrücke schildern (Am meisten beeindruckt hat mich, Ich hatte mir mehr davon versprochen, Es hat sich auf jeden Fall gelohnt), Gründe angeben (Das liegt vor allem daran, dass) und empfehlen (kommt voll auf seine Kosten, Ich kann den Film nur empfehlen)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "kollege",
+      "label": "der Kollege",
+      "translation": { "en": "the colleague (man)", "fr": "le collègue" }
+    },
+    {
+      "id": "kollegin",
+      "label": "die Kollegin",
+      "translation": { "en": "the colleague (woman)", "fr": "la collègue" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "darin-geht-es-um",
+      "text": "Darin geht es um",
+      "openEnd": true,
+      "translations": {
+        "en": ["It’s about", "It is about"],
+        "fr": ["Ça parle de", "Il y est question de"]
+      },
+      "explanation": {
+        "en": "Sums up the content of a book or film you have just mentioned. The accusative follows um.",
+        "fr": "Résume le contenu d’un livre ou d’un film que tu viens de mentionner. Après um, on met l’accusatif.",
+        "de": "Fasst den Inhalt eines Buches oder Films zusammen, den du gerade erwähnt hast. Nach um steht der Akkusativ."
+      },
+      "example": {
+        "text": "Ich lese gerade einen Roman. Darin geht es um zwei Schwestern aus Leipzig.",
+        "translation": {
+          "en": "I’m reading a novel at the moment. It’s about two sisters from Leipzig.",
+          "fr": "Je lis un roman en ce moment. Ça parle de deux sœurs de Leipzig."
+        }
+      }
+    },
+    {
+      "id": "am-meisten-beeindruckt",
+      "text": "Am meisten beeindruckt hat mich",
+      "openEnd": true,
+      "translations": {
+        "en": ["What impressed me most was"],
+        "fr": ["Ce qui m’a le plus impressionné(e), c’est"]
+      },
+      "explanation": {
+        "en": "Highlights your strongest impression. The thing that impressed you comes last, in the nominative; with a plural, hat becomes haben.",
+        "fr": "Met en valeur ton impression la plus forte. Ce qui t’a impressionné vient à la fin, au nominatif ; avec un pluriel, hat devient haben.",
+        "de": "Hebt deinen stärksten Eindruck hervor. Was dich beeindruckt hat, steht am Ende im Nominativ; im Plural wird hat zu haben."
+      },
+      "example": {
+        "text": "Am meisten beeindruckt hat mich das Ende.",
+        "translation": {
+          "en": "What impressed me most was the ending.",
+          "fr": "Ce qui m’a le plus impressionnée, c’est la fin."
+        }
+      }
+    },
+    {
+      "id": "mehr-versprochen",
+      "text": "Ich hatte mir mehr davon versprochen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I had expected more from it."],
+        "fr": ["J’en attendais davantage.", "J’en attendais plus."]
+      },
+      "explanation": {
+        "en": "A polite way to say you were disappointed. Sich etwas von etwas versprechen means to expect something good from it.",
+        "fr": "Une façon polie de dire que tu es déçu. Sich etwas von etwas versprechen signifie en attendre quelque chose de bien.",
+        "de": "Eine höfliche Art, Enttäuschung zu zeigen. Sich etwas von etwas versprechen heißt, etwas Gutes davon zu erwarten."
+      },
+      "example": {
+        "text": "Die Stadtführung war ganz nett, aber ich hatte mir mehr davon versprochen.",
+        "translation": {
+          "en": "The city tour was quite nice, but I had expected more from it.",
+          "fr": "La visite guidée de la ville était plutôt sympa, mais j’en attendais davantage."
+        }
+      }
+    },
+    {
+      "id": "liegt-daran",
+      "text": "Das liegt vor allem daran, dass",
+      "openEnd": true,
+      "translations": {
+        "en": ["That’s mainly because", "That is mainly because"],
+        "fr": ["Cela tient surtout au fait que"]
+      },
+      "explanation": {
+        "en": "Gives the main reason for your opinion. After dass, the verb goes to the end.",
+        "fr": "Donne la raison principale de ton avis. Après dass, le verbe se met à la fin.",
+        "de": "Nennt den wichtigsten Grund für deine Meinung. Nach dass steht das Verb am Ende."
+      },
+      "example": {
+        "text": "Der Film wirkt sehr echt. Das liegt vor allem daran, dass viele Laien mitspielen.",
+        "translation": {
+          "en": "The film feels very real. That’s mainly because many amateurs act in it.",
+          "fr": "Le film paraît très authentique. Cela tient surtout au fait que beaucoup d’amateurs y jouent."
+        }
+      }
+    },
+    {
+      "id": "hat-sich-gelohnt",
+      "text": "Es hat sich auf jeden Fall gelohnt.",
+      "openEnd": false,
+      "translations": {
+        "en": ["It was definitely worth it."],
+        "fr": ["Ça valait vraiment le coup."]
+      },
+      "explanation": {
+        "en": "Says that the time, money or effort was well spent, for example on a trip.",
+        "fr": "Dit que le temps, l’argent ou l’effort en valait la peine, par exemple pour un voyage.",
+        "de": "Sagt, dass Zeit, Geld oder Mühe gut investiert waren, zum Beispiel bei einer Reise."
+      },
+      "example": {
+        "text": "Die Anreise war lang, aber es hat sich auf jeden Fall gelohnt.",
+        "translation": {
+          "en": "The journey there was long, but it was definitely worth it.",
+          "fr": "Le trajet était long, mais ça valait vraiment le coup."
+        }
+      }
+    },
+    {
+      "id": "auf-seine-kosten",
+      "text": "kommt voll auf seine Kosten",
+      "openEnd": false,
+      "translations": {
+        "en": ["gets their money’s worth"],
+        "fr": ["y trouve vraiment son compte"]
+      },
+      "explanation": {
+        "en": "Idiom: is fully satisfied. It often follows a clause with wer and says who will enjoy something.",
+        "fr": "Expression idiomatique : être pleinement satisfait. Elle suit souvent une proposition avec wer et dit à qui la chose plaira.",
+        "de": "Redewendung: ist voll zufrieden. Sie folgt oft auf einen Satz mit wer und sagt, wem etwas gefallen wird."
+      },
+      "example": {
+        "text": "Wer schwarzen Humor mag, kommt voll auf seine Kosten.",
+        "translation": {
+          "en": "Anyone who likes black humour gets their money’s worth.",
+          "fr": "Celui qui aime l’humour noir y trouve vraiment son compte."
+        }
+      }
+    },
+    {
+      "id": "nur-empfehlen",
+      "text": "Ich kann den Film nur empfehlen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I can highly recommend the film."],
+        "fr": ["Je ne peux que recommander le film."]
+      },
+      "explanation": {
+        "en": "A strong recommendation: nur makes it stronger here, it does not limit it. You can replace den Film with das Buch or die Reise.",
+        "fr": "Une recommandation forte : ici, nur renforce, il ne limite pas. Tu peux remplacer den Film par das Buch ou die Reise.",
+        "de": "Eine starke Empfehlung: nur verstärkt hier und schränkt nicht ein. Du kannst den Film durch das Buch oder die Reise ersetzen."
+      },
+      "example": {
+        "text": "Ich kann den Film nur empfehlen, vor allem wegen der Musik.",
+        "translation": {
+          "en": "I can highly recommend the film, especially because of the music.",
+          "fr": "Je ne peux que recommander le film, surtout pour la musique."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "eindruck",
+      "term": "Eindruck",
+      "teachingForm": "der Eindruck",
+      "translations": { "en": ["impression"], "fr": ["impression"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, plural die Eindrücke: the effect something has on you.",
+        "fr": "Nom masculin, pluriel die Eindrücke : l’effet que quelque chose a sur toi.",
+        "de": "Maskulines Nomen, Plural die Eindrücke: die Wirkung, die etwas auf dich hat."
+      },
+      "example": {
+        "text": "Der erste Eindruck war gut, aber das Buch wurde schnell langweilig.",
+        "translation": {
+          "en": "The first impression was good, but the book soon became boring.",
+          "fr": "La première impression était bonne, mais le livre est vite devenu ennuyeux."
+        }
+      }
+    },
+    {
+      "id": "hauptfigur",
+      "term": "Hauptfigur",
+      "teachingForm": "die Hauptfigur",
+      "translations": { "en": ["main character"], "fr": ["personnage principal"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, like die Figur: the most important character in a story, man or woman.",
+        "fr": "Nom féminin, comme die Figur : le personnage le plus important d’une histoire, homme ou femme.",
+        "de": "Feminines Nomen wie die Figur: die wichtigste Figur einer Geschichte, Mann oder Frau."
+      },
+      "example": {
+        "text": "Die Hauptfigur ist eine junge Ärztin aus Wien.",
+        "translation": {
+          "en": "The main character is a young doctor from Vienna.",
+          "fr": "Le personnage principal est une jeune médecin de Vienne."
+        }
+      }
+    },
+    {
+      "id": "schauplatz",
+      "term": "Schauplatz",
+      "teachingForm": "der Schauplatz",
+      "translations": { "en": ["setting"], "fr": ["lieu de l’action"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, like der Platz: the place where a story happens.",
+        "fr": "Nom masculin, comme der Platz : l’endroit où se passe une histoire.",
+        "de": "Maskulines Nomen wie der Platz: der Ort, an dem eine Geschichte spielt."
+      },
+      "example": {
+        "text": "Der Schauplatz des Romans ist ein kleines Dorf in den Alpen.",
+        "translation": {
+          "en": "The setting of the novel is a small village in the Alps.",
+          "fr": "Le lieu de l’action du roman est un petit village des Alpes."
+        }
+      }
+    },
+    {
+      "id": "wendung",
+      "term": "Wendung",
+      "teachingForm": "die Wendung",
+      "translations": { "en": ["twist"], "fr": ["rebondissement"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun in -ung: a sudden change in the story.",
+        "fr": "Nom féminin en -ung : un changement soudain dans l’histoire.",
+        "de": "Feminines Nomen auf -ung: eine plötzliche Veränderung in der Geschichte."
+      },
+      "example": {
+        "text": "Kurz vor dem Schluss nimmt die Geschichte eine überraschende Wendung.",
+        "translation": {
+          "en": "Shortly before the end, the story takes a surprising twist.",
+          "fr": "Peu avant la fin, l’histoire connaît un rebondissement surprenant."
+        }
+      }
+    },
+    {
+      "id": "fesselnd",
+      "term": "fesselnd",
+      "teachingForm": "fesselnd",
+      "translations": { "en": ["gripping"], "fr": ["captivant"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: so exciting that you cannot stop reading or watching.",
+        "fr": "Adjectif : si passionnant que tu ne peux pas t’arrêter de lire ou de regarder.",
+        "de": "Adjektiv: so spannend, dass du nicht aufhören kannst zu lesen oder zuzusehen."
+      },
+      "example": {
+        "text": "Der Roman ist so fesselnd, dass ich ihn an einem Tag gelesen habe.",
+        "translation": {
+          "en": "The novel is so gripping that I read it in one day.",
+          "fr": "Le roman est si captivant que je l’ai lu en une journée."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

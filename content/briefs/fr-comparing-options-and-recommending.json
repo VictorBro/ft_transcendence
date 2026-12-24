@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-comparing-options-and-recommending",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Tout bien considéré : comparer deux offres et recommander",
+  "objective": {
+    "en": "Compare two offers on several criteria, weigh up their pros and cons, and recommend one of them with reasons.",
+    "fr": "Comparer deux offres sur plusieurs critères, peser leurs avantages et leurs inconvénients, et recommander l’une d’elles en justifiant.",
+    "de": "Zwei Angebote nach mehreren Kriterien vergleichen, Vor- und Nachteile abwägen und eines davon begründet empfehlen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T06:21:56.949Z",
+    "inputHashes": { "outline": "e7cd6c3a25d8c8b5b036f3e41edf801e91a2ce711a75a99304b65036495789b9" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "Inès is torn between two products; her friend Hugo helps her compare them and gives his recommendation.",
+    "fr": "Inès hésite entre deux produits ; son ami Hugo l’aide à les comparer et lui donne sa recommandation.",
+    "de": "Inès schwankt zwischen zwei Produkten; ihr Freund Hugo hilft ihr beim Vergleichen und gibt eine Empfehlung ab."
+  },
+  "coverageNotes": {
+    "en": "Comparing by criterion (En termes de, l’emporte sur), weighing pros and cons (a l’avantage de, L’inconvénient, c’est que), concluding and recommending with a reason (Tout bien considéré, Je pencherais pour, Ce qui fait pencher la balance, c’est).",
+    "fr": "Comparer critère par critère (En termes de, l’emporte sur), peser le pour et le contre (a l’avantage de, L’inconvénient, c’est que), conclure et recommander en justifiant (Tout bien considéré, Je pencherais pour, Ce qui fait pencher la balance, c’est).",
+    "de": "Nach Kriterien vergleichen (En termes de, l’emporte sur), Vor- und Nachteile abwägen (a l’avantage de, L’inconvénient, c’est que), abschließend mit Begründung empfehlen (Tout bien considéré, Je pencherais pour, Ce qui fait pencher la balance, c’est)."
+  },
+  "prerequisites": [
+    {
+      "en": "Comparatives and the present conditional.",
+      "fr": "Les comparatifs et le conditionnel présent.",
+      "de": "Komparativ und Konditional Präsens."
+    }
+  ],
+  "roles": [
+    {
+      "id": "ines",
+      "label": "Inès",
+      "translation": { "en": "Inès, who is hesitating", "de": "Inès, die noch zögert" }
+    },
+    {
+      "id": "hugo",
+      "label": "Hugo",
+      "translation": { "en": "Hugo, a friend of hers", "de": "Hugo, ein Freund von ihr" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "en-termes-de",
+      "text": "En termes de",
+      "openEnd": true,
+      "translations": {
+        "en": ["In terms of", "When it comes to"],
+        "de": ["In puncto", "Hinsichtlich"]
+      },
+      "explanation": {
+        "en": "Introduces a criterion: En termes de + noun without an article. Neutral, with tu or vous.",
+        "fr": "Introduit un critère : En termes de + nom sans article. Neutre, avec tu ou vous.",
+        "de": "Führt ein Kriterium ein: En termes de + Nomen ohne Artikel. Neutral, mit tu oder vous."
+      },
+      "example": {
+        "text": "En termes de confort, les deux canapés se valent.",
+        "translation": {
+          "en": "In terms of comfort, there is nothing to choose between the two sofas.",
+          "de": "In puncto Komfort sind die beiden Sofas gleichwertig."
+        }
+      }
+    },
+    {
+      "id": "a-lavantage",
+      "text": "a l’avantage de",
+      "openEnd": true,
+      "translations": { "en": ["has the advantage of"], "de": ["hat den Vorteil"] },
+      "explanation": {
+        "en": "Names a strong point: a l’avantage de + infinitive. De becomes d’ before a vowel sound.",
+        "fr": "Cite un point fort : a l’avantage de + infinitif. De devient d’ devant un son de voyelle.",
+        "de": "Nennt eine Stärke: a l’avantage de + Infinitiv. De wird vor einem Vokallaut zu d’."
+      },
+      "example": {
+        "text": "Ce forfait a l’avantage de couvrir toute l’Europe.",
+        "translation": {
+          "en": "This plan has the advantage of covering the whole of Europe.",
+          "de": "Dieser Tarif hat den Vorteil, ganz Europa abzudecken."
+        }
+      }
+    },
+    {
+      "id": "linconvenient",
+      "text": "L’inconvénient, c’est que",
+      "openEnd": true,
+      "translations": {
+        "en": ["The drawback is that", "The downside is that"],
+        "de": ["Der Nachteil ist, dass"]
+      },
+      "explanation": {
+        "en": "Introduces a weak point, followed by a full sentence. Neutral, very common in speech.",
+        "fr": "Introduit un point faible, suivi d’une phrase complète. Neutre, très courant à l’oral.",
+        "de": "Leitet eine Schwäche ein, gefolgt von einem ganzen Satz. Neutral, mündlich sehr häufig."
+      },
+      "example": {
+        "text": "L’inconvénient, c’est que la livraison coûte cher.",
+        "translation": {
+          "en": "The drawback is that delivery is expensive.",
+          "de": "Der Nachteil ist, dass die Lieferung teuer ist."
+        }
+      }
+    },
+    {
+      "id": "lemporte-sur",
+      "text": "l’emporte sur",
+      "openEnd": true,
+      "translations": {
+        "en": ["wins out over", "beats"],
+        "de": ["schneidet besser ab als", "ist überlegen"]
+      },
+      "explanation": {
+        "en": "Says that one option is better than the other: A l’emporte sur B. Fairly careful style.",
+        "fr": "Dit qu’une option est meilleure que l’autre : A l’emporte sur B. Style assez soigné.",
+        "de": "Sagt, dass eine Option besser ist als die andere: A l’emporte sur B. Eher gepflegter Stil."
+      },
+      "example": {
+        "text": "Pour la qualité du son, ce casque l’emporte sur tous les autres.",
+        "translation": {
+          "en": "For sound quality, these headphones beat all the others.",
+          "de": "Bei der Klangqualität schneidet dieser Kopfhörer besser ab als alle anderen."
+        }
+      }
+    },
+    {
+      "id": "ce-qui-fait-pencher",
+      "text": "Ce qui fait pencher la balance, c’est",
+      "openEnd": true,
+      "translations": { "en": ["What tips the balance is"], "de": ["Den Ausschlag gibt"] },
+      "explanation": {
+        "en": "Gives the deciding reason for a choice. The image is a pair of scales that tips to one side.",
+        "fr": "Donne la raison décisive d’un choix. L’image est celle d’une balance qui penche d’un côté.",
+        "de": "Nennt den entscheidenden Grund für eine Wahl. Das Bild ist eine Waage, die sich auf eine Seite neigt."
+      },
+      "example": {
+        "text": "Ce qui fait pencher la balance, c’est le service après-vente.",
+        "translation": {
+          "en": "What tips the balance is the after-sales service.",
+          "de": "Den Ausschlag gibt der Kundendienst."
+        }
+      }
+    },
+    {
+      "id": "tout-bien-considere",
+      "text": "Tout bien considéré",
+      "openEnd": true,
+      "translations": { "en": ["All things considered"], "de": ["Alles in allem"] },
+      "explanation": {
+        "en": "Announces your conclusion after weighing everything up. The phrase never changes form.",
+        "fr": "Annonce ta conclusion après avoir tout pesé. L’expression est invariable.",
+        "de": "Kündigt dein Fazit nach dem Abwägen an. Der Ausdruck ist unveränderlich."
+      },
+      "example": {
+        "text": "Tout bien considéré, la location revient moins cher que l’achat.",
+        "translation": {
+          "en": "All things considered, renting works out cheaper than buying.",
+          "de": "Alles in allem ist Mieten günstiger als Kaufen."
+        }
+      }
+    },
+    {
+      "id": "je-pencherais",
+      "text": "Je pencherais pour",
+      "openEnd": true,
+      "translations": {
+        "en": ["I would lean towards", "I would go for"],
+        "de": ["Ich würde eher tendieren zu"]
+      },
+      "explanation": {
+        "en": "Recommends without imposing: the conditional softens the advice. Works with tu or vous.",
+        "fr": "Recommande sans imposer : le conditionnel adoucit le conseil. Convient avec tu ou vous.",
+        "de": "Empfiehlt, ohne aufzudrängen: Der Konditional macht den Rat sanfter. Passt zu tu und vous."
+      },
+      "example": {
+        "text": "Je pencherais pour le modèle le plus simple à réparer.",
+        "translation": {
+          "en": "I would lean towards the model that is easiest to repair.",
+          "de": "Ich würde eher zu dem Modell tendieren, das am einfachsten zu reparieren ist."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "critere",
+      "term": "critère",
+      "teachingForm": "un critère",
+      "translations": { "en": ["criterion"], "de": ["Kriterium"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a point on which you compare, such as price or weight.",
+        "fr": "Nom masculin : un point sur lequel on compare, comme le prix ou le poids.",
+        "de": "Maskulines Nomen: ein Punkt, nach dem man vergleicht, etwa Preis oder Gewicht."
+      },
+      "example": {
+        "text": "Le prix n’est pas mon seul critère.",
+        "translation": {
+          "en": "Price is not my only criterion.",
+          "de": "Der Preis ist nicht mein einziges Kriterium."
+        }
+      }
+    },
+    {
+      "id": "garantie",
+      "term": "garantie",
+      "teachingForm": "une garantie",
+      "translations": { "en": ["warranty", "guarantee"], "de": ["Garantie"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une garantie de deux ans.",
+        "fr": "Nom féminin : une garantie de deux ans.",
+        "de": "Feminines Nomen: une garantie de deux ans."
+      },
+      "example": {
+        "text": "La garantie couvre les pièces et la main-d’œuvre.",
+        "translation": {
+          "en": "The warranty covers parts and labour.",
+          "de": "Die Garantie deckt Teile und Arbeitskosten ab."
+        }
+      }
+    },
+    {
+      "id": "remise",
+      "term": "remise",
+      "teachingForm": "une remise",
+      "translations": { "en": ["discount"], "de": ["Rabatt"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a price reduction granted by the seller.",
+        "fr": "Nom féminin : une baisse de prix accordée par le vendeur.",
+        "de": "Feminines Nomen: ein Preisnachlass, den der Verkäufer gewährt."
+      },
+      "example": {
+        "text": "Le vendeur m’a accordé une remise de 10 %.",
+        "translation": {
+          "en": "The salesman gave me a 10% discount.",
+          "de": "Der Verkäufer hat mir 10 % Rabatt gegeben."
+        }
+      }
+    },
+    {
+      "id": "atout",
+      "term": "atout",
+      "teachingForm": "un atout",
+      "translations": { "en": ["asset", "strong point"], "de": ["Pluspunkt", "Trumpf"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a quality that gives an advantage. It is also a trump in card games.",
+        "fr": "Nom masculin : une qualité qui donne un avantage. C’est aussi une carte maîtresse au jeu.",
+        "de": "Maskulines Nomen: eine Eigenschaft, die einen Vorteil bringt. Auch der Trumpf beim Kartenspiel."
+      },
+      "example": {
+        "text": "Sa légèreté est son principal atout.",
+        "translation": {
+          "en": "Its lightness is its main asset.",
+          "de": "Sein geringes Gewicht ist sein größter Pluspunkt."
+        }
+      }
+    },
+    {
+      "id": "reconditionne",
+      "term": "reconditionné",
+      "teachingForm": "reconditionné",
+      "translations": { "en": ["refurbished"], "de": ["generalüberholt"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: said of a used device that has been checked, repaired if needed and resold. Feminine: reconditionnée.",
+        "fr": "Adjectif : se dit d’un appareil d’occasion contrôlé, réparé si besoin et remis en vente. Féminin : reconditionnée.",
+        "de": "Adjektiv: für ein gebrauchtes Gerät, das geprüft, bei Bedarf repariert und wieder verkauft wird. Feminin: reconditionnée."
+      },
+      "example": {
+        "text": "J’ai acheté un téléphone reconditionné.",
+        "translation": {
+          "en": "I bought a refurbished phone.",
+          "de": "Ich habe ein generalüberholtes Handy gekauft."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
