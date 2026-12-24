@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 2,
+  "id": "en-clearing-up-what-someone-meant",
+  "lang": "en",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Clearing up what someone meant",
+  "objective": {
+    "en": "Ask follow-up questions to clear up something vague or ambiguous, and check what is included or suggested.",
+    "fr": "Poser des questions pour éclaircir un propos vague ou ambigu, et vérifier ce qui est compris ou suggéré.",
+    "de": "Mit Nachfragen klären, was vage oder mehrdeutig ist, und prüfen, was dazugehört oder vorgeschlagen wird."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:47:47.623Z",
+    "inputHashes": { "outline": "7a4590445f98858b632375f533e10d72c176f5051437b95d8fd4025a09d1a919" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "A volunteer is helping to plan a street party; the organiser’s instructions are rather vague, so he asks questions.",
+    "fr": "Un bénévole aide à préparer une fête de rue ; les consignes de l’organisatrice sont assez vagues, alors il pose des questions.",
+    "de": "Ein Helfer plant ein Straßenfest mit; die Anweisungen der Organisatorin sind ziemlich vage, also fragt er nach."
+  },
+  "coverageNotes": {
+    "en": "Pinning down a vague word (When you say, What exactly do you mean by), checking a detail (Just to be clear, Does that include), checking an implied suggestion (Are you saying we should), asking for more detail (Could you be more specific?, In what sense?).",
+    "fr": "Préciser un mot vague (When you say, What exactly do you mean by), vérifier un détail (Just to be clear, Does that include), vérifier une suggestion implicite (Are you saying we should), demander plus de détails (Could you be more specific?, In what sense?).",
+    "de": "Ein vages Wort klären (When you say, What exactly do you mean by), ein Detail prüfen (Just to be clear, Does that include), einen angedeuteten Vorschlag prüfen (Are you saying we should), um mehr Einzelheiten bitten (Could you be more specific?, In what sense?)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "organiser",
+      "label": "the organiser",
+      "translation": { "fr": "l’organisatrice", "de": "die Organisatorin" }
+    },
+    {
+      "id": "volunteer",
+      "label": "the volunteer",
+      "translation": { "fr": "le bénévole", "de": "der ehrenamtliche Helfer" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "when-you-say",
+      "text": "When you say",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Quand tu dis", "Quand vous dites"],
+        "de": ["Wenn du sagst", "Wenn Sie sagen"]
+      },
+      "explanation": {
+        "en": "Repeat the vague word after it, then offer a meaning: When you say ‘soon’, do you mean …? Neutral, for friends and colleagues alike.",
+        "fr": "Répète ensuite le mot vague, puis propose un sens : When you say ‘soon’, do you mean …? Neutre, entre amis comme entre collègues.",
+        "de": "Wiederhole danach das vage Wort und biete eine Bedeutung an: When you say ‘soon’, do you mean …? Neutral, bei Freunden wie bei Kollegen."
+      },
+      "example": {
+        "text": "When you say ‘a few people’, do you mean five or fifty?",
+        "translation": {
+          "fr": "Quand tu dis « quelques personnes », tu veux dire cinq ou cinquante ?",
+          "de": "Wenn du „ein paar Leute“ sagst, meinst du fünf oder fünfzig?"
+        }
+      }
+    },
+    {
+      "id": "just-to-be-clear",
+      "text": "Just to be clear",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Juste pour que ce soit clair", "Pour être bien clair"],
+        "de": ["Nur damit das klar ist", "Nur um das klarzustellen"]
+      },
+      "explanation": {
+        "en": "Introduces a question that checks an important detail. A comma follows it. Neutral in tone.",
+        "fr": "Introduit une question qui vérifie un détail important. Une virgule suit. Ton neutre.",
+        "de": "Leitet eine Frage ein, die ein wichtiges Detail prüft. Danach steht ein Komma. Neutraler Ton."
+      },
+      "example": {
+        "text": "Just to be clear, are we meeting at the station or at your place?",
+        "translation": {
+          "fr": "Juste pour que ce soit clair, on se retrouve à la gare ou chez toi ?",
+          "de": "Nur damit das klar ist: Treffen wir uns am Bahnhof oder bei dir?"
+        }
+      }
+    },
+    {
+      "id": "does-that-include",
+      "text": "Does that include",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Est-ce que cela comprend", "Est-ce que ça inclut"],
+        "de": ["Gehört dazu auch", "Umfasst das auch"]
+      },
+      "explanation": {
+        "en": "Checks whether something is part of a price, a task or a group. A noun or an -ing form follows.",
+        "fr": "Vérifie si quelque chose fait partie d’un prix, d’une tâche ou d’un groupe. Un nom ou une forme en -ing suit.",
+        "de": "Prüft, ob etwas zu einem Preis, einer Aufgabe oder einer Gruppe gehört. Es folgt ein Nomen oder eine -ing-Form."
+      },
+      "example": {
+        "text": "Thirty pounds a ticket? Does that include lunch?",
+        "translation": {
+          "fr": "Trente livres le billet ? Est-ce que cela comprend le déjeuner ?",
+          "de": "Dreißig Pfund pro Karte? Gehört dazu auch das Mittagessen?"
+        }
+      }
+    },
+    {
+      "id": "are-you-saying",
+      "text": "Are you saying we should",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Tu veux dire qu’on devrait", "Vous voulez dire que nous devrions"],
+        "de": ["Willst du damit sagen, wir sollten", "Meinst du, wir sollten"]
+      },
+      "explanation": {
+        "en": "Puts into words a suggestion the other person only hinted at. The base verb follows should. Keep a friendly tone, or it can sound like a challenge.",
+        "fr": "Exprime clairement une suggestion que l’autre a seulement laissé entendre. La base verbale suit should. Garde un ton aimable, sinon cela peut sembler agressif.",
+        "de": "Spricht einen Vorschlag aus, den die andere Person nur angedeutet hat. Nach should steht die Grundform. Bleib freundlich im Ton, sonst kann es angriffslustig klingen."
+      },
+      "example": {
+        "text": "Are you saying we should cancel the trip?",
+        "translation": {
+          "fr": "Tu veux dire qu’on devrait annuler le voyage ?",
+          "de": "Willst du damit sagen, wir sollten die Reise absagen?"
+        }
+      }
+    },
+    {
+      "id": "what-exactly",
+      "text": "What exactly do you mean by",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Qu’est-ce que tu entends exactement par", "Qu’entendez-vous exactement par"],
+        "de": ["Was genau meinst du mit", "Was genau meinen Sie mit"]
+      },
+      "explanation": {
+        "en": "Asks the other person to define a word they used. The preposition is by. Quite direct, so say it in a curious tone.",
+        "fr": "Demande à l’autre de définir un mot qu’il a employé. La préposition est by. Assez direct : prends un ton curieux.",
+        "de": "Bittet die andere Person, ein Wort zu erklären, das sie benutzt hat. Die Präposition ist by. Recht direkt, also frag in neugierigem Ton."
+      },
+      "example": {
+        "text": "What exactly do you mean by ‘a small problem’?",
+        "translation": {
+          "fr": "Qu’est-ce que tu entends exactement par « un petit problème » ?",
+          "de": "Was genau meinst du mit „einem kleinen Problem“?"
+        }
+      }
+    },
+    {
+      "id": "more-specific",
+      "text": "Could you be more specific?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Tu pourrais préciser ?", "Pourriez-vous préciser ?"],
+        "de": ["Könntest du das genauer sagen?", "Könnten Sie das genauer sagen?"]
+      },
+      "explanation": {
+        "en": "A polite request for details when an answer is too general. It also suits formal situations.",
+        "fr": "Une demande polie de détails quand une réponse est trop générale. Convient aussi aux situations formelles.",
+        "de": "Eine höfliche Bitte um Einzelheiten, wenn eine Antwort zu allgemein ist. Passt auch in formellen Situationen."
+      },
+      "example": {
+        "text": "Sorry, I don’t quite follow. Could you be more specific?",
+        "translation": {
+          "fr": "Désolé, je ne te suis pas tout à fait. Tu pourrais préciser ?",
+          "de": "Entschuldige, ich komme nicht ganz mit. Könntest du das genauer sagen?"
+        }
+      }
+    },
+    {
+      "id": "in-what-sense",
+      "text": "In what sense?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Dans quel sens ?", "En quel sens ?"],
+        "de": ["In welchem Sinne?", "Inwiefern?"]
+      },
+      "explanation": {
+        "en": "A short question after a description that could be understood in several ways: different, difficult, better …",
+        "fr": "Une question courte après une description qui peut se comprendre de plusieurs façons : different, difficult, better…",
+        "de": "Eine kurze Frage nach einer Beschreibung, die man verschieden verstehen kann: different, difficult, better …"
+      },
+      "example": {
+        "text": "You say the flat is unusual. In what sense?",
+        "translation": {
+          "fr": "Tu dis que l’appartement est original. Dans quel sens ?",
+          "de": "Du sagst, die Wohnung ist ungewöhnlich. In welchem Sinne?"
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

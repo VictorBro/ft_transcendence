@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 2,
+  "id": "de-placeholder-es",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Es kommen viele Gäste: es als Platzhalter",
+  "objective": {
+    "en": "Use es in position 1 as a placeholder when the subject comes later, and leave it out when something else stands at the front.",
+    "fr": "Employer es en position 1 comme élément provisoire quand le sujet vient plus tard, et le supprimer quand un autre élément est en tête.",
+    "de": "Es auf Position 1 als Platzhalter verwenden, wenn das Subjekt später kommt, und es weglassen, wenn etwas anderes vorne steht."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:06:48.295Z",
+    "inputHashes": { "outline": "d6a920a273e9f452777102ce5d8b50523e4ebe782140fd024efc20cc75fca978" }
+  },
+  "kind": "grammar",
+  "topic": "information_structure_and_pragmatics",
+  "scopeBoundaries": {
+    "en": "Covers es as a placeholder in position 1, verb agreement with the real subject, and the loss of es. Excludes es as a correlate (Ich finde es gut, dass …), fixed es and the impersonal passive.",
+    "fr": "Couvre es comme élément provisoire en position 1, l’accord du verbe avec le vrai sujet et la disparition de es. Exclut es corrélatif (Ich finde es gut, dass …), es figé et le passif impersonnel.",
+    "de": "Behandelt es als Platzhalter auf Position 1, die Verbform nach dem echten Subjekt und den Wegfall von es. Ausgeschlossen sind es als Korrelat (Ich finde es gut, dass …), festes es und das unpersönliche Passiv."
+  },
+  "prerequisites": [
+    {
+      "en": "Verb in position 2 and inversion",
+      "fr": "Le verbe en position 2 et l’inversion",
+      "de": "Verb auf Position 2 und Inversion"
+    },
+    {
+      "en": "Perfect tense with haben and sein",
+      "fr": "Le parfait avec haben et sein",
+      "de": "Perfekt mit haben und sein"
+    },
+    {
+      "en": "Subordinate clauses with dass",
+      "fr": "Les subordonnées avec dass",
+      "de": "Nebensätze mit dass"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-es-front",
+      "summary": {
+        "en": "In a statement, es can fill position 1 when the subject comes after the verb: Es kommen viele Gäste.",
+        "fr": "Dans une phrase déclarative, es peut occuper la position 1 quand le sujet vient après le verbe : Es kommen viele Gäste.",
+        "de": "Im Aussagesatz kann es die Position 1 füllen, wenn das Subjekt nach dem Verb kommt: Es kommen viele Gäste."
+      }
+    },
+    {
+      "id": "rule-verb-agreement",
+      "summary": {
+        "en": "The verb agrees with the real subject, not with es: Es kommt ein Gast. Es kommen viele Gäste.",
+        "fr": "Le verbe s’accorde avec le vrai sujet, pas avec es : Es kommt ein Gast. Es kommen viele Gäste.",
+        "de": "Das Verb richtet sich nach dem echten Subjekt, nicht nach es: Es kommt ein Gast. Es kommen viele Gäste."
+      }
+    },
+    {
+      "id": "rule-es-drops",
+      "summary": {
+        "en": "The placeholder es disappears when something else is in position 1, and also in yes/no questions and dass clauses: Heute kommen viele Gäste.",
+        "fr": "Ce es disparaît quand un autre élément est en position 1, et aussi dans les questions oui/non et les subordonnées avec dass : Heute kommen viele Gäste.",
+        "de": "Der Platzhalter es fällt weg, wenn etwas anderes auf Position 1 steht, und auch in Ja-Nein-Fragen und dass-Sätzen: Heute kommen viele Gäste."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-es-front",
+      "title": {
+        "en": "Es holds position 1",
+        "fr": "Es occupe la position 1",
+        "de": "Es besetzt Position 1"
+      },
+      "ruleIds": ["rule-es-front", "rule-verb-agreement"],
+      "explanationPlan": {
+        "en": "Show that es only fills position 1 while the real subject follows the verb, usually as new information. Show that the verb agrees with this subject. Point out that a personal pronoun cannot be the later subject.",
+        "fr": "Montrer que es remplit seulement la position 1 et que le vrai sujet suit le verbe, le plus souvent comme information nouvelle. Montrer que le verbe s’accorde avec ce sujet. Signaler qu’un pronom personnel ne peut pas être ce sujet.",
+        "de": "Zeigen, dass es nur Position 1 füllt und das echte Subjekt nach dem Verb kommt, meist als neue Information. Zeigen, dass sich das Verb nach diesem Subjekt richtet. Darauf hinweisen, dass ein Personalpronomen hier nicht das spätere Subjekt sein kann."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Es kommen viele Gäste.",
+          "translation": { "en": "Many guests are coming.", "fr": "Beaucoup d’invités viennent." }
+        },
+        {
+          "text": "Es kommt ein Gast.",
+          "translation": { "en": "A guest is coming.", "fr": "Un invité vient." }
+        },
+        {
+          "text": "Es hat niemand angerufen.",
+          "translation": { "en": "Nobody called.", "fr": "Personne n’a appelé." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not make the verb singular because of es: Es kommen viele Gäste, not Es kommt viele Gäste.",
+          "fr": "Ne mets pas le verbe au singulier à cause de es : Es kommen viele Gäste, et non Es kommt viele Gäste.",
+          "de": "Setz das Verb nicht wegen es in den Singular: Es kommen viele Gäste, nicht Es kommt viele Gäste."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-front-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-es-front", "rule-verb-agreement"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-front-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-es-front", "rule-verb-agreement"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-front-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-es-front", "rule-verb-agreement"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-front-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-es-front"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-es-drops",
+      "title": {
+        "en": "Something else at the front: no es",
+        "fr": "Un autre élément en tête : pas de es",
+        "de": "Etwas anderes vorne: kein es"
+      },
+      "ruleIds": ["rule-es-drops"],
+      "explanationPlan": {
+        "en": "Move a time or a place to position 1 and show that es disappears. Do the same with a yes/no question and a dass clause. Contrast with the es of Es regnet and Es gibt, which stays.",
+        "fr": "Placer un temps ou un lieu en position 1 et montrer que es disparaît. Faire de même avec une question oui/non et une subordonnée avec dass. Comparer avec le es de Es regnet et Es gibt, qui reste.",
+        "de": "Eine Zeit oder einen Ort auf Position 1 stellen und zeigen, dass es wegfällt. Dasselbe mit einer Ja-Nein-Frage und einem dass-Satz zeigen. Mit dem es in Es regnet und Es gibt vergleichen, das bleibt."
+      },
+      "explanationDurationS": 140,
+      "examples": [
+        {
+          "text": "Heute kommen viele Gäste.",
+          "translation": {
+            "en": "Many guests are coming today.",
+            "fr": "Aujourd’hui, beaucoup d’invités viennent."
+          }
+        },
+        {
+          "text": "Kommen viele Gäste?",
+          "translation": {
+            "en": "Are many guests coming?",
+            "fr": "Est-ce que beaucoup d’invités viennent ?"
+          }
+        },
+        {
+          "text": "Ich weiß, dass viele Gäste kommen.",
+          "translation": {
+            "en": "I know that many guests are coming.",
+            "fr": "Je sais que beaucoup d’invités viennent."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not keep the placeholder after the verb: Heute kommen viele Gäste, not Heute kommen es viele Gäste.",
+          "fr": "Ne garde pas ce es après le verbe : Heute kommen viele Gäste, et non Heute kommen es viele Gäste.",
+          "de": "Lass den Platzhalter nicht nach dem Verb stehen: Heute kommen viele Gäste, nicht Heute kommen es viele Gäste."
+        },
+        {
+          "en": "The es of Es regnet and Es gibt is not a placeholder. It stays: Heute regnet es.",
+          "fr": "Le es de Es regnet et Es gibt n’est pas un élément provisoire. Il reste : Heute regnet es.",
+          "de": "Das es in Es regnet und Es gibt ist kein Platzhalter. Es bleibt: Heute regnet es."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-drop-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-es-drops"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-drop-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-es-drops"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-drop-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-es-drops"],
+          "estimatedDurationS": 100
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    {
+      "infinitive": "erscheinen",
+      "translations": { "en": "to be published, to appear", "fr": "paraître" }
+    }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-agreement",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-verb-agreement"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-rewrite",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-es-front", "rule-es-drops"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-es-front", "rule-es-drops"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

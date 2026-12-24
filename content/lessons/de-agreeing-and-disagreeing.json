@@ -1,0 +1,1622 @@
+{
+  "schemaVersion": 2,
+  "id": "de-agreeing-and-disagreeing",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Zustimmen und widersprechen",
+  "objective": {
+    "en": "Agree, partly agree or disagree in a conversation and give a short reason.",
+    "fr": "Approuver, approuver en partie ou contredire dans une conversation, et donner une courte raison.",
+    "de": "Im Gespräch zustimmen, teilweise zustimmen oder widersprechen und deine Meinung kurz begründen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:09:46.749Z",
+    "inputHashes": {
+      "outline": "a06ed6443cfa14fc84678b307d79f59f210ba13b74ca539e56f0a4407d9d79ac",
+      "brief": "b3a40b08f369d8f1ec8a4314d4d1984092028fb766c87a8dd00ca6fe4a3325a5"
+    }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["vorteil", "nachteil", "argument", "sinnvoll", "ueberfluessig"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "voellig-recht",
+                "deiner-meinung",
+                "ja-schon-aber",
+                "kommt-darauf-an",
+                "sehe-anders",
+                "widersprechen",
+                "dagegen-weil"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "mira",
+                  "text": "Jonas, ich finde, wir brauchen eine Spülmaschine.",
+                  "translation": {
+                    "en": "Jonas, I think we need a dishwasher.",
+                    "fr": "Jonas, je trouve qu’il nous faut un lave-vaisselle."
+                  },
+                  "note": {
+                    "en": "Mira gives her opinion with ich finde.",
+                    "fr": "Mira donne son avis avec ich finde.",
+                    "de": "Mira sagt ihre Meinung mit ich finde."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "jonas",
+                  "text": "Das sehe ich anders. Für zwei Personen ist das überflüssig.",
+                  "translation": {
+                    "en": "I see it differently. For two people it’s unnecessary.",
+                    "fr": "Je vois les choses autrement. Pour deux personnes, c’est superflu."
+                  },
+                  "note": {
+                    "en": "Jonas disagrees politely and gives his reason straight away.",
+                    "fr": "Jonas exprime poliment son désaccord et donne tout de suite sa raison.",
+                    "de": "Jonas widerspricht höflich und nennt sofort seinen Grund."
+                  },
+                  "expressionIds": ["sehe-anders"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "mira",
+                  "text": "Da muss ich dir widersprechen. Wir kochen doch jeden Tag!",
+                  "translation": {
+                    "en": "I have to disagree with you there. We cook every day, after all!",
+                    "fr": "Là, je dois te contredire. On cuisine tous les jours, quand même !"
+                  },
+                  "note": {
+                    "en": "Widersprechen takes the dative: dir.",
+                    "fr": "Widersprechen demande le datif : dir.",
+                    "de": "Widersprechen steht mit Dativ: dir."
+                  },
+                  "expressionIds": ["widersprechen"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "jonas",
+                  "text": "Ja, schon, aber eine neue Maschine ist teuer.",
+                  "translation": {
+                    "en": "Yes, true, but a new machine is expensive.",
+                    "fr": "Oui, c’est vrai, mais une machine neuve coûte cher."
+                  },
+                  "note": {
+                    "en": "He accepts her point, then names a problem. After aber the word order is that of a normal main clause.",
+                    "fr": "Il accepte l’argument, puis cite un problème. Après aber, l’ordre des mots est celui d’une phrase principale normale.",
+                    "de": "Er akzeptiert das Argument und nennt dann ein Problem. Nach aber folgt ein normaler Hauptsatz."
+                  },
+                  "expressionIds": ["ja-schon-aber"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "mira",
+                  "text": "Das kommt darauf an. Gebrauchte Geräte sind oft günstig.",
+                  "translation": {
+                    "en": "It depends. Second-hand appliances are often cheap.",
+                    "fr": "Ça dépend. Les appareils d’occasion sont souvent bon marché."
+                  },
+                  "note": {
+                    "en": "Das kommt darauf an: it is true in some cases, but not in all.",
+                    "fr": "Das kommt darauf an : c’est vrai dans certains cas, mais pas dans tous.",
+                    "de": "Das kommt darauf an: Es stimmt manchmal, aber nicht in jedem Fall."
+                  },
+                  "expressionIds": ["kommt-darauf-an"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "jonas",
+                  "text": "Ich bin dagegen, weil alte Geräte schnell kaputtgehen.",
+                  "translation": {
+                    "en": "I’m against it because old appliances break down quickly.",
+                    "fr": "Je suis contre, parce que les vieux appareils tombent vite en panne."
+                  },
+                  "note": {
+                    "en": "After weil the verb is at the end: kaputtgehen.",
+                    "fr": "Après weil, le verbe est à la fin : kaputtgehen.",
+                    "de": "Nach weil steht das Verb am Ende: kaputtgehen."
+                  },
+                  "expressionIds": ["dagegen-weil"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "mira",
+                  "text": "Dann kaufen wir eine neue und teilen die Kosten. Das ist fair.",
+                  "translation": {
+                    "en": "Then we’ll buy a new one and share the cost. That’s fair.",
+                    "fr": "Alors on en achète une neuve et on partage les frais. C’est juste."
+                  },
+                  "note": {
+                    "en": "Mira suggests a solution.",
+                    "fr": "Mira propose une solution.",
+                    "de": "Mira schlägt eine Lösung vor."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "jonas",
+                  "text": "Da hast du völlig recht. Zu zweit können wir das bezahlen.",
+                  "translation": {
+                    "en": "You’re absolutely right there. Between the two of us we can pay for it.",
+                    "fr": "Là, tu as tout à fait raison. À deux, on peut payer ça."
+                  },
+                  "note": {
+                    "en": "Völlig makes the agreement stronger.",
+                    "fr": "Völlig renforce l’accord.",
+                    "de": "Völlig macht die Zustimmung stärker."
+                  },
+                  "expressionIds": ["voellig-recht"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "mira",
+                  "text": "Und der größte Vorteil ist: Wir streiten nicht mehr über den Abwasch!",
+                  "translation": {
+                    "en": "And the biggest advantage is: we won’t argue about the washing-up any more!",
+                    "fr": "Et le plus grand avantage, c’est qu’on ne se disputera plus pour la vaisselle !"
+                  },
+                  "note": {
+                    "en": "Der Vorteil introduces a point in favour.",
+                    "fr": "Der Vorteil introduit un point positif.",
+                    "de": "Mit der Vorteil nennt man etwas Positives."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "jonas",
+                  "text": "Das ist ein gutes Argument. Ich bin ganz deiner Meinung.",
+                  "translation": {
+                    "en": "That’s a good argument. I completely agree with you.",
+                    "fr": "C’est un bon argument. Je suis entièrement de ton avis."
+                  },
+                  "note": {
+                    "en": "Now both share the same opinion.",
+                    "fr": "Maintenant, ils sont tous les deux du même avis.",
+                    "de": "Jetzt haben beide dieselbe Meinung."
+                  },
+                  "expressionIds": ["deiner-meinung"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "voellig-recht",
+                  "answerExplanation": {
+                    "en": "Recht haben means to be right; völlig means absolutely.",
+                    "fr": "Recht haben signifie avoir raison ; völlig signifie tout à fait.",
+                    "de": "Recht haben heißt: Die Aussage stimmt. Völlig verstärkt das."
+                  }
+                },
+                {
+                  "id": "deiner-meinung",
+                  "answerExplanation": {
+                    "en": "Die Meinung is the opinion: you share the other person’s opinion.",
+                    "fr": "Die Meinung, c’est l’avis : tu partages l’avis de l’autre.",
+                    "de": "Die Meinung ist das, was man denkt: Ihr denkt dasselbe."
+                  }
+                },
+                {
+                  "id": "ja-schon-aber",
+                  "answerExplanation": {
+                    "en": "First you agree (ja, schon), then comes the objection (aber).",
+                    "fr": "D’abord tu approuves (ja, schon), puis vient l’objection (aber).",
+                    "de": "Erst stimmst du zu (ja, schon), dann kommt der Einwand (aber)."
+                  }
+                },
+                {
+                  "id": "kommt-darauf-an",
+                  "answerExplanation": {
+                    "en": "The answer depends on the situation.",
+                    "fr": "La réponse dépend de la situation.",
+                    "de": "Die Antwort hängt von der Situation ab."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "sehe-anders",
+                  "answerExplanation": {
+                    "en": "Anders means differently: you have another view.",
+                    "fr": "Anders signifie autrement : tu as un autre point de vue.",
+                    "de": "Anders heißt: nicht so. Du hast eine andere Sicht."
+                  }
+                },
+                {
+                  "id": "widersprechen",
+                  "answerExplanation": {
+                    "en": "Widersprechen means to disagree with or contradict someone.",
+                    "fr": "Widersprechen signifie contredire quelqu’un.",
+                    "de": "Widersprechen heißt: sagen, dass etwas nicht stimmt."
+                  }
+                },
+                {
+                  "id": "dagegen-weil",
+                  "answerExplanation": {
+                    "en": "Dagegen sein means to be against it; weil introduces the reason.",
+                    "fr": "Dagegen sein signifie être contre ; weil introduit la raison.",
+                    "de": "Dagegen sein heißt: etwas nicht wollen. Mit weil folgt der Grund."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "vorteil",
+                  "answerExplanation": {
+                    "en": "Der Vorteil is something positive about an idea.",
+                    "fr": "Der Vorteil est un point positif d’une idée.",
+                    "de": "Der Vorteil ist etwas Positives an einer Idee."
+                  }
+                },
+                {
+                  "id": "nachteil",
+                  "answerExplanation": {
+                    "en": "Der Nachteil is something negative about an idea.",
+                    "fr": "Der Nachteil est un point négatif d’une idée.",
+                    "de": "Der Nachteil ist etwas Negatives an einer Idee."
+                  }
+                },
+                {
+                  "id": "argument",
+                  "answerExplanation": {
+                    "en": "Das Argument is a reason for or against something.",
+                    "fr": "Das Argument est une raison pour ou contre quelque chose.",
+                    "de": "Das Argument ist ein Grund für oder gegen etwas."
+                  }
+                },
+                {
+                  "id": "sinnvoll",
+                  "answerExplanation": {
+                    "en": "Der Sinn means sense: something sinnvoll makes sense.",
+                    "fr": "Der Sinn signifie le sens : une chose sinnvoll a du sens.",
+                    "de": "Darin steckt der Sinn: Etwas Sinnvolles hat einen Sinn."
+                  }
+                },
+                {
+                  "id": "ueberfluessig",
+                  "answerExplanation": {
+                    "en": "You do not need something that is überflüssig.",
+                    "fr": "On n’a pas besoin d’une chose überflüssig.",
+                    "de": "Was überflüssig ist, braucht man nicht."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["vorteil", "nachteil", "argument"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "sehe-anders",
+              "context": { "roleId": "jonas", "text": "Ein Haustier macht nur Arbeit." },
+              "roleId": "mira",
+              "before": "",
+              "after": "Eine Katze macht auch viel Freude.",
+              "choiceExpressionIds": [
+                "voellig-recht",
+                "sehe-anders",
+                "deiner-meinung",
+                "dagegen-weil"
+              ],
+              "answerExplanation": {
+                "en": "Mira names something positive about cats, so she disagrees with Jonas.",
+                "fr": "Mira cite un point positif des chats : elle n’est donc pas d’accord avec Jonas.",
+                "de": "Mira nennt etwas Positives an Katzen, also widerspricht sie Jonas."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "voellig-recht",
+              "context": {
+                "roleId": "mira",
+                "text": "Die Küche ist schon wieder schmutzig. Wir brauchen einen Putzplan."
+              },
+              "roleId": "jonas",
+              "before": "",
+              "after": "Ohne Plan putzt hier niemand.",
+              "choiceExpressionIds": [
+                "sehe-anders",
+                "widersprechen",
+                "voellig-recht",
+                "dagegen-weil"
+              ],
+              "answerExplanation": {
+                "en": "Jonas supports Mira’s idea with a reason, so he agrees.",
+                "fr": "Jonas soutient l’idée de Mira par une raison : il est donc d’accord.",
+                "de": "Jonas unterstützt Miras Idee mit einem Grund, also stimmt er zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "ja-schon-aber",
+              "context": { "roleId": "mira", "text": "Mit einem Auto sind wir viel flexibler." },
+              "roleId": "jonas",
+              "before": "",
+              "after": "das Benzin ist im Moment sehr teuer.",
+              "choiceExpressionIds": [
+                "ja-schon-aber",
+                "dagegen-weil",
+                "voellig-recht",
+                "deiner-meinung"
+              ],
+              "answerExplanation": {
+                "en": "The verb ist is in second position, so aber fits. After weil it would be at the end.",
+                "fr": "Le verbe ist est en deuxième position : aber convient. Après weil, il serait à la fin.",
+                "de": "Das Verb ist steht auf Position 2, deshalb passt aber. Nach weil steht es am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "kommt-darauf-an",
+              "context": { "roleId": "jonas", "text": "Kaufst du Möbel auch gebraucht?" },
+              "roleId": "mira",
+              "before": "",
+              "after": "Einen Tisch schon, ein Bett aber nicht.",
+              "choiceExpressionIds": [
+                "voellig-recht",
+                "widersprechen",
+                "deiner-meinung",
+                "kommt-darauf-an"
+              ],
+              "answerExplanation": {
+                "en": "Jonas asks a question, and the answer is yes in one case and no in the other.",
+                "fr": "Jonas pose une question, et la réponse est oui dans un cas et non dans l’autre.",
+                "de": "Jonas stellt eine Frage, und die Antwort ist einmal ja und einmal nein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "widersprechen",
+              "context": { "roleId": "mira", "text": "Du hilfst nie im Haushalt!" },
+              "roleId": "jonas",
+              "before": "",
+              "after": "Ich habe gestern das ganze Bad geputzt.",
+              "choiceExpressionIds": [
+                "deiner-meinung",
+                "widersprechen",
+                "dagegen-weil",
+                "voellig-recht"
+              ],
+              "answerExplanation": {
+                "en": "Jonas cleaned the bathroom, so he contradicts Mira’s statement.",
+                "fr": "Jonas a nettoyé la salle de bains : il contredit donc l’affirmation de Mira.",
+                "de": "Jonas hat das Bad geputzt, also widerspricht er Miras Aussage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "deiner-meinung",
+              "context": { "roleId": "jonas", "text": "In der Wohnung sollte niemand rauchen." },
+              "roleId": "mira",
+              "before": "",
+              "after": "Der Rauch stört mich auch sehr.",
+              "choiceExpressionIds": [
+                "widersprechen",
+                "dagegen-weil",
+                "deiner-meinung",
+                "sehe-anders"
+              ],
+              "answerExplanation": {
+                "en": "The word auch shows that Mira thinks the same as Jonas.",
+                "fr": "Le mot auch montre que Mira pense comme Jonas.",
+                "de": "Das Wort auch zeigt, dass Mira dasselbe denkt wie Jonas."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "dagegen-weil",
+              "context": {
+                "roleId": "jonas",
+                "text": "Wollen wir am Freitag eine große Party machen?"
+              },
+              "roleId": "mira",
+              "before": "",
+              "after": "ich am Samstag früh arbeiten muss.",
+              "choiceExpressionIds": [
+                "ja-schon-aber",
+                "kommt-darauf-an",
+                "sehe-anders",
+                "dagegen-weil"
+              ],
+              "answerExplanation": {
+                "en": "The verb muss is at the end, so the clause needs weil.",
+                "fr": "Le verbe muss est à la fin : il faut donc weil.",
+                "de": "Das Verb muss steht am Ende, deshalb braucht der Satz weil."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "voellig-recht",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Da" },
+                { "tokenId": "t2", "text": "hast" },
+                { "tokenId": "t3", "text": "du" },
+                { "tokenId": "t4", "text": "völlig" },
+                { "tokenId": "t5", "text": "recht," },
+                { "tokenId": "t6", "text": "das Sofa" },
+                { "tokenId": "t7", "text": "ist" },
+                { "tokenId": "t8", "text": "zu alt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Da is in first position, so the verb hast comes before du.",
+                "fr": "Da est en première position : le verbe hast vient donc avant du.",
+                "de": "Da steht auf Position 1, deshalb kommt das Verb hast vor du."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "deiner-meinung",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "bin" },
+                { "tokenId": "t3", "text": "ganz" },
+                { "tokenId": "t4", "text": "deiner" },
+                { "tokenId": "t5", "text": "Meinung," },
+                { "tokenId": "t6", "text": "wir" },
+                { "tokenId": "t7", "text": "brauchen" },
+                { "tokenId": "t8", "text": "mehr Platz." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "First the agreement, then the main clause with the reason.",
+                "fr": "D’abord l’accord, puis la phrase principale avec la raison.",
+                "de": "Erst die Zustimmung, dann der Hauptsatz mit dem Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "ja-schon-aber",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ja," },
+                { "tokenId": "t2", "text": "schon," },
+                { "tokenId": "t3", "text": "aber" },
+                { "tokenId": "t4", "text": "die Miete" },
+                { "tokenId": "t5", "text": "ist" },
+                { "tokenId": "t6", "text": "zu hoch." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After aber comes a normal main clause: subject, then verb.",
+                "fr": "Après aber vient une phrase principale normale : le sujet, puis le verbe.",
+                "de": "Nach aber folgt ein normaler Hauptsatz: Subjekt, dann Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "kommt-darauf-an",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "kommt" },
+                { "tokenId": "t3", "text": "darauf" },
+                { "tokenId": "t4", "text": "an," },
+                { "tokenId": "t5", "text": "wie viel" },
+                { "tokenId": "t6", "text": "das Gerät" },
+                { "tokenId": "t7", "text": "kostet." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Ankommen is separable: an stands at the end of the main clause. In the indirect question the verb comes last.",
+                "fr": "Ankommen est séparable : an est à la fin de la principale. Dans la question indirecte, le verbe vient en dernier.",
+                "de": "Ankommen ist trennbar: An steht am Ende des Hauptsatzes. In der indirekten Frage steht das Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "sehe-anders",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "sehe" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "anders," },
+                { "tokenId": "t5", "text": "der Plan" },
+                { "tokenId": "t6", "text": "ist" },
+                { "tokenId": "t7", "text": "sinnvoll." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Das is in first position, so the verb sehe comes before ich.",
+                "fr": "Das est en première position : le verbe sehe vient donc avant ich.",
+                "de": "Das steht auf Position 1, deshalb kommt das Verb sehe vor ich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "widersprechen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Da" },
+                { "tokenId": "t2", "text": "muss" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "dir" },
+                { "tokenId": "t5", "text": "widersprechen," },
+                { "tokenId": "t6", "text": "das Bad" },
+                { "tokenId": "t7", "text": "ist" },
+                { "tokenId": "t8", "text": "sauber." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The modal verb muss is in second position, the infinitive widersprechen at the end of its clause.",
+                "fr": "Le verbe modal muss est en deuxième position, l’infinitif widersprechen à la fin de sa proposition.",
+                "de": "Das Modalverb muss steht auf Position 2, der Infinitiv widersprechen am Ende seines Satzes."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "dagegen-weil",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "bin" },
+                { "tokenId": "t3", "text": "dagegen," },
+                { "tokenId": "t4", "text": "weil" },
+                { "tokenId": "t5", "text": "die Reise" },
+                { "tokenId": "t6", "text": "zu viel" },
+                { "tokenId": "t7", "text": "kostet." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "After weil the verb kostet goes to the end.",
+                "fr": "Après weil, le verbe kostet se place à la fin.",
+                "de": "Nach weil steht das Verb kostet am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "sehe-anders",
+              "context": {
+                "roleId": "jonas",
+                "text": "Ein Fernseher im Wohnzimmer ist überflüssig."
+              },
+              "roleId": "mira",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Da hast du völlig recht, wir brauchen unbedingt einen."
+                },
+                { "optionId": "o2", "text": "Das sehe ich anders, ich schaue abends gern Filme." },
+                {
+                  "optionId": "o3",
+                  "text": "Ich bin ganz deiner Meinung, wir kaufen gleich zwei."
+                },
+                { "optionId": "o4", "text": "Das kommt darauf an, wann der Bus fährt." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She disagrees and gives a matching reason: she likes watching films.",
+                "fr": "Elle n’est pas d’accord et donne une raison logique : elle aime regarder des films.",
+                "de": "Sie widerspricht und nennt einen passenden Grund: Sie schaut gern Filme."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "voellig-recht",
+              "context": { "roleId": "mira", "text": "Wir geben zu viel Geld für Pizza aus." },
+              "roleId": "jonas",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Das sehe ich anders, wir geben wirklich zu viel aus."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Da muss ich dir widersprechen, das ist viel zu teuer."
+                },
+                { "optionId": "o3", "text": "Das kommt darauf an, wie das Wetter wird." },
+                {
+                  "optionId": "o4",
+                  "text": "Da hast du völlig recht, wir sollten öfter selbst kochen."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He agrees and suggests cooking more often.",
+                "fr": "Il approuve et propose de cuisiner plus souvent.",
+                "de": "Er stimmt zu und schlägt vor, öfter zu kochen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "deiner-meinung",
+              "context": {
+                "roleId": "jonas",
+                "text": "Nach zehn Uhr abends sollte es hier ruhig sein."
+              },
+              "roleId": "mira",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ich bin ganz deiner Meinung, ich muss auch früh aufstehen."
+                },
+                { "optionId": "o2", "text": "Das sehe ich anders, ich brauche abends auch Ruhe." },
+                {
+                  "optionId": "o3",
+                  "text": "Da hast du völlig recht, wir machen die Musik lauter."
+                },
+                { "optionId": "o4", "text": "Da muss ich dir widersprechen, du hast recht." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She shares his opinion, and her reason fits: she gets up early too.",
+                "fr": "Elle partage son avis, et sa raison convient : elle aussi se lève tôt.",
+                "de": "Sie hat dieselbe Meinung, und ihr Grund passt: Sie steht auch früh auf."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "ja-schon-aber",
+              "context": { "roleId": "mira", "text": "Dieses Sofa ist schön und sehr bequem." },
+              "roleId": "jonas",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Da muss ich dir widersprechen, es ist wirklich bequem."
+                },
+                { "optionId": "o2", "text": "Das sehe ich anders, es gefällt mir auch sehr." },
+                { "optionId": "o3", "text": "Ja, schon, aber es passt nicht in unser Wohnzimmer." },
+                { "optionId": "o4", "text": "Ich bin ganz deiner Meinung, es ist hässlich." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He accepts that the sofa is nice, but names a problem.",
+                "fr": "Il admet que le canapé est beau, mais il cite un problème.",
+                "de": "Er akzeptiert, dass das Sofa schön ist, nennt aber ein Problem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "kommt-darauf-an",
+              "context": { "roleId": "jonas", "text": "Soll ich den Zug oder das Auto nehmen?" },
+              "roleId": "mira",
+              "options": [
+                { "optionId": "o1", "text": "Da hast du völlig recht, das stimmt." },
+                { "optionId": "o2", "text": "Das kommt darauf an, wie viel Gepäck du hast." },
+                { "optionId": "o3", "text": "Ich bin ganz deiner Meinung, das glaube ich auch." },
+                { "optionId": "o4", "text": "Da muss ich dir widersprechen, das ist falsch." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Jonas asks an open question; the answer depends on his luggage.",
+                "fr": "Jonas pose une question ouverte ; la réponse dépend de ses bagages.",
+                "de": "Jonas stellt eine offene Frage; die Antwort hängt vom Gepäck ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "widersprechen",
+              "context": { "roleId": "mira", "text": "Du kommst immer zu spät!" },
+              "roleId": "jonas",
+              "options": [
+                { "optionId": "o1", "text": "Da hast du völlig recht, ich bin immer pünktlich." },
+                { "optionId": "o2", "text": "Ich bin ganz deiner Meinung, ich komme nie zu spät." },
+                { "optionId": "o3", "text": "Das kommt darauf an, was das Brot kostet." },
+                {
+                  "optionId": "o4",
+                  "text": "Da muss ich dir widersprechen, gestern war ich pünktlich."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He contradicts her and gives an example: yesterday he was on time.",
+                "fr": "Il la contredit et donne un exemple : hier, il était à l’heure.",
+                "de": "Er widerspricht ihr und nennt ein Beispiel: Gestern war er pünktlich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "dagegen-weil",
+              "context": { "roleId": "jonas", "text": "Wollen wir einen Hund kaufen?" },
+              "roleId": "mira",
+              "options": [
+                { "optionId": "o1", "text": "Ich bin dagegen, weil wir den ganzen Tag arbeiten." },
+                { "optionId": "o2", "text": "Da hast du völlig recht, der Hund ist krank." },
+                { "optionId": "o3", "text": "Das sehe ich anders, ich will auch einen." },
+                {
+                  "optionId": "o4",
+                  "text": "Da muss ich dir widersprechen, das ist eine tolle Idee."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She rejects the suggestion and explains why: nobody would be at home.",
+                "fr": "Elle refuse la proposition et explique pourquoi : personne ne serait à la maison.",
+                "de": "Sie lehnt den Vorschlag ab und sagt, warum: Niemand wäre zu Hause."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-vorteil",
+              "wordId": "vorteil",
+              "prompt": { "en": "advantage (Vort…)", "fr": "avantage (Vort…)" },
+              "accepted": { "answers": ["der Vorteil"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Vorteil.",
+                "fr": "Nom masculin : der Vorteil.",
+                "de": "Maskulines Nomen: der Vorteil."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-nachteil",
+              "wordId": "nachteil",
+              "prompt": { "en": "disadvantage (Na…)", "fr": "inconvénient (Na…)" },
+              "accepted": { "answers": ["der Nachteil"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Nachteil.",
+                "fr": "Nom masculin : der Nachteil.",
+                "de": "Maskulines Nomen: der Nachteil."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-argument",
+              "wordId": "argument",
+              "prompt": {
+                "en": "argument, a reason for or against (A…)",
+                "fr": "argument, raison pour ou contre (A…)"
+              },
+              "accepted": { "answers": ["das Argument"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Argument.",
+                "fr": "Nom neutre : das Argument.",
+                "de": "Neutrales Nomen: das Argument."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-sinnvoll",
+              "wordId": "sinnvoll",
+              "prompt": { "en": "sensible, useful (sinn…)", "fr": "judicieux, utile (sinn…)" },
+              "accepted": { "answers": ["sinnvoll"] },
+              "answerExplanation": {
+                "en": "Der Sinn (sense) + voll (full): sinnvoll.",
+                "fr": "Der Sinn (le sens) + voll (plein) : sinnvoll.",
+                "de": "Der Sinn + voll: sinnvoll."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ueberfluessig",
+              "wordId": "ueberfluessig",
+              "prompt": { "en": "unnecessary, superfluous (ü…)", "fr": "superflu, inutile (ü…)" },
+              "accepted": { "answers": ["überflüssig"] },
+              "answerExplanation": {
+                "en": "Überflüssig has two ü umlauts and a double s.",
+                "fr": "Überflüssig s’écrit avec deux ü (tréma) et deux s.",
+                "de": "Überflüssig schreibt man mit zwei Umlauten (ü) und Doppel-s."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "deiner-meinung",
+              "context": { "roleId": "jonas", "text": "Unsere Nachbarn sind wirklich nett." },
+              "roleId": "mira",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "bin" },
+                { "tokenId": "t3", "text": "ganz deiner" },
+                { "tokenId": "t4", "text": "Meinung," },
+                { "tokenId": "t5", "text": "sie helfen" },
+                { "tokenId": "t6", "text": "uns oft." },
+                { "tokenId": "t7", "text": "ganz deine" },
+                { "tokenId": "t8", "text": "ganz dein" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The fixed expression has the ending -er: deiner Meinung sein.",
+                "fr": "L’expression figée prend la terminaison -er : deiner Meinung sein.",
+                "de": "Der feste Ausdruck hat die Endung -er: deiner Meinung sein."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "widersprechen",
+              "context": { "roleId": "mira", "text": "Kochen ist langweilig." },
+              "roleId": "jonas",
+              "tokens": [
+                { "tokenId": "t1", "text": "Da" },
+                { "tokenId": "t2", "text": "muss ich" },
+                { "tokenId": "t3", "text": "dir" },
+                { "tokenId": "t4", "text": "widersprechen," },
+                { "tokenId": "t5", "text": "es macht" },
+                { "tokenId": "t6", "text": "viel Spaß." },
+                { "tokenId": "t7", "text": "dich" },
+                { "tokenId": "t8", "text": "widersprochen," }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Widersprechen takes the dative dir, and after muss you need the infinitive.",
+                "fr": "Widersprechen demande le datif dir, et après muss il faut l’infinitif.",
+                "de": "Widersprechen steht mit dem Dativ dir, und nach muss folgt der Infinitiv."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "dagegen-weil",
+              "context": { "roleId": "jonas", "text": "Kaufen wir ein neues Auto?" },
+              "roleId": "mira",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich bin" },
+                { "tokenId": "t2", "text": "dagegen," },
+                { "tokenId": "t3", "text": "weil" },
+                { "tokenId": "t4", "text": "unser" },
+                { "tokenId": "t5", "text": "altes Auto" },
+                { "tokenId": "t6", "text": "noch gut fährt." },
+                { "tokenId": "t7", "text": "gegen," },
+                { "tokenId": "t8", "text": "deshalb" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Dagegen stands alone, without a noun. Weil gives the reason and sends the verb fährt to the end.",
+                "fr": "Dagegen s’emploie seul, sans nom. Weil donne la raison et place le verbe fährt à la fin.",
+                "de": "Dagegen steht allein, ohne Nomen. Weil nennt den Grund, und das Verb fährt steht am Ende."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "kommt-darauf-an",
+              "context": { "roleId": "mira", "text": "Ist das Essen in deiner Kantine gut?" },
+              "roleId": "jonas",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "kommt" },
+                { "tokenId": "t3", "text": "darauf" },
+                { "tokenId": "t4", "text": "an," },
+                { "tokenId": "t5", "text": "wer" },
+                { "tokenId": "t6", "text": "gerade kocht." },
+                { "tokenId": "t7", "text": "daran" },
+                { "tokenId": "t8", "text": "auf," }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The verb is ankommen auf: darauf, and an at the end of the main clause.",
+                "fr": "Le verbe est ankommen auf : darauf, et an à la fin de la principale.",
+                "de": "Das Verb heißt ankommen auf: darauf, und an am Ende des Hauptsatzes."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets; verbs are in the infinitive.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses ; les verbes sont à l’infinitif.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern; Verben stehen im Infinitiv."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "jonas",
+                  "before": "Mira, wir sollten das kleine Zimmer vermieten. Dann zahlen wir weniger Miete.",
+                  "translation": {
+                    "en": "Mira, we should let the small room. Then we’ll pay less rent.",
+                    "fr": "Mira, on devrait louer la petite chambre. Comme ça, on paiera moins de loyer."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "mira",
+                  "before": "",
+                  "translation": {
+                    "en": "Yes, true, but then we’ll have less space.",
+                    "fr": "Oui, c’est vrai, mais alors on aura moins de place."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "ja-schon-aber",
+                    "accepted": {
+                      "answers": [
+                        "Ja, schon, aber",
+                        "Ja schon, aber",
+                        "Ja, das schon, aber",
+                        "Ja, stimmt schon, aber",
+                        "Ja, das stimmt schon, aber",
+                        "Ja, das ist schon wahr, aber",
+                        "Ja, das ist schon richtig, aber"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Mira accepts the point, then names a problem: Ja, schon, aber …",
+                      "fr": "Mira accepte l’argument, puis cite un problème : Ja, schon, aber …",
+                      "de": "Mira akzeptiert das Argument und nennt dann ein Problem: Ja, schon, aber …"
+                    }
+                  },
+                  "after": "dann haben wir weniger Platz. (ja, schon, aber)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "jonas",
+                  "before": "Aber wir benutzen das Zimmer doch gar nicht.",
+                  "translation": {
+                    "en": "But we don’t use the room at all.",
+                    "fr": "Mais on n’utilise pas du tout cette chambre."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "mira",
+                  "before": "",
+                  "translation": {
+                    "en": "I see it differently. I work there almost every day.",
+                    "fr": "Je vois les choses autrement. J’y travaille presque tous les jours."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "sehe-anders",
+                    "accepted": {
+                      "answers": [
+                        "Das sehe ich anders",
+                        "Ich sehe das anders",
+                        "Ich sehe es anders",
+                        "Das seh ich anders",
+                        "Ich seh das anders"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She works in the room, so she disagrees: Das sehe ich anders.",
+                      "fr": "Elle travaille dans la chambre, donc elle n’est pas d’accord : Das sehe ich anders.",
+                      "de": "Sie arbeitet in dem Zimmer, also widerspricht sie: Das sehe ich anders."
+                    }
+                  },
+                  "after": ". Ich arbeite dort fast jeden Tag. (sehen, anders)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "jonas",
+                  "before": "Kannst du nicht auch im Wohnzimmer arbeiten?",
+                  "translation": {
+                    "en": "Can’t you work in the living room too?",
+                    "fr": "Tu ne peux pas aussi travailler dans le salon ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "mira",
+                  "before": "",
+                  "translation": {
+                    "en": "It depends. When you watch television, it’s too loud there.",
+                    "fr": "Ça dépend. Quand tu regardes la télévision, il y a trop de bruit."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "kommt-darauf-an",
+                    "accepted": {
+                      "answers": [
+                        "Das kommt darauf an",
+                        "Es kommt darauf an",
+                        "Das kommt drauf an",
+                        "Es kommt drauf an",
+                        "Kommt darauf an",
+                        "Kommt drauf an"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "It is possible only in some cases: Das kommt darauf an.",
+                      "fr": "C’est possible dans certains cas seulement : Das kommt darauf an.",
+                      "de": "Es geht nur manchmal: Das kommt darauf an."
+                    }
+                  },
+                  "after": ". Wenn du fernsiehst, ist es dort zu laut. (ankommen, darauf)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "jonas",
+                  "before": "Dann sehe ich eben weniger fern. Und zu dritt macht das Kochen mehr Spaß!",
+                  "translation": {
+                    "en": "Then I’ll just watch less television. And cooking is more fun with three people!",
+                    "fr": "Alors je regarderai moins la télévision. Et à trois, c’est plus amusant de cuisiner !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "mira",
+                  "before": "",
+                  "translation": {
+                    "en": "You’re absolutely right there. I like cooking with other people.",
+                    "fr": "Là, tu as tout à fait raison. J’aime bien cuisiner avec d’autres personnes."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "voellig-recht",
+                    "accepted": {
+                      "answers": [
+                        "Da hast du völlig recht",
+                        "Da hast du völlig Recht",
+                        "Du hast völlig recht",
+                        "Du hast völlig Recht",
+                        "Du hast da völlig recht",
+                        "Du hast da völlig Recht",
+                        "Damit hast du völlig recht",
+                        "Damit hast du völlig Recht"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Mira agrees fully: Da hast du völlig recht. The spelling Recht is also correct here.",
+                      "fr": "Mira est tout à fait d’accord : Da hast du völlig recht. On peut aussi écrire Recht avec une majuscule ici.",
+                      "de": "Mira stimmt voll zu: Da hast du völlig recht. Hier ist auch die Schreibung Recht richtig."
+                    }
+                  },
+                  "after": ". Ich koche gern mit anderen Leuten. (recht haben, völlig)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "jonas",
+                  "before": "Super! Mein Bruder sucht nämlich gerade ein Zimmer.",
+                  "translation": {
+                    "en": "Great! My brother is looking for a room at the moment, you see.",
+                    "fr": "Super ! Mon frère cherche justement une chambre en ce moment."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "mira",
+                  "before": "Dein Bruder? Nein!",
+                  "translation": {
+                    "en": "Your brother? No! I’m against it because he never tidies up.",
+                    "fr": "Ton frère ? Non ! Je suis contre, parce qu’il ne range jamais."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "dagegen-weil",
+                    "accepted": {
+                      "answers": ["Ich bin dagegen, weil", "Da bin ich dagegen, weil"]
+                    },
+                    "answerExplanation": {
+                      "en": "She rejects the idea and gives the reason: Ich bin dagegen, weil … The verb aufräumt is at the end.",
+                      "fr": "Elle refuse l’idée et donne la raison : Ich bin dagegen, weil … Le verbe aufräumt est à la fin.",
+                      "de": "Sie lehnt die Idee ab und nennt den Grund: Ich bin dagegen, weil … Das Verb aufräumt steht am Ende."
+                    }
+                  },
+                  "after": "er nie aufräumt. (dagegen sein, weil)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "jonas",
+                  "before": "Na gut, dann suchen wir jemand anderen.",
+                  "translation": {
+                    "en": "All right, then we’ll look for someone else.",
+                    "fr": "Bon, d’accord, alors on cherche quelqu’un d’autre."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "mira",
+                  "before": "Einverstanden! Ich schreibe heute noch eine Anzeige.",
+                  "translation": {
+                    "en": "Agreed! I’ll write an advert today.",
+                    "fr": "D’accord ! J’écris une annonce dès aujourd’hui."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

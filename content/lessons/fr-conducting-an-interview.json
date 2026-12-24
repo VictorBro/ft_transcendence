@@ -1,0 +1,1677 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-conducting-an-interview",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Mener une interview",
+  "objective": {
+    "en": "Prepare and conduct an interview: ask open questions, follow up on an answer, ask for clarification and bring the guest back to the subject.",
+    "fr": "Préparer et mener une interview : poser des questions ouvertes, relancer, demander une précision et recentrer l’échange.",
+    "de": "Ein Interview vorbereiten und führen: offene Fragen stellen, nachhaken, um Präzisierung bitten und zum Thema zurückführen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:49:31.310Z",
+    "inputHashes": {
+      "outline": "81f77078dcb2f0619683650703578dccd4f69968fd60fbe00ab17015c240e354",
+      "brief": "e2a948059cfe08e1bf8270f24d7d24995c2208e69dc244c331ac960a12e00fbc"
+    }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["question-ouverte", "relance", "fil-conducteur", "enregistrement"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "amene-a",
+                "expliquez-vous",
+                "vous-dites-que",
+                "preciser",
+                "entendez-par",
+                "comprends-bien",
+                "revenons-a"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "journaliste",
+                  "text": "Bonjour, monsieur Lambert, et merci de nous recevoir. Qu’est-ce qui vous a amené à supprimer les bus de nuit ?",
+                  "translation": {
+                    "en": "Hello, Mr Lambert, and thank you for having us. What led you to scrap the night buses?",
+                    "de": "Guten Tag, Herr Lambert, und danke, dass Sie uns empfangen. Was hat Sie dazu gebracht, die Nachtbusse abzuschaffen?"
+                  },
+                  "note": {
+                    "en": "She opens with an open question about the reasons for the decision.",
+                    "fr": "Elle commence par une question ouverte sur les raisons de la décision.",
+                    "de": "Sie beginnt mit einer offenen Frage nach den Gründen der Entscheidung."
+                  },
+                  "expressionIds": ["amene-a"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "directeur",
+                  "text": "Nous ne les avons pas supprimés, nous les avons remplacés. Après minuit, ils roulaient presque à vide.",
+                  "translation": {
+                    "en": "We haven’t scrapped them, we’ve replaced them. After midnight, they were running almost empty.",
+                    "de": "Wir haben sie nicht abgeschafft, wir haben sie ersetzt. Nach Mitternacht fuhren sie fast leer."
+                  },
+                  "note": {
+                    "en": "The guest corrects a word in the question: supprimer becomes remplacer.",
+                    "fr": "L’invité corrige un mot de la question : supprimer devient remplacer.",
+                    "de": "Der Gast korrigiert ein Wort der Frage: Aus supprimer wird remplacer."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "journaliste",
+                  "text": "Comment expliquez-vous cette baisse de fréquentation ?",
+                  "translation": {
+                    "en": "How do you explain this drop in passenger numbers?",
+                    "de": "Wie erklären Sie sich diesen Rückgang der Fahrgastzahlen?"
+                  },
+                  "note": {
+                    "en": "A second open question: she asks him to analyse a fact.",
+                    "fr": "Une deuxième question ouverte : elle lui demande d’analyser un fait.",
+                    "de": "Eine zweite offene Frage: Sie bittet ihn, eine Tatsache zu analysieren."
+                  },
+                  "expressionIds": ["expliquez-vous"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "directeur",
+                  "text": "Les habitudes ont changé : on sort moins en semaine. Il fallait un service plus souple.",
+                  "translation": {
+                    "en": "Habits have changed: people go out less during the week. We needed a more flexible service.",
+                    "de": "Die Gewohnheiten haben sich geändert: Man geht unter der Woche weniger aus. Es brauchte ein flexibleres Angebot."
+                  },
+                  "note": {
+                    "en": "Plus souple remains vague: a good opportunity for a follow-up question.",
+                    "fr": "Plus souple reste vague : c’est une bonne occasion de relancer.",
+                    "de": "Plus souple bleibt vage: eine gute Gelegenheit zum Nachhaken."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "journaliste",
+                  "text": "Qu’entendez-vous par « un service plus souple » ?",
+                  "translation": {
+                    "en": "What do you mean by “a more flexible service”?",
+                    "de": "Was meinen Sie mit „einem flexibleren Angebot“?"
+                  },
+                  "note": {
+                    "en": "She quotes his exact words and asks for a definition.",
+                    "fr": "Elle cite ses mots exacts et demande une définition.",
+                    "de": "Sie zitiert seine genauen Worte und bittet um eine Definition."
+                  },
+                  "expressionIds": ["entendez-par"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "directeur",
+                  "text": "Un minibus que l’on réserve à l’avance et qui vient vous chercher à l’arrêt le plus proche.",
+                  "translation": {
+                    "en": "A minibus that you book in advance and that picks you up at the nearest stop.",
+                    "de": "Ein Kleinbus, den man im Voraus bucht und der Sie an der nächsten Haltestelle abholt."
+                  },
+                  "note": {
+                    "en": "L’on is a careful variant of on, frequent after que.",
+                    "fr": "L’on est une variante soignée de on, fréquente après que.",
+                    "de": "L’on ist eine gepflegte Variante von on, häufig nach que."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "journaliste",
+                  "text": "Si je vous comprends bien, sans réservation, il n’y a plus de bus la nuit ?",
+                  "translation": {
+                    "en": "If I understand you correctly, without a booking there are no more buses at night?",
+                    "de": "Wenn ich Sie richtig verstehe, gibt es ohne Buchung nachts keinen Bus mehr?"
+                  },
+                  "note": {
+                    "en": "She rewords the answer to have its consequence confirmed.",
+                    "fr": "Elle reformule la réponse pour en faire confirmer la conséquence.",
+                    "de": "Sie formuliert die Antwort um, damit er die Folge bestätigt."
+                  },
+                  "expressionIds": ["comprends-bien"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "directeur",
+                  "text": "C’est exact, mais réserver prend deux minutes. D’ailleurs, la plupart des usagers sont satisfaits.",
+                  "translation": {
+                    "en": "That’s right, but booking takes two minutes. Besides, most users are satisfied.",
+                    "de": "Das stimmt, aber das Buchen dauert zwei Minuten. Übrigens sind die meisten Fahrgäste zufrieden."
+                  },
+                  "note": {
+                    "en": "After la plupart des + plural noun, the verb is plural: sont.",
+                    "fr": "Après la plupart des + nom pluriel, le verbe est au pluriel : sont.",
+                    "de": "Nach la plupart des + Nomen im Plural steht das Verb im Plural: sont."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "journaliste",
+                  "text": "Vous dites que la plupart des usagers sont satisfaits ; pourriez-vous préciser ?",
+                  "translation": {
+                    "en": "You say that most users are satisfied; could you be more specific?",
+                    "de": "Sie sagen, dass die meisten Fahrgäste zufrieden sind; könnten Sie das präzisieren?"
+                  },
+                  "note": {
+                    "en": "An effective follow-up in two steps: repeat the claim, then ask for details.",
+                    "fr": "Une relance efficace en deux temps : reprendre l’affirmation, puis demander une précision.",
+                    "de": "Wirksames Nachhaken in zwei Schritten: die Behauptung aufgreifen, dann um Präzisierung bitten."
+                  },
+                  "expressionIds": ["vous-dites-que", "preciser"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "directeur",
+                  "text": "Huit sur dix, d’après notre enquête de septembre. Et puis nos nouveaux bus électriques sont magnifiques, vous savez !",
+                  "translation": {
+                    "en": "Eight out of ten, according to our September survey. And our new electric buses are magnificent, you know!",
+                    "de": "Acht von zehn, laut unserer Umfrage vom September. Und unsere neuen Elektrobusse sind wunderschön, wissen Sie!"
+                  },
+                  "note": {
+                    "en": "He gives the figure, then moves away from the subject.",
+                    "fr": "Il donne le chiffre, puis s’écarte du sujet.",
+                    "de": "Er nennt die Zahl und weicht dann vom Thema ab."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "journaliste",
+                  "text": "Je n’en doute pas, mais revenons à la réservation. Que proposez-vous aux personnes sans smartphone ?",
+                  "translation": {
+                    "en": "I don’t doubt it, but let’s come back to booking. What do you offer people without a smartphone?",
+                    "de": "Das bezweifle ich nicht, aber kommen wir zurück zur Buchung. Was bieten Sie Menschen ohne Smartphone an?"
+                  },
+                  "note": {
+                    "en": "She acknowledges his remark politely, then refocuses with a precise question.",
+                    "fr": "Elle accueille poliment sa remarque, puis recentre avec une question précise.",
+                    "de": "Sie geht höflich auf seine Bemerkung ein und lenkt dann mit einer genauen Frage zurück."
+                  },
+                  "expressionIds": ["revenons-a"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "directeur",
+                  "text": "Elles peuvent appeler un numéro gratuit, tous les jours, jusqu’à une heure du matin.",
+                  "translation": {
+                    "en": "They can call a freephone number, every day, until one in the morning.",
+                    "de": "Sie können täglich bis ein Uhr morgens eine kostenlose Nummer anrufen."
+                  },
+                  "note": {
+                    "en": "Elles refers to les personnes, a feminine noun.",
+                    "fr": "Elles reprend les personnes, un nom féminin.",
+                    "de": "Elles bezieht sich auf les personnes, ein feminines Nomen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "journaliste",
+                  "text": "C’est noté. Merci d’avoir répondu à mes questions.",
+                  "translation": {
+                    "en": "Noted. Thank you for answering my questions.",
+                    "de": "Ich habe es notiert. Danke, dass Sie meine Fragen beantwortet haben."
+                  },
+                  "note": {
+                    "en": "A classic way to close: merci de + past infinitive.",
+                    "fr": "Une façon classique de conclure : merci de + infinitif passé.",
+                    "de": "Ein klassischer Abschluss: merci de + Infinitiv der Vergangenheit."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "directeur",
+                  "text": "Merci à vous, et bonne journée à vos auditeurs.",
+                  "translation": {
+                    "en": "Thank you, and a good day to your listeners.",
+                    "de": "Ich danke Ihnen, und Ihren Hörern einen schönen Tag."
+                  },
+                  "note": {
+                    "en": "Merci à vous returns the thanks. Auditeurs are radio listeners.",
+                    "fr": "Merci à vous renvoie le remerciement. Les auditeurs écoutent la radio.",
+                    "de": "Merci à vous erwidert den Dank. Auditeurs sind Radiohörer."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "amene-a",
+                  "answerExplanation": {
+                    "en": "Amener quelqu’un à + infinitive: to lead someone to do something.",
+                    "fr": "Amener quelqu’un à + infinitif : être la raison de son action.",
+                    "de": "Amener quelqu’un à + Infinitiv: jemanden dazu bringen, etwas zu tun."
+                  }
+                },
+                {
+                  "id": "expliquez-vous",
+                  "answerExplanation": {
+                    "en": "Comment asks how the guest accounts for a fact.",
+                    "fr": "Comment invite l’invité à donner son analyse d’un fait.",
+                    "de": "Comment fragt danach, wie der Gast eine Tatsache deutet."
+                  }
+                },
+                {
+                  "id": "vous-dites-que",
+                  "answerExplanation": {
+                    "en": "You repeat what the guest has said, then follow up.",
+                    "fr": "Tu reprends ce que l’invité a dit, puis tu le relances.",
+                    "de": "Du greifst auf, was der Gast gesagt hat, und hakst dann nach."
+                  }
+                },
+                {
+                  "id": "preciser",
+                  "answerExplanation": {
+                    "en": "Préciser means to give more exact details.",
+                    "fr": "Préciser, c’est donner des détails plus exacts.",
+                    "de": "Préciser bedeutet, genauere Angaben zu machen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "entendez-par",
+                  "answerExplanation": {
+                    "en": "Entendre par means “to mean by”: you ask for a definition.",
+                    "fr": "Entendre par signifie « vouloir dire par » : tu demandes une définition.",
+                    "de": "Entendre par bedeutet „meinen mit“: Du bittest um eine Definition."
+                  }
+                },
+                {
+                  "id": "comprends-bien",
+                  "answerExplanation": {
+                    "en": "It introduces a rewording that the guest can confirm.",
+                    "fr": "L’expression introduit une reformulation que l’invité peut confirmer.",
+                    "de": "Der Ausdruck leitet eine Umformulierung ein, die der Gast bestätigen kann."
+                  }
+                },
+                {
+                  "id": "revenons-a",
+                  "answerExplanation": {
+                    "en": "Revenir à means to come back to: you refocus the conversation.",
+                    "fr": "Revenir à un sujet, c’est en reparler : tu recentres l’échange.",
+                    "de": "Revenir à bedeutet zurückkommen zu: Du lenkst das Gespräch zurück."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "question-ouverte",
+                  "answerExplanation": {
+                    "en": "It leaves the guest free to develop an answer.",
+                    "fr": "Elle laisse l’invité libre de développer sa réponse.",
+                    "de": "Sie lässt dem Gast Raum, seine Antwort auszuführen."
+                  }
+                },
+                {
+                  "id": "relance",
+                  "answerExplanation": {
+                    "en": "From relancer: to get the exchange going again.",
+                    "fr": "Du verbe relancer : faire repartir l’échange.",
+                    "de": "Vom Verb relancer: das Gespräch wieder in Gang bringen."
+                  }
+                },
+                {
+                  "id": "fil-conducteur",
+                  "answerExplanation": {
+                    "en": "Literally a guiding thread: it links the questions.",
+                    "fr": "Comme un fil, il relie les questions entre elles.",
+                    "de": "Wie ein Faden verbindet er die Fragen miteinander."
+                  }
+                },
+                {
+                  "id": "enregistrement",
+                  "answerExplanation": {
+                    "en": "From enregistrer: to record.",
+                    "fr": "Du verbe enregistrer : conserver un son ou une image.",
+                    "de": "Vom Verb enregistrer: aufnehmen."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["question-ouverte", "relance", "fil-conducteur", "enregistrement"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "amene-a",
+              "context": {
+                "roleId": "directeur",
+                "text": "Je dirige ce centre d’appels depuis dix ans ; avant, j’étais professeur."
+              },
+              "roleId": "journaliste",
+              "before": "",
+              "after": "changer de métier ?",
+              "choiceExpressionIds": ["expliquez-vous", "amene-a", "entendez-par", "preciser"],
+              "answerExplanation": {
+                "en": "She asks for his reasons, and an infinitive follows: amené à changer.",
+                "fr": "Elle demande ses raisons, et un infinitif suit : amené à changer.",
+                "de": "Sie fragt nach seinen Gründen, und ein Infinitiv folgt: amené à changer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "expliquez-vous",
+              "context": {
+                "roleId": "directeur",
+                "text": "En un an, le nombre de réclamations a doublé."
+              },
+              "roleId": "journaliste",
+              "before": "",
+              "after": "une hausse aussi brutale ?",
+              "choiceExpressionIds": [
+                "vous-dites-que",
+                "revenons-a",
+                "expliquez-vous",
+                "comprends-bien"
+              ],
+              "answerExplanation": {
+                "en": "A noun and a question mark follow: she asks him to explain the rise.",
+                "fr": "Un nom et un point d’interrogation suivent : elle lui demande d’expliquer la hausse.",
+                "de": "Es folgen ein Nomen und ein Fragezeichen: Sie bittet ihn, den Anstieg zu erklären."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "vous-dites-que",
+              "context": {
+                "roleId": "directeur",
+                "text": "Nos agents sont très bien formés, croyez-moi."
+              },
+              "roleId": "journaliste",
+              "before": "",
+              "after": "vos agents sont bien formés ; combien d’heures de formation reçoivent-ils ?",
+              "choiceExpressionIds": ["vous-dites-que", "entendez-par", "revenons-a", "amene-a"],
+              "answerExplanation": {
+                "en": "A full clause follows: she repeats his claim before following up.",
+                "fr": "Une proposition complète suit : elle reprend son affirmation avant de le relancer.",
+                "de": "Ein vollständiger Satz folgt: Sie greift seine Behauptung auf, bevor sie nachhakt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "preciser",
+              "context": {
+                "roleId": "directeur",
+                "text": "Les travaux du bureau de poste dureront un certain temps."
+              },
+              "roleId": "journaliste",
+              "before": "",
+              "after": "la date de réouverture ?",
+              "choiceExpressionIds": ["comprends-bien", "amene-a", "vous-dites-que", "preciser"],
+              "answerExplanation": {
+                "en": "Un certain temps is vague, so she asks for an exact date.",
+                "fr": "Un certain temps est vague : elle demande donc une date exacte.",
+                "de": "Un certain temps ist vage, also fragt sie nach einem genauen Datum."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "entendez-par",
+              "context": {
+                "roleId": "directeur",
+                "text": "Nous voulons offrir un accueil plus humain."
+              },
+              "roleId": "journaliste",
+              "before": "",
+              "after": "« plus humain » ?",
+              "choiceExpressionIds": [
+                "vous-dites-que",
+                "entendez-par",
+                "comprends-bien",
+                "amene-a"
+              ],
+              "answerExplanation": {
+                "en": "She quotes his words and asks what they mean.",
+                "fr": "Elle cite ses mots et demande ce qu’ils veulent dire.",
+                "de": "Sie zitiert seine Worte und fragt, was sie bedeuten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "comprends-bien",
+              "context": {
+                "roleId": "directeur",
+                "text": "Le guichet ferme en juin, et tout se fera ensuite par Internet."
+              },
+              "roleId": "journaliste",
+              "before": "",
+              "after": ", il n’y aura plus personne pour accueillir le public ?",
+              "choiceExpressionIds": [
+                "comprends-bien",
+                "revenons-a",
+                "entendez-par",
+                "expliquez-vous"
+              ],
+              "answerExplanation": {
+                "en": "After the comma comes her rewording, which he can confirm or correct.",
+                "fr": "Après la virgule vient sa reformulation, qu’il peut confirmer ou corriger.",
+                "de": "Nach dem Komma folgt ihre Umformulierung, die er bestätigen oder korrigieren kann."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "revenons-a",
+              "context": {
+                "roleId": "directeur",
+                "text": "Et puis notre cafétéria vient d’être repeinte, c’est superbe !"
+              },
+              "roleId": "journaliste",
+              "before": "Sans doute.",
+              "after": "la question des délais d’attente.",
+              "choiceExpressionIds": ["amene-a", "vous-dites-que", "revenons-a", "comprends-bien"],
+              "answerExplanation": {
+                "en": "He is digressing: she brings him back to the subject.",
+                "fr": "Il s’écarte du sujet : elle l’y ramène.",
+                "de": "Er schweift ab: Sie führt ihn zum Thema zurück."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "amene-a",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Qu’est-ce qui" },
+                { "tokenId": "t2", "text": "vous a" },
+                { "tokenId": "t3", "text": "amené à" },
+                { "tokenId": "t4", "text": "ouvrir" },
+                { "tokenId": "t5", "text": "une épicerie solidaire ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Vous stands before the auxiliary, and the infinitive follows amené à.",
+                "fr": "Vous se place avant l’auxiliaire, et l’infinitif suit amené à.",
+                "de": "Vous steht vor dem Hilfsverb, und der Infinitiv folgt auf amené à."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "expliquez-vous",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Comment" },
+                { "tokenId": "t2", "text": "expliquez-vous" },
+                { "tokenId": "t3", "text": "le manque" },
+                { "tokenId": "t4", "text": "de personnel" },
+                { "tokenId": "t5", "text": "dans" },
+                { "tokenId": "t6", "text": "les hôpitaux ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Question word, inverted verb, then the fact to explain.",
+                "fr": "Le mot interrogatif, le verbe inversé, puis le fait à expliquer.",
+                "de": "Fragewort, Verb mit Inversion, dann die Tatsache, die zu erklären ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "vous-dites-que",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "dites que" },
+                { "tokenId": "t3", "text": "le service" },
+                { "tokenId": "t4", "text": "s’améliore," },
+                { "tokenId": "t5", "text": "mais" },
+                { "tokenId": "t6", "text": "les plaintes" },
+                { "tokenId": "t7", "text": "augmentent." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "First the guest’s claim, then the objection with mais.",
+                "fr": "D’abord l’affirmation de l’invité, puis l’objection avec mais.",
+                "de": "Zuerst die Behauptung des Gastes, dann der Einwand mit mais."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "preciser",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Pourriez-vous" },
+                { "tokenId": "t2", "text": "préciser" },
+                { "tokenId": "t3", "text": "ce que" },
+                { "tokenId": "t4", "text": "cette réforme" },
+                { "tokenId": "t5", "text": "change" },
+                { "tokenId": "t6", "text": "pour les usagers ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t2", "t3", "t5", "t4", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "Ce que introduces the point to clarify. After it, cette réforme change and change cette réforme are both correct.",
+                "fr": "Ce que introduit le point à préciser. Ensuite, cette réforme change et change cette réforme sont corrects.",
+                "de": "Ce que leitet den Punkt ein, der zu klären ist. Danach sind cette réforme change und change cette réforme beide richtig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "entendez-par",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Qu’entendez-vous" },
+                { "tokenId": "t2", "text": "par" },
+                { "tokenId": "t3", "text": "« rendre" },
+                { "tokenId": "t4", "text": "le service" },
+                { "tokenId": "t5", "text": "plus" },
+                { "tokenId": "t6", "text": "accessible » ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The guest’s words, in quotation marks, come after par.",
+                "fr": "Les mots de l’invité, entre guillemets, viennent après par.",
+                "de": "Die Worte des Gastes stehen in Anführungszeichen nach par."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "comprends-bien",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Si" },
+                { "tokenId": "t2", "text": "je vous" },
+                { "tokenId": "t3", "text": "comprends bien," },
+                { "tokenId": "t4", "text": "les horaires" },
+                { "tokenId": "t5", "text": "ne changeront pas" },
+                { "tokenId": "t6", "text": "avant janvier ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The expression comes first, up to the comma, then the rewording.",
+                "fr": "L’expression vient d’abord, jusqu’à la virgule, puis la reformulation.",
+                "de": "Zuerst kommt der Ausdruck bis zum Komma, dann die Umformulierung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "revenons-a",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Revenons" },
+                { "tokenId": "t2", "text": "à" },
+                { "tokenId": "t3", "text": "la sécurité" },
+                { "tokenId": "t4", "text": "des passagers," },
+                { "tokenId": "t5", "text": "si vous" },
+                { "tokenId": "t6", "text": "le voulez bien." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Name the subject after Revenons à; si vous le voulez bien softens the request.",
+                "fr": "Le sujet suit Revenons à ; si vous le voulez bien adoucit la demande.",
+                "de": "Das Thema folgt auf Revenons à; si vous le voulez bien mildert die Aufforderung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "amene-a",
+              "context": {
+                "roleId": "directeur",
+                "text": "J’ai quitté la banque pour fonder ce service d’aide à domicile."
+              },
+              "roleId": "journaliste",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Vous dites que vous travaillez toujours à la banque ?"
+                },
+                { "optionId": "o2", "text": "Qu’est-ce qui vous a amené à quitter la banque ?" },
+                {
+                  "optionId": "o3",
+                  "text": "Qu’est-ce qui vous a amené à refuser ce poste à la banque ?"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Si je vous comprends bien, vous n’avez jamais changé d’emploi ?"
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He says he left the bank: she asks why. The other replies contradict what he said.",
+                "fr": "Il dit qu’il a quitté la banque : elle demande pourquoi. Les autres répliques contredisent ses propos.",
+                "de": "Er sagt, dass er die Bank verlassen hat: Sie fragt nach dem Grund. Die anderen Antworten widersprechen seiner Aussage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "expliquez-vous",
+              "context": {
+                "roleId": "directeur",
+                "text": "Cette année, nous avons perdu un tiers de nos abonnés."
+              },
+              "roleId": "journaliste",
+              "options": [
+                { "optionId": "o1", "text": "Comment expliquez-vous un tel succès ?" },
+                { "optionId": "o2", "text": "Vous dites que le nombre d’abonnés augmente ?" },
+                {
+                  "optionId": "o3",
+                  "text": "Si je vous comprends bien, tous vos abonnés sont restés ?"
+                },
+                { "optionId": "o4", "text": "Comment expliquez-vous cette perte ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Losing a third of the subscribers is a loss, not a success.",
+                "fr": "Perdre un tiers des abonnés, c’est une perte, pas un succès.",
+                "de": "Ein Drittel der Abonnenten zu verlieren ist ein Verlust, kein Erfolg."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "vous-dites-que",
+              "context": {
+                "roleId": "directeur",
+                "text": "Nos tarifs sont les plus bas de la région."
+              },
+              "roleId": "journaliste",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Vous dites que vos tarifs sont les plus bas ; sur quels chiffres vous appuyez-vous ?"
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Vous dites que vos tarifs vont doubler ; à partir de quand ?"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Comment expliquez-vous que vos tarifs soient les plus élevés ?"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Si je vous comprends bien, vous êtes plus chers que vos voisins ?"
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She repeats his claim faithfully, then asks for evidence.",
+                "fr": "Elle reprend fidèlement son affirmation, puis demande des preuves.",
+                "de": "Sie gibt seine Behauptung getreu wieder und fragt dann nach Belegen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "preciser",
+              "context": {
+                "roleId": "directeur",
+                "text": "Nous allons bientôt ouvrir d’autres agences."
+              },
+              "roleId": "journaliste",
+              "options": [
+                { "optionId": "o1", "text": "Comment expliquez-vous toutes ces fermetures ?" },
+                { "optionId": "o2", "text": "Pourriez-vous préciser pourquoi elles ont fermé ?" },
+                {
+                  "optionId": "o3",
+                  "text": "Pourriez-vous préciser où et quand elles ouvriront ?"
+                },
+                { "optionId": "o4", "text": "Vous dites que vous n’ouvrirez plus d’agences ?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Bientôt and d’autres are vague: she asks for the places and dates.",
+                "fr": "Bientôt et d’autres sont vagues : elle demande les lieux et les dates.",
+                "de": "Bientôt und d’autres sind vage: Sie fragt nach Orten und Terminen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "entendez-par",
+              "context": {
+                "roleId": "directeur",
+                "text": "Il faut moderniser la relation avec nos clients."
+              },
+              "roleId": "journaliste",
+              "options": [
+                { "optionId": "o1", "text": "Vous dites que rien ne doit changer ?" },
+                { "optionId": "o2", "text": "Qu’entendez-vous par « moderniser la relation » ?" },
+                { "optionId": "o3", "text": "Si je vous comprends bien, tout est déjà parfait ?" },
+                { "optionId": "o4", "text": "Qu’entendez-vous par « supprimer la relation » ?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She quotes the words he really used and asks what they mean.",
+                "fr": "Elle cite les mots qu’il a vraiment employés et demande leur sens.",
+                "de": "Sie zitiert die Worte, die er wirklich benutzt hat, und fragt nach ihrer Bedeutung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "comprends-bien",
+              "context": {
+                "roleId": "directeur",
+                "text": "À partir de lundi, on ne pourra plus payer en espèces."
+              },
+              "roleId": "journaliste",
+              "options": [
+                { "optionId": "o1", "text": "Si je vous comprends bien, la carte sera refusée ?" },
+                { "optionId": "o2", "text": "Vous dites que les espèces restent acceptées ?" },
+                { "optionId": "o3", "text": "Comment expliquez-vous ce retour aux espèces ?" },
+                {
+                  "optionId": "o4",
+                  "text": "Si je vous comprends bien, il faudra payer par carte ?"
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Without cash, you have to pay another way: her rewording follows from his answer.",
+                "fr": "Sans espèces, il faut payer autrement : sa reformulation découle de la réponse.",
+                "de": "Ohne Bargeld muss man anders bezahlen: Ihre Umformulierung ergibt sich aus der Antwort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "revenons-a",
+              "context": {
+                "roleId": "directeur",
+                "text": "Avant de parler des pannes, laissez-moi vous raconter mes vacances."
+              },
+              "roleId": "journaliste",
+              "options": [
+                { "optionId": "o1", "text": "Revenons à votre enfance, c’était passionnant." },
+                { "optionId": "o2", "text": "Vous dites que vous ne prenez jamais de vacances ?" },
+                { "optionId": "o3", "text": "Revenons à ces pannes, si vous le permettez." },
+                {
+                  "optionId": "o4",
+                  "text": "Qu’entendez-vous par « rester au bureau tout l’été » ?"
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He is avoiding the subject, the breakdowns: she brings him back to it.",
+                "fr": "Il évite le sujet, les pannes : elle l’y ramène.",
+                "de": "Er weicht dem Thema, den Pannen, aus: Sie führt ihn dorthin zurück."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-question-ouverte",
+              "wordId": "question-ouverte",
+              "prompt": { "en": "open question", "de": "offene Frage" },
+              "accepted": { "answers": ["une question ouverte"] },
+              "answerExplanation": {
+                "en": "Question is feminine, so the adjective is ouverte.",
+                "fr": "Question est féminin, donc l’adjectif est ouverte.",
+                "de": "Question ist feminin, deshalb heißt das Adjektiv ouverte."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-relance",
+              "wordId": "relance",
+              "prompt": {
+                "en": "follow-up question (in an interview, rel…)",
+                "de": "Nachfrage (im Interview, rel…)"
+              },
+              "accepted": { "answers": ["une relance"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une relance.",
+                "fr": "Nom féminin : une relance.",
+                "de": "Feminines Nomen: une relance."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-fil-conducteur",
+              "wordId": "fil-conducteur",
+              "prompt": {
+                "en": "common thread (of an interview)",
+                "de": "roter Faden (eines Interviews)"
+              },
+              "accepted": { "answers": ["un fil conducteur", "un fil rouge", "un fil directeur"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un fil conducteur. Un fil rouge is also possible.",
+                "fr": "Nom masculin : un fil conducteur. On dit aussi un fil rouge.",
+                "de": "Maskulines Nomen: un fil conducteur. Auch un fil rouge ist möglich."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-enregistrement",
+              "wordId": "enregistrement",
+              "prompt": { "en": "recording (enr…)", "de": "Aufnahme (Ton oder Video, enr…)" },
+              "accepted": { "answers": ["un enregistrement"] },
+              "answerExplanation": {
+                "en": "Masculine noun, like many nouns in -ment: un enregistrement.",
+                "fr": "Nom masculin, comme beaucoup de noms en -ment : un enregistrement.",
+                "de": "Maskulines Nomen, wie viele Nomen auf -ment: un enregistrement."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "expliquez-vous",
+              "context": {
+                "roleId": "directeur",
+                "text": "Depuis l’été, les appels à notre service ont triplé."
+              },
+              "roleId": "journaliste",
+              "tokens": [
+                { "tokenId": "t1", "text": "Comment" },
+                { "tokenId": "t2", "text": "expliquez-vous" },
+                { "tokenId": "t3", "text": "cette forte hausse" },
+                { "tokenId": "t4", "text": "de la demande ?" },
+                { "tokenId": "t5", "text": "Qu’est-ce que" },
+                { "tokenId": "t6", "text": "expliquer" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Comment + expliquez-vous + noun. Qu’est-ce que does not combine with inversion, and the verb must be conjugated.",
+                "fr": "Comment + expliquez-vous + nom. Qu’est-ce que ne se combine pas avec l’inversion, et le verbe doit être conjugué.",
+                "de": "Comment + expliquez-vous + Nomen. Qu’est-ce que steht nicht mit Inversion, und das Verb muss konjugiert sein."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "amene-a",
+              "context": {
+                "roleId": "directeur",
+                "text": "J’ai renoncé à mon salaire pour sauver ce centre de soins."
+              },
+              "roleId": "journaliste",
+              "tokens": [
+                { "tokenId": "t1", "text": "Qu’est-ce qui" },
+                { "tokenId": "t2", "text": "vous a" },
+                { "tokenId": "t3", "text": "amené à" },
+                { "tokenId": "t4", "text": "prendre" },
+                { "tokenId": "t5", "text": "une décision" },
+                { "tokenId": "t6", "text": "aussi radicale ?" },
+                { "tokenId": "t7", "text": "Qu’est-ce que" },
+                { "tokenId": "t8", "text": "prenez" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Qu’est-ce qui is the subject of a amené, and à is followed by the infinitive prendre.",
+                "fr": "Qu’est-ce qui est le sujet de a amené, et à est suivi de l’infinitif prendre.",
+                "de": "Qu’est-ce qui ist das Subjekt von a amené, und auf à folgt der Infinitiv prendre."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "comprends-bien",
+              "context": {
+                "roleId": "directeur",
+                "text": "Nous n’avons plus les moyens d’ouvrir le samedi."
+              },
+              "roleId": "journaliste",
+              "tokens": [
+                { "tokenId": "t1", "text": "Si je vous" },
+                { "tokenId": "t2", "text": "comprends bien," },
+                { "tokenId": "t3", "text": "le centre" },
+                { "tokenId": "t4", "text": "sera" },
+                { "tokenId": "t5", "text": "fermé" },
+                { "tokenId": "t6", "text": "le samedi ?" },
+                { "tokenId": "t7", "text": "comprendrai bien," },
+                { "tokenId": "t8", "text": "fermer" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After this si, the verb is in the present: comprends. After sera, use the participle fermé.",
+                "fr": "Après ce si, le verbe est au présent : comprends. Après sera, on emploie le participe fermé.",
+                "de": "Nach diesem si steht das Präsens: comprends. Nach sera steht das Partizip fermé."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "entendez-par",
+              "context": {
+                "roleId": "directeur",
+                "text": "Nous allons rationaliser nos services."
+              },
+              "roleId": "journaliste",
+              "tokens": [
+                { "tokenId": "t1", "text": "Qu’entendez-vous" },
+                { "tokenId": "t2", "text": "par" },
+                { "tokenId": "t3", "text": "« rationaliser » :" },
+                { "tokenId": "t4", "text": "fermer" },
+                { "tokenId": "t5", "text": "des guichets ?" },
+                { "tokenId": "t6", "text": "de" },
+                { "tokenId": "t7", "text": "fermez" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Entendre takes par here, and the suggested definition is an infinitive like rationaliser: fermer.",
+                "fr": "Entendre se construit ici avec par, et la définition proposée est un infinitif, comme rationaliser : fermer.",
+                "de": "Entendre steht hier mit par, und die vorgeschlagene Definition ist ein Infinitiv wie rationaliser: fermer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "journaliste",
+                  "before": "Bonjour, monsieur Morel.",
+                  "translation": {
+                    "en": "Hello, Mr Morel. What led you to close the swimming pool this winter?",
+                    "de": "Guten Tag, Herr Morel. Was hat Sie dazu gebracht, das Schwimmbad diesen Winter zu schließen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "amene-a",
+                    "accepted": {
+                      "answers": [
+                        "Qu’est-ce qui vous a amené à",
+                        "Qu’est-ce qui vous a conduit à",
+                        "Qu’est-ce qui vous a poussé à",
+                        "Qu’est-ce qui vous a décidé à",
+                        "Qu’est-ce qui vous a incité à",
+                        "Qu’est-ce qui vous a mené à"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "An open question about reasons, before an infinitive: Qu’est-ce qui vous a amené à fermer…",
+                      "fr": "Une question ouverte sur les raisons, avant un infinitif : Qu’est-ce qui vous a amené à fermer…",
+                      "de": "Eine offene Frage nach den Gründen, vor einem Infinitiv: Qu’est-ce qui vous a amené à fermer…"
+                    }
+                  },
+                  "after": "fermer la piscine cet hiver ?"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "directeur",
+                  "before": "Le chauffage coûtait trop cher, et nous préparons un projet ambitieux.",
+                  "translation": {
+                    "en": "The heating cost too much, and we are preparing an ambitious project.",
+                    "de": "Die Heizung war zu teuer, und wir bereiten ein ehrgeiziges Projekt vor."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "journaliste",
+                  "before": "",
+                  "translation": {
+                    "en": "What do you mean by “ambitious”?",
+                    "de": "Was meinen Sie mit „ehrgeizig“?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "entendez-par",
+                    "accepted": {
+                      "answers": [
+                        "Qu’entendez-vous par",
+                        "Que voulez-vous dire par",
+                        "Qu’est-ce que vous entendez par",
+                        "Qu’est-ce que vous voulez dire par",
+                        "Vous entendez quoi par",
+                        "Vous voulez dire quoi par"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks him to define his word: Qu’entendez-vous par « ambitieux » ?",
+                      "fr": "Elle lui demande de définir son mot : Qu’entendez-vous par « ambitieux » ?",
+                      "de": "Sie bittet ihn, sein Wort zu definieren: Qu’entendez-vous par « ambitieux » ?"
+                    }
+                  },
+                  "after": "« ambitieux » ?"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "directeur",
+                  "before": "Un bassin plus grand, chauffé à l’énergie solaire. Les habitants soutiennent tous ce projet.",
+                  "translation": {
+                    "en": "A bigger pool, heated with solar energy. The residents all support this project.",
+                    "de": "Ein größeres Becken, mit Solarenergie beheizt. Die Einwohner unterstützen alle dieses Projekt."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "journaliste",
+                  "before": "",
+                  "translation": {
+                    "en": "You say that the residents all support it; where did you get this information?",
+                    "de": "Sie sagen, dass die Einwohner es alle unterstützen; woher haben Sie diese Information?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "vous-dites-que",
+                    "accepted": {
+                      "answers": [
+                        "Vous dites que",
+                        "Vous nous dites que",
+                        "Vous me dites que",
+                        "Vous affirmez que"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She repeats his claim before questioning it: Vous dites que…",
+                      "fr": "Elle reprend son affirmation avant de l’interroger : Vous dites que…",
+                      "de": "Sie greift seine Behauptung auf, bevor sie nachfragt: Vous dites que…"
+                    }
+                  },
+                  "after": "les habitants le soutiennent tous ; d’où tenez-vous cette information ?"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "directeur",
+                  "before": "De nos réunions publiques. Les participants étaient très nombreux.",
+                  "translation": {
+                    "en": "From our public meetings. There were a great many participants.",
+                    "de": "Aus unseren öffentlichen Versammlungen. Es gab sehr viele Teilnehmer."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "journaliste",
+                  "before": "",
+                  "translation": {
+                    "en": "Could you specify their number?",
+                    "de": "Könnten Sie ihre Zahl präzisieren?"
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "preciser",
+                    "accepted": {
+                      "answers": [
+                        "Pourriez-vous préciser",
+                        "Pourriez-vous nous préciser",
+                        "Pourriez-vous me préciser",
+                        "Est-ce que vous pourriez préciser",
+                        "Vous pourriez préciser",
+                        "Pouvez-vous préciser",
+                        "Pouvez-vous nous préciser",
+                        "Pourriez-vous indiquer"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Très nombreux is vague: she politely asks for a figure with Pourriez-vous préciser.",
+                      "fr": "Très nombreux est vague : elle demande poliment un chiffre avec Pourriez-vous préciser.",
+                      "de": "Très nombreux ist vage: Sie bittet mit Pourriez-vous préciser höflich um eine Zahl."
+                    }
+                  },
+                  "after": "leur nombre ?"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "directeur",
+                  "before": "Une centaine, je crois. Mais parlons plutôt de notre nouvelle patinoire !",
+                  "translation": {
+                    "en": "About a hundred, I think. But let’s talk about our new ice rink instead!",
+                    "de": "Etwa hundert, glaube ich. Aber sprechen wir lieber über unsere neue Eisbahn!"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "journaliste",
+                  "before": "Une autre fois, peut-être.",
+                  "translation": {
+                    "en": "Another time, perhaps. Let’s come back to the swimming pool: when will it reopen?",
+                    "de": "Ein andermal vielleicht. Kommen wir zurück zum Schwimmbad: Wann öffnet es wieder?"
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "revenons-a",
+                    "accepted": { "answers": ["Revenons à", "Revenons-en à"] },
+                    "answerExplanation": {
+                      "en": "He changes the subject: she refocuses with Revenons à. Revenons-en à is also correct.",
+                      "fr": "Il change de sujet : elle recentre avec Revenons à. Revenons-en à est aussi correct.",
+                      "de": "Er wechselt das Thema: Sie lenkt mit Revenons à zurück. Auch Revenons-en à ist richtig."
+                    }
+                  },
+                  "after": "la piscine : quand rouvrira-t-elle ?"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "directeur",
+                  "before": "En septembre prochain, si tout va bien.",
+                  "translation": {
+                    "en": "Next September, if all goes well.",
+                    "de": "Im kommenden September, wenn alles gut geht."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "journaliste",
+                  "before": "Merci, monsieur Morel, d’avoir pris le temps de nous répondre.",
+                  "translation": {
+                    "en": "Thank you, Mr Morel, for taking the time to answer us.",
+                    "de": "Danke, Herr Morel, dass Sie sich die Zeit genommen haben, uns zu antworten."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "directeur",
+                  "before": "Je vous en prie. Au revoir !",
+                  "translation": {
+                    "en": "You’re welcome. Goodbye!",
+                    "de": "Gern geschehen. Auf Wiedersehen!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

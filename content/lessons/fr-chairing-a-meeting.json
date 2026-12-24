@@ -1,0 +1,1604 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-chairing-a-meeting",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Animer une réunion",
+  "objective": {
+    "en": "Open a meeting, announce the agenda, give people the floor, bring the discussion back on track and sum up the decisions.",
+    "fr": "Ouvrir une réunion, annoncer l’ordre du jour, distribuer la parole, recentrer le débat et récapituler les décisions.",
+    "de": "Eine Besprechung eröffnen, die Tagesordnung ankündigen, das Wort erteilen, zum Thema zurückführen und die Beschlüsse zusammenfassen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:25:30.219Z",
+    "inputHashes": {
+      "outline": "4f385ed8a3fc7e5710a1f002a2967adb01945630c452505e25c4bd65e68679fd",
+      "brief": "c28e89ee65157b27e19259029498ff13b9aa4b1775dfc418fd1f5fd43c3d4127"
+    }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["tour-de-table", "prise-de-parole", "digression", "compte-rendu"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "commencer",
+                "ordre-du-jour",
+                "passer-la-parole",
+                "seloigner-du-sujet",
+                "si-on-revenait",
+                "recapituler",
+                "nous-avons-decide"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "animatrice",
+                  "text": "Bonjour à tous. Tout le monde est là ? Je vous propose de commencer.",
+                  "translation": {
+                    "en": "Hello everyone. Is everybody here? I suggest we start.",
+                    "de": "Guten Tag zusammen. Sind alle da? Ich schlage vor, dass wir anfangen."
+                  },
+                  "note": {
+                    "en": "She greets the group, then opens the meeting.",
+                    "fr": "Elle salue le groupe, puis ouvre la réunion.",
+                    "de": "Sie begrüßt die Gruppe und eröffnet dann die Besprechung."
+                  },
+                  "expressionIds": ["commencer"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "participant",
+                  "text": "Très bien. Est-ce que quelqu’un rédige le compte rendu ?",
+                  "translation": {
+                    "en": "Very good. Is anyone writing the minutes?",
+                    "de": "Sehr gut. Schreibt jemand das Protokoll?"
+                  },
+                  "note": {
+                    "en": "Rédiger un compte rendu: to write the minutes.",
+                    "fr": "Rédiger un compte rendu : mettre par écrit ce qui a été dit.",
+                    "de": "Rédiger un compte rendu: das Protokoll schreiben."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "animatrice",
+                  "text": "Oui, Inès s’en charge. L’ordre du jour comporte deux points : le budget du salon et le choix du stand.",
+                  "translation": {
+                    "en": "Yes, Inès is taking care of it. The agenda includes two items: the budget for the trade fair and the choice of stand.",
+                    "de": "Ja, Inès kümmert sich darum. Die Tagesordnung umfasst zwei Punkte: das Budget für die Messe und die Wahl des Standes."
+                  },
+                  "note": {
+                    "en": "Un point is an item on the agenda; un salon is a trade fair here.",
+                    "fr": "Un point est un sujet de l’ordre du jour ; un salon est ici une foire professionnelle.",
+                    "de": "Un point ist ein Tagesordnungspunkt; un salon ist hier eine Messe."
+                  },
+                  "expressionIds": ["ordre-du-jour"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "participant",
+                  "text": "On pourrait commencer par le budget ? J’ai les derniers chiffres.",
+                  "translation": {
+                    "en": "Could we start with the budget? I have the latest figures.",
+                    "de": "Könnten wir mit dem Budget anfangen? Ich habe die neuesten Zahlen."
+                  },
+                  "note": {
+                    "en": "Commencer par introduces the first item.",
+                    "fr": "Commencer par introduit le premier point.",
+                    "de": "Commencer par nennt den ersten Punkt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "animatrice",
+                  "text": "D’accord. Je passe la parole à Karim pour le budget.",
+                  "translation": {
+                    "en": "All right. I give the floor to Karim for the budget.",
+                    "de": "Einverstanden. Ich übergebe das Wort an Karim für das Budget."
+                  },
+                  "note": {
+                    "en": "She speaks to the whole group, so she names Karim.",
+                    "fr": "Elle s’adresse à tout le groupe, alors elle nomme Karim.",
+                    "de": "Sie spricht zur ganzen Gruppe, deshalb nennt sie Karim beim Namen."
+                  },
+                  "expressionIds": ["passer-la-parole"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "participant",
+                  "text": "Merci. Le stand coûte plus cher que prévu. D’ailleurs, l’hôtel de l’an dernier était vraiment bruyant !",
+                  "translation": {
+                    "en": "Thank you. The stand costs more than expected. By the way, last year’s hotel was really noisy!",
+                    "de": "Danke. Der Stand kostet mehr als geplant. Übrigens war das Hotel vom letzten Jahr wirklich laut!"
+                  },
+                  "note": {
+                    "en": "With d’ailleurs, Karim starts a digression.",
+                    "fr": "Avec d’ailleurs, Karim commence une digression.",
+                    "de": "Mit d’ailleurs beginnt Karim eine Abschweifung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "animatrice",
+                  "text": "C’est vrai, mais on s’éloigne du sujet. Si on revenait à la question du budget ?",
+                  "translation": {
+                    "en": "That’s true, but we are getting off the subject. How about we go back to the question of the budget?",
+                    "de": "Das stimmt, aber wir kommen vom Thema ab. Wie wäre es, wenn wir auf die Budgetfrage zurückkämen?"
+                  },
+                  "note": {
+                    "en": "She agrees first, then refocuses: the remark stays polite.",
+                    "fr": "Elle approuve d’abord, puis recentre : la remarque reste polie.",
+                    "de": "Sie stimmt erst zu und führt dann zurück: So bleibt die Bemerkung höflich."
+                  },
+                  "expressionIds": ["seloigner-du-sujet", "si-on-revenait"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "participant",
+                  "text": "Pardon, vous avez raison. Il nous manque deux mille euros.",
+                  "translation": {
+                    "en": "Sorry, you’re right. We are two thousand euros short.",
+                    "de": "Entschuldigung, Sie haben recht. Uns fehlen zweitausend Euro."
+                  },
+                  "note": {
+                    "en": "Il nous manque + an amount: we are short of it.",
+                    "fr": "Il nous manque + une somme : nous ne l’avons pas.",
+                    "de": "Il nous manque + Betrag: Er fehlt uns."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "animatrice",
+                  "text": "Et si nous prenions un petit stand ? Faisons un tour de table.",
+                  "translation": {
+                    "en": "What if we took a small stand? Let’s go round the table.",
+                    "de": "Und wenn wir einen kleinen Stand nähmen? Machen wir eine Runde."
+                  },
+                  "note": {
+                    "en": "Un tour de table lets everyone give an opinion.",
+                    "fr": "Un tour de table permet à chacun de donner son avis.",
+                    "de": "Bei einem tour de table kann jeder seine Meinung sagen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "participant",
+                  "text": "Pour ma part, je suis pour : ce serait moins cher.",
+                  "translation": {
+                    "en": "For my part, I’m in favour: it would be cheaper.",
+                    "de": "Ich für meinen Teil bin dafür: Das wäre billiger."
+                  },
+                  "note": {
+                    "en": "Pour ma part introduces a personal opinion.",
+                    "fr": "Pour ma part introduit un avis personnel.",
+                    "de": "Pour ma part leitet eine persönliche Meinung ein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "animatrice",
+                  "text": "Les autres sont du même avis. Pour récapituler, nous avons décidé de louer un petit stand.",
+                  "translation": {
+                    "en": "The others agree. To sum up, we have decided to rent a small stand.",
+                    "de": "Die anderen sind derselben Meinung. Um zusammenzufassen: Wir haben beschlossen, einen kleinen Stand zu mieten."
+                  },
+                  "note": {
+                    "en": "She closes the item by stating the decision clearly.",
+                    "fr": "Elle clôt le point en énonçant clairement la décision.",
+                    "de": "Sie schließt den Punkt ab, indem sie den Beschluss klar nennt."
+                  },
+                  "expressionIds": ["recapituler", "nous-avons-decide"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "participant",
+                  "text": "Parfait. J’envoie la réservation dès demain.",
+                  "translation": {
+                    "en": "Perfect. I’ll send the booking first thing tomorrow.",
+                    "de": "Perfekt. Ich schicke die Reservierung gleich morgen ab."
+                  },
+                  "note": {
+                    "en": "Dès demain: tomorrow, without waiting any longer.",
+                    "fr": "Dès demain : demain, sans attendre davantage.",
+                    "de": "Dès demain: gleich morgen, ohne länger zu warten."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "commencer",
+                  "answerExplanation": {
+                    "en": "Opens the meeting politely.",
+                    "fr": "Pour ouvrir la réunion poliment.",
+                    "de": "Eröffnet die Besprechung höflich."
+                  }
+                },
+                {
+                  "id": "ordre-du-jour",
+                  "answerExplanation": {
+                    "en": "L’ordre du jour is the list of items to discuss.",
+                    "fr": "L’ordre du jour est la liste des points à traiter.",
+                    "de": "L’ordre du jour ist die Liste der Themen."
+                  }
+                },
+                {
+                  "id": "passer-la-parole",
+                  "answerExplanation": {
+                    "en": "La parole is the right to speak; you pass it to someone.",
+                    "fr": "La parole est ici le droit de parler ; on la passe à quelqu’un.",
+                    "de": "La parole ist hier das Recht zu sprechen; man gibt es weiter."
+                  }
+                },
+                {
+                  "id": "seloigner-du-sujet",
+                  "answerExplanation": {
+                    "en": "S’éloigner means to move away, here from the subject.",
+                    "fr": "S’éloigner, c’est partir loin de quelque chose, ici du sujet.",
+                    "de": "S’éloigner heißt sich entfernen, hier vom Thema."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "si-on-revenait",
+                  "answerExplanation": {
+                    "en": "Si + imperfect makes a suggestion.",
+                    "fr": "Si + imparfait sert à proposer.",
+                    "de": "Si + Imparfait drückt einen Vorschlag aus."
+                  }
+                },
+                {
+                  "id": "recapituler",
+                  "answerExplanation": {
+                    "en": "Introduces the summary.",
+                    "fr": "Pour introduire le résumé.",
+                    "de": "Leitet die Zusammenfassung ein."
+                  }
+                },
+                {
+                  "id": "nous-avons-decide",
+                  "answerExplanation": {
+                    "en": "States a joint decision, with an infinitive.",
+                    "fr": "Pour énoncer une décision commune, avec un infinitif.",
+                    "de": "Nennt einen gemeinsamen Beschluss, mit einem Infinitiv."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "tour-de-table",
+                  "answerExplanation": {
+                    "en": "Each participant speaks in turn.",
+                    "fr": "Chaque participant parle à son tour.",
+                    "de": "Alle Teilnehmenden sprechen nacheinander."
+                  }
+                },
+                {
+                  "id": "prise-de-parole",
+                  "answerExplanation": {
+                    "en": "From prendre la parole, to start speaking.",
+                    "fr": "Le nom vient de prendre la parole.",
+                    "de": "Von prendre la parole, das Wort ergreifen."
+                  }
+                },
+                {
+                  "id": "digression",
+                  "answerExplanation": {
+                    "en": "The speaker leaves the subject for a while.",
+                    "fr": "La personne qui parle quitte le sujet un moment.",
+                    "de": "Wer spricht, verlässt eine Weile das Thema."
+                  }
+                },
+                {
+                  "id": "compte-rendu",
+                  "answerExplanation": {
+                    "en": "The written record of what was said.",
+                    "fr": "Le texte qui rapporte ce qui a été dit.",
+                    "de": "Der Text, der das Gesagte festhält."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["tour-de-table", "prise-de-parole", "digression", "compte-rendu"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "commencer",
+              "context": { "roleId": "participant", "text": "Ça y est, tout le monde est arrivé." },
+              "roleId": "animatrice",
+              "before": "Merci. Il est neuf heures.",
+              "after": "",
+              "choiceExpressionIds": [
+                "seloigner-du-sujet",
+                "commencer",
+                "recapituler",
+                "passer-la-parole"
+              ],
+              "answerExplanation": {
+                "en": "Everyone has arrived: she opens the meeting.",
+                "fr": "Tout le monde est arrivé : elle ouvre la réunion.",
+                "de": "Alle sind da: Sie eröffnet die Besprechung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "ordre-du-jour",
+              "context": {
+                "roleId": "participant",
+                "text": "De quoi allons-nous parler aujourd’hui ?"
+              },
+              "roleId": "animatrice",
+              "before": "",
+              "after": "trois points : les horaires, les congés et le télétravail.",
+              "choiceExpressionIds": [
+                "passer-la-parole",
+                "nous-avons-decide",
+                "ordre-du-jour",
+                "seloigner-du-sujet"
+              ],
+              "answerExplanation": {
+                "en": "She lists the items on the agenda.",
+                "fr": "Elle énumère les points de l’ordre du jour.",
+                "de": "Sie zählt die Punkte der Tagesordnung auf."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "passer-la-parole",
+              "context": {
+                "roleId": "participant",
+                "text": "J’aimerais présenter les résultats du mois."
+              },
+              "roleId": "animatrice",
+              "before": "Volontiers.",
+              "after": "Karim, qui va nous présenter les résultats.",
+              "choiceExpressionIds": [
+                "passer-la-parole",
+                "ordre-du-jour",
+                "nous-avons-decide",
+                "recapituler"
+              ],
+              "answerExplanation": {
+                "en": "A person’s name follows: she lets Karim speak.",
+                "fr": "Un nom de personne suit : elle laisse parler Karim.",
+                "de": "Es folgt ein Personenname: Sie lässt Karim sprechen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "seloigner-du-sujet",
+              "context": {
+                "roleId": "participant",
+                "text": "Et la machine à café, quand est-ce qu’on la remplace ?"
+              },
+              "roleId": "animatrice",
+              "before": "Nous parlons du budget depuis dix minutes, Karim.",
+              "after": "",
+              "choiceExpressionIds": [
+                "commencer",
+                "recapituler",
+                "nous-avons-decide",
+                "seloigner-du-sujet"
+              ],
+              "answerExplanation": {
+                "en": "The coffee machine has nothing to do with the discussion: it is a digression.",
+                "fr": "La machine à café n’a rien à voir avec la discussion : c’est une digression.",
+                "de": "Die Kaffeemaschine hat nichts mit der Diskussion zu tun: Das ist eine Abschweifung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "si-on-revenait",
+              "context": {
+                "roleId": "participant",
+                "text": "Au fait, vous avez vu le match hier soir ?"
+              },
+              "roleId": "animatrice",
+              "before": "",
+              "after": "la question des horaires ?",
+              "choiceExpressionIds": [
+                "passer-la-parole",
+                "si-on-revenait",
+                "commencer",
+                "nous-avons-decide"
+              ],
+              "answerExplanation": {
+                "en": "She suggests going back to the topic, with a question.",
+                "fr": "Elle propose de revenir au sujet, avec une question.",
+                "de": "Sie schlägt mit einer Frage vor, zum Thema zurückzukehren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "recapituler",
+              "context": {
+                "roleId": "participant",
+                "text": "On a fait le tour des questions, je crois."
+              },
+              "roleId": "animatrice",
+              "before": "",
+              "after": "en deux mots : les horaires changent en mai et le télétravail passe à deux jours.",
+              "choiceExpressionIds": [
+                "nous-avons-decide",
+                "passer-la-parole",
+                "recapituler",
+                "si-on-revenait"
+              ],
+              "answerExplanation": {
+                "en": "The discussion is over: she sums up the results.",
+                "fr": "La discussion est finie : elle résume les résultats.",
+                "de": "Die Diskussion ist zu Ende: Sie fasst die Ergebnisse zusammen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "nous-avons-decide",
+              "context": {
+                "roleId": "participant",
+                "text": "Alors, qu’est-ce qu’on note dans le compte rendu ?"
+              },
+              "roleId": "animatrice",
+              "before": "",
+              "after": "reporter la formation au mois de juin.",
+              "choiceExpressionIds": [
+                "nous-avons-decide",
+                "ordre-du-jour",
+                "si-on-revenait",
+                "passer-la-parole"
+              ],
+              "answerExplanation": {
+                "en": "Among these choices, décider de is the one that takes the infinitive reporter.",
+                "fr": "Parmi ces choix, c’est décider de qui se construit avec l’infinitif reporter.",
+                "de": "Von diesen Ausdrücken steht décider de mit dem Infinitiv reporter."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "commencer",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Puisque nous" },
+                { "tokenId": "t2", "text": "sommes" },
+                { "tokenId": "t3", "text": "au complet," },
+                { "tokenId": "t4", "text": "je vous" },
+                { "tokenId": "t5", "text": "propose" },
+                { "tokenId": "t6", "text": "de commencer." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The reason comes first, then the proposal: proposer de + infinitive.",
+                "fr": "D’abord la raison, puis la proposition : proposer de + infinitif.",
+                "de": "Erst der Grund, dann der Vorschlag: proposer de + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "ordre-du-jour",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "L’ordre" },
+                { "tokenId": "t2", "text": "du jour" },
+                { "tokenId": "t3", "text": "comporte" },
+                { "tokenId": "t4", "text": "un seul" },
+                { "tokenId": "t5", "text": "point ce matin." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "L’ordre du jour is the subject; the number of items follows comporte.",
+                "fr": "L’ordre du jour est le sujet ; le nombre de points suit comporte.",
+                "de": "L’ordre du jour ist das Subjekt; die Zahl der Punkte folgt auf comporte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "passer-la-parole",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je passe" },
+                { "tokenId": "t2", "text": "la parole" },
+                { "tokenId": "t3", "text": "à" },
+                { "tokenId": "t4", "text": "notre collègue" },
+                { "tokenId": "t5", "text": "de Lyon." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Passer la parole à + the person who will speak.",
+                "fr": "Passer la parole à + la personne qui va parler.",
+                "de": "Passer la parole à + die Person, die sprechen wird."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "seloigner-du-sujet",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’ai" },
+                { "tokenId": "t2", "text": "l’impression" },
+                { "tokenId": "t3", "text": "qu’on" },
+                { "tokenId": "t4", "text": "s’éloigne" },
+                { "tokenId": "t5", "text": "du sujet." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "J’ai l’impression que softens the remark.",
+                "fr": "J’ai l’impression que adoucit la remarque.",
+                "de": "J’ai l’impression que macht die Bemerkung milder."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "si-on-revenait",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Si" },
+                { "tokenId": "t2", "text": "on" },
+                { "tokenId": "t3", "text": "revenait" },
+                { "tokenId": "t4", "text": "à" },
+                { "tokenId": "t5", "text": "la première" },
+                { "tokenId": "t6", "text": "question ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Si + subject + imperfect makes the suggestion.",
+                "fr": "Si + sujet + imparfait forme la proposition.",
+                "de": "Si + Subjekt + Imparfait bildet den Vorschlag."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "recapituler",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Pour" },
+                { "tokenId": "t2", "text": "récapituler," },
+                { "tokenId": "t3", "text": "trois" },
+                { "tokenId": "t4", "text": "points" },
+                { "tokenId": "t5", "text": "sont" },
+                { "tokenId": "t6", "text": "réglés." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Pour récapituler opens the sentence, followed by a comma.",
+                "fr": "Pour récapituler ouvre la phrase, suivi d’une virgule.",
+                "de": "Pour récapituler steht am Satzanfang, gefolgt von einem Komma."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "nous-avons-decide",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "avons" },
+                { "tokenId": "t3", "text": "décidé" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "maintenir" },
+                { "tokenId": "t6", "text": "la date" },
+                { "tokenId": "t7", "text": "prévue." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Décider de + infinitive, then the object.",
+                "fr": "Décider de + infinitif, puis le complément.",
+                "de": "Décider de + Infinitiv, dann das Objekt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "commencer",
+              "context": {
+                "roleId": "participant",
+                "text": "Bonjour ! Excusez-moi, je suis le dernier ?"
+              },
+              "roleId": "animatrice",
+              "options": [
+                { "optionId": "o1", "text": "Pour récapituler, nous gardons les deux dates." },
+                {
+                  "optionId": "o2",
+                  "text": "Oui, nous voilà au complet. Je vous propose de commencer."
+                },
+                { "optionId": "o3", "text": "Je crois que cette digression a assez duré." },
+                { "optionId": "o4", "text": "Merci à tous, la réunion est terminée." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The last person has arrived, so the meeting can start.",
+                "fr": "La dernière personne est arrivée, la réunion peut donc commencer.",
+                "de": "Der Letzte ist da, also kann die Besprechung beginnen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "ordre-du-jour",
+              "context": {
+                "roleId": "participant",
+                "text": "Combien de points devons-nous traiter ce matin ?"
+              },
+              "roleId": "animatrice",
+              "options": [
+                { "optionId": "o1", "text": "L’ordre du jour comporte quatre points." },
+                { "optionId": "o2", "text": "Nous avons décidé de partir à quatre heures." },
+                { "optionId": "o3", "text": "Je passe la parole à Inès." },
+                { "optionId": "o4", "text": "Si on revenait à la question précédente ?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks how many items there are: she gives the number.",
+                "fr": "Il demande combien il y a de points : elle donne le nombre.",
+                "de": "Er fragt nach der Zahl der Punkte: Sie nennt sie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "passer-la-parole",
+              "context": {
+                "roleId": "participant",
+                "text": "Inès a étudié le dossier, elle peut nous l’expliquer."
+              },
+              "roleId": "animatrice",
+              "options": [
+                { "optionId": "o1", "text": "Inès, on s’éloigne du sujet." },
+                { "optionId": "o2", "text": "Je vous propose de commencer sans Inès." },
+                { "optionId": "o3", "text": "Nous avons décidé de remercier Karim." },
+                { "optionId": "o4", "text": "Parfait. Je passe la parole à Inès." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Inès can explain the matter, so she is given the floor.",
+                "fr": "Inès peut expliquer le dossier, on lui passe donc la parole.",
+                "de": "Inès kann die Sache erklären, also bekommt sie das Wort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "seloigner-du-sujet",
+              "context": {
+                "roleId": "participant",
+                "text": "À propos de vacances, je vous ai raconté mon séjour en Corse ?"
+              },
+              "roleId": "animatrice",
+              "options": [
+                { "optionId": "o1", "text": "Bonjour à tous. Je vous propose de commencer." },
+                { "optionId": "o2", "text": "Très bien, Inès rédige le compte rendu." },
+                { "optionId": "o3", "text": "Plus tard, Karim : on s’éloigne du sujet." },
+                { "optionId": "o4", "text": "Pour récapituler, le budget est trop élevé." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "His holiday is a digression: she points it out politely.",
+                "fr": "Ses vacances sont une digression : elle le signale poliment.",
+                "de": "Sein Urlaub ist eine Abschweifung: Sie weist höflich darauf hin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "si-on-revenait",
+              "context": {
+                "roleId": "participant",
+                "text": "Excusez-moi, je me suis perdu dans les détails techniques."
+              },
+              "roleId": "animatrice",
+              "options": [
+                { "optionId": "o1", "text": "Bonjour, Karim. Je vous propose de commencer." },
+                { "optionId": "o2", "text": "Ce n’est rien. Si on revenait à notre calendrier ?" },
+                { "optionId": "o3", "text": "Félicitations ! C’est une excellente nouvelle." },
+                { "optionId": "o4", "text": "Oui, l’ordre du jour comporte trois points." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She reassures him and suggests returning to the topic.",
+                "fr": "Elle le rassure et propose de revenir au sujet.",
+                "de": "Sie beruhigt ihn und schlägt vor, zum Thema zurückzukehren."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "recapituler",
+              "context": {
+                "roleId": "participant",
+                "text": "Pourriez-vous résumer ce que nous avons dit ?"
+              },
+              "roleId": "animatrice",
+              "options": [
+                { "optionId": "o1", "text": "Bien sûr. Qui souhaite prendre la parole ?" },
+                { "optionId": "o2", "text": "Volontiers. Je vous propose de commencer." },
+                { "optionId": "o3", "text": "Non, on ne connaît pas encore l’ordre du jour." },
+                {
+                  "optionId": "o4",
+                  "text": "Bien sûr. Pour récapituler, le budget est validé et la date est fixée."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He asks for a summary: she gives the two results.",
+                "fr": "Il demande un résumé : elle donne les deux résultats.",
+                "de": "Er bittet um eine Zusammenfassung: Sie nennt die zwei Ergebnisse."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "nous-avons-decide",
+              "context": {
+                "roleId": "participant",
+                "text": "Finalement, qu’est-ce qu’on fait pour le salon de Nantes ?"
+              },
+              "roleId": "animatrice",
+              "options": [
+                { "optionId": "o1", "text": "Nous avons décidé de réserver un stand plus petit." },
+                { "optionId": "o2", "text": "Le compte rendu fait deux pages." },
+                { "optionId": "o3", "text": "Bonjour à tous, je vous propose de commencer." },
+                { "optionId": "o4", "text": "Chaque prise de parole dure deux minutes." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Finalement asks for the outcome: she states the decision.",
+                "fr": "Finalement demande le résultat : elle énonce la décision.",
+                "de": "Finalement fragt nach dem Ergebnis: Sie nennt den Beschluss."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-tour-de-table",
+              "wordId": "tour-de-table",
+              "prompt": {
+                "en": "go-round: everyone speaks in turn (t… de t…)",
+                "de": "Runde, in der alle reihum sprechen (t… de t…)"
+              },
+              "accepted": { "answers": ["un tour de table", "le tour de table"] },
+              "answerExplanation": {
+                "en": "Masculine: un tour de table.",
+                "fr": "Masculin : un tour de table.",
+                "de": "Maskulin: un tour de table."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-prise-de-parole",
+              "wordId": "prise-de-parole",
+              "prompt": {
+                "en": "contribution, when someone speaks (p… de pa…)",
+                "de": "Redebeitrag (p… de pa…)"
+              },
+              "accepted": { "answers": ["une prise de parole", "la prise de parole"] },
+              "answerExplanation": {
+                "en": "Feminine: une prise de parole, from prendre la parole.",
+                "fr": "Féminin : une prise de parole, de prendre la parole.",
+                "de": "Feminin: une prise de parole, von prendre la parole."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-digression",
+              "wordId": "digression",
+              "prompt": { "en": "digression (di…)", "de": "Abschweifung (di…)" },
+              "accepted": { "answers": ["une digression", "la digression"] },
+              "answerExplanation": {
+                "en": "Feminine: une digression.",
+                "fr": "Féminin : une digression.",
+                "de": "Feminin: une digression."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-compte-rendu",
+              "wordId": "compte-rendu",
+              "prompt": { "en": "minutes of a meeting (c…)", "de": "Protokoll einer Sitzung (c…)" },
+              "accepted": {
+                "answers": [
+                  "un compte rendu",
+                  "un compte-rendu",
+                  "le compte rendu",
+                  "le compte-rendu",
+                  "un compte rendu de réunion",
+                  "un compte-rendu de réunion"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Masculine: un compte rendu.",
+                "fr": "Masculin : un compte rendu.",
+                "de": "Maskulin: un compte rendu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "ordre-du-jour",
+              "context": { "roleId": "participant", "text": "Quel est le programme de ce matin ?" },
+              "roleId": "animatrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "L’ordre du" },
+                { "tokenId": "t2", "text": "jour" },
+                { "tokenId": "t3", "text": "comporte" },
+                { "tokenId": "t4", "text": "deux" },
+                { "tokenId": "t5", "text": "questions." },
+                { "tokenId": "t6", "text": "journée" },
+                { "tokenId": "t7", "text": "consiste" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The set phrase is l’ordre du jour; comporter takes a direct object, unlike consister.",
+                "fr": "L’expression figée est l’ordre du jour ; comporter a un complément direct, contrairement à consister.",
+                "de": "Die feste Wendung ist l’ordre du jour; comporter hat ein direktes Objekt, anders als consister."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "passer-la-parole",
+              "context": { "roleId": "participant", "text": "Nadia connaît bien ce dossier." },
+              "roleId": "animatrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "passe" },
+                { "tokenId": "t3", "text": "la" },
+                { "tokenId": "t4", "text": "parole" },
+                { "tokenId": "t5", "text": "à Nadia." },
+                { "tokenId": "t6", "text": "mets" },
+                { "tokenId": "t7", "text": "mot" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "You say passer la parole à quelqu’un; mettre does not work here, and mot is masculine.",
+                "fr": "On dit passer la parole à quelqu’un ; mettre ne convient pas ici, et mot est masculin.",
+                "de": "Man sagt passer la parole à quelqu’un; mettre passt hier nicht, und mot ist maskulin."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "recapituler",
+              "context": {
+                "roleId": "participant",
+                "text": "Il nous reste cinq minutes, je crois."
+              },
+              "roleId": "animatrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "Pour" },
+                { "tokenId": "t2", "text": "récapituler," },
+                { "tokenId": "t3", "text": "le projet" },
+                { "tokenId": "t4", "text": "démarre lundi." },
+                { "tokenId": "t6", "text": "Par" },
+                { "tokenId": "t7", "text": "récapitulant," }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Pour is followed by the infinitive: Pour récapituler.",
+                "fr": "Pour est suivi de l’infinitif : Pour récapituler.",
+                "de": "Auf Pour folgt der Infinitiv: Pour récapituler."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "nous-avons-decide",
+              "context": {
+                "roleId": "participant",
+                "text": "Et pour le lieu, quelle est la décision ?"
+              },
+              "roleId": "animatrice",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "avons" },
+                { "tokenId": "t3", "text": "décidé" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "changer" },
+                { "tokenId": "t6", "text": "de salle." },
+                { "tokenId": "t7", "text": "à" },
+                { "tokenId": "t8", "text": "sommes" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The passé composé takes avons here, and décider is followed by de + infinitive.",
+                "fr": "Le passé composé se forme ici avec avons, et décider est suivi de de + infinitif.",
+                "de": "Das Passé composé wird hier mit avons gebildet, und auf décider folgt de + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 180,
+          "timeLimitS": 270,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "animatrice",
+                  "before": "Bonjour à tous, il est dix heures.",
+                  "translation": {
+                    "en": "Hello everyone, it is ten o’clock. I suggest we start.",
+                    "de": "Guten Tag zusammen, es ist zehn Uhr. Ich schlage vor, dass wir anfangen."
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "commencer",
+                    "accepted": {
+                      "answers": [
+                        "Je vous propose de commencer",
+                        "Je propose de commencer",
+                        "Je vous propose que nous commencions",
+                        "Je propose que nous commencions",
+                        "Je vous propose qu’on commence",
+                        "Je propose qu’on commence",
+                        "Je vous propose que l’on commence",
+                        "Je propose que l’on commence"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She opens the meeting: Je vous propose de + infinitive.",
+                      "fr": "Elle ouvre la réunion : Je vous propose de + infinitif.",
+                      "de": "Sie eröffnet die Besprechung: Je vous propose de + Infinitiv."
+                    }
+                  },
+                  "after": ". (proposer, commencer)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "participant",
+                  "before": "Bonjour. Je peux présenter la nouvelle formation ?",
+                  "translation": {
+                    "en": "Hello. May I present the new training course?",
+                    "de": "Guten Tag. Darf ich die neue Schulung vorstellen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "animatrice",
+                  "before": "Avec plaisir.",
+                  "translation": {
+                    "en": "With pleasure. I give the floor to Karim, our specialist.",
+                    "de": "Sehr gern. Ich übergebe das Wort an Karim, unseren Spezialisten."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "passer-la-parole",
+                    "accepted": {
+                      "answers": [
+                        "Je passe la parole à",
+                        "Je passe donc la parole à",
+                        "Je vais passer la parole à"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She lets Karim speak: Je passe la parole à + person.",
+                      "fr": "Elle laisse parler Karim : Je passe la parole à + personne.",
+                      "de": "Sie lässt Karim sprechen: Je passe la parole à + Person."
+                    }
+                  },
+                  "after": "Karim, notre spécialiste. (passer, la parole)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "participant",
+                  "before": "Merci. La formation dure deux jours. Au fait, qui a mangé mon yaourt ?",
+                  "translation": {
+                    "en": "Thank you. The course lasts two days. By the way, who ate my yoghurt?",
+                    "de": "Danke. Die Schulung dauert zwei Tage. Übrigens, wer hat meinen Joghurt gegessen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "animatrice",
+                  "before": "Karim,",
+                  "translation": {
+                    "en": "Karim, we are getting off the subject.",
+                    "de": "Karim, wir kommen vom Thema ab."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "seloigner-du-sujet",
+                    "accepted": {
+                      "answers": ["on s’éloigne du sujet", "on est en train de s’éloigner du sujet"]
+                    },
+                    "answerExplanation": {
+                      "en": "The yoghurt is a digression: on s’éloigne du sujet.",
+                      "fr": "Le yaourt est une digression : on s’éloigne du sujet.",
+                      "de": "Der Joghurt ist eine Abschweifung: on s’éloigne du sujet."
+                    }
+                  },
+                  "after": ". (on, s’éloigner, sujet)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "participant",
+                  "before": "Pardon, c’est vrai.",
+                  "translation": {
+                    "en": "Sorry, that’s true.",
+                    "de": "Entschuldigung, das stimmt."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "animatrice",
+                  "before": "",
+                  "translation": {
+                    "en": "How about we go back to the training course?",
+                    "de": "Wie wäre es, wenn wir auf die Schulung zurückkämen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "si-on-revenait",
+                    "accepted": {
+                      "answers": [
+                        "Si on revenait à",
+                        "Et si on revenait à",
+                        "Si l’on revenait à",
+                        "Et si l’on revenait à"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Si + imperfect makes the suggestion: Si on revenait à…",
+                      "fr": "Si + imparfait forme la proposition : Si on revenait à…",
+                      "de": "Si + Imparfait bildet den Vorschlag: Si on revenait à…"
+                    }
+                  },
+                  "after": "la formation ? (si, on, revenir)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "participant",
+                  "before": "Oui. Je propose deux dates : le 3 ou le 10 mars.",
+                  "translation": {
+                    "en": "Yes. I suggest two dates: 3 or 10 March.",
+                    "de": "Ja. Ich schlage zwei Termine vor: den 3. oder den 10. März."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "animatrice",
+                  "before": "Le 10 convient à tous. Pour récapituler,",
+                  "translation": {
+                    "en": "The 10th suits everyone. To sum up, we have decided to train the team on 10 March.",
+                    "de": "Der 10. passt allen. Um zusammenzufassen: Wir haben beschlossen, das Team am 10. März zu schulen."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "nous-avons-decide",
+                    "accepted": {
+                      "answers": ["nous avons décidé de", "nous avons donc décidé de"]
+                    },
+                    "answerExplanation": {
+                      "en": "She states the decision: nous avons décidé de + infinitive.",
+                      "fr": "Elle énonce la décision : nous avons décidé de + infinitif.",
+                      "de": "Sie nennt den Beschluss: nous avons décidé de + Infinitiv."
+                    }
+                  },
+                  "after": "former l’équipe le 10 mars. (nous, décider, passé composé)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "participant",
+                  "before": "Parfait. Merci à tous !",
+                  "translation": {
+                    "en": "Perfect. Thank you, everyone!",
+                    "de": "Perfekt. Danke an alle!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

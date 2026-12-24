@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 2,
+  "id": "de-weighing-up-arguments",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Argumente abwägen",
+  "objective": {
+    "en": "Weigh up the pros and cons in a discussion, respond to objections and reach a judgement.",
+    "fr": "Peser le pour et le contre dans une discussion, réagir aux objections et arriver à un jugement.",
+    "de": "In einer Diskussion Vor- und Nachteile abwägen, auf Einwände eingehen und zu einem Urteil kommen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:48:37.984Z",
+    "inputHashes": { "outline": "b5b506e9e64e4b14eaf044a2bf715b6f3fdd7dc50b3fef24b760b0860df6e9e1" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "Two flatmates discuss whether their shared flat should pay for a cleaner.",
+    "fr": "Deux colocataires se demandent si leur colocation doit payer une aide ménagère.",
+    "de": "Zwei Mitbewohner diskutieren, ob sich ihre WG eine Putzhilfe leisten soll."
+  },
+  "coverageNotes": {
+    "en": "Arguments for (Dafür spricht) and against (Dagegen spricht vor allem), qualifying (Man muss allerdings bedenken), conceding a point (Da ist etwas dran) and reaching a judgement (Für mich überwiegen die Vorteile, Alles in allem bin ich eher dafür).",
+    "fr": "Arguments pour (Dafür spricht) et contre (Dagegen spricht vor allem), nuancer (Man muss allerdings bedenken), admettre un argument (Da ist etwas dran) et arriver à un jugement (Für mich überwiegen die Vorteile, Alles in allem bin ich eher dafür).",
+    "de": "Argumente dafür (Dafür spricht) und dagegen (Dagegen spricht vor allem), einschränken (Man muss allerdings bedenken), ein Argument anerkennen (Da ist etwas dran) und zu einem Urteil kommen (Für mich überwiegen die Vorteile, Alles in allem bin ich eher dafür)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "mitbewohnerin",
+      "label": "die Mitbewohnerin",
+      "translation": { "en": "the flatmate (woman)", "fr": "la colocataire" }
+    },
+    {
+      "id": "mitbewohner",
+      "label": "der Mitbewohner",
+      "translation": { "en": "the flatmate (man)", "fr": "le colocataire" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "dafuer-spricht",
+      "text": "Dafür spricht",
+      "openEnd": true,
+      "translations": {
+        "en": ["One argument in favour is"],
+        "fr": ["Un argument en faveur, c’est"]
+      },
+      "explanation": {
+        "en": "Introduces an argument for something. A dass clause or a noun in the nominative follows. Neutral, fits any discussion.",
+        "fr": "Introduit un argument pour. On continue avec une proposition en dass ou un nom au nominatif. Neutre, convient à toute discussion.",
+        "de": "Leitet ein Argument für etwas ein. Es folgt ein dass-Satz oder ein Nomen im Nominativ. Neutral, passt in jede Diskussion."
+      },
+      "example": {
+        "text": "Dafür spricht, dass es Zeit spart.",
+        "translation": {
+          "en": "One argument in favour is that it saves time.",
+          "fr": "Un argument en faveur, c’est que cela fait gagner du temps."
+        }
+      }
+    },
+    {
+      "id": "dagegen-spricht",
+      "text": "Dagegen spricht vor allem",
+      "openEnd": true,
+      "translations": {
+        "en": ["The main argument against it is"],
+        "fr": ["Le principal argument contre, c’est"]
+      },
+      "explanation": {
+        "en": "Names the most important argument against. The noun that follows is the subject, so it is in the nominative: der Preis.",
+        "fr": "Nomme le principal argument contre. Le nom qui suit est le sujet, donc au nominatif : der Preis.",
+        "de": "Nennt das wichtigste Gegenargument. Das folgende Nomen ist das Subjekt und steht deshalb im Nominativ: der Preis."
+      },
+      "example": {
+        "text": "Dagegen spricht vor allem der Preis.",
+        "translation": {
+          "en": "The main argument against it is the price.",
+          "fr": "Le principal argument contre, c’est le prix."
+        }
+      }
+    },
+    {
+      "id": "bedenken",
+      "text": "Man muss allerdings bedenken",
+      "openEnd": true,
+      "translations": {
+        "en": ["However, you have to bear in mind"],
+        "fr": ["Il faut toutefois garder à l’esprit"]
+      },
+      "explanation": {
+        "en": "Limits what was just said by adding a point to consider, often with a dass clause. Neutral to slightly formal.",
+        "fr": "Nuance ce qui vient d’être dit en ajoutant un point à considérer, souvent avec dass. Neutre à légèrement soutenu.",
+        "de": "Schränkt das Gesagte ein und nennt einen weiteren Punkt, oft mit einem dass-Satz. Neutral bis leicht formell."
+      },
+      "example": {
+        "text": "Man muss allerdings bedenken, dass nicht alle so viel verdienen.",
+        "translation": {
+          "en": "However, you have to bear in mind that not everyone earns that much.",
+          "fr": "Il faut toutefois garder à l’esprit que tout le monde ne gagne pas autant."
+        }
+      }
+    },
+    {
+      "id": "da-ist-etwas-dran",
+      "text": "Da ist etwas dran.",
+      "openEnd": false,
+      "translations": {
+        "en": ["There’s some truth in that."],
+        "fr": ["Il y a du vrai là-dedans."]
+      },
+      "explanation": {
+        "en": "Accepts that the other person has a point, without agreeing completely. Informal to neutral.",
+        "fr": "Admet que l’argument de l’autre est valable, sans être entièrement d’accord. Familier à neutre.",
+        "de": "Erkennt das Argument des anderen an, ohne ganz zuzustimmen. Umgangssprachlich bis neutral."
+      },
+      "example": {
+        "text": "Da ist etwas dran, das habe ich nicht bedacht.",
+        "translation": {
+          "en": "There’s some truth in that, I hadn’t considered it.",
+          "fr": "Il y a du vrai là-dedans, je n’y avais pas pensé."
+        }
+      }
+    },
+    {
+      "id": "vorteile-ueberwiegen",
+      "text": "Für mich überwiegen die Vorteile.",
+      "openEnd": false,
+      "translations": {
+        "en": ["For me, the advantages win out."],
+        "fr": ["Pour moi, les avantages l’emportent."]
+      },
+      "explanation": {
+        "en": "Gives the result of the comparison: there are disadvantages, but the advantages count for more. The opposite uses die Nachteile.",
+        "fr": "Donne le résultat de la comparaison : il y a des inconvénients, mais les avantages pèsent plus. Le contraire se dit avec die Nachteile.",
+        "de": "Nennt das Ergebnis des Vergleichs: Es gibt Nachteile, aber die Vorteile wiegen schwerer. Das Gegenteil bildet man mit die Nachteile."
+      },
+      "example": {
+        "text": "Es ist teuer, aber für mich überwiegen die Vorteile.",
+        "translation": {
+          "en": "It’s expensive, but for me, the advantages win out.",
+          "fr": "C’est cher, mais pour moi, les avantages l’emportent."
+        }
+      }
+    },
+    {
+      "id": "alles-in-allem",
+      "text": "Alles in allem bin ich eher dafür.",
+      "openEnd": false,
+      "translations": {
+        "en": ["All in all, I’m more in favour of it."],
+        "fr": ["Tout bien considéré, je suis plutôt pour."]
+      },
+      "explanation": {
+        "en": "Sums up and gives a cautious judgement. Eher shows that you still see arguments on the other side. The opposite is eher dagegen.",
+        "fr": "Résume et donne un jugement prudent. Eher montre que tu vois encore des arguments de l’autre côté. Le contraire est eher dagegen.",
+        "de": "Fasst zusammen und nennt ein vorsichtiges Urteil. Eher zeigt, dass du auch Argumente der Gegenseite siehst. Das Gegenteil ist eher dagegen."
+      },
+      "example": {
+        "text": "Ich habe lange überlegt. Alles in allem bin ich eher dafür.",
+        "translation": {
+          "en": "I’ve thought about it for a long time. All in all, I’m more in favour of it.",
+          "fr": "J’ai longuement réfléchi. Tout bien considéré, je suis plutôt pour."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "einwand",
+      "term": "Einwand",
+      "teachingForm": "der Einwand",
+      "translations": { "en": ["objection"], "fr": ["objection"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, plural die Einwände: an argument against what someone has said.",
+        "fr": "Nom masculin, pluriel die Einwände : un argument contre ce que quelqu’un a dit.",
+        "de": "Maskulines Nomen, Plural die Einwände: ein Argument gegen das, was jemand gesagt hat."
+      },
+      "example": {
+        "text": "Dein Einwand ist berechtigt.",
+        "translation": {
+          "en": "Your objection is justified.",
+          "fr": "Ton objection est justifiée."
+        }
+      }
+    },
+    {
+      "id": "aufwand",
+      "term": "Aufwand",
+      "teachingForm": "der Aufwand",
+      "translations": {
+        "en": ["time and effort", "effort"],
+        "fr": ["efforts nécessaires", "travail nécessaire"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, normally singular: the time, work or money that something takes.",
+        "fr": "Nom masculin, normalement au singulier : le temps, le travail ou l’argent que demande une chose.",
+        "de": "Maskulines Nomen, normalerweise im Singular: die Zeit, die Arbeit oder das Geld, das etwas kostet."
+      },
+      "example": {
+        "text": "Der Aufwand lohnt sich.",
+        "translation": {
+          "en": "It’s worth the time and effort.",
+          "fr": "Cela vaut les efforts nécessaires."
+        }
+      }
+    },
+    {
+      "id": "kehrseite",
+      "term": "Kehrseite",
+      "teachingForm": "die Kehrseite",
+      "translations": {
+        "en": ["downside", "flip side"],
+        "fr": ["revers de la médaille", "mauvais côté"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: the negative side of something that is otherwise good.",
+        "fr": "Nom féminin : le côté négatif d’une chose par ailleurs positive.",
+        "de": "Feminines Nomen: die negative Seite einer sonst guten Sache."
+      },
+      "example": {
+        "text": "Die Kehrseite ist, dass alles länger dauert.",
+        "translation": {
+          "en": "The downside is that everything takes longer.",
+          "fr": "Le revers de la médaille, c’est que tout prend plus de temps."
+        }
+      }
+    },
+    {
+      "id": "urteil",
+      "term": "Urteil",
+      "teachingForm": "das Urteil",
+      "translations": { "en": ["judgement", "verdict"], "fr": ["jugement", "verdict"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun, plural die Urteile: the opinion you reach after weighing things up; also a court’s verdict.",
+        "fr": "Nom neutre, pluriel die Urteile : l’avis auquel on arrive après réflexion ; aussi le verdict d’un tribunal.",
+        "de": "Neutrales Nomen, Plural die Urteile: die Meinung, zu der man nach dem Abwägen kommt; auch die Entscheidung eines Gerichts."
+      },
+      "example": {
+        "text": "Ich habe mir noch kein Urteil gebildet.",
+        "translation": {
+          "en": "I haven’t formed a judgement yet.",
+          "fr": "Je ne me suis pas encore fait de jugement."
+        }
+      }
+    },
+    {
+      "id": "ausschlaggebend",
+      "term": "ausschlaggebend",
+      "teachingForm": "ausschlaggebend",
+      "translations": { "en": ["decisive", "deciding"], "fr": ["décisif", "déterminant"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: describes the point that settles a decision.",
+        "fr": "Adjectif : qualifie le point qui fait pencher la décision.",
+        "de": "Adjektiv: beschreibt den Punkt, der eine Entscheidung bestimmt."
+      },
+      "example": {
+        "text": "Für mich ist die Lage ausschlaggebend.",
+        "translation": {
+          "en": "For me, the location is decisive.",
+          "fr": "Pour moi, l’emplacement est décisif."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

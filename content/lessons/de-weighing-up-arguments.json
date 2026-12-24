@@ -1,0 +1,1499 @@
+{
+  "schemaVersion": 2,
+  "id": "de-weighing-up-arguments",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Argumente abwägen",
+  "objective": {
+    "en": "Weigh up the pros and cons in a discussion, respond to objections and reach a judgement.",
+    "fr": "Peser le pour et le contre dans une discussion, réagir aux objections et arriver à un jugement.",
+    "de": "In einer Diskussion Vor- und Nachteile abwägen, auf Einwände eingehen und zu einem Urteil kommen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:48:37.984Z",
+    "inputHashes": {
+      "outline": "b5b506e9e64e4b14eaf044a2bf715b6f3fdd7dc50b3fef24b760b0860df6e9e1",
+      "brief": "b78729255ada97f05808821704db41d30dbb6ae7d1b64583a86e3143f0476e60"
+    }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["einwand", "aufwand", "kehrseite", "urteil", "ausschlaggebend"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "dafuer-spricht",
+                "dagegen-spricht",
+                "bedenken",
+                "da-ist-etwas-dran",
+                "vorteile-ueberwiegen",
+                "alles-in-allem"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "mitbewohnerin",
+                  "text": "Was meinst du, sollen wir uns eine Putzhilfe leisten?",
+                  "translation": {
+                    "en": "What do you think, should we treat ourselves to a cleaner?",
+                    "fr": "Qu’en penses-tu, on se paie une aide ménagère ?"
+                  },
+                  "note": {
+                    "en": "Sich etwas leisten means to spend money on something you would like to have.",
+                    "fr": "Sich etwas leisten : dépenser de l’argent pour une chose dont on a envie.",
+                    "de": "Sich etwas leisten heißt: Geld für etwas ausgeben, das man gern hätte."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "mitbewohner",
+                  "text": "Gute Frage. Dafür spricht, dass es uns viel Zeit spart.",
+                  "translation": {
+                    "en": "Good question. One argument in favour is that it saves us a lot of time.",
+                    "fr": "Bonne question. Un argument en faveur, c’est que cela nous fait gagner beaucoup de temps."
+                  },
+                  "note": {
+                    "en": "In the dass clause the verb goes to the end: spart.",
+                    "fr": "Dans la proposition en dass, le verbe va à la fin : spart.",
+                    "de": "Im dass-Satz steht das Verb am Ende: spart."
+                  },
+                  "expressionIds": ["dafuer-spricht"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "mitbewohnerin",
+                  "text": "Stimmt. Dagegen spricht vor allem der Preis.",
+                  "translation": {
+                    "en": "True. The main argument against it is the price.",
+                    "fr": "C’est vrai. Le principal argument contre, c’est le prix."
+                  },
+                  "note": {
+                    "en": "Vor allem marks the argument that counts most.",
+                    "fr": "Vor allem signale l’argument qui compte le plus.",
+                    "de": "Vor allem zeigt, welches Argument am meisten zählt."
+                  },
+                  "expressionIds": ["dagegen-spricht"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "mitbewohner",
+                  "text": "Da ist etwas dran. Aber wir teilen die Kosten ja durch vier.",
+                  "translation": {
+                    "en": "There’s some truth in that. But we’re splitting the cost four ways.",
+                    "fr": "Il y a du vrai là-dedans. Mais on partage les frais en quatre."
+                  },
+                  "note": {
+                    "en": "He accepts the point first, then answers it with aber.",
+                    "fr": "Il admet d’abord l’argument, puis y répond avec aber.",
+                    "de": "Er erkennt das Argument erst an und antwortet dann mit aber."
+                  },
+                  "expressionIds": ["da-ist-etwas-dran"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "mitbewohnerin",
+                  "text": "Man muss allerdings bedenken, dass wir vorher immer aufräumen müssten.",
+                  "translation": {
+                    "en": "However, you have to bear in mind that we’d always have to tidy up first.",
+                    "fr": "Il faut toutefois garder à l’esprit qu’on devrait toujours ranger avant."
+                  },
+                  "note": {
+                    "en": "Allerdings limits what was said before, like however.",
+                    "fr": "Allerdings nuance ce qui précède, comme toutefois.",
+                    "de": "Allerdings schränkt das Gesagte ein, ähnlich wie aber."
+                  },
+                  "expressionIds": ["bedenken"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "mitbewohner",
+                  "text": "Ja, dieser Aufwand ist die Kehrseite. Trotzdem: Für mich überwiegen die Vorteile.",
+                  "translation": {
+                    "en": "Yes, that effort is the downside. Even so: for me, the advantages win out.",
+                    "fr": "Oui, ces efforts sont le revers de la médaille. Malgré tout, pour moi, les avantages l’emportent."
+                  },
+                  "note": {
+                    "en": "He names the downside and still reaches a positive result.",
+                    "fr": "Il nomme le mauvais côté et arrive quand même à un bilan positif.",
+                    "de": "Er nennt die negative Seite und kommt trotzdem zu einem positiven Ergebnis."
+                  },
+                  "expressionIds": ["vorteile-ueberwiegen"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "mitbewohnerin",
+                  "text": "Und was ist für dich ausschlaggebend?",
+                  "translation": {
+                    "en": "And what’s the deciding point for you?",
+                    "fr": "Et qu’est-ce qui est décisif pour toi ?"
+                  },
+                  "note": {
+                    "en": "A useful question to find out which argument matters most.",
+                    "fr": "Une question utile pour savoir quel argument compte le plus.",
+                    "de": "Eine nützliche Frage, um das wichtigste Argument herauszufinden."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "mitbewohner",
+                  "text": "Dass wir uns nicht mehr ständig über den Putzplan streiten.",
+                  "translation": {
+                    "en": "That we’ll no longer be arguing about the cleaning rota all the time.",
+                    "fr": "Qu’on ne se dispute plus sans arrêt à propos du planning de ménage."
+                  },
+                  "note": {
+                    "en": "In conversation, a dass clause alone can answer a question.",
+                    "fr": "À l’oral, une proposition en dass peut suffire comme réponse.",
+                    "de": "Im Gespräch kann ein dass-Satz allein als Antwort genügen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "mitbewohnerin",
+                  "text": "Das überzeugt mich. Alles in allem bin ich eher dafür.",
+                  "translation": {
+                    "en": "That convinces me. All in all, I’m more in favour of it.",
+                    "fr": "Cela me convainc. Tout bien considéré, je suis plutôt pour."
+                  },
+                  "note": {
+                    "en": "After alles in allem the verb comes next: bin ich.",
+                    "fr": "Après alles in allem, le verbe vient tout de suite : bin ich.",
+                    "de": "Nach alles in allem folgt direkt das Verb: bin ich."
+                  },
+                  "expressionIds": ["alles-in-allem"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "mitbewohner",
+                  "text": "Schön! Dann fragen wir heute Abend die anderen.",
+                  "translation": {
+                    "en": "Great! Then we’ll ask the others this evening.",
+                    "fr": "Super ! Alors on demande aux autres ce soir."
+                  },
+                  "note": {
+                    "en": "Dann introduces the next step after a decision.",
+                    "fr": "Dann introduit l’étape suivante après une décision.",
+                    "de": "Dann leitet nach einer Entscheidung den nächsten Schritt ein."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "dafuer-spricht",
+                  "answerExplanation": {
+                    "en": "Dafür means for it: an argument in favour follows.",
+                    "fr": "Dafür signifie pour cela : un argument en faveur suit.",
+                    "de": "Dafür zeigt: Es folgt ein Argument für die Sache."
+                  }
+                },
+                {
+                  "id": "dagegen-spricht",
+                  "answerExplanation": {
+                    "en": "Dagegen means against it; vor allem means above all.",
+                    "fr": "Dagegen signifie contre cela ; vor allem signifie surtout.",
+                    "de": "Dagegen zeigt ein Gegenargument an; vor allem heißt: besonders."
+                  }
+                },
+                {
+                  "id": "bedenken",
+                  "answerExplanation": {
+                    "en": "Bedenken means to consider; allerdings means however.",
+                    "fr": "Bedenken signifie prendre en considération ; allerdings signifie toutefois.",
+                    "de": "Bedenken heißt: an etwas denken und es berücksichtigen; allerdings schränkt ein."
+                  }
+                },
+                {
+                  "id": "da-ist-etwas-dran",
+                  "answerExplanation": {
+                    "en": "You say this when the other person’s argument is partly right.",
+                    "fr": "On le dit quand l’argument de l’autre est en partie juste.",
+                    "de": "Das sagt man, wenn das Argument des anderen teilweise stimmt."
+                  }
+                },
+                {
+                  "id": "vorteile-ueberwiegen",
+                  "answerExplanation": {
+                    "en": "Überwiegen means to carry more weight.",
+                    "fr": "Überwiegen signifie peser plus lourd, l’emporter.",
+                    "de": "Überwiegen heißt: mehr Gewicht haben."
+                  }
+                },
+                {
+                  "id": "alles-in-allem",
+                  "answerExplanation": {
+                    "en": "Alles in allem sums up; eher dafür is a cautious yes.",
+                    "fr": "Alles in allem résume ; eher dafür est un oui prudent.",
+                    "de": "Alles in allem fasst zusammen; eher dafür ist ein vorsichtiges Ja."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "einwand",
+                  "answerExplanation": {
+                    "en": "Der Einwand is an argument against what was said.",
+                    "fr": "Der Einwand est un argument contre ce qui a été dit.",
+                    "de": "Der Einwand ist ein Argument gegen das Gesagte."
+                  }
+                },
+                {
+                  "id": "aufwand",
+                  "answerExplanation": {
+                    "en": "Der Aufwand is the time, work or money something takes.",
+                    "fr": "Der Aufwand désigne le temps, le travail ou l’argent nécessaires.",
+                    "de": "Der Aufwand ist die nötige Zeit, die Arbeit oder das Geld."
+                  }
+                },
+                {
+                  "id": "kehrseite",
+                  "answerExplanation": {
+                    "en": "Die Kehrseite is the negative side of a good thing.",
+                    "fr": "Die Kehrseite est le côté négatif d’une bonne chose.",
+                    "de": "Die Kehrseite ist die negative Seite einer guten Sache."
+                  }
+                },
+                {
+                  "id": "urteil",
+                  "answerExplanation": {
+                    "en": "Das Urteil is the opinion you reach in the end.",
+                    "fr": "Das Urteil est l’avis auquel on arrive à la fin.",
+                    "de": "Das Urteil ist die Meinung, zu der man am Ende kommt."
+                  }
+                },
+                {
+                  "id": "ausschlaggebend",
+                  "answerExplanation": {
+                    "en": "Ausschlaggebend describes the point that settles the matter.",
+                    "fr": "Ausschlaggebend qualifie le point qui fait la décision.",
+                    "de": "Ausschlaggebend ist der Punkt, der die Entscheidung bestimmt."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["einwand", "aufwand", "kehrseite", "urteil"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "dafuer-spricht",
+              "context": {
+                "roleId": "mitbewohner",
+                "text": "Warum sollten wir eine Spülmaschine kaufen?"
+              },
+              "roleId": "mitbewohnerin",
+              "before": "",
+              "after": ", dass wir dann weniger Wasser verbrauchen.",
+              "choiceExpressionIds": [
+                "dafuer-spricht",
+                "dagegen-spricht",
+                "da-ist-etwas-dran",
+                "vorteile-ueberwiegen"
+              ],
+              "answerExplanation": {
+                "en": "He asks for a reason to buy it, and using less water is an argument in favour.",
+                "fr": "Il demande une raison d’acheter, et consommer moins d’eau est un argument en faveur.",
+                "de": "Er fragt nach einem Grund für den Kauf, und weniger Wasser zu verbrauchen ist ein Argument dafür."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "dagegen-spricht",
+              "context": {
+                "roleId": "mitbewohnerin",
+                "text": "Was hält dich vom Kauf eines neuen Sofas ab?"
+              },
+              "roleId": "mitbewohner",
+              "before": "",
+              "after": "der hohe Preis.",
+              "choiceExpressionIds": [
+                "dafuer-spricht",
+                "dagegen-spricht",
+                "bedenken",
+                "alles-in-allem"
+              ],
+              "answerExplanation": {
+                "en": "She asks what is stopping him, so he names an argument against. Bedenken would need the accusative: den hohen Preis.",
+                "fr": "Elle demande ce qui le retient : il nomme donc un argument contre. Bedenken demanderait l’accusatif : den hohen Preis.",
+                "de": "Sie fragt, was ihn abhält, also nennt er ein Gegenargument. Bedenken bräuchte den Akkusativ: den hohen Preis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "bedenken",
+              "context": {
+                "roleId": "mitbewohner",
+                "text": "Mit einem Hund kämen wir alle öfter an die frische Luft."
+              },
+              "roleId": "mitbewohnerin",
+              "before": "Das stimmt schon.",
+              "after": ", dass tagsüber niemand zu Hause ist.",
+              "choiceExpressionIds": [
+                "da-ist-etwas-dran",
+                "dafuer-spricht",
+                "bedenken",
+                "vorteile-ueberwiegen"
+              ],
+              "answerExplanation": {
+                "en": "She agrees at first, then limits it with a problem: nobody is at home during the day.",
+                "fr": "Elle est d’abord d’accord, puis nuance avec un problème : personne n’est à la maison dans la journée.",
+                "de": "Sie stimmt erst zu und schränkt dann mit einem Problem ein: Tagsüber ist niemand zu Hause."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "da-ist-etwas-dran",
+              "context": {
+                "roleId": "mitbewohnerin",
+                "text": "Eine Putzhilfe kostet zwar Geld, aber unser ewiger Streit kostet Nerven."
+              },
+              "roleId": "mitbewohner",
+              "before": "",
+              "after": "So habe ich das noch nicht gesehen.",
+              "choiceExpressionIds": [
+                "bedenken",
+                "da-ist-etwas-dran",
+                "dagegen-spricht",
+                "dafuer-spricht"
+              ],
+              "answerExplanation": {
+                "en": "He accepts her argument. The other three are sentence openings and need something after them.",
+                "fr": "Il admet son argument. Les trois autres sont des débuts de phrase et demandent une suite.",
+                "de": "Er erkennt ihr Argument an. Die drei anderen sind Satzanfänge und brauchen eine Fortsetzung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "vorteile-ueberwiegen",
+              "context": {
+                "roleId": "mitbewohner",
+                "text": "Wie lautet dein Urteil? Der Balkon der neuen Wohnung ist doch winzig."
+              },
+              "roleId": "mitbewohnerin",
+              "before": "Das stört mich nicht.",
+              "after": "",
+              "choiceExpressionIds": [
+                "dagegen-spricht",
+                "bedenken",
+                "dafuer-spricht",
+                "vorteile-ueberwiegen"
+              ],
+              "answerExplanation": {
+                "en": "The small balcony does not bother her: the good points count for more. The other three would leave the sentence unfinished.",
+                "fr": "Le petit balcon ne la dérange pas : les points positifs comptent plus. Les trois autres laisseraient la phrase inachevée.",
+                "de": "Der kleine Balkon stört sie nicht: Die guten Seiten zählen mehr. Mit den drei anderen bliebe der Satz unvollständig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "alles-in-allem",
+              "context": {
+                "roleId": "mitbewohnerin",
+                "text": "Wir haben alle Argumente gehört. Bist du für oder gegen ein Haustier?"
+              },
+              "roleId": "mitbewohner",
+              "before": "Ich habe mich entschieden.",
+              "after": "",
+              "choiceExpressionIds": [
+                "da-ist-etwas-dran",
+                "alles-in-allem",
+                "bedenken",
+                "dagegen-spricht"
+              ],
+              "answerExplanation": {
+                "en": "She wants a final judgement: for or against.",
+                "fr": "Elle veut un jugement final : pour ou contre.",
+                "de": "Sie möchte ein abschließendes Urteil hören: dafür oder dagegen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "dafuer-spricht",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Dafür" },
+                { "tokenId": "t2", "text": "spricht," },
+                { "tokenId": "t3", "text": "dass" },
+                { "tokenId": "t4", "text": "wir" },
+                { "tokenId": "t5", "text": "viel Geld" },
+                { "tokenId": "t6", "text": "sparen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Dafür spricht comes first, then the dass clause with the verb at the end.",
+                "fr": "D’abord Dafür spricht, puis la proposition en dass avec le verbe à la fin.",
+                "de": "Zuerst Dafür spricht, dann der dass-Satz mit dem Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "dagegen-spricht",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Dagegen" },
+                { "tokenId": "t2", "text": "spricht" },
+                { "tokenId": "t3", "text": "vor allem" },
+                { "tokenId": "t4", "text": "der weite Weg" },
+                { "tokenId": "t5", "text": "zur Arbeit." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The verb is in second position; vor allem stands before the argument it stresses.",
+                "fr": "Le verbe est en deuxième position ; vor allem se place devant l’argument qu’il souligne.",
+                "de": "Das Verb steht auf Position 2; vor allem steht vor dem Argument, das es betont."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "bedenken",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Man" },
+                { "tokenId": "t2", "text": "muss" },
+                { "tokenId": "t3", "text": "allerdings" },
+                { "tokenId": "t4", "text": "bedenken," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "die Miete" },
+                { "tokenId": "t7", "text": "steigt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The infinitive bedenken closes the main clause; the dass clause follows.",
+                "fr": "L’infinitif bedenken termine la principale ; la proposition en dass suit.",
+                "de": "Der Infinitiv bedenken schließt den Hauptsatz ab; danach folgt der dass-Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "da-ist-etwas-dran",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Da" },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "etwas dran," },
+                { "tokenId": "t4", "text": "aber" },
+                { "tokenId": "t5", "text": "ich" },
+                { "tokenId": "t6", "text": "zögere" },
+                { "tokenId": "t7", "text": "noch." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "First accept the point, then add your doubt with aber.",
+                "fr": "On admet d’abord l’argument, puis on ajoute son doute avec aber.",
+                "de": "Erst das Argument anerkennen, dann mit aber den Zweifel nennen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "vorteile-ueberwiegen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Für mich" },
+                { "tokenId": "t2", "text": "überwiegen" },
+                { "tokenId": "t3", "text": "die Vorteile" },
+                { "tokenId": "t4", "text": "einer WG" },
+                { "tokenId": "t5", "text": "ganz klar." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Für mich takes the first position, so the verb comes before the subject die Vorteile.",
+                "fr": "Für mich occupe la première position, donc le verbe précède le sujet die Vorteile.",
+                "de": "Für mich steht auf Position 1, deshalb kommt das Verb vor dem Subjekt die Vorteile."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "alles-in-allem",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Alles in allem" },
+                { "tokenId": "t2", "text": "bin" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "eher" },
+                { "tokenId": "t5", "text": "dafür," },
+                { "tokenId": "t6", "text": "das Zimmer" },
+                { "tokenId": "t7", "text": "zu vermieten." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "After alles in allem comes the verb. What you are in favour of can follow as an infinitive with zu.",
+                "fr": "Après alles in allem vient le verbe. Ce que tu soutiens peut suivre à l’infinitif avec zu.",
+                "de": "Nach alles in allem kommt das Verb. Wofür du bist, kann als Infinitiv mit zu folgen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "dafuer-spricht",
+              "context": {
+                "roleId": "mitbewohner",
+                "text": "Nenn mir einen guten Grund für ein gemeinsames Auto."
+              },
+              "roleId": "mitbewohnerin",
+              "options": [
+                { "optionId": "o1", "text": "Dagegen spricht vor allem die teure Versicherung." },
+                {
+                  "optionId": "o2",
+                  "text": "Dafür spricht, dass wir damit Großeinkäufe machen können."
+                },
+                { "optionId": "o3", "text": "Da ist etwas dran, aber ich bin nicht überzeugt." },
+                {
+                  "optionId": "o4",
+                  "text": "Man muss allerdings bedenken, dass es hier kaum Parkplätze gibt."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks for a reason in favour. The other replies give no reason for the car.",
+                "fr": "Il demande une raison en faveur. Les autres réponses ne donnent aucune raison de prendre la voiture.",
+                "de": "Er fragt nach einem Grund dafür. Die anderen Antworten nennen keinen Grund für das Auto."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "dagegen-spricht",
+              "context": {
+                "roleId": "mitbewohnerin",
+                "text": "Was ist für dich das stärkste Argument gegen die Party?"
+              },
+              "roleId": "mitbewohner",
+              "options": [
+                { "optionId": "o1", "text": "Dafür spricht, dass wir lange nicht gefeiert haben." },
+                { "optionId": "o2", "text": "Alles in allem bin ich eher dafür." },
+                { "optionId": "o3", "text": "Dagegen spricht vor allem der Lärm." },
+                { "optionId": "o4", "text": "Für mich überwiegen die Vorteile." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She asks for the strongest argument against. The other replies speak for the party.",
+                "fr": "Elle demande le principal argument contre. Les autres réponses sont favorables à la fête.",
+                "de": "Sie fragt nach dem stärksten Gegenargument. Die anderen Antworten sprechen für die Party."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "bedenken",
+              "context": {
+                "roleId": "mitbewohner",
+                "text": "Das größere Zimmer hat doch nur Vorteile!"
+              },
+              "roleId": "mitbewohnerin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Es ist wirklich schön. Man muss allerdings bedenken, dass es an einer lauten Straße liegt."
+                },
+                { "optionId": "o2", "text": "Dafür spricht, dass es viel zu teuer ist." },
+                { "optionId": "o3", "text": "Dagegen spricht vor allem die ruhige Lage." },
+                { "optionId": "o4", "text": "Da ist etwas dran, es hat nur Nachteile." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She limits his claim with a real disadvantage. The other replies contradict themselves.",
+                "fr": "Elle nuance son affirmation avec un vrai inconvénient. Les autres réponses se contredisent.",
+                "de": "Sie schränkt seine Aussage mit einem echten Nachteil ein. Die anderen Antworten widersprechen sich selbst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "da-ist-etwas-dran",
+              "context": {
+                "roleId": "mitbewohnerin",
+                "text": "Wenn wir zusammen kochen, werfen wir viel weniger Lebensmittel weg."
+              },
+              "roleId": "mitbewohner",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Dagegen spricht vor allem, dass wir dann weniger wegwerfen."
+                },
+                { "optionId": "o2", "text": "Dafür spricht, dass es überhaupt nichts bringt." },
+                {
+                  "optionId": "o3",
+                  "text": "Da ist etwas dran, deshalb werfen wir dann mehr weg."
+                },
+                { "optionId": "o4", "text": "Da ist etwas dran. Das sollten wir ausprobieren." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He accepts her argument and draws a logical conclusion from it.",
+                "fr": "Il admet son argument et en tire une conclusion logique.",
+                "de": "Er erkennt ihr Argument an und zieht einen logischen Schluss daraus."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "vorteile-ueberwiegen",
+              "context": {
+                "roleId": "mitbewohner",
+                "text": "Der Garten macht viel Arbeit. Willst du die Wohnung trotzdem nehmen?"
+              },
+              "roleId": "mitbewohnerin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, dagegen spricht vor allem die Arbeit." },
+                { "optionId": "o2", "text": "Ja, für mich überwiegen die Vorteile." },
+                { "optionId": "o3", "text": "Nein, alles in allem bin ich eher dafür." },
+                { "optionId": "o4", "text": "Nein, dafür spricht, dass wir dort grillen können." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Yes fits a positive result. In the other replies, yes or no does not match the argument.",
+                "fr": "Oui va avec un bilan positif. Dans les autres réponses, oui ou non ne correspond pas à l’argument.",
+                "de": "Ja passt zu einem positiven Ergebnis. In den anderen Antworten passt Ja oder Nein nicht zum Argument."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "alles-in-allem",
+              "context": {
+                "roleId": "mitbewohnerin",
+                "text": "Genug diskutiert! Soll Paul bei uns einziehen oder nicht?"
+              },
+              "roleId": "mitbewohner",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Alles in allem bin ich eher dagegen, denn er passt perfekt zu uns."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Für mich überwiegen die Nachteile, also soll er einziehen."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Alles in allem bin ich eher dafür. Er passt gut zu uns."
+                },
+                { "optionId": "o4", "text": "Dafür spricht, dass ihn hier niemand mag." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The judgement and the reason match: he is in favour because Paul fits in well.",
+                "fr": "Le jugement et la raison vont ensemble : il est pour, car Paul s’entend bien avec eux.",
+                "de": "Urteil und Grund passen zusammen: Er ist dafür, weil Paul gut zu ihnen passt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns. The first letters are given.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-einwand",
+              "wordId": "einwand",
+              "prompt": { "en": "objection (Einwa…)", "fr": "objection (Einwa…)" },
+              "accepted": { "answers": ["der Einwand"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Einwand, plural die Einwände.",
+                "fr": "Nom masculin : der Einwand, pluriel die Einwände.",
+                "de": "Maskulines Nomen: der Einwand, Plural die Einwände."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-aufwand",
+              "wordId": "aufwand",
+              "prompt": { "en": "time and effort (Aufw…)", "fr": "efforts nécessaires (Aufw…)" },
+              "accepted": { "answers": ["der Aufwand"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Aufwand.",
+                "fr": "Nom masculin : der Aufwand.",
+                "de": "Maskulines Nomen: der Aufwand."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-kehrseite",
+              "wordId": "kehrseite",
+              "prompt": {
+                "en": "downside, flip side (Kehr…)",
+                "fr": "revers de la médaille (Kehr…)"
+              },
+              "accepted": { "answers": ["die Kehrseite"] },
+              "answerExplanation": {
+                "en": "Feminine noun, like die Seite: die Kehrseite.",
+                "fr": "Nom féminin, comme die Seite : die Kehrseite.",
+                "de": "Feminines Nomen wie die Seite: die Kehrseite."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-urteil",
+              "wordId": "urteil",
+              "prompt": { "en": "judgement, verdict (Urt…)", "fr": "jugement, verdict (Urt…)" },
+              "accepted": { "answers": ["das Urteil"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Urteil.",
+                "fr": "Nom neutre : das Urteil.",
+                "de": "Neutrales Nomen: das Urteil."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ausschlaggebend",
+              "wordId": "ausschlaggebend",
+              "prompt": { "en": "decisive (aussch…)", "fr": "décisif (aussch…)" },
+              "accepted": { "answers": ["ausschlaggebend"] },
+              "answerExplanation": {
+                "en": "Adjective, written in one word with a small letter: ausschlaggebend.",
+                "fr": "Adjectif, écrit en un mot avec une minuscule : ausschlaggebend.",
+                "de": "Adjektiv, zusammen- und kleingeschrieben: ausschlaggebend."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "dafuer-spricht",
+              "context": {
+                "roleId": "mitbewohnerin",
+                "text": "Warum sollten wir einen Putzplan machen?"
+              },
+              "roleId": "mitbewohner",
+              "tokens": [
+                { "tokenId": "t1", "text": "Dafür" },
+                { "tokenId": "t2", "text": "spricht," },
+                { "tokenId": "t3", "text": "dass" },
+                { "tokenId": "t4", "text": "jeder" },
+                { "tokenId": "t5", "text": "seine Aufgaben" },
+                { "tokenId": "t6", "text": "kennt." },
+                { "tokenId": "t7", "text": "weil" },
+                { "tokenId": "t8", "text": "sprechen," }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The dass clause is the subject, so the verb is singular: spricht. Weil cannot introduce it.",
+                "fr": "La proposition en dass est le sujet, donc le verbe est au singulier : spricht. Weil ne peut pas l’introduire.",
+                "de": "Der dass-Satz ist das Subjekt, deshalb steht das Verb im Singular: spricht. Weil kann ihn nicht einleiten."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "dagegen-spricht",
+              "context": {
+                "roleId": "mitbewohner",
+                "text": "Was spricht gegen die Wohnung am Stadtrand?"
+              },
+              "roleId": "mitbewohnerin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Dagegen" },
+                { "tokenId": "t2", "text": "spricht vor allem" },
+                { "tokenId": "t3", "text": "die schlechte" },
+                { "tokenId": "t4", "text": "Busanbindung." },
+                { "tokenId": "t5", "text": "Dafür" },
+                { "tokenId": "t6", "text": "sprechen vor allem" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "He asks for an argument against: dagegen. Busanbindung is singular, so the verb is spricht.",
+                "fr": "Il demande un argument contre : dagegen. Busanbindung est au singulier, donc le verbe est spricht.",
+                "de": "Er fragt nach einem Gegenargument: dagegen. Busanbindung steht im Singular, also heißt es spricht."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "bedenken",
+              "context": { "roleId": "mitbewohnerin", "text": "Ein Hund würde uns allen guttun." },
+              "roleId": "mitbewohner",
+              "tokens": [
+                { "tokenId": "t1", "text": "Man" },
+                { "tokenId": "t2", "text": "muss allerdings" },
+                { "tokenId": "t3", "text": "bedenken," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "er" },
+                { "tokenId": "t6", "text": "viel Zeit" },
+                { "tokenId": "t7", "text": "braucht." },
+                { "tokenId": "t8", "text": "nachdenken," },
+                { "tokenId": "t9", "text": "ihn" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Bedenken takes a dass clause directly; nachdenken needs darüber. The dog is the subject: er.",
+                "fr": "Bedenken se construit directement avec dass ; nachdenken demande darüber. Le chien est le sujet : er.",
+                "de": "Bedenken steht direkt mit einem dass-Satz; nachdenken braucht darüber. Der Hund ist das Subjekt: er."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "alles-in-allem",
+              "context": {
+                "roleId": "mitbewohner",
+                "text": "Berge oder Meer: Wie lautet dein Urteil zu unserem WG-Urlaub?"
+              },
+              "roleId": "mitbewohnerin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Alles in allem" },
+                { "tokenId": "t2", "text": "bin" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "eher dafür," },
+                { "tokenId": "t5", "text": "ans Meer zu fahren." },
+                { "tokenId": "t6", "text": "habe" },
+                { "tokenId": "t7", "text": "ans Meer fahren." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "You say dafür sein, so bin. The infinitive after dafür needs zu.",
+                "fr": "On dit dafür sein, donc bin. L’infinitif après dafür demande zu.",
+                "de": "Es heißt dafür sein, also bin. Der Infinitiv nach dafür braucht zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "mitbewohnerin",
+                  "before": "Was hältst du davon, dass wir uns zusammen ein Lastenrad kaufen?",
+                  "translation": {
+                    "en": "What do you think about us buying a cargo bike together?",
+                    "fr": "Que dirais-tu d’acheter un vélo cargo ensemble ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "mitbewohner",
+                  "before": "Die Idee gefällt mir.",
+                  "translation": {
+                    "en": "I like the idea. One argument in favour is that we’d no longer need a car.",
+                    "fr": "L’idée me plaît. Un argument en faveur, c’est qu’on n’aurait plus besoin de voiture."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "dafuer-spricht",
+                    "accepted": { "answers": ["Dafür spricht", "Es spricht dafür"] },
+                    "answerExplanation": {
+                      "en": "An argument in favour: Dafür spricht, dass …",
+                      "fr": "Un argument en faveur : Dafür spricht, dass …",
+                      "de": "Ein Argument dafür: Dafür spricht, dass …"
+                    }
+                  },
+                  "after": ", dass wir dann kein Auto mehr brauchen. (dafür, sprechen)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "mitbewohnerin",
+                  "before": "Das ist die eine Seite.",
+                  "translation": {
+                    "en": "That’s one side of it. The main argument against it is the price.",
+                    "fr": "C’est un aspect. Le principal argument contre, c’est le prix."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "dagegen-spricht",
+                    "accepted": { "answers": ["Dagegen spricht vor allem"] },
+                    "answerExplanation": {
+                      "en": "The main argument against: Dagegen spricht vor allem + nominative.",
+                      "fr": "Le principal argument contre : Dagegen spricht vor allem + nominatif.",
+                      "de": "Das wichtigste Gegenargument: Dagegen spricht vor allem + Nominativ."
+                    }
+                  },
+                  "after": "der Preis. (dagegen, sprechen, vor allem)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "mitbewohner",
+                  "before": "",
+                  "translation": {
+                    "en": "There’s some truth in that. But we could get a second-hand one.",
+                    "fr": "Il y a du vrai là-dedans. Mais on pourrait en prendre un d’occasion."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "da-ist-etwas-dran",
+                    "accepted": { "answers": ["Da ist etwas dran", "Da ist was dran"] },
+                    "answerExplanation": {
+                      "en": "He accepts her point: Da ist etwas dran. In speech, etwas is often shortened to was.",
+                      "fr": "Il admet son argument : Da ist etwas dran. À l’oral, etwas devient souvent was.",
+                      "de": "Er erkennt ihr Argument an: Da ist etwas dran. Mündlich sagt man oft was statt etwas."
+                    }
+                  },
+                  "after": ". Aber wir könnten ein gebrauchtes nehmen. (da, etwas, dran)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "mitbewohnerin",
+                  "before": "Das wäre günstiger.",
+                  "translation": {
+                    "en": "That would be cheaper. However, you have to bear in mind that we have no safe place to park it.",
+                    "fr": "Ce serait moins cher. Il faut toutefois garder à l’esprit qu’on n’a pas d’endroit sûr où le garer."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "bedenken",
+                    "accepted": {
+                      "answers": [
+                        "Man muss allerdings bedenken",
+                        "Allerdings muss man bedenken",
+                        "Bedenken muss man allerdings"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She limits her agreement: Man muss allerdings bedenken, dass …",
+                      "fr": "Elle nuance son accord : Man muss allerdings bedenken, dass …",
+                      "de": "Sie schränkt ihre Zustimmung ein: Man muss allerdings bedenken, dass …"
+                    }
+                  },
+                  "after": ", dass wir keinen sicheren Stellplatz haben. (man, müssen, allerdings, bedenken)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "mitbewohner",
+                  "before": "Das ist ein guter Einwand. Vielleicht passt es in den Keller.",
+                  "translation": {
+                    "en": "That’s a good objection. Maybe it’ll fit in the cellar.",
+                    "fr": "C’est une bonne objection. Il rentre peut-être dans la cave."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "mitbewohnerin",
+                  "before": "Dann müssten wir es jeden Tag hochtragen. Dieser Aufwand ist die Kehrseite.",
+                  "translation": {
+                    "en": "Then we’d have to carry it up every day. That effort is the downside.",
+                    "fr": "Il faudrait alors le remonter tous les jours. Ces efforts sont le revers de la médaille."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "mitbewohner",
+                  "before": "Das nehme ich in Kauf.",
+                  "translation": {
+                    "en": "I can live with that. For me, the advantages win out.",
+                    "fr": "Je l’accepte. Pour moi, les avantages l’emportent."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "vorteile-ueberwiegen",
+                    "accepted": {
+                      "answers": [
+                        "Für mich überwiegen die Vorteile",
+                        "Die Vorteile überwiegen für mich"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The advantages count for more: Für mich überwiegen die Vorteile.",
+                      "fr": "Les avantages comptent plus : Für mich überwiegen die Vorteile.",
+                      "de": "Die Vorteile zählen mehr: Für mich überwiegen die Vorteile."
+                    }
+                  },
+                  "after": ". (für mich, die Vorteile, überwiegen)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "mitbewohnerin",
+                  "before": "Für mich ist die Umwelt ausschlaggebend.",
+                  "translation": {
+                    "en": "For me, the environment is the deciding factor.",
+                    "fr": "Pour moi, c’est l’environnement qui est décisif."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "mitbewohner",
+                  "before": "Heißt das, wir kaufen das Rad?",
+                  "translation": {
+                    "en": "Does that mean we’re buying the bike?",
+                    "fr": "Ça veut dire qu’on achète le vélo ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "mitbewohnerin",
+                  "before": "Ja.",
+                  "translation": {
+                    "en": "Yes. All in all, I’m more in favour of it.",
+                    "fr": "Oui. Tout bien considéré, je suis plutôt pour."
+                  },
+                  "gap": {
+                    "gapId": "gap-11",
+                    "expressionId": "alles-in-allem",
+                    "accepted": {
+                      "answers": [
+                        "Alles in allem bin ich eher dafür",
+                        "Ich bin alles in allem eher dafür"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She sums up with a cautious yes: Alles in allem bin ich eher dafür.",
+                      "fr": "Elle conclut par un oui prudent : Alles in allem bin ich eher dafür.",
+                      "de": "Sie schließt mit einem vorsichtigen Ja: Alles in allem bin ich eher dafür."
+                    }
+                  },
+                  "after": ". (alles in allem, eher dafür)"
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "mitbewohner",
+                  "before": "Super! Dann suchen wir am Wochenende nach Angeboten.",
+                  "translation": {
+                    "en": "Great! Then we’ll look for offers at the weekend.",
+                    "fr": "Super ! Alors on cherche des offres ce week-end."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,741 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-artificial-intelligence",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Algorithme, données, biais : parler d'IA",
+  "objective": {
+    "en": "Talk about artificial intelligence: how it works, what it can do and the risks it raises.",
+    "fr": "Parler de l'intelligence artificielle : son fonctionnement, ses usages et ses risques.",
+    "de": "Über künstliche Intelligenz sprechen: wie sie funktioniert, was sie kann und welche Risiken sie birgt."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:52:30.763Z",
+    "inputHashes": { "outline": "53d5054228b2348039d2793961cb7467738f58c824c31668478d2e10c6e2016c" }
+  },
+  "kind": "vocabulary",
+  "theme": "education",
+  "coverageNotes": {
+    "en": "The eight words of the outline, plus four that are common in the news about AI: entraîner, générer, la reconnaissance faciale and une hallucination.",
+    "fr": "Les huit mots du plan, plus quatre mots courants dans l'actualité de l'IA : entraîner, générer, la reconnaissance faciale et une hallucination.",
+    "de": "Die acht Wörter der Gliederung sowie vier, die in Nachrichten über KI häufig sind: entraîner, générer, la reconnaissance faciale und une hallucination."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve words, as the outline asks: enough to follow and join a discussion about AI.",
+    "fr": "Douze mots, comme le demande le plan : assez pour suivre une discussion sur l'IA et y participer.",
+    "de": "Zwölf Wörter, wie in der Gliederung verlangt: genug, um einer Diskussion über KI zu folgen und mitzureden."
+  },
+  "difficultyBalance": {
+    "en": "Seven core words close to English or German, and five demanding ones because of their spelling, length or meaning.",
+    "fr": "Sept mots de base, proches de l'anglais ou de l'allemand, et cinq plus exigeants par leur orthographe, leur longueur ou leur sens.",
+    "de": "Sieben Grundwörter, die dem Englischen oder Deutschen ähneln, und fünf anspruchsvollere wegen Schreibung, Länge oder Bedeutung."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic vocabulary of the internet and computers.",
+      "fr": "Le vocabulaire de base d'internet et de l'informatique.",
+      "de": "Grundwortschatz zu Internet und Computer."
+    }
+  ],
+  "groups": [
+    {
+      "id": "fonctionnement",
+      "label": {
+        "en": "How AI works",
+        "fr": "Comment fonctionne l'IA",
+        "de": "Wie KI funktioniert"
+      },
+      "targetIds": ["algorithme", "donnees", "modele", "apprentissage-automatique"],
+      "introduction": {
+        "en": "Behind AI there is first of all **a method and some material**:\n\n- `un algorithme` is a series of instructions for solving a problem;\n- `des données` are the pieces of information the machine processes;\n- `un modèle` is the result of training on these data;\n- `l'apprentissage automatique` is the technique that lets a machine learn from examples.\n\nIn this field, `données` is normally used in the **plural**.",
+        "fr": "Derrière l'IA, il y a d'abord **une méthode et de la matière** :\n\n- `un algorithme` est une suite d'instructions qui sert à résoudre un problème ;\n- `des données` sont les informations que la machine traite ;\n- `un modèle` est le résultat d'un entraînement sur ces informations ;\n- `l'apprentissage automatique` est la technique qui permet à une machine d'apprendre à partir d'exemples.\n\nDans ce domaine, `données` s'emploie normalement au **pluriel**.",
+        "de": "Hinter KI stecken zunächst **eine Methode und Material**:\n\n- `un algorithme` ist eine Folge von Anweisungen, mit der man ein Problem löst;\n- `des données` sind die Informationen, die die Maschine verarbeitet;\n- `un modèle` ist das Ergebnis eines Trainings mit diesen Informationen;\n- `l'apprentissage automatique` ist die Technik, mit der eine Maschine aus Beispielen lernt.\n\nIn diesem Bereich steht `données` normalerweise im **Plural**."
+      }
+    },
+    {
+      "id": "actions",
+      "label": {
+        "en": "What people do with AI",
+        "fr": "Ce qu'on fait avec l'IA",
+        "de": "Was man mit KI macht"
+      },
+      "targetIds": ["entrainer", "automatiser", "generer"],
+      "introduction": {
+        "en": "Three regular **-er verbs** describe the work done with AI:\n\n- `entraîner un modèle`: to feed it examples so that it improves;\n- `automatiser une tâche`: to have it done by a machine;\n- `générer un texte`: to produce it automatically.\n\nWatch the accent of the last verb in the present: `je génère`, but `nous générons`.",
+        "fr": "Trois **verbes en -er** décrivent le travail fait avec l'IA :\n\n- `entraîner un modèle` : lui fournir des exemples pour qu'il progresse ;\n- `automatiser une tâche` : la faire faire par une machine ;\n- `générer un texte` : le produire automatiquement.\n\nFais attention à l'accent du dernier verbe au présent : `je génère`, mais `nous générons`.",
+        "de": "Drei **Verben auf -er** beschreiben die Arbeit mit KI:\n\n- `entraîner un modèle`: ihm Beispiele geben, damit es besser wird;\n- `automatiser une tâche`: sie von einer Maschine erledigen lassen;\n- `générer un texte`: ihn automatisch erzeugen.\n\nAchte beim letzten Verb auf den Akzent im Präsens: `je génère`, aber `nous générons`."
+      }
+    },
+    {
+      "id": "usages-risques",
+      "label": {
+        "en": "Uses and risks",
+        "fr": "Usages et risques",
+        "de": "Anwendungen und Risiken"
+      },
+      "targetIds": [
+        "robot-conversationnel",
+        "reconnaissance-faciale",
+        "hallucination",
+        "biais",
+        "transparence"
+      ],
+      "introduction": {
+        "en": "Two **uses** you often come across:\n\n- `un robot conversationnel` answers your questions in writing or aloud;\n- `la reconnaissance faciale` identifies a person by their face.\n\nAnd three words for discussing the **risks**:\n\n- `une hallucination` is a false answer that the AI presents as true;\n- `un biais` is a systematic distortion that can lead to unfair results;\n- `la transparence` means explaining clearly how a system works.",
+        "fr": "Deux **usages** que tu rencontres souvent :\n\n- `un robot conversationnel` répond à tes questions par écrit ou à l'oral ;\n- `la reconnaissance faciale` identifie une personne grâce à son visage.\n\nEt trois mots pour discuter des **risques** :\n\n- `une hallucination` est une réponse fausse que l'IA présente comme vraie ;\n- `un biais` est une déformation systématique qui peut mener à des résultats injustes ;\n- `la transparence` consiste à expliquer clairement comment un système fonctionne.",
+        "de": "Zwei **Anwendungen**, denen du oft begegnest:\n\n- `un robot conversationnel` beantwortet deine Fragen schriftlich oder mündlich;\n- `la reconnaissance faciale` identifiziert eine Person anhand ihres Gesichts.\n\nUnd drei Wörter, um über **Risiken** zu diskutieren:\n\n- `une hallucination` ist eine falsche Antwort, die die KI als wahr ausgibt;\n- `un biais` ist eine systematische Verzerrung, die zu ungerechten Ergebnissen führen kann;\n- `la transparence` bedeutet, klar zu erklären, wie ein System funktioniert."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "algorithme",
+      "term": "algorithme",
+      "translations": { "en": ["algorithm"], "de": ["Algorithmus"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un algorithme",
+      "examForms": ["un algorithme"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃n‿alɡɔʁitm/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Un algorithme choisit les publications qui s'affichent sur ton écran.",
+        "translation": {
+          "en": "An algorithm chooses the posts that appear on your screen.",
+          "de": "Ein Algorithmus wählt die Beiträge aus, die auf deinem Bildschirm erscheinen."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Un algorithme is a series of instructions for solving a problem. It is spelt with an i and th.",
+        "fr": "Un algorithme est une suite d'instructions qui sert à résoudre un problème. Le mot s'écrit avec un i et th.",
+        "de": "Un algorithme ist eine Folge von Anweisungen zur Lösung eines Problems. Man schreibt das Wort mit i und th."
+      },
+      "genderExplanation": {
+        "en": "Algorithme is masculine despite its final -e: un algorithme.",
+        "fr": "Algorithme est masculin malgré son -e final : un algorithme.",
+        "de": "Algorithme ist trotz des -e am Ende maskulin: un algorithme."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "an algorithm", "de": "ein Algorithmus" },
+      "gap": {
+        "before": "Pour classer les vidéos, le réseau social utilise un ",
+        "after": " dont personne ne connaît les règles exactes.",
+        "accepted": { "answers": ["algorithme"] },
+        "referenceTargetIds": ["algorithme", "donnees", "hallucination", "transparence"],
+        "explanation": {
+          "en": "A masculine singular noun is needed after un, and it is an algorithm that follows rules to rank videos.",
+          "fr": "Après un, il faut un nom masculin singulier, et c'est un algorithme qui suit des règles pour classer les vidéos.",
+          "de": "Nach un braucht man ein maskulines Nomen im Singular, und ein Algorithmus ordnet Videos nach Regeln."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "algorithme",
+        "automatiser",
+        "apprentissage-automatique",
+        "hallucination"
+      ]
+    },
+    {
+      "id": "donnees",
+      "term": "données",
+      "translations": { "en": ["data"], "de": ["Daten"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "plural",
+      "teachingForm": "des données",
+      "examForms": ["des données"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/de dɔne/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "L'entreprise collecte des données sur les habitudes de ses clients.",
+        "translation": {
+          "en": "The company collects data on its customers' habits.",
+          "de": "Das Unternehmen sammelt Daten über die Gewohnheiten seiner Kunden."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Des données are the pieces of information a computer processes. The word is feminine plural and has a double n and an accent aigu.",
+        "fr": "Des données sont les informations que traite un ordinateur. Le mot est au féminin pluriel, avec deux n et un accent aigu.",
+        "de": "Des données sind die Informationen, die ein Computer verarbeitet. Das Wort steht im Femininum Plural, mit Doppel-n und Accent aigu."
+      },
+      "genderExplanation": {
+        "en": "Données is feminine: une donnée, des données personnelles.",
+        "fr": "Données est féminin : une donnée, des données personnelles.",
+        "de": "Données ist feminin: une donnée, des données personnelles."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "data (plural, with the indefinite article)",
+        "de": "Daten (Plural, mit dem unbestimmten Artikel)"
+      },
+      "gap": {
+        "before": "Plus on fournit de ",
+        "after": " variées à la machine, plus ses réponses sont précises.",
+        "accepted": { "answers": ["données"] },
+        "referenceTargetIds": ["donnees", "algorithme", "modele", "biais"],
+        "explanation": {
+          "en": "Variées is feminine plural, so it agrees with données. The other three words are masculine.",
+          "fr": "Variées est au féminin pluriel : il s'accorde avec données. Les trois autres mots sont masculins.",
+          "de": "Variées steht im Femininum Plural und richtet sich nach données. Die drei anderen Wörter sind maskulin."
+        }
+      },
+      "listeningOptionTargetIds": ["donnees", "generer", "modele", "entrainer"]
+    },
+    {
+      "id": "modele",
+      "term": "modèle",
+      "translations": { "en": ["model"], "de": ["Modell"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un modèle",
+      "examForms": ["un modèle"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ mɔdɛl/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Des chercheurs ont mis au point un modèle capable de traduire cent langues.",
+        "translation": {
+          "en": "Researchers have developed a model capable of translating a hundred languages.",
+          "de": "Forscher haben ein Modell entwickelt, das hundert Sprachen übersetzen kann."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "In AI, un modèle is the program obtained by training on data. It takes an accent grave and a single l.",
+        "fr": "En IA, un modèle est le programme obtenu après un entraînement sur des données. Il prend un accent grave et un seul l.",
+        "de": "In der KI ist un modèle das Programm, das durch Training mit Daten entsteht. Man schreibt es mit Accent grave und nur einem l."
+      },
+      "genderExplanation": {
+        "en": "Modèle is masculine despite its final -e: un modèle.",
+        "fr": "Modèle est masculin malgré son -e final : un modèle.",
+        "de": "Modèle ist trotz des -e am Ende maskulin: un modèle."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a model (trained on data)", "de": "ein Modell (mit Daten trainiert)" },
+      "gap": {
+        "before": "Après des mois d'entraînement, ce ",
+        "after": " sait résumer un texte dans plusieurs langues.",
+        "accepted": { "answers": ["modèle"] },
+        "referenceTargetIds": ["modele", "biais", "donnees", "hallucination"],
+        "explanation": {
+          "en": "A model is trained and can then carry out a task such as summarising. A bias cannot do that, and the other two words do not go with ce.",
+          "fr": "On entraîne un modèle, qui sait ensuite accomplir une tâche comme résumer. Un biais ne le peut pas, et les deux autres mots ne vont pas avec ce.",
+          "de": "Ein Modell wird trainiert und kann dann eine Aufgabe wie das Zusammenfassen erledigen. Ein biais kann das nicht, und die beiden anderen Wörter passen nicht zu ce."
+        }
+      },
+      "listeningOptionTargetIds": ["modele", "donnees", "biais", "robot-conversationnel"]
+    },
+    {
+      "id": "apprentissage-automatique",
+      "term": "apprentissage automatique",
+      "translations": { "en": ["machine learning"], "de": ["maschinelles Lernen"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "l'apprentissage automatique",
+      "examForms": ["l'apprentissage automatique", "l’apprentissage automatique"],
+      "articleException": {
+        "en": "This is the name of a technique, normally used with the definite article: l'apprentissage automatique.",
+        "fr": "C'est le nom d'une technique, employé normalement avec l'article défini : l'apprentissage automatique.",
+        "de": "Das ist der Name einer Technik, der normalerweise mit dem bestimmten Artikel steht: l'apprentissage automatique."
+      },
+      "genderVariants": [],
+      "pronunciation": "/lapʁɑ̃tisaʒ otɔmatik/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "L'apprentissage automatique aide les médecins à repérer certaines maladies.",
+        "translation": {
+          "en": "Machine learning helps doctors to detect certain diseases.",
+          "de": "Maschinelles Lernen hilft Ärzten, bestimmte Krankheiten zu erkennen."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "L'apprentissage automatique is the technique that lets a machine learn from examples. Apprentissage comes from apprendre, with a double p and a double s.",
+        "fr": "L'apprentissage automatique est la technique qui permet à une machine d'apprendre à partir d'exemples. Apprentissage vient d'apprendre et prend deux p et deux s.",
+        "de": "L'apprentissage automatique ist die Technik, mit der eine Maschine aus Beispielen lernt. Apprentissage kommt von apprendre und hat Doppel-p und Doppel-s."
+      },
+      "genderExplanation": {
+        "en": "Apprentissage is masculine, like most nouns formed with -age. The article l' hides the gender.",
+        "fr": "Apprentissage est masculin, comme la plupart des noms formés avec -age. L'article l' cache le genre.",
+        "de": "Apprentissage ist maskulin, wie die meisten mit -age gebildeten Nomen. Der Artikel l' verrät das Genus nicht."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "machine learning (definite article + two words, the second ends in -ique)",
+        "de": "das maschinelle Lernen (Artikel + zwei Wörter, das zweite endet auf -ique)"
+      },
+      "gap": {
+        "before": "Grâce à l'",
+        "after": ", le logiciel progresse à partir d'exemples, sans que chaque règle soit programmée.",
+        "accepted": { "answers": ["apprentissage automatique"] },
+        "referenceTargetIds": [
+          "apprentissage-automatique",
+          "hallucination",
+          "transparence",
+          "reconnaissance-faciale"
+        ],
+        "explanation": {
+          "en": "Progressing from examples is what machine learning means. L' also requires a word starting with a vowel sound.",
+          "fr": "Progresser à partir d'exemples, c'est le principe de l'apprentissage automatique. De plus, l' demande un mot qui commence par un son de voyelle.",
+          "de": "Aus Beispielen besser zu werden ist das Prinzip des maschinellen Lernens. Außerdem verlangt l' ein Wort, das mit einem Vokallaut beginnt."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "apprentissage-automatique",
+        "automatiser",
+        "algorithme",
+        "transparence"
+      ]
+    },
+    {
+      "id": "entrainer",
+      "term": "entraîner",
+      "translations": { "en": ["to train"], "de": ["trainieren"] },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "entraîner",
+      "examForms": ["entraîner", "entrainer"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ɑ̃tʁene/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Il faut beaucoup d'énergie pour entraîner un grand modèle.",
+        "translation": {
+          "en": "It takes a lot of energy to train a large model.",
+          "de": "Man braucht viel Energie, um ein großes Modell zu trainieren."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Entraîner can also mean to lead to: La panne a entraîné des retards.",
+        "fr": "Entraîner peut aussi vouloir dire provoquer : La panne a entraîné des retards.",
+        "de": "Entraîner kann auch zur Folge haben bedeuten: La panne a entraîné des retards."
+      },
+      "explanation": {
+        "en": "Entraîner un modèle means feeding it examples so that it improves. The traditional spelling has an accent circonflexe on the i; entrainer is also accepted.",
+        "fr": "Entraîner un modèle, c'est lui fournir des exemples pour qu'il progresse. L'orthographe traditionnelle a un accent circonflexe sur le i ; entrainer est aussi admis.",
+        "de": "Entraîner un modèle heißt, ihm Beispiele zu geben, damit es besser wird. Traditionell steht ein Accent circonflexe auf dem i; entrainer ist auch zulässig."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "en": "to train (a model)", "de": "trainieren (ein Modell)" },
+      "gap": {
+        "before": "Il a fallu des millions de photos pour ",
+        "after": " le modèle à reconnaître un chat.",
+        "accepted": { "answers": ["entraîner", "entrainer"] },
+        "referenceTargetIds": ["entrainer", "automatiser", "generer", "biais"],
+        "explanation": {
+          "en": "Entraîner is built with à + infinitive: to train a model to do something. The other two verbs do not take this structure.",
+          "fr": "Entraîner se construit avec à + infinitif : entraîner un modèle à faire quelque chose. Les deux autres verbes n'ont pas cette construction.",
+          "de": "Entraîner steht mit à + Infinitiv: ein Modell darauf trainieren, etwas zu tun. Die beiden anderen Verben haben diese Konstruktion nicht."
+        }
+      },
+      "listeningOptionTargetIds": ["entrainer", "generer", "automatiser", "transparence"]
+    },
+    {
+      "id": "automatiser",
+      "term": "automatiser",
+      "translations": { "en": ["to automate"], "de": ["automatisieren"] },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "automatiser",
+      "examForms": ["automatiser"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/otɔmatize/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Cette usine a décidé d'automatiser le contrôle de la qualité.",
+        "translation": {
+          "en": "This factory has decided to automate quality control.",
+          "de": "Diese Fabrik hat beschlossen, die Qualitätskontrolle zu automatisieren."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Automatiser une tâche means having it done by a machine. The verb belongs to the same family as automatique.",
+        "fr": "Automatiser une tâche, c'est la faire faire par une machine. Le verbe est de la même famille qu'automatique.",
+        "de": "Automatiser une tâche heißt, eine Aufgabe von einer Maschine erledigen zu lassen. Das Verb gehört zur selben Familie wie automatique."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "La mairie veut ",
+        "after": " le tri des courriels pour que ses agents n'aient plus à le faire à la main.",
+        "accepted": { "answers": ["automatiser"] },
+        "referenceTargetIds": ["automatiser", "entrainer", "generer", "donnees"],
+        "explanation": {
+          "en": "If staff no longer do the sorting by hand, a machine does it: the task is automated.",
+          "fr": "Si les agents ne font plus le tri à la main, c'est une machine qui s'en charge : on automatise la tâche.",
+          "de": "Wenn die Angestellten nicht mehr von Hand sortieren, übernimmt das eine Maschine: Die Aufgabe wird automatisiert."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "automatiser",
+        "apprentissage-automatique",
+        "algorithme",
+        "entrainer"
+      ]
+    },
+    {
+      "id": "generer",
+      "term": "générer",
+      "translations": { "en": ["to generate"], "de": ["generieren", "erzeugen"] },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "générer",
+      "examForms": ["générer"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ʒeneʁe/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Ce logiciel permet de générer des sous-titres dans plusieurs langues.",
+        "translation": {
+          "en": "This software makes it possible to generate subtitles in several languages.",
+          "de": "Mit dieser Software kann man Untertitel in mehreren Sprachen generieren."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Générer un texte ou une image means producing it automatically. The infinitive has two accents aigus.",
+        "fr": "Générer un texte ou une image, c'est les produire automatiquement. L'infinitif prend deux accents aigus.",
+        "de": "Générer un texte ou une image heißt, einen Text oder ein Bild automatisch zu erzeugen. Der Infinitiv hat zwei Accents aigus."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "to generate (a text, an image): gé…",
+        "de": "generieren (einen Text, ein Bild): gé…"
+      },
+      "gap": {
+        "before": "En quelques secondes, cet outil peut ",
+        "after": " une image à partir d'une simple description.",
+        "accepted": { "answers": ["générer"] },
+        "referenceTargetIds": ["generer", "automatiser", "entrainer", "donnees"],
+        "explanation": {
+          "en": "The tool produces a new image from a description: it generates it. You automate a task and train a model.",
+          "fr": "L'outil produit une nouvelle image à partir d'une description : il la génère. On automatise une tâche et on entraîne un modèle.",
+          "de": "Das Tool erzeugt aus einer Beschreibung ein neues Bild: Es generiert es. Man automatisiert eine Aufgabe und trainiert ein Modell."
+        }
+      },
+      "listeningOptionTargetIds": ["generer", "donnees", "entrainer", "automatiser"]
+    },
+    {
+      "id": "robot-conversationnel",
+      "term": "robot conversationnel",
+      "translations": { "en": ["chatbot"], "de": ["Chatbot"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un robot conversationnel",
+      "examForms": ["un robot conversationnel"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ ʁɔbo kɔ̃vɛʁsasjɔnɛl/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "J'ai demandé à un robot conversationnel de m'aider à préparer mon voyage.",
+        "translation": {
+          "en": "I asked a chatbot to help me plan my trip.",
+          "de": "Ich habe einen Chatbot gebeten, mir bei der Reiseplanung zu helfen."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In everyday French you will also hear un chatbot or un agent conversationnel.",
+        "fr": "Dans la langue courante, tu entendras aussi un chatbot ou un agent conversationnel.",
+        "de": "Im Alltag hörst du auch un chatbot oder un agent conversationnel."
+      },
+      "explanation": {
+        "en": "Un robot conversationnel is a program you can hold a conversation with. Conversationnel is spelt with a double n and ends in -el.",
+        "fr": "Un robot conversationnel est un programme avec lequel on peut dialoguer. Conversationnel prend deux n et se termine par -el.",
+        "de": "Un robot conversationnel ist ein Programm, mit dem man sich unterhalten kann. Conversationnel schreibt man mit Doppel-n und -el am Ende."
+      },
+      "genderExplanation": {
+        "en": "Robot is masculine, so the adjective is too: un robot conversationnel.",
+        "fr": "Robot est masculin, donc l'adjectif aussi : un robot conversationnel.",
+        "de": "Robot ist maskulin, also auch das Adjektiv: un robot conversationnel."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a chatbot (two words after the article, the first is robot)",
+        "de": "ein Chatbot (zwei Wörter nach dem Artikel, das erste ist robot)"
+      },
+      "gap": {
+        "before": "Sur le site de la banque, un ",
+        "after": " répond aux questions des clients jour et nuit.",
+        "accepted": { "answers": ["robot conversationnel"] },
+        "referenceTargetIds": [
+          "robot-conversationnel",
+          "biais",
+          "reconnaissance-faciale",
+          "hallucination"
+        ],
+        "explanation": {
+          "en": "Answering customers' questions is the job of a chatbot. None of the other three words names something that can reply.",
+          "fr": "Répondre aux questions des clients, c'est le rôle d'un robot conversationnel. Aucun des trois autres mots ne désigne quelque chose qui peut répondre.",
+          "de": "Kundenfragen zu beantworten ist die Aufgabe eines Chatbots. Keines der drei anderen Wörter bezeichnet etwas, das antworten kann."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "robot-conversationnel",
+        "reconnaissance-faciale",
+        "hallucination",
+        "modele"
+      ]
+    },
+    {
+      "id": "reconnaissance-faciale",
+      "term": "reconnaissance faciale",
+      "translations": {
+        "en": ["facial recognition", "face recognition"],
+        "de": ["Gesichtserkennung"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "la reconnaissance faciale",
+      "examForms": ["la reconnaissance faciale"],
+      "articleException": {
+        "en": "This is the name of a technology, normally used with the definite article: la reconnaissance faciale.",
+        "fr": "C'est le nom d'une technologie, employé normalement avec l'article défini : la reconnaissance faciale.",
+        "de": "Das ist der Name einer Technologie, der normalerweise mit dem bestimmten Artikel steht: la reconnaissance faciale."
+      },
+      "genderVariants": [],
+      "pronunciation": "/la ʁəkɔnɛsɑ̃s fasjal/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Je déverrouille mon téléphone avec la reconnaissance faciale.",
+        "translation": {
+          "en": "I unlock my phone with facial recognition.",
+          "de": "Ich entsperre mein Handy mit der Gesichtserkennung."
+        }
+      },
+      "ambiguityNote": {
+        "en": "On its own, reconnaissance can also mean gratitude.",
+        "fr": "Employé seul, reconnaissance peut aussi vouloir dire gratitude.",
+        "de": "Allein kann reconnaissance auch Dankbarkeit bedeuten."
+      },
+      "explanation": {
+        "en": "La reconnaissance faciale identifies a person by their face. Reconnaissance comes from reconnaître and has a double n and a double s.",
+        "fr": "La reconnaissance faciale identifie une personne grâce à son visage. Reconnaissance vient de reconnaître et prend deux n et deux s.",
+        "de": "La reconnaissance faciale identifiziert eine Person anhand ihres Gesichts. Reconnaissance kommt von reconnaître und hat Doppel-n und Doppel-s."
+      },
+      "genderExplanation": {
+        "en": "Reconnaissance is feminine, like other nouns in -ance, so the adjective is faciale.",
+        "fr": "Reconnaissance est féminin, comme d'autres noms en -ance ; l'adjectif est donc faciale.",
+        "de": "Reconnaissance ist feminin, wie andere Nomen auf -ance; das Adjektiv lautet daher faciale."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "facial recognition (definite article + two words)",
+        "de": "die Gesichtserkennung (Artikel + zwei Wörter)"
+      },
+      "gap": {
+        "before": "À l'aéroport, la ",
+        "after": " permet de comparer le visage du voyageur à la photo de son passeport.",
+        "accepted": { "answers": ["reconnaissance faciale"] },
+        "referenceTargetIds": [
+          "reconnaissance-faciale",
+          "transparence",
+          "hallucination",
+          "donnees"
+        ],
+        "explanation": {
+          "en": "The sentence is about comparing faces, which is what facial recognition does.",
+          "fr": "La phrase parle de comparer des visages : c'est ce que fait la reconnaissance faciale.",
+          "de": "Im Satz geht es um den Vergleich von Gesichtern: Genau das macht die Gesichtserkennung."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "reconnaissance-faciale",
+        "transparence",
+        "robot-conversationnel",
+        "hallucination"
+      ]
+    },
+    {
+      "id": "hallucination",
+      "term": "hallucination",
+      "translations": { "en": ["hallucination"], "de": ["Halluzination"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une hallucination",
+      "examForms": ["une hallucination"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn‿alysinasjɔ̃/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Vérifie toujours les sources, car une hallucination peut sembler très crédible.",
+        "translation": {
+          "en": "Always check the sources, because a hallucination can seem very believable.",
+          "de": "Überprüfe immer die Quellen, denn eine Halluzination kann sehr glaubwürdig wirken."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "In AI, une hallucination is a false answer presented as true. The h is silent and the word has a double l.",
+        "fr": "En IA, une hallucination est une réponse fausse présentée comme vraie. Le h est muet et le mot prend deux l.",
+        "de": "In der KI ist une hallucination eine falsche Antwort, die als wahr ausgegeben wird. Das h ist stumm, und das Wort hat Doppel-l."
+      },
+      "genderExplanation": {
+        "en": "Hallucination is feminine, like other nouns in -ation: une hallucination.",
+        "fr": "Hallucination est féminin, comme les autres noms en -ation : une hallucination.",
+        "de": "Hallucination ist feminin, wie andere Nomen auf -ation: une hallucination."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a hallucination (false answer from an AI)",
+        "de": "eine Halluzination (falsche Antwort einer KI)"
+      },
+      "gap": {
+        "before": "Ce livre n'existe pas : l'IA l'a inventé, c'est une ",
+        "after": ".",
+        "accepted": { "answers": ["hallucination"] },
+        "referenceTargetIds": ["hallucination", "transparence", "reconnaissance-faciale", "biais"],
+        "explanation": {
+          "en": "When an AI invents something that does not exist, it is called a hallucination.",
+          "fr": "Quand une IA invente une chose qui n'existe pas, on parle d'hallucination.",
+          "de": "Wenn eine KI etwas erfindet, das es nicht gibt, spricht man von einer Halluzination."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "hallucination",
+        "algorithme",
+        "reconnaissance-faciale",
+        "robot-conversationnel"
+      ]
+    },
+    {
+      "id": "biais",
+      "term": "biais",
+      "translations": { "en": ["bias"], "de": ["Verzerrung", "Bias", "Voreingenommenheit"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un biais",
+      "examForms": ["un biais"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ bjɛ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "L'étude a révélé un biais contre les candidats les plus âgés.",
+        "translation": {
+          "en": "The study revealed a bias against the oldest applicants.",
+          "de": "Die Studie hat eine Verzerrung zulasten der ältesten Bewerber aufgedeckt."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Do not confuse it with the expression par le biais de, which means through or by means of.",
+        "fr": "Ne confonds pas avec l'expression par le biais de, qui veut dire au moyen de.",
+        "de": "Verwechsle es nicht mit dem Ausdruck par le biais de, der mittels oder über bedeutet."
+      },
+      "explanation": {
+        "en": "Un biais is a systematic distortion that can lead to unfair results. The final s is silent and is there in the singular too.",
+        "fr": "Un biais est une déformation systématique qui peut mener à des résultats injustes. Le s final est muet et existe aussi au singulier.",
+        "de": "Un biais ist eine systematische Verzerrung, die zu ungerechten Ergebnissen führen kann. Das s am Ende ist stumm und steht auch im Singular."
+      },
+      "genderExplanation": {
+        "en": "Biais is masculine and does not change in the plural: un biais, des biais.",
+        "fr": "Biais est masculin et ne change pas au pluriel : un biais, des biais.",
+        "de": "Biais ist maskulin und bleibt im Plural unverändert: un biais, des biais."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a bias (in data or results): b…",
+        "de": "eine Verzerrung (in Daten oder Ergebnissen): b…"
+      },
+      "gap": {
+        "before": "Le logiciel écarte plus souvent les candidatures de femmes : il y a un ",
+        "after": " dans les données.",
+        "accepted": { "answers": ["biais"] },
+        "referenceTargetIds": ["biais", "transparence", "hallucination", "reconnaissance-faciale"],
+        "explanation": {
+          "en": "Treating one group unfairly is a sign of bias. The other three words are feminine and do not go with un.",
+          "fr": "Désavantager un groupe est le signe d'un biais. Les trois autres mots sont féminins et ne vont pas avec un.",
+          "de": "Eine Gruppe zu benachteiligen ist ein Zeichen für eine Verzerrung. Die drei anderen Wörter sind feminin und passen nicht zu un."
+        }
+      },
+      "listeningOptionTargetIds": ["biais", "modele", "donnees", "transparence"]
+    },
+    {
+      "id": "transparence",
+      "term": "transparence",
+      "translations": { "en": ["transparency"], "de": ["Transparenz"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "la transparence",
+      "examForms": ["la transparence"],
+      "articleException": {
+        "en": "This is an abstract idea, normally used with the definite article: la transparence.",
+        "fr": "C'est une notion abstraite, employée normalement avec l'article défini : la transparence.",
+        "de": "Das ist ein abstrakter Begriff, der normalerweise mit dem bestimmten Artikel steht: la transparence."
+      },
+      "genderVariants": [],
+      "pronunciation": "/la tʁɑ̃spaʁɑ̃s/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "La transparence est indispensable pour gagner la confiance du public.",
+        "translation": {
+          "en": "Transparency is essential to win the public's trust.",
+          "de": "Transparenz ist unerlässlich, um das Vertrauen der Öffentlichkeit zu gewinnen."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "La transparence means explaining clearly how a system works and makes its decisions. The word ends in -ence.",
+        "fr": "La transparence consiste à expliquer clairement comment un système fonctionne et prend ses décisions. Le mot se termine par -ence.",
+        "de": "La transparence bedeutet, klar zu erklären, wie ein System funktioniert und entscheidet. Das Wort endet auf -ence."
+      },
+      "genderExplanation": {
+        "en": "Transparence is feminine, like most nouns in -ence: la transparence.",
+        "fr": "Transparence est féminin, comme la plupart des noms en -ence : la transparence.",
+        "de": "Transparence ist feminin, wie die meisten Nomen auf -ence: la transparence."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "transparency (with the definite article)", "de": "die Transparenz" },
+      "gap": {
+        "before": "Les citoyens réclament plus de ",
+        "after": " : ils veulent savoir comment ces décisions sont prises.",
+        "accepted": { "answers": ["transparence"] },
+        "referenceTargetIds": ["transparence", "biais", "hallucination", "automatiser"],
+        "explanation": {
+          "en": "Wanting to know how decisions are made means asking for transparency.",
+          "fr": "Vouloir savoir comment les décisions sont prises, c'est demander de la transparence.",
+          "de": "Wer wissen will, wie Entscheidungen getroffen werden, verlangt Transparenz."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "transparence",
+        "reconnaissance-faciale",
+        "entrainer",
+        "apprentissage-automatique"
+      ]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

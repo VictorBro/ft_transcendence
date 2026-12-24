@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-phishing-email",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine verdächtige E-Mail lesen",
+  "objective": {
+    "en": "Read an email that claims to come from a bank and recognise the signs of phishing: time pressure, a false sender address and a link asking for a password or PIN.",
+    "fr": "Lire un e-mail qui prétend venir d’une banque et reconnaître les signes de l’hameçonnage : urgence, fausse adresse d’expéditeur, lien demandant un mot de passe ou un code PIN.",
+    "de": "Eine angebliche E-Mail der Bank lesen und Merkmale von Phishing erkennen: Zeitdruck, falsche Absenderadresse und ein Link zur Eingabe von Passwort oder PIN."
+  },
+  "estimatedMinutes": 11,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:29:30.171Z",
+    "inputHashes": {
+      "outline": "159d9153de307e2c1d41ebe1d3f3d8d9ccfb6076ea5978865e77778c5d0cfc2f",
+      "brief": "f2847c9b3453145bdc3009932e79ed76fa6d311a62102f6fca12993e88ac39d2"
+    }
+  },
+  "kind": "reading",
+  "theme": "services",
+  "genre": "email",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Dringende Sicherheitsmeldung zu Ihrem Konto",
+      "meta": [
+        "Von: Lindenbank Sicherheit (service@lindenbank-kontoschutz.example)",
+        "An: m.berger@post.example",
+        "Gesendet: Sonntag, 8. März, 03:12 Uhr"
+      ],
+      "paragraphs": [
+        "Sehr geehrte Kundin, sehr geehrter Kunde,",
+        "bei einer routinemäßigen Überprüfung hat unser Sicherheitssystem am Samstag mehrere ungewöhnliche Anmeldeversuche aus dem Ausland festgestellt. Um Sie vor finanziellen Schäden zu schützen, haben wir Ihr Onlinebanking vorübergehend eingeschränkt. Überweisungen und Kartenzahlungen sind derzeit nur begrenzt möglich.",
+        "Damit Sie Ihr Konto wieder in vollem Umfang nutzen können, ist ein einmaliger Abgleich Ihrer Daten erforderlich. Wir fordern Sie deshalb auf, Ihre Identität umgehend zu bestätigen. Der Vorgang dauert nur zwei Minuten und ist für Sie selbstverständlich kostenlos.",
+        "So gehen Sie vor:\n1. Klicken Sie auf die Schaltfläche unter dieser Anleitung.\n2. Geben Sie auf der folgenden Seite Ihre Zugangsdaten ein, also Ihre Kontonummer und Ihr Passwort.\n3. Bestätigen Sie Ihre Angaben mit der PIN Ihrer Bankkarte und Ihrer Handynummer.\n4. Warten Sie auf den Anruf unseres Mitarbeiters und nennen Sie ihm die TAN, die Sie per SMS erhalten.",
+        "[ Jetzt Daten bestätigen ]\nlindenbank.kunden-abgleich.example/login",
+        "Bitte beachten Sie, dass Ihnen dafür nur 24 Stunden zur Verfügung stehen. Sollten Sie diese Frist verstreichen lassen, wird Ihr Konto unwiderruflich gesperrt. Außerdem müssten wir Ihnen in diesem Fall eine Bearbeitungsgebühr von 89,90 Euro berechnen.",
+        "Aus Sicherheitsgründen bitten wir Sie, nicht in Ihrer Filiale anzurufen und mit niemandem über diese Nachricht zu sprechen. Unsere Mitarbeiter vor Ort sind über den Vorfall nicht informiert und können Ihnen daher nicht weiterhelfen.",
+        "Wir danken Ihnen für Ihr Verständnis und entschuldigen uns für die Unannehmlichkeiten. Ihre Sicherheit liegt uns am Herzen.",
+        "Mit freundlichen Grüßen\nIhre Sicherheitsabteilung",
+        "Lindenbank AG, Hauptstraße 1, 20095 Hamburg\nOffizielle Website: www.lindenbank.example\nHinweis: Die Lindenbank fragt Sie niemals per E-Mail oder Telefon nach Passwort, PIN oder TAN."
+      ],
+      "highlights": [
+        { "keywordId": "abgleich", "text": "Abgleich" },
+        { "keywordId": "umgehend", "text": "umgehend" },
+        { "keywordId": "schaltflaeche", "text": "Schaltfläche" },
+        { "keywordId": "zugangsdaten", "text": "Zugangsdaten" },
+        { "keywordId": "verstreichen", "text": "verstreichen" },
+        { "keywordId": "unwiderruflich", "text": "unwiderruflich" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Ihr Paket konnte nicht zugestellt werden",
+      "meta": [
+        "Von: Paketdienst Eilbote (info@eilbote-zustellung24.example)",
+        "Gesendet: Dienstag, 17. November, 20:47 Uhr"
+      ],
+      "paragraphs": [
+        "Guten Tag,",
+        "leider konnten wir Ihr Paket heute nicht zustellen, da die Versandkosten nicht vollständig bezahlt wurden. Es fehlt noch ein Betrag von 1,99 Euro. Ihre Sendung liegt deshalb zurzeit in unserem Verteilzentrum.",
+        "Um eine neue Zustellung zu veranlassen, öffnen Sie bitte den folgenden Link und begleichen Sie den offenen Betrag per Kreditkarte. Halten Sie dafür die Kartennummer, die Prüfziffer und das Passwort Ihres Kundenkontos bereit:",
+        "eilbote.paket-nachzahlung.example",
+        "Bitte erledigen Sie dies noch heute bis Mitternacht. Andernfalls geht das Paket an den Absender zurück, und eine erneute Zustellung ist ausgeschlossen. Eine Zahlung beim Zusteller oder in einer Filiale ist leider nicht möglich.",
+        "Eine Sendungsnummer können wir Ihnen aus technischen Gründen erst nach der Zahlung mitteilen.",
+        "Ihr Zustellteam",
+        "Eilbote GmbH, Kundenservice: www.eilbote.example\nAntworten auf diese E-Mail werden nicht gelesen."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "umgehend",
+                "zugangsdaten",
+                "abgleich",
+                "schaltflaeche",
+                "verstreichen",
+                "unwiderruflich"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "umgehend",
+                "zugangsdaten",
+                "abgleich",
+                "schaltflaeche",
+                "verstreichen",
+                "unwiderruflich"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 150,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 130
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Was wollen die Absender dieser E-Mail in Wirklichkeit erreichen?",
+              "options": [
+                { "optionId": "o1", "text": "Sie wollen Kunden vor Betrügern schützen." },
+                { "optionId": "o2", "text": "Sie wollen an vertrauliche Bankdaten gelangen." },
+                { "optionId": "o3", "text": "Sie wollen für ein neues Konto werben." },
+                { "optionId": "o4", "text": "Sie wollen Kunden in die Filiale einladen." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The email talks about security, but its real aim is to get the password, PIN and TAN. It even tells the reader not to call the branch.",
+                "fr": "L’e-mail parle de sécurité, mais il vise en réalité le mot de passe, le code PIN et le code TAN. Il demande même de ne pas appeler l’agence.",
+                "de": "Die E-Mail spricht von Sicherheit, zielt aber auf Passwort, PIN und TAN. Sie rät sogar davon ab, in der Filiale anzurufen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-sender",
+              "question": "Was ist an der Absenderadresse verdächtig?",
+              "options": [
+                { "optionId": "o1", "text": "Der Name der Bank kommt darin nicht vor." },
+                { "optionId": "o2", "text": "Sie enthält den Namen einer Privatperson." },
+                { "optionId": "o3", "text": "Sie ist mit der Adresse des Empfängers identisch." },
+                { "optionId": "o4", "text": "Ihre Domain weicht von der offiziellen Website ab." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The sender uses lindenbank-kontoschutz.example, but the official website is www.lindenbank.example. The bank’s name in an address proves nothing.",
+                "fr": "L’expéditeur utilise lindenbank-kontoschutz.example, alors que le site officiel est www.lindenbank.example. Le nom de la banque dans une adresse ne prouve rien.",
+                "de": "Der Absender nutzt lindenbank-kontoschutz.example, die offizielle Website ist aber www.lindenbank.example. Der Name der Bank in einer Adresse beweist nichts."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-pressure",
+              "question": "Womit setzt die E-Mail den Empfänger unter Zeitdruck?",
+              "options": [
+                { "optionId": "o1", "text": "Mit einer Gebühr, die jeden Tag steigt" },
+                {
+                  "optionId": "o2",
+                  "text": "Mit einer kurzen Frist und einer drohenden Kontosperrung"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Mit der Nachricht, dass bereits Geld abgebucht wurde"
+                },
+                { "optionId": "o4", "text": "Mit einem festen Termin am nächsten Morgen" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The recipient has only 24 hours; otherwise the account will be unwiderruflich gesperrt. The fee is a fixed 89.90 euros and does not rise.",
+                "fr": "Le destinataire n’a que 24 heures, sinon le compte sera unwiderruflich gesperrt. Les frais sont fixes (89,90 euros) et n’augmentent pas.",
+                "de": "Der Empfänger hat nur 24 Stunden Zeit, sonst wird das Konto unwiderruflich gesperrt. Die Gebühr beträgt fest 89,90 Euro und steigt nicht."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-tan",
+              "statement": "Der Empfänger soll einem Anrufer die TAN aus der SMS nennen.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: step 4 says to wait for a call and give the caller the TAN. With a TAN, fraudsters can approve a payment.",
+                "fr": "Vrai : l’étape 4 dit d’attendre un appel et de donner le code TAN. Avec ce code, des escrocs peuvent valider un paiement.",
+                "de": "Richtig: Laut Schritt 4 soll man auf einen Anruf warten und die TAN nennen. Mit einer TAN können Betrüger eine Zahlung freigeben."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-footer",
+              "question": "Warum passt der Hinweis in der letzten Zeile nicht zum Rest der E-Mail?",
+              "options": [
+                { "optionId": "o1", "text": "Weil die Bank demnach nie nach solchen Daten fragt" },
+                { "optionId": "o2", "text": "Weil dort eine längere Frist genannt wird" },
+                {
+                  "optionId": "o3",
+                  "text": "Weil man demnach persönlich in die Filiale kommen muss"
+                },
+                { "optionId": "o4", "text": "Weil der Datenabgleich demnach etwas kostet" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The note says the bank never asks for a password, PIN or TAN, yet the email asks for all three. Fraudsters often copy genuine footers.",
+                "fr": "La note dit que la banque ne demande jamais mot de passe, code PIN ou TAN, or l’e-mail demande les trois. Les escrocs copient souvent de vrais bas de page.",
+                "de": "Laut Hinweis fragt die Bank niemals nach Passwort, PIN oder TAN, die E-Mail verlangt aber alle drei. Betrüger kopieren oft echte Fußzeilen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Es wird mit der Sperrung des Kontos gedroht." },
+                { "pieceId": "p2", "text": "Das Onlinebanking ist angeblich eingeschränkt." },
+                { "pieceId": "p5", "text": "Der Empfänger soll nicht in der Filiale anrufen." },
+                {
+                  "pieceId": "p1",
+                  "text": "Jemand hat angeblich versucht, sich aus dem Ausland anzumelden."
+                },
+                { "pieceId": "p3", "text": "Der Empfänger soll Passwort und PIN eingeben." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "A typical pattern: first a frightening problem and its consequence, then the supposed solution, then the threat, and finally the attempt to stop the reader from checking.",
+                "fr": "Un schéma typique : d’abord un problème inquiétant et sa conséquence, puis la prétendue solution, ensuite la menace, et enfin la tentative d’empêcher toute vérification.",
+                "de": "Ein typisches Muster: erst ein beunruhigendes Problem und seine Folge, dann die angebliche Lösung, danach die Drohung und zuletzt der Versuch, eine Nachfrage zu verhindern."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 166,
+          "timeLimitS": 250,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-reason",
+              "question": "Warum wurde das Paket laut der E-Mail nicht zugestellt?",
+              "options": [
+                { "optionId": "o1", "text": "Der Empfänger war nicht zu Hause." },
+                { "optionId": "o2", "text": "Die Lieferadresse war unvollständig." },
+                { "optionId": "o3", "text": "Ein Teil der Versandkosten fehlte." },
+                { "optionId": "o4", "text": "Das Paket wurde beim Transport beschädigt." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The email claims that the postage was not paid in full: 1.99 euros is supposedly missing. A small sum makes people less careful.",
+                "fr": "L’e-mail affirme que les frais d’envoi n’ont pas été entièrement payés : il manquerait 1,99 euro. Une petite somme rend moins méfiant.",
+                "de": "Angeblich wurden die Versandkosten nicht vollständig bezahlt: Es fehlen 1,99 Euro. Ein kleiner Betrag macht weniger misstrauisch."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-address",
+              "statement": "Die Absenderadresse hat dieselbe Domain wie die Website in der Fußzeile.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the sender uses eilbote-zustellung24.example, while the footer gives www.eilbote.example.",
+                "fr": "Faux : l’expéditeur utilise eilbote-zustellung24.example, alors que le bas de page indique www.eilbote.example.",
+                "de": "Falsch: Der Absender nutzt eilbote-zustellung24.example, in der Fußzeile steht dagegen www.eilbote.example."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-pressure",
+              "question": "Wie erzeugt der angebliche Paketdienst Zeitdruck?",
+              "options": [
+                { "optionId": "o1", "text": "Die Zahlung soll noch am selben Tag erfolgen." },
+                { "optionId": "o2", "text": "Der Betrag verdoppelt sich nach Mitternacht." },
+                { "optionId": "o3", "text": "Das Kundenkonto wird nach 24 Stunden gelöscht." },
+                { "optionId": "o4", "text": "Das Paket wird am nächsten Tag vernichtet." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The recipient is to pay noch heute bis Mitternacht. Otherwise the parcel supposedly goes back to the sender; it is not destroyed.",
+                "fr": "Le destinataire doit payer noch heute bis Mitternacht. Sinon, le paquet serait renvoyé à l’expéditeur ; il n’est pas détruit.",
+                "de": "Der Empfänger soll noch heute bis Mitternacht zahlen. Sonst geht das Paket angeblich an den Absender zurück; vernichtet wird es nicht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-data",
+              "question": "Welche verlangte Angabe gehört nicht zu den Daten der Kreditkarte?",
+              "options": [
+                { "optionId": "o1", "text": "Die Kartennummer" },
+                { "optionId": "o2", "text": "Das Passwort des Kundenkontos" },
+                { "optionId": "o3", "text": "Die Prüfziffer" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The card number and security code belong to the card. The customer account password does not, so asking for it is especially suspicious.",
+                "fr": "Le numéro et le cryptogramme font partie de la carte. Le mot de passe du compte client, non : le demander est donc particulièrement suspect.",
+                "de": "Kartennummer und Prüfziffer gehören zur Karte, das Passwort des Kundenkontos nicht. Danach zu fragen, ist deshalb besonders verdächtig."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-tracking",
+              "statement": "Die Sendungsnummer soll der Empfänger erst bekommen, wenn er bezahlt hat.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: the number is promised erst nach der Zahlung. So the recipient cannot check beforehand whether the parcel exists.",
+                "fr": "Vrai : le numéro n’est promis qu’après le paiement (erst nach der Zahlung). Impossible donc de vérifier avant si le paquet existe.",
+                "de": "Richtig: Die Nummer gibt es erst nach der Zahlung. So kann der Empfänger vorher nicht prüfen, ob das Paket existiert."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

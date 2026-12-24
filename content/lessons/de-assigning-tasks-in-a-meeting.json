@@ -1,0 +1,1738 @@
+{
+  "schemaVersion": 2,
+  "id": "de-assigning-tasks-in-a-meeting",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "In einer Besprechung Aufgaben verteilen",
+  "objective": {
+    "en": "Assign tasks at the end of a meeting, agree on deadlines and record the results.",
+    "fr": "Répartir les tâches à la fin d’une réunion, convenir de délais et consigner les résultats.",
+    "de": "Am Ende einer Besprechung Aufgaben verteilen, Fristen vereinbaren und Ergebnisse festhalten."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:24:45.308Z",
+    "inputHashes": {
+      "outline": "5e66d22d7e878e6464a597685d3915ea511810686543d936d751cbaac39f07c8",
+      "brief": "73a4f21c672ab1d70c056a4d905670582980e11308bc6cbd865ee549a8fc63f2"
+    }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": [
+                "protokoll",
+                "tagesordnungspunkt",
+                "zwischenstand",
+                "zustaendigkeit",
+                "vertagen"
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "was-offen",
+                "wer-uebernimmt",
+                "waeren-sie-bereit",
+                "ich-kuemmere-mich",
+                "bis-wann",
+                "das-schaffe-ich",
+                "ins-protokoll",
+                "halten-wir-fest"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "leiterin",
+                  "text": "Gut, damit kommen wir zu den Aufgaben. Was ist noch offen?",
+                  "translation": {
+                    "en": "Good, that brings us to the tasks. What is still open?",
+                    "fr": "Bien, passons maintenant aux tâches. Qu’est-ce qui reste à régler ?"
+                  },
+                  "note": {
+                    "en": "The team leader moves on to the last part of the meeting.",
+                    "fr": "La cheffe d’équipe passe à la dernière partie de la réunion.",
+                    "de": "Die Teamleiterin leitet zum letzten Teil der Besprechung über."
+                  },
+                  "expressionIds": ["was-offen"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "kollege",
+                  "text": "Das Angebot für die Firma Lindner muss überarbeitet werden. Wer übernimmt das?",
+                  "translation": {
+                    "en": "The quote for the Lindner company has to be revised. Who will take this on?",
+                    "fr": "L’offre pour l’entreprise Lindner doit être retravaillée. Qui s’en charge ?"
+                  },
+                  "note": {
+                    "en": "First he names the task, then he asks who will do it.",
+                    "fr": "Il nomme d’abord la tâche, puis demande qui la fera.",
+                    "de": "Er nennt erst die Aufgabe und fragt dann, wer sie erledigt."
+                  },
+                  "expressionIds": ["wer-uebernimmt"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "leiterin",
+                  "text": "Sie kennen den Kunden am besten, Herr Yilmaz. Wären Sie bereit, das zu machen?",
+                  "translation": {
+                    "en": "You know the client best, Mr Yilmaz. Would you be willing to do it?",
+                    "fr": "C’est vous qui connaissez le mieux le client, Monsieur Yilmaz. Seriez-vous prêt à le faire ?"
+                  },
+                  "note": {
+                    "en": "A reason first, then the polite request with Wären Sie bereit, … zu.",
+                    "fr": "D’abord une raison, puis la demande polie avec Wären Sie bereit, … zu.",
+                    "de": "Erst eine Begründung, dann die höfliche Bitte mit Wären Sie bereit, … zu."
+                  },
+                  "expressionIds": ["waeren-sie-bereit"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "kollege",
+                  "text": "Ja, gern. Ich kümmere mich darum.",
+                  "translation": {
+                    "en": "Yes, gladly. I’ll take care of it.",
+                    "fr": "Oui, volontiers. Je m’en occupe."
+                  },
+                  "note": {
+                    "en": "darum stands for the task: revising the quote.",
+                    "fr": "darum remplace la tâche : retravailler l’offre.",
+                    "de": "darum steht für die Aufgabe: das Angebot überarbeiten."
+                  },
+                  "expressionIds": ["ich-kuemmere-mich"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "leiterin",
+                  "text": "Danke. Bis wann können wir damit rechnen?",
+                  "translation": {
+                    "en": "Thank you. By when can we expect it?",
+                    "fr": "Merci. Pour quand pouvons-nous compter dessus ?"
+                  },
+                  "note": {
+                    "en": "This sounds more polite than Wann sind Sie fertig?",
+                    "fr": "C’est plus poli que Wann sind Sie fertig?",
+                    "de": "Das klingt höflicher als Wann sind Sie fertig?"
+                  },
+                  "expressionIds": ["bis-wann"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "kollege",
+                  "text": "Das schaffe ich bis Donnerstag. Die neuen Preise bekomme ich allerdings erst am Mittwoch.",
+                  "translation": {
+                    "en": "I can get that done by Thursday. I won’t get the new prices until Wednesday, though.",
+                    "fr": "Je peux le faire d’ici jeudi. Mais je ne recevrai les nouveaux prix que mercredi."
+                  },
+                  "note": {
+                    "en": "He commits to a deadline and mentions what it depends on.",
+                    "fr": "Il s’engage sur un délai et précise de quoi il dépend.",
+                    "de": "Er sagt eine Frist zu und nennt, wovon sie abhängt."
+                  },
+                  "expressionIds": ["das-schaffe-ich"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "leiterin",
+                  "text": "Donnerstag reicht völlig. Schicken Sie mir am Mittwoch bitte kurz einen Zwischenstand.",
+                  "translation": {
+                    "en": "Thursday is absolutely fine. Please send me a quick progress update on Wednesday.",
+                    "fr": "Jeudi suffit tout à fait. Envoyez-moi mercredi un petit point d’étape, s’il vous plaît."
+                  },
+                  "note": {
+                    "en": "Asking for a Zwischenstand is a tactful way to follow a task.",
+                    "fr": "Demander un Zwischenstand permet de suivre une tâche avec tact.",
+                    "de": "Mit der Bitte um einen Zwischenstand behält man eine Aufgabe taktvoll im Blick."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "kollege",
+                  "text": "Mache ich. Und was wird aus der Kundenumfrage?",
+                  "translation": {
+                    "en": "Will do. And what about the customer survey?",
+                    "fr": "Je le ferai. Et que devient l’enquête auprès des clients ?"
+                  },
+                  "note": {
+                    "en": "Mache ich. is a short spoken yes to a request.",
+                    "fr": "Mache ich. est un oui bref, à l’oral, à une demande.",
+                    "de": "Mache ich. ist eine kurze mündliche Zusage."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "leiterin",
+                  "text": "Diesen Tagesordnungspunkt müssen wir vertagen, weil Frau Kern heute fehlt.",
+                  "translation": {
+                    "en": "We have to postpone this agenda item because Ms Kern is absent today.",
+                    "fr": "Nous devons reporter ce point à l’ordre du jour, car Mme Kern est absente aujourd’hui."
+                  },
+                  "note": {
+                    "en": "vertagen: the topic moves to a later meeting.",
+                    "fr": "vertagen : le sujet est reporté à une réunion ultérieure.",
+                    "de": "vertagen: Das Thema kommt in einer späteren Besprechung dran."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "kollege",
+                  "text": "In Ordnung. Ich nehme das ins Protokoll auf.",
+                  "translation": {
+                    "en": "All right. I’ll put that in the minutes.",
+                    "fr": "D’accord. Je le note dans le compte rendu."
+                  },
+                  "note": {
+                    "en": "Mr Yilmaz is taking the minutes, so he records the decision.",
+                    "fr": "M. Yilmaz rédige le compte rendu : il note donc la décision.",
+                    "de": "Herr Yilmaz führt das Protokoll, also notiert er die Entscheidung."
+                  },
+                  "expressionIds": ["ins-protokoll"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "leiterin",
+                  "text": "Halten wir fest: Sie überarbeiten das Angebot bis Donnerstag, und über die Umfrage sprechen wir nächste Woche.",
+                  "translation": {
+                    "en": "Let’s note what we’ve agreed: you’ll revise the quote by Thursday, and we’ll talk about the survey next week.",
+                    "fr": "Récapitulons : vous retravaillez l’offre d’ici jeudi, et nous parlerons de l’enquête la semaine prochaine."
+                  },
+                  "note": {
+                    "en": "The summary repeats who does what and by when.",
+                    "fr": "Le résumé répète qui fait quoi et pour quand.",
+                    "de": "Die Zusammenfassung wiederholt, wer was bis wann macht."
+                  },
+                  "expressionIds": ["halten-wir-fest"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "kollege",
+                  "text": "Genau. Damit sind die Zuständigkeiten geklärt.",
+                  "translation": {
+                    "en": "Exactly. So the responsibilities are settled.",
+                    "fr": "Exactement. Les responsabilités sont donc clarifiées."
+                  },
+                  "note": {
+                    "en": "He confirms the summary. Zuständigkeiten is the plural.",
+                    "fr": "Il confirme le résumé. Zuständigkeiten est le pluriel.",
+                    "de": "Er bestätigt die Zusammenfassung. Zuständigkeiten ist der Plural."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "was-offen",
+                  "answerExplanation": {
+                    "en": "offen here means not settled yet.",
+                    "fr": "offen signifie ici : pas encore réglé.",
+                    "de": "offen heißt hier: noch nicht geklärt."
+                  }
+                },
+                {
+                  "id": "wer-uebernimmt",
+                  "answerExplanation": {
+                    "en": "etwas übernehmen = to take on a task.",
+                    "fr": "etwas übernehmen = se charger d’une tâche.",
+                    "de": "etwas übernehmen = eine Aufgabe annehmen."
+                  }
+                },
+                {
+                  "id": "waeren-sie-bereit",
+                  "answerExplanation": {
+                    "en": "A polite request to one person; an infinitive with zu follows.",
+                    "fr": "Une demande polie à une personne ; un infinitif avec zu suit.",
+                    "de": "Eine höfliche Bitte an eine Person; danach steht ein Infinitiv mit zu."
+                  }
+                },
+                {
+                  "id": "ich-kuemmere-mich",
+                  "answerExplanation": {
+                    "en": "sich um etwas kümmern = to take care of something; darum = of it.",
+                    "fr": "sich um etwas kümmern = s’occuper de quelque chose ; darum = en.",
+                    "de": "sich um etwas kümmern = etwas erledigen; darum verweist auf die Aufgabe."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "bis-wann",
+                  "answerExplanation": {
+                    "en": "Bis wann asks for the deadline; mit etwas rechnen = to expect something.",
+                    "fr": "Bis wann demande le délai ; mit etwas rechnen = compter sur quelque chose.",
+                    "de": "Bis wann fragt nach der Frist; mit etwas rechnen = etwas erwarten."
+                  }
+                },
+                {
+                  "id": "das-schaffe-ich",
+                  "answerExplanation": {
+                    "en": "etwas schaffen = to manage something; bis introduces the deadline.",
+                    "fr": "etwas schaffen = réussir à faire quelque chose ; bis introduit le délai.",
+                    "de": "etwas schaffen = etwas fertig bekommen; bis nennt die Frist."
+                  }
+                },
+                {
+                  "id": "ins-protokoll",
+                  "answerExplanation": {
+                    "en": "etwas ins Protokoll aufnehmen = to record something in the minutes.",
+                    "fr": "etwas ins Protokoll aufnehmen = noter quelque chose dans le compte rendu.",
+                    "de": "etwas ins Protokoll aufnehmen = etwas im Bericht über die Besprechung notieren."
+                  }
+                },
+                {
+                  "id": "halten-wir-fest",
+                  "answerExplanation": {
+                    "en": "etwas festhalten = to put something on record; the results follow.",
+                    "fr": "etwas festhalten = consigner quelque chose ; les résultats suivent.",
+                    "de": "etwas festhalten = ein Ergebnis sichern; danach folgen die Beschlüsse."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "protokoll",
+                  "answerExplanation": {
+                    "en": "The written record of a meeting: das Protokoll.",
+                    "fr": "Le texte qui résume une réunion : das Protokoll.",
+                    "de": "Der schriftliche Bericht über eine Besprechung: das Protokoll."
+                  }
+                },
+                {
+                  "id": "tagesordnungspunkt",
+                  "answerExplanation": {
+                    "en": "die Tagesordnung (agenda) + der Punkt (item).",
+                    "fr": "die Tagesordnung (ordre du jour) + der Punkt (point).",
+                    "de": "die Tagesordnung + der Punkt: ein Thema der Besprechung."
+                  }
+                },
+                {
+                  "id": "zwischenstand",
+                  "answerExplanation": {
+                    "en": "zwischen (between) + der Stand (state): where things are before the end.",
+                    "fr": "zwischen (entre) + der Stand (état) : où l’on en est avant la fin.",
+                    "de": "zwischen + der Stand: wie weit man vor dem Ende ist."
+                  }
+                },
+                {
+                  "id": "zustaendigkeit",
+                  "answerExplanation": {
+                    "en": "From zuständig (in charge): die Zuständigkeit.",
+                    "fr": "De zuständig (responsable, compétent) : die Zuständigkeit.",
+                    "de": "Von zuständig: die Zuständigkeit."
+                  }
+                },
+                {
+                  "id": "vertagen",
+                  "answerExplanation": {
+                    "en": "The word contains Tag: the topic moves to another day.",
+                    "fr": "Le mot contient Tag : le sujet est reporté à un autre jour.",
+                    "de": "In dem Wort steckt Tag: Das Thema kommt an einem anderen Tag dran."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["protokoll", "tagesordnungspunkt", "zwischenstand", "zustaendigkeit"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "was-offen",
+              "context": {
+                "roleId": "kollege",
+                "text": "Das Budget und die Raumfrage sind damit geklärt."
+              },
+              "roleId": "leiterin",
+              "before": "Dann haben wir zwei Punkte erledigt.",
+              "after": "",
+              "choiceExpressionIds": [
+                "ich-kuemmere-mich",
+                "was-offen",
+                "bis-wann",
+                "wer-uebernimmt"
+              ],
+              "answerExplanation": {
+                "en": "Two points are done, so she asks what is left. The other expressions need a task that still has to be done.",
+                "fr": "Deux points sont réglés, elle demande donc ce qui reste. Les autres expressions supposent une tâche encore à faire.",
+                "de": "Zwei Punkte sind erledigt, also fragt sie nach dem Rest. Die anderen Ausdrücke brauchen eine Aufgabe, die noch zu tun ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "wer-uebernimmt",
+              "context": {
+                "roleId": "leiterin",
+                "text": "Jemand muss noch die Einladungen verschicken."
+              },
+              "roleId": "kollege",
+              "before": "Ich habe heute leider keine Zeit dafür.",
+              "after": "Vielleicht Frau Kern?",
+              "choiceExpressionIds": [
+                "wer-uebernimmt",
+                "ich-kuemmere-mich",
+                "bis-wann",
+                "was-offen"
+              ],
+              "answerExplanation": {
+                "en": "He suggests a person, so the question before it asks who.",
+                "fr": "Il propose une personne : la question qui précède demande donc qui.",
+                "de": "Er schlägt eine Person vor, also fragt er davor, wer die Aufgabe übernimmt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "waeren-sie-bereit",
+              "context": {
+                "roleId": "kollege",
+                "text": "Für die Präsentation beim Kunden fehlt uns noch jemand."
+              },
+              "roleId": "leiterin",
+              "before": "Sie kennen das Produkt sehr gut, Herr Yilmaz.",
+              "after": "die Präsentation zu halten?",
+              "choiceExpressionIds": [
+                "das-schaffe-ich",
+                "halten-wir-fest",
+                "waeren-sie-bereit",
+                "was-offen"
+              ],
+              "answerExplanation": {
+                "en": "Only Wären Sie bereit, can be continued here with zu halten.",
+                "fr": "Ici, seul Wären Sie bereit, peut être suivi de zu halten.",
+                "de": "Hier passt nur Wären Sie bereit, zu dem Infinitiv zu halten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "ich-kuemmere-mich",
+              "context": {
+                "roleId": "leiterin",
+                "text": "Wir brauchen für Montag einen größeren Raum. Könnten Sie einen reservieren?"
+              },
+              "roleId": "kollege",
+              "before": "Ja, natürlich.",
+              "after": "Gleich nach der Besprechung rufe ich beim Empfang an.",
+              "choiceExpressionIds": [
+                "wer-uebernimmt",
+                "was-offen",
+                "bis-wann",
+                "ich-kuemmere-mich"
+              ],
+              "answerExplanation": {
+                "en": "He says yes and explains how he will do it, so he accepts the task.",
+                "fr": "Il dit oui et explique comment il va faire : il accepte donc la tâche.",
+                "de": "Er sagt Ja und erklärt sein Vorgehen, also nimmt er die Aufgabe an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "bis-wann",
+              "context": { "roleId": "kollege", "text": "Den Bericht schreibe ich." },
+              "roleId": "leiterin",
+              "before": "Schön, dass Sie das machen.",
+              "after": "Am Freitag muss er nämlich beim Vorstand sein.",
+              "choiceExpressionIds": [
+                "wer-uebernimmt",
+                "bis-wann",
+                "ich-kuemmere-mich",
+                "was-offen"
+              ],
+              "answerExplanation": {
+                "en": "It is clear who writes the report; because of Friday she asks for the deadline.",
+                "fr": "On sait qui rédige le rapport ; à cause de vendredi, elle demande le délai.",
+                "de": "Wer den Bericht schreibt, ist klar; wegen Freitag fragt sie nach der Frist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "das-schaffe-ich",
+              "context": { "roleId": "leiterin", "text": "Bis wann ist die Übersetzung fertig?" },
+              "roleId": "kollege",
+              "before": "",
+              "after": "Dienstag, wenn nichts dazwischenkommt.",
+              "choiceExpressionIds": [
+                "das-schaffe-ich",
+                "waeren-sie-bereit",
+                "wer-uebernimmt",
+                "was-offen"
+              ],
+              "answerExplanation": {
+                "en": "She asks for a deadline, and he commits to one: bis Dienstag.",
+                "fr": "Elle demande un délai et il s’engage : bis Dienstag.",
+                "de": "Sie fragt nach einer Frist, und er sagt eine zu: bis Dienstag."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "ins-protokoll",
+              "context": {
+                "roleId": "leiterin",
+                "text": "Wir sagen die Messe also ab. Das muss unbedingt schriftlich festgehalten werden."
+              },
+              "roleId": "kollege",
+              "before": "Ja, ich schreibe schon mit.",
+              "after": "Dann können es alle nachlesen.",
+              "choiceExpressionIds": [
+                "wer-uebernimmt",
+                "bis-wann",
+                "ins-protokoll",
+                "waeren-sie-bereit"
+              ],
+              "answerExplanation": {
+                "en": "He is writing, and everyone can read it later: it goes into the minutes.",
+                "fr": "Il prend des notes et tout le monde pourra le relire : cela va dans le compte rendu.",
+                "de": "Er schreibt mit, und alle können es später nachlesen: Es kommt ins Protokoll."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "halten-wir-fest",
+              "context": {
+                "roleId": "kollege",
+                "text": "Ich glaube, wir haben jetzt alles besprochen."
+              },
+              "roleId": "leiterin",
+              "before": "Dann fasse ich kurz zusammen.",
+              "after": "Sie schreiben den Bericht, und Frau Kern bucht den Raum.",
+              "choiceExpressionIds": [
+                "wer-uebernimmt",
+                "das-schaffe-ich",
+                "bis-wann",
+                "halten-wir-fest"
+              ],
+              "answerExplanation": {
+                "en": "She announces a summary; Halten wir fest: introduces the results.",
+                "fr": "Elle annonce un résumé ; Halten wir fest: introduit les résultats.",
+                "de": "Sie kündigt eine Zusammenfassung an; Halten wir fest: leitet die Ergebnisse ein."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "was-offen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Eine" },
+                { "tokenId": "t2", "text": "letzte" },
+                { "tokenId": "t3", "text": "Frage:" },
+                { "tokenId": "t4", "text": "Was" },
+                { "tokenId": "t5", "text": "ist" },
+                { "tokenId": "t6", "text": "noch" },
+                { "tokenId": "t7", "text": "offen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The colon announces the question; in it, the verb follows Was.",
+                "fr": "Les deux-points annoncent la question ; le verbe y suit Was.",
+                "de": "Der Doppelpunkt kündigt die Frage an; darin folgt das Verb auf Was."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "wer-uebernimmt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das Protokoll" },
+                { "tokenId": "t2", "text": "fehlt" },
+                { "tokenId": "t3", "text": "noch:" },
+                { "tokenId": "t4", "text": "Wer" },
+                { "tokenId": "t5", "text": "übernimmt" },
+                { "tokenId": "t6", "text": "das?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Name the open task first, then ask who will take it on.",
+                "fr": "On nomme d’abord la tâche en suspens, puis on demande qui s’en charge.",
+                "de": "Erst die offene Aufgabe nennen, dann fragen, wer sie übernimmt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "waeren-sie-bereit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wären" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "bereit," },
+                { "tokenId": "t4", "text": "die neue Kollegin" },
+                { "tokenId": "t5", "text": "einzuarbeiten?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The infinitive with zu goes to the end: einzuarbeiten.",
+                "fr": "L’infinitif avec zu va à la fin : einzuarbeiten.",
+                "de": "Der Infinitiv mit zu steht am Ende: einzuarbeiten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "ich-kuemmere-mich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Keine" },
+                { "tokenId": "t2", "text": "Sorge," },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "kümmere" },
+                { "tokenId": "t5", "text": "mich" },
+                { "tokenId": "t6", "text": "darum." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The reflexive pronoun mich follows the verb; darum comes last.",
+                "fr": "Le pronom réfléchi mich suit le verbe ; darum vient à la fin.",
+                "de": "Das Reflexivpronomen mich folgt auf das Verb; darum steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "bis-wann",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Und" },
+                { "tokenId": "t2", "text": "bis" },
+                { "tokenId": "t3", "text": "wann" },
+                { "tokenId": "t4", "text": "können" },
+                { "tokenId": "t5", "text": "wir" },
+                { "tokenId": "t6", "text": "damit" },
+                { "tokenId": "t7", "text": "rechnen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "können follows bis wann; the infinitive rechnen goes to the end.",
+                "fr": "können suit bis wann ; l’infinitif rechnen va à la fin.",
+                "de": "können folgt auf bis wann; der Infinitiv rechnen steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "das-schaffe-ich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "schaffe" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "bis" },
+                { "tokenId": "t5", "text": "morgen" },
+                { "tokenId": "t6", "text": "Mittag." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Das comes first, the verb second; the deadline follows bis.",
+                "fr": "Das est en première position, le verbe en deuxième ; le délai suit bis.",
+                "de": "Das steht auf Position 1, das Verb auf Position 2; nach bis folgt die Frist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "ins-protokoll",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Moment," },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "nehme" },
+                { "tokenId": "t4", "text": "das" },
+                { "tokenId": "t5", "text": "ins Protokoll" },
+                { "tokenId": "t6", "text": "auf." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t4", "t3", "t2", "t5", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "aufnehmen is separable: nehme is in second position, auf at the end.",
+                "fr": "aufnehmen est séparable : nehme est en deuxième position, auf à la fin.",
+                "de": "aufnehmen ist trennbar: nehme steht auf Position 2, auf am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "halten-wir-fest",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Halten" },
+                { "tokenId": "t2", "text": "wir" },
+                { "tokenId": "t3", "text": "fest:" },
+                { "tokenId": "t4", "text": "Der Umzug" },
+                { "tokenId": "t5", "text": "beginnt" },
+                { "tokenId": "t6", "text": "am Montag." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Halten wir fest: comes first, then the result as a main clause.",
+                "fr": "Halten wir fest: vient d’abord, puis le résultat sous forme de proposition principale.",
+                "de": "Zuerst Halten wir fest:, dann das Ergebnis als Hauptsatz."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "was-offen",
+              "context": {
+                "roleId": "kollege",
+                "text": "Das Budget haben wir jetzt fertig besprochen."
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Gern, ich kümmere mich darum." },
+                { "optionId": "o2", "text": "Gut. Was ist noch offen?" },
+                { "optionId": "o3", "text": "Bis wann können wir damit rechnen?" },
+                { "optionId": "o4", "text": "Wären Sie bereit, das Budget zu besprechen?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The budget is done, so she asks what is left. The other replies treat it as unfinished.",
+                "fr": "Le budget est réglé, elle demande donc ce qui reste. Les autres réponses font comme s’il ne l’était pas.",
+                "de": "Das Budget ist erledigt, also fragt sie nach dem Rest. Die anderen Antworten tun so, als wäre es noch offen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "wer-uebernimmt",
+              "context": {
+                "roleId": "leiterin",
+                "text": "Der Vertrag muss noch in dieser Woche geprüft werden."
+              },
+              "roleId": "kollege",
+              "options": [
+                { "optionId": "o1", "text": "Das schaffe ich bis Ende nächster Woche." },
+                { "optionId": "o2", "text": "Halten wir fest: Der Vertrag ist schon geprüft." },
+                { "optionId": "o3", "text": "Prima, dann ist ja nichts mehr zu tun." },
+                { "optionId": "o4", "text": "Wer übernimmt das? Ich bin ab morgen im Urlaub." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He cannot do it himself, so he asks who will. The end of next week would be too late, and the contract has not been checked yet.",
+                "fr": "Il ne peut pas le faire lui-même et demande donc qui s’en charge. La fin de la semaine prochaine serait trop tard, et le contrat n’est pas encore vérifié.",
+                "de": "Er kann es nicht selbst machen und fragt, wer es übernimmt. Ende nächster Woche wäre zu spät, und geprüft ist der Vertrag noch nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "waeren-sie-bereit",
+              "context": {
+                "roleId": "kollege",
+                "text": "Für das Protokoll hat sich noch niemand gemeldet."
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Wären Sie bereit, es heute zu schreiben?" },
+                { "optionId": "o2", "text": "Danke, dass Sie sich gemeldet haben." },
+                { "optionId": "o3", "text": "Bis wann können wir damit rechnen?" },
+                { "optionId": "o4", "text": "Dann ist ja alles erledigt." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Nobody has volunteered, so she politely asks him. A deadline only makes sense once someone has the task.",
+                "fr": "Personne ne s’est proposé, elle le lui demande donc poliment. Un délai n’a de sens que si quelqu’un a la tâche.",
+                "de": "Niemand hat sich gemeldet, also bittet sie ihn höflich. Eine Frist ergibt erst Sinn, wenn jemand die Aufgabe hat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "ich-kuemmere-mich",
+              "context": { "roleId": "leiterin", "text": "Wer kann die Einladungen verschicken?" },
+              "roleId": "kollege",
+              "options": [
+                { "optionId": "o1", "text": "Bis nächsten Donnerstag." },
+                { "optionId": "o2", "text": "Was ist noch offen?" },
+                { "optionId": "o3", "text": "Das kann ich machen. Ich kümmere mich darum." },
+                { "optionId": "o4", "text": "Ja, die Einladungen sind schön geworden." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She asks who, and he volunteers. The other replies do not name a person.",
+                "fr": "Elle demande qui, et il se propose. Les autres réponses ne désignent personne.",
+                "de": "Sie fragt, wer das machen kann, und er meldet sich. Die anderen Antworten nennen keine Person."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "bis-wann",
+              "context": {
+                "roleId": "kollege",
+                "text": "Ich schreibe die Zusammenfassung für die Geschäftsführung."
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Und wer übernimmt das?" },
+                { "optionId": "o2", "text": "Sehr gut. Bis wann können wir damit rechnen?" },
+                { "optionId": "o3", "text": "Wären Sie bereit, sie zu schreiben?" },
+                { "optionId": "o4", "text": "Das schaffe ich bis Dienstag." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He has already taken on the task, so only the deadline is missing, and he has to name it.",
+                "fr": "Il a déjà accepté la tâche : il ne manque que le délai, et c’est à lui de le donner.",
+                "de": "Er hat die Aufgabe schon übernommen, es fehlt nur die Frist, und die muss er nennen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "das-schaffe-ich",
+              "context": {
+                "roleId": "leiterin",
+                "text": "Wann bekomme ich Ihre Rückmeldung zum Entwurf?"
+              },
+              "roleId": "kollege",
+              "options": [
+                { "optionId": "o1", "text": "Zusammen mit Frau Kern." },
+                { "optionId": "o2", "text": "In der Personalabteilung." },
+                { "optionId": "o3", "text": "Seit letzter Woche." },
+                { "optionId": "o4", "text": "Das schaffe ich bis heute Abend." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks when; he promises a deadline. The other replies say with whom, where and since when.",
+                "fr": "Elle demande quand ; il promet un délai. Les autres réponses disent avec qui, où et depuis quand.",
+                "de": "Sie fragt nach dem Zeitpunkt; er sagt eine Frist zu. Die anderen Antworten sagen, mit wem, wo und seit wann."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "ins-protokoll",
+              "context": {
+                "roleId": "leiterin",
+                "text": "Unser Beschluss zum Budget muss schriftlich festgehalten werden."
+              },
+              "roleId": "kollege",
+              "options": [
+                { "optionId": "o1", "text": "Natürlich. Ich nehme das ins Protokoll auf." },
+                { "optionId": "o2", "text": "Gut, dann muss ich nichts aufschreiben." },
+                { "optionId": "o3", "text": "Wären Sie bereit, das Budget zu beschließen?" },
+                { "optionId": "o4", "text": "Schade, dass wir nichts beschlossen haben." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The decision has been made and has to be written down: it goes into the minutes.",
+                "fr": "La décision est prise et doit être écrite : elle va dans le compte rendu.",
+                "de": "Der Beschluss steht und muss aufgeschrieben werden: Er kommt ins Protokoll."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "halten-wir-fest",
+              "context": {
+                "roleId": "kollege",
+                "text": "Können Sie die Ergebnisse noch einmal zusammenfassen?"
+              },
+              "roleId": "leiterin",
+              "options": [
+                { "optionId": "o1", "text": "Gern. Wer übernimmt das?" },
+                { "optionId": "o2", "text": "Bis wann können wir damit rechnen?" },
+                {
+                  "optionId": "o3",
+                  "text": "Gern. Halten wir fest: Der Bericht geht am Freitag raus."
+                },
+                { "optionId": "o4", "text": "Ja, ich habe Sie gut verstanden." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He asks for a summary; only this reply states a result.",
+                "fr": "Il demande un résumé ; seule cette réponse donne un résultat.",
+                "de": "Er bittet um eine Zusammenfassung; nur diese Antwort nennt ein Ergebnis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns. The letters in brackets belong to the German word.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms. Les lettres entre parenthèses font partie du mot allemand.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel. Die Buchstaben in Klammern gehören zum deutschen Wort."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-protokoll",
+              "wordId": "protokoll",
+              "prompt": {
+                "en": "minutes of a meeting (P…)",
+                "fr": "compte rendu d’une réunion (P…)"
+              },
+              "accepted": { "answers": ["das Protokoll"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Protokoll.",
+                "fr": "Nom neutre : das Protokoll.",
+                "de": "Neutrales Nomen: das Protokoll."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-tagesordnungspunkt",
+              "wordId": "tagesordnungspunkt",
+              "prompt": { "en": "agenda item (Ta…)", "fr": "point à l’ordre du jour (Ta…)" },
+              "accepted": { "answers": ["der Tagesordnungspunkt"] },
+              "answerExplanation": {
+                "en": "Masculine noun, like der Punkt: der Tagesordnungspunkt.",
+                "fr": "Nom masculin, comme der Punkt : der Tagesordnungspunkt.",
+                "de": "Maskulines Nomen wie der Punkt: der Tagesordnungspunkt."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zwischenstand",
+              "wordId": "zwischenstand",
+              "prompt": {
+                "en": "progress so far, interim status (Zw…d)",
+                "fr": "état d’avancement, point d’étape (Zw…d)"
+              },
+              "accepted": { "answers": ["der Zwischenstand"] },
+              "answerExplanation": {
+                "en": "Masculine noun, like der Stand: der Zwischenstand.",
+                "fr": "Nom masculin, comme der Stand : der Zwischenstand.",
+                "de": "Maskulines Nomen wie der Stand: der Zwischenstand."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zustaendigkeit",
+              "wordId": "zustaendigkeit",
+              "prompt": {
+                "en": "area of responsibility (Zu…keit)",
+                "fr": "responsabilité, compétence (Zu…keit)"
+              },
+              "accepted": { "answers": ["die Zuständigkeit"] },
+              "answerExplanation": {
+                "en": "Nouns in -keit are feminine: die Zuständigkeit.",
+                "fr": "Les noms en -keit sont féminins : die Zuständigkeit.",
+                "de": "Nomen auf -keit sind feminin: die Zuständigkeit."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-vertagen",
+              "wordId": "vertagen",
+              "prompt": {
+                "en": "to postpone to a later meeting (vert…)",
+                "fr": "reporter à une autre réunion (vert…)"
+              },
+              "accepted": { "answers": ["vertagen"] },
+              "answerExplanation": {
+                "en": "vertagen contains Tag: to move to another day.",
+                "fr": "vertagen contient Tag : reporter à un autre jour.",
+                "de": "In vertagen steckt Tag: auf einen anderen Tag legen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "waeren-sie-bereit",
+              "context": {
+                "roleId": "kollege",
+                "text": "Am Dienstag kommt der neue Kunde, aber es gibt noch kein Programm."
+              },
+              "roleId": "leiterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wären" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "bereit," },
+                { "tokenId": "t4", "text": "das Programm" },
+                { "tokenId": "t5", "text": "zu planen?" },
+                { "tokenId": "t6", "text": "planen?" },
+                { "tokenId": "t7", "text": "bereits" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "bereit sein takes an infinitive with zu; bereits means already.",
+                "fr": "bereit sein demande un infinitif avec zu ; bereits signifie déjà.",
+                "de": "Nach bereit sein steht ein Infinitiv mit zu; bereits bedeutet schon."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "halten-wir-fest",
+              "context": {
+                "roleId": "kollege",
+                "text": "Was haben wir denn nun zur Schulung beschlossen?"
+              },
+              "roleId": "leiterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Halten" },
+                { "tokenId": "t2", "text": "wir" },
+                { "tokenId": "t3", "text": "fest:" },
+                { "tokenId": "t4", "text": "Die Schulung" },
+                { "tokenId": "t5", "text": "findet" },
+                { "tokenId": "t6", "text": "im März statt." },
+                { "tokenId": "t7", "text": "im März an." },
+                { "tokenId": "t8", "text": "auf:" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Two separable verbs: festhalten (to put on record) and stattfinden (to take place).",
+                "fr": "Deux verbes séparables : festhalten (consigner) et stattfinden (avoir lieu).",
+                "de": "Zwei trennbare Verben: festhalten und stattfinden."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "ins-protokoll",
+              "context": {
+                "roleId": "leiterin",
+                "text": "Wir treffen uns künftig immer montags. Das müssen alle nachlesen können."
+              },
+              "roleId": "kollege",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "nehme" },
+                { "tokenId": "t3", "text": "das" },
+                { "tokenId": "t4", "text": "ins Protokoll auf." },
+                { "tokenId": "t5", "text": "ins Protokoll an." },
+                { "tokenId": "t6", "text": "mache" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The verb is aufnehmen: nehme … auf.",
+                "fr": "Le verbe est aufnehmen : nehme … auf.",
+                "de": "Das Verb heißt aufnehmen: nehme … auf."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "das-schaffe-ich",
+              "context": { "roleId": "leiterin", "text": "Bis wann ist der Entwurf fertig?" },
+              "roleId": "kollege",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "schaffe" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "bis nächsten Dienstag." },
+                { "tokenId": "t5", "text": "bis nächster Dienstag." },
+                { "tokenId": "t6", "text": "schafft" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With ich the form is schaffe; bis takes the accusative: nächsten Dienstag.",
+                "fr": "Avec ich, la forme est schaffe ; bis demande l’accusatif : nächsten Dienstag.",
+                "de": "Zu ich gehört schaffe; nach bis steht der Akkusativ: nächsten Dienstag."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "leiterin",
+                  "before": "Der Urlaubsplan steht also.",
+                  "translation": {
+                    "en": "So the holiday schedule is settled. What is still open?",
+                    "fr": "Le planning des congés est donc fixé. Qu’est-ce qui reste à régler ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "was-offen",
+                    "accepted": {
+                      "answers": [
+                        "Was ist noch offen",
+                        "Was ist denn noch offen",
+                        "Was ist jetzt noch offen",
+                        "Was ist sonst noch offen",
+                        "Was ist immer noch offen",
+                        "Was ist noch immer offen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks which points are not settled yet: Was ist noch offen?",
+                      "fr": "Elle demande quels points ne sont pas encore réglés : Was ist noch offen?",
+                      "de": "Sie fragt, welche Punkte noch nicht geklärt sind: Was ist noch offen?"
+                    }
+                  },
+                  "after": "? (was, sein, offen)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "kollege",
+                  "before": "Für das Sommerfest haben wir noch keinen Ort.",
+                  "translation": {
+                    "en": "We don’t have a venue for the summer party yet. Who is taking this on?",
+                    "fr": "Nous n’avons pas encore de lieu pour la fête d’été. Qui s’en charge ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "wer-uebernimmt",
+                    "accepted": {
+                      "answers": [
+                        "Wer übernimmt das",
+                        "Wer übernimmt es",
+                        "Wer übernimmt das denn",
+                        "Wer übernimmt diese Aufgabe",
+                        "Wer übernimmt die Aufgabe",
+                        "Wer kann das übernehmen",
+                        "Wer möchte das übernehmen",
+                        "Wer will das übernehmen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks who will do the task: Wer übernimmt das?",
+                      "fr": "Il demande qui fera la tâche : Wer übernimmt das?",
+                      "de": "Er fragt, wer die Aufgabe erledigt: Wer übernimmt das?"
+                    }
+                  },
+                  "after": "? (übernehmen, Präsens)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "leiterin",
+                  "before": "Sie haben doch letztes Jahr das Restaurant am See gefunden, Herr Yilmaz. Hätten Sie wieder Zeit dafür?",
+                  "translation": {
+                    "en": "You found the restaurant by the lake last year, Mr Yilmaz. Would you have time for it again?",
+                    "fr": "C’est vous qui avez trouvé le restaurant au bord du lac l’an dernier, Monsieur Yilmaz. Auriez-vous de nouveau le temps ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "kollege",
+                  "before": "Ja, kein Problem.",
+                  "translation": {
+                    "en": "Yes, no problem. I’ll take care of it.",
+                    "fr": "Oui, pas de problème. Je m’en occupe."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "ich-kuemmere-mich",
+                    "accepted": {
+                      "answers": [
+                        "Ich kümmere mich darum",
+                        "Ich werde mich darum kümmern",
+                        "Darum kümmere ich mich",
+                        "Ich kümmere mich drum",
+                        "Ich kümmere mich gern darum",
+                        "Darum werde ich mich kümmern"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He accepts the task: sich kümmern um → darum.",
+                      "fr": "Il accepte la tâche : sich kümmern um → darum.",
+                      "de": "Er nimmt die Aufgabe an: sich kümmern um → darum."
+                    }
+                  },
+                  "after": ". (sich kümmern, darum)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "leiterin",
+                  "before": "Wunderbar. Wir brauchen bald einen Vorschlag.",
+                  "translation": {
+                    "en": "Wonderful. We need a suggestion soon. By when can we expect it?",
+                    "fr": "Parfait. Il nous faut bientôt une proposition. Pour quand pouvons-nous compter dessus ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "bis-wann",
+                    "accepted": {
+                      "answers": [
+                        "Bis wann können wir damit rechnen",
+                        "Bis wann können wir denn damit rechnen",
+                        "Bis wann können wir mit dem Vorschlag rechnen",
+                        "Bis wann können wir mit Ihrem Vorschlag rechnen",
+                        "Bis wann können wir mit einem Vorschlag rechnen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for the deadline: Bis wann können wir damit rechnen?",
+                      "fr": "Elle demande le délai : Bis wann können wir damit rechnen?",
+                      "de": "Sie fragt nach der Frist: Bis wann können wir damit rechnen?"
+                    }
+                  },
+                  "after": "? (bis, können, rechnen)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "kollege",
+                  "before": "Bis zum 15. Mai. Vorher muss ich noch zwei Restaurants anrufen.",
+                  "translation": {
+                    "en": "By 15 May. I still have to call two restaurants before that.",
+                    "fr": "D’ici le 15 mai. Avant, je dois encore appeler deux restaurants."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "leiterin",
+                  "before": "Gut. Über die Musik sprechen wir beim nächsten Mal, weil Frau Kern heute krank ist.",
+                  "translation": {
+                    "en": "Good. We’ll talk about the music next time, because Ms Kern is ill today.",
+                    "fr": "Bien. Nous parlerons de la musique la prochaine fois, car Mme Kern est malade aujourd’hui."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "kollege",
+                  "before": "Einverstanden. Ich schreibe beides ins Protokoll.",
+                  "translation": {
+                    "en": "Agreed. I’ll write both things in the minutes.",
+                    "fr": "D’accord. J’écris les deux choses dans le compte rendu."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "leiterin",
+                  "before": "Danke. Dann sind wir für heute fertig.",
+                  "translation": {
+                    "en": "Thank you. Then we’re finished for today.",
+                    "fr": "Merci. Nous avons donc terminé pour aujourd’hui."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "kollege",
+                  "before": "Schönen Feierabend, Frau Brandt!",
+                  "translation": {
+                    "en": "Have a nice evening, Ms Brandt!",
+                    "fr": "Bonne fin de journée, Madame Brandt !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

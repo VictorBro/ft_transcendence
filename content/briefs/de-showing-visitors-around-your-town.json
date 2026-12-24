@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 2,
+  "id": "de-showing-visitors-around-your-town",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Gäste durch die eigene Stadt führen",
+  "objective": {
+    "en": "Guide a group politely through your town, point out the sights and tell the stories behind them.",
+    "fr": "Guider poliment un groupe dans ta ville, montrer les curiosités et raconter leur histoire.",
+    "de": "Eine Gruppe höflich durch die eigene Stadt führen, Sehenswürdigkeiten zeigen und Hintergründe erzählen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:55:23.536Z",
+    "inputHashes": { "outline": "2e765f7c801f5810b637c948ef5313d87c77f138529a0a5826242842df3b5bca" }
+  },
+  "kind": "functions",
+  "theme": "places",
+  "situation": {
+    "en": "A guide shows a group around her town; one of the visitors asks questions.",
+    "fr": "Une guide fait visiter sa ville à un groupe ; un des visiteurs pose des questions.",
+    "de": "Eine Stadtführerin zeigt einer Gruppe ihre Stadt; ein Besucher stellt Fragen."
+  },
+  "coverageNotes": {
+    "en": "Leading the group (Wenn Sie mir bitte folgen würden, Haben Sie dazu noch Fragen?), pointing out sights (Wir stehen vor, Zu Ihrer Linken sehen Sie), giving background (Das Gebäude stammt aus, Was viele nicht wissen, Der Legende nach). The relative clause with a passive (das im 16. Jahrhundert gebaut wurde) comes back in the examples, the dialogue and the exam.",
+    "fr": "Conduire le groupe (Wenn Sie mir bitte folgen würden, Haben Sie dazu noch Fragen?), montrer les curiosités (Wir stehen vor, Zu Ihrer Linken sehen Sie), raconter l’histoire des lieux (Das Gebäude stammt aus, Was viele nicht wissen, Der Legende nach). La relative au passif (das im 16. Jahrhundert gebaut wurde) revient dans les exemples, le dialogue et l’examen.",
+    "de": "Die Gruppe führen (Wenn Sie mir bitte folgen würden, Haben Sie dazu noch Fragen?), Sehenswürdigkeiten zeigen (Wir stehen vor, Zu Ihrer Linken sehen Sie), Hintergründe erzählen (Das Gebäude stammt aus, Was viele nicht wissen, Der Legende nach). Der Relativsatz im Passiv (das im 16. Jahrhundert gebaut wurde) kehrt in den Beispielen, im Dialog und in der Prüfung wieder."
+  },
+  "prerequisites": [
+    {
+      "en": "Relative clauses and the passive in the Präteritum",
+      "fr": "Les relatives et le passif au prétérit",
+      "de": "Relativsätze und das Passiv im Präteritum"
+    },
+    {
+      "en": "Konjunktiv II with würde",
+      "fr": "Le Konjunktiv II avec würde",
+      "de": "Konjunktiv II mit würde"
+    }
+  ],
+  "roles": [
+    {
+      "id": "fuehrerin",
+      "label": "die Stadtführerin",
+      "translation": { "en": "the tour guide", "fr": "la guide" }
+    },
+    {
+      "id": "besucher",
+      "label": "der Besucher",
+      "translation": { "en": "the visitor", "fr": "le visiteur" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "wir-stehen-vor",
+      "text": "Wir stehen vor",
+      "openEnd": true,
+      "translations": {
+        "en": ["We are standing in front of"],
+        "fr": ["Nous nous trouvons devant", "Nous sommes devant"]
+      },
+      "explanation": {
+        "en": "Presents the sight in front of the group. Vor takes the dative here: vor dem Rathaus.",
+        "fr": "Présente le monument devant lequel se trouve le groupe. Ici, vor est suivi du datif : vor dem Rathaus.",
+        "de": "Stellt das vor, was die Gruppe direkt vor sich hat. Vor steht hier mit Dativ: vor dem Rathaus."
+      },
+      "example": {
+        "text": "Wir stehen vor dem alten Rathaus, das im 16. Jahrhundert gebaut wurde.",
+        "translation": {
+          "en": "We are standing in front of the old town hall, which was built in the 16th century.",
+          "fr": "Nous nous trouvons devant l’ancien hôtel de ville, qui a été construit au XVIe siècle."
+        }
+      }
+    },
+    {
+      "id": "zu-ihrer-linken",
+      "text": "Zu Ihrer Linken sehen Sie",
+      "openEnd": true,
+      "translations": {
+        "en": ["On your left you can see"],
+        "fr": ["Sur votre gauche, vous voyez", "À votre gauche, vous voyez"]
+      },
+      "explanation": {
+        "en": "Formal (Sie), typical of guided tours. What you point out is in the accusative. For the other side: Zu Ihrer Rechten.",
+        "fr": "Formel (Sie), typique des visites guidées. Ce que tu montres est à l’accusatif. Pour l’autre côté : Zu Ihrer Rechten.",
+        "de": "Formell (Sie) und typisch für Führungen. Das, was du zeigst, steht im Akkusativ. Für die andere Seite: Zu Ihrer Rechten."
+      },
+      "example": {
+        "text": "Zu Ihrer Linken sehen Sie das älteste Gasthaus der Stadt.",
+        "translation": {
+          "en": "On your left you can see the oldest inn in town.",
+          "fr": "Sur votre gauche, vous voyez la plus vieille auberge de la ville."
+        }
+      }
+    },
+    {
+      "id": "das-gebaeude-stammt-aus",
+      "text": "Das Gebäude stammt aus",
+      "openEnd": true,
+      "translations": { "en": ["The building dates from"], "fr": ["Le bâtiment date de"] },
+      "explanation": {
+        "en": "Says when a building was made. Aus takes the dative: aus dem 18. Jahrhundert, aus dem Jahr 1905.",
+        "fr": "Indique l’époque d’un bâtiment. Aus est suivi du datif : aus dem 18. Jahrhundert, aus dem Jahr 1905.",
+        "de": "Nennt die Entstehungszeit eines Gebäudes. Aus steht mit Dativ: aus dem 18. Jahrhundert, aus dem Jahr 1905."
+      },
+      "example": {
+        "text": "Das Gebäude stammt aus dem 18. Jahrhundert und war früher eine Schule.",
+        "translation": {
+          "en": "The building dates from the 18th century and used to be a school.",
+          "fr": "Le bâtiment date du XVIIIe siècle et était autrefois une école."
+        }
+      }
+    },
+    {
+      "id": "was-viele-nicht-wissen",
+      "text": "Was viele nicht wissen",
+      "openEnd": true,
+      "translations": {
+        "en": ["What many people don’t know"],
+        "fr": ["Ce que beaucoup de gens ignorent", "Ce que beaucoup ne savent pas"]
+      },
+      "explanation": {
+        "en": "Makes the group curious about a surprising fact. After it come a colon and a complete main clause.",
+        "fr": "Éveille la curiosité du groupe avant un fait surprenant. On met ensuite deux points et une phrase complète.",
+        "de": "Macht die Gruppe neugierig auf etwas Überraschendes. Danach folgen ein Doppelpunkt und ein vollständiger Hauptsatz."
+      },
+      "example": {
+        "text": "Was viele nicht wissen: Unter dem Marktplatz liegen alte Weinkeller.",
+        "translation": {
+          "en": "What many people don’t know: there are old wine cellars under the market square.",
+          "fr": "Ce que beaucoup de gens ignorent : il y a de vieilles caves à vin sous la place du marché."
+        }
+      }
+    },
+    {
+      "id": "der-legende-nach",
+      "text": "Der Legende nach",
+      "openEnd": true,
+      "translations": {
+        "en": ["According to legend", "Legend has it that"],
+        "fr": ["Selon la légende", "D’après la légende"]
+      },
+      "explanation": {
+        "en": "Introduces a story that is not proven. Nach stands after the noun here, and the verb follows directly.",
+        "fr": "Introduit une histoire qui n’est pas prouvée. Ici, nach se place après le nom, et le verbe suit directement.",
+        "de": "Leitet eine Geschichte ein, die nicht bewiesen ist. Nach steht hier hinter dem Nomen, und direkt danach folgt das Verb."
+      },
+      "example": {
+        "text": "Der Legende nach hat ein Riese den Turm gebaut.",
+        "translation": {
+          "en": "According to legend, a giant built the tower.",
+          "fr": "Selon la légende, un géant a construit la tour."
+        }
+      }
+    },
+    {
+      "id": "haben-sie-dazu-noch-fragen",
+      "text": "Haben Sie dazu noch Fragen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Do you have any more questions about that?"],
+        "fr": ["Avez-vous encore des questions à ce sujet ?"]
+      },
+      "explanation": {
+        "en": "Lets the group ask questions before you move on (Sie). Dazu refers to what you have just told them.",
+        "fr": "Donne la parole au groupe avant de continuer (Sie). Dazu renvoie à ce que tu viens de raconter.",
+        "de": "Gibt der Gruppe Gelegenheit für Fragen, bevor es weitergeht (Sie). Dazu bezieht sich auf das gerade Erzählte."
+      },
+      "example": {
+        "text": "Das war die Geschichte des Klosters. Haben Sie dazu noch Fragen?",
+        "translation": {
+          "en": "That was the history of the monastery. Do you have any more questions about that?",
+          "fr": "Voilà pour l’histoire du monastère. Avez-vous encore des questions à ce sujet ?"
+        }
+      }
+    },
+    {
+      "id": "wenn-sie-mir-folgen",
+      "text": "Wenn Sie mir bitte folgen würden.",
+      "openEnd": false,
+      "translations": {
+        "en": ["If you would please follow me.", "If you would follow me, please."],
+        "fr": ["Si vous voulez bien me suivre."]
+      },
+      "explanation": {
+        "en": "A very polite request (Sie) to come along. The wenn-clause stands alone, with würden at the end.",
+        "fr": "Une demande très polie (Sie) pour inviter le groupe à avancer. La phrase avec wenn est employée seule, avec würden à la fin.",
+        "de": "Eine sehr höfliche Aufforderung (Sie) zum Mitkommen. Der wenn-Satz steht allein, mit würden am Ende."
+      },
+      "example": {
+        "text": "Wir gehen jetzt weiter zum Dom. Wenn Sie mir bitte folgen würden.",
+        "translation": {
+          "en": "We are now going on to the cathedral. If you would please follow me.",
+          "fr": "Nous continuons maintenant vers la cathédrale. Si vous voulez bien me suivre."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "rundgang",
+      "term": "Rundgang",
+      "teachingForm": "der Rundgang",
+      "translations": { "en": ["walking tour", "tour"], "fr": ["visite à pied", "tour"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Rundgang, plural die Rundgänge. A tour on foot through a town or a building.",
+        "fr": "Nom masculin : der Rundgang, pluriel die Rundgänge. Une visite à pied d’une ville ou d’un bâtiment.",
+        "de": "Maskulines Nomen: der Rundgang, Plural die Rundgänge. Eine Besichtigung zu Fuß durch eine Stadt oder ein Gebäude."
+      },
+      "example": {
+        "text": "Unser Rundgang dauert etwa zwei Stunden.",
+        "translation": {
+          "en": "Our walking tour takes about two hours.",
+          "fr": "Notre visite à pied dure environ deux heures."
+        }
+      }
+    },
+    {
+      "id": "fassade",
+      "term": "Fassade",
+      "teachingForm": "die Fassade",
+      "translations": { "en": ["façade", "facade"], "fr": ["façade"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Fassade, plural die Fassaden. The outer front of a building.",
+        "fr": "Nom féminin : die Fassade, pluriel die Fassaden. La face extérieure d’un bâtiment.",
+        "de": "Feminines Nomen: die Fassade, Plural die Fassaden. Die äußere Vorderseite eines Gebäudes."
+      },
+      "example": {
+        "text": "Die Fassade wurde vor drei Jahren renoviert.",
+        "translation": {
+          "en": "The façade was renovated three years ago.",
+          "fr": "La façade a été rénovée il y a trois ans."
+        }
+      }
+    },
+    {
+      "id": "gasse",
+      "term": "Gasse",
+      "teachingForm": "die Gasse",
+      "translations": { "en": ["narrow street", "alley", "lane"], "fr": ["ruelle"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Gasse, plural die Gassen. A narrow street, often in an old town.",
+        "fr": "Nom féminin : die Gasse, pluriel die Gassen. Une rue étroite, souvent dans une vieille ville.",
+        "de": "Feminines Nomen: die Gasse, Plural die Gassen. Eine enge Straße, oft in einer Altstadt."
+      },
+      "example": {
+        "text": "In dieser Gasse wohnten früher viele Handwerker.",
+        "translation": {
+          "en": "Many craftsmen used to live in this narrow street.",
+          "fr": "Autrefois, beaucoup d’artisans habitaient dans cette ruelle."
+        }
+      }
+    },
+    {
+      "id": "stadttor",
+      "term": "Stadttor",
+      "teachingForm": "das Stadttor",
+      "translations": { "en": ["town gate", "city gate"], "fr": ["porte de la ville"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Stadttor, plural die Stadttore. A gate in an old town wall.",
+        "fr": "Nom neutre : das Stadttor, pluriel die Stadttore. Une porte dans les anciens remparts.",
+        "de": "Neutrales Nomen: das Stadttor, Plural die Stadttore. Ein Tor in einer alten Stadtmauer."
+      },
+      "example": {
+        "text": "Durch dieses Stadttor kamen früher die Händler.",
+        "translation": {
+          "en": "The merchants used to come through this town gate.",
+          "fr": "Autrefois, les marchands passaient par cette porte de la ville."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

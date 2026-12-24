@@ -1,0 +1,1525 @@
+{
+  "schemaVersion": 2,
+  "id": "de-checking-you-have-understood",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Prüfen, ob man richtig verstanden hat",
+  "objective": {
+    "en": "Check that you have understood someone correctly, ask what a word means and ask for an example.",
+    "fr": "Vérifier que tu as bien compris quelqu’un, demander ce que veut dire un mot et demander un exemple.",
+    "de": "Nachfragen, ob du jemanden richtig verstanden hast, was genau gemeint ist, und um ein Beispiel bitten."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:15:23.352Z",
+    "inputHashes": {
+      "outline": "e98bea64e811718e8eb8b27535794de25f63edff5596bd1cff40c9c091db4a8e",
+      "brief": "62cd972849fed0186eb241cb71b6d34e4cd1227a6e9cadaef264288469582264"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["anmeldung", "missverstaendnis", "beispiel", "ausfallen"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "richtig-verstanden",
+                "meinen-sie-damit",
+                "was-genau",
+                "beispiel-geben",
+                "das-heisst-also",
+                "nicht-gemeint"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "kursleiterin",
+                  "text": "Guten Abend, Herr Novak. Nächste Woche findet unser Kurs nicht statt.",
+                  "translation": {
+                    "en": "Good evening, Mr Novak. Our class is not taking place next week.",
+                    "fr": "Bonsoir, monsieur Novak. La semaine prochaine, notre cours n’a pas lieu."
+                  },
+                  "note": {
+                    "en": "nicht stattfinden means the same as ausfallen here.",
+                    "fr": "nicht stattfinden a ici le même sens que ausfallen.",
+                    "de": "nicht stattfinden bedeutet hier dasselbe wie ausfallen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "teilnehmer",
+                  "text": "Habe ich Sie richtig verstanden, dass der Kurs ausfällt?",
+                  "translation": {
+                    "en": "Have I understood you correctly that the class is cancelled?",
+                    "fr": "Ai-je bien compris que le cours est annulé ?"
+                  },
+                  "note": {
+                    "en": "He repeats the information in other words. After dass, ausfällt stands at the end in one word.",
+                    "fr": "Il répète l’information avec d’autres mots. Après dass, ausfällt est à la fin, en un seul mot.",
+                    "de": "Er wiederholt die Information mit anderen Worten. Nach dass steht ausfällt zusammengeschrieben am Ende."
+                  },
+                  "expressionIds": ["richtig-verstanden"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "kursleiterin",
+                  "text": "Ja, am Dienstag und am Donnerstag. Und denken Sie bitte an die Verlängerung.",
+                  "translation": {
+                    "en": "Yes, on Tuesday and Thursday. And please remember the extension.",
+                    "fr": "Oui, mardi et jeudi. Et pensez à la prolongation, s’il vous plaît."
+                  },
+                  "note": {
+                    "en": "She confirms with ja and adds something new.",
+                    "fr": "Elle confirme avec ja et ajoute quelque chose de nouveau.",
+                    "de": "Sie bestätigt mit ja und sagt noch etwas Neues."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "teilnehmer",
+                  "text": "Was genau meinen Sie mit „Verlängerung“?",
+                  "translation": {
+                    "en": "What exactly do you mean by “extension”?",
+                    "fr": "Qu’entendez-vous exactement par « prolongation » ?"
+                  },
+                  "note": {
+                    "en": "He quotes the word that is not clear to him.",
+                    "fr": "Il cite le mot qui n’est pas clair pour lui.",
+                    "de": "Er zitiert das Wort, das ihm nicht klar ist."
+                  },
+                  "expressionIds": ["was-genau"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "kursleiterin",
+                  "text": "Ihr Kurs endet im Juni. Für den nächsten brauchen wir ein Formular von Ihnen.",
+                  "translation": {
+                    "en": "Your course ends in June. For the next one we need a form from you.",
+                    "fr": "Votre cours se termine en juin. Pour le suivant, nous avons besoin d’un formulaire de votre part."
+                  },
+                  "note": {
+                    "en": "für den nächsten: the noun Kurs is left out because it is clear.",
+                    "fr": "für den nächsten : le nom Kurs est omis, car il est évident.",
+                    "de": "für den nächsten: Das Nomen Kurs fehlt, weil es klar ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "teilnehmer",
+                  "text": "Meinen Sie damit die Anmeldung?",
+                  "translation": {
+                    "en": "By that, do you mean the registration?",
+                    "fr": "Voulez-vous dire par là l’inscription ?"
+                  },
+                  "note": {
+                    "en": "He suggests what she could mean; damit refers to what she has just said.",
+                    "fr": "Il propose ce qu’elle veut peut-être dire ; damit renvoie à ce qu’elle vient de dire.",
+                    "de": "Er schlägt vor, was sie meinen könnte; damit bezieht sich auf das, was sie gerade gesagt hat."
+                  },
+                  "expressionIds": ["meinen-sie-damit"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "kursleiterin",
+                  "text": "Ja, genau. Außerdem sollten Sie im Alltag mehr Deutsch benutzen.",
+                  "translation": {
+                    "en": "Yes, exactly. You should also use more German in everyday life.",
+                    "fr": "Oui, exactement. De plus, vous devriez utiliser davantage l’allemand au quotidien."
+                  },
+                  "note": {
+                    "en": "Ja, genau. confirms that he has understood.",
+                    "fr": "Ja, genau. confirme qu’il a bien compris.",
+                    "de": "Ja, genau. bestätigt, dass er richtig verstanden hat."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "teilnehmer",
+                  "text": "Das mache ich gern. Könnten Sie ein Beispiel geben?",
+                  "translation": {
+                    "en": "I’d be happy to. Could you give an example?",
+                    "fr": "Je le ferai volontiers. Pourriez-vous donner un exemple ?"
+                  },
+                  "note": {
+                    "en": "Könnten makes the request more polite than Können.",
+                    "fr": "Könnten rend la demande plus polie que Können.",
+                    "de": "Könnten macht die Bitte höflicher als Können."
+                  },
+                  "expressionIds": ["beispiel-geben"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "kursleiterin",
+                  "text": "Natürlich. Hören Sie zum Beispiel jeden Morgen deutsches Radio.",
+                  "translation": {
+                    "en": "Of course. For example, listen to German radio every morning.",
+                    "fr": "Bien sûr. Par exemple, écoutez la radio allemande chaque matin."
+                  },
+                  "note": {
+                    "en": "zum Beispiel introduces an example.",
+                    "fr": "zum Beispiel introduit un exemple.",
+                    "de": "zum Beispiel leitet ein Beispiel ein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "teilnehmer",
+                  "text": "Das heißt also, ich soll keine Bücher mehr lesen?",
+                  "translation": {
+                    "en": "So that means I shouldn’t read books any more?",
+                    "fr": "Cela veut donc dire que je ne dois plus lire de livres ?"
+                  },
+                  "note": {
+                    "en": "He draws a conclusion and checks it, but this time it is wrong.",
+                    "fr": "Il tire une conclusion et la vérifie, mais cette fois, elle est fausse.",
+                    "de": "Er zieht einen Schluss und prüft ihn, aber diesmal ist er falsch."
+                  },
+                  "expressionIds": ["das-heisst-also"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "kursleiterin",
+                  "text": "Nein, so habe ich das nicht gemeint. Lesen ist auch wichtig.",
+                  "translation": {
+                    "en": "No, that’s not what I meant. Reading is important too.",
+                    "fr": "Non, ce n’est pas ce que je voulais dire. Lire est important aussi."
+                  },
+                  "note": {
+                    "en": "She corrects him kindly and then explains what she means.",
+                    "fr": "Elle le corrige gentiment, puis explique ce qu’elle veut dire.",
+                    "de": "Sie korrigiert ihn freundlich und erklärt dann, was sie meint."
+                  },
+                  "expressionIds": ["nicht-gemeint"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "teilnehmer",
+                  "text": "Gut, dann war das nur ein Missverständnis. Vielen Dank!",
+                  "translation": {
+                    "en": "Good, then that was just a misunderstanding. Thank you very much!",
+                    "fr": "Bien, alors ce n’était qu’un malentendu. Merci beaucoup !"
+                  },
+                  "note": {
+                    "en": "Everything is clear now, and he says thank you.",
+                    "fr": "Tout est clair maintenant, et il remercie.",
+                    "de": "Jetzt ist alles klar, und er bedankt sich."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "richtig-verstanden",
+                  "answerExplanation": {
+                    "en": "richtig verstanden = understood correctly; dass introduces what you understood.",
+                    "fr": "richtig verstanden = bien compris ; dass introduit ce que tu as compris.",
+                    "de": "Mit dass beginnt das, was du verstanden hast."
+                  }
+                },
+                {
+                  "id": "meinen-sie-damit",
+                  "answerExplanation": {
+                    "en": "damit = by that: you suggest a possible meaning.",
+                    "fr": "damit = par là : tu proposes un sens possible.",
+                    "de": "damit bezieht sich auf das Gesagte: Du schlägst eine mögliche Bedeutung vor."
+                  }
+                },
+                {
+                  "id": "was-genau",
+                  "answerExplanation": {
+                    "en": "was genau = what exactly: you ask for the meaning of a word.",
+                    "fr": "was genau = quoi exactement : tu demandes le sens d’un mot.",
+                    "de": "Mit was genau fragst du nach der Bedeutung eines Wortes."
+                  }
+                },
+                {
+                  "id": "beispiel-geben",
+                  "answerExplanation": {
+                    "en": "ein Beispiel geben = to give an example.",
+                    "fr": "ein Beispiel geben = donner un exemple.",
+                    "de": "Du bittest höflich um ein Beispiel."
+                  }
+                },
+                {
+                  "id": "das-heisst-also",
+                  "answerExplanation": {
+                    "en": "das heißt = that means; also = so, therefore.",
+                    "fr": "das heißt = cela veut dire ; also = donc.",
+                    "de": "Mit also zeigst du, dass du einen Schluss ziehst."
+                  }
+                },
+                {
+                  "id": "nicht-gemeint",
+                  "answerExplanation": {
+                    "en": "gemeint is the past participle of meinen (to mean).",
+                    "fr": "gemeint est le participe passé de meinen (vouloir dire).",
+                    "de": "gemeint ist das Partizip II von meinen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "anmeldung",
+                  "answerExplanation": {
+                    "en": "die Anmeldung comes from sich anmelden (to register).",
+                    "fr": "die Anmeldung vient de sich anmelden (s’inscrire).",
+                    "de": "die Anmeldung kommt von sich anmelden."
+                  }
+                },
+                {
+                  "id": "missverstaendnis",
+                  "answerExplanation": {
+                    "en": "das Missverständnis: someone has understood something wrongly.",
+                    "fr": "das Missverständnis : quelqu’un a mal compris quelque chose.",
+                    "de": "das Missverständnis: Jemand hat etwas falsch verstanden."
+                  }
+                },
+                {
+                  "id": "beispiel",
+                  "answerExplanation": {
+                    "en": "das Beispiel, as in zum Beispiel (for example).",
+                    "fr": "das Beispiel, comme dans zum Beispiel (par exemple).",
+                    "de": "das Beispiel, wie in zum Beispiel."
+                  }
+                },
+                {
+                  "id": "ausfallen",
+                  "answerExplanation": {
+                    "en": "A class that is cancelled does not take place: der Kurs fällt aus.",
+                    "fr": "Un cours annulé n’a pas lieu : der Kurs fällt aus.",
+                    "de": "Der Kurs fällt aus: Er findet nicht statt."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["anmeldung", "missverstaendnis", "beispiel"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "richtig-verstanden",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Morgen beginnt der Unterricht erst um zehn Uhr."
+              },
+              "roleId": "teilnehmer",
+              "before": "",
+              "after": "wir morgen später anfangen?",
+              "choiceExpressionIds": [
+                "das-heisst-also",
+                "richtig-verstanden",
+                "was-genau",
+                "meinen-sie-damit"
+              ],
+              "answerExplanation": {
+                "en": "The verb anfangen is at the end, so the clause needs dass.",
+                "fr": "Le verbe anfangen est à la fin : il faut donc dass.",
+                "de": "Das Verb anfangen steht am Ende, also braucht der Satz dass."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "meinen-sie-damit",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Bringen Sie morgen bitte das gelbe Buch mit."
+              },
+              "roleId": "teilnehmer",
+              "before": "",
+              "after": "das Arbeitsbuch?",
+              "choiceExpressionIds": [
+                "was-genau",
+                "beispiel-geben",
+                "meinen-sie-damit",
+                "richtig-verstanden"
+              ],
+              "answerExplanation": {
+                "en": "He suggests which book she means. After mit you would need the dative dem Arbeitsbuch.",
+                "fr": "Il propose le livre dont elle parle. Après mit, il faudrait le datif dem Arbeitsbuch.",
+                "de": "Er schlägt vor, welches Buch sie meint. Nach mit müsste der Dativ dem Arbeitsbuch stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "was-genau",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Vor dem Kurs machen wir noch eine Einstufung."
+              },
+              "roleId": "teilnehmer",
+              "before": "",
+              "after": "dem Wort „Einstufung“?",
+              "choiceExpressionIds": [
+                "was-genau",
+                "meinen-sie-damit",
+                "das-heisst-also",
+                "richtig-verstanden"
+              ],
+              "answerExplanation": {
+                "en": "dem Wort is dative, so the expression has to end in mit.",
+                "fr": "dem Wort est au datif : l’expression doit donc finir par mit.",
+                "de": "dem Wort ist Dativ, also muss der Ausdruck mit mit enden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "beispiel-geben",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Achten Sie beim Schreiben auf typische Fehler."
+              },
+              "roleId": "teilnehmer",
+              "before": "Welche Fehler sind denn typisch?",
+              "after": "",
+              "choiceExpressionIds": [
+                "nicht-gemeint",
+                "was-genau",
+                "richtig-verstanden",
+                "beispiel-geben"
+              ],
+              "answerExplanation": {
+                "en": "He wants to know a typical mistake, so he asks for an example.",
+                "fr": "Il veut connaître une erreur typique : il demande donc un exemple.",
+                "de": "Er möchte einen typischen Fehler kennen, also bittet er um ein Beispiel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "das-heisst-also",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Ab Montag arbeiten wir mit dem neuen Buch."
+              },
+              "roleId": "teilnehmer",
+              "before": "",
+              "after": ", wir brauchen das alte Buch nicht mehr?",
+              "choiceExpressionIds": [
+                "richtig-verstanden",
+                "das-heisst-also",
+                "beispiel-geben",
+                "was-genau"
+              ],
+              "answerExplanation": {
+                "en": "A main clause follows the comma (wir brauchen …): he draws a conclusion.",
+                "fr": "Une principale suit la virgule (wir brauchen …) : il tire une conclusion.",
+                "de": "Nach dem Komma folgt ein Hauptsatz (wir brauchen …): Er zieht einen Schluss."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "nicht-gemeint",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Sie finden mein Deutsch also schlecht?"
+              },
+              "roleId": "kursleiterin",
+              "before": "Nein, gar nicht!",
+              "after": "Ihr Deutsch ist schon sehr gut.",
+              "choiceExpressionIds": [
+                "beispiel-geben",
+                "richtig-verstanden",
+                "nicht-gemeint",
+                "was-genau"
+              ],
+              "answerExplanation": {
+                "en": "He has understood her wrongly, so she corrects the misunderstanding.",
+                "fr": "Il l’a mal comprise : elle corrige donc le malentendu.",
+                "de": "Er hat sie falsch verstanden, also klärt sie das Missverständnis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "richtig-verstanden",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Habe" },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "Sie" },
+                { "tokenId": "t4", "text": "richtig verstanden," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "der Test" },
+                { "tokenId": "t7", "text": "verschoben wird?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The question starts with the verb; in the dass clause the verb is at the end.",
+                "fr": "La question commence par le verbe ; dans la subordonnée avec dass, le verbe est à la fin.",
+                "de": "Die Frage beginnt mit dem Verb; im dass-Satz steht das Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "meinen-sie-damit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Meinen" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "damit" },
+                { "tokenId": "t4", "text": "die Hausaufgaben" },
+                { "tokenId": "t5", "text": "von gestern?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Verb, subject, damit, then the thing you suggest.",
+                "fr": "Verbe, sujet, damit, puis la chose que tu proposes.",
+                "de": "Verb, Subjekt, damit, dann die Sache, die du vorschlägst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "was-genau",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "genau" },
+                { "tokenId": "t3", "text": "meinen" },
+                { "tokenId": "t4", "text": "Sie" },
+                { "tokenId": "t5", "text": "mit" },
+                { "tokenId": "t6", "text": "„Umgangssprache“?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t3", "t4", "t2", "t5", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "genau can stand right after was or after Sie: Was meinen Sie genau mit …? is correct too.",
+                "fr": "genau peut se placer juste après was ou après Sie : Was meinen Sie genau mit …? est correct aussi.",
+                "de": "genau kann direkt nach was oder nach Sie stehen: Was meinen Sie genau mit …? ist auch richtig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "beispiel-geben",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das ist mir" },
+                { "tokenId": "t2", "text": "noch nicht klar." },
+                { "tokenId": "t3", "text": "Könnten" },
+                { "tokenId": "t4", "text": "Sie" },
+                { "tokenId": "t5", "text": "ein Beispiel" },
+                { "tokenId": "t6", "text": "geben?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t3", "t4", "t5", "t6", "t1", "t2"]
+              ],
+              "answerExplanation": {
+                "en": "Könnten opens the question, and the infinitive geben closes it.",
+                "fr": "Könnten ouvre la question et l’infinitif geben la termine.",
+                "de": "Könnten beginnt die Frage, und der Infinitiv geben steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "das-heisst-also",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "heißt" },
+                { "tokenId": "t3", "text": "also," },
+                { "tokenId": "t4", "text": "der Kurs" },
+                { "tokenId": "t5", "text": "kostet" },
+                { "tokenId": "t6", "text": "nichts?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After Das heißt also, a main clause follows, with the verb in second position.",
+                "fr": "Après Das heißt also, vient une principale, avec le verbe en deuxième position.",
+                "de": "Nach Das heißt also, folgt ein Hauptsatz mit dem Verb auf Position 2."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "nicht-gemeint",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Tut mir leid!" },
+                { "tokenId": "t2", "text": "So" },
+                { "tokenId": "t3", "text": "habe" },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "das" },
+                { "tokenId": "t6", "text": "nicht gemeint." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t2", "t3", "t4", "t5", "t6", "t1"]
+              ],
+              "answerExplanation": {
+                "en": "So is in first position, so habe comes before ich.",
+                "fr": "So est en première position, donc habe vient avant ich.",
+                "de": "So steht auf Position 1, deshalb kommt habe vor ich."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "richtig-verstanden",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Am Freitag findet kein Unterricht statt."
+              },
+              "roleId": "teilnehmer",
+              "options": [
+                { "optionId": "o1", "text": "Meinen Sie damit die Hausaufgaben?" },
+                {
+                  "optionId": "o2",
+                  "text": "Habe ich Sie richtig verstanden, dass wir am Freitag frei haben?"
+                },
+                { "optionId": "o3", "text": "So habe ich das nicht gemeint." },
+                { "optionId": "o4", "text": "Was genau meinen Sie mit „Wörterbuch“?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "No class on Friday means a free day: he checks exactly this.",
+                "fr": "Pas de cours vendredi, c’est un jour libre : il vérifie exactement cela.",
+                "de": "Kein Unterricht am Freitag heißt frei haben: Genau das prüft er."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "meinen-sie-damit",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Sie müssen das Blatt noch unterschreiben."
+              },
+              "roleId": "teilnehmer",
+              "options": [
+                { "optionId": "o1", "text": "Das heißt also, die Prüfung war gestern?" },
+                {
+                  "optionId": "o2",
+                  "text": "Habe ich Sie richtig verstanden, dass der Kurs ausfällt?"
+                },
+                { "optionId": "o3", "text": "So habe ich das nicht gemeint." },
+                { "optionId": "o4", "text": "Meinen Sie damit das Formular für die Anmeldung?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "You sign a form: he asks whether this is the sheet she means.",
+                "fr": "On signe un formulaire : il demande si c’est la feuille dont elle parle.",
+                "de": "Ein Formular unterschreibt man: Er fragt, ob sie dieses Blatt meint."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "was-genau",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Für diesen Kurs müssen Sie schon gut Deutsch sprechen."
+              },
+              "roleId": "teilnehmer",
+              "options": [
+                { "optionId": "o1", "text": "Was genau meinen Sie mit „gut“?" },
+                { "optionId": "o2", "text": "Das heißt also, ich brauche kein Deutsch?" },
+                { "optionId": "o3", "text": "Meinen Sie damit die Adresse?" },
+                { "optionId": "o4", "text": "So habe ich das nicht gemeint." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "“Good” is not precise, so he asks what exactly she means.",
+                "fr": "« Bien » n’est pas précis : il demande donc ce qu’elle entend exactement par là.",
+                "de": "„Gut“ ist nicht genau, also fragt er, was sie damit meint."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "beispiel-geben",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Lernen Sie neue Wörter am besten in kurzen Sätzen."
+              },
+              "roleId": "teilnehmer",
+              "options": [
+                { "optionId": "o1", "text": "Meinen Sie damit den Preis?" },
+                { "optionId": "o2", "text": "So habe ich das nicht gemeint." },
+                { "optionId": "o3", "text": "Das klingt gut. Könnten Sie ein Beispiel geben?" },
+                { "optionId": "o4", "text": "Das heißt also, der Kurs fällt aus?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He likes the tip and wants to hear a sentence as an example.",
+                "fr": "Le conseil lui plaît et il veut entendre une phrase comme exemple.",
+                "de": "Der Tipp gefällt ihm, und er möchte einen Satz als Beispiel hören."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "das-heisst-also",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Der Test dauert nur zwanzig Minuten."
+              },
+              "roleId": "teilnehmer",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Habe ich Sie richtig verstanden, dass der Test zwei Stunden dauert?"
+                },
+                { "optionId": "o2", "text": "Das heißt also, wir sind schnell fertig?" },
+                { "optionId": "o3", "text": "Was genau meinen Sie mit „Anmeldung“?" },
+                { "optionId": "o4", "text": "Meinen Sie damit das Wörterbuch?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Twenty minutes is short: he draws the right conclusion.",
+                "fr": "Vingt minutes, c’est court : il tire la bonne conclusion.",
+                "de": "Zwanzig Minuten sind kurz: Er zieht den richtigen Schluss."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "nicht-gemeint",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Habe ich Sie richtig verstanden, dass ich den Kurs wiederholen muss?"
+              },
+              "roleId": "kursleiterin",
+              "options": [
+                { "optionId": "o1", "text": "Könnten Sie ein Beispiel geben?" },
+                { "optionId": "o2", "text": "Was genau meinen Sie mit „Montag“?" },
+                { "optionId": "o3", "text": "Meinen Sie damit das Radio?" },
+                {
+                  "optionId": "o4",
+                  "text": "Nein, so habe ich das nicht gemeint. Sie können weitermachen."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She clears up the misunderstanding: he does not have to repeat the course.",
+                "fr": "Elle dissipe le malentendu : il n’a pas besoin de refaire le cours.",
+                "de": "Sie klärt das Missverständnis: Er muss den Kurs nicht wiederholen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-anmeldung",
+              "wordId": "anmeldung",
+              "prompt": {
+                "en": "registration (for a course: An…)",
+                "fr": "inscription (à un cours : An…)"
+              },
+              "accepted": { "answers": ["die Anmeldung"] },
+              "answerExplanation": {
+                "en": "Nouns in -ung are feminine: die Anmeldung.",
+                "fr": "Les noms en -ung sont féminins : die Anmeldung.",
+                "de": "Nomen auf -ung sind feminin: die Anmeldung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-missverstaendnis",
+              "wordId": "missverstaendnis",
+              "prompt": { "en": "misunderstanding", "fr": "malentendu" },
+              "accepted": { "answers": ["das Missverständnis"] },
+              "answerExplanation": {
+                "en": "Neuter noun, with a double s and an umlaut on the a: das Missverständnis.",
+                "fr": "Nom neutre, avec deux s et un umlaut sur le a : das Missverständnis.",
+                "de": "Neutrales Nomen mit Doppel-s und Umlaut: das Missverständnis."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-beispiel",
+              "wordId": "beispiel",
+              "prompt": { "en": "example", "fr": "exemple" },
+              "accepted": { "answers": ["das Beispiel"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Beispiel.",
+                "fr": "Nom neutre : das Beispiel.",
+                "de": "Neutrales Nomen: das Beispiel."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ausfallen",
+              "wordId": "ausfallen",
+              "prompt": {
+                "en": "to be cancelled (a class; one word: au…)",
+                "fr": "être annulé (un cours ; un seul mot : au…)"
+              },
+              "accepted": { "answers": ["ausfallen"] },
+              "answerExplanation": {
+                "en": "Separable verb: ausfallen, er fällt aus.",
+                "fr": "Verbe séparable : ausfallen, er fällt aus.",
+                "de": "Trennbares Verb: ausfallen, er fällt aus."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "richtig-verstanden",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Die letzte Stunde ist am zwölften Juli."
+              },
+              "roleId": "teilnehmer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Habe" },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "Sie" },
+                { "tokenId": "t4", "text": "richtig verstanden," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "der Kurs" },
+                { "tokenId": "t7", "text": "im Juli endet?" },
+                { "tokenId": "t8", "text": "Ihnen" },
+                { "tokenId": "t9", "text": "ob" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "verstehen takes the accusative (Sie, not Ihnen), and dass introduces what you understood.",
+                "fr": "verstehen demande l’accusatif (Sie, pas Ihnen), et dass introduit ce que tu as compris.",
+                "de": "verstehen hat den Akkusativ (Sie, nicht Ihnen), und mit dass beginnt das Verstandene."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "meinen-sie-damit",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Vergessen Sie bitte das Formular nicht!"
+              },
+              "roleId": "teilnehmer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Meinen" },
+                { "tokenId": "t2", "text": "Sie damit" },
+                { "tokenId": "t3", "text": "das Formular" },
+                { "tokenId": "t4", "text": "für die Prüfung?" },
+                { "tokenId": "t5", "text": "Meint" },
+                { "tokenId": "t6", "text": "dem Formular" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "With the formal Sie the verb is meinen, and the object is in the accusative: das Formular.",
+                "fr": "Avec le Sie de politesse, le verbe est meinen, et l’objet est à l’accusatif : das Formular.",
+                "de": "Beim höflichen Sie heißt das Verb meinen, und das Objekt steht im Akkusativ: das Formular."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "was-genau",
+              "context": {
+                "roleId": "kursleiterin",
+                "text": "Ihr Text ist noch zu umgangssprachlich."
+              },
+              "roleId": "teilnehmer",
+              "tokens": [
+                { "tokenId": "t1", "text": "Was genau" },
+                { "tokenId": "t2", "text": "meinen" },
+                { "tokenId": "t3", "text": "Sie" },
+                { "tokenId": "t4", "text": "mit" },
+                { "tokenId": "t5", "text": "diesem Wort?" },
+                { "tokenId": "t6", "text": "meint" },
+                { "tokenId": "t7", "text": "dieses Wort?" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "mit takes the dative: mit diesem Wort. With the formal Sie the verb is meinen.",
+                "fr": "mit demande le datif : mit diesem Wort. Avec le Sie de politesse, le verbe est meinen.",
+                "de": "mit hat den Dativ: mit diesem Wort. Beim höflichen Sie heißt das Verb meinen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "nicht-gemeint",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Das heißt also, mein Text ist schlecht?"
+              },
+              "roleId": "kursleiterin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nein, so" },
+                { "tokenId": "t2", "text": "habe" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "das" },
+                { "tokenId": "t5", "text": "nicht gemeint." },
+                { "tokenId": "t6", "text": "bin" },
+                { "tokenId": "t7", "text": "nicht meinen." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "meinen forms the perfect with haben and the participle gemeint.",
+                "fr": "meinen forme le parfait avec haben et le participe gemeint.",
+                "de": "meinen bildet das Perfekt mit haben und dem Partizip gemeint."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "kursleiterin",
+                  "before": "Guten Tag, Herr Novak. Ihre Anmeldung ist leider nicht vollständig.",
+                  "translation": {
+                    "en": "Hello, Mr Novak. Unfortunately, your registration is not complete.",
+                    "fr": "Bonjour, monsieur Novak. Malheureusement, votre inscription n’est pas complète."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "teilnehmer",
+                  "before": "Guten Tag.",
+                  "translation": {
+                    "en": "Hello. What exactly do you mean by “not complete”?",
+                    "fr": "Bonjour. Qu’entendez-vous exactement par « pas complète » ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "was-genau",
+                    "accepted": {
+                      "answers": [
+                        "Was genau meinen Sie mit",
+                        "Was meinen Sie genau mit",
+                        "Was genau verstehen Sie unter",
+                        "Was verstehen Sie genau unter"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks about an unclear word: Was genau meinen Sie mit …?",
+                      "fr": "Il demande le sens d’un mot peu clair : Was genau meinen Sie mit …?",
+                      "de": "Er fragt nach einem unklaren Wort: Was genau meinen Sie mit …?"
+                    }
+                  },
+                  "after": "„nicht vollständig“?"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "kursleiterin",
+                  "before": "Es fehlt noch ein Dokument mit Ihrem Foto.",
+                  "translation": {
+                    "en": "A document with your photo is still missing.",
+                    "fr": "Il manque encore un document avec votre photo."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "teilnehmer",
+                  "before": "",
+                  "translation": {
+                    "en": "By that, do you mean my ID card?",
+                    "fr": "Voulez-vous dire par là ma carte d’identité ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "meinen-sie-damit",
+                    "accepted": {
+                      "answers": ["Meinen Sie damit", "Damit meinen Sie", "Meinen Sie"]
+                    },
+                    "answerExplanation": {
+                      "en": "He suggests what she could mean: Meinen Sie damit + accusative.",
+                      "fr": "Il propose ce qu’elle veut peut-être dire : Meinen Sie damit + accusatif.",
+                      "de": "Er schlägt vor, was sie meinen könnte: Meinen Sie damit + Akkusativ."
+                    }
+                  },
+                  "after": "meinen Ausweis?"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "kursleiterin",
+                  "before": "Ja, eine Kopie genügt. Und noch etwas: Am Montag bin ich nicht da.",
+                  "translation": {
+                    "en": "Yes, a copy is enough. And one more thing: I’m not here on Monday.",
+                    "fr": "Oui, une copie suffit. Et encore une chose : lundi, je ne suis pas là."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "teilnehmer",
+                  "before": "",
+                  "translation": {
+                    "en": "Have I understood you correctly that the class on Monday is cancelled?",
+                    "fr": "Ai-je bien compris que le cours de lundi est annulé ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "richtig-verstanden",
+                    "accepted": {
+                      "answers": [
+                        "Habe ich Sie richtig verstanden, dass",
+                        "Habe ich richtig verstanden, dass",
+                        "Habe ich das richtig verstanden, dass",
+                        "Habe ich es richtig verstanden, dass",
+                        "Hab ich Sie richtig verstanden, dass",
+                        "Verstehe ich Sie richtig, dass",
+                        "Verstehe ich das richtig, dass",
+                        "Verstehe ich richtig, dass"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He checks what he has understood; ausfällt is at the end, so dass is needed.",
+                      "fr": "Il vérifie ce qu’il a compris ; ausfällt est à la fin, il faut donc dass.",
+                      "de": "Er prüft, was er verstanden hat; ausfällt steht am Ende, also braucht man dass."
+                    }
+                  },
+                  "after": "der Kurs am Montag ausfällt?"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "kursleiterin",
+                  "before": "Nein, das ist ein Missverständnis. Eine Kollegin unterrichtet dann für mich.",
+                  "translation": {
+                    "en": "No, that’s a misunderstanding. A colleague will be teaching for me then.",
+                    "fr": "Non, c’est un malentendu. Une collègue fera cours à ma place."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "teilnehmer",
+                  "before": "",
+                  "translation": {
+                    "en": "So that means we have class as usual on Monday?",
+                    "fr": "Cela veut donc dire que nous avons cours normalement lundi ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "das-heisst-also",
+                    "accepted": {
+                      "answers": [
+                        "Das heißt also",
+                        "Das heißt",
+                        "Also heißt das",
+                        "Das bedeutet also",
+                        "Das bedeutet",
+                        "Also bedeutet das"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He draws a conclusion; a main clause follows the comma: Das heißt also, wir haben …",
+                      "fr": "Il tire une conclusion ; une principale suit la virgule : Das heißt also, wir haben …",
+                      "de": "Er zieht einen Schluss; nach dem Komma folgt ein Hauptsatz: Das heißt also, wir haben …"
+                    }
+                  },
+                  "after": ", wir haben am Montag ganz normal Unterricht?"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "kursleiterin",
+                  "before": "Richtig. Üben Sie bis dahin bitte Sätze mit Konjunktionen.",
+                  "translation": {
+                    "en": "That’s right. Until then, please practise sentences with conjunctions.",
+                    "fr": "C’est ça. D’ici là, entraînez-vous à faire des phrases avec des conjonctions, s’il vous plaît."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "teilnehmer",
+                  "before": "Was für Sätze?",
+                  "translation": {
+                    "en": "What kind of sentences? Could you give an example?",
+                    "fr": "Quel genre de phrases ? Pourriez-vous donner un exemple ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "beispiel-geben",
+                    "accepted": {
+                      "answers": [
+                        "Könnten Sie ein Beispiel geben",
+                        "Könnten Sie mir ein Beispiel geben",
+                        "Könnten Sie ein Beispiel nennen",
+                        "Könnten Sie mir ein Beispiel nennen",
+                        "Könnten Sie bitte ein Beispiel geben",
+                        "Könnten Sie mir bitte ein Beispiel geben",
+                        "Könnten Sie bitte ein Beispiel nennen",
+                        "Könnten Sie mir bitte ein Beispiel nennen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks politely for an example: Könnten Sie ein Beispiel geben?",
+                      "fr": "Il demande poliment un exemple : Könnten Sie ein Beispiel geben?",
+                      "de": "Er bittet höflich um ein Beispiel: Könnten Sie ein Beispiel geben?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "kursleiterin",
+                  "before": "Gern: „Ich lerne Deutsch, weil ich hier arbeite.“",
+                  "translation": {
+                    "en": "Of course: “I’m learning German because I work here.”",
+                    "fr": "Volontiers : « J’apprends l’allemand parce que je travaille ici. »"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "teilnehmer",
+                  "before": "Jetzt ist alles klar. Vielen Dank, Frau Keller!",
+                  "translation": {
+                    "en": "Everything is clear now. Thank you very much, Ms Keller!",
+                    "fr": "Maintenant, tout est clair. Merci beaucoup, madame Keller !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

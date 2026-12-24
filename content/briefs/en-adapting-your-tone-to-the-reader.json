@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 2,
+  "id": "en-adapting-your-tone-to-the-reader",
+  "lang": "en",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Can’t make it or unable to attend? Adapting your tone to the reader",
+  "objective": {
+    "en": "Write the same message for a close friend and for a manager: decline, ask, apologise and offer to be contacted in the right tone.",
+    "fr": "Écrire le même message à un ami proche et à un responsable : décliner, demander, s’excuser et se dire joignable sur le bon ton.",
+    "de": "Dieselbe Nachricht an enge Freunde und an Vorgesetzte schreiben: im passenden Ton absagen, bitten, sich entschuldigen und Kontakt anbieten."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T05:44:58.280Z",
+    "inputHashes": { "outline": "271cc86a87aad4354af2fab6a61a81ece3a946b9a6288bc6fa1d5522a5da9c8d" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "Maya has messages to write to her close friend Zoe and to her manager, Ms Harper; her flatmate Ben helps her find the right tone.",
+    "fr": "Maya doit écrire à son amie proche Zoe et à sa responsable, Mme Harper ; son colocataire Ben l’aide à trouver le bon ton.",
+    "de": "Maya muss ihrer engen Freundin Zoe und ihrer Vorgesetzten, Frau Harper, schreiben; ihr Mitbewohner Ben hilft ihr, den richtigen Ton zu finden."
+  },
+  "coverageNotes": {
+    "en": "Four messages, each in an informal and a formal version: declining (Can’t make it, I’m afraid I won’t be able to), asking (Any chance you could, I would be grateful if you could), apologising (Sorry about, Please accept my apologies for) and offering contact (Give me a shout if, Please do not hesitate to contact me if).",
+    "fr": "Quatre messages, chacun en version familière et en version formelle : décliner (Can’t make it, I’m afraid I won’t be able to), demander (Any chance you could, I would be grateful if you could), s’excuser (Sorry about, Please accept my apologies for) et se dire joignable (Give me a shout if, Please do not hesitate to contact me if).",
+    "de": "Vier Nachrichten, jeweils informell und formell: absagen (Can’t make it, I’m afraid I won’t be able to), bitten (Any chance you could, I would be grateful if you could), sich entschuldigen (Sorry about, Please accept my apologies for) und Kontakt anbieten (Give me a shout if, Please do not hesitate to contact me if)."
+  },
+  "prerequisites": [],
+  "roles": [
+    { "id": "maya", "label": "Maya", "translation": { "fr": "Maya", "de": "Maya" } },
+    { "id": "ben", "label": "Ben", "translation": { "fr": "Ben", "de": "Ben" } }
+  ],
+  "expressions": [
+    {
+      "id": "cant-make-it",
+      "text": "Can’t make it",
+      "openEnd": true,
+      "translations": { "fr": ["Je peux pas venir"], "de": ["Ich schaff’s nicht"] },
+      "explanation": {
+        "en": "Informal: says you can’t come. Dropping I at the start gives the tone of a quick text to a friend.",
+        "fr": "Familier : pour dire que tu ne peux pas venir. Sans I au début, on a le ton d’un petit message à un ami.",
+        "de": "Informell: Du sagst, dass du nicht kommen kannst. Ohne I am Anfang klingt es wie eine kurze Nachricht an Freunde."
+      },
+      "example": {
+        "text": "Can’t make it tonight, sorry!",
+        "translation": {
+          "fr": "Je peux pas venir ce soir, désolée !",
+          "de": "Ich schaff’s heute Abend nicht, sorry!"
+        }
+      }
+    },
+    {
+      "id": "afraid-wont-be-able",
+      "text": "I’m afraid I won’t be able to",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je crains de ne pas pouvoir"],
+        "de": ["Leider wird es mir nicht möglich sein,"]
+      },
+      "explanation": {
+        "en": "Formal and polite: I’m afraid softens the bad news. A base verb follows, such as attend.",
+        "fr": "Formel et poli : I’m afraid adoucit la mauvaise nouvelle. On continue avec une base verbale, comme attend.",
+        "de": "Formell und höflich: I’m afraid mildert die schlechte Nachricht. Danach steht ein Verb in der Grundform, etwa attend."
+      },
+      "example": {
+        "text": "I’m afraid I won’t be able to attend this evening.",
+        "translation": {
+          "fr": "Je crains de ne pas pouvoir être présente ce soir.",
+          "de": "Leider wird es mir nicht möglich sein, heute Abend teilzunehmen."
+        }
+      }
+    },
+    {
+      "id": "any-chance",
+      "text": "Any chance you could",
+      "openEnd": true,
+      "translations": { "fr": ["Tu crois que tu pourrais"], "de": ["Meinst du, du könntest"] },
+      "explanation": {
+        "en": "Informal request to someone you know well; short for Is there any chance you could …? It ends with a question mark.",
+        "fr": "Demande familière à quelqu’un que tu connais bien ; forme courte de Is there any chance you could …? Elle se termine par un point d’interrogation.",
+        "de": "Informelle Bitte an jemanden, den du gut kennst; kurz für Is there any chance you could …? Am Ende steht ein Fragezeichen."
+      },
+      "example": {
+        "text": "Any chance you could cover my shift on Monday?",
+        "translation": {
+          "fr": "Tu crois que tu pourrais me remplacer lundi ?",
+          "de": "Meinst du, du könntest am Montag meine Schicht übernehmen?"
+        }
+      }
+    },
+    {
+      "id": "would-be-grateful",
+      "text": "I would be grateful if you could",
+      "openEnd": true,
+      "translations": {
+        "fr": [
+          "Je vous serais reconnaissante de bien vouloir",
+          "Je vous serais reconnaissant de bien vouloir"
+        ],
+        "de": ["Ich wäre Ihnen dankbar, wenn Sie … könnten"]
+      },
+      "explanation": {
+        "en": "Formal request, typical of emails. It is a statement, so it ends with a full stop.",
+        "fr": "Demande formelle, typique des e-mails. C’est une affirmation, elle se termine donc par un point.",
+        "de": "Formelle Bitte, typisch für E-Mails. Es ist ein Aussagesatz, also steht am Ende ein Punkt."
+      },
+      "example": {
+        "text": "I would be grateful if you could confirm the date.",
+        "translation": {
+          "fr": "Je vous serais reconnaissante de bien vouloir confirmer la date.",
+          "de": "Ich wäre Ihnen dankbar, wenn Sie den Termin bestätigen könnten."
+        }
+      }
+    },
+    {
+      "id": "sorry-about",
+      "text": "Sorry about",
+      "openEnd": true,
+      "translations": { "fr": ["Désolée pour", "Désolé pour"], "de": ["Sorry wegen"] },
+      "explanation": {
+        "en": "Quick, informal apology: Sorry about + noun.",
+        "fr": "Excuse rapide et familière : Sorry about + nom.",
+        "de": "Kurze, informelle Entschuldigung: Sorry about + Nomen."
+      },
+      "example": {
+        "text": "Sorry about last night!",
+        "translation": { "fr": "Désolée pour hier soir !", "de": "Sorry wegen gestern Abend!" }
+      }
+    },
+    {
+      "id": "accept-my-apologies",
+      "text": "Please accept my apologies for",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je vous prie d’accepter mes excuses pour"],
+        "de": ["Ich bitte Sie um Entschuldigung für"]
+      },
+      "explanation": {
+        "en": "Formal written apology: for + noun or -ing form.",
+        "fr": "Excuse écrite formelle : for + nom ou forme en -ing.",
+        "de": "Formelle schriftliche Entschuldigung: for + Nomen oder -ing-Form."
+      },
+      "example": {
+        "text": "Please accept my apologies for the misunderstanding.",
+        "translation": {
+          "fr": "Je vous prie d’accepter mes excuses pour le malentendu.",
+          "de": "Ich bitte Sie um Entschuldigung für das Missverständnis."
+        }
+      }
+    },
+    {
+      "id": "give-me-a-shout",
+      "text": "Give me a shout if",
+      "openEnd": true,
+      "translations": { "fr": ["Fais-moi signe si"], "de": ["Sag einfach Bescheid, wenn"] },
+      "explanation": {
+        "en": "Informal British way to say contact me. Nobody has to shout!",
+        "fr": "Façon britannique familière de dire « contacte-moi ». Personne n’a besoin de crier !",
+        "de": "Informelle britische Art, „melde dich“ zu sagen. Niemand muss dabei rufen!"
+      },
+      "example": {
+        "text": "Give me a shout if you’re in town.",
+        "translation": {
+          "fr": "Fais-moi signe si tu es en ville.",
+          "de": "Sag einfach Bescheid, wenn du in der Stadt bist."
+        }
+      }
+    },
+    {
+      "id": "do-not-hesitate",
+      "text": "Please do not hesitate to contact me if",
+      "openEnd": true,
+      "translations": {
+        "fr": ["N’hésitez pas à me contacter si"],
+        "de": ["Bitte zögern Sie nicht, mich zu kontaktieren, wenn"]
+      },
+      "explanation": {
+        "en": "Formal closing line of an email. The full form do not sounds more formal than don’t.",
+        "fr": "Phrase formelle pour finir un e-mail. La forme pleine do not est plus formelle que don’t.",
+        "de": "Formeller Schlusssatz einer E-Mail. Die volle Form do not klingt formeller als don’t."
+      },
+      "example": {
+        "text": "Please do not hesitate to contact me if you need more information.",
+        "translation": {
+          "fr": "N’hésitez pas à me contacter si vous avez besoin de plus d’informations.",
+          "de": "Bitte zögern Sie nicht, mich zu kontaktieren, wenn Sie weitere Informationen benötigen."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
