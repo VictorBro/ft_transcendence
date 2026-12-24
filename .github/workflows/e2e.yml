@@ -13,7 +13,8 @@ name: e2e
 # Every spec runs on Chromium, Firefox and WebKit (the additional browsers
 # minor), in parts with a job and a stack each: the specs that play lessons, and
 # the rest (E2E_PART, see e2e/playwright.config.ts). Chromium has a third part,
-# the tests that play every French A1 lesson, which the other engines skip.
+# the tests that play up to 12 French A1 lessons of each kind, which the other
+# engines skip.
 # WebKit, the slowest engine, runs the rest as two shards. Playwright's --shard
 # cuts by test count in file order: even there, but on the whole suite it put
 # nearly every slow test in one half. The gate at the end carries the check the

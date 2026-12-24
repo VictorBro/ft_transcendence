@@ -26,8 +26,9 @@ const restartRun = Boolean(process.env.E2E_RESTART);
 // jobs take about the same time:
 //   lesson   the specs that play lessons in the browser;
 //   rest     every other spec: a new one lands here without anyone listing it;
-//   content  the @content tests, which play every French A1 lesson. Chromium
-//            only: the other engines skip them, so they have no such job.
+//   content  the @content tests, which play up to 12 French A1 lessons of each
+//            kind. Chromium only: the other engines skip them, so they have no
+//            such job.
 // Unset, everything runs.
 const PARTS = ['lesson', 'rest', 'content'];
 const part = process.env.E2E_PART;
