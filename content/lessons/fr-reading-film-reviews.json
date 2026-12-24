@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-film-reviews",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire des critiques de film",
+  "objective": {
+    "en": "Read two short reviews of the same film, say whether each writer liked it or not, and pick out the words that show it.",
+    "fr": "Lire deux critiques courtes du même film, dire si chaque auteur l’a aimé ou non et relever les mots qui le montrent.",
+    "de": "Zwei kurze Kritiken zum selben Film lesen, sagen, ob er den Verfassern gefallen hat, und die Wörter finden, die das zeigen."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:48:38.729Z",
+    "inputHashes": {
+      "outline": "8f0db075e0c7c8816f466ca71ff2053fda3dfd23598e1aaa182210acc8271ea7",
+      "brief": "795caefb90c9304abbb7e1a9381c0346173f8bbac1b7e6d59d8da7eda092b03e"
+    }
+  },
+  "kind": "reading",
+  "theme": "free_time",
+  "genre": "review",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Le Dernier Phare : vos critiques",
+      "meta": ["Comédie dramatique, 2 h 10", "Réalisatrice : Anne Morel"],
+      "paragraphs": [
+        "Nadia, le 12 mars",
+        "Ce film est un vrai bijou ! C’est l’histoire d’un vieux gardien de phare et de sa petite-fille. Au début, ils ne se parlent pas, puis ils deviennent amis. Les acteurs sont excellents et les images de la mer sont magnifiques. J’ai ri, j’ai pleuré, et je n’ai pas vu le temps passer. À voir absolument, au cinéma et en famille !",
+        "Hugo, le 15 mars",
+        "Quelle déception ! D’accord, les images sont belles et la musique est jolie. Mais l’histoire est trop lente : pendant deux heures, il ne se passe presque rien. On s’ennuie beaucoup, et mon voisin a même dormi ! À mon avis, ce n’est pas la peine d’acheter un billet. Regardez plutôt le premier film de la réalisatrice : il est beaucoup plus drôle."
+      ],
+      "highlights": [
+        { "keywordId": "vrai-bijou", "text": "un vrai bijou" },
+        { "keywordId": "temps-passer", "text": "je n’ai pas vu le temps passer" },
+        { "keywordId": "a-voir", "text": "À voir absolument" },
+        { "keywordId": "deception", "text": "déception" },
+        { "keywordId": "lent", "text": "lente" },
+        { "keywordId": "on-sennuie", "text": "On s’ennuie" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Taxi pour Marseille : vos avis",
+      "meta": ["Comédie policière, 1 h 45"],
+      "paragraphs": [
+        "Karim, le 3 mai\nQuelle déception ! L’actrice principale joue bien, mais l’histoire est trop compliquée. On s’ennuie vite et je n’ai pas ri. Restez à la maison !",
+        "Julie, le 6 mai\nUn vrai bijou ! C’est drôle, il y a du suspense et la fin est une surprise. Je n’ai pas vu le temps passer. À voir absolument, mais pas avec de jeunes enfants."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "vrai-bijou",
+                "temps-passer",
+                "a-voir",
+                "deception",
+                "lent",
+                "on-sennuie"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "vrai-bijou",
+                "temps-passer",
+                "a-voir",
+                "deception",
+                "lent",
+                "on-sennuie"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 115,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 95
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Pourquoi Nadia et Hugo écrivent-ils ces textes ?",
+              "options": [
+                { "optionId": "o1", "text": "Pour inviter des amis au cinéma" },
+                { "optionId": "o2", "text": "Pour donner leur avis sur un film" },
+                { "optionId": "o3", "text": "Pour vendre des billets de cinéma" },
+                { "optionId": "o4", "text": "Pour demander l’heure d’un film" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The title says vos critiques, and each writer judges the film: un vrai bijou for Nadia, quelle déception for Hugo.",
+                "fr": "Le titre dit vos critiques, et chaque auteur juge le film : un vrai bijou pour Nadia, quelle déception pour Hugo.",
+                "de": "Im Titel steht vos critiques, und beide bewerten den Film: un vrai bijou bei Nadia, quelle déception bei Hugo."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-nadia",
+              "question": "Que pense Nadia du film ?",
+              "options": [
+                { "optionId": "o1", "text": "Elle le trouve trop long." },
+                { "optionId": "o2", "text": "Elle aime les images, mais pas l’histoire." },
+                { "optionId": "o3", "text": "Elle l’a adoré." },
+                { "optionId": "o4", "text": "Elle le trouve trop triste." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Un vrai bijou, je n’ai pas vu le temps passer and à voir absolument are all very positive. She cried (j’ai pleuré), but she does not complain about it.",
+                "fr": "Un vrai bijou, je n’ai pas vu le temps passer et à voir absolument sont très positifs. Elle a pleuré, mais ce n’est pas un reproche.",
+                "de": "Un vrai bijou, je n’ai pas vu le temps passer und à voir absolument sind sehr positiv. Sie hat geweint (j’ai pleuré), aber das ist keine Kritik."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-hugo-words",
+              "question": "Quels mots montrent que Hugo n’a pas aimé le film ?",
+              "options": [
+                { "optionId": "o1", "text": "« On s’ennuie beaucoup »" },
+                { "optionId": "o2", "text": "« les images sont belles »" },
+                { "optionId": "o3", "text": "« la musique est jolie »" },
+                { "optionId": "o4", "text": "« j’ai ri, j’ai pleuré »" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "On s’ennuie is negative. Hugo also names two good points, the images and the music. J’ai ri, j’ai pleuré is in Nadia’s review.",
+                "fr": "On s’ennuie est négatif. Hugo cite aussi deux points positifs, les images et la musique. J’ai ri, j’ai pleuré est dans la critique de Nadia.",
+                "de": "On s’ennuie ist negativ. Hugo nennt auch zwei gute Punkte, die Bilder und die Musik. J’ai ri, j’ai pleuré steht in Nadias Kritik."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-agree",
+              "question": "Sur quel point Nadia et Hugo sont-ils d’accord ?",
+              "options": [
+                { "optionId": "o1", "text": "L’histoire est trop lente." },
+                { "optionId": "o2", "text": "Il faut voir ce film en famille." },
+                { "optionId": "o3", "text": "Le film est très drôle." },
+                { "optionId": "o4", "text": "Les images sont belles." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Nadia writes that the images sont magnifiques, and Hugo that they sont belles. D’accord introduces what he admits before his criticism with mais.",
+                "fr": "Nadia écrit que les images sont magnifiques, et Hugo qu’elles sont belles. D’accord introduit un point positif avant la critique avec mais.",
+                "de": "Nadia schreibt, die Bilder sont magnifiques, und Hugo, sie sont belles. D’accord leitet das Positive ein, dann folgt mit mais die Kritik."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-advice",
+              "statement": "Hugo conseille d’aller voir Le Dernier Phare au cinéma.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: ce n’est pas la peine d’acheter un billet means it is not worth buying a ticket. He recommends the director’s first film.",
+                "fr": "Faux : ce n’est pas la peine d’acheter un billet veut dire qu’il ne faut pas y aller. Il conseille le premier film de la réalisatrice.",
+                "de": "Falsch: ce n’est pas la peine d’acheter un billet heißt, dass es sich nicht lohnt, eine Karte zu kaufen. Er empfiehlt den ersten Film der Regisseurin."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 90,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Hugo cite deux points positifs." },
+                { "pieceId": "p2", "text": "Nadia parle des acteurs et des images." },
+                { "pieceId": "p6", "text": "Hugo conseille un autre film." },
+                { "pieceId": "p1", "text": "Nadia présente l’histoire du film." },
+                { "pieceId": "p5", "text": "Hugo explique pourquoi on s’ennuie." },
+                { "pieceId": "p3", "text": "Nadia conseille d’aller voir le film." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5", "p6"]],
+              "answerExplanation": {
+                "en": "Nadia: the story, then the actors and images, then her advice (À voir absolument). Hugo: the good points (D’accord…), then the criticism (Mais…), then his advice (Regardez plutôt…).",
+                "fr": "Nadia : l’histoire, puis les acteurs et les images, puis son conseil (À voir absolument). Hugo : les points positifs (D’accord…), puis la critique (Mais…), puis son conseil (Regardez plutôt…).",
+                "de": "Nadia: die Geschichte, dann Schauspieler und Bilder, dann ihr Rat (À voir absolument). Hugo: das Positive (D’accord…), dann die Kritik (Mais…), dann sein Rat (Regardez plutôt…)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 149,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-karim",
+              "question": "Karim a-t-il aimé le film ?",
+              "options": [
+                { "optionId": "o1", "text": "Oui, il a beaucoup ri." },
+                { "optionId": "o2", "text": "Non, il s’est ennuyé." },
+                { "optionId": "o3", "text": "Oui, mais il n’aime pas l’actrice." },
+                { "optionId": "o4", "text": "Non, il trouve le film trop court." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Quelle déception and on s’ennuie vite show a negative opinion.",
+                "fr": "Quelle déception et on s’ennuie vite montrent un avis négatif.",
+                "de": "Quelle déception und on s’ennuie vite zeigen eine negative Meinung."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-good-point",
+              "question": "Qu’est-ce que Karim trouve bien dans le film ?",
+              "options": [
+                { "optionId": "o1", "text": "L’histoire" },
+                { "optionId": "o2", "text": "La fin" },
+                { "optionId": "o3", "text": "La musique" },
+                { "optionId": "o4", "text": "L’actrice principale" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "L’actrice principale joue bien is his one positive point. He finds the story too complicated and says nothing about the ending or the music.",
+                "fr": "L’actrice principale joue bien est son seul point positif. Il trouve l’histoire trop compliquée et ne parle ni de la fin ni de la musique.",
+                "de": "L’actrice principale joue bien ist sein einziger positiver Punkt. Die Geschichte findet er zu kompliziert, das Ende und die Musik erwähnt er nicht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-julie-words",
+              "question": "Quels mots montrent que Julie a aimé le film ?",
+              "options": [
+                { "optionId": "o1", "text": "« Un vrai bijou »" },
+                { "optionId": "o2", "text": "« Quelle déception »" },
+                { "optionId": "o3", "text": "« pas avec de jeunes enfants »" },
+                { "optionId": "o4", "text": "« On s’ennuie vite »" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Un vrai bijou is a big compliment. Quelle déception and on s’ennuie vite are Karim’s words; pas avec de jeunes enfants is a warning.",
+                "fr": "Un vrai bijou est un grand compliment. Quelle déception et on s’ennuie vite sont les mots de Karim ; pas avec de jeunes enfants est un avertissement.",
+                "de": "Un vrai bijou ist ein großes Kompliment. Quelle déception und on s’ennuie vite schreibt Karim; pas avec de jeunes enfants ist eine Warnung."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-ending",
+              "statement": "Julie a été surprise par la fin du film.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: she writes la fin est une surprise.",
+                "fr": "Vrai : elle écrit la fin est une surprise.",
+                "de": "Richtig: Sie schreibt la fin est une surprise."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-children",
+              "question": "D’après Julie, qui ne doit pas voir ce film ?",
+              "options": [
+                { "optionId": "o1", "text": "Les adolescents" },
+                { "optionId": "o2", "text": "Les grands-parents" },
+                { "optionId": "o3", "text": "Les jeunes enfants" },
+                { "optionId": "o4", "text": "Les étudiants" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She recommends the film, mais pas avec de jeunes enfants: not with young children.",
+                "fr": "Elle conseille le film, mais pas avec de jeunes enfants.",
+                "de": "Sie empfiehlt den Film, mais pas avec de jeunes enfants: aber nicht mit kleinen Kindern."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-a-medicine-box",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire une boîte de médicament",
+  "objective": {
+    "en": "Read the box and leaflet of a common medicine and say how much to take, when, for how many days, and who should not take it.",
+    "fr": "Lire la boîte et la notice d’un médicament courant et dire combien en prendre, quand, combien de jours et pour qui il est déconseillé.",
+    "de": "Die Packung und den Beipackzettel eines gängigen Medikaments lesen und sagen, wie viel man nimmt, wann, wie viele Tage und für wen es nicht empfohlen ist."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:17:51.878Z",
+    "inputHashes": {
+      "outline": "fc78ed8881a1a0d525e16c883df203234fb520007659de784ba29aba63cd9ed4",
+      "brief": "d8bd37a8027449b1e3b54e581300ca40fc2c19e9193d29598767829a83dc2d63"
+    }
+  },
+  "kind": "reading",
+  "theme": "health",
+  "genre": "other",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Rhumelix",
+      "meta": ["Rhume et nez qui coule", "Boîte de 10 comprimés"],
+      "paragraphs": [
+        "Pourquoi prendre ce médicament ?\nRhumelix soulage les symptômes du rhume : nez qui coule, éternuements, mal de tête.",
+        "Comment le prendre ?\nAdultes et enfants dès 12 ans : prenez deux comprimés par jour, un le matin et un le soir, pendant les repas, avec un grand verre d’eau. Ne dépassez pas deux comprimés par jour.",
+        "Pendant combien de temps ?\nNe prenez pas ce médicament pendant plus de cinq jours. Si vous êtes encore malade après cinq jours, allez voir un médecin.",
+        "Pour qui est-il déconseillé ?\nCe médicament est déconseillé aux femmes enceintes et aux enfants de moins de 12 ans.",
+        "Attention !\nRhumelix peut donner envie de dormir : ne conduisez pas après la prise. Gardez la boîte hors de portée des enfants."
+      ],
+      "highlights": [
+        { "keywordId": "soulager", "text": "soulage" },
+        { "keywordId": "des", "text": "dès" },
+        { "keywordId": "depasser", "text": "dépassez" },
+        { "keywordId": "deconseille", "text": "déconseillé" },
+        { "keywordId": "enceinte", "text": "enceintes" },
+        { "keywordId": "hors-de-portee", "text": "hors de portée" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Tussilys sirop",
+      "meta": ["Toux sèche", "Flacon de 150 ml"],
+      "paragraphs": [
+        "Ce sirop calme la toux sèche chez l’adulte et l’enfant dès 6 ans.",
+        "Adultes et enfants de plus de 12 ans : une cuillère trois fois par jour, après les repas.\nEnfants de 6 à 12 ans : une cuillère le soir.",
+        "Ne dépassez pas trois jours de traitement. Si la toux continue, demandez conseil à votre médecin.",
+        "Déconseillé aux personnes diabétiques : ce sirop contient du sucre."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "soulager",
+                "des",
+                "depasser",
+                "deconseille",
+                "enceinte",
+                "hors-de-portee"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "soulager",
+                "des",
+                "depasser",
+                "deconseille",
+                "enceinte",
+                "hors-de-portee"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 110,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 90
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "À quoi sert ce document ?",
+              "options": [
+                { "optionId": "o1", "text": "À donner les horaires d’une pharmacie" },
+                { "optionId": "o2", "text": "À expliquer comment prendre un médicament" },
+                { "optionId": "o3", "text": "À confirmer un rendez-vous chez le médecin" },
+                { "optionId": "o4", "text": "À donner des conseils pour bien manger" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The headings show it: Pourquoi prendre ce médicament ? Comment le prendre ? Pendant combien de temps ? This is a medicine leaflet.",
+                "fr": "Les titres le montrent : Pourquoi prendre ce médicament ? Comment le prendre ? Pendant combien de temps ? C’est la notice d’un médicament.",
+                "de": "Die Überschriften zeigen es: Pourquoi prendre ce médicament ? Comment le prendre ? Pendant combien de temps ? Das ist ein Beipackzettel."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-dose",
+              "question": "Combien de comprimés peut-on prendre par jour, au maximum ?",
+              "options": [
+                { "optionId": "o1", "text": "Un" },
+                { "optionId": "o2", "text": "Cinq" },
+                { "optionId": "o3", "text": "Deux" },
+                { "optionId": "o4", "text": "Dix" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Ne dépassez pas deux comprimés par jour. Five is the number of days, ten the number of tablets in the box.",
+                "fr": "Ne dépassez pas deux comprimés par jour. Cinq, c’est le nombre de jours, et dix, le nombre de comprimés dans la boîte.",
+                "de": "Ne dépassez pas deux comprimés par jour. Fünf ist die Zahl der Tage, zehn die Zahl der Tabletten in der Packung."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-when",
+              "question": "Quand faut-il prendre les comprimés ?",
+              "options": [
+                { "optionId": "o1", "text": "Le matin et le soir, pendant les repas" },
+                { "optionId": "o2", "text": "Le matin et le midi, avant les repas" },
+                { "optionId": "o3", "text": "Le midi et le soir, après les repas" },
+                { "optionId": "o4", "text": "Le soir seulement, avant de dormir" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The leaflet says: un le matin et un le soir, pendant les repas. You take them while you eat, not before or after.",
+                "fr": "La notice dit : un le matin et un le soir, pendant les repas. On les prend en mangeant, pas avant ni après.",
+                "de": "Im Beipackzettel steht: un le matin et un le soir, pendant les repas. Man nimmt sie beim Essen, nicht davor oder danach."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-days",
+              "statement": "On peut prendre Rhumelix pendant une semaine.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: a week is seven days, and the leaflet says pas pendant plus de cinq jours. After that, you see a doctor.",
+                "fr": "Faux : une semaine, c’est sept jours, et la notice dit pas pendant plus de cinq jours. Après, on va voir un médecin.",
+                "de": "Falsch: Eine Woche hat sieben Tage, und im Beipackzettel steht pas pendant plus de cinq jours. Danach geht man zum Arzt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-who",
+              "question": "À qui ce médicament est-il déconseillé ?",
+              "options": [
+                { "optionId": "o1", "text": "À un adolescent de 14 ans" },
+                { "optionId": "o2", "text": "À un homme de 40 ans" },
+                { "optionId": "o3", "text": "À une femme de 60 ans" },
+                { "optionId": "o4", "text": "À un enfant de 10 ans" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "It is déconseillé aux enfants de moins de 12 ans, and a 10-year-old is under 12. The three others are over 12.",
+                "fr": "Il est déconseillé aux enfants de moins de 12 ans, et un enfant de 10 ans a moins de 12 ans. Les trois autres ont plus de 12 ans.",
+                "de": "Es ist déconseillé aux enfants de moins de 12 ans, und ein zehnjähriges Kind ist unter 12. Die drei anderen sind über 12."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Le nombre de jours de traitement" },
+                { "pieceId": "p5", "text": "Le conseil pour les personnes qui conduisent" },
+                { "pieceId": "p1", "text": "Les symptômes que le médicament soulage" },
+                {
+                  "pieceId": "p4",
+                  "text": "Les personnes qui ne doivent pas prendre le médicament"
+                },
+                { "pieceId": "p2", "text": "Le nombre de comprimés par jour" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Follow the headings: Pourquoi (symptoms), Comment (tablets a day), Pendant combien de temps (days), Pour qui (people), then Attention (driving).",
+                "fr": "Suis les titres : Pourquoi (les symptômes), Comment (les comprimés par jour), Pendant combien de temps (les jours), Pour qui (les personnes), puis Attention (conduire).",
+                "de": "Folge den Überschriften: Pourquoi (Symptome), Comment (Tabletten pro Tag), Pendant combien de temps (Tage), Pour qui (Personen), dann Attention (Autofahren)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 149,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-why",
+              "question": "Pour quel problème prend-on ce sirop ?",
+              "options": [
+                { "optionId": "o1", "text": "Le nez qui coule" },
+                { "optionId": "o2", "text": "La toux" },
+                { "optionId": "o3", "text": "La fièvre" },
+                { "optionId": "o4", "text": "Le mal de tête" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Ce sirop calme la toux sèche: it is for a dry cough.",
+                "fr": "Ce sirop calme la toux sèche : on le prend quand on tousse.",
+                "de": "Ce sirop calme la toux sèche: Er ist gegen trockenen Husten."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-dose",
+              "question": "Combien de cuillères un adulte prend-il par jour ?",
+              "options": [
+                { "optionId": "o1", "text": "Une" },
+                { "optionId": "o2", "text": "Deux" },
+                { "optionId": "o3", "text": "Six" },
+                { "optionId": "o4", "text": "Trois" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Une cuillère trois fois par jour makes three spoonfuls a day. One a day is for children from 6 to 12.",
+                "fr": "Une cuillère trois fois par jour, cela fait trois cuillères. Une par jour, c’est pour les enfants de 6 à 12 ans.",
+                "de": "Une cuillère trois fois par jour sind drei Löffel am Tag. Einer pro Tag gilt für Kinder von 6 bis 12 Jahren."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-child",
+              "question": "Quand un enfant de 8 ans prend-il ce sirop ?",
+              "options": [
+                { "optionId": "o1", "text": "Le soir" },
+                { "optionId": "o2", "text": "Le matin" },
+                { "optionId": "o3", "text": "Le matin et le soir" },
+                { "optionId": "o4", "text": "Après chaque repas" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Look at the line Enfants de 6 à 12 ans: une cuillère le soir. After meals is for people over 12.",
+                "fr": "Regarde la ligne Enfants de 6 à 12 ans : une cuillère le soir. Après les repas, c’est pour les plus de 12 ans.",
+                "de": "Schau auf die Zeile Enfants de 6 à 12 ans: une cuillère le soir. Nach dem Essen gilt für Personen über 12."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-days",
+              "statement": "On peut prendre ce sirop pendant cinq jours.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: ne dépassez pas trois jours de traitement. If the cough goes on, you ask a doctor.",
+                "fr": "Faux : ne dépassez pas trois jours de traitement. Si la toux continue, on demande conseil à un médecin.",
+                "de": "Falsch: ne dépassez pas trois jours de traitement. Wenn der Husten bleibt, fragt man einen Arzt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-who",
+              "question": "Qui ne doit pas prendre ce sirop ?",
+              "options": [
+                { "optionId": "o1", "text": "Un enfant de 7 ans qui tousse" },
+                { "optionId": "o2", "text": "Une adolescente de 15 ans qui tousse" },
+                { "optionId": "o3", "text": "Un adulte diabétique qui tousse" },
+                { "optionId": "o4", "text": "Un homme de 50 ans qui tousse la nuit" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Déconseillé aux personnes diabétiques: the syrup contains sugar. The label allows it from age 6.",
+                "fr": "Déconseillé aux personnes diabétiques : le sirop contient du sucre. On peut le prendre dès 6 ans.",
+                "de": "Déconseillé aux personnes diabétiques: Der Saft enthält Zucker. Man kann ihn ab 6 Jahren nehmen."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

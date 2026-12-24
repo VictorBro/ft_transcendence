@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-friends-email-with-news",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading an email from a friend",
+  "objective": {
+    "en": "Read a friend's email, find out what has happened in their life and which questions they ask, so you know what to answer.",
+    "fr": "Lire l’e-mail d’une amie, comprendre ce qui a changé dans sa vie et repérer ses questions, pour savoir quoi répondre.",
+    "de": "Die E-Mail einer Freundin lesen, verstehen, was bei ihr passiert ist, und ihre Fragen finden, damit du weißt, was du antworten sollst."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:40:54.206Z",
+    "inputHashes": {
+      "outline": "e25822464ba215614ead4665dd48b2932030bc15426baa257eda8f97f0227626",
+      "brief": "84fa7edd19fc87873566c563f81019e6ad1cec34e2f363ae5f5cef3fffdf8629"
+    }
+  },
+  "kind": "reading",
+  "theme": "relations",
+  "genre": "email",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "My news",
+      "meta": ["From: Katie", "To: Daniel", "Sunday 14 June"],
+      "paragraphs": [
+        "Hi Daniel,",
+        "How are you? Sorry I haven't written for so long, but I've got some big news. I've found a new job! I started two weeks ago at a travel company in Bristol. My colleagues are friendly, but I have to get up at six every day.",
+        "I've also moved house. I was living with my parents, but last weekend I moved into a small flat near the river. It's on the third floor and there's no lift, so my brother helped me with the boxes. I haven't got a sofa yet!",
+        "What about you? Have you finished your German course? And would you like to come and stay in July? We can go for a walk by the river. Let me know which weekend is best for you.",
+        "Love,\nKatie"
+      ],
+      "highlights": [
+        { "keywordId": "news", "text": "news" },
+        { "keywordId": "move-house", "text": "moved house" },
+        { "keywordId": "what-about-you", "text": "What about you?" },
+        { "keywordId": "come-and-stay", "text": "come and stay" },
+        { "keywordId": "let-me-know", "text": "Let me know" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Guess what!",
+      "meta": ["From: Ben", "To: Aisha", "Thursday 3 September"],
+      "paragraphs": [
+        "Hi Aisha,",
+        "I've got some good news! I've started a cooking course at the college in town. It's every Tuesday evening and the teacher is great. Last week we made fresh pasta.",
+        "How is your new flat? Have you met your neighbours yet? I'm cooking dinner for some friends on Saturday. Can you come? Please tell me what you don't eat.",
+        "Ben"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["news", "move-house", "what-about-you", "come-and-stay", "let-me-know"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["news", "move-house", "what-about-you", "come-and-stay", "let-me-know"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 115,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 95
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why is Katie writing to Daniel?",
+              "options": [
+                { "optionId": "o1", "text": "To ask him to help her move into a flat" },
+                { "optionId": "o2", "text": "To tell him her news and invite him to visit" },
+                { "optionId": "o3", "text": "To thank him for his help with the boxes" },
+                { "optionId": "o4", "text": "To ask him about a job at his company" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She writes I've got some big news, and later asks: would you like to come and stay in July?",
+                "fr": "Elle écrit I've got some big news, puis elle demande : would you like to come and stay in July?",
+                "de": "Sie schreibt I've got some big news und fragt später: would you like to come and stay in July?"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-job",
+              "question": "When did Katie start her new job?",
+              "options": [
+                { "optionId": "o1", "text": "Last weekend" },
+                { "optionId": "o2", "text": "Six weeks ago" },
+                { "optionId": "o3", "text": "Two weeks ago" },
+                { "optionId": "o4", "text": "Yesterday" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "I started two weeks ago. Last weekend is when she moved, and six is the time she gets up.",
+                "fr": "I started two weeks ago. Last weekend, c’est le déménagement, et six, c’est l’heure où elle se lève.",
+                "de": "I started two weeks ago. Last weekend ist der Umzug, und six ist die Uhrzeit, zu der sie aufsteht."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-parents",
+              "statement": "Katie still lives with her parents.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: I was living with my parents is about the past. Last weekend she moved into a flat.",
+                "fr": "Faux : I was living with my parents parle du passé. Le week-end dernier, elle s’est installée dans un appartement.",
+                "de": "Falsch: I was living with my parents beschreibt die Vergangenheit. Letztes Wochenende ist sie in eine Wohnung gezogen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-flat",
+              "question": "What do we learn about Katie's new flat?",
+              "options": [
+                { "optionId": "o1", "text": "It's on the third floor." },
+                { "optionId": "o2", "text": "It's in a building with a lift." },
+                { "optionId": "o3", "text": "It's got a new sofa." },
+                { "optionId": "o4", "text": "It's her brother's flat." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "It's on the third floor and there's no lift. She hasn't got a sofa yet, and her brother only helped with the boxes.",
+                "fr": "It's on the third floor and there's no lift. Elle n’a pas encore de canapé, et son frère a seulement aidé à porter les cartons.",
+                "de": "It's on the third floor and there's no lift. Sie hat noch kein Sofa, und ihr Bruder hat nur mit den Kartons geholfen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-answer",
+              "question": "What does Katie ask Daniel to tell her?",
+              "options": [
+                { "optionId": "o1", "text": "Which train he will take" },
+                { "optionId": "o2", "text": "Which floor he lives on" },
+                { "optionId": "o3", "text": "Which job he would like" },
+                { "optionId": "o4", "text": "Which weekend he would prefer" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Let me know which weekend is best for you. Daniel needs to choose a weekend in July.",
+                "fr": "Let me know which weekend is best for you. Daniel doit choisir un week-end en juillet.",
+                "de": "Let me know which weekend is best for you. Daniel soll ein Wochenende im Juli aussuchen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Katie describes her new flat." },
+                { "pieceId": "p5", "text": "Katie invites Daniel to stay." },
+                { "pieceId": "p1", "text": "Katie says sorry for not writing." },
+                { "pieceId": "p4", "text": "Katie asks about Daniel's course." },
+                { "pieceId": "p2", "text": "Katie talks about her new job." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "First Sorry I haven't written, then her news: the job and the flat (I've also moved house). After What about you? come the questions: the course, then the visit in July.",
+                "fr": "D’abord Sorry I haven't written, puis ses nouvelles : le travail et l’appartement (I've also moved house). Après What about you? viennent les questions : le cours, puis la visite en juillet.",
+                "de": "Zuerst Sorry I haven't written, dann ihre Neuigkeiten: die Arbeit und die Wohnung (I've also moved house). Nach What about you? kommen die Fragen: der Kurs, dann der Besuch im Juli."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 147,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-news",
+              "question": "What is Ben's news?",
+              "options": [
+                { "optionId": "o1", "text": "He has found a job at a college." },
+                { "optionId": "o2", "text": "He has started a course." },
+                { "optionId": "o3", "text": "He has met his new neighbours." },
+                { "optionId": "o4", "text": "He has opened a restaurant." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "I've started a cooking course at the college in town. He is a student there; he doesn't work there.",
+                "fr": "I've started a cooking course at the college in town. Il y suit un cours, il n’y travaille pas.",
+                "de": "I've started a cooking course at the college in town. Er macht dort einen Kurs, er arbeitet nicht dort."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-when",
+              "question": "When does Ben go to the college?",
+              "options": [
+                { "optionId": "o1", "text": "On Tuesday mornings" },
+                { "optionId": "o2", "text": "On Thursday evenings" },
+                { "optionId": "o3", "text": "On Saturday evenings" },
+                { "optionId": "o4", "text": "On Tuesday evenings" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "It's every Tuesday evening. Thursday is the day he writes, and Saturday is the day of the dinner.",
+                "fr": "It's every Tuesday evening. Thursday est le jour de l’e-mail, et Saturday le jour du dîner.",
+                "de": "It's every Tuesday evening. Thursday ist der Tag der E-Mail und Saturday der Tag des Essens."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-flat",
+              "statement": "Aisha has a new flat.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Ben asks Aisha How is your new flat?",
+                "fr": "Vrai : Ben demande à Aisha How is your new flat?",
+                "de": "Richtig: Ben fragt Aisha How is your new flat?"
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-saturday",
+              "question": "What is Ben doing on Saturday?",
+              "options": [
+                { "optionId": "o1", "text": "Cooking for his friends" },
+                { "optionId": "o2", "text": "Visiting Aisha's flat" },
+                { "optionId": "o3", "text": "Having a cooking lesson" },
+                { "optionId": "o4", "text": "Eating in a restaurant" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "I'm cooking dinner for some friends on Saturday. His lessons are on Tuesdays.",
+                "fr": "I'm cooking dinner for some friends on Saturday. Ses cours ont lieu le mardi.",
+                "de": "I'm cooking dinner for some friends on Saturday. Sein Kurs ist dienstags."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-reply",
+              "question": "What does Aisha need to tell Ben in her reply?",
+              "options": [
+                { "optionId": "o1", "text": "What her teacher is like" },
+                { "optionId": "o2", "text": "What she cooked last week" },
+                { "optionId": "o3", "text": "What food she doesn't eat" },
+                { "optionId": "o4", "text": "What her new address is" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Ben writes: Please tell me what you don't eat. He needs to know this before he cooks.",
+                "fr": "Ben écrit : Please tell me what you don't eat. Il a besoin de le savoir avant de cuisiner.",
+                "de": "Ben schreibt: Please tell me what you don't eat. Das muss er wissen, bevor er kocht."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

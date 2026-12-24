@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-notice-from-the-landlord",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a notice from the landlord",
+  "objective": {
+    "en": "Read a notice from a landlord and find what will happen in the building, when, and what residents have to do.",
+    "fr": "Lire un avis du propriétaire et trouver ce qui va se passer dans l’immeuble, quand, et ce que les résidents doivent faire.",
+    "de": "Einen Aushang vom Vermieter lesen und herausfinden, was im Haus passiert, wann, und was die Bewohner tun müssen."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:38:58.445Z",
+    "inputHashes": {
+      "outline": "e07a826f968449ba077825c9271124504b7e96012aad40f8f572b46485a2d074",
+      "brief": "a414b24b2613538bbb8be07f09cd0181598df6bdb7d3bbe5a8fe520aa8c364a3"
+    }
+  },
+  "kind": "reading",
+  "theme": "house_and_home",
+  "genre": "notice",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Notice to all residents",
+      "meta": ["Park House, 12 Mill Road", "Wednesday 4 March"],
+      "paragraphs": [
+        "Dear residents,",
+        "On Monday 9 March, a plumber is coming to repair the old pipes. The water will be off from 9 am to 1 pm, so you can't have a shower or use your washing machine. Please fill a few bottles with water before 9 am. The heating will work as normal.",
+        "The bin day is also different next week. The bin lorry is coming on Friday morning, not on Wednesday. Please put your bins out on Thursday evening, after 6 pm. Don't leave them in the hall.",
+        "If you have a problem, call me on 01632 960145.",
+        "Thank you for your help.\nDavid Clark, your landlord"
+      ],
+      "highlights": [
+        { "keywordId": "resident", "text": "residents" },
+        { "keywordId": "repair", "text": "repair" },
+        { "keywordId": "pipe", "text": "pipes" },
+        { "keywordId": "be-off", "text": "be off" },
+        { "keywordId": "put-the-bins-out", "text": "put your bins out" },
+        { "keywordId": "landlord", "text": "landlord" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Notice for all residents",
+      "meta": ["Green Court", "Monday 5 October"],
+      "paragraphs": [
+        "Hello everyone,",
+        "You can't use the lift on Thursday 8 October, from 8 am to 4 pm. An engineer is coming to repair it. Please use the stairs.",
+        "On Friday, we are going to paint the front door. Please use the back door, and don't leave bikes in the hall.",
+        "Questions? Come to my office on the ground floor.\nJane Reed, building manager"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["landlord", "resident", "repair", "pipe", "be-off", "put-the-bins-out"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["landlord", "resident", "repair", "pipe", "be-off", "put-the-bins-out"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 100,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 80
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why is the landlord writing to the residents?",
+              "options": [
+                { "optionId": "o1", "text": "To ask them for the rent" },
+                { "optionId": "o2", "text": "To tell them about repairs and a different bin day" },
+                { "optionId": "o3", "text": "To invite them to a party in the building" },
+                { "optionId": "o4", "text": "To say sorry for the noise last week" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The notice gives two pieces of news: a plumber is coming to repair the old pipes, and the bin day is different next week.",
+                "fr": "L’avis donne deux informations : a plumber is coming to repair the old pipes (un plombier vient réparer les vieux tuyaux) et the bin day is different (le jour des poubelles change).",
+                "de": "Der Aushang nennt zwei Neuigkeiten: a plumber is coming to repair the old pipes (ein Klempner repariert die alten Rohre) und the bin day is different (die Müllabfuhr kommt an einem anderen Tag)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-water",
+              "question": "When will there be no water?",
+              "options": [
+                { "optionId": "o1", "text": "On Wednesday, from 9 am to 1 pm" },
+                { "optionId": "o2", "text": "On Thursday, after 6 pm" },
+                { "optionId": "o3", "text": "On Monday, from 9 am to 1 pm" },
+                { "optionId": "o4", "text": "On Monday, from 1 pm to 6 pm" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The plumber is coming on Monday 9 March, and the water will be off from 9 am to 1 pm.",
+                "fr": "Le plombier vient on Monday 9 March, et the water will be off from 9 am to 1 pm : l’eau sera coupée de 9 h à 13 h.",
+                "de": "Der Klempner kommt on Monday 9 March, und the water will be off from 9 am to 1 pm: Das Wasser ist von 9 bis 13 Uhr abgestellt."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-before",
+              "question": "What do residents have to do before 9 am on Monday?",
+              "options": [
+                { "optionId": "o1", "text": "Fill some bottles with water" },
+                { "optionId": "o2", "text": "Put their bins out" },
+                { "optionId": "o3", "text": "Turn off the heating" },
+                { "optionId": "o4", "text": "Call the plumber" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The landlord writes: Please fill a few bottles with water before 9 am. The bins go out on Thursday, and the heating will work as normal.",
+                "fr": "Le propriétaire écrit : Please fill a few bottles with water before 9 am. Les poubelles, c’est jeudi, et le chauffage fonctionnera normalement.",
+                "de": "Der Vermieter schreibt: Please fill a few bottles with water before 9 am. Die Mülltonnen kommen am Donnerstag raus, und die Heizung funktioniert normal."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-bins",
+              "question": "When do residents have to put their bins out?",
+              "options": [
+                { "optionId": "o1", "text": "On Monday morning" },
+                { "optionId": "o2", "text": "On Wednesday evening" },
+                { "optionId": "o3", "text": "On Friday evening" },
+                { "optionId": "o4", "text": "On Thursday evening" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Please put your bins out on Thursday evening, after 6 pm. The bin lorry is coming the next morning, on Friday.",
+                "fr": "Please put your bins out on Thursday evening, after 6 pm. Le camion-poubelle passe le lendemain matin, vendredi.",
+                "de": "Please put your bins out on Thursday evening, after 6 pm. Das Müllauto kommt am nächsten Morgen, am Freitag."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-problem",
+              "statement": "If there is a problem, residents have to call the plumber.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the notice says call me, and me is David Clark, the landlord.",
+                "fr": "Faux : l’avis dit call me, et me désigne David Clark, le propriétaire.",
+                "de": "Falsch: Im Aushang steht call me, und me ist David Clark, der Vermieter."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What happens next week? Put it in order, from first to last.",
+            "fr": "Que se passe-t-il la semaine prochaine ? Remets dans l’ordre, du premier au dernier.",
+            "de": "Was passiert nächste Woche? Bring es in die richtige Reihenfolge, vom Ersten bis zum Letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p5", "text": "The bin lorry comes." },
+                { "pieceId": "p2", "text": "The water goes off." },
+                { "pieceId": "p4", "text": "Residents put their bins out." },
+                { "pieceId": "p1", "text": "Residents fill bottles with water." },
+                { "pieceId": "p3", "text": "The water comes back on." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Monday: bottles before 9 am, water off at 9 am, water back at 1 pm. Then bins out on Thursday evening and the lorry on Friday morning. The notice talks about the lorry before the bins.",
+                "fr": "Lundi : les bouteilles avant 9 h, l’eau coupée à 9 h, l’eau de retour à 13 h. Puis les poubelles jeudi soir et le camion vendredi matin. L’avis parle du camion avant les poubelles.",
+                "de": "Montag: Flaschen vor 9 Uhr, Wasser ab 9 Uhr abgestellt, um 13 Uhr wieder da. Dann die Tonnen am Donnerstagabend und das Müllauto am Freitagmorgen. Der Aushang nennt das Müllauto vor den Tonnen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 148,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-why",
+              "question": "Why is the engineer coming?",
+              "options": [
+                { "optionId": "o1", "text": "To paint the front door" },
+                { "optionId": "o2", "text": "To clean the stairs" },
+                { "optionId": "o3", "text": "To repair the lift" },
+                { "optionId": "o4", "text": "To check the water pipes" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "An engineer is coming to repair it: it is the lift from the sentence before.",
+                "fr": "An engineer is coming to repair it : it désigne the lift (l’ascenseur), dans la phrase précédente.",
+                "de": "An engineer is coming to repair it: it ist the lift (der Aufzug) aus dem Satz davor."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-when",
+              "question": "When will there be no lift?",
+              "options": [
+                { "optionId": "o1", "text": "On Thursday, from 8 am to 4 pm" },
+                { "optionId": "o2", "text": "On Friday, from 8 am to 4 pm" },
+                { "optionId": "o3", "text": "On Monday, from 8 am to 4 pm" },
+                { "optionId": "o4", "text": "On Thursday, from 4 pm to 8 pm" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "You can't use the lift on Thursday 8 October, from 8 am to 4 pm. Monday is the day of the notice.",
+                "fr": "You can't use the lift on Thursday 8 October, from 8 am to 4 pm. Monday est le jour où l’avis est écrit.",
+                "de": "You can't use the lift on Thursday 8 October, from 8 am to 4 pm. Monday ist der Tag, an dem der Aushang geschrieben wurde."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-friday",
+              "question": "What do residents have to do on Friday?",
+              "options": [
+                { "optionId": "o1", "text": "Paint the front door" },
+                { "optionId": "o2", "text": "Use the back door" },
+                { "optionId": "o3", "text": "Put their bins out" },
+                { "optionId": "o4", "text": "Stay at home" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The front door is being painted on Friday, so the notice says: Please use the back door. Residents don't have to paint it.",
+                "fr": "Vendredi, on peint la porte d’entrée, donc l’avis dit : Please use the back door. Ce ne sont pas les résidents qui la peignent.",
+                "de": "Am Freitag wird die Haustür gestrichen, deshalb steht im Aushang: Please use the back door. Die Bewohner müssen sie nicht selbst streichen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-bikes",
+              "statement": "Residents can leave their bikes in the hall on Friday.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the notice says don't leave bikes in the hall.",
+                "fr": "Faux : l’avis dit don't leave bikes in the hall (ne laissez pas de vélos dans l’entrée).",
+                "de": "Falsch: Im Aushang steht don't leave bikes in the hall (keine Fahrräder im Flur lassen)."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-office",
+              "statement": "Residents with a question can go to Jane Reed's office.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Questions? Come to my office on the ground floor. Jane Reed signs the notice, so it is her office.",
+                "fr": "Vrai : Questions? Come to my office on the ground floor. C’est Jane Reed qui signe l’avis, donc c’est son bureau.",
+                "de": "Richtig: Questions? Come to my office on the ground floor. Jane Reed unterschreibt den Aushang, also ist es ihr Büro."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

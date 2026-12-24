@@ -1,0 +1,1605 @@
+{
+  "schemaVersion": 2,
+  "id": "en-dealing-with-a-travel-problem",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Dealing with a travel problem",
+  "objective": {
+    "en": "Explain a travel problem at an airport or a station, ask about your options and ask to be put on another flight or train.",
+    "fr": "Expliquer un problème de voyage à l’aéroport ou à la gare, demander quelles sont les solutions et demander une place dans un autre vol ou train.",
+    "de": "Am Flughafen oder Bahnhof ein Reiseproblem erklären, nach Möglichkeiten fragen und um einen Platz in einem anderen Flug oder Zug bitten."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:04:21.796Z",
+    "inputHashes": {
+      "outline": "4e3ba4120a77d538f97204bda594bee3a758b5165711fce3a8fdd2af115da424",
+      "brief": "30f09d3506ebc6ad59dfb489aba7c59d18547da3c8f3345b9d4d35ab4a3af414"
+    }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["baggage-reclaim", "information-desk", "voucher", "refund"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "suitcase-not-arrived",
+                "missed-connection",
+                "what-can-i-do",
+                "put-me-on",
+                "how-long-wait",
+                "another-way"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "agent",
+                  "text": "Good evening. How can I help you?",
+                  "translation": {
+                    "fr": "Bonsoir. Comment puis-je vous aider ?",
+                    "de": "Guten Abend. Wie kann ich Ihnen helfen?"
+                  },
+                  "note": {
+                    "en": "We are at the information desk of a London airport.",
+                    "fr": "Nous sommes au comptoir d’information d’un aéroport de Londres.",
+                    "de": "Wir sind am Informationsschalter eines Londoner Flughafens."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "passenger",
+                  "text": "Hello. I’ve just flown in from Madrid, but my suitcase hasn’t arrived.",
+                  "translation": {
+                    "fr": "Bonjour. Je viens d’arriver de Madrid en avion, mais ma valise n’est pas arrivée.",
+                    "de": "Guten Abend. Ich bin gerade aus Madrid angekommen, aber mein Koffer ist nicht angekommen."
+                  },
+                  "note": {
+                    "en": "She says where she has come from, then explains the problem.",
+                    "fr": "Elle dit d’où elle vient, puis elle explique le problème.",
+                    "de": "Sie sagt, woher sie kommt, und erklärt dann das Problem."
+                  },
+                  "expressionIds": ["suitcase-not-arrived"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "agent",
+                  "text": "I’m sorry to hear that. Have you looked everywhere in baggage reclaim?",
+                  "translation": {
+                    "fr": "J’en suis désolé. Avez-vous regardé partout au retrait des bagages ?",
+                    "de": "Das tut mir leid. Haben Sie überall an der Gepäckausgabe nachgesehen?"
+                  },
+                  "note": {
+                    "en": "I’m sorry to hear that shows sympathy.",
+                    "fr": "I’m sorry to hear that montre de la compassion.",
+                    "de": "I’m sorry to hear that drückt Mitgefühl aus."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "passenger",
+                  "text": "Yes, I waited there for an hour. And now I’ve missed my connection to Inverness.",
+                  "translation": {
+                    "fr": "Oui, j’y ai attendu une heure. Et maintenant, j’ai raté ma correspondance pour Inverness.",
+                    "de": "Ja, ich habe dort eine Stunde gewartet. Und jetzt habe ich meinen Anschluss nach Inverness verpasst."
+                  },
+                  "note": {
+                    "en": "Add to + the place to say where your next flight was going.",
+                    "fr": "Ajoute to + le lieu pour dire où allait ton vol suivant.",
+                    "de": "Mit to + Ort sagst du, wohin dein nächster Flug ging."
+                  },
+                  "expressionIds": ["missed-connection"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "agent",
+                  "text": "Oh dear. Don’t worry, we’ll look for your suitcase. Please fill in this form.",
+                  "translation": {
+                    "fr": "Oh là là. Ne vous inquiétez pas, nous allons chercher votre valise. Remplissez ce formulaire, s’il vous plaît.",
+                    "de": "Oje. Keine Sorge, wir suchen Ihren Koffer. Bitte füllen Sie dieses Formular aus."
+                  },
+                  "note": {
+                    "en": "You fill in a form when you report missing luggage.",
+                    "fr": "Tu remplis un formulaire quand tu signales un bagage manquant.",
+                    "de": "Wenn du fehlendes Gepäck meldest, füllst du ein Formular aus."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "passenger",
+                  "text": "Thank you. But what can I do now? I have to be in Inverness tomorrow morning.",
+                  "translation": {
+                    "fr": "Merci. Mais qu’est-ce que je peux faire maintenant ? Je dois être à Inverness demain matin.",
+                    "de": "Danke. Aber was kann ich jetzt tun? Ich muss morgen früh in Inverness sein."
+                  },
+                  "note": {
+                    "en": "She asks about her options and says why it is urgent.",
+                    "fr": "Elle demande quelles sont les solutions et dit pourquoi c’est urgent.",
+                    "de": "Sie fragt nach ihren Möglichkeiten und sagt, warum es eilt."
+                  },
+                  "expressionIds": ["what-can-i-do"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "agent",
+                  "text": "Let me see. There’s one more flight tonight, at half past eight.",
+                  "translation": {
+                    "fr": "Voyons voir. Il y a encore un vol ce soir, à vingt heures trente.",
+                    "de": "Mal sehen. Heute Abend gibt es noch einen Flug, um halb neun."
+                  },
+                  "note": {
+                    "en": "Let me see gives you a moment to check something.",
+                    "fr": "Let me see te donne un instant pour vérifier quelque chose.",
+                    "de": "Let me see gibt dir einen Moment, um etwas nachzusehen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "passenger",
+                  "text": "Could you put me on that flight, please?",
+                  "translation": {
+                    "fr": "Pourriez-vous me mettre sur ce vol, s’il vous plaît ?",
+                    "de": "Könnten Sie mich bitte auf diesen Flug umbuchen?"
+                  },
+                  "note": {
+                    "en": "Could you …, please? is more polite than Can you …?",
+                    "fr": "Could you …, please ? est plus poli que Can you … ?",
+                    "de": "Could you …, please? ist höflicher als Can you …?"
+                  },
+                  "expressionIds": ["put-me-on"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "agent",
+                  "text": "I’m afraid it’s fully booked. The next one is tomorrow afternoon.",
+                  "translation": {
+                    "fr": "Je suis désolé, il est complet. Le prochain est demain après-midi.",
+                    "de": "Leider ist er ausgebucht. Der nächste geht morgen Nachmittag."
+                  },
+                  "note": {
+                    "en": "I’m afraid introduces bad news politely. Fully booked means there are no seats left.",
+                    "fr": "I’m afraid introduit poliment une mauvaise nouvelle. Fully booked veut dire qu’il n’y a plus de place.",
+                    "de": "I’m afraid leitet höflich eine schlechte Nachricht ein. Fully booked heißt, dass kein Platz mehr frei ist."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "passenger",
+                  "text": "That’s too late. Is there another way to get to Inverness?",
+                  "translation": {
+                    "fr": "C’est trop tard. Est-ce qu’il y a un autre moyen d’aller à Inverness ?",
+                    "de": "Das ist zu spät. Gibt es einen anderen Weg nach Inverness?"
+                  },
+                  "note": {
+                    "en": "Another way can be a different route or a different means of transport.",
+                    "fr": "Another way peut être un autre trajet ou un autre moyen de transport.",
+                    "de": "Another way kann eine andere Strecke oder ein anderes Verkehrsmittel sein."
+                  },
+                  "expressionIds": ["another-way"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "agent",
+                  "text": "Yes, there’s a night train from Euston. I can give you a voucher for a taxi to the station.",
+                  "translation": {
+                    "fr": "Oui, il y a un train de nuit au départ d’Euston. Je peux vous donner un bon pour un taxi jusqu’à la gare.",
+                    "de": "Ja, es gibt einen Nachtzug ab Euston. Ich kann Ihnen einen Gutschein für ein Taxi zum Bahnhof geben."
+                  },
+                  "note": {
+                    "en": "Euston is a large railway station in London.",
+                    "fr": "Euston est une grande gare de Londres.",
+                    "de": "Euston ist ein großer Bahnhof in London."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "passenger",
+                  "text": "That’s great. How long will I have to wait for the taxi?",
+                  "translation": {
+                    "fr": "C’est parfait. Combien de temps est-ce que je vais devoir attendre le taxi ?",
+                    "de": "Das ist super. Wie lange muss ich auf das Taxi warten?"
+                  },
+                  "note": {
+                    "en": "In English you wait for something: wait for the taxi.",
+                    "fr": "En anglais, on dit wait for something : wait for the taxi.",
+                    "de": "Auf Englisch sagt man wait for something: wait for the taxi."
+                  },
+                  "expressionIds": ["how-long-wait"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "agent",
+                  "text": "Only about ten minutes. And we’ll send your suitcase to Inverness when we find it.",
+                  "translation": {
+                    "fr": "Seulement une dizaine de minutes. Et nous enverrons votre valise à Inverness quand nous la trouverons.",
+                    "de": "Nur etwa zehn Minuten. Und wir schicken Ihren Koffer nach Inverness, wenn wir ihn finden."
+                  },
+                  "note": {
+                    "en": "After when, English uses the present for the future: when we find it.",
+                    "fr": "Après when, l’anglais utilise le présent pour parler du futur : when we find it.",
+                    "de": "Nach when steht im Englischen das Präsens für die Zukunft: when we find it."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "passenger",
+                  "text": "Thank you so much for your help!",
+                  "translation": {
+                    "fr": "Merci beaucoup pour votre aide !",
+                    "de": "Vielen Dank für Ihre Hilfe!"
+                  },
+                  "note": {
+                    "en": "A warm way to end the conversation.",
+                    "fr": "Une façon chaleureuse de terminer la conversation.",
+                    "de": "So beendest du das Gespräch herzlich."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "suitcase-not-arrived",
+                  "answerExplanation": {
+                    "en": "Suitcase is the luggage; hasn’t arrived says it is not here.",
+                    "fr": "Suitcase est le bagage ; hasn’t arrived dit qu’il n’est pas là.",
+                    "de": "Suitcase ist das Gepäckstück; hasn’t arrived sagt, dass es nicht da ist."
+                  }
+                },
+                {
+                  "id": "missed-connection",
+                  "answerExplanation": {
+                    "en": "A connection is your next flight, train or coach on the same journey.",
+                    "fr": "Connection désigne le vol, le train ou le car suivant du même voyage.",
+                    "de": "Connection ist der nächste Flug, Zug oder Bus auf derselben Reise."
+                  }
+                },
+                {
+                  "id": "what-can-i-do",
+                  "answerExplanation": {
+                    "en": "Asks about your options after a problem.",
+                    "fr": "Pour demander les solutions après un problème.",
+                    "de": "Fragt nach einem Problem nach den Möglichkeiten."
+                  }
+                },
+                {
+                  "id": "put-me-on",
+                  "answerExplanation": {
+                    "en": "A polite request for a seat on a flight, a train or a coach.",
+                    "fr": "Une demande polie pour avoir une place dans un vol, un train ou un car.",
+                    "de": "Eine höfliche Bitte um einen Platz in einem Flug, Zug oder Reisebus."
+                  }
+                },
+                {
+                  "id": "how-long-wait",
+                  "answerExplanation": {
+                    "en": "How long asks about time; have to wait is what you must do.",
+                    "fr": "How long demande la durée ; have to wait est ce que tu dois faire.",
+                    "de": "How long fragt nach der Dauer; have to wait ist das, was du tun musst."
+                  }
+                },
+                {
+                  "id": "another-way",
+                  "answerExplanation": {
+                    "en": "Another way is a different route or means of transport.",
+                    "fr": "Another way est un autre trajet ou un autre moyen de transport.",
+                    "de": "Another way ist eine andere Strecke oder ein anderes Verkehrsmittel."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "baggage-reclaim",
+                  "answerExplanation": {
+                    "en": "You collect your suitcases there after a flight.",
+                    "fr": "Tu y récupères tes valises après un vol.",
+                    "de": "Dort holst du nach dem Flug deine Koffer ab."
+                  }
+                },
+                {
+                  "id": "information-desk",
+                  "answerExplanation": {
+                    "en": "You ask for help there.",
+                    "fr": "Tu y demandes de l’aide.",
+                    "de": "Dort bittest du um Hilfe."
+                  }
+                },
+                {
+                  "id": "voucher",
+                  "answerExplanation": {
+                    "en": "You use it instead of money.",
+                    "fr": "Tu l’utilises à la place de l’argent.",
+                    "de": "Du benutzt ihn statt Geld."
+                  }
+                },
+                {
+                  "id": "refund",
+                  "answerExplanation": {
+                    "en": "It is money that you get back.",
+                    "fr": "C’est de l’argent qu’on te rend.",
+                    "de": "Das ist Geld, das du zurückbekommst."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "suitcase-not-arrived",
+              "context": { "roleId": "agent", "text": "What’s the problem with your luggage?" },
+              "roleId": "passenger",
+              "before": "",
+              "after": "It was on the flight from Rome.",
+              "choiceExpressionIds": [
+                "missed-connection",
+                "suitcase-not-arrived",
+                "how-long-wait",
+                "another-way"
+              ],
+              "answerExplanation": {
+                "en": "The question is about luggage, and It means the suitcase.",
+                "fr": "La question porte sur les bagages, et It désigne la valise.",
+                "de": "Die Frage betrifft das Gepäck, und It meint den Koffer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "missed-connection",
+              "context": { "roleId": "agent", "text": "Why are you still in Crewe, madam?" },
+              "roleId": "passenger",
+              "before": "I’m still here because",
+              "after": "My first train was late.",
+              "choiceExpressionIds": [
+                "what-can-i-do",
+                "how-long-wait",
+                "missed-connection",
+                "put-me-on"
+              ],
+              "answerExplanation": {
+                "en": "Because needs a reason, not a question: she was too late for her next train.",
+                "fr": "Because demande une raison, pas une question : elle est arrivée trop tard pour le train suivant.",
+                "de": "Nach because steht ein Grund, keine Frage: Sie war zu spät für den nächsten Zug."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "what-can-i-do",
+              "context": {
+                "roleId": "agent",
+                "text": "I’m sorry, that was the last train tonight."
+              },
+              "roleId": "passenger",
+              "before": "Oh no!",
+              "after": "I really need your advice.",
+              "choiceExpressionIds": [
+                "put-me-on",
+                "another-way",
+                "suitcase-not-arrived",
+                "what-can-i-do"
+              ],
+              "answerExplanation": {
+                "en": "She wants advice, so she asks about her options.",
+                "fr": "Elle veut un conseil, donc elle demande quelles sont les solutions.",
+                "de": "Sie möchte einen Rat, deshalb fragt sie nach ihren Möglichkeiten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "put-me-on",
+              "context": {
+                "roleId": "agent",
+                "text": "There are still two seats on the early flight."
+              },
+              "roleId": "passenger",
+              "before": "",
+              "after": "the early flight, please?",
+              "choiceExpressionIds": [
+                "put-me-on",
+                "how-long-wait",
+                "missed-connection",
+                "what-can-i-do"
+              ],
+              "answerExplanation": {
+                "en": "Could you put me on is followed by the flight she wants.",
+                "fr": "Could you put me on est suivi du vol qu’elle veut.",
+                "de": "Nach Could you put me on steht der Flug, den sie möchte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "how-long-wait",
+              "context": {
+                "roleId": "agent",
+                "text": "The replacement bus isn’t here yet, madam."
+              },
+              "roleId": "passenger",
+              "before": "",
+              "after": "Ten minutes or an hour?",
+              "choiceExpressionIds": [
+                "suitcase-not-arrived",
+                "what-can-i-do",
+                "how-long-wait",
+                "missed-connection"
+              ],
+              "answerExplanation": {
+                "en": "Ten minutes or an hour? shows that she is asking about the waiting time.",
+                "fr": "Ten minutes or an hour? montre qu’elle demande le temps d’attente.",
+                "de": "Ten minutes or an hour? zeigt, dass sie nach der Wartezeit fragt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "another-way",
+              "context": {
+                "roleId": "agent",
+                "text": "All the trains to York are cancelled today."
+              },
+              "roleId": "passenger",
+              "before": "",
+              "after": "York? By coach, perhaps?",
+              "choiceExpressionIds": ["how-long-wait", "another-way", "what-can-i-do", "put-me-on"],
+              "answerExplanation": {
+                "en": "There are no trains, so she asks about a different means of transport to York.",
+                "fr": "Il n’y a pas de train, donc elle demande un autre moyen de transport pour York.",
+                "de": "Es fahren keine Züge, deshalb fragt sie nach einem anderen Verkehrsmittel nach York."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "suitcase-not-arrived",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "My" },
+                { "tokenId": "t2", "text": "suitcase" },
+                { "tokenId": "t3", "text": "hasn’t" },
+                { "tokenId": "t4", "text": "arrived" },
+                { "tokenId": "t5", "text": "from Paris." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Subject, then hasn’t + past participle: hasn’t arrived.",
+                "fr": "Le sujet, puis hasn’t + participe passé : hasn’t arrived.",
+                "de": "Subjekt, dann hasn’t + Partizip Perfekt: hasn’t arrived."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "missed-connection",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "I’ve" },
+                { "tokenId": "t2", "text": "missed" },
+                { "tokenId": "t3", "text": "my" },
+                { "tokenId": "t4", "text": "connection" },
+                { "tokenId": "t5", "text": "to Glasgow." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "I’ve missed comes before my connection; the place comes last.",
+                "fr": "I’ve missed vient avant my connection ; le lieu vient à la fin.",
+                "de": "I’ve missed steht vor my connection; der Ort steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "what-can-i-do",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "My flight is cancelled, so" },
+                { "tokenId": "t2", "text": "what" },
+                { "tokenId": "t3", "text": "can" },
+                { "tokenId": "t4", "text": "I" },
+                { "tokenId": "t5", "text": "do" },
+                { "tokenId": "t6", "text": "now?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "In the question, can comes before I: what can I do?",
+                "fr": "Dans la question, can vient avant I : what can I do?",
+                "de": "In der Frage steht can vor I: what can I do?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "put-me-on",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "put" },
+                { "tokenId": "t4", "text": "me" },
+                { "tokenId": "t5", "text": "on" },
+                { "tokenId": "t6", "text": "an earlier train?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Me stands between put and on; the train follows on.",
+                "fr": "Me se place entre put et on ; le train vient après on.",
+                "de": "Me steht zwischen put und on; der Zug folgt nach on."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "how-long-wait",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "How" },
+                { "tokenId": "t2", "text": "long" },
+                { "tokenId": "t3", "text": "will" },
+                { "tokenId": "t4", "text": "I" },
+                { "tokenId": "t5", "text": "have to" },
+                { "tokenId": "t6", "text": "wait" },
+                { "tokenId": "t7", "text": "for a taxi?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "How long comes first, then will + I + have to wait.",
+                "fr": "How long vient d’abord, puis will + I + have to wait.",
+                "de": "Zuerst steht How long, dann will + I + have to wait."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "another-way",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Is" },
+                { "tokenId": "t2", "text": "there" },
+                { "tokenId": "t3", "text": "another" },
+                { "tokenId": "t4", "text": "way" },
+                { "tokenId": "t5", "text": "to get" },
+                { "tokenId": "t6", "text": "to the airport?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Is there starts the question; to get to the airport explains way.",
+                "fr": "Is there commence la question ; to get to the airport précise way.",
+                "de": "Is there leitet die Frage ein; to get to the airport erklärt way."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "suitcase-not-arrived",
+              "context": { "roleId": "agent", "text": "Is there a problem with your luggage?" },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "Yes, I’ve missed my connection to Leeds." },
+                { "optionId": "o2", "text": "Yes, my suitcase hasn’t arrived. It’s big and red." },
+                { "optionId": "o3", "text": "Yes, the bus to the airport was late." },
+                { "optionId": "o4", "text": "Yes, I’d like a window seat, please." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The agent asks about luggage, and only this reply is about a suitcase.",
+                "fr": "L’agent parle des bagages, et seule cette réponse parle d’une valise.",
+                "de": "Der Mitarbeiter fragt nach dem Gepäck, und nur diese Antwort handelt von einem Koffer."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "missed-connection",
+              "context": { "roleId": "agent", "text": "Why do you need a seat on a later train?" },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "The information desk is over there." },
+                { "optionId": "o2", "text": "It leaves from platform four." },
+                { "optionId": "o3", "text": "I had a voucher for lunch." },
+                {
+                  "optionId": "o4",
+                  "text": "I’ve missed my connection because of a signal failure."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Why asks for a reason: she was too late for her train.",
+                "fr": "Why demande une raison : elle est arrivée trop tard pour son train.",
+                "de": "Why fragt nach einem Grund: Sie war zu spät für ihren Zug."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "what-can-i-do",
+              "context": {
+                "roleId": "agent",
+                "text": "I’m sorry, all flights are cancelled because of the snow."
+              },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "Oh no! What can I do now?" },
+                { "optionId": "o2", "text": "Great! Which gate is it?" },
+                { "optionId": "o3", "text": "Yes, I had a lovely flight." },
+                { "optionId": "o4", "text": "No, it’s my hand luggage." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "After the bad news, she asks about her options.",
+                "fr": "Après la mauvaise nouvelle, elle demande quelles sont les solutions.",
+                "de": "Nach der schlechten Nachricht fragt sie nach ihren Möglichkeiten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "put-me-on",
+              "context": {
+                "roleId": "agent",
+                "text": "Your flight is cancelled, but there are seats on the one at six."
+              },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "I usually get up at six." },
+                { "optionId": "o2", "text": "My suitcase is blue, not black." },
+                { "optionId": "o3", "text": "Could you put me on the six o’clock flight, please?" },
+                { "optionId": "o4", "text": "I flew to Rome six years ago." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "There are free seats at six, so she asks for one politely.",
+                "fr": "Il y a des places à six heures, donc elle en demande une poliment.",
+                "de": "Um sechs sind Plätze frei, deshalb bittet sie höflich um einen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "how-long-wait",
+              "context": {
+                "roleId": "agent",
+                "text": "Please take a seat. Someone will come and help you."
+              },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "OK. How long was your holiday?" },
+                { "optionId": "o2", "text": "Thank you. How long will I have to wait?" },
+                { "optionId": "o3", "text": "Yes, I can help you with that." },
+                { "optionId": "o4", "text": "No, I waited there last summer." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She has to wait for someone, so she asks how long it will take.",
+                "fr": "Elle doit attendre quelqu’un, donc elle demande combien de temps cela va durer.",
+                "de": "Sie muss auf jemanden warten, deshalb fragt sie, wie lange es dauert."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "another-way",
+              "context": {
+                "roleId": "agent",
+                "text": "I’m afraid there are no more flights to Dublin today."
+              },
+              "roleId": "passenger",
+              "options": [
+                { "optionId": "o1", "text": "Good. What time does today’s flight leave?" },
+                { "optionId": "o2", "text": "Yes, Dublin was very interesting." },
+                { "optionId": "o3", "text": "Great, I’ll take the aisle seat." },
+                { "optionId": "o4", "text": "Is there another way to get to Dublin tonight?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "There are no flights, so she asks about a different way to travel.",
+                "fr": "Il n’y a plus de vol, donc elle demande une autre façon de voyager.",
+                "de": "Es gibt keine Flüge mehr, deshalb fragt sie nach einer anderen Reisemöglichkeit."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-baggage-reclaim",
+              "wordId": "baggage-reclaim",
+              "prompt": {
+                "fr": "retrait des bagages (à l’aéroport)",
+                "de": "Gepäckausgabe (am Flughafen)"
+              },
+              "accepted": {
+                "answers": [
+                  "baggage reclaim",
+                  "luggage reclaim",
+                  "baggage claim",
+                  "luggage claim",
+                  "the baggage reclaim",
+                  "baggage reclaim area"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Baggage reclaim is where you collect your suitcases. Baggage claim is also used.",
+                "fr": "Baggage reclaim est l’endroit où tu récupères tes valises. On dit aussi baggage claim.",
+                "de": "Baggage reclaim ist der Ort, an dem du deine Koffer abholst. Man sagt auch baggage claim."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-information-desk",
+              "wordId": "information-desk",
+              "prompt": { "fr": "comptoir d’information", "de": "Informationsschalter" },
+              "accepted": {
+                "answers": [
+                  "information desk",
+                  "an information desk",
+                  "info desk",
+                  "help desk",
+                  "enquiry desk",
+                  "information counter",
+                  "information point",
+                  "enquiries desk"
+                ]
+              },
+              "answerExplanation": {
+                "en": "You ask for help at the information desk.",
+                "fr": "Tu demandes de l’aide à l’information desk.",
+                "de": "Am information desk bittest du um Hilfe."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-voucher",
+              "wordId": "voucher",
+              "prompt": {
+                "fr": "bon (pour un repas, un taxi)",
+                "de": "Gutschein (für ein Essen, ein Taxi)"
+              },
+              "accepted": { "answers": ["voucher", "a voucher", "coupon", "a coupon"] },
+              "answerExplanation": {
+                "en": "A voucher is used instead of money.",
+                "fr": "Un voucher s’utilise à la place de l’argent.",
+                "de": "Einen voucher benutzt man statt Geld."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-refund",
+              "wordId": "refund",
+              "prompt": {
+                "fr": "remboursement (d’un billet)",
+                "de": "Rückerstattung (für ein Ticket)"
+              },
+              "accepted": { "answers": ["refund", "a refund", "reimbursement", "a reimbursement"] },
+              "answerExplanation": {
+                "en": "A refund is money that you get back.",
+                "fr": "Un refund est de l’argent qu’on te rend.",
+                "de": "Ein refund ist Geld, das du zurückbekommst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "suitcase-not-arrived",
+              "context": { "roleId": "agent", "text": "Have you got all your luggage, madam?" },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "No, my" },
+                { "tokenId": "t2", "text": "suitcase" },
+                { "tokenId": "t3", "text": "hasn’t" },
+                { "tokenId": "t4", "text": "arrived." },
+                { "tokenId": "t5", "text": "isn’t" },
+                { "tokenId": "t6", "text": "arrive." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The present perfect is hasn’t + past participle: hasn’t arrived.",
+                "fr": "Le present perfect se forme avec hasn’t + participe passé : hasn’t arrived.",
+                "de": "Das Present Perfect bildet man mit hasn’t + Partizip Perfekt: hasn’t arrived."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "missed-connection",
+              "context": { "roleId": "agent", "text": "Why are you still at the station, madam?" },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "I’ve" },
+                { "tokenId": "t2", "text": "missed" },
+                { "tokenId": "t3", "text": "my" },
+                { "tokenId": "t4", "text": "connection to Bath." },
+                { "tokenId": "t5", "text": "I’m" },
+                { "tokenId": "t6", "text": "miss" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "I’ve (I have) + past participle: I’ve missed.",
+                "fr": "I’ve (I have) + participe passé : I’ve missed.",
+                "de": "I’ve (I have) + Partizip Perfekt: I’ve missed."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "what-can-i-do",
+              "context": { "roleId": "agent", "text": "I’m sorry, the last coach has left." },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "Oh no, what" },
+                { "tokenId": "t2", "text": "can" },
+                { "tokenId": "t3", "text": "I" },
+                { "tokenId": "t4", "text": "do now?" },
+                { "tokenId": "t6", "text": "to" },
+                { "tokenId": "t7", "text": "does" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "After can, the verb has no to: what can I do?",
+                "fr": "Après can, le verbe s’emploie sans to : what can I do?",
+                "de": "Nach can steht das Verb ohne to: what can I do?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-2",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "put-me-on",
+              "context": { "roleId": "agent", "text": "There’s a later flight at nine o’clock." },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "put" },
+                { "tokenId": "t4", "text": "me" },
+                { "tokenId": "t5", "text": "on" },
+                { "tokenId": "t6", "text": "the nine o’clock flight?" },
+                { "tokenId": "t7", "text": "putting" },
+                { "tokenId": "t8", "text": "in" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Could is followed by the base form put, and you travel on a flight.",
+                "fr": "Could est suivi de la base verbale put, et on dit on a flight.",
+                "de": "Nach could steht die Grundform put, und man sagt on a flight."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-5",
+              "expressionId": "how-long-wait",
+              "context": { "roleId": "agent", "text": "I’m afraid the next train isn’t here yet." },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "How" },
+                { "tokenId": "t2", "text": "long" },
+                { "tokenId": "t3", "text": "will" },
+                { "tokenId": "t4", "text": "I" },
+                { "tokenId": "t5", "text": "have to wait here?" },
+                { "tokenId": "t6", "text": "much" },
+                { "tokenId": "t7", "text": "am" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "How long asks about time, and will goes with have to.",
+                "fr": "How long demande la durée, et will s’emploie avec have to.",
+                "de": "How long fragt nach der Dauer, und will steht mit have to."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-6",
+              "expressionId": "another-way",
+              "context": { "roleId": "agent", "text": "The airport bus isn’t running today." },
+              "roleId": "passenger",
+              "tokens": [
+                { "tokenId": "t1", "text": "Is" },
+                { "tokenId": "t2", "text": "there" },
+                { "tokenId": "t3", "text": "another" },
+                { "tokenId": "t4", "text": "way" },
+                { "tokenId": "t5", "text": "to get to" },
+                { "tokenId": "t6", "text": "Terminal 5?" },
+                { "tokenId": "t7", "text": "other" },
+                { "tokenId": "t8", "text": "are" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Way is singular here, so you need Is there and another.",
+                "fr": "Way est au singulier ici, donc il faut Is there et another.",
+                "de": "Way steht hier im Singular, deshalb brauchst du Is there und another."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 232,
+          "timeLimitS": 348,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "agent",
+                  "before": "Good morning, madam. What’s the matter?",
+                  "translation": {
+                    "fr": "Bonjour, madame. Que se passe-t-il ?",
+                    "de": "Guten Morgen. Was ist los?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "passenger",
+                  "before": "My flight from Lisbon landed two hours late and",
+                  "translation": {
+                    "fr": "Mon vol de Lisbonne a atterri avec deux heures de retard et j’ai raté ma correspondance.",
+                    "de": "Mein Flug aus Lissabon ist zwei Stunden zu spät gelandet und ich habe meinen Anschluss verpasst."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "missed-connection",
+                    "accepted": {
+                      "answers": [
+                        "I’ve missed my connection",
+                        "I have missed my connection",
+                        "I missed my connection",
+                        "I’ve missed my connecting flight",
+                        "I have missed my connecting flight",
+                        "I missed my connecting flight"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She was too late for her next flight: I’ve missed my connection.",
+                      "fr": "Elle est arrivée trop tard pour le vol suivant : I’ve missed my connection.",
+                      "de": "Sie war zu spät für den nächsten Flug: I’ve missed my connection."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "agent",
+                  "before": "I see. Have you got your luggage with you?",
+                  "translation": {
+                    "fr": "Je vois. Avez-vous vos bagages avec vous ?",
+                    "de": "Ich verstehe. Haben Sie Ihr Gepäck dabei?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "passenger",
+                  "before": "No, I haven’t.",
+                  "translation": {
+                    "fr": "Non. Ma valise n’est pas arrivée.",
+                    "de": "Nein. Mein Koffer ist nicht angekommen."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "suitcase-not-arrived",
+                    "accepted": {
+                      "answers": [
+                        "My suitcase hasn’t arrived",
+                        "My suitcase has not arrived",
+                        "My suitcase didn’t arrive",
+                        "My suitcase did not arrive",
+                        "My case hasn’t arrived",
+                        "My case has not arrived",
+                        "My case didn’t arrive",
+                        "My case did not arrive"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She reports the missing luggage: My suitcase hasn’t arrived.",
+                      "fr": "Elle signale le bagage manquant : My suitcase hasn’t arrived.",
+                      "de": "Sie meldet das fehlende Gepäck: My suitcase hasn’t arrived."
+                    }
+                  },
+                  "after": ". (arrive)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "agent",
+                  "before": "Please report that at the desk next to baggage reclaim.",
+                  "translation": {
+                    "fr": "Signalez-le au comptoir à côté du retrait des bagages, s’il vous plaît.",
+                    "de": "Bitte melden Sie das am Schalter neben der Gepäckausgabe."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "passenger",
+                  "before": "OK. But my flight to Belfast has gone.",
+                  "translation": {
+                    "fr": "D’accord. Mais mon vol pour Belfast est parti. Qu’est-ce que je peux faire maintenant ?",
+                    "de": "Okay. Aber mein Flug nach Belfast ist weg. Was kann ich jetzt tun?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "what-can-i-do",
+                    "accepted": {
+                      "answers": ["What can I do now", "Now what can I do", "What can I do"]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks about her options: What can I do now?",
+                      "fr": "Elle demande quelles sont les solutions : What can I do now?",
+                      "de": "Sie fragt nach ihren Möglichkeiten: What can I do now?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "agent",
+                  "before": "Let me check. There’s another flight to Belfast this evening.",
+                  "translation": {
+                    "fr": "Je vérifie. Il y a un autre vol pour Belfast ce soir.",
+                    "de": "Ich sehe nach. Heute Abend gibt es noch einen Flug nach Belfast."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "passenger",
+                  "before": "Good.",
+                  "translation": {
+                    "fr": "Bien. Pourriez-vous me mettre sur le vol du soir, s’il vous plaît ?",
+                    "de": "Gut. Könnten Sie mich bitte auf den Abendflug umbuchen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "put-me-on",
+                    "accepted": {
+                      "answers": [
+                        "Could you put me on",
+                        "Can you put me on",
+                        "Would you put me on",
+                        "Could you put me onto",
+                        "Can you put me onto",
+                        "Would you put me onto",
+                        "Could you possibly put me on",
+                        "Would you be able to put me on"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A polite request for a seat: Could you put me on + the flight.",
+                      "fr": "Une demande polie pour avoir une place : Could you put me on + le vol.",
+                      "de": "Eine höfliche Bitte um einen Platz: Could you put me on + der Flug."
+                    }
+                  },
+                  "after": "the evening flight, please? (put)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "agent",
+                  "before": "Oh, I’m sorry. I’ve just seen that it’s fully booked.",
+                  "translation": {
+                    "fr": "Oh, je suis désolé. Je viens de voir qu’il est complet.",
+                    "de": "Oh, das tut mir leid. Ich sehe gerade, dass er ausgebucht ist."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "passenger",
+                  "before": "Oh no!",
+                  "translation": {
+                    "fr": "Oh non ! Est-ce qu’il y a un autre moyen d’aller à Belfast aujourd’hui ?",
+                    "de": "Oh nein! Gibt es heute einen anderen Weg nach Belfast?"
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "another-way",
+                    "accepted": {
+                      "answers": [
+                        "Is there another way to get to",
+                        "Is there another way of getting to",
+                        "Is there any other way to get to",
+                        "Is there any other way of getting to",
+                        "Is there a different way to get to",
+                        "Is there an alternative way to get to",
+                        "Are there any other ways to get to",
+                        "Are there other ways to get to"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks about a different route: Is there another way to get to + the place.",
+                      "fr": "Elle demande un autre trajet : Is there another way to get to + le lieu.",
+                      "de": "Sie fragt nach einer anderen Strecke: Is there another way to get to + der Ort."
+                    }
+                  },
+                  "after": "Belfast today? (get)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "agent",
+                  "before": "Yes, you can take a coach to Liverpool and then the ferry.",
+                  "translation": {
+                    "fr": "Oui, vous pouvez prendre un car jusqu’à Liverpool, puis le ferry.",
+                    "de": "Ja, Sie können einen Reisebus nach Liverpool und dann die Fähre nehmen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "passenger",
+                  "before": "That sounds fine.",
+                  "translation": {
+                    "fr": "Ça me va. Combien de temps est-ce que je vais devoir attendre le car ?",
+                    "de": "Das klingt gut. Wie lange muss ich auf den Bus warten?"
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "how-long-wait",
+                    "accepted": {
+                      "answers": [
+                        "How long will I have to wait",
+                        "How long do I have to wait",
+                        "How long am I going to have to wait",
+                        "How long have I got to wait",
+                        "How long would I have to wait",
+                        "How long’ll I have to wait"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks about the waiting time: How long will I have to wait?",
+                      "fr": "Elle demande le temps d’attente : How long will I have to wait?",
+                      "de": "Sie fragt nach der Wartezeit: How long will I have to wait?"
+                    }
+                  },
+                  "after": "for the coach? (have)"
+                },
+                {
+                  "lineId": "exam-line-13",
+                  "roleId": "agent",
+                  "before": "About twenty minutes. Here’s a voucher for a sandwich and a drink.",
+                  "translation": {
+                    "fr": "Une vingtaine de minutes. Voici un bon pour un sandwich et une boisson.",
+                    "de": "Etwa zwanzig Minuten. Hier ist ein Gutschein für ein Sandwich und ein Getränk."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-14",
+                  "roleId": "passenger",
+                  "before": "Thank you. You’ve been very helpful.",
+                  "translation": {
+                    "fr": "Merci. Vous m’avez beaucoup aidée.",
+                    "de": "Danke. Sie haben mir sehr geholfen."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

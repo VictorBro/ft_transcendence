@@ -1,0 +1,1767 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reporting-a-lost-item",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Déclarer une perte ou un vol",
+  "objective": {
+    "en": "Report a lost or stolen item, say where and when it happened, and describe the item: shape, colour, material, brand and contents.",
+    "fr": "Signaler un objet perdu ou volé, dire où et quand, et le décrire : la forme, la couleur, la matière, la marque et ce qu’il contient.",
+    "de": "Einen verlorenen oder gestohlenen Gegenstand melden, sagen, wo und wann es war, und ihn beschreiben: Form, Farbe, Material, Marke und Inhalt."
+  },
+  "estimatedMinutes": 26,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:43:06.357Z",
+    "inputHashes": {
+      "outline": "da28f19c8a558cb07cc8c482853b32d6e4e4188958fe910da3f34780297eea63",
+      "brief": "4da60c8207557dda08726e2e8d58e9d881ad12654718e303d54cd2bf0c53ff1c"
+    }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["poche", "fermeture-eclair", "etui", "etiquette"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 108,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "jai-perdu",
+                "on-ma-vole",
+                "cetait-ou",
+                "je-lai-laisse",
+                "il-est-comment",
+                "il-est-de-forme",
+                "il-est-en",
+                "la-marque",
+                "dedans"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "policier",
+                  "text": "Bonjour, madame. Je peux vous aider ?",
+                  "translation": {
+                    "en": "Hello, madam. Can I help you?",
+                    "de": "Guten Tag. Kann ich Ihnen helfen?"
+                  },
+                  "note": {
+                    "en": "The officer uses vous with a person he does not know.",
+                    "fr": "Le policier dit vous à une personne qu’il ne connaît pas.",
+                    "de": "Der Polizist siezt eine Person, die er nicht kennt (vous)."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "touriste",
+                  "text": "Bonjour, monsieur. J’ai perdu mon sac à dos.",
+                  "translation": {
+                    "en": "Hello, sir. I’ve lost my backpack.",
+                    "de": "Guten Tag. Ich habe meinen Rucksack verloren."
+                  },
+                  "note": {
+                    "en": "J’ai perdu + the item: she reports the loss.",
+                    "fr": "J’ai perdu + l’objet : elle signale la perte.",
+                    "de": "J’ai perdu + Gegenstand: Sie meldet den Verlust."
+                  },
+                  "expressionIds": ["jai-perdu"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "policier",
+                  "text": "D’accord. C’était où et quand ?",
+                  "translation": {
+                    "en": "All right. Where and when was it?",
+                    "de": "In Ordnung. Wo und wann war das?"
+                  },
+                  "note": {
+                    "en": "One question for two pieces of information: the place and the time.",
+                    "fr": "Une seule question pour deux informations : le lieu et le moment.",
+                    "de": "Eine Frage nach zwei Informationen: Ort und Zeit."
+                  },
+                  "expressionIds": ["cetait-ou"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "touriste",
+                  "text": "Ce matin, vers dix heures. Je l’ai laissé sur un banc, à la gare.",
+                  "translation": {
+                    "en": "This morning, around ten o’clock. I left it on a bench at the station.",
+                    "de": "Heute Morgen, gegen zehn Uhr. Ich habe ihn am Bahnhof auf einer Bank liegen lassen."
+                  },
+                  "note": {
+                    "en": "Vers dix heures gives an approximate time.",
+                    "fr": "Vers dix heures donne une heure approximative.",
+                    "de": "Vers dix heures nennt eine ungefähre Uhrzeit."
+                  },
+                  "expressionIds": ["je-lai-laisse"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "policier",
+                  "text": "Très bien, je note. Il est comment ?",
+                  "translation": {
+                    "en": "Very good, I’m writing that down. What does it look like?",
+                    "de": "Gut, ich notiere das. Wie sieht er aus?"
+                  },
+                  "note": {
+                    "en": "Il stands for the backpack: le sac à dos.",
+                    "fr": "Il remplace le sac à dos.",
+                    "de": "Il steht für den Rucksack: le sac à dos."
+                  },
+                  "expressionIds": ["il-est-comment"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "touriste",
+                  "text": "Il est de forme rectangulaire, avec une grande poche et une fermeture éclair.",
+                  "translation": {
+                    "en": "Its shape is rectangular, with a big pocket and a zip.",
+                    "de": "Seine Form ist rechteckig, mit einer großen Tasche und einem Reißverschluss."
+                  },
+                  "note": {
+                    "en": "After the shape, avec adds useful details.",
+                    "fr": "Après la forme, avec ajoute des détails utiles.",
+                    "de": "Nach der Form fügt avec nützliche Details hinzu."
+                  },
+                  "expressionIds": ["il-est-de-forme"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "policier",
+                  "text": "Et la matière, la couleur ?",
+                  "translation": {
+                    "en": "And the material, the colour?",
+                    "de": "Und das Material, die Farbe?"
+                  },
+                  "note": {
+                    "en": "A short spoken question, without a verb.",
+                    "fr": "Une question courte à l’oral, sans verbe.",
+                    "de": "Eine kurze gesprochene Frage ohne Verb."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "touriste",
+                  "text": "Il est en coton bleu. La marque, c’est Valmont.",
+                  "translation": {
+                    "en": "It’s made of blue cotton. The brand is Valmont.",
+                    "de": "Er ist aus blauer Baumwolle. Die Marke ist Valmont."
+                  },
+                  "note": {
+                    "en": "The material comes first, then the colour: en coton bleu.",
+                    "fr": "La matière vient d’abord, puis la couleur : en coton bleu.",
+                    "de": "Zuerst kommt das Material, dann die Farbe: en coton bleu."
+                  },
+                  "expressionIds": ["il-est-en", "la-marque"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "policier",
+                  "text": "Qu’est-ce qu’il y a dans votre sac ?",
+                  "translation": {
+                    "en": "What is in your bag?",
+                    "de": "Was ist in Ihrem Rucksack?"
+                  },
+                  "note": {
+                    "en": "The contents help to identify the bag.",
+                    "fr": "Le contenu aide à reconnaître le sac.",
+                    "de": "Der Inhalt hilft, den Rucksack zu erkennen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "touriste",
+                  "text": "Dedans, il y a un pull, un livre et un étui à lunettes.",
+                  "translation": {
+                    "en": "Inside, there is a jumper, a book and a glasses case.",
+                    "de": "Darin sind ein Pullover, ein Buch und ein Brillenetui."
+                  },
+                  "note": {
+                    "en": "Dedans means “in the bag”: she does not repeat the noun.",
+                    "fr": "Dedans veut dire « dans le sac » : elle ne répète pas le nom.",
+                    "de": "Dedans bedeutet „im Rucksack“: Sie wiederholt das Nomen nicht."
+                  },
+                  "expressionIds": ["dedans"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "policier",
+                  "text": "Et votre téléphone, vous l’avez ?",
+                  "translation": {
+                    "en": "And your phone, do you have it?",
+                    "de": "Und Ihr Handy, haben Sie es?"
+                  },
+                  "note": {
+                    "en": "The l’ in vous l’avez stands for the phone.",
+                    "fr": "Le l’ de vous l’avez remplace le téléphone.",
+                    "de": "Das l’ in vous l’avez steht für das Handy."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "touriste",
+                  "text": "Non ! On m’a volé mon téléphone dans le bus, hier soir.",
+                  "translation": {
+                    "en": "No! Someone stole my phone on the bus yesterday evening.",
+                    "de": "Nein! Man hat mir gestern Abend im Bus mein Handy gestohlen."
+                  },
+                  "note": {
+                    "en": "This time it is a theft, not a loss: On m’a volé.",
+                    "fr": "Cette fois, c’est un vol et pas une perte : On m’a volé.",
+                    "de": "Diesmal ist es ein Diebstahl, kein Verlust: On m’a volé."
+                  },
+                  "expressionIds": ["on-ma-vole"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "policier",
+                  "text": "Alors, on fait deux déclarations.",
+                  "translation": {
+                    "en": "Then we’ll make two reports.",
+                    "de": "Dann machen wir zwei Anzeigen."
+                  },
+                  "note": {
+                    "en": "Une déclaration is the official report of a loss or a theft.",
+                    "fr": "Une déclaration est le document officiel pour une perte ou un vol.",
+                    "de": "Une déclaration ist die offizielle Meldung eines Verlusts oder Diebstahls."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "touriste",
+                  "text": "D’accord. Mon nom est sur l’étiquette du sac.",
+                  "translation": {
+                    "en": "All right. My name is on the bag’s label.",
+                    "de": "In Ordnung. Mein Name steht auf dem Etikett am Rucksack."
+                  },
+                  "note": {
+                    "en": "A last useful detail to find the owner.",
+                    "fr": "Un dernier détail utile pour retrouver la propriétaire.",
+                    "de": "Ein letztes nützliches Detail, um die Besitzerin zu finden."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "jai-perdu",
+                  "answerExplanation": {
+                    "en": "Reports a loss: J’ai perdu + the item.",
+                    "fr": "Pour signaler une perte : J’ai perdu + l’objet.",
+                    "de": "Meldet einen Verlust: J’ai perdu + Gegenstand."
+                  }
+                },
+                {
+                  "id": "on-ma-vole",
+                  "answerExplanation": {
+                    "en": "Reports a theft: On m’a volé + the item.",
+                    "fr": "Pour signaler un vol : On m’a volé + l’objet.",
+                    "de": "Meldet einen Diebstahl: On m’a volé + Gegenstand."
+                  }
+                },
+                {
+                  "id": "cetait-ou",
+                  "answerExplanation": {
+                    "en": "Où asks for the place, quand asks for the time.",
+                    "fr": "Où demande le lieu, quand demande le moment.",
+                    "de": "Où fragt nach dem Ort, quand nach der Zeit."
+                  }
+                },
+                {
+                  "id": "je-lai-laisse",
+                  "answerExplanation": {
+                    "en": "Says where you left the item: Je l’ai laissé + place.",
+                    "fr": "Pour dire où tu as oublié l’objet : Je l’ai laissé + lieu.",
+                    "de": "Sagt, wo du den Gegenstand gelassen hast: Je l’ai laissé + Ort."
+                  }
+                },
+                {
+                  "id": "il-est-comment",
+                  "answerExplanation": {
+                    "en": "Asks for a description of the item.",
+                    "fr": "Pour demander la description de l’objet.",
+                    "de": "Fragt nach der Beschreibung des Gegenstands."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "il-est-de-forme",
+                  "answerExplanation": {
+                    "en": "Gives the shape: Il est de forme carrée.",
+                    "fr": "Pour donner la forme : Il est de forme carrée.",
+                    "de": "Nennt die Form: Il est de forme carrée."
+                  }
+                },
+                {
+                  "id": "il-est-en",
+                  "answerExplanation": {
+                    "en": "Gives the material: Il est en cuir.",
+                    "fr": "Pour donner la matière : Il est en cuir.",
+                    "de": "Nennt das Material: Il est en cuir."
+                  }
+                },
+                {
+                  "id": "la-marque",
+                  "answerExplanation": {
+                    "en": "Gives the brand: La marque, c’est + the name.",
+                    "fr": "Pour donner la marque : La marque, c’est + le nom.",
+                    "de": "Nennt die Marke: La marque, c’est + Name."
+                  }
+                },
+                {
+                  "id": "dedans",
+                  "answerExplanation": {
+                    "en": "Says what the item contains.",
+                    "fr": "Pour dire ce que l’objet contient.",
+                    "de": "Sagt, was der Gegenstand enthält."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "poche",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une poche.",
+                    "fr": "Nom féminin : une poche.",
+                    "de": "Feminines Nomen: une poche."
+                  }
+                },
+                {
+                  "id": "fermeture-eclair",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une fermeture éclair.",
+                    "fr": "Nom féminin : une fermeture éclair.",
+                    "de": "Feminines Nomen: une fermeture éclair."
+                  }
+                },
+                {
+                  "id": "etui",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un étui.",
+                    "fr": "Nom masculin : un étui.",
+                    "de": "Maskulines Nomen: un étui."
+                  }
+                },
+                {
+                  "id": "etiquette",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une étiquette.",
+                    "fr": "Nom féminin : une étiquette.",
+                    "de": "Feminines Nomen: une étiquette."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["poche", "fermeture-eclair", "etui", "etiquette"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "jai-perdu",
+              "context": {
+                "roleId": "policier",
+                "text": "Bonjour, madame. Qu’est-ce qui se passe ?"
+              },
+              "roleId": "touriste",
+              "before": "",
+              "after": "mon parapluie dans le métro.",
+              "choiceExpressionIds": ["il-est-en", "jai-perdu", "la-marque", "il-est-de-forme"],
+              "answerExplanation": {
+                "en": "She reports the loss: J’ai perdu + the item.",
+                "fr": "Elle signale la perte : J’ai perdu + l’objet.",
+                "de": "Sie meldet den Verlust: J’ai perdu + Gegenstand."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "on-ma-vole",
+              "context": { "roleId": "policier", "text": "Vous avez perdu votre portefeuille ?" },
+              "roleId": "touriste",
+              "before": "Non.",
+              "after": "mon portefeuille : j’ai vu le voleur !",
+              "choiceExpressionIds": ["jai-perdu", "la-marque", "on-ma-vole", "il-est-en"],
+              "answerExplanation": {
+                "en": "She says no and saw the thief: it is a theft, not a loss.",
+                "fr": "Elle dit non et elle a vu le voleur : c’est un vol, pas une perte.",
+                "de": "Sie sagt Nein und hat den Dieb gesehen: Es ist ein Diebstahl, kein Verlust."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "cetait-ou",
+              "context": { "roleId": "touriste", "text": "On m’a volé mon portefeuille." },
+              "roleId": "policier",
+              "before": "Je comprends.",
+              "after": "Dans le bus ? Ce matin ?",
+              "choiceExpressionIds": ["cetait-ou", "il-est-comment", "jai-perdu", "la-marque"],
+              "answerExplanation": {
+                "en": "Dans le bus ? and Ce matin ? show that he asks for the place and the time.",
+                "fr": "Dans le bus ? et Ce matin ? montrent qu’il demande le lieu et le moment.",
+                "de": "Dans le bus ? und Ce matin ? zeigen, dass er nach Ort und Zeit fragt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "je-lai-laisse",
+              "context": {
+                "roleId": "policier",
+                "text": "Où est-ce que vous avez oublié votre casque ?"
+              },
+              "roleId": "touriste",
+              "before": "",
+              "after": "dans le train de huit heures.",
+              "choiceExpressionIds": ["jai-perdu", "dedans", "il-est-en", "je-lai-laisse"],
+              "answerExplanation": {
+                "en": "A place follows, and l’ stands for the headphones. J’ai perdu needs the name of the item after it.",
+                "fr": "Un lieu suit, et l’ remplace le casque. Après J’ai perdu, il faut le nom de l’objet.",
+                "de": "Es folgt ein Ort, und l’ steht für den Kopfhörer. Nach J’ai perdu muss der Gegenstand stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "il-est-comment",
+              "context": { "roleId": "touriste", "text": "J’ai perdu mon parapluie." },
+              "roleId": "policier",
+              "before": "D’accord.",
+              "after": "Grand ou petit ?",
+              "choiceExpressionIds": ["cetait-ou", "il-est-comment", "dedans", "la-marque"],
+              "answerExplanation": {
+                "en": "Grand ou petit ? shows that he asks for a description.",
+                "fr": "Grand ou petit ? montre qu’il demande une description.",
+                "de": "Grand ou petit ? zeigt, dass er nach einer Beschreibung fragt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "il-est-de-forme",
+              "context": { "roleId": "policier", "text": "Votre sac est carré ou rectangulaire ?" },
+              "roleId": "touriste",
+              "before": "",
+              "after": "carrée, avec deux poches.",
+              "choiceExpressionIds": ["il-est-en", "je-lai-laisse", "il-est-de-forme", "dedans"],
+              "answerExplanation": {
+                "en": "Carrée is a shape and agrees with forme (feminine).",
+                "fr": "Carrée est une forme et s’accorde avec le mot forme (féminin).",
+                "de": "Carrée ist eine Form und richtet sich nach forme (feminin)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "il-est-en",
+              "context": { "roleId": "policier", "text": "Et la matière de votre portefeuille ?" },
+              "roleId": "touriste",
+              "before": "",
+              "after": "cuir marron.",
+              "choiceExpressionIds": ["il-est-en", "il-est-de-forme", "la-marque", "jai-perdu"],
+              "answerExplanation": {
+                "en": "Cuir is a material: Il est en + material.",
+                "fr": "Le cuir est une matière : Il est en + matière.",
+                "de": "Cuir ist ein Material: Il est en + Material."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "la-marque",
+              "context": {
+                "roleId": "policier",
+                "text": "Vous connaissez la marque de votre casque ?"
+              },
+              "roleId": "touriste",
+              "before": "Oui.",
+              "after": "Sonaris.",
+              "choiceExpressionIds": ["dedans", "il-est-en", "je-lai-laisse", "la-marque"],
+              "answerExplanation": {
+                "en": "Sonaris is the name of the brand.",
+                "fr": "Sonaris est le nom de la marque.",
+                "de": "Sonaris ist der Name der Marke."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-9",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-9",
+              "expressionId": "dedans",
+              "context": {
+                "roleId": "policier",
+                "text": "Qu’est-ce qu’il y a dans votre portefeuille ?"
+              },
+              "roleId": "touriste",
+              "before": "",
+              "after": "deux cartes et trente euros.",
+              "choiceExpressionIds": ["il-est-en", "dedans", "je-lai-laisse", "la-marque"],
+              "answerExplanation": {
+                "en": "He asks about the contents: Dedans, il y a + the things.",
+                "fr": "Il demande le contenu : Dedans, il y a + les choses.",
+                "de": "Er fragt nach dem Inhalt: Dedans, il y a + die Sachen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "jai-perdu",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’ai" },
+                { "tokenId": "t2", "text": "perdu" },
+                { "tokenId": "t3", "text": "mon parapluie" },
+                { "tokenId": "t4", "text": "dans le bus." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "First J’ai perdu, then the item, then the place.",
+                "fr": "D’abord J’ai perdu, puis l’objet, puis le lieu.",
+                "de": "Zuerst J’ai perdu, dann der Gegenstand, dann der Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "on-ma-vole",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "On" },
+                { "tokenId": "t2", "text": "m’a" },
+                { "tokenId": "t3", "text": "volé" },
+                { "tokenId": "t4", "text": "mon vélo" },
+                { "tokenId": "t5", "text": "devant la gare." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The pronoun m’ stands before the verb avoir: On m’a volé.",
+                "fr": "Le pronom m’ se place avant le verbe avoir : On m’a volé.",
+                "de": "Das Pronomen m’ steht vor dem Verb avoir: On m’a volé."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "cetait-ou",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Pardon, madame," },
+                { "tokenId": "t2", "text": "c’était" },
+                { "tokenId": "t3", "text": "où" },
+                { "tokenId": "t4", "text": "et" },
+                { "tokenId": "t5", "text": "quand ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "In this spoken question, où et quand comes after c’était.",
+                "fr": "Dans cette question orale, où et quand vient après c’était.",
+                "de": "In dieser gesprochenen Frage steht où et quand nach c’était."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "je-lai-laisse",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "l’ai" },
+                { "tokenId": "t3", "text": "laissé" },
+                { "tokenId": "t4", "text": "sur une table" },
+                { "tokenId": "t5", "text": "au restaurant." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The pronoun l’ stands before ai; the place comes at the end.",
+                "fr": "Le pronom l’ se place avant ai ; le lieu vient à la fin.",
+                "de": "Das Pronomen l’ steht vor ai; der Ort kommt am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "il-est-comment",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Et" },
+                { "tokenId": "t2", "text": "votre sac," },
+                { "tokenId": "t3", "text": "il est" },
+                { "tokenId": "t4", "text": "comment ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Name the item first, then ask il est comment ?",
+                "fr": "On nomme d’abord l’objet, puis on demande il est comment ?",
+                "de": "Zuerst den Gegenstand nennen, dann il est comment ? fragen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "il-est-de-forme",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il est" },
+                { "tokenId": "t2", "text": "de forme" },
+                { "tokenId": "t3", "text": "ronde," },
+                { "tokenId": "t4", "text": "avec une poche" },
+                { "tokenId": "t5", "text": "devant." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The shape comes first, then the detail with avec.",
+                "fr": "La forme vient d’abord, puis le détail avec avec.",
+                "de": "Zuerst kommt die Form, dann das Detail mit avec."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "il-est-en",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il" },
+                { "tokenId": "t2", "text": "est" },
+                { "tokenId": "t3", "text": "en métal," },
+                { "tokenId": "t4", "text": "mais" },
+                { "tokenId": "t5", "text": "il est léger." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Il est en + material, then mais adds a contrast.",
+                "fr": "Il est en + matière, puis mais ajoute un contraste.",
+                "de": "Il est en + Material, dann fügt mais einen Gegensatz hinzu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "la-marque",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "La marque," },
+                { "tokenId": "t2", "text": "c’est" },
+                { "tokenId": "t3", "text": "Valmont," },
+                { "tokenId": "t4", "text": "je crois." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "La marque, c’est + the name; je crois at the end shows you are not sure.",
+                "fr": "La marque, c’est + le nom ; je crois à la fin montre que tu n’es pas sûr.",
+                "de": "La marque, c’est + Name; je crois am Ende zeigt, dass du nicht sicher bist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-9",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-9",
+              "expressionId": "dedans",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Dedans," },
+                { "tokenId": "t2", "text": "il" },
+                { "tokenId": "t3", "text": "y a" },
+                { "tokenId": "t4", "text": "mes clés" },
+                { "tokenId": "t5", "text": "et mon passeport." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Dedans comes first, then il y a and the contents.",
+                "fr": "Dedans vient d’abord, puis il y a et le contenu.",
+                "de": "Zuerst kommt Dedans, dann il y a und der Inhalt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "jai-perdu",
+              "context": { "roleId": "policier", "text": "Bonjour, madame. Je peux vous aider ?" },
+              "roleId": "touriste",
+              "options": [
+                { "optionId": "o1", "text": "Il est en plastique." },
+                { "optionId": "o2", "text": "Oui, j’ai perdu mon portefeuille." },
+                { "optionId": "o3", "text": "La marque, c’est Valmont." },
+                { "optionId": "o4", "text": "Dedans, il y a un livre." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He offers help: she first says what the problem is.",
+                "fr": "Il propose son aide : elle dit d’abord quel est le problème.",
+                "de": "Er bietet Hilfe an: Sie sagt zuerst, was das Problem ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "on-ma-vole",
+              "context": {
+                "roleId": "policier",
+                "text": "Vous avez oublié votre vélo quelque part ?"
+              },
+              "roleId": "touriste",
+              "options": [
+                { "optionId": "o1", "text": "Oui, il est de forme carrée." },
+                { "optionId": "o2", "text": "Non, il est en coton." },
+                { "optionId": "o3", "text": "Oui, dedans, il y a des clés." },
+                { "optionId": "o4", "text": "Non, on m’a volé mon vélo cette nuit." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She did not forget her bike: someone stole it.",
+                "fr": "Elle n’a pas oublié son vélo : on le lui a volé.",
+                "de": "Sie hat ihr Fahrrad nicht vergessen: Es wurde gestohlen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "cetait-ou",
+              "context": { "roleId": "touriste", "text": "On m’a volé mon téléphone !" },
+              "roleId": "policier",
+              "options": [
+                { "optionId": "o1", "text": "Je suis désolé. C’était où et quand ?" },
+                { "optionId": "o2", "text": "Je l’ai laissé dans le train." },
+                { "optionId": "o3", "text": "Il est en cuir noir." },
+                { "optionId": "o4", "text": "Dedans, il y a mes lunettes." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "After a theft, the officer asks for the place and the time.",
+                "fr": "Après un vol, le policier demande le lieu et le moment.",
+                "de": "Nach einem Diebstahl fragt der Polizist nach Ort und Zeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "je-lai-laisse",
+              "context": {
+                "roleId": "policier",
+                "text": "Votre parapluie, vous l’avez oublié où ?"
+              },
+              "roleId": "touriste",
+              "options": [
+                { "optionId": "o1", "text": "Il est noir et très grand." },
+                { "optionId": "o2", "text": "La marque, c’est Valmont." },
+                { "optionId": "o3", "text": "Je l’ai laissé à la poste." },
+                { "optionId": "o4", "text": "Il est en plastique." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Où asks for a place: à la poste.",
+                "fr": "Où demande un lieu : à la poste.",
+                "de": "Où fragt nach einem Ort: à la poste."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "il-est-comment",
+              "context": { "roleId": "touriste", "text": "Je cherche mon sac de sport." },
+              "roleId": "policier",
+              "options": [
+                { "optionId": "o1", "text": "Je l’ai laissé au stade." },
+                { "optionId": "o2", "text": "Il est comment, votre sac ?" },
+                { "optionId": "o3", "text": "Non, on m’a volé mon sac." },
+                { "optionId": "o4", "text": "Dedans, il y a mes baskets." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "To find the bag, the officer needs a description.",
+                "fr": "Pour trouver le sac, le policier a besoin d’une description.",
+                "de": "Um die Tasche zu finden, braucht der Polizist eine Beschreibung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "il-est-de-forme",
+              "context": { "roleId": "policier", "text": "Quelle est la forme de votre étui ?" },
+              "roleId": "touriste",
+              "options": [
+                { "optionId": "o1", "text": "Il est de forme rectangulaire." },
+                { "optionId": "o2", "text": "Il est en métal." },
+                { "optionId": "o3", "text": "Il est bleu et blanc." },
+                { "optionId": "o4", "text": "Je l’ai laissé au café." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks for the shape, not the material, the colour or the place.",
+                "fr": "Il demande la forme, pas la matière, la couleur ou le lieu.",
+                "de": "Er fragt nach der Form, nicht nach Material, Farbe oder Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "il-est-en",
+              "context": { "roleId": "policier", "text": "Votre étui, c’est du plastique ?" },
+              "roleId": "touriste",
+              "options": [
+                { "optionId": "o1", "text": "Non, il est de forme ronde." },
+                { "optionId": "o2", "text": "Oui, il est en métal." },
+                { "optionId": "o3", "text": "Oui, dedans, il y a mes lunettes." },
+                { "optionId": "o4", "text": "Non, il est en cuir." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She says no and gives the right material: leather.",
+                "fr": "Elle dit non et donne la bonne matière : le cuir.",
+                "de": "Sie sagt Nein und nennt das richtige Material: Leder."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "la-marque",
+              "context": { "roleId": "policier", "text": "C’est quelle marque, votre casque ?" },
+              "roleId": "touriste",
+              "options": [
+                { "optionId": "o1", "text": "Il est en plastique noir." },
+                { "optionId": "o2", "text": "C’était hier, vers midi." },
+                { "optionId": "o3", "text": "La marque, c’est Sonaris." },
+                { "optionId": "o4", "text": "Je l’ai laissé à la gare." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Quelle marque asks for the name of the brand.",
+                "fr": "Quelle marque demande le nom de la marque.",
+                "de": "Quelle marque fragt nach dem Namen der Marke."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-9",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-9",
+              "expressionId": "dedans",
+              "context": { "roleId": "policier", "text": "Il y a quelque chose dans votre sac ?" },
+              "roleId": "touriste",
+              "options": [
+                { "optionId": "o1", "text": "Oui, il est en coton." },
+                { "optionId": "o2", "text": "Oui. Dedans, il y a mon ordinateur." },
+                { "optionId": "o3", "text": "Non, la marque, c’est Valmont." },
+                { "optionId": "o4", "text": "Oui, il est de forme carrée." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks about the contents: she names what is inside.",
+                "fr": "Il demande le contenu : elle dit ce qu’il y a dedans.",
+                "de": "Er fragt nach dem Inhalt: Sie sagt, was darin ist."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-poche",
+              "wordId": "poche",
+              "prompt": { "en": "pocket", "de": "Tasche (an einer Hose oder einem Mantel)" },
+              "accepted": { "answers": ["une poche"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une poche.",
+                "fr": "Nom féminin : une poche.",
+                "de": "Feminines Nomen: une poche."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-fermeture-eclair",
+              "wordId": "fermeture-eclair",
+              "prompt": { "en": "zip (on a bag or a jacket)", "de": "Reißverschluss" },
+              "accepted": {
+                "answers": [
+                  "une fermeture éclair",
+                  "une fermeture Éclair",
+                  "une fermeture à glissière",
+                  "un zip"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Feminine noun: une fermeture éclair.",
+                "fr": "Nom féminin : une fermeture éclair.",
+                "de": "Feminines Nomen: une fermeture éclair."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-etui",
+              "wordId": "etui",
+              "prompt": { "en": "case (for glasses)", "de": "Etui (für eine Brille)" },
+              "accepted": { "answers": ["un étui", "un étui à lunettes"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un étui.",
+                "fr": "Nom masculin : un étui.",
+                "de": "Maskulines Nomen: un étui."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-etiquette",
+              "wordId": "etiquette",
+              "prompt": { "en": "label (with a name on it)", "de": "Etikett (mit einem Namen)" },
+              "accepted": { "answers": ["une étiquette"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une étiquette.",
+                "fr": "Nom féminin : une étiquette.",
+                "de": "Feminines Nomen: une étiquette."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "on-ma-vole",
+              "context": {
+                "roleId": "policier",
+                "text": "Vous avez perdu votre ordinateur, madame ?"
+              },
+              "roleId": "touriste",
+              "tokens": [
+                { "tokenId": "t1", "text": "m’ont" },
+                { "tokenId": "t2", "text": "Non, on" },
+                { "tokenId": "t3", "text": "volé" },
+                { "tokenId": "t4", "text": "mon ordinateur." },
+                { "tokenId": "t5", "text": "m’a" },
+                { "tokenId": "t6", "text": "voler" }
+              ],
+              "distractorTokenIds": ["t1", "t6"],
+              "acceptedOrders": [["t2", "t5", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "On takes a singular verb (a, not ont), and the past participle is volé.",
+                "fr": "Avec on, le verbe est au singulier (a, pas ont), et le participe passé est volé.",
+                "de": "Nach on steht das Verb im Singular (a, nicht ont), und das Partizip ist volé."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "il-est-de-forme",
+              "context": { "roleId": "policier", "text": "Quelle est la forme de votre sac ?" },
+              "roleId": "touriste",
+              "tokens": [
+                { "tokenId": "t1", "text": "carrée." },
+                { "tokenId": "t2", "text": "a" },
+                { "tokenId": "t3", "text": "Il" },
+                { "tokenId": "t4", "text": "de forme" },
+                { "tokenId": "t5", "text": "ronds." },
+                { "tokenId": "t6", "text": "est" }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t3", "t6", "t4", "t1"]],
+              "answerExplanation": {
+                "en": "Il est de forme + adjective in the feminine singular: carrée.",
+                "fr": "Il est de forme + adjectif au féminin singulier : carrée.",
+                "de": "Il est de forme + Adjektiv im Femininum Singular: carrée."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "cetait-ou",
+              "context": { "roleId": "touriste", "text": "On m’a volé mon vélo !" },
+              "roleId": "policier",
+              "tokens": [
+                { "tokenId": "t1", "text": "où et quand," },
+                { "tokenId": "t2", "text": "C’étaient" },
+                { "tokenId": "t3", "text": "madame ?" },
+                { "tokenId": "t4", "text": "C’était" },
+                { "tokenId": "t5", "text": "quel," }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t4", "t1", "t3"]],
+              "answerExplanation": {
+                "en": "C’était is singular here; où et quand asks for the place and the time.",
+                "fr": "C’était est au singulier ici ; où et quand demande le lieu et le moment.",
+                "de": "C’était steht hier im Singular; où et quand fragt nach Ort und Zeit."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "la-marque",
+              "context": { "roleId": "policier", "text": "C’est quelle marque, votre parapluie ?" },
+              "roleId": "touriste",
+              "tokens": [
+                { "tokenId": "t1", "text": "c’est" },
+                { "tokenId": "t2", "text": "Le marque," },
+                { "tokenId": "t3", "text": "Pluvia." },
+                { "tokenId": "t4", "text": "La marque," },
+                { "tokenId": "t5", "text": "sont" }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t4", "t1", "t3"]],
+              "answerExplanation": {
+                "en": "Marque is feminine (la marque), and c’est introduces the name.",
+                "fr": "Marque est féminin (la marque), et c’est introduit le nom.",
+                "de": "Marque ist feminin (la marque), und c’est leitet den Namen ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "policier",
+                  "before": "Bonjour, madame. Je vous écoute.",
+                  "translation": {
+                    "en": "Hello, madam. I’m listening.",
+                    "de": "Guten Tag. Ich höre."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "touriste",
+                  "before": "Bonjour, monsieur.",
+                  "translation": {
+                    "en": "Hello, sir. I’ve lost my coat in a café.",
+                    "de": "Guten Tag. Ich habe meinen Mantel in einem Café verloren."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "jai-perdu",
+                    "accepted": { "answers": ["J’ai perdu", "J’ai égaré"] },
+                    "answerExplanation": {
+                      "en": "She reports the loss: J’ai perdu + the item.",
+                      "fr": "Elle signale la perte : J’ai perdu + l’objet.",
+                      "de": "Sie meldet den Verlust: J’ai perdu + Gegenstand."
+                    }
+                  },
+                  "after": "mon manteau dans un café."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "policier",
+                  "before": "Dans un café ? Où exactement ?",
+                  "translation": {
+                    "en": "In a café? Where exactly?",
+                    "de": "In einem Café? Wo genau?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "touriste",
+                  "before": "Au café de la gare.",
+                  "translation": {
+                    "en": "At the station café. I left it on a chair.",
+                    "de": "Im Bahnhofscafé. Ich habe ihn auf einem Stuhl liegen lassen."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "je-lai-laisse",
+                    "accepted": { "answers": ["Je l’ai laissé", "Je l’ai oublié"] },
+                    "answerExplanation": {
+                      "en": "Je l’ai laissé + place; no -e, because manteau is masculine.",
+                      "fr": "Je l’ai laissé + lieu ; sans -e, parce que manteau est masculin.",
+                      "de": "Je l’ai laissé + Ort; ohne -e, weil manteau maskulin ist."
+                    }
+                  },
+                  "after": "sur une chaise."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "policier",
+                  "before": "Je note.",
+                  "translation": {
+                    "en": "I’m writing that down. What does it look like? Long or short?",
+                    "de": "Ich notiere das. Wie sieht er aus? Lang oder kurz?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "il-est-comment",
+                    "accepted": {
+                      "answers": [
+                        "Il est comment",
+                        "Comment est-il",
+                        "Comment il est",
+                        "Comment est-ce qu’il est",
+                        "Il ressemble à quoi",
+                        "À quoi il ressemble",
+                        "À quoi ressemble-t-il",
+                        "À quoi est-ce qu’il ressemble"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks for a description of the coat: Il est comment ?",
+                      "fr": "Il demande la description du manteau : Il est comment ?",
+                      "de": "Er fragt nach der Beschreibung des Mantels: Il est comment ?"
+                    }
+                  },
+                  "after": "? Long ou court ?"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "touriste",
+                  "before": "Il est assez long.",
+                  "translation": {
+                    "en": "It’s quite long. It’s made of grey cotton.",
+                    "de": "Er ist ziemlich lang. Er ist aus grauer Baumwolle."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "il-est-en",
+                    "accepted": {
+                      "answers": [
+                        "Il est en",
+                        "Il est fait en",
+                        "Il est fait de",
+                        "C’est en",
+                        "C’est du"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She gives the material: Il est en + material.",
+                      "fr": "Elle donne la matière : Il est en + matière.",
+                      "de": "Sie nennt das Material: Il est en + Material."
+                    }
+                  },
+                  "after": "coton gris."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "policier",
+                  "before": "Il y a quelque chose dans les poches ?",
+                  "translation": {
+                    "en": "Is there anything in the pockets?",
+                    "de": "Ist etwas in den Taschen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "touriste",
+                  "before": "Oui.",
+                  "translation": {
+                    "en": "Yes. Inside, there are my keys and a train ticket.",
+                    "de": "Ja. Darin sind meine Schlüssel und eine Fahrkarte."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "dedans",
+                    "accepted": {
+                      "answers": [
+                        "Dedans, il y a",
+                        "Dedans il y a",
+                        "À l’intérieur, il y a",
+                        "À l’intérieur il y a"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She says what the pockets contain: Dedans, il y a …",
+                      "fr": "Elle dit ce que les poches contiennent : Dedans, il y a …",
+                      "de": "Sie sagt, was in den Taschen ist: Dedans, il y a …"
+                    }
+                  },
+                  "after": "mes clés et un billet de train."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "policier",
+                  "before": "Très bien. Vous avez un numéro de téléphone ?",
+                  "translation": {
+                    "en": "Very good. Do you have a phone number?",
+                    "de": "Gut. Haben Sie eine Telefonnummer?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "touriste",
+                  "before": "Oui, il est sur cette carte.",
+                  "translation": {
+                    "en": "Yes, it’s on this card.",
+                    "de": "Ja, sie steht auf dieser Karte."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "policier",
+                  "before": "Merci. On vous appelle si on trouve le manteau.",
+                  "translation": {
+                    "en": "Thank you. We’ll call you if we find the coat.",
+                    "de": "Danke. Wir rufen Sie an, wenn wir den Mantel finden."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "touriste",
+                  "before": "Merci beaucoup. Au revoir, monsieur !",
+                  "translation": {
+                    "en": "Thank you very much. Goodbye, sir!",
+                    "de": "Vielen Dank. Auf Wiedersehen!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

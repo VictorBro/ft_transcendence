@@ -1,0 +1,1419 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-giving-your-opinion",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Donner son avis",
+  "objective": {
+    "en": "Give your opinion on a film, a place or an idea, justify it in one sentence, and ask a friend for theirs.",
+    "fr": "Donner ton avis sur un film, un lieu ou une idée, le justifier en une phrase et demander l’avis d’un ami.",
+    "de": "Deine Meinung zu einem Film, einem Ort oder einer Idee sagen, sie in einem Satz begründen und einen Freund nach seiner fragen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:50:41.683Z",
+    "inputHashes": {
+      "outline": "de2fdb436c97617ed4c2ea004a4dd68cdf70b90bcbe60f70bc42bb63bd3256da",
+      "brief": "7a9a7f35bd0ee0f03d53b937a57fd425188c2bfa3a2ca4cf13ce5c4facae9cba"
+    }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["ennuyeux", "drole", "emouvant", "decevant", "bruyant"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "tu-en-penses",
+                "je-trouve-que",
+                "a-mon-avis",
+                "pour-moi",
+                "parce-que",
+                "pas-daccord"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "hugo",
+                  "text": "Alors, ce film ? Qu’est-ce que tu en penses ?",
+                  "translation": {
+                    "en": "So, that film? What do you think of it?",
+                    "de": "Und, der Film? Was hältst du davon?"
+                  },
+                  "note": {
+                    "en": "En stands for the film.",
+                    "fr": "En remplace le film.",
+                    "de": "En steht für den Film."
+                  },
+                  "expressionIds": ["tu-en-penses"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "ines",
+                  "text": "Je trouve que c’est trop long, et la fin est décevante.",
+                  "translation": {
+                    "en": "I think that it’s too long, and the ending is disappointing.",
+                    "de": "Ich finde, dass er zu lang ist, und das Ende ist enttäuschend."
+                  },
+                  "note": {
+                    "en": "C’est long is masculine; la fin est décevante agrees with la fin.",
+                    "fr": "C’est long est au masculin ; la fin est décevante s’accorde avec la fin.",
+                    "de": "C’est long ist maskulin; in la fin est décevante richtet sich das Adjektiv nach la fin."
+                  },
+                  "expressionIds": ["je-trouve-que"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "hugo",
+                  "text": "Ah bon ? Je ne suis pas d’accord. Moi, j’ai adoré !",
+                  "translation": {
+                    "en": "Really? I don’t agree. I loved it!",
+                    "de": "Echt? Ich bin anderer Meinung. Ich fand ihn toll!"
+                  },
+                  "note": {
+                    "en": "Ah bon ? shows surprise; Moi stresses that his opinion is different.",
+                    "fr": "Ah bon ? montre la surprise ; Moi insiste sur son avis différent.",
+                    "de": "Ah bon ? zeigt Überraschung; Moi betont, dass er es anders sieht."
+                  },
+                  "expressionIds": ["pas-daccord"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "ines",
+                  "text": "Ah oui ? Pourquoi ?",
+                  "translation": { "en": "Oh yes? Why?", "de": "Ach ja? Warum?" },
+                  "note": {
+                    "en": "Pourquoi ? asks for the reason.",
+                    "fr": "Pourquoi ? demande la raison.",
+                    "de": "Pourquoi ? fragt nach dem Grund."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "hugo",
+                  "text": "Pour moi, c’est un très bon film parce que l’histoire est émouvante.",
+                  "translation": {
+                    "en": "For me, it’s a very good film because the story is moving.",
+                    "de": "Für mich ist es ein sehr guter Film, weil die Geschichte bewegend ist."
+                  },
+                  "note": {
+                    "en": "The model to remember: Pour moi, c’est… parce que…",
+                    "fr": "Le modèle à retenir : Pour moi, c’est… parce que…",
+                    "de": "Das Muster zum Merken: Pour moi, c’est… parce que…"
+                  },
+                  "expressionIds": ["pour-moi", "parce-que"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "ines",
+                  "text": "C’est vrai, l’histoire est belle. On va boire un verre au café de la gare ?",
+                  "translation": {
+                    "en": "That’s true, the story is beautiful. Shall we go for a drink at the station café?",
+                    "de": "Stimmt, die Geschichte ist schön. Gehen wir im Bahnhofscafé etwas trinken?"
+                  },
+                  "note": {
+                    "en": "C’est vrai accepts part of the other person’s opinion.",
+                    "fr": "C’est vrai accepte une partie de l’avis de l’autre.",
+                    "de": "C’est vrai gibt dem anderen zum Teil recht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "hugo",
+                  "text": "À mon avis, c’est trop bruyant. On ne peut pas parler.",
+                  "translation": {
+                    "en": "In my opinion, it’s too noisy. You can’t talk there.",
+                    "de": "Meiner Meinung nach ist es zu laut. Man kann sich nicht unterhalten."
+                  },
+                  "note": {
+                    "en": "The second sentence gives the reason, without parce que.",
+                    "fr": "La deuxième phrase donne la raison, sans parce que.",
+                    "de": "Der zweite Satz nennt den Grund, ohne parce que."
+                  },
+                  "expressionIds": ["a-mon-avis"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "ines",
+                  "text": "Alors, on achète une glace et on va au parc ?",
+                  "translation": {
+                    "en": "Then shall we buy an ice cream and go to the park?",
+                    "de": "Dann kaufen wir ein Eis und gehen in den Park?"
+                  },
+                  "note": {
+                    "en": "On means we here.",
+                    "fr": "Ici, on veut dire nous.",
+                    "de": "On bedeutet hier wir."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "hugo",
+                  "text": "Je trouve que c’est une très bonne idée !",
+                  "translation": {
+                    "en": "I think that’s a very good idea!",
+                    "de": "Ich finde, dass das eine sehr gute Idee ist!"
+                  },
+                  "note": {
+                    "en": "Je trouve que also works for an idea.",
+                    "fr": "Je trouve que marche aussi pour une idée.",
+                    "de": "Je trouve que passt auch zu einer Idee."
+                  },
+                  "expressionIds": ["je-trouve-que"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "ines",
+                  "text": "Super, on y va !",
+                  "translation": { "en": "Great, let’s go!", "de": "Super, gehen wir!" },
+                  "note": {
+                    "en": "On y va ! is said when you are ready to leave.",
+                    "fr": "On dit On y va ! quand on est prêt à partir.",
+                    "de": "On y va ! sagt man, wenn man losgehen will."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "tu-en-penses",
+                  "answerExplanation": {
+                    "en": "Penser is to think; en stands for the topic.",
+                    "fr": "On demande un avis avec penser ; en remplace le sujet.",
+                    "de": "Penser heißt denken; en steht für das Thema."
+                  }
+                },
+                {
+                  "id": "je-trouve-que",
+                  "answerExplanation": {
+                    "en": "Je trouve que is followed by a full sentence.",
+                    "fr": "Je trouve que est suivi d’une phrase complète.",
+                    "de": "Nach Je trouve que folgt ein ganzer Satz."
+                  }
+                },
+                {
+                  "id": "a-mon-avis",
+                  "answerExplanation": {
+                    "en": "Un avis is an opinion.",
+                    "fr": "Un avis, c’est une opinion.",
+                    "de": "Un avis ist eine Meinung."
+                  }
+                },
+                {
+                  "id": "pour-moi",
+                  "answerExplanation": {
+                    "en": "Pour is for; moi is me.",
+                    "fr": "Pour + moi : c’est ton point de vue.",
+                    "de": "Pour heißt für, moi heißt hier mich."
+                  }
+                },
+                {
+                  "id": "parce-que",
+                  "answerExplanation": {
+                    "en": "Parce que introduces the reason.",
+                    "fr": "Parce que introduit la raison.",
+                    "de": "Parce que leitet den Grund ein."
+                  }
+                },
+                {
+                  "id": "pas-daccord",
+                  "answerExplanation": {
+                    "en": "Être d’accord is to agree; ne… pas makes it negative.",
+                    "fr": "Être d’accord, c’est avoir le même avis ; ne… pas dit le contraire.",
+                    "de": "Être d’accord heißt einer Meinung sein; ne… pas verneint es."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "ennuyeux",
+                  "answerExplanation": {
+                    "en": "Something ennuyeux does not interest you.",
+                    "fr": "Une chose ennuyeuse ne t’intéresse pas.",
+                    "de": "Etwas, das ennuyeux ist, interessiert dich nicht."
+                  }
+                },
+                {
+                  "id": "drole",
+                  "answerExplanation": {
+                    "en": "Something drôle makes you laugh.",
+                    "fr": "Une chose drôle te fait rire.",
+                    "de": "Etwas, das drôle ist, bringt dich zum Lachen."
+                  }
+                },
+                {
+                  "id": "emouvant",
+                  "answerExplanation": {
+                    "en": "Something émouvant touches your feelings.",
+                    "fr": "Une chose émouvante touche tes sentiments.",
+                    "de": "Etwas, das émouvant ist, berührt deine Gefühle."
+                  }
+                },
+                {
+                  "id": "decevant",
+                  "answerExplanation": {
+                    "en": "Something décevant is less good than you hoped.",
+                    "fr": "Une chose décevante est moins bien que prévu.",
+                    "de": "Etwas, das décevant ist, ist weniger gut als erhofft."
+                  }
+                },
+                {
+                  "id": "bruyant",
+                  "answerExplanation": {
+                    "en": "Bruyant comes from the same family as le bruit, noise.",
+                    "fr": "Bruyant est de la même famille que le bruit.",
+                    "de": "Bruyant gehört zur selben Familie wie le bruit, der Lärm."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "tu-en-penses",
+              "context": { "roleId": "ines", "text": "J’ai fini la série hier soir." },
+              "roleId": "hugo",
+              "before": "Moi aussi !",
+              "after": "",
+              "choiceExpressionIds": ["tu-en-penses", "je-trouve-que", "a-mon-avis", "parce-que"],
+              "answerExplanation": {
+                "en": "Hugo asks for her opinion. The other three need something after them.",
+                "fr": "Hugo demande son avis à Inès. Les trois autres demandent une suite.",
+                "de": "Hugo fragt nach ihrer Meinung. Nach den drei anderen muss noch etwas folgen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "je-trouve-que",
+              "context": { "roleId": "hugo", "text": "Qu’est-ce que tu penses de ce restaurant ?" },
+              "roleId": "ines",
+              "before": "",
+              "after": "c’est trop cher, mais la cuisine est bonne.",
+              "choiceExpressionIds": ["parce-que", "je-trouve-que", "tu-en-penses", "pas-daccord"],
+              "answerExplanation": {
+                "en": "Hugo asks what she thinks: she answers with Je trouve que + a sentence.",
+                "fr": "Hugo demande son avis : elle répond avec Je trouve que + une phrase.",
+                "de": "Hugo fragt nach ihrer Meinung: Sie antwortet mit Je trouve que + Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "a-mon-avis",
+              "context": {
+                "roleId": "hugo",
+                "text": "On prend la voiture pour aller au concert ?"
+              },
+              "roleId": "ines",
+              "before": "",
+              "after": ", le métro est plus rapide.",
+              "choiceExpressionIds": ["je-trouve-que", "tu-en-penses", "a-mon-avis", "parce-que"],
+              "answerExplanation": {
+                "en": "À mon avis stands before a comma; Je trouve que and parce que do not.",
+                "fr": "À mon avis se place devant une virgule, mais pas Je trouve que ni parce que.",
+                "de": "À mon avis steht vor einem Komma, Je trouve que und parce que nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "pour-moi",
+              "context": { "roleId": "ines", "text": "Tu préfères la mer ou la montagne ?" },
+              "roleId": "hugo",
+              "before": "",
+              "after": ", les meilleures vacances, c’est à la mer.",
+              "choiceExpressionIds": ["pour-moi", "parce-que", "je-trouve-que", "tu-en-penses"],
+              "answerExplanation": {
+                "en": "Hugo gives his personal view: Pour moi, then a comma.",
+                "fr": "Hugo donne son point de vue personnel : Pour moi, puis une virgule.",
+                "de": "Hugo sagt seine persönliche Sicht: Pour moi, dann ein Komma."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "parce-que",
+              "context": { "roleId": "hugo", "text": "On va au parc du centre ?" },
+              "roleId": "ines",
+              "before": "Non, je n’aime pas ce parc",
+              "after": "les gens font trop de bruit.",
+              "choiceExpressionIds": ["tu-en-penses", "pas-daccord", "je-trouve-que", "parce-que"],
+              "answerExplanation": {
+                "en": "The noise is the reason: parce que links it to the opinion.",
+                "fr": "Le bruit est la raison : parce que la relie à l’avis.",
+                "de": "Der Lärm ist der Grund: parce que verbindet ihn mit der Meinung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "pas-daccord",
+              "context": { "roleId": "ines", "text": "Ce roman est très ennuyeux." },
+              "roleId": "hugo",
+              "before": "Ah non !",
+              "after": "Moi, je le trouve très drôle.",
+              "choiceExpressionIds": ["je-trouve-que", "pas-daccord", "pour-moi", "parce-que"],
+              "answerExplanation": {
+                "en": "Hugo has the opposite opinion, so he disagrees.",
+                "fr": "Hugo a l’avis contraire : il n’est pas d’accord.",
+                "de": "Hugo hat die gegenteilige Meinung, er widerspricht also."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "tu-en-penses",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Et cette idée," },
+                { "tokenId": "t2", "text": "qu’est-ce que" },
+                { "tokenId": "t3", "text": "tu" },
+                { "tokenId": "t4", "text": "en" },
+                { "tokenId": "t5", "text": "penses" },
+                { "tokenId": "t6", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "En stands just before the verb: tu en penses.",
+                "fr": "En se place juste devant le verbe : tu en penses.",
+                "de": "En steht direkt vor dem Verb: tu en penses."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "je-trouve-que",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "trouve" },
+                { "tokenId": "t3", "text": "que" },
+                { "tokenId": "t4", "text": "ce café" },
+                { "tokenId": "t5", "text": "est" },
+                { "tokenId": "t6", "text": "trop" },
+                { "tokenId": "t7", "text": "bruyant." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Je trouve que, then a normal sentence: subject, verb, adjective.",
+                "fr": "Je trouve que, puis une phrase normale : sujet, verbe, adjectif.",
+                "de": "Je trouve que, dann ein normaler Satz: Subjekt, Verb, Adjektiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "a-mon-avis",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "À mon avis," },
+                { "tokenId": "t2", "text": "la fin" },
+                { "tokenId": "t3", "text": "du film" },
+                { "tokenId": "t4", "text": "est" },
+                { "tokenId": "t5", "text": "décevante." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After À mon avis, the subject still comes before the verb.",
+                "fr": "Après À mon avis, le sujet reste devant le verbe.",
+                "de": "Nach À mon avis steht das Subjekt weiter vor dem Verb, anders als im Deutschen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "pour-moi",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Pour moi," },
+                { "tokenId": "t2", "text": "c’est" },
+                { "tokenId": "t3", "text": "le meilleur" },
+                { "tokenId": "t4", "text": "film" },
+                { "tokenId": "t5", "text": "de l’année." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Pour moi, c’est + your opinion.",
+                "fr": "Pour moi, c’est + ton avis.",
+                "de": "Pour moi, c’est + deine Meinung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "parce-que",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’aime" },
+                { "tokenId": "t2", "text": "cette plage" },
+                { "tokenId": "t3", "text": "parce que" },
+                { "tokenId": "t4", "text": "l’eau" },
+                { "tokenId": "t5", "text": "est" },
+                { "tokenId": "t6", "text": "chaude." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "First the opinion, then parce que and the reason.",
+                "fr": "D’abord l’avis, puis parce que et la raison.",
+                "de": "Zuerst die Meinung, dann parce que und der Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "pas-daccord",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Non," },
+                { "tokenId": "t2", "text": "je" },
+                { "tokenId": "t3", "text": "ne" },
+                { "tokenId": "t4", "text": "suis" },
+                { "tokenId": "t5", "text": "pas" },
+                { "tokenId": "t6", "text": "d’accord" },
+                { "tokenId": "t7", "text": "avec toi." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Ne and pas go around the verb suis; avec toi comes at the end.",
+                "fr": "Ne et pas entourent le verbe suis ; avec toi vient à la fin.",
+                "de": "Ne und pas umschließen das Verb suis; avec toi steht am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "tu-en-penses",
+              "context": { "roleId": "ines", "text": "Ça y est, j’ai vu ton film préféré !" },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "Parce que la salle est petite." },
+                { "optionId": "o2", "text": "Super ! Qu’est-ce que tu en penses ?" },
+                { "optionId": "o3", "text": "À mon avis, il va pleuvoir demain." },
+                { "optionId": "o4", "text": "Oui, je trouve que cet hôtel est trop cher." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She has seen his favourite film, so he asks for her opinion.",
+                "fr": "Elle a vu son film préféré : il lui demande son avis.",
+                "de": "Sie hat seinen Lieblingsfilm gesehen, also fragt er nach ihrer Meinung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "je-trouve-que",
+              "context": { "roleId": "hugo", "text": "Tu aimes la nouvelle piscine ?" },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "Oui, parce que l’acteur est drôle." },
+                { "optionId": "o2", "text": "Non, je trouve que l’histoire est triste." },
+                { "optionId": "o3", "text": "À mon avis, ce livre est trop long." },
+                { "optionId": "o4", "text": "Oui, je trouve que c’est très propre." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "A swimming pool can be clean; the other replies are about a film or a book.",
+                "fr": "Une piscine peut être propre ; les autres réponses parlent d’un film ou d’un livre.",
+                "de": "Ein Schwimmbad kann sauber sein; die anderen Antworten handeln von einem Film oder einem Buch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "a-mon-avis",
+              "context": { "roleId": "ines", "text": "On va au musée à pied ou en bus ?" },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "À mon avis, c’est mieux à pied." },
+                { "optionId": "o2", "text": "Pour moi, c’est un très bon acteur." },
+                { "optionId": "o3", "text": "Non, je ne suis pas d’accord." },
+                { "optionId": "o4", "text": "Parce que le musée est intéressant." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She offers a choice: only this reply says which one he prefers.",
+                "fr": "Elle propose un choix : seule cette réponse dit ce qu’il préfère.",
+                "de": "Sie stellt ihn vor die Wahl: Nur diese Antwort sagt, was er besser findet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "pour-moi",
+              "context": { "roleId": "hugo", "text": "C’est quoi, un bon week-end, pour toi ?" },
+              "roleId": "ines",
+              "options": [
+                { "optionId": "o1", "text": "Je ne suis pas d’accord avec toi." },
+                { "optionId": "o2", "text": "À mon avis, le train est en retard." },
+                { "optionId": "o3", "text": "Pour moi, c’est un week-end avec mes amis." },
+                { "optionId": "o4", "text": "Je trouve que ce film est ennuyeux." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Pour toi ? calls for the answer Pour moi, c’est…",
+                "fr": "À la question pour toi ?, on répond Pour moi, c’est…",
+                "de": "Auf die Frage pour toi ? passt die Antwort Pour moi, c’est…"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "parce-que",
+              "context": {
+                "roleId": "ines",
+                "text": "Pourquoi est-ce que tu n’as pas aimé le concert ?"
+              },
+              "roleId": "hugo",
+              "options": [
+                { "optionId": "o1", "text": "Parce que le groupe était génial." },
+                { "optionId": "o2", "text": "Parce que la musique était trop forte." },
+                { "optionId": "o3", "text": "Je trouve que c’est une bonne idée." },
+                { "optionId": "o4", "text": "Qu’est-ce que tu en penses ?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He did not like the concert, so the reason must be negative.",
+                "fr": "Il n’a pas aimé le concert : la raison doit être négative.",
+                "de": "Das Konzert hat ihm nicht gefallen, also muss der Grund negativ sein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "pas-daccord",
+              "context": {
+                "roleId": "hugo",
+                "text": "Cette ville est trop calme. Il n’y a rien à faire !"
+              },
+              "roleId": "ines",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Je ne suis pas d’accord. Il y a beaucoup de cafés et de cinémas."
+                },
+                { "optionId": "o2", "text": "Je ne suis pas d’accord. C’est vraiment trop calme." },
+                { "optionId": "o3", "text": "Oui, parce qu’il y a beaucoup de choses à faire." },
+                { "optionId": "o4", "text": "À mon avis, ce roman est trop long." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She disagrees and her reason fits: there are things to do.",
+                "fr": "Elle n’est pas d’accord et sa raison convient : il y a des choses à faire.",
+                "de": "Sie widerspricht, und ihr Grund passt dazu: Man kann etwas unternehmen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each adjective into French, in the masculine form. The first letters are given.",
+            "fr": "Traduis chaque adjectif en français, au masculin. Les premières lettres sont données.",
+            "de": "Übersetze jedes Adjektiv ins Französische, in der maskulinen Form. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ennuyeux",
+              "wordId": "ennuyeux",
+              "prompt": { "en": "boring (enn…)", "de": "langweilig (enn…)" },
+              "accepted": { "answers": ["ennuyeux"] },
+              "answerExplanation": {
+                "en": "Ennuyeux ends in -x in the masculine; the feminine is ennuyeuse.",
+                "fr": "Ennuyeux finit par -x au masculin ; le féminin est ennuyeuse.",
+                "de": "Ennuyeux endet im Maskulinum auf -x; das Femininum ist ennuyeuse."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-drole",
+              "wordId": "drole",
+              "prompt": { "en": "funny (dr…)", "de": "lustig (dr…)" },
+              "accepted": { "answers": ["drôle"] },
+              "answerExplanation": {
+                "en": "Drôle has a circumflex accent on the o.",
+                "fr": "Drôle prend un accent circonflexe sur le o.",
+                "de": "Drôle hat einen Accent circonflexe auf dem o."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-emouvant",
+              "wordId": "emouvant",
+              "prompt": { "en": "moving (ém…)", "de": "bewegend (ém…)" },
+              "accepted": { "answers": ["émouvant"] },
+              "answerExplanation": {
+                "en": "Émouvant starts with an e with an accent aigu; the feminine is émouvante.",
+                "fr": "Émouvant commence par un e accent aigu ; le féminin est émouvante.",
+                "de": "Émouvant beginnt mit einem e mit Accent aigu; das Femininum ist émouvante."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-decevant",
+              "wordId": "decevant",
+              "prompt": { "en": "disappointing (déc…)", "de": "enttäuschend (déc…)" },
+              "accepted": { "answers": ["décevant"] },
+              "answerExplanation": {
+                "en": "Décevant has no cedilla: c before e already sounds like s.",
+                "fr": "Décevant s’écrit sans cédille : c devant e se prononce déjà s.",
+                "de": "Décevant hat keine Cédille: c vor e klingt schon wie ein s."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-bruyant",
+              "wordId": "bruyant",
+              "prompt": { "en": "noisy (br…)", "de": "laut (br…)" },
+              "accepted": { "answers": ["bruyant"] },
+              "answerExplanation": {
+                "en": "Bruyant has a y, but le bruit has an i.",
+                "fr": "Bruyant s’écrit avec un y, mais le bruit avec un i.",
+                "de": "Bruyant schreibt man mit y, aber le bruit mit i."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "tu-en-penses",
+              "context": { "roleId": "ines", "text": "J’ai lu le livre que tu m’as donné." },
+              "roleId": "hugo",
+              "tokens": [
+                { "tokenId": "t1", "text": "Alors, qu’est-ce que" },
+                { "tokenId": "t2", "text": "tu" },
+                { "tokenId": "t3", "text": "en" },
+                { "tokenId": "t4", "text": "penses ?" },
+                { "tokenId": "t5", "text": "y" },
+                { "tokenId": "t6", "text": "pense ?" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "To ask for an opinion, use en, not y; with tu the verb ends in -es.",
+                "fr": "Pour demander un avis, on emploie en et pas y ; avec tu, le verbe finit par -es.",
+                "de": "Bei der Frage nach der Meinung steht en, nicht y; mit tu endet das Verb auf -es."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "je-trouve-que",
+              "context": { "roleId": "hugo", "text": "Tu aimes ce quartier ?" },
+              "roleId": "ines",
+              "tokens": [
+                { "tokenId": "t1", "text": "Non, je" },
+                { "tokenId": "t2", "text": "trouve" },
+                { "tokenId": "t3", "text": "que" },
+                { "tokenId": "t4", "text": "c’est trop" },
+                { "tokenId": "t5", "text": "bruyant." },
+                { "tokenId": "t6", "text": "trouves" },
+                { "tokenId": "t7", "text": "qui" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Je trouve has no -s, and que links it to the opinion.",
+                "fr": "Je trouve s’écrit sans -s, et que le relie à l’avis.",
+                "de": "Je trouve hat kein -s, und que verbindet es mit der Meinung."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "a-mon-avis",
+              "context": { "roleId": "ines", "text": "On part samedi ou dimanche ?" },
+              "roleId": "hugo",
+              "tokens": [
+                { "tokenId": "t1", "text": "À" },
+                { "tokenId": "t2", "text": "mon" },
+                { "tokenId": "t3", "text": "avis," },
+                { "tokenId": "t4", "text": "samedi, c’est" },
+                { "tokenId": "t5", "text": "mieux." },
+                { "tokenId": "t6", "text": "Dans" },
+                { "tokenId": "t7", "text": "ma" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The expression starts with à, and avis is masculine: mon avis.",
+                "fr": "L’expression commence par à, et avis est masculin : mon avis.",
+                "de": "Der Ausdruck beginnt mit à, und avis ist maskulin: mon avis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-2",
+          "estimatedDurationS": 90,
+          "timeLimitS": 135,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "pour-moi",
+              "context": {
+                "roleId": "hugo",
+                "text": "Quel est le meilleur moment de la journée ?"
+              },
+              "roleId": "ines",
+              "tokens": [
+                { "tokenId": "t1", "text": "Pour" },
+                { "tokenId": "t2", "text": "moi," },
+                { "tokenId": "t3", "text": "c’est" },
+                { "tokenId": "t4", "text": "le soir parce que" },
+                { "tokenId": "t5", "text": "tout est calme." },
+                { "tokenId": "t6", "text": "Par" },
+                { "tokenId": "t7", "text": "je," }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After pour, use moi, not je.",
+                "fr": "Après pour, on emploie moi et pas je.",
+                "de": "Nach pour steht moi, nicht je."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-5",
+              "expressionId": "parce-que",
+              "context": { "roleId": "ines", "text": "Tu viens au cinéma avec nous ?" },
+              "roleId": "hugo",
+              "tokens": [
+                { "tokenId": "t1", "text": "Non, je reste ici" },
+                { "tokenId": "t2", "text": "parce que" },
+                { "tokenId": "t3", "text": "je" },
+                { "tokenId": "t4", "text": "suis" },
+                { "tokenId": "t5", "text": "fatigué." },
+                { "tokenId": "t6", "text": "pourquoi" },
+                { "tokenId": "t7", "text": "es" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Pourquoi asks for a reason; parce que gives it. With je, être is suis.",
+                "fr": "Pourquoi demande la raison ; parce que la donne. Avec je, être devient suis.",
+                "de": "Pourquoi fragt nach dem Grund, parce que nennt ihn. Mit je heißt être suis."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-6",
+              "expressionId": "pas-daccord",
+              "context": { "roleId": "hugo", "text": "Les séries, c’est toujours ennuyeux." },
+              "roleId": "ines",
+              "tokens": [
+                { "tokenId": "t1", "text": "Moi, je ne" },
+                { "tokenId": "t2", "text": "suis" },
+                { "tokenId": "t3", "text": "pas" },
+                { "tokenId": "t4", "text": "d’accord." },
+                { "tokenId": "t5", "text": "ai" },
+                { "tokenId": "t6", "text": "accord." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The expression is être d’accord: with être, and with d’.",
+                "fr": "L’expression est être d’accord : avec être et avec d’.",
+                "de": "Der Ausdruck heißt être d’accord: mit être und mit d’."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 200,
+          "timeLimitS": 300,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "ines",
+                  "before": "J’ai trouvé un camping pour cet été.",
+                  "translation": {
+                    "en": "I’ve found a campsite for this summer. What do you think of it?",
+                    "de": "Ich habe einen Campingplatz für diesen Sommer gefunden. Was hältst du davon?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "tu-en-penses",
+                    "accepted": {
+                      "answers": [
+                        "Qu’est-ce que tu en penses",
+                        "Qu’est-ce que t’en penses",
+                        "Tu en penses quoi",
+                        "T’en penses quoi",
+                        "Qu’en penses-tu"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Inès asks for Hugo’s opinion: Qu’est-ce que tu en penses ?",
+                      "fr": "Inès demande l’avis de Hugo : Qu’est-ce que tu en penses ?",
+                      "de": "Inès fragt Hugo nach seiner Meinung: Qu’est-ce que tu en penses ?"
+                    }
+                  },
+                  "after": "? (en + penser)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "hugo",
+                  "before": "",
+                  "translation": {
+                    "en": "I think that it’s too far from the sea.",
+                    "de": "Ich finde, dass es zu weit vom Meer weg ist."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "je-trouve-que",
+                    "accepted": { "answers": ["Je trouve que", "Je pense que", "Je crois que"] },
+                    "answerExplanation": {
+                      "en": "Je trouve que + a full sentence. Je pense que and Je crois que fit too.",
+                      "fr": "Je trouve que + une phrase complète. Je pense que et Je crois que conviennent aussi.",
+                      "de": "Je trouve que + ein ganzer Satz. Auch Je pense que und Je crois que passen."
+                    }
+                  },
+                  "after": "c’est trop loin de la mer."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "ines",
+                  "before": "",
+                  "translation": {
+                    "en": "I don’t agree. The beach is ten minutes away on foot!",
+                    "de": "Ich bin anderer Meinung. Der Strand ist zehn Minuten zu Fuß entfernt!"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "pas-daccord",
+                    "accepted": {
+                      "answers": [
+                        "Je ne suis pas d’accord",
+                        "Je suis pas d’accord",
+                        "Je ne suis pas d’accord avec toi",
+                        "Je suis pas d’accord avec toi",
+                        "Je ne suis pas de ton avis",
+                        "Je ne suis pas du même avis",
+                        "Je suis d’un autre avis",
+                        "Je ne suis pas de cet avis"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Inès has a different opinion: Je ne suis pas d’accord.",
+                      "fr": "Inès a un avis différent : Je ne suis pas d’accord.",
+                      "de": "Inès sieht es anders: Je ne suis pas d’accord."
+                    }
+                  },
+                  "after": ". La plage est à dix minutes à pied !"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "hugo",
+                  "before": "C’est vrai ? Et c’est calme ?",
+                  "translation": {
+                    "en": "Really? And is it quiet?",
+                    "de": "Wirklich? Und ist es ruhig?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "ines",
+                  "before": "Oui, très calme. Il y a des arbres et une petite piscine.",
+                  "translation": {
+                    "en": "Yes, very quiet. There are trees and a small swimming pool.",
+                    "de": "Ja, sehr ruhig. Es gibt Bäume und einen kleinen Pool."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "hugo",
+                  "before": "",
+                  "translation": {
+                    "en": "For me, the ideal holiday is at a hotel.",
+                    "de": "Für mich ist der ideale Urlaub im Hotel."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "pour-moi",
+                    "accepted": {
+                      "answers": ["Pour moi", "À mon avis", "Selon moi", "D’après moi"]
+                    },
+                    "answerExplanation": {
+                      "en": "Hugo gives his personal view: Pour moi. À mon avis is also accepted.",
+                      "fr": "Hugo donne son point de vue personnel : Pour moi. À mon avis est aussi accepté.",
+                      "de": "Hugo sagt seine persönliche Sicht: Pour moi. À mon avis gilt auch."
+                    }
+                  },
+                  "after": ", les vacances idéales, c’est à l’hôtel."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "ines",
+                  "before": "Moi, je préfère le camping",
+                  "translation": {
+                    "en": "I prefer camping because it’s cheaper.",
+                    "de": "Ich mag Camping lieber, weil es billiger ist."
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "parce-que",
+                    "accepted": { "answers": ["parce que", "car"] },
+                    "answerExplanation": {
+                      "en": "The price is the reason: parce que. Car means the same.",
+                      "fr": "Le prix est la raison : parce que. Car a le même sens.",
+                      "de": "Der Preis ist der Grund: parce que. Car bedeutet dasselbe."
+                    }
+                  },
+                  "after": "c’est moins cher."
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "hugo",
+                  "before": "D’accord, mais pas toute la semaine !",
+                  "translation": {
+                    "en": "All right, but not all week! In my opinion, three nights are enough.",
+                    "de": "Einverstanden, aber nicht die ganze Woche! Meiner Meinung nach reichen drei Nächte."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "a-mon-avis",
+                    "accepted": {
+                      "answers": ["À mon avis", "Pour moi", "Selon moi", "D’après moi"]
+                    },
+                    "answerExplanation": {
+                      "en": "À mon avis, then a comma and the opinion. Pour moi is also accepted.",
+                      "fr": "À mon avis, puis une virgule et l’avis. Pour moi est aussi accepté.",
+                      "de": "À mon avis, dann ein Komma und die Meinung. Pour moi gilt auch."
+                    }
+                  },
+                  "after": ", trois nuits, c’est assez."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "ines",
+                  "before": "Alors, trois nuits au camping et deux nuits à l’hôtel ?",
+                  "translation": {
+                    "en": "Three nights at the campsite and two nights at the hotel, then?",
+                    "de": "Also drei Nächte auf dem Campingplatz und zwei Nächte im Hotel?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "hugo",
+                  "before": "Parfait, on réserve ce soir !",
+                  "translation": {
+                    "en": "Perfect, let’s book tonight!",
+                    "de": "Perfekt, wir buchen heute Abend!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

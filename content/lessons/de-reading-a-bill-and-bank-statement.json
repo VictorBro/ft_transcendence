@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-bill-and-bank-statement",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Rechnung und einen Kontoauszug lesen",
+  "objective": {
+    "en": "Read a bill and a bank statement and find out how much to pay, to whom and by when, and whether the money has already left the account.",
+    "fr": "Lire une facture et un relevé de compte et trouver combien payer, à qui et avant quelle date, et si l’argent est déjà débité.",
+    "de": "Eine Rechnung und einen Kontoauszug lesen und finden, wie viel man an wen bis wann zahlt und ob das Geld schon abgebucht ist."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:30:29.765Z",
+    "inputHashes": {
+      "outline": "938ad5e10421492689a187800d05689321039034b8ede17ebad89abc8e0a2ac3",
+      "brief": "0a70f52e12b7878b430c5e62f8a18fbd2a5947499ebce8c572d286dcb4e7ede5"
+    }
+  },
+  "kind": "reading",
+  "theme": "services",
+  "genre": "other",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": null,
+      "meta": [
+        "Fahrradwerkstatt Blitz, Lindenstraße 8, Köln",
+        "An: Jonas Weber",
+        "Rechnung Nr. 2047 vom 3. Mai"
+      ],
+      "paragraphs": [
+        "Guten Tag, Herr Weber,\nvielen Dank für Ihren Auftrag. Ihr Fahrrad ist fertig.",
+        "Neue Bremsen: 45,00 €\nArbeitszeit: 40,00 €\nRechnungsbetrag: 85,00 €",
+        "Der Betrag ist fällig am 17. Mai. Bitte überweisen Sie das Geld auf unser Konto:\nIBAN: DE12 3456 7890 1234 5678 90\nVerwendungszweck: Rechnung 2047",
+        "Haben Sie Fragen? Rufen Sie uns gern an.\nViele Grüße, Ihre Fahrradwerkstatt",
+        "Kontoauszug vom 20. Mai\nKonto von Jonas Weber",
+        "Vom Konto abgebucht:\n4. Mai: Lastschrift, Handyfirma Telino, Rechnung April, 19,99 €\n12. Mai: Überweisung, Fahrradwerkstatt Blitz, Rechnung 2047, 85,00 €",
+        "Neuer Kontostand: 640,50 €"
+      ],
+      "highlights": [
+        { "keywordId": "rechnungsbetrag", "text": "Rechnungsbetrag" },
+        { "keywordId": "faellig-am", "text": "fällig am" },
+        { "keywordId": "iban", "text": "IBAN" },
+        { "keywordId": "verwendungszweck", "text": "Verwendungszweck" },
+        { "keywordId": "abbuchen", "text": "abgebucht" },
+        { "keywordId": "lastschrift", "text": "Lastschrift" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": null,
+      "meta": ["Internetfirma Netzwelle", "An: Sara Klein", "Rechnung Nr. 518 vom 1. Juni"],
+      "paragraphs": [
+        "Internet im Juni: 29,00 €\nTelefon im Juni: 10,00 €\nRechnungsbetrag: 39,00 €",
+        "Fällig am 15. Juni. Sie müssen nichts überweisen: Wir buchen das Geld per Lastschrift von Ihrem Konto ab.",
+        "Kontoauszug vom 12. Juni\nKonto von Sara Klein\nAbgebucht am 8. Juni: Sportverein Nord, Lastschrift, Verwendungszweck: Beitrag Juni, 18,00 €"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "rechnungsbetrag",
+                "faellig-am",
+                "iban",
+                "verwendungszweck",
+                "lastschrift",
+                "abbuchen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "rechnungsbetrag",
+                "faellig-am",
+                "iban",
+                "verwendungszweck",
+                "lastschrift",
+                "abbuchen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 90,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 70
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Warum schreibt die Fahrradwerkstatt an Jonas Weber?",
+              "options": [
+                { "optionId": "o1", "text": "Sie möchte einen Termin ändern." },
+                { "optionId": "o2", "text": "Sie möchte Geld für eine Reparatur." },
+                { "optionId": "o3", "text": "Sie möchte ein neues Fahrrad verkaufen." },
+                { "optionId": "o4", "text": "Sie möchte sein altes Fahrrad kaufen." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "It is a bill (Rechnung) for new brakes and labour: the workshop asks Jonas Weber to transfer the money.",
+                "fr": "C’est une facture (Rechnung) pour des freins neufs et la main-d’œuvre : l’atelier demande à Jonas Weber de virer l’argent.",
+                "de": "Es ist eine Rechnung für neue Bremsen und Arbeitszeit: Jonas Weber soll das Geld überweisen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-amount",
+              "question": "Wie viel muss Herr Weber der Werkstatt insgesamt zahlen?",
+              "options": [
+                { "optionId": "o1", "text": "19,99 €" },
+                { "optionId": "o2", "text": "40,00 €" },
+                { "optionId": "o3", "text": "45,00 €" },
+                { "optionId": "o4", "text": "85,00 €" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Rechnungsbetrag: 85,00 €. That is 45 € for the brakes plus 40 € for labour. The 19,99 € goes to the phone company.",
+                "fr": "Rechnungsbetrag: 85,00 €. Ce sont 45 € pour les freins et 40 € pour la main-d’œuvre. Les 19,99 € vont à l’opérateur de téléphone.",
+                "de": "Rechnungsbetrag: 85,00 €. Das sind 45 € für die Bremsen und 40 € für die Arbeitszeit. Die 19,99 € gehen an die Handyfirma."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-deadline",
+              "question": "Bis wann muss Herr Weber die Rechnung der Werkstatt bezahlen?",
+              "options": [
+                { "optionId": "o1", "text": "Bis zum 4. Mai" },
+                { "optionId": "o2", "text": "Bis zum 12. Mai" },
+                { "optionId": "o3", "text": "Bis zum 17. Mai" },
+                { "optionId": "o4", "text": "Bis zum 20. Mai" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Der Betrag ist fällig am 17. Mai. On 12 May he actually paid, and 20 May is the date of the statement.",
+                "fr": "Der Betrag ist fällig am 17. Mai. Le 12 mai est le jour où il a payé, et le 20 mai est la date du relevé.",
+                "de": "Der Betrag ist fällig am 17. Mai. Am 12. Mai hat er wirklich bezahlt, und der 20. Mai ist das Datum vom Kontoauszug."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-reference",
+              "question": "Was soll Herr Weber bei der Überweisung als Verwendungszweck schreiben?",
+              "options": [
+                { "optionId": "o1", "text": "Rechnung 2047" },
+                { "optionId": "o2", "text": "Rechnung April" },
+                { "optionId": "o3", "text": "Neue Bremsen" },
+                { "optionId": "o4", "text": "Lindenstraße 8" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The bill says: Verwendungszweck: Rechnung 2047. With this number the workshop knows which bill he has paid.",
+                "fr": "La facture dit : Verwendungszweck: Rechnung 2047. Avec ce numéro, l’atelier sait quelle facture il a payée.",
+                "de": "Auf der Rechnung steht: Verwendungszweck: Rechnung 2047. Mit dieser Nummer weiß die Werkstatt, welche Rechnung er bezahlt hat."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-debited",
+              "statement": "Am 20. Mai ist das Geld für die Werkstatt schon abgebucht.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: the statement shows the transfer of 85,00 € to the workshop on 12 May, under Vom Konto abgebucht.",
+                "fr": "Vrai : le relevé montre le virement de 85,00 € à l’atelier le 12 mai, sous Vom Konto abgebucht.",
+                "de": "Richtig: Der Kontoauszug zeigt unter Vom Konto abgebucht die Überweisung von 85,00 € an die Werkstatt am 12. Mai."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What happens in May? Look at the dates and put the events in order, from first to last.",
+            "fr": "Que se passe-t-il en mai ? Regarde les dates et remets les événements dans l’ordre, du premier au dernier.",
+            "de": "Was passiert im Mai? Achte auf die Daten und ordne die Ereignisse, vom ersten bis zum letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                {
+                  "pieceId": "p4",
+                  "text": "Der letzte Tag für die Zahlung an die Werkstatt ist da."
+                },
+                { "pieceId": "p2", "text": "Die Handyfirma bucht Geld ab." },
+                { "pieceId": "p5", "text": "Herr Weber bekommt den Kontoauszug." },
+                { "pieceId": "p1", "text": "Die Werkstatt schreibt die Rechnung." },
+                { "pieceId": "p3", "text": "Die Bank überweist das Geld an die Werkstatt." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Bill on 3 May, direct debit on 4 May, transfer on 12 May, due date on 17 May, statement on 20 May. Herr Weber paid on time.",
+                "fr": "Facture le 3 mai, prélèvement le 4 mai, virement le 12 mai, date limite le 17 mai, relevé le 20 mai. Herr Weber a payé à temps.",
+                "de": "Rechnung am 3. Mai, Lastschrift am 4. Mai, Überweisung am 12. Mai, fällig am 17. Mai, Kontoauszug am 20. Mai. Herr Weber hat pünktlich bezahlt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 139,
+          "timeLimitS": 210,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-amount",
+              "question": "Wie hoch ist die ganze Rechnung von Netzwelle?",
+              "options": [
+                { "optionId": "o1", "text": "10,00 €" },
+                { "optionId": "o2", "text": "39,00 €" },
+                { "optionId": "o3", "text": "18,00 €" },
+                { "optionId": "o4", "text": "29,00 €" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Rechnungsbetrag: 39,00 €, that is 29 € for the internet and 10 € for the phone.",
+                "fr": "Rechnungsbetrag: 39,00 €, soit 29 € pour internet et 10 € pour le téléphone.",
+                "de": "Rechnungsbetrag: 39,00 €, also 29 € für das Internet und 10 € für das Telefon."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-due",
+              "question": "Wann ist die Rechnung von Netzwelle fällig?",
+              "options": [
+                { "optionId": "o1", "text": "Am 15. Juni" },
+                { "optionId": "o2", "text": "Am 12. Juni" },
+                { "optionId": "o3", "text": "Am 8. Juni" },
+                { "optionId": "o4", "text": "Am 1. Juni" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Fällig am 15. Juni. 1 June is the date of the bill, 12 June the date of the statement.",
+                "fr": "Fällig am 15. Juni. Le 1er juin est la date de la facture, le 12 juin celle du relevé.",
+                "de": "Fällig am 15. Juni. Der 1. Juni ist das Datum der Rechnung, der 12. Juni das Datum vom Kontoauszug."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-how",
+              "question": "Wie bezahlt Sara Klein die Rechnung von Netzwelle?",
+              "options": [
+                { "optionId": "o1", "text": "Mit Bargeld" },
+                { "optionId": "o2", "text": "Mit der Kreditkarte" },
+                { "optionId": "o3", "text": "Per Lastschrift" },
+                { "optionId": "o4", "text": "Per Überweisung" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Wir buchen das Geld per Lastschrift von Ihrem Konto ab. She does not have to transfer anything.",
+                "fr": "Wir buchen das Geld per Lastschrift von Ihrem Konto ab. Elle n’a pas de virement à faire.",
+                "de": "Wir buchen das Geld per Lastschrift von Ihrem Konto ab. Sie muss nichts überweisen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-who",
+              "question": "Wer hat am 8. Juni Geld von Sara Kleins Konto bekommen?",
+              "options": [
+                { "optionId": "o1", "text": "Eine Internetfirma" },
+                { "optionId": "o2", "text": "Eine Handyfirma" },
+                { "optionId": "o3", "text": "Eine Werkstatt" },
+                { "optionId": "o4", "text": "Ein Sportverein" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The statement says: Abgebucht am 8. Juni: Sportverein Nord. It is the membership fee for June.",
+                "fr": "Le relevé dit : Abgebucht am 8. Juni: Sportverein Nord. C’est la cotisation de juin.",
+                "de": "Auf dem Kontoauszug steht: Abgebucht am 8. Juni: Sportverein Nord. Das ist der Beitrag für Juni."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-debited",
+              "statement": "Auf dem Kontoauszug sieht man: Das Geld für Netzwelle ist schon abgebucht.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the statement of 12 June shows only the 18,00 € for the sports club. The 39,00 € for Netzwelle is not on it.",
+                "fr": "Faux : le relevé du 12 juin montre seulement les 18,00 € pour le club de sport. Les 39,00 € pour Netzwelle n’y sont pas.",
+                "de": "Falsch: Der Kontoauszug vom 12. Juni zeigt nur die 18,00 € für den Sportverein. Die 39,00 € für Netzwelle stehen dort nicht."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

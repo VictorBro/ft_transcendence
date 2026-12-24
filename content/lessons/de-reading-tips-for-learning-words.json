@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-tips-for-learning-words",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Tipps zum Wörterlernen lesen",
+  "objective": {
+    "en": "Read a short advice article about learning vocabulary, find the tips and decide which one to try.",
+    "fr": "Lire un court article de conseils sur l’apprentissage du vocabulaire, repérer les conseils et décider lequel essayer.",
+    "de": "Einen kurzen Ratgebertext zum Wörterlernen lesen, die Tipps finden und entscheiden, welchen man ausprobiert."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:59:15.592Z",
+    "inputHashes": {
+      "outline": "4677f8ae925f853dfa63a6c16d6ff5a6e28a744dab69c23a86a7160477137478",
+      "brief": "9b1088ef95e66cc18163ffd5ca454297f7388d517f31e66e8b6b1a88769893bd"
+    }
+  },
+  "kind": "reading",
+  "theme": "language",
+  "genre": "article",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "So bleiben neue Wörter im Kopf",
+      "meta": ["Von Miriam Kaya, Deutschlehrerin"],
+      "paragraphs": [
+        "Kennst du das Problem? Heute lernst du zwanzig neue Wörter, und morgen hast du die Hälfte vergessen. Diese vier Tipps helfen dir.",
+        "Tipp 1: Schreib Lernkarten. Vorne steht das deutsche Wort, hinten stehen die Übersetzung und ein kurzer Satz.",
+        "Tipp 2: Lern Nomen immer mit Artikel, also nicht nur „Tisch“, sondern „der Tisch“. Nimm für jeden Artikel eine andere Farbe.",
+        "Tipp 3: Lern lieber jeden Tag zehn Minuten als einmal pro Woche zwei Stunden. Zuerst solltest du die alten Wörter wiederholen, dann kommen die neuen.",
+        "Tipp 4: Sprich die Wörter laut. So übst du auch die Aussprache.",
+        "Du musst nicht alle Tipps auf einmal ausprobieren. Such dir einen aus und teste ihn eine Woche lang. Passt er nicht zu dir? Dann nimm einen anderen!"
+      ],
+      "highlights": [
+        { "keywordId": "vergessen", "text": "vergessen" },
+        { "keywordId": "lernkarte", "text": "Lernkarten" },
+        { "keywordId": "wiederholen", "text": "wiederholen" },
+        { "keywordId": "laut", "text": "laut" },
+        { "keywordId": "ausprobieren", "text": "ausprobieren" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Mit Liedern Deutsch lernen",
+      "meta": ["Von Jan Petersen, Musiklehrer"],
+      "paragraphs": [
+        "Deutsche Lieder machen Spaß und bringen neue Wörter. Such dir am Anfang ein langsames Lied aus.",
+        "Hör es zuerst ohne Text. Lies danach den Text und schreib nicht mehr als fünf neue Wörter in ein Heft, Nomen natürlich mit Artikel.",
+        "Sing am nächsten Tag laut mit, am besten allein im Auto oder in der Küche. Nach einer Woche nimmst du ein neues Lied."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["lernkarte", "vergessen", "wiederholen", "laut", "ausprobieren"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["lernkarte", "vergessen", "wiederholen", "laut", "ausprobieren"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 110,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 90
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Warum schreibt Miriam Kaya diesen Text?",
+              "options": [
+                { "optionId": "o1", "text": "Sie möchte einen Deutschkurs verkaufen." },
+                { "optionId": "o2", "text": "Sie möchte von ihrer Schulzeit erzählen." },
+                { "optionId": "o3", "text": "Sie möchte beim Wörterlernen helfen." },
+                { "optionId": "o4", "text": "Sie möchte ein neues Wörterbuch vorstellen." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She writes: Diese vier Tipps helfen dir. All four tips are about learning new words.",
+                "fr": "Elle écrit : Diese vier Tipps helfen dir. Les quatre conseils portent sur l’apprentissage des nouveaux mots.",
+                "de": "Sie schreibt: Diese vier Tipps helfen dir. In allen vier Tipps geht es um das Lernen von neuen Wörtern."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-cards",
+              "question": "Was steht hinten auf der Lernkarte?",
+              "options": [
+                { "optionId": "o1", "text": "Das deutsche Wort und ein Bild" },
+                { "optionId": "o2", "text": "Die Übersetzung und ein kurzer Satz" },
+                { "optionId": "o3", "text": "Der Artikel und der Plural" },
+                { "optionId": "o4", "text": "Die Aussprache und eine Farbe" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Tipp 1 says: hinten stehen die Übersetzung und ein kurzer Satz. The German word is on the front (vorne).",
+                "fr": "Tipp 1 dit : hinten stehen die Übersetzung und ein kurzer Satz. Le mot allemand est devant (vorne).",
+                "de": "In Tipp 1 steht: hinten stehen die Übersetzung und ein kurzer Satz. Das deutsche Wort steht vorne."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-nouns",
+              "question": "Wie soll man Nomen lernen?",
+              "options": [
+                { "optionId": "o1", "text": "Immer mit dem Plural" },
+                { "optionId": "o2", "text": "Immer mit einem Bild" },
+                { "optionId": "o3", "text": "Immer mit einem Adjektiv" },
+                { "optionId": "o4", "text": "Immer mit dem Artikel" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Lern Nomen immer mit Artikel: not just Tisch, but der Tisch.",
+                "fr": "Lern Nomen immer mit Artikel : pas seulement Tisch, mais der Tisch.",
+                "de": "Lern Nomen immer mit Artikel: nicht nur Tisch, sondern der Tisch."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-time",
+              "statement": "Einmal pro Woche zwei Stunden lernen ist besser als jeden Tag zehn Minuten.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: it is the other way round. Lern lieber jeden Tag zehn Minuten means that ten minutes every day are better.",
+                "fr": "Faux : c’est l’inverse. Lern lieber jeden Tag zehn Minuten veut dire que dix minutes par jour, c’est mieux.",
+                "de": "Falsch: Es ist umgekehrt. Lern lieber jeden Tag zehn Minuten heißt: Zehn Minuten am Tag sind besser."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-choose",
+              "question": "Jonas hat Probleme mit der Aussprache. Welchen Tipp sollte er ausprobieren?",
+              "options": [
+                { "optionId": "o1", "text": "Tipp 4: die Wörter laut sprechen" },
+                { "optionId": "o2", "text": "Tipp 1: Lernkarten schreiben" },
+                { "optionId": "o3", "text": "Tipp 3: jeden Tag zehn Minuten lernen" },
+                { "optionId": "o4", "text": "Tipp 2: Nomen mit Artikel lernen" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Tipp 4 says: So übst du auch die Aussprache. The other tips do not mention pronunciation.",
+                "fr": "Tipp 4 dit : So übst du auch die Aussprache. Les autres conseils ne parlent pas de la prononciation.",
+                "de": "In Tipp 4 steht: So übst du auch die Aussprache. Die anderen Tipps sagen nichts über die Aussprache."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Kurz und oft lernen ist besser als lange und selten." },
+                {
+                  "pieceId": "p2",
+                  "text": "Auf eine Karte schreibt man Wort, Übersetzung und Satz."
+                },
+                { "pieceId": "p5", "text": "Man testet einen Tipp eine Woche lang." },
+                { "pieceId": "p1", "text": "Viele neue Wörter sind am nächsten Tag wieder weg." },
+                { "pieceId": "p3", "text": "Farben helfen bei der, die und das." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "First comes the problem (vergessen), then the cards (Tipp 1), the colours for the articles (Tipp 2) and ten minutes every day (Tipp 3). At the end you choose one tip and test it.",
+                "fr": "D’abord le problème (vergessen), puis les cartes (Tipp 1), les couleurs pour les articles (Tipp 2) et dix minutes par jour (Tipp 3). À la fin, tu choisis un conseil et tu le testes.",
+                "de": "Zuerst kommt das Problem (vergessen), dann die Karten (Tipp 1), die Farben für die Artikel (Tipp 2) und zehn Minuten jeden Tag (Tipp 3). Am Ende suchst du dir einen Tipp aus und testest ihn."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 147,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-song",
+              "question": "Was für ein Lied soll man am Anfang nehmen?",
+              "options": [
+                { "optionId": "o1", "text": "Ein kurzes Lied" },
+                { "optionId": "o2", "text": "Ein altes Lied" },
+                { "optionId": "o3", "text": "Ein langsames Lied" },
+                { "optionId": "o4", "text": "Ein lustiges Lied" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The text says: Such dir am Anfang ein langsames Lied aus.",
+                "fr": "Le texte dit : Such dir am Anfang ein langsames Lied aus.",
+                "de": "Im Text steht: Such dir am Anfang ein langsames Lied aus."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-first",
+              "question": "Was macht man mit dem Lied zuerst?",
+              "options": [
+                { "optionId": "o1", "text": "Man hört es ohne Text." },
+                { "optionId": "o2", "text": "Man liest den Text." },
+                { "optionId": "o3", "text": "Man singt laut mit." },
+                { "optionId": "o4", "text": "Man schreibt neue Wörter auf." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Hör es zuerst ohne Text. Reading and writing come after that (danach), singing the next day.",
+                "fr": "Hör es zuerst ohne Text. Lire et écrire viennent ensuite (danach), chanter le lendemain.",
+                "de": "Hör es zuerst ohne Text. Lesen und Schreiben kommen danach, das Singen am nächsten Tag."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-words",
+              "question": "Wie viele neue Wörter soll man aufschreiben?",
+              "options": [
+                { "optionId": "o1", "text": "Alle neuen Wörter" },
+                { "optionId": "o2", "text": "Mehr als zehn" },
+                { "optionId": "o3", "text": "Genau zwanzig" },
+                { "optionId": "o4", "text": "Fünf oder weniger" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Nicht mehr als fünf neue Wörter means five or fewer.",
+                "fr": "Nicht mehr als fünf neue Wörter veut dire cinq mots ou moins.",
+                "de": "Nicht mehr als fünf neue Wörter heißt: fünf oder weniger."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-article",
+              "statement": "Die Nomen schreibt man ohne Artikel ins Heft.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the text says Nomen natürlich mit Artikel.",
+                "fr": "Faux : le texte dit Nomen natürlich mit Artikel.",
+                "de": "Falsch: Im Text steht Nomen natürlich mit Artikel."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-week",
+              "statement": "Man soll nach einer Woche das Lied wechseln.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Nach einer Woche nimmst du ein neues Lied.",
+                "fr": "Vrai : Nach einer Woche nimmst du ein neues Lied.",
+                "de": "Richtig: Nach einer Woche nimmst du ein neues Lied."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

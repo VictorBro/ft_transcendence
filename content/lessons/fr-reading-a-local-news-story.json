@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-a-local-news-story",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire un fait divers",
+  "objective": {
+    "en": "Read a short news story from the local paper and say what happened, where, when, to whom, and how it ended.",
+    "fr": "Lire un court fait divers du journal local et dire ce qui s’est passé, où, quand, à qui, et comment ça s’est terminé.",
+    "de": "Eine kurze Meldung aus der Lokalzeitung lesen und sagen, was passiert ist, wo, wann, wem, und wie es ausgegangen ist."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:54:33.719Z",
+    "inputHashes": {
+      "outline": "8bf13a1884d6f18b67bf4a31ed2dbd7803f0affbab9c99fa56ed70f7c197d73f",
+      "brief": "de559cbfd98f8cfe0a9b3990e3297b64ce14371a8bd00e0f8557372924e0e2bf"
+    }
+  },
+  "kind": "reading",
+  "theme": "places",
+  "genre": "article",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Un chien perdu retrouvé à la gare",
+      "meta": ["L’Écho de Vannes", "Mercredi 12 mars"],
+      "paragraphs": [
+        "Lundi matin, à Vannes, un voyageur a trouvé un petit chien sous un banc de la gare. L’animal était seul, il avait froid et très faim.",
+        "Le chien, Biscuit, a disparu samedi soir, pendant l’orage. Il a eu peur du bruit et il s’est enfui du jardin de sa propriétaire, Mme Le Goff, 72 ans. Dimanche, elle l’a cherché toute la journée avec ses voisins, mais sans succès.",
+        "Le voyageur a emmené Biscuit chez une vétérinaire du quartier. Grâce à la puce électronique du chien, elle a trouvé le numéro de Mme Le Goff et l’a appelée tout de suite.",
+        "Heureusement, Biscuit n’est pas blessé. Lundi à midi, il est rentré à la maison. « J’ai pleuré de joie ! » raconte sa propriétaire. Pour remercier le voyageur, elle l’a invité à dîner."
+      ],
+      "highlights": [
+        { "keywordId": "disparaitre", "text": "a disparu" },
+        { "keywordId": "s-enfuir", "text": "s’est enfui" },
+        { "keywordId": "la-proprietaire", "text": "propriétaire" },
+        { "keywordId": "une-puce", "text": "puce électronique" },
+        { "keywordId": "grace-a", "text": "Grâce à" },
+        { "keywordId": "blesse", "text": "blessé" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Vol à la boulangerie",
+      "meta": ["L’Écho de Vannes", "Samedi 15 mars"],
+      "paragraphs": [
+        "Jeudi, vers 19 h, un homme est entré dans la boulangerie de la rue du Port. Il a volé 200 euros dans la caisse et s’est enfui à vélo.",
+        "Un client a appelé la police. Une heure plus tard, les policiers ont arrêté le voleur près du marché. La boulangère a eu peur, mais elle n’est pas blessée. Elle a retrouvé son argent."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "disparaitre",
+                "s-enfuir",
+                "la-proprietaire",
+                "une-puce",
+                "grace-a",
+                "blesse"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "disparaitre",
+                "s-enfuir",
+                "la-proprietaire",
+                "une-puce",
+                "grace-a",
+                "blesse"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 100
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Pourquoi le journal a-t-il publié ce texte ?",
+              "options": [
+                { "optionId": "o1", "text": "Pour demander de l’aide : un chien est perdu" },
+                { "optionId": "o2", "text": "Pour raconter l’histoire d’un chien retrouvé" },
+                { "optionId": "o3", "text": "Pour vendre un petit chien" },
+                { "optionId": "o4", "text": "Pour présenter le travail d’une vétérinaire" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The title says it: Un chien perdu retrouvé à la gare. The article tells a true local story, and the dog is already back home.",
+                "fr": "Le titre le dit : Un chien perdu retrouvé à la gare. L’article raconte une histoire vraie de la ville, et le chien est déjà rentré.",
+                "de": "Der Titel sagt es: Un chien perdu retrouvé à la gare. Der Artikel erzählt eine wahre Geschichte aus der Stadt, und der Hund ist schon wieder zu Hause."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-where",
+              "question": "Où est-ce que le voyageur a trouvé Biscuit ?",
+              "options": [
+                { "optionId": "o1", "text": "Dans un jardin" },
+                { "optionId": "o2", "text": "Chez une vétérinaire" },
+                { "optionId": "o3", "text": "À la gare" },
+                { "optionId": "o4", "text": "Devant la maison de Mme Le Goff" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The dog was sous un banc de la gare. The garden is the place he ran away from; the vet’s comes later.",
+                "fr": "Le chien était sous un banc de la gare. Le jardin, c’est l’endroit d’où il s’est enfui ; la vétérinaire, c’est après.",
+                "de": "Der Hund war sous un banc de la gare. Aus dem Garten ist er weggelaufen; zur Tierärztin kommt er erst danach."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-when",
+              "question": "Quand est-ce que Biscuit a disparu ?",
+              "options": [
+                { "optionId": "o1", "text": "Samedi soir" },
+                { "optionId": "o2", "text": "Dimanche matin" },
+                { "optionId": "o3", "text": "Lundi matin" },
+                { "optionId": "o4", "text": "Mercredi soir" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Biscuit a disparu samedi soir, pendant l’orage. On Monday morning he was found; Wednesday is the date of the newspaper.",
+                "fr": "Biscuit a disparu samedi soir, pendant l’orage. Lundi matin, on l’a trouvé ; mercredi, c’est la date du journal.",
+                "de": "Biscuit a disparu samedi soir, pendant l’orage. Am Montagmorgen wurde er gefunden; Mittwoch ist das Datum der Zeitung."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-who",
+              "statement": "Biscuit est le chien de la vétérinaire.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: his owner (sa propriétaire) is Mme Le Goff. The vet finds her number and calls her.",
+                "fr": "Faux : sa propriétaire est Mme Le Goff. La vétérinaire trouve son numéro et l’appelle.",
+                "de": "Falsch: Seine Besitzerin (sa propriétaire) ist Mme Le Goff. Die Tierärztin findet ihre Nummer und ruft sie an."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-end",
+              "question": "Comment l’histoire de Biscuit se termine-t-elle ?",
+              "options": [
+                { "optionId": "o1", "text": "Le voyageur garde Biscuit chez lui." },
+                { "optionId": "o2", "text": "Biscuit est blessé et reste chez la vétérinaire." },
+                { "optionId": "o3", "text": "Mme Le Goff cherche encore son chien." },
+                { "optionId": "o4", "text": "Biscuit rentre chez Mme Le Goff." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Lundi à midi, il est rentré à la maison: he is back with Mme Le Goff, and he is not injured.",
+                "fr": "Lundi à midi, il est rentré à la maison : il est de retour chez Mme Le Goff et il n’est pas blessé.",
+                "de": "Lundi à midi, il est rentré à la maison: Er ist wieder bei Mme Le Goff und nicht verletzt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What happened, from Saturday to Monday? Put the events in order, from first to last.",
+            "fr": "Que s’est-il passé, de samedi à lundi ? Remets les événements dans l’ordre, du premier au dernier.",
+            "de": "Was ist von Samstag bis Montag passiert? Bring die Ereignisse in die richtige Reihenfolge, vom ersten bis zum letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Un voyageur a trouvé Biscuit à la gare." },
+                { "pieceId": "p5", "text": "Biscuit est rentré à la maison." },
+                { "pieceId": "p1", "text": "Biscuit s’est enfui pendant l’orage." },
+                { "pieceId": "p4", "text": "La vétérinaire a appelé Mme Le Goff." },
+                { "pieceId": "p2", "text": "Mme Le Goff a cherché Biscuit avec ses voisins." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Storm on Saturday evening, search on Sunday, station on Monday morning, then the vet’s call and the return home at midday. The article starts with Monday, then goes back to Saturday.",
+                "fr": "L’orage samedi soir, la recherche dimanche, la gare lundi matin, puis l’appel de la vétérinaire et le retour à midi. L’article commence par lundi, puis revient à samedi.",
+                "de": "Gewitter am Samstagabend, Suche am Sonntag, Bahnhof am Montagmorgen, dann der Anruf der Tierärztin und mittags die Rückkehr. Der Artikel beginnt mit Montag und geht dann zurück zu Samstag."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 149,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-what",
+              "question": "Qu’est-ce que l’homme a volé ?",
+              "options": [
+                { "optionId": "o1", "text": "Un vélo" },
+                { "optionId": "o2", "text": "De l’argent" },
+                { "optionId": "o3", "text": "Du pain" },
+                { "optionId": "o4", "text": "Une voiture" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Il a volé 200 euros dans la caisse. The bike is how he escapes.",
+                "fr": "Il a volé 200 euros dans la caisse. Le vélo, c’est pour s’enfuir.",
+                "de": "Il a volé 200 euros dans la caisse. Mit dem Fahrrad flieht er."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-when",
+              "question": "Quand est-ce que le vol a eu lieu ?",
+              "options": [
+                { "optionId": "o1", "text": "Jeudi matin" },
+                { "optionId": "o2", "text": "Samedi matin" },
+                { "optionId": "o3", "text": "Samedi soir" },
+                { "optionId": "o4", "text": "Jeudi soir" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Jeudi, vers 19 h: that is Thursday evening. Samedi is the date of the newspaper.",
+                "fr": "Jeudi, vers 19 h : c’est le soir. Samedi, c’est la date du journal.",
+                "de": "Jeudi, vers 19 h: Das ist am Donnerstagabend. Samedi ist das Datum der Zeitung."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-where",
+              "question": "Où est-ce que les policiers ont arrêté le voleur ?",
+              "options": [
+                { "optionId": "o1", "text": "Près du marché" },
+                { "optionId": "o2", "text": "Dans la boulangerie" },
+                { "optionId": "o3", "text": "Dans la rue du Port" },
+                { "optionId": "o4", "text": "À la gare" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Les policiers ont arrêté le voleur près du marché. The bakery in rue du Port is where the theft took place.",
+                "fr": "Les policiers ont arrêté le voleur près du marché. La boulangerie de la rue du Port, c’est le lieu du vol.",
+                "de": "Les policiers ont arrêté le voleur près du marché. Die Bäckerei in der Rue du Port ist der Ort des Diebstahls."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-who",
+              "statement": "Le voleur a pris l’argent d’un client.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the money was in the till (la caisse) and belongs to the baker. The customer called the police.",
+                "fr": "Faux : l’argent était dans la caisse, c’est l’argent de la boulangère. Le client, lui, a appelé la police.",
+                "de": "Falsch: Das Geld war in der Kasse (la caisse) und gehört der Bäckerin. Der Kunde hat die Polizei gerufen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-end",
+              "question": "Comment est-ce que ça s’est terminé pour la boulangère ?",
+              "options": [
+                { "optionId": "o1", "text": "Elle est blessée, mais elle a son argent." },
+                {
+                  "optionId": "o2",
+                  "text": "Elle n’est pas blessée, mais elle a perdu son argent."
+                },
+                { "optionId": "o3", "text": "Elle n’est pas blessée et elle a son argent." },
+                { "optionId": "o4", "text": "Elle est blessée et elle a perdu son argent." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Elle n’est pas blessée, and elle a retrouvé son argent: she was frightened, but it ended well.",
+                "fr": "Elle n’est pas blessée et elle a retrouvé son argent : elle a eu peur, mais ça s’est bien terminé.",
+                "de": "Elle n’est pas blessée, und elle a retrouvé son argent: Sie hatte Angst, aber es ist gut ausgegangen."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

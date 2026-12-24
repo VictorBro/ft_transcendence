@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-an-evening-class-web-page",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading an evening class web page",
+  "objective": {
+    "en": "Read a web page for evening classes and find the courses, levels, days and times, fees and how to enrol.",
+    "fr": "Lire une page web de cours du soir et trouver les cours, les niveaux, les jours et horaires, les tarifs et comment s’inscrire.",
+    "de": "Eine Webseite für Abendkurse lesen und Kurse, Niveaus, Tage und Uhrzeiten, Gebühren und die Anmeldung finden."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:24:30.520Z",
+    "inputHashes": {
+      "outline": "212f01c0be4ebbba2c9f338ea21d7d3c3069c6fed4fbd6bdfad64a3ca9ae06f9",
+      "brief": "d8702c19462d3ef96cf86cf3a016978adc1ac6703e6625bc5cae1f1fe9378726"
+    }
+  },
+  "kind": "reading",
+  "theme": "education",
+  "genre": "programme",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Evening classes",
+      "meta": ["Hillside College, Leeds", "Autumn courses"],
+      "paragraphs": [
+        "Would you like to learn something new this autumn? Our evening classes are for adults, and all courses last ten weeks.",
+        "Italian conversation\nLevel: intermediate. You need to speak some Italian.\nTuesdays, 7 to 9 pm\nFee: £120",
+        "Drawing and painting\nLevel: beginners. We give you paper and paint.\nWednesdays, 6.30 to 8.30 pm\nFee: £95",
+        "Computer skills\nLevel: all levels. Bring your own laptop.\nThursdays, 6 to 8 pm\nFee: £80",
+        "How to enrol\nFirst, choose your course and fill in the form on this page. Then pay the fee online. After that, we send you an email with your room number.\nPlease enrol before 12 September. Places are limited: there are only twelve students in each class."
+      ],
+      "highlights": [
+        { "keywordId": "last", "text": "last" },
+        { "keywordId": "intermediate", "text": "intermediate" },
+        { "keywordId": "fee", "text": "Fee" },
+        { "keywordId": "beginner", "text": "beginners" },
+        { "keywordId": "enrol", "text": "enrol" },
+        { "keywordId": "fill-in", "text": "fill in" },
+        { "keywordId": "fee", "text": "fee" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Learn at Park Road",
+      "meta": ["Park Road Adult Centre, Bristol"],
+      "paragraphs": [
+        "Spanish for beginners\nMondays, 6 to 7.30 pm\nEight weeks, £80",
+        "Photography\nFor people who already take good photos\nThursdays, 7 to 9 pm\nSix weeks, £90",
+        "To enrol, phone us on 0117 496 0182 or come to the office. You cannot enrol online. Students under 25 pay half the fee."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["enrol", "fee", "beginner", "intermediate", "last", "fill-in"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["enrol", "fee", "beginner", "intermediate", "last", "fill-in"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 105,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 85
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Why did the college write this page?",
+              "options": [
+                { "optionId": "o1", "text": "To find new teachers for its courses" },
+                { "optionId": "o2", "text": "To tell adults about its evening courses" },
+                { "optionId": "o3", "text": "To give students their exam results" },
+                { "optionId": "o4", "text": "To say that some classes are cancelled" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The page asks Would you like to learn something new? Then it lists courses for adults and says how to enrol.",
+                "fr": "La page demande : Would you like to learn something new? Puis elle présente des cours pour adultes et explique comment s’inscrire.",
+                "de": "Die Seite fragt: Would you like to learn something new? Dann nennt sie Kurse für Erwachsene und erklärt die Anmeldung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-level",
+              "question": "Who is the Italian course for?",
+              "options": [
+                { "optionId": "o1", "text": "Adults who already speak some Italian" },
+                { "optionId": "o2", "text": "Adults who don’t know any Italian" },
+                { "optionId": "o3", "text": "Children who speak Italian at home" },
+                { "optionId": "o4", "text": "People who want to teach Italian" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The level is intermediate and the page says You need to speak some Italian. All the classes are for adults.",
+                "fr": "Le niveau est intermediate et la page dit : You need to speak some Italian. Tous les cours sont pour adultes.",
+                "de": "Das Niveau ist intermediate, und auf der Seite steht: You need to speak some Italian. Alle Kurse sind für Erwachsene."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-time",
+              "question": "When is the Italian class?",
+              "options": [
+                { "optionId": "o1", "text": "On Wednesdays from 6.30 to 8.30 pm" },
+                { "optionId": "o2", "text": "On Thursdays from 6 to 8 pm" },
+                { "optionId": "o3", "text": "On Tuesdays from 7 to 9 pm" },
+                { "optionId": "o4", "text": "On Tuesdays from 6 to 8 pm" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Under Italian conversation you read Tuesdays, 7 to 9 pm. Wednesday is drawing and painting, and Thursday is computer skills.",
+                "fr": "Sous Italian conversation, tu lis Tuesdays, 7 to 9 pm. Le mercredi, c’est dessin et peinture, et le jeudi, informatique.",
+                "de": "Unter Italian conversation steht Tuesdays, 7 to 9 pm. Mittwochs ist Zeichnen und Malen, donnerstags der Computerkurs."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-fee",
+              "question": "How much does the Italian course cost?",
+              "options": [
+                { "optionId": "o1", "text": "£80 for ten weeks" },
+                { "optionId": "o2", "text": "£95 for ten weeks" },
+                { "optionId": "o3", "text": "£120 for each week" },
+                { "optionId": "o4", "text": "£120 for ten weeks" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The fee is £120 and all courses last ten weeks, so £120 pays for the whole course.",
+                "fr": "Le tarif est de 120 £ et all courses last ten weeks : 120 £ est donc le prix du cours entier.",
+                "de": "Die Gebühr ist 120 £, und all courses last ten weeks: 120 £ ist also der Preis für den ganzen Kurs."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-deadline",
+              "statement": "You can wait until 20 September to enrol.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the page says Please enrol before 12 September, so 20 September is too late.",
+                "fr": "Faux : la page dit Please enrol before 12 September ; le 20 septembre, c’est donc trop tard.",
+                "de": "Falsch: Auf der Seite steht Please enrol before 12 September, am 20. September ist es also zu spät."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "How do you enrol? Put the steps in order, from first to last.",
+            "fr": "Comment s’inscrire ? Remets les étapes dans l’ordre, de la première à la dernière.",
+            "de": "Wie meldest du dich an? Bring die Schritte in die richtige Reihenfolge, vom ersten bis zum letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "You pay the fee online." },
+                { "pieceId": "p1", "text": "You choose a course." },
+                { "pieceId": "p4", "text": "You get an email with your room number." },
+                { "pieceId": "p2", "text": "You fill in the form." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4"]],
+              "answerExplanation": {
+                "en": "Follow the words First, Then and After that: choose the course and fill in the form, pay the fee, then the college sends the email.",
+                "fr": "Suis les mots First, Then et After that : choisir le cours et remplir le formulaire, payer, puis Hillside College envoie l’e-mail.",
+                "de": "Achte auf First, Then und After that: Kurs wählen und Formular ausfüllen, bezahlen, danach schickt das College die E-Mail."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 140,
+          "timeLimitS": 210,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-day",
+              "question": "Which day is the Spanish class?",
+              "options": [
+                { "optionId": "o1", "text": "Tuesday" },
+                { "optionId": "o2", "text": "Monday" },
+                { "optionId": "o3", "text": "Thursday" },
+                { "optionId": "o4", "text": "Wednesday" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Under Spanish for beginners you read Mondays, 6 to 7.30 pm. Thursday is the photography class.",
+                "fr": "Sous Spanish for beginners, tu lis Mondays, 6 to 7.30 pm. Le jeudi, c’est le cours de photographie.",
+                "de": "Unter Spanish for beginners steht Mondays, 6 to 7.30 pm. Donnerstags ist der Fotografiekurs."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-length",
+              "question": "How long does the photography course last?",
+              "options": [
+                { "optionId": "o1", "text": "Two weeks" },
+                { "optionId": "o2", "text": "Eight weeks" },
+                { "optionId": "o3", "text": "Ten weeks" },
+                { "optionId": "o4", "text": "Six weeks" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The page says Six weeks, £90 for photography. The Spanish course lasts eight weeks.",
+                "fr": "La page indique Six weeks, £90 pour la photographie. Le cours d’espagnol dure huit semaines.",
+                "de": "Bei Photography steht Six weeks, £90. Der Spanischkurs dauert acht Wochen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-level",
+              "statement": "The photography course is for people with some experience.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: it is for people who already take good photos, so not for complete beginners.",
+                "fr": "Vrai : le cours est pour people who already take good photos, donc pas pour les grands débutants.",
+                "de": "Richtig: Der Kurs ist für people who already take good photos, also nicht für absolute Anfänger."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-enrol",
+              "question": "How can you enrol at Park Road?",
+              "options": [
+                { "optionId": "o1", "text": "By phone or at the office" },
+                { "optionId": "o2", "text": "With a form on the web page" },
+                { "optionId": "o3", "text": "By email or by post" },
+                { "optionId": "o4", "text": "At the first class" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The page says phone us or come to the office. It also says You cannot enrol online.",
+                "fr": "La page dit phone us ou come to the office. Elle précise aussi : You cannot enrol online.",
+                "de": "Auf der Seite steht phone us oder come to the office. Außerdem steht dort: You cannot enrol online."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-fee",
+              "question": "Maria is 22. How much does she pay for the Spanish course?",
+              "options": [
+                { "optionId": "o1", "text": "£80" },
+                { "optionId": "o2", "text": "£45" },
+                { "optionId": "o3", "text": "£40" },
+                { "optionId": "o4", "text": "£90" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Students under 25 pay half the fee. The Spanish course is £80, so Maria pays £40.",
+                "fr": "Students under 25 pay half the fee. Le cours d’espagnol coûte 80 £, donc Maria paie 40 £.",
+                "de": "Students under 25 pay half the fee. Der Spanischkurs kostet 80 £, also zahlt Maria 40 £."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

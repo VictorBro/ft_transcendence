@@ -1,0 +1,656 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-online-shopping",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Acheter en ligne : du panier au colis",
+  "objective": {
+    "en": "Order online, follow a delivery and send an item back, using twelve useful words.",
+    "fr": "Commander sur internet, suivre une livraison et retourner un article avec douze mots utiles.",
+    "de": "Mit zwölf nützlichen Wörtern im Internet bestellen, eine Lieferung verfolgen und einen Artikel zurückschicken."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:35:52.089Z",
+    "inputHashes": { "outline": "b7eac65ab5c9a97a567990ded8078edbd4946d8787f15c0f2663d34ff68bb78f" }
+  },
+  "kind": "vocabulary",
+  "theme": "shopping",
+  "coverageNotes": {
+    "en": "The nine words of the outline entry, plus three that every shopping site uses: ajouter, valider and frais de port. The words follow the order of a purchase, from the basket to the refund.",
+    "fr": "Les neuf mots du plan, plus trois mots présents sur les sites de vente : ajouter, valider et frais de port. Les mots suivent l’ordre d’un achat, du panier au remboursement.",
+    "de": "Die neun Wörter der Gliederung und drei weitere, die auf Shopping-Seiten üblich sind: ajouter, valider und frais de port. Die Wörter folgen dem Ablauf eines Kaufs, vom Warenkorb bis zur Rückerstattung."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve words, as the outline asks: six for ordering and six for what comes after.",
+    "fr": "Douze mots, comme le demande le plan : six pour commander et six pour la suite.",
+    "de": "Zwölf Wörter, wie in der Gliederung verlangt: sechs für die Bestellung und sechs für die Zeit danach."
+  },
+  "difficultyBalance": {
+    "en": "Eight core words and four demanding ones: a set phrase, a plural noun, and two nouns that are harder to translate (suivi, délai).",
+    "fr": "Huit mots de base et quatre plus exigeants : une expression figée, un nom pluriel et deux noms plus difficiles à traduire (suivi, délai).",
+    "de": "Acht Grundwörter und vier anspruchsvollere: eine feste Wendung, ein Nomen im Plural und zwei Nomen, die schwerer zu übersetzen sind (suivi, délai)."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic internet words: a site, a link, to log in.",
+      "fr": "Les mots de base d’internet : un site, un lien, se connecter.",
+      "de": "Grundwörter rund ums Internet: eine Website, ein Link, sich einloggen."
+    }
+  ],
+  "groups": [
+    {
+      "id": "commander",
+      "label": {
+        "en": "Placing an order",
+        "fr": "Passer une commande",
+        "de": "Eine Bestellung aufgeben"
+      },
+      "targetIds": ["panier", "ajouter", "commande", "valider", "rupture", "frais-de-port"],
+      "introduction": {
+        "en": "On a shopping site, you choose an item and put it in your **basket**. Then you confirm and pay.\n\n- `ajouter un pull au panier`\n- `valider la commande`\n- `passer une commande`\n\nBefore you pay, look at the **postage costs**: `des frais de port`. This noun is plural. If an item is `en rupture de stock`, the shop has none left at the moment.",
+        "fr": "Sur un site de vente, tu choisis un article et tu le mets dans ton **panier**. Ensuite, tu valides et tu paies.\n\n- `ajouter un pull au panier`\n- `valider la commande`\n- `passer une commande`\n\nAvant de payer, regarde les **frais d’envoi** : `des frais de port`. Ce nom est au pluriel. Si un article est `en rupture de stock`, le magasin n’en a plus pour le moment.",
+        "de": "Auf einer Shopping-Seite wählst du einen Artikel und legst ihn in deinen **Warenkorb**. Dann bestätigst du und bezahlst.\n\n- `ajouter un pull au panier`\n- `valider la commande`\n- `passer une commande`\n\nSchau dir vor dem Bezahlen die **Versandkosten** an: `des frais de port`. Dieses Nomen steht im Plural. Wenn ein Artikel `en rupture de stock` ist, hat der Shop im Moment keinen mehr."
+      }
+    },
+    {
+      "id": "recevoir-retourner",
+      "label": {
+        "en": "Receiving and sending back",
+        "fr": "Recevoir et retourner",
+        "de": "Erhalten und zurückschicken"
+      },
+      "targetIds": ["livraison", "colis", "suivi", "delai", "retourner", "rembourser"],
+      "introduction": {
+        "en": "After the order, you wait for your **parcel**.\n\n- `une livraison`: someone brings you the order.\n- `un suivi`: you can see where the parcel is.\n- `un délai`: the time you have, or the time you must wait.\n\nIs there a problem? You can `retourner un article`, and the site can `rembourser le client`.",
+        "fr": "Après la commande, tu attends ton **paquet**.\n\n- `une livraison` : on t’apporte la commande.\n- `un suivi` : tu peux voir où est le paquet.\n- `un délai` : le temps que tu as, ou le temps que tu dois attendre.\n\nIl y a un problème ? Tu peux `retourner un article`, et le site peut `rembourser le client`.",
+        "de": "Nach der Bestellung wartest du auf dein **Paket**.\n\n- `une livraison`: Jemand bringt dir die Bestellung.\n- `un suivi`: Du kannst sehen, wo das Paket ist.\n- `un délai`: die Zeit, die du hast, oder die Zeit, die du warten musst.\n\nGibt es ein Problem? Du kannst `retourner un article`, und die Website kann `rembourser le client`."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "panier",
+      "term": "panier",
+      "translations": { "en": ["basket", "shopping basket"], "de": ["Warenkorb", "Korb"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un panier",
+      "examForms": ["un panier"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ panje/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "J’ai deux livres dans mon panier.",
+        "translation": {
+          "en": "I have two books in my basket.",
+          "de": "Ich habe zwei Bücher in meinem Warenkorb."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Un panier is a basket. On a website, it holds the items you want to buy.",
+        "fr": "Un panier, sur un site, contient les articles que tu veux acheter.",
+        "de": "Un panier ist ein Korb. Auf einer Website ist es der Warenkorb mit den Artikeln, die du kaufen willst."
+      },
+      "genderExplanation": {
+        "en": "Panier is masculine: un panier.",
+        "fr": "Panier est masculin : on dit un panier.",
+        "de": "Panier ist maskulin: un panier."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a basket (on a shopping site, p…)", "de": "ein Warenkorb (p…)" },
+      "gap": {
+        "before": "Il y a trois articles dans mon ",
+        "after": " : deux livres et une lampe.",
+        "accepted": { "answers": ["panier"] },
+        "referenceTargetIds": ["panier", "suivi", "delai", "commande"],
+        "explanation": {
+          "en": "The items you choose on a site go into the basket: dans mon panier.",
+          "fr": "Les articles que tu choisis sur un site vont dans le panier : dans mon panier.",
+          "de": "Die Artikel, die du auf einer Website auswählst, kommen in den Warenkorb: dans mon panier."
+        }
+      },
+      "listeningOptionTargetIds": ["panier", "colis", "delai", "suivi"]
+    },
+    {
+      "id": "ajouter",
+      "term": "ajouter",
+      "translations": { "en": ["to add"], "de": ["hinzufügen"] },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "ajouter",
+      "examForms": ["ajouter"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/aʒute/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Je voudrais ajouter un livre à ma commande.",
+        "translation": {
+          "en": "I would like to add a book to my order.",
+          "de": "Ich möchte meiner Bestellung ein Buch hinzufügen."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Ajouter means to add: ajouter un article au panier.",
+        "fr": "Ajouter, c’est mettre en plus : ajouter un article au panier.",
+        "de": "Ajouter bedeutet hinzufügen: ajouter un article au panier."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "to add (an item to the basket, a…)",
+        "de": "hinzufügen (einen Artikel zum Warenkorb, a…)"
+      },
+      "gap": {
+        "before": "Clique ici pour ",
+        "after": " ce pull au panier.",
+        "accepted": { "answers": ["ajouter"] },
+        "referenceTargetIds": ["ajouter", "valider", "retourner", "rembourser"],
+        "explanation": {
+          "en": "You add an item to the basket: ajouter quelque chose au panier.",
+          "fr": "On met un article en plus dans le panier : ajouter quelque chose au panier.",
+          "de": "Man fügt dem Warenkorb einen Artikel hinzu: ajouter quelque chose au panier."
+        }
+      },
+      "listeningOptionTargetIds": ["ajouter", "valider", "retourner", "rembourser"]
+    },
+    {
+      "id": "commande",
+      "term": "commande",
+      "translations": { "en": ["order"], "de": ["Bestellung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une commande",
+      "examForms": ["une commande"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn kɔmɑ̃d/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Ma commande arrive demain.",
+        "translation": {
+          "en": "My order is arriving tomorrow.",
+          "de": "Meine Bestellung kommt morgen an."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Une commande is an order. You say passer une commande, to place an order.",
+        "fr": "Une commande, c’est ce que tu demandes à un magasin ou à un site. On dit passer une commande.",
+        "de": "Une commande ist eine Bestellung. Man sagt passer une commande, eine Bestellung aufgeben."
+      },
+      "genderExplanation": {
+        "en": "Commande is feminine: une commande.",
+        "fr": "Commande est féminin : on dit une commande.",
+        "de": "Commande ist feminin: une commande."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "an order (from a shop or a site)",
+        "de": "eine Bestellung (in einem Shop)"
+      },
+      "gap": {
+        "before": "Hier soir, j’ai passé une ",
+        "after": " sur ce site.",
+        "accepted": { "answers": ["commande"] },
+        "referenceTargetIds": ["commande", "livraison", "colis", "panier"],
+        "explanation": {
+          "en": "Passer une commande is the usual expression for placing an order.",
+          "fr": "Passer une commande est l’expression habituelle quand on achète sur un site.",
+          "de": "Passer une commande ist der übliche Ausdruck für eine Bestellung aufgeben."
+        }
+      },
+      "listeningOptionTargetIds": ["commande", "livraison", "colis", "panier"]
+    },
+    {
+      "id": "valider",
+      "term": "valider",
+      "translations": { "en": ["to confirm", "to validate"], "de": ["bestätigen"] },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "valider",
+      "examForms": ["valider"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/valide/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Vérifie ton adresse avant de valider.",
+        "translation": {
+          "en": "Check your address before you confirm.",
+          "de": "Prüf deine Adresse, bevor du bestätigst."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Valider means to confirm a choice, often by clicking a button: valider la commande.",
+        "fr": "Valider, c’est confirmer un choix, souvent avec un clic : valider la commande.",
+        "de": "Valider bedeutet, eine Auswahl zu bestätigen, oft mit einem Klick: valider la commande."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "to confirm (an order, with a click, v…)",
+        "de": "bestätigen (eine Bestellung, mit einem Klick, v…)"
+      },
+      "gap": {
+        "before": "Mon panier est prêt : je clique ici pour ",
+        "after": " ma commande et payer.",
+        "accepted": { "answers": ["valider"] },
+        "referenceTargetIds": ["valider", "ajouter", "retourner", "rembourser"],
+        "explanation": {
+          "en": "When the basket is ready, you confirm the order and pay: valider la commande.",
+          "fr": "Quand le panier est prêt, on confirme la commande et on paie : valider la commande.",
+          "de": "Wenn der Warenkorb fertig ist, bestätigt man die Bestellung und bezahlt: valider la commande."
+        }
+      },
+      "listeningOptionTargetIds": ["valider", "ajouter", "retourner", "rembourser"]
+    },
+    {
+      "id": "rupture",
+      "term": "en rupture de stock",
+      "translations": { "en": ["out of stock"], "de": ["nicht vorrätig", "ausverkauft"] },
+      "wordClass": "phrase",
+      "genders": [],
+      "number": null,
+      "teachingForm": "en rupture de stock",
+      "examForms": ["en rupture de stock"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ɑ̃ ʁyptyʁ də stɔk/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Ce téléphone est en rupture de stock.",
+        "translation": {
+          "en": "This phone is out of stock.",
+          "de": "Dieses Handy ist nicht vorrätig."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "En rupture de stock means the shop has none left at the moment. The phrase does not change: elles sont en rupture de stock.",
+        "fr": "En rupture de stock veut dire que le magasin n’a plus l’article pour le moment. L’expression ne change pas : elles sont en rupture de stock.",
+        "de": "En rupture de stock bedeutet, dass der Shop den Artikel im Moment nicht mehr hat. Der Ausdruck ändert sich nicht: elles sont en rupture de stock."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "out of stock (four words, en r…)",
+        "de": "nicht vorrätig (vier Wörter, en r…)"
+      },
+      "gap": {
+        "before": "Je ne peux pas acheter ces baskets : elles sont ",
+        "after": ".",
+        "accepted": { "answers": ["en rupture de stock"] },
+        "referenceTargetIds": ["rupture", "delai", "suivi", "frais-de-port"],
+        "explanation": {
+          "en": "You cannot buy the trainers because the shop has none left: elles sont en rupture de stock.",
+          "fr": "Tu ne peux pas acheter les baskets, car le magasin n’en a plus : elles sont en rupture de stock.",
+          "de": "Du kannst die Turnschuhe nicht kaufen, weil der Shop keine mehr hat: elles sont en rupture de stock."
+        }
+      },
+      "listeningOptionTargetIds": ["rupture", "frais-de-port", "retourner", "commande"]
+    },
+    {
+      "id": "frais-de-port",
+      "term": "frais de port",
+      "translations": {
+        "en": ["postage costs", "delivery charges", "postage"],
+        "de": ["Versandkosten", "Portokosten"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "plural",
+      "teachingForm": "des frais de port",
+      "examForms": ["des frais de port"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/de fʁɛ də pɔʁ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Il y a des frais de port sur ce site.",
+        "translation": {
+          "en": "There are postage costs on this site.",
+          "de": "Auf dieser Website gibt es Versandkosten."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Here, port has nothing to do with ships: it is the price of sending a parcel.",
+        "fr": "Ici, le port n’est pas un lieu pour les bateaux : c’est le prix de l’envoi.",
+        "de": "Hier hat port nichts mit einem Hafen zu tun: Es geht um den Preis für den Versand."
+      },
+      "explanation": {
+        "en": "Des frais de port are what you pay for sending the parcel. Frais is plural and its final s is silent.",
+        "fr": "Les frais de port, c’est le prix de l’envoi du colis. Frais est au pluriel et son s final ne se prononce pas.",
+        "de": "Des frais de port sind die Kosten für den Versand des Pakets. Frais steht im Plural, und das s am Ende ist stumm."
+      },
+      "genderExplanation": {
+        "en": "Frais is a masculine plural noun: des frais de port.",
+        "fr": "Frais est un nom masculin pluriel : on dit des frais de port.",
+        "de": "Frais ist ein maskulines Nomen im Plural: des frais de port."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "postage costs (des f… de p…)", "de": "Versandkosten (des f… de p…)" },
+      "gap": {
+        "before": "Le pull coûte 30 euros, plus 5 euros de ",
+        "after": ".",
+        "accepted": { "answers": ["frais de port"] },
+        "referenceTargetIds": ["frais-de-port", "colis", "delai", "panier"],
+        "explanation": {
+          "en": "The extra 5 euros pay for sending the pullover: 5 euros de frais de port.",
+          "fr": "Les 5 euros en plus paient l’envoi du pull : 5 euros de frais de port.",
+          "de": "Die 5 Euro zusätzlich sind für den Versand des Pullovers: 5 euros de frais de port."
+        }
+      },
+      "listeningOptionTargetIds": ["frais-de-port", "rupture", "delai", "livraison"]
+    },
+    {
+      "id": "livraison",
+      "term": "livraison",
+      "translations": { "en": ["delivery"], "de": ["Lieferung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une livraison",
+      "examForms": ["une livraison"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn livʁɛzɔ̃/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "La livraison est prévue jeudi matin.",
+        "translation": {
+          "en": "The delivery is planned for Thursday morning.",
+          "de": "Die Lieferung ist für Donnerstagmorgen geplant."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Une livraison is a delivery: someone brings you what you ordered.",
+        "fr": "Une livraison, c’est quand on t’apporte ce que tu as commandé.",
+        "de": "Une livraison ist eine Lieferung: Jemand bringt dir, was du bestellt hast."
+      },
+      "genderExplanation": {
+        "en": "Livraison is feminine, like most nouns in -aison: une livraison.",
+        "fr": "Livraison est féminin, comme la plupart des noms en -aison : on dit une livraison.",
+        "de": "Livraison ist feminin, wie die meisten Nomen auf -aison: une livraison."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a delivery", "de": "eine Lieferung" },
+      "gap": {
+        "before": "La ",
+        "after": " à domicile est gratuite : le facteur vient chez toi.",
+        "accepted": { "answers": ["livraison"] },
+        "referenceTargetIds": ["livraison", "colis", "panier", "suivi"],
+        "explanation": {
+          "en": "La livraison à domicile is home delivery. The other three words are masculine and do not go with la.",
+          "fr": "La livraison à domicile, c’est quand on t’apporte le colis chez toi. Les trois autres mots sont masculins et ne vont pas avec la.",
+          "de": "La livraison à domicile ist die Lieferung nach Hause. Die drei anderen Wörter sind maskulin und passen nicht zu la."
+        }
+      },
+      "listeningOptionTargetIds": ["livraison", "commande", "suivi", "colis"]
+    },
+    {
+      "id": "colis",
+      "term": "colis",
+      "translations": { "en": ["parcel", "package"], "de": ["Paket"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un colis",
+      "examForms": ["un colis"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ kɔli/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "J’ai reçu un colis ce matin.",
+        "translation": {
+          "en": "I received a parcel this morning.",
+          "de": "Ich habe heute Morgen ein Paket bekommen."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Un colis is a parcel. The final s is silent, and it is there in the singular too.",
+        "fr": "Un colis est un paquet qu’on envoie. Le s final ne se prononce pas, et on l’écrit aussi au singulier.",
+        "de": "Un colis ist ein Paket. Das s am Ende ist stumm, und man schreibt es auch im Singular."
+      },
+      "genderExplanation": {
+        "en": "Colis is masculine: un colis.",
+        "fr": "Colis est masculin : on dit un colis.",
+        "de": "Colis ist maskulin: un colis."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a parcel (c…)", "de": "ein Paket (c…)" },
+      "gap": {
+        "before": "Le facteur a laissé un ",
+        "after": " devant ma porte.",
+        "accepted": { "answers": ["colis"] },
+        "referenceTargetIds": ["colis", "suivi", "delai", "commande"],
+        "explanation": {
+          "en": "The postman leaves a parcel at the door: un colis. Commande is feminine, so it does not go with un.",
+          "fr": "Le facteur laisse un paquet devant la porte : un colis. Commande est féminin et ne va pas avec un.",
+          "de": "Der Postbote lässt ein Paket vor der Tür: un colis. Commande ist feminin und passt nicht zu un."
+        }
+      },
+      "listeningOptionTargetIds": ["colis", "suivi", "panier", "delai"]
+    },
+    {
+      "id": "suivi",
+      "term": "suivi",
+      "translations": { "en": ["tracking"], "de": ["Sendungsverfolgung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un suivi",
+      "examForms": ["un suivi"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ sɥivi/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Le site propose un suivi du colis.",
+        "translation": {
+          "en": "The site offers parcel tracking.",
+          "de": "Die Website bietet eine Sendungsverfolgung für das Paket an."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Un suivi lets you see where your parcel is. The noun comes from the verb suivre, to follow.",
+        "fr": "Un suivi te permet de voir où est ton colis. Le nom vient du verbe suivre.",
+        "de": "Mit un suivi kannst du sehen, wo dein Paket ist. Das Nomen kommt vom Verb suivre, folgen."
+      },
+      "genderExplanation": {
+        "en": "Suivi is masculine: un suivi.",
+        "fr": "Suivi est masculin : on dit un suivi.",
+        "de": "Suivi ist maskulin: un suivi."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "tracking (of a parcel, un s…)",
+        "de": "eine Sendungsverfolgung (un s…)"
+      },
+      "gap": {
+        "before": "Avec le ",
+        "after": " en ligne, je sais où est mon colis.",
+        "accepted": { "answers": ["suivi"] },
+        "referenceTargetIds": ["suivi", "delai", "panier", "livraison"],
+        "explanation": {
+          "en": "Tracking tells you where the parcel is: le suivi en ligne.",
+          "fr": "C’est le suivi en ligne qui montre où est le colis.",
+          "de": "Die Sendungsverfolgung zeigt, wo das Paket ist: le suivi en ligne."
+        }
+      },
+      "listeningOptionTargetIds": ["suivi", "colis", "delai", "panier"]
+    },
+    {
+      "id": "delai",
+      "term": "délai",
+      "translations": {
+        "en": ["timeframe", "time limit", "waiting time"],
+        "de": ["Frist", "Zeitraum", "Wartezeit"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un délai",
+      "examForms": ["un délai"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ delɛ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Le délai de livraison est de trois jours.",
+        "translation": {
+          "en": "The delivery time is three days.",
+          "de": "Die Lieferzeit beträgt drei Tage."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Be careful: un délai is not usually a delay. When a parcel is late, say un retard.",
+        "fr": "Attention : un délai n’est pas un retard. Si ton colis arrive trop tard, il a du retard.",
+        "de": "Achtung: Un délai ist keine Verspätung. Wenn ein Paket zu spät kommt, sagt man un retard."
+      },
+      "explanation": {
+        "en": "Un délai is the time you have to do something, or the time you must wait. It is written with an accent aigu on the e.",
+        "fr": "Un délai, c’est le temps que tu as pour faire quelque chose, ou le temps que tu dois attendre. Il y a un accent aigu sur le e.",
+        "de": "Un délai ist die Zeit, die man für etwas hat, oder die Zeit, die man warten muss. Auf dem e steht ein Accent aigu."
+      },
+      "genderExplanation": {
+        "en": "Délai is masculine: un délai.",
+        "fr": "Délai est masculin : on dit un délai.",
+        "de": "Délai ist maskulin: un délai."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a timeframe, a time limit (one word, dé…)",
+        "de": "eine Frist (ein Wort, dé…)"
+      },
+      "gap": {
+        "before": "Tu as un ",
+        "after": " de 14 jours pour retourner l’article.",
+        "accepted": { "answers": ["délai"] },
+        "referenceTargetIds": ["delai", "suivi", "panier", "colis"],
+        "explanation": {
+          "en": "Fourteen days is the time you have to send the item back: un délai de 14 jours.",
+          "fr": "Quatorze jours, c’est le temps que tu as pour retourner l’article : un délai de 14 jours.",
+          "de": "Vierzehn Tage ist die Zeit, die du für die Rücksendung hast: un délai de 14 jours."
+        }
+      },
+      "listeningOptionTargetIds": ["delai", "panier", "colis", "suivi"]
+    },
+    {
+      "id": "retourner",
+      "term": "retourner",
+      "translations": {
+        "en": ["to return", "to send back"],
+        "de": ["zurückschicken", "zurücksenden"]
+      },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "retourner",
+      "examForms": ["retourner"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ʁətuʁne/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Je veux retourner ces chaussures.",
+        "translation": {
+          "en": "I want to return these shoes.",
+          "de": "Ich will diese Schuhe zurückschicken."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Retourner can also mean to go back to a place: retourner à Paris. Here, you return an item: retourner un article.",
+        "fr": "Retourner veut aussi dire aller de nouveau dans un lieu : retourner à Paris. Ici, on retourne un article.",
+        "de": "Retourner kann auch bedeuten, an einen Ort zurückzukehren: retourner à Paris. Hier schickt man etwas zurück: retourner un article."
+      },
+      "explanation": {
+        "en": "Retourner un article means to send an item back to the seller.",
+        "fr": "Retourner un article, c’est le renvoyer au vendeur.",
+        "de": "Retourner un article bedeutet, einen Artikel an den Verkäufer zurückzuschicken."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "to return, to send back (an item, ret…)",
+        "de": "zurückschicken (einen Artikel, ret…)"
+      },
+      "gap": {
+        "before": "Ce pantalon est trop petit : je vais le ",
+        "after": " au vendeur.",
+        "accepted": { "answers": ["retourner"] },
+        "referenceTargetIds": ["retourner", "rembourser", "valider", "ajouter"],
+        "explanation": {
+          "en": "The trousers are too small, so they go back to the seller: retourner quelque chose au vendeur.",
+          "fr": "Le pantalon est trop petit, donc il repart chez le vendeur : retourner quelque chose au vendeur.",
+          "de": "Die Hose ist zu klein, also geht sie an den Verkäufer zurück: retourner quelque chose au vendeur."
+        }
+      },
+      "listeningOptionTargetIds": ["retourner", "rembourser", "ajouter", "valider"]
+    },
+    {
+      "id": "rembourser",
+      "term": "rembourser",
+      "translations": {
+        "en": ["to refund", "to reimburse", "to pay back"],
+        "de": ["erstatten", "zurückerstatten", "zurückzahlen"]
+      },
+      "wordClass": "verb",
+      "genders": [],
+      "number": null,
+      "teachingForm": "rembourser",
+      "examForms": ["rembourser"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ʁɑ̃buʁse/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Le magasin va rembourser les clients.",
+        "translation": {
+          "en": "The shop is going to refund the customers.",
+          "de": "Das Geschäft wird den Kunden das Geld erstatten."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Rembourser means to give the money back. You can say rembourser un client or rembourser un article.",
+        "fr": "Rembourser, c’est rendre l’argent. On peut dire rembourser un client ou rembourser un article.",
+        "de": "Rembourser bedeutet, das Geld zurückzugeben. Man kann rembourser un client oder rembourser un article sagen."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "en": "to refund (rem…)", "de": "erstatten (Geld, rem…)" },
+      "gap": {
+        "before": "La lampe est arrivée cassée : le site va me ",
+        "after": " et je vais avoir mon argent demain.",
+        "accepted": { "answers": ["rembourser"] },
+        "referenceTargetIds": ["rembourser", "retourner", "valider", "ajouter"],
+        "explanation": {
+          "en": "You get your money back, so the site refunds you: le site va me rembourser.",
+          "fr": "Tu récupères ton argent : le site va te rembourser.",
+          "de": "Du bekommst dein Geld zurück: le site va me rembourser."
+        }
+      },
+      "listeningOptionTargetIds": ["rembourser", "retourner", "valider", "ajouter"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

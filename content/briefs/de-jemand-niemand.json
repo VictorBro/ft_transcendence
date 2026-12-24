@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 2,
+  "id": "de-jemand-niemand",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Jemand und niemand",
+  "objective": {
+    "en": "Use jemand and niemand to talk about an unknown person or no person, with the verb in the er form.",
+    "fr": "Parler d'une personne inconnue ou d'aucune personne avec jemand et niemand, avec le verbe à la forme de er.",
+    "de": "Mit jemand und niemand über eine unbekannte oder keine Person sprechen, mit dem Verb in der er-Form."
+  },
+  "estimatedMinutes": 15,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:49:34.705Z",
+    "inputHashes": { "outline": "33548ed7d9931e5809e10f05826b80b4cde1e728c2aa8e2b0322bdb2a499b80d" }
+  },
+  "kind": "grammar",
+  "topic": "pronouns",
+  "scopeBoundaries": {
+    "en": "Covers jemand and niemand as the subject, in statements and yes/no questions. Excludes the accusative and dative forms (jemanden, jemandem) and irgendjemand.",
+    "fr": "Couvre jemand et niemand comme sujets, dans les phrases déclaratives et les questions fermées. Exclut les formes de l'accusatif et du datif (jemanden, jemandem) et irgendjemand.",
+    "de": "Behandelt jemand und niemand als Subjekt in Aussagen und Ja-Nein-Fragen. Ausgeschlossen sind die Formen im Akkusativ und Dativ (jemanden, jemandem) und irgendjemand."
+  },
+  "prerequisites": [
+    {
+      "en": "The present tense, including haben and sein",
+      "fr": "Le présent, y compris haben et sein",
+      "de": "Das Präsens, auch von haben und sein"
+    },
+    {
+      "en": "Yes/no questions and the perfect tense",
+      "fr": "Les questions fermées et le parfait (Perfekt)",
+      "de": "Ja-Nein-Fragen und das Perfekt"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-meaning",
+      "summary": {
+        "en": "jemand is one person we do not name or know; niemand is no person.",
+        "fr": "jemand désigne une personne qu'on ne nomme pas ou ne connaît pas ; niemand signifie aucune personne.",
+        "de": "jemand ist eine Person, die man nicht nennt oder nicht kennt; niemand heißt: keine Person."
+      }
+    },
+    {
+      "id": "rule-er-form",
+      "summary": {
+        "en": "With jemand and niemand as the subject, the verb is in the er form: jemand kommt, niemand hat Zeit.",
+        "fr": "Avec jemand et niemand comme sujets, le verbe est à la forme de er : jemand kommt, niemand hat Zeit.",
+        "de": "Mit jemand und niemand als Subjekt steht das Verb in der er-Form: jemand kommt, niemand hat Zeit."
+      }
+    },
+    {
+      "id": "rule-question",
+      "summary": {
+        "en": "In a yes/no question the verb comes first and jemand follows: Ist jemand zu Hause?",
+        "fr": "Dans une question fermée, le verbe est en tête et jemand vient après : Ist jemand zu Hause?",
+        "de": "In der Ja-Nein-Frage steht das Verb am Anfang und jemand danach: Ist jemand zu Hause?"
+      }
+    },
+    {
+      "id": "rule-negation",
+      "summary": {
+        "en": "niemand already makes the sentence negative, without nicht or kein: Niemand hat ein Auto.",
+        "fr": "niemand rend déjà la phrase négative, sans nicht ni kein : Niemand hat ein Auto.",
+        "de": "niemand verneint den Satz schon, ohne nicht oder kein: Niemand hat ein Auto."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-meaning",
+      "title": {
+        "en": "One person or no person",
+        "fr": "Une personne ou aucune personne",
+        "de": "Eine Person oder keine Person"
+      },
+      "ruleIds": ["rule-meaning", "rule-er-form"],
+      "explanationPlan": {
+        "en": "Contrast jemand (an unknown person) and niemand (no person). Show that both take the verb in the er form.",
+        "fr": "Opposer jemand (une personne inconnue) et niemand (aucune personne). Montrer que le verbe est à la forme de er avec les deux.",
+        "de": "jemand (eine unbekannte Person) und niemand (keine Person) gegenüberstellen. Zeigen, dass das Verb bei beiden in der er-Form steht."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Da kommt jemand.",
+          "translation": { "en": "Someone is coming.", "fr": "Quelqu'un arrive." }
+        },
+        {
+          "text": "Niemand hat angerufen.",
+          "translation": { "en": "Nobody called.", "fr": "Personne n'a appelé." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Even if you are thinking of several people, the verb stays singular: Niemand hat Zeit.",
+          "fr": "Même si tu penses à plusieurs personnes, le verbe reste au singulier : Niemand hat Zeit.",
+          "de": "Auch wenn du an mehrere Personen denkst, bleibt das Verb im Singular: Niemand hat Zeit."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-persons",
+          "type": "grammar_person_matching",
+          "itemCount": 2,
+          "ruleIds": ["rule-er-form"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-meaning-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-meaning", "rule-er-form"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-meaning-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-meaning", "rule-er-form"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-verb-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-er-form"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-questions",
+      "title": {
+        "en": "Asking and saying no",
+        "fr": "Poser une question et dire non",
+        "de": "Fragen und verneinen"
+      },
+      "ruleIds": ["rule-question", "rule-negation"],
+      "explanationPlan": {
+        "en": "Show yes/no questions with jemand, with the verb first. Then show the negative answer with niemand, without nicht or kein.",
+        "fr": "Montrer les questions fermées avec jemand, le verbe en tête. Montrer ensuite la réponse négative avec niemand, sans nicht ni kein.",
+        "de": "Ja-Nein-Fragen mit jemand zeigen, das Verb steht am Anfang. Dann die negative Antwort mit niemand zeigen, ohne nicht oder kein."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ist jemand zu Hause?",
+          "translation": { "en": "Is anyone at home?", "fr": "Il y a quelqu'un à la maison ?" }
+        },
+        {
+          "text": "Hat jemand meinen Schlüssel?",
+          "translation": {
+            "en": "Does anyone have my key?",
+            "fr": "Est-ce que quelqu'un a ma clé ?"
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not add kein to niemand when you mean that no person has something: Niemand hat ein Auto.",
+          "fr": "N'ajoute pas kein à niemand quand tu veux dire qu'aucune personne n'a quelque chose : Niemand hat ein Auto.",
+          "de": "Setz kein nicht zu niemand, wenn keine Person etwas hat: Niemand hat ein Auto."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-question-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-question", "rule-negation"],
+          "estimatedDurationS": 36
+        },
+        {
+          "id": "ex-question-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-question", "rule-negation"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-question-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-question", "rule-negation"],
+          "estimatedDurationS": 45
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "klingeln", "translations": { "en": "to ring (the bell)", "fr": "sonner" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-verbs",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-er-form"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 95
+      },
+      {
+        "pageId": "exam-pronouns",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-meaning", "rule-question", "rule-negation"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 115
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-question", "rule-negation"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 125
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

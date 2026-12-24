@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 2,
+  "id": "en-dealing-with-a-travel-problem",
+  "lang": "en",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Dealing with a travel problem",
+  "objective": {
+    "en": "Explain a travel problem at an airport or a station, ask about your options and ask to be put on another flight or train.",
+    "fr": "Expliquer un problème de voyage à l’aéroport ou à la gare, demander quelles sont les solutions et demander une place dans un autre vol ou train.",
+    "de": "Am Flughafen oder Bahnhof ein Reiseproblem erklären, nach Möglichkeiten fragen und um einen Platz in einem anderen Flug oder Zug bitten."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T03:04:21.796Z",
+    "inputHashes": { "outline": "4e3ba4120a77d538f97204bda594bee3a758b5165711fce3a8fdd2af115da424" }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "situation": {
+    "en": "A passenger has a problem on her journey; an agent at the information desk helps her.",
+    "fr": "Une passagère a un problème pendant son voyage ; un agent du comptoir d’information l’aide.",
+    "de": "Eine Passagierin hat auf ihrer Reise ein Problem; ein Mitarbeiter am Informationsschalter hilft ihr."
+  },
+  "coverageNotes": {
+    "en": "Explaining the problem (My suitcase hasn’t arrived, I’ve missed my connection), asking about options (What can I do now?, Is there another way to get to …, How long will I have to wait?) and asking for a new seat (Could you put me on …). The scenes take place at airports and stations.",
+    "fr": "Expliquer le problème (My suitcase hasn’t arrived, I’ve missed my connection), demander les solutions (What can I do now?, Is there another way to get to …, How long will I have to wait?) et demander une nouvelle place (Could you put me on …). Les scènes se passent dans des aéroports et des gares.",
+    "de": "Das Problem erklären (My suitcase hasn’t arrived, I’ve missed my connection), nach Möglichkeiten fragen (What can I do now?, Is there another way to get to …, How long will I have to wait?) und um einen neuen Platz bitten (Could you put me on …). Die Szenen spielen an Flughäfen und Bahnhöfen."
+  },
+  "prerequisites": [
+    {
+      "en": "The present perfect for recent events with a result now.",
+      "fr": "Le present perfect pour un événement récent qui a un résultat maintenant.",
+      "de": "Das Present Perfect für kürzliche Ereignisse mit Folgen für jetzt."
+    },
+    {
+      "en": "Basic words for flights, trains and delays.",
+      "fr": "Les mots de base sur les vols, les trains et les retards.",
+      "de": "Grundwortschatz zu Flügen, Zügen und Verspätungen."
+    }
+  ],
+  "roles": [
+    {
+      "id": "agent",
+      "label": "the agent",
+      "translation": { "fr": "l’agent", "de": "der Mitarbeiter" }
+    },
+    {
+      "id": "passenger",
+      "label": "the passenger",
+      "translation": { "fr": "la passagère", "de": "die Passagierin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "suitcase-not-arrived",
+      "text": "My suitcase hasn’t arrived.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Ma valise n’est pas arrivée."],
+        "de": ["Mein Koffer ist nicht angekommen."]
+      },
+      "explanation": {
+        "en": "Reports missing luggage. The present perfect shows that the problem matters now.",
+        "fr": "Pour signaler un bagage manquant. Le present perfect montre que le problème compte maintenant.",
+        "de": "Damit meldest du fehlendes Gepäck. Das Present Perfect zeigt, dass das Problem jetzt wichtig ist."
+      },
+      "example": {
+        "text": "Excuse me, my suitcase hasn’t arrived.",
+        "translation": {
+          "fr": "Excusez-moi, ma valise n’est pas arrivée.",
+          "de": "Entschuldigung, mein Koffer ist nicht angekommen."
+        }
+      }
+    },
+    {
+      "id": "missed-connection",
+      "text": "I’ve missed my connection.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["J’ai raté ma correspondance.", "J’ai manqué ma correspondance."],
+        "de": ["Ich habe meinen Anschluss verpasst."]
+      },
+      "explanation": {
+        "en": "Says that you were too late for your next flight, train or coach. The verb is miss, not lose.",
+        "fr": "Pour dire que tu es arrivé trop tard pour le vol, le train ou le car suivant. Le verbe est miss, pas lose.",
+        "de": "Damit sagst du, dass du für den nächsten Flug, Zug oder Bus zu spät warst. Das Verb ist miss, nicht lose."
+      },
+      "example": {
+        "text": "My first flight was late and I’ve missed my connection.",
+        "translation": {
+          "fr": "Mon premier vol était en retard et j’ai raté ma correspondance.",
+          "de": "Mein erster Flug hatte Verspätung und ich habe meinen Anschluss verpasst."
+        }
+      }
+    },
+    {
+      "id": "what-can-i-do",
+      "text": "What can I do now?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Qu’est-ce que je peux faire maintenant ?"],
+        "de": ["Was kann ich jetzt tun?", "Was kann ich jetzt machen?"]
+      },
+      "explanation": {
+        "en": "Asks about your options after you have explained the problem.",
+        "fr": "Pour demander quelles sont les solutions, après avoir expliqué le problème.",
+        "de": "Damit fragst du nach deinen Möglichkeiten, nachdem du das Problem erklärt hast."
+      },
+      "example": {
+        "text": "The last train has gone. What can I do now?",
+        "translation": {
+          "fr": "Le dernier train est parti. Qu’est-ce que je peux faire maintenant ?",
+          "de": "Der letzte Zug ist weg. Was kann ich jetzt tun?"
+        }
+      }
+    },
+    {
+      "id": "put-me-on",
+      "text": "Could you put me on",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Pourriez-vous me mettre sur"],
+        "de": ["Könnten Sie mich umbuchen auf"]
+      },
+      "explanation": {
+        "en": "A polite request for a seat: Could you put me on + a flight, a train or a coach.",
+        "fr": "Une demande polie pour avoir une place : Could you put me on + un vol, un train ou un car.",
+        "de": "Eine höfliche Bitte um einen Platz: Could you put me on + ein Flug, ein Zug oder ein Reisebus."
+      },
+      "example": {
+        "text": "Could you put me on the next flight, please?",
+        "translation": {
+          "fr": "Pourriez-vous me mettre sur le prochain vol, s’il vous plaît ?",
+          "de": "Könnten Sie mich bitte auf den nächsten Flug umbuchen?"
+        }
+      }
+    },
+    {
+      "id": "how-long-wait",
+      "text": "How long will I have to wait?",
+      "openEnd": false,
+      "translations": {
+        "fr": [
+          "Combien de temps est-ce que je vais devoir attendre ?",
+          "Combien de temps devrai-je attendre ?"
+        ],
+        "de": ["Wie lange muss ich warten?", "Wie lange werde ich warten müssen?"]
+      },
+      "explanation": {
+        "en": "Asks about the waiting time. You can add for + what you are waiting for.",
+        "fr": "Pour demander le temps d’attente. Tu peux ajouter for + ce que tu attends.",
+        "de": "Damit fragst du nach der Wartezeit. Du kannst for + das, worauf du wartest, ergänzen."
+      },
+      "example": {
+        "text": "How long will I have to wait for the next train?",
+        "translation": {
+          "fr": "Combien de temps est-ce que je vais devoir attendre le prochain train ?",
+          "de": "Wie lange muss ich auf den nächsten Zug warten?"
+        }
+      }
+    },
+    {
+      "id": "another-way",
+      "text": "Is there another way to get to",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Est-ce qu’il y a un autre moyen d’aller à", "Y a-t-il un autre moyen d’aller à"],
+        "de": ["Gibt es einen anderen Weg nach"]
+      },
+      "explanation": {
+        "en": "Asks for a different route or means of transport: … get to + the place.",
+        "fr": "Pour demander un autre trajet ou un autre moyen de transport : … get to + le lieu.",
+        "de": "Damit fragst du nach einer anderen Strecke oder einem anderen Verkehrsmittel: … get to + der Ort."
+      },
+      "example": {
+        "text": "Is there another way to get to Bristol?",
+        "translation": {
+          "fr": "Est-ce qu’il y a un autre moyen d’aller à Bristol ?",
+          "de": "Gibt es einen anderen Weg nach Bristol?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "baggage-reclaim",
+      "term": "baggage reclaim",
+      "teachingForm": "baggage reclaim",
+      "translations": { "fr": ["retrait des bagages"], "de": ["Gepäckausgabe"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The place in an airport where you collect your suitcases after a flight.",
+        "fr": "L’endroit de l’aéroport où tu récupères tes valises après un vol.",
+        "de": "Der Ort im Flughafen, an dem du nach dem Flug deine Koffer abholst."
+      },
+      "example": {
+        "text": "We waited at baggage reclaim for our suitcases.",
+        "translation": {
+          "fr": "Nous avons attendu nos valises au retrait des bagages.",
+          "de": "Wir haben an der Gepäckausgabe auf unsere Koffer gewartet."
+        }
+      }
+    },
+    {
+      "id": "information-desk",
+      "term": "information desk",
+      "teachingForm": "information desk",
+      "translations": { "fr": ["comptoir d’information"], "de": ["Informationsschalter"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The place in an airport or a station where you can ask for help.",
+        "fr": "L’endroit d’un aéroport ou d’une gare où tu peux demander de l’aide.",
+        "de": "Der Ort in einem Flughafen oder Bahnhof, an dem du um Hilfe bitten kannst."
+      },
+      "example": {
+        "text": "You can ask at the information desk.",
+        "translation": {
+          "fr": "Vous pouvez demander au comptoir d’information.",
+          "de": "Sie können am Informationsschalter fragen."
+        }
+      }
+    },
+    {
+      "id": "voucher",
+      "term": "voucher",
+      "teachingForm": "voucher",
+      "translations": { "fr": ["bon (pour un repas, un taxi)"], "de": ["Gutschein"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A piece of paper or a code that you use instead of money, for example for a meal.",
+        "fr": "Un papier ou un code que tu utilises à la place de l’argent, par exemple pour un repas.",
+        "de": "Ein Zettel oder Code, den du statt Geld benutzt, zum Beispiel für ein Essen."
+      },
+      "example": {
+        "text": "The airline gave us a voucher for dinner.",
+        "translation": {
+          "fr": "La compagnie aérienne nous a donné un bon pour le dîner.",
+          "de": "Die Fluggesellschaft hat uns einen Gutschein für das Abendessen gegeben."
+        }
+      }
+    },
+    {
+      "id": "refund",
+      "term": "refund",
+      "teachingForm": "refund",
+      "translations": { "fr": ["remboursement"], "de": ["Rückerstattung", "Erstattung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Money that you get back, for example for a ticket you couldn’t use.",
+        "fr": "L’argent qu’on te rend, par exemple pour un billet que tu n’as pas pu utiliser.",
+        "de": "Geld, das du zurückbekommst, zum Beispiel für ein Ticket, das du nicht nutzen konntest."
+      },
+      "example": {
+        "text": "I’d like a refund for my ticket.",
+        "translation": {
+          "fr": "Je voudrais un remboursement pour mon billet.",
+          "de": "Ich hätte gern eine Rückerstattung für mein Ticket."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

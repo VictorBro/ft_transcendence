@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-phoning-and-leaving-a-message",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Téléphoner et laisser un message",
+  "objective": {
+    "en": "Phone a practice, say who you are and why you are calling, ask to speak to someone and leave a message.",
+    "fr": "Appeler un cabinet, te présenter, dire pourquoi tu appelles, demander une personne et laisser un message.",
+    "de": "In einer Praxis anrufen, dich vorstellen, den Grund nennen, nach einer Person fragen und eine Nachricht hinterlassen."
+  },
+  "estimatedMinutes": 25,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:36:29.641Z",
+    "inputHashes": { "outline": "1cc7b3c37f7e2cc6ba3e8ef4df2fe279b809e7335e0943ae71927b36dce238be" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "A patient phones a practice; the receptionist answers and takes a message.",
+    "fr": "Un patient appelle un cabinet ; la secrétaire répond et prend un message.",
+    "de": "Ein Patient ruft in einer Praxis an; die Sekretärin antwortet und nimmt eine Nachricht auf."
+  },
+  "coverageNotes": {
+    "en": "Introducing yourself (à l’appareil), asking for a person (Je voudrais parler à), giving the reason (Je vous appelle au sujet de), leaving a message and asking for a call back (Je peux laisser un message ?, Elle peut me rappeler ?, Vous pouvez me joindre au), and understanding the receptionist (C’est de la part de qui ?, Ne quittez pas.).",
+    "fr": "Se présenter (à l’appareil), demander une personne (Je voudrais parler à), donner la raison de l’appel (Je vous appelle au sujet de), laisser un message et demander un rappel (Je peux laisser un message ?, Elle peut me rappeler ?, Vous pouvez me joindre au), et comprendre la secrétaire (C’est de la part de qui ?, Ne quittez pas.).",
+    "de": "Sich vorstellen (à l’appareil), nach einer Person fragen (Je voudrais parler à), den Grund nennen (Je vous appelle au sujet de), eine Nachricht hinterlassen und um Rückruf bitten (Je peux laisser un message ?, Elle peut me rappeler ?, Vous pouvez me joindre au) und die Sekretärin verstehen (C’est de la part de qui ?, Ne quittez pas.)."
+  },
+  "prerequisites": [
+    {
+      "en": "Polite requests with je voudrais.",
+      "fr": "Demander poliment avec je voudrais.",
+      "de": "Höfliche Bitten mit je voudrais."
+    },
+    {
+      "en": "The object pronouns me and vous before the verb.",
+      "fr": "Les pronoms compléments me et vous devant le verbe.",
+      "de": "Die Objektpronomen me und vous vor dem Verb."
+    }
+  ],
+  "roles": [
+    {
+      "id": "secretaire",
+      "label": "la secrétaire",
+      "translation": { "en": "the receptionist", "de": "die Sekretärin" }
+    },
+    {
+      "id": "patient",
+      "label": "le patient",
+      "translation": { "en": "the patient", "de": "der Patient" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "a-lappareil",
+      "text": "à l’appareil",
+      "openEnd": false,
+      "translations": { "en": ["speaking (on the phone)"], "de": ["am Apparat"] },
+      "explanation": {
+        "en": "Say your name + à l’appareil to introduce yourself on the phone. It suits a formal call.",
+        "fr": "Dis ton nom + à l’appareil pour te présenter au téléphone. Cela convient à un appel formel.",
+        "de": "Sag deinen Namen + à l’appareil, um dich am Telefon vorzustellen. Das passt zu einem formellen Anruf."
+      },
+      "example": {
+        "text": "Bonjour, Nadia Martin à l’appareil.",
+        "translation": {
+          "en": "Hello, Nadia Martin speaking.",
+          "de": "Guten Tag, Nadia Martin am Apparat."
+        }
+      }
+    },
+    {
+      "id": "je-voudrais-parler-a",
+      "text": "Je voudrais parler à",
+      "openEnd": true,
+      "translations": {
+        "en": ["I would like to speak to"],
+        "de": ["Ich möchte gern sprechen mit"]
+      },
+      "explanation": {
+        "en": "The polite way to ask for a person: Je voudrais parler à + name.",
+        "fr": "La façon polie de demander une personne : Je voudrais parler à + nom.",
+        "de": "So fragst du höflich nach einer Person: Je voudrais parler à + Name."
+      },
+      "example": {
+        "text": "Je voudrais parler à Monsieur Dubois, s’il vous plaît.",
+        "translation": {
+          "en": "I would like to speak to Mr Dubois, please.",
+          "de": "Ich möchte gern mit Herrn Dubois sprechen, bitte."
+        }
+      }
+    },
+    {
+      "id": "de-la-part-de-qui",
+      "text": "C’est de la part de qui ?",
+      "openEnd": false,
+      "translations": { "en": ["Who’s calling?"], "de": ["Wen darf ich melden?"] },
+      "explanation": {
+        "en": "The receptionist asks for your name. You can answer: De + your name.",
+        "fr": "La secrétaire demande ton nom. Tu peux répondre : De + ton nom.",
+        "de": "Die Sekretärin fragt nach deinem Namen. Du kannst antworten: De + dein Name."
+      },
+      "example": {
+        "text": "Oui, bien sûr. C’est de la part de qui ?",
+        "translation": {
+          "en": "Yes, of course. Who’s calling?",
+          "de": "Ja, natürlich. Wen darf ich melden?"
+        }
+      }
+    },
+    {
+      "id": "je-vous-appelle",
+      "text": "Je vous appelle au sujet de",
+      "openEnd": true,
+      "translations": { "en": ["I’m calling you about"], "de": ["Ich rufe Sie an wegen"] },
+      "explanation": {
+        "en": "Gives the reason for a formal call (vous). De + le becomes du, de + les becomes des.",
+        "fr": "Donne la raison d’un appel formel (vous). De + le devient du, de + les devient des.",
+        "de": "Nennt den Grund für einen formellen Anruf (vous). De + le wird zu du, de + les wird zu des."
+      },
+      "example": {
+        "text": "Je vous appelle au sujet de la réunion.",
+        "translation": {
+          "en": "I’m calling you about the meeting.",
+          "de": "Ich rufe Sie wegen der Besprechung an."
+        }
+      }
+    },
+    {
+      "id": "ne-quittez-pas",
+      "text": "Ne quittez pas.",
+      "openEnd": false,
+      "translations": { "en": ["Hold the line, please."], "de": ["Bleiben Sie bitte dran."] },
+      "explanation": {
+        "en": "Asks the caller to wait without hanging up (vous). With tu: Ne quitte pas.",
+        "fr": "Demande d’attendre sans raccrocher (vous). Avec tu : Ne quitte pas.",
+        "de": "Bittet den Anrufer zu warten, ohne aufzulegen (vous). Mit tu: Ne quitte pas."
+      },
+      "example": {
+        "text": "Ne quittez pas, je cherche votre dossier.",
+        "translation": {
+          "en": "Hold the line, please, I’m looking for your file.",
+          "de": "Bleiben Sie bitte dran, ich suche Ihre Akte."
+        }
+      }
+    },
+    {
+      "id": "laisser-un-message",
+      "text": "Je peux laisser un message ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Can I leave a message?"],
+        "de": ["Kann ich eine Nachricht hinterlassen?"]
+      },
+      "explanation": {
+        "en": "Ask this when the person is not there. It is simple and polite.",
+        "fr": "Pose cette question quand la personne n’est pas là. C’est simple et poli.",
+        "de": "Das fragst du, wenn die Person nicht da ist. Es ist einfach und höflich."
+      },
+      "example": {
+        "text": "Il n’est pas là ? Je peux laisser un message ?",
+        "translation": {
+          "en": "He’s not there? Can I leave a message?",
+          "de": "Er ist nicht da? Kann ich eine Nachricht hinterlassen?"
+        }
+      }
+    },
+    {
+      "id": "elle-peut-me-rappeler",
+      "text": "Elle peut me rappeler ?",
+      "openEnd": false,
+      "translations": { "en": ["Can she call me back?"], "de": ["Kann sie mich zurückrufen?"] },
+      "explanation": {
+        "en": "Asks for a call back. For a man, say: Il peut me rappeler ?",
+        "fr": "Demande un rappel. Pour un homme, dis : Il peut me rappeler ?",
+        "de": "Bittet um einen Rückruf. Bei einem Mann sagst du: Il peut me rappeler ?"
+      },
+      "example": {
+        "text": "Elle peut me rappeler avant midi ?",
+        "translation": {
+          "en": "Can she call me back before noon?",
+          "de": "Kann sie mich vor zwölf Uhr zurückrufen?"
+        }
+      }
+    },
+    {
+      "id": "vous-pouvez-me-joindre",
+      "text": "Vous pouvez me joindre au",
+      "openEnd": true,
+      "translations": { "en": ["You can reach me on"], "de": ["Sie erreichen mich unter"] },
+      "explanation": {
+        "en": "Gives your phone number in a formal call (vous): au + number.",
+        "fr": "Donne ton numéro de téléphone dans un appel formel (vous) : au + numéro.",
+        "de": "Nennt deine Telefonnummer in einem formellen Anruf (vous): au + Nummer."
+      },
+      "example": {
+        "text": "Vous pouvez me joindre au 06 39 98 11 22.",
+        "translation": {
+          "en": "You can reach me on 06 39 98 11 22.",
+          "de": "Sie erreichen mich unter 06 39 98 11 22."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "cabinet",
+      "term": "cabinet",
+      "teachingForm": "un cabinet",
+      "translations": { "en": ["practice (a doctor’s)"], "de": ["Praxis"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un cabinet. It is the place where a doctor or a dentist works, for example.",
+        "fr": "Nom masculin : un cabinet. C’est le lieu où travaille un médecin ou un dentiste, par exemple.",
+        "de": "Maskulines Nomen: un cabinet. Dort arbeitet zum Beispiel ein Arzt oder ein Zahnarzt."
+      },
+      "example": {
+        "text": "Le cabinet ouvre à huit heures.",
+        "translation": {
+          "en": "The practice opens at eight o’clock.",
+          "de": "Die Praxis öffnet um acht Uhr."
+        }
+      }
+    },
+    {
+      "id": "ligne",
+      "term": "ligne",
+      "teachingForm": "une ligne",
+      "translations": { "en": ["phone line"], "de": ["Telefonleitung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une ligne. If someone is already on the phone, la ligne est occupée.",
+        "fr": "Nom féminin : une ligne. Si quelqu’un est déjà au téléphone, la ligne est occupée.",
+        "de": "Feminines Nomen: une ligne. Wenn jemand schon telefoniert, heißt es: la ligne est occupée."
+      },
+      "example": {
+        "text": "La ligne est occupée.",
+        "translation": { "en": "The line is busy.", "de": "Die Leitung ist besetzt." }
+      }
+    },
+    {
+      "id": "dossier",
+      "term": "dossier",
+      "teachingForm": "un dossier",
+      "translations": { "en": ["file (documents)"], "de": ["Akte"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un dossier. It holds the documents about a person or a subject.",
+        "fr": "Nom masculin : un dossier. Il contient les documents sur une personne ou un sujet.",
+        "de": "Maskulines Nomen: un dossier. Darin sind die Unterlagen zu einer Person oder einem Thema."
+      },
+      "example": {
+        "text": "Votre dossier est complet.",
+        "translation": { "en": "Your file is complete.", "de": "Ihre Akte ist vollständig." }
+      }
+    },
+    {
+      "id": "renseignement",
+      "term": "renseignement",
+      "teachingForm": "un renseignement",
+      "translations": { "en": ["piece of information"], "de": ["Auskunft"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un renseignement. You ask for one when you want to know something.",
+        "fr": "Nom masculin : un renseignement. Tu en demandes un quand tu veux savoir quelque chose.",
+        "de": "Maskulines Nomen: un renseignement. Darum bittest du, wenn du etwas wissen möchtest."
+      },
+      "example": {
+        "text": "Je voudrais un renseignement, s’il vous plaît.",
+        "translation": {
+          "en": "I would like some information, please.",
+          "de": "Ich hätte gern eine Auskunft, bitte."
+        }
+      }
+    },
+    {
+      "id": "disponible",
+      "term": "disponible",
+      "teachingForm": "disponible",
+      "translations": { "en": ["available"], "de": ["verfügbar"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective with the same form for a man and a woman: il est disponible, elle est disponible.",
+        "fr": "Adjectif avec la même forme pour un homme et une femme : il est disponible, elle est disponible.",
+        "de": "Adjektiv mit derselben Form für Mann und Frau: il est disponible, elle est disponible."
+      },
+      "example": {
+        "text": "Le médecin est disponible à quinze heures.",
+        "translation": {
+          "en": "The doctor is available at three o’clock.",
+          "de": "Der Arzt ist um fünfzehn Uhr verfügbar."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-giving-your-opinion",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Donner son avis",
+  "objective": {
+    "en": "Give your opinion on a film, a place or an idea, justify it in one sentence, and ask a friend for theirs.",
+    "fr": "Donner ton avis sur un film, un lieu ou une idée, le justifier en une phrase et demander l’avis d’un ami.",
+    "de": "Deine Meinung zu einem Film, einem Ort oder einer Idee sagen, sie in einem Satz begründen und einen Freund nach seiner fragen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:50:41.683Z",
+    "inputHashes": { "outline": "de2fdb436c97617ed4c2ea004a4dd68cdf70b90bcbe60f70bc42bb63bd3256da" }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "situation": {
+    "en": "Two friends, Hugo and Inès, come out of the cinema and talk about the film, then about what to do next.",
+    "fr": "Deux amis, Hugo et Inès, sortent du cinéma et parlent du film, puis de la suite de la soirée.",
+    "de": "Zwei Freunde, Hugo und Inès, kommen aus dem Kino und reden über den Film und dann über den weiteren Abend."
+  },
+  "coverageNotes": {
+    "en": "Giving an opinion (Je trouve que, À mon avis, Pour moi), justifying it (parce que), asking for an opinion and disagreeing simply. The dialogues cover a film, a place and an idea; five adjectives help to justify.",
+    "fr": "Donner son avis (Je trouve que, À mon avis, Pour moi), le justifier (parce que), demander un avis et dire simplement son désaccord. Les dialogues parlent d’un film, d’un lieu et d’une idée ; cinq adjectifs aident à justifier.",
+    "de": "Die Meinung sagen (Je trouve que, À mon avis, Pour moi), sie begründen (parce que), nach einer Meinung fragen und einfach widersprechen. Die Dialoge behandeln einen Film, einen Ort und eine Idee; fünf Adjektive helfen beim Begründen."
+  },
+  "prerequisites": [
+    {
+      "en": "Linking two ideas with parce que.",
+      "fr": "Relier deux idées avec parce que.",
+      "de": "Zwei Gedanken mit parce que verbinden."
+    },
+    {
+      "en": "Talking about films and series.",
+      "fr": "Parler de films et de séries.",
+      "de": "Über Filme und Serien sprechen."
+    }
+  ],
+  "roles": [
+    { "id": "hugo", "label": "Hugo", "translation": { "en": "Hugo", "de": "Hugo" } },
+    { "id": "ines", "label": "Inès", "translation": { "en": "Inès", "de": "Inès" } }
+  ],
+  "expressions": [
+    {
+      "id": "tu-en-penses",
+      "text": "Qu’est-ce que tu en penses ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What do you think of it?", "What do you think about it?"],
+        "de": ["Was hältst du davon?", "Was denkst du darüber?"]
+      },
+      "explanation": {
+        "en": "Asks a friend for an opinion (tu). En stands for the thing you are talking about.",
+        "fr": "Pour demander son avis à un ami (tu). En remplace la chose dont on parle.",
+        "de": "Fragt einen Freund nach seiner Meinung (tu). En steht für die Sache, über die man spricht."
+      },
+      "example": {
+        "text": "Voilà mon projet. Qu’est-ce que tu en penses ?",
+        "translation": {
+          "en": "Here’s my plan. What do you think of it?",
+          "de": "Hier ist mein Plan. Was hältst du davon?"
+        }
+      }
+    },
+    {
+      "id": "je-trouve-que",
+      "text": "Je trouve que",
+      "openEnd": true,
+      "translations": { "en": ["I think that", "I find that"], "de": ["Ich finde, dass"] },
+      "explanation": {
+        "en": "Je trouve que + a full sentence gives your opinion. You must keep que in French.",
+        "fr": "Je trouve que + une phrase complète donne ton avis. Il faut garder que.",
+        "de": "Je trouve que + ein ganzer Satz drückt deine Meinung aus. Das que muss stehen."
+      },
+      "example": {
+        "text": "Je trouve que cette série est trop longue.",
+        "translation": {
+          "en": "I think that this series is too long.",
+          "de": "Ich finde, dass diese Serie zu lang ist."
+        }
+      }
+    },
+    {
+      "id": "a-mon-avis",
+      "text": "À mon avis",
+      "openEnd": true,
+      "translations": { "en": ["In my opinion"], "de": ["Meiner Meinung nach"] },
+      "explanation": {
+        "en": "Put it at the start, then a comma and your opinion. It works with tu and with vous.",
+        "fr": "Place-le au début, puis mets une virgule et ton avis. Il va avec tu et avec vous.",
+        "de": "Steht am Anfang, dann folgen ein Komma und deine Meinung. Es passt zu tu und zu vous."
+      },
+      "example": {
+        "text": "À mon avis, cet hôtel est trop cher.",
+        "translation": {
+          "en": "In my opinion, this hotel is too expensive.",
+          "de": "Meiner Meinung nach ist dieses Hotel zu teuer."
+        }
+      }
+    },
+    {
+      "id": "pour-moi",
+      "text": "Pour moi",
+      "openEnd": true,
+      "translations": { "en": ["For me"], "de": ["Für mich"] },
+      "explanation": {
+        "en": "Gives your personal view, often with c’est: Pour moi, c’est…",
+        "fr": "Donne ton point de vue personnel, souvent avec c’est : Pour moi, c’est…",
+        "de": "Drückt deine persönliche Sicht aus, oft mit c’est: Pour moi, c’est…"
+      },
+      "example": {
+        "text": "Pour moi, c’est la plus belle ville de France.",
+        "translation": {
+          "en": "For me, it’s the most beautiful city in France.",
+          "de": "Für mich ist es die schönste Stadt Frankreichs."
+        }
+      }
+    },
+    {
+      "id": "parce-que",
+      "text": "parce que",
+      "openEnd": true,
+      "translations": { "en": ["because"], "de": ["weil"] },
+      "explanation": {
+        "en": "Gives the reason for your opinion. Before a vowel sound it becomes parce qu’.",
+        "fr": "Donne la raison de ton avis. Devant une voyelle, il devient parce qu’.",
+        "de": "Nennt den Grund für deine Meinung. Vor einem Vokal wird es zu parce qu’."
+      },
+      "example": {
+        "text": "J’adore ce film parce que les acteurs sont excellents.",
+        "translation": {
+          "en": "I love this film because the actors are excellent.",
+          "de": "Ich liebe diesen Film, weil die Schauspieler ausgezeichnet sind."
+        }
+      }
+    },
+    {
+      "id": "pas-daccord",
+      "text": "Je ne suis pas d’accord.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I don’t agree.", "I disagree."],
+        "de": ["Ich bin anderer Meinung.", "Ich bin nicht einverstanden."]
+      },
+      "explanation": {
+        "en": "Says that you have a different opinion. Give your reason afterwards to stay friendly.",
+        "fr": "Dit que tu as un avis différent. Donne ensuite ta raison pour rester sympathique.",
+        "de": "Sagt, dass du eine andere Meinung hast. Nenne danach deinen Grund, dann klingt es freundlich."
+      },
+      "example": {
+        "text": "Je ne suis pas d’accord. Ce restaurant est très bien !",
+        "translation": {
+          "en": "I don’t agree. This restaurant is very good!",
+          "de": "Ich bin anderer Meinung. Dieses Restaurant ist sehr gut!"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "ennuyeux",
+      "term": "ennuyeux",
+      "teachingForm": "ennuyeux",
+      "translations": { "en": ["boring"], "de": ["langweilig"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Feminine: ennuyeuse. After c’est, use the masculine: c’est ennuyeux.",
+        "fr": "Féminin : ennuyeuse. Après c’est, emploie le masculin : c’est ennuyeux.",
+        "de": "Feminin: ennuyeuse. Nach c’est steht die maskuline Form: c’est ennuyeux."
+      },
+      "example": {
+        "text": "Ce livre est ennuyeux.",
+        "translation": { "en": "This book is boring.", "de": "Dieses Buch ist langweilig." }
+      }
+    },
+    {
+      "id": "drole",
+      "term": "drôle",
+      "teachingForm": "drôle",
+      "translations": { "en": ["funny"], "de": ["lustig"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Same form in the masculine and the feminine: un film drôle, une histoire drôle.",
+        "fr": "Même forme au masculin et au féminin : un film drôle, une histoire drôle.",
+        "de": "Gleiche Form im Maskulinum und im Femininum: un film drôle, une histoire drôle."
+      },
+      "example": {
+        "text": "Cette comédie est très drôle.",
+        "translation": {
+          "en": "This comedy is very funny.",
+          "de": "Diese Komödie ist sehr lustig."
+        }
+      }
+    },
+    {
+      "id": "emouvant",
+      "term": "émouvant",
+      "teachingForm": "émouvant",
+      "translations": { "en": ["moving"], "de": ["bewegend"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Says that something touches your feelings. Feminine: émouvante.",
+        "fr": "Dit que quelque chose touche tes sentiments. Féminin : émouvante.",
+        "de": "Sagt, dass etwas deine Gefühle berührt. Feminin: émouvante."
+      },
+      "example": {
+        "text": "Le dernier épisode est émouvant.",
+        "translation": {
+          "en": "The last episode is moving.",
+          "de": "Die letzte Folge ist bewegend."
+        }
+      }
+    },
+    {
+      "id": "decevant",
+      "term": "décevant",
+      "teachingForm": "décevant",
+      "translations": { "en": ["disappointing"], "de": ["enttäuschend"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Says that something is less good than you hoped. Feminine: décevante.",
+        "fr": "Dit que quelque chose est moins bien que prévu. Féminin : décevante.",
+        "de": "Sagt, dass etwas weniger gut ist als erhofft. Feminin: décevante."
+      },
+      "example": {
+        "text": "Le concert était décevant.",
+        "translation": {
+          "en": "The concert was disappointing.",
+          "de": "Das Konzert war enttäuschend."
+        }
+      }
+    },
+    {
+      "id": "bruyant",
+      "term": "bruyant",
+      "teachingForm": "bruyant",
+      "translations": { "en": ["noisy"], "de": ["laut"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Useful for a place with a lot of noise. Feminine: bruyante.",
+        "fr": "Utile pour un lieu où il y a beaucoup de bruit. Féminin : bruyante.",
+        "de": "Nützlich für einen Ort mit viel Lärm. Feminin: bruyante."
+      },
+      "example": {
+        "text": "Ce bar est bruyant le samedi.",
+        "translation": {
+          "en": "This bar is noisy on Saturdays.",
+          "de": "Diese Bar ist samstags laut."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

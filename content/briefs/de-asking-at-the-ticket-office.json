@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 2,
+  "id": "de-asking-at-the-ticket-office",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Am Bahnschalter nach einer Verbindung fragen",
+  "objective": {
+    "en": "Ask about a train connection at the ticket office and find out about changes, journey time and price.",
+    "fr": "Te renseigner sur une liaison en train au guichet et demander les changements, la durée du trajet et le prix.",
+    "de": "Am Schalter nach einer Zugverbindung fragen und Umsteigen, Fahrzeit und Preis klären."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:42:38.670Z",
+    "inputHashes": { "outline": "30fc517a20ade2a6006ec1710b34243c7566a55e74b9d03bb86b3ccf86ede76f" }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "situation": {
+    "en": "A customer asks about a train connection at the station ticket office; a railway employee helps her.",
+    "fr": "Une cliente se renseigne sur une liaison en train au guichet de la gare ; un employé l’aide.",
+    "de": "Eine Kundin fragt am Bahnschalter nach einer Zugverbindung; ein Bahnmitarbeiter hilft ihr."
+  },
+  "coverageNotes": {
+    "en": "The customer’s four questions from the outline: direct connection (Gibt es eine direkte Verbindung nach …?), changing trains (Wo muss ich umsteigen?), journey time (Wie lange dauert die Fahrt?) and price (Was kostet das?). Two sentences of the employee complete the exchange: Wann möchten Sie fahren? and Sie müssen einmal umsteigen.",
+    "fr": "Les quatre questions de la cliente prévues par le plan : liaison directe (Gibt es eine direkte Verbindung nach …?), changement (Wo muss ich umsteigen?), durée (Wie lange dauert die Fahrt?) et prix (Was kostet das?). Deux phrases de l’employé complètent l’échange : Wann möchten Sie fahren? et Sie müssen einmal umsteigen.",
+    "de": "Die vier Fragen der Kundin aus der Vorgabe: direkte Verbindung (Gibt es eine direkte Verbindung nach …?), Umsteigen (Wo muss ich umsteigen?), Fahrzeit (Wie lange dauert die Fahrt?) und Preis (Was kostet das?). Zwei Sätze des Mitarbeiters ergänzen das Gespräch: Wann möchten Sie fahren? und Sie müssen einmal umsteigen."
+  },
+  "prerequisites": [
+    {
+      "en": "The modal verbs müssen and möchten",
+      "fr": "Les verbes de modalité müssen et möchten",
+      "de": "Die Modalverben müssen und möchten"
+    },
+    {
+      "en": "Es gibt with the accusative",
+      "fr": "Es gibt avec l’accusatif",
+      "de": "Es gibt mit Akkusativ"
+    }
+  ],
+  "roles": [
+    {
+      "id": "mitarbeiter",
+      "label": "der Bahnmitarbeiter",
+      "translation": { "en": "the railway employee", "fr": "l’employé de la gare" }
+    },
+    {
+      "id": "kundin",
+      "label": "die Kundin",
+      "translation": { "en": "the customer", "fr": "la cliente" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "gibt-es-verbindung",
+      "text": "Gibt es eine direkte Verbindung nach",
+      "openEnd": true,
+      "translations": {
+        "en": ["Is there a direct connection to"],
+        "fr": ["Y a-t-il une liaison directe pour", "Est-ce qu’il y a une liaison directe pour"]
+      },
+      "explanation": {
+        "en": "Asks for a train without changes: add the name of the town after nach.",
+        "fr": "Pour demander un train sans changement : ajoute le nom de la ville après nach.",
+        "de": "So fragst du nach einem Zug ohne Umsteigen: Nach nach steht der Name der Stadt."
+      },
+      "example": {
+        "text": "Guten Tag. Gibt es eine direkte Verbindung nach Bremen?",
+        "translation": {
+          "en": "Hello. Is there a direct connection to Bremen?",
+          "fr": "Bonjour. Y a-t-il une liaison directe pour Brême ?"
+        }
+      }
+    },
+    {
+      "id": "wann-fahren",
+      "text": "Wann möchten Sie fahren?",
+      "openEnd": false,
+      "translations": {
+        "en": ["When would you like to travel?"],
+        "fr": ["Quand voulez-vous partir ?", "Quand souhaitez-vous partir ?"]
+      },
+      "explanation": {
+        "en": "The employee’s polite question about the day or time (formal Sie).",
+        "fr": "La question polie de l’employé sur le jour ou l’heure (Sie, la forme de politesse).",
+        "de": "Die höfliche Frage des Mitarbeiters nach Tag oder Uhrzeit (formell mit Sie)."
+      },
+      "example": {
+        "text": "Wann möchten Sie fahren? Heute oder morgen?",
+        "translation": {
+          "en": "When would you like to travel? Today or tomorrow?",
+          "fr": "Quand voulez-vous partir ? Aujourd’hui ou demain ?"
+        }
+      }
+    },
+    {
+      "id": "einmal-umsteigen",
+      "text": "Sie müssen einmal umsteigen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["You have to change once."],
+        "fr": ["Vous devez changer une fois."]
+      },
+      "explanation": {
+        "en": "Says that the journey has one change of trains. With müssen, umsteigen stands at the end.",
+        "fr": "Indique que le trajet comporte un changement. Avec müssen, umsteigen se place à la fin.",
+        "de": "Sagt, dass man auf der Fahrt einmal den Zug wechselt. Mit müssen steht umsteigen am Ende."
+      },
+      "example": {
+        "text": "Der Zug fährt nicht direkt. Sie müssen einmal umsteigen.",
+        "translation": {
+          "en": "The train doesn’t go direct. You have to change once.",
+          "fr": "Le train n’est pas direct. Vous devez changer une fois."
+        }
+      }
+    },
+    {
+      "id": "wo-umsteigen",
+      "text": "Wo muss ich umsteigen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Where do I have to change?"],
+        "fr": ["Où est-ce que je dois changer ?", "Où dois-je changer ?"]
+      },
+      "explanation": {
+        "en": "Asks for the station where you change trains. The answer often starts with in: In Hannover.",
+        "fr": "Pour demander dans quelle gare tu changes de train. La réponse commence souvent par in : In Hannover.",
+        "de": "So fragst du nach dem Bahnhof, an dem du den Zug wechselst. Die Antwort beginnt oft mit in: In Hannover."
+      },
+      "example": {
+        "text": "Wo muss ich umsteigen? In Hannover?",
+        "translation": {
+          "en": "Where do I have to change? In Hanover?",
+          "fr": "Où est-ce que je dois changer ? À Hanovre ?"
+        }
+      }
+    },
+    {
+      "id": "wie-lange",
+      "text": "Wie lange dauert die Fahrt?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How long does the journey take?"],
+        "fr": ["Combien de temps dure le trajet ?"]
+      },
+      "explanation": {
+        "en": "Asks for the journey time. The answer gives hours and minutes.",
+        "fr": "Pour demander la durée du trajet. La réponse donne des heures et des minutes.",
+        "de": "So fragst du nach der Fahrzeit. Die Antwort nennt Stunden und Minuten."
+      },
+      "example": {
+        "text": "Entschuldigung, wie lange dauert die Fahrt?",
+        "translation": {
+          "en": "Excuse me, how long does the journey take?",
+          "fr": "Excusez-moi, combien de temps dure le trajet ?"
+        }
+      }
+    },
+    {
+      "id": "was-kostet",
+      "text": "Was kostet das?",
+      "openEnd": false,
+      "translations": { "en": ["How much does it cost?"], "fr": ["Combien ça coûte ?"] },
+      "explanation": {
+        "en": "Asks for the price. You can also say: Wie viel kostet das?",
+        "fr": "Pour demander le prix. On peut aussi dire : Wie viel kostet das?",
+        "de": "So fragst du nach dem Preis. Man kann auch sagen: Wie viel kostet das?"
+      },
+      "example": {
+        "text": "Eine Fahrkarte nach Köln, bitte. Was kostet das?",
+        "translation": {
+          "en": "A ticket to Cologne, please. How much does it cost?",
+          "fr": "Un billet pour Cologne, s’il vous plaît. Combien ça coûte ?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "verbindung",
+      "term": "Verbindung",
+      "teachingForm": "die Verbindung",
+      "translations": { "en": ["connection"], "fr": ["liaison"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Verbindung. It is the way to travel from one place to another, for example by train.",
+        "fr": "Nom féminin : die Verbindung. C’est la possibilité d’aller d’un lieu à un autre, par exemple en train.",
+        "de": "Feminines Nomen: die Verbindung. So kommt man von einem Ort zum anderen, zum Beispiel mit dem Zug."
+      },
+      "example": {
+        "text": "Die Verbindung nach Hamburg ist sehr gut.",
+        "translation": {
+          "en": "The connection to Hamburg is very good.",
+          "fr": "La liaison pour Hambourg est très bonne."
+        }
+      }
+    },
+    {
+      "id": "fahrzeit",
+      "term": "Fahrzeit",
+      "teachingForm": "die Fahrzeit",
+      "translations": { "en": ["journey time"], "fr": ["durée du trajet"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Fahrzeit, from fahren and die Zeit.",
+        "fr": "Nom féminin : die Fahrzeit, de fahren et die Zeit.",
+        "de": "Feminines Nomen: die Fahrzeit, aus fahren und die Zeit."
+      },
+      "example": {
+        "text": "Die Fahrzeit ist kurz: nur 40 Minuten.",
+        "translation": {
+          "en": "The journey time is short: only 40 minutes.",
+          "fr": "La durée du trajet est courte : seulement 40 minutes."
+        }
+      }
+    },
+    {
+      "id": "anschlusszug",
+      "term": "Anschlusszug",
+      "teachingForm": "der Anschlusszug",
+      "translations": { "en": ["connecting train"], "fr": ["train de correspondance"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Anschlusszug, like der Zug. It is the train you take after a change.",
+        "fr": "Nom masculin : der Anschlusszug, comme der Zug. C’est le train que tu prends après un changement.",
+        "de": "Maskulines Nomen: der Anschlusszug, wie der Zug. Das ist der Zug, den du nach dem Umsteigen nimmst."
+      },
+      "example": {
+        "text": "Der Anschlusszug fährt um 12 Uhr ab.",
+        "translation": {
+          "en": "The connecting train leaves at 12 o’clock.",
+          "fr": "Le train de correspondance part à midi."
+        }
+      }
+    },
+    {
+      "id": "schalter",
+      "term": "Schalter",
+      "teachingForm": "der Schalter",
+      "translations": { "en": ["ticket counter"], "fr": ["guichet"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Schalter. At the station, you get information and tickets there.",
+        "fr": "Nom masculin : der Schalter. À la gare, on y obtient des renseignements et des billets.",
+        "de": "Maskulines Nomen: der Schalter. Am Bahnhof bekommt man dort Informationen und Fahrkarten."
+      },
+      "example": {
+        "text": "Der Schalter ist bis 18 Uhr geöffnet.",
+        "translation": {
+          "en": "The ticket counter is open until 6 pm.",
+          "fr": "Le guichet est ouvert jusqu’à 18 heures."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

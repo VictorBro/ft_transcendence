@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-local-news-item",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine kurze Lokalnachricht lesen",
+  "objective": {
+    "en": "Read a short item from a local newspaper and find out what has happened or is going to happen, where and when.",
+    "fr": "Lire une brève d’un journal local et trouver ce qui s’est passé ou va se passer, où et quand.",
+    "de": "Eine kurze Meldung aus der Lokalzeitung lesen und finden, was passiert ist oder passieren wird, wo und wann."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:20:20.864Z",
+    "inputHashes": {
+      "outline": "9f7f4e7f4c7cdd05afb780512cd20224d490b6b1d789376c8268eef51d584aad",
+      "brief": "878c96286482a47b8a472d8396b2dcfa8da520d9440956a9478a928d4bf795a3"
+    }
+  },
+  "kind": "reading",
+  "theme": "places",
+  "genre": "article",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Neuer Spielplatz im Stadtpark",
+      "meta": ["Grünfelder Zeitung", "Montag, 4. Mai"],
+      "paragraphs": [
+        "Grünfeld. Am Samstag hat die Stadt den neuen Spielplatz im Stadtpark eröffnet. Rund 200 Kinder und Eltern sind zur Eröffnung gekommen.",
+        "Der alte Spielplatz war 30 Jahre alt und nicht mehr sicher. Deshalb hat die Stadt ihn im Herbst geschlossen. Die Bauarbeiten haben sechs Monate gedauert. Jetzt gibt es dort ein großes Klettergerüst, zwei Rutschen und viele Bänke für die Eltern.",
+        "„Endlich können unsere Kinder wieder draußen spielen“, sagt Bürgermeisterin Karin Vogt.",
+        "Im Sommer geht es weiter: Ab Juli baut die Stadt neben dem Spielplatz ein kleines Café. Es soll im September öffnen. Der Spielplatz ist täglich von 8 bis 20 Uhr geöffnet. Der Eintritt ist frei."
+      ],
+      "highlights": [
+        { "keywordId": "spielplatz", "text": "Spielplatz" },
+        { "keywordId": "eroeffnung", "text": "Eröffnung" },
+        { "keywordId": "sicher", "text": "sicher" },
+        { "keywordId": "bauarbeiten", "text": "Bauarbeiten" },
+        { "keywordId": "buergermeisterin", "text": "Bürgermeisterin" },
+        { "keywordId": "taeglich", "text": "täglich" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Neue Bibliothek am Marktplatz",
+      "meta": ["Grünfelder Zeitung", "Donnerstag, 10. September"],
+      "paragraphs": [
+        "Grünfeld. Am Samstag, 19. September, öffnet die neue Stadtbibliothek am Marktplatz. Die Feier beginnt um 11 Uhr. Eine Autorin liest Geschichten für Kinder vor.",
+        "Die alte Bibliothek in der Schulstraße war zu klein. Sie ist seit Juli geschlossen. Im neuen Haus gibt es 20.000 Bücher und ein Lesecafé. Am ersten Tag bekommen alle Besucher ein kleines Geschenk."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "spielplatz",
+                "eroeffnung",
+                "bauarbeiten",
+                "buergermeisterin",
+                "sicher",
+                "taeglich"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "spielplatz",
+                "eroeffnung",
+                "bauarbeiten",
+                "buergermeisterin",
+                "sicher",
+                "taeglich"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 100,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 80
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Warum hat die Zeitung diesen Text geschrieben?",
+              "options": [
+                { "optionId": "o1", "text": "Sie sucht Helfer für ein Kinderfest." },
+                { "optionId": "o2", "text": "Sie will über einen neuen Spielplatz informieren." },
+                { "optionId": "o3", "text": "Sie will ein altes Klettergerüst verkaufen." },
+                { "optionId": "o4", "text": "Sie sucht einen Koch für ein Café." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The headline already says it: Neuer Spielplatz im Stadtpark. The text gives information about it: what, where and when.",
+                "fr": "Le titre le dit déjà : Neuer Spielplatz im Stadtpark. Le texte donne des informations : quoi, où et quand.",
+                "de": "Schon der Titel sagt es: Neuer Spielplatz im Stadtpark. Der Text gibt Informationen dazu: was, wo und wann."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-what",
+              "question": "Was ist am Samstag passiert?",
+              "options": [
+                { "optionId": "o1", "text": "Die Bauarbeiten haben begonnen." },
+                { "optionId": "o2", "text": "Die Stadt hat den alten Spielplatz geschlossen." },
+                { "optionId": "o3", "text": "Die Stadt hat den neuen Spielplatz eröffnet." },
+                { "optionId": "o4", "text": "Ein Café im Park hat geöffnet." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The first sentence gives the news: Am Samstag hat die Stadt den neuen Spielplatz im Stadtpark eröffnet. The old one closed in autumn, and the café comes later.",
+                "fr": "La première phrase donne la nouvelle : Am Samstag hat die Stadt den neuen Spielplatz im Stadtpark eröffnet. L’ancienne aire de jeux a fermé en automne et le café viendra plus tard.",
+                "de": "Der erste Satz nennt die Nachricht: Am Samstag hat die Stadt den neuen Spielplatz im Stadtpark eröffnet. Den alten hat die Stadt im Herbst geschlossen, und das Café kommt später."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-where",
+              "question": "Wo ist der neue Spielplatz?",
+              "options": [
+                { "optionId": "o1", "text": "Im Stadtpark" },
+                { "optionId": "o2", "text": "Am Marktplatz" },
+                { "optionId": "o3", "text": "Neben dem Rathaus" },
+                { "optionId": "o4", "text": "Hinter der Schule" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The place is in the headline and in the first sentence: im Stadtpark.",
+                "fr": "Le lieu est dans le titre et dans la première phrase : im Stadtpark.",
+                "de": "Der Ort steht im Titel und im ersten Satz: im Stadtpark."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-when",
+              "question": "Wann soll das Café öffnen?",
+              "options": [
+                { "optionId": "o1", "text": "Im Mai" },
+                { "optionId": "o2", "text": "Im Juni" },
+                { "optionId": "o3", "text": "Im Juli" },
+                { "optionId": "o4", "text": "Im September" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Es soll im September öffnen: that is the plan. In July the town only starts building.",
+                "fr": "Es soll im September öffnen : c’est ce qui est prévu. En juillet, la ville commence seulement à construire.",
+                "de": "Es soll im September öffnen: Das ist der Plan. Im Juli beginnt die Stadt erst mit dem Bauen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-why",
+              "statement": "Die Stadt hat den alten Spielplatz geschlossen, weil er nicht mehr sicher war.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: the old playground was nicht mehr sicher. Deshalb (that is why) the town closed it.",
+                "fr": "Vrai : l’ancienne aire de jeux était nicht mehr sicher. Deshalb (c’est pourquoi) la ville l’a fermée.",
+                "de": "Richtig: Der alte Spielplatz war nicht mehr sicher. Deshalb hat die Stadt ihn geschlossen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What happens first, and what comes later? Put the events in order of time.",
+            "fr": "Que se passe-t-il d’abord, et ensuite ? Remets les événements dans l’ordre chronologique.",
+            "de": "Was passiert zuerst, was kommt später? Bring die Ereignisse in die zeitliche Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Kinder und Eltern kommen zur Eröffnung." },
+                { "pieceId": "p5", "text": "Das Café öffnet." },
+                { "pieceId": "p1", "text": "Die Stadt schließt den alten Spielplatz." },
+                { "pieceId": "p4", "text": "Die Stadt baut ein Café." },
+                {
+                  "pieceId": "p2",
+                  "text": "Die Stadt baut sechs Monate lang einen neuen Spielplatz."
+                }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Closed in autumn (im Herbst), then six months of building work, then the opening on Saturday. The café comes next: building from July (ab Juli), opening in September. The article starts with the news, not with the oldest event.",
+                "fr": "Fermeture en automne (im Herbst), puis six mois de travaux, puis l’inauguration samedi. Ensuite le café : travaux à partir de juillet (ab Juli), ouverture en septembre. L’article commence par la nouvelle, pas par le fait le plus ancien.",
+                "de": "Im Herbst geschlossen, dann sechs Monate Bauarbeiten, dann am Samstag die Eröffnung. Danach kommt das Café: ab Juli bauen, im September öffnen. Der Artikel beginnt mit der Neuigkeit, nicht mit dem ältesten Ereignis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 144,
+          "timeLimitS": 220,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-what",
+              "question": "Was passiert am 19. September?",
+              "options": [
+                { "optionId": "o1", "text": "Die alte Bibliothek schließt." },
+                { "optionId": "o2", "text": "Die neue Bibliothek öffnet." },
+                { "optionId": "o3", "text": "Die Bauarbeiten beginnen." },
+                { "optionId": "o4", "text": "Ein Buchladen öffnet." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Am Samstag, 19. September, öffnet die neue Stadtbibliothek. The article is from 10 September, so this is still to come.",
+                "fr": "Am Samstag, 19. September, öffnet die neue Stadtbibliothek. L’article date du 10 septembre : c’est donc encore à venir.",
+                "de": "Am Samstag, 19. September, öffnet die neue Stadtbibliothek. Der Artikel ist vom 10. September, das kommt also noch."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-where",
+              "question": "Wo ist die neue Bibliothek?",
+              "options": [
+                { "optionId": "o1", "text": "In der Schulstraße" },
+                { "optionId": "o2", "text": "Im Stadtpark" },
+                { "optionId": "o3", "text": "Am Bahnhof" },
+                { "optionId": "o4", "text": "Am Marktplatz" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The new library is am Marktplatz. The old one was in der Schulstraße.",
+                "fr": "La nouvelle bibliothèque est am Marktplatz. L’ancienne était in der Schulstraße.",
+                "de": "Die neue Bibliothek ist am Marktplatz. Die alte war in der Schulstraße."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-time",
+              "question": "Um wie viel Uhr beginnt die Feier?",
+              "options": [
+                { "optionId": "o1", "text": "Um 11 Uhr" },
+                { "optionId": "o2", "text": "Um 10 Uhr" },
+                { "optionId": "o3", "text": "Um 19 Uhr" },
+                { "optionId": "o4", "text": "Um 20 Uhr" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Die Feier beginnt um 11 Uhr. The numbers 10 and 19 are in the dates.",
+                "fr": "Die Feier beginnt um 11 Uhr. Les nombres 10 et 19 sont dans les dates.",
+                "de": "Die Feier beginnt um 11 Uhr. Die Zahlen 10 und 19 stehen in den Daten."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-why",
+              "question": "Was war das Problem mit der alten Bibliothek?",
+              "options": [
+                { "optionId": "o1", "text": "Sie war nicht mehr sicher." },
+                { "optionId": "o2", "text": "Sie war zu laut." },
+                { "optionId": "o3", "text": "Sie war zu klein." },
+                { "optionId": "o4", "text": "Sie war zu teuer." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The text says: Die alte Bibliothek in der Schulstraße war zu klein.",
+                "fr": "Le texte dit : Die alte Bibliothek in der Schulstraße war zu klein.",
+                "de": "Im Text steht: Die alte Bibliothek in der Schulstraße war zu klein."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-old",
+              "statement": "Die alte Bibliothek ist im September noch geöffnet.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Sie ist seit Juli geschlossen. It has been closed since July.",
+                "fr": "Faux : Sie ist seit Juli geschlossen. Elle est fermée depuis juillet.",
+                "de": "Falsch: Sie ist seit Juli geschlossen."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

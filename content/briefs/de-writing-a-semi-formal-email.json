@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 2,
+  "id": "de-writing-a-semi-formal-email",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine halbformelle E-Mail schreiben",
+  "objective": {
+    "en": "Reply by email to your course teacher’s invitation: say thank you, accept, ask a question and close politely.",
+    "fr": "Répondre par e-mail à l’invitation de ta professeure : remercier, accepter, poser une question et conclure poliment.",
+    "de": "Der Kursleiterin per E-Mail auf eine Einladung antworten: danken, zusagen, etwas fragen und höflich schließen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:47:27.085Z",
+    "inputHashes": { "outline": "e3b17b375ce350f4000d35123099309251c9e91f47fd5cd34713fbb50f753416" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "A German course teacher invites a course participant to a party; they write short emails to each other.",
+    "fr": "Une professeure d’allemand invite un participant du cours à une fête ; ils s’écrivent de courts e-mails.",
+    "de": "Eine Kursleiterin lädt einen Kursteilnehmer zu einem Fest ein; die beiden schreiben sich kurze E-Mails."
+  },
+  "coverageNotes": {
+    "en": "Opening (Liebe Frau …), thanking (Vielen Dank für …), accepting (Ich komme gern), asking (Ich habe noch eine Frage, Soll ich etwas mitbringen?) and closing (Viele Grüße). Each line of a dialogue is one short email.",
+    "fr": "Commencer (Liebe Frau …), remercier (Vielen Dank für …), accepter (Ich komme gern), demander (Ich habe noch eine Frage, Soll ich etwas mitbringen?) et conclure (Viele Grüße). Chaque réplique d’un dialogue est un court e-mail.",
+    "de": "Beginnen (Liebe Frau …), danken (Vielen Dank für …), zusagen (Ich komme gern), fragen (Ich habe noch eine Frage, Soll ich etwas mitbringen?) und schließen (Viele Grüße). Jede Zeile eines Dialogs ist eine kurze E-Mail."
+  },
+  "prerequisites": [
+    {
+      "en": "The modal verb sollen",
+      "fr": "Le verbe de modalité sollen",
+      "de": "Das Modalverb sollen"
+    },
+    {
+      "en": "Polite address with Sie",
+      "fr": "Le vouvoiement avec Sie",
+      "de": "Die höfliche Anrede mit Sie"
+    }
+  ],
+  "roles": [
+    {
+      "id": "kursleiterin",
+      "label": "die Kursleiterin",
+      "translation": { "en": "the course teacher", "fr": "la professeure du cours" }
+    },
+    {
+      "id": "teilnehmer",
+      "label": "der Kursteilnehmer",
+      "translation": { "en": "the course participant", "fr": "le participant au cours" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "liebe-frau",
+      "text": "Liebe Frau",
+      "openEnd": true,
+      "translations": { "en": ["Dear Ms", "Dear Mrs"], "fr": ["Chère Madame"] },
+      "explanation": {
+        "en": "Opens an email to a woman you know and address with Sie: Liebe Frau + surname + comma. For a man: Lieber Herr. After the comma, the text goes on with a small letter.",
+        "fr": "Commence un e-mail à une femme que tu connais et que tu vouvoies : Liebe Frau + nom de famille + virgule. Pour un homme : Lieber Herr. Après la virgule, on continue en minuscule.",
+        "de": "So beginnt eine E-Mail an eine Frau, die du kennst und siezt: Liebe Frau + Nachname + Komma. Bei einem Mann: Lieber Herr. Nach dem Komma schreibst du klein weiter."
+      },
+      "example": {
+        "text": "Liebe Frau Schneider, wie geht es Ihnen?",
+        "translation": {
+          "en": "Dear Ms Schneider, how are you?",
+          "fr": "Chère Madame Schneider, comment allez-vous ?"
+        }
+      }
+    },
+    {
+      "id": "vielen-dank",
+      "text": "Vielen Dank für",
+      "openEnd": true,
+      "translations": {
+        "en": ["Thank you very much for", "Many thanks for"],
+        "fr": ["Merci beaucoup pour"]
+      },
+      "explanation": {
+        "en": "A polite way to say thank you. Für takes the accusative: für die Einladung, für den Brief.",
+        "fr": "Une façon polie de remercier. Für est suivi de l’accusatif : für die Einladung, für den Brief.",
+        "de": "So dankst du höflich. Nach für steht der Akkusativ: für die Einladung, für den Brief."
+      },
+      "example": {
+        "text": "Vielen Dank für Ihre E-Mail.",
+        "translation": {
+          "en": "Thank you very much for your email.",
+          "fr": "Merci beaucoup pour votre e-mail."
+        }
+      }
+    },
+    {
+      "id": "ich-komme-gern",
+      "text": "Ich komme gern",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’m happy to come", "I’ll be happy to come"],
+        "fr": ["Je viens avec plaisir", "Je viendrai avec plaisir"]
+      },
+      "explanation": {
+        "en": "Accepts an invitation in a friendly way. It works with Sie and with du. You can also write gerne.",
+        "fr": "Accepte une invitation de façon aimable. Convient avec Sie comme avec du. On peut aussi écrire gerne.",
+        "de": "So sagst du freundlich zu. Das passt bei Sie und bei du. Du kannst auch gerne schreiben."
+      },
+      "example": {
+        "text": "Ich komme gern zum Kursfest.",
+        "translation": {
+          "en": "I’m happy to come to the course party.",
+          "fr": "Je viens avec plaisir à la fête du cours."
+        }
+      }
+    },
+    {
+      "id": "noch-eine-frage",
+      "text": "Ich habe noch eine Frage",
+      "openEnd": false,
+      "translations": { "en": ["I have one more question"], "fr": ["J’ai encore une question"] },
+      "explanation": {
+        "en": "Introduces a question politely. Add the topic with zu: eine Frage zum Fest.",
+        "fr": "Introduit poliment une question. On ajoute le sujet avec zu : eine Frage zum Fest.",
+        "de": "So leitest du höflich eine Frage ein. Das Thema steht mit zu: eine Frage zum Fest."
+      },
+      "example": {
+        "text": "Ich habe noch eine Frage zum Termin.",
+        "translation": {
+          "en": "I have one more question about the appointment.",
+          "fr": "J’ai encore une question sur le rendez-vous."
+        }
+      }
+    },
+    {
+      "id": "soll-ich",
+      "text": "Soll ich etwas mitbringen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Should I bring something?", "Shall I bring something?"],
+        "fr": ["Est-ce que je dois apporter quelque chose ?", "Dois-je apporter quelque chose ?"]
+      },
+      "explanation": {
+        "en": "Offers to bring food or drinks, for example. Soll comes first, mitbringen at the end.",
+        "fr": "Propose d’apporter par exemple à manger ou à boire. Soll est en tête, mitbringen à la fin.",
+        "de": "So bietest du zum Beispiel Essen oder Getränke an. Soll steht am Anfang, mitbringen am Ende."
+      },
+      "example": {
+        "text": "Soll ich etwas mitbringen? Ich backe gern Kuchen.",
+        "translation": {
+          "en": "Should I bring something? I like baking cakes.",
+          "fr": "Est-ce que je dois apporter quelque chose ? J’aime faire des gâteaux."
+        }
+      }
+    },
+    {
+      "id": "viele-gruesse",
+      "text": "Viele Grüße",
+      "openEnd": false,
+      "translations": {
+        "en": ["Kind regards", "Best wishes"],
+        "fr": ["Cordialement", "Bien cordialement"]
+      },
+      "explanation": {
+        "en": "A friendly close that is polite enough for a teacher. Your name follows on the next line, without a comma after Grüße.",
+        "fr": "Une formule finale aimable et assez polie pour une professeure. Ton nom vient à la ligne suivante, sans virgule après Grüße.",
+        "de": "Ein freundlicher Schluss, höflich genug für eine Kursleiterin. Dein Name steht in der nächsten Zeile, ohne Komma nach Grüße."
+      },
+      "example": {
+        "text": "Viele Grüße und bis Montag!",
+        "translation": {
+          "en": "Kind regards and see you on Monday!",
+          "fr": "Cordialement et à lundi !"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "einladung",
+      "term": "Einladung",
+      "teachingForm": "die Einladung",
+      "translations": { "en": ["invitation"], "fr": ["invitation"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: nouns ending in -ung are feminine. Plural: die Einladungen.",
+        "fr": "Nom féminin : les noms en -ung sont féminins. Pluriel : die Einladungen.",
+        "de": "Feminines Nomen: Nomen mit der Endung -ung sind feminin. Plural: die Einladungen."
+      },
+      "example": {
+        "text": "Die Einladung ist sehr schön.",
+        "translation": {
+          "en": "The invitation is very nice.",
+          "fr": "L’invitation est très belle."
+        }
+      }
+    },
+    {
+      "id": "betreff",
+      "term": "Betreff",
+      "teachingForm": "der Betreff",
+      "translations": { "en": ["subject line", "subject"], "fr": ["objet (d’un e-mail)", "objet"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: the short line above an email that names its topic.",
+        "fr": "Nom masculin : la courte ligne au-dessus d’un e-mail qui en donne le sujet.",
+        "de": "Maskulines Nomen: die kurze Zeile über einer E-Mail, die das Thema nennt."
+      },
+      "example": {
+        "text": "Der Betreff ist kurz: Kursfest am Freitag.",
+        "translation": {
+          "en": "The subject line is short: course party on Friday.",
+          "fr": "L’objet est court : fête du cours vendredi."
+        }
+      }
+    },
+    {
+      "id": "antwort",
+      "term": "Antwort",
+      "teachingForm": "die Antwort",
+      "translations": { "en": ["reply", "answer"], "fr": ["réponse"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun. Plural: die Antworten. The verb is antworten.",
+        "fr": "Nom féminin. Pluriel : die Antworten. Le verbe est antworten.",
+        "de": "Feminines Nomen. Plural: die Antworten. Das Verb heißt antworten."
+      },
+      "example": {
+        "text": "Ich warte auf Ihre Antwort.",
+        "translation": { "en": "I am waiting for your reply.", "fr": "J’attends votre réponse." }
+      }
+    },
+    {
+      "id": "mitbringen",
+      "term": "mitbringen",
+      "teachingForm": "mitbringen",
+      "translations": { "en": ["to bring along", "to bring"], "fr": ["apporter"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Separable verb: Ich bringe einen Salat mit. With a modal verb it stays together at the end.",
+        "fr": "Verbe séparable : Ich bringe einen Salat mit. Avec un verbe de modalité, il reste entier à la fin.",
+        "de": "Trennbares Verb: Ich bringe einen Salat mit. Mit Modalverb steht es zusammen am Ende."
+      },
+      "example": {
+        "text": "Kann ich Getränke mitbringen?",
+        "translation": {
+          "en": "Can I bring drinks along?",
+          "fr": "Est-ce que je peux apporter des boissons ?"
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

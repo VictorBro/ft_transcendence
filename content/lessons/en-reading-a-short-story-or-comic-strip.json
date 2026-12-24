@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-short-story-or-comic-strip",
+  "lang": "en",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a short story or comic strip",
+  "objective": {
+    "en": "Read a short, simple story, follow what happens in order, and say who the characters are and how it ends.",
+    "fr": "Lire une histoire courte et simple, suivre les événements dans l’ordre, et dire qui sont les personnages et comment elle finit.",
+    "de": "Eine kurze, einfache Geschichte lesen, der Handlung der Reihe nach folgen und sagen, wer die Figuren sind und wie sie endet."
+  },
+  "estimatedMinutes": 10,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:20:09.099Z",
+    "inputHashes": {
+      "outline": "851fec051f51d19794fc08630dcb349ff16e43e5b72a644fa5eccb8393703ccd",
+      "brief": "fb020a339b00770d8e8c3e6e60339107bc1c40b1cc409e3e7f362d0f5d7dfd33"
+    }
+  },
+  "kind": "reading",
+  "theme": "free_time",
+  "genre": "other",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "The Wrong Bag",
+      "meta": ["A short story by Helen Moss"],
+      "paragraphs": [
+        "On Friday evening, Maya was on the bus home. She was tired after a long day at the office. At her stop, she took her black bag and got off.",
+        "In the kitchen, she opened the bag. Suddenly, she stopped. There were football boots and an old towel inside! “This isn’t mine!” she said.",
+        "At that moment, her phone rang. “Hello, my name’s Ben,” said a man. “I think I’ve got your bag. I found your phone number in your diary.”",
+        "An hour later, they met in front of the cinema. Ben was tall and friendly, and he had Maya’s bag in his hand. They both laughed.",
+        "“Are you hungry?” asked Ben. In the end, they had a pizza together. Now Ben is Maya’s best friend, and his new bag is red."
+      ],
+      "highlights": [
+        { "keywordId": "suddenly", "text": "Suddenly" },
+        { "keywordId": "inside", "text": "inside" },
+        { "keywordId": "diary", "text": "diary" },
+        { "keywordId": "later", "text": "later" },
+        { "keywordId": "laugh", "text": "laughed" },
+        { "keywordId": "in-the-end", "text": "In the end" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "The Birthday Cake",
+      "meta": [],
+      "paragraphs": [
+        "Picture 1: Sunday morning. Leo is making a birthday cake for his sister Anna.",
+        "Picture 2: The cake is on the table. Max, the dog, is looking at it.",
+        "Picture 3: Leo comes back from the garden. “Where’s the cake?” Max is under the table. There is cream on his nose.",
+        "Picture 4: Anna arrives. “Happy birthday!” says Leo. “Ask Max about your cake!” They laugh and go to a café."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["suddenly", "inside", "diary", "later", "laugh", "in-the-end"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["suddenly", "inside", "diary", "later", "laugh", "in-the-end"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 115,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 95
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "What kind of text is this?",
+              "options": [
+                { "optionId": "o1", "text": "An email to a friend" },
+                { "optionId": "o2", "text": "A short story" },
+                { "optionId": "o3", "text": "An advert for bags" },
+                { "optionId": "o4", "text": "A film review" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The text has a title, a writer and characters, and it tells events in order: Suddenly… An hour later… In the end…",
+                "fr": "Le texte a un titre, une autrice et des personnages, et il raconte des événements dans l’ordre : Suddenly… An hour later… In the end…",
+                "de": "Der Text hat einen Titel, eine Autorin und Figuren und erzählt Ereignisse der Reihe nach: Suddenly… An hour later… In the end…"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-surprise",
+              "question": "Why is Maya surprised in the kitchen?",
+              "options": [
+                { "optionId": "o1", "text": "The bag is empty." },
+                { "optionId": "o2", "text": "There is a man in her flat." },
+                { "optionId": "o3", "text": "The things in the bag aren’t hers." },
+                { "optionId": "o4", "text": "Her towel is very old." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She finds football boots and an old towel and says: This isn’t mine! It is another person’s bag.",
+                "fr": "Elle trouve des chaussures de foot et une vieille serviette et dit : This isn’t mine! C’est le sac de quelqu’un d’autre.",
+                "de": "Sie findet Fußballschuhe und ein altes Handtuch und sagt: This isn’t mine! Die Tasche gehört jemand anderem."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-caller",
+              "question": "Who phones Maya?",
+              "options": [
+                { "optionId": "o1", "text": "A man with her bag" },
+                { "optionId": "o2", "text": "A friend from her office" },
+                { "optionId": "o3", "text": "The bus driver" },
+                { "optionId": "o4", "text": "A waiter from a pizza restaurant" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Ben says his name and then: I think I’ve got your bag. They don’t know each other yet.",
+                "fr": "Ben dit son nom, puis : I think I’ve got your bag. Ils ne se connaissent pas encore.",
+                "de": "Ben sagt seinen Namen und dann: I think I’ve got your bag. Sie kennen sich noch nicht."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-number",
+              "statement": "Ben finds Maya’s phone number in her diary.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Ben says, I found your phone number in your diary. The diary was in Maya’s bag.",
+                "fr": "Vrai : Ben dit : I found your phone number in your diary. L’agenda était dans le sac de Maya.",
+                "de": "Richtig: Ben sagt: I found your phone number in your diary. Der Terminkalender war in Mayas Tasche."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-ending",
+              "question": "How does the story end?",
+              "options": [
+                { "optionId": "o1", "text": "Maya loses her bag again." },
+                { "optionId": "o2", "text": "Ben and Maya see a film." },
+                { "optionId": "o3", "text": "Maya buys a red bag." },
+                { "optionId": "o4", "text": "Ben and Maya are good friends." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Now Ben is Maya’s best friend. They only meet in front of the cinema, and the red bag is Ben’s.",
+                "fr": "Now Ben is Maya’s best friend. Ils se retrouvent seulement devant le cinéma, et le sac rouge est à Ben.",
+                "de": "Now Ben is Maya’s best friend. Sie treffen sich nur vor dem Kino, und die rote Tasche gehört Ben."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What happens in the story? Put the events in order, from first to last.",
+            "fr": "Que se passe-t-il dans l’histoire ? Remets les événements dans l’ordre, du premier au dernier.",
+            "de": "Was passiert in der Geschichte? Bring die Ereignisse in die richtige Reihenfolge, vom ersten bis zum letzten."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "Ben phones Maya." },
+                { "pieceId": "p5", "text": "Maya and Ben eat pizza." },
+                { "pieceId": "p1", "text": "Maya gets off the bus with a black bag." },
+                { "pieceId": "p4", "text": "Maya and Ben meet in front of the cinema." },
+                { "pieceId": "p2", "text": "Maya finds football boots in the bag." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "First the bus, then the kitchen (Suddenly…), then the phone call (At that moment…), the cinema (An hour later…) and the pizza (In the end…).",
+                "fr": "D’abord le bus, puis la cuisine (Suddenly…), l’appel (At that moment…), le cinéma (An hour later…) et la pizza (In the end…).",
+                "de": "Zuerst der Bus, dann die Küche (Suddenly…), der Anruf (At that moment…), das Kino (An hour later…) und die Pizza (In the end…)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 149,
+          "timeLimitS": 225,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-anna",
+              "question": "Who is Anna?",
+              "options": [
+                { "optionId": "o1", "text": "Leo’s mother" },
+                { "optionId": "o2", "text": "Leo’s sister" },
+                { "optionId": "o3", "text": "Leo’s neighbour" },
+                { "optionId": "o4", "text": "Leo’s teacher" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Picture 1 says: for his sister Anna.",
+                "fr": "L’image 1 dit : for his sister Anna.",
+                "de": "In Bild 1 steht: for his sister Anna."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-birthday",
+              "statement": "It is Leo’s birthday.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Leo makes the cake for Anna and says Happy birthday! to her.",
+                "fr": "Faux : Leo prépare le gâteau pour Anna et lui dit Happy birthday!",
+                "de": "Falsch: Leo macht den Kuchen für Anna und sagt zu ihr Happy birthday!"
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-max",
+              "question": "Where is Max when Leo comes back?",
+              "options": [
+                { "optionId": "o1", "text": "In the garden" },
+                { "optionId": "o2", "text": "On the table" },
+                { "optionId": "o3", "text": "At the café" },
+                { "optionId": "o4", "text": "Under the table" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Picture 3 says: Max is under the table. It is Leo who was in the garden.",
+                "fr": "L’image 3 dit : Max is under the table. C’est Leo qui était dans le jardin.",
+                "de": "In Bild 3 steht: Max is under the table. Im Garten war Leo."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-cake",
+              "question": "What happens to the cake?",
+              "options": [
+                { "optionId": "o1", "text": "The dog eats it." },
+                { "optionId": "o2", "text": "Leo leaves it in the garden." },
+                { "optionId": "o3", "text": "Anna takes it to a café." },
+                { "optionId": "o4", "text": "Leo and Anna eat it." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The cake isn’t there, and Max has cream on his nose. Leo says: Ask Max about your cake!",
+                "fr": "Le gâteau n’est plus là et Max a de la crème sur le nez. Leo dit : Ask Max about your cake!",
+                "de": "Der Kuchen ist weg und Max hat Sahne auf der Nase. Leo sagt: Ask Max about your cake!"
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-end",
+              "question": "What do Leo and Anna do at the end?",
+              "options": [
+                { "optionId": "o1", "text": "They make a new cake." },
+                { "optionId": "o2", "text": "They look for Max." },
+                { "optionId": "o3", "text": "They go to a café." },
+                { "optionId": "o4", "text": "They work in the garden." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Picture 4 says: They laugh and go to a café.",
+                "fr": "L’image 4 dit : They laugh and go to a café.",
+                "de": "In Bild 4 steht: They laugh and go to a café."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

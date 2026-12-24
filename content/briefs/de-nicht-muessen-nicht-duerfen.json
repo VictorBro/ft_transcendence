@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 2,
+  "id": "de-nicht-muessen-nicht-duerfen",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Nicht müssen oder nicht dürfen?",
+  "objective": {
+    "en": "Tell apart nicht müssen (something is not necessary) and nicht dürfen (something is forbidden) and use both correctly.",
+    "fr": "Distinguer nicht müssen (ce n'est pas obligatoire) et nicht dürfen (c'est interdit) et bien employer les deux.",
+    "de": "Nicht müssen (etwas ist keine Pflicht) und nicht dürfen (etwas ist verboten) unterscheiden und richtig verwenden."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:47:36.506Z",
+    "inputHashes": { "outline": "9f16eb3f37aff60665ce28015c549a229e548ebb3e8aca5b909509202b866fba" }
+  },
+  "kind": "grammar",
+  "topic": "negation",
+  "scopeBoundaries": {
+    "en": "Covers nicht müssen and nicht dürfen in the present tense, also with kein and nichts. Excludes nicht brauchen zu, nicht sollen, past forms and assumptions with modal verbs.",
+    "fr": "Couvre nicht müssen et nicht dürfen au présent, aussi avec kein et nichts. Exclut nicht brauchen zu, nicht sollen, les formes du passé et les suppositions avec un verbe de modalité.",
+    "de": "Behandelt nicht müssen und nicht dürfen im Präsens, auch mit kein und nichts. Ausgeschlossen sind nicht brauchen zu, nicht sollen, Vergangenheitsformen und Vermutungen mit Modalverben."
+  },
+  "prerequisites": [
+    {
+      "en": "Present tense of müssen and dürfen",
+      "fr": "Le présent de müssen et dürfen",
+      "de": "Präsens von müssen und dürfen"
+    },
+    {
+      "en": "Negation with nicht and kein",
+      "fr": "La négation avec nicht et kein",
+      "de": "Verneinung mit nicht und kein"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-nicht-muessen",
+      "summary": {
+        "en": "nicht müssen: there is no obligation. You can do it, but it is not necessary.",
+        "fr": "nicht müssen : il n'y a pas d'obligation. On peut le faire, mais ce n'est pas nécessaire.",
+        "de": "nicht müssen: Es gibt keine Pflicht. Man kann es tun, aber es ist nicht nötig."
+      }
+    },
+    {
+      "id": "rule-wortstellung",
+      "summary": {
+        "en": "In a statement the modal verb is in position 2 and the infinitive at the end; nicht comes before the infinitive.",
+        "fr": "Dans une phrase déclarative, le verbe de modalité est en position 2 et l'infinitif à la fin ; nicht se place avant l'infinitif.",
+        "de": "Im Aussagesatz steht das Modalverb auf Position 2 und der Infinitiv am Ende; nicht steht vor dem Infinitiv."
+      }
+    },
+    {
+      "id": "rule-nicht-duerfen",
+      "summary": {
+        "en": "nicht dürfen: something is forbidden.",
+        "fr": "nicht dürfen : quelque chose est interdit.",
+        "de": "nicht dürfen: Etwas ist verboten."
+      }
+    },
+    {
+      "id": "rule-kontrast",
+      "summary": {
+        "en": "Not necessary = nicht müssen; forbidden = nicht dürfen. English must not is nicht dürfen.",
+        "fr": "Pas obligatoire = nicht müssen ; interdit = nicht dürfen. « Tu ne dois pas » pour une interdiction se dit avec nicht dürfen.",
+        "de": "Nicht nötig = nicht müssen; verboten = nicht dürfen. Das englische must not heißt nicht dürfen."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-muessen",
+      "title": {
+        "en": "nicht müssen: no obligation",
+        "fr": "nicht müssen : pas d'obligation",
+        "de": "nicht müssen: keine Pflicht"
+      },
+      "ruleIds": ["rule-nicht-muessen", "rule-wortstellung"],
+      "explanationPlan": {
+        "en": "Show that nicht müssen means there is no obligation: the person is free to choose. Revise the forms of müssen and the place of nicht and the infinitive. Mention kein and nichts.",
+        "fr": "Montrer que nicht müssen exprime l'absence d'obligation : la personne a le choix. Revoir les formes de müssen et la place de nicht et de l'infinitif. Mentionner kein et nichts.",
+        "de": "Zeigen, dass nicht müssen fehlende Pflicht ausdrückt: Die Person kann wählen. Die Formen von müssen und die Stellung von nicht und Infinitiv wiederholen. Kein und nichts erwähnen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Du musst nicht kommen, aber du kannst.",
+          "translation": {
+            "en": "You don't have to come, but you can.",
+            "fr": "Tu n'es pas obligé de venir, mais tu peux."
+          }
+        },
+        {
+          "text": "Heute ist Sonntag. Ich muss nicht arbeiten.",
+          "translation": {
+            "en": "Today is Sunday. I don't have to work.",
+            "fr": "Aujourd'hui, c'est dimanche. Je ne suis pas obligé de travailler."
+          }
+        },
+        {
+          "text": "Ihr müsst kein Geschenk mitbringen.",
+          "translation": {
+            "en": "You don't have to bring a present.",
+            "fr": "Vous n'êtes pas obligés d'apporter un cadeau."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Du musst nicht kommen does not mean 'you must not come'. It means 'you don't have to come'.",
+          "fr": "Du musst nicht kommen n'est pas une interdiction : cela veut dire « tu n'es pas obligé de venir ».",
+          "de": "Du musst nicht kommen ist kein Verbot. Es heißt: Du kannst wählen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-mu-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht-muessen"],
+          "estimatedDurationS": 56
+        },
+        {
+          "id": "ex-mu-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-wortstellung"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-mu-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht-muessen"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-duerfen",
+      "title": {
+        "en": "nicht dürfen: a prohibition",
+        "fr": "nicht dürfen : une interdiction",
+        "de": "nicht dürfen: ein Verbot"
+      },
+      "ruleIds": ["rule-nicht-duerfen", "rule-kontrast"],
+      "explanationPlan": {
+        "en": "Show that nicht dürfen expresses a prohibition, often with man on signs and in rules. Then contrast it with nicht müssen and warn about English must not and French ne pas devoir.",
+        "fr": "Montrer que nicht dürfen exprime une interdiction, souvent avec man dans les règlements. Comparer ensuite avec nicht müssen et mettre en garde contre must not en anglais et ne pas devoir en français.",
+        "de": "Zeigen, dass nicht dürfen ein Verbot ausdrückt, oft mit man in Regeln. Dann mit nicht müssen vergleichen und vor dem englischen must not und dem französischen ne pas devoir warnen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Hier darf man nicht rauchen.",
+          "translation": {
+            "en": "You are not allowed to smoke here.",
+            "fr": "Il est interdit de fumer ici."
+          }
+        },
+        {
+          "text": "Ihr dürft im Treppenhaus nicht spielen.",
+          "translation": {
+            "en": "You are not allowed to play in the stairwell.",
+            "fr": "Vous n'avez pas le droit de jouer dans la cage d'escalier."
+          }
+        },
+        {
+          "text": "Du darfst das nicht essen, du bist allergisch.",
+          "translation": {
+            "en": "You mustn't eat that, you're allergic.",
+            "fr": "Tu ne dois pas manger ça, tu es allergique."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "English must not looks like nicht müssen, but it means nicht dürfen.",
+          "fr": "« Tu ne dois pas fumer ici » est une interdiction : en allemand, on emploie nicht dürfen, pas nicht müssen.",
+          "de": "Das englische must not sieht aus wie nicht müssen, es bedeutet aber nicht dürfen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-du-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["rule-nicht-duerfen", "rule-kontrast"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-du-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht-duerfen", "rule-kontrast"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-du-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-nicht-duerfen", "rule-kontrast"],
+          "estimatedDurationS": 64
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    {
+      "infinitive": "heizen",
+      "translations": { "en": "to heat, to have the heating on", "fr": "chauffer" }
+    },
+    {
+      "infinitive": "fressen",
+      "translations": { "en": "to eat (of animals)", "fr": "manger (pour un animal)" }
+    }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-modal",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-nicht-muessen", "rule-nicht-duerfen"],
+        "estimatedDurationS": 68,
+        "timeLimitS": 110
+      },
+      {
+        "pageId": "exam-kontrast",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-kontrast"],
+        "estimatedDurationS": 68,
+        "timeLimitS": 110
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-wortstellung"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 130
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

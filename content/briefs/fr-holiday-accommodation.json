@@ -1,0 +1,620 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-holiday-accommodation",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Gîte, camping, chambre d’hôtes",
+  "objective": {
+    "en": "Choose holiday accommodation, say which meals are included and ask whether there is any room left.",
+    "fr": "Choisir un hébergement de vacances, dire quels repas sont compris et demander s’il reste de la place.",
+    "de": "Eine Urlaubsunterkunft auswählen, sagen, welche Mahlzeiten inbegriffen sind, und fragen, ob noch etwas frei ist."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:42:45.266Z",
+    "inputHashes": { "outline": "79b1bf0f42e6219a39b8b3d61251297e7c1c7f6b48cda24dfe7bf1bb973bb145" }
+  },
+  "kind": "vocabulary",
+  "theme": "travel",
+  "coverageNotes": {
+    "en": "The eight words of the outline, plus the general word hébergement and pension complète, the natural partner of demi-pension. Hotel vocabulary (key, room, night) belongs to an earlier lesson and is not taught again.",
+    "fr": "Les huit mots du plan, plus le mot général hébergement et pension complète, qui va naturellement avec demi-pension. Le vocabulaire de l’hôtel (clé, chambre, nuit) appartient à une leçon précédente et n’est pas repris.",
+    "de": "Die acht Wörter der Gliederung, dazu der Oberbegriff hébergement und pension complète als natürliches Gegenstück zu demi-pension. Der Hotelwortschatz (Schlüssel, Zimmer, Nacht) gehört zu einer früheren Lektion und wird nicht wiederholt."
+  },
+  "targetCount": 10,
+  "countRationale": {
+    "en": "Ten words: enough to compare places to stay and book one, without overloading an A2 learner.",
+    "fr": "Dix mots : assez pour comparer des hébergements et réserver, sans surcharger un apprenant de niveau A2.",
+    "de": "Zehn Wörter: genug, um Unterkünfte zu vergleichen und zu buchen, ohne Lernende auf A2 zu überfordern."
+  },
+  "difficultyBalance": {
+    "en": "Six core words and four demanding ones: hébergement, chambre d’hôtes, location (a false friend in English) and pension complète.",
+    "fr": "Six mots de base et quatre plus difficiles : hébergement, chambre d’hôtes, location (un faux ami en anglais) et pension complète.",
+    "de": "Sechs Grundwörter und vier anspruchsvollere: hébergement, chambre d’hôtes, location (im Englischen ein falscher Freund) und pension complète."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic hotel words: the room, the night, to book.",
+      "fr": "Les mots de base de l’hôtel : la chambre, la nuit, réserver.",
+      "de": "Grundwörter rund ums Hotel: das Zimmer, die Nacht, buchen."
+    },
+    {
+      "en": "The names of the meals.",
+      "fr": "Les noms des repas.",
+      "de": "Die Namen der Mahlzeiten."
+    }
+  ],
+  "groups": [
+    {
+      "id": "places",
+      "label": {
+        "en": "Places to stay",
+        "fr": "Les types d’hébergement",
+        "de": "Arten von Unterkünften"
+      },
+      "targetIds": [
+        "hebergement",
+        "camping",
+        "gite",
+        "auberge-de-jeunesse",
+        "chambre-d-hotes",
+        "location"
+      ],
+      "introduction": {
+        "en": "Where will you sleep on holiday? The general word is `un hébergement`. Here are **five types**:\n\n- `un camping`: you sleep in a tent, a caravan or a mobile home.\n- `un gîte`: you rent a furnished house or flat, often in the country.\n- `une auberge de jeunesse`: cheap, and you often share a room.\n- `une chambre d’hôtes`: a room in the owners’ home, with breakfast.\n- `une location`: a flat or house that you rent for the holidays.",
+        "fr": "Où vas-tu dormir en vacances ? Le mot général est `un hébergement`. Voici **cinq types** :\n\n- `un camping` : on dort dans une tente, une caravane ou un mobil-home.\n- `un gîte` : on loue une maison ou un appartement meublé, souvent à la campagne.\n- `une auberge de jeunesse` : ce n’est pas cher et on partage souvent une chambre.\n- `une chambre d’hôtes` : une chambre chez les propriétaires, avec le petit-déjeuner.\n- `une location` : un appartement ou une maison qu’on loue pour les vacances.",
+        "de": "Wo schläfst du im Urlaub? Das allgemeine Wort ist `un hébergement`. Hier sind **fünf Arten**:\n\n- `un camping`: Man schläft im Zelt, im Wohnwagen oder im Mobilheim.\n- `un gîte`: Man mietet ein möbliertes Haus oder eine möblierte Wohnung, oft auf dem Land.\n- `une auberge de jeunesse`: Sie ist günstig, und man teilt sich oft ein Zimmer.\n- `une chambre d’hôtes`: ein Zimmer bei den Eigentümern, mit Frühstück.\n- `une location`: eine Wohnung oder ein Haus, das man für den Urlaub mietet."
+      }
+    },
+    {
+      "id": "booking",
+      "label": {
+        "en": "Meals and availability",
+        "fr": "Les repas et les places",
+        "de": "Mahlzeiten und freie Plätze"
+      },
+      "targetIds": ["demi-pension", "pension-complete", "complet", "disponible"],
+      "introduction": {
+        "en": "Before you book, check **the meals**:\n\n- `la demi-pension`: breakfast and one other meal, usually dinner.\n- `la pension complète`: breakfast, lunch and dinner.\n\nThen check whether **there is any room**:\n\n- `complet`: there is no room left. The feminine is `complète`.\n- `disponible`: you can still book. The form is the same in the masculine and the feminine.",
+        "fr": "Avant de réserver, regarde **les repas** :\n\n- `la demi-pension` : le petit-déjeuner et un autre repas, en général le dîner.\n- `la pension complète` : le petit-déjeuner, le déjeuner et le dîner.\n\nRegarde ensuite s’il y a **de la place** :\n\n- `complet` : il n’y a plus de place. Le féminin est `complète`.\n- `disponible` : tu peux encore réserver. La forme est la même au masculin et au féminin.",
+        "de": "Achte vor dem Buchen auf **die Mahlzeiten**:\n\n- `la demi-pension`: Frühstück und eine weitere Mahlzeit, meist das Abendessen.\n- `la pension complète`: Frühstück, Mittagessen und Abendessen.\n\nSchau dann, ob **noch etwas frei ist**:\n\n- `complet`: Es ist nichts mehr frei. Die feminine Form ist `complète`.\n- `disponible`: Du kannst noch buchen. Die Form ist im Maskulinum und im Femininum gleich."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "hebergement",
+      "term": "hébergement",
+      "translations": { "en": ["accommodation", "place to stay"], "de": ["Unterkunft"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un hébergement",
+      "examForms": ["un hébergement"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃n‿ebɛʁʒəmɑ̃/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Nous cherchons un hébergement pour trois nuits.",
+        "translation": {
+          "en": "We are looking for accommodation for three nights.",
+          "de": "Wir suchen eine Unterkunft für drei Nächte."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Un hébergement is the general word for any place where you stay: a hotel, a campsite, a gîte… Only the first e has an accent aigu.",
+        "fr": "Un hébergement est le mot général pour un endroit où on dort en voyage : un hôtel, un camping, un gîte… Seul le premier e porte un accent aigu.",
+        "de": "Un hébergement ist das allgemeine Wort für einen Ort, an dem man auf Reisen schläft: Hotel, Campingplatz, Gîte … Nur das erste e trägt einen Accent aigu."
+      },
+      "genderExplanation": {
+        "en": "Hébergement is masculine: un hébergement. Most nouns ending in -ment are masculine.",
+        "fr": "Hébergement est masculin : un hébergement. La plupart des noms en -ment sont masculins.",
+        "de": "Hébergement ist maskulin: un hébergement. Die meisten Nomen auf -ment sind maskulin."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "accommodation, a place to stay (héb…)",
+        "de": "eine Unterkunft (héb…)"
+      },
+      "gap": {
+        "before": "Quel type d’",
+        "after": " est-ce que tu préfères : un gîte ou un hôtel ?",
+        "accepted": { "answers": ["hébergement"] },
+        "referenceTargetIds": ["hebergement", "camping", "location", "chambre-d-hotes"],
+        "explanation": {
+          "en": "A gîte and a hotel are two types of accommodation. After d’, you also need a word that starts with a vowel sound: hébergement.",
+          "fr": "Un gîte et un hôtel sont deux types d’hébergement. Après d’, il faut aussi un mot qui commence par un son de voyelle : hébergement.",
+          "de": "Ein Gîte und ein Hotel sind zwei Arten von Unterkünften. Nach d’ brauchst du außerdem ein Wort, das mit einem Vokallaut beginnt: hébergement."
+        }
+      },
+      "listeningOptionTargetIds": ["hebergement", "auberge-de-jeunesse", "camping", "gite"]
+    },
+    {
+      "id": "camping",
+      "term": "camping",
+      "translations": { "en": ["campsite"], "de": ["Campingplatz"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un camping",
+      "examForms": ["un camping"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ kɑ̃piŋ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Il y a un camping au bord du lac.",
+        "translation": {
+          "en": "There is a campsite by the lake.",
+          "de": "Am See gibt es einen Campingplatz."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Un camping is the place, the campsite. The activity is le camping: faire du camping means to go camping.",
+        "fr": "Un camping est un lieu. Le camping est aussi une activité : faire du camping.",
+        "de": "Un camping ist der Ort, der Campingplatz. Le camping ist auch die Aktivität: faire du camping heißt zelten oder campen."
+      },
+      "explanation": {
+        "en": "Un camping is a campsite: a place where you stay in a tent, a caravan or a mobile home.",
+        "fr": "Un camping est un lieu où on dort dans une tente, une caravane ou un mobil-home.",
+        "de": "Un camping ist ein Campingplatz: Dort schläft man im Zelt, im Wohnwagen oder im Mobilheim."
+      },
+      "genderExplanation": {
+        "en": "Camping is masculine: un camping, like un parking.",
+        "fr": "Camping est masculin : un camping, comme un parking.",
+        "de": "Camping ist maskulin: un camping, wie un parking."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a campsite (one word after the article)",
+        "de": "ein Campingplatz (ein Wort nach dem Artikel)"
+      },
+      "gap": {
+        "before": "On dort sous la tente, dans un ",
+        "after": " près de la plage.",
+        "accepted": { "answers": ["camping"] },
+        "referenceTargetIds": ["camping", "gite", "auberge-de-jeunesse", "location"],
+        "explanation": {
+          "en": "You sleep in a tent on a campsite: un camping. A gîte is a house or a flat.",
+          "fr": "On dort sous la tente dans un camping. Un gîte est une maison ou un appartement.",
+          "de": "Im Zelt schläft man auf einem Campingplatz: un camping. Ein Gîte ist ein Haus oder eine Wohnung."
+        }
+      },
+      "listeningOptionTargetIds": ["camping", "complet", "gite", "location"]
+    },
+    {
+      "id": "gite",
+      "term": "gîte",
+      "translations": {
+        "en": ["holiday cottage", "self-catering cottage"],
+        "de": ["Ferienhaus", "Ferienhaus auf dem Land"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un gîte",
+      "examForms": ["un gîte", "un gite"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ ʒit/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Notre gîte a trois chambres et un grand jardin.",
+        "translation": {
+          "en": "Our holiday cottage has three bedrooms and a big garden.",
+          "de": "Unser Ferienhaus hat drei Schlafzimmer und einen großen Garten."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In a gîte you have the place to yourselves and cook your own meals. In a chambre d’hôtes you have a room in the owners’ home, with breakfast.",
+        "fr": "Dans un gîte, tu as ton logement et tu prépares tes repas. Dans une chambre d’hôtes, tu as une chambre chez les propriétaires, avec le petit-déjeuner.",
+        "de": "In einem Gîte hast du die Unterkunft für dich und kochst selbst. In einer Chambre d’hôtes hast du ein Zimmer bei den Eigentümern, mit Frühstück."
+      },
+      "explanation": {
+        "en": "Un gîte is a furnished house or flat that you rent for the holidays, often in the country. It is traditionally written with an accent circonflexe on the i; gite is also correct.",
+        "fr": "Un gîte est une maison ou un appartement meublé qu’on loue pour les vacances, souvent à la campagne. On l’écrit traditionnellement avec un accent circonflexe sur le i ; gite est aussi correct.",
+        "de": "Un gîte ist ein möbliertes Haus oder eine möblierte Wohnung für den Urlaub, oft auf dem Land. Traditionell schreibt man es mit Accent circonflexe auf dem i; gite ist auch richtig."
+      },
+      "genderExplanation": {
+        "en": "Gîte is masculine, even though it ends in -e: un gîte.",
+        "fr": "Gîte est masculin, même s’il se termine par -e : un gîte.",
+        "de": "Gîte ist maskulin, obwohl es auf -e endet: un gîte."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a holiday cottage, often in the country (g…)",
+        "de": "ein Ferienhaus, oft auf dem Land (g…)"
+      },
+      "gap": {
+        "before": "On loue un ",
+        "after": " à la campagne : une petite maison avec une cuisine et un jardin.",
+        "accepted": { "answers": ["gîte", "gite"] },
+        "referenceTargetIds": ["gite", "camping", "auberge-de-jeunesse", "demi-pension"],
+        "explanation": {
+          "en": "A small house that you rent in the country is un gîte. On a campsite, you do not rent a house with a garden.",
+          "fr": "Une petite maison qu’on loue à la campagne est un gîte. Un camping n’est pas une maison.",
+          "de": "Ein kleines Haus, das man auf dem Land mietet, ist un gîte. Ein Campingplatz ist kein Haus."
+        }
+      },
+      "listeningOptionTargetIds": ["gite", "camping", "disponible", "hebergement"]
+    },
+    {
+      "id": "auberge-de-jeunesse",
+      "term": "auberge de jeunesse",
+      "translations": { "en": ["youth hostel", "hostel"], "de": ["Jugendherberge"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une auberge de jeunesse",
+      "examForms": ["une auberge de jeunesse"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn obɛʁʒ də ʒœnɛs/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "À Marseille, j’ai dormi dans une auberge de jeunesse.",
+        "translation": {
+          "en": "In Marseille, I slept in a youth hostel.",
+          "de": "In Marseille habe ich in einer Jugendherberge geschlafen."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Une auberge de jeunesse is a youth hostel: it is cheap, and you often share a room. Jeunesse means youth.",
+        "fr": "Une auberge de jeunesse n’est pas chère et on y partage souvent une chambre. Le mot jeunesse vient de jeune.",
+        "de": "Une auberge de jeunesse ist eine Jugendherberge: Sie ist günstig, und man teilt sich oft ein Zimmer. Jeunesse bedeutet Jugend."
+      },
+      "genderExplanation": {
+        "en": "The main noun is auberge, which is feminine: une auberge de jeunesse.",
+        "fr": "Le nom principal est auberge, qui est féminin : une auberge de jeunesse.",
+        "de": "Das Hauptwort ist auberge, und es ist feminin: une auberge de jeunesse."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a youth hostel", "de": "eine Jugendherberge" },
+      "gap": {
+        "before": "Dans cette ",
+        "after": ", je partage une chambre avec cinq autres jeunes et le lit coûte 25 euros.",
+        "accepted": { "answers": ["auberge de jeunesse"] },
+        "referenceTargetIds": ["auberge-de-jeunesse", "camping", "gite", "demi-pension"],
+        "explanation": {
+          "en": "You pay for one bed and share the room with other young people: it is a youth hostel. Cette also needs a feminine noun.",
+          "fr": "On paie un lit et on partage la chambre avec d’autres jeunes : c’est une auberge de jeunesse. Avec cette, il faut aussi un nom féminin.",
+          "de": "Man zahlt für ein Bett und teilt das Zimmer mit anderen jungen Leuten: Das ist eine Jugendherberge. Nach cette steht außerdem ein feminines Nomen."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "auberge-de-jeunesse",
+        "hebergement",
+        "chambre-d-hotes",
+        "location"
+      ]
+    },
+    {
+      "id": "chambre-d-hotes",
+      "term": "chambre d’hôtes",
+      "translations": {
+        "en": ["bed and breakfast", "B&B", "guest room"],
+        "de": ["Gästezimmer mit Frühstück", "Privatzimmer mit Frühstück"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une chambre d’hôtes",
+      "examForms": [
+        "une chambre d’hôtes",
+        "une chambre d'hôtes",
+        "une chambre d’hôte",
+        "une chambre d'hôte"
+      ],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn ʃɑ̃bʁ dot/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Mes parents ont réservé une chambre d’hôtes en Bretagne.",
+        "translation": {
+          "en": "My parents have booked a bed and breakfast in Brittany.",
+          "de": "Meine Eltern haben ein Gästezimmer mit Frühstück in der Bretagne gebucht."
+        }
+      },
+      "ambiguityNote": {
+        "en": "It is not a hotel room (une chambre d’hôtel): you stay in the owners’ home.",
+        "fr": "Ce n’est pas une chambre d’hôtel : tu dors chez les propriétaires.",
+        "de": "Das ist kein Hotelzimmer (une chambre d’hôtel): Du wohnst bei den Eigentümern."
+      },
+      "explanation": {
+        "en": "Une chambre d’hôtes is a room in the owners’ home, with breakfast. Hôtes has an accent circonflexe on the o. It is also written chambre d’hôte, without the s.",
+        "fr": "Une chambre d’hôtes est une chambre chez les propriétaires, avec le petit-déjeuner. Hôtes prend un accent circonflexe sur le o. On écrit aussi chambre d’hôte, sans s.",
+        "de": "Une chambre d’hôtes ist ein Zimmer bei den Eigentümern, mit Frühstück. Hôtes hat einen Accent circonflexe auf dem o. Man schreibt auch chambre d’hôte, ohne s."
+      },
+      "genderExplanation": {
+        "en": "The main noun is chambre, which is feminine: une chambre d’hôtes.",
+        "fr": "Le nom principal est chambre, qui est féminin : une chambre d’hôtes.",
+        "de": "Das Hauptwort ist chambre, und es ist feminin: une chambre d’hôtes."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a bed and breakfast, a room in the owners’ home (ch…)",
+        "de": "ein Gästezimmer mit Frühstück bei den Eigentümern (ch…)"
+      },
+      "gap": {
+        "before": "Nous dormons dans une ",
+        "after": " : Madame Morel habite aussi dans la maison et elle prépare notre petit-déjeuner.",
+        "accepted": {
+          "answers": ["chambre d’hôtes", "chambre d'hôtes", "chambre d’hôte", "chambre d'hôte"]
+        },
+        "referenceTargetIds": ["chambre-d-hotes", "gite", "camping", "auberge-de-jeunesse"],
+        "explanation": {
+          "en": "You stay in Madame Morel’s own home and she makes breakfast: it is une chambre d’hôtes.",
+          "fr": "On dort chez Madame Morel et elle prépare le petit-déjeuner : c’est une chambre d’hôtes.",
+          "de": "Man schläft bei Madame Morel zu Hause, und sie macht das Frühstück: Das ist une chambre d’hôtes."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "chambre-d-hotes",
+        "camping",
+        "auberge-de-jeunesse",
+        "demi-pension"
+      ]
+    },
+    {
+      "id": "location",
+      "term": "location",
+      "translations": {
+        "en": ["holiday rental", "holiday let", "rental"],
+        "de": ["Ferienunterkunft zur Miete", "Mietunterkunft"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une location",
+      "examForms": ["une location"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn lɔkasjɔ̃/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Cette location coûte 600 euros par semaine.",
+        "translation": {
+          "en": "This holiday rental costs 600 euros a week.",
+          "de": "Diese Ferienunterkunft kostet 600 Euro Miete pro Woche."
+        }
+      },
+      "ambiguityNote": {
+        "en": "False friend: une location is something you rent. The English word location is un endroit or un emplacement in French.",
+        "fr": "Une location vient du verbe louer. Attention, le mot anglais location veut dire un endroit.",
+        "de": "Une location kommt von louer (mieten). Es bedeutet nicht Location im Sinne von Veranstaltungsort."
+      },
+      "explanation": {
+        "en": "Une location is a flat or house that you rent, here for the holidays. It goes with the verb louer, to rent.",
+        "fr": "Une location est un appartement ou une maison qu’on loue, ici pour les vacances. Le mot va avec le verbe louer.",
+        "de": "Une location ist eine Wohnung oder ein Haus, das man mietet, hier für den Urlaub. Das Wort gehört zum Verb louer, mieten."
+      },
+      "genderExplanation": {
+        "en": "Location is feminine: une location. Nouns ending in -tion are generally feminine.",
+        "fr": "Location est féminin : une location. Les noms en -tion sont en général féminins.",
+        "de": "Location ist feminin: une location. Nomen auf -tion sind in der Regel feminin."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a holiday rental (one word after the article, loc…)",
+        "de": "eine Ferienunterkunft zur Miete (ein Wort nach dem Artikel, loc…)"
+      },
+      "gap": {
+        "before": "On cherche une ",
+        "after": " pour deux semaines : un appartement avec une cuisine, près de la mer.",
+        "accepted": { "answers": ["location"] },
+        "referenceTargetIds": ["location", "camping", "gite", "demi-pension"],
+        "explanation": {
+          "en": "A flat that you rent for two weeks is une location. Camping and gîte are masculine, and demi-pension is about meals.",
+          "fr": "Un appartement qu’on loue pour deux semaines est une location. Camping et gîte sont masculins, et la demi-pension concerne les repas.",
+          "de": "Eine Wohnung, die man für zwei Wochen mietet, ist une location. Camping und gîte sind maskulin, und bei demi-pension geht es um Mahlzeiten."
+        }
+      },
+      "listeningOptionTargetIds": ["location", "demi-pension", "pension-complete", "camping"]
+    },
+    {
+      "id": "demi-pension",
+      "term": "demi-pension",
+      "translations": { "en": ["half board"], "de": ["Halbpension"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "la demi-pension",
+      "examForms": ["la demi-pension", "demi-pension", "en demi-pension"],
+      "articleException": {
+        "en": "It is the name of a meal plan, so it is normally used with la, or with en: en demi-pension.",
+        "fr": "C’est le nom d’une formule de repas : on l’utilise normalement avec la, ou avec en : en demi-pension.",
+        "de": "Es ist der Name einer Verpflegungsart. Man benutzt es normalerweise mit la oder mit en: en demi-pension."
+      },
+      "genderVariants": [],
+      "pronunciation": "/la dəmi pɑ̃sjɔ̃/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "À l’hôtel, nous choisissons la demi-pension et nous déjeunons en ville.",
+        "translation": {
+          "en": "At the hotel, we choose half board and have lunch in town.",
+          "de": "Im Hotel wählen wir Halbpension und essen mittags in der Stadt."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "La demi-pension is half board: breakfast and one other meal, usually dinner. Demi means half and is followed by a hyphen.",
+        "fr": "La demi-pension comprend le petit-déjeuner et un autre repas, en général le dîner. On écrit demi avec un trait d’union.",
+        "de": "La demi-pension ist Halbpension: Frühstück und eine weitere Mahlzeit, meist das Abendessen. Nach demi steht ein Bindestrich."
+      },
+      "genderExplanation": {
+        "en": "Pension is feminine, so demi-pension is too: la demi-pension.",
+        "fr": "Pension est féminin, donc demi-pension aussi : la demi-pension.",
+        "de": "Pension ist feminin, also auch demi-pension: la demi-pension."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "half board", "de": "die Halbpension" },
+      "gap": {
+        "before": "On prend la ",
+        "after": " : le petit-déjeuner et le dîner sont compris, mais pas le déjeuner.",
+        "accepted": { "answers": ["demi-pension"] },
+        "referenceTargetIds": ["demi-pension", "pension-complete", "location", "chambre-d-hotes"],
+        "explanation": {
+          "en": "Lunch is not included, so it is half board: la demi-pension. With la pension complète, you get all three meals.",
+          "fr": "Le déjeuner n’est pas compris : c’est la demi-pension. Avec la pension complète, tu as les trois repas.",
+          "de": "Das Mittagessen ist nicht inbegriffen, also ist es Halbpension: la demi-pension. Bei la pension complète bekommst du alle drei Mahlzeiten."
+        }
+      },
+      "listeningOptionTargetIds": ["demi-pension", "pension-complete", "location", "disponible"]
+    },
+    {
+      "id": "pension-complete",
+      "term": "pension complète",
+      "translations": { "en": ["full board"], "de": ["Vollpension"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "la pension complète",
+      "examForms": ["la pension complète", "pension complète", "en pension complète"],
+      "articleException": {
+        "en": "It is the name of a meal plan, so it is normally used with la, or with en: en pension complète.",
+        "fr": "C’est le nom d’une formule de repas : on l’utilise normalement avec la, ou avec en : en pension complète.",
+        "de": "Es ist der Name einer Verpflegungsart. Man benutzt es normalerweise mit la oder mit en: en pension complète."
+      },
+      "genderVariants": [],
+      "pronunciation": "/la pɑ̃sjɔ̃ kɔ̃plɛt/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "La pension complète est plus chère, mais on ne cuisine pas.",
+        "translation": {
+          "en": "Full board is more expensive, but we don’t cook.",
+          "de": "Vollpension ist teurer, aber wir kochen nicht."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In la pension complète, complète describes the meals: all of them are included. It does not mean that the hotel is full.",
+        "fr": "Dans la pension complète, complète parle des repas : ils sont tous compris. Cela ne veut pas dire que l’hôtel est complet.",
+        "de": "In la pension complète bezieht sich complète auf die Mahlzeiten: Alle sind inbegriffen. Es heißt nicht, dass das Hotel ausgebucht ist."
+      },
+      "explanation": {
+        "en": "La pension complète is full board: breakfast, lunch and dinner. Complète has an accent grave on the first e.",
+        "fr": "La pension complète comprend le petit-déjeuner, le déjeuner et le dîner. Complète prend un accent grave sur le premier e.",
+        "de": "La pension complète ist Vollpension: Frühstück, Mittagessen und Abendessen. Complète hat einen Accent grave auf dem ersten e."
+      },
+      "genderExplanation": {
+        "en": "Pension is feminine, so the adjective is feminine too: la pension complète.",
+        "fr": "Pension est féminin, donc l’adjectif est aussi au féminin : la pension complète.",
+        "de": "Pension ist feminin, also steht auch das Adjektiv im Femininum: la pension complète."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "full board", "de": "die Vollpension" },
+      "gap": {
+        "before": "Avec la ",
+        "after": ", les trois repas sont compris : le petit-déjeuner, le déjeuner et le dîner.",
+        "accepted": { "answers": ["pension complète"] },
+        "referenceTargetIds": [
+          "pension-complete",
+          "demi-pension",
+          "location",
+          "auberge-de-jeunesse"
+        ],
+        "explanation": {
+          "en": "All three meals are included, so it is full board: la pension complète. Half board does not include all three.",
+          "fr": "Les trois repas sont compris : c’est la pension complète. La demi-pension ne comprend pas les trois repas.",
+          "de": "Alle drei Mahlzeiten sind inbegriffen, also ist es Vollpension: la pension complète. Halbpension umfasst nicht alle drei."
+        }
+      },
+      "listeningOptionTargetIds": ["pension-complete", "demi-pension", "complet", "location"]
+    },
+    {
+      "id": "complet",
+      "term": "complet",
+      "translations": { "en": ["full", "fully booked"], "de": ["ausgebucht", "voll", "belegt"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "number": null,
+      "teachingForm": "complet, complète",
+      "examForms": ["complet, complète", "complet", "complète"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/kɔ̃plɛ, kɔ̃plɛt/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "En août, l’auberge de jeunesse est souvent complète.",
+        "translation": {
+          "en": "In August, the youth hostel is often full.",
+          "de": "Im August ist die Jugendherberge oft ausgebucht."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Complet means that there is no room left. The feminine complète has an accent grave, and you hear the t: un hôtel complet, une auberge complète.",
+        "fr": "Complet veut dire qu’il n’y a plus de place. Le féminin complète prend un accent grave et on entend le t : un hôtel complet, une auberge complète.",
+        "de": "Complet bedeutet, dass nichts mehr frei ist. Die feminine Form complète hat einen Accent grave, und man hört das t: un hôtel complet, une auberge complète."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "fully booked, with no room left (com…)",
+        "de": "ausgebucht, ohne freie Plätze (com…)"
+      },
+      "gap": {
+        "before": "Désolé, le camping est ",
+        "after": " : il n’y a plus de place.",
+        "accepted": { "answers": ["complet"] },
+        "referenceTargetIds": ["complet", "disponible", "gite", "location"],
+        "explanation": {
+          "en": "There is no room left, so the campsite is full: complet, in the masculine, because camping is masculine. Disponible would mean the opposite.",
+          "fr": "Il n’y a plus de place : le camping est complet, au masculin, parce que camping est masculin. Disponible dirait le contraire.",
+          "de": "Es ist kein Platz mehr frei, also ist der Campingplatz ausgebucht: complet, im Maskulinum, weil camping maskulin ist. Disponible wäre das Gegenteil."
+        }
+      },
+      "listeningOptionTargetIds": ["complet", "pension-complete", "camping", "disponible"]
+    },
+    {
+      "id": "disponible",
+      "term": "disponible",
+      "translations": { "en": ["available"], "de": ["verfügbar", "frei"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "number": null,
+      "teachingForm": "disponible",
+      "examForms": ["disponible"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/dispɔnibl/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Est-ce que la chambre est disponible samedi ?",
+        "translation": {
+          "en": "Is the room available on Saturday?",
+          "de": "Ist das Zimmer am Samstag verfügbar?"
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Disponible means that you can still book. The form is the same in the masculine and the feminine: un gîte disponible, une chambre disponible.",
+        "fr": "Disponible veut dire qu’on peut encore réserver. La forme est la même au masculin et au féminin : un gîte disponible, une chambre disponible.",
+        "de": "Disponible bedeutet, dass man noch buchen kann. Die Form ist im Maskulinum und im Femininum gleich: un gîte disponible, une chambre disponible."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": { "en": "available (dis…)", "de": "verfügbar (dis…)" },
+      "gap": {
+        "before": "Bonne nouvelle : le gîte est ",
+        "after": " en août, on peut réserver !",
+        "accepted": { "answers": ["disponible"] },
+        "referenceTargetIds": ["disponible", "complet", "camping", "location"],
+        "explanation": {
+          "en": "You can book, so the gîte is available: disponible. If it were complet, you could not book it.",
+          "fr": "On peut réserver, donc le gîte est disponible. S’il est complet, on ne peut pas réserver.",
+          "de": "Man kann buchen, also ist das Ferienhaus verfügbar: disponible. Wenn es complet ist, kann man es nicht buchen."
+        }
+      },
+      "listeningOptionTargetIds": ["disponible", "demi-pension", "complet", "gite"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-public-transport-fare-chart",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Den Tarifplan für Bus und Bahn lesen",
+  "objective": {
+    "en": "Read the fare chart and the menu on a ticket machine, choose the right ticket for a trip in the city, and know when to stamp it.",
+    "fr": "Lire le plan tarifaire et le menu d’un distributeur, choisir le bon ticket pour un trajet en ville et savoir quand le composter.",
+    "de": "Den Tarifplan und das Menü am Fahrkartenautomaten lesen, die passende Fahrkarte für eine Fahrt in der Stadt wählen und wissen, wann man sie entwertet."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:22:26.686Z",
+    "inputHashes": {
+      "outline": "21e75213121aba2335fc27afa28497c04b87ec23695704d76988b5f39d60b3fe",
+      "brief": "b94c22cffb39774f20b02980d2301385d1abac287eeb65883816e9428e3d5b81"
+    }
+  },
+  "kind": "reading",
+  "theme": "places",
+  "genre": "notice",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Tarife für Bus und Bahn",
+      "meta": ["Verkehrsbetriebe Neustadt", "Fahrkartenautomat, Haltestelle Marktplatz"],
+      "paragraphs": [
+        "So kaufen Sie Ihre Fahrkarte: Wählen Sie zuerst die Tarifzone und dann die Fahrkarte. Danach bezahlen Sie bar oder mit Karte.",
+        "Tarifzone A: Innenstadt, Zoo und Stadion\nTarifzone B: Vororte und Flughafen",
+        "Kurzstrecke: 2,00 €\nHöchstens vier Haltestellen, kein Umsteigen",
+        "Einzelfahrt: Zone A 3,20 €, Zonen A und B 4,40 €\nEine Fahrt in eine Richtung, 90 Minuten gültig, Umsteigen erlaubt",
+        "Tageskarte: Zone A 7,80 €, Zonen A und B 9,90 €\nSo viele Fahrten, wie Sie möchten, gültig bis 3 Uhr nachts",
+        "Kinder unter 6 Jahren fahren kostenlos.",
+        "Wichtig: Entwerten Sie Ihre Fahrkarte vor Fahrtantritt an der Haltestelle. Ohne Stempel ist sie nicht gültig."
+      ],
+      "highlights": [
+        { "keywordId": "tarifzone", "text": "Tarifzone" },
+        { "keywordId": "kurzstrecke", "text": "Kurzstrecke" },
+        { "keywordId": "einzelfahrt", "text": "Einzelfahrt" },
+        { "keywordId": "gueltig", "text": "gültig" },
+        { "keywordId": "entwerten", "text": "Entwerten" },
+        { "keywordId": "vor-fahrtantritt", "text": "vor Fahrtantritt" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Fahrkarten für die Straßenbahn",
+      "meta": ["Stadtwerke Seestadt", "Automat, Haltestelle Hafen"],
+      "paragraphs": [
+        "Kurzstrecke (bis drei Haltestellen): 1,80 €",
+        "Einzelfahrt Tarifzone A: 2,90 €\n60 Minuten gültig, keine Rückfahrt",
+        "Tageskarte Tarifzone A: 6,50 €\nGültig bis Mitternacht, am Wochenende für zwei Personen",
+        "Das Strandbad liegt in Zone B. Für diese Fahrt brauchen Sie auch ein Zusatzticket: 1,50 €",
+        "Fahrkarten aus dem Automaten bitte vor Fahrtantritt entwerten. Handytickets sind sofort gültig."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "tarifzone",
+                "kurzstrecke",
+                "einzelfahrt",
+                "gueltig",
+                "entwerten",
+                "vor-fahrtantritt"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "tarifzone",
+                "kurzstrecke",
+                "einzelfahrt",
+                "gueltig",
+                "entwerten",
+                "vor-fahrtantritt"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 95,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 75
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Was erfahren die Fahrgäste aus diesem Text?",
+              "options": [
+                { "optionId": "o1", "text": "Wann die Busse und Bahnen abfahren" },
+                { "optionId": "o2", "text": "Welche Fahrkarten es gibt und was sie kosten" },
+                { "optionId": "o3", "text": "Warum die Bahn heute Verspätung hat" },
+                { "optionId": "o4", "text": "Wo eine neue Haltestelle öffnet" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The title says Tarife (fares), and the text lists tickets with their prices. There are no departure times and no news about delays or new stops.",
+                "fr": "Le titre annonce les Tarife (tarifs) et le texte présente des tickets avec leurs prix. Il n’y a ni horaires de départ, ni retard, ni nouvel arrêt.",
+                "de": "Im Titel steht Tarife, und der Text nennt Fahrkarten mit Preisen. Abfahrtszeiten, Verspätungen oder neue Haltestellen kommen nicht vor."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-short",
+              "question": "Lena fährt in der Innenstadt drei Haltestellen mit dem Bus und steigt nicht um. Sie möchte wenig bezahlen. Welche Fahrkarte nimmt sie?",
+              "options": [
+                { "optionId": "o1", "text": "Kurzstrecke" },
+                { "optionId": "o2", "text": "Einzelfahrt Zone A" },
+                { "optionId": "o3", "text": "Einzelfahrt Zonen A und B" },
+                { "optionId": "o4", "text": "Tageskarte Zone A" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Three stops without changing fit the Kurzstrecke: höchstens vier Haltestellen, kein Umsteigen. It costs 2,00 €, less than the other tickets.",
+                "fr": "Trois arrêts sans changement, c’est une Kurzstrecke : höchstens vier Haltestellen, kein Umsteigen. Elle coûte 2,00 €, moins que les autres tickets.",
+                "de": "Drei Haltestellen ohne Umsteigen sind eine Kurzstrecke: höchstens vier Haltestellen, kein Umsteigen. Sie kostet 2,00 €, weniger als die anderen Fahrkarten."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-day",
+              "question": "Herr Yilmaz macht heute von morgens bis abends vier Fahrten in der Innenstadt, immer sechs Haltestellen. Er möchte wenig bezahlen. Was kauft er?",
+              "options": [
+                { "optionId": "o1", "text": "Vier Kurzstrecken" },
+                { "optionId": "o2", "text": "Vier Einzelfahrten Zone A" },
+                { "optionId": "o3", "text": "Eine Tageskarte Zone A" },
+                { "optionId": "o4", "text": "Eine Tageskarte Zonen A und B" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The day ticket for zone A costs 7,80 €; four single journeys cost 12,80 €. Six stops are too many for a Kurzstrecke, and he does not need zone B.",
+                "fr": "Le ticket journée zone A coûte 7,80 € ; quatre allers simples coûtent 12,80 €. Six arrêts, c’est trop pour une Kurzstrecke, et il n’a pas besoin de la zone B.",
+                "de": "Die Tageskarte für Zone A kostet 7,80 €, vier Einzelfahrten kosten 12,80 €. Sechs Haltestellen sind zu viel für eine Kurzstrecke, und Zone B braucht er nicht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-airport",
+              "question": "Eine Frau fährt einmal von der Innenstadt zum Flughafen. Wie viel kostet ihre Einzelfahrt?",
+              "options": [
+                { "optionId": "o1", "text": "3,20 €" },
+                { "optionId": "o2", "text": "7,80 €" },
+                { "optionId": "o3", "text": "9,90 €" },
+                { "optionId": "o4", "text": "4,40 €" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The city centre is in zone A and the airport in zone B, so she needs Zonen A und B: 4,40 €. 3,20 € is for zone A only; the other two prices are for day tickets.",
+                "fr": "Le centre-ville est en zone A et l’aéroport en zone B : il lui faut Zonen A und B, 4,40 €. 3,20 €, c’est pour la zone A seule ; les deux autres prix sont ceux des tickets journée.",
+                "de": "Die Innenstadt liegt in Zone A, der Flughafen in Zone B. Sie braucht also Zonen A und B: 4,40 €. 3,20 € gilt nur für Zone A; die zwei anderen Preise sind für Tageskarten."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-stamp",
+              "statement": "Man entwertet die Fahrkarte erst nach der Fahrt.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: you stamp it vor Fahrtantritt, before the journey, at the stop. Without a stamp the ticket is not valid.",
+                "fr": "Faux : on la composte vor Fahrtantritt, avant le trajet, à l’arrêt. Sans tampon, le ticket n’est pas valable.",
+                "de": "Falsch: Man entwertet sie vor Fahrtantritt, also vor der Fahrt, an der Haltestelle. Ohne Stempel ist die Fahrkarte nicht gültig."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "What does a passenger do, from the machine to the bus? Put the steps in order.",
+            "fr": "Que fait un voyageur, du distributeur jusqu’au bus ? Remets les étapes dans l’ordre.",
+            "de": "Was macht ein Fahrgast, vom Automaten bis zum Bus? Bring die Schritte in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Er entwertet die Fahrkarte an der Haltestelle." },
+                {
+                  "pieceId": "p2",
+                  "text": "Er wählt die Fahrkarte, zum Beispiel eine Einzelfahrt."
+                },
+                { "pieceId": "p5", "text": "Er steigt in den Bus ein und fährt los." },
+                { "pieceId": "p1", "text": "Er wählt die Tarifzone." },
+                { "pieceId": "p3", "text": "Er bezahlt bar oder mit Karte." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "Zuerst the zone, dann the ticket, danach the payment. The ticket is stamped vor Fahrtantritt, so the passenger gets on last.",
+                "fr": "Zuerst la zone, dann le ticket, danach le paiement. On composte vor Fahrtantritt : le voyageur monte donc en dernier.",
+                "de": "Zuerst die Tarifzone, dann die Fahrkarte, danach das Bezahlen. Man entwertet vor Fahrtantritt, also steigt der Fahrgast zum Schluss ein."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 141,
+          "timeLimitS": 215,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-short",
+              "question": "Jonas fährt in Zone A nur zwei Haltestellen und möchte wenig bezahlen. Wie viel kostet seine Fahrkarte?",
+              "options": [
+                { "optionId": "o1", "text": "1,50 €" },
+                { "optionId": "o2", "text": "2,90 €" },
+                { "optionId": "o3", "text": "1,80 €" },
+                { "optionId": "o4", "text": "6,50 €" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Two stops are a Kurzstrecke (bis drei Haltestellen): 1,80 €. 1,50 € is the price of the extra ticket for zone B.",
+                "fr": "Deux arrêts, c’est une Kurzstrecke (bis drei Haltestellen) : 1,80 €. 1,50 €, c’est le prix du ticket supplémentaire pour la zone B.",
+                "de": "Zwei Haltestellen sind eine Kurzstrecke (bis drei Haltestellen): 1,80 €. 1,50 € kostet das Zusatzticket für Zone B."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-weekend",
+              "question": "Mia und Ben fahren am Samstag zusammen den ganzen Tag in Zone A. Sie möchten wenig bezahlen. Was kaufen sie?",
+              "options": [
+                { "optionId": "o1", "text": "Eine Tageskarte" },
+                { "optionId": "o2", "text": "Zwei Tageskarten" },
+                { "optionId": "o3", "text": "Eine Einzelfahrt" },
+                { "optionId": "o4", "text": "Zwei Kurzstrecken" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "At the weekend one day ticket is enough for two people: am Wochenende für zwei Personen. The single journey and the short trip are not for a whole day.",
+                "fr": "Le week-end, un seul ticket journée suffit pour deux personnes : am Wochenende für zwei Personen. L’aller simple et le trajet court ne couvrent pas toute une journée.",
+                "de": "Am Wochenende reicht eine Tageskarte für zwei Personen: am Wochenende für zwei Personen. Einzelfahrt und Kurzstrecke gelten nicht den ganzen Tag."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-return",
+              "statement": "Mit einer Einzelfahrt kann man in 60 Minuten hin- und zurückfahren.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the ticket is valid for 60 minutes, but keine Rückfahrt means you cannot use it for the way back.",
+                "fr": "Faux : le ticket est valable 60 minutes, mais keine Rückfahrt veut dire qu’on ne peut pas l’utiliser pour le retour.",
+                "de": "Falsch: Die Fahrkarte ist 60 Minuten gültig, aber keine Rückfahrt heißt: Für den Weg zurück gilt sie nicht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-beach",
+              "question": "Frau Koch hat schon eine Tageskarte für Zone A und möchte zum Strandbad fahren. Was muss sie noch kaufen?",
+              "options": [
+                { "optionId": "o1", "text": "Nichts, die Tageskarte ist genug" },
+                { "optionId": "o2", "text": "Eine Einzelfahrt für 2,90 €" },
+                { "optionId": "o3", "text": "Eine Kurzstrecke für 1,80 €" },
+                { "optionId": "o4", "text": "Ein Zusatzticket für 1,50 €" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The lido is in zone B, and her day ticket is for zone A. For this trip she also needs the Zusatzticket.",
+                "fr": "Le Strandbad est en zone B, et son ticket journée est pour la zone A. Pour ce trajet, il lui faut aussi le Zusatzticket.",
+                "de": "Das Strandbad liegt in Zone B, ihre Tageskarte ist für Zone A. Für diese Fahrt braucht sie auch das Zusatzticket."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-phone",
+              "statement": "Ein Handyticket muss man nicht entwerten.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Handytickets sind sofort gültig. Only the tickets from the machine have to be stamped.",
+                "fr": "Vrai : Handytickets sind sofort gültig. Seuls les tickets du distributeur doivent être compostés.",
+                "de": "Richtig: Handytickets sind sofort gültig. Nur die Fahrkarten aus dem Automaten muss man entwerten."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

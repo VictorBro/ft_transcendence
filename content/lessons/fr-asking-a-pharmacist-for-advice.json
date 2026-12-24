@@ -1,0 +1,1638 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-asking-a-pharmacist-for-advice",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Demander conseil au pharmacien",
+  "objective": {
+    "en": "Explain your symptoms to a pharmacist, say when they started and understand how to take the medicine.",
+    "fr": "Expliquer tes symptômes au pharmacien, dire depuis quand tu les as et comprendre comment prendre le médicament.",
+    "de": "Dem Apotheker deine Symptome erklären, sagen, seit wann du sie hast, und verstehen, wie du das Medikament nimmst."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:18:47.986Z",
+    "inputHashes": {
+      "outline": "4c90bdb4fac7a3964d8af97091bb6d6260e31da2acb192f601223154391f9847",
+      "brief": "316575c18e3eef4af6340a5ab1d94ab3b5ee75ec1c6e07661cf81fa080366bcd"
+    }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["mal-de-gorge", "toux", "pastille", "goutte"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "quelque-chose-pour",
+                "je-narrete-pas-de",
+                "depuis-quand",
+                "ca-a-commence",
+                "jen-prends-combien",
+                "vous-en-prenez",
+                "si-ca-ne-va-pas-mieux"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "pharmacien",
+                  "text": "Bonjour, madame. Je peux vous aider ?",
+                  "translation": {
+                    "en": "Hello, madam. Can I help you?",
+                    "de": "Guten Tag. Kann ich Ihnen helfen?"
+                  },
+                  "note": {
+                    "en": "A polite way to start serving a customer.",
+                    "fr": "Une façon polie de commencer à servir une cliente.",
+                    "de": "So beginnt man höflich, eine Kundin zu bedienen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "cliente",
+                  "text": "Bonjour, monsieur. Vous avez quelque chose pour le mal de gorge ?",
+                  "translation": {
+                    "en": "Hello. Do you have something for a sore throat?",
+                    "de": "Guten Tag. Haben Sie etwas gegen Halsschmerzen?"
+                  },
+                  "note": {
+                    "en": "She names the problem, not a medicine.",
+                    "fr": "Elle dit son problème, pas le nom d’un médicament.",
+                    "de": "Sie nennt das Problem, nicht ein Medikament."
+                  },
+                  "expressionIds": ["quelque-chose-pour"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "pharmacien",
+                  "text": "Oui, bien sûr. Vous avez d’autres symptômes ?",
+                  "translation": {
+                    "en": "Yes, of course. Do you have any other symptoms?",
+                    "de": "Ja, natürlich. Haben Sie noch andere Symptome?"
+                  },
+                  "note": {
+                    "en": "Before autres, des becomes d’.",
+                    "fr": "Devant autres, des devient d’.",
+                    "de": "Vor autres wird des zu d’."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "cliente",
+                  "text": "Oui, j’ai le nez qui coule et je n’arrête pas de tousser.",
+                  "translation": {
+                    "en": "Yes, I have a runny nose and I can’t stop coughing.",
+                    "de": "Ja, mir läuft die Nase und ich muss ständig husten."
+                  },
+                  "note": {
+                    "en": "Je n’arrête pas de + infinitive: it happens again and again.",
+                    "fr": "Je n’arrête pas de + infinitif : ça revient tout le temps.",
+                    "de": "Je n’arrête pas de + Infinitiv: Es passiert immer wieder."
+                  },
+                  "expressionIds": ["je-narrete-pas-de"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "pharmacien",
+                  "text": "Vous avez ça depuis quand ?",
+                  "translation": {
+                    "en": "How long have you had this?",
+                    "de": "Seit wann haben Sie das?"
+                  },
+                  "note": {
+                    "en": "Ça means all the symptoms she has just described.",
+                    "fr": "Ça, ce sont tous les symptômes qu’elle vient de décrire.",
+                    "de": "Ça meint alle Symptome, die sie gerade beschrieben hat."
+                  },
+                  "expressionIds": ["depuis-quand"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "cliente",
+                  "text": "Ça a commencé avant-hier, et j’ai mal à la gorge depuis ce matin.",
+                  "translation": {
+                    "en": "It started the day before yesterday, and my throat has been sore since this morning.",
+                    "de": "Es hat vorgestern angefangen, und seit heute Morgen habe ich Halsschmerzen."
+                  },
+                  "note": {
+                    "en": "Passé composé for the start, present with depuis for what continues.",
+                    "fr": "Passé composé pour le début, présent avec depuis pour ce qui continue.",
+                    "de": "Passé composé für den Anfang, Präsens mit depuis für das, was andauert."
+                  },
+                  "expressionIds": ["ca-a-commence"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "pharmacien",
+                  "text": "Vous avez de la fièvre ?",
+                  "translation": { "en": "Do you have a temperature?", "de": "Haben Sie Fieber?" },
+                  "note": {
+                    "en": "A question pharmacists often ask.",
+                    "fr": "Une question que les pharmaciens posent souvent.",
+                    "de": "Eine Frage, die Apotheker oft stellen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "cliente",
+                  "text": "Non, je n’ai pas de fièvre.",
+                  "translation": {
+                    "en": "No, I don’t have a temperature.",
+                    "de": "Nein, ich habe kein Fieber."
+                  },
+                  "note": {
+                    "en": "After pas, de la becomes de.",
+                    "fr": "Après pas, de la devient de.",
+                    "de": "Nach pas wird de la zu de."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "pharmacien",
+                  "text": "Alors, je vous conseille ces comprimés et un sirop pour la toux.",
+                  "translation": {
+                    "en": "Then I recommend these tablets and a cough syrup.",
+                    "de": "Dann empfehle ich Ihnen diese Tabletten und einen Hustensaft."
+                  },
+                  "note": {
+                    "en": "Je vous conseille + a product: the pharmacist recommends it.",
+                    "fr": "Je vous conseille + un produit : le pharmacien le recommande.",
+                    "de": "Je vous conseille + ein Produkt: Der Apotheker empfiehlt es."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "cliente",
+                  "text": "D’accord. Les comprimés, j’en prends combien par jour ?",
+                  "translation": {
+                    "en": "All right. The tablets, how many do I take a day?",
+                    "de": "In Ordnung. Die Tabletten, wie viele nehme ich pro Tag?"
+                  },
+                  "note": {
+                    "en": "En stands for the tablets.",
+                    "fr": "En remplace les comprimés.",
+                    "de": "En steht für die Tabletten."
+                  },
+                  "expressionIds": ["jen-prends-combien"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "pharmacien",
+                  "text": "Vous en prenez un matin et soir, après les repas.",
+                  "translation": {
+                    "en": "You take one in the morning and one in the evening, after meals.",
+                    "de": "Sie nehmen morgens und abends eine, nach dem Essen."
+                  },
+                  "note": {
+                    "en": "Un matin et soir: one in the morning and one in the evening, so two a day.",
+                    "fr": "Un matin et soir : un le matin et un le soir, donc deux par jour.",
+                    "de": "Un matin et soir: morgens eine und abends eine, also zwei pro Tag."
+                  },
+                  "expressionIds": ["vous-en-prenez"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "cliente",
+                  "text": "Très bien. Et pendant combien de temps ?",
+                  "translation": {
+                    "en": "Very good. And for how long?",
+                    "de": "Sehr gut. Und wie lange?"
+                  },
+                  "note": {
+                    "en": "Pendant asks about the length of the treatment.",
+                    "fr": "Pendant sert ici à demander la durée du traitement.",
+                    "de": "Mit pendant fragt sie hier nach der Dauer der Behandlung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "pharmacien",
+                  "text": "Pendant trois jours. Si ça ne va pas mieux après, allez voir un médecin.",
+                  "translation": {
+                    "en": "For three days. If it’s not getting better after that, go and see a doctor.",
+                    "de": "Drei Tage lang. Wenn es danach nicht besser wird, gehen Sie zum Arzt."
+                  },
+                  "note": {
+                    "en": "Si + present, then the imperative to give advice.",
+                    "fr": "Si + présent, puis l’impératif pour donner un conseil.",
+                    "de": "Si + Präsens, dann der Imperativ für einen Rat."
+                  },
+                  "expressionIds": ["si-ca-ne-va-pas-mieux"]
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "cliente",
+                  "text": "D’accord. Merci beaucoup, monsieur. Au revoir !",
+                  "translation": {
+                    "en": "All right. Thank you very much. Goodbye!",
+                    "de": "In Ordnung. Vielen Dank. Auf Wiedersehen!"
+                  },
+                  "note": {
+                    "en": "She thanks him and says goodbye.",
+                    "fr": "Elle le remercie et dit au revoir.",
+                    "de": "Sie bedankt sich und verabschiedet sich."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "quelque-chose-pour",
+                  "answerExplanation": {
+                    "en": "Quelque chose means something; pour introduces the problem.",
+                    "fr": "Quelque chose, c’est un produit que tu ne connais pas ; pour introduit le problème.",
+                    "de": "Quelque chose heißt etwas; pour leitet das Problem ein."
+                  }
+                },
+                {
+                  "id": "je-narrete-pas-de",
+                  "answerExplanation": {
+                    "en": "Arrêter means to stop: it goes on and on.",
+                    "fr": "Arrêter au négatif : ça continue tout le temps.",
+                    "de": "Arrêter heißt aufhören: Es hört nicht auf."
+                  }
+                },
+                {
+                  "id": "depuis-quand",
+                  "answerExplanation": {
+                    "en": "Depuis quand asks for the starting point.",
+                    "fr": "Depuis quand demande le point de départ.",
+                    "de": "Depuis quand fragt nach dem Anfangspunkt."
+                  }
+                },
+                {
+                  "id": "ca-a-commence",
+                  "answerExplanation": {
+                    "en": "Commencer in the passé composé: the start of the symptoms.",
+                    "fr": "Commencer au passé composé : le début des symptômes.",
+                    "de": "Commencer im Passé composé: der Anfang der Symptome."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "jen-prends-combien",
+                  "answerExplanation": {
+                    "en": "Combien asks for the number, par jour means a day.",
+                    "fr": "Combien demande le nombre, par jour veut dire chaque jour.",
+                    "de": "Combien fragt nach der Anzahl, par jour heißt pro Tag."
+                  }
+                },
+                {
+                  "id": "vous-en-prenez",
+                  "answerExplanation": {
+                    "en": "The pharmacist gives the dose; en stands for the medicine.",
+                    "fr": "Le pharmacien donne la dose ; en remplace le médicament.",
+                    "de": "Der Apotheker nennt die Dosis; en steht für das Medikament."
+                  }
+                },
+                {
+                  "id": "si-ca-ne-va-pas-mieux",
+                  "answerExplanation": {
+                    "en": "Si introduces the condition; mieux means better.",
+                    "fr": "Si introduit la condition ; mieux est le comparatif de bien.",
+                    "de": "Si leitet die Bedingung ein; mieux heißt besser."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "mal-de-gorge",
+                  "answerExplanation": {
+                    "en": "La gorge is the throat: un mal de gorge.",
+                    "fr": "La gorge est dans le cou : un mal de gorge.",
+                    "de": "La gorge ist der Hals von innen: un mal de gorge."
+                  }
+                },
+                {
+                  "id": "toux",
+                  "answerExplanation": {
+                    "en": "Une toux goes with the verb tousser.",
+                    "fr": "Une toux va avec le verbe tousser.",
+                    "de": "Une toux gehört zum Verb tousser."
+                  }
+                },
+                {
+                  "id": "pastille",
+                  "answerExplanation": {
+                    "en": "Une pastille melts in your mouth.",
+                    "fr": "Une pastille fond dans la bouche.",
+                    "de": "Une pastille zergeht im Mund."
+                  }
+                },
+                {
+                  "id": "goutte",
+                  "answerExplanation": {
+                    "en": "Une goutte is a very small amount of liquid.",
+                    "fr": "Une goutte est une toute petite quantité de liquide.",
+                    "de": "Une goutte ist eine sehr kleine Menge Flüssigkeit."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["mal-de-gorge", "toux", "pastille", "goutte"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "quelque-chose-pour",
+              "context": {
+                "roleId": "pharmacien",
+                "text": "Bonjour, madame. Je peux vous aider ?"
+              },
+              "roleId": "cliente",
+              "before": "Oui, bonjour.",
+              "after": "le rhume ?",
+              "choiceExpressionIds": [
+                "je-narrete-pas-de",
+                "quelque-chose-pour",
+                "ca-a-commence",
+                "vous-en-prenez"
+              ],
+              "answerExplanation": {
+                "en": "She asks for a medicine: Vous avez quelque chose pour + the illness.",
+                "fr": "Elle demande un médicament : Vous avez quelque chose pour + la maladie.",
+                "de": "Sie fragt nach einem Medikament: Vous avez quelque chose pour + die Krankheit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "je-narrete-pas-de",
+              "context": { "roleId": "pharmacien", "text": "Qu’est-ce que vous avez, madame ?" },
+              "roleId": "cliente",
+              "before": "",
+              "after": "tousser la nuit.",
+              "choiceExpressionIds": [
+                "ca-a-commence",
+                "vous-en-prenez",
+                "quelque-chose-pour",
+                "je-narrete-pas-de"
+              ],
+              "answerExplanation": {
+                "en": "She describes a symptom: Je n’arrête pas de + infinitive.",
+                "fr": "Elle décrit un symptôme : Je n’arrête pas de + infinitif.",
+                "de": "Sie beschreibt ein Symptom: Je n’arrête pas de + Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "depuis-quand",
+              "context": { "roleId": "cliente", "text": "J’ai mal au ventre, monsieur." },
+              "roleId": "pharmacien",
+              "before": "Ah bon ?",
+              "after": "",
+              "choiceExpressionIds": [
+                "depuis-quand",
+                "jen-prends-combien",
+                "quelque-chose-pour",
+                "si-ca-ne-va-pas-mieux"
+              ],
+              "answerExplanation": {
+                "en": "The pharmacist wants to know when the pain started.",
+                "fr": "Le pharmacien veut savoir quand la douleur a commencé.",
+                "de": "Der Apotheker möchte wissen, wann die Schmerzen angefangen haben."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "ca-a-commence",
+              "context": { "roleId": "pharmacien", "text": "Vous êtes malade depuis longtemps ?" },
+              "roleId": "cliente",
+              "before": "Non.",
+              "after": "hier soir.",
+              "choiceExpressionIds": [
+                "vous-en-prenez",
+                "je-narrete-pas-de",
+                "ca-a-commence",
+                "quelque-chose-pour"
+              ],
+              "answerExplanation": {
+                "en": "Hier soir gives the moment when it began: Ça a commencé.",
+                "fr": "Hier soir donne le moment du début : Ça a commencé.",
+                "de": "Hier soir nennt den Zeitpunkt des Anfangs: Ça a commencé."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "jen-prends-combien",
+              "context": { "roleId": "pharmacien", "text": "Voilà vos pastilles pour la gorge." },
+              "roleId": "cliente",
+              "before": "Merci.",
+              "after": "",
+              "choiceExpressionIds": [
+                "depuis-quand",
+                "jen-prends-combien",
+                "si-ca-ne-va-pas-mieux",
+                "ca-a-commence"
+              ],
+              "answerExplanation": {
+                "en": "She has the lozenges and asks for the dose.",
+                "fr": "Elle a les pastilles et demande la dose.",
+                "de": "Sie hat die Lutschtabletten und fragt nach der Dosis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "vous-en-prenez",
+              "context": {
+                "roleId": "cliente",
+                "text": "Et les comprimés, c’est combien par jour ?"
+              },
+              "roleId": "pharmacien",
+              "before": "",
+              "after": "deux par jour, avant les repas.",
+              "choiceExpressionIds": [
+                "vous-en-prenez",
+                "ca-a-commence",
+                "quelque-chose-pour",
+                "je-narrete-pas-de"
+              ],
+              "answerExplanation": {
+                "en": "The pharmacist gives the dose: Vous en prenez + number.",
+                "fr": "Le pharmacien donne la dose : Vous en prenez + nombre.",
+                "de": "Der Apotheker nennt die Dosis: Vous en prenez + Zahl."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "si-ca-ne-va-pas-mieux",
+              "context": { "roleId": "cliente", "text": "Et si le sirop ne marche pas ?" },
+              "roleId": "pharmacien",
+              "before": "",
+              "after": "dans trois jours, allez chez le médecin.",
+              "choiceExpressionIds": [
+                "je-narrete-pas-de",
+                "ca-a-commence",
+                "si-ca-ne-va-pas-mieux",
+                "quelque-chose-pour"
+              ],
+              "answerExplanation": {
+                "en": "A condition, then advice: Si ça ne va pas mieux …, allez …",
+                "fr": "Une condition, puis un conseil : Si ça ne va pas mieux …, allez …",
+                "de": "Eine Bedingung, dann ein Rat: Si ça ne va pas mieux …, allez …"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "quelque-chose-pour",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "avez" },
+                { "tokenId": "t3", "text": "quelque chose" },
+                { "tokenId": "t4", "text": "pour" },
+                { "tokenId": "t5", "text": "la toux ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Vous avez quelque chose pour, then the problem.",
+                "fr": "Vous avez quelque chose pour, puis le problème.",
+                "de": "Vous avez quelque chose pour, dann das Problem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "je-narrete-pas-de",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je" },
+                { "tokenId": "t2", "text": "n’arrête" },
+                { "tokenId": "t3", "text": "pas" },
+                { "tokenId": "t4", "text": "de" },
+                { "tokenId": "t5", "text": "tousser" },
+                { "tokenId": "t6", "text": "depuis lundi." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "N’ and pas go around arrête; de comes before the infinitive.",
+                "fr": "N’ et pas entourent arrête ; de vient avant l’infinitif.",
+                "de": "N’ und pas umschließen arrête; de steht vor dem Infinitiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "depuis-quand",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "D’accord." },
+                { "tokenId": "t2", "text": "Vous" },
+                { "tokenId": "t3", "text": "avez" },
+                { "tokenId": "t4", "text": "ça" },
+                { "tokenId": "t5", "text": "depuis" },
+                { "tokenId": "t6", "text": "quand ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "In this spoken question, depuis quand stays at the end.",
+                "fr": "Dans cette question orale, depuis quand reste à la fin.",
+                "de": "In dieser mündlichen Frage steht depuis quand am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "ca-a-commence",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ça" },
+                { "tokenId": "t2", "text": "a" },
+                { "tokenId": "t3", "text": "commencé" },
+                { "tokenId": "t4", "text": "samedi" },
+                { "tokenId": "t5", "text": "matin." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Ça a commencé, then the moment: samedi matin.",
+                "fr": "Ça a commencé, puis le moment : samedi matin.",
+                "de": "Ça a commencé, dann der Zeitpunkt: samedi matin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "jen-prends-combien",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ces pastilles," },
+                { "tokenId": "t2", "text": "j’en" },
+                { "tokenId": "t3", "text": "prends" },
+                { "tokenId": "t4", "text": "combien" },
+                { "tokenId": "t5", "text": "par jour ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5"],
+                ["t1", "t4", "t2", "t3", "t5"]
+              ],
+              "answerExplanation": {
+                "en": "Name the medicine first; en then replaces it before the verb.",
+                "fr": "On nomme d’abord le médicament ; en le remplace ensuite devant le verbe.",
+                "de": "Zuerst das Medikament; en ersetzt es dann vor dem Verb."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "vous-en-prenez",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vous" },
+                { "tokenId": "t2", "text": "en" },
+                { "tokenId": "t3", "text": "prenez" },
+                { "tokenId": "t4", "text": "une" },
+                { "tokenId": "t5", "text": "après" },
+                { "tokenId": "t6", "text": "le dîner." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "En comes before the verb, the number after it. Une stands for a feminine noun, such as une pastille.",
+                "fr": "En est devant le verbe, le nombre après. Une remplace un nom féminin, par exemple une pastille.",
+                "de": "En steht vor dem Verb, die Zahl danach. Une steht für ein feminines Nomen, zum Beispiel une pastille."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "si-ca-ne-va-pas-mieux",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Si ça" },
+                { "tokenId": "t2", "text": "ne va" },
+                { "tokenId": "t3", "text": "pas" },
+                { "tokenId": "t4", "text": "mieux" },
+                { "tokenId": "t5", "text": "demain," },
+                { "tokenId": "t6", "text": "revenez" },
+                { "tokenId": "t7", "text": "me voir." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The condition with si comes first, then the advice after the comma.",
+                "fr": "La condition avec si vient d’abord, puis le conseil après la virgule.",
+                "de": "Zuerst die Bedingung mit si, dann nach dem Komma der Rat."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "quelque-chose-pour",
+              "context": {
+                "roleId": "pharmacien",
+                "text": "Bonjour, madame. Vous cherchez quelque chose ?"
+              },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "Vous en prenez deux par jour." },
+                { "optionId": "o2", "text": "Oui. Vous avez quelque chose pour le mal de tête ?" },
+                { "optionId": "o3", "text": "Pendant cinq jours." },
+                { "optionId": "o4", "text": "Non, je n’ai pas de fièvre." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The pharmacist offers help: she says what she needs a medicine for.",
+                "fr": "Le pharmacien propose son aide : elle dit pour quel problème elle cherche un médicament.",
+                "de": "Der Apotheker bietet Hilfe an: Sie sagt, wogegen sie ein Medikament sucht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "je-narrete-pas-de",
+              "context": { "roleId": "pharmacien", "text": "Qu’est-ce qui ne va pas, madame ?" },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "Je n’arrête pas de tousser et je dors mal." },
+                { "optionId": "o2", "text": "J’en prends combien par jour ?" },
+                { "optionId": "o3", "text": "Après les repas." },
+                { "optionId": "o4", "text": "Merci, bonne journée !" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks what is wrong: she describes her symptoms.",
+                "fr": "Il demande quel est le problème : elle décrit ses symptômes.",
+                "de": "Er fragt, was ihr fehlt: Sie beschreibt ihre Symptome."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "depuis-quand",
+              "context": {
+                "roleId": "cliente",
+                "text": "J’ai mal à la gorge et j’ai le nez qui coule."
+              },
+              "roleId": "pharmacien",
+              "options": [
+                { "optionId": "o1", "text": "Vous en prenez deux." },
+                { "optionId": "o2", "text": "Merci, au revoir !" },
+                { "optionId": "o3", "text": "Avec un verre d’eau." },
+                { "optionId": "o4", "text": "Je vois. Vous avez ça depuis quand ?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "After the symptoms, the pharmacist asks when they started.",
+                "fr": "Après les symptômes, le pharmacien demande quand ils ont commencé.",
+                "de": "Nach den Symptomen fragt der Apotheker, wann sie angefangen haben."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "ca-a-commence",
+              "context": {
+                "roleId": "pharmacien",
+                "text": "Vous toussez depuis combien de temps ?"
+              },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "Trois fois par jour." },
+                { "optionId": "o2", "text": "Dans trois jours." },
+                { "optionId": "o3", "text": "Ça a commencé il y a trois jours." },
+                { "optionId": "o4", "text": "J’en prends trois." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Il y a trois jours places the start in the past.",
+                "fr": "Il y a trois jours place le début dans le passé.",
+                "de": "Il y a trois jours legt den Anfang in die Vergangenheit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "jen-prends-combien",
+              "context": { "roleId": "pharmacien", "text": "Voilà vos comprimés, madame." },
+              "roleId": "cliente",
+              "options": [
+                { "optionId": "o1", "text": "Vous avez ça depuis quand ?" },
+                { "optionId": "o2", "text": "Merci. J’en prends combien par jour ?" },
+                { "optionId": "o3", "text": "Ça a commencé hier." },
+                { "optionId": "o4", "text": "Oui, j’ai de la fièvre." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She receives the tablets and asks for the dose.",
+                "fr": "Elle reçoit les comprimés et demande la dose.",
+                "de": "Sie bekommt die Tabletten und fragt nach der Dosis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "vous-en-prenez",
+              "context": { "roleId": "cliente", "text": "Les comprimés, je les prends quand ?" },
+              "roleId": "pharmacien",
+              "options": [
+                { "optionId": "o1", "text": "Depuis hier soir." },
+                { "optionId": "o2", "text": "Vous toussez beaucoup ?" },
+                { "optionId": "o3", "text": "Vous en prenez un le matin et un le soir." },
+                { "optionId": "o4", "text": "Ça a commencé ce matin." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She asks when to take the tablets: he gives the times.",
+                "fr": "Elle demande quand prendre les comprimés : il donne les moments.",
+                "de": "Sie fragt, wann sie die Tabletten nehmen soll: Er nennt die Zeiten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "si-ca-ne-va-pas-mieux",
+              "context": {
+                "roleId": "cliente",
+                "text": "Et si j’ai encore mal dans une semaine ?"
+              },
+              "roleId": "pharmacien",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Si ça ne va pas mieux, prenez rendez-vous chez le médecin."
+                },
+                { "optionId": "o2", "text": "Ça a commencé il y a une semaine." },
+                { "optionId": "o3", "text": "Vous avez ça depuis quand ?" },
+                { "optionId": "o4", "text": "Non, je n’ai pas mal." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She worries about later: he tells her what to do in that case.",
+                "fr": "Elle pense à la suite : il lui dit quoi faire dans ce cas.",
+                "de": "Sie denkt an später: Er sagt ihr, was sie in diesem Fall tun soll."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-mal-de-gorge",
+              "wordId": "mal-de-gorge",
+              "prompt": { "en": "sore throat (m…)", "de": "Halsschmerzen (m…)" },
+              "accepted": {
+                "answers": [
+                  "un mal de gorge",
+                  "le mal de gorge",
+                  "des maux de gorge",
+                  "les maux de gorge"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Masculine noun: un mal de gorge.",
+                "fr": "Nom masculin : un mal de gorge.",
+                "de": "Maskulines Nomen: un mal de gorge."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-toux",
+              "wordId": "toux",
+              "prompt": { "en": "cough (noun)", "de": "Husten (Nomen)" },
+              "accepted": { "answers": ["une toux", "la toux"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une toux, with a silent -x.",
+                "fr": "Nom féminin : une toux, avec un -x muet.",
+                "de": "Feminines Nomen: une toux, mit stummem -x."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-pastille",
+              "wordId": "pastille",
+              "prompt": { "en": "lozenge (p…)", "de": "Lutschtablette (p…)" },
+              "accepted": { "answers": ["une pastille", "la pastille"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une pastille.",
+                "fr": "Nom féminin : une pastille.",
+                "de": "Feminines Nomen: une pastille."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-goutte",
+              "wordId": "goutte",
+              "prompt": { "en": "drop (of liquid)", "de": "Tropfen (Flüssigkeit, Singular)" },
+              "accepted": { "answers": ["une goutte", "la goutte"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une goutte, with double t.",
+                "fr": "Nom féminin : une goutte, avec deux t.",
+                "de": "Feminines Nomen: une goutte, mit Doppel-t."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "je-narrete-pas-de",
+              "context": { "roleId": "pharmacien", "text": "Vous dormez bien, madame ?" },
+              "roleId": "cliente",
+              "tokens": [
+                { "tokenId": "t1", "text": "toussé la nuit." },
+                { "tokenId": "t2", "text": "Non, je" },
+                { "tokenId": "t3", "text": "de" },
+                { "tokenId": "t4", "text": "n’arrête pas" },
+                { "tokenId": "t5", "text": "à" },
+                { "tokenId": "t6", "text": "tousser la nuit." }
+              ],
+              "distractorTokenIds": ["t1", "t5"],
+              "acceptedOrders": [["t2", "t4", "t3", "t6"]],
+              "answerExplanation": {
+                "en": "Arrêter is followed by de + infinitive: de tousser, not à, and not the participle toussé.",
+                "fr": "Arrêter est suivi de de + infinitif : de tousser, pas à, ni le participe toussé.",
+                "de": "Nach arrêter steht de + Infinitiv: de tousser, nicht à und nicht das Partizip toussé."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "depuis-quand",
+              "context": { "roleId": "cliente", "text": "J’ai mal au dos, monsieur." },
+              "roleId": "pharmacien",
+              "tokens": [
+                { "tokenId": "t1", "text": "pendant quand ?" },
+                { "tokenId": "t2", "text": "avez" },
+                { "tokenId": "t3", "text": "Je comprends. Vous" },
+                { "tokenId": "t4", "text": "êtes" },
+                { "tokenId": "t5", "text": "depuis quand ?" },
+                { "tokenId": "t6", "text": "ça" }
+              ],
+              "distractorTokenIds": ["t1", "t4"],
+              "acceptedOrders": [["t3", "t2", "t6", "t5"]],
+              "answerExplanation": {
+                "en": "Depuis quand asks for the starting point; pendant does not go with quand here. The verb is avoir, not être.",
+                "fr": "Depuis quand demande le point de départ ; pendant ne va pas avec quand ici. Le verbe est avoir, pas être.",
+                "de": "Depuis quand fragt nach dem Anfang; pendant passt hier nicht zu quand. Das Verb ist avoir, nicht être."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "jen-prends-combien",
+              "context": {
+                "roleId": "pharmacien",
+                "text": "Voilà les pastilles pour votre gorge."
+              },
+              "roleId": "cliente",
+              "tokens": [
+                { "tokenId": "t1", "text": "combien" },
+                { "tokenId": "t2", "text": "prend" },
+                { "tokenId": "t3", "text": "Très bien. J’en" },
+                { "tokenId": "t4", "text": "par jour ?" },
+                { "tokenId": "t5", "text": "depuis" },
+                { "tokenId": "t6", "text": "prends" }
+              ],
+              "distractorTokenIds": ["t2", "t5"],
+              "acceptedOrders": [["t3", "t6", "t1", "t4"]],
+              "answerExplanation": {
+                "en": "With je, prendre ends in -s: je prends. Depuis has no place in a question about the dose.",
+                "fr": "Avec je, prendre finit en -s : je prends. Depuis n’a pas sa place dans une question sur la dose.",
+                "de": "Mit je endet prendre auf -s: je prends. Depuis hat in einer Frage nach der Dosis keinen Platz."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "si-ca-ne-va-pas-mieux",
+              "context": {
+                "roleId": "cliente",
+                "text": "Et si je suis encore malade lundi, monsieur ?"
+              },
+              "roleId": "pharmacien",
+              "tokens": [
+                { "tokenId": "t1", "text": "meilleur," },
+                { "tokenId": "t2", "text": "ne va pas" },
+                { "tokenId": "t3", "text": "Si ça" },
+                { "tokenId": "t4", "text": "allez chez le médecin." },
+                { "tokenId": "t5", "text": "ne vont pas" },
+                { "tokenId": "t6", "text": "mieux," }
+              ],
+              "distractorTokenIds": ["t1", "t5"],
+              "acceptedOrders": [["t3", "t2", "t6", "t4"]],
+              "answerExplanation": {
+                "en": "With the verb aller, use mieux, not meilleur; ça takes a singular verb: va.",
+                "fr": "Avec le verbe aller, on dit mieux, pas meilleur ; ça demande un verbe au singulier : va.",
+                "de": "Beim Verb aller steht mieux, nicht meilleur; ça verlangt ein Verb im Singular: va."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "pharmacien",
+                  "before": "Bonsoir, madame. Je peux vous aider ?",
+                  "translation": {
+                    "en": "Good evening, madam. Can I help you?",
+                    "de": "Guten Abend. Kann ich Ihnen helfen?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "cliente",
+                  "before": "Bonsoir, monsieur.",
+                  "translation": {
+                    "en": "Good evening. Do you have something for a cold?",
+                    "de": "Guten Abend. Haben Sie etwas gegen Schnupfen?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "quelque-chose-pour",
+                    "accepted": {
+                      "answers": [
+                        "Vous avez quelque chose pour",
+                        "Est-ce que vous avez quelque chose pour",
+                        "Avez-vous quelque chose pour",
+                        "Vous avez quelque chose contre",
+                        "Est-ce que vous avez quelque chose contre",
+                        "Avez-vous quelque chose contre"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for a medicine: Vous avez quelque chose pour + the illness.",
+                      "fr": "Elle demande un médicament : Vous avez quelque chose pour + la maladie.",
+                      "de": "Sie fragt nach einem Medikament: Vous avez quelque chose pour + die Krankheit."
+                    }
+                  },
+                  "after": "le rhume ? (avoir au présent, quelque chose)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "pharmacien",
+                  "before": "Oui. Quels sont vos symptômes ?",
+                  "translation": {
+                    "en": "Yes. What are your symptoms?",
+                    "de": "Ja. Welche Symptome haben Sie?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "cliente",
+                  "before": "J’ai mal à la tête et",
+                  "translation": {
+                    "en": "I have a headache and I can’t stop coughing.",
+                    "de": "Ich habe Kopfschmerzen und muss ständig husten."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "je-narrete-pas-de",
+                    "accepted": {
+                      "answers": [
+                        "je n’arrête pas de",
+                        "je n’arrête plus de",
+                        "j’arrête pas de",
+                        "j’arrête plus de"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The symptom keeps coming back: je n’arrête pas de + infinitive.",
+                      "fr": "Le symptôme revient tout le temps : je n’arrête pas de + infinitif.",
+                      "de": "Das Symptom kommt immer wieder: je n’arrête pas de + Infinitiv."
+                    }
+                  },
+                  "after": "tousser. (arrêter)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "pharmacien",
+                  "before": "Vous êtes malade depuis quand ?",
+                  "translation": {
+                    "en": "How long have you been ill?",
+                    "de": "Seit wann sind Sie krank?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "cliente",
+                  "before": "",
+                  "translation": {
+                    "en": "It started yesterday morning.",
+                    "de": "Es hat gestern Morgen angefangen."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "ca-a-commence",
+                    "accepted": { "answers": ["Ça a commencé", "Cela a commencé"] },
+                    "answerExplanation": {
+                      "en": "She gives the start of the illness in the passé composé: Ça a commencé.",
+                      "fr": "Elle donne le début de la maladie au passé composé : Ça a commencé.",
+                      "de": "Sie nennt den Beginn der Krankheit im Passé composé: Ça a commencé."
+                    }
+                  },
+                  "after": "hier matin. (commencer)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "pharmacien",
+                  "before": "Je vous conseille ces comprimés.",
+                  "translation": {
+                    "en": "I recommend these tablets.",
+                    "de": "Ich empfehle Ihnen diese Tabletten."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "cliente",
+                  "before": "Merci, monsieur.",
+                  "translation": {
+                    "en": "Thank you. How many do I take a day?",
+                    "de": "Danke. Wie viele nehme ich pro Tag?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "jen-prends-combien",
+                    "accepted": {
+                      "answers": [
+                        "J’en prends combien par jour",
+                        "Combien j’en prends par jour",
+                        "Combien est-ce que j’en prends par jour",
+                        "J’en prends combien chaque jour",
+                        "Combien j’en prends chaque jour",
+                        "Combien est-ce que j’en prends chaque jour",
+                        "Par jour, j’en prends combien",
+                        "Combien en prends-je par jour"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for the dose; en replaces the tablets.",
+                      "fr": "Elle demande la dose ; en remplace les comprimés.",
+                      "de": "Sie fragt nach der Dosis; en ersetzt die Tabletten."
+                    }
+                  },
+                  "after": "? (je, en, prendre au présent)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "pharmacien",
+                  "before": "",
+                  "translation": {
+                    "en": "You take three a day, with meals.",
+                    "de": "Sie nehmen drei pro Tag, zu den Mahlzeiten."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "vous-en-prenez",
+                    "accepted": { "answers": ["Vous en prenez"] },
+                    "answerExplanation": {
+                      "en": "The dose: Vous en prenez + number, with en before the verb.",
+                      "fr": "La dose : Vous en prenez + nombre, avec en devant le verbe.",
+                      "de": "Die Dosis: Vous en prenez + Zahl, mit en vor dem Verb."
+                    }
+                  },
+                  "after": "trois par jour, pendant les repas. (vous, en, prendre au présent)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "cliente",
+                  "before": "Et pendant combien de jours ?",
+                  "translation": {
+                    "en": "And for how many days?",
+                    "de": "Und wie viele Tage lang?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "pharmacien",
+                  "before": "Pendant quatre jours.",
+                  "translation": {
+                    "en": "For four days. If it’s not getting better after that, come back and see me.",
+                    "de": "Vier Tage lang. Wenn es danach nicht besser wird, kommen Sie wieder zu mir."
+                  },
+                  "gap": {
+                    "gapId": "gap-11",
+                    "expressionId": "si-ca-ne-va-pas-mieux",
+                    "accepted": {
+                      "answers": [
+                        "Si ça ne va pas mieux",
+                        "Si cela ne va pas mieux",
+                        "Si ça ne va toujours pas mieux",
+                        "Si cela ne va toujours pas mieux",
+                        "Si vous n’allez pas mieux",
+                        "Si vous n’allez toujours pas mieux",
+                        "Si ça va pas mieux"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He gives a condition before his advice: Si ça ne va pas mieux.",
+                      "fr": "Il donne une condition avant son conseil : Si ça ne va pas mieux.",
+                      "de": "Er nennt vor seinem Rat eine Bedingung: Si ça ne va pas mieux."
+                    }
+                  },
+                  "after": "après, revenez me voir. (si, aller, mieux)"
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "cliente",
+                  "before": "D’accord. Merci et bonne soirée !",
+                  "translation": {
+                    "en": "All right. Thank you and have a nice evening!",
+                    "de": "In Ordnung. Danke und einen schönen Abend!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

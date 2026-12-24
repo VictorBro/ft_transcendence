@@ -1,0 +1,1575 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-dealing-with-a-travel-problem",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Train annulé, valise perdue : que faire ?",
+  "objective": {
+    "en": "Explain a travel problem (cancelled train, lost suitcase, broken-down car) and ask for a solution.",
+    "fr": "Expliquer un problème en voyage (train annulé, valise perdue, voiture en panne) et demander une solution.",
+    "de": "Ein Problem auf Reisen erklären (Zug fällt aus, Koffer verloren, Autopanne) und nach einer Lösung fragen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:47:11.077Z",
+    "inputHashes": {
+      "outline": "c24a1dd0d61a73bc9e23744939e428b5e6ed935cf00dd8a28391e25e58a12428",
+      "brief": "dbf070ce79b7c06ed6fdf5c59dadc9b36bc789831ead9cd324ea9494ff202410"
+    }
+  },
+  "kind": "functions",
+  "theme": "travel",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["solution", "remboursement", "depanneuse", "garage"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "que-se-passe",
+                "train-annule",
+                "jai-perdu",
+                "voiture-panne",
+                "je-peux-faire",
+                "autre-train",
+                "pas-inquieter"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "employe",
+                  "text": "Bonjour, madame. Qu’est-ce qui se passe ?",
+                  "translation": {
+                    "en": "Hello, madam. What’s going on?",
+                    "de": "Guten Tag. Was ist los?"
+                  },
+                  "note": {
+                    "en": "The employee asks her to explain the problem.",
+                    "fr": "L’employé lui demande d’expliquer le problème.",
+                    "de": "Der Angestellte bittet sie, das Problem zu erklären."
+                  },
+                  "expressionIds": ["que-se-passe"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "voyageuse",
+                  "text": "Bonjour. Mon train est annulé et je dois aller à Nantes ce soir.",
+                  "translation": {
+                    "en": "Hello. My train is cancelled and I have to go to Nantes this evening.",
+                    "de": "Guten Tag. Mein Zug fällt aus und ich muss heute Abend nach Nantes."
+                  },
+                  "note": {
+                    "en": "She states the problem, then says what she needs.",
+                    "fr": "Elle dit le problème, puis ce qu’elle doit faire.",
+                    "de": "Sie nennt das Problem und sagt dann, was sie tun muss."
+                  },
+                  "expressionIds": ["train-annule"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "employe",
+                  "text": "Ne vous inquiétez pas. On va trouver une solution.",
+                  "translation": {
+                    "en": "Don’t worry. We’ll find a solution.",
+                    "de": "Machen Sie sich keine Sorgen. Wir finden eine Lösung."
+                  },
+                  "note": {
+                    "en": "He reassures her with the vous form.",
+                    "fr": "Il la rassure avec vous.",
+                    "de": "Er beruhigt sie in der Höflichkeitsform vous."
+                  },
+                  "expressionIds": ["pas-inquieter"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "voyageuse",
+                  "text": "Merci. Il y a un autre train ?",
+                  "translation": {
+                    "en": "Thank you. Is there another train?",
+                    "de": "Danke. Gibt es einen anderen Zug?"
+                  },
+                  "note": {
+                    "en": "Un autre + noun asks about another possibility.",
+                    "fr": "Un autre + nom : elle demande une autre possibilité.",
+                    "de": "Mit un autre + Nomen fragt sie nach einer anderen Möglichkeit."
+                  },
+                  "expressionIds": ["autre-train"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "employe",
+                  "text": "Non, pas ce soir. Vous avez une voiture ?",
+                  "translation": {
+                    "en": "No, not this evening. Do you have a car?",
+                    "de": "Nein, heute Abend nicht. Haben Sie ein Auto?"
+                  },
+                  "note": {
+                    "en": "He looks for another way to travel.",
+                    "fr": "Il cherche une autre façon de voyager.",
+                    "de": "Er sucht eine andere Reisemöglichkeit."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "voyageuse",
+                  "text": "Oui, mais ma voiture est en panne. Elle est au garage.",
+                  "translation": {
+                    "en": "Yes, but my car has broken down. It’s at the garage.",
+                    "de": "Ja, aber mein Auto hat eine Panne. Es ist in der Werkstatt."
+                  },
+                  "note": {
+                    "en": "Au garage: the car is being repaired.",
+                    "fr": "Au garage : on répare la voiture.",
+                    "de": "Au garage: Das Auto wird repariert."
+                  },
+                  "expressionIds": ["voiture-panne"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "employe",
+                  "text": "Alors, prenez le bus de 19 heures. C’est gratuit avec votre billet de train.",
+                  "translation": {
+                    "en": "Then take the 7 pm bus. It’s free with your train ticket.",
+                    "de": "Dann nehmen Sie den Bus um 19 Uhr. Mit Ihrer Zugfahrkarte ist er kostenlos."
+                  },
+                  "note": {
+                    "en": "He gives a solution with the imperative: prenez.",
+                    "fr": "Il donne une solution avec l’impératif : prenez.",
+                    "de": "Er nennt eine Lösung mit dem Imperativ: prenez."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "voyageuse",
+                  "text": "Très bien. Mais j’ai un autre problème : j’ai perdu ma valise.",
+                  "translation": {
+                    "en": "Very good. But I have another problem: I’ve lost my suitcase.",
+                    "de": "Sehr gut. Aber ich habe noch ein Problem: Ich habe meinen Koffer verloren."
+                  },
+                  "note": {
+                    "en": "J’ai perdu + the lost thing.",
+                    "fr": "J’ai perdu + la chose perdue.",
+                    "de": "J’ai perdu + die verlorene Sache."
+                  },
+                  "expressionIds": ["jai-perdu"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "employe",
+                  "text": "Elle est comment, votre valise ?",
+                  "translation": {
+                    "en": "What does your suitcase look like?",
+                    "de": "Wie sieht Ihr Koffer aus?"
+                  },
+                  "note": {
+                    "en": "He asks for a description.",
+                    "fr": "Il demande une description.",
+                    "de": "Er bittet um eine Beschreibung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "voyageuse",
+                  "text": "Elle est grande et rouge. Qu’est-ce que je peux faire ?",
+                  "translation": {
+                    "en": "It’s big and red. What can I do?",
+                    "de": "Er ist groß und rot. Was kann ich tun?"
+                  },
+                  "note": {
+                    "en": "She describes the suitcase, then asks for a solution.",
+                    "fr": "Elle décrit la valise, puis demande une solution.",
+                    "de": "Sie beschreibt den Koffer und fragt dann nach einer Lösung."
+                  },
+                  "expressionIds": ["je-peux-faire"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "employe",
+                  "text": "Allez au bureau des objets trouvés, à côté du quai 1.",
+                  "translation": {
+                    "en": "Go to the lost property office, next to platform 1.",
+                    "de": "Gehen Sie zum Fundbüro, neben Gleis 1."
+                  },
+                  "note": {
+                    "en": "Les objets trouvés: the place for lost things.",
+                    "fr": "Les objets trouvés : l’endroit pour les choses perdues.",
+                    "de": "Les objets trouvés: der Ort für verlorene Sachen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "voyageuse",
+                  "text": "Merci beaucoup, monsieur. Au revoir !",
+                  "translation": {
+                    "en": "Thank you very much, sir. Goodbye!",
+                    "de": "Vielen Dank. Auf Wiedersehen!"
+                  },
+                  "note": {
+                    "en": "She thanks him and says goodbye.",
+                    "fr": "Elle le remercie et dit au revoir.",
+                    "de": "Sie bedankt und verabschiedet sich."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "que-se-passe",
+                  "answerExplanation": {
+                    "en": "Asks someone to explain the problem.",
+                    "fr": "Pour demander à quelqu’un d’expliquer le problème.",
+                    "de": "Damit bittest du jemanden, das Problem zu erklären."
+                  }
+                },
+                {
+                  "id": "train-annule",
+                  "answerExplanation": {
+                    "en": "Annulé means that the train is not running.",
+                    "fr": "Annulé veut dire que le train ne part pas.",
+                    "de": "Annulé bedeutet, dass der Zug nicht fährt."
+                  }
+                },
+                {
+                  "id": "jai-perdu",
+                  "answerExplanation": {
+                    "en": "Perdu is the past participle of perdre, to lose.",
+                    "fr": "Perdu est le participe passé de perdre.",
+                    "de": "Perdu ist das Partizip Perfekt von perdre, verlieren."
+                  }
+                },
+                {
+                  "id": "voiture-panne",
+                  "answerExplanation": {
+                    "en": "En panne: the car no longer works.",
+                    "fr": "En panne : la voiture ne marche plus.",
+                    "de": "En panne: Das Auto fährt nicht mehr."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "je-peux-faire",
+                  "answerExplanation": {
+                    "en": "Asks for a solution: je peux means I can.",
+                    "fr": "Pour demander une solution, avec le verbe pouvoir : je peux.",
+                    "de": "Fragt nach einer Lösung: je peux heißt ich kann."
+                  }
+                },
+                {
+                  "id": "autre-train",
+                  "answerExplanation": {
+                    "en": "Un autre train means another train.",
+                    "fr": "Un autre train, c’est un train différent.",
+                    "de": "Un autre train heißt ein anderer Zug."
+                  }
+                },
+                {
+                  "id": "pas-inquieter",
+                  "answerExplanation": {
+                    "en": "Reassures someone politely (vous).",
+                    "fr": "Pour rassurer quelqu’un poliment (vous).",
+                    "de": "Beruhigt jemanden höflich (vous)."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "solution",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une solution.",
+                    "fr": "Nom féminin : une solution.",
+                    "de": "Feminines Nomen: une solution."
+                  }
+                },
+                {
+                  "id": "remboursement",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un remboursement.",
+                    "fr": "Nom masculin : un remboursement.",
+                    "de": "Maskulines Nomen: un remboursement."
+                  }
+                },
+                {
+                  "id": "depanneuse",
+                  "answerExplanation": {
+                    "en": "Feminine noun: une dépanneuse.",
+                    "fr": "Nom féminin : une dépanneuse.",
+                    "de": "Feminines Nomen: une dépanneuse."
+                  }
+                },
+                {
+                  "id": "garage",
+                  "answerExplanation": {
+                    "en": "Masculine noun: un garage.",
+                    "fr": "Nom masculin : un garage.",
+                    "de": "Maskulines Nomen: un garage."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["solution", "remboursement", "depanneuse", "garage"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "que-se-passe",
+              "context": {
+                "roleId": "voyageuse",
+                "text": "Excusez-moi, monsieur. J’ai besoin d’aide."
+              },
+              "roleId": "employe",
+              "before": "Oui, madame.",
+              "after": "",
+              "choiceExpressionIds": [
+                "train-annule",
+                "que-se-passe",
+                "autre-train",
+                "voiture-panne"
+              ],
+              "answerExplanation": {
+                "en": "She needs help, so the employee asks what is going on.",
+                "fr": "Elle a besoin d’aide, alors l’employé demande quel est le problème.",
+                "de": "Sie braucht Hilfe, also fragt der Angestellte, was los ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "train-annule",
+              "context": {
+                "roleId": "employe",
+                "text": "Votre train part à quelle heure, madame ?"
+              },
+              "roleId": "voyageuse",
+              "before": "Il ne part pas.",
+              "after": "",
+              "choiceExpressionIds": [
+                "voiture-panne",
+                "pas-inquieter",
+                "train-annule",
+                "jai-perdu"
+              ],
+              "answerExplanation": {
+                "en": "The train is not leaving: it is cancelled.",
+                "fr": "Le train ne part pas : il est annulé.",
+                "de": "Der Zug fährt nicht: Er fällt aus."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "jai-perdu",
+              "context": { "roleId": "employe", "text": "Vous cherchez quelque chose, madame ?" },
+              "roleId": "voyageuse",
+              "before": "Oui.",
+              "after": "mon sac bleu.",
+              "choiceExpressionIds": ["jai-perdu", "voiture-panne", "que-se-passe", "autre-train"],
+              "answerExplanation": {
+                "en": "J’ai perdu is followed by the lost thing: mon sac bleu.",
+                "fr": "Après J’ai perdu, on dit la chose perdue : mon sac bleu.",
+                "de": "Nach J’ai perdu steht die verlorene Sache: mon sac bleu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "voiture-panne",
+              "context": { "roleId": "employe", "text": "Vous êtes sur l’autoroute, madame ?" },
+              "roleId": "voyageuse",
+              "before": "Oui.",
+              "after": "",
+              "choiceExpressionIds": [
+                "train-annule",
+                "autre-train",
+                "pas-inquieter",
+                "voiture-panne"
+              ],
+              "answerExplanation": {
+                "en": "She is on the motorway, so the problem is her car.",
+                "fr": "Elle est sur l’autoroute : le problème, c’est sa voiture.",
+                "de": "Sie ist auf der Autobahn, also ist ihr Auto das Problem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "je-peux-faire",
+              "context": { "roleId": "employe", "text": "On n’a pas trouvé votre valise, madame." },
+              "roleId": "voyageuse",
+              "before": "Et mes clés sont dans la valise !",
+              "after": "",
+              "choiceExpressionIds": [
+                "autre-train",
+                "je-peux-faire",
+                "train-annule",
+                "pas-inquieter"
+              ],
+              "answerExplanation": {
+                "en": "The suitcase is still lost: she asks for a solution.",
+                "fr": "La valise est toujours perdue : elle demande une solution.",
+                "de": "Der Koffer ist immer noch weg: Sie fragt nach einer Lösung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "autre-train",
+              "context": {
+                "roleId": "employe",
+                "text": "Le train de 15 heures est complet, madame."
+              },
+              "roleId": "voyageuse",
+              "before": "Et à 16 heures ?",
+              "after": "",
+              "choiceExpressionIds": [
+                "voiture-panne",
+                "pas-inquieter",
+                "autre-train",
+                "train-annule"
+              ],
+              "answerExplanation": {
+                "en": "The first train is full, so she asks about another one.",
+                "fr": "Le premier train est complet, alors elle en demande un autre.",
+                "de": "Der erste Zug ist voll, also fragt sie nach einem anderen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "pas-inquieter",
+              "context": {
+                "roleId": "voyageuse",
+                "text": "Mon train est en retard et j’ai une correspondance à 17 heures !"
+              },
+              "roleId": "employe",
+              "before": "Votre correspondance va attendre, madame.",
+              "after": "",
+              "choiceExpressionIds": ["pas-inquieter", "autre-train", "jai-perdu", "voiture-panne"],
+              "answerExplanation": {
+                "en": "The connecting train will wait: he reassures her.",
+                "fr": "La correspondance va attendre : il la rassure.",
+                "de": "Der Anschlusszug wartet: Er beruhigt sie."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "que-se-passe",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Qu’est-ce" },
+                { "tokenId": "t2", "text": "qui" },
+                { "tokenId": "t3", "text": "se passe" },
+                { "tokenId": "t4", "text": "avec" },
+                { "tokenId": "t5", "text": "votre billet," },
+                { "tokenId": "t6", "text": "madame ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The question comes first, then avec + the thing that is the problem.",
+                "fr": "D’abord la question, puis avec + la chose qui pose problème.",
+                "de": "Erst die Frage, dann avec + die Sache, um die es geht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "train-annule",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mon" },
+                { "tokenId": "t2", "text": "train" },
+                { "tokenId": "t3", "text": "est" },
+                { "tokenId": "t4", "text": "annulé" },
+                { "tokenId": "t5", "text": "à cause" },
+                { "tokenId": "t6", "text": "de" },
+                { "tokenId": "t7", "text": "la neige." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "State the problem, then the cause with à cause de.",
+                "fr": "Dis le problème, puis la cause avec à cause de.",
+                "de": "Nenne das Problem, dann den Grund mit à cause de."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "jai-perdu",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’ai" },
+                { "tokenId": "t2", "text": "perdu" },
+                { "tokenId": "t3", "text": "mon téléphone" },
+                { "tokenId": "t4", "text": "dans" },
+                { "tokenId": "t5", "text": "le train." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "J’ai perdu + the lost thing + the place.",
+                "fr": "J’ai perdu + la chose perdue + le lieu.",
+                "de": "J’ai perdu + die verlorene Sache + der Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "voiture-panne",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ma" },
+                { "tokenId": "t2", "text": "voiture" },
+                { "tokenId": "t3", "text": "est" },
+                { "tokenId": "t4", "text": "en panne" },
+                { "tokenId": "t5", "text": "devant" },
+                { "tokenId": "t6", "text": "la gare." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "State the problem with est en panne, then the place.",
+                "fr": "Dis le problème avec est en panne, puis le lieu.",
+                "de": "Nenne das Problem mit est en panne, dann den Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "je-peux-faire",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Qu’est-ce" },
+                { "tokenId": "t2", "text": "que" },
+                { "tokenId": "t3", "text": "je" },
+                { "tokenId": "t4", "text": "peux" },
+                { "tokenId": "t5", "text": "faire" },
+                { "tokenId": "t6", "text": "maintenant ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After qu’est-ce que: subject je, verb peux, then the infinitive faire.",
+                "fr": "Après qu’est-ce que : le sujet je, le verbe peux, puis l’infinitif faire.",
+                "de": "Nach qu’est-ce que: Subjekt je, Verb peux, dann der Infinitiv faire."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "autre-train",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Il y a" },
+                { "tokenId": "t2", "text": "un" },
+                { "tokenId": "t3", "text": "autre" },
+                { "tokenId": "t4", "text": "train" },
+                { "tokenId": "t5", "text": "pour" },
+                { "tokenId": "t6", "text": "Bordeaux ?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Autre stands between un and the noun: un autre train.",
+                "fr": "Autre est entre un et le nom : un autre train.",
+                "de": "Autre steht zwischen un und dem Nomen: un autre train."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "pas-inquieter",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ne" },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "inquiétez" },
+                { "tokenId": "t4", "text": "pas," },
+                { "tokenId": "t5", "text": "le train" },
+                { "tokenId": "t6", "text": "arrive." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Ne and pas go around vous inquiétez.",
+                "fr": "Ne et pas entourent vous inquiétez.",
+                "de": "Ne und pas umschließen vous inquiétez."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "que-se-passe",
+              "context": {
+                "roleId": "voyageuse",
+                "text": "Monsieur, s’il vous plaît ! J’ai un gros problème."
+              },
+              "roleId": "employe",
+              "options": [
+                { "optionId": "o1", "text": "Merci, madame. Au revoir !" },
+                { "optionId": "o2", "text": "Oui, madame. Qu’est-ce qui se passe ?" },
+                { "optionId": "o3", "text": "J’ai perdu mon passeport." },
+                { "optionId": "o4", "text": "Il y a un autre train ?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She has a problem: the employee asks what is going on.",
+                "fr": "Elle a un problème : l’employé demande ce qui se passe.",
+                "de": "Sie hat ein Problem: Der Angestellte fragt, was los ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "train-annule",
+              "context": { "roleId": "employe", "text": "Vous ne partez pas ce matin, madame ?" },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "Elle est petite et noire." },
+                { "optionId": "o2", "text": "De rien, monsieur." },
+                { "optionId": "o3", "text": "Oui, c’est ma valise." },
+                { "optionId": "o4", "text": "Non, mon train est annulé." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She explains why she is not leaving: her train is cancelled.",
+                "fr": "Elle explique pourquoi elle ne part pas : son train est annulé.",
+                "de": "Sie erklärt, warum sie nicht fährt: Ihr Zug fällt aus."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "jai-perdu",
+              "context": {
+                "roleId": "employe",
+                "text": "Bureau des objets trouvés, bonjour ! Je vous écoute."
+              },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "Bonjour. J’ai perdu mon sac à dos." },
+                { "optionId": "o2", "text": "Bonjour. Mon train est annulé." },
+                { "optionId": "o3", "text": "Bonjour. Ma voiture est en panne." },
+                { "optionId": "o4", "text": "Bonjour. Il y a un autre train ?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "This is the lost property office, so she talks about a lost bag.",
+                "fr": "C’est le bureau des objets trouvés : elle parle d’un sac perdu.",
+                "de": "Es ist das Fundbüro, also spricht sie von einem verlorenen Rucksack."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "voiture-panne",
+              "context": {
+                "roleId": "employe",
+                "text": "Garage du Centre, bonjour ! Je vous écoute."
+              },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "Bonjour. J’ai perdu ma valise." },
+                { "optionId": "o2", "text": "Bonjour. Je voudrais un billet pour Lyon." },
+                { "optionId": "o3", "text": "Bonjour. Ma voiture est en panne près de Lyon." },
+                { "optionId": "o4", "text": "Bonjour. Mon train est annulé." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She is calling a garage, so the problem is her car.",
+                "fr": "Elle téléphone à un garage : le problème, c’est sa voiture.",
+                "de": "Sie ruft eine Werkstatt an, also ist ihr Auto das Problem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "je-peux-faire",
+              "context": {
+                "roleId": "employe",
+                "text": "Désolé, madame, votre valise n’est pas ici."
+              },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "Super, merci beaucoup !" },
+                { "optionId": "o2", "text": "Oh non ! Qu’est-ce que je peux faire ?" },
+                { "optionId": "o3", "text": "Oui, c’est ma valise." },
+                { "optionId": "o4", "text": "Il y a un autre train ?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The suitcase is not there: she asks what she can do.",
+                "fr": "La valise n’est pas là : elle demande une solution.",
+                "de": "Der Koffer ist nicht da: Sie fragt, was sie tun kann."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "autre-train",
+              "context": {
+                "roleId": "employe",
+                "text": "Désolé, le train de 9 heures est annulé."
+              },
+              "roleId": "voyageuse",
+              "options": [
+                { "optionId": "o1", "text": "Il y a un autre train ce matin ?" },
+                { "optionId": "o2", "text": "Elle est grande et rouge." },
+                { "optionId": "o3", "text": "Très bien, j’appelle un garage." },
+                { "optionId": "o4", "text": "Super, je pars à 9 heures !" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Her train is not running, so she asks about another one.",
+                "fr": "Son train ne part pas, alors elle en demande un autre.",
+                "de": "Ihr Zug fährt nicht, also fragt sie nach einem anderen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "pas-inquieter",
+              "context": {
+                "roleId": "voyageuse",
+                "text": "Je ne trouve pas mon quai et mon train part bientôt !"
+              },
+              "roleId": "employe",
+              "options": [
+                { "optionId": "o1", "text": "Je voudrais un remboursement." },
+                { "optionId": "o2", "text": "J’ai perdu mon billet." },
+                { "optionId": "o3", "text": "Ma voiture est en panne." },
+                { "optionId": "o4", "text": "Ne vous inquiétez pas, madame. C’est le quai 4." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He reassures her and tells her the platform.",
+                "fr": "Il la rassure et lui donne le numéro du quai.",
+                "de": "Er beruhigt sie und nennt ihr das Gleis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-solution",
+              "wordId": "solution",
+              "prompt": { "en": "a solution", "de": "eine Lösung" },
+              "accepted": { "answers": ["une solution"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une solution.",
+                "fr": "Nom féminin : une solution.",
+                "de": "Feminines Nomen: une solution."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-remboursement",
+              "wordId": "remboursement",
+              "prompt": { "en": "a refund", "de": "eine Rückerstattung" },
+              "accepted": { "answers": ["un remboursement"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un remboursement.",
+                "fr": "Nom masculin : un remboursement.",
+                "de": "Maskulines Nomen: un remboursement."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-depanneuse",
+              "wordId": "depanneuse",
+              "prompt": { "en": "a breakdown truck", "de": "ein Abschleppwagen" },
+              "accepted": {
+                "answers": ["une dépanneuse", "une remorqueuse", "un camion de dépannage"]
+              },
+              "answerExplanation": {
+                "en": "Feminine noun: une dépanneuse.",
+                "fr": "Nom féminin : une dépanneuse.",
+                "de": "Feminines Nomen: une dépanneuse."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-garage",
+              "wordId": "garage",
+              "prompt": { "en": "a garage (for car repairs)", "de": "eine Autowerkstatt" },
+              "accepted": {
+                "answers": ["un garage", "un garage automobile", "un atelier de réparation"]
+              },
+              "answerExplanation": {
+                "en": "Masculine noun: un garage.",
+                "fr": "Nom masculin : un garage.",
+                "de": "Maskulines Nomen: un garage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "jai-perdu",
+              "context": { "roleId": "employe", "text": "Bonjour, madame. Je peux vous aider ?" },
+              "roleId": "voyageuse",
+              "tokens": [
+                { "tokenId": "t1", "text": "J’ai" },
+                { "tokenId": "t2", "text": "perdu" },
+                { "tokenId": "t3", "text": "ma" },
+                { "tokenId": "t4", "text": "valise bleue." },
+                { "tokenId": "t5", "text": "perdre" },
+                { "tokenId": "t6", "text": "mon" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "After j’ai, use the past participle perdu; valise is feminine: ma valise.",
+                "fr": "Après j’ai, il faut le participe passé perdu ; valise est féminin : ma valise.",
+                "de": "Nach j’ai steht das Partizip perdu; valise ist feminin: ma valise."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "je-peux-faire",
+              "context": {
+                "roleId": "employe",
+                "text": "Ce billet n’est pas pour aujourd’hui, madame."
+              },
+              "roleId": "voyageuse",
+              "tokens": [
+                { "tokenId": "t1", "text": "Qu’est-ce" },
+                { "tokenId": "t2", "text": "que" },
+                { "tokenId": "t3", "text": "je" },
+                { "tokenId": "t4", "text": "peux" },
+                { "tokenId": "t5", "text": "faire avec ce billet ?" },
+                { "tokenId": "t6", "text": "qui" },
+                { "tokenId": "t7", "text": "peut" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Use qu’est-ce que before the subject je, and je peux with -x.",
+                "fr": "On met qu’est-ce que devant le sujet je, et je peux avec -x.",
+                "de": "Vor dem Subjekt je steht qu’est-ce que, und je peux hat ein -x."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "autre-train",
+              "context": {
+                "roleId": "employe",
+                "text": "Le train de 20 heures est complet, madame."
+              },
+              "roleId": "voyageuse",
+              "tokens": [
+                { "tokenId": "t1", "text": "Il" },
+                { "tokenId": "t2", "text": "y" },
+                { "tokenId": "t3", "text": "a" },
+                { "tokenId": "t4", "text": "un autre" },
+                { "tokenId": "t5", "text": "train demain matin ?" },
+                { "tokenId": "t6", "text": "une autre" },
+                { "tokenId": "t7", "text": "ont" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Il y a does not change in the plural, and train is masculine: un autre train.",
+                "fr": "Il y a ne change pas au pluriel, et train est masculin : un autre train.",
+                "de": "Il y a bleibt auch im Plural gleich, und train ist maskulin: un autre train."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "voiture-panne",
+              "context": {
+                "roleId": "employe",
+                "text": "Vous avez besoin d’une dépanneuse, madame ?"
+              },
+              "roleId": "voyageuse",
+              "tokens": [
+                { "tokenId": "t1", "text": "Oui, ma" },
+                { "tokenId": "t2", "text": "voiture" },
+                { "tokenId": "t3", "text": "est" },
+                { "tokenId": "t4", "text": "en" },
+                { "tokenId": "t5", "text": "panne à Dijon." },
+                { "tokenId": "t6", "text": "a" },
+                { "tokenId": "t7", "text": "Oui, mon" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "You say être en panne, and voiture is feminine: ma voiture.",
+                "fr": "On dit être en panne, et voiture est féminin : ma voiture.",
+                "de": "Man sagt être en panne, und voiture ist feminin: ma voiture."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 180,
+          "timeLimitS": 270,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "employe",
+                  "before": "Bonsoir, madame.",
+                  "translation": {
+                    "en": "Good evening, madam. What’s going on?",
+                    "de": "Guten Abend. Was ist los?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "que-se-passe",
+                    "accepted": {
+                      "answers": [
+                        "Qu’est-ce qui se passe",
+                        "Qu’est-ce qu’il se passe",
+                        "Que se passe-t-il",
+                        "Il se passe quoi"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks about the problem: Qu’est-ce qui se passe ?",
+                      "fr": "Il demande quel est le problème : Qu’est-ce qui se passe ?",
+                      "de": "Er fragt nach dem Problem: Qu’est-ce qui se passe ?"
+                    }
+                  },
+                  "after": "? (se passer)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "voyageuse",
+                  "before": "Bonsoir.",
+                  "translation": {
+                    "en": "Good evening. My train is cancelled and I have to get back to Rennes.",
+                    "de": "Guten Abend. Mein Zug fällt aus und ich muss nach Rennes zurück."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "train-annule",
+                    "accepted": {
+                      "answers": [
+                        "Mon train est annulé",
+                        "Mon train a été annulé",
+                        "Mon train est supprimé",
+                        "Mon train a été supprimé"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She explains the problem: Mon train est annulé.",
+                      "fr": "Elle explique le problème : Mon train est annulé.",
+                      "de": "Sie erklärt das Problem: Mon train est annulé."
+                    }
+                  },
+                  "after": "et je dois rentrer à Rennes."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "employe",
+                  "before": "Vous pouvez prendre le train de 21 heures, madame.",
+                  "translation": {
+                    "en": "You can take the 9 pm train, madam. Don’t worry.",
+                    "de": "Sie können den Zug um 21 Uhr nehmen. Machen Sie sich keine Sorgen."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "pas-inquieter",
+                    "accepted": {
+                      "answers": [
+                        "Ne vous inquiétez pas",
+                        "Ne vous en faites pas",
+                        "Ne vous faites pas de souci",
+                        "Ne vous faites pas de soucis",
+                        "Pas d’inquiétude",
+                        "Ne soyez pas inquiète",
+                        "Rassurez-vous",
+                        "Soyez tranquille"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He reassures her with vous: Ne vous inquiétez pas.",
+                      "fr": "Il la rassure avec vous : Ne vous inquiétez pas.",
+                      "de": "Er beruhigt sie mit vous: Ne vous inquiétez pas."
+                    }
+                  },
+                  "after": "."
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "voyageuse",
+                  "before": "Merci. C’est un train direct ?",
+                  "translation": {
+                    "en": "Thank you. Is it a direct train?",
+                    "de": "Danke. Ist das ein direkter Zug?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "employe",
+                  "before": "Non, vous changez au Mans.",
+                  "translation": {
+                    "en": "No, you change at Le Mans.",
+                    "de": "Nein, Sie steigen in Le Mans um."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "voyageuse",
+                  "before": "D’accord. J’ai aussi un autre problème.",
+                  "translation": {
+                    "en": "All right. I also have another problem. I’ve lost my bag in the station.",
+                    "de": "In Ordnung. Ich habe noch ein anderes Problem. Ich habe meine Tasche im Bahnhof verloren."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "jai-perdu",
+                    "accepted": { "answers": ["J’ai perdu", "J’ai égaré"] },
+                    "answerExplanation": {
+                      "en": "J’ai perdu + the lost thing: mon sac.",
+                      "fr": "J’ai perdu + la chose perdue : mon sac.",
+                      "de": "J’ai perdu + die verlorene Sache: mon sac."
+                    }
+                  },
+                  "after": "mon sac dans la gare."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "employe",
+                  "before": "Le bureau des objets trouvés est fermé ce soir.",
+                  "translation": {
+                    "en": "The lost property office is closed this evening.",
+                    "de": "Das Fundbüro ist heute Abend geschlossen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "voyageuse",
+                  "before": "Et mon sac ?",
+                  "translation": {
+                    "en": "And my bag? What can I do?",
+                    "de": "Und meine Tasche? Was kann ich tun?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "je-peux-faire",
+                    "accepted": {
+                      "answers": [
+                        "Qu’est-ce que je peux faire",
+                        "Que puis-je faire",
+                        "Je peux faire quoi"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for a solution: Qu’est-ce que je peux faire ?",
+                      "fr": "Elle demande une solution : Qu’est-ce que je peux faire ?",
+                      "de": "Sie fragt nach einer Lösung: Qu’est-ce que je peux faire ?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "employe",
+                  "before": "Téléphonez au bureau demain matin. Voici le numéro.",
+                  "translation": {
+                    "en": "Phone the office tomorrow morning. Here is the number.",
+                    "de": "Rufen Sie morgen früh im Büro an. Hier ist die Nummer."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "voyageuse",
+                  "before": "Merci, monsieur. Bonne soirée !",
+                  "translation": {
+                    "en": "Thank you, sir. Have a nice evening!",
+                    "de": "Danke. Einen schönen Abend!"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

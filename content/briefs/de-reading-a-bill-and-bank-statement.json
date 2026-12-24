@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 2,
+  "id": "de-reading-a-bill-and-bank-statement",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Rechnung und einen Kontoauszug lesen",
+  "objective": {
+    "en": "Read a bill and a bank statement and find out how much to pay, to whom and by when, and whether the money has already left the account.",
+    "fr": "Lire une facture et un relevé de compte et trouver combien payer, à qui et avant quelle date, et si l’argent est déjà débité.",
+    "de": "Eine Rechnung und einen Kontoauszug lesen und finden, wie viel man an wen bis wann zahlt und ob das Geld schon abgebucht ist."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:30:29.765Z",
+    "inputHashes": { "outline": "938ad5e10421492689a187800d05689321039034b8ede17ebad89abc8e0a2ac3" }
+  },
+  "kind": "reading",
+  "theme": "services",
+  "genre": "other",
+  "situation": {
+    "en": "A bicycle workshop sends Jonas Weber a bill for a repair. Later he checks his bank statement.",
+    "fr": "Un atelier de vélos envoie à Jonas Weber la facture d’une réparation. Plus tard, il regarde son relevé de compte.",
+    "de": "Eine Fahrradwerkstatt schickt Jonas Weber eine Rechnung für eine Reparatur. Später liest er seinen Kontoauszug."
+  },
+  "readerTask": {
+    "en": "Find the amount, the recipient, the due date and the payment reference, and check on the statement whether the money has been debited.",
+    "fr": "Trouver le montant, le destinataire, la date limite et le motif du virement, et vérifier sur le relevé si l’argent est débité.",
+    "de": "Betrag, Empfänger, Termin und Verwendungszweck finden und auf dem Kontoauszug prüfen, ob das Geld abgebucht ist."
+  },
+  "keywords": [
+    {
+      "id": "rechnungsbetrag",
+      "term": "der Rechnungsbetrag",
+      "translations": {
+        "en": ["the invoice total", "the bill total"],
+        "fr": ["le montant de la facture"]
+      },
+      "explanation": {
+        "en": "The whole sum you have to pay. It is made of die Rechnung (bill) and der Betrag (amount).",
+        "fr": "La somme totale à payer. Le mot est formé de die Rechnung (la facture) et der Betrag (le montant).",
+        "de": "Die ganze Summe, die man zahlen muss: die Rechnung + der Betrag."
+      }
+    },
+    {
+      "id": "faellig-am",
+      "term": "fällig am",
+      "translations": { "en": ["due on"], "fr": ["à payer au plus tard le"] },
+      "explanation": {
+        "en": "The date after these words is the last day to pay on time.",
+        "fr": "La date après ces mots est le dernier jour pour payer à temps.",
+        "de": "Das Datum nach diesen Wörtern ist der letzte Tag, an dem man pünktlich zahlt."
+      }
+    },
+    {
+      "id": "iban",
+      "term": "die IBAN",
+      "translations": {
+        "en": ["the international bank account number"],
+        "fr": ["le numéro de compte bancaire international"]
+      },
+      "explanation": {
+        "en": "It shows which account the money goes to. A German IBAN starts with DE and has 22 characters.",
+        "fr": "Il indique sur quel compte va l’argent. Un IBAN allemand commence par DE et a 22 caractères.",
+        "de": "Sie zeigt, auf welches Konto das Geld geht. Eine deutsche IBAN beginnt mit DE und hat 22 Zeichen."
+      }
+    },
+    {
+      "id": "verwendungszweck",
+      "term": "der Verwendungszweck",
+      "translations": {
+        "en": ["the payment reference"],
+        "fr": ["le motif du virement", "le motif du paiement"]
+      },
+      "explanation": {
+        "en": "It says what the money is for, often with the number of the bill.",
+        "fr": "Il dit pour quoi on paie, souvent avec le numéro de la facture.",
+        "de": "Er sagt, wofür man zahlt, oft mit der Nummer der Rechnung."
+      }
+    },
+    {
+      "id": "lastschrift",
+      "term": "die Lastschrift",
+      "translations": { "en": ["the direct debit"], "fr": ["le prélèvement"] },
+      "explanation": {
+        "en": "The company takes the money from your account, with your permission. You do not make a transfer yourself.",
+        "fr": "L’entreprise prend l’argent sur ton compte, avec ton autorisation. Tu ne fais pas de virement toi-même.",
+        "de": "Die Firma holt das Geld von deinem Konto, mit deiner Erlaubnis. Du überweist nicht selbst."
+      }
+    },
+    {
+      "id": "abbuchen",
+      "term": "abbuchen",
+      "translations": {
+        "en": ["to debit", "to take from an account"],
+        "fr": ["débiter", "retirer d’un compte"]
+      },
+      "explanation": {
+        "en": "To take money from an account. The verb is separable: wir buchen … ab. Abgebucht means the money has already gone.",
+        "fr": "Prendre de l’argent sur un compte. Le verbe est séparable : wir buchen … ab. Abgebucht veut dire que l’argent est déjà parti.",
+        "de": "Geld von einem Konto nehmen. Das Verb ist trennbar: wir buchen … ab. Abgebucht heißt: Das Geld ist schon weg."
+      }
+    }
+  ],
+  "documents": {
+    "main": {
+      "targetWords": 101,
+      "contents": {
+        "en": "A bill of 3 May from the Blitz bicycle workshop to Jonas Weber: brakes 45 €, labour 40 €, total 85 €, due on 17 May, with IBAN and payment reference. Then his bank statement of 20 May: a direct debit from his phone company on 4 May and the transfer to the workshop on 12 May.",
+        "fr": "Une facture du 3 mai de l’atelier de vélos Blitz à Jonas Weber : freins 45 €, main-d’œuvre 40 €, total 85 €, à payer au plus tard le 17 mai, avec IBAN et motif du virement. Puis son relevé de compte du 20 mai : un prélèvement de l’opérateur de téléphone le 4 mai et le virement à l’atelier le 12 mai.",
+        "de": "Eine Rechnung vom 3. Mai von der Fahrradwerkstatt Blitz an Jonas Weber: Bremsen 45 €, Arbeitszeit 40 €, zusammen 85 €, fällig am 17. Mai, mit IBAN und Verwendungszweck. Dann sein Kontoauszug vom 20. Mai: eine Lastschrift der Handyfirma am 4. Mai und die Überweisung an die Werkstatt am 12. Mai."
+      }
+    },
+    "exam": {
+      "targetWords": 58,
+      "contents": {
+        "en": "A bill of 1 June from the internet company Netzwelle to Sara Klein: 39 €, due on 15 June, paid by direct debit. Her bank statement of 12 June shows only 18 € for the sports club, so the bill has not been debited yet.",
+        "fr": "Une facture du 1er juin de la société internet Netzwelle à Sara Klein : 39 €, à payer le 15 juin, par prélèvement. Son relevé de compte du 12 juin montre seulement 18 € pour le club de sport : la facture n’est donc pas encore débitée.",
+        "de": "Eine Rechnung vom 1. Juni von der Internetfirma Netzwelle an Sara Klein: 39 €, fällig am 15. Juni, per Lastschrift. Ihr Kontoauszug vom 12. Juni zeigt nur 18 € für den Sportverein: Die Rechnung ist also noch nicht abgebucht."
+      }
+    }
+  },
+  "skim": { "focus": "purpose" },
+  "detailQuestions": [
+    {
+      "id": "q-amount",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The total amount to pay",
+        "fr": "Le montant total à payer",
+        "de": "Der ganze Betrag"
+      }
+    },
+    {
+      "id": "q-deadline",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The last day to pay",
+        "fr": "Le dernier jour pour payer",
+        "de": "Der letzte Tag für die Zahlung"
+      }
+    },
+    {
+      "id": "q-reference",
+      "type": "reading_choice",
+      "focus": {
+        "en": "The payment reference",
+        "fr": "Le motif du virement",
+        "de": "Der Verwendungszweck"
+      }
+    },
+    {
+      "id": "q-debited",
+      "type": "reading_true_false",
+      "focus": {
+        "en": "Whether the money has left the account",
+        "fr": "Si l’argent est déjà débité",
+        "de": "Ob das Geld schon abgebucht ist"
+      }
+    }
+  ],
+  "exam": { "types": ["reading_choice", "reading_true_false"] },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

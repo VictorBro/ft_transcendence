@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reporting-a-lost-item",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Déclarer une perte ou un vol",
+  "objective": {
+    "en": "Report a lost or stolen item, say where and when it happened, and describe the item: shape, colour, material, brand and contents.",
+    "fr": "Signaler un objet perdu ou volé, dire où et quand, et le décrire : la forme, la couleur, la matière, la marque et ce qu’il contient.",
+    "de": "Einen verlorenen oder gestohlenen Gegenstand melden, sagen, wo und wann es war, und ihn beschreiben: Form, Farbe, Material, Marke und Inhalt."
+  },
+  "estimatedMinutes": 26,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T02:43:06.357Z",
+    "inputHashes": { "outline": "da28f19c8a558cb07cc8c482853b32d6e4e4188958fe910da3f34780297eea63" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "At the police station, a tourist reports a lost bag and a stolen phone; a police officer takes down the details.",
+    "fr": "Au commissariat, une touriste signale un sac perdu et un téléphone volé ; un policier note les détails.",
+    "de": "Auf der Polizeiwache meldet eine Touristin einen verlorenen Rucksack und ein gestohlenes Handy; ein Polizist notiert die Einzelheiten."
+  },
+  "coverageNotes": {
+    "en": "Reporting a loss or a theft (J’ai perdu, On m’a volé), saying where and when (C’était où et quand ?, Je l’ai laissé), describing the item (Il est comment ?, Il est de forme, Il est en + material and colour, La marque, c’est) and its contents (Dedans, il y a). The words name details that help to identify an item.",
+    "fr": "Signaler une perte ou un vol (J’ai perdu, On m’a volé), dire où et quand (C’était où et quand ?, Je l’ai laissé), décrire l’objet (Il est comment ?, Il est de forme, Il est en + matière et couleur, La marque, c’est) et son contenu (Dedans, il y a). Les mots nomment des détails qui aident à reconnaître un objet.",
+    "de": "Einen Verlust oder Diebstahl melden (J’ai perdu, On m’a volé), sagen, wo und wann (C’était où et quand ?, Je l’ai laissé), den Gegenstand beschreiben (Il est comment ?, Il est de forme, Il est en + Material und Farbe, La marque, c’est) und den Inhalt nennen (Dedans, il y a). Die Wörter benennen Details, an denen man einen Gegenstand erkennt."
+  },
+  "prerequisites": [
+    {
+      "en": "The passé composé with avoir.",
+      "fr": "Le passé composé avec avoir.",
+      "de": "Das Passé composé mit avoir."
+    },
+    {
+      "en": "Shapes, materials and colours.",
+      "fr": "Les formes, les matières et les couleurs.",
+      "de": "Formen, Materialien und Farben."
+    }
+  ],
+  "roles": [
+    {
+      "id": "policier",
+      "label": "le policier",
+      "translation": { "en": "the police officer", "de": "der Polizist" }
+    },
+    {
+      "id": "touriste",
+      "label": "la touriste",
+      "translation": { "en": "the tourist", "de": "die Touristin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "jai-perdu",
+      "text": "J’ai perdu",
+      "openEnd": true,
+      "translations": {
+        "en": ["I’ve lost", "I have lost", "I lost"],
+        "de": ["Ich habe … verloren"]
+      },
+      "explanation": {
+        "en": "Reports a loss: J’ai perdu + the item.",
+        "fr": "Pour signaler une perte : J’ai perdu + l’objet.",
+        "de": "Meldet einen Verlust: J’ai perdu + Gegenstand."
+      },
+      "example": {
+        "text": "J’ai perdu mon passeport à l’aéroport.",
+        "translation": {
+          "en": "I’ve lost my passport at the airport.",
+          "de": "Ich habe meinen Pass am Flughafen verloren."
+        }
+      }
+    },
+    {
+      "id": "on-ma-vole",
+      "text": "On m’a volé",
+      "openEnd": true,
+      "translations": {
+        "en": ["Someone has stolen (from me)", "Someone stole (from me)"],
+        "de": ["Man hat mir … gestohlen", "Jemand hat mir … gestohlen"]
+      },
+      "explanation": {
+        "en": "Reports a theft: On m’a volé + the item. On is the unknown thief.",
+        "fr": "Pour signaler un vol : On m’a volé + l’objet. On, c’est le voleur inconnu.",
+        "de": "Meldet einen Diebstahl: On m’a volé + Gegenstand. On ist der unbekannte Dieb."
+      },
+      "example": {
+        "text": "On m’a volé mon portefeuille dans le métro.",
+        "translation": {
+          "en": "Someone has stolen my wallet on the underground.",
+          "de": "Man hat mir in der U-Bahn meinen Geldbeutel gestohlen."
+        }
+      }
+    },
+    {
+      "id": "cetait-ou",
+      "text": "C’était où et quand ?",
+      "openEnd": false,
+      "translations": { "en": ["Where and when was it?"], "de": ["Wo und wann war das?"] },
+      "explanation": {
+        "en": "The officer asks for the place and the time. Everyday spoken question.",
+        "fr": "Le policier demande le lieu et le moment. C’est une question courante à l’oral.",
+        "de": "Der Polizist fragt nach Ort und Zeit. Eine übliche Frage in der gesprochenen Sprache."
+      },
+      "example": {
+        "text": "D’accord, madame. C’était où et quand ?",
+        "translation": {
+          "en": "All right, madam. Where and when was it?",
+          "de": "In Ordnung. Wo und wann war das?"
+        }
+      }
+    },
+    {
+      "id": "je-lai-laisse",
+      "text": "Je l’ai laissé",
+      "openEnd": true,
+      "translations": {
+        "en": ["I left it"],
+        "de": ["Ich habe ihn … liegen lassen", "Ich habe ihn … gelassen"]
+      },
+      "explanation": {
+        "en": "Says where you left the item: Je l’ai laissé + place. For a feminine item, write laissée.",
+        "fr": "Pour dire où tu as oublié l’objet : Je l’ai laissé + lieu. Pour un objet féminin, écris laissée.",
+        "de": "Sagt, wo du den Gegenstand gelassen hast: Je l’ai laissé + Ort. Bei einem femininen Gegenstand schreibst du laissée."
+      },
+      "example": {
+        "text": "Je l’ai laissé dans un taxi.",
+        "translation": {
+          "en": "I left it in a taxi.",
+          "de": "Ich habe ihn in einem Taxi liegen lassen."
+        }
+      }
+    },
+    {
+      "id": "il-est-comment",
+      "text": "Il est comment ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What does it look like?", "What is it like?"],
+        "de": ["Wie sieht er aus?"]
+      },
+      "explanation": {
+        "en": "Asks for a description of a masculine item. Everyday spoken question; for a feminine item: Elle est comment ?",
+        "fr": "Pour demander la description d’un objet masculin, à l’oral. Pour un objet féminin : Elle est comment ?",
+        "de": "Fragt nach der Beschreibung eines maskulinen Gegenstands, in der gesprochenen Sprache. Bei einem femininen: Elle est comment ?"
+      },
+      "example": {
+        "text": "Votre sac à dos, il est comment ?",
+        "translation": {
+          "en": "What does your backpack look like?",
+          "de": "Wie sieht Ihr Rucksack aus?"
+        }
+      }
+    },
+    {
+      "id": "il-est-de-forme",
+      "text": "Il est de forme",
+      "openEnd": true,
+      "translations": { "en": ["Its shape is"], "de": ["Seine Form ist"] },
+      "explanation": {
+        "en": "Gives the shape. The adjective agrees with forme, a feminine noun: de forme carrée, de forme ronde.",
+        "fr": "Pour donner la forme. L’adjectif s’accorde avec forme, un nom féminin : de forme carrée, de forme ronde.",
+        "de": "Nennt die Form. Das Adjektiv richtet sich nach forme, einem femininen Nomen: de forme carrée, de forme ronde."
+      },
+      "example": {
+        "text": "Il est de forme ronde.",
+        "translation": { "en": "Its shape is round.", "de": "Seine Form ist rund." }
+      }
+    },
+    {
+      "id": "il-est-en",
+      "text": "Il est en",
+      "openEnd": true,
+      "translations": { "en": ["It’s made of", "It is made of"], "de": ["Er ist aus"] },
+      "explanation": {
+        "en": "Gives the material: Il est en + material. You can add the colour: en cuir noir.",
+        "fr": "Pour donner la matière : Il est en + matière. Tu peux ajouter la couleur : en cuir noir.",
+        "de": "Nennt das Material: Il est en + Material. Du kannst die Farbe hinzufügen: en cuir noir."
+      },
+      "example": {
+        "text": "Il est en métal gris.",
+        "translation": { "en": "It’s made of grey metal.", "de": "Er ist aus grauem Metall." }
+      }
+    },
+    {
+      "id": "la-marque",
+      "text": "La marque, c’est",
+      "openEnd": true,
+      "translations": { "en": ["The brand is"], "de": ["Die Marke ist"] },
+      "explanation": {
+        "en": "Gives the brand: La marque, c’est + the name.",
+        "fr": "Pour donner la marque : La marque, c’est + le nom.",
+        "de": "Nennt die Marke: La marque, c’est + Name."
+      },
+      "example": {
+        "text": "La marque, c’est Sonaris.",
+        "translation": { "en": "The brand is Sonaris.", "de": "Die Marke ist Sonaris." }
+      }
+    },
+    {
+      "id": "dedans",
+      "text": "Dedans, il y a",
+      "openEnd": true,
+      "translations": {
+        "en": ["Inside, there is", "Inside, there are"],
+        "de": ["Darin ist", "Darin sind"]
+      },
+      "explanation": {
+        "en": "Says what the item contains. Il y a stays the same for one thing or several.",
+        "fr": "Pour dire ce que l’objet contient. Il y a ne change pas pour une ou plusieurs choses.",
+        "de": "Sagt, was der Gegenstand enthält. Il y a bleibt bei einer oder mehreren Sachen gleich."
+      },
+      "example": {
+        "text": "Dedans, il y a mes papiers et mes clés.",
+        "translation": {
+          "en": "Inside, there are my papers and my keys.",
+          "de": "Darin sind meine Papiere und meine Schlüssel."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "poche",
+      "term": "poche",
+      "teachingForm": "une poche",
+      "translations": { "en": ["pocket"], "de": ["Tasche (an Kleidung oder Rucksack)"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une poche. On clothes or on a bag.",
+        "fr": "Nom féminin : une poche. Sur un vêtement ou sur un sac.",
+        "de": "Feminines Nomen: une poche. An Kleidung oder an einer Tasche."
+      },
+      "example": {
+        "text": "Mes clés sont dans la poche de mon manteau.",
+        "translation": {
+          "en": "My keys are in my coat pocket.",
+          "de": "Meine Schlüssel sind in meiner Manteltasche."
+        }
+      }
+    },
+    {
+      "id": "fermeture-eclair",
+      "term": "fermeture éclair",
+      "teachingForm": "une fermeture éclair",
+      "translations": { "en": ["zip"], "de": ["Reißverschluss"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une fermeture éclair. It closes a bag or a jacket.",
+        "fr": "Nom féminin : une fermeture éclair. Elle ferme un sac ou une veste.",
+        "de": "Feminines Nomen: une fermeture éclair. Er schließt eine Tasche oder eine Jacke."
+      },
+      "example": {
+        "text": "La fermeture éclair de mon sac est cassée.",
+        "translation": {
+          "en": "The zip on my bag is broken.",
+          "de": "Der Reißverschluss an meiner Tasche ist kaputt."
+        }
+      }
+    },
+    {
+      "id": "etui",
+      "term": "étui",
+      "teachingForm": "un étui",
+      "translations": { "en": ["case (for glasses)"], "de": ["Etui (für eine Brille)"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un étui. It protects a small object, such as glasses.",
+        "fr": "Nom masculin : un étui. Il protège un petit objet, comme des lunettes.",
+        "de": "Maskulines Nomen: un étui. Es schützt einen kleinen Gegenstand, zum Beispiel eine Brille."
+      },
+      "example": {
+        "text": "Mes lunettes sont dans un étui rouge.",
+        "translation": {
+          "en": "My glasses are in a red case.",
+          "de": "Meine Brille ist in einem roten Etui."
+        }
+      }
+    },
+    {
+      "id": "etiquette",
+      "term": "étiquette",
+      "teachingForm": "une étiquette",
+      "translations": { "en": ["label (with a name on it)"], "de": ["Etikett (mit einem Namen)"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une étiquette. You can write your name on it.",
+        "fr": "Nom féminin : une étiquette. Tu peux y écrire ton nom.",
+        "de": "Feminines Nomen: une étiquette. Du kannst deinen Namen darauf schreiben."
+      },
+      "example": {
+        "text": "Il y a une étiquette sur ma valise.",
+        "translation": {
+          "en": "There is a label on my suitcase.",
+          "de": "An meinem Koffer ist ein Etikett."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
