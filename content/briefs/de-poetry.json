@@ -1,0 +1,661 @@
+{
+  "schemaVersion": 2,
+  "id": "de-poetry",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Lyrik: Vers, Reim und Metrum",
+  "objective": {
+    "en": "Use twelve technical terms to describe the form, rhythm and sound of poems precisely.",
+    "fr": "Employer douze termes techniques pour décrire avec précision la forme, le rythme et les sonorités d’un poème.",
+    "de": "Form, Rhythmus und Klang von Gedichten mit zwölf Fachbegriffen genau beschreiben."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T10:45:09.107Z",
+    "inputHashes": { "outline": "9b1b23cbd835969da329585a6a3e950ed4e4b7f3f9e58c59d0365ff6f585bc79" }
+  },
+  "kind": "vocabulary",
+  "theme": "free_time",
+  "coverageNotes": {
+    "en": "The lesson covers the eight terms named in the outline and adds four that are needed for a basic analysis: Trochäus as the counterpart of Jambus, Zäsur, Assonanz and Enjambement.",
+    "fr": "La leçon reprend les huit termes cités dans le plan et en ajoute quatre, utiles à toute analyse de base : Trochäus, le pendant de Jambus, Zäsur, Assonanz et Enjambement.",
+    "de": "Die Lektion behandelt die acht Begriffe aus der Gliederung und ergänzt vier, die man für eine grundlegende Analyse braucht: Trochäus als Gegenstück zum Jambus, Zäsur, Assonanz und Enjambement."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve terms, as the outline asks: four each for structure, rhythm and sound.",
+    "fr": "Douze termes, comme le demande le plan : quatre pour la structure, quatre pour le rythme, quatre pour les sonorités.",
+    "de": "Zwölf Begriffe, wie in der Gliederung vorgesehen: je vier zu Aufbau, Rhythmus und Klang."
+  },
+  "difficultyBalance": {
+    "en": "Five familiar core terms and seven demanding ones whose meaning, gender or spelling needs care.",
+    "fr": "Cinq termes de base assez connus et sept termes exigeants par leur sens, leur genre ou leur orthographe.",
+    "de": "Fünf eher bekannte Grundbegriffe und sieben anspruchsvolle, bei denen Bedeutung, Genus oder Schreibung Sorgfalt verlangen."
+  },
+  "prerequisites": [],
+  "groups": [
+    {
+      "id": "aufbau",
+      "label": {
+        "en": "Structure and speaker",
+        "fr": "Structure et voix du poème",
+        "de": "Aufbau und Sprecher"
+      },
+      "targetIds": ["vers", "strophe", "sonett", "lyrisches-ich"],
+      "introduction": {
+        "en": "Start with what you can see on the page, then ask **who is speaking**.\n\n- `der Vers`: a single line of a poem\n- `die Strophe`: a group of lines\n- `das Sonett`: a poem of fourteen lines with a fixed form\n- `das lyrische Ich`: the voice that says “I” in the poem\n\nThe voice in the poem is **not simply the author**. That is why an analysis says `das lyrische Ich` and not the poet’s name.",
+        "fr": "Commence par ce que tu vois sur la page, puis demande-toi **qui parle**.\n\n- `der Vers` : une seule ligne d’un poème\n- `die Strophe` : un groupe de vers\n- `das Sonett` : un poème de quatorze vers à forme fixe\n- `das lyrische Ich` : la voix qui dit « je » dans le poème\n\nLa voix du poème **ne se confond pas avec l’auteur**. C’est pourquoi une analyse dit `das lyrische Ich` et non le nom du poète.",
+        "de": "Beginne mit dem, was du auf der Seite siehst, und frage dann, **wer spricht**.\n\n- `der Vers`: eine einzelne Zeile eines Gedichts\n- `die Strophe`: eine Gruppe von Versen\n- `das Sonett`: ein Gedicht aus vierzehn Versen mit fester Form\n- `das lyrische Ich`: die Stimme, die im Gedicht „ich“ sagt\n\nDie Stimme im Gedicht ist **nicht einfach der Autor**. Deshalb steht in einer Analyse `das lyrische Ich` und nicht der Name des Dichters."
+      }
+    },
+    {
+      "id": "rhythmus",
+      "label": { "en": "Metre and rhythm", "fr": "Mètre et rythme", "de": "Metrum und Rhythmus" },
+      "targetIds": ["metrum", "jambus", "trochaeus", "zaesur"],
+      "introduction": {
+        "en": "German metre is based on **stressed and unstressed syllables**.\n\n- `das Metrum`: the regular pattern of stresses\n- `der Jambus`: unstressed, then stressed, as in `Gedicht`\n- `der Trochäus`: stressed, then unstressed, as in `Dichter`\n- `die Zäsur`: a break within the line\n\nThe plurals are irregular: `die Metren`, `die Jamben`, `die Trochäen`.",
+        "fr": "Le mètre allemand repose sur les **syllabes accentuées et inaccentuées**.\n\n- `das Metrum` : le schéma régulier des accents\n- `der Jambus` : inaccentuée, puis accentuée, comme dans `Gedicht`\n- `der Trochäus` : accentuée, puis inaccentuée, comme dans `Dichter`\n- `die Zäsur` : une coupe à l’intérieur du vers\n\nLes pluriels sont irréguliers : `die Metren`, `die Jamben`, `die Trochäen`.",
+        "de": "Das deutsche Metrum beruht auf **betonten und unbetonten Silben**.\n\n- `das Metrum`: das regelmäßige Muster der Betonungen\n- `der Jambus`: unbetont, dann betont, wie in `Gedicht`\n- `der Trochäus`: betont, dann unbetont, wie in `Dichter`\n- `die Zäsur`: ein Einschnitt innerhalb des Verses\n\nDie Pluralformen sind unregelmäßig: `die Metren`, `die Jamben`, `die Trochäen`."
+      }
+    },
+    {
+      "id": "klang",
+      "label": {
+        "en": "Sound and line endings",
+        "fr": "Sonorités et fins de vers",
+        "de": "Klang und Versende"
+      },
+      "targetIds": ["reim", "alliteration", "assonanz", "enjambement"],
+      "introduction": {
+        "en": "Three of these terms describe **repeated sounds**; the fourth describes what happens **at the end of a line**.\n\n- `der Reim`: the same sound from the last stressed vowel on, as in `Herz` and `Schmerz`\n- `die Alliteration`: the same initial sound in neighbouring words\n- `die Assonanz`: the same vowels, but different consonants, as in `Liebe` and `Wiese`\n- `das Enjambement`: the sentence runs on into the next line",
+        "fr": "Trois de ces termes décrivent des **sons répétés** ; le quatrième décrit ce qui se passe **à la fin d’un vers**.\n\n- `der Reim` : les mêmes sons à partir de la dernière voyelle accentuée, comme dans `Herz` et `Schmerz`\n- `die Alliteration` : le même son initial dans des mots voisins\n- `die Assonanz` : les mêmes voyelles, mais des consonnes différentes, comme dans `Liebe` et `Wiese`\n- `das Enjambement` : la phrase se poursuit dans le vers suivant",
+        "de": "Drei dieser Begriffe beschreiben **wiederholte Laute**, der vierte beschreibt, was **am Versende** geschieht.\n\n- `der Reim`: Gleichklang ab dem letzten betonten Vokal, wie in `Herz` und `Schmerz`\n- `die Alliteration`: gleicher Anlaut in benachbarten Wörtern\n- `die Assonanz`: gleiche Vokale, aber verschiedene Konsonanten, wie in `Liebe` und `Wiese`\n- `das Enjambement`: Der Satz läuft in den nächsten Vers weiter"
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "vers",
+      "term": "Vers",
+      "translations": { "en": ["line of verse", "line", "line of poetry"], "fr": ["vers"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Vers",
+      "examForms": ["der Vers"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ fɛʁs/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Schon der erste Vers schlägt einen düsteren Ton an.",
+        "translation": {
+          "en": "The very first line strikes a sombre note.",
+          "fr": "Dès le premier vers, le ton est sombre."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In poetry, Vers means one line. A verse of a song is eine Strophe.",
+        "fr": "En poésie, Vers désigne une seule ligne, comme « vers » en français. Un couplet de chanson se dit eine Strophe.",
+        "de": "In der Lyrik ist ein Vers eine einzelne Zeile. Das englische Wort verse kann dagegen auch eine Strophe bezeichnen."
+      },
+      "explanation": {
+        "en": "Der Vers is a single line of a poem. The V is pronounced like an f; the plural is die Verse.",
+        "fr": "Der Vers est une seule ligne d’un poème. Le V se prononce comme un f ; le pluriel est die Verse.",
+        "de": "Der Vers ist eine einzelne Zeile eines Gedichts. Das V spricht man wie ein f; der Plural lautet die Verse."
+      },
+      "genderExplanation": {
+        "en": "Vers is masculine: der Vers.",
+        "fr": "Vers est masculin, comme en français : der Vers.",
+        "de": "Vers ist maskulin: der Vers."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "the line of a poem (V…, four letters)",
+        "fr": "le vers (V…, quatre lettres)"
+      },
+      "gap": {
+        "before": "Der letzte ",
+        "after": " des Gedichts besteht aus einem einzigen Wort: „Nacht“.",
+        "accepted": { "answers": ["Vers"] },
+        "referenceTargetIds": ["reim", "vers", "trochaeus", "jambus"],
+        "explanation": {
+          "en": "A line can consist of one word. A rhyme needs two words, and an iamb or a trochee needs two syllables.",
+          "fr": "Un vers peut se réduire à un mot. Une rime exige deux mots, un iambe ou un trochée deux syllabes.",
+          "de": "Ein Vers kann aus einem Wort bestehen. Ein Reim braucht zwei Wörter, ein Jambus oder Trochäus zwei Silben."
+        }
+      },
+      "listeningOptionTargetIds": ["vers", "reim", "metrum", "strophe"]
+    },
+    {
+      "id": "strophe",
+      "term": "Strophe",
+      "translations": { "en": ["stanza", "verse"], "fr": ["strophe", "couplet"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Strophe",
+      "examForms": ["die Strophe"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː ˈʃtʁoːfə/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "In der dritten Strophe schlägt die Stimmung um.",
+        "translation": {
+          "en": "In the third stanza the mood changes abruptly.",
+          "fr": "Dans la troisième strophe, l’atmosphère change brusquement."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Die Strophe is a group of lines forming a section of a poem or song. The plural is die Strophen.",
+        "fr": "Die Strophe est un groupe de vers qui forme une partie d’un poème ou d’une chanson. Le pluriel est die Strophen.",
+        "de": "Die Strophe ist eine Gruppe von Versen, die einen Abschnitt eines Gedichts oder Liedes bildet. Der Plural lautet die Strophen."
+      },
+      "genderExplanation": {
+        "en": "Strophe is feminine, like most nouns for things ending in -e: die Strophe.",
+        "fr": "Strophe est féminin, comme la plupart des noms de choses en -e : die Strophe.",
+        "de": "Strophe ist feminin, wie die meisten Sachbezeichnungen auf -e: die Strophe."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "the stanza", "fr": "la strophe" },
+      "gap": {
+        "before": "Jede ",
+        "after": " des Volkslieds besteht aus vier Versen und endet mit derselben Zeile.",
+        "accepted": { "answers": ["Strophe"] },
+        "referenceTargetIds": ["assonanz", "zaesur", "strophe", "alliteration"],
+        "explanation": {
+          "en": "A section made up of four lines is a stanza. The other three words do not name sections of a song.",
+          "fr": "Une partie composée de quatre vers est une strophe. Les trois autres mots ne désignent pas une partie de chanson.",
+          "de": "Ein Abschnitt aus vier Versen ist eine Strophe. Die drei anderen Wörter bezeichnen keinen Liedabschnitt."
+        }
+      },
+      "listeningOptionTargetIds": ["trochaeus", "strophe", "sonett", "zaesur"]
+    },
+    {
+      "id": "sonett",
+      "term": "Sonett",
+      "translations": { "en": ["sonnet"], "fr": ["sonnet"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "singular",
+      "teachingForm": "das Sonett",
+      "examForms": ["das Sonett"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/das zoˈnɛt/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Das Sonett verlangt vom Dichter strenge formale Disziplin.",
+        "translation": {
+          "en": "The sonnet demands strict formal discipline of the poet.",
+          "fr": "Le sonnet exige du poète une stricte discipline formelle."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Das Sonett is a poem of fourteen lines with a fixed form. It is spelt with one n and a double t, and stressed on the last syllable.",
+        "fr": "Das Sonett est un poème de quatorze vers à forme fixe. Il s’écrit avec un seul n et deux t, et l’accent porte sur la dernière syllabe.",
+        "de": "Das Sonett ist ein Gedicht aus vierzehn Versen mit fester Form. Man schreibt es mit einem n und zwei t und betont die letzte Silbe."
+      },
+      "genderExplanation": {
+        "en": "Sonett is neuter, like most nouns ending in -ett: das Sonett, das Quartett.",
+        "fr": "Sonett est neutre, comme la plupart des noms en -ett : das Sonett, das Quartett.",
+        "de": "Sonett ist ein Neutrum, wie die meisten Nomen auf -ett: das Sonett, das Quartett."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "the sonnet", "fr": "le sonnet" },
+      "gap": {
+        "before": "Mit seinen zwei Quartetten und zwei Terzetten ist das Gedicht ein klassisches ",
+        "after": ".",
+        "accepted": { "answers": ["Sonett"] },
+        "referenceTargetIds": ["sonett", "metrum", "lyrisches-ich", "enjambement"],
+        "explanation": {
+          "en": "Two quatrains and two tercets make fourteen lines: this is the classic form of the sonnet.",
+          "fr": "Deux quatrains et deux tercets font quatorze vers : c’est la forme classique du sonnet.",
+          "de": "Zwei Quartette und zwei Terzette ergeben vierzehn Verse: Das ist die klassische Form des Sonetts."
+        }
+      },
+      "listeningOptionTargetIds": ["assonanz", "metrum", "sonett", "strophe"]
+    },
+    {
+      "id": "lyrisches-ich",
+      "term": "lyrisches Ich",
+      "translations": {
+        "en": ["lyric “I”", "lyrical I", "speaker of the poem"],
+        "fr": ["« je » lyrique", "je lyrique", "moi lyrique"]
+      },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "singular",
+      "teachingForm": "das lyrische Ich",
+      "examForms": ["das lyrische Ich"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/das ˈlyːʁɪʃə ɪç/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Das lyrische Ich blickt wehmütig auf seine Jugend zurück.",
+        "translation": {
+          "en": "The speaker of the poem looks back wistfully on their youth.",
+          "fr": "Le « je » lyrique se retourne avec mélancolie sur sa jeunesse."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Do not equate das lyrische Ich with the author: it is a voice created in the poem.",
+        "fr": "Ne confonds pas das lyrische Ich avec l’auteur : c’est une voix créée dans le poème.",
+        "de": "Setze das lyrische Ich nicht mit dem Autor gleich: Es ist eine im Gedicht geschaffene Stimme."
+      },
+      "explanation": {
+        "en": "Das lyrische Ich is the voice that says “I” in a poem. The adjective is declined: das lyrische Ich, but ein lyrisches Ich.",
+        "fr": "Das lyrische Ich est la voix qui dit « je » dans un poème. L’adjectif se décline : das lyrische Ich, mais ein lyrisches Ich.",
+        "de": "Das lyrische Ich ist die Stimme, die im Gedicht „ich“ sagt. Das Adjektiv wird dekliniert: das lyrische Ich, aber ein lyrisches Ich."
+      },
+      "genderExplanation": {
+        "en": "Ich used as a noun is neuter and has a capital letter: das Ich, das lyrische Ich.",
+        "fr": "Ich employé comme nom est neutre et prend une majuscule : das Ich, das lyrische Ich.",
+        "de": "Das nominalisierte Ich ist ein Neutrum und wird großgeschrieben: das Ich, das lyrische Ich."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "the lyric “I” of a poem", "fr": "le « je » lyrique d’un poème" },
+      "gap": {
+        "before": "In dem Gedicht spricht ein ",
+        "after": ", das sich nach der Heimat sehnt, und nicht die Dichterin selbst.",
+        "accepted": { "answers": ["lyrisches Ich"] },
+        "referenceTargetIds": ["metrum", "enjambement", "sonett", "lyrisches-ich"],
+        "explanation": {
+          "en": "The sentence contrasts the voice in the poem with the poet herself. After ein, the adjective ends in -es: ein lyrisches Ich.",
+          "fr": "La phrase oppose la voix du poème à la poétesse elle-même. Après ein, l’adjectif prend -es : ein lyrisches Ich.",
+          "de": "Der Satz stellt die Stimme im Gedicht der Dichterin selbst gegenüber. Nach ein endet das Adjektiv auf -es: ein lyrisches Ich."
+        }
+      },
+      "listeningOptionTargetIds": ["lyrisches-ich", "alliteration", "enjambement", "metrum"]
+    },
+    {
+      "id": "metrum",
+      "term": "Metrum",
+      "translations": { "en": ["metre", "poetic metre"], "fr": ["mètre"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "singular",
+      "teachingForm": "das Metrum",
+      "examForms": ["das Metrum"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/das ˈmeːtʁʊm/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "An dieser Stelle gerät das Metrum bewusst ins Stocken.",
+        "translation": {
+          "en": "At this point the metre deliberately falters.",
+          "fr": "À cet endroit, le mètre se brise délibérément."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Das Versmaß means the same. The unit of length is der Meter, not das Metrum.",
+        "fr": "Das Versmaß a le même sens. L’unité de longueur se dit der Meter, et non das Metrum.",
+        "de": "Das Versmaß bedeutet dasselbe. Die Längeneinheit heißt dagegen der Meter."
+      },
+      "explanation": {
+        "en": "Das Metrum is the regular pattern of stressed and unstressed syllables in a poem. The plural is die Metren.",
+        "fr": "Das Metrum est le schéma régulier des syllabes accentuées et inaccentuées d’un poème. Le pluriel est die Metren.",
+        "de": "Das Metrum ist das regelmäßige Muster aus betonten und unbetonten Silben in einem Gedicht. Der Plural lautet die Metren."
+      },
+      "genderExplanation": {
+        "en": "Metrum is neuter, like most Latin nouns ending in -um: das Metrum, das Zentrum.",
+        "fr": "Metrum est neutre, comme la plupart des noms latins en -um : das Metrum, das Zentrum.",
+        "de": "Metrum ist ein Neutrum, wie die meisten lateinischen Nomen auf -um: das Metrum, das Zentrum."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "the metre of a poem (M…)", "fr": "le mètre d’un poème (M…)" },
+      "gap": {
+        "before": "Das ",
+        "after": " des Gedichts ist ein regelmäßiger vierhebiger Trochäus.",
+        "accepted": { "answers": ["Metrum"] },
+        "referenceTargetIds": ["enjambement", "sonett", "metrum", "lyrisches-ich"],
+        "explanation": {
+          "en": "A trochee with four stresses is a type of metre, so only Metrum fits.",
+          "fr": "Un trochée à quatre accents est un type de mètre : seul Metrum convient.",
+          "de": "Ein vierhebiger Trochäus ist ein Versmaß, daher passt nur Metrum."
+        }
+      },
+      "listeningOptionTargetIds": ["jambus", "sonett", "vers", "metrum"]
+    },
+    {
+      "id": "jambus",
+      "term": "Jambus",
+      "translations": { "en": ["iamb", "iambus"], "fr": ["iambe"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Jambus",
+      "examForms": ["der Jambus"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ ˈjambʊs/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Das Gedicht ist durchgehend im fünfhebigen Jambus verfasst.",
+        "translation": {
+          "en": "The poem is written in iambic pentameter throughout.",
+          "fr": "Le poème est entièrement écrit en pentamètres iambiques."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Der Jambus is an unstressed syllable followed by a stressed one. The plural is die Jamben.",
+        "fr": "Der Jambus est une syllabe inaccentuée suivie d’une syllabe accentuée. Le pluriel est die Jamben.",
+        "de": "Der Jambus besteht aus einer unbetonten und einer darauf folgenden betonten Silbe. Der Plural lautet die Jamben."
+      },
+      "genderExplanation": {
+        "en": "Jambus is masculine, like most nouns ending in -us: der Jambus, der Trochäus.",
+        "fr": "Jambus est masculin, comme la plupart des noms en -us : der Jambus, der Trochäus.",
+        "de": "Jambus ist maskulin, wie die meisten Nomen auf -us: der Jambus, der Trochäus."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "the iamb (J…us)", "fr": "l’iambe (J…us)" },
+      "gap": {
+        "before": "Das Wort „Gedicht“ ist ein ",
+        "after": ", denn auf eine unbetonte Silbe folgt eine betonte.",
+        "accepted": { "answers": ["Jambus"] },
+        "referenceTargetIds": ["jambus", "reim", "vers", "trochaeus"],
+        "explanation": {
+          "en": "Unstressed, then stressed: that is an iamb. In a trochee the order is reversed.",
+          "fr": "Inaccentuée, puis accentuée : c’est un iambe. Dans un trochée, l’ordre est inverse.",
+          "de": "Unbetont, dann betont: Das ist ein Jambus. Beim Trochäus ist die Reihenfolge umgekehrt."
+        }
+      },
+      "listeningOptionTargetIds": ["trochaeus", "jambus", "enjambement", "metrum"]
+    },
+    {
+      "id": "trochaeus",
+      "term": "Trochäus",
+      "translations": { "en": ["trochee"], "fr": ["trochée"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Trochäus",
+      "examForms": ["der Trochäus"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ tʁɔˈxɛːʊs/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Der Trochäus verleiht dem Gedicht etwas Liedhaftes.",
+        "translation": {
+          "en": "The trochee gives the poem a song-like quality.",
+          "fr": "Le trochée donne au poème un caractère chantant."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Der Trochäus is a stressed syllable followed by an unstressed one. It is spelt with ch and an umlaut on the a; the plural is die Trochäen.",
+        "fr": "Der Trochäus est une syllabe accentuée suivie d’une syllabe inaccentuée. Il s’écrit avec ch et un tréma (Umlaut) sur le a ; le pluriel est die Trochäen.",
+        "de": "Der Trochäus besteht aus einer betonten und einer darauf folgenden unbetonten Silbe. Man schreibt ihn mit ch und Umlaut; der Plural lautet die Trochäen."
+      },
+      "genderExplanation": {
+        "en": "Trochäus is masculine, like most nouns ending in -us: der Trochäus, der Jambus.",
+        "fr": "Trochäus est masculin, comme la plupart des noms en -us : der Trochäus, der Jambus.",
+        "de": "Trochäus ist maskulin, wie die meisten Nomen auf -us: der Trochäus, der Jambus."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "the trochee", "fr": "le trochée" },
+      "gap": {
+        "before": "Das Wort „Dichter“ ist ein ",
+        "after": ", denn auf eine betonte Silbe folgt eine unbetonte.",
+        "accepted": { "answers": ["Trochäus"] },
+        "referenceTargetIds": ["vers", "trochaeus", "jambus", "reim"],
+        "explanation": {
+          "en": "Stressed, then unstressed: that is a trochee. In an iamb the order is reversed.",
+          "fr": "Accentuée, puis inaccentuée : c’est un trochée. Dans un iambe, l’ordre est inverse.",
+          "de": "Betont, dann unbetont: Das ist ein Trochäus. Beim Jambus ist die Reihenfolge umgekehrt."
+        }
+      },
+      "listeningOptionTargetIds": ["strophe", "zaesur", "trochaeus", "jambus"]
+    },
+    {
+      "id": "zaesur",
+      "term": "Zäsur",
+      "translations": { "en": ["caesura"], "fr": ["césure"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Zäsur",
+      "examForms": ["die Zäsur"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː t͡sɛˈzuːɐ̯/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Die Zäsur in der Versmitte hebt den Gegensatz hervor.",
+        "translation": {
+          "en": "The caesura in the middle of the line highlights the contrast.",
+          "fr": "La césure au milieu du vers souligne le contraste."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Outside poetry, eine Zäsur is also a turning point, for example in history or in someone’s life.",
+        "fr": "Hors de la poésie, eine Zäsur désigne aussi une rupture, par exemple dans l’histoire ou dans une vie.",
+        "de": "Außerhalb der Lyrik bezeichnet eine Zäsur auch einen tiefen Einschnitt, etwa in der Geschichte oder in einem Leben."
+      },
+      "explanation": {
+        "en": "Die Zäsur is a break within a line of verse. It is spelt with a Z and an umlaut on the a, and stressed on the last syllable.",
+        "fr": "Die Zäsur est une coupe à l’intérieur d’un vers. Le mot s’écrit avec un Z et un tréma (Umlaut) sur le a ; l’accent porte sur la dernière syllabe.",
+        "de": "Die Zäsur ist ein Einschnitt innerhalb eines Verses. Man schreibt sie mit Z und Umlaut und betont die letzte Silbe."
+      },
+      "genderExplanation": {
+        "en": "Zäsur is feminine, like most foreign nouns ending in -ur: die Zäsur, die Kultur.",
+        "fr": "Zäsur est féminin, comme la plupart des noms d’origine étrangère en -ur : die Zäsur, die Kultur.",
+        "de": "Zäsur ist feminin, wie die meisten Fremdwörter auf -ur: die Zäsur, die Kultur."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "the caesura (Z…)", "fr": "la césure (Z…)" },
+      "gap": {
+        "before": "Im Alexandriner teilt eine ",
+        "after": " nach der dritten Hebung den Vers in zwei Hälften.",
+        "accepted": { "answers": ["Zäsur"] },
+        "referenceTargetIds": ["strophe", "alliteration", "assonanz", "zaesur"],
+        "explanation": {
+          "en": "What divides a line into two halves is a caesura. Alliteration and assonance concern sounds, and a stanza is made up of several lines.",
+          "fr": "Ce qui partage un vers en deux moitiés est une césure. L’allitération et l’assonance concernent les sons, et une strophe se compose de plusieurs vers.",
+          "de": "Was einen Vers in zwei Hälften teilt, ist eine Zäsur. Alliteration und Assonanz betreffen den Klang, und eine Strophe besteht aus mehreren Versen."
+        }
+      },
+      "listeningOptionTargetIds": ["zaesur", "sonett", "assonanz", "trochaeus"]
+    },
+    {
+      "id": "reim",
+      "term": "Reim",
+      "translations": { "en": ["rhyme"], "fr": ["rime"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Reim",
+      "examForms": ["der Reim"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/deːɐ̯ ʁaɪ̯m/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Der Reim wirkt an dieser Stelle etwas erzwungen.",
+        "translation": {
+          "en": "The rhyme seems a little forced at this point.",
+          "fr": "La rime semble un peu forcée à cet endroit."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Der Reim links words that sound the same from the last stressed vowel on. It is spelt with ei; the plural is die Reime.",
+        "fr": "Der Reim relie des mots qui ont les mêmes sons à partir de la dernière voyelle accentuée. Il s’écrit avec ei ; le pluriel est die Reime.",
+        "de": "Der Reim verbindet Wörter, die ab dem letzten betonten Vokal gleich klingen. Man schreibt ihn mit ei; der Plural lautet die Reime."
+      },
+      "genderExplanation": {
+        "en": "Reim is masculine: der Reim.",
+        "fr": "Reim est masculin, alors que « rime » est féminin en français : der Reim.",
+        "de": "Reim ist maskulin: der Reim."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "the rhyme", "fr": "la rime" },
+      "gap": {
+        "before": "„Herz“ und „Schmerz“ bilden einen ",
+        "after": ", den viele inzwischen für abgenutzt halten.",
+        "accepted": { "answers": ["Reim"] },
+        "referenceTargetIds": ["trochaeus", "jambus", "reim", "vers"],
+        "explanation": {
+          "en": "Herz and Schmerz sound the same from the vowel on, so they form a rhyme.",
+          "fr": "Herz et Schmerz ont les mêmes sons à partir de la voyelle : ils forment une rime.",
+          "de": "Herz und Schmerz klingen ab dem Vokal gleich, also bilden sie einen Reim."
+        }
+      },
+      "listeningOptionTargetIds": ["vers", "jambus", "strophe", "reim"]
+    },
+    {
+      "id": "alliteration",
+      "term": "Alliteration",
+      "translations": { "en": ["alliteration"], "fr": ["allitération"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Alliteration",
+      "examForms": ["die Alliteration"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː alɪteʁaˈt͡si̯oːn/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Die Alliteration macht den Titel besonders einprägsam.",
+        "translation": {
+          "en": "The alliteration makes the title particularly memorable.",
+          "fr": "L’allitération rend le titre particulièrement facile à retenir."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Die Alliteration is the repetition of the same initial sound in neighbouring words. It is spelt with a double l and a single t.",
+        "fr": "Die Alliteration est la répétition du même son au début de mots voisins. Le mot s’écrit avec deux l et un seul t au milieu.",
+        "de": "Die Alliteration ist die Wiederholung desselben Anlauts in benachbarten Wörtern. Man schreibt sie mit zwei l und einfachem t."
+      },
+      "genderExplanation": {
+        "en": "Alliteration is feminine, like other abstract nouns ending in -tion: die Alliteration, die Tradition.",
+        "fr": "Alliteration est féminin, comme les autres noms abstraits en -tion : die Alliteration, die Tradition.",
+        "de": "Alliteration ist feminin, wie andere Abstrakta auf -tion: die Alliteration, die Tradition."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "the alliteration (All…)", "fr": "l’allitération (All…)" },
+      "gap": {
+        "before": "Der Spruch „Milch macht müde Männer munter“ lebt von der ",
+        "after": ", denn alle Wörter beginnen mit demselben Laut.",
+        "accepted": { "answers": ["Alliteration"] },
+        "referenceTargetIds": ["zaesur", "alliteration", "strophe", "assonanz"],
+        "explanation": {
+          "en": "Every word begins with m: this is alliteration. In assonance it is the vowels that are repeated.",
+          "fr": "Tous les mots commencent par m : c’est une allitération. Dans l’assonance, ce sont les voyelles qui se répètent.",
+          "de": "Alle Wörter beginnen mit m: Das ist eine Alliteration. Bei der Assonanz wiederholen sich die Vokale."
+        }
+      },
+      "listeningOptionTargetIds": ["assonanz", "alliteration", "lyrisches-ich", "enjambement"]
+    },
+    {
+      "id": "assonanz",
+      "term": "Assonanz",
+      "translations": { "en": ["assonance"], "fr": ["assonance"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Assonanz",
+      "examForms": ["die Assonanz"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/diː asoˈnant͡s/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Statt reiner Reime verwendet die Dichterin häufig die Assonanz.",
+        "translation": {
+          "en": "Instead of pure rhymes, the poet often uses assonance.",
+          "fr": "Au lieu de rimes pures, la poétesse emploie souvent l’assonance."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Die Assonanz is the repetition of the same vowels with different consonants. It is spelt with a double s and ends in -anz.",
+        "fr": "Die Assonanz est la répétition des mêmes voyelles avec des consonnes différentes. Le mot s’écrit avec deux s et se termine par -anz.",
+        "de": "Die Assonanz ist der Gleichklang der Vokale bei verschiedenen Konsonanten. Man schreibt sie mit zwei s und am Ende mit -anz."
+      },
+      "genderExplanation": {
+        "en": "Assonanz is feminine, like most foreign nouns ending in -anz: die Assonanz, die Distanz.",
+        "fr": "Assonanz est féminin, comme la plupart des noms d’origine étrangère en -anz : die Assonanz, die Distanz.",
+        "de": "Assonanz ist feminin, wie die meisten Fremdwörter auf -anz: die Assonanz, die Distanz."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "the assonance", "fr": "l’assonance" },
+      "gap": {
+        "before": "„Liebe“ und „Wiese“ reimen sich nicht, aber ihre Vokale stimmen überein: Das ist eine ",
+        "after": ".",
+        "accepted": { "answers": ["Assonanz"] },
+        "referenceTargetIds": ["alliteration", "assonanz", "zaesur", "strophe"],
+        "explanation": {
+          "en": "The same vowels with different consonants make an assonance. For alliteration the initial sounds would have to match.",
+          "fr": "Les mêmes voyelles avec des consonnes différentes forment une assonance. Pour une allitération, il faudrait le même son initial.",
+          "de": "Gleiche Vokale bei verschiedenen Konsonanten ergeben eine Assonanz. Für eine Alliteration müsste der Anlaut gleich sein."
+        }
+      },
+      "listeningOptionTargetIds": ["sonett", "alliteration", "assonanz", "zaesur"]
+    },
+    {
+      "id": "enjambement",
+      "term": "Enjambement",
+      "translations": { "en": ["enjambment", "enjambement", "run-on line"], "fr": ["enjambement"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "singular",
+      "teachingForm": "das Enjambement",
+      "examForms": ["das Enjambement"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/das ãʒãbəˈmãː/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Das Enjambement verbindet die beiden Strophen miteinander.",
+        "translation": {
+          "en": "The enjambment links the two stanzas.",
+          "fr": "L’enjambement relie les deux strophes."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Der Zeilensprung is the German word for the same device.",
+        "fr": "Der Zeilensprung est le mot d’origine allemande pour le même procédé.",
+        "de": "Der Zeilensprung ist die deutsche Bezeichnung für dasselbe Stilmittel."
+      },
+      "explanation": {
+        "en": "Das Enjambement means that a sentence runs on past the end of the line. German keeps the French spelling, with an e after the b, and a French-style pronunciation.",
+        "fr": "Das Enjambement signifie que la phrase se poursuit au-delà de la fin du vers. L’allemand garde l’orthographe française et une prononciation proche du français.",
+        "de": "Beim Enjambement läuft der Satz über das Versende hinaus. Das Wort behält die französische Schreibung und wird annähernd französisch ausgesprochen."
+      },
+      "genderExplanation": {
+        "en": "Enjambement is neuter, like most nouns ending in -ment: das Enjambement, das Engagement.",
+        "fr": "Enjambement est neutre en allemand, comme la plupart des noms en -ment : das Enjambement, das Engagement.",
+        "de": "Enjambement ist ein Neutrum, wie die meisten Nomen auf -ment: das Enjambement, das Engagement."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "the enjambment (E…)", "fr": "l’enjambement (E…)" },
+      "gap": {
+        "before": "Der Satz läuft ohne Pause über das Versende hinaus; ein solches ",
+        "after": " beschleunigt das Lesen.",
+        "accepted": { "answers": ["Enjambement"] },
+        "referenceTargetIds": ["lyrisches-ich", "metrum", "enjambement", "sonett"],
+        "explanation": {
+          "en": "A sentence that runs on past the end of the line is an enjambment.",
+          "fr": "Une phrase qui se poursuit au-delà de la fin du vers constitue un enjambement.",
+          "de": "Läuft ein Satz über das Versende hinaus, spricht man von einem Enjambement."
+        }
+      },
+      "listeningOptionTargetIds": ["enjambement", "jambus", "alliteration", "assonanz"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
