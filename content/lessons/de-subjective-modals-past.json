@@ -18,7 +18,7 @@
     "generatedAt": "2026-12-18T04:02:49.850Z",
     "inputHashes": {
       "outline": "446d010881a79f6e16ebb3ab0f0975011169560e4121f3e524774e3f01dadbcb",
-      "brief": "27a9b69a71733191778606a5c910fd8376060ac871ea4f77c98748b96bbaab7e"
+      "brief": "c9cd6107bbebcd39e1b89b6ee4aae5e4adac4c90206a38f62be9884b9b4656ce"
     }
   },
   "kind": "grammar",
@@ -233,7 +233,7 @@
             {
               "type": "grammar_gap_choice",
               "itemId": "ex-a-choice-1",
-              "before": "Das Licht war aus, also",
+              "before": "Bei ihm ist alles dunkel, also",
               "after": "er schon schlafen gegangen sein.",
               "choices": [
                 { "choiceId": "c-1", "text": "muss" },
@@ -249,9 +249,9 @@
               },
               "ruleIds": ["rule-vermutung"],
               "answerExplanation": {
-                "en": "From the light being off you draw a conclusion: muss plus perfect infinitive (schlafen gegangen sein).",
-                "fr": "Tu tires une conclusion de la lumière éteinte : muss plus infinitif parfait (schlafen gegangen sein).",
-                "de": "Aus dem ausgeschalteten Licht ziehst du einen Schluss: muss plus Infinitiv Perfekt (schlafen gegangen sein)."
+                "en": "From the dark flat you draw a conclusion: muss plus perfect infinitive (schlafen gegangen sein).",
+                "fr": "Tu tires une conclusion de l’obscurité chez lui : muss plus infinitif parfait (schlafen gegangen sein).",
+                "de": "Aus der Dunkelheit bei ihm ziehst du einen Schluss: muss plus Infinitiv Perfekt (schlafen gegangen sein)."
               }
             },
             {
@@ -927,16 +927,20 @@
               "type": "grammar_error_spotter",
               "itemId": "ex-c-spot-2",
               "tokens": [
-                { "tokenId": "t-1", "text": "Er" },
-                { "tokenId": "t-2", "text": "musste" },
-                { "tokenId": "t-3", "text": "gestern" },
-                { "tokenId": "t-4", "text": "sehr" },
-                { "tokenId": "t-5", "text": "müde" },
-                { "tokenId": "t-6", "text": "gewesen" },
-                { "tokenId": "t-7", "text": "sein" },
-                { "tokenId": "t-8", "text": "." }
+                { "tokenId": "t-1", "text": "Ich" },
+                { "tokenId": "t-2", "text": "bin" },
+                { "tokenId": "t-3", "text": "sicher" },
+                { "tokenId": "t-4", "text": ":" },
+                { "tokenId": "t-5", "text": "Er" },
+                { "tokenId": "t-6", "text": "musste" },
+                { "tokenId": "t-7", "text": "gestern" },
+                { "tokenId": "t-8", "text": "sehr" },
+                { "tokenId": "t-9", "text": "müde" },
+                { "tokenId": "t-10", "text": "gewesen" },
+                { "tokenId": "t-11", "text": "sein" },
+                { "tokenId": "t-12", "text": "." }
               ],
-              "faultyTokenId": "t-2",
+              "faultyTokenId": "t-6",
               "correction": {
                 "mode": "select",
                 "accepted": { "answers": ["muss"] },
@@ -944,24 +948,26 @@
               },
               "ruleIds": ["rule-vermutung"],
               "answerExplanation": {
-                "en": "An assumption needs the modal verb in the present: Er muss gestern sehr müde gewesen sein.",
-                "fr": "Une supposition demande le verbe modal au présent : Er muss gestern sehr müde gewesen sein.",
-                "de": "Eine Vermutung braucht das Modalverb im Präsens: Er muss gestern sehr müde gewesen sein."
+                "en": "You draw the conclusion now (Ich bin sicher), so the modal verb stays in the present: Er muss gestern sehr müde gewesen sein. Musste … gewesen sein belongs to a story told in the past.",
+                "fr": "Tu tires la conclusion maintenant (Ich bin sicher) : le verbe modal reste au présent : Er muss gestern sehr müde gewesen sein. Musste … gewesen sein appartient à un récit au passé.",
+                "de": "Du ziehst den Schluss jetzt (Ich bin sicher), also bleibt das Modalverb im Präsens: Er muss gestern sehr müde gewesen sein. Musste … gewesen sein gehört in eine Erzählung in der Vergangenheit."
               }
             },
             {
               "type": "grammar_error_spotter",
               "itemId": "ex-c-spot-3",
               "tokens": [
-                { "tokenId": "t-1", "text": "Der" },
-                { "tokenId": "t-2", "text": "Zeuge" },
+                { "tokenId": "t-1", "text": "Bis" },
+                { "tokenId": "t-2", "text": "heute" },
                 { "tokenId": "t-3", "text": "wollte" },
-                { "tokenId": "t-4", "text": "den" },
-                { "tokenId": "t-5", "text": "Unfall" },
-                { "tokenId": "t-6", "text": "nicht" },
-                { "tokenId": "t-7", "text": "gesehen" },
-                { "tokenId": "t-8", "text": "haben" },
-                { "tokenId": "t-9", "text": "." }
+                { "tokenId": "t-4", "text": "der" },
+                { "tokenId": "t-5", "text": "Zeuge" },
+                { "tokenId": "t-6", "text": "den" },
+                { "tokenId": "t-7", "text": "Unfall" },
+                { "tokenId": "t-8", "text": "nicht" },
+                { "tokenId": "t-9", "text": "gesehen" },
+                { "tokenId": "t-10", "text": "haben" },
+                { "tokenId": "t-11", "text": "." }
               ],
               "faultyTokenId": "t-3",
               "correction": {
@@ -971,9 +977,9 @@
               },
               "ruleIds": ["rule-bericht"],
               "answerExplanation": {
-                "en": "The witness claims it himself, so will plus perfect infinitive: Der Zeuge will den Unfall nicht gesehen haben.",
-                "fr": "Le témoin l'affirme lui-même, donc will plus infinitif parfait : Der Zeuge will den Unfall nicht gesehen haben.",
-                "de": "Der Zeuge behauptet es selbst, also will plus Infinitiv Perfekt: Der Zeuge will den Unfall nicht gesehen haben."
+                "en": "Bis heute shows that the witness still claims it now, so will plus perfect infinitive: Bis heute will der Zeuge den Unfall nicht gesehen haben.",
+                "fr": "Bis heute montre que le témoin l'affirme encore maintenant, donc will plus infinitif parfait : Bis heute will der Zeuge den Unfall nicht gesehen haben.",
+                "de": "Bis heute zeigt, dass der Zeuge es noch jetzt behauptet, also will plus Infinitiv Perfekt: Bis heute will der Zeuge den Unfall nicht gesehen haben."
               }
             }
           ]
@@ -1060,15 +1066,15 @@
             {
               "type": "grammar_gap_typing",
               "itemId": "exam-bildung-4",
-              "before": "Das Licht brannte noch, also",
-              "after": "er noch wach gewesen sein. (müssen)",
+              "before": "Um drei Uhr hat bei ihm noch Licht gebrannt, also",
+              "after": "er lange wach gewesen sein. (müssen)",
               "accepted": { "answers": ["muss", "müsste"] },
               "hint": null,
               "ruleIds": ["rule-vermutung"],
               "answerExplanation": {
-                "en": "From the light still being on you draw a conclusion: muss plus perfect infinitive (gewesen sein).",
-                "fr": "Tu tires une conclusion de la lumière encore allumée : muss plus infinitif parfait (gewesen sein).",
-                "de": "Aus dem noch brennenden Licht ziehst du einen Schluss: muss plus Infinitiv Perfekt (gewesen sein)."
+                "en": "From the light being on at three you draw a conclusion: muss plus perfect infinitive (gewesen sein).",
+                "fr": "Tu tires une conclusion de la lumière encore allumée à trois heures : muss plus infinitif parfait (gewesen sein).",
+                "de": "Aus dem Licht um drei Uhr ziehst du einen Schluss: muss plus Infinitiv Perfekt (gewesen sein)."
               }
             }
           ]

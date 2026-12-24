@@ -18,7 +18,7 @@
     "generatedAt": "2026-12-18T04:04:07.980Z",
     "inputHashes": {
       "outline": "94955176e0aa1f679609a46ff22d3a331021dd3db20d93aec57135b769fd2f01",
-      "brief": "02f684a498aad7b46f7e984be39ca26fc192dc8bbb92ec9c3ba9adb8eea9395d"
+      "brief": "87e69ce5f5d38c9600317008af0c4e55aa32e29c889147daffcc5ac635f0d631"
     }
   },
   "kind": "functions",
@@ -236,7 +236,7 @@
                   "text": "Das habe ich nirgends geschrieben. Da haben wir wohl aneinander vorbeigeredet.",
                   "translation": {
                     "en": "I never wrote that. We seem to have been talking at cross purposes.",
-                    "fr": "Je n’ai écrit ça nulle part. On dirait que nous avons parlé chacun à côté de l’autre."
+                    "fr": "Je n’ai écrit ça nulle part. On dirait que nous ne parlions pas de la même chose."
                   },
                   "note": {
                     "en": "She clears it up without blaming anyone: the messages simply missed each other.",
@@ -1239,21 +1239,17 @@
                 { "tokenId": "t4", "text": "aber" },
                 { "tokenId": "t5", "text": "lasst" },
                 { "tokenId": "t6", "text": "uns" },
-                { "tokenId": "t7", "text": "bitte" },
-                { "tokenId": "t8", "text": "sachlich" },
-                { "tokenId": "t9", "text": "bleiben" },
-                { "tokenId": "t10", "text": "ihr" },
-                { "tokenId": "t11", "text": "zu" }
+                { "tokenId": "t7", "text": "bitte sachlich" },
+                { "tokenId": "t8", "text": "bleiben" },
+                { "tokenId": "t9", "text": "ihr" },
+                { "tokenId": "t10", "text": "zu" }
               ],
-              "distractorTokenIds": ["t10", "t11"],
-              "acceptedOrders": [
-                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"],
-                ["t1", "t2", "t3", "t4", "t7", "t5", "t6", "t8", "t9"]
-              ],
+              "distractorTokenIds": ["t9", "t10"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
               "answerExplanation": {
-                "en": "Lasst takes a bare infinitive (bleiben, without zu); bitte may stand before or after lasst uns.",
-                "fr": "Lasst se construit avec un infinitif sans zu (bleiben) ; bitte peut se placer avant lasst ou après uns.",
-                "de": "Lasst steht mit dem Infinitiv ohne zu (bleiben); bitte kann vor lasst oder nach uns stehen."
+                "en": "Lasst takes a bare infinitive: bleiben, without zu.",
+                "fr": "Lasst se construit avec un infinitif sans zu : bleiben.",
+                "de": "Lasst steht mit dem Infinitiv ohne zu: bleiben."
               }
             },
             {
@@ -1332,23 +1328,18 @@
               "tokens": [
                 { "tokenId": "t1", "text": "Vielleicht" },
                 { "tokenId": "t2", "text": "sollten" },
-                { "tokenId": "t3", "text": "wir" },
-                { "tokenId": "t4", "text": "alle" },
-                { "tokenId": "t5", "text": "einen" },
-                { "tokenId": "t6", "text": "Gang" },
-                { "tokenId": "t7", "text": "zurückschalten" },
-                { "tokenId": "t8", "text": "und" },
-                { "tokenId": "t9", "text": "morgen" },
-                { "tokenId": "t10", "text": "weiterreden" },
-                { "tokenId": "t11", "text": "zurückzuschalten" },
-                { "tokenId": "t12", "text": "einem" }
+                { "tokenId": "t3", "text": "wir alle" },
+                { "tokenId": "t4", "text": "einen" },
+                { "tokenId": "t5", "text": "Gang" },
+                { "tokenId": "t6", "text": "zurückschalten und" },
+                { "tokenId": "t7", "text": "morgen weiterreden" },
+                { "tokenId": "t8", "text": "zurückzuschalten und" },
+                { "tokenId": "t9", "text": "einem" }
               ],
-              "distractorTokenIds": ["t11", "t12"],
+              "distractorTokenIds": ["t8", "t9"],
               "acceptedOrders": [
-                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10"],
-                ["t3", "t2", "t1", "t4", "t5", "t6", "t7", "t8", "t9", "t10"],
-                ["t3", "t4", "t2", "t1", "t5", "t6", "t7", "t8", "t9", "t10"],
-                ["t3", "t2", "t4", "t1", "t5", "t6", "t7", "t8", "t9", "t10"]
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t3", "t2", "t1", "t4", "t5", "t6", "t7"]
               ],
               "answerExplanation": {
                 "en": "After the modal verb sollten the infinitive has no zu; Gang is masculine accusative: einen Gang.",
@@ -1426,7 +1417,7 @@
                   "before": "",
                   "translation": {
                     "en": "We seem to have been talking at cross purposes – I only read along here and am not part of the team.",
-                    "fr": "On dirait que nous avons parlé chacun à côté de l’autre – je ne fais que lire ici et je ne fais pas partie de l’équipe."
+                    "fr": "On dirait que nous ne parlions pas de la même chose – je ne fais que lire ici et je ne fais pas partie de l’équipe."
                   },
                   "gap": {
                     "gapId": "xgap-2",
@@ -1435,6 +1426,7 @@
                       "answers": [
                         "Da haben wir wohl aneinander vorbeigeredet",
                         "Wir haben wohl aneinander vorbeigeredet",
+                        "Wir haben da wohl aneinander vorbeigeredet",
                         "Da haben wir aneinander wohl vorbeigeredet"
                       ]
                     },
@@ -1473,7 +1465,11 @@
                         "Ich glaube, im Kern meinen wir dasselbe",
                         "Ich denke, im Kern meinen wir dasselbe",
                         "Ich glaube, im Kern meinen wir das Gleiche",
-                        "Ich denke, im Kern meinen wir das Gleiche"
+                        "Ich denke, im Kern meinen wir das Gleiche",
+                        "Ich glaube, wir meinen im Kern dasselbe",
+                        "Ich glaube, wir meinen im Kern das Gleiche",
+                        "Ich denke, wir meinen im Kern dasselbe",
+                        "Ich denke, wir meinen im Kern das Gleiche"
                       ]
                     },
                     "answerExplanation": {
@@ -1510,6 +1506,9 @@
                       "answers": [
                         "Vielleicht sollten wir alle einen Gang zurückschalten",
                         "Wir sollten vielleicht alle einen Gang zurückschalten",
+                        "Wir alle sollten vielleicht einen Gang zurückschalten",
+                        "Wir sollten alle vielleicht einen Gang zurückschalten",
+                        "Vielleicht sollten wir alle einen Gang herunterschalten",
                         "Vielleicht sollten wir alle einen Gang runterschalten"
                       ]
                     },
