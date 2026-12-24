@@ -1,0 +1,1088 @@
+{
+  "schemaVersion": 2,
+  "id": "de-ja-nein-doch",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ja, nein, doch",
+  "objective": {
+    "en": "Answer questions with ja and nein, contradict a negative question with doch and agree with it using nein.",
+    "fr": "Répondre aux questions par ja et nein, contredire une question négative avec doch et l'approuver avec nein.",
+    "de": "Auf Fragen mit ja und nein antworten, einer verneinten Frage mit doch widersprechen und ihr mit nein zustimmen."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T22:54:28.173Z",
+    "inputHashes": {
+      "outline": "5c99f78cfa33824c3ef99a648e5899193c65ec4004a5f146417576c150cb6948",
+      "brief": "86f4c9cd81c2fc6818bb6affce6d8561065c896643f1fc80bf3e95501fe91d08"
+    }
+  },
+  "kind": "grammar",
+  "topic": "negation",
+  "steps": [
+    {
+      "id": "b-doch-explanation",
+      "role": "explanation",
+      "blockId": "b-doch",
+      "label": {
+        "en": "Doch: contradicting a negative question",
+        "fr": "Doch : contredire une question négative",
+        "de": "Doch: einer verneinten Frage widersprechen"
+      },
+      "pages": [
+        {
+          "pageId": "b-doch-explanation",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the explanation and the examples.",
+            "fr": "Lis l’explication et les exemples.",
+            "de": "Lies die Erklärung und die Beispiele."
+          },
+          "items": [
+            {
+              "type": "grammar_explanation",
+              "itemId": "b-doch-explanation",
+              "ruleIds": ["r-ja-nein", "r-doch"],
+              "heading": {
+                "en": "Ja, nein and doch",
+                "fr": "Ja, nein et doch",
+                "de": "Ja, nein und doch"
+              },
+              "text": {
+                "en": "To a question without **nicht**, you answer with `Ja` or `Nein`: `Wohnst du in Wien?` – `Ja, ich wohne in Wien.` or `Nein, ich wohne in Graz.`\n\nIf the question contains **nicht**, it works differently. If your answer is positive, you say `Doch`: `Wohnst du nicht in Wien?` – `Doch, ich wohne in Wien.`\n\n- `Doch` contradicts the negative question: you say the opposite.\n- After `Doch` the sentence has no **nicht**: `Doch, ich bin müde.`\n- `Ja` after a negative question can be unclear, so you say `Doch` here.",
+                "fr": "À une question sans **nicht**, tu réponds par `Ja` ou `Nein` : `Wohnst du in Wien?` – `Ja, ich wohne in Wien.` ou `Nein, ich wohne in Graz.`\n\nSi la question contient **nicht**, c'est différent. Si ta réponse est positive, tu dis `Doch` : `Wohnst du nicht in Wien?` – `Doch, ich wohne in Wien.`\n\n- `Doch` contredit la question négative : tu dis le contraire.\n- Après `Doch`, la phrase n'a pas de **nicht** : `Doch, ich bin müde.`\n- `Ja` après une question négative peut prêter à confusion ; ici, tu dis donc `Doch`.",
+                "de": "Auf eine Frage ohne **nicht** antwortest du mit `Ja` oder `Nein`: `Wohnst du in Wien?` – `Ja, ich wohne in Wien.` oder `Nein, ich wohne in Graz.`\n\nSteht in der Frage **nicht**, antwortest du anders. Ist deine Antwort positiv, sagst du `Doch`: `Wohnst du nicht in Wien?` – `Doch, ich wohne in Wien.`\n\n- `Doch` widerspricht der verneinten Frage: Du sagst das Gegenteil.\n- Nach `Doch` steht der Satz ohne **nicht**: `Doch, ich bin müde.`\n- `Ja` kann nach einer verneinten Frage missverständlich sein, darum sagst du hier `Doch`."
+              },
+              "formTable": [
+                {
+                  "subject": "Wohnst du in Wien?",
+                  "form": "Ja",
+                  "example": "Ja, ich wohne in Wien."
+                },
+                {
+                  "subject": "Wohnst du in Wien?",
+                  "form": "Nein",
+                  "example": "Nein, ich wohne in Graz."
+                },
+                {
+                  "subject": "Wohnst du nicht in Wien?",
+                  "form": "Doch",
+                  "example": "Doch, ich wohne in Wien."
+                }
+              ],
+              "examples": [
+                {
+                  "text": "Wohnst du in Wien? Ja, ich wohne in Wien.",
+                  "translation": {
+                    "en": "Do you live in Vienna? Yes, I live in Vienna.",
+                    "fr": "Tu habites à Vienne ? Oui, j'habite à Vienne."
+                  }
+                },
+                {
+                  "text": "Wohnst du nicht in Wien? Doch, ich wohne in Wien.",
+                  "translation": {
+                    "en": "Don't you live in Vienna? Yes, I do live in Vienna.",
+                    "fr": "Tu n'habites pas à Vienne ? Si, j'habite à Vienne."
+                  }
+                },
+                {
+                  "text": "Bist du nicht müde? Doch, ich bin müde.",
+                  "translation": {
+                    "en": "Aren't you tired? Yes, I am tired.",
+                    "fr": "Tu n'es pas fatigué(e) ? Si, je suis fatigué(e)."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-doch-choice",
+      "role": "exercise",
+      "blockId": "b-doch",
+      "label": {
+        "en": "Multiple-choice gaps 1",
+        "fr": "Phrases à trous à choix multiple 1",
+        "de": "Lücken mit Auswahl 1"
+      },
+      "pages": [
+        {
+          "pageId": "ex-doch-choice-p1",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-doch-choice-1",
+              "before": "Wohnst du in Wien?",
+              "after": ", ich wohne in Wien.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Nein" },
+                { "choiceId": "c-2", "text": "Ja" },
+                { "choiceId": "c-3", "text": "Doch" },
+                { "choiceId": "c-4", "text": "Nicht" }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": null,
+              "ruleIds": ["r-ja-nein"],
+              "answerExplanation": {
+                "en": "The question is not negative and your answer is positive: ja.",
+                "fr": "La question n'est pas négative et ta réponse est positive : ja.",
+                "de": "Die Frage ist nicht verneint und deine Antwort ist positiv: ja."
+              }
+            },
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-doch-choice-2",
+              "before": "Wohnst du nicht in Berlin?",
+              "after": ", ich wohne in Berlin.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Doch" },
+                { "choiceId": "c-2", "text": "Nein" },
+                { "choiceId": "c-3", "text": "Nicht" },
+                { "choiceId": "c-4", "text": "Nie" }
+              ],
+              "answerChoiceId": "c-1",
+              "hint": null,
+              "ruleIds": ["r-doch"],
+              "answerExplanation": {
+                "en": "The question has nicht and your answer is positive, so you say doch.",
+                "fr": "La question contient nicht et ta réponse est positive : tu dis doch.",
+                "de": "Die Frage enthält nicht und deine Antwort ist positiv, also sagst du doch."
+              }
+            },
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-doch-choice-3",
+              "before": "Liest du nicht gern?",
+              "after": ", ich lese sehr gern.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Nein" },
+                { "choiceId": "c-2", "text": "Nicht" },
+                { "choiceId": "c-3", "text": "Auch" },
+                { "choiceId": "c-4", "text": "Doch" }
+              ],
+              "answerChoiceId": "c-4",
+              "hint": null,
+              "ruleIds": ["r-doch"],
+              "answerExplanation": {
+                "en": "The question has nicht and your answer is positive, so you say doch.",
+                "fr": "La question contient nicht et ta réponse est positive : tu dis doch.",
+                "de": "Die Frage enthält nicht und deine Antwort ist positiv, also sagst du doch."
+              }
+            },
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-doch-choice-4",
+              "before": "Tanzt du gern?",
+              "after": ", ich tanze gern.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Doch" },
+                { "choiceId": "c-2", "text": "Nicht" },
+                { "choiceId": "c-3", "text": "Ja" },
+                { "choiceId": "c-4", "text": "Nein" }
+              ],
+              "answerChoiceId": "c-3",
+              "hint": null,
+              "ruleIds": ["r-ja-nein"],
+              "answerExplanation": {
+                "en": "The question is not negative and your answer is positive: ja.",
+                "fr": "La question n'est pas négative et ta réponse est positive : ja.",
+                "de": "Die Frage ist nicht verneint und deine Antwort ist positiv: ja."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-doch-typing",
+      "role": "exercise",
+      "blockId": "b-doch",
+      "label": {
+        "en": "Typed gaps 1",
+        "fr": "Phrases à trous à écrire 1",
+        "de": "Lücken zum Schreiben 1"
+      },
+      "pages": [
+        {
+          "pageId": "ex-doch-typing-p1",
+          "estimatedDurationS": 80,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-doch-typing-1",
+              "before": "Kommst du nicht aus Graz?",
+              "after": ", ich komme aus Graz.",
+              "accepted": { "answers": ["Doch"] },
+              "hint": {
+                "en": "The question has nicht; your answer is positive.",
+                "fr": "La question contient nicht ; ta réponse est positive.",
+                "de": "Die Frage enthält nicht; deine Antwort ist positiv."
+              },
+              "ruleIds": ["r-doch"],
+              "answerExplanation": {
+                "en": "The question has nicht and your answer is positive, so you say doch.",
+                "fr": "La question contient nicht et ta réponse est positive : tu dis doch.",
+                "de": "Die Frage enthält nicht und deine Antwort ist positiv, also sagst du doch."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-doch-typing-2",
+              "before": "Schwimmst du nicht gern?",
+              "after": ", ich schwimme sehr gern.",
+              "accepted": { "answers": ["Doch"] },
+              "hint": {
+                "en": "The question has nicht; your answer is positive.",
+                "fr": "La question contient nicht ; ta réponse est positive.",
+                "de": "Die Frage enthält nicht; deine Antwort ist positiv."
+              },
+              "ruleIds": ["r-doch"],
+              "answerExplanation": {
+                "en": "The question has nicht and your answer is positive, so you say doch.",
+                "fr": "La question contient nicht et ta réponse est positive : tu dis doch.",
+                "de": "Die Frage enthält nicht und deine Antwort ist positiv, also sagst du doch."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-doch-typing-3",
+              "before": "Kochst du gern?",
+              "after": ", ich koche sehr gern.",
+              "accepted": { "answers": ["Ja"] },
+              "hint": {
+                "en": "The question is not negative; your answer is positive.",
+                "fr": "La question n'est pas négative ; ta réponse est positive.",
+                "de": "Die Frage ist nicht verneint; deine Antwort ist positiv."
+              },
+              "ruleIds": ["r-ja-nein"],
+              "answerExplanation": {
+                "en": "The question is not negative and your answer is positive: ja.",
+                "fr": "La question n'est pas négative et ta réponse est positive : ja.",
+                "de": "Die Frage ist nicht verneint und deine Antwort ist positiv: ja."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-doch-typing-4",
+              "before": "Spielst du nicht Fußball?",
+              "after": ", ich spiele jeden Tag Fußball.",
+              "accepted": { "answers": ["Doch"] },
+              "hint": {
+                "en": "The question has nicht; your answer is positive.",
+                "fr": "La question contient nicht ; ta réponse est positive.",
+                "de": "Die Frage enthält nicht; deine Antwort ist positiv."
+              },
+              "ruleIds": ["r-doch"],
+              "answerExplanation": {
+                "en": "The question has nicht and your answer is positive, so you say doch.",
+                "fr": "La question contient nicht et ta réponse est positive : tu dis doch.",
+                "de": "Die Frage enthält nicht und deine Antwort ist positiv, also sagst du doch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-doch-order",
+      "role": "exercise",
+      "blockId": "b-doch",
+      "label": { "en": "Word order 1", "fr": "Ordre des mots 1", "de": "Wortstellung 1" },
+      "pages": [
+        {
+          "pageId": "ex-doch-order-p1",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-doch-order-1",
+              "tokens": [
+                { "tokenId": "t-4", "text": "wohne" },
+                { "tokenId": "t-6", "text": "Zürich" },
+                { "tokenId": "t-3", "text": "ich" },
+                { "tokenId": "t-7", "text": "." },
+                { "tokenId": "t-1", "text": "Doch" },
+                { "tokenId": "t-5", "text": "in" },
+                { "tokenId": "t-2", "text": "," }
+              ],
+              "acceptedOrders": [
+                ["t-1", "t-2", "t-3", "t-4", "t-5", "t-6", "t-7"],
+                ["t-1", "t-2", "t-5", "t-6", "t-4", "t-3", "t-7"]
+              ],
+              "ruleIds": ["r-doch"],
+              "answerExplanation": {
+                "en": "After doch comes a positive sentence without nicht; the verb is in second position.",
+                "fr": "Après doch vient une phrase positive sans nicht ; le verbe est en deuxième position.",
+                "de": "Nach doch steht ein positiver Satz ohne nicht; das Verb steht an zweiter Stelle."
+              }
+            },
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-doch-order-2",
+              "tokens": [
+                { "tokenId": "t-6", "text": "Musik" },
+                { "tokenId": "t-3", "text": "ich" },
+                { "tokenId": "t-1", "text": "Ja" },
+                { "tokenId": "t-7", "text": "." },
+                { "tokenId": "t-5", "text": "gern" },
+                { "tokenId": "t-2", "text": "," },
+                { "tokenId": "t-4", "text": "höre" }
+              ],
+              "acceptedOrders": [
+                ["t-1", "t-2", "t-3", "t-4", "t-5", "t-6", "t-7"],
+                ["t-1", "t-2", "t-3", "t-4", "t-6", "t-5", "t-7"],
+                ["t-1", "t-2", "t-5", "t-4", "t-3", "t-6", "t-7"],
+                ["t-1", "t-2", "t-6", "t-4", "t-3", "t-5", "t-7"]
+              ],
+              "ruleIds": ["r-ja-nein"],
+              "answerExplanation": {
+                "en": "After ja comes a positive sentence; the verb is in second position.",
+                "fr": "Après ja vient une phrase positive ; le verbe est en deuxième position.",
+                "de": "Nach ja steht ein positiver Satz; das Verb steht an zweiter Stelle."
+              }
+            },
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-doch-order-3",
+              "tokens": [
+                { "tokenId": "t-5", "text": "gern" },
+                { "tokenId": "t-1", "text": "Doch" },
+                { "tokenId": "t-7", "text": "." },
+                { "tokenId": "t-4", "text": "spiele" },
+                { "tokenId": "t-6", "text": "Tennis" },
+                { "tokenId": "t-2", "text": "," },
+                { "tokenId": "t-3", "text": "ich" }
+              ],
+              "acceptedOrders": [
+                ["t-1", "t-2", "t-3", "t-4", "t-5", "t-6", "t-7"],
+                ["t-1", "t-2", "t-3", "t-4", "t-6", "t-5", "t-7"],
+                ["t-1", "t-2", "t-5", "t-4", "t-3", "t-6", "t-7"],
+                ["t-1", "t-2", "t-6", "t-4", "t-3", "t-5", "t-7"]
+              ],
+              "ruleIds": ["r-doch"],
+              "answerExplanation": {
+                "en": "After doch comes a positive sentence without nicht; the verb is in second position.",
+                "fr": "Après doch vient une phrase positive sans nicht ; le verbe est en deuxième position.",
+                "de": "Nach doch steht ein positiver Satz ohne nicht; das Verb steht an zweiter Stelle."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b-nein-explanation",
+      "role": "explanation",
+      "blockId": "b-nein",
+      "label": {
+        "en": "Nein: agreeing with a negative question",
+        "fr": "Nein : approuver une question négative",
+        "de": "Nein: einer verneinten Frage zustimmen"
+      },
+      "pages": [
+        {
+          "pageId": "b-nein-explanation",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the explanation and the examples.",
+            "fr": "Lis l’explication et les exemples.",
+            "de": "Lies die Erklärung und die Beispiele."
+          },
+          "items": [
+            {
+              "type": "grammar_explanation",
+              "itemId": "b-nein-explanation",
+              "ruleIds": ["r-nein", "r-doch"],
+              "heading": {
+                "en": "Nein: agreeing",
+                "fr": "Nein : approuver",
+                "de": "Nein: zustimmen"
+              },
+              "text": {
+                "en": "If your answer to a negative question is negative too, you say `Nein`. This agrees with the question: `Wohnst du nicht in Wien?` – `Nein, ich wohne nicht in Wien.`\n\nAfter `Nein` you can say what is true: `Nein, ich wohne in Graz.`\n\n- `Nein` means here: that is right, I do not live in Vienna.\n- `Doch` and `Nein` say opposite things: `Doch, ich bin müde.` – `Nein, ich bin nicht müde.`\n- If your answer is positive, say `Doch`; if it is negative, say `Nein`.",
+                "fr": "Si ta réponse à une question négative est aussi négative, tu dis `Nein`. Tu confirmes ainsi la question : `Wohnst du nicht in Wien?` – `Nein, ich wohne nicht in Wien.`\n\nAprès `Nein`, tu peux dire ce qui est vrai : `Nein, ich wohne in Graz.`\n\n- `Nein` signifie ici : c'est exact, je n'habite pas à Vienne.\n- `Doch` et `Nein` disent le contraire : `Doch, ich bin müde.` – `Nein, ich bin nicht müde.`\n- Si ta réponse est positive, dis `Doch` ; si elle est négative, dis `Nein`.",
+                "de": "Ist deine Antwort auf eine verneinte Frage auch negativ, sagst du `Nein`. Damit stimmst du der Frage zu: `Wohnst du nicht in Wien?` – `Nein, ich wohne nicht in Wien.`\n\nNach `Nein` kannst du sagen, was stimmt: `Nein, ich wohne in Graz.`\n\n- `Nein` heißt hier: Das stimmt, ich wohne nicht in Wien.\n- `Doch` und `Nein` sagen das Gegenteil: `Doch, ich bin müde.` – `Nein, ich bin nicht müde.`\n- Ist deine Antwort positiv, sagst du `Doch`; ist sie negativ, sagst du `Nein`."
+              },
+              "formTable": [
+                {
+                  "subject": "Bist du nicht müde?",
+                  "form": "Doch",
+                  "example": "Doch, ich bin müde."
+                },
+                {
+                  "subject": "Bist du nicht müde?",
+                  "form": "Nein",
+                  "example": "Nein, ich bin nicht müde."
+                },
+                {
+                  "subject": "Wohnst du nicht in Wien?",
+                  "form": "Nein",
+                  "example": "Nein, ich wohne in Graz."
+                }
+              ],
+              "examples": [
+                {
+                  "text": "Bist du nicht müde? Nein, ich bin nicht müde.",
+                  "translation": {
+                    "en": "Aren't you tired? No, I am not tired.",
+                    "fr": "Tu n'es pas fatigué(e) ? Non, je ne suis pas fatigué(e)."
+                  }
+                },
+                {
+                  "text": "Wohnst du nicht in Wien? Nein, ich wohne in Graz.",
+                  "translation": {
+                    "en": "Don't you live in Vienna? No, I live in Graz.",
+                    "fr": "Tu n'habites pas à Vienne ? Non, j'habite à Graz."
+                  }
+                },
+                {
+                  "text": "Schwimmst du nicht gern? Doch, ich schwimme gern.",
+                  "translation": {
+                    "en": "Don't you like swimming? Yes, I do like swimming.",
+                    "fr": "Tu n'aimes pas nager ? Si, j'aime nager."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-nein-choice",
+      "role": "exercise",
+      "blockId": "b-nein",
+      "label": {
+        "en": "Multiple-choice gaps 2",
+        "fr": "Phrases à trous à choix multiple 2",
+        "de": "Lücken mit Auswahl 2"
+      },
+      "pages": [
+        {
+          "pageId": "ex-nein-choice-p1",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-nein-choice-1",
+              "before": "Bist du nicht müde?",
+              "after": ", ich bin nicht müde.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Doch" },
+                { "choiceId": "c-2", "text": "Nein" },
+                { "choiceId": "c-3", "text": "Nicht" },
+                { "choiceId": "c-4", "text": "Nie" }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": null,
+              "ruleIds": ["r-nein"],
+              "answerExplanation": {
+                "en": "The question has nicht and your answer is negative, so you say nein.",
+                "fr": "La question contient nicht et ta réponse est négative : tu dis nein.",
+                "de": "Die Frage enthält nicht und deine Antwort ist negativ, also sagst du nein."
+              }
+            },
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-nein-choice-2",
+              "before": "Wohnst du nicht in Wien?",
+              "after": ", ich wohne in Graz.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Nein" },
+                { "choiceId": "c-2", "text": "Doch" },
+                { "choiceId": "c-3", "text": "Auch" },
+                { "choiceId": "c-4", "text": "Nicht" }
+              ],
+              "answerChoiceId": "c-1",
+              "hint": null,
+              "ruleIds": ["r-nein"],
+              "answerExplanation": {
+                "en": "Nein agrees with the question: it is true that you do not live in Vienna; you live in Graz.",
+                "fr": "Nein confirme la question : c'est vrai que tu n'habites pas à Vienne ; tu habites à Graz.",
+                "de": "Nein stimmt der Frage zu: Es stimmt, dass du nicht in Wien wohnst; du wohnst in Graz."
+              }
+            },
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-nein-choice-3",
+              "before": "Fotografierst du nicht gern?",
+              "after": ", ich fotografiere nicht gern.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Nicht" },
+                { "choiceId": "c-2", "text": "Doch" },
+                { "choiceId": "c-3", "text": "Nein" },
+                { "choiceId": "c-4", "text": "Nie" }
+              ],
+              "answerChoiceId": "c-3",
+              "hint": null,
+              "ruleIds": ["r-nein"],
+              "answerExplanation": {
+                "en": "The question has nicht and your answer is negative, so you say nein.",
+                "fr": "La question contient nicht et ta réponse est négative : tu dis nein.",
+                "de": "Die Frage enthält nicht und deine Antwort ist negativ, also sagst du nein."
+              }
+            },
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-nein-choice-4",
+              "before": "Kommst du nicht aus Wien?",
+              "after": ", ich komme aus Berlin.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Doch" },
+                { "choiceId": "c-2", "text": "Nicht" },
+                { "choiceId": "c-3", "text": "Auch" },
+                { "choiceId": "c-4", "text": "Nein" }
+              ],
+              "answerChoiceId": "c-4",
+              "hint": null,
+              "ruleIds": ["r-nein"],
+              "answerExplanation": {
+                "en": "Nein agrees with the question: it is true that you do not come from Vienna.",
+                "fr": "Nein confirme la question : c'est vrai que tu ne viens pas de Vienne.",
+                "de": "Nein stimmt der Frage zu: Es stimmt, dass du nicht aus Wien kommst."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-nein-typing",
+      "role": "exercise",
+      "blockId": "b-nein",
+      "label": {
+        "en": "Typed gaps 2",
+        "fr": "Phrases à trous à écrire 2",
+        "de": "Lücken zum Schreiben 2"
+      },
+      "pages": [
+        {
+          "pageId": "ex-nein-typing-p1",
+          "estimatedDurationS": 80,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-nein-typing-1",
+              "before": "Tanzt du nicht gern?",
+              "after": ", ich tanze nicht gern.",
+              "accepted": { "answers": ["Nein"] },
+              "hint": null,
+              "ruleIds": ["r-nein"],
+              "answerExplanation": {
+                "en": "The question has nicht and your answer is negative, so you say nein.",
+                "fr": "La question contient nicht et ta réponse est négative : tu dis nein.",
+                "de": "Die Frage enthält nicht und deine Antwort ist negativ, also sagst du nein."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-nein-typing-2",
+              "before": "Hörst du nicht gern Musik?",
+              "after": ", ich höre jeden Tag Musik.",
+              "accepted": { "answers": ["Doch"] },
+              "hint": null,
+              "ruleIds": ["r-doch"],
+              "answerExplanation": {
+                "en": "The question has nicht and your answer is positive, so you say doch.",
+                "fr": "La question contient nicht et ta réponse est positive : tu dis doch.",
+                "de": "Die Frage enthält nicht und deine Antwort ist positiv, also sagst du doch."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-nein-typing-3",
+              "before": "Kommst du nicht aus Hamburg?",
+              "after": ", ich komme aus Berlin.",
+              "accepted": { "answers": ["Nein"] },
+              "hint": null,
+              "ruleIds": ["r-nein"],
+              "answerExplanation": {
+                "en": "Nein agrees with the question: it is true that you do not come from Hamburg.",
+                "fr": "Nein confirme la question : c'est vrai que tu ne viens pas de Hambourg.",
+                "de": "Nein stimmt der Frage zu: Es stimmt, dass du nicht aus Hamburg kommst."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "ex-nein-typing-4",
+              "before": "Kochst du nicht gern?",
+              "after": ", ich koche sehr gern.",
+              "accepted": { "answers": ["Doch"] },
+              "hint": null,
+              "ruleIds": ["r-doch"],
+              "answerExplanation": {
+                "en": "The question has nicht and your answer is positive, so you say doch.",
+                "fr": "La question contient nicht et ta réponse est positive : tu dis doch.",
+                "de": "Die Frage enthält nicht und deine Antwort ist positiv, also sagst du doch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-nein-order",
+      "role": "exercise",
+      "blockId": "b-nein",
+      "label": { "en": "Word order 2", "fr": "Ordre des mots 2", "de": "Wortstellung 2" },
+      "pages": [
+        {
+          "pageId": "ex-nein-order-p1",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-nein-order-1",
+              "tokens": [
+                { "tokenId": "t-6", "text": "aus" },
+                { "tokenId": "t-4", "text": "komme" },
+                { "tokenId": "t-8", "text": "." },
+                { "tokenId": "t-1", "text": "Nein" },
+                { "tokenId": "t-7", "text": "Wien" },
+                { "tokenId": "t-3", "text": "ich" },
+                { "tokenId": "t-5", "text": "nicht" },
+                { "tokenId": "t-2", "text": "," }
+              ],
+              "acceptedOrders": [
+                ["t-1", "t-2", "t-3", "t-4", "t-5", "t-6", "t-7", "t-8"],
+                ["t-1", "t-2", "t-6", "t-7", "t-4", "t-3", "t-5", "t-8"]
+              ],
+              "ruleIds": ["r-nein"],
+              "answerExplanation": {
+                "en": "After nein the sentence is negative; nicht stands near the end, and the verb is in second position.",
+                "fr": "Après nein, la phrase est négative ; nicht se place vers la fin et le verbe est en deuxième position.",
+                "de": "Nach nein ist der Satz verneint; nicht steht weiter hinten, das Verb steht an zweiter Stelle."
+              }
+            },
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-nein-order-2",
+              "tokens": [
+                { "tokenId": "t-5", "text": "nicht" },
+                { "tokenId": "t-3", "text": "ich" },
+                { "tokenId": "t-7", "text": "." },
+                { "tokenId": "t-6", "text": "gern" },
+                { "tokenId": "t-1", "text": "Nein" },
+                { "tokenId": "t-4", "text": "tanze" },
+                { "tokenId": "t-2", "text": "," }
+              ],
+              "acceptedOrders": [
+                ["t-1", "t-2", "t-3", "t-4", "t-5", "t-6", "t-7"],
+                ["t-1", "t-2", "t-6", "t-4", "t-3", "t-5", "t-7"]
+              ],
+              "ruleIds": ["r-nein"],
+              "answerExplanation": {
+                "en": "After nein the sentence is negative; nicht stands near the end, and the verb is in second position.",
+                "fr": "Après nein, la phrase est négative ; nicht se place vers la fin et le verbe est en deuxième position.",
+                "de": "Nach nein ist der Satz verneint; nicht steht weiter hinten, das Verb steht an zweiter Stelle."
+              }
+            },
+            {
+              "type": "grammar_word_order",
+              "itemId": "ex-nein-order-3",
+              "tokens": [
+                { "tokenId": "t-7", "text": "müde" },
+                { "tokenId": "t-5", "text": "heute" },
+                { "tokenId": "t-1", "text": "Nein" },
+                { "tokenId": "t-8", "text": "." },
+                { "tokenId": "t-4", "text": "bin" },
+                { "tokenId": "t-6", "text": "nicht" },
+                { "tokenId": "t-3", "text": "ich" },
+                { "tokenId": "t-2", "text": "," }
+              ],
+              "acceptedOrders": [
+                ["t-1", "t-2", "t-3", "t-4", "t-5", "t-6", "t-7", "t-8"],
+                ["t-1", "t-2", "t-5", "t-4", "t-3", "t-6", "t-7", "t-8"],
+                ["t-1", "t-2", "t-7", "t-4", "t-3", "t-5", "t-6", "t-8"]
+              ],
+              "ruleIds": ["r-nein"],
+              "answerExplanation": {
+                "en": "After nein the sentence is negative; nicht usually stands before the adjective, and the verb is in second position.",
+                "fr": "Après nein, la phrase est négative ; nicht se place en général devant l'adjectif et le verbe est en deuxième position.",
+                "de": "Nach nein ist der Satz verneint; nicht steht meist vor dem Adjektiv, das Verb steht an zweiter Stelle."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-mix-choice",
+      "role": "exercise",
+      "blockId": "b-nein",
+      "label": {
+        "en": "Multiple-choice gaps 3",
+        "fr": "Phrases à trous à choix multiple 3",
+        "de": "Lücken mit Auswahl 3"
+      },
+      "pages": [
+        {
+          "pageId": "ex-mix-choice-p1",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the word that completes the sentence.",
+            "fr": "Choisis le mot qui complète la phrase.",
+            "de": "Wähle das Wort, das den Satz ergänzt."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-mix-choice-1",
+              "before": "Arbeitest du heute nicht?",
+              "after": ", ich arbeite heute.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Nein" },
+                { "choiceId": "c-2", "text": "Doch" },
+                { "choiceId": "c-3", "text": "Nicht" },
+                { "choiceId": "c-4", "text": "Nie" }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": null,
+              "ruleIds": ["r-doch"],
+              "answerExplanation": {
+                "en": "The question has nicht and your answer is positive, so you say doch.",
+                "fr": "La question contient nicht et ta réponse est positive : tu dis doch.",
+                "de": "Die Frage enthält nicht und deine Antwort ist positiv, also sagst du doch."
+              }
+            },
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-mix-choice-2",
+              "before": "Gehst du nicht gern spazieren?",
+              "after": ", ich gehe nicht gern spazieren.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Doch" },
+                { "choiceId": "c-2", "text": "Nicht" },
+                { "choiceId": "c-3", "text": "Nein" },
+                { "choiceId": "c-4", "text": "Auch" }
+              ],
+              "answerChoiceId": "c-3",
+              "hint": null,
+              "ruleIds": ["r-nein"],
+              "answerExplanation": {
+                "en": "The question has nicht and your answer is negative, so you say nein.",
+                "fr": "La question contient nicht et ta réponse est négative : tu dis nein.",
+                "de": "Die Frage enthält nicht und deine Antwort ist negativ, also sagst du nein."
+              }
+            },
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-mix-choice-3",
+              "before": "Ist Tom nicht in Wien?",
+              "after": ", er ist in Berlin.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Nicht" },
+                { "choiceId": "c-2", "text": "Nein" },
+                { "choiceId": "c-3", "text": "Doch" },
+                { "choiceId": "c-4", "text": "Auch" }
+              ],
+              "answerChoiceId": "c-2",
+              "hint": null,
+              "ruleIds": ["r-nein"],
+              "answerExplanation": {
+                "en": "Nein agrees with the question: it is true that Tom is not in Vienna; he is in Berlin.",
+                "fr": "Nein confirme la question : c'est vrai que Tom n'est pas à Vienne ; il est à Berlin.",
+                "de": "Nein stimmt der Frage zu: Es stimmt, dass Tom nicht in Wien ist; er ist in Berlin."
+              }
+            },
+            {
+              "type": "grammar_gap_choice",
+              "itemId": "ex-mix-choice-4",
+              "before": "Spielt Mia nicht Tennis?",
+              "after": ", sie spielt sehr gern Tennis.",
+              "choices": [
+                { "choiceId": "c-1", "text": "Nein" },
+                { "choiceId": "c-2", "text": "Auch" },
+                { "choiceId": "c-3", "text": "Nie" },
+                { "choiceId": "c-4", "text": "Doch" }
+              ],
+              "answerChoiceId": "c-4",
+              "hint": null,
+              "ruleIds": ["r-doch"],
+              "answerExplanation": {
+                "en": "The question has nicht and the answer is positive, so you say doch.",
+                "fr": "La question contient nicht et la réponse est positive : tu dis doch.",
+                "de": "Die Frage enthält nicht und die Antwort ist positiv, also sagst du doch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feedback",
+      "role": "feedback",
+      "blockId": null,
+      "label": { "en": "Your feedback", "fr": "Ton retour", "de": "Dein Feedback" },
+      "pages": [
+        {
+          "pageId": "feedback",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Continue to the final exam.",
+            "fr": "Passe à l’examen final.",
+            "de": "Weiter zur Abschlussprüfung."
+          },
+          "items": [{ "type": "production_feedback_placeholder", "itemId": "feedback" }]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "role": "exam",
+      "blockId": null,
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-gaps",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Type the missing words.",
+            "fr": "Écris les mots manquants.",
+            "de": "Schreib die fehlenden Wörter."
+          },
+          "items": [
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-gaps-1",
+              "before": "Lernst du nicht Deutsch?",
+              "after": ", ich lerne jeden Tag Deutsch.",
+              "accepted": { "answers": ["Doch"] },
+              "hint": null,
+              "ruleIds": ["r-doch"],
+              "answerExplanation": {
+                "en": "The question has nicht and your answer is positive, so you say doch.",
+                "fr": "La question contient nicht et ta réponse est positive : tu dis doch.",
+                "de": "Die Frage enthält nicht und deine Antwort ist positiv, also sagst du doch."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-gaps-2",
+              "before": "Wohnt Anna nicht in Graz?",
+              "after": ", sie wohnt in Wien.",
+              "accepted": { "answers": ["Nein"] },
+              "hint": null,
+              "ruleIds": ["r-nein"],
+              "answerExplanation": {
+                "en": "Nein agrees with the question: it is true that Anna does not live in Graz; she lives in Vienna.",
+                "fr": "Nein confirme la question : c'est vrai qu'Anna n'habite pas à Graz ; elle habite à Vienne.",
+                "de": "Nein stimmt der Frage zu: Es stimmt, dass Anna nicht in Graz wohnt; sie wohnt in Wien."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-gaps-3",
+              "before": "Hörst du Musik?",
+              "after": ", ich höre gern Musik.",
+              "accepted": { "answers": ["Ja"] },
+              "hint": null,
+              "ruleIds": ["r-ja-nein"],
+              "answerExplanation": {
+                "en": "The question is not negative and your answer is positive: ja.",
+                "fr": "La question n'est pas négative et ta réponse est positive : ja.",
+                "de": "Die Frage ist nicht verneint und deine Antwort ist positiv: ja."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-gaps-4",
+              "before": "Ist Max nicht müde?",
+              "after": ", er ist sehr müde.",
+              "accepted": { "answers": ["Doch"] },
+              "hint": null,
+              "ruleIds": ["r-doch"],
+              "answerExplanation": {
+                "en": "The question has nicht and the answer is positive, so you say doch.",
+                "fr": "La question contient nicht et la réponse est positive : tu dis doch.",
+                "de": "Die Frage enthält nicht und die Antwort ist positiv, also sagst du doch."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-gaps-5",
+              "before": "Hast du heute Zeit?",
+              "after": ", ich arbeite heute.",
+              "accepted": { "answers": ["Nein"] },
+              "hint": null,
+              "ruleIds": ["r-ja-nein"],
+              "answerExplanation": {
+                "en": "The question is not negative and your answer is negative: nein.",
+                "fr": "La question n'est pas négative et ta réponse est négative : nein.",
+                "de": "Die Frage ist nicht verneint und deine Antwort ist negativ: nein."
+              }
+            },
+            {
+              "type": "grammar_gap_typing",
+              "itemId": "exam-gaps-6",
+              "before": "Kommt Eva nicht aus Berlin?",
+              "after": ", sie kommt aus Hamburg.",
+              "accepted": { "answers": ["Nein"] },
+              "hint": null,
+              "ruleIds": ["r-nein"],
+              "answerExplanation": {
+                "en": "Nein agrees with the question: it is true that Eva does not come from Berlin.",
+                "fr": "Nein confirme la question : c'est vrai qu'Eva ne vient pas de Berlin.",
+                "de": "Nein stimmt der Frage zu: Es stimmt, dass Eva nicht aus Berlin kommt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-order",
+          "estimatedDurationS": 100,
+          "timeLimitS": 150,
+          "instructions": {
+            "en": "Put the words in the right order.",
+            "fr": "Mets les mots dans le bon ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "grammar_word_order",
+              "itemId": "exam-order-1",
+              "tokens": [
+                { "tokenId": "t-6", "text": "nicht" },
+                { "tokenId": "t-4", "text": "arbeite" },
+                { "tokenId": "t-1", "text": "Nein" },
+                { "tokenId": "t-7", "text": "." },
+                { "tokenId": "t-3", "text": "ich" },
+                { "tokenId": "t-5", "text": "heute" },
+                { "tokenId": "t-2", "text": "," }
+              ],
+              "acceptedOrders": [
+                ["t-1", "t-2", "t-3", "t-4", "t-5", "t-6", "t-7"],
+                ["t-1", "t-2", "t-5", "t-4", "t-3", "t-6", "t-7"]
+              ],
+              "ruleIds": ["r-nein"],
+              "answerExplanation": {
+                "en": "After nein the sentence is negative; nicht stands near the end, and the verb is in second position.",
+                "fr": "Après nein, la phrase est négative ; nicht se place vers la fin et le verbe est en deuxième position.",
+                "de": "Nach nein ist der Satz verneint; nicht steht weiter hinten, das Verb steht an zweiter Stelle."
+              }
+            },
+            {
+              "type": "grammar_word_order",
+              "itemId": "exam-order-2",
+              "tokens": [
+                { "tokenId": "t-5", "text": "gern" },
+                { "tokenId": "t-7", "text": "." },
+                { "tokenId": "t-3", "text": "ich" },
+                { "tokenId": "t-1", "text": "Doch" },
+                { "tokenId": "t-6", "text": "Deutsch" },
+                { "tokenId": "t-4", "text": "lerne" },
+                { "tokenId": "t-2", "text": "," }
+              ],
+              "acceptedOrders": [
+                ["t-1", "t-2", "t-3", "t-4", "t-5", "t-6", "t-7"],
+                ["t-1", "t-2", "t-3", "t-4", "t-6", "t-5", "t-7"],
+                ["t-1", "t-2", "t-5", "t-4", "t-3", "t-6", "t-7"],
+                ["t-1", "t-2", "t-6", "t-4", "t-3", "t-5", "t-7"]
+              ],
+              "ruleIds": ["r-doch"],
+              "answerExplanation": {
+                "en": "After doch comes a positive sentence without nicht; the verb is in second position.",
+                "fr": "Après doch vient une phrase positive sans nicht ; le verbe est en deuxième position.",
+                "de": "Nach doch steht ein positiver Satz ohne nicht; das Verb steht an zweiter Stelle."
+              }
+            },
+            {
+              "type": "grammar_word_order",
+              "itemId": "exam-order-3",
+              "tokens": [
+                { "tokenId": "t-7", "text": "Berlin" },
+                { "tokenId": "t-4", "text": "wohnt" },
+                { "tokenId": "t-1", "text": "Nein" },
+                { "tokenId": "t-8", "text": "." },
+                { "tokenId": "t-6", "text": "in" },
+                { "tokenId": "t-3", "text": "sie" },
+                { "tokenId": "t-5", "text": "nicht" },
+                { "tokenId": "t-2", "text": "," }
+              ],
+              "acceptedOrders": [
+                ["t-1", "t-2", "t-3", "t-4", "t-5", "t-6", "t-7", "t-8"],
+                ["t-1", "t-2", "t-6", "t-7", "t-4", "t-3", "t-5", "t-8"]
+              ],
+              "ruleIds": ["r-nein"],
+              "answerExplanation": {
+                "en": "After nein the sentence is negative; nicht stands near the end, and the verb is in second position.",
+                "fr": "Après nein, la phrase est négative ; nicht se place vers la fin et le verbe est en deuxième position.",
+                "de": "Nach nein ist der Satz verneint; nicht steht weiter hinten, das Verb steht an zweiter Stelle."
+              }
+            },
+            {
+              "type": "grammar_word_order",
+              "itemId": "exam-order-4",
+              "tokens": [
+                { "tokenId": "t-5", "text": "heute" },
+                { "tokenId": "t-3", "text": "er" },
+                { "tokenId": "t-6", "text": "." },
+                { "tokenId": "t-1", "text": "Doch" },
+                { "tokenId": "t-4", "text": "kommt" },
+                { "tokenId": "t-2", "text": "," }
+              ],
+              "acceptedOrders": [
+                ["t-1", "t-2", "t-3", "t-4", "t-5", "t-6"],
+                ["t-1", "t-2", "t-5", "t-4", "t-3", "t-6"]
+              ],
+              "ruleIds": ["r-doch"],
+              "answerExplanation": {
+                "en": "After doch comes a positive sentence without nicht; the verb is in second position.",
+                "fr": "Après doch vient une phrase positive sans nicht ; le verbe est en deuxième position.",
+                "de": "Nach doch steht ein positiver Satz ohne nicht; das Verb steht an zweiter Stelle."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

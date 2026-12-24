@@ -1,0 +1,1598 @@
+{
+  "schemaVersion": 2,
+  "id": "de-explaining-a-dish-to-guests",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Gästen ein Gericht erklären",
+  "objective": {
+    "en": "Explain a dish from your region to guests, ask about their eating habits and offer an alternative.",
+    "fr": "Expliquer à des invités un plat de ta région, demander leurs habitudes alimentaires et proposer une alternative.",
+    "de": "Gästen ein Gericht aus der eigenen Region erklären, nach Essgewohnheiten fragen und eine Alternative anbieten."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T10:34:28.943Z",
+    "inputHashes": {
+      "outline": "f3eae4d4fdf2da1f547160d63d83ffc345f1a58575ac5441455f2b73c13bef2f",
+      "brief": "467c636d7f022d9cd029137d51b7ab2bc6a6901af884a1bb79139b586df90faa"
+    }
+  },
+  "kind": "functions",
+  "theme": "food_and_drink",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["zutat", "beilage", "sosse", "gemuese", "reis"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "was-ist-das",
+                "woraus-besteht",
+                "spezialitaet-aus",
+                "das-isst-man-mit",
+                "isst-du-fleisch",
+                "etwas-vegetarisches",
+                "probier-mal"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "gast",
+                  "text": "Hier riecht es wunderbar! Was ist das für ein Gericht?",
+                  "translation": {
+                    "en": "It smells wonderful in here! What kind of dish is this?",
+                    "fr": "Ça sent merveilleusement bon ici ! C’est quel genre de plat ?"
+                  },
+                  "note": {
+                    "en": "The guest asks about a dish he does not know.",
+                    "fr": "L’invité demande ce qu’est un plat qu’il ne connaît pas.",
+                    "de": "Der Gast fragt nach einem Gericht, das er nicht kennt."
+                  },
+                  "expressionIds": ["was-ist-das"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "gastgeberin",
+                  "text": "Das ist eine Spezialität aus Bremen: Kükenragout.",
+                  "translation": {
+                    "en": "This is a speciality from Bremen: chicken ragout.",
+                    "fr": "C’est une spécialité de Brême : le ragoût de poulet."
+                  },
+                  "note": {
+                    "en": "The host names the region of the dish with aus.",
+                    "fr": "L’hôtesse indique la région du plat avec aus.",
+                    "de": "Die Gastgeberin nennt mit aus die Region des Gerichts."
+                  },
+                  "expressionIds": ["spezialitaet-aus"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "gast",
+                  "text": "Interessant! Woraus besteht das?",
+                  "translation": {
+                    "en": "Interesting! What is it made of?",
+                    "fr": "Intéressant ! De quoi est-ce composé ?"
+                  },
+                  "note": {
+                    "en": "Woraus besteht das? asks for the ingredients.",
+                    "fr": "Woraus besteht das ? demande les ingrédients.",
+                    "de": "Woraus besteht das? fragt nach den Zutaten."
+                  },
+                  "expressionIds": ["woraus-besteht"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "gastgeberin",
+                  "text": "Aus Hähnchen, Gemüse und einer hellen Soße. Das isst man bei uns mit Reis.",
+                  "translation": {
+                    "en": "Of chicken, vegetables and a light sauce. Where I live, people eat this with rice.",
+                    "fr": "De poulet, de légumes et d’une sauce claire. Chez nous, on mange ça avec du riz."
+                  },
+                  "note": {
+                    "en": "She lists the ingredients, then says how it is eaten where she lives.",
+                    "fr": "Elle énumère les ingrédients, puis dit comment on le mange chez elle.",
+                    "de": "Sie nennt die Zutaten und sagt dann, wie man es bei ihr isst."
+                  },
+                  "expressionIds": ["das-isst-man-mit"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "gast",
+                  "text": "Mit Reis? Das kenne ich noch nicht, aber es klingt gut.",
+                  "translation": {
+                    "en": "With rice? I don’t know that yet, but it sounds good.",
+                    "fr": "Avec du riz ? Je ne connais pas encore, mais ça a l’air bon."
+                  },
+                  "note": {
+                    "en": "He has not met this combination yet.",
+                    "fr": "Il ne connaît pas encore cette combinaison.",
+                    "de": "Er kennt diese Kombination noch nicht."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "gastgeberin",
+                  "text": "Übrigens, isst du Fleisch?",
+                  "translation": {
+                    "en": "By the way, do you eat meat?",
+                    "fr": "Au fait, est-ce que tu manges de la viande ?"
+                  },
+                  "note": {
+                    "en": "Before you cook for a guest, ask about eating habits.",
+                    "fr": "Avant de cuisiner pour un invité, demande ses habitudes alimentaires.",
+                    "de": "Bevor man für einen Gast kocht, fragt man nach den Essgewohnheiten."
+                  },
+                  "expressionIds": ["isst-du-fleisch"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "gast",
+                  "text": "Eigentlich esse ich nur selten Fleisch.",
+                  "translation": {
+                    "en": "Actually, I only rarely eat meat.",
+                    "fr": "En fait, je mange rarement de la viande."
+                  },
+                  "note": {
+                    "en": "Nur selten means not often.",
+                    "fr": "Nur selten veut dire pas souvent.",
+                    "de": "Nur selten heißt: nicht oft."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "gastgeberin",
+                  "text": "Kein Problem! Ich kann auch etwas Vegetarisches kochen.",
+                  "translation": {
+                    "en": "No problem! I can also cook something vegetarian.",
+                    "fr": "Pas de problème ! Je peux aussi cuisiner quelque chose de végétarien."
+                  },
+                  "note": {
+                    "en": "She offers an alternative: etwas + adjective as a noun.",
+                    "fr": "Elle propose une alternative : etwas + adjectif devenu nom.",
+                    "de": "Sie bietet eine Alternative an: etwas + Adjektiv als Nomen."
+                  },
+                  "expressionIds": ["etwas-vegetarisches"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "gast",
+                  "text": "Das ist sehr nett. Heute mache ich aber eine Ausnahme.",
+                  "translation": {
+                    "en": "That’s very kind. But today I’ll make an exception.",
+                    "fr": "C’est très gentil. Mais aujourd’hui, je fais une exception."
+                  },
+                  "note": {
+                    "en": "He politely turns the offer down: today he makes an exception.",
+                    "fr": "Il refuse poliment l’offre : aujourd’hui, il fait une exception.",
+                    "de": "Er lehnt höflich ab: Heute macht er eine Ausnahme."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "gastgeberin",
+                  "text": "Dann probier mal! Die Soße ist ganz frisch.",
+                  "translation": {
+                    "en": "Then try some! The sauce is really fresh.",
+                    "fr": "Alors goûte ! La sauce est toute fraîche."
+                  },
+                  "note": {
+                    "en": "Probier mal! invites him to taste.",
+                    "fr": "Probier mal ! l’invite à goûter.",
+                    "de": "Probier mal! lädt ihn zum Probieren ein."
+                  },
+                  "expressionIds": ["probier-mal"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "gast",
+                  "text": "Mmm, das schmeckt richtig gut!",
+                  "translation": {
+                    "en": "Mmm, that tastes really good!",
+                    "fr": "Mmm, c’est vraiment bon !"
+                  },
+                  "note": {
+                    "en": "He says how he likes it.",
+                    "fr": "Il dit si ça lui plaît.",
+                    "de": "Er sagt, wie es ihm schmeckt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "gastgeberin",
+                  "text": "Das freut mich. Nimm dir ruhig noch etwas!",
+                  "translation": {
+                    "en": "I’m glad. Do help yourself to more!",
+                    "fr": "Ça me fait plaisir. Reprends-en sans te gêner !"
+                  },
+                  "note": {
+                    "en": "She offers more: ruhig makes the offer friendly.",
+                    "fr": "Elle propose de se resservir : ruhig rend l’offre amicale.",
+                    "de": "Sie bietet mehr an: ruhig macht das Angebot freundlich."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "was-ist-das",
+                  "answerExplanation": {
+                    "en": "A guest asks this about a dish he does not know. Was für ein + noun asks what kind of thing it is.",
+                    "fr": "Un invité pose cette question sur un plat qu’il ne connaît pas. Was für ein + nom demande de quel genre de chose il s’agit.",
+                    "de": "So fragt ein Gast nach einem Gericht, das er nicht kennt. Was für ein + Nomen fragt nach der Art."
+                  }
+                },
+                {
+                  "id": "woraus-besteht",
+                  "answerExplanation": {
+                    "en": "Asks what a dish is made of. Woraus is the question word for bestehen aus (to consist of).",
+                    "fr": "Demande de quoi un plat est composé. Woraus est le mot interrogatif de bestehen aus (être composé de).",
+                    "de": "Fragt, woraus ein Gericht besteht. Woraus ist das Fragewort zu bestehen aus."
+                  }
+                },
+                {
+                  "id": "spezialitaet-aus",
+                  "answerExplanation": {
+                    "en": "Introduces a dish with its region: aus + place (aus Schwaben, aus der Schweiz).",
+                    "fr": "Présente un plat avec sa région : aus + lieu (aus Schwaben, aus der Schweiz).",
+                    "de": "Stellt ein Gericht mit seiner Region vor: aus + Ort (aus Schwaben, aus der Schweiz)."
+                  }
+                },
+                {
+                  "id": "das-isst-man-mit",
+                  "answerExplanation": {
+                    "en": "Says how a dish is traditionally eaten: man means people in general, bei uns means your region or your family.",
+                    "fr": "Dit comment on mange traditionnellement un plat : man = on, bei uns = chez nous, dans ta région ou ta famille.",
+                    "de": "Sagt, wie man ein Gericht traditionell isst: man meint die Leute allgemein, bei uns die eigene Region oder Familie."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "isst-du-fleisch",
+                  "answerExplanation": {
+                    "en": "Asks about eating habits before you cook. With someone you address as Sie: Essen Sie Fleisch?",
+                    "fr": "Pour demander les habitudes alimentaires avant de cuisiner. Avec une personne que tu vouvoies : Essen Sie Fleisch ?",
+                    "de": "Fragt nach den Essgewohnheiten, bevor man kocht. Bei Personen, die man siezt: Essen Sie Fleisch?"
+                  }
+                },
+                {
+                  "id": "etwas-vegetarisches",
+                  "answerExplanation": {
+                    "en": "Offers an alternative to guests who do not eat meat. After etwas the adjective becomes a noun: etwas Vegetarisches, etwas Süßes.",
+                    "fr": "Propose une alternative aux invités qui ne mangent pas de viande. Après etwas, l’adjectif devient un nom : etwas Vegetarisches, etwas Süßes.",
+                    "de": "Bietet Gästen eine Alternative an, die kein Fleisch essen. Nach etwas wird das Adjektiv zum Nomen: etwas Vegetarisches, etwas Süßes."
+                  }
+                },
+                {
+                  "id": "probier-mal",
+                  "answerExplanation": {
+                    "en": "Invites a guest to taste. To someone you address as Sie: Probieren Sie mal!",
+                    "fr": "Invite un invité à goûter. Avec une personne que tu vouvoies : Probieren Sie mal !",
+                    "de": "Lädt einen Gast zum Probieren ein. Bei Personen, die man siezt: Probieren Sie mal!"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "zutat",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Zutat. Plural: die Zutaten.",
+                    "fr": "Nom féminin : die Zutat. Pluriel : die Zutaten.",
+                    "de": "Feminines Nomen: die Zutat. Plural: die Zutaten."
+                  }
+                },
+                {
+                  "id": "beilage",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Beilage. Plural: die Beilagen.",
+                    "fr": "Nom féminin : die Beilage. Pluriel : die Beilagen.",
+                    "de": "Feminines Nomen: die Beilage. Plural: die Beilagen."
+                  }
+                },
+                {
+                  "id": "sosse",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Soße. It is also spelled die Sauce.",
+                    "fr": "Nom féminin : die Soße. On écrit aussi die Sauce.",
+                    "de": "Feminines Nomen: die Soße. Man schreibt auch die Sauce."
+                  }
+                },
+                {
+                  "id": "gemuese",
+                  "answerExplanation": {
+                    "en": "Neuter noun: das Gemüse.",
+                    "fr": "Nom neutre : das Gemüse.",
+                    "de": "Neutrales Nomen: das Gemüse."
+                  }
+                },
+                {
+                  "id": "reis",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Reis.",
+                    "fr": "Nom masculin : der Reis.",
+                    "de": "Maskulines Nomen: der Reis."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 45,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["zutat", "beilage", "sosse", "gemuese", "reis"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "was-ist-das",
+              "context": {
+                "roleId": "gastgeberin",
+                "text": "Heute gibt es ein Gericht aus meiner Heimat."
+              },
+              "roleId": "gast",
+              "before": "Oh, wie spannend!",
+              "after": "",
+              "choiceExpressionIds": [
+                "was-ist-das",
+                "spezialitaet-aus",
+                "das-isst-man-mit",
+                "etwas-vegetarisches"
+              ],
+              "answerExplanation": {
+                "en": "A guest who does not know the dish asks: Was ist das für ein Gericht? The other phrases are the host’s.",
+                "fr": "Un invité qui ne connaît pas le plat demande : Was ist das für ein Gericht ? Les autres phrases sont celles de l’hôtesse.",
+                "de": "Ein Gast, der das Gericht nicht kennt, fragt: Was ist das für ein Gericht? Die anderen Sätze sagt die Gastgeberin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "woraus-besteht",
+              "context": {
+                "roleId": "gastgeberin",
+                "text": "Das ist ein Eintopf nach dem Rezept meiner Oma."
+              },
+              "roleId": "gast",
+              "before": "Das sieht lecker aus.",
+              "after": "",
+              "choiceExpressionIds": [
+                "woraus-besteht",
+                "isst-du-fleisch",
+                "probier-mal",
+                "spezialitaet-aus"
+              ],
+              "answerExplanation": {
+                "en": "The guest asks about the ingredients: Woraus besteht das? The other phrases are the host’s.",
+                "fr": "L’invité demande les ingrédients : Woraus besteht das ? Les autres phrases sont celles de l’hôtesse.",
+                "de": "Der Gast fragt nach den Zutaten: Woraus besteht das? Die anderen Sätze sagt die Gastgeberin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "spezialitaet-aus",
+              "context": { "roleId": "gast", "text": "Was ist das für ein Gericht?" },
+              "roleId": "gastgeberin",
+              "before": "Das ist Kükenragout.",
+              "after": "Bremen.",
+              "choiceExpressionIds": [
+                "spezialitaet-aus",
+                "das-isst-man-mit",
+                "etwas-vegetarisches",
+                "woraus-besteht"
+              ],
+              "answerExplanation": {
+                "en": "The host names the region: Das ist eine Spezialität aus + place.",
+                "fr": "L’hôtesse indique la région : Das ist eine Spezialität aus + lieu.",
+                "de": "Die Gastgeberin nennt die Region: Das ist eine Spezialität aus + Ort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "das-isst-man-mit",
+              "context": { "roleId": "gast", "text": "Gibt es dazu Kartoffeln?" },
+              "roleId": "gastgeberin",
+              "before": "Nein.",
+              "after": "Reis.",
+              "choiceExpressionIds": [
+                "das-isst-man-mit",
+                "isst-du-fleisch",
+                "probier-mal",
+                "woraus-besteht"
+              ],
+              "answerExplanation": {
+                "en": "The question is about the side dish, so the host says how the dish is eaten: Das isst man bei uns mit …",
+                "fr": "La question porte sur l’accompagnement : l’hôtesse dit donc comment on mange le plat : Das isst man bei uns mit …",
+                "de": "Die Frage betrifft die Beilage, deshalb sagt die Gastgeberin, wie man das Gericht isst: Das isst man bei uns mit …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "isst-du-fleisch",
+              "context": { "roleId": "gast", "text": "Ich freue mich auf das Essen heute Abend!" },
+              "roleId": "gastgeberin",
+              "before": "Das Kükenragout ist fast fertig.",
+              "after": "",
+              "choiceExpressionIds": [
+                "isst-du-fleisch",
+                "was-ist-das",
+                "woraus-besteht",
+                "das-isst-man-mit"
+              ],
+              "answerExplanation": {
+                "en": "The host asks about eating habits before serving: Isst du Fleisch? The host does not ask about her own dish.",
+                "fr": "L’hôtesse demande les habitudes alimentaires avant de servir : Isst du Fleisch ? Elle ne pose pas de question sur son propre plat.",
+                "de": "Die Gastgeberin fragt vor dem Servieren nach den Essgewohnheiten: Isst du Fleisch? Nach ihrem eigenen Gericht fragt sie nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "etwas-vegetarisches",
+              "context": { "roleId": "gast", "text": "Ich esse eigentlich kein Fleisch." },
+              "roleId": "gastgeberin",
+              "before": "Kein Problem!",
+              "after": "",
+              "choiceExpressionIds": [
+                "etwas-vegetarisches",
+                "was-ist-das",
+                "woraus-besteht",
+                "spezialitaet-aus"
+              ],
+              "answerExplanation": {
+                "en": "The guest does not eat meat, so the host offers an alternative.",
+                "fr": "L’invité ne mange pas de viande : l’hôtesse propose donc une alternative.",
+                "de": "Der Gast isst kein Fleisch, deshalb bietet die Gastgeberin eine Alternative an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "probier-mal",
+              "context": { "roleId": "gast", "text": "Das duftet wunderbar!" },
+              "roleId": "gastgeberin",
+              "before": "",
+              "after": "Ich möchte wissen, wie es dir schmeckt.",
+              "choiceExpressionIds": [
+                "probier-mal",
+                "isst-du-fleisch",
+                "das-isst-man-mit",
+                "etwas-vegetarisches"
+              ],
+              "answerExplanation": {
+                "en": "The host invites the guest to taste: Probier mal!",
+                "fr": "L’hôtesse invite l’invité à goûter : Probier mal !",
+                "de": "Die Gastgeberin lädt den Gast zum Probieren ein: Probier mal!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "was-ist-das",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "das" },
+                { "tokenId": "t4", "text": "für" },
+                { "tokenId": "t5", "text": "ein" },
+                { "tokenId": "t6", "text": "Gericht" },
+                { "tokenId": "t7", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t1", "t4", "t5", "t6", "t2", "t3", "t7"]
+              ],
+              "answerExplanation": {
+                "en": "Both orders are correct: Was ist das für ein Gericht? and Was für ein Gericht ist das?",
+                "fr": "Les deux ordres sont corrects : Was ist das für ein Gericht ? et Was für ein Gericht ist das ?",
+                "de": "Beide Reihenfolgen stimmen: Was ist das für ein Gericht? und Was für ein Gericht ist das?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "woraus-besteht",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Entschuldigung," },
+                { "tokenId": "t2", "text": "woraus" },
+                { "tokenId": "t3", "text": "besteht" },
+                { "tokenId": "t4", "text": "das" },
+                { "tokenId": "t5", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Woraus is the question word and comes first, then the verb besteht.",
+                "fr": "Woraus est le mot interrogatif et vient en premier, puis le verbe besteht.",
+                "de": "Woraus ist das Fragewort und steht vorn, danach folgt das Verb besteht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "spezialitaet-aus",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "eine" },
+                { "tokenId": "t4", "text": "Spezialität" },
+                { "tokenId": "t5", "text": "aus" },
+                { "tokenId": "t6", "text": "Bayern" },
+                { "tokenId": "t7", "text": "." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "First the dish, then its region with aus: Das ist eine Spezialität aus Bayern.",
+                "fr": "D’abord le plat, puis sa région avec aus : Das ist eine Spezialität aus Bayern.",
+                "de": "Erst das Gericht, dann die Region mit aus: Das ist eine Spezialität aus Bayern."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "das-isst-man-mit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "isst" },
+                { "tokenId": "t3", "text": "man" },
+                { "tokenId": "t4", "text": "bei uns" },
+                { "tokenId": "t5", "text": "mit Reis" },
+                { "tokenId": "t6", "text": "." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t2", "t3", "t5", "t4", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "Das isst man … says how a dish is eaten. Bei uns and mit Reis can swap places.",
+                "fr": "Das isst man … dit comment on mange un plat. Bei uns et mit Reis peuvent changer de place.",
+                "de": "Das isst man … sagt, wie man ein Gericht isst. Bei uns und mit Reis können die Plätze tauschen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "isst-du-fleisch",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sag mal," },
+                { "tokenId": "t2", "text": "isst" },
+                { "tokenId": "t3", "text": "du" },
+                { "tokenId": "t4", "text": "Fleisch" },
+                { "tokenId": "t5", "text": "?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5"],
+                ["t1", "t3", "t2", "t4", "t5"]
+              ],
+              "answerExplanation": {
+                "en": "A yes/no question starts with the verb: isst du Fleisch? In casual speech you also hear du isst Fleisch? with rising intonation.",
+                "fr": "Une question fermée commence par le verbe : isst du Fleisch ? À l’oral familier, on entend aussi du isst Fleisch ? avec une intonation montante.",
+                "de": "Eine Ja-Nein-Frage beginnt mit dem Verb: isst du Fleisch? In der Umgangssprache hört man auch du isst Fleisch? mit steigender Stimme."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "etwas-vegetarisches",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Aber" },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "kann" },
+                { "tokenId": "t4", "text": "auch" },
+                { "tokenId": "t5", "text": "etwas Vegetarisches" },
+                { "tokenId": "t6", "text": "kochen" },
+                { "tokenId": "t7", "text": "." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t1", "t2", "t3", "t5", "t4", "t6", "t7"]
+              ],
+              "answerExplanation": {
+                "en": "After etwas the adjective is a noun: etwas Vegetarisches. Auch can stand before or after it.",
+                "fr": "Après etwas, l’adjectif est un nom : etwas Vegetarisches. Auch peut se placer avant ou après.",
+                "de": "Nach etwas ist das Adjektiv ein Nomen: etwas Vegetarisches. Auch kann davor oder danach stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "probier-mal",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Probier" },
+                { "tokenId": "t2", "text": "mal," },
+                { "tokenId": "t3", "text": "die" },
+                { "tokenId": "t4", "text": "Soße" },
+                { "tokenId": "t5", "text": "ist" },
+                { "tokenId": "t6", "text": "ganz" },
+                { "tokenId": "t7", "text": "frisch" },
+                { "tokenId": "t8", "text": "." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"],
+                ["t1", "t2", "t6", "t7", "t5", "t3", "t4", "t8"]
+              ],
+              "answerExplanation": {
+                "en": "Probier mal invites to taste. After the comma the verb ist stays in second place, even if ganz frisch comes first.",
+                "fr": "Probier mal invite à goûter. Après la virgule, le verbe ist reste en deuxième position, même si ganz frisch vient en premier.",
+                "de": "Probier mal lädt zum Probieren ein. Nach dem Komma bleibt das Verb ist an zweiter Stelle, auch wenn ganz frisch vorn steht."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "was-ist-das",
+              "context": {
+                "roleId": "gastgeberin",
+                "text": "Setz dich, es gibt gleich Essen. Heute koche ich etwas Besonderes."
+              },
+              "roleId": "gast",
+              "options": [
+                { "optionId": "o1", "text": "Das riecht gut! Was ist das für ein Gericht?" },
+                { "optionId": "o2", "text": "Probier mal! Die Soße ist ganz frisch." },
+                {
+                  "optionId": "o3",
+                  "text": "Kein Problem, ich kann auch etwas Vegetarisches kochen."
+                },
+                { "optionId": "o4", "text": "Das isst man bei uns mit Reis." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The guest reacts and asks about the dish. The other lines are things the host says.",
+                "fr": "L’invité réagit et s’informe sur le plat. Les autres répliques sont celles de l’hôtesse.",
+                "de": "Der Gast reagiert und fragt nach dem Gericht. Die anderen Sätze sagt die Gastgeberin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "woraus-besteht",
+              "context": {
+                "roleId": "gastgeberin",
+                "text": "Das ist ein Eintopf nach dem Rezept meiner Oma."
+              },
+              "roleId": "gast",
+              "options": [
+                { "optionId": "o1", "text": "Mmm! Woraus besteht das?" },
+                { "optionId": "o2", "text": "Probier mal! Die Soße ist ganz frisch." },
+                { "optionId": "o3", "text": "Ich kann auch etwas Vegetarisches kochen." },
+                { "optionId": "o4", "text": "Nimm dir ruhig noch etwas!" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The guest asks about the ingredients. The other lines are things the host says.",
+                "fr": "L’invité demande les ingrédients. Les autres répliques sont celles de l’hôtesse.",
+                "de": "Der Gast fragt nach den Zutaten. Die anderen Sätze sagt die Gastgeberin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "spezialitaet-aus",
+              "context": {
+                "roleId": "gast",
+                "text": "Das schmeckt wirklich gut! Woher kommt das Gericht?"
+              },
+              "roleId": "gastgeberin",
+              "options": [
+                { "optionId": "o1", "text": "Das ist eine Spezialität aus Norddeutschland." },
+                { "optionId": "o2", "text": "Ja, ich esse gern Fleisch." },
+                { "optionId": "o3", "text": "Ich kann auch etwas Vegetarisches kochen." },
+                { "optionId": "o4", "text": "Probier mal!" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Woher asks where the dish comes from. Only the first reply names a region.",
+                "fr": "Woher demande d’où vient le plat. Seule la première réponse nomme une région.",
+                "de": "Woher fragt nach der Herkunft des Gerichts. Nur die erste Antwort nennt eine Region."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "das-isst-man-mit",
+              "context": { "roleId": "gast", "text": "Und was isst man dazu? Brot?" },
+              "roleId": "gastgeberin",
+              "options": [
+                { "optionId": "o1", "text": "Nein, das isst man bei uns mit Reis." },
+                { "optionId": "o2", "text": "Nein, ich esse kein Fleisch." },
+                { "optionId": "o3", "text": "Woraus besteht das?" },
+                { "optionId": "o4", "text": "Das ist eine Spezialität aus Bremen." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The question is about what is eaten with the dish. Only the first reply answers it.",
+                "fr": "La question porte sur ce qu’on mange avec le plat. Seule la première réponse y répond.",
+                "de": "Die Frage betrifft das, was man zum Gericht isst. Nur die erste Antwort beantwortet sie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "isst-du-fleisch",
+              "context": { "roleId": "gast", "text": "Ich freue mich schon auf das Essen!" },
+              "roleId": "gastgeberin",
+              "options": [
+                { "optionId": "o1", "text": "Das freut mich! Übrigens, isst du Fleisch?" },
+                { "optionId": "o2", "text": "Was ist das für ein Gericht?" },
+                { "optionId": "o3", "text": "Woraus besteht das?" },
+                { "optionId": "o4", "text": "Danke, ich bin schon satt." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The host reacts and asks about eating habits. The questions in the other options are the guest’s.",
+                "fr": "L’hôtesse réagit et demande les habitudes alimentaires. Les questions des autres options sont celles de l’invité.",
+                "de": "Die Gastgeberin reagiert und fragt nach den Essgewohnheiten. Die Fragen in den anderen Antworten stellt der Gast."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "etwas-vegetarisches",
+              "context": { "roleId": "gast", "text": "Ich esse eigentlich nur wenig Fleisch." },
+              "roleId": "gastgeberin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Kein Problem! Ich kann auch etwas Vegetarisches kochen."
+                },
+                { "optionId": "o2", "text": "Woraus besteht das?" },
+                { "optionId": "o3", "text": "Das ist eine Spezialität aus Bremen." },
+                { "optionId": "o4", "text": "Danke, ich habe schon gegessen." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The guest eats little meat, so the host offers a vegetarian alternative.",
+                "fr": "L’invité mange peu de viande : l’hôtesse propose donc une alternative végétarienne.",
+                "de": "Der Gast isst wenig Fleisch, deshalb bietet die Gastgeberin eine vegetarische Alternative an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "probier-mal",
+              "context": { "roleId": "gast", "text": "Das sieht wirklich lecker aus!" },
+              "roleId": "gastgeberin",
+              "options": [
+                { "optionId": "o1", "text": "Danke! Probier mal!" },
+                { "optionId": "o2", "text": "Woraus besteht das?" },
+                { "optionId": "o3", "text": "Was ist das für ein Gericht?" },
+                { "optionId": "o4", "text": "Wie viel kostet das?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The host thanks the guest and invites him to taste. The other lines do not fit a host at her own table.",
+                "fr": "L’hôtesse remercie l’invité et l’invite à goûter. Les autres répliques ne conviennent pas à une hôtesse chez elle.",
+                "de": "Die Gastgeberin bedankt sich und lädt zum Probieren ein. Die anderen Sätze passen nicht zu einer Gastgeberin an ihrem eigenen Tisch."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-zutat",
+              "wordId": "zutat",
+              "prompt": { "en": "ingredient (of a recipe)", "fr": "ingrédient (d’une recette)" },
+              "accepted": { "answers": ["die Zutat"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Zutat.",
+                "fr": "Nom féminin : die Zutat.",
+                "de": "Feminines Nomen: die Zutat."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-beilage",
+              "wordId": "beilage",
+              "prompt": { "en": "side dish", "fr": "accompagnement" },
+              "accepted": { "answers": ["die Beilage"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Beilage.",
+                "fr": "Nom féminin : die Beilage.",
+                "de": "Feminines Nomen: die Beilage."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-sosse",
+              "wordId": "sosse",
+              "prompt": { "en": "sauce", "fr": "sauce" },
+              "accepted": { "answers": ["die Soße", "die Sauce", "die Sosse"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Soße. It is also spelled die Sauce.",
+                "fr": "Nom féminin : die Soße. On écrit aussi die Sauce.",
+                "de": "Feminines Nomen: die Soße. Man schreibt auch die Sauce."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-gemuese",
+              "wordId": "gemuese",
+              "prompt": { "en": "vegetables", "fr": "légumes" },
+              "accepted": { "answers": ["das Gemüse"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Gemüse.",
+                "fr": "Nom neutre : das Gemüse.",
+                "de": "Neutrales Nomen: das Gemüse."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-reis",
+              "wordId": "reis",
+              "prompt": { "en": "rice", "fr": "riz" },
+              "accepted": { "answers": ["der Reis"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Reis.",
+                "fr": "Nom masculin : der Reis.",
+                "de": "Maskulines Nomen: der Reis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "woraus-besteht",
+              "context": {
+                "roleId": "gastgeberin",
+                "text": "Das habe ich heute Morgen frisch gekocht."
+              },
+              "roleId": "gast",
+              "tokens": [
+                { "tokenId": "t1", "text": "Oh," },
+                { "tokenId": "t2", "text": "woraus" },
+                { "tokenId": "t3", "text": "besteht" },
+                { "tokenId": "t4", "text": "das" },
+                { "tokenId": "t5", "text": "eigentlich" },
+                { "tokenId": "t6", "text": "?" },
+                { "tokenId": "t7", "text": "wovon" },
+                { "tokenId": "t8", "text": "bestehen" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t2", "t3", "t5", "t4", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "Bestehen aus asks for the ingredients: woraus, not wovon. The verb agrees with das: besteht.",
+                "fr": "Bestehen aus demande les ingrédients : woraus, pas wovon. Le verbe s’accorde avec das : besteht.",
+                "de": "Bestehen aus fragt nach den Zutaten: woraus, nicht wovon. Das Verb passt zu das: besteht."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "spezialitaet-aus",
+              "context": { "roleId": "gast", "text": "Woher kommt dieses Gericht eigentlich?" },
+              "roleId": "gastgeberin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "eine" },
+                { "tokenId": "t4", "text": "Spezialität" },
+                { "tokenId": "t5", "text": "aus" },
+                { "tokenId": "t6", "text": "dem" },
+                { "tokenId": "t7", "text": "Schwarzwald" },
+                { "tokenId": "t8", "text": "." },
+                { "tokenId": "t9", "text": "der" },
+                { "tokenId": "t10", "text": "den" }
+              ],
+              "distractorTokenIds": ["t9", "t10"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Aus is always followed by the dative: aus dem Schwarzwald (der Schwarzwald).",
+                "fr": "Aus est toujours suivi du datif : aus dem Schwarzwald (der Schwarzwald).",
+                "de": "Nach aus steht immer der Dativ: aus dem Schwarzwald (der Schwarzwald)."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "etwas-vegetarisches",
+              "context": { "roleId": "gast", "text": "Ich esse leider kein Fleisch." },
+              "roleId": "gastgeberin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Kein Problem," },
+                { "tokenId": "t2", "text": "ich kann" },
+                { "tokenId": "t3", "text": "auch" },
+                { "tokenId": "t4", "text": "etwas Vegetarisches" },
+                { "tokenId": "t5", "text": "kochen" },
+                { "tokenId": "t6", "text": "." },
+                { "tokenId": "t7", "text": "ich kannst" },
+                { "tokenId": "t8", "text": "etwas Vegetarische" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t2", "t4", "t3", "t5", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "Ich kann has no -st. After etwas the adjective is neuter and ends in -es: etwas Vegetarisches.",
+                "fr": "Ich kann n’a pas de -st. Après etwas, l’adjectif est neutre et se termine en -es : etwas Vegetarisches.",
+                "de": "Ich kann hat kein -st. Nach etwas ist das Adjektiv neutral und endet auf -es: etwas Vegetarisches."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "das-isst-man-mit",
+              "context": { "roleId": "gast", "text": "Gibt es dazu auch Salat?" },
+              "roleId": "gastgeberin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nein," },
+                { "tokenId": "t2", "text": "das" },
+                { "tokenId": "t3", "text": "isst" },
+                { "tokenId": "t4", "text": "man" },
+                { "tokenId": "t5", "text": "bei uns" },
+                { "tokenId": "t6", "text": "mit Nudeln" },
+                { "tokenId": "t7", "text": "." },
+                { "tokenId": "t8", "text": "essen" },
+                { "tokenId": "t9", "text": "ist" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t1", "t2", "t3", "t4", "t6", "t5", "t7"],
+                ["t1", "t5", "t3", "t4", "t2", "t6", "t7"],
+                ["t1", "t6", "t3", "t4", "t2", "t5", "t7"]
+              ],
+              "answerExplanation": {
+                "en": "With man the verb is isst (third person singular), not essen.",
+                "fr": "Avec man, le verbe est isst (troisième personne du singulier), pas essen.",
+                "de": "Zu man passt isst (dritte Person Singular), nicht essen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": 210,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "gastgeberin",
+                  "before": "Komm rein! Ich bin gerade noch beim Kochen.",
+                  "translation": {
+                    "en": "Come in! I’m still in the middle of cooking.",
+                    "fr": "Entre ! Je suis encore en train de cuisiner."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "gast",
+                  "before": "Danke für die Einladung! Hier duftet es köstlich.",
+                  "translation": {
+                    "en": "Thank you for the invitation! It smells delicious in here. What kind of dish is this?",
+                    "fr": "Merci pour l’invitation ! Ça sent délicieusement bon ici. C’est quel genre de plat ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "was-ist-das",
+                    "accepted": {
+                      "answers": [
+                        "Was ist das für ein Gericht",
+                        "Was für ein Gericht ist das",
+                        "Was ist das denn für ein Gericht",
+                        "Was ist denn das für ein Gericht",
+                        "Was ist das für ein Essen",
+                        "Was für ein Essen ist das"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The guest asks about the dish: Was ist das für ein Gericht?",
+                      "fr": "L’invité s’informe sur le plat : Was ist das für ein Gericht ?",
+                      "de": "Der Gast fragt nach dem Gericht: Was ist das für ein Gericht?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "gastgeberin",
+                  "before": "Das ist Gulasch mit Semmelknödeln, ein Klassiker in Wien.",
+                  "translation": {
+                    "en": "That is goulash with bread dumplings, a classic in Vienna.",
+                    "fr": "C’est du goulasch avec des boulettes de pain, un classique à Vienne."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "gast",
+                  "before": "Das klingt wirklich gut. Ich habe großen Hunger.",
+                  "translation": {
+                    "en": "That sounds really good. I’m very hungry.",
+                    "fr": "Ça a l’air vraiment bon. J’ai très faim."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "gastgeberin",
+                  "before": "Moment, eine Frage noch.",
+                  "translation": {
+                    "en": "Wait, one more question. Do you eat meat?",
+                    "fr": "Un instant, encore une question. Est-ce que tu manges de la viande ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "isst-du-fleisch",
+                    "accepted": {
+                      "answers": [
+                        "Isst du Fleisch",
+                        "Isst du eigentlich Fleisch",
+                        "Isst du denn Fleisch"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The host asks about eating habits: Isst du Fleisch?",
+                      "fr": "L’hôtesse demande les habitudes alimentaires : Isst du Fleisch ?",
+                      "de": "Die Gastgeberin fragt nach den Essgewohnheiten: Isst du Fleisch?"
+                    }
+                  },
+                  "after": "?"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "gast",
+                  "before": "Ja, ich esse fast alles. Nur keinen Fisch.",
+                  "translation": {
+                    "en": "Yes, I eat almost everything. Just no fish.",
+                    "fr": "Oui, je mange presque de tout. Sauf du poisson."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "gastgeberin",
+                  "before": "Hier, die Knödel sind noch ganz warm.",
+                  "translation": {
+                    "en": "Here, the dumplings are still nice and warm. Try some!",
+                    "fr": "Tiens, les boulettes sont encore bien chaudes. Goûte !"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "probier-mal",
+                    "accepted": {
+                      "answers": [
+                        "Probier mal",
+                        "Probier doch mal",
+                        "Probier ruhig mal",
+                        "Probiere mal",
+                        "Probier sie mal",
+                        "Probier sie doch mal"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The host invites the guest to taste: Probier mal!",
+                      "fr": "L’hôtesse invite l’invité à goûter : Probier mal !",
+                      "de": "Die Gastgeberin lädt den Gast zum Probieren ein: Probier mal!"
+                    }
+                  },
+                  "after": "!"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "gast",
+                  "before": "Mmm, die sind wirklich lecker!",
+                  "translation": {
+                    "en": "Mmm, they’re really delicious!",
+                    "fr": "Mmm, elles sont vraiment délicieuses !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "gastgeberin",
+                  "before": "Das freut mich. Nimm dir ruhig noch einen!",
+                  "translation": {
+                    "en": "I’m glad. Do take another one!",
+                    "fr": "Ça me fait plaisir. Prends-en encore une, sans te gêner !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "gast",
+                  "before": "Danke, einen nehme ich noch. Dann bin ich satt.",
+                  "translation": {
+                    "en": "Thanks, I’ll have one more. Then I’m full.",
+                    "fr": "Merci, j’en reprends une. Ensuite, je n’ai plus faim."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

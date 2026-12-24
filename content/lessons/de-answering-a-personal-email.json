@@ -1,0 +1,1243 @@
+{
+  "schemaVersion": 2,
+  "id": "de-answering-a-personal-email",
+  "lang": "de",
+  "level": "B1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine persönliche E-Mail beantworten",
+  "objective": {
+    "en": "Reply to a friend’s email, tell her your news and suggest meeting up.",
+    "fr": "Répondre à l’e-mail d’une amie, raconter ses nouvelles et proposer de se voir.",
+    "de": "Auf die E-Mail einer Freundin antworten, von sich erzählen und ein Treffen vorschlagen."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T10:34:18.470Z",
+    "inputHashes": {
+      "outline": "427b4b745096d62ae990f7ed0d5e3bed32ecd877556ce1f03ade374f715fd08b",
+      "brief": "c1b40fa1c985ef1c43b7161b9427fe978193b6f5e9a889240912466390ee6791"
+    }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "danke-nachricht",
+                "neues",
+                "stell-dir-vor",
+                "wollen-wir",
+                "freue-mich",
+                "liebe-gruesse"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "jana",
+                  "text": "Liebe Mia, wie geht es dir? Wir haben schon lange nichts voneinander gehört.",
+                  "translation": {
+                    "en": "Dear Mia, how are you? We haven’t heard from each other for a long time.",
+                    "fr": "Chère Mia, comment vas-tu ? Nous n’avons pas eu de nouvelles l’une de l’autre depuis longtemps."
+                  },
+                  "note": {
+                    "en": "Jana’s email starts with a greeting and a question about Mia.",
+                    "fr": "L’e-mail de Jana commence par une salutation et une question sur Mia.",
+                    "de": "Janas E-Mail beginnt mit einer Anrede und einer Frage an Mia."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "mia",
+                  "text": "Liebe Jana, danke für deine Nachricht! Ich habe mich sehr darüber gefreut.",
+                  "translation": {
+                    "en": "Dear Jana, thank you for your message! I was really pleased about it.",
+                    "fr": "Chère Jana, merci pour ton message ! Ça m’a fait très plaisir."
+                  },
+                  "note": {
+                    "en": "Mia answers with a greeting and thanks: Danke für deine Nachricht.",
+                    "fr": "Mia répond par une salutation et un remerciement : Danke für deine Nachricht.",
+                    "de": "Mia antwortet mit Anrede und Dank: Danke für deine Nachricht."
+                  },
+                  "expressionIds": ["danke-nachricht"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "jana",
+                  "text": "Bei mir ist viel los: Ich habe eine neue Wohnung in Köln. Und bei dir?",
+                  "translation": {
+                    "en": "A lot is going on with me: I have a new flat in Cologne. And you?",
+                    "fr": "Chez moi, il se passe beaucoup de choses : j’ai un nouvel appartement à Cologne. Et toi ?"
+                  },
+                  "note": {
+                    "en": "Jana tells her news and asks back: Und bei dir?",
+                    "fr": "Jana raconte ses nouvelles et pose la question en retour : Und bei dir ?",
+                    "de": "Jana erzählt von sich und fragt zurück: Und bei dir?"
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "mia",
+                  "text": "Bei mir gibt es auch Neues. Stell dir vor, ich habe eine neue Stelle in Leipzig!",
+                  "translation": {
+                    "en": "I have news too. Just imagine, I have a new job in Leipzig!",
+                    "fr": "Moi aussi, j’ai des nouvelles. Imagine-toi, j’ai un nouveau travail à Leipzig !"
+                  },
+                  "note": {
+                    "en": "Bei mir gibt es auch Neues starts Mia’s news; Stell dir vor makes it sound exciting.",
+                    "fr": "Bei mir gibt es auch Neues lance les nouvelles de Mia ; Stell dir vor les rend plus vivantes.",
+                    "de": "Bei mir gibt es auch Neues leitet Mias Neuigkeiten ein; Stell dir vor macht sie spannender."
+                  },
+                  "expressionIds": ["neues", "stell-dir-vor"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "jana",
+                  "text": "Wow, herzlichen Glückwunsch! Erzähl mir mehr davon.",
+                  "translation": {
+                    "en": "Wow, congratulations! Tell me more about it.",
+                    "fr": "Waouh, félicitations ! Raconte-moi ça."
+                  },
+                  "note": {
+                    "en": "Jana reacts with congratulations and asks for more.",
+                    "fr": "Jana réagit par des félicitations et en demande plus.",
+                    "de": "Jana reagiert mit Glückwünschen und fragt nach mehr."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "mia",
+                  "text": "Gern. Die Arbeit macht mir Spaß, und die Kollegen sind nett. Nur meine Freunde sehe ich jetzt seltener.",
+                  "translation": {
+                    "en": "Gladly. I enjoy the work and my colleagues are nice. I just see my friends less often now.",
+                    "fr": "Volontiers. Mon travail me plaît et mes collègues sont sympas. Je vois simplement mes amis moins souvent maintenant."
+                  },
+                  "note": {
+                    "en": "Mia answers the question and adds something personal.",
+                    "fr": "Mia répond à la question et ajoute une remarque personnelle.",
+                    "de": "Mia beantwortet die Frage und fügt etwas Persönliches hinzu."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "jana",
+                  "text": "Das verstehe ich. Wir haben uns auch schon lange nicht gesehen.",
+                  "translation": {
+                    "en": "I understand. We haven’t seen each other for a long time either.",
+                    "fr": "Je comprends. Nous ne nous sommes pas vues depuis longtemps non plus."
+                  },
+                  "note": {
+                    "en": "Jana shows understanding and agrees.",
+                    "fr": "Jana montre qu’elle comprend et est d’accord.",
+                    "de": "Jana zeigt Verständnis und stimmt zu."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "mia",
+                  "text": "Genau! Wollen wir uns im Juni treffen?",
+                  "translation": {
+                    "en": "Exactly! Shall we meet in June?",
+                    "fr": "Exactement ! Et si on se retrouvait en juin ?"
+                  },
+                  "note": {
+                    "en": "Wollen wir uns … treffen? suggests a meeting; treffen comes last.",
+                    "fr": "Wollen wir uns … treffen ? propose un rendez-vous ; treffen est à la fin.",
+                    "de": "Wollen wir uns … treffen? schlägt ein Treffen vor; treffen steht am Ende."
+                  },
+                  "expressionIds": ["wollen-wir"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "jana",
+                  "text": "Gern! Komm doch nach Köln, dann zeige ich dir meine neue Wohnung.",
+                  "translation": {
+                    "en": "Gladly! Come to Cologne, then I’ll show you my new flat.",
+                    "fr": "Avec plaisir ! Viens à Cologne, je te montrerai mon nouvel appartement."
+                  },
+                  "note": {
+                    "en": "Jana accepts and invites Mia to Cologne.",
+                    "fr": "Jana accepte et invite Mia à Cologne.",
+                    "de": "Jana sagt zu und lädt Mia nach Köln ein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "mia",
+                  "text": "Super, ich freue mich auf das Wochenende bei dir! Liebe Grüße, Mia",
+                  "translation": {
+                    "en": "Great, I’m looking forward to the weekend at your place! Best wishes, Mia",
+                    "fr": "Super, je me réjouis du week-end chez toi ! Amicalement, Mia"
+                  },
+                  "note": {
+                    "en": "Ich freue mich auf + accusative; then the friendly closing and the name.",
+                    "fr": "Ich freue mich auf + accusatif ; puis la formule finale amicale et le prénom.",
+                    "de": "Ich freue mich auf + Akkusativ; dann der freundliche Gruß und der Name."
+                  },
+                  "expressionIds": ["freue-mich", "liebe-gruesse"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "danke-nachricht",
+                  "answerExplanation": {
+                    "en": "Opens your reply: you thank your friend for her message.",
+                    "fr": "Ouvre ta réponse : tu remercies ton amie pour son message.",
+                    "de": "Eröffnet deine Antwort: Du bedankst dich bei deiner Freundin für ihre Nachricht."
+                  }
+                },
+                {
+                  "id": "neues",
+                  "answerExplanation": {
+                    "en": "Introduces your own news after your friend’s news.",
+                    "fr": "Introduit tes propres nouvelles après celles de ton amie.",
+                    "de": "Leitet deine eigenen Neuigkeiten nach denen deiner Freundin ein."
+                  }
+                },
+                {
+                  "id": "stell-dir-vor",
+                  "answerExplanation": {
+                    "en": "Introduces surprising or exciting news.",
+                    "fr": "Introduit une nouvelle surprenante ou enthousiasmante.",
+                    "de": "Leitet überraschende oder aufregende Neuigkeiten ein."
+                  }
+                },
+                {
+                  "id": "wollen-wir",
+                  "answerExplanation": {
+                    "en": "Suggests a meeting; the verb goes to the end.",
+                    "fr": "Pour proposer de se voir ; le verbe va à la fin.",
+                    "de": "Schlägt ein Treffen vor; das Verb steht am Ende."
+                  }
+                },
+                {
+                  "id": "freue-mich",
+                  "answerExplanation": {
+                    "en": "Says what you look forward to; auf takes the accusative here.",
+                    "fr": "Dit ce dont tu te réjouis ; auf est suivi de l’accusatif ici.",
+                    "de": "Sagt, worauf du dich freust; auf steht hier mit dem Akkusativ."
+                  }
+                },
+                {
+                  "id": "liebe-gruesse",
+                  "answerExplanation": {
+                    "en": "Friendly closing of an email to a friend.",
+                    "fr": "Formule amicale à la fin d’un e-mail à un ami.",
+                    "de": "Freundlicher Gruß am Ende einer E-Mail an Freunde."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "danke-nachricht",
+              "context": {
+                "roleId": "jana",
+                "text": "Hallo Mia, ich habe dir gestern eine Mail geschickt."
+              },
+              "roleId": "mia",
+              "before": "Hallo Jana,",
+              "after": "– ich habe mich sehr darüber gefreut.",
+              "choiceExpressionIds": [
+                "wollen-wir",
+                "danke-nachricht",
+                "liebe-gruesse",
+                "freue-mich"
+              ],
+              "answerExplanation": {
+                "en": "A reply begins with thanks: Danke für deine Nachricht.",
+                "fr": "Une réponse commence par un remerciement : Danke für deine Nachricht.",
+                "de": "Eine Antwort beginnt mit einem Dank: Danke für deine Nachricht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "neues",
+              "context": {
+                "roleId": "mia",
+                "text": "Ich mache jetzt einen Töpferkurs. Und was machst du so?"
+              },
+              "roleId": "jana",
+              "before": "Das klingt toll!",
+              "after": "– ich habe angefangen, Gitarre zu spielen.",
+              "choiceExpressionIds": ["liebe-gruesse", "freue-mich", "neues", "wollen-wir"],
+              "answerExplanation": {
+                "en": "After her news you tell yours: Bei mir gibt es auch Neues.",
+                "fr": "Après ses nouvelles, tu racontes les tiennes : Bei mir gibt es auch Neues.",
+                "de": "Nach ihren Neuigkeiten erzählst du deine: Bei mir gibt es auch Neues."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "stell-dir-vor",
+              "context": { "roleId": "jana", "text": "Wie war dein Urlaub in Italien?" },
+              "roleId": "mia",
+              "before": "Wunderbar!",
+              "after": ", ich bin jeden Tag im Meer geschwommen.",
+              "choiceExpressionIds": ["wollen-wir", "liebe-gruesse", "freue-mich", "stell-dir-vor"],
+              "answerExplanation": {
+                "en": "Stell dir vor introduces her surprising news, followed by a comma.",
+                "fr": "Stell dir vor introduit sa nouvelle surprenante, suivi d’une virgule.",
+                "de": "Stell dir vor leitet ihre überraschende Neuigkeit ein, danach folgt ein Komma."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "wollen-wir",
+              "context": { "roleId": "jana", "text": "Wir haben uns schon lange nicht gesehen." },
+              "roleId": "mia",
+              "before": "Das finde ich auch!",
+              "after": "bald wieder treffen?",
+              "choiceExpressionIds": ["danke-nachricht", "neues", "liebe-gruesse", "wollen-wir"],
+              "answerExplanation": {
+                "en": "To suggest a meeting you say Wollen wir uns … treffen?",
+                "fr": "Pour proposer de se voir, tu dis Wollen wir uns … treffen ?",
+                "de": "Um ein Treffen vorzuschlagen, sagst du Wollen wir uns … treffen?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "freue-mich",
+              "context": { "roleId": "mia", "text": "Ich habe im Juni zwei Tage Zeit." },
+              "roleId": "jana",
+              "before": "Das ist toll!",
+              "after": "unser Wiedersehen.",
+              "choiceExpressionIds": [
+                "stell-dir-vor",
+                "danke-nachricht",
+                "wollen-wir",
+                "freue-mich"
+              ],
+              "answerExplanation": {
+                "en": "Ich freue mich auf + accusative says what you look forward to.",
+                "fr": "Ich freue mich auf + accusatif dit ce dont tu te réjouis.",
+                "de": "Ich freue mich auf + Akkusativ sagt, worauf du dich freust."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "liebe-gruesse",
+              "context": { "roleId": "jana", "text": "Schreib mir bald wieder!" },
+              "roleId": "mia",
+              "before": "Mach ich! Bis bald!",
+              "after": "an deine Familie.",
+              "choiceExpressionIds": ["wollen-wir", "freue-mich", "stell-dir-vor", "liebe-gruesse"],
+              "answerExplanation": {
+                "en": "Liebe Grüße closes a friendly email; an + accusative says who else you greet.",
+                "fr": "Liebe Grüße termine un e-mail amical ; an + accusatif dit qui tu salues encore.",
+                "de": "Liebe Grüße beendet eine freundliche E-Mail; an + Akkusativ nennt, wen du noch grüßt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "danke-nachricht",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Liebe" },
+                { "tokenId": "t2", "text": "Anna," },
+                { "tokenId": "t3", "text": "danke" },
+                { "tokenId": "t4", "text": "für" },
+                { "tokenId": "t5", "text": "deine" },
+                { "tokenId": "t6", "text": "Nachricht!" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The greeting comes first, then the thanks: danke für deine Nachricht.",
+                "fr": "D’abord la salutation, puis le remerciement : danke für deine Nachricht.",
+                "de": "Erst die Anrede, dann der Dank: danke für deine Nachricht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "neues",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bei" },
+                { "tokenId": "t2", "text": "mir" },
+                { "tokenId": "t3", "text": "gibt" },
+                { "tokenId": "t4", "text": "es" },
+                { "tokenId": "t5", "text": "auch" },
+                { "tokenId": "t6", "text": "Neues:" },
+                { "tokenId": "t7", "text": "Ich" },
+                { "tokenId": "t8", "text": "habe" },
+                { "tokenId": "t9", "text": "ein" },
+                { "tokenId": "t10", "text": "neues" },
+                { "tokenId": "t11", "text": "Fahrrad." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9", "t10", "t11"]
+              ],
+              "answerExplanation": {
+                "en": "Bei mir gibt es auch Neues comes first, then your news after the colon.",
+                "fr": "Bei mir gibt es auch Neues vient d’abord, puis tes nouvelles après les deux-points.",
+                "de": "Zuerst Bei mir gibt es auch Neues, dann nach dem Doppelpunkt deine Neuigkeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "stell-dir-vor",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Stell" },
+                { "tokenId": "t2", "text": "dir" },
+                { "tokenId": "t3", "text": "vor," },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "habe" },
+                { "tokenId": "t6", "text": "eine" },
+                { "tokenId": "t7", "text": "Katze!" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Stell dir vor, then a comma and a normal main clause: ich habe eine Katze.",
+                "fr": "Stell dir vor, puis une virgule et une proposition principale normale : ich habe eine Katze.",
+                "de": "Stell dir vor, dann ein Komma und ein normaler Hauptsatz: ich habe eine Katze."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "wollen-wir",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wollen" },
+                { "tokenId": "t2", "text": "wir" },
+                { "tokenId": "t3", "text": "uns" },
+                { "tokenId": "t4", "text": "am" },
+                { "tokenId": "t5", "text": "Wochenende" },
+                { "tokenId": "t6", "text": "treffen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The verb treffen goes to the end: Wollen wir uns … treffen?",
+                "fr": "Le verbe treffen va à la fin : Wollen wir uns … treffen ?",
+                "de": "Das Verb treffen steht am Ende: Wollen wir uns … treffen?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "freue-mich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bis" },
+                { "tokenId": "t2", "text": "bald," },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "freue" },
+                { "tokenId": "t5", "text": "mich" },
+                { "tokenId": "t6", "text": "auf" },
+                { "tokenId": "t7", "text": "deinen" },
+                { "tokenId": "t8", "text": "Besuch" },
+                { "tokenId": "t9", "text": "!" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"],
+                ["t1", "t2", "t6", "t7", "t8", "t4", "t3", "t5", "t9"]
+              ],
+              "answerExplanation": {
+                "en": "You can start with ich or with auf deinen Besuch; the verb stays in second position.",
+                "fr": "Tu peux commencer par ich ou par auf deinen Besuch ; le verbe reste en deuxième position.",
+                "de": "Du kannst mit ich oder mit auf deinen Besuch beginnen; das Verb steht an zweiter Stelle."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "liebe-gruesse",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Bis" },
+                { "tokenId": "t2", "text": "bald!" },
+                { "tokenId": "t3", "text": "Liebe" },
+                { "tokenId": "t4", "text": "Grüße," },
+                { "tokenId": "t5", "text": "Tom" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "A short goodbye first, then Liebe Grüße and your name at the very end.",
+                "fr": "D’abord un petit au revoir, puis Liebe Grüße et ton prénom tout à la fin.",
+                "de": "Erst ein kurzer Abschied, dann Liebe Grüße und ganz am Ende dein Name."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "danke-nachricht",
+              "context": { "roleId": "jana", "text": "Hallo Mia, hast du meine E-Mail bekommen?" },
+              "roleId": "mia",
+              "options": [
+                { "optionId": "o1", "text": "Ich freue mich auf deinen Besuch." },
+                { "optionId": "o2", "text": "Wollen wir uns im Juni treffen?" },
+                {
+                  "optionId": "o3",
+                  "text": "Ja, danke für deine Nachricht! Ich antworte dir heute Abend."
+                },
+                { "optionId": "o4", "text": "Liebe Grüße an deine Familie!" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She confirms and thanks her friend: Danke für deine Nachricht.",
+                "fr": "Elle confirme et remercie son amie : Danke für deine Nachricht.",
+                "de": "Sie bestätigt und bedankt sich bei der Freundin: Danke für deine Nachricht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "neues",
+              "context": {
+                "roleId": "jana",
+                "text": "Ich habe jetzt einen neuen Job in Köln. Und bei dir?"
+              },
+              "roleId": "mia",
+              "options": [
+                { "optionId": "o1", "text": "Danke, ich habe schon gegessen." },
+                {
+                  "optionId": "o2",
+                  "text": "Glückwunsch! Bei mir gibt es auch Neues: Ich lerne jetzt Klavier."
+                },
+                { "optionId": "o3", "text": "Wollen wir uns im Juni treffen?" },
+                { "optionId": "o4", "text": "Ja, ich habe deine Mail bekommen." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She congratulates her friend and tells her own news: Bei mir gibt es auch Neues.",
+                "fr": "Elle félicite son amie et raconte ses propres nouvelles : Bei mir gibt es auch Neues.",
+                "de": "Sie gratuliert ihrer Freundin und erzählt ihre eigenen Neuigkeiten: Bei mir gibt es auch Neues."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "stell-dir-vor",
+              "context": { "roleId": "jana", "text": "Wie war dein Urlaub am Meer?" },
+              "roleId": "mia",
+              "options": [
+                { "optionId": "o1", "text": "Ich freue mich auf den Urlaub." },
+                { "optionId": "o2", "text": "Wollen wir uns im Sommer treffen?" },
+                { "optionId": "o3", "text": "Hallo Jana, ich habe deine Mail bekommen." },
+                { "optionId": "o4", "text": "Stell dir vor, wir hatten jeden Tag Sonne!" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Stell dir vor introduces her surprising news about the holiday; the other replies do not answer the question.",
+                "fr": "Stell dir vor introduit sa nouvelle surprenante sur les vacances ; les autres réponses ne répondent pas à la question.",
+                "de": "Stell dir vor leitet ihre überraschende Neuigkeit über den Urlaub ein; die anderen Antworten beantworten die Frage nicht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "wollen-wir",
+              "context": { "roleId": "mia", "text": "Wir haben uns schon so lange nicht gesehen!" },
+              "roleId": "jana",
+              "options": [
+                { "optionId": "o1", "text": "Das stimmt. Wollen wir uns bald wieder treffen?" },
+                { "optionId": "o2", "text": "Stell dir vor, ich habe einen Hund!" },
+                { "optionId": "o3", "text": "Ich freue mich auf deine Antwort." },
+                { "optionId": "o4", "text": "Liebe Grüße an deine Eltern!" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She agrees and suggests a meeting: Wollen wir uns … treffen?",
+                "fr": "Elle est d’accord et propose de se voir : Wollen wir uns … treffen ?",
+                "de": "Sie stimmt zu und schlägt ein Treffen vor: Wollen wir uns … treffen?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "freue-mich",
+              "context": { "roleId": "mia", "text": "Ich komme dich im Juli in Köln besuchen." },
+              "roleId": "jana",
+              "options": [
+                { "optionId": "o1", "text": "Wie war dein Urlaub am Meer?" },
+                { "optionId": "o2", "text": "Bei mir gibt es auch Neues." },
+                { "optionId": "o3", "text": "Super! Ich freue mich auf deinen Besuch." },
+                { "optionId": "o4", "text": "Wollen wir uns im Juni treffen?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "She is looking forward to the visit: Ich freue mich auf + accusative.",
+                "fr": "Elle se réjouit de la visite : Ich freue mich auf + accusatif.",
+                "de": "Sie freut sich auf den Besuch: Ich freue mich auf + Akkusativ."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "liebe-gruesse",
+              "context": {
+                "roleId": "jana",
+                "text": "Ich muss jetzt leider Schluss machen. Schreib mir bald!"
+              },
+              "roleId": "mia",
+              "options": [
+                { "optionId": "o1", "text": "Stell dir vor, ich habe eine Katze!" },
+                { "optionId": "o2", "text": "Mach ich! Liebe Grüße und bis bald." },
+                { "optionId": "o3", "text": "Hast du meine E-Mail bekommen?" },
+                { "optionId": "o4", "text": "Wie war dein Urlaub am Meer?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She promises to write and closes the conversation: Liebe Grüße.",
+                "fr": "Elle promet d’écrire et termine l’échange : Liebe Grüße.",
+                "de": "Sie verspricht zu schreiben und beendet das Gespräch: Liebe Grüße."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-replies",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "neues",
+              "context": {
+                "roleId": "jana",
+                "text": "Ich war im Mai drei Wochen in Spanien. Und bei dir?"
+              },
+              "roleId": "mia",
+              "tokens": [
+                { "tokenId": "t1", "text": "Bei" },
+                { "tokenId": "t2", "text": "mir" },
+                { "tokenId": "t3", "text": "gibt" },
+                { "tokenId": "t4", "text": "es" },
+                { "tokenId": "t5", "text": "auch" },
+                { "tokenId": "t6", "text": "Neues:" },
+                { "tokenId": "t7", "text": "Ich" },
+                { "tokenId": "t8", "text": "bin" },
+                { "tokenId": "t9", "text": "umgezogen." },
+                { "tokenId": "t10", "text": "habe" }
+              ],
+              "distractorTokenIds": ["t10"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"]],
+              "answerExplanation": {
+                "en": "After the colon comes the news as a main clause. Umziehen forms the perfect with sein: ich bin umgezogen.",
+                "fr": "Après les deux-points vient la nouvelle sous forme de proposition principale. Umziehen forme le parfait avec sein : ich bin umgezogen.",
+                "de": "Nach dem Doppelpunkt folgt die Neuigkeit als Hauptsatz. Umziehen bildet das Perfekt mit sein: ich bin umgezogen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "stell-dir-vor",
+              "context": { "roleId": "mia", "text": "Gibt es bei dir etwas Neues, Jana?" },
+              "roleId": "jana",
+              "tokens": [
+                { "tokenId": "t1", "text": "Stell" },
+                { "tokenId": "t2", "text": "dir" },
+                { "tokenId": "t3", "text": "vor," },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "habe" },
+                { "tokenId": "t6", "text": "einen" },
+                { "tokenId": "t7", "text": "Hund" },
+                { "tokenId": "t8", "text": "gekauft!" },
+                { "tokenId": "t9", "text": "eine" }
+              ],
+              "distractorTokenIds": ["t9"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"],
+                ["t1", "t2", "t3", "t6", "t7", "t5", "t4", "t8"]
+              ],
+              "answerExplanation": {
+                "en": "After Stell dir vor, comes a main clause. Hund is masculine, so the accusative is einen Hund.",
+                "fr": "Après Stell dir vor, vient une proposition principale. Hund est masculin, donc l’accusatif est einen Hund.",
+                "de": "Nach Stell dir vor, folgt ein Hauptsatz. Hund ist maskulin, deshalb heißt der Akkusativ einen Hund."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "freue-mich",
+              "context": { "roleId": "jana", "text": "Ich komme am 14. Juni zu dir." },
+              "roleId": "mia",
+              "tokens": [
+                { "tokenId": "t1", "text": "Super," },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "freue" },
+                { "tokenId": "t4", "text": "mich" },
+                { "tokenId": "t5", "text": "auf" },
+                { "tokenId": "t6", "text": "unser" },
+                { "tokenId": "t7", "text": "Treffen!" },
+                { "tokenId": "t8", "text": "dich" },
+                { "tokenId": "t9", "text": "an" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t1", "t5", "t6", "t7", "t3", "t2", "t4"]
+              ],
+              "answerExplanation": {
+                "en": "Ich freue mich auf + accusative; with ich the reflexive pronoun is mich.",
+                "fr": "Ich freue mich auf + accusatif ; avec ich, le pronom réfléchi est mich.",
+                "de": "Ich freue mich auf + Akkusativ; zu ich gehört das Reflexivpronomen mich."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "liebe-gruesse",
+              "context": {
+                "roleId": "mia",
+                "text": "Das war’s für heute. Schreib mir bald wieder!"
+              },
+              "roleId": "jana",
+              "tokens": [
+                { "tokenId": "t1", "text": "Mach" },
+                { "tokenId": "t2", "text": "ich!" },
+                { "tokenId": "t3", "text": "Liebe" },
+                { "tokenId": "t4", "text": "Grüße," },
+                { "tokenId": "t5", "text": "Jana" },
+                { "tokenId": "t6", "text": "Lieber" }
+              ],
+              "distractorTokenIds": ["t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "First the answer to the request, then the closing: Grüße is plural, so it is Liebe Grüße, and your name follows.",
+                "fr": "D’abord la réponse à la demande, puis la formule finale : Grüße est au pluriel, donc Liebe Grüße, et ton prénom suit.",
+                "de": "Erst die Antwort auf die Bitte, dann der Gruß: Grüße steht im Plural, deshalb Liebe Grüße, danach folgt dein Name."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": 210,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "jana",
+                  "before": "Hallo Mia, ich hoffe, es geht dir gut. Ich bin gerade aus dem Urlaub zurück.",
+                  "translation": {
+                    "en": "Hello Mia, I hope you’re well. I’ve just got back from my holiday.",
+                    "fr": "Salut Mia, j’espère que tu vas bien. Je viens de rentrer de vacances."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "mia",
+                  "before": "",
+                  "translation": {
+                    "en": "Thank you for your message – how was your holiday?",
+                    "fr": "Merci pour ton message – comment se sont passées tes vacances ?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-1",
+                    "expressionId": "danke-nachricht",
+                    "accepted": {
+                      "answers": [
+                        "Danke für deine Nachricht",
+                        "Vielen Dank für deine Nachricht",
+                        "Herzlichen Dank für deine Nachricht",
+                        "Danke für deine E-Mail",
+                        "Vielen Dank für deine E-Mail",
+                        "Danke für deine Mail",
+                        "Vielen Dank für deine Mail",
+                        "Danke dir für deine Nachricht"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She thanks her friend for the message: Danke für deine Nachricht.",
+                      "fr": "Elle remercie son amie pour son message : Danke für deine Nachricht.",
+                      "de": "Sie bedankt sich bei ihrer Freundin für die Nachricht: Danke für deine Nachricht."
+                    }
+                  },
+                  "after": "– wie war dein Urlaub?"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "jana",
+                  "before": "Er war wunderbar! Ich war eine Woche in Italien und habe viel gelesen.",
+                  "translation": {
+                    "en": "It was wonderful! I spent a week in Italy and read a lot.",
+                    "fr": "C’était merveilleux ! J’ai passé une semaine en Italie et j’ai beaucoup lu."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "mia",
+                  "before": "Das klingt schön! Bei mir war es ruhig, ich habe viel gearbeitet.",
+                  "translation": {
+                    "en": "That sounds lovely! It was quiet here, I worked a lot.",
+                    "fr": "Ça a l’air super ! Ici, c’était calme, j’ai beaucoup travaillé."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "jana",
+                  "before": "Im Juli habe ich drei Wochen frei.",
+                  "translation": {
+                    "en": "I have three weeks off in July.",
+                    "fr": "En juillet, j’ai trois semaines de congé."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "mia",
+                  "before": "Dann habe ich eine Idee:",
+                  "translation": {
+                    "en": "Then I have an idea: shall we meet in Berlin?",
+                    "fr": "Alors j’ai une idée : et si on se retrouvait à Berlin ?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-2",
+                    "expressionId": "wollen-wir",
+                    "accepted": {
+                      "answers": [
+                        "Wollen wir uns",
+                        "Sollen wir uns",
+                        "Könnten wir uns",
+                        "Können wir uns"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She suggests a meeting: Wollen wir uns … treffen?",
+                      "fr": "Elle propose de se voir : Wollen wir uns … treffen ?",
+                      "de": "Sie schlägt ein Treffen vor: Wollen wir uns … treffen?"
+                    }
+                  },
+                  "after": "in Berlin treffen?"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "jana",
+                  "before": "Gern! Dort war ich schon lange nicht mehr.",
+                  "translation": {
+                    "en": "Gladly! I haven’t been there for a long time.",
+                    "fr": "Avec plaisir ! Je n’y suis pas allée depuis longtemps."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "mia",
+                  "before": "Prima! Ich buche gleich den Zug.",
+                  "translation": {
+                    "en": "Great! I’ll book the train straight away.",
+                    "fr": "Super ! Je réserve le train tout de suite."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "jana",
+                  "before": "Perfekt. Schreib mir bitte noch die Uhrzeit.",
+                  "translation": {
+                    "en": "Perfect. Please send me the time as well.",
+                    "fr": "Parfait. Écris-moi encore l’heure, s’il te plaît."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "mia",
+                  "before": "Das mache ich. Bis Juli!",
+                  "translation": {
+                    "en": "I will. See you in July! Best wishes",
+                    "fr": "Je le ferai. On se voit en juillet ! Amicalement"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-3",
+                    "expressionId": "liebe-gruesse",
+                    "accepted": {
+                      "answers": [
+                        "Liebe Grüße",
+                        "Viele Grüße",
+                        "Herzliche Grüße",
+                        "Beste Grüße",
+                        "Ganz liebe Grüße",
+                        "Alles Liebe",
+                        "Viele liebe Grüße",
+                        "Sonnige Grüße"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She closes her email to a friend: Liebe Grüße.",
+                      "fr": "Elle termine son e-mail à une amie : Liebe Grüße.",
+                      "de": "Sie beendet ihre E-Mail an eine Freundin: Liebe Grüße."
+                    }
+                  },
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

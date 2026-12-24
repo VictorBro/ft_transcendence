@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 2,
+  "id": "de-ja-nein-doch",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ja, nein, doch",
+  "objective": {
+    "en": "Answer questions with ja and nein, contradict a negative question with doch and agree with it using nein.",
+    "fr": "Répondre aux questions par ja et nein, contredire une question négative avec doch et l'approuver avec nein.",
+    "de": "Auf Fragen mit ja und nein antworten, einer verneinten Frage mit doch widersprechen und ihr mit nein zustimmen."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T22:54:28.173Z",
+    "inputHashes": { "outline": "5c99f78cfa33824c3ef99a648e5899193c65ec4004a5f146417576c150cb6948" }
+  },
+  "kind": "grammar",
+  "topic": "negation",
+  "scopeBoundaries": {
+    "en": "Covers ja, nein and doch as answers to yes/no questions, with and without nicht. Excludes kein, noch nicht, nicht mehr and doch as a particle inside a sentence.",
+    "fr": "Couvre ja, nein et doch comme réponses aux questions fermées, avec et sans nicht. Exclut kein, noch nicht, nicht mehr et doch comme particule dans la phrase.",
+    "de": "Behandelt ja, nein und doch als Antwort auf Entscheidungsfragen, mit und ohne nicht. Nicht behandelt: kein, noch nicht, nicht mehr und doch als Partikel im Satz."
+  },
+  "prerequisites": [
+    {
+      "en": "Negating sentences with nicht: Ich bin nicht müde.",
+      "fr": "Nier des phrases avec nicht : Ich bin nicht müde.",
+      "de": "Sätze mit nicht verneinen: Ich bin nicht müde."
+    },
+    {
+      "en": "Yes/no questions: Wohnst du in Wien?",
+      "fr": "Les questions fermées : Wohnst du in Wien?",
+      "de": "Ja-Nein-Fragen: Wohnst du in Wien?"
+    }
+  ],
+  "rules": [
+    {
+      "id": "r-ja-nein",
+      "summary": {
+        "en": "A question without nicht is answered with ja (positive) or nein (negative).",
+        "fr": "À une question sans nicht, on répond par ja (positif) ou nein (négatif).",
+        "de": "Auf eine Frage ohne nicht antwortest du mit ja (positiv) oder nein (negativ)."
+      }
+    },
+    {
+      "id": "r-doch",
+      "summary": {
+        "en": "A question with nicht is contradicted with doch when the answer is positive: Doch, ich wohne in Wien.",
+        "fr": "On contredit une question avec nicht par doch quand la réponse est positive : Doch, ich wohne in Wien.",
+        "de": "Einer Frage mit nicht widersprichst du mit doch, wenn die Antwort positiv ist: Doch, ich wohne in Wien."
+      }
+    },
+    {
+      "id": "r-nein",
+      "summary": {
+        "en": "A question with nicht is agreed with by nein when the answer is negative: Nein, ich wohne nicht in Wien.",
+        "fr": "On approuve une question avec nicht par nein quand la réponse est négative : Nein, ich wohne nicht in Wien.",
+        "de": "Einer Frage mit nicht stimmst du mit nein zu, wenn die Antwort negativ ist: Nein, ich wohne nicht in Wien."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "b-doch",
+      "title": {
+        "en": "Doch: contradicting a negative question",
+        "fr": "Doch : contredire une question négative",
+        "de": "Doch: einer verneinten Frage widersprechen"
+      },
+      "ruleIds": ["r-ja-nein", "r-doch"],
+      "explanationPlan": {
+        "en": "Show first that a question without nicht is answered with ja or nein. Then explain that a question with nicht is contradicted with doch when the answer is positive: Wohnst du nicht in Wien? Doch, ich wohne in Wien. The sentence after doch has no nicht. Mention that ja after a negative question can be unclear.",
+        "fr": "Montrer d'abord qu'on répond à une question sans nicht par ja ou nein. Expliquer ensuite qu'on contredit une question avec nicht par doch quand la réponse est positive : Wohnst du nicht in Wien? Doch, ich wohne in Wien. La phrase après doch n'a pas de nicht. Mentionner que ja après une question négative peut prêter à confusion.",
+        "de": "Zeige zuerst, dass man auf Fragen ohne nicht mit ja oder nein antwortet. Erkläre dann, dass man einer Frage mit nicht mit doch widerspricht, wenn die Antwort positiv ist: Wohnst du nicht in Wien? Doch, ich wohne in Wien. Nach doch steht kein nicht im Satz. Erwähne, dass ja nach einer verneinten Frage missverständlich sein kann."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Wohnst du in Wien? Ja, ich wohne in Wien.",
+          "translation": {
+            "en": "Do you live in Vienna? Yes, I live in Vienna.",
+            "fr": "Tu habites à Vienne ? Oui, j'habite à Vienne."
+          }
+        },
+        {
+          "text": "Wohnst du nicht in Wien? Doch, ich wohne in Wien.",
+          "translation": {
+            "en": "Don't you live in Vienna? Yes, I do live in Vienna.",
+            "fr": "Tu n'habites pas à Vienne ? Si, j'habite à Vienne."
+          }
+        },
+        {
+          "text": "Bist du nicht müde? Doch, ich bin müde.",
+          "translation": {
+            "en": "Aren't you tired? Yes, I am tired.",
+            "fr": "Tu n'es pas fatigué(e) ? Si, je suis fatigué(e)."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "After a question with nicht and a positive answer, say doch here, not ja.",
+          "fr": "Après une question avec nicht et une réponse positive, dis ici doch, pas ja.",
+          "de": "Nach einer Frage mit nicht und positiver Antwort sagst du hier doch, nicht ja."
+        },
+        {
+          "en": "After a question without nicht, doch is not the answer here: Tanzt du gern? Ja, ich tanze gern.",
+          "fr": "Après une question sans nicht, doch n'est pas la réponse ici : Tanzt du gern? Ja, ich tanze gern.",
+          "de": "Nach einer Frage ohne nicht ist doch hier nicht die Antwort: Tanzt du gern? Ja, ich tanze gern."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-doch-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["r-ja-nein", "r-doch"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-doch-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["r-ja-nein", "r-doch"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-doch-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["r-ja-nein", "r-doch"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "b-nein",
+      "title": {
+        "en": "Nein: agreeing with a negative question",
+        "fr": "Nein : approuver une question négative",
+        "de": "Nein: einer verneinten Frage zustimmen"
+      },
+      "ruleIds": ["r-nein", "r-doch"],
+      "explanationPlan": {
+        "en": "Show that a negative answer to a question with nicht is nein: Wohnst du nicht in Wien? Nein, ich wohne nicht in Wien. Nein agrees with the question. After nein you can say what is true: Nein, ich wohne in Graz. Contrast doch and nein: positive answer = doch, negative answer = nein.",
+        "fr": "Montrer qu'une réponse négative à une question avec nicht se dit nein : Wohnst du nicht in Wien? Nein, ich wohne nicht in Wien. Nein confirme la question. Après nein, on peut dire ce qui est vrai : Nein, ich wohne in Graz. Opposer doch et nein : réponse positive = doch, réponse négative = nein.",
+        "de": "Zeige, dass man einer Frage mit nicht mit nein zustimmt, wenn die Antwort negativ ist: Wohnst du nicht in Wien? Nein, ich wohne nicht in Wien. Nach nein kann man sagen, was stimmt: Nein, ich wohne in Graz. Stelle doch und nein gegenüber: positive Antwort = doch, negative Antwort = nein."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Bist du nicht müde? Nein, ich bin nicht müde.",
+          "translation": {
+            "en": "Aren't you tired? No, I am not tired.",
+            "fr": "Tu n'es pas fatigué(e) ? Non, je ne suis pas fatigué(e)."
+          }
+        },
+        {
+          "text": "Wohnst du nicht in Wien? Nein, ich wohne in Graz.",
+          "translation": {
+            "en": "Don't you live in Vienna? No, I live in Graz.",
+            "fr": "Tu n'habites pas à Vienne ? Non, j'habite à Graz."
+          }
+        },
+        {
+          "text": "Schwimmst du nicht gern? Doch, ich schwimme gern.",
+          "translation": {
+            "en": "Don't you like swimming? Yes, I do like swimming.",
+            "fr": "Tu n'aimes pas nager ? Si, j'aime nager."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Doch, ich bin nicht müde is wrong as an answer to Bist du nicht müde?: with doch the sentence is positive.",
+          "fr": "Doch, ich bin nicht müde est faux comme réponse à Bist du nicht müde? : après doch, la phrase est positive.",
+          "de": "Doch, ich bin nicht müde ist als Antwort auf Bist du nicht müde? falsch: Nach doch ist der Satz positiv."
+        },
+        {
+          "en": "Nein does not mean that the question was wrong: it means that the negative statement is true.",
+          "fr": "Nein ne veut pas dire que la question était fausse : il veut dire que l'énoncé négatif est vrai.",
+          "de": "Nein heißt nicht, dass die Frage falsch war: Es heißt, dass die verneinte Aussage stimmt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-nein-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["r-nein"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-nein-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["r-nein", "r-doch"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-nein-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["r-nein"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-mix-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["r-nein", "r-doch"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-gaps",
+        "type": "grammar_gap_typing",
+        "itemCount": 6,
+        "ruleIds": ["r-ja-nein", "r-doch", "r-nein"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["r-doch", "r-nein"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

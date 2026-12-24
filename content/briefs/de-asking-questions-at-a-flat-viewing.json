@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 2,
+  "id": "de-asking-questions-at-a-flat-viewing",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Bei einer Wohnungsbesichtigung nachfragen",
+  "objective": {
+    "en": "Ask about the rent, the service charges and the move-in date at a flat viewing, and say that you want the flat.",
+    "fr": "Lors d’une visite d’appartement, demander le loyer, les charges et la date d’emménagement, et dire que tu veux l’appartement.",
+    "de": "Bei einer Wohnungsbesichtigung nach Miete, Nebenkosten und Einzug fragen und sagen, dass du die Wohnung nehmen möchtest."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T10:22:18.322Z",
+    "inputHashes": { "outline": "96fb964ffe10e358b5506c717d1518c5f9e7e9685b485c892c8b52d5fd484428" }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "situation": {
+    "en": "A prospective tenant views a flat and asks the landlord about the rent, the service charges and moving in.",
+    "fr": "Une candidate à la location visite un appartement et interroge le propriétaire sur le loyer, les charges et l’emménagement.",
+    "de": "Eine Interessentin besichtigt eine Wohnung und fragt den Vermieter nach Miete, Nebenkosten und Einzug."
+  },
+  "coverageNotes": {
+    "en": "Asking whether the flat is still free, asking about the rent and the service charges, asking from when you can move in, and saying that you want the flat. The words rent, deposit, tenancy agreement and bedroom support the dialogue. With the landlord the Sie form is used.",
+    "fr": "Demander si l’appartement est encore libre, demander le loyer et les charges, demander à partir de quand on peut emménager, et dire qu’on veut l’appartement. Les mots loyer, caution, contrat de location et chambre soutiennent le dialogue. Avec le propriétaire, on emploie la forme Sie.",
+    "de": "Fragen, ob die Wohnung noch frei ist, nach Miete und Nebenkosten fragen, nach dem Einzugstermin fragen und sagen, dass man die Wohnung nehmen möchte. Die Wörter Miete, Kaution, Mietvertrag und Schlafzimmer stützen den Dialog. Mit dem Vermieter spricht man Sie."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "vermieter",
+      "label": "der Vermieter",
+      "translation": { "en": "the landlord", "fr": "le propriétaire" }
+    },
+    {
+      "id": "interessentin",
+      "label": "die Interessentin",
+      "translation": { "en": "the prospective tenant", "fr": "la candidate locataire" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ist-frei",
+      "text": "Ist die Wohnung noch frei?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Is the flat still available?"],
+        "fr": ["L’appartement est-il encore libre ?"]
+      },
+      "explanation": {
+        "en": "Asks whether the flat is still available (frei = not yet rented). In a yes/no question the verb comes first.",
+        "fr": "Pour demander si l’appartement est encore disponible (frei = pas encore loué). Dans une question fermée, le verbe est en premier.",
+        "de": "Fragt, ob die Wohnung noch zu haben ist (frei = noch nicht vermietet). Bei einer Ja-Nein-Frage steht das Verb am Anfang."
+      },
+      "example": {
+        "text": "Hallo, ist die Wohnung noch frei?",
+        "translation": {
+          "en": "Hello, is the flat still available?",
+          "fr": "Bonjour, l’appartement est-il encore libre ?"
+        }
+      }
+    },
+    {
+      "id": "wie-hoch-miete",
+      "text": "Wie hoch ist die Miete?",
+      "openEnd": false,
+      "translations": { "en": ["How much is the rent?"], "fr": ["À combien s’élève le loyer ?"] },
+      "explanation": {
+        "en": "Asks for the amount of the rent. Miete is singular, so the verb is ist.",
+        "fr": "Pour demander le montant du loyer. Miete est au singulier, donc le verbe est ist.",
+        "de": "Fragt nach dem Betrag der Miete. Miete ist Singular, deshalb steht ist."
+      },
+      "example": {
+        "text": "Wie hoch ist die Miete im Monat?",
+        "translation": {
+          "en": "How much is the rent per month?",
+          "fr": "À combien s’élève le loyer par mois ?"
+        }
+      }
+    },
+    {
+      "id": "wie-hoch-nebenkosten",
+      "text": "Wie hoch sind die Nebenkosten?",
+      "openEnd": false,
+      "translations": {
+        "en": ["How much are the service charges?"],
+        "fr": ["À combien s’élèvent les charges ?"]
+      },
+      "explanation": {
+        "en": "Asks about the Nebenkosten, the extra costs on top of the rent, such as water or rubbish collection. Nebenkosten is plural, so the verb is sind.",
+        "fr": "Pour demander les Nebenkosten, les frais en plus du loyer, par exemple l’eau ou les ordures. Nebenkosten est au pluriel, donc le verbe est sind.",
+        "de": "Fragt nach den Nebenkosten, den Kosten zusätzlich zur Miete, zum Beispiel für Wasser oder Müll. Nebenkosten ist Plural, deshalb steht sind."
+      },
+      "example": {
+        "text": "Wie hoch sind die Nebenkosten pro Monat?",
+        "translation": {
+          "en": "How much are the service charges per month?",
+          "fr": "À combien s’élèvent les charges par mois ?"
+        }
+      }
+    },
+    {
+      "id": "ab-wann",
+      "text": "Ab wann kann man einziehen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["From when can you move in?"],
+        "fr": ["À partir de quand peut-on emménager ?"]
+      },
+      "explanation": {
+        "en": "Asks from which date you can move in. Man means people in general, like ‘you’ or ‘one’ in English.",
+        "fr": "Pour demander à partir de quelle date on peut emménager. Man signifie on, les gens en général.",
+        "de": "Fragt, ab welchem Datum man einziehen kann. Man steht für Personen im Allgemeinen."
+      },
+      "example": {
+        "text": "Entschuldigung, ab wann kann man einziehen?",
+        "translation": {
+          "en": "Excuse me, from when can you move in?",
+          "fr": "Excusez-moi, à partir de quand peut-on emménager ?"
+        }
+      }
+    },
+    {
+      "id": "gern-nehmen",
+      "text": "Ich möchte die Wohnung gern nehmen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’d like to take the flat."],
+        "fr": ["J’aimerais bien prendre l’appartement."]
+      },
+      "explanation": {
+        "en": "Tells the landlord that you want to rent the flat. Möchte is polite, gern sounds friendly. Say it when you have decided.",
+        "fr": "Pour dire au propriétaire que tu veux louer l’appartement. Möchte est poli, gern sonne aimable. Dis-le quand tu as décidé.",
+        "de": "Sagt dem Vermieter, dass du die Wohnung mieten willst. Möchte ist höflich, gern klingt freundlich. Sag es erst, wenn du dich entschieden hast."
+      },
+      "example": {
+        "text": "Danke für die Besichtigung. Ich möchte die Wohnung gern nehmen.",
+        "translation": {
+          "en": "Thank you for the viewing. I’d like to take the flat.",
+          "fr": "Merci pour la visite. J’aimerais bien prendre l’appartement."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "miete",
+      "term": "Miete",
+      "teachingForm": "die Miete",
+      "translations": { "en": ["rent"], "fr": ["le loyer"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Miete. You pay it every month.",
+        "fr": "Nom féminin : die Miete. On la paie chaque mois.",
+        "de": "Feminines Nomen: die Miete. Man zahlt sie jeden Monat."
+      },
+      "example": {
+        "text": "Die Miete bezahle ich jeden Monat.",
+        "translation": {
+          "en": "I pay the rent every month.",
+          "fr": "Je paie le loyer chaque mois."
+        }
+      }
+    },
+    {
+      "id": "kaution",
+      "term": "Kaution",
+      "teachingForm": "die Kaution",
+      "translations": { "en": ["security deposit"], "fr": ["la caution"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Kaution. You pay it before moving in and get it back later if everything is in order.",
+        "fr": "Nom féminin : die Kaution. On la paie avant d’emménager et on la récupère plus tard si tout est en ordre.",
+        "de": "Feminines Nomen: die Kaution. Man zahlt sie vor dem Einzug und bekommt sie später zurück, wenn alles in Ordnung ist."
+      },
+      "example": {
+        "text": "Die Kaution bezahle ich vor dem Einzug.",
+        "translation": {
+          "en": "I pay the deposit before moving in.",
+          "fr": "Je paie la caution avant d’emménager."
+        }
+      }
+    },
+    {
+      "id": "mietvertrag",
+      "term": "Mietvertrag",
+      "teachingForm": "der Mietvertrag",
+      "translations": { "en": ["tenancy agreement"], "fr": ["le contrat de location"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Mietvertrag. It states how much rent you pay.",
+        "fr": "Nom masculin : der Mietvertrag. Il indique combien de loyer on paie.",
+        "de": "Maskulines Nomen: der Mietvertrag. Darin steht, wie viel Miete man zahlt."
+      },
+      "example": {
+        "text": "Ich unterschreibe den Mietvertrag morgen.",
+        "translation": {
+          "en": "I’ll sign the tenancy agreement tomorrow.",
+          "fr": "Je signe le contrat de location demain."
+        }
+      }
+    },
+    {
+      "id": "schlafzimmer",
+      "term": "Schlafzimmer",
+      "teachingForm": "das Schlafzimmer",
+      "translations": { "en": ["bedroom"], "fr": ["la chambre à coucher", "la chambre"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Schlafzimmer. It is the room for sleeping.",
+        "fr": "Nom neutre : das Schlafzimmer. C’est la pièce où l’on dort.",
+        "de": "Neutrales Nomen: das Schlafzimmer. Das ist das Zimmer zum Schlafen."
+      },
+      "example": {
+        "text": "Das Schlafzimmer ist ruhig und hell.",
+        "translation": {
+          "en": "The bedroom is quiet and bright.",
+          "fr": "La chambre est calme et lumineuse."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

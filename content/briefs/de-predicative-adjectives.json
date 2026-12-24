@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 2,
+  "id": "de-predicative-adjectives",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Adjektive nach sein: sehr, ziemlich, zu",
+  "objective": {
+    "en": "Use adjectives after sein without an ending and grade them with sehr, ziemlich and zu: Das Buch ist sehr alt. Die Tasche ist zu schwer.",
+    "fr": "Utiliser les adjectifs après sein sans terminaison et les nuancer avec sehr, ziemlich et zu : Das Buch ist sehr alt. Die Tasche ist zu schwer.",
+    "de": "Adjektive nach sein ohne Endung verwenden und mit sehr, ziemlich und zu abstufen: Das Buch ist sehr alt. Die Tasche ist zu schwer."
+  },
+  "estimatedMinutes": 15,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T22:48:16.587Z",
+    "inputHashes": { "outline": "bc2aa21245623dca99102007e8e85fe6321627e2807c1a5b0f832d9972f33f2b" }
+  },
+  "kind": "grammar",
+  "topic": "adjectives",
+  "scopeBoundaries": {
+    "en": "Covers adjectives after sein without an ending, and sehr, ziemlich and zu before them. Excludes adjective endings before nouns, comparison and other degree words.",
+    "fr": "Couvre les adjectifs après sein sans terminaison, et sehr, ziemlich et zu devant eux. Exclut les terminaisons devant un nom, le comparatif et les autres mots de degré.",
+    "de": "Behandelt Adjektive nach sein ohne Endung und sehr, ziemlich und zu davor. Nicht behandelt: Adjektivendungen vor Nomen, Steigerung und andere Gradwörter."
+  },
+  "prerequisites": [
+    {
+      "en": "The present of sein and opposite adjectives such as groß, klein, alt, neu, leicht, schwer",
+      "fr": "Le présent de sein et les adjectifs contraires comme groß, klein, alt, neu, leicht, schwer",
+      "de": "Das Präsens von sein und Gegensatzadjektive wie groß, klein, alt, neu, leicht, schwer"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-no-ending",
+      "summary": {
+        "en": "After sein the adjective has no ending: Das Buch ist alt.",
+        "fr": "Après sein, l’adjectif n’a pas de terminaison : Das Buch ist alt.",
+        "de": "Nach sein hat das Adjektiv keine Endung: Das Buch ist alt."
+      }
+    },
+    {
+      "id": "rule-sehr-ziemlich",
+      "summary": {
+        "en": "Sehr and ziemlich stand before the adjective, which stays without an ending: Das Buch ist sehr alt. Der Regenschirm ist ziemlich klein.",
+        "fr": "Sehr et ziemlich se placent devant l’adjectif, qui reste sans terminaison : Das Buch ist sehr alt. Der Regenschirm ist ziemlich klein.",
+        "de": "Sehr und ziemlich stehen vor dem Adjektiv, das ohne Endung bleibt: Das Buch ist sehr alt. Der Regenschirm ist ziemlich klein."
+      }
+    },
+    {
+      "id": "rule-zu",
+      "summary": {
+        "en": "Zu stands before the adjective and means more than is good: Die Tasche ist zu schwer. The adjective has no ending.",
+        "fr": "Zu se place devant l’adjectif et signifie plus que ce qui est bien : Die Tasche ist zu schwer. L’adjectif n’a pas de terminaison.",
+        "de": "Zu steht vor dem Adjektiv und bedeutet: mehr, als gut ist: Die Tasche ist zu schwer. Das Adjektiv hat keine Endung."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-no-ending",
+      "title": {
+        "en": "The adjective after sein: no ending",
+        "fr": "L’adjectif après sein : sans terminaison",
+        "de": "Das Adjektiv nach sein: ohne Endung"
+      },
+      "ruleIds": ["rule-no-ending"],
+      "explanationPlan": {
+        "en": "Show that the adjective after sein has no ending, with masculine, neuter and feminine nouns and with er, sie, es. Contrast right and wrong: ist klein, not ist kleine.",
+        "fr": "Montrer que l’adjectif après sein n’a pas de terminaison, avec des noms masculins, neutres et féminins et avec er, sie, es. Opposer juste et faux : ist klein, pas ist kleine.",
+        "de": "Zeigen, dass das Adjektiv nach sein keine Endung hat, bei maskulinen, neutralen und femininen Nomen und mit er, sie, es. Richtig und falsch gegenüberstellen: ist klein, nicht ist kleine."
+      },
+      "explanationDurationS": 90,
+      "examples": [
+        {
+          "text": "Das Buch ist alt.",
+          "translation": { "en": "The book is old.", "fr": "Le livre est vieux." }
+        },
+        {
+          "text": "Der Schlüssel ist neu.",
+          "translation": { "en": "The key is new.", "fr": "La clé est neuve." }
+        },
+        {
+          "text": "Die Tasche ist klein.",
+          "translation": { "en": "The bag is small.", "fr": "Le sac est petit." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not add an ending after sein: Die Tasche ist klein, not kleine.",
+          "fr": "N’ajoute pas de terminaison après sein : Die Tasche ist klein, pas kleine.",
+          "de": "Hänge nach sein keine Endung an: Die Tasche ist klein, nicht kleine."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-ne-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-no-ending"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-ne-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-no-ending"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-ne-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-no-ending"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-degree",
+      "title": {
+        "en": "sehr, ziemlich, zu: how strong?",
+        "fr": "sehr, ziemlich, zu : à quel point ?",
+        "de": "sehr, ziemlich, zu: wie stark?"
+      },
+      "ruleIds": ["rule-sehr-ziemlich", "rule-zu"],
+      "explanationPlan": {
+        "en": "Introduce sehr, ziemlich and zu before the adjective. Explain each meaning: very, fairly, too (usually a problem). The adjective stays without an ending.",
+        "fr": "Présenter sehr, ziemlich et zu devant l’adjectif. Expliquer chaque sens : très, assez, trop (le plus souvent un problème). L’adjectif reste sans terminaison.",
+        "de": "sehr, ziemlich und zu vor dem Adjektiv einführen. Jede Bedeutung erklären: sehr, deutlich, mehr als gut (meist ein Problem). Das Adjektiv bleibt ohne Endung."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Das Buch ist sehr alt.",
+          "translation": { "en": "The book is very old.", "fr": "Le livre est très vieux." }
+        },
+        {
+          "text": "Der Regenschirm ist ziemlich klein.",
+          "translation": {
+            "en": "The umbrella is fairly small.",
+            "fr": "Le parapluie est assez petit."
+          }
+        },
+        {
+          "text": "Die Tasche ist zu schwer.",
+          "translation": { "en": "The bag is too heavy.", "fr": "Le sac est trop lourd." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Zu is not the same as sehr: zu means more than is good, usually a problem.",
+          "fr": "Zu n’est pas la même chose que sehr : zu veut dire plus que ce qui est bien, le plus souvent un problème.",
+          "de": "Zu ist nicht dasselbe wie sehr: zu bedeutet mehr, als gut ist, meist ein Problem."
+        },
+        {
+          "en": "The adjective keeps no ending after sehr, ziemlich and zu.",
+          "fr": "L’adjectif reste sans terminaison après sehr, ziemlich et zu.",
+          "de": "Das Adjektiv bleibt auch nach sehr, ziemlich und zu ohne Endung."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-dg-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-sehr-ziemlich", "rule-zu"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-dg-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-sehr-ziemlich", "rule-zu"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-dg-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-sehr-ziemlich", "rule-zu"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-dg-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-sehr-ziemlich", "rule-zu"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-adjectives",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-no-ending"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      },
+      {
+        "pageId": "exam-degree",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-sehr-ziemlich", "rule-zu"],
+        "estimatedDurationS": 72,
+        "timeLimitS": 110
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-no-ending", "rule-sehr-ziemlich", "rule-zu"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 130
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

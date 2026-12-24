@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 2,
+  "id": "de-calming-a-heated-online-discussion",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine hitzige Onlinediskussion beruhigen",
+  "objective": {
+    "en": "Calm a heated online discussion: stay factual, stress common ground, reject personal attacks and defuse misunderstandings.",
+    "fr": "Apaiser une discussion en ligne qui s’échauffe : rester factuel, souligner ce qui rapproche, refuser les attaques personnelles et désamorcer les malentendus.",
+    "de": "Eine hitzige Onlinediskussion beruhigen: sachlich bleiben, Gemeinsamkeiten betonen, persönliche Angriffe zurückweisen und Missverständnisse entschärfen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-18T04:04:07.980Z",
+    "inputHashes": { "outline": "94955176e0aa1f679609a46ff22d3a331021dd3db20d93aec57135b769fd2f01" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "In a heated forum thread, a mediator steps in to calm a participant and bring the discussion back to the facts.",
+    "fr": "Dans un fil de forum qui s’échauffe, une médiatrice intervient pour calmer un participant et ramener la discussion aux faits.",
+    "de": "In einem hitzigen Forenthread greift eine Vermittlerin ein, beruhigt einen Teilnehmer und führt die Diskussion zu den Fakten zurück."
+  },
+  "coverageNotes": {
+    "en": "Appeals to stay factual (Lasst uns bitte sachlich bleiben), finding common ground (im Kern dasselbe), rejecting personal attacks, acknowledging feelings (Ich kann nachvollziehen, dass …), slowing down (einen Gang zurückschalten) and clearing up misunderstandings (aneinander vorbeigeredet). Words: Eskalation, Kompromiss, Polemik, Missverständnis.",
+    "fr": "Appels à rester factuel (Lasst uns bitte sachlich bleiben), recherche d’un terrain d’entente (im Kern dasselbe), refus des attaques personnelles, reconnaissance des sentiments (Ich kann nachvollziehen, dass …), ralentir (einen Gang zurückschalten) et dissiper les malentendus (aneinander vorbeigeredet). Mots : Eskalation, Kompromiss, Polemik, Missverständnis.",
+    "de": "Aufrufe zur Sachlichkeit (Lasst uns bitte sachlich bleiben), Gemeinsamkeiten finden (im Kern dasselbe), persönliche Angriffe zurückweisen, Gefühle anerkennen (Ich kann nachvollziehen, dass …), das Tempo drosseln (einen Gang zurückschalten) und Missverständnisse klären (aneinander vorbeigeredet). Wörter: Eskalation, Kompromiss, Polemik, Missverständnis."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "vermittlerin",
+      "label": "die Vermittlerin",
+      "translation": { "en": "the mediator", "fr": "la médiatrice" }
+    },
+    {
+      "id": "teilnehmer",
+      "label": "der Teilnehmer",
+      "translation": { "en": "the participant", "fr": "le participant" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "sachlich-bleiben",
+      "text": "Lasst uns bitte sachlich bleiben",
+      "openEnd": false,
+      "translations": {
+        "en": ["Let’s please keep it factual"],
+        "fr": ["Restons-en aux faits, s’il vous plaît"]
+      },
+      "explanation": {
+        "en": "An appeal to everyone in the thread (lasst = imperative of ihr): back to facts and arguments, in a friendly tone.",
+        "fr": "Un appel à tous les participants du fil (lasst = impératif de ihr) : revenir aux faits et aux arguments, sur un ton aimable.",
+        "de": "Ein Appell an alle im Thread (lasst = Imperativ von ihr): zurück zu Fakten und Argumenten, freundlich im Ton."
+      },
+      "example": {
+        "text": "Lasst uns bitte sachlich bleiben, bevor der Thread kippt.",
+        "translation": {
+          "en": "Let’s please keep it factual before the thread tips over.",
+          "fr": "Restons-en aux faits, s’il vous plaît, avant que le fil ne dérape."
+        }
+      }
+    },
+    {
+      "id": "im-kern",
+      "text": "Ich glaube, im Kern meinen wir dasselbe",
+      "openEnd": false,
+      "translations": {
+        "en": ["I think that at heart we mean the same thing"],
+        "fr": ["Je crois qu’au fond, nous voulons dire la même chose"]
+      },
+      "explanation": {
+        "en": "Stresses common ground when the dispute is more about wording or tempo than about substance. Im Kern means at the core.",
+        "fr": "Souligne un terrain d’entente quand la dispute porte plus sur les mots ou le rythme que sur le fond. Im Kern signifie au fond.",
+        "de": "Betont die Gemeinsamkeit, wenn der Streit eher um Worte oder Tempo geht als um die Sache. Im Kern heißt im Wesentlichen."
+      },
+      "example": {
+        "text": "Ich glaube, im Kern meinen wir dasselbe, nur in anderen Worten.",
+        "translation": {
+          "en": "I think that at heart we mean the same thing, just in different words.",
+          "fr": "Je crois qu’au fond, nous voulons dire la même chose, simplement avec d’autres mots."
+        }
+      }
+    },
+    {
+      "id": "persoenliche-angriffe",
+      "text": "Persönliche Angriffe bringen uns nicht weiter",
+      "openEnd": false,
+      "translations": {
+        "en": ["Personal attacks get us nowhere"],
+        "fr": ["Les attaques personnelles ne nous mènent à rien"]
+      },
+      "explanation": {
+        "en": "Rejects insults without attacking back: it criticises the behaviour, not the person.",
+        "fr": "Rejette les insultes sans riposter : on critique le comportement, pas la personne.",
+        "de": "Weist Beleidigungen zurück, ohne zurückzuschlagen: Kritisiert wird das Verhalten, nicht die Person."
+      },
+      "example": {
+        "text": "Persönliche Angriffe bringen uns nicht weiter, auch wenn der Ärger berechtigt ist.",
+        "translation": {
+          "en": "Personal attacks get us nowhere, even if the anger is justified.",
+          "fr": "Les attaques personnelles ne nous mènent à rien, même si la colère est justifiée."
+        }
+      }
+    },
+    {
+      "id": "nachvollziehen",
+      "text": "Ich kann nachvollziehen, dass",
+      "openEnd": true,
+      "translations": { "en": ["I can understand that"], "fr": ["Je peux comprendre que"] },
+      "explanation": {
+        "en": "Opens with understanding for the other person’s feelings. A dass-clause with the verb at the end follows, often with aber.",
+        "fr": "Commence par montrer de la compréhension pour les sentiments de l’autre. Une subordonnée en dass avec le verbe à la fin suit, souvent avec aber.",
+        "de": "Beginnt mit Verständnis für die Gefühle des anderen. Es folgt ein dass-Satz mit dem Verb am Ende, oft mit aber."
+      },
+      "example": {
+        "text": "Ich kann nachvollziehen, dass dich der Ton verletzt hat.",
+        "translation": {
+          "en": "I can understand that the tone hurt you.",
+          "fr": "Je peux comprendre que le ton t’ait blessé."
+        }
+      }
+    },
+    {
+      "id": "gang-zurueck",
+      "text": "Vielleicht sollten wir alle einen Gang zurückschalten",
+      "openEnd": false,
+      "translations": {
+        "en": ["Perhaps we should all slow down a bit"],
+        "fr": ["Peut-être devrions-nous tous ralentir un peu"]
+      },
+      "explanation": {
+        "en": "A mild, idiomatic suggestion to calm the pace and the tone. Vielleicht and the Konjunktiv II (sollten) keep it tentative.",
+        "fr": "Une suggestion douce et idiomatique pour calmer le rythme et le ton. Vielleicht et le Konjunktiv II (sollten) la gardent prudente.",
+        "de": "Ein milder, idiomatischer Vorschlag, Tempo und Ton zu beruhigen. Vielleicht und der Konjunktiv II (sollten) halten ihn vorsichtig."
+      },
+      "example": {
+        "text": "Vielleicht sollten wir alle einen Gang zurückschalten und eine Nacht darüber schlafen.",
+        "translation": {
+          "en": "Perhaps we should all slow down a bit and sleep on it.",
+          "fr": "Peut-être devrions-nous tous ralentir un peu et dormir là-dessus."
+        }
+      }
+    },
+    {
+      "id": "vorbeigeredet",
+      "text": "Da haben wir wohl aneinander vorbeigeredet",
+      "openEnd": false,
+      "translations": {
+        "en": ["We seem to have been talking at cross purposes"],
+        "fr": ["Nous ne parlions sans doute pas de la même chose"]
+      },
+      "explanation": {
+        "en": "Takes the blame off both sides: nobody is wrong, the messages simply missed each other. Wohl softens it: it sounds like a probable explanation.",
+        "fr": "Dédramatise : personne n’a tort, les messages se sont simplement ratés. Wohl atténue : cela sonne comme une explication probable.",
+        "de": "Nimmt beiden Seiten die Schuld: Niemand liegt falsch, die Beiträge haben sich nur verfehlt. Wohl mildert: Es klingt nach einer wahrscheinlichen Erklärung."
+      },
+      "example": {
+        "text": "Da haben wir wohl aneinander vorbeigeredet, ich meinte den ersten Absatz.",
+        "translation": {
+          "en": "We seem to have been talking at cross purposes; I meant the first paragraph.",
+          "fr": "Nous ne parlions sans doute pas de la même chose ; je pensais au premier paragraphe."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "eskalation",
+      "term": "Eskalation",
+      "teachingForm": "die Eskalation",
+      "translations": { "en": ["escalation"], "fr": ["l’escalade"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Eskalation. Nouns ending in -ation are feminine.",
+        "fr": "Nom féminin : die Eskalation. Les noms en -ation sont féminins.",
+        "de": "Feminines Nomen: die Eskalation. Nomen auf -ation sind feminin."
+      },
+      "example": {
+        "text": "Eine weitere Eskalation hilft hier niemandem.",
+        "translation": {
+          "en": "Another escalation helps nobody here.",
+          "fr": "Une nouvelle escalade n’aide personne ici."
+        }
+      }
+    },
+    {
+      "id": "kompromiss",
+      "term": "Kompromiss",
+      "teachingForm": "der Kompromiss",
+      "translations": { "en": ["compromise"], "fr": ["le compromis"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Kompromiss. Plural: die Kompromisse.",
+        "fr": "Nom masculin : der Kompromiss. Pluriel : die Kompromisse.",
+        "de": "Maskulines Nomen: der Kompromiss. Plural: die Kompromisse."
+      },
+      "example": {
+        "text": "Am Ende fanden wir einen Kompromiss, mit dem beide leben können.",
+        "translation": {
+          "en": "In the end we found a compromise both sides can live with.",
+          "fr": "Au final, nous avons trouvé un compromis avec lequel les deux parties peuvent vivre."
+        }
+      }
+    },
+    {
+      "id": "polemik",
+      "term": "Polemik",
+      "teachingForm": "die Polemik",
+      "translations": { "en": ["polemic"], "fr": ["la polémique"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Polemik, sharp and often hostile criticism.",
+        "fr": "Nom féminin : die Polemik, une critique virulente et souvent hostile.",
+        "de": "Feminines Nomen: die Polemik, scharfe und oft feindselige Kritik."
+      },
+      "example": {
+        "text": "Das ist keine Kritik mehr, das ist reine Polemik.",
+        "translation": {
+          "en": "That is no longer criticism, it is pure polemic.",
+          "fr": "Ce n’est plus de la critique, c’est de la pure polémique."
+        }
+      }
+    },
+    {
+      "id": "missverstaendnis",
+      "term": "Missverständnis",
+      "teachingForm": "das Missverständnis",
+      "translations": { "en": ["misunderstanding"], "fr": ["le malentendu"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Missverständnis. Plural: die Missverständnisse.",
+        "fr": "Nom neutre : das Missverständnis. Pluriel : die Missverständnisse.",
+        "de": "Neutrales Nomen: das Missverständnis. Plural: die Missverständnisse."
+      },
+      "example": {
+        "text": "Das war ein Missverständnis, keine böse Absicht.",
+        "translation": {
+          "en": "That was a misunderstanding, not ill intent.",
+          "fr": "C’était un malentendu, pas une mauvaise intention."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

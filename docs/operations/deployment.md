@@ -256,7 +256,7 @@ before the app is usable.
 | --- | --- | --- |
 | `content/items/*.json` | `QuestionBank`, matched on `sourceId` | the authored questions |
 | `content/outlines/*.json` | `Lesson`, one row per entry | 3,990, every entry, written or not |
-| `content/briefs/`, `content/lessons/` | `Lesson.brief`, `Lesson.content`, the title and summary, and `ready = true` | 432 ready lessons, the first 24 of each language and level |
+| `content/briefs/`, `content/lessons/` | `Lesson.brief`, `Lesson.content`, the title and summary, and `ready = true` | 588 ready lessons, the head of each language and level outline |
 
 `ready` is recomputed on every run from the files alone: a lesson whose files exist and pass
 `validateLesson` is ready, every other row is not, and only ready lessons can be proposed or
