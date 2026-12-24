@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reporting-on-a-meeting",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "En deux mots : rendre compte d’une réunion",
+  "objective": {
+    "en": "Report on a meeting to an absent colleague: the main point first, then the decisions, the sticking points and what is still open.",
+    "fr": "Rendre compte d’une réunion à un collègue absent : l’essentiel d’abord, puis les décisions, les blocages et les points en suspens.",
+    "de": "Einem abwesenden Kollegen von einer Besprechung berichten: zuerst das Wesentliche, dann Beschlüsse, Streitpunkte und offene Fragen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:45:31.225Z",
+    "inputHashes": { "outline": "cd93e0708c058665d084d38da2fee2626885dc02e63e31debfc0b36a87bc2a95" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "Hugo missed a meeting; his colleague Nadia, who was there, tells him what matters.",
+    "fr": "Hugo a manqué une réunion ; sa collègue Nadia, qui y était, lui en rapporte l’essentiel.",
+    "de": "Hugo hat eine Besprechung verpasst; seine Kollegin Nadia, die dabei war, berichtet ihm das Wesentliche."
+  },
+  "coverageNotes": {
+    "en": "The report follows the order of the intent: the question of the absent colleague, the main point (En deux mots), the decisions (Il a été décidé que, On s’est mis d’accord sur), the sticking point (Ça a coincé sur), the open points (Reste à trancher) and the consequences for the listener (En ce qui te concerne).",
+    "fr": "Le compte rendu suit l’ordre de l’intention : la question du collègue absent, l’essentiel (En deux mots), les décisions (Il a été décidé que, On s’est mis d’accord sur), le blocage (Ça a coincé sur), les points en suspens (Reste à trancher) et les conséquences pour l’interlocuteur (En ce qui te concerne).",
+    "de": "Der Bericht folgt der Reihenfolge der Vorgabe: die Frage des abwesenden Kollegen, das Wesentliche (En deux mots), die Beschlüsse (Il a été décidé que, On s’est mis d’accord sur), der Streitpunkt (Ça a coincé sur), die offenen Punkte (Reste à trancher) und die Folgen für den Zuhörer (En ce qui te concerne)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "presente",
+      "label": "la collègue présente",
+      "translation": { "en": "the colleague who attended", "de": "die anwesende Kollegin" }
+    },
+    {
+      "id": "absent",
+      "label": "le collègue absent",
+      "translation": { "en": "the absent colleague", "de": "der abwesende Kollege" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "ressorti",
+      "text": "Qu’est-ce qui en est ressorti ?",
+      "openEnd": false,
+      "translations": { "en": ["What came out of it?"], "de": ["Was ist dabei herausgekommen?"] },
+      "explanation": {
+        "en": "Asks for the outcome of a meeting or discussion; en stands for “from it”. Neutral, fine with tu or vous.",
+        "fr": "Pour demander le résultat d’une réunion ou d’une discussion ; en reprend « de la réunion ». Neutre, avec tu ou vous.",
+        "de": "Fragt nach dem Ergebnis einer Besprechung oder Diskussion; en steht für „daraus“. Neutral, passt zu tu und vous."
+      },
+      "example": {
+        "text": "Je n’ai pas pu venir mardi. Qu’est-ce qui en est ressorti ?",
+        "translation": {
+          "en": "I couldn’t come on Tuesday. What came out of it?",
+          "de": "Ich konnte am Dienstag nicht kommen. Was ist dabei herausgekommen?"
+        }
+      }
+    },
+    {
+      "id": "deux-mots",
+      "text": "En deux mots",
+      "openEnd": true,
+      "translations": { "en": ["In a nutshell"], "de": ["Kurz gesagt"] },
+      "explanation": {
+        "en": "Opens the report with the main point, before any detail. Neutral, common in speech.",
+        "fr": "Ouvre le compte rendu par l’essentiel, avant les détails. Neutre, courant à l’oral.",
+        "de": "Eröffnet den Bericht mit dem Wesentlichen, vor den Einzelheiten. Neutral, mündlich üblich."
+      },
+      "example": {
+        "text": "En deux mots, la réorganisation est reportée.",
+        "translation": {
+          "en": "In a nutshell, the reorganisation has been postponed.",
+          "de": "Kurz gesagt, die Umstrukturierung ist verschoben."
+        }
+      }
+    },
+    {
+      "id": "decide",
+      "text": "Il a été décidé que",
+      "openEnd": true,
+      "translations": { "en": ["It was decided that"], "de": ["Es wurde beschlossen, dass"] },
+      "explanation": {
+        "en": "Reports a decision without saying who took it. What was still to come is often put in the conditional: que le site fermerait. Rather formal.",
+        "fr": "Rapporte une décision sans dire qui l’a prise. Ce qui était encore à venir se met souvent au conditionnel : que le site fermerait. Plutôt soutenu.",
+        "de": "Gibt einen Beschluss wieder, ohne zu sagen, wer ihn gefasst hat. Was noch bevorstand, steht oft im Conditionnel: que le site fermerait. Eher formell."
+      },
+      "example": {
+        "text": "Il a été décidé que les stagiaires seraient mieux payés.",
+        "translation": {
+          "en": "It was decided that the interns would be better paid.",
+          "de": "Es wurde beschlossen, dass die Praktikanten besser bezahlt werden."
+        }
+      }
+    },
+    {
+      "id": "accord",
+      "text": "On s’est mis d’accord sur",
+      "openEnd": true,
+      "translations": { "en": ["We agreed on"], "de": ["Wir haben uns geeinigt auf"] },
+      "explanation": {
+        "en": "Reports an agreement reached together; sur introduces what was agreed. Everyday register, because of on.",
+        "fr": "Rapporte un accord trouvé ensemble ; sur introduit ce qui a été convenu. Registre courant, à cause de on.",
+        "de": "Berichtet von einer gemeinsamen Einigung; sur leitet ein, worauf man sich geeinigt hat. Alltagssprache, wegen on."
+      },
+      "example": {
+        "text": "On s’est mis d’accord sur une date.",
+        "translation": {
+          "en": "We agreed on a date.",
+          "de": "Wir haben uns auf einen Termin geeinigt."
+        }
+      }
+    },
+    {
+      "id": "coince",
+      "text": "Ça a coincé sur",
+      "openEnd": true,
+      "translations": { "en": ["Things got stuck on"], "de": ["Gehakt hat es bei"] },
+      "explanation": {
+        "en": "Names the point that blocked the discussion. Informal: say it to a colleague rather than write it in the minutes.",
+        "fr": "Nomme le point qui a bloqué la discussion. Familier : à dire à un collègue plutôt qu’à écrire dans un compte rendu.",
+        "de": "Nennt den Punkt, an dem die Diskussion stockte. Umgangssprachlich: eher zu einem Kollegen sagen als ins Protokoll schreiben."
+      },
+      "example": {
+        "text": "Ça a coincé sur les délais.",
+        "translation": {
+          "en": "Things got stuck on the deadlines.",
+          "de": "Gehakt hat es bei den Fristen."
+        }
+      }
+    },
+    {
+      "id": "reste",
+      "text": "Reste à trancher",
+      "openEnd": true,
+      "translations": { "en": ["Still to be settled:"], "de": ["Noch zu entscheiden ist"] },
+      "explanation": {
+        "en": "Introduces a point still open. It is il reste à trancher without il; trancher means to settle a question.",
+        "fr": "Introduit un point encore ouvert. C’est il reste à trancher sans il ; trancher, c’est décider une bonne fois.",
+        "de": "Leitet einen noch offenen Punkt ein. Es ist il reste à trancher ohne il; trancher heißt, eine Frage endgültig zu entscheiden."
+      },
+      "example": {
+        "text": "Reste à trancher la question des effectifs.",
+        "translation": {
+          "en": "The question of staffing is still to be settled.",
+          "de": "Noch zu entscheiden ist die Personalfrage."
+        }
+      }
+    },
+    {
+      "id": "concerne",
+      "text": "En ce qui te concerne",
+      "openEnd": true,
+      "translations": { "en": ["As far as you’re concerned"], "de": ["Was dich betrifft"] },
+      "explanation": {
+        "en": "Moves on to what the meeting changes for the person you are talking to. With vous: en ce qui vous concerne.",
+        "fr": "Passe à ce que la réunion change pour la personne à qui tu parles. Avec vous : en ce qui vous concerne.",
+        "de": "Leitet über zu dem, was die Besprechung für dein Gegenüber ändert. Mit vous: en ce qui vous concerne."
+      },
+      "example": {
+        "text": "En ce qui te concerne, le planning reste le même.",
+        "translation": {
+          "en": "As far as you’re concerned, the schedule stays the same.",
+          "de": "Was dich betrifft, bleibt der Zeitplan gleich."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "releve",
+      "term": "relevé de décisions",
+      "teachingForm": "un relevé de décisions",
+      "translations": { "en": ["record of decisions"], "de": ["Beschlussprotokoll"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a short document that lists what was decided, without the debates.",
+        "fr": "Nom masculin : un document court qui liste ce qui a été décidé, sans les débats.",
+        "de": "Maskulines Nomen: ein kurzes Dokument, das die Beschlüsse ohne die Debatten auflistet."
+      },
+      "example": {
+        "text": "Le relevé de décisions tient en une page.",
+        "translation": {
+          "en": "The record of decisions fits on one page.",
+          "de": "Das Beschlussprotokoll passt auf eine Seite."
+        }
+      }
+    },
+    {
+      "id": "point-suspens",
+      "term": "point en suspens",
+      "teachingForm": "un point en suspens",
+      "translations": { "en": ["unresolved point"], "de": ["offener Punkt"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a point not yet settled. Suspens keeps its final -s in the singular.",
+        "fr": "Nom masculin : un point qui n’est pas encore réglé. Suspens garde son -s au singulier.",
+        "de": "Maskulines Nomen: ein noch nicht geklärter Punkt. Suspens behält sein -s im Singular."
+      },
+      "example": {
+        "text": "Il y a encore un point en suspens : le loyer.",
+        "translation": {
+          "en": "There is still one unresolved point: the rent.",
+          "de": "Es gibt noch einen offenen Punkt: die Miete."
+        }
+      }
+    },
+    {
+      "id": "vote",
+      "term": "vote à main levée",
+      "teachingForm": "un vote à main levée",
+      "translations": { "en": ["vote by show of hands"], "de": ["Abstimmung per Handzeichen"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a vote in which people raise their hands. Levée agrees with main, which is feminine.",
+        "fr": "Nom masculin : un vote où chacun lève la main. Levée s’accorde avec main, qui est féminin.",
+        "de": "Maskulines Nomen: eine Abstimmung, bei der man die Hand hebt. Levée richtet sich nach main, das feminin ist."
+      },
+      "example": {
+        "text": "Un vote à main levée a suffi.",
+        "translation": {
+          "en": "A vote by show of hands was enough.",
+          "de": "Eine Abstimmung per Handzeichen hat genügt."
+        }
+      }
+    },
+    {
+      "id": "feuille-route",
+      "term": "feuille de route",
+      "teachingForm": "une feuille de route",
+      "translations": { "en": ["roadmap"], "de": ["Fahrplan"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: here, the plan of the steps to follow in a project.",
+        "fr": "Nom féminin : ici, le plan des étapes à suivre dans un projet.",
+        "de": "Feminines Nomen: hier der Plan mit den Schritten eines Projekts."
+      },
+      "example": {
+        "text": "La feuille de route court jusqu’en décembre.",
+        "translation": {
+          "en": "The roadmap runs until December.",
+          "de": "Der Fahrplan reicht bis Dezember."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

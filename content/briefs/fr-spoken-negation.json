@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-spoken-negation",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "J'sais pas, y a pas de souci",
+  "objective": {
+    "en": "Understand spoken negation, where ne often disappears (je sais pas, c'est pas grave, y a pas de souci), and know when to keep it.",
+    "fr": "Comprendre la négation de l'oral, où ne disparaît souvent (je sais pas, c'est pas grave, y a pas de souci), et savoir quand le garder.",
+    "de": "Die gesprochene Verneinung verstehen, bei der ne oft wegfällt (je sais pas, c'est pas grave, y a pas de souci), und wissen, wann man es beibehält."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:03:48.754Z",
+    "inputHashes": { "outline": "f3c23aa479f275ac792a75fc17568aba7cc4a97fc934b347d7d92fb56ad91c7c" }
+  },
+  "kind": "grammar",
+  "topic": "negation",
+  "scopeBoundaries": {
+    "en": "Covers the loss of ne in relaxed speech, the shortened forms that result, and how to restore ne in careful French. Excludes the expletive ne, ne… que and ni… ni.",
+    "fr": "Couvre la chute de ne à l'oral familier, les formes réduites qui en résultent et le retour de ne dans une langue soignée. Exclut le ne explétif, ne… que et ni… ni.",
+    "de": "Behandelt den Wegfall von ne in der lockeren Sprache, die verkürzten Formen und das Wiedereinsetzen von ne in gepflegtem Französisch. Ohne expletives ne, ne… que und ni… ni."
+  },
+  "prerequisites": [
+    {
+      "en": "Standard negation with ne… pas, plus, rien, jamais, personne",
+      "fr": "La négation standard avec ne… pas, plus, rien, jamais, personne",
+      "de": "Die Standardverneinung mit ne… pas, plus, rien, jamais, personne"
+    },
+    {
+      "en": "The place of object pronouns, y and en",
+      "fr": "La place des pronoms compléments, de y et de en",
+      "de": "Die Stellung der Objektpronomen sowie von y und en"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-drop-ne",
+      "summary": {
+        "en": "In relaxed speech ne often disappears; pas, plus, rien, jamais or personne carries the negation alone.",
+        "fr": "À l'oral familier, ne disparaît souvent ; pas, plus, rien, jamais ou personne porte seul la négation.",
+        "de": "In lockerer Sprache fällt ne oft weg; pas, plus, rien, jamais oder personne trägt allein die Verneinung."
+      }
+    },
+    {
+      "id": "rule-spoken-forms",
+      "summary": {
+        "en": "Without ne, words join up or shrink: j'ai pas, c'est pas, y a pas, t'as pas, j'sais pas.",
+        "fr": "Sans ne, les mots se lient ou se réduisent : j'ai pas, c'est pas, y a pas, t'as pas, j'sais pas.",
+        "de": "Ohne ne verschmelzen oder verkürzen sich Wörter: j'ai pas, c'est pas, y a pas, t'as pas, j'sais pas."
+      }
+    },
+    {
+      "id": "rule-when-keep",
+      "summary": {
+        "en": "Keep ne in careful writing and formal speech, including after on, where n' cannot be heard: on n'a pas.",
+        "fr": "On garde ne à l'écrit soigné et à l'oral formel, y compris après on, où n' ne s'entend pas : on n'a pas.",
+        "de": "In gepflegten Texten und formeller Rede bleibt ne erhalten, auch nach on, wo man n' nicht hört: on n'a pas."
+      }
+    },
+    {
+      "id": "rule-put-back",
+      "summary": {
+        "en": "To restore ne, put it before the conjugated verb and its object pronouns, and give shortened words their full form.",
+        "fr": "Pour rétablir ne, on le place devant le verbe conjugué et ses pronoms compléments, et on rend aux mots réduits leur forme complète.",
+        "de": "Man setzt ne vor das konjugierte Verb und seine Objektpronomen und gibt verkürzten Wörtern ihre volle Form zurück."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-oral",
+      "title": {
+        "en": "In conversation, ne disappears",
+        "fr": "À l'oral, ne disparaît",
+        "de": "Im Gespräch fällt ne weg"
+      },
+      "ruleIds": ["rule-drop-ne", "rule-spoken-forms"],
+      "explanationPlan": {
+        "en": "Show that ne often drops in relaxed speech and that the second negative word is enough. Present the resulting forms: j'ai pas, c'est pas, y a pas, t'as pas, j'sais pas. Point out that de stays after pas.",
+        "fr": "Montrer que ne tombe souvent à l'oral familier et que le second mot négatif suffit. Présenter les formes obtenues : j'ai pas, c'est pas, y a pas, t'as pas, j'sais pas. Signaler que de reste après pas.",
+        "de": "Zeigen, dass ne in lockerer Sprache oft wegfällt und das zweite Verneinungswort genügt. Die Formen vorstellen: j'ai pas, c'est pas, y a pas, t'as pas, j'sais pas. Darauf hinweisen, dass de nach pas bleibt."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Je sais pas.",
+          "translation": { "en": "I don't know.", "de": "Ich weiß nicht." }
+        },
+        {
+          "text": "C'est pas grave.",
+          "translation": { "en": "It doesn't matter.", "de": "Das ist nicht schlimm." }
+        },
+        {
+          "text": "Y a pas de souci.",
+          "translation": { "en": "No problem.", "de": "Kein Problem." }
+        },
+        {
+          "text": "J'ai rien vu.",
+          "translation": { "en": "I didn't see anything.", "de": "Ich habe nichts gesehen." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "When ne goes, je must become j' before a vowel: j'aime pas, not je aime pas.",
+          "fr": "Quand ne tombe, je devient j' devant une voyelle : j'aime pas, et non je aime pas.",
+          "de": "Fällt ne weg, wird je vor einem Vokal zu j': j'aime pas, nicht je aime pas."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-oral-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-drop-ne", "rule-spoken-forms"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-oral-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-drop-ne", "rule-spoken-forms"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-oral-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-drop-ne", "rule-spoken-forms"],
+          "estimatedDurationS": 100
+        }
+      ]
+    },
+    {
+      "id": "block-careful",
+      "title": {
+        "en": "Keeping ne or putting it back",
+        "fr": "Garder ne ou le remettre",
+        "de": "Ne beibehalten oder wieder einsetzen"
+      },
+      "ruleIds": ["rule-when-keep", "rule-put-back"],
+      "explanationPlan": {
+        "en": "Say where ne is expected: careful writing and formal speech. Show how to restore it before the verb and its pronouns, with full forms. Warn about on n'a, where n' is inaudible, and about plus, which is ambiguous in writing without ne.",
+        "fr": "Dire où ne est attendu : écrit soigné et oral formel. Montrer comment le rétablir devant le verbe et ses pronoms, avec les formes complètes. Mettre en garde contre on n'a, où n' ne s'entend pas, et contre plus, ambigu à l'écrit sans ne.",
+        "de": "Sagen, wo ne erwartet wird: in gepflegten Texten und formeller Rede. Zeigen, wie man es vor Verb und Pronomen wieder einsetzt, mit vollen Formen. Vor on n'a warnen, wo man n' nicht hört, und vor plus, das ohne ne schriftlich mehrdeutig ist."
+      },
+      "explanationDurationS": 180,
+      "examples": [
+        {
+          "text": "Je ne le connais pas.",
+          "translation": { "en": "I don't know him.", "de": "Ich kenne ihn nicht." }
+        },
+        {
+          "text": "On n'a pas trouvé d'erreur dans ce rapport.",
+          "translation": {
+            "en": "We haven't found any errors in this report.",
+            "de": "Wir haben in diesem Bericht keinen Fehler gefunden."
+          }
+        },
+        {
+          "text": "Je n'en veux plus.",
+          "translation": { "en": "I don't want any more.", "de": "Ich will nichts mehr davon." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "On a pas and on n'a pas sound the same: in careful writing, remember the n'.",
+          "fr": "On a pas et on n'a pas se prononcent pareil : à l'écrit soigné, pense au n'.",
+          "de": "On a pas und on n'a pas klingen gleich: Denk in gepflegten Texten an das n'."
+        },
+        {
+          "en": "Without ne, j'en veux plus is ambiguous in writing: more, or no more?",
+          "fr": "Sans ne, j'en veux plus est ambigu à l'écrit : davantage, ou plus du tout ?",
+          "de": "Ohne ne ist j'en veux plus schriftlich mehrdeutig: mehr oder nichts mehr?"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-careful-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-when-keep", "rule-put-back"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-careful-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-when-keep", "rule-put-back"],
+          "estimatedDurationS": 120
+        },
+        {
+          "id": "ex-careful-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-when-keep", "rule-put-back"],
+          "estimatedDurationS": 80
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-oral",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-drop-ne", "rule-spoken-forms"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-drop-ne", "rule-put-back"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 110
+      },
+      {
+        "pageId": "exam-careful",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-when-keep", "rule-put-back"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

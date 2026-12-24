@@ -1,0 +1,1664 @@
+{
+  "schemaVersion": 2,
+  "id": "de-discussing-treatment-options",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Behandlungsmöglichkeiten mit der Ärztin besprechen",
+  "objective": {
+    "en": "Discuss treatment options, risks and alternatives with your doctor, ask for advice and say that you want a second opinion.",
+    "fr": "Discuter avec ton médecin des traitements possibles, des risques et des alternatives, demander conseil et dire que tu veux un deuxième avis.",
+    "de": "Mit der Ärztin über Behandlungsmöglichkeiten, Risiken und Alternativen sprechen, um Rat bitten und eine zweite Meinung ankündigen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:07:09.261Z",
+    "inputHashes": {
+      "outline": "e54bed50b408bb594cce9513be485cbca2e9bd60cf02ebdbea30e2b6ff26432f",
+      "brief": "97fb2f7efaa59287677827d7a5268383e5de3ad461e271e657d736e0a72c5e93"
+    }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["eingriff", "befund", "narkose", "ambulant"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "alternativen",
+                "nebenwirkungen",
+                "risiko",
+                "raten",
+                "empfehlen",
+                "ueberlegen",
+                "zweite-meinung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "aerztin",
+                  "text": "Guten Tag, Herr Brandt. Ihr Befund ist da: Der Meniskus im rechten Knie ist gerissen.",
+                  "translation": {
+                    "en": "Hello, Mr Brandt. Your results are here: the meniscus in your right knee is torn.",
+                    "fr": "Bonjour, Monsieur Brandt. Vos résultats sont arrivés : le ménisque du genou droit est déchiré."
+                  },
+                  "note": {
+                    "en": "The doctor begins with the result of the examination, der Befund.",
+                    "fr": "La médecin commence par le résultat de l’examen, der Befund.",
+                    "de": "Die Ärztin beginnt mit dem Ergebnis der Untersuchung, dem Befund."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "patient",
+                  "text": "Das hatte ich befürchtet. Was würden Sie mir raten?",
+                  "translation": {
+                    "en": "I was afraid of that. What would you advise me to do?",
+                    "fr": "C’est ce que je craignais. Que me conseilleriez-vous ?"
+                  },
+                  "note": {
+                    "en": "Würden makes the request for advice polite.",
+                    "fr": "Würden rend la demande de conseil polie.",
+                    "de": "Mit würden klingt die Bitte um Rat höflich."
+                  },
+                  "expressionIds": ["raten"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "aerztin",
+                  "text": "Ich würde Ihnen empfehlen, zuerst drei Monate Physiotherapie zu machen.",
+                  "translation": {
+                    "en": "I would recommend that you do three months of physiotherapy first.",
+                    "fr": "Je vous recommanderais de faire d’abord trois mois de kinésithérapie."
+                  },
+                  "note": {
+                    "en": "After empfehlen, the advice stands in an infinitive with zu: zu machen.",
+                    "fr": "Après empfehlen, le conseil est à l’infinitif avec zu : zu machen.",
+                    "de": "Nach empfehlen steht der Rat im Infinitiv mit zu: zu machen."
+                  },
+                  "expressionIds": ["empfehlen"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "patient",
+                  "text": "Und wenn das nicht hilft? Welche Alternativen gibt es?",
+                  "translation": {
+                    "en": "And if that doesn’t help? What alternatives are there?",
+                    "fr": "Et si ça n’aide pas ? Quelles sont les alternatives ?"
+                  },
+                  "note": {
+                    "en": "The patient wants to know the other options before he decides.",
+                    "fr": "Le patient veut connaître les autres possibilités avant de décider.",
+                    "de": "Der Patient möchte die anderen Möglichkeiten kennen, bevor er sich entscheidet."
+                  },
+                  "expressionIds": ["alternativen"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "aerztin",
+                  "text": "Dann käme ein kleiner Eingriff infrage. Er wird meist ambulant und unter Narkose durchgeführt.",
+                  "translation": {
+                    "en": "Then a small procedure would be an option. It is usually done on an outpatient basis and under general anaesthetic.",
+                    "fr": "Une petite intervention serait alors envisageable. Elle se fait le plus souvent en ambulatoire et sous anesthésie générale."
+                  },
+                  "note": {
+                    "en": "Infrage kommen means to be a possible option.",
+                    "fr": "Infrage kommen veut dire être envisageable.",
+                    "de": "Infrage kommen heißt: eine mögliche Lösung sein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "patient",
+                  "text": "Wie hoch ist das Risiko, dass dabei etwas schiefgeht?",
+                  "translation": {
+                    "en": "How high is the risk that something goes wrong?",
+                    "fr": "Quel est le risque que quelque chose se passe mal ?"
+                  },
+                  "note": {
+                    "en": "In the dass clause, the verb goes to the end: schiefgeht.",
+                    "fr": "Dans la subordonnée avec dass, le verbe est à la fin : schiefgeht.",
+                    "de": "Im Nebensatz mit dass steht das Verb am Ende: schiefgeht."
+                  },
+                  "expressionIds": ["risiko"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "aerztin",
+                  "text": "Es ist gering. Selten kommt es zu einer Infektion oder einer Thrombose.",
+                  "translation": {
+                    "en": "It is low. In rare cases there is an infection or a blood clot.",
+                    "fr": "Il est faible. Il y a rarement une infection ou une thrombose."
+                  },
+                  "note": {
+                    "en": "Gering is the opposite of hoch when you talk about risks.",
+                    "fr": "Gering est le contraire de hoch quand on parle de risques.",
+                    "de": "Gering ist bei Risiken das Gegenteil von hoch."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "patient",
+                  "text": "Und die Schmerzmittel? Mit welchen Nebenwirkungen muss ich rechnen?",
+                  "translation": {
+                    "en": "And the painkillers? What side effects should I expect?",
+                    "fr": "Et les antidouleurs ? À quels effets secondaires dois-je m’attendre ?"
+                  },
+                  "note": {
+                    "en": "Mit etwas rechnen: the question starts with the preposition mit.",
+                    "fr": "Mit etwas rechnen : la question commence par la préposition mit.",
+                    "de": "Mit etwas rechnen: Die Frage beginnt mit der Präposition mit."
+                  },
+                  "expressionIds": ["nebenwirkungen"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "aerztin",
+                  "text": "Vor allem mit Magenbeschwerden. Nehmen Sie die Tabletten deshalb zum Essen ein.",
+                  "translation": {
+                    "en": "Mainly stomach trouble. So take the tablets with food.",
+                    "fr": "Surtout à des maux d’estomac. Prenez donc les comprimés pendant le repas."
+                  },
+                  "note": {
+                    "en": "The answer keeps the preposition of the question: mit Magenbeschwerden.",
+                    "fr": "La réponse garde la préposition de la question : mit Magenbeschwerden.",
+                    "de": "Die Antwort behält die Präposition der Frage: mit Magenbeschwerden."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "patient",
+                  "text": "Verstehe. Das möchte ich mir in Ruhe überlegen.",
+                  "translation": {
+                    "en": "I see. I’d like to take my time to think about it.",
+                    "fr": "Je comprends. J’aimerais y réfléchir tranquillement."
+                  },
+                  "note": {
+                    "en": "The patient does not refuse: he asks for time.",
+                    "fr": "Le patient ne refuse pas : il demande du temps.",
+                    "de": "Der Patient lehnt nicht ab, er bittet um Bedenkzeit."
+                  },
+                  "expressionIds": ["ueberlegen"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "aerztin",
+                  "text": "Selbstverständlich. Kann ich sonst noch etwas für Sie tun?",
+                  "translation": {
+                    "en": "Of course. Is there anything else I can do for you?",
+                    "fr": "Bien sûr. Puis-je faire autre chose pour vous ?"
+                  },
+                  "note": {
+                    "en": "With this question the doctor invites a last request.",
+                    "fr": "Avec cette question, la médecin invite à formuler une dernière demande.",
+                    "de": "Mit dieser Frage gibt die Ärztin Raum für eine letzte Bitte."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "patient",
+                  "text": "Ja. Ich möchte noch eine zweite Meinung einholen. Könnten Sie mir die Aufnahmen mitgeben?",
+                  "translation": {
+                    "en": "Yes. I’d like to get a second opinion as well. Could you give me the scans to take with me?",
+                    "fr": "Oui. Je voudrais encore demander un deuxième avis. Pourriez-vous me donner les images ?"
+                  },
+                  "note": {
+                    "en": "The polite request with könnten softens the announcement.",
+                    "fr": "La demande polie avec könnten adoucit l’annonce.",
+                    "de": "Die höfliche Bitte mit könnten macht die Ankündigung freundlicher."
+                  },
+                  "expressionIds": ["zweite-meinung"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "aerztin",
+                  "text": "Natürlich, das ist Ihr gutes Recht. Sie bekommen alles am Empfang.",
+                  "translation": {
+                    "en": "Of course, you have every right to. You’ll get everything at reception.",
+                    "fr": "Bien sûr, c’est tout à fait votre droit. On vous remettra tout à l’accueil."
+                  },
+                  "note": {
+                    "en": "Das ist Ihr gutes Recht: the doctor fully accepts the wish.",
+                    "fr": "Das ist Ihr gutes Recht : la médecin accepte tout à fait ce souhait.",
+                    "de": "Das ist Ihr gutes Recht: Die Ärztin akzeptiert den Wunsch voll und ganz."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "patient",
+                  "text": "Vielen Dank, Frau Doktor Wolff. Auf Wiedersehen!",
+                  "translation": {
+                    "en": "Thank you very much, Dr Wolff. Goodbye!",
+                    "fr": "Merci beaucoup, docteur Wolff. Au revoir !"
+                  },
+                  "note": {
+                    "en": "Frau Doktor + surname is a respectful way to address a female doctor.",
+                    "fr": "Frau Doktor + nom de famille est une façon respectueuse de s’adresser à une médecin.",
+                    "de": "Frau Doktor + Nachname ist eine respektvolle Anrede für eine Ärztin."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "alternativen",
+                  "answerExplanation": {
+                    "en": "Asks which other treatments exist.",
+                    "fr": "Pour demander quels autres traitements existent.",
+                    "de": "Fragt nach anderen möglichen Behandlungen."
+                  }
+                },
+                {
+                  "id": "nebenwirkungen",
+                  "answerExplanation": {
+                    "en": "Mit etwas rechnen means to expect something.",
+                    "fr": "Mit etwas rechnen veut dire s’attendre à quelque chose.",
+                    "de": "Mit etwas rechnen heißt: etwas erwarten."
+                  }
+                },
+                {
+                  "id": "risiko",
+                  "answerExplanation": {
+                    "en": "Asks how likely a problem is; a risk is hoch or gering.",
+                    "fr": "Pour demander si un problème est probable ; un risque est hoch ou gering.",
+                    "de": "Fragt, wie wahrscheinlich ein Problem ist; ein Risiko ist hoch oder gering."
+                  }
+                },
+                {
+                  "id": "raten",
+                  "answerExplanation": {
+                    "en": "The patient asks for advice: jemandem etwas raten.",
+                    "fr": "Le patient demande conseil : jemandem etwas raten.",
+                    "de": "Der Patient bittet um Rat: jemandem etwas raten."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "empfehlen",
+                  "answerExplanation": {
+                    "en": "The doctor gives advice: jemandem etwas empfehlen.",
+                    "fr": "La médecin donne un conseil : jemandem etwas empfehlen.",
+                    "de": "Die Ärztin gibt einen Rat: jemandem etwas empfehlen."
+                  }
+                },
+                {
+                  "id": "ueberlegen",
+                  "answerExplanation": {
+                    "en": "Asks for time: sich etwas in Ruhe überlegen.",
+                    "fr": "Pour demander du temps : sich etwas in Ruhe überlegen.",
+                    "de": "Bittet um Bedenkzeit: sich etwas in Ruhe überlegen."
+                  }
+                },
+                {
+                  "id": "zweite-meinung",
+                  "answerExplanation": {
+                    "en": "Eine zweite Meinung einholen means to ask another doctor too.",
+                    "fr": "Eine zweite Meinung einholen veut dire consulter aussi un autre médecin.",
+                    "de": "Eine zweite Meinung einholen heißt: noch andere Ärzte fragen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "eingriff",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Eingriff, an operation.",
+                    "fr": "Nom masculin : der Eingriff, une opération.",
+                    "de": "Maskulines Nomen: der Eingriff, eine Operation."
+                  }
+                },
+                {
+                  "id": "befund",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Befund, what the examination shows.",
+                    "fr": "Nom masculin : der Befund, ce que montre l’examen.",
+                    "de": "Maskulines Nomen: der Befund, das Ergebnis der Untersuchung."
+                  }
+                },
+                {
+                  "id": "narkose",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Narkose. You sleep during the operation.",
+                    "fr": "Nom féminin : die Narkose. Tu dors pendant l’opération.",
+                    "de": "Feminines Nomen: die Narkose. Du schläfst während der Operation."
+                  }
+                },
+                {
+                  "id": "ambulant",
+                  "answerExplanation": {
+                    "en": "Adjective: you go home the same day.",
+                    "fr": "Adjectif : tu rentres chez toi le jour même.",
+                    "de": "Adjektiv: Du gehst am selben Tag nach Hause."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["eingriff", "befund", "narkose"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "raten",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Sie können das Knie operieren lassen oder erst einmal abwarten."
+              },
+              "roleId": "patient",
+              "before": "Ich kann mich nicht entscheiden und hätte gern Ihren Rat:",
+              "after": "",
+              "choiceExpressionIds": ["alternativen", "raten", "nebenwirkungen", "ueberlegen"],
+              "answerExplanation": {
+                "en": "He asks for her advice (Ihren Rat): Was würden Sie mir raten?",
+                "fr": "Il demande son conseil (Ihren Rat) : Was würden Sie mir raten?",
+                "de": "Er bittet um ihren Rat: Was würden Sie mir raten?"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "empfehlen",
+              "context": {
+                "roleId": "patient",
+                "text": "Soll ich das Knie sofort operieren lassen?"
+              },
+              "roleId": "aerztin",
+              "before": "Nein, noch nicht.",
+              "after": ", es zuerst mit Physiotherapie zu versuchen.",
+              "choiceExpressionIds": ["risiko", "ueberlegen", "raten", "empfehlen"],
+              "answerExplanation": {
+                "en": "The doctor gives advice; the infinitive with zu (zu versuchen) depends on empfehlen.",
+                "fr": "La médecin donne un conseil ; l’infinitif avec zu (zu versuchen) dépend de empfehlen.",
+                "de": "Die Ärztin gibt einen Rat; der Infinitiv mit zu (zu versuchen) hängt von empfehlen ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "alternativen",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Eine Operation ist nur eine von mehreren Möglichkeiten."
+              },
+              "roleId": "patient",
+              "before": "Dann nennen Sie mir bitte auch die anderen:",
+              "after": "",
+              "choiceExpressionIds": [
+                "alternativen",
+                "nebenwirkungen",
+                "zweite-meinung",
+                "ueberlegen"
+              ],
+              "answerExplanation": {
+                "en": "Die anderen are the other options, so he asks about alternatives.",
+                "fr": "Die anderen, ce sont les autres possibilités : il demande donc les alternatives.",
+                "de": "Die anderen sind die anderen Möglichkeiten, also fragt er nach Alternativen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "risiko",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Nach dem Eingriff sind die meisten Patienten beschwerdefrei."
+              },
+              "roleId": "patient",
+              "before": "Das klingt gut.",
+              "after": ", dass die Schmerzen trotzdem zurückkommen?",
+              "choiceExpressionIds": ["nebenwirkungen", "alternativen", "risiko", "empfehlen"],
+              "answerExplanation": {
+                "en": "The dass clause names the possible problem: das Risiko, dass …",
+                "fr": "La subordonnée avec dass nomme le problème possible : das Risiko, dass …",
+                "de": "Der dass-Satz nennt das mögliche Problem: das Risiko, dass …"
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "nebenwirkungen",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Ich verschreibe Ihnen ein stärkeres Schmerzmittel."
+              },
+              "roleId": "patient",
+              "before": "",
+              "after": "Nur mit Müdigkeit oder auch mit Übelkeit?",
+              "choiceExpressionIds": ["raten", "nebenwirkungen", "risiko", "alternativen"],
+              "answerExplanation": {
+                "en": "Tiredness and nausea are side effects, and mit repeats the preposition of mit etwas rechnen.",
+                "fr": "La fatigue et la nausée sont des effets secondaires, et mit reprend la préposition de mit etwas rechnen.",
+                "de": "Müdigkeit und Übelkeit sind Nebenwirkungen, und mit wiederholt die Präposition von mit etwas rechnen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "ueberlegen",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Möchten Sie gleich einen Termin für die Operation vereinbaren?"
+              },
+              "roleId": "patient",
+              "before": "Nein, so schnell geht das nicht.",
+              "after": "Ich melde mich dann nächste Woche mit meiner Entscheidung.",
+              "choiceExpressionIds": ["empfehlen", "nebenwirkungen", "risiko", "ueberlegen"],
+              "answerExplanation": {
+                "en": "He will decide next week, so he asks for time to think.",
+                "fr": "Il décidera la semaine prochaine : il demande donc du temps pour réfléchir.",
+                "de": "Er entscheidet sich erst nächste Woche, also bittet er um Bedenkzeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "zweite-meinung",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Aus meiner Sicht führt an der Operation kein Weg vorbei."
+              },
+              "roleId": "patient",
+              "before": "Ich vertraue Ihnen, aber bei so einem Eingriff bin ich vorsichtig.",
+              "after": "Könnten Sie mir dafür eine Kollegin nennen?",
+              "choiceExpressionIds": ["zweite-meinung", "risiko", "ueberlegen", "nebenwirkungen"],
+              "answerExplanation": {
+                "en": "He asks for the name of another doctor: he wants a second opinion.",
+                "fr": "Il demande le nom d’une autre médecin : il veut un deuxième avis.",
+                "de": "Er fragt nach einer anderen Ärztin: Er möchte eine zweite Meinung."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "alternativen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Welche" },
+                { "tokenId": "t2", "text": "Alternativen" },
+                { "tokenId": "t3", "text": "gibt" },
+                { "tokenId": "t4", "text": "es" },
+                { "tokenId": "t5", "text": "zu" },
+                { "tokenId": "t6", "text": "diesem Medikament?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Alternativen zu + dative names what you want to replace: zu diesem Medikament.",
+                "fr": "Alternativen zu + datif nomme ce que tu veux remplacer : zu diesem Medikament.",
+                "de": "Alternativen zu + Dativ nennt, was du ersetzen möchtest: zu diesem Medikament."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "nebenwirkungen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mit welchen" },
+                { "tokenId": "t2", "text": "Nebenwirkungen" },
+                { "tokenId": "t3", "text": "muss" },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "rechnen," },
+                { "tokenId": "t6", "text": "wenn ich" },
+                { "tokenId": "t7", "text": "die Tabletten" },
+                { "tokenId": "t8", "text": "täglich nehme?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The question starts with mit; rechnen closes the main clause, then comes the wenn clause.",
+                "fr": "La question commence par mit ; rechnen ferme la principale, puis vient la subordonnée avec wenn.",
+                "de": "Die Frage beginnt mit mit; rechnen schließt den Hauptsatz, dann folgt der wenn-Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "risiko",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie" },
+                { "tokenId": "t2", "text": "hoch" },
+                { "tokenId": "t3", "text": "ist" },
+                { "tokenId": "t4", "text": "das Risiko," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "sich" },
+                { "tokenId": "t7", "text": "die Wunde" },
+                { "tokenId": "t8", "text": "entzündet?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"],
+                ["t1", "t2", "t3", "t4", "t5", "t7", "t6", "t8"]
+              ],
+              "answerExplanation": {
+                "en": "In the dass clause the verb stands at the end; sich can stand before or after die Wunde.",
+                "fr": "Dans la subordonnée avec dass, le verbe est à la fin ; sich peut se placer avant ou après die Wunde.",
+                "de": "Im dass-Satz steht das Verb am Ende; sich kann vor oder nach die Wunde stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "raten",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich bin unsicher." },
+                { "tokenId": "t2", "text": "Was" },
+                { "tokenId": "t3", "text": "würden" },
+                { "tokenId": "t4", "text": "Sie" },
+                { "tokenId": "t5", "text": "mir" },
+                { "tokenId": "t6", "text": "raten?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Würden is in second position and the infinitive raten closes the question.",
+                "fr": "Würden est en deuxième position et l’infinitif raten ferme la question.",
+                "de": "Würden steht auf Position 2, der Infinitiv raten schließt die Frage."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "empfehlen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "würde" },
+                { "tokenId": "t3", "text": "Ihnen" },
+                { "tokenId": "t4", "text": "empfehlen," },
+                { "tokenId": "t5", "text": "mit dem Eingriff" },
+                { "tokenId": "t6", "text": "noch zu warten." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After empfehlen comes the infinitive group, with zu warten at the end.",
+                "fr": "Après empfehlen vient le groupe infinitif, avec zu warten à la fin.",
+                "de": "Nach empfehlen folgt die Infinitivgruppe mit zu warten am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "ueberlegen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "möchte" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "mir" },
+                { "tokenId": "t5", "text": "in Ruhe" },
+                { "tokenId": "t6", "text": "überlegen," },
+                { "tokenId": "t7", "text": "bevor" },
+                { "tokenId": "t8", "text": "ich unterschreibe." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Das comes first, so the subject ich follows the verb möchte.",
+                "fr": "Das est en tête, donc le sujet ich suit le verbe möchte.",
+                "de": "Das steht am Anfang, deshalb folgt das Subjekt ich auf das Verb möchte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "zweite-meinung",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "möchte" },
+                { "tokenId": "t3", "text": "noch" },
+                { "tokenId": "t4", "text": "eine" },
+                { "tokenId": "t5", "text": "zweite Meinung" },
+                { "tokenId": "t6", "text": "einholen," },
+                { "tokenId": "t7", "text": "weil" },
+                { "tokenId": "t8", "text": "ich" },
+                { "tokenId": "t9", "text": "unsicher bin." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"]],
+              "answerExplanation": {
+                "en": "Einholen closes the main clause; in the weil clause, bin stands at the end.",
+                "fr": "Einholen ferme la principale ; dans la subordonnée avec weil, bin est à la fin.",
+                "de": "Einholen schließt den Hauptsatz; im weil-Satz steht bin am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "alternativen",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Diese Spritzen helfen leider nicht allen Patienten."
+              },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "Das freut mich. Dann bin ich ja wieder gesund." },
+                {
+                  "optionId": "o2",
+                  "text": "Und wenn sie bei mir nicht wirken? Welche Alternativen gibt es?"
+                },
+                { "optionId": "o3", "text": "Ja, den Termin habe ich schon abgesagt." },
+                { "optionId": "o4", "text": "Gut, dass sie bei jedem wirken." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The injections may not work, so he asks about other treatments.",
+                "fr": "Les piqûres n’agiront peut-être pas : il demande donc d’autres traitements.",
+                "de": "Die Spritzen wirken vielleicht nicht, also fragt er nach anderen Behandlungen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "nebenwirkungen",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Dieses Medikament müssen Sie ein halbes Jahr lang nehmen."
+              },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "Gut, dann nehme ich es also nur heute Abend." },
+                { "optionId": "o2", "text": "Ein halbes Jahr? So lange dauert die Operation?" },
+                { "optionId": "o3", "text": "Nein danke, ich habe schon gegessen." },
+                {
+                  "optionId": "o4",
+                  "text": "So lange? Mit welchen Nebenwirkungen muss ich rechnen?"
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He has to take the medicine for a long time, so he asks about side effects.",
+                "fr": "Il doit prendre le médicament longtemps : il demande donc les effets secondaires.",
+                "de": "Er muss das Medikament lange nehmen, also fragt er nach Nebenwirkungen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "risiko",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Bei jeder Narkose kann es zu Komplikationen kommen."
+              },
+              "roleId": "patient",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Wie hoch ist das Risiko bei einem Patienten in meinem Alter?"
+                },
+                { "optionId": "o2", "text": "Gut, dass dabei nichts passieren kann." },
+                { "optionId": "o3", "text": "Stimmt, die Tabletten schmecken wirklich bitter." },
+                { "optionId": "o4", "text": "Schön, dann ist der Befund ja in Ordnung." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She mentions possible complications, so he asks how likely they are.",
+                "fr": "Elle parle de complications possibles : il demande donc si elles sont probables.",
+                "de": "Sie spricht von möglichen Komplikationen, also fragt er, wie wahrscheinlich sie sind."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "raten",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Beide Behandlungen kommen für Sie infrage."
+              },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "Schade, dass es für mich keine Behandlung gibt." },
+                { "optionId": "o2", "text": "Ja, beide Ärzte waren sehr freundlich." },
+                {
+                  "optionId": "o3",
+                  "text": "Die Wahl fällt mir schwer. Was würden Sie mir raten?"
+                },
+                { "optionId": "o4", "text": "Dann bleibt mir also nur eine Möglichkeit." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "There are two options and he cannot choose, so he asks for advice.",
+                "fr": "Il y a deux possibilités et il n’arrive pas à choisir : il demande donc conseil.",
+                "de": "Es gibt zwei Möglichkeiten und er kann nicht wählen, also bittet er um Rat."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "empfehlen",
+              "context": {
+                "roleId": "patient",
+                "text": "Ich habe Angst vor der Operation. Muss sie wirklich sein?"
+              },
+              "roleId": "aerztin",
+              "options": [
+                { "optionId": "o1", "text": "Nein, die Operation ist gut verlaufen." },
+                {
+                  "optionId": "o2",
+                  "text": "Nicht unbedingt. Ich würde Ihnen empfehlen, erst einmal abzuwarten."
+                },
+                { "optionId": "o3", "text": "Ja, Sie dürfen jetzt wieder aufstehen." },
+                { "optionId": "o4", "text": "Doch, Ihr Rezept liegt am Empfang." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks whether the operation is necessary; she advises him to wait.",
+                "fr": "Il demande si l’opération est nécessaire ; elle lui conseille d’attendre.",
+                "de": "Er fragt, ob die Operation nötig ist; sie rät ihm abzuwarten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "ueberlegen",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Sie müssen sich nicht heute entscheiden."
+              },
+              "roleId": "patient",
+              "options": [
+                { "optionId": "o1", "text": "Schade, dass mir keine Zeit mehr bleibt." },
+                { "optionId": "o2", "text": "Nein, heute habe ich keine Schmerzen." },
+                { "optionId": "o3", "text": "Doch, die Narkose hat gut gewirkt." },
+                { "optionId": "o4", "text": "Danke. Das möchte ich mir in Ruhe überlegen." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She gives him time, and he wants to use it to think.",
+                "fr": "Elle lui laisse du temps, et il veut en profiter pour réfléchir.",
+                "de": "Sie lässt ihm Zeit, und er möchte sie zum Nachdenken nutzen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "zweite-meinung",
+              "context": { "roleId": "aerztin", "text": "Haben Sie Zweifel an meinem Vorschlag?" },
+              "roleId": "patient",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ein wenig. Ich möchte noch eine zweite Meinung einholen."
+                },
+                { "optionId": "o2", "text": "Ja, ich bin mit allem einverstanden." },
+                { "optionId": "o3", "text": "Nein, deshalb lehne ich ihn ab." },
+                { "optionId": "o4", "text": "Ja, der Vorschlag kam von meiner Schwester." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He has some doubts, so he also wants to ask another doctor.",
+                "fr": "Il a quelques doutes : il veut donc aussi consulter un autre médecin.",
+                "de": "Er hat Zweifel, also möchte er noch jemand anderen fragen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-eingriff",
+              "wordId": "eingriff",
+              "prompt": {
+                "en": "surgical procedure (Ein…)",
+                "fr": "intervention chirurgicale (Ein…)"
+              },
+              "accepted": { "answers": ["der Eingriff"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Eingriff.",
+                "fr": "Nom masculin : der Eingriff.",
+                "de": "Maskulines Nomen: der Eingriff."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-befund",
+              "wordId": "befund",
+              "prompt": {
+                "en": "medical findings (singular, Bef…)",
+                "fr": "résultat d’examen médical (Bef…)"
+              },
+              "accepted": { "answers": ["der Befund"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Befund.",
+                "fr": "Nom masculin : der Befund.",
+                "de": "Maskulines Nomen: der Befund."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-narkose",
+              "wordId": "narkose",
+              "prompt": { "en": "general anaesthetic (Na…)", "fr": "anesthésie générale (Na…)" },
+              "accepted": { "answers": ["die Narkose"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Narkose.",
+                "fr": "Nom féminin : die Narkose.",
+                "de": "Feminines Nomen: die Narkose."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ambulant",
+              "wordId": "ambulant",
+              "prompt": {
+                "en": "as an outpatient (adjective, am…)",
+                "fr": "en ambulatoire (adjectif, am…)"
+              },
+              "accepted": { "answers": ["ambulant"] },
+              "answerExplanation": {
+                "en": "Adjective: ambulant, the opposite of stationär.",
+                "fr": "Adjectif : ambulant, le contraire de stationär.",
+                "de": "Adjektiv: ambulant, das Gegenteil von stationär."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "risiko",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Nach dem Eingriff kann sich das Knie entzünden."
+              },
+              "roleId": "patient",
+              "tokens": [
+                { "tokenId": "t1", "text": "Wie" },
+                { "tokenId": "t2", "text": "hoch" },
+                { "tokenId": "t3", "text": "ist" },
+                { "tokenId": "t4", "text": "das Risiko," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "das passiert?" },
+                { "tokenId": "t7", "text": "viel" },
+                { "tokenId": "t8", "text": "ob" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "A risk is hoch, not viel, and das Risiko is followed by dass, not ob.",
+                "fr": "Un risque est hoch, pas viel, et das Risiko est suivi de dass, pas de ob.",
+                "de": "Ein Risiko ist hoch, nicht viel, und nach das Risiko folgt dass, nicht ob."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "empfehlen",
+              "context": {
+                "roleId": "patient",
+                "text": "Kann ich nächste Woche wieder Fußball spielen?"
+              },
+              "roleId": "aerztin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "würde" },
+                { "tokenId": "t3", "text": "Ihnen empfehlen," },
+                { "tokenId": "t5", "text": "damit noch zu warten." },
+                { "tokenId": "t6", "text": "Sie empfehlen," },
+                { "tokenId": "t7", "text": "damit noch warten." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t5"]],
+              "answerExplanation": {
+                "en": "Empfehlen takes the dative (Ihnen) and an infinitive with zu (zu warten).",
+                "fr": "Empfehlen demande le datif (Ihnen) et un infinitif avec zu (zu warten).",
+                "de": "Empfehlen steht mit Dativ (Ihnen) und Infinitiv mit zu (zu warten)."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "nebenwirkungen",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Gegen die Schmerzen verschreibe ich Ihnen Tabletten."
+              },
+              "roleId": "patient",
+              "tokens": [
+                { "tokenId": "t1", "text": "Mit" },
+                { "tokenId": "t2", "text": "welchen" },
+                { "tokenId": "t3", "text": "Nebenwirkungen" },
+                { "tokenId": "t4", "text": "muss" },
+                { "tokenId": "t5", "text": "ich" },
+                { "tokenId": "t6", "text": "rechnen," },
+                { "tokenId": "t7", "text": "wenn ich sie nehme?" },
+                { "tokenId": "t8", "text": "Auf" },
+                { "tokenId": "t9", "text": "welche" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "To expect something is mit etwas rechnen, with the dative: mit welchen Nebenwirkungen.",
+                "fr": "S’attendre à quelque chose se dit mit etwas rechnen, avec le datif : mit welchen Nebenwirkungen.",
+                "de": "Etwas erwarten heißt mit etwas rechnen, mit Dativ: mit welchen Nebenwirkungen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "ueberlegen",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Soll ich den Termin für die Operation gleich eintragen?"
+              },
+              "roleId": "patient",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das" },
+                { "tokenId": "t2", "text": "möchte" },
+                { "tokenId": "t3", "text": "ich mir" },
+                { "tokenId": "t4", "text": "in Ruhe überlegen," },
+                { "tokenId": "t5", "text": "bevor Sie ihn eintragen." },
+                { "tokenId": "t6", "text": "ich mich" },
+                { "tokenId": "t7", "text": "in der Ruhe überlegen," }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Sich etwas überlegen takes the dative mir, and in Ruhe has no article.",
+                "fr": "Sich etwas überlegen prend le datif mir, et in Ruhe n’a pas d’article.",
+                "de": "Sich etwas überlegen steht mit dem Dativ mir, und in Ruhe hat keinen Artikel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "aerztin",
+                  "before": "Guten Morgen, Herr Kaya. Sie haben einen Bandscheibenvorfall.",
+                  "translation": {
+                    "en": "Good morning, Mr Kaya. You have a slipped disc.",
+                    "fr": "Bonjour, Monsieur Kaya. Vous avez une hernie discale."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "patient",
+                  "before": "Das klingt ernst.",
+                  "translation": {
+                    "en": "That sounds serious. What alternatives are there to an operation?",
+                    "fr": "Ça a l’air grave. Quelles sont les alternatives à une opération ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "alternativen",
+                    "accepted": {
+                      "answers": [
+                        "Welche Alternativen gibt es",
+                        "Was für Alternativen gibt es",
+                        "Welche Alternativen gibt es denn",
+                        "Was gibt es für Alternativen",
+                        "Was gibt es denn für Alternativen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks about other treatments: Welche Alternativen gibt es zu …?",
+                      "fr": "Il demande d’autres traitements : Welche Alternativen gibt es zu …?",
+                      "de": "Er fragt nach anderen Behandlungen: Welche Alternativen gibt es zu …?"
+                    }
+                  },
+                  "after": "zu einer Operation? (Alternativen, geben)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "aerztin",
+                  "before": "In den meisten Fällen reichen Krankengymnastik und Schmerzmittel aus.",
+                  "translation": {
+                    "en": "In most cases, physiotherapy and painkillers are enough.",
+                    "fr": "Dans la plupart des cas, la kinésithérapie et les antidouleurs suffisent."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "patient",
+                  "before": "Das beruhigt mich.",
+                  "translation": {
+                    "en": "That’s a relief. What side effects should I expect if I take the painkillers for longer?",
+                    "fr": "Ça me rassure. À quels effets secondaires dois-je m’attendre si je prends les antidouleurs plus longtemps ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "nebenwirkungen",
+                    "accepted": {
+                      "answers": [
+                        "Mit welchen Nebenwirkungen muss ich rechnen",
+                        "Mit was für Nebenwirkungen muss ich rechnen",
+                        "Mit welchen Nebenwirkungen muss ich denn rechnen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Rechnen goes with mit + dative: Mit welchen Nebenwirkungen muss ich rechnen?",
+                      "fr": "Rechnen se construit avec mit + datif : Mit welchen Nebenwirkungen muss ich rechnen?",
+                      "de": "Rechnen steht mit mit + Dativ: Mit welchen Nebenwirkungen muss ich rechnen?"
+                    }
+                  },
+                  "after": ", wenn ich die Schmerzmittel länger nehme? (müssen, rechnen)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "aerztin",
+                  "before": "Vor allem der Magen kann empfindlich reagieren. Deshalb bekommen Sie noch ein Mittel, das ihn schützt.",
+                  "translation": {
+                    "en": "The stomach in particular can be sensitive. That’s why you’ll also get something to protect it.",
+                    "fr": "C’est surtout l’estomac qui peut être sensible. C’est pourquoi vous recevrez aussi un médicament qui le protège."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "patient",
+                  "before": "Gut.",
+                  "translation": {
+                    "en": "Good. How high is the risk that I’ll need an operation later after all?",
+                    "fr": "Bien. Quel est le risque que je doive quand même être opéré plus tard ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "risiko",
+                    "accepted": {
+                      "answers": [
+                        "Wie hoch ist das Risiko",
+                        "Wie hoch ist denn das Risiko",
+                        "Wie hoch ist das Risiko denn"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks how likely an operation is: Wie hoch ist das Risiko, dass …?",
+                      "fr": "Il demande si une opération est probable : Wie hoch ist das Risiko, dass …?",
+                      "de": "Er fragt, wie wahrscheinlich eine Operation ist: Wie hoch ist das Risiko, dass …?"
+                    }
+                  },
+                  "after": ", dass ich später doch operiert werden muss? (hoch, Risiko)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "aerztin",
+                  "before": "Das kommt nur bei wenigen Patienten vor. Manchmal hilft auch eine Spritze in den Rücken.",
+                  "translation": {
+                    "en": "That happens to only a few patients. Sometimes an injection in the back helps too.",
+                    "fr": "Cela n’arrive qu’à peu de patients. Parfois, une piqûre dans le dos aide aussi."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "patient",
+                  "before": "Bei der Spritze bin ich unsicher.",
+                  "translation": {
+                    "en": "I’m not sure about the injection. What would you advise me to do?",
+                    "fr": "Pour la piqûre, j’hésite. Que me conseilleriez-vous ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "raten",
+                    "accepted": {
+                      "answers": [
+                        "Was würden Sie mir raten",
+                        "Was würden Sie mir denn raten",
+                        "Was würden Sie mir da raten",
+                        "Wozu würden Sie mir raten"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He politely asks for advice: Was würden Sie mir raten?",
+                      "fr": "Il demande poliment conseil : Was würden Sie mir raten?",
+                      "de": "Er bittet höflich um Rat: Was würden Sie mir raten?"
+                    }
+                  },
+                  "after": "? (würden, raten)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "aerztin",
+                  "before": "Warten wir erst einmal vier Wochen ab. Oft bessern sich die Beschwerden von allein.",
+                  "translation": {
+                    "en": "Let’s wait four weeks first. The symptoms often improve by themselves.",
+                    "fr": "Attendons d’abord quatre semaines. Souvent, les symptômes s’améliorent d’eux-mêmes."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "patient",
+                  "before": "Einverstanden. Nehmen Sie es mir bitte nicht übel:",
+                  "translation": {
+                    "en": "Agreed. Please don’t take this the wrong way: I’d like to get a second opinion as well.",
+                    "fr": "D’accord. Ne le prenez pas mal, s’il vous plaît : je voudrais encore demander un deuxième avis."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "zweite-meinung",
+                    "accepted": {
+                      "answers": [
+                        "Ich möchte noch eine zweite Meinung einholen",
+                        "Ich möchte gern noch eine zweite Meinung einholen",
+                        "Ich möchte gerne noch eine zweite Meinung einholen",
+                        "Ich möchte mir noch eine zweite Meinung einholen",
+                        "Ich möchte noch eine Zweitmeinung einholen",
+                        "Ich möchte gern noch eine Zweitmeinung einholen",
+                        "Ich möchte gerne noch eine Zweitmeinung einholen",
+                        "Ich möchte mir noch eine Zweitmeinung einholen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He also wants to ask another doctor: eine zweite Meinung einholen.",
+                      "fr": "Il veut aussi consulter un autre médecin : eine zweite Meinung einholen.",
+                      "de": "Er möchte noch jemand anderen fragen: eine zweite Meinung einholen."
+                    }
+                  },
+                  "after": ". (möchte, noch, einholen)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "aerztin",
+                  "before": "Das verstehe ich gut. Ich gebe Ihnen den Befund und die Bilder mit.",
+                  "translation": {
+                    "en": "I quite understand. I’ll give you the results and the scans to take with you.",
+                    "fr": "Je comprends très bien. Je vous donne les résultats et les images à emporter."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "patient",
+                  "before": "Vielen Dank für Ihr Verständnis. Auf Wiedersehen!",
+                  "translation": {
+                    "en": "Thank you for your understanding. Goodbye!",
+                    "fr": "Merci de votre compréhension. Au revoir !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

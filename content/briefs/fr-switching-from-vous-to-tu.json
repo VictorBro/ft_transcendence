@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-switching-from-vous-to-tu",
+  "lang": "fr",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Passer du vous au tu",
+  "objective": {
+    "en": "Suggest switching to tu at the right moment, accept or decline politely, and recognise when vous is still expected.",
+    "fr": "Proposer de se tutoyer au bon moment, accepter ou refuser avec tact, et comprendre quand le vouvoiement reste de mise.",
+    "de": "Im richtigen Moment das Du anbieten, es annehmen oder höflich ablehnen und erkennen, wann das Sie angebracht bleibt."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:08:09.694Z",
+    "inputHashes": { "outline": "ce3ee247a21dd6e5b274d9557acdb236f45c17ec36ba28a1674c8500dc3c2d02" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "At work, a new employee and a colleague move from vous to tu, and talk about when to keep vous.",
+    "fr": "Au travail, une nouvelle employée et un collègue passent du vous au tu et parlent des cas où l’on garde le vous.",
+    "de": "Bei der Arbeit gehen eine neue Mitarbeiterin und ein Kollege vom Sie zum Du über und sprechen darüber, wann man beim Sie bleibt."
+  },
+  "coverageNotes": {
+    "en": "Suggesting tu (On peut se tutoyer ?, On se dit tu ?, Vous pouvez me tutoyer), responding (Je n’osais pas vous le proposer, J’ai du mal à vous tutoyer, Je préfère qu’on se vouvoie), and knowing when vous is still expected (Le vouvoiement reste de mise).",
+    "fr": "Proposer le tu (On peut se tutoyer ?, On se dit tu ?, Vous pouvez me tutoyer), y répondre (Je n’osais pas vous le proposer, J’ai du mal à vous tutoyer, Je préfère qu’on se vouvoie) et savoir quand le vous s’impose (Le vouvoiement reste de mise).",
+    "de": "Das Du anbieten (On peut se tutoyer ?, On se dit tu ?, Vous pouvez me tutoyer), darauf reagieren (Je n’osais pas vous le proposer, J’ai du mal à vous tutoyer, Je préfère qu’on se vouvoie) und wissen, wann das Sie angebracht bleibt (Le vouvoiement reste de mise)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "collegue",
+      "label": "le collègue",
+      "translation": { "en": "the colleague", "de": "der Kollege" }
+    },
+    {
+      "id": "nouvelle",
+      "label": "la nouvelle collègue",
+      "translation": { "en": "the new colleague", "de": "die neue Kollegin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "on-peut-se-tutoyer",
+      "text": "On peut se tutoyer ?",
+      "openEnd": false,
+      "translations": { "en": ["Can we say tu to each other?"], "de": ["Können wir uns duzen?"] },
+      "explanation": {
+        "en": "A polite, neutral way to suggest tu. At work, the older or more senior person usually takes the first step.",
+        "fr": "Une façon polie et neutre de proposer le tu. Au travail, c’est en général la personne la plus âgée ou la plus haut placée qui fait le premier pas.",
+        "de": "Eine höfliche, neutrale Art, das Du vorzuschlagen. Bei der Arbeit macht meist die ältere oder ranghöhere Person den ersten Schritt."
+      },
+      "example": {
+        "text": "Ça fait six mois qu’on est voisins : on peut se tutoyer ?",
+        "translation": {
+          "en": "We’ve been neighbours for six months: can we say tu to each other?",
+          "de": "Wir sind seit sechs Monaten Nachbarn: Können wir uns duzen?"
+        }
+      }
+    },
+    {
+      "id": "on-se-dit-tu",
+      "text": "On se dit tu ?",
+      "openEnd": false,
+      "translations": { "en": ["Shall we say tu?"], "de": ["Sagen wir Du zueinander?"] },
+      "explanation": {
+        "en": "A more relaxed suggestion, handy between people of similar age or status.",
+        "fr": "Une proposition plus décontractée, pratique entre personnes d’âge ou de statut proche.",
+        "de": "Ein lockererer Vorschlag, praktisch unter Leuten von ähnlichem Alter oder Status."
+      },
+      "example": {
+        "text": "On a le même âge, alors on se dit tu ?",
+        "translation": {
+          "en": "We’re the same age, so shall we say tu?",
+          "de": "Wir sind gleich alt, also sagen wir Du zueinander?"
+        }
+      }
+    },
+    {
+      "id": "vous-pouvez-me-tutoyer",
+      "text": "Vous pouvez me tutoyer",
+      "openEnd": false,
+      "translations": { "en": ["You can say tu to me"], "de": ["Sie können mich duzen"] },
+      "explanation": {
+        "en": "Gives the other person permission to say tu. You still say vous, because the switch has not happened yet.",
+        "fr": "Autorise l’autre à te dire tu. On dit encore vous, car le passage au tu n’a pas encore eu lieu.",
+        "de": "Erlaubt der anderen Person, dich zu duzen. Man sagt noch vous, weil der Wechsel noch nicht stattgefunden hat."
+      },
+      "example": {
+        "text": "Vous pouvez me tutoyer, vous savez.",
+        "translation": {
+          "en": "You can say tu to me, you know.",
+          "de": "Sie können mich duzen, wissen Sie."
+        }
+      }
+    },
+    {
+      "id": "je-nosais-pas",
+      "text": "Je n’osais pas vous le proposer",
+      "openEnd": false,
+      "translations": {
+        "en": ["I didn’t dare suggest it to you"],
+        "de": ["Ich habe mich nicht getraut, es Ihnen vorzuschlagen"]
+      },
+      "explanation": {
+        "en": "A warm way to accept: you wanted it too. Le stands for the suggestion to say tu.",
+        "fr": "Une façon chaleureuse d’accepter : tu en avais envie aussi. Le reprend la proposition de se tutoyer.",
+        "de": "Eine herzliche Art anzunehmen: Du wolltest es auch. Le steht für den Vorschlag, sich zu duzen."
+      },
+      "example": {
+        "text": "Quelle bonne idée ! Je n’osais pas vous le proposer.",
+        "translation": {
+          "en": "What a good idea! I didn’t dare suggest it to you.",
+          "de": "Was für eine gute Idee! Ich habe mich nicht getraut, es Ihnen vorzuschlagen."
+        }
+      }
+    },
+    {
+      "id": "je-prefere-vous",
+      "text": "Je préfère qu’on se vouvoie",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’d rather we said vous to each other"],
+        "de": ["Mir ist es lieber, wenn wir uns siezen"]
+      },
+      "explanation": {
+        "en": "A clear but polite refusal. Give a reason or a context to soften it. Je préfère que takes the subjunctive.",
+        "fr": "Un refus clair mais poli. Donne une raison ou un contexte pour l’adoucir. Je préfère que est suivi du subjonctif.",
+        "de": "Eine klare, aber höfliche Ablehnung. Nenne einen Grund oder einen Kontext, um sie abzumildern. Nach je préfère que steht der Subjonctif."
+      },
+      "example": {
+        "text": "Ne le prenez pas mal, mais je préfère qu’on se vouvoie.",
+        "translation": {
+          "en": "Don’t take it badly, but I’d rather we said vous to each other.",
+          "de": "Nehmen Sie es mir nicht übel, aber mir ist es lieber, wenn wir uns siezen."
+        }
+      }
+    },
+    {
+      "id": "jai-du-mal",
+      "text": "J’ai du mal à vous tutoyer",
+      "openEnd": false,
+      "translations": {
+        "en": ["I find it hard to say tu to you"],
+        "de": ["Es fällt mir schwer, Sie zu duzen"]
+      },
+      "explanation": {
+        "en": "Explains why you keep saying vous, without rejecting the other person: it is a matter of habit or respect.",
+        "fr": "Explique pourquoi tu continues à dire vous, sans rejeter l’autre : c’est une question d’habitude ou de respect.",
+        "de": "Erklärt, warum du weiter vous sagst, ohne die andere Person zurückzuweisen: Es geht um Gewohnheit oder Respekt."
+      },
+      "example": {
+        "text": "Vous étiez mon professeur : j’ai du mal à vous tutoyer.",
+        "translation": {
+          "en": "You were my teacher: I find it hard to say tu to you.",
+          "de": "Sie waren mein Lehrer: Es fällt mir schwer, Sie zu duzen."
+        }
+      }
+    },
+    {
+      "id": "reste-de-mise",
+      "text": "Le vouvoiement reste de mise",
+      "openEnd": true,
+      "translations": {
+        "en": ["Vous is still expected"],
+        "de": ["Das Siezen ist weiterhin angebracht"]
+      },
+      "explanation": {
+        "en": "Says that vous is still the appropriate choice in a given setting. Être de mise means to be appropriate; the phrase is fairly formal.",
+        "fr": "Dit que le vous reste le bon choix dans un contexte donné. Être de mise signifie être approprié ; la tournure est assez soutenue.",
+        "de": "Sagt, dass vous in einem bestimmten Rahmen die passende Wahl bleibt. Être de mise bedeutet angebracht sein; die Wendung ist eher gehoben."
+      },
+      "example": {
+        "text": "À l’oral d’un concours, le vouvoiement reste de mise.",
+        "translation": {
+          "en": "In the oral part of a competitive exam, vous is still expected.",
+          "de": "In der mündlichen Prüfung eines Auswahlverfahrens ist das Siezen weiterhin angebracht."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "interlocuteur",
+      "term": "interlocuteur",
+      "teachingForm": "un interlocuteur",
+      "translations": { "en": ["person you are talking to"], "de": ["Gesprächspartner"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un interlocuteur. For a woman: une interlocutrice.",
+        "fr": "Nom masculin : un interlocuteur. Pour une femme : une interlocutrice.",
+        "de": "Maskulines Nomen: un interlocuteur. Für eine Frau: une interlocutrice."
+      },
+      "example": {
+        "text": "Mieux vaut observer son interlocuteur avant de passer au tu.",
+        "translation": {
+          "en": "It’s better to observe the person you are talking to before switching to tu.",
+          "de": "Man beobachtet seinen Gesprächspartner besser, bevor man zum Du übergeht."
+        }
+      }
+    },
+    {
+      "id": "superieur",
+      "term": "supérieur",
+      "teachingForm": "un supérieur",
+      "translations": { "en": ["superior", "line manager"], "de": ["Vorgesetzter"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un supérieur, someone above you at work. For a woman: une supérieure.",
+        "fr": "Nom masculin : un supérieur, une personne au-dessus de toi au travail. Pour une femme : une supérieure.",
+        "de": "Maskulines Nomen: un supérieur, jemand, der bei der Arbeit über dir steht. Für eine Frau: une supérieure."
+      },
+      "example": {
+        "text": "Dans certaines entreprises, on tutoie même son supérieur.",
+        "translation": {
+          "en": "In some companies, people even say tu to their superior.",
+          "de": "In manchen Unternehmen duzt man sogar seinen Vorgesetzten."
+        }
+      }
+    },
+    {
+      "id": "marque-de-respect",
+      "term": "marque de respect",
+      "teachingForm": "une marque de respect",
+      "translations": { "en": ["mark of respect"], "de": ["Zeichen des Respekts"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une marque de respect. The gender is that of marque.",
+        "fr": "Nom féminin : une marque de respect. Le genre est celui de marque.",
+        "de": "Feminines Nomen: une marque de respect. Das Genus richtet sich nach marque."
+      },
+      "example": {
+        "text": "Pour beaucoup de gens, le vous est une marque de respect.",
+        "translation": {
+          "en": "For many people, vous is a mark of respect.",
+          "de": "Für viele Menschen ist das Sie ein Zeichen des Respekts."
+        }
+      }
+    },
+    {
+      "id": "maladresse",
+      "term": "maladresse",
+      "teachingForm": "une maladresse",
+      "translations": { "en": ["blunder", "tactless mistake"], "de": ["Ungeschicklichkeit"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une maladresse, a clumsy or tactless act or remark.",
+        "fr": "Nom féminin : une maladresse, un geste ou une parole qui manque de tact ou d’adresse.",
+        "de": "Feminines Nomen: une maladresse, eine ungeschickte oder taktlose Handlung oder Bemerkung."
+      },
+      "example": {
+        "text": "Tutoyer un client trop vite peut être une maladresse.",
+        "translation": {
+          "en": "Saying tu to a customer too soon can be a blunder.",
+          "de": "Einen Kunden zu schnell zu duzen, kann eine Ungeschicklichkeit sein."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

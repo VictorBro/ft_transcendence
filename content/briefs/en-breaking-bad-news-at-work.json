@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 2,
+  "id": "en-breaking-bad-news-at-work",
+  "lang": "en",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "I’m afraid I have some bad news: breaking it gently at work",
+  "objective": {
+    "en": "Give a colleague disappointing news tactfully, acknowledge how they feel and respond to their reaction.",
+    "fr": "Annoncer avec tact une nouvelle décevante à un collègue, reconnaître ce qu’il ressent et répondre à sa réaction.",
+    "de": "Einem Kollegen eine enttäuschende Nachricht taktvoll überbringen, seine Gefühle anerkennen und auf seine Reaktion eingehen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:29:04.226Z",
+    "inputHashes": { "outline": "6ce7e57fd6aa54b561cfd2315ca79af835765c13e2b071d623f4bb9f94ba5e69" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "Helen, a team leader, has to give her colleague Marcus some disappointing news in private.",
+    "fr": "Helen, cheffe d’équipe, doit annoncer en privé une nouvelle décevante à son collègue Marcus.",
+    "de": "Helen, eine Teamleiterin, muss ihrem Kollegen Marcus unter vier Augen eine enttäuschende Nachricht überbringen."
+  },
+  "coverageNotes": {
+    "en": "Preparing the listener (I’m afraid I have some bad news, There’s no easy way to say this), giving the news (Unfortunately, the board has decided, I wanted you to hear it from me), and handling the reaction (I know this isn’t what you were hoping for, I can see why you’re upset, If it’s any consolation). I can’t pretend I’m not disappointed gives the colleague’s side.",
+    "fr": "Préparer l’autre (I’m afraid I have some bad news, There’s no easy way to say this), annoncer la nouvelle (Unfortunately, the board has decided, I wanted you to hear it from me) et gérer la réaction (I know this isn’t what you were hoping for, I can see why you’re upset, If it’s any consolation). I can’t pretend I’m not disappointed donne le point de vue du collègue.",
+    "de": "Das Gegenüber vorbereiten (I’m afraid I have some bad news, There’s no easy way to say this), die Nachricht überbringen (Unfortunately, the board has decided, I wanted you to hear it from me) und mit der Reaktion umgehen (I know this isn’t what you were hoping for, I can see why you’re upset, If it’s any consolation). I can’t pretend I’m not disappointed zeigt die Seite des Kollegen."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "leader",
+      "label": "the team leader",
+      "translation": { "fr": "la cheffe d’équipe", "de": "die Teamleiterin" }
+    },
+    {
+      "id": "colleague",
+      "label": "the colleague",
+      "translation": { "fr": "le collègue", "de": "der Kollege" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "afraid-bad-news",
+      "text": "I’m afraid I have some bad news.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["J’ai malheureusement une mauvaise nouvelle."],
+        "de": ["Ich habe leider schlechte Nachrichten."]
+      },
+      "explanation": {
+        "en": "Prepares the listener before you say what has happened. I’m afraid means “I’m sorry to say” here, not fear.",
+        "fr": "Prépare l’autre avant de dire ce qui s’est passé. I’m afraid exprime ici le regret, pas la peur.",
+        "de": "Bereitet dein Gegenüber vor, bevor du sagst, was passiert ist. I’m afraid drückt hier Bedauern aus, keine Angst."
+      },
+      "example": {
+        "text": "Thanks for coming in. I’m afraid I have some bad news.",
+        "translation": {
+          "fr": "Merci d’être venu. J’ai malheureusement une mauvaise nouvelle.",
+          "de": "Danke, dass du gekommen bist. Ich habe leider schlechte Nachrichten."
+        }
+      }
+    },
+    {
+      "id": "no-easy-way",
+      "text": "There’s no easy way to say this",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Ce n’est pas facile à dire"],
+        "de": ["Es ist nicht leicht, das zu sagen"]
+      },
+      "explanation": {
+        "en": "Signals that something serious is coming. It is often followed by but and the news itself.",
+        "fr": "Signale que quelque chose de grave va suivre. Souvent suivi de but, puis de la nouvelle.",
+        "de": "Kündigt etwas Ernstes an. Oft folgen but und dann die Nachricht selbst."
+      },
+      "example": {
+        "text": "There’s no easy way to say this, but we’ve lost the contract.",
+        "translation": {
+          "fr": "Ce n’est pas facile à dire, mais nous avons perdu le contrat.",
+          "de": "Es ist nicht leicht, das zu sagen, aber wir haben den Auftrag verloren."
+        }
+      }
+    },
+    {
+      "id": "hear-it-from-me",
+      "text": "I wanted you to hear it from me",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je voulais que tu l’apprennes de ma bouche"],
+        "de": ["Ich wollte, dass du es von mir erfährst"]
+      },
+      "explanation": {
+        "en": "Shows respect: you are telling the person yourself. Note the structure want + person + to + verb.",
+        "fr": "Montre du respect : tu l’annonces toi-même à la personne. Remarque la structure want + personne + to + verbe.",
+        "de": "Zeigt Respekt: Du sagst es der Person selbst. Achte auf die Struktur want + Person + to + Verb."
+      },
+      "example": {
+        "text": "I wanted you to hear it from me rather than from the newsletter.",
+        "translation": {
+          "fr": "Je voulais que tu l’apprennes de ma bouche plutôt que par la lettre d’information.",
+          "de": "Ich wollte, dass du es von mir erfährst und nicht aus dem Newsletter."
+        }
+      }
+    },
+    {
+      "id": "board-has-decided",
+      "text": "Unfortunately, the board has decided",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Malheureusement, le conseil d’administration a décidé"],
+        "de": ["Leider hat der Vorstand beschlossen"]
+      },
+      "explanation": {
+        "en": "Gives the news clearly and says who made the decision. Often followed by to + verb. Fairly formal.",
+        "fr": "Annonce clairement la nouvelle et dit qui a pris la décision. Souvent suivi de to + verbe. Assez formel.",
+        "de": "Nennt die Nachricht klar und sagt, wer entschieden hat. Oft folgt to + Verb. Eher formell."
+      },
+      "example": {
+        "text": "Unfortunately, the board has decided to postpone the launch.",
+        "translation": {
+          "fr": "Malheureusement, le conseil d’administration a décidé de reporter le lancement.",
+          "de": "Leider hat der Vorstand beschlossen, die Markteinführung zu verschieben."
+        }
+      }
+    },
+    {
+      "id": "not-hoping-for",
+      "text": "I know this isn’t what you were hoping for.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je sais que ce n’est pas ce que tu espérais."],
+        "de": ["Ich weiß, dass du dir etwas anderes erhofft hattest."]
+      },
+      "explanation": {
+        "en": "Acknowledges the other person’s disappointment once they know the news. Keep for at the end: hope for something.",
+        "fr": "Reconnaît la déception de l’autre une fois la nouvelle annoncée. Garde for à la fin : hope for something.",
+        "de": "Erkennt die Enttäuschung an, wenn die Nachricht heraus ist. Lass for am Ende stehen: hope for something."
+      },
+      "example": {
+        "text": "They can only offer you part-time hours. I know this isn’t what you were hoping for.",
+        "translation": {
+          "fr": "Ils ne peuvent te proposer qu’un temps partiel. Je sais que ce n’est pas ce que tu espérais.",
+          "de": "Sie können dir nur eine Teilzeitstelle anbieten. Ich weiß, dass du dir etwas anderes erhofft hattest."
+        }
+      }
+    },
+    {
+      "id": "cant-pretend",
+      "text": "I can’t pretend I’m not disappointed.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je ne peux pas cacher que je suis déçu."],
+        "de": ["Ich kann nicht so tun, als wäre ich nicht enttäuscht."]
+      },
+      "explanation": {
+        "en": "An honest but controlled reaction to bad news: you admit your disappointment without attacking anyone.",
+        "fr": "Une réaction honnête mais maîtrisée : tu admets ta déception sans attaquer personne.",
+        "de": "Eine ehrliche, aber beherrschte Reaktion: Du gibst deine Enttäuschung zu, ohne jemanden anzugreifen."
+      },
+      "example": {
+        "text": "Thank you for telling me, but I can’t pretend I’m not disappointed.",
+        "translation": {
+          "fr": "Merci de me l’avoir dit, mais je ne peux pas cacher que je suis déçu.",
+          "de": "Danke, dass du es mir gesagt hast, aber ich kann nicht so tun, als wäre ich nicht enttäuscht."
+        }
+      }
+    },
+    {
+      "id": "see-why-upset",
+      "text": "I can see why you’re upset.",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je comprends que tu sois contrarié."],
+        "de": ["Ich kann verstehen, dass du verärgert bist."]
+      },
+      "explanation": {
+        "en": "Accepts the other person’s feelings as reasonable, without arguing or making excuses.",
+        "fr": "Accepte les sentiments de l’autre comme légitimes, sans discuter ni chercher d’excuses.",
+        "de": "Erkennt die Gefühle des anderen als berechtigt an, ohne zu streiten oder Ausreden zu suchen."
+      },
+      "example": {
+        "text": "I can see why you’re upset. You should have been told sooner.",
+        "translation": {
+          "fr": "Je comprends que tu sois contrarié. On aurait dû te prévenir plus tôt.",
+          "de": "Ich kann verstehen, dass du verärgert bist. Man hätte es dir früher sagen müssen."
+        }
+      }
+    },
+    {
+      "id": "any-consolation",
+      "text": "If it’s any consolation",
+      "openEnd": true,
+      "translations": { "fr": ["Si ça peut te consoler"], "de": ["Falls es dich tröstet"] },
+      "explanation": {
+        "en": "Introduces a fact that may make the news a little easier to accept. A full clause follows.",
+        "fr": "Introduit un fait qui peut rendre la nouvelle un peu plus facile à accepter. Une proposition complète suit.",
+        "de": "Leitet eine Tatsache ein, die die Nachricht etwas erträglicher machen kann. Danach folgt ein vollständiger Satz."
+      },
+      "example": {
+        "text": "If it’s any consolation, everyone voted for your design.",
+        "translation": {
+          "fr": "Si ça peut te consoler, tout le monde a voté pour ton projet.",
+          "de": "Falls es dich tröstet: Alle haben für deinen Entwurf gestimmt."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

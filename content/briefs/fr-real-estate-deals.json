@@ -1,0 +1,789 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-real-estate-deals",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Compromis de vente, frais de notaire, viager",
+  "objective": {
+    "en": "Understand a property purchase in France, from the preliminary agreement to the final deed, and special cases such as the viager.",
+    "fr": "Comprendre un achat immobilier, du compromis de vente à l’acte authentique, et des cas particuliers comme le viager ou l’usufruit.",
+    "de": "Einen Immobilienkauf in Frankreich verstehen, vom Vorvertrag bis zur notariellen Urkunde, samt Sonderfällen wie dem Viager."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:48:10.379Z",
+    "inputHashes": { "outline": "8aef371d3a236abf311b1bef1d525ab4a9577970eb74b42ba90f667ade31384c" }
+  },
+  "kind": "vocabulary",
+  "theme": "house_and_home",
+  "coverageNotes": {
+    "en": "The seven terms of the outline (compromis de vente, frais de notaire, acte authentique, hypothèque, viager, plus-value, usufruit) and five that are needed to understand them: délai de rétractation, condition suspensive, bouquet, rente viagère, nu-propriétaire. Basic house-buying words belong to an earlier lesson.",
+    "fr": "Les sept termes du plan (compromis de vente, frais de notaire, acte authentique, hypothèque, viager, plus-value, usufruit) et cinq autres, nécessaires pour les comprendre : délai de rétractation, condition suspensive, bouquet, rente viagère, nu-propriétaire. Les mots de base de l’achat d’un logement relèvent d’une leçon antérieure.",
+    "de": "Die sieben Begriffe der Gliederung (compromis de vente, frais de notaire, acte authentique, hypothèque, viager, plus-value, usufruit) und fünf weitere, die man zu ihrem Verständnis braucht: délai de rétractation, condition suspensive, bouquet, rente viagère, nu-propriétaire. Der Grundwortschatz des Wohnungskaufs gehört zu einer früheren Lektion."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve terms: the dozen the outline asks for, enough to follow a sale from start to finish.",
+    "fr": "Douze termes : la douzaine prévue par le plan, de quoi suivre une vente du début à la fin.",
+    "de": "Zwölf Begriffe: das von der Gliederung verlangte Dutzend, genug, um einen Verkauf von Anfang bis Ende zu verfolgen."
+  },
+  "difficultyBalance": {
+    "en": "Six core terms found in most sales, and six demanding ones from property law and life annuity sales.",
+    "fr": "Six termes de base, présents dans la plupart des ventes, et six plus exigeants, liés au droit des biens et au viager.",
+    "de": "Sechs Grundbegriffe, die bei den meisten Verkäufen vorkommen, und sechs anspruchsvollere aus Sachenrecht und Leibrentenverkauf."
+  },
+  "prerequisites": [
+    {
+      "en": "Know the basic vocabulary of buying a home: loan, estate agent, owner.",
+      "fr": "Connaître le vocabulaire de base de l’achat d’un logement : prêt, agence, propriétaire.",
+      "de": "Den Grundwortschatz des Wohnungskaufs kennen: Darlehen, Makler, Eigentümer."
+    }
+  ],
+  "groups": [
+    {
+      "id": "signature",
+      "label": {
+        "en": "From agreement to deed",
+        "fr": "Du compromis à l’acte",
+        "de": "Vom Vorvertrag zur Urkunde"
+      },
+      "targetIds": [
+        "compromis-de-vente",
+        "delai-de-retractation",
+        "condition-suspensive",
+        "acte-authentique"
+      ],
+      "introduction": {
+        "en": "In France, a property sale usually takes place in **two stages**, often about three months apart.\n\n- First, the seller and the buyer sign `un compromis de vente`, which commits them both.\n- A private buyer of a home then has `un délai de rétractation` of ten days to change their mind.\n- The agreement often contains `une condition suspensive`, for example obtaining a loan.\n- Finally, everyone signs `un acte authentique` before the notary.",
+        "fr": "En France, une vente immobilière se déroule en général en **deux temps**, souvent à trois mois d’intervalle environ.\n\n- D’abord, le vendeur et l’acheteur signent `un compromis de vente`, qui les engage tous les deux.\n- Le particulier qui achète un logement a ensuite `un délai de rétractation` de dix jours pour changer d’avis.\n- L’accord contient souvent `une condition suspensive`, par exemple l’obtention d’un prêt.\n- Enfin, tout le monde signe `un acte authentique` devant le notaire.",
+        "de": "In Frankreich läuft ein Immobilienverkauf meist in **zwei Schritten** ab, oft im Abstand von etwa drei Monaten.\n\n- Zuerst unterschreiben Verkäufer und Käufer `un compromis de vente`, der beide bindet.\n- Wer privat eine Wohnung oder ein Haus kauft, hat danach `un délai de rétractation` von zehn Tagen, um es sich anders zu überlegen.\n- Die Vereinbarung enthält oft `une condition suspensive`, zum Beispiel die Bewilligung eines Darlehens.\n- Zum Schluss unterschreiben alle `un acte authentique` vor dem Notar."
+      }
+    },
+    {
+      "id": "argent",
+      "label": {
+        "en": "The money side",
+        "fr": "L’argent de la vente",
+        "de": "Das Geld beim Verkauf"
+      },
+      "targetIds": ["frais-de-notaire", "hypotheque", "plus-value"],
+      "introduction": {
+        "en": "The price is not the whole story. **Three terms** often come up when money is discussed:\n\n- `des frais de notaire`: the buyer pays them on top of the price, and most of the sum is tax;\n- `une hypothèque`: it protects the bank if the loan is not repaid;\n- `une plus-value`: the profit made by a seller who sells for more than they paid.",
+        "fr": "Le prix ne dit pas tout. **Trois termes** reviennent souvent quand on parle d’argent :\n\n- `des frais de notaire` : l’acheteur les paie en plus du prix, et la plus grande partie est constituée de taxes ;\n- `une hypothèque` : elle protège la banque si le prêt n’est pas remboursé ;\n- `une plus-value` : le gain du vendeur qui revend plus cher qu’il n’a acheté.",
+        "de": "Der Preis ist nicht alles. **Drei Begriffe** tauchen oft auf, wenn es um Geld geht:\n\n- `des frais de notaire`: Der Käufer zahlt sie zusätzlich zum Preis, und der größte Teil davon sind Steuern;\n- `une hypothèque`: Sie schützt die Bank, wenn das Darlehen nicht zurückgezahlt wird;\n- `une plus-value`: der Gewinn eines Verkäufers, der teurer verkauft, als er gekauft hat."
+      }
+    },
+    {
+      "id": "viager-usufruit",
+      "label": {
+        "en": "Life sales and shared ownership",
+        "fr": "Viager et propriété partagée",
+        "de": "Leibrente und geteiltes Eigentum"
+      },
+      "targetIds": ["viager", "bouquet", "rente-viagere", "usufruit", "nu-proprietaire"],
+      "introduction": {
+        "en": "With `un viager`, the buyer pays the seller **until the seller dies**. The payment is often made in two parts:\n\n- `un bouquet`, a sum paid at the start;\n- `une rente viagère`, paid regularly for life.\n\nOwnership can also be **split between two people**. One has `un usufruit`: they may live in the home or let it. The other is `un nu-propriétaire`: they own the property but cannot use it yet.",
+        "fr": "Avec `un viager`, l’acheteur paie le vendeur **jusqu’à la mort de celui-ci**. Le paiement se fait souvent en deux parties :\n\n- `un bouquet`, une somme versée au départ ;\n- `une rente viagère`, versée régulièrement à vie.\n\nLa propriété peut aussi être **partagée entre deux personnes**. L’une a `un usufruit` : elle peut habiter le logement ou le louer. L’autre est `un nu-propriétaire` : le bien lui appartient, mais elle ne peut pas encore en profiter.",
+        "de": "Bei `un viager` zahlt der Käufer **bis zum Tod des Verkäufers**. Die Zahlung besteht oft aus zwei Teilen:\n\n- `un bouquet`, eine Summe, die am Anfang gezahlt wird;\n- `une rente viagère`, die regelmäßig auf Lebenszeit gezahlt wird.\n\nDas Eigentum kann auch **zwischen zwei Personen aufgeteilt** sein. Die eine hat `un usufruit`: Sie darf die Wohnung bewohnen oder vermieten. Die andere ist `un nu-propriétaire`: Ihr gehört die Immobilie, aber sie kann sie noch nicht nutzen."
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "compromis-de-vente",
+      "term": "compromis de vente",
+      "translations": {
+        "en": ["preliminary sale agreement", "preliminary contract of sale"],
+        "de": ["Kaufvorvertrag", "Vorvertrag"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un compromis de vente",
+      "examForms": ["un compromis de vente"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ kɔ̃pʁɔmi də vɑ̃t/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Nous avons signé un compromis de vente en mars et emménagé en juin.",
+        "translation": {
+          "en": "We signed a preliminary sale agreement in March and moved in in June.",
+          "de": "Wir haben im März einen Kaufvorvertrag unterschrieben und sind im Juni eingezogen."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In everyday speech people often just say « un compromis ». Here it is a contract, not a concession made by each side.",
+        "fr": "À l’oral, on dit souvent « un compromis » tout court. Ici, c’est un contrat, et non une concession que chacun fait à l’autre.",
+        "de": "Im Alltag sagt man oft nur « un compromis ». Hier ist es ein Vertrag und kein Zugeständnis beider Seiten."
+      },
+      "explanation": {
+        "en": "Un compromis de vente is the contract signed before the final deed: it commits both the seller and the buyer.",
+        "fr": "Un compromis de vente est le contrat signé avant l’acte définitif : il engage le vendeur et l’acheteur.",
+        "de": "Un compromis de vente ist der Vertrag, der vor der endgültigen Urkunde unterschrieben wird: Er bindet Verkäufer und Käufer."
+      },
+      "genderExplanation": {
+        "en": "Compromis is masculine: un compromis de vente. The final s is there in the singular too.",
+        "fr": "Compromis est masculin : un compromis de vente. Le s final existe aussi au singulier.",
+        "de": "Compromis ist maskulin: un compromis de vente. Das s am Ende steht auch im Singular."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a preliminary sale agreement, binding both parties (c… de v…)",
+        "de": "ein Kaufvorvertrag, der beide Seiten bindet (c… de v…)"
+      },
+      "gap": {
+        "before": "Le vendeur et l’acheteur ont signé un ",
+        "after": " à l’agence, trois mois avant la signature définitive chez le notaire.",
+        "accepted": { "answers": ["compromis de vente"] },
+        "referenceTargetIds": [
+          "compromis-de-vente",
+          "acte-authentique",
+          "delai-de-retractation",
+          "bouquet"
+        ],
+        "explanation": {
+          "en": "What both parties sign at the agency before the final signature is the compromis de vente. The acte authentique is signed before the notary.",
+          "fr": "Ce que les deux parties signent à l’agence avant la signature définitive, c’est le compromis de vente. L’acte authentique se signe devant le notaire.",
+          "de": "Was beide Seiten vor der endgültigen Unterschrift in der Agentur unterschreiben, ist der compromis de vente. Der acte authentique wird vor dem Notar unterschrieben."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "compromis-de-vente",
+        "condition-suspensive",
+        "acte-authentique",
+        "frais-de-notaire"
+      ]
+    },
+    {
+      "id": "delai-de-retractation",
+      "term": "délai de rétractation",
+      "translations": {
+        "en": ["cooling-off period", "withdrawal period"],
+        "de": ["Widerrufsfrist", "Rücktrittsfrist"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un délai de rétractation",
+      "examForms": ["un délai de rétractation"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ delɛ də ʁetʁaktasjɔ̃/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "La loi accorde à l’acheteur un délai de rétractation de dix jours.",
+        "translation": {
+          "en": "The law grants the buyer a ten-day cooling-off period.",
+          "de": "Das Gesetz gewährt dem Käufer eine Widerrufsfrist von zehn Tagen."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Un délai is a period of time, not a delay: a delay is « un retard ».",
+        "fr": "Un délai est une durée accordée ; ne le confonds pas avec un retard.",
+        "de": "Un délai ist eine Frist, keine Verspätung: Verspätung heißt « un retard »."
+      },
+      "explanation": {
+        "en": "Un délai de rétractation is the time during which the buyer can change their mind without giving a reason or paying a penalty.",
+        "fr": "Un délai de rétractation est la période pendant laquelle l’acheteur peut changer d’avis sans se justifier ni payer de pénalité.",
+        "de": "Un délai de rétractation ist die Zeit, in der der Käufer ohne Begründung und ohne Strafzahlung zurücktreten kann."
+      },
+      "genderExplanation": {
+        "en": "The main noun is délai, which is masculine: un délai de rétractation.",
+        "fr": "Le nom principal est délai, qui est masculin : un délai de rétractation.",
+        "de": "Das Hauptwort ist délai, und es ist maskulin: un délai de rétractation."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a cooling-off period (dél… de rétr…)",
+        "de": "eine Widerrufsfrist (dél… de rétr…)"
+      },
+      "gap": {
+        "before": "L’acheteur a changé d’avis au bout d’une semaine : comme le ",
+        "after": " de dix jours n’était pas terminé, il n’a rien eu à payer.",
+        "accepted": { "answers": ["délai de rétractation"] },
+        "referenceTargetIds": [
+          "delai-de-retractation",
+          "compromis-de-vente",
+          "viager",
+          "acte-authentique"
+        ],
+        "explanation": {
+          "en": "A period of ten days during which you can change your mind is the délai de rétractation.",
+          "fr": "Une période de dix jours pendant laquelle on peut changer d’avis, c’est le délai de rétractation.",
+          "de": "Eine Frist von zehn Tagen, in der man es sich anders überlegen kann, ist der délai de rétractation."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "delai-de-retractation",
+        "frais-de-notaire",
+        "compromis-de-vente",
+        "nu-proprietaire"
+      ]
+    },
+    {
+      "id": "condition-suspensive",
+      "term": "condition suspensive",
+      "translations": {
+        "en": ["condition precedent", "suspensive condition"],
+        "de": ["aufschiebende Bedingung"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une condition suspensive",
+      "examForms": ["une condition suspensive"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn kɔ̃disjɔ̃ syspɑ̃siv/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "L’obtention du prêt est une condition suspensive de la vente.",
+        "translation": {
+          "en": "Obtaining the loan is a condition precedent to the sale.",
+          "de": "Die Bewilligung des Darlehens ist eine aufschiebende Bedingung des Verkaufs."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Une condition suspensive must be met for the sale to go ahead, for example obtaining a loan.",
+        "fr": "Une condition suspensive doit être remplie pour que la vente se fasse, par exemple l’obtention d’un prêt.",
+        "de": "Une condition suspensive muss erfüllt sein, damit der Verkauf zustande kommt, zum Beispiel die Bewilligung eines Darlehens."
+      },
+      "genderExplanation": {
+        "en": "Condition is feminine, so the adjective is feminine too: une condition suspensive.",
+        "fr": "Condition est féminin, donc l’adjectif aussi : une condition suspensive.",
+        "de": "Condition ist feminin, also auch das Adjektiv: une condition suspensive."
+      },
+      "matchingLabel": {
+        "en": "condition that must be met for the sale to go ahead",
+        "de": "aufschiebende Bedingung"
+      },
+      "examPrompt": {
+        "en": "a condition precedent, which must be met for the sale to go ahead (cond… s…)",
+        "de": "eine aufschiebende Bedingung (cond… s…)"
+      },
+      "gap": {
+        "before": "Le compromis contient une ",
+        "after": " : si la banque refuse le prêt, la vente n’a pas lieu.",
+        "accepted": { "answers": ["condition suspensive"] },
+        "referenceTargetIds": ["condition-suspensive", "hypotheque", "rente-viagere", "plus-value"],
+        "explanation": {
+          "en": "The sale depends on the loan being granted: that is a condition suspensive.",
+          "fr": "La vente dépend de l’accord du prêt : c’est une condition suspensive.",
+          "de": "Der Verkauf hängt von der Bewilligung des Darlehens ab: Das ist eine condition suspensive."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "condition-suspensive",
+        "compromis-de-vente",
+        "delai-de-retractation",
+        "plus-value"
+      ]
+    },
+    {
+      "id": "acte-authentique",
+      "term": "acte authentique",
+      "translations": {
+        "en": ["notarial deed", "deed executed before a notary"],
+        "de": ["notarielle Urkunde", "öffentliche Urkunde"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un acte authentique",
+      "examForms": ["un acte authentique"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃n‿akt otɑ̃tik/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "La vente a été conclue par un acte authentique signé devant notaire.",
+        "translation": {
+          "en": "The sale was completed by a notarial deed signed before a notary.",
+          "de": "Der Verkauf wurde durch eine vor dem Notar unterschriebene notarielle Urkunde abgeschlossen."
+        }
+      },
+      "ambiguityNote": {
+        "en": "« Un acte notarié » is a common synonym when a notary draws up the deed.",
+        "fr": "« Un acte notarié » est un synonyme courant quand c’est un notaire qui rédige l’acte.",
+        "de": "« Un acte notarié » ist ein gängiges Synonym, wenn ein Notar die Urkunde aufsetzt."
+      },
+      "explanation": {
+        "en": "Un acte authentique is an official deed. In a property sale, it is drawn up by the notary and signed at the final stage.",
+        "fr": "Un acte authentique est un document officiel. Dans une vente immobilière, le notaire le rédige et on le signe à l’étape finale.",
+        "de": "Un acte authentique ist eine amtliche Urkunde. Beim Immobilienverkauf setzt der Notar sie auf, und sie wird im letzten Schritt unterschrieben."
+      },
+      "genderExplanation": {
+        "en": "Acte is masculine: un acte authentique. The n of un is pronounced before the vowel.",
+        "fr": "Acte est masculin : un acte authentique. Le n de un se prononce devant la voyelle.",
+        "de": "Acte ist maskulin: un acte authentique. Das n von un wird vor dem Vokal gesprochen."
+      },
+      "matchingLabel": null,
+      "examPrompt": {
+        "en": "a notarial deed (a… auth…)",
+        "de": "eine notarielle Urkunde (a… auth…)"
+      },
+      "gap": {
+        "before": "Ils sont enfin propriétaires : hier, ils ont signé l’",
+        "after": " chez le notaire et reçu les clés.",
+        "accepted": { "answers": ["acte authentique"] },
+        "referenceTargetIds": ["acte-authentique", "compromis-de-vente", "usufruit", "bouquet"],
+        "explanation": {
+          "en": "The document signed at the notary’s to become the owner is the acte authentique. After l’, a word starting with a consonant is impossible here.",
+          "fr": "Le document signé chez le notaire pour devenir propriétaire est l’acte authentique. Après l’, un mot qui commence par une consonne est ici impossible.",
+          "de": "Das Dokument, das man beim Notar unterschreibt, um Eigentümer zu werden, ist der acte authentique. Nach l’ kann hier kein Wort mit Konsonant am Anfang stehen."
+        }
+      },
+      "listeningOptionTargetIds": ["acte-authentique", "usufruit", "hypotheque", "bouquet"]
+    },
+    {
+      "id": "frais-de-notaire",
+      "term": "frais de notaire",
+      "translations": {
+        "en": ["notary fees", "conveyancing costs"],
+        "de": ["Notarkosten", "Notargebühren"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "plural",
+      "teachingForm": "des frais de notaire",
+      "examForms": ["des frais de notaire"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/de fʁɛ də nɔtɛʁ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "N’oublie pas de prévoir des frais de notaire dans ton budget.",
+        "translation": {
+          "en": "Don’t forget to allow for notary fees in your budget.",
+          "de": "Vergiss nicht, in deinem Budget Notarkosten einzuplanen."
+        }
+      },
+      "ambiguityNote": {
+        "en": "The name is misleading: most of this money goes to the state and local authorities as tax, not to the notary.",
+        "fr": "Le nom est trompeur : la plus grande partie de cette somme revient à l’État et aux collectivités sous forme de taxes, et non au notaire.",
+        "de": "Der Name täuscht: Der größte Teil dieses Geldes geht als Steuer an den Staat und die Gebietskörperschaften, nicht an den Notar."
+      },
+      "explanation": {
+        "en": "Des frais de notaire are the costs added to the price of the property: mainly taxes, plus the notary’s pay.",
+        "fr": "Des frais de notaire sont les frais qui s’ajoutent au prix du bien : surtout des taxes, plus la rémunération du notaire.",
+        "de": "Des frais de notaire sind die Kosten, die zum Kaufpreis hinzukommen: vor allem Steuern, dazu die Vergütung des Notars."
+      },
+      "genderExplanation": {
+        "en": "Frais, in the sense of costs, is masculine and always plural: des frais de notaire.",
+        "fr": "Frais, au sens de dépenses, est masculin et toujours pluriel : des frais de notaire.",
+        "de": "Frais im Sinne von Kosten ist maskulin und steht immer im Plural: des frais de notaire."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "notary fees (f… de n…)", "de": "Notarkosten (f… de n…)" },
+      "gap": {
+        "before": "Dans l’ancien, les ",
+        "after": " représentent environ 8 % du prix et se composent surtout de taxes.",
+        "accepted": { "answers": ["frais de notaire"] },
+        "referenceTargetIds": ["frais-de-notaire", "plus-value", "bouquet", "rente-viagere"],
+        "explanation": {
+          "en": "Les calls for a plural, and the costs made up mostly of tax are the frais de notaire.",
+          "fr": "Les annonce un pluriel, et les frais composés surtout de taxes sont les frais de notaire.",
+          "de": "Les verlangt einen Plural, und die Kosten, die vor allem aus Steuern bestehen, sind die frais de notaire."
+        }
+      },
+      "listeningOptionTargetIds": [
+        "frais-de-notaire",
+        "delai-de-retractation",
+        "compromis-de-vente",
+        "nu-proprietaire"
+      ]
+    },
+    {
+      "id": "hypotheque",
+      "term": "hypothèque",
+      "translations": { "en": ["mortgage", "charge on a property"], "de": ["Hypothek"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une hypothèque",
+      "examForms": ["une hypothèque"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn ipɔtɛk/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "La banque a exigé une hypothèque sur la maison.",
+        "translation": {
+          "en": "The bank required a mortgage on the house as security.",
+          "de": "Die Bank hat eine Hypothek auf das Haus verlangt."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In English, « mortgage » often means the loan itself. In French, the loan is « un prêt immobilier »; the hypothèque is the security.",
+        "fr": "L’hypothèque n’est pas le prêt lui-même : c’est la garantie que prend la banque sur le bien.",
+        "de": "Die hypothèque ist nicht das Darlehen selbst (« un prêt immobilier »), sondern die Sicherheit der Bank an der Immobilie."
+      },
+      "explanation": {
+        "en": "Une hypothèque is a security over a property: if the loan is not repaid, the lender can have the property seized and sold.",
+        "fr": "Une hypothèque est une garantie sur un bien immobilier : si le prêt n’est pas remboursé, le prêteur peut faire saisir et vendre le bien.",
+        "de": "Une hypothèque ist eine Sicherheit an einer Immobilie: Wird das Darlehen nicht zurückgezahlt, kann der Gläubiger sie pfänden und verkaufen lassen."
+      },
+      "genderExplanation": {
+        "en": "Hypothèque is feminine: une hypothèque. With l’hypothèque, the gender cannot be heard.",
+        "fr": "Hypothèque est féminin : une hypothèque. Dans l’hypothèque, le genre ne s’entend pas.",
+        "de": "Hypothèque ist feminin: une hypothèque. Bei l’hypothèque hört man das Genus nicht."
+      },
+      "matchingLabel": { "en": "mortgage (the lender’s security)", "de": "Hypothek" },
+      "examPrompt": {
+        "en": "a mortgage: the lender’s security, not the loan (h…)",
+        "de": "eine Hypothek: die Sicherheit, nicht das Darlehen (h…)"
+      },
+      "gap": {
+        "before": "Pour garantir le remboursement du prêt, la banque a fait inscrire une ",
+        "after": " sur leur maison.",
+        "accepted": { "answers": ["hypothèque"] },
+        "referenceTargetIds": ["hypotheque", "plus-value", "condition-suspensive", "rente-viagere"],
+        "explanation": {
+          "en": "The security a bank registers on a house to guarantee a loan is an hypothèque.",
+          "fr": "La garantie qu’une banque fait inscrire sur une maison pour un prêt est une hypothèque.",
+          "de": "Die Sicherheit, die eine Bank für ein Darlehen auf ein Haus eintragen lässt, ist eine hypothèque."
+        }
+      },
+      "listeningOptionTargetIds": ["hypotheque", "acte-authentique", "usufruit", "plus-value"]
+    },
+    {
+      "id": "plus-value",
+      "term": "plus-value",
+      "translations": {
+        "en": ["capital gain", "profit on a sale"],
+        "de": ["Veräußerungsgewinn", "Wertzuwachs"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une plus-value",
+      "examForms": ["une plus-value"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn plyvaly/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "En revendant son studio, elle a réalisé une plus-value de 30 000 euros.",
+        "translation": {
+          "en": "When she resold her studio flat, she made a capital gain of 30,000 euros.",
+          "de": "Beim Weiterverkauf ihres Einzimmerapartments hat sie einen Veräußerungsgewinn von 30.000 Euro erzielt."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Une plus-value is the gain made when a property is sold for more than it cost. The s of plus is silent here.",
+        "fr": "Une plus-value est le gain réalisé quand on revend un bien plus cher qu’on ne l’a acheté. Le s de plus ne se prononce pas ici.",
+        "de": "Une plus-value ist der Gewinn, wenn man eine Immobilie teurer verkauft, als man sie gekauft hat. Das s von plus ist hier stumm."
+      },
+      "genderExplanation": {
+        "en": "Value is an old feminine noun meaning value, so we say une plus-value.",
+        "fr": "Value est un ancien nom féminin qui signifie valeur : on dit donc une plus-value.",
+        "de": "Value ist ein altes feminines Nomen mit der Bedeutung Wert, daher heißt es une plus-value."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a capital gain (p…-v…)", "de": "ein Veräußerungsgewinn (p…-v…)" },
+      "gap": {
+        "before": "Ils ont acheté ce chalet 200 000 euros et l’ont revendu 260 000 : ils ont fait une ",
+        "after": " de 60 000 euros.",
+        "accepted": { "answers": ["plus-value"] },
+        "referenceTargetIds": ["plus-value", "rente-viagere", "hypotheque", "condition-suspensive"],
+        "explanation": {
+          "en": "The difference between the purchase price and a higher resale price is the plus-value.",
+          "fr": "La différence entre le prix d’achat et un prix de revente plus élevé est la plus-value.",
+          "de": "Die Differenz zwischen dem Kaufpreis und einem höheren Verkaufspreis ist die plus-value."
+        }
+      },
+      "listeningOptionTargetIds": ["plus-value", "hypotheque", "rente-viagere", "nu-proprietaire"]
+    },
+    {
+      "id": "viager",
+      "term": "viager",
+      "translations": {
+        "en": ["life annuity sale", "property sold for a life annuity"],
+        "de": ["Immobilienverkauf auf Leibrente", "Verkauf gegen Leibrente"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un viager",
+      "examForms": ["un viager"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ vjaʒe/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Acheter un viager, c’est faire un pari sur la durée de vie du vendeur.",
+        "translation": {
+          "en": "Buying a property for a life annuity is a bet on how long the seller will live.",
+          "de": "Eine Immobilie auf Leibrente zu kaufen ist eine Wette auf die Lebensdauer des Verkäufers."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Le viager is the type of sale; la rente viagère is the money paid regularly to the seller. People also say « vendre en viager ».",
+        "fr": "Le viager désigne la vente ; la rente viagère est l’argent versé régulièrement au vendeur. On dit aussi « vendre en viager ».",
+        "de": "Le viager ist die Verkaufsform; la rente viagère ist das Geld, das der Verkäufer regelmäßig bekommt. Man sagt auch « vendre en viager »."
+      },
+      "explanation": {
+        "en": "Un viager is a property sale in which the buyer pays the seller an annuity until the seller dies.",
+        "fr": "Un viager est une vente immobilière où l’acheteur verse une rente au vendeur jusqu’à la mort de celui-ci.",
+        "de": "Un viager ist ein Immobilienverkauf, bei dem der Käufer dem Verkäufer bis zu dessen Tod eine Rente zahlt."
+      },
+      "genderExplanation": {
+        "en": "As a noun, viager is masculine: un viager.",
+        "fr": "Comme nom, viager est masculin : un viager.",
+        "de": "Als Nomen ist viager maskulin: un viager."
+      },
+      "matchingLabel": {
+        "en": "property sale paid for until the seller dies",
+        "de": "Immobilienverkauf mit Zahlung bis zum Tod des Verkäufers"
+      },
+      "examPrompt": {
+        "en": "a life annuity sale: the type of property sale (one word, v…)",
+        "de": "ein Immobilienverkauf auf Leibrente (ein Wort, v…)"
+      },
+      "gap": {
+        "before": "Veuve et sans enfants, Odette a vendu son appartement en ",
+        "after": " : elle continue d’y vivre et touche une somme chaque mois jusqu’à sa mort.",
+        "accepted": { "answers": ["viager"] },
+        "referenceTargetIds": ["viager", "bouquet", "compromis-de-vente", "delai-de-retractation"],
+        "explanation": {
+          "en": "To sell in return for payments that last until your death is vendre en viager.",
+          "fr": "Vendre en échange de versements qui durent jusqu’à sa mort, c’est vendre en viager.",
+          "de": "Gegen Zahlungen zu verkaufen, die bis zum eigenen Tod laufen, heißt vendre en viager."
+        }
+      },
+      "listeningOptionTargetIds": ["viager", "rente-viagere", "bouquet", "usufruit"]
+    },
+    {
+      "id": "bouquet",
+      "term": "bouquet",
+      "translations": {
+        "en": ["initial lump sum", "upfront payment"],
+        "de": ["einmalige Anfangszahlung", "Anzahlung"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un bouquet",
+      "examForms": ["un bouquet"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃ bukɛ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Le vendeur demande un bouquet de 40 000 euros, puis 700 euros par mois.",
+        "translation": {
+          "en": "The seller is asking for an initial lump sum of 40,000 euros, then 700 euros a month.",
+          "de": "Der Verkäufer verlangt eine einmalige Anfangszahlung von 40.000 Euro, danach 700 Euro im Monat."
+        }
+      },
+      "ambiguityNote": {
+        "en": "The same word as a bunch of flowers, but in a viager it means money.",
+        "fr": "C’est le même mot que pour les fleurs, mais dans un viager, il s’agit d’argent.",
+        "de": "Dasselbe Wort wie der Blumenstrauß, aber beim Viager geht es um Geld."
+      },
+      "explanation": {
+        "en": "In a viager, un bouquet is the sum the buyer pays at the start, before the regular payments.",
+        "fr": "Dans un viager, un bouquet est la somme que l’acheteur verse au départ, avant les versements réguliers.",
+        "de": "Beim Viager ist un bouquet die Summe, die der Käufer am Anfang zahlt, vor den regelmäßigen Zahlungen."
+      },
+      "genderExplanation": {
+        "en": "Bouquet is masculine, like most nouns ending in -et: un bouquet.",
+        "fr": "Bouquet est masculin, comme la plupart des noms en -et : un bouquet.",
+        "de": "Bouquet ist maskulin, wie die meisten Nomen auf -et: un bouquet."
+      },
+      "matchingLabel": { "en": "lump sum paid at the start", "de": "einmalige Anfangszahlung" },
+      "examPrompt": {
+        "en": "an initial lump sum in a life annuity sale (b…)",
+        "de": "eine einmalige Anfangszahlung beim Verkauf auf Leibrente (b…)"
+      },
+      "gap": {
+        "before": "Le jour de la vente en viager, l’acheteur a versé un ",
+        "after": " de 50 000 euros ; depuis, il paie 800 euros par mois.",
+        "accepted": { "answers": ["bouquet"] },
+        "referenceTargetIds": ["bouquet", "viager", "usufruit", "compromis-de-vente"],
+        "explanation": {
+          "en": "The sum paid once, on the day of a viager sale, is the bouquet.",
+          "fr": "La somme versée une seule fois, le jour de la vente en viager, est le bouquet.",
+          "de": "Die Summe, die einmalig am Tag des Viager-Verkaufs gezahlt wird, ist der bouquet."
+        }
+      },
+      "listeningOptionTargetIds": ["bouquet", "viager", "delai-de-retractation", "usufruit"]
+    },
+    {
+      "id": "rente-viagere",
+      "term": "rente viagère",
+      "translations": { "en": ["life annuity"], "de": ["Leibrente", "lebenslange Rente"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "une rente viagère",
+      "examForms": ["une rente viagère"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/yn ʁɑ̃t vjaʒɛʁ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Grâce à la vente de sa maison, il touche une rente viagère de 900 euros par mois.",
+        "translation": {
+          "en": "Thanks to the sale of his house, he receives a life annuity of 900 euros a month.",
+          "de": "Dank des Verkaufs seines Hauses bekommt er eine Leibrente von 900 Euro im Monat."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Une rente is not rent: the rent a tenant pays is « un loyer ».",
+        "fr": "Ne confonds pas une rente, un revenu régulier, et un loyer, que paie un locataire.",
+        "de": "Une rente ist nicht die Altersrente vom Staat: Die heißt « une retraite »."
+      },
+      "explanation": {
+        "en": "Une rente viagère is a sum paid regularly to someone for as long as they live.",
+        "fr": "Une rente viagère est une somme versée régulièrement à une personne tant qu’elle est en vie.",
+        "de": "Une rente viagère ist eine Summe, die jemand regelmäßig bekommt, solange er lebt."
+      },
+      "genderExplanation": {
+        "en": "Rente is feminine, so the adjective viager becomes viagère: une rente viagère.",
+        "fr": "Rente est féminin, donc l’adjectif viager devient viagère : une rente viagère.",
+        "de": "Rente ist feminin, deshalb wird das Adjektiv viager zu viagère: une rente viagère."
+      },
+      "matchingLabel": {
+        "en": "regular income paid for life",
+        "de": "regelmäßige Zahlung auf Lebenszeit"
+      },
+      "examPrompt": {
+        "en": "a life annuity: the regular payment (r… v…)",
+        "de": "eine Leibrente: die regelmäßige Zahlung (r… v…)"
+      },
+      "gap": {
+        "before": "En plus du bouquet, la vendeuse recevra une ",
+        "after": " de 900 euros par mois jusqu’à son décès.",
+        "accepted": { "answers": ["rente viagère"] },
+        "referenceTargetIds": ["rente-viagere", "plus-value", "hypotheque", "condition-suspensive"],
+        "explanation": {
+          "en": "Money received every month until death is a rente viagère.",
+          "fr": "De l’argent reçu chaque mois jusqu’au décès, c’est une rente viagère.",
+          "de": "Geld, das man jeden Monat bis zum Tod bekommt, ist eine rente viagère."
+        }
+      },
+      "listeningOptionTargetIds": ["rente-viagere", "viager", "condition-suspensive", "plus-value"]
+    },
+    {
+      "id": "usufruit",
+      "term": "usufruit",
+      "translations": {
+        "en": ["usufruct", "right to use a property and receive its income"],
+        "de": ["Nießbrauch", "Nutznießung"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un usufruit",
+      "examForms": ["un usufruit"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/œ̃n‿yzyfʁɥi/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Elle a donné l’appartement à sa fille, mais elle en garde l’usufruit.",
+        "translation": {
+          "en": "She has given the flat to her daughter, but she keeps the usufruct of it.",
+          "de": "Sie hat die Wohnung ihrer Tochter geschenkt, behält aber den Nießbrauch daran."
+        }
+      },
+      "ambiguityNote": {
+        "en": "In a sentence, you will mostly meet it with the definite article: « avoir l’usufruit d’une maison ».",
+        "fr": "Dans une phrase, tu le verras surtout avec l’article défini : « avoir l’usufruit d’une maison ».",
+        "de": "Im Satz steht es meist mit dem bestimmten Artikel: « avoir l’usufruit d’une maison »."
+      },
+      "explanation": {
+        "en": "Un usufruit is the right to use a property and receive its income, such as rent, without being its full owner.",
+        "fr": "Un usufruit est le droit d’utiliser un bien et d’en percevoir les revenus, par exemple les loyers, sans en être pleinement propriétaire.",
+        "de": "Un usufruit ist das Recht, eine Immobilie zu nutzen und ihre Erträge, etwa die Miete, zu erhalten, ohne voller Eigentümer zu sein."
+      },
+      "genderExplanation": {
+        "en": "Usufruit is masculine, like fruit: un usufruit.",
+        "fr": "Usufruit est masculin, comme fruit : un usufruit.",
+        "de": "Usufruit ist maskulin, wie fruit: un usufruit."
+      },
+      "matchingLabel": null,
+      "examPrompt": { "en": "a usufruct (u…)", "de": "ein Nießbrauch (u…)" },
+      "gap": {
+        "before": "Depuis la mort de son mari, Jeanne a l’",
+        "after": " de la maison : elle peut y vivre ou la louer, mais les murs appartiennent à son fils.",
+        "accepted": { "answers": ["usufruit"] },
+        "referenceTargetIds": ["usufruit", "acte-authentique", "hypotheque", "viager"],
+        "explanation": {
+          "en": "The right to live in a home or let it while someone else owns it is the usufruit.",
+          "fr": "Le droit d’habiter un logement ou de le louer alors qu’il appartient à un autre est l’usufruit.",
+          "de": "Das Recht, eine Wohnung zu bewohnen oder zu vermieten, die einem anderen gehört, ist der usufruit."
+        }
+      },
+      "listeningOptionTargetIds": ["usufruit", "acte-authentique", "viager", "nu-proprietaire"]
+    },
+    {
+      "id": "nu-proprietaire",
+      "term": "nu-propriétaire",
+      "translations": {
+        "en": ["bare owner"],
+        "de": ["Eigentümer ohne Nutzungsrecht", "nackter Eigentümer"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "un nu-propriétaire",
+      "examForms": ["un nu-propriétaire"],
+      "articleException": null,
+      "genderVariants": ["une nue-propriétaire"],
+      "pronunciation": "/œ̃ nypʁɔpʁijetɛʁ/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Un nu-propriétaire ne peut ni habiter le logement ni toucher les loyers.",
+        "translation": {
+          "en": "A bare owner can neither live in the property nor collect the rent.",
+          "de": "Ein Eigentümer ohne Nutzungsrecht kann die Wohnung weder bewohnen noch die Miete kassieren."
+        }
+      },
+      "ambiguityNote": {
+        "en": "For a woman, nu takes an e: « une nue-propriétaire ». What she holds is « la nue-propriété ».",
+        "fr": "Pour une femme, nu prend un e : « une nue-propriétaire ». Ce qu’elle possède s’appelle « la nue-propriété ».",
+        "de": "Bei einer Frau bekommt nu ein e: « une nue-propriétaire ». Was sie besitzt, heißt « la nue-propriété »."
+      },
+      "explanation": {
+        "en": "Un nu-propriétaire owns a property while another person has the usufruit. For a woman: une nue-propriétaire.",
+        "fr": "Un nu-propriétaire possède un bien dont une autre personne a l’usufruit. Pour une femme : une nue-propriétaire.",
+        "de": "Un nu-propriétaire besitzt eine Immobilie, an der eine andere Person den usufruit hat. Bei einer Frau: une nue-propriétaire."
+      },
+      "genderExplanation": {
+        "en": "Nu, without an e, shows the masculine: un nu-propriétaire. The feminine is une nue-propriétaire.",
+        "fr": "Nu, sans e, marque le masculin : un nu-propriétaire. Le féminin est une nue-propriétaire.",
+        "de": "Nu ohne e zeigt das Maskulinum: un nu-propriétaire. Das Femininum ist une nue-propriétaire."
+      },
+      "matchingLabel": {
+        "en": "owner without the right of use",
+        "de": "Eigentümer ohne Nutzungsrecht"
+      },
+      "examPrompt": {
+        "en": "a bare owner, a man (n…-p…)",
+        "de": "ein Eigentümer ohne Nutzungsrecht, ein Mann (n…-p…)"
+      },
+      "gap": {
+        "before": "Jeanne a l’usufruit de la maison ; son fils en est le ",
+        "after": " et en aura la pleine propriété à la mort de sa mère.",
+        "accepted": { "answers": ["nu-propriétaire"] },
+        "referenceTargetIds": ["nu-proprietaire", "viager", "usufruit", "bouquet"],
+        "explanation": {
+          "en": "The person who owns the house while his mother has the usufruit is the nu-propriétaire.",
+          "fr": "Celui à qui appartient la maison pendant que sa mère en a l’usufruit est le nu-propriétaire.",
+          "de": "Derjenige, dem das Haus gehört, während seine Mutter den usufruit hat, ist der nu-propriétaire."
+        }
+      },
+      "listeningOptionTargetIds": ["nu-proprietaire", "usufruit", "frais-de-notaire", "plus-value"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

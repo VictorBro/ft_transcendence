@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 2,
+  "id": "de-discussing-treatment-options",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Behandlungsmöglichkeiten mit der Ärztin besprechen",
+  "objective": {
+    "en": "Discuss treatment options, risks and alternatives with your doctor, ask for advice and say that you want a second opinion.",
+    "fr": "Discuter avec ton médecin des traitements possibles, des risques et des alternatives, demander conseil et dire que tu veux un deuxième avis.",
+    "de": "Mit der Ärztin über Behandlungsmöglichkeiten, Risiken und Alternativen sprechen, um Rat bitten und eine zweite Meinung ankündigen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:07:09.261Z",
+    "inputHashes": { "outline": "e54bed50b408bb594cce9513be485cbca2e9bd60cf02ebdbea30e2b6ff26432f" }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "situation": {
+    "en": "A patient with a knee injury talks to his doctor about the possible treatments.",
+    "fr": "Un patient blessé au genou parle avec sa médecin des traitements possibles.",
+    "de": "Ein Patient mit einer Knieverletzung spricht mit seiner Ärztin über die möglichen Behandlungen."
+  },
+  "coverageNotes": {
+    "en": "Alternatives (Welche Alternativen gibt es?), risks and side effects (Wie hoch ist das Risiko …, Mit welchen Nebenwirkungen muss ich rechnen?), advice (Was würden Sie mir raten?, Ich würde Ihnen empfehlen …), time to think and a second opinion.",
+    "fr": "Les alternatives (Welche Alternativen gibt es?), les risques et effets secondaires (Wie hoch ist das Risiko …, Mit welchen Nebenwirkungen muss ich rechnen?), le conseil (Was würden Sie mir raten?, Ich würde Ihnen empfehlen …), le temps de réflexion et le deuxième avis.",
+    "de": "Alternativen (Welche Alternativen gibt es?), Risiken und Nebenwirkungen (Wie hoch ist das Risiko …, Mit welchen Nebenwirkungen muss ich rechnen?), Rat (Was würden Sie mir raten?, Ich würde Ihnen empfehlen …), Bedenkzeit und zweite Meinung."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic words for treatments and medicines",
+      "fr": "Les mots de base sur les traitements et les médicaments",
+      "de": "Grundwortschatz zu Behandlungen und Medikamenten"
+    },
+    {
+      "en": "Polite forms with würde and könnte",
+      "fr": "Les formes polies avec würde et könnte",
+      "de": "Höfliche Formen mit würde und könnte"
+    }
+  ],
+  "roles": [
+    {
+      "id": "aerztin",
+      "label": "die Ärztin",
+      "translation": { "en": "the doctor", "fr": "la médecin" }
+    },
+    {
+      "id": "patient",
+      "label": "der Patient",
+      "translation": { "en": "the patient", "fr": "le patient" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "alternativen",
+      "text": "Welche Alternativen gibt es?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What alternatives are there?"],
+        "fr": ["Quelles sont les alternatives ?", "Quelles alternatives y a-t-il ?"]
+      },
+      "explanation": {
+        "en": "Asks about other treatments. To name what you want to replace, add zu + dative: zu einer Operation.",
+        "fr": "Pour demander quels autres traitements existent. Pour nommer ce que tu veux remplacer, ajoute zu + datif : zu einer Operation.",
+        "de": "Damit fragst du nach anderen Behandlungen. Was du ersetzen möchtest, nennst du mit zu + Dativ: zu einer Operation."
+      },
+      "example": {
+        "text": "Welche Alternativen gibt es zu dieser Therapie?",
+        "translation": {
+          "en": "What alternatives are there to this therapy?",
+          "fr": "Quelles sont les alternatives à cette thérapie ?"
+        }
+      }
+    },
+    {
+      "id": "nebenwirkungen",
+      "text": "Mit welchen Nebenwirkungen muss ich rechnen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What side effects should I expect?"],
+        "fr": ["À quels effets secondaires dois-je m’attendre ?"]
+      },
+      "explanation": {
+        "en": "Asks about the side effects of a treatment. Mit etwas rechnen (+ dative) means to expect something.",
+        "fr": "Pour demander les effets secondaires d’un traitement. Mit etwas rechnen (+ datif) veut dire s’attendre à quelque chose.",
+        "de": "Damit fragst du nach den Nebenwirkungen einer Behandlung. Mit etwas rechnen (+ Dativ) heißt: etwas erwarten."
+      },
+      "example": {
+        "text": "Das Mittel ist neu für mich. Mit welchen Nebenwirkungen muss ich rechnen?",
+        "translation": {
+          "en": "This medicine is new to me. What side effects should I expect?",
+          "fr": "Ce médicament est nouveau pour moi. À quels effets secondaires dois-je m’attendre ?"
+        }
+      }
+    },
+    {
+      "id": "risiko",
+      "text": "Wie hoch ist das Risiko",
+      "openEnd": true,
+      "translations": { "en": ["How high is the risk"], "fr": ["Quel est le risque"] },
+      "explanation": {
+        "en": "Asks how likely a problem is. It often continues with a dass clause. German uses hoch for risks.",
+        "fr": "Pour demander si un problème est probable. La suite est souvent une subordonnée avec dass. En allemand, un risque est hoch.",
+        "de": "Damit fragst du, wie wahrscheinlich ein Problem ist. Oft folgt ein Nebensatz mit dass. Ein Risiko ist hoch oder gering."
+      },
+      "example": {
+        "text": "Wie hoch ist das Risiko, dass die Therapie nicht wirkt?",
+        "translation": {
+          "en": "How high is the risk that the therapy won’t work?",
+          "fr": "Quel est le risque que la thérapie n’agisse pas ?"
+        }
+      }
+    },
+    {
+      "id": "raten",
+      "text": "Was würden Sie mir raten?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What would you advise me to do?"],
+        "fr": ["Que me conseilleriez-vous ?"]
+      },
+      "explanation": {
+        "en": "Asks politely for the doctor’s personal advice (Sie). Raten takes the dative: mir.",
+        "fr": "Pour demander poliment son avis au médecin (Sie). Raten se construit avec le datif : mir.",
+        "de": "Damit bittest du die Ärztin höflich um ihren Rat (Sie). Raten steht mit Dativ: mir."
+      },
+      "example": {
+        "text": "Sie kennen meine Werte. Was würden Sie mir raten?",
+        "translation": {
+          "en": "You know my test results. What would you advise me to do?",
+          "fr": "Vous connaissez mes résultats. Que me conseilleriez-vous ?"
+        }
+      }
+    },
+    {
+      "id": "empfehlen",
+      "text": "Ich würde Ihnen empfehlen",
+      "openEnd": true,
+      "translations": { "en": ["I would recommend that you"], "fr": ["Je vous recommanderais"] },
+      "explanation": {
+        "en": "The doctor gives careful advice (Ihnen, formal). It often continues with an infinitive with zu.",
+        "fr": "Le médecin donne un conseil avec prudence (Ihnen, formel). La suite est souvent un infinitif avec zu.",
+        "de": "So gibt die Ärztin vorsichtig einen Rat (Ihnen, formell). Oft folgt ein Infinitiv mit zu."
+      },
+      "example": {
+        "text": "Ich würde Ihnen empfehlen, das Bein zu schonen.",
+        "translation": {
+          "en": "I would recommend that you rest your leg.",
+          "fr": "Je vous recommanderais de ménager votre jambe."
+        }
+      }
+    },
+    {
+      "id": "ueberlegen",
+      "text": "Das möchte ich mir in Ruhe überlegen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’d like to take my time to think about it."],
+        "fr": ["J’aimerais y réfléchir tranquillement."]
+      },
+      "explanation": {
+        "en": "Asks politely for time before you decide. Sich etwas überlegen takes a dative pronoun: mir.",
+        "fr": "Pour demander poliment du temps avant de décider. Sich etwas überlegen prend un pronom au datif : mir.",
+        "de": "Damit bittest du höflich um Bedenkzeit. Bei sich etwas überlegen steht das Pronomen im Dativ: mir."
+      },
+      "example": {
+        "text": "Danke für die Informationen. Das möchte ich mir in Ruhe überlegen.",
+        "translation": {
+          "en": "Thank you for the information. I’d like to take my time to think about it.",
+          "fr": "Merci pour ces informations. J’aimerais y réfléchir tranquillement."
+        }
+      }
+    },
+    {
+      "id": "zweite-meinung",
+      "text": "Ich möchte noch eine zweite Meinung einholen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’d like to get a second opinion as well."],
+        "fr": ["Je voudrais encore demander un deuxième avis."]
+      },
+      "explanation": {
+        "en": "Says politely that you will also ask another doctor. The fixed phrase is eine Meinung einholen.",
+        "fr": "Pour dire poliment que tu vas aussi consulter un autre médecin. L’expression fixe est eine Meinung einholen.",
+        "de": "Damit sagst du höflich, dass du noch andere Ärzte fragst. Die feste Verbindung heißt eine Meinung einholen."
+      },
+      "example": {
+        "text": "Das ist ein großer Schritt. Ich möchte noch eine zweite Meinung einholen.",
+        "translation": {
+          "en": "That’s a big step. I’d like to get a second opinion as well.",
+          "fr": "C’est une décision importante. Je voudrais encore demander un deuxième avis."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "eingriff",
+      "term": "Eingriff",
+      "teachingForm": "der Eingriff",
+      "translations": {
+        "en": ["surgical procedure", "procedure"],
+        "fr": ["intervention chirurgicale", "intervention"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Eingriff. Doctors often use it for an operation, especially a small one.",
+        "fr": "Nom masculin : der Eingriff. Les médecins l’emploient souvent pour une opération, surtout une petite.",
+        "de": "Maskulines Nomen: der Eingriff. Ärzte sagen es oft für eine Operation, vor allem für eine kleine."
+      },
+      "example": {
+        "text": "Der Eingriff dauert etwa eine Stunde.",
+        "translation": {
+          "en": "The procedure takes about an hour.",
+          "fr": "L’intervention dure environ une heure."
+        }
+      }
+    },
+    {
+      "id": "befund",
+      "term": "Befund",
+      "teachingForm": "der Befund",
+      "translations": {
+        "en": ["medical findings", "test results"],
+        "fr": ["résultat d’examen", "résultats médicaux"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Befund. It is what a medical examination shows.",
+        "fr": "Nom masculin : der Befund. C’est ce que montre un examen médical.",
+        "de": "Maskulines Nomen: der Befund. Das ist das Ergebnis einer medizinischen Untersuchung."
+      },
+      "example": {
+        "text": "Der Befund kommt morgen aus dem Labor.",
+        "translation": {
+          "en": "The results are coming from the lab tomorrow.",
+          "fr": "Le résultat arrive demain du laboratoire."
+        }
+      }
+    },
+    {
+      "id": "narkose",
+      "term": "Narkose",
+      "teachingForm": "die Narkose",
+      "translations": {
+        "en": ["general anaesthetic", "anaesthesia"],
+        "fr": ["anesthésie générale", "anesthésie"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Narkose. Under it, you sleep during the operation: unter Narkose.",
+        "fr": "Nom féminin : die Narkose. Elle te fait dormir pendant l’opération : unter Narkose.",
+        "de": "Feminines Nomen: die Narkose. Damit schläfst du während der Operation: unter Narkose."
+      },
+      "example": {
+        "text": "Nach der Narkose war ich noch sehr müde.",
+        "translation": {
+          "en": "I was still very tired after the anaesthetic.",
+          "fr": "Après l’anesthésie, j’étais encore très fatigué."
+        }
+      }
+    },
+    {
+      "id": "ambulant",
+      "term": "ambulant",
+      "teachingForm": "ambulant",
+      "translations": {
+        "en": ["as an outpatient", "outpatient"],
+        "fr": ["en ambulatoire", "ambulatoire"]
+      },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: you go home the same day. The opposite is stationär.",
+        "fr": "Adjectif : tu rentres chez toi le jour même. Le contraire est stationär.",
+        "de": "Adjektiv: Du gehst am selben Tag wieder nach Hause. Das Gegenteil ist stationär."
+      },
+      "example": {
+        "text": "Mein Vater wurde ambulant operiert.",
+        "translation": {
+          "en": "My father was operated on as an outpatient.",
+          "fr": "Mon père a été opéré en ambulatoire."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

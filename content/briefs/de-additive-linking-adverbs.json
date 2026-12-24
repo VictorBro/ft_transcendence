@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 2,
+  "id": "de-additive-linking-adverbs",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Zudem, ferner, darüber hinaus: Zusätze im Text",
+  "objective": {
+    "en": "Add further points in a text with zudem, ferner, überdies and darüber hinaus, in position 1 or in the middle field.",
+    "fr": "Ajouter d'autres points dans un texte avec zudem, ferner, überdies et darüber hinaus, en position 1 ou dans le champ médian.",
+    "de": "In Texten mit zudem, ferner, überdies und darüber hinaus weitere Punkte anschließen, auf Position 1 oder im Mittelfeld."
+  },
+  "estimatedMinutes": 18,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:00:37.259Z",
+    "inputHashes": { "outline": "24ed2ba481f8ee039cff1a9bcb4f41163ccab1dcc305be56d255adf0aa24d443" }
+  },
+  "kind": "grammar",
+  "topic": "syntax_and_sentence_structure",
+  "scopeBoundaries": {
+    "en": "Covers zudem, ferner, überdies and darüber hinaus in main clauses, in position 1 and in the middle field. Excludes their use in subordinate clauses and other groups of connectors.",
+    "fr": "Couvre zudem, ferner, überdies et darüber hinaus dans la principale, en position 1 et dans le champ médian. Exclut leur emploi dans les subordonnées et les autres groupes de connecteurs.",
+    "de": "Behandelt zudem, ferner, überdies und darüber hinaus im Hauptsatz, auf Position 1 und im Mittelfeld. Ausgeschlossen sind Nebensätze und andere Gruppen von Konnektoren."
+  },
+  "prerequisites": [
+    {
+      "en": "Verb in position 2 and inversion",
+      "fr": "Le verbe en position 2 et l'inversion",
+      "de": "Das Verb auf Position 2 und die Inversion"
+    },
+    { "en": "The adverb außerdem", "fr": "L'adverbe außerdem", "de": "Das Adverb außerdem" }
+  ],
+  "rules": [
+    {
+      "id": "rule-addition",
+      "summary": {
+        "en": "zudem, ferner, überdies and darüber hinaus add a further point that goes in the same direction as the one before.",
+        "fr": "zudem, ferner, überdies et darüber hinaus ajoutent un point qui va dans le même sens que le précédent.",
+        "de": "zudem, ferner, überdies und darüber hinaus fügen einen weiteren Punkt hinzu, der in dieselbe Richtung geht wie der vorige."
+      }
+    },
+    {
+      "id": "rule-position-one",
+      "summary": {
+        "en": "In position 1 the adverb is followed directly by the verb, then the subject: Zudem ist die Miete niedrig.",
+        "fr": "En position 1, l'adverbe est suivi directement du verbe, puis du sujet : Zudem ist die Miete niedrig.",
+        "de": "Auf Position 1 folgt direkt das Verb, dann das Subjekt: Zudem ist die Miete niedrig."
+      }
+    },
+    {
+      "id": "rule-middle-field",
+      "summary": {
+        "en": "In the middle field the adverb stands after the conjugated verb and after short pronouns: Er hilft uns zudem.",
+        "fr": "Dans le champ médian, l'adverbe se place après le verbe conjugué et les pronoms courts : Er hilft uns zudem.",
+        "de": "Im Mittelfeld steht das Adverb nach dem konjugierten Verb und nach kurzen Pronomen: Er hilft uns zudem."
+      }
+    },
+    {
+      "id": "rule-forms",
+      "summary": {
+        "en": "The forms never change: zudem, ferner and überdies are one word, darüber hinaus is two. All are typical of written texts.",
+        "fr": "Les formes sont invariables : zudem, ferner et überdies en un mot, darüber hinaus en deux. Toutes sont typiques de l'écrit.",
+        "de": "Die Formen sind unveränderlich: zudem, ferner und überdies sind ein Wort, darüber hinaus zwei. Alle sind typisch für geschriebene Texte."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-position-one",
+      "title": {
+        "en": "A further point in position 1",
+        "fr": "Un point de plus en position 1",
+        "de": "Ein weiterer Punkt auf Position 1"
+      },
+      "ruleIds": ["rule-addition", "rule-position-one"],
+      "explanationPlan": {
+        "en": "Show that the four adverbs add a point in the same direction. In position 1 the verb follows directly, then the subject; no comma. darüber hinaus fills one position. Contrast with jedoch.",
+        "fr": "Montrer que les quatre adverbes ajoutent un point dans le même sens. En position 1, le verbe suit directement, puis le sujet ; pas de virgule. darüber hinaus occupe une seule position. Opposer à jedoch.",
+        "de": "Zeigen, dass die vier Adverbien einen Punkt in derselben Richtung hinzufügen. Auf Position 1 folgt direkt das Verb, dann das Subjekt; kein Komma. darüber hinaus füllt eine Position. Abgrenzung zu jedoch."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Die Lage ist gut. Zudem ist die Miete niedrig.",
+          "translation": {
+            "en": "The location is good. Moreover, the rent is low.",
+            "fr": "L'emplacement est bon. De plus, le loyer est bas."
+          }
+        },
+        {
+          "text": "Darüber hinaus gibt es einen Balkon.",
+          "translation": {
+            "en": "In addition, there is a balcony.",
+            "fr": "En outre, il y a un balcon."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put the subject before the verb: not 'Zudem die Miete ist niedrig'.",
+          "fr": "Ne mets pas le sujet avant le verbe : pas « Zudem die Miete ist niedrig ».",
+          "de": "Stell das Subjekt nicht vor das Verb: nicht „Zudem die Miete ist niedrig“."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-p1-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-addition", "rule-position-one"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-p1-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-position-one"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-p1-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-position-one"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-middle-field",
+      "title": {
+        "en": "In the middle field: form and style",
+        "fr": "Dans le champ médian : forme et style",
+        "de": "Im Mittelfeld: Form und Stil"
+      },
+      "ruleIds": ["rule-middle-field", "rule-forms"],
+      "explanationPlan": {
+        "en": "Show the adverb after the conjugated verb and after short pronouns; participles and prefixes stay at the end. Then compare the style of the four adverbs and fix their spelling.",
+        "fr": "Montrer l'adverbe après le verbe conjugué et les pronoms courts ; participes et particules restent à la fin. Comparer ensuite le style des quatre adverbes et fixer leur orthographe.",
+        "de": "Das Adverb nach dem konjugierten Verb und nach kurzen Pronomen zeigen; Partizip und Vorsilbe bleiben am Ende. Dann den Stil der vier Adverbien vergleichen und ihre Schreibung festigen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Die Miete ist zudem niedrig.",
+          "translation": { "en": "The rent is also low.", "fr": "Le loyer est en outre bas." }
+        },
+        {
+          "text": "Er hilft uns überdies im Garten.",
+          "translation": {
+            "en": "He also helps us in the garden.",
+            "fr": "Il nous aide en outre au jardin."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put the adverb between subject and verb: not 'Die Miete zudem ist niedrig'.",
+          "fr": "Ne place pas l'adverbe entre le sujet et le verbe : pas « Die Miete zudem ist niedrig ».",
+          "de": "Stell das Adverb nicht zwischen Subjekt und Verb: nicht „Die Miete zudem ist niedrig“."
+        },
+        {
+          "en": "It is darüber hinaus, not 'darüber heraus'.",
+          "fr": "On dit darüber hinaus, et non « darüber heraus ».",
+          "de": "Es heißt darüber hinaus, nicht „darüber heraus“."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-mf-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-middle-field"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-mf-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-middle-field", "rule-forms"],
+          "estimatedDurationS": 45
+        },
+        {
+          "id": "ex-mf-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-middle-field", "rule-forms"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-mf-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-forms"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-position-one", "rule-middle-field"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-verb",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-position-one"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-adverb",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-addition", "rule-middle-field", "rule-forms"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 130
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

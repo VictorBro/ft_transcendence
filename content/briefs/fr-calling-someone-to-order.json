@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-calling-someone-to-order",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Recadrer sans braquer",
+  "objective": {
+    "en": "Address a missed commitment with a team member: state the facts, show the effects, listen and agree on what happens next.",
+    "fr": "Recadrer un collaborateur qui n’a pas tenu un engagement : décrire les faits, en montrer les effets, écouter et convenir d’une suite.",
+    "de": "Einen Mitarbeiter auf eine nicht eingehaltene Zusage ansprechen: Fakten nennen, Folgen zeigen, zuhören und das weitere Vorgehen vereinbaren."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:41:33.896Z",
+    "inputHashes": { "outline": "de725a7966e02a0edb8af06c417b768d1df08fadb151223e3ad97a6e5796d06c" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "In her office, a manager talks to a team member who has not kept a commitment.",
+    "fr": "Dans son bureau, une responsable s’entretient avec un collaborateur qui n’a pas tenu un engagement.",
+    "de": "In ihrem Büro spricht eine Vorgesetzte mit einem Mitarbeiter, der eine Zusage nicht eingehalten hat."
+  },
+  "coverageNotes": {
+    "en": "Facts: J’ai constaté que, Nous étions convenus que. Effects: Cela a eu pour effet de. Listening: Qu’est-ce qui s’est passé ?, J’entends bien que. Next steps: De quoi auriez-vous besoin pour, Mettons-nous d’accord sur, Je compte sur vous pour. The conversation uses vous throughout.",
+    "fr": "Les faits : J’ai constaté que, Nous étions convenus que. Les effets : Cela a eu pour effet de. L’écoute : Qu’est-ce qui s’est passé ?, J’entends bien que. La suite : De quoi auriez-vous besoin pour, Mettons-nous d’accord sur, Je compte sur vous pour. Tout l’entretien se fait au vouvoiement.",
+    "de": "Fakten: J’ai constaté que, Nous étions convenus que. Folgen: Cela a eu pour effet de. Zuhören: Qu’est-ce qui s’est passé ?, J’entends bien que. Weiteres Vorgehen: De quoi auriez-vous besoin pour, Mettons-nous d’accord sur, Je compte sur vous pour. Im ganzen Gespräch wird gesiezt."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "responsable",
+      "label": "la responsable",
+      "translation": { "en": "the manager", "de": "die Vorgesetzte" }
+    },
+    {
+      "id": "collaborateur",
+      "label": "le collaborateur",
+      "translation": { "en": "the team member", "de": "der Mitarbeiter" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "jai-constate",
+      "text": "J’ai constaté que",
+      "openEnd": true,
+      "translations": { "en": ["I’ve noticed that"], "de": ["Ich habe festgestellt, dass"] },
+      "explanation": {
+        "en": "Opens with an observable fact rather than a judgement. Followed by the indicative.",
+        "fr": "Ouvre l’entretien sur un fait observable plutôt que sur un jugement. Se construit avec l’indicatif.",
+        "de": "Eröffnet das Gespräch mit einer beobachtbaren Tatsache statt mit einem Urteil. Danach steht der Indikativ."
+      },
+      "example": {
+        "text": "J’ai constaté que le compte rendu de mardi n’avait pas été envoyé.",
+        "translation": {
+          "en": "I’ve noticed that Tuesday’s report had not been sent.",
+          "de": "Ich habe festgestellt, dass der Bericht vom Dienstag nicht verschickt worden war."
+        }
+      }
+    },
+    {
+      "id": "etions-convenus",
+      "text": "Nous étions convenus que",
+      "openEnd": true,
+      "translations": { "en": ["We had agreed that"], "de": ["Wir hatten vereinbart, dass"] },
+      "explanation": {
+        "en": "Recalls the commitment made together. Formal French uses être here; nous avions convenu que is also common. The conditional then says what was to be done.",
+        "fr": "Rappelle l’engagement pris ensemble. La langue soignée emploie être ; nous avions convenu que est aussi courant. Le conditionnel dit ensuite ce qui devait être fait.",
+        "de": "Erinnert an die gemeinsame Vereinbarung. Gehobenes Französisch verwendet être; nous avions convenu que ist auch üblich. Das Conditionnel sagt dann, was geschehen sollte."
+      },
+      "example": {
+        "text": "Nous étions convenus que vous me préviendriez en cas de retard.",
+        "translation": {
+          "en": "We had agreed that you would let me know if there was a delay.",
+          "de": "Wir hatten vereinbart, dass Sie mir bei einer Verspätung Bescheid geben."
+        }
+      }
+    },
+    {
+      "id": "pour-effet",
+      "text": "Cela a eu pour effet de",
+      "openEnd": true,
+      "translations": { "en": ["This had the effect of"], "de": ["Das hatte zur Folge, dass"] },
+      "explanation": {
+        "en": "Shows the concrete effect of what happened, without attacking the person. Followed by an infinitive.",
+        "fr": "Montre l’effet concret de ce qui s’est passé, sans attaquer la personne. Se construit avec l’infinitif.",
+        "de": "Zeigt die konkrete Folge des Geschehenen, ohne die Person anzugreifen. Danach steht der Infinitiv."
+      },
+      "example": {
+        "text": "Cela a eu pour effet de décaler toute la production.",
+        "translation": {
+          "en": "This had the effect of pushing back the whole production schedule.",
+          "de": "Das hatte zur Folge, dass sich die ganze Produktion verschoben hat."
+        }
+      }
+    },
+    {
+      "id": "sest-passe",
+      "text": "Qu’est-ce qui s’est passé ?",
+      "openEnd": false,
+      "translations": { "en": ["What happened?"], "de": ["Was ist passiert?"] },
+      "explanation": {
+        "en": "An open question that invites the other person to explain. It sounds less accusing than a question with pourquoi.",
+        "fr": "Une question ouverte qui invite l’autre à s’expliquer. Elle paraît moins accusatrice qu’une question avec pourquoi.",
+        "de": "Eine offene Frage, die zum Erklären einlädt. Sie klingt weniger vorwurfsvoll als eine Frage mit pourquoi."
+      },
+      "example": {
+        "text": "Le dossier n’est pas parti hier. Qu’est-ce qui s’est passé ?",
+        "translation": {
+          "en": "The file didn’t go out yesterday. What happened?",
+          "de": "Die Unterlagen sind gestern nicht rausgegangen. Was ist passiert?"
+        }
+      }
+    },
+    {
+      "id": "jentends-bien",
+      "text": "J’entends bien que",
+      "openEnd": true,
+      "translations": { "en": ["I do understand that"], "de": ["Ich verstehe durchaus, dass"] },
+      "explanation": {
+        "en": "Shows that you have taken in the explanation. It is often followed by mais, to come back to the commitment.",
+        "fr": "Montre que tu as pris en compte l’explication. Souvent suivi de mais, pour revenir à l’engagement.",
+        "de": "Zeigt, dass du die Erklärung ernst nimmst. Oft folgt mais, um auf die Zusage zurückzukommen."
+      },
+      "example": {
+        "text": "J’entends bien que la période est chargée, mais le client attend une réponse.",
+        "translation": {
+          "en": "I do understand that it’s a busy time, but the client is waiting for an answer.",
+          "de": "Ich verstehe durchaus, dass gerade viel los ist, aber der Kunde wartet auf eine Antwort."
+        }
+      }
+    },
+    {
+      "id": "besoin-pour",
+      "text": "De quoi auriez-vous besoin pour",
+      "openEnd": true,
+      "translations": {
+        "en": ["What would you need in order to"],
+        "de": ["Was bräuchten Sie, um"]
+      },
+      "explanation": {
+        "en": "Moves from the problem to the solution and gives the other person an active part. Followed by an infinitive.",
+        "fr": "Fait passer du problème à la solution et donne à l’autre un rôle actif. Se construit avec l’infinitif.",
+        "de": "Führt vom Problem zur Lösung und gibt der anderen Person eine aktive Rolle. Danach steht der Infinitiv."
+      },
+      "example": {
+        "text": "De quoi auriez-vous besoin pour boucler le dossier avant vendredi ?",
+        "translation": {
+          "en": "What would you need in order to wrap up the file before Friday?",
+          "de": "Was bräuchten Sie, um die Unterlagen vor Freitag fertigzustellen?"
+        }
+      }
+    },
+    {
+      "id": "mettons-nous",
+      "text": "Mettons-nous d’accord sur",
+      "openEnd": true,
+      "translations": { "en": ["Let’s agree on"], "de": ["Einigen wir uns auf"] },
+      "explanation": {
+        "en": "Proposes a precise next step that both people accept. Followed by a noun.",
+        "fr": "Propose une suite précise, acceptée par les deux personnes. Se construit avec un nom.",
+        "de": "Schlägt einen genauen nächsten Schritt vor, den beide mittragen. Danach steht ein Nomen."
+      },
+      "example": {
+        "text": "Mettons-nous d’accord sur un calendrier réaliste.",
+        "translation": {
+          "en": "Let’s agree on a realistic schedule.",
+          "de": "Einigen wir uns auf einen realistischen Zeitplan."
+        }
+      }
+    },
+    {
+      "id": "compte-sur-vous",
+      "text": "Je compte sur vous pour",
+      "openEnd": true,
+      "translations": {
+        "en": ["I’m counting on you to"],
+        "de": ["Ich verlasse mich darauf, dass Sie"]
+      },
+      "explanation": {
+        "en": "Closes with a clear expectation while showing trust. Followed by an infinitive.",
+        "fr": "Conclut par une attente claire tout en montrant ta confiance. Se construit avec l’infinitif.",
+        "de": "Schließt mit einer klaren Erwartung und zeigt zugleich Vertrauen. Danach steht der Infinitiv."
+      },
+      "example": {
+        "text": "Je compte sur vous pour m’alerter au moindre problème.",
+        "translation": {
+          "en": "I’m counting on you to alert me at the slightest problem.",
+          "de": "Ich verlasse mich darauf, dass Sie mich beim kleinsten Problem informieren."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "echeance",
+      "term": "échéance",
+      "teachingForm": "une échéance",
+      "translations": { "en": ["deadline", "due date"], "de": ["Frist", "Termin"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: the date by which something must be done.",
+        "fr": "Nom féminin : la date à laquelle une chose doit être faite.",
+        "de": "Feminines Nomen: der Zeitpunkt, bis zu dem etwas erledigt sein muss."
+      },
+      "example": {
+        "text": "L’échéance a été fixée au 15 mars.",
+        "translation": {
+          "en": "The deadline has been set for 15 March.",
+          "de": "Die Frist wurde auf den 15. März festgelegt."
+        }
+      }
+    },
+    {
+      "id": "contretemps",
+      "term": "contretemps",
+      "teachingForm": "un contretemps",
+      "translations": {
+        "en": ["hitch", "setback"],
+        "de": ["unvorhergesehenes Hindernis", "Zwischenfall"]
+      },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: an unexpected event that upsets a plan. It ends in -s in the singular too.",
+        "fr": "Nom masculin : un événement imprévu qui dérange un projet. Il prend un -s même au singulier.",
+        "de": "Maskulines Nomen: ein unerwartetes Ereignis, das einen Plan stört. Es endet auch im Singular auf -s."
+      },
+      "example": {
+        "text": "Un contretemps nous a obligés à reporter la visite.",
+        "translation": {
+          "en": "A hitch forced us to postpone the visit.",
+          "de": "Ein unvorhergesehenes Hindernis hat uns gezwungen, den Besuch zu verschieben."
+        }
+      }
+    },
+    {
+      "id": "point-detape",
+      "term": "point d’étape",
+      "teachingForm": "un point d’étape",
+      "translations": { "en": ["progress review"], "de": ["Zwischenbesprechung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a short meeting to check how work is progressing.",
+        "fr": "Nom masculin : un court échange pour vérifier où en est un travail.",
+        "de": "Maskulines Nomen: ein kurzes Gespräch über den Stand einer Arbeit."
+      },
+      "example": {
+        "text": "Le prochain point d’étape aura lieu jeudi matin.",
+        "translation": {
+          "en": "The next progress review will take place on Thursday morning.",
+          "de": "Die nächste Zwischenbesprechung findet am Donnerstagvormittag statt."
+        }
+      }
+    },
+    {
+      "id": "braquer",
+      "term": "braquer",
+      "teachingForm": "braquer",
+      "translations": { "en": ["to antagonise"], "de": ["gegen sich aufbringen"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Braquer quelqu’un: to make someone defensive and hostile through clumsy words.",
+        "fr": "Braquer quelqu’un : provoquer son hostilité par des paroles maladroites.",
+        "de": "Braquer quelqu’un: jemanden durch ungeschickte Worte in Abwehrhaltung bringen."
+      },
+      "example": {
+        "text": "Pour ne pas braquer son équipe, elle s’en tient aux faits.",
+        "translation": {
+          "en": "So as not to antagonise her team, she sticks to the facts.",
+          "de": "Um ihr Team nicht gegen sich aufzubringen, hält sie sich an die Fakten."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

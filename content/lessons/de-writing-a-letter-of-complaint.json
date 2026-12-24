@@ -1,0 +1,1543 @@
+{
+  "schemaVersion": 2,
+  "id": "de-writing-a-letter-of-complaint",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine schriftliche Beschwerde verfassen",
+  "objective": {
+    "en": "Complain in writing about a faulty delivery, describe the defect, refer to evidence and demand a solution by a deadline.",
+    "fr": "Te plaindre par écrit d’une livraison défectueuse, décrire le défaut, renvoyer à des preuves et exiger une solution dans un délai.",
+    "de": "Dich schriftlich über eine mangelhafte Lieferung beschweren, den Mangel beschreiben, auf Belege hinweisen und eine Lösung mit Frist fordern."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:19:41.655Z",
+    "inputHashes": {
+      "outline": "a2e2cb36627c6814cee4c19ffd13c7676fb7b030430d5547628cbd332843cf56",
+      "brief": "3301b779f18166d8b09d6a27f5f9072d27ebea6a58ad1ce6c604f3fc57de9078"
+    }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["mangel", "frist", "lieferschein", "ersatzlieferung", "mangelhaft"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "hiermit-beschwere",
+                "leider-feststellen",
+                "im-anhang",
+                "fordere-auf",
+                "erwarte-erstattung",
+                "andernfalls-schritte"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "freund",
+                  "text": "Das neue Regal ist ja voller Kratzer! Was schreibst du dem Händler?",
+                  "translation": {
+                    "en": "The new shelving unit is covered in scratches! What are you going to write to the retailer?",
+                    "fr": "La nouvelle étagère est pleine de rayures ! Qu’est-ce que tu vas écrire au commerçant ?"
+                  },
+                  "note": {
+                    "en": "The friends say du to each other; the e-mail to the retailer uses Sie.",
+                    "fr": "Les deux amis se disent du ; l’e-mail au commerçant emploie Sie.",
+                    "de": "Die beiden duzen sich; in der E-Mail an den Händler steht Sie."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "kundin",
+                  "text": "Ich beginne so: Hiermit beschwere ich mich über Ihre Lieferung vom 3. Mai.",
+                  "translation": {
+                    "en": "I’ll start like this: I am writing to complain about your delivery of 3 May.",
+                    "fr": "Je commence comme ça : Par la présente, je souhaite me plaindre de votre livraison du 3 mai."
+                  },
+                  "note": {
+                    "en": "The first sentence names the reason and the date of the delivery.",
+                    "fr": "La première phrase donne le motif et la date de la livraison.",
+                    "de": "Der erste Satz nennt den Anlass und das Datum der Lieferung."
+                  },
+                  "expressionIds": ["hiermit-beschwere"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "freund",
+                  "text": "Gut, das ist klar und sachlich. Und wie beschreibst du den Mangel?",
+                  "translation": {
+                    "en": "Good, that’s clear and factual. And how do you describe the defect?",
+                    "fr": "Bien, c’est clair et neutre. Et comment décris-tu le défaut ?"
+                  },
+                  "note": {
+                    "en": "Sachlich means factual: a complaint works better without insults.",
+                    "fr": "Sachlich veut dire neutre, factuel : une réclamation passe mieux sans insultes.",
+                    "de": "Sachlich heißt: ohne Beleidigungen und nah an den Tatsachen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "kundin",
+                  "text": "Leider musste ich feststellen, dass das Regal zerkratzt ist und zwei Schrauben fehlen.",
+                  "translation": {
+                    "en": "Unfortunately, I discovered that the shelving unit is scratched and two screws are missing.",
+                    "fr": "J’ai malheureusement dû constater que l’étagère est rayée et qu’il manque deux vis."
+                  },
+                  "note": {
+                    "en": "She lists the defects precisely in a clause with dass.",
+                    "fr": "Elle énumère les défauts avec précision dans une subordonnée avec dass.",
+                    "de": "Sie zählt die Mängel genau in einem Nebensatz mit dass auf."
+                  },
+                  "expressionIds": ["leider-feststellen"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "freund",
+                  "text": "Hast du auch Beweise?",
+                  "translation": {
+                    "en": "Do you have any proof as well?",
+                    "fr": "Tu as aussi des preuves ?"
+                  },
+                  "note": {
+                    "en": "Der Beweis means proof or evidence; here, photos and documents.",
+                    "fr": "Der Beweis est une preuve ; ici, des photos et des documents.",
+                    "de": "Beweise sind hier Fotos und Dokumente."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "kundin",
+                  "text": "Natürlich: Im Anhang finden Sie drei Fotos und eine Kopie des Lieferscheins.",
+                  "translation": {
+                    "en": "Of course: Please find attached three photos and a copy of the delivery note.",
+                    "fr": "Bien sûr : Vous trouverez en pièce jointe trois photos et une copie du bon de livraison."
+                  },
+                  "note": {
+                    "en": "Im Anhang suits an e-mail, where files are attached.",
+                    "fr": "Im Anhang convient à un e-mail, avec des fichiers joints.",
+                    "de": "Im Anhang passt zu einer E-Mail mit angehängten Dateien."
+                  },
+                  "expressionIds": ["im-anhang"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "freund",
+                  "text": "Und was soll der Händler jetzt tun?",
+                  "translation": {
+                    "en": "And what is the retailer supposed to do now?",
+                    "fr": "Et que doit faire le commerçant maintenant ?"
+                  },
+                  "note": {
+                    "en": "After the facts comes the demand.",
+                    "fr": "Après les faits vient l’exigence.",
+                    "de": "Nach den Tatsachen kommt die Forderung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "kundin",
+                  "text": "Ich fordere Sie auf, das mangelhafte Regal abzuholen.",
+                  "translation": {
+                    "en": "I call upon you to collect the defective shelving unit.",
+                    "fr": "Je vous demande instamment de venir chercher l’étagère défectueuse."
+                  },
+                  "note": {
+                    "en": "With a separable verb, zu goes in the middle: abzuholen.",
+                    "fr": "Avec un verbe séparable, zu se place au milieu : abzuholen.",
+                    "de": "Bei trennbaren Verben steht zu in der Mitte: abzuholen."
+                  },
+                  "expressionIds": ["fordere-auf"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "freund",
+                  "text": "Vergiss das Geld nicht! Nenn am besten auch eine Frist.",
+                  "translation": {
+                    "en": "Don’t forget the money! It’s best to give a deadline too.",
+                    "fr": "N’oublie pas l’argent ! Le mieux est d’indiquer aussi un délai."
+                  },
+                  "note": {
+                    "en": "An exact date is clearer than a word like soon.",
+                    "fr": "Une date exacte est plus claire qu’un mot comme bientôt.",
+                    "de": "Ein genaues Datum ist klarer als ein Wort wie bald."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "kundin",
+                  "text": "Stimmt. Ich erwarte eine Erstattung bis zum 30. Juni.",
+                  "translation": {
+                    "en": "That’s right. I expect a refund by 30 June.",
+                    "fr": "C’est vrai. J’attends un remboursement d’ici le 30 juin."
+                  },
+                  "note": {
+                    "en": "Bis zum + date sets the deadline.",
+                    "fr": "Bis zum + date fixe le délai.",
+                    "de": "Bis zum + Datum setzt die Frist."
+                  },
+                  "expressionIds": ["erwarte-erstattung"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "freund",
+                  "text": "Und wenn der Händler nicht reagiert?",
+                  "translation": {
+                    "en": "And if the retailer doesn’t respond?",
+                    "fr": "Et si le commerçant ne réagit pas ?"
+                  },
+                  "note": {
+                    "en": "He asks about the consequence.",
+                    "fr": "Il demande quelle sera la conséquence.",
+                    "de": "Er fragt nach der Konsequenz."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "kundin",
+                  "text": "Dafür habe ich den letzten Satz: Andernfalls behalte ich mir rechtliche Schritte vor.",
+                  "translation": {
+                    "en": "That’s what my last sentence is for: Otherwise, I reserve the right to take legal action.",
+                    "fr": "Pour ça, j’ai la dernière phrase : À défaut, je me réserve le droit d’engager des poursuites."
+                  },
+                  "note": {
+                    "en": "The sentence is firm but remains polite and formal.",
+                    "fr": "La phrase est ferme, mais reste polie et formelle.",
+                    "de": "Der Satz ist deutlich, bleibt aber höflich und formell."
+                  },
+                  "expressionIds": ["andernfalls-schritte"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "hiermit-beschwere",
+                  "answerExplanation": {
+                    "en": "Sich beschweren über + accusative: to complain about something.",
+                    "fr": "Sich beschweren über + accusatif : se plaindre de quelque chose.",
+                    "de": "Sich beschweren über + Akkusativ nennt den Anlass."
+                  }
+                },
+                {
+                  "id": "leider-feststellen",
+                  "answerExplanation": {
+                    "en": "Feststellen means to notice or discover a fact.",
+                    "fr": "Feststellen veut dire constater un fait.",
+                    "de": "Feststellen heißt: eine Tatsache bemerken."
+                  }
+                },
+                {
+                  "id": "im-anhang",
+                  "answerExplanation": {
+                    "en": "Der Anhang is the attachment of an e-mail.",
+                    "fr": "Der Anhang est la pièce jointe d’un e-mail.",
+                    "de": "Der Anhang sind die Dateien an einer E-Mail."
+                  }
+                },
+                {
+                  "id": "fordere-auf",
+                  "answerExplanation": {
+                    "en": "Jemanden auffordern: to call on someone to do something.",
+                    "fr": "Jemanden auffordern : demander fermement à quelqu’un de faire quelque chose.",
+                    "de": "Jemanden auffordern heißt: nachdrücklich etwas von jemandem verlangen."
+                  }
+                },
+                {
+                  "id": "erwarte-erstattung",
+                  "answerExplanation": {
+                    "en": "Die Erstattung is the refund, the money you get back.",
+                    "fr": "Die Erstattung est le remboursement, l’argent que tu récupères.",
+                    "de": "Die Erstattung ist das Geld, das du zurückbekommst."
+                  }
+                },
+                {
+                  "id": "andernfalls-schritte",
+                  "answerExplanation": {
+                    "en": "Andernfalls means otherwise; rechtliche Schritte are legal action.",
+                    "fr": "Andernfalls veut dire sinon, à défaut ; rechtliche Schritte, ce sont des poursuites.",
+                    "de": "Andernfalls bedeutet sonst; rechtliche Schritte sind zum Beispiel eine Klage."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "mangel",
+                  "answerExplanation": {
+                    "en": "Der Mangel, plural die Mängel: a defect in the goods.",
+                    "fr": "Der Mangel, pluriel die Mängel : un défaut de la marchandise.",
+                    "de": "Der Mangel, Plural die Mängel: ein Fehler an der Ware."
+                  }
+                },
+                {
+                  "id": "frist",
+                  "answerExplanation": {
+                    "en": "Die Frist is the time you give someone to act.",
+                    "fr": "Die Frist est le temps que tu laisses à quelqu’un pour agir.",
+                    "de": "Die Frist ist die Zeit, die du jemandem gibst."
+                  }
+                },
+                {
+                  "id": "lieferschein",
+                  "answerExplanation": {
+                    "en": "Liefer- (deliver) + Schein (slip): the delivery note.",
+                    "fr": "Liefer- (livrer) + Schein (bon) : le bon de livraison.",
+                    "de": "Liefer- + Schein: das Papier zur Lieferung."
+                  }
+                },
+                {
+                  "id": "ersatzlieferung",
+                  "answerExplanation": {
+                    "en": "Ersatz (replacement) + Lieferung (delivery).",
+                    "fr": "Ersatz (remplacement) + Lieferung (livraison).",
+                    "de": "Ersatz + Lieferung: neue Ware anstelle der alten."
+                  }
+                },
+                {
+                  "id": "mangelhaft",
+                  "answerExplanation": {
+                    "en": "Mangel + -haft: having a defect.",
+                    "fr": "Mangel + -haft : qui a un défaut.",
+                    "de": "Mangel + -haft: mit einem Mangel."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["mangel", "frist", "lieferschein", "ersatzlieferung"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "hiermit-beschwere",
+              "context": { "roleId": "freund", "text": "Wie lautet dein erster Satz?" },
+              "roleId": "kundin",
+              "before": "",
+              "after": "die verspätete Lieferung meines Sofas.",
+              "choiceExpressionIds": [
+                "leider-feststellen",
+                "hiermit-beschwere",
+                "fordere-auf",
+                "andernfalls-schritte"
+              ],
+              "answerExplanation": {
+                "en": "Über takes the accusative object die verspätete Lieferung.",
+                "fr": "Über est suivi du complément à l’accusatif die verspätete Lieferung.",
+                "de": "Nach über steht das Akkusativobjekt die verspätete Lieferung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "leider-feststellen",
+              "context": { "roleId": "freund", "text": "Was genau ist das Problem?" },
+              "roleId": "kundin",
+              "before": "",
+              "after": ", dass die Kaffeemaschine nicht funktioniert.",
+              "choiceExpressionIds": [
+                "hiermit-beschwere",
+                "im-anhang",
+                "leider-feststellen",
+                "andernfalls-schritte"
+              ],
+              "answerExplanation": {
+                "en": "Feststellen, dass … introduces the defect.",
+                "fr": "Feststellen, dass … introduit le défaut.",
+                "de": "Feststellen, dass … leitet den Mangel ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "im-anhang",
+              "context": {
+                "roleId": "freund",
+                "text": "Woher weiß der Händler, dass du die Ware bezahlt hast?"
+              },
+              "roleId": "kundin",
+              "before": "",
+              "after": "eine Kopie der Rechnung.",
+              "choiceExpressionIds": [
+                "im-anhang",
+                "leider-feststellen",
+                "erwarte-erstattung",
+                "andernfalls-schritte"
+              ],
+              "answerExplanation": {
+                "en": "She attaches the invoice as proof.",
+                "fr": "Elle joint la facture comme preuve.",
+                "de": "Sie hängt die Rechnung als Beleg an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "fordere-auf",
+              "context": { "roleId": "freund", "text": "Was verlangst du von der Firma?" },
+              "roleId": "kundin",
+              "before": "",
+              "after": ", mir bis Freitag einen neuen Drucker zu schicken.",
+              "choiceExpressionIds": [
+                "leider-feststellen",
+                "im-anhang",
+                "hiermit-beschwere",
+                "fordere-auf"
+              ],
+              "answerExplanation": {
+                "en": "Auffordern is followed by an infinitive with zu: zu schicken.",
+                "fr": "Auffordern est suivi d’un infinitif avec zu : zu schicken.",
+                "de": "Auf auffordern folgt ein Infinitiv mit zu: zu schicken."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "erwarte-erstattung",
+              "context": {
+                "roleId": "freund",
+                "text": "Willst du dein Geld zurück oder ein neues Gerät?"
+              },
+              "roleId": "kundin",
+              "before": "",
+              "after": "des vollen Kaufpreises bis zum 12. August.",
+              "choiceExpressionIds": [
+                "hiermit-beschwere",
+                "erwarte-erstattung",
+                "fordere-auf",
+                "im-anhang"
+              ],
+              "answerExplanation": {
+                "en": "She wants her money back; the genitive des vollen Kaufpreises depends on Erstattung.",
+                "fr": "Elle veut récupérer son argent ; le génitif des vollen Kaufpreises dépend de Erstattung.",
+                "de": "Sie will ihr Geld zurück; der Genitiv des vollen Kaufpreises hängt von Erstattung ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "andernfalls-schritte",
+              "context": { "roleId": "freund", "text": "Und wenn die Firma die Frist ignoriert?" },
+              "roleId": "kundin",
+              "before": "Dann gehe ich zum Anwalt. In der E-Mail steht dazu:",
+              "after": "",
+              "choiceExpressionIds": [
+                "hiermit-beschwere",
+                "im-anhang",
+                "andernfalls-schritte",
+                "leider-feststellen"
+              ],
+              "answerExplanation": {
+                "en": "Going to a lawyer is a legal step: rechtliche Schritte.",
+                "fr": "Aller voir un avocat, c’est engager une démarche juridique : rechtliche Schritte.",
+                "de": "Der Gang zum Anwalt gehört zu den rechtlichen Schritten."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "hiermit-beschwere",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Hiermit" },
+                { "tokenId": "t2", "text": "beschwere" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "mich" },
+                { "tokenId": "t5", "text": "über" },
+                { "tokenId": "t6", "text": "den defekten Staubsauger." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Hiermit is in first position, so the verb comes before ich.",
+                "fr": "Hiermit occupe la première place, donc le verbe vient avant ich.",
+                "de": "Hiermit steht auf Position 1, deshalb kommt das Verb vor ich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "leider-feststellen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Leider" },
+                { "tokenId": "t2", "text": "musste ich" },
+                { "tokenId": "t3", "text": "feststellen," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "der Tisch" },
+                { "tokenId": "t6", "text": "beschädigt ist." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The infinitive feststellen closes the main clause; ist closes the dass clause.",
+                "fr": "L’infinitif feststellen termine la principale ; ist termine la subordonnée avec dass.",
+                "de": "Der Infinitiv feststellen schließt den Hauptsatz, ist den dass-Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "im-anhang",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Im Anhang" },
+                { "tokenId": "t2", "text": "finden" },
+                { "tokenId": "t3", "text": "Sie" },
+                { "tokenId": "t4", "text": "den Lieferschein" },
+                { "tokenId": "t5", "text": "und zwei Fotos." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Im Anhang comes first, then the verb, then Sie.",
+                "fr": "Im Anhang vient d’abord, puis le verbe, puis Sie.",
+                "de": "Zuerst Im Anhang, dann das Verb, dann Sie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "fordere-auf",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "fordere" },
+                { "tokenId": "t3", "text": "Sie" },
+                { "tokenId": "t4", "text": "auf," },
+                { "tokenId": "t5", "text": "die Ersatzlieferung" },
+                { "tokenId": "t6", "text": "umgehend zu verschicken." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The prefix auf closes the main clause; the infinitive with zu comes at the end.",
+                "fr": "Le préfixe auf termine la principale ; l’infinitif avec zu vient à la fin.",
+                "de": "Das Präfix auf schließt den Hauptsatz; der Infinitiv mit zu steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "erwarte-erstattung",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "erwarte" },
+                { "tokenId": "t3", "text": "eine Erstattung" },
+                { "tokenId": "t4", "text": "der Versandkosten" },
+                { "tokenId": "t5", "text": "bis zum 1. Juli." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The genitive der Versandkosten directly follows Erstattung; the deadline comes last.",
+                "fr": "Le génitif der Versandkosten suit directement Erstattung ; le délai vient à la fin.",
+                "de": "Der Genitiv der Versandkosten folgt direkt auf Erstattung; die Frist steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "andernfalls-schritte",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Andernfalls" },
+                { "tokenId": "t2", "text": "behalte" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "mir" },
+                { "tokenId": "t5", "text": "rechtliche Schritte" },
+                { "tokenId": "t6", "text": "vor." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Vorbehalten is separable: behalte in second position, vor at the end.",
+                "fr": "Vorbehalten est séparable : behalte en deuxième position, vor à la fin.",
+                "de": "Vorbehalten ist trennbar: behalte auf Position 2, vor am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "hiermit-beschwere",
+              "context": {
+                "roleId": "freund",
+                "text": "Wie sagst du im ersten Satz, worüber du dich beschwerst?"
+              },
+              "roleId": "kundin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Andernfalls behalte ich mir rechtliche Schritte vor."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Hiermit beschwere ich mich über die Lieferung vom 8. März."
+                },
+                { "optionId": "o3", "text": "Ich erwarte eine Erstattung bis zum 20. März." },
+                { "optionId": "o4", "text": "Im Anhang finden Sie ein Foto der Lampe." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "This sentence names the subject of the complaint: the delivery.",
+                "fr": "Cette phrase donne l’objet de la réclamation : la livraison.",
+                "de": "Dieser Satz nennt den Gegenstand der Beschwerde: die Lieferung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "leider-feststellen",
+              "context": { "roleId": "freund", "text": "Und welchen Mangel hat die Ware?" },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Im Anhang finden Sie eine Kopie der Rechnung." },
+                { "optionId": "o2", "text": "Ich erwarte eine Erstattung bis Ende April." },
+                {
+                  "optionId": "o3",
+                  "text": "Andernfalls behalte ich mir rechtliche Schritte vor."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Leider musste ich feststellen, dass der Bildschirm flackert."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The flickering screen is the defect he asks about.",
+                "fr": "L’écran qui clignote est le défaut sur lequel il l’interroge.",
+                "de": "Der flackernde Bildschirm ist der Mangel, nach dem er fragt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "im-anhang",
+              "context": {
+                "roleId": "freund",
+                "text": "Wie weist du in der E-Mail auf deine Belege hin?"
+              },
+              "roleId": "kundin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Im Anhang finden Sie die Rechnung und den Lieferschein."
+                },
+                { "optionId": "o2", "text": "Hiermit beschwere ich mich über den kaputten Stuhl." },
+                { "optionId": "o3", "text": "Ich fordere Sie auf, den Stuhl abzuholen." },
+                {
+                  "optionId": "o4",
+                  "text": "Leider musste ich feststellen, dass der Stuhl kaputt ist."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The invoice and the delivery note are her supporting documents.",
+                "fr": "La facture et le bon de livraison sont ses justificatifs.",
+                "de": "Die Rechnung und der Lieferschein sind ihre Belege."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "fordere-auf",
+              "context": {
+                "roleId": "freund",
+                "text": "Wie verlangst du, dass die Firma den Schrank abholt?"
+              },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Hiermit beschwere ich mich über den Schrank." },
+                {
+                  "optionId": "o2",
+                  "text": "Leider musste ich feststellen, dass der Schrank wackelt."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Ich fordere Sie auf, den Schrank bis Mittwoch abzuholen."
+                },
+                { "optionId": "o4", "text": "Ich erwarte eine Erstattung der Versandkosten." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Only this sentence demands that the wardrobe be collected.",
+                "fr": "Seule cette phrase exige que l’armoire soit enlevée.",
+                "de": "Nur dieser Satz verlangt die Abholung des Schranks."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "erwarte-erstattung",
+              "context": {
+                "roleId": "freund",
+                "text": "Wie schreibst du, dass du dein Geld zurückwillst?"
+              },
+              "roleId": "kundin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ich fordere Sie auf, mir ein neues Gerät zu schicken."
+                },
+                { "optionId": "o2", "text": "Ich erwarte eine Erstattung innerhalb von 14 Tagen." },
+                {
+                  "optionId": "o3",
+                  "text": "Leider musste ich feststellen, dass die Ware mangelhaft ist."
+                },
+                { "optionId": "o4", "text": "Im Anhang finden Sie Fotos der Ware." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Eine Erstattung is money back; a new device would be a replacement.",
+                "fr": "Eine Erstattung, c’est de l’argent rendu ; un nouvel appareil serait un remplacement.",
+                "de": "Bei einer Erstattung gibt es Geld zurück; ein neues Gerät wäre ein Ersatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "andernfalls-schritte",
+              "context": {
+                "roleId": "freund",
+                "text": "Wie machst du klar, was passiert, wenn niemand reagiert?"
+              },
+              "roleId": "kundin",
+              "options": [
+                { "optionId": "o1", "text": "Im Anhang finden Sie meine Bestellung." },
+                { "optionId": "o2", "text": "Hiermit beschwere ich mich über Ihren Kundendienst." },
+                { "optionId": "o3", "text": "Leider musste ich feststellen, dass ein Teil fehlt." },
+                { "optionId": "o4", "text": "Andernfalls behalte ich mir rechtliche Schritte vor." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Andernfalls introduces the consequence if there is no response.",
+                "fr": "Andernfalls introduit la conséquence en l’absence de réaction.",
+                "de": "Andernfalls leitet die Konsequenz ein, wenn keine Reaktion kommt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns. The first letters are given.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-mangel",
+              "wordId": "mangel",
+              "prompt": { "en": "defect (Man…)", "fr": "défaut (Man…)" },
+              "accepted": { "answers": ["der Mangel", "ein Mangel"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Mangel, plural die Mängel.",
+                "fr": "Nom masculin : der Mangel, pluriel die Mängel.",
+                "de": "Maskulines Nomen: der Mangel, Plural die Mängel."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-frist",
+              "wordId": "frist",
+              "prompt": { "en": "deadline (Fr…)", "fr": "délai (Fr…)" },
+              "accepted": { "answers": ["die Frist", "eine Frist"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Frist.",
+                "fr": "Nom féminin : die Frist.",
+                "de": "Feminines Nomen: die Frist."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-lieferschein",
+              "wordId": "lieferschein",
+              "prompt": { "en": "delivery note (Liefers…)", "fr": "bon de livraison (Liefers…)" },
+              "accepted": { "answers": ["der Lieferschein", "ein Lieferschein"] },
+              "answerExplanation": {
+                "en": "Masculine noun, like der Schein: der Lieferschein.",
+                "fr": "Nom masculin, comme der Schein : der Lieferschein.",
+                "de": "Maskulines Nomen, wie der Schein: der Lieferschein."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-ersatzlieferung",
+              "wordId": "ersatzlieferung",
+              "prompt": {
+                "en": "replacement delivery (Ersatzl…)",
+                "fr": "livraison de remplacement (Ersatzl…)"
+              },
+              "accepted": { "answers": ["die Ersatzlieferung", "eine Ersatzlieferung"] },
+              "answerExplanation": {
+                "en": "Feminine noun, like die Lieferung: die Ersatzlieferung.",
+                "fr": "Nom féminin, comme die Lieferung : die Ersatzlieferung.",
+                "de": "Feminines Nomen, wie die Lieferung: die Ersatzlieferung."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-mangelhaft",
+              "wordId": "mangelhaft",
+              "prompt": {
+                "en": "defective (adjective, mang…)",
+                "fr": "défectueux (adjectif, mang…)"
+              },
+              "accepted": { "answers": ["mangelhaft", "mangelbehaftet"] },
+              "answerExplanation": {
+                "en": "Adjective from der Mangel: mangelhaft.",
+                "fr": "Adjectif dérivé de der Mangel : mangelhaft.",
+                "de": "Adjektiv zu der Mangel: mangelhaft."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "hiermit-beschwere",
+              "context": {
+                "roleId": "freund",
+                "text": "Dein Paket kam drei Wochen zu spät. Wie beginnst du die E-Mail?"
+              },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Hiermit" },
+                { "tokenId": "t2", "text": "beschwere ich" },
+                { "tokenId": "t3", "text": "mich" },
+                { "tokenId": "t4", "text": "über" },
+                { "tokenId": "t5", "text": "die verspätete Lieferung." },
+                { "tokenId": "t6", "text": "mir" },
+                { "tokenId": "t7", "text": "von" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Sich beschweren takes mich (accusative) and the preposition über.",
+                "fr": "Sich beschweren se construit avec mich (accusatif) et la préposition über.",
+                "de": "Sich beschweren steht mit mich (Akkusativ) und der Präposition über."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "leider-feststellen",
+              "context": {
+                "roleId": "freund",
+                "text": "Die Kopfhörer sind kaputt? Wie schreibst du das?"
+              },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Leider" },
+                { "tokenId": "t2", "text": "musste ich" },
+                { "tokenId": "t3", "text": "feststellen," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "die Kopfhörer" },
+                { "tokenId": "t6", "text": "defekt sind." },
+                { "tokenId": "t7", "text": "das" },
+                { "tokenId": "t8", "text": "festgestellt," }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Musste needs the infinitive feststellen; the conjunction is dass with ss.",
+                "fr": "Musste demande l’infinitif feststellen ; la conjonction est dass avec ss.",
+                "de": "Musste braucht den Infinitiv feststellen; die Konjunktion ist dass mit ss."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "fordere-auf",
+              "context": {
+                "roleId": "freund",
+                "text": "Was soll die Firma mit dem falschen Teppich machen?"
+              },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich fordere" },
+                { "tokenId": "t2", "text": "Sie" },
+                { "tokenId": "t3", "text": "auf," },
+                { "tokenId": "t4", "text": "den falschen Teppich" },
+                { "tokenId": "t5", "text": "abzuholen." },
+                { "tokenId": "t6", "text": "Ihnen" },
+                { "tokenId": "t7", "text": "abholen." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Auffordern takes the accusative Sie and an infinitive with zu: abzuholen.",
+                "fr": "Auffordern demande l’accusatif Sie et un infinitif avec zu : abzuholen.",
+                "de": "Auffordern verlangt den Akkusativ Sie und einen Infinitiv mit zu: abzuholen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "andernfalls-schritte",
+              "context": {
+                "roleId": "freund",
+                "text": "Welche Frist setzt du, und womit drohst du?"
+              },
+              "roleId": "kundin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Zahlen Sie" },
+                { "tokenId": "t2", "text": "bis zum 10. Oktober." },
+                { "tokenId": "t3", "text": "Andernfalls" },
+                { "tokenId": "t4", "text": "behalte ich" },
+                { "tokenId": "t5", "text": "mir" },
+                { "tokenId": "t6", "text": "rechtliche Schritte" },
+                { "tokenId": "t7", "text": "vor." },
+                { "tokenId": "t8", "text": "mich" },
+                { "tokenId": "t9", "text": "auf." }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The deadline comes first. Sich etwas vorbehalten takes the dative mir and the prefix vor.",
+                "fr": "Le délai vient d’abord. Sich etwas vorbehalten demande le datif mir et le préfixe vor.",
+                "de": "Zuerst kommt die Frist. Sich etwas vorbehalten steht mit dem Dativ mir und dem Präfix vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "freund",
+                  "before": "Die neue Kaffeemaschine ist schon kaputt? Dann schreib dem Händler!",
+                  "translation": {
+                    "en": "The new coffee machine is broken already? Then write to the retailer!",
+                    "fr": "La nouvelle machine à café est déjà en panne ? Alors écris au commerçant !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "kundin",
+                  "before": "Mein erster Satz:",
+                  "translation": {
+                    "en": "My first sentence: I am writing to complain about the coffee machine that you delivered on 2 September.",
+                    "fr": "Ma première phrase : Par la présente, je souhaite me plaindre de la machine à café que vous avez livrée le 2 septembre."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "hiermit-beschwere",
+                    "accepted": {
+                      "answers": [
+                        "Hiermit beschwere ich mich über",
+                        "Ich beschwere mich hiermit über"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The formal opening: Hiermit beschwere ich mich über + accusative.",
+                      "fr": "Le début formel : Hiermit beschwere ich mich über + accusatif.",
+                      "de": "Der formelle Einstieg: Hiermit beschwere ich mich über + Akkusativ."
+                    }
+                  },
+                  "after": "die Kaffeemaschine, die Sie am 2. September geliefert haben. (hiermit, sich beschweren)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "freund",
+                  "before": "Sehr gut. Und was stimmt mit der Maschine nicht?",
+                  "translation": {
+                    "en": "Very good. And what is wrong with the machine?",
+                    "fr": "Très bien. Et qu’est-ce qui ne va pas avec la machine ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "kundin",
+                  "before": "",
+                  "translation": {
+                    "en": "Unfortunately, I discovered that the machine does not heat the water.",
+                    "fr": "J’ai malheureusement dû constater que la machine ne chauffe pas l’eau."
+                  },
+                  "gap": {
+                    "gapId": "gap-4",
+                    "expressionId": "leider-feststellen",
+                    "accepted": {
+                      "answers": [
+                        "Leider musste ich feststellen",
+                        "Ich musste leider feststellen",
+                        "Leider muss ich feststellen",
+                        "Ich muss leider feststellen",
+                        "Leider habe ich feststellen müssen",
+                        "Ich habe leider feststellen müssen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The defect is introduced with Leider musste ich feststellen, dass …",
+                      "fr": "On introduit le défaut avec Leider musste ich feststellen, dass …",
+                      "de": "Den Mangel leitet man mit Leider musste ich feststellen, dass … ein."
+                    }
+                  },
+                  "after": ", dass die Maschine das Wasser nicht erhitzt. (leider, müssen, feststellen)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "freund",
+                  "before": "Womit kannst du das beweisen?",
+                  "translation": {
+                    "en": "How can you prove that?",
+                    "fr": "Comment peux-tu le prouver ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "kundin",
+                  "before": "",
+                  "translation": {
+                    "en": "Please find attached a video and the invoice.",
+                    "fr": "Vous trouverez en pièce jointe une vidéo et la facture."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "im-anhang",
+                    "accepted": { "answers": ["Im Anhang finden Sie", "Sie finden im Anhang"] },
+                    "answerExplanation": {
+                      "en": "Attached files are announced with Im Anhang finden Sie …",
+                      "fr": "On annonce les fichiers joints avec Im Anhang finden Sie …",
+                      "de": "Auf angehängte Dateien weist man mit Im Anhang finden Sie … hin."
+                    }
+                  },
+                  "after": "ein Video und die Rechnung. (Anhang, finden)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "freund",
+                  "before": "Die Maschine ist schwer. Wer bringt sie zurück?",
+                  "translation": {
+                    "en": "The machine is heavy. Who is going to take it back?",
+                    "fr": "La machine est lourde. Qui va la rapporter ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "kundin",
+                  "before": "Die Firma muss kommen:",
+                  "translation": {
+                    "en": "The company has to come: I call upon you to collect the machine by 20 September.",
+                    "fr": "L’entreprise doit venir : Je vous demande instamment de venir chercher la machine d’ici le 20 septembre."
+                  },
+                  "gap": {
+                    "gapId": "gap-8",
+                    "expressionId": "fordere-auf",
+                    "accepted": {
+                      "answers": [
+                        "Ich fordere Sie auf",
+                        "Hiermit fordere ich Sie auf",
+                        "Ich fordere Sie hiermit auf",
+                        "Ich fordere Sie dazu auf",
+                        "Hiermit fordere ich Sie dazu auf",
+                        "Ich fordere Sie hiermit dazu auf"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "A firm demand: Ich fordere Sie auf + infinitive with zu.",
+                      "fr": "Une exigence ferme : Ich fordere Sie auf + infinitif avec zu.",
+                      "de": "Eine nachdrückliche Forderung: Ich fordere Sie auf + Infinitiv mit zu."
+                    }
+                  },
+                  "after": ", die Maschine bis zum 20. September abzuholen. (auffordern)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "freund",
+                  "before": "Und was ist mit deinem Geld?",
+                  "translation": {
+                    "en": "And what about your money?",
+                    "fr": "Et ton argent, alors ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "kundin",
+                  "before": "",
+                  "translation": {
+                    "en": "I expect a refund of the purchase price by 30 September.",
+                    "fr": "J’attends un remboursement du prix d’achat d’ici le 30 septembre."
+                  },
+                  "gap": {
+                    "gapId": "gap-10",
+                    "expressionId": "erwarte-erstattung",
+                    "accepted": {
+                      "answers": [
+                        "Ich erwarte eine Erstattung",
+                        "Ich erwarte die Erstattung",
+                        "Ich erwarte von Ihnen eine Erstattung",
+                        "Ich erwarte von Ihnen die Erstattung"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She wants her money back: Ich erwarte eine Erstattung.",
+                      "fr": "Elle veut récupérer son argent : Ich erwarte eine Erstattung.",
+                      "de": "Sie will ihr Geld zurück: Ich erwarte eine Erstattung."
+                    }
+                  },
+                  "after": "des Kaufpreises bis zum 30. September. (erwarten, Erstattung)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "freund",
+                  "before": "Und was schreibst du für den Fall, dass die Firma nicht zahlt?",
+                  "translation": {
+                    "en": "And what do you write in case the company doesn’t pay?",
+                    "fr": "Et qu’est-ce que tu écris au cas où l’entreprise ne paierait pas ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "kundin",
+                  "before": "Das steht ganz am Ende:",
+                  "translation": {
+                    "en": "That comes right at the end: Otherwise, I reserve the right to take legal action.",
+                    "fr": "C’est tout à la fin : À défaut, je me réserve le droit d’engager des poursuites."
+                  },
+                  "gap": {
+                    "gapId": "gap-12",
+                    "expressionId": "andernfalls-schritte",
+                    "accepted": {
+                      "answers": [
+                        "Andernfalls behalte ich mir rechtliche Schritte vor",
+                        "Ich behalte mir andernfalls rechtliche Schritte vor"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The formal warning: Andernfalls behalte ich mir rechtliche Schritte vor.",
+                      "fr": "L’avertissement formel : Andernfalls behalte ich mir rechtliche Schritte vor.",
+                      "de": "Die formelle Warnung: Andernfalls behalte ich mir rechtliche Schritte vor."
+                    }
+                  },
+                  "after": ". (andernfalls, sich vorbehalten, rechtliche Schritte)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-handling-an-angry-customer",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "« C’est inadmissible ! » : calmer un client mécontent",
+  "objective": {
+    "en": "Defuse an unhappy customer’s anger, take charge of the problem and offer a solution or a goodwill gesture.",
+    "fr": "Désamorcer la colère d’un client mécontent, prendre son problème en charge et proposer une solution ou un geste commercial.",
+    "de": "Die Wut eines unzufriedenen Kunden entschärfen, sich des Problems annehmen und eine Lösung oder Kulanz anbieten."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:53:01.240Z",
+    "inputHashes": { "outline": "941256fe2d5419e372fdaef9a5d83b57f1bd057373fdcda1b0e09be529ef82cd" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "In an appliance shop, a furious customer complains to the manager, who calms her down and finds a solution.",
+    "fr": "Dans un magasin d’électroménager, une cliente furieuse se plaint au responsable, qui l’apaise et trouve une solution.",
+    "de": "In einem Elektrogeschäft beschwert sich eine wütende Kundin beim Filialleiter, der sie beruhigt und eine Lösung findet."
+  },
+  "coverageNotes": {
+    "en": "Defusing anger (Je comprends tout à fait votre agacement, Vous êtes en droit d’attendre), taking charge (Je m’en charge personnellement), offering a solution or a goodwill gesture (Voici ce que je peux vous proposer, À titre de geste commercial) and checking that it suits the customer.",
+    "fr": "Désamorcer la colère (Je comprends tout à fait votre agacement, Vous êtes en droit d’attendre), prendre en charge (Je m’en charge personnellement), proposer une solution ou un geste commercial (Voici ce que je peux vous proposer, À titre de geste commercial) et vérifier l’accord du client.",
+    "de": "Wut entschärfen (Je comprends tout à fait votre agacement, Vous êtes en droit d’attendre), Verantwortung übernehmen (Je m’en charge personnellement), eine Lösung oder Kulanz anbieten (Voici ce que je peux vous proposer, À titre de geste commercial) und das Einverständnis prüfen."
+  },
+  "prerequisites": [
+    {
+      "en": "Basic customer relations vocabulary: a complaint, a goodwill gesture.",
+      "fr": "Le vocabulaire de base de la relation client : une réclamation, un geste commercial.",
+      "de": "Grundwortschatz der Kundenbetreuung: Reklamation, Kulanz."
+    }
+  ],
+  "roles": [
+    {
+      "id": "cliente",
+      "label": "la cliente",
+      "translation": { "en": "the customer", "de": "die Kundin" }
+    },
+    {
+      "id": "responsable",
+      "label": "le responsable du magasin",
+      "translation": { "en": "the shop manager", "de": "der Filialleiter" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "je-comprends",
+      "text": "Je comprends tout à fait votre agacement.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I completely understand your annoyance."],
+        "de": ["Ich verstehe Ihre Verärgerung vollkommen."]
+      },
+      "explanation": {
+        "en": "Acknowledges the customer’s feelings before you talk about solutions. Formal (vous).",
+        "fr": "Reconnaît l’émotion du client avant de parler de solutions. Formel (vous).",
+        "de": "Erkennt die Gefühle des Kunden an, bevor du über Lösungen sprichst. Formell (vous)."
+      },
+      "example": {
+        "text": "Je comprends tout à fait votre agacement, monsieur, et je vais vous aider.",
+        "translation": {
+          "en": "I completely understand your annoyance, sir, and I’m going to help you.",
+          "de": "Ich verstehe Ihre Verärgerung vollkommen und werde Ihnen helfen."
+        }
+      }
+    },
+    {
+      "id": "en-droit",
+      "text": "Vous êtes en droit d’attendre",
+      "openEnd": true,
+      "translations": {
+        "en": ["You are entitled to expect"],
+        "de": ["Sie dürfen zu Recht erwarten"]
+      },
+      "explanation": {
+        "en": "Admits that the customer’s demand is legitimate: être en droit de + infinitive. Formal.",
+        "fr": "Admet que l’exigence du client est légitime : être en droit de + infinitif. Soutenu.",
+        "de": "Räumt ein, dass die Forderung des Kunden berechtigt ist: être en droit de + Infinitiv. Gehoben."
+      },
+      "example": {
+        "text": "Vous êtes en droit d’attendre un service irréprochable.",
+        "translation": {
+          "en": "You are entitled to expect impeccable service.",
+          "de": "Sie dürfen zu Recht einen tadellosen Service erwarten."
+        }
+      }
+    },
+    {
+      "id": "je-men-charge",
+      "text": "Je m’en charge personnellement.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’ll take care of it personally."],
+        "de": ["Ich kümmere mich persönlich darum."]
+      },
+      "explanation": {
+        "en": "Reassures the customer that one person is taking responsibility. En stands for the problem: se charger de.",
+        "fr": "Rassure le client : une personne précise prend la responsabilité. En remplace le problème : se charger de.",
+        "de": "Beruhigt den Kunden: Eine bestimmte Person übernimmt die Verantwortung. En steht für das Problem: se charger de."
+      },
+      "example": {
+        "text": "Votre dossier n’a pas avancé ? Je m’en charge personnellement.",
+        "translation": {
+          "en": "Your case hasn’t moved forward? I’ll take care of it personally.",
+          "de": "Ihr Fall ist nicht vorangekommen? Ich kümmere mich persönlich darum."
+        }
+      }
+    },
+    {
+      "id": "voici-ce-que",
+      "text": "Voici ce que je peux vous proposer",
+      "openEnd": true,
+      "translations": {
+        "en": ["Here is what I can offer you"],
+        "de": ["Folgendes kann ich Ihnen anbieten"]
+      },
+      "explanation": {
+        "en": "Moves from the complaint to the solution, and announces one or more concrete offers.",
+        "fr": "Fait passer de la plainte à la solution et annonce une ou plusieurs offres concrètes.",
+        "de": "Leitet von der Beschwerde zur Lösung über und kündigt ein oder mehrere konkrete Angebote an."
+      },
+      "example": {
+        "text": "Voici ce que je peux vous proposer : un échange immédiat ou un remboursement.",
+        "translation": {
+          "en": "Here is what I can offer you: an immediate exchange or a refund.",
+          "de": "Folgendes kann ich Ihnen anbieten: einen sofortigen Umtausch oder eine Rückerstattung."
+        }
+      }
+    },
+    {
+      "id": "a-titre-de",
+      "text": "À titre de geste commercial",
+      "openEnd": true,
+      "translations": { "en": ["As a goodwill gesture"], "de": ["Aus Kulanz"] },
+      "explanation": {
+        "en": "Introduces something extra offered to keep the customer happy: a discount, a voucher, free delivery.",
+        "fr": "Introduit un avantage offert pour satisfaire le client : une remise, un bon d’achat, la livraison gratuite.",
+        "de": "Leitet ein Entgegenkommen ein, das den Kunden zufriedenstellen soll: Rabatt, Gutschein, Gratislieferung."
+      },
+      "example": {
+        "text": "À titre de geste commercial, nous vous offrons la livraison.",
+        "translation": {
+          "en": "As a goodwill gesture, we are giving you free delivery.",
+          "de": "Aus Kulanz schenken wir Ihnen die Lieferung."
+        }
+      }
+    },
+    {
+      "id": "vous-conviendrait",
+      "text": "Est-ce que cette solution vous conviendrait ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Would this solution suit you?"],
+        "de": ["Wäre diese Lösung für Sie in Ordnung?"]
+      },
+      "explanation": {
+        "en": "Checks that the customer agrees. The conditional leaves them free to say no.",
+        "fr": "Vérifie l’accord du client. Le conditionnel lui laisse la liberté de refuser.",
+        "de": "Prüft, ob der Kunde einverstanden ist. Der Konditional lässt ihm die Freiheit abzulehnen."
+      },
+      "example": {
+        "text": "Nous pourrions passer jeudi matin. Est-ce que cette solution vous conviendrait ?",
+        "translation": {
+          "en": "We could come on Thursday morning. Would this solution suit you?",
+          "de": "Wir könnten am Donnerstagvormittag kommen. Wäre diese Lösung für Sie in Ordnung?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "defaillance",
+      "term": "défaillance",
+      "teachingForm": "une défaillance",
+      "translations": { "en": ["failure", "malfunction"], "de": ["Ausfall", "Versagen"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: the failure of a device, a system or a service. More formal than une panne.",
+        "fr": "Nom féminin : le mauvais fonctionnement d’un appareil, d’un système ou d’un service. Plus soutenu qu’une panne.",
+        "de": "Feminines Nomen: das Versagen eines Geräts, eines Systems oder eines Dienstes. Gehobener als une panne."
+      },
+      "example": {
+        "text": "Cette erreur est due à une défaillance de notre système informatique.",
+        "translation": {
+          "en": "This error is due to a failure of our computer system.",
+          "de": "Dieser Fehler ist auf einen Ausfall unseres Computersystems zurückzuführen."
+        }
+      }
+    },
+    {
+      "id": "negligence",
+      "term": "négligence",
+      "teachingForm": "une négligence",
+      "translations": { "en": ["carelessness", "negligence"], "de": ["Nachlässigkeit"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a lack of care, or a mistake caused by it.",
+        "fr": "Nom féminin : un manque de soin, ou une faute qui en résulte.",
+        "de": "Feminines Nomen: mangelnde Sorgfalt oder ein Fehler, der daraus entsteht."
+      },
+      "example": {
+        "text": "Ce retard est le résultat d’une négligence de notre part.",
+        "translation": {
+          "en": "This delay is the result of carelessness on our part.",
+          "de": "Diese Verspätung ist die Folge einer Nachlässigkeit unsererseits."
+        }
+      }
+    },
+    {
+      "id": "desagrement",
+      "term": "désagrément",
+      "teachingForm": "un désagrément",
+      "translations": { "en": ["inconvenience"], "de": ["Unannehmlichkeit"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: a formal word for the trouble caused to a customer.",
+        "fr": "Nom masculin : un mot soutenu pour la gêne causée à un client.",
+        "de": "Maskulines Nomen: ein gehobenes Wort für den Ärger, der einem Kunden entsteht."
+      },
+      "example": {
+        "text": "Nous regrettons sincèrement ce désagrément.",
+        "translation": {
+          "en": "We sincerely regret this inconvenience.",
+          "de": "Wir bedauern diese Unannehmlichkeit aufrichtig."
+        }
+      }
+    },
+    {
+      "id": "dedommagement",
+      "term": "dédommagement",
+      "teachingForm": "un dédommagement",
+      "translations": { "en": ["compensation"], "de": ["Entschädigung"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: what is given to make up for harm or loss, in money or otherwise.",
+        "fr": "Nom masculin : ce qu’on donne pour réparer un préjudice, en argent ou autrement.",
+        "de": "Maskulines Nomen: was man zum Ausgleich eines Schadens gibt, in Geld oder in anderer Form."
+      },
+      "example": {
+        "text": "La cliente réclame un dédommagement.",
+        "translation": {
+          "en": "The customer is demanding compensation.",
+          "de": "Die Kundin fordert eine Entschädigung."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

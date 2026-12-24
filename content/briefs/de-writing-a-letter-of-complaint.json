@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 2,
+  "id": "de-writing-a-letter-of-complaint",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine schriftliche Beschwerde verfassen",
+  "objective": {
+    "en": "Complain in writing about a faulty delivery, describe the defect, refer to evidence and demand a solution by a deadline.",
+    "fr": "Te plaindre par écrit d’une livraison défectueuse, décrire le défaut, renvoyer à des preuves et exiger une solution dans un délai.",
+    "de": "Dich schriftlich über eine mangelhafte Lieferung beschweren, den Mangel beschreiben, auf Belege hinweisen und eine Lösung mit Frist fordern."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:19:41.655Z",
+    "inputHashes": { "outline": "a2e2cb36627c6814cee4c19ffd13c7676fb7b030430d5547628cbd332843cf56" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "A customer is writing a complaint to a retailer by e-mail; she reads her sentences aloud to a friend, who helps her.",
+    "fr": "Une cliente écrit une réclamation à un commerçant par e-mail ; elle lit ses phrases à voix haute à un ami qui l’aide.",
+    "de": "Eine Kundin schreibt eine Beschwerde per E-Mail an einen Händler; sie liest ihre Sätze einem Freund vor, der ihr hilft."
+  },
+  "coverageNotes": {
+    "en": "The expressions follow the order of a complaint: reason for writing (Hiermit beschwere ich mich über), defect (Leider musste ich feststellen), evidence (Im Anhang finden Sie), demands (Ich fordere Sie auf, Ich erwarte eine Erstattung) and consequence (Andernfalls behalte ich mir rechtliche Schritte vor).",
+    "fr": "Les expressions suivent l’ordre d’une réclamation : motif (Hiermit beschwere ich mich über), défaut (Leider musste ich feststellen), preuves (Im Anhang finden Sie), exigences (Ich fordere Sie auf, Ich erwarte eine Erstattung) et conséquence (Andernfalls behalte ich mir rechtliche Schritte vor).",
+    "de": "Die Ausdrücke folgen dem Aufbau einer Beschwerde: Anlass (Hiermit beschwere ich mich über), Mangel (Leider musste ich feststellen), Belege (Im Anhang finden Sie), Forderungen (Ich fordere Sie auf, Ich erwarte eine Erstattung) und Konsequenz (Andernfalls behalte ich mir rechtliche Schritte vor)."
+  },
+  "prerequisites": [
+    {
+      "en": "Infinitive clauses with zu and clauses with dass",
+      "fr": "Les infinitives avec zu et les subordonnées avec dass",
+      "de": "Infinitivsätze mit zu und Nebensätze mit dass"
+    }
+  ],
+  "roles": [
+    {
+      "id": "kundin",
+      "label": "die Kundin",
+      "translation": { "en": "the customer", "fr": "la cliente" }
+    },
+    { "id": "freund", "label": "der Freund", "translation": { "en": "the friend", "fr": "l’ami" } }
+  ],
+  "expressions": [
+    {
+      "id": "hiermit-beschwere",
+      "text": "Hiermit beschwere ich mich über",
+      "openEnd": true,
+      "translations": {
+        "en": ["I am writing to complain about"],
+        "fr": ["Par la présente, je souhaite me plaindre de"]
+      },
+      "explanation": {
+        "en": "A formal opening that states the reason for writing at once: über + accusative.",
+        "fr": "Un début formel qui donne tout de suite le motif de la lettre : über + accusatif.",
+        "de": "Ein formeller Einstieg, der sofort den Anlass nennt: über + Akkusativ."
+      },
+      "example": {
+        "text": "Hiermit beschwere ich mich über Ihre Lieferung vom 3. Mai.",
+        "translation": {
+          "en": "I am writing to complain about your delivery of 3 May.",
+          "fr": "Par la présente, je souhaite me plaindre de votre livraison du 3 mai."
+        }
+      }
+    },
+    {
+      "id": "leider-feststellen",
+      "text": "Leider musste ich feststellen",
+      "openEnd": true,
+      "translations": {
+        "en": ["Unfortunately, I discovered"],
+        "fr": ["J’ai malheureusement dû constater"]
+      },
+      "explanation": {
+        "en": "Introduces the defect in a factual, formal tone. A clause with dass usually follows.",
+        "fr": "Introduit le défaut sur un ton neutre et formel. Une subordonnée avec dass suit en général.",
+        "de": "Leitet den Mangel sachlich und formell ein. Meist folgt ein Nebensatz mit dass."
+      },
+      "example": {
+        "text": "Leider musste ich feststellen, dass zwei Teller zerbrochen sind.",
+        "translation": {
+          "en": "Unfortunately, I discovered that two plates are broken.",
+          "fr": "J’ai malheureusement dû constater que deux assiettes sont cassées."
+        }
+      }
+    },
+    {
+      "id": "im-anhang",
+      "text": "Im Anhang finden Sie",
+      "openEnd": true,
+      "translations": { "en": ["Please find attached"], "fr": ["Vous trouverez en pièce jointe"] },
+      "explanation": {
+        "en": "Refers to files attached to a formal e-mail, such as photos or an invoice.",
+        "fr": "Renvoie aux fichiers joints à un e-mail formel, par exemple des photos ou une facture.",
+        "de": "Weist auf Dateien hin, die an einer formellen E-Mail hängen, etwa Fotos oder eine Rechnung."
+      },
+      "example": {
+        "text": "Im Anhang finden Sie Fotos der beschädigten Ware.",
+        "translation": {
+          "en": "Please find attached photos of the damaged goods.",
+          "fr": "Vous trouverez en pièce jointe des photos de la marchandise endommagée."
+        }
+      }
+    },
+    {
+      "id": "fordere-auf",
+      "text": "Ich fordere Sie auf",
+      "openEnd": true,
+      "translations": {
+        "en": ["I call upon you", "I demand that you"],
+        "fr": ["Je vous demande instamment", "Je vous somme"]
+      },
+      "explanation": {
+        "en": "A firm, formal demand. After the comma comes an infinitive with zu.",
+        "fr": "Une exigence ferme et formelle. Après la virgule vient un infinitif avec zu.",
+        "de": "Eine nachdrückliche, formelle Forderung. Nach dem Komma folgt ein Infinitiv mit zu."
+      },
+      "example": {
+        "text": "Ich fordere Sie auf, die defekte Lampe abzuholen.",
+        "translation": {
+          "en": "I call upon you to collect the faulty lamp.",
+          "fr": "Je vous demande instamment de venir chercher la lampe défectueuse."
+        }
+      }
+    },
+    {
+      "id": "erwarte-erstattung",
+      "text": "Ich erwarte eine Erstattung",
+      "openEnd": true,
+      "translations": { "en": ["I expect a refund"], "fr": ["J’attends un remboursement"] },
+      "explanation": {
+        "en": "Says clearly that you want your money back. Add a date with bis zum.",
+        "fr": "Dit clairement que tu veux récupérer ton argent. Ajoute une date avec bis zum.",
+        "de": "Sagt klar, dass du dein Geld zurückwillst. Ergänze ein Datum mit bis zum."
+      },
+      "example": {
+        "text": "Ich erwarte eine Erstattung bis zum 30. Juni.",
+        "translation": {
+          "en": "I expect a refund by 30 June.",
+          "fr": "J’attends un remboursement d’ici le 30 juin."
+        }
+      }
+    },
+    {
+      "id": "andernfalls-schritte",
+      "text": "Andernfalls behalte ich mir rechtliche Schritte vor.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Otherwise, I reserve the right to take legal action."],
+        "fr": ["À défaut, je me réserve le droit d’engager des poursuites."]
+      },
+      "explanation": {
+        "en": "A formal warning after a deadline: sich (dative) etwas vorbehalten.",
+        "fr": "Un avertissement formel après un délai : sich (datif) etwas vorbehalten.",
+        "de": "Eine formelle Warnung nach einer Frist: sich (Dativ) etwas vorbehalten."
+      },
+      "example": {
+        "text": "Ich erwarte Ihre Antwort bis zum 15. Juni. Andernfalls behalte ich mir rechtliche Schritte vor.",
+        "translation": {
+          "en": "I expect your reply by 15 June. Otherwise, I reserve the right to take legal action.",
+          "fr": "J’attends votre réponse d’ici le 15 juin. À défaut, je me réserve le droit d’engager des poursuites."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "mangel",
+      "term": "Mangel",
+      "teachingForm": "der Mangel",
+      "translations": { "en": ["defect", "fault"], "fr": ["défaut"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, plural die Mängel: something wrong with the goods.",
+        "fr": "Nom masculin, pluriel die Mängel : ce qui ne va pas dans la marchandise.",
+        "de": "Maskulines Nomen, Plural die Mängel: etwas, was an der Ware nicht stimmt."
+      },
+      "example": {
+        "text": "Der Mangel war sofort sichtbar.",
+        "translation": {
+          "en": "The defect was visible immediately.",
+          "fr": "Le défaut était tout de suite visible."
+        }
+      }
+    },
+    {
+      "id": "frist",
+      "term": "Frist",
+      "teachingForm": "die Frist",
+      "translations": { "en": ["deadline", "time limit"], "fr": ["délai"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun. You set someone a deadline: jemandem eine Frist setzen.",
+        "fr": "Nom féminin. On fixe un délai à quelqu’un : jemandem eine Frist setzen.",
+        "de": "Feminines Nomen. Feste Verbindung: jemandem eine Frist setzen."
+      },
+      "example": {
+        "text": "Die Frist endet am 30. Juni.",
+        "translation": { "en": "The deadline is 30 June.", "fr": "Le délai prend fin le 30 juin." }
+      }
+    },
+    {
+      "id": "lieferschein",
+      "term": "Lieferschein",
+      "teachingForm": "der Lieferschein",
+      "translations": { "en": ["delivery note"], "fr": ["bon de livraison"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, like der Schein: the paper listing what was delivered.",
+        "fr": "Nom masculin, comme der Schein : le papier qui indique ce qui a été livré.",
+        "de": "Maskulines Nomen, wie der Schein: das Papier, auf dem die gelieferte Ware steht."
+      },
+      "example": {
+        "text": "Der Lieferschein lag im Paket.",
+        "translation": {
+          "en": "The delivery note was in the parcel.",
+          "fr": "Le bon de livraison était dans le colis."
+        }
+      }
+    },
+    {
+      "id": "ersatzlieferung",
+      "term": "Ersatzlieferung",
+      "teachingForm": "die Ersatzlieferung",
+      "translations": { "en": ["replacement delivery"], "fr": ["livraison de remplacement"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun, like die Lieferung: new goods sent in place of the faulty ones.",
+        "fr": "Nom féminin, comme die Lieferung : une marchandise neuve envoyée à la place de la défectueuse.",
+        "de": "Feminines Nomen, wie die Lieferung: neue Ware anstelle der mangelhaften."
+      },
+      "example": {
+        "text": "Die Ersatzlieferung kam eine Woche später.",
+        "translation": {
+          "en": "The replacement delivery came a week later.",
+          "fr": "La livraison de remplacement est arrivée une semaine plus tard."
+        }
+      }
+    },
+    {
+      "id": "mangelhaft",
+      "term": "mangelhaft",
+      "teachingForm": "mangelhaft",
+      "translations": { "en": ["defective", "faulty"], "fr": ["défectueux"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Formal adjective from der Mangel: the goods have a defect.",
+        "fr": "Adjectif formel dérivé de der Mangel : la marchandise a un défaut.",
+        "de": "Formelles Adjektiv zu der Mangel: Die Ware hat einen Mangel."
+      },
+      "example": {
+        "text": "Die gelieferte Ware ist mangelhaft.",
+        "translation": {
+          "en": "The goods delivered are defective.",
+          "fr": "La marchandise livrée est défectueuse."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

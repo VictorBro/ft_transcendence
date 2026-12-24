@@ -1,0 +1,1532 @@
+{
+  "schemaVersion": 2,
+  "id": "de-writing-a-forum-post",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Einen Forumsbeitrag mit eigener Meinung schreiben",
+  "objective": {
+    "en": "Take a position on a controversial question in an online forum, support your opinion with examples and respond to what others have written.",
+    "fr": "Prendre position sur une question controversée dans un forum en ligne, appuyer ton opinion par des exemples et réagir aux messages des autres.",
+    "de": "In einem Onlineforum zu einer Streitfrage Stellung nehmen, die eigene Meinung mit Beispielen stützen und auf andere eingehen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:26:10.218Z",
+    "inputHashes": {
+      "outline": "12065964675706b8ea5bf43aca4b432aa2ee8459b7363f07d7f24fc9afb306eb",
+      "brief": "9e65259e47293bb69d14bba9649044f36831a97bbfb2a9e53e98b10b1835ff93"
+    }
+  },
+  "kind": "functions",
+  "theme": "free_time",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["beitrag", "streitfrage", "verbot", "uebertrieben"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "ich-persoenlich",
+                "anders-als",
+                "aus-erfahrung",
+                "bestes-beispiel",
+                "punkt-recht",
+                "mich-interessieren"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "jonas",
+                  "text": "Hallo zusammen! Mein erster Beitrag hier: Brauchen wir auf Konzerten ein Handyverbot?",
+                  "translation": {
+                    "en": "Hello everyone! My first post here: do we need a mobile phone ban at concerts?",
+                    "fr": "Bonjour à tous ! Mon premier message ici : faut-il interdire les portables aux concerts ?"
+                  },
+                  "note": {
+                    "en": "Hallo zusammen greets a whole group. A clear question opens the discussion.",
+                    "fr": "Hallo zusammen salue tout un groupe. Une question claire ouvre la discussion.",
+                    "de": "Hallo zusammen begrüßt eine ganze Gruppe. Eine klare Frage eröffnet die Diskussion."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "lena",
+                  "text": "Gute Streitfrage! Ich persönlich halte das für übertrieben.",
+                  "translation": {
+                    "en": "Good controversial question! I personally consider that exaggerated.",
+                    "fr": "Bonne question, elle fait débat ! Personnellement, je trouve cela exagéré."
+                  },
+                  "note": {
+                    "en": "Persönlich stresses that this is her own view and that others may see it differently.",
+                    "fr": "Persönlich souligne que c’est son propre avis et que d’autres peuvent penser autrement.",
+                    "de": "Persönlich betont, dass es ihre eigene Sicht ist und andere es anders sehen können."
+                  },
+                  "expressionIds": ["ich-persoenlich"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "jonas",
+                  "text": "Warum? Mia schreibt, dass die vielen Handys die Stimmung zerstören.",
+                  "translation": {
+                    "en": "Why? Mia writes that all those phones ruin the atmosphere.",
+                    "fr": "Pourquoi ? Mia écrit que tous ces portables gâchent l’ambiance."
+                  },
+                  "note": {
+                    "en": "Jonas takes up what another user has written.",
+                    "fr": "Jonas reprend ce qu’une autre utilisatrice a écrit.",
+                    "de": "Jonas greift auf, was eine andere Nutzerin geschrieben hat."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "lena",
+                  "text": "Anders als Mia sehe ich da keine Gefahr. Ein kurzes Video stört doch niemanden.",
+                  "translation": {
+                    "en": "Unlike Mia, I see no danger there. A short video doesn’t bother anyone, after all.",
+                    "fr": "Contrairement à Mia, je n’y vois aucun danger. Une courte vidéo ne dérange personne, après tout."
+                  },
+                  "note": {
+                    "en": "After Anders als Mia the verb comes directly: sehe ich.",
+                    "fr": "Après Anders als Mia, le verbe suit directement : sehe ich.",
+                    "de": "Nach Anders als Mia folgt direkt das Verb: sehe ich."
+                  },
+                  "expressionIds": ["anders-als"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "jonas",
+                  "text": "Ein kurzes nicht. Aus eigener Erfahrung weiß ich aber, dass viele das ganze Konzert filmen.",
+                  "translation": {
+                    "en": "A short one doesn’t. But I know from my own experience that many people film the whole concert.",
+                    "fr": "Une courte, non. Mais je sais par expérience que beaucoup filment tout le concert."
+                  },
+                  "note": {
+                    "en": "Jonas supports his view with what he has seen himself.",
+                    "fr": "Jonas appuie son avis sur ce qu’il a vu lui-même.",
+                    "de": "Jonas stützt seine Meinung mit dem, was er selbst gesehen hat."
+                  },
+                  "expressionIds": ["aus-erfahrung"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "lena",
+                  "text": "In diesem Punkt gebe ich dir recht. Dauerndes Filmen nervt mich auch.",
+                  "translation": {
+                    "en": "On this point, I agree with you. Constant filming annoys me too.",
+                    "fr": "Sur ce point, je te donne raison. Filmer sans arrêt, ça m’énerve aussi."
+                  },
+                  "note": {
+                    "en": "Lena accepts one argument but keeps her general opinion.",
+                    "fr": "Lena accepte un argument, mais garde son opinion générale.",
+                    "de": "Lena akzeptiert ein Argument, bleibt aber insgesamt bei ihrer Meinung."
+                  },
+                  "expressionIds": ["punkt-recht"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "jonas",
+                  "text": "Und es geht auch ohne Handy. Das beste Beispiel dafür ist das Konzert, auf dem ich letzte Woche war.",
+                  "translation": {
+                    "en": "And it works without a phone too. The best example of this is the concert I was at last week.",
+                    "fr": "Et on peut aussi se passer de portable. Le meilleur exemple en est le concert où j’étais la semaine dernière."
+                  },
+                  "note": {
+                    "en": "First the claim, then a concrete example: this makes a post convincing.",
+                    "fr": "D’abord l’affirmation, puis un exemple concret : cela rend un message convaincant.",
+                    "de": "Erst die Behauptung, dann ein konkretes Beispiel: So wirkt ein Beitrag überzeugend."
+                  },
+                  "expressionIds": ["bestes-beispiel"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "lena",
+                  "text": "Und wie war die Stimmung dort?",
+                  "translation": {
+                    "en": "And what was the atmosphere like there?",
+                    "fr": "Et comment était l’ambiance là-bas ?"
+                  },
+                  "note": {
+                    "en": "A follow-up question shows real interest in the other person’s example.",
+                    "fr": "Une question de suivi montre un vrai intérêt pour l’exemple de l’autre.",
+                    "de": "Eine Nachfrage zeigt echtes Interesse am Beispiel des anderen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "jonas",
+                  "text": "Großartig! Die Leute haben getanzt, statt auf ihr Display zu schauen.",
+                  "translation": {
+                    "en": "Fantastic! People danced instead of looking at their screens.",
+                    "fr": "Géniale ! Les gens ont dansé au lieu de regarder leur écran."
+                  },
+                  "note": {
+                    "en": "Statt … zu + infinitive contrasts two kinds of behaviour.",
+                    "fr": "Statt … zu + infinitif oppose deux comportements.",
+                    "de": "Statt … zu + Infinitiv stellt zwei Verhaltensweisen gegenüber."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "lena",
+                  "text": "Das klingt gut. Trotzdem bin ich gegen ein Verbot. Mich würde interessieren, wie die anderen das sehen.",
+                  "translation": {
+                    "en": "That sounds good. I am still against a ban, though. I would be interested to know how the others see it.",
+                    "fr": "Ça a l’air bien. Je suis quand même contre une interdiction. J’aimerais bien savoir ce qu’en pensent les autres."
+                  },
+                  "note": {
+                    "en": "Lena sums up her position and then opens the discussion to everyone.",
+                    "fr": "Lena résume sa position, puis ouvre la discussion à tous.",
+                    "de": "Lena fasst ihre Position zusammen und öffnet die Diskussion dann für alle."
+                  },
+                  "expressionIds": ["mich-interessieren"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "ich-persoenlich",
+                  "answerExplanation": {
+                    "en": "Etwas für … halten means to consider something to be …",
+                    "fr": "Etwas für … halten signifie trouver, juger quelque chose …",
+                    "de": "Etwas für … halten heißt: der Meinung sein, dass etwas … ist."
+                  }
+                },
+                {
+                  "id": "anders-als",
+                  "answerExplanation": {
+                    "en": "Anders als marks a difference from another person’s view.",
+                    "fr": "Anders als marque une différence avec l’avis d’une autre personne.",
+                    "de": "Anders als zeigt einen Unterschied zur Meinung einer anderen Person."
+                  }
+                },
+                {
+                  "id": "aus-erfahrung",
+                  "answerExplanation": {
+                    "en": "Eigene Erfahrung is what you have experienced yourself.",
+                    "fr": "Eigene Erfahrung, c’est ce que tu as vécu toi-même.",
+                    "de": "Eigene Erfahrung ist das, was du selbst erlebt hast."
+                  }
+                },
+                {
+                  "id": "bestes-beispiel",
+                  "answerExplanation": {
+                    "en": "Dafür refers back to the claim that the example supports.",
+                    "fr": "Dafür renvoie à l’affirmation que l’exemple appuie.",
+                    "de": "Dafür bezieht sich auf die Behauptung, die das Beispiel stützt."
+                  }
+                },
+                {
+                  "id": "punkt-recht",
+                  "answerExplanation": {
+                    "en": "Jemandem recht geben means to agree that someone is right.",
+                    "fr": "Jemandem recht geben signifie donner raison à quelqu’un.",
+                    "de": "Jemandem recht geben heißt: sagen, dass jemand recht hat."
+                  }
+                },
+                {
+                  "id": "mich-interessieren",
+                  "answerExplanation": {
+                    "en": "With würde, the request for other opinions sounds polite.",
+                    "fr": "Avec würde, la demande d’avis paraît polie.",
+                    "de": "Mit würde klingt die Bitte um andere Meinungen höflich."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "beitrag",
+                  "answerExplanation": {
+                    "en": "In a forum, der Beitrag is a text that someone posts.",
+                    "fr": "Dans un forum, der Beitrag est un texte que quelqu’un publie.",
+                    "de": "Im Forum ist der Beitrag ein Text, den jemand veröffentlicht."
+                  }
+                },
+                {
+                  "id": "streitfrage",
+                  "answerExplanation": {
+                    "en": "Der Streit (argument) + die Frage (question): opinions differ on it.",
+                    "fr": "Der Streit (dispute) + die Frage (question) : les avis divergent.",
+                    "de": "Der Streit + die Frage: Dazu gibt es verschiedene Meinungen."
+                  }
+                },
+                {
+                  "id": "verbot",
+                  "answerExplanation": {
+                    "en": "Das Verbot belongs to verbieten (to forbid).",
+                    "fr": "Das Verbot correspond à verbieten (interdire).",
+                    "de": "Das Verbot gehört zu verbieten."
+                  }
+                },
+                {
+                  "id": "uebertrieben",
+                  "answerExplanation": {
+                    "en": "Übertrieben describes something that goes too far.",
+                    "fr": "Übertrieben décrit quelque chose qui va trop loin.",
+                    "de": "Übertrieben beschreibt etwas, das zu weit geht."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["beitrag", "streitfrage", "verbot"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "ich-persoenlich",
+              "context": {
+                "roleId": "lena",
+                "text": "Manche fordern, alle Videospiele erst ab 18 zu erlauben."
+              },
+              "roleId": "jonas",
+              "before": "",
+              "after": "völlig übertrieben.",
+              "choiceExpressionIds": [
+                "ich-persoenlich",
+                "anders-als",
+                "aus-erfahrung",
+                "bestes-beispiel"
+              ],
+              "answerExplanation": {
+                "en": "Jonas judges the demand: halten für + adjective.",
+                "fr": "Jonas juge cette exigence : halten für + adjectif.",
+                "de": "Jonas bewertet die Forderung: halten für + Adjektiv."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "anders-als",
+              "context": {
+                "roleId": "jonas",
+                "text": "Mia hat Angst, dass Onlinespiele süchtig machen."
+              },
+              "roleId": "lena",
+              "before": "",
+              "after": "Mia sehe ich das ganz entspannt.",
+              "choiceExpressionIds": [
+                "mich-interessieren",
+                "anders-als",
+                "ich-persoenlich",
+                "bestes-beispiel"
+              ],
+              "answerExplanation": {
+                "en": "Mia is afraid, Lena is relaxed: Anders als names the difference.",
+                "fr": "Mia a peur, Lena est détendue : Anders als nomme la différence.",
+                "de": "Mia hat Angst, Lena ist entspannt: Anders als nennt den Unterschied."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "aus-erfahrung",
+              "context": {
+                "roleId": "lena",
+                "text": "Kann man beim Spielen wirklich Freunde finden?"
+              },
+              "roleId": "jonas",
+              "before": "Ja.",
+              "after": ", dass das geht: Meinen besten Freund kenne ich aus einem Onlinespiel.",
+              "choiceExpressionIds": [
+                "ich-persoenlich",
+                "mich-interessieren",
+                "aus-erfahrung",
+                "anders-als"
+              ],
+              "answerExplanation": {
+                "en": "Jonas has experienced it himself, and a dass clause follows weiß ich.",
+                "fr": "Jonas l’a vécu lui-même, et une subordonnée avec dass suit weiß ich.",
+                "de": "Jonas hat es selbst erlebt, und nach weiß ich folgt ein dass-Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "bestes-beispiel",
+              "context": { "roleId": "jonas", "text": "Lernt man beim Spielen überhaupt etwas?" },
+              "roleId": "lena",
+              "before": "Ja, sehr viel sogar.",
+              "after": "mein Bruder: Er hat so Englisch gelernt.",
+              "choiceExpressionIds": [
+                "anders-als",
+                "aus-erfahrung",
+                "ich-persoenlich",
+                "bestes-beispiel"
+              ],
+              "answerExplanation": {
+                "en": "Her brother is the example that supports her claim.",
+                "fr": "Son frère est l’exemple qui appuie son affirmation.",
+                "de": "Ihr Bruder ist das Beispiel, das ihre Behauptung stützt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "punkt-recht",
+              "context": {
+                "roleId": "lena",
+                "text": "Kleine Kinder sollten aber nicht stundenlang allein spielen."
+              },
+              "roleId": "jonas",
+              "before": "",
+              "after": ". Da müssen die Eltern aufpassen.",
+              "choiceExpressionIds": [
+                "mich-interessieren",
+                "punkt-recht",
+                "aus-erfahrung",
+                "ich-persoenlich"
+              ],
+              "answerExplanation": {
+                "en": "Jonas agrees with this argument, and the sentence is complete before the full stop.",
+                "fr": "Jonas approuve cet argument, et la phrase est complète avant le point.",
+                "de": "Jonas stimmt diesem Argument zu, und der Satz ist vor dem Punkt vollständig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "mich-interessieren",
+              "context": { "roleId": "jonas", "text": "Ich finde, eine Stunde am Tag ist genug." },
+              "roleId": "lena",
+              "before": "Da sind wir uns nicht einig.",
+              "after": ", wie viel die anderen hier spielen.",
+              "choiceExpressionIds": [
+                "punkt-recht",
+                "ich-persoenlich",
+                "mich-interessieren",
+                "anders-als"
+              ],
+              "answerExplanation": {
+                "en": "Lena asks the others to reply: an indirect question with wie viel follows.",
+                "fr": "Lena invite les autres à répondre : une question indirecte avec wie viel suit.",
+                "de": "Lena lädt die anderen zum Antworten ein: Es folgt eine indirekte Frage mit wie viel."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "ich-persoenlich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich persönlich" },
+                { "tokenId": "t2", "text": "halte" },
+                { "tokenId": "t3", "text": "das" },
+                { "tokenId": "t4", "text": "für" },
+                { "tokenId": "t5", "text": "stark" },
+                { "tokenId": "t6", "text": "übertrieben." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Ich persönlich fills the first position, then comes the verb halte. Für stands before the judgement.",
+                "fr": "Ich persönlich occupe la première position, puis vient le verbe halte. Für se place devant le jugement.",
+                "de": "Ich persönlich steht auf Position 1, dann kommt das Verb halte. Für steht vor der Bewertung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "anders-als",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Anders als" },
+                { "tokenId": "t2", "text": "viele hier" },
+                { "tokenId": "t3", "text": "habe" },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "keine Angst" },
+                { "tokenId": "t6", "text": "vor Onlinespielen." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Anders als viele hier fills the first position, so the verb comes before ich.",
+                "fr": "Anders als viele hier occupe la première position, donc le verbe précède ich.",
+                "de": "Anders als viele hier steht auf Position 1, deshalb steht das Verb vor ich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "aus-erfahrung",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Aus eigener" },
+                { "tokenId": "t2", "text": "Erfahrung" },
+                { "tokenId": "t3", "text": "weiß ich," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "man" },
+                { "tokenId": "t6", "text": "beim Tanzen" },
+                { "tokenId": "t7", "text": "gut abschaltet." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The verb weiß follows the opening phrase; in the dass clause, the verb goes to the end.",
+                "fr": "Le verbe weiß suit le groupe initial ; dans la subordonnée avec dass, le verbe va à la fin.",
+                "de": "Das Verb weiß folgt auf den Satzanfang; im dass-Satz steht das Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "bestes-beispiel",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das beste" },
+                { "tokenId": "t2", "text": "Beispiel" },
+                { "tokenId": "t3", "text": "dafür ist" },
+                { "tokenId": "t4", "text": "mein Großvater," },
+                { "tokenId": "t5", "text": "der" },
+                { "tokenId": "t6", "text": "mit 80" },
+                { "tokenId": "t7", "text": "noch surft." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "First the example is named, then a relative clause explains it.",
+                "fr": "On nomme d’abord l’exemple, puis une relative l’explique.",
+                "de": "Zuerst wird das Beispiel genannt, dann erklärt es ein Relativsatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "punkt-recht",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "In diesem" },
+                { "tokenId": "t2", "text": "Punkt" },
+                { "tokenId": "t3", "text": "gebe" },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "dir" },
+                { "tokenId": "t6", "text": "recht." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The verb gebe comes second, and recht closes the sentence.",
+                "fr": "Le verbe gebe est en deuxième position et recht termine la phrase.",
+                "de": "Das Verb gebe steht auf Position 2, und recht schließt den Satz ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "mich-interessieren",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Mich" },
+                { "tokenId": "t2", "text": "würde" },
+                { "tokenId": "t3", "text": "interessieren," },
+                { "tokenId": "t4", "text": "ob" },
+                { "tokenId": "t5", "text": "ihr das" },
+                { "tokenId": "t6", "text": "ähnlich seht." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "After the comma comes an indirect question with ob, with the verb at the end.",
+                "fr": "Après la virgule vient une question indirecte avec ob, le verbe à la fin.",
+                "de": "Nach dem Komma folgt eine indirekte Frage mit ob, das Verb steht am Ende."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "ich-persoenlich",
+              "context": {
+                "roleId": "jonas",
+                "text": "Unser Verein will Handys beim Training verbieten. Was meinst du, Lena?"
+              },
+              "roleId": "lena",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Das beste Beispiel dafür ist meine Schwester, die jeden Tag läuft."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Ich persönlich halte das für sinnvoll, denn Handys lenken ab."
+                },
+                { "optionId": "o3", "text": "Mich würde interessieren, wann das Konzert beginnt." },
+                {
+                  "optionId": "o4",
+                  "text": "In diesem Punkt gebe ich dir recht: Der Eintritt ist zu teuer."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Jonas asks for an opinion on the phone ban; Lena gives hers with a reason.",
+                "fr": "Jonas demande un avis sur l’interdiction des portables ; Lena donne le sien avec une raison.",
+                "de": "Jonas fragt nach einer Meinung zum Handyverbot; Lena sagt ihre und nennt einen Grund."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "anders-als",
+              "context": {
+                "roleId": "lena",
+                "text": "Mia hält Klettern für viel zu gefährlich. Siehst du das genauso, Jonas?"
+              },
+              "roleId": "jonas",
+              "options": [
+                { "optionId": "o1", "text": "Ja, ich persönlich halte Klettern für ungefährlich." },
+                { "optionId": "o2", "text": "Nein, in diesem Punkt gebe ich Mia völlig recht." },
+                {
+                  "optionId": "o3",
+                  "text": "Aus eigener Erfahrung weiß ich, dass Mia gern kocht."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Nein. Anders als Mia finde ich Klettern ziemlich sicher."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Nein fits a view that differs from Mia’s. Two other replies contradict themselves, and one is about cooking.",
+                "fr": "Nein convient à un avis différent de celui de Mia. Deux autres réponses se contredisent et une parle de cuisine.",
+                "de": "Nein passt zu einer anderen Meinung als der von Mia. Zwei andere Antworten widersprechen sich selbst, eine handelt vom Kochen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "aus-erfahrung",
+              "context": {
+                "roleId": "jonas",
+                "text": "Lohnt sich ein Sprachtandem im Internet überhaupt?"
+              },
+              "roleId": "lena",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ja, aus eigener Erfahrung weiß ich, dass man dabei viel lernt."
+                },
+                { "optionId": "o2", "text": "Ja, anders als du habe ich noch nie davon gehört." },
+                {
+                  "optionId": "o3",
+                  "text": "Nein, das beste Beispiel dafür ist mein großer Erfolg damit."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Mich würde interessieren, wie du dein Fahrrad reparierst."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Lena says yes and supports it with her own experience.",
+                "fr": "Lena dit oui et s’appuie sur sa propre expérience.",
+                "de": "Lena sagt Ja und stützt das mit ihrer eigenen Erfahrung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "bestes-beispiel",
+              "context": {
+                "roleId": "lena",
+                "text": "Du schreibst, dass man auch im Alter noch ein Instrument lernen kann. Kennst du jemanden?"
+              },
+              "roleId": "jonas",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ja, das beste Beispiel dafür ist mein Sohn: Er spielt seit der Grundschule Klavier."
+                },
+                { "optionId": "o2", "text": "Nein, ich persönlich halte das für zu laut." },
+                {
+                  "optionId": "o3",
+                  "text": "Ja, das beste Beispiel dafür ist meine Tante: Sie hat mit 70 Geige gelernt."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Aus eigener Erfahrung weiß ich, dass Konzertkarten teuer sind."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The example must show someone who learnt an instrument late in life: the aunt at 70, not the son as a child.",
+                "fr": "L’exemple doit montrer quelqu’un qui a appris un instrument tard : la tante à 70 ans, pas le fils enfant.",
+                "de": "Das Beispiel muss jemanden zeigen, der spät ein Instrument gelernt hat: die Tante mit 70, nicht der Sohn als Kind."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "punkt-recht",
+              "context": {
+                "roleId": "jonas",
+                "text": "Auch wenn wir uns sonst streiten: Festivals sind inzwischen viel zu teuer."
+              },
+              "roleId": "lena",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Stimmt, ich persönlich halte die Preise für zu niedrig."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Stimmt, in diesem Punkt gebe ich dir recht. Ich kann mir kein Ticket mehr leisten."
+                },
+                { "optionId": "o3", "text": "Anders als du finde ich Festivals auch zu teuer." },
+                {
+                  "optionId": "o4",
+                  "text": "Mich würde interessieren, warum du Festivals so billig findest."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Lena agrees on the prices and gives a reason. The other replies do not match what Jonas says or contradict themselves.",
+                "fr": "Lena est d’accord sur les prix et donne une raison. Les autres réponses ne correspondent pas à ce que dit Jonas ou se contredisent.",
+                "de": "Lena stimmt bei den Preisen zu und nennt einen Grund. Die anderen Antworten passen nicht zu Jonas’ Aussage oder widersprechen sich selbst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "mich-interessieren",
+              "context": {
+                "roleId": "lena",
+                "text": "Dein Beitrag ist fast fertig. Wie willst du die anderen zum Antworten bringen?"
+              },
+              "roleId": "jonas",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Ich schreibe am Ende: Damit ist für mich alles gesagt."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Ich schreibe am Ende: Bitte keine weiteren Kommentare."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Ich schreibe am Ende: Andere Meinungen lese ich nicht."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Ich schreibe am Ende: Mich würde interessieren, was ihr davon haltet."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "This ending invites replies; the other three close the discussion.",
+                "fr": "Cette fin invite à répondre ; les trois autres ferment la discussion.",
+                "de": "Dieser Schluss lädt zum Antworten ein; die drei anderen beenden die Diskussion."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-beitrag",
+              "wordId": "beitrag",
+              "prompt": { "en": "post (in a forum; Bei…)", "fr": "message (sur un forum ; Bei…)" },
+              "accepted": { "answers": ["der Beitrag"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Beitrag.",
+                "fr": "Nom masculin : der Beitrag.",
+                "de": "Maskulines Nomen: der Beitrag."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-streitfrage",
+              "wordId": "streitfrage",
+              "prompt": {
+                "en": "controversial issue (Streit…)",
+                "fr": "question controversée (Streit…)"
+              },
+              "accepted": { "answers": ["die Streitfrage", "das Streitthema", "der Streitpunkt"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Streitfrage, like die Frage.",
+                "fr": "Nom féminin : die Streitfrage, comme die Frage.",
+                "de": "Feminines Nomen: die Streitfrage, wie die Frage."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-verbot",
+              "wordId": "verbot",
+              "prompt": { "en": "ban (Ver…)", "fr": "interdiction (Ver…)" },
+              "accepted": { "answers": ["das Verbot"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Verbot.",
+                "fr": "Nom neutre : das Verbot.",
+                "de": "Neutrales Nomen: das Verbot."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-uebertrieben",
+              "wordId": "uebertrieben",
+              "prompt": { "en": "exaggerated (über…)", "fr": "exagéré (über…)" },
+              "accepted": { "answers": ["übertrieben", "überzogen", "überspitzt", "übersteigert"] },
+              "answerExplanation": {
+                "en": "Adjective from übertreiben: übertrieben.",
+                "fr": "Adjectif formé sur übertreiben : übertrieben.",
+                "de": "Adjektiv zu übertreiben: übertrieben."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "ich-persoenlich",
+              "context": {
+                "roleId": "jonas",
+                "text": "Einige wollen private Feuerwerke ganz verbieten. Wie siehst du das, Lena?"
+              },
+              "roleId": "lena",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich persönlich" },
+                { "tokenId": "t2", "text": "halte" },
+                { "tokenId": "t3", "text": "das" },
+                { "tokenId": "t4", "text": "für" },
+                { "tokenId": "t5", "text": "eine gute Idee." },
+                { "tokenId": "t6", "text": "denke" },
+                { "tokenId": "t7", "text": "als" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The fixed pattern is etwas für … halten; neither denke nor als fits it.",
+                "fr": "La construction fixe est etwas für … halten ; ni denke ni als n’y conviennent.",
+                "de": "Die feste Struktur ist etwas für … halten; weder denke noch als passt dazu."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "anders-als",
+              "context": {
+                "roleId": "lena",
+                "text": "Mia meint, dass Wandern langweilig ist. Du auch, Jonas?"
+              },
+              "roleId": "jonas",
+              "tokens": [
+                { "tokenId": "t1", "text": "Anders" },
+                { "tokenId": "t2", "text": "als" },
+                { "tokenId": "t3", "text": "Mia" },
+                { "tokenId": "t4", "text": "wandere" },
+                { "tokenId": "t5", "text": "ich" },
+                { "tokenId": "t6", "text": "sehr gern." },
+                { "tokenId": "t7", "text": "wie" },
+                { "tokenId": "t8", "text": "mir" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "In standard German, anders goes with als, not wie. The subject of wandere is ich, not mir.",
+                "fr": "En allemand standard, anders se construit avec als, pas avec wie. Le sujet de wandere est ich, pas mir.",
+                "de": "In der Standardsprache steht nach anders als, nicht wie. Das Subjekt zu wandere ist ich, nicht mir."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "aus-erfahrung",
+              "context": {
+                "roleId": "jonas",
+                "text": "Macht es wirklich einen Unterschied, ob man allein oder in der Gruppe trainiert?"
+              },
+              "roleId": "lena",
+              "tokens": [
+                { "tokenId": "t1", "text": "Aus eigener" },
+                { "tokenId": "t2", "text": "Erfahrung" },
+                { "tokenId": "t3", "text": "weiß" },
+                { "tokenId": "t4", "text": "ich," },
+                { "tokenId": "t5", "text": "dass die" },
+                { "tokenId": "t6", "text": "Gruppe motiviert." },
+                { "tokenId": "t7", "text": "kenne" },
+                { "tokenId": "t8", "text": "das die" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Wissen, not kennen, takes a dass clause; the conjunction dass is written with ss.",
+                "fr": "C’est wissen, et non kennen, qui se construit avec dass ; la conjonction dass s’écrit avec ss.",
+                "de": "Wissen, nicht kennen, steht mit einem dass-Satz; die Konjunktion dass schreibt man mit ss."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "bestes-beispiel",
+              "context": {
+                "roleId": "lena",
+                "text": "Du behauptest, ein Hobby könne zum Beruf werden. Kennst du so einen Fall?"
+              },
+              "roleId": "jonas",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das beste" },
+                { "tokenId": "t2", "text": "Beispiel dafür" },
+                { "tokenId": "t3", "text": "ist" },
+                { "tokenId": "t4", "text": "meine Cousine," },
+                { "tokenId": "t5", "text": "die heute vom Fotografieren" },
+                { "tokenId": "t6", "text": "lebt." },
+                { "tokenId": "t7", "text": "Beispiel davon" },
+                { "tokenId": "t8", "text": "der heute vom Fotografieren" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "It is ein Beispiel für etwas, so dafür. Cousine is feminine, so the relative pronoun is die.",
+                "fr": "On dit ein Beispiel für etwas, donc dafür. Cousine est féminin, donc le pronom relatif est die.",
+                "de": "Es heißt ein Beispiel für etwas, also dafür. Cousine ist feminin, also ist das Relativpronomen die."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets where they are given.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses quand il y en a.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern, wenn welche angegeben sind."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "lena",
+                  "before": "Neue Streitfrage: Sollte man E-Bikes auf Wanderwegen verbieten?",
+                  "translation": {
+                    "en": "New controversial issue: should e-bikes be banned on hiking trails?",
+                    "fr": "Nouvelle question controversée : faut-il interdire les vélos électriques sur les sentiers de randonnée ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "jonas",
+                  "before": "",
+                  "translation": {
+                    "en": "I personally consider that completely unnecessary.",
+                    "fr": "Personnellement, je trouve cela totalement inutile."
+                  },
+                  "gap": {
+                    "gapId": "gap-e1",
+                    "expressionId": "ich-persoenlich",
+                    "accepted": {
+                      "answers": [
+                        "Ich persönlich halte das für",
+                        "Ich halte das persönlich für",
+                        "Persönlich halte ich das für",
+                        "Das halte ich persönlich für"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Jonas gives his own judgement: Ich persönlich halte das für + adjective.",
+                      "fr": "Jonas donne son propre jugement : Ich persönlich halte das für + adjectif.",
+                      "de": "Jonas gibt sein eigenes Urteil ab: Ich persönlich halte das für + Adjektiv."
+                    }
+                  },
+                  "after": "völlig unnötig. (persönlich, halten, das)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "lena",
+                  "before": "Mia schreibt aber, dass die Räder zu schnell und zu gefährlich sind.",
+                  "translation": {
+                    "en": "But Mia writes that the bikes are too fast and too dangerous.",
+                    "fr": "Mais Mia écrit que ces vélos sont trop rapides et trop dangereux."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "jonas",
+                  "before": "",
+                  "translation": {
+                    "en": "Unlike Mia, I don’t see any great danger.",
+                    "fr": "Contrairement à Mia, je ne vois pas de grand danger."
+                  },
+                  "gap": {
+                    "gapId": "gap-e2",
+                    "expressionId": "anders-als",
+                    "accepted": {
+                      "answers": ["Anders als", "Im Gegensatz zu", "Im Unterschied zu"]
+                    },
+                    "answerExplanation": {
+                      "en": "Jonas sets his view apart from Mia’s: Anders als Mia.",
+                      "fr": "Jonas distingue son avis de celui de Mia : Anders als Mia.",
+                      "de": "Jonas grenzt seine Meinung von Mias Meinung ab: Anders als Mia."
+                    }
+                  },
+                  "after": "Mia sehe ich keine große Gefahr."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "lena",
+                  "before": "Bist du denn selbst oft in den Bergen unterwegs?",
+                  "translation": {
+                    "en": "Are you often out in the mountains yourself?",
+                    "fr": "Tu vas souvent en montagne, toi ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "jonas",
+                  "before": "Ja, jedes Wochenende.",
+                  "translation": {
+                    "en": "Yes, every weekend. I know from my own experience that most people are considerate.",
+                    "fr": "Oui, chaque week-end. Je sais par expérience que la plupart des gens font attention aux autres."
+                  },
+                  "gap": {
+                    "gapId": "gap-e3",
+                    "expressionId": "aus-erfahrung",
+                    "accepted": {
+                      "answers": [
+                        "Aus eigener Erfahrung weiß ich",
+                        "Ich weiß aus eigener Erfahrung",
+                        "Aus meiner eigenen Erfahrung weiß ich",
+                        "Ich weiß aus meiner eigenen Erfahrung"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He supports his view with what he has experienced: Aus eigener Erfahrung weiß ich, dass …",
+                      "fr": "Il appuie son avis sur son vécu : Aus eigener Erfahrung weiß ich, dass …",
+                      "de": "Er stützt seine Meinung mit eigenen Erlebnissen: Aus eigener Erfahrung weiß ich, dass …"
+                    }
+                  },
+                  "after": ", dass die meisten Rücksicht nehmen. (eigen, wissen)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "lena",
+                  "before": "E-Bikes helfen auch älteren Menschen.",
+                  "translation": {
+                    "en": "E-bikes also help older people. The best example of this is my father: at 75, he still rides in the mountains.",
+                    "fr": "Les vélos électriques aident aussi les personnes âgées. Le meilleur exemple en est mon père : à 75 ans, il roule encore en montagne."
+                  },
+                  "gap": {
+                    "gapId": "gap-e4",
+                    "expressionId": "bestes-beispiel",
+                    "accepted": {
+                      "answers": [
+                        "Das beste Beispiel dafür ist",
+                        "Das beste Beispiel hierfür ist",
+                        "Bestes Beispiel dafür ist",
+                        "Bestes Beispiel hierfür ist"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Her father is the example that supports the claim: Das beste Beispiel dafür ist …",
+                      "fr": "Son père est l’exemple qui appuie l’affirmation : Das beste Beispiel dafür ist …",
+                      "de": "Ihr Vater ist das Beispiel für die Behauptung: Das beste Beispiel dafür ist …"
+                    }
+                  },
+                  "after": "mein Vater: Er fährt mit 75 noch in den Bergen. (gut, dafür)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "jonas",
+                  "before": "Schön! Aber auf schmalen Wegen sollte man immer absteigen.",
+                  "translation": {
+                    "en": "Lovely! But on narrow paths you should always get off.",
+                    "fr": "Super ! Mais sur les chemins étroits, il faudrait toujours descendre de vélo."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "lena",
+                  "before": "",
+                  "translation": {
+                    "en": "On this point, I agree with you. Safety comes first there.",
+                    "fr": "Sur ce point, je te donne raison. Là, la sécurité passe avant tout."
+                  },
+                  "gap": {
+                    "gapId": "gap-e5",
+                    "expressionId": "punkt-recht",
+                    "accepted": {
+                      "answers": [
+                        "In diesem Punkt gebe ich dir recht",
+                        "In diesem Punkt gebe ich dir Recht",
+                        "In dem Punkt gebe ich dir recht",
+                        "In dem Punkt gebe ich dir Recht",
+                        "Ich gebe dir in diesem Punkt recht",
+                        "Ich gebe dir in diesem Punkt Recht",
+                        "Ich gebe dir in dem Punkt recht",
+                        "Ich gebe dir in dem Punkt Recht"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Lena accepts this one argument: In diesem Punkt gebe ich dir recht. Recht with a capital is also correct here.",
+                      "fr": "Lena accepte cet argument précis : In diesem Punkt gebe ich dir recht. La majuscule à Recht est aussi correcte ici.",
+                      "de": "Lena stimmt diesem einen Argument zu: In diesem Punkt gebe ich dir recht. Auch die Großschreibung Recht ist hier richtig."
+                    }
+                  },
+                  "after": ". Dort geht Sicherheit vor. (Punkt, geben)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "jonas",
+                  "before": "Dann sind wir uns ja fast einig: Rücksicht statt Verbot.",
+                  "translation": {
+                    "en": "Then we almost agree: consideration instead of a ban.",
+                    "fr": "Alors nous sommes presque d’accord : le respect des autres plutôt que l’interdiction."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "lena",
+                  "before": "Genau.",
+                  "translation": {
+                    "en": "Exactly. I would be interested to know what the others think about it.",
+                    "fr": "Exactement. J’aimerais bien savoir ce que les autres en pensent."
+                  },
+                  "gap": {
+                    "gapId": "gap-e6",
+                    "expressionId": "mich-interessieren",
+                    "accepted": {
+                      "answers": [
+                        "Mich würde interessieren",
+                        "Es würde mich interessieren",
+                        "Mich würde es interessieren"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Lena politely invites the others to reply: Mich würde interessieren, wie …",
+                      "fr": "Lena invite poliment les autres à répondre : Mich würde interessieren, wie …",
+                      "de": "Lena lädt die anderen höflich zum Antworten ein: Mich würde interessieren, wie …"
+                    }
+                  },
+                  "after": ", wie die anderen darüber denken. (würde, interessieren)"
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "jonas",
+                  "before": "Mich auch. Schreibt eure Meinung einfach hier darunter!",
+                  "translation": {
+                    "en": "Me too. Just write your opinions below!",
+                    "fr": "Moi aussi. Écrivez simplement votre avis ci-dessous !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
