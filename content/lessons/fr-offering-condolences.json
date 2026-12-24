@@ -1,0 +1,1600 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-offering-condolences",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Toutes mes condoléances : trouver les mots justes",
+  "objective": {
+    "en": "Offer condolences in speech and in writing, choosing words that suit how close you are to the bereaved person.",
+    "fr": "Présenter ses condoléances à l’oral et par écrit, avec des mots adaptés au lien qu’on a avec la personne en deuil.",
+    "de": "Mündlich und schriftlich kondolieren, mit Worten, die zur Nähe zur trauernden Person passen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:02:31.088Z",
+    "inputHashes": {
+      "outline": "29d3fd251daa768429b221a8bd3132b5580ec1b20f3a60fd75872b02c3dc85e8",
+      "brief": "4d43f3327c69786c580f2d275bf58e12a12543cec3257366e61538f871be2e41"
+    }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["deuil", "disparition", "faire-part", "reconfort"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 96,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "bouleversee",
+                "condoleances",
+                "tout-coeur",
+                "souvenir",
+                "associe",
+                "mots-manquent",
+                "besoin",
+                "presence"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 140,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "claire",
+                  "text": "Antoine, je suis venue dès que j’ai pu. J’ai été bouleversée d’apprendre la disparition de ton père.",
+                  "translation": {
+                    "en": "Antoine, I came as soon as I could. I was devastated to learn of your father’s passing.",
+                    "de": "Antoine, ich bin gekommen, sobald ich konnte. Ich war zutiefst erschüttert, vom Tod deines Vaters zu erfahren."
+                  },
+                  "note": {
+                    "en": "Disparition is more tactful than mort. Bouleversée agrees with Claire.",
+                    "fr": "Disparition est un mot plus délicat que mort. Bouleversée s’accorde avec Claire.",
+                    "de": "Disparition ist taktvoller als mort. Bouleversée richtet sich nach Claire."
+                  },
+                  "expressionIds": ["bouleversee"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "antoine",
+                  "text": "Merci, Claire. Ta présence me touche beaucoup.",
+                  "translation": {
+                    "en": "Thank you, Claire. Your being here means a lot to me.",
+                    "de": "Danke, Claire. Dass du da bist, berührt mich sehr."
+                  },
+                  "note": {
+                    "en": "A simple, sincere way to thank someone who has come.",
+                    "fr": "Une façon simple et sincère de remercier une personne qui est venue.",
+                    "de": "Eine schlichte, aufrichtige Art, jemandem für sein Kommen zu danken."
+                  },
+                  "expressionIds": ["presence"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "claire",
+                  "text": "Les mots me manquent. Je suis de tout cœur avec vous, ta mère, ta sœur et toi.",
+                  "translation": {
+                    "en": "Words fail me. My heart goes out to you, your mother, your sister and you.",
+                    "de": "Mir fehlen die Worte. Ich bin in Gedanken bei euch, bei deiner Mutter, deiner Schwester und dir."
+                  },
+                  "note": {
+                    "en": "Claire says tu to Antoine: here vous is the whole family.",
+                    "fr": "Claire tutoie Antoine : ici, vous désigne toute la famille.",
+                    "de": "Claire duzt Antoine: Hier steht vous für die ganze Familie."
+                  },
+                  "expressionIds": ["mots-manquent", "tout-coeur"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "antoine",
+                  "text": "Merci. Il parlait encore de toi, tu sais, et de ton stage dans son atelier.",
+                  "translation": {
+                    "en": "Thank you. He still used to talk about you, you know, and about your placement in his workshop.",
+                    "de": "Danke. Er hat noch oft von dir gesprochen, weißt du, und von deinem Praktikum in seiner Werkstatt."
+                  },
+                  "note": {
+                    "en": "The bereaved person often likes to talk about the one who has died: you can follow his lead.",
+                    "fr": "La personne en deuil aime souvent parler du défunt : tu peux la suivre sur ce terrain.",
+                    "de": "Trauernde sprechen oft gern über den Verstorbenen: Darauf kannst du eingehen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "claire",
+                  "text": "Je garde de lui le souvenir d’un homme patient et généreux.",
+                  "translation": {
+                    "en": "I remember him as a patient and generous man.",
+                    "de": "Ich behalte ihn als geduldigen und großzügigen Mann in Erinnerung."
+                  },
+                  "note": {
+                    "en": "A precise quality is more touching than general praise.",
+                    "fr": "Une qualité précise touche plus qu’un éloge général.",
+                    "de": "Eine konkrete Eigenschaft berührt mehr als allgemeines Lob."
+                  },
+                  "expressionIds": ["souvenir"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "antoine",
+                  "text": "Ça me fait du bien de l’entendre. Regarde, son ancien directeur a écrit à ma mère : « Je m’associe à votre peine. »",
+                  "translation": {
+                    "en": "It does me good to hear that. Look, his former manager wrote to my mother: “I share in your sorrow.”",
+                    "de": "Es tut mir gut, das zu hören. Schau, sein früherer Direktor hat meiner Mutter geschrieben: „Ich nehme Anteil an Ihrer Trauer.“"
+                  },
+                  "note": {
+                    "en": "Je m’associe à votre peine belongs to formal writing.",
+                    "fr": "Je m’associe à votre peine appartient à l’écrit soutenu.",
+                    "de": "Je m’associe à votre peine gehört zur gehobenen Schriftsprache."
+                  },
+                  "expressionIds": ["associe"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "claire",
+                  "text": "C’est sobre et délicat. Moi qui la connais à peine, je lui ai écrit : « Je vous présente mes sincères condoléances. »",
+                  "translation": {
+                    "en": "That’s restrained and tactful. As I hardly know her, I wrote to her: “Please accept my sincere condolences.”",
+                    "de": "Das ist schlicht und taktvoll. Da ich sie kaum kenne, habe ich ihr geschrieben: „Ich spreche Ihnen mein aufrichtiges Beileid aus.“"
+                  },
+                  "note": {
+                    "en": "With someone you hardly know, the classic formula is the right choice.",
+                    "fr": "Avec une personne que tu connais à peine, la formule classique convient bien.",
+                    "de": "Bei jemandem, den du kaum kennst, passt die klassische Formel gut."
+                  },
+                  "expressionIds": ["condoleances"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "antoine",
+                  "text": "Elle a lu ta carte. Elle y a trouvé un vrai réconfort.",
+                  "translation": {
+                    "en": "She read your card. She found real comfort in it.",
+                    "de": "Sie hat deine Karte gelesen. Sie hat darin echten Trost gefunden."
+                  },
+                  "note": {
+                    "en": "Trouver un réconfort dans quelque chose: to find comfort in something.",
+                    "fr": "On dit trouver un réconfort dans quelque chose.",
+                    "de": "Trouver un réconfort dans quelque chose: in etwas Trost finden."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "claire",
+                  "text": "Si tu as besoin de quoi que ce soit, appelle-moi, même tard.",
+                  "translation": {
+                    "en": "If you need anything at all, call me, even late.",
+                    "de": "Wenn du irgendetwas brauchst, ruf mich an, auch spät."
+                  },
+                  "note": {
+                    "en": "Appelle-moi, même tard makes the offer concrete.",
+                    "fr": "Appelle-moi, même tard rend la proposition concrète.",
+                    "de": "Appelle-moi, même tard macht das Angebot konkret."
+                  },
+                  "expressionIds": ["besoin"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "antoine",
+                  "text": "Merci, Claire. Je n’hésiterai pas.",
+                  "translation": {
+                    "en": "Thank you, Claire. I won’t hesitate.",
+                    "de": "Danke, Claire. Ich werde nicht zögern."
+                  },
+                  "note": {
+                    "en": "A short reply that accepts the offer of help.",
+                    "fr": "Une réponse brève qui accepte l’aide proposée.",
+                    "de": "Eine kurze Antwort, die das Hilfsangebot annimmt."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "bouleversee",
+                  "answerExplanation": {
+                    "en": "Bouleversée expresses a strong shock; d’apprendre introduces the news.",
+                    "fr": "Bouleversée exprime un choc profond ; d’apprendre introduit la nouvelle.",
+                    "de": "Bouleversée drückt tiefe Erschütterung aus; d’apprendre leitet die Nachricht ein."
+                  }
+                },
+                {
+                  "id": "condoleances",
+                  "answerExplanation": {
+                    "en": "The formal formula for someone you do not know well.",
+                    "fr": "La formule formelle pour une personne que tu connais peu.",
+                    "de": "Die förmliche Formel für jemanden, den du wenig kennst."
+                  }
+                },
+                {
+                  "id": "tout-coeur",
+                  "answerExplanation": {
+                    "en": "De tout cœur: with all one’s heart. The expression offers support.",
+                    "fr": "De tout cœur : avec toute son affection. L’expression apporte un soutien.",
+                    "de": "De tout cœur: von ganzem Herzen. Der Ausdruck spendet Beistand."
+                  }
+                },
+                {
+                  "id": "souvenir",
+                  "answerExplanation": {
+                    "en": "Garder le souvenir de quelqu’un: to keep someone in one’s memory.",
+                    "fr": "Garder le souvenir de quelqu’un, c’est le conserver dans sa mémoire.",
+                    "de": "Garder le souvenir de quelqu’un: jemanden in Erinnerung behalten."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "associe",
+                  "answerExplanation": {
+                    "en": "S’associer à la peine de quelqu’un: to share someone’s sorrow, in formal style.",
+                    "fr": "S’associer à la peine de quelqu’un, c’est la partager, dans un style soutenu.",
+                    "de": "S’associer à la peine de quelqu’un: an jemandes Trauer Anteil nehmen, in gehobenem Stil."
+                  }
+                },
+                {
+                  "id": "mots-manquent",
+                  "answerExplanation": {
+                    "en": "Les mots is the subject: the words are missing to me.",
+                    "fr": "Les mots est le sujet : ce sont eux qui manquent à la personne qui parle.",
+                    "de": "Les mots ist das Subjekt: Die Worte fehlen der sprechenden Person."
+                  }
+                },
+                {
+                  "id": "besoin",
+                  "answerExplanation": {
+                    "en": "Quoi que ce soit means anything at all.",
+                    "fr": "Quoi que ce soit signifie n’importe quelle chose.",
+                    "de": "Quoi que ce soit bedeutet irgendetwas, was auch immer."
+                  }
+                },
+                {
+                  "id": "presence",
+                  "answerExplanation": {
+                    "en": "Toucher here means to move someone emotionally.",
+                    "fr": "Toucher signifie ici émouvoir.",
+                    "de": "Toucher bedeutet hier berühren im Sinne von bewegen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "deuil",
+                  "answerExplanation": {
+                    "en": "Un deuil: the loss of a loved one and the grief that follows.",
+                    "fr": "Un deuil : la perte d’un proche et la douleur qui suit.",
+                    "de": "Un deuil: der Verlust eines nahen Menschen und die Trauer danach."
+                  }
+                },
+                {
+                  "id": "disparition",
+                  "answerExplanation": {
+                    "en": "Une disparition: a tactful word for a death.",
+                    "fr": "Une disparition : un mot plein de tact pour parler d’une mort.",
+                    "de": "Une disparition: ein taktvolles Wort für einen Todesfall."
+                  }
+                },
+                {
+                  "id": "faire-part",
+                  "answerExplanation": {
+                    "en": "Un faire-part tells people (faire part) of a family event.",
+                    "fr": "Un faire-part fait part d’un événement familial.",
+                    "de": "Un faire-part teilt ein Familienereignis mit (faire part)."
+                  }
+                },
+                {
+                  "id": "reconfort",
+                  "answerExplanation": {
+                    "en": "Un réconfort gives strength to someone who is suffering.",
+                    "fr": "Un réconfort redonne des forces à une personne qui souffre.",
+                    "de": "Un réconfort gibt einem leidenden Menschen Kraft."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["deuil", "disparition", "faire-part", "reconfort"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "bouleversee",
+              "context": { "roleId": "antoine", "text": "Tu as reçu le faire-part ?" },
+              "roleId": "claire",
+              "before": "Oui, hier.",
+              "after": "la mort de ton père.",
+              "choiceExpressionIds": ["souvenir", "bouleversee", "associe", "besoin"],
+              "answerExplanation": {
+                "en": "Only apprendre can take la mort de ton père as its object here.",
+                "fr": "Ici, seul apprendre peut avoir la mort de ton père pour complément.",
+                "de": "Nur apprendre kann hier la mort de ton père als Objekt haben."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "presence",
+              "context": {
+                "roleId": "claire",
+                "text": "J’ai pris le premier train pour être à tes côtés."
+              },
+              "roleId": "antoine",
+              "before": "Merci, vraiment.",
+              "after": "",
+              "choiceExpressionIds": ["condoleances", "associe", "souvenir", "presence"],
+              "answerExplanation": {
+                "en": "Antoine is the one in mourning: he thanks Claire for being there.",
+                "fr": "C’est Antoine qui est en deuil : il remercie Claire d’être là.",
+                "de": "Antoine ist der Trauernde: Er dankt Claire dafür, dass sie da ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "tout-coeur",
+              "context": {
+                "roleId": "antoine",
+                "text": "Ma mère et moi, nous tenons comme nous pouvons."
+              },
+              "roleId": "claire",
+              "before": "",
+              "after": "tous les deux.",
+              "choiceExpressionIds": ["tout-coeur", "mots-manquent", "condoleances", "presence"],
+              "answerExplanation": {
+                "en": "Avec vous tous les deux: Claire supports Antoine and his mother.",
+                "fr": "Avec vous tous les deux : Claire soutient Antoine et sa mère.",
+                "de": "Avec vous tous les deux: Claire steht Antoine und seiner Mutter bei."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "souvenir",
+              "context": {
+                "roleId": "antoine",
+                "text": "Tu as bien connu mon père pendant ton stage."
+              },
+              "roleId": "claire",
+              "before": "Oui.",
+              "after": "d’un maître exigeant mais bienveillant.",
+              "choiceExpressionIds": ["mots-manquent", "besoin", "souvenir", "tout-coeur"],
+              "answerExplanation": {
+                "en": "Le souvenir is completed by de: d’un maître exigeant.",
+                "fr": "Le souvenir se complète avec de : d’un maître exigeant.",
+                "de": "Le souvenir wird mit de ergänzt: d’un maître exigeant."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "associe",
+              "context": {
+                "roleId": "antoine",
+                "text": "Qu’as-tu écrit à la veuve de ton collègue ?"
+              },
+              "roleId": "claire",
+              "before": "Simplement ceci :",
+              "after": "et à celle de vos proches.",
+              "choiceExpressionIds": ["condoleances", "tout-coeur", "mots-manquent", "associe"],
+              "answerExplanation": {
+                "en": "À celle takes up à votre peine: the sorrow of the family.",
+                "fr": "À celle reprend à votre peine : la peine des proches.",
+                "de": "À celle greift à votre peine auf: die Trauer der Angehörigen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "mots-manquent",
+              "context": { "roleId": "antoine", "text": "Tu ne dis rien, Claire…" },
+              "roleId": "claire",
+              "before": "Pardon.",
+              "after": "pour te dire combien je suis triste.",
+              "choiceExpressionIds": ["presence", "mots-manquent", "souvenir", "associe"],
+              "answerExplanation": {
+                "en": "Claire explains her silence: she cannot find the words to say it.",
+                "fr": "Claire explique son silence : elle ne trouve pas les mots pour le dire.",
+                "de": "Claire erklärt ihr Schweigen: Sie findet keine Worte dafür."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "condoleances",
+              "context": {
+                "roleId": "antoine",
+                "text": "Que vas-tu dire à ma tante, que tu ne connais pas ?"
+              },
+              "roleId": "claire",
+              "before": "Quelque chose de simple :",
+              "after": "",
+              "choiceExpressionIds": ["condoleances", "besoin", "bouleversee", "souvenir"],
+              "answerExplanation": {
+                "en": "It is a complete sentence with vous, right for a stranger; the three others are only sentence openings.",
+                "fr": "C’est une phrase complète, avec vous, adaptée à une inconnue ; les trois autres ne sont que des débuts de phrase.",
+                "de": "Das ist ein vollständiger Satz mit vous, passend für eine Unbekannte; die drei anderen sind nur Satzanfänge."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-8",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-8",
+              "expressionId": "besoin",
+              "context": {
+                "roleId": "antoine",
+                "text": "Les soirées sont longues, depuis l’enterrement."
+              },
+              "roleId": "claire",
+              "before": "",
+              "after": "cette semaine, appelle-moi.",
+              "choiceExpressionIds": ["bouleversee", "condoleances", "besoin", "souvenir"],
+              "answerExplanation": {
+                "en": "Appelle-moi needs a condition before it: Si tu as besoin…",
+                "fr": "Appelle-moi suit ici une condition : Si tu as besoin…",
+                "de": "Vor appelle-moi steht hier eine Bedingung: Si tu as besoin…"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "bouleversee",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "J’ai été" },
+                { "tokenId": "t2", "text": "bouleversée" },
+                { "tokenId": "t3", "text": "d’apprendre" },
+                { "tokenId": "t4", "text": "que ton père" },
+                { "tokenId": "t5", "text": "nous avait quittés." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Apprendre que introduces the news; nous quitter is a tactful way to say mourir.",
+                "fr": "Apprendre que introduit la nouvelle ; nous quitter est une façon délicate de dire mourir.",
+                "de": "Apprendre que leitet die Nachricht ein; nous quitter ist eine taktvolle Umschreibung für mourir."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "condoleances",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Monsieur," },
+                { "tokenId": "t2", "text": "je vous présente" },
+                { "tokenId": "t3", "text": "mes sincères" },
+                { "tokenId": "t4", "text": "condoléances." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The form of address first, then the fixed formula.",
+                "fr": "D’abord le titre de civilité, puis la formule figée.",
+                "de": "Erst die Anrede, dann die feste Formel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "tout-coeur",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sachez" },
+                { "tokenId": "t2", "text": "que je suis" },
+                { "tokenId": "t3", "text": "de tout cœur" },
+                { "tokenId": "t4", "text": "avec vous." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Sachez que makes the sentence a little more formal.",
+                "fr": "Sachez que rend la phrase un peu plus solennelle.",
+                "de": "Sachez que macht den Satz etwas feierlicher."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "souvenir",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je garde" },
+                { "tokenId": "t2", "text": "de lui" },
+                { "tokenId": "t3", "text": "le souvenir" },
+                { "tokenId": "t4", "text": "d’un homme" },
+                { "tokenId": "t5", "text": "d’une grande délicatesse." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "De lui stands just after the verb, before le souvenir.",
+                "fr": "De lui se place juste après le verbe, avant le souvenir.",
+                "de": "De lui steht direkt nach dem Verb, vor le souvenir."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "associe",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "En ces jours" },
+                { "tokenId": "t2", "text": "de deuil," },
+                { "tokenId": "t3", "text": "je m’associe" },
+                { "tokenId": "t4", "text": "à votre peine." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The circumstance opens the sentence; s’associer is followed by à.",
+                "fr": "La circonstance ouvre la phrase ; s’associer se construit avec à.",
+                "de": "Der Umstand eröffnet den Satz; auf s’associer folgt à."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "mots-manquent",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Les mots" },
+                { "tokenId": "t2", "text": "me manquent" },
+                { "tokenId": "t3", "text": "pour te dire" },
+                { "tokenId": "t4", "text": "mon chagrin." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Les mots is the subject, so the verb is plural: manquent.",
+                "fr": "Les mots est le sujet, donc le verbe est au pluriel : manquent.",
+                "de": "Les mots ist das Subjekt, deshalb steht das Verb im Plural: manquent."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "besoin",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Si tu as" },
+                { "tokenId": "t2", "text": "besoin" },
+                { "tokenId": "t3", "text": "de quoi que ce soit," },
+                { "tokenId": "t4", "text": "fais-moi signe." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Avoir besoin de + quoi que ce soit, then the offer.",
+                "fr": "Avoir besoin de + quoi que ce soit, puis la proposition.",
+                "de": "Avoir besoin de + quoi que ce soit, dann das Angebot."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-8",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-8",
+              "expressionId": "presence",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ta présence" },
+                { "tokenId": "t2", "text": "me touche" },
+                { "tokenId": "t3", "text": "beaucoup," },
+                { "tokenId": "t4", "text": "tu sais." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Beaucoup follows the verb; tu sais closes the sentence warmly.",
+                "fr": "Beaucoup suit le verbe ; tu sais termine la phrase avec chaleur.",
+                "de": "Beaucoup folgt auf das Verb; tu sais schließt den Satz herzlich ab."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "bouleversee",
+              "context": {
+                "roleId": "antoine",
+                "text": "Tu as appris la mort de papa par le faire-part ?"
+              },
+              "roleId": "claire",
+              "options": [
+                { "optionId": "o1", "text": "Oui, j’ai été ravie d’apprendre sa promotion." },
+                {
+                  "optionId": "o2",
+                  "text": "Oui, j’ai été bouleversée d’apprendre sa disparition."
+                },
+                { "optionId": "o3", "text": "Oui, je te félicite pour cette belle nouvelle." },
+                { "optionId": "o4", "text": "Oui, il m’a invitée à son mariage." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Sa disparition takes up la mort de papa; the other replies suit happy news.",
+                "fr": "Sa disparition reprend la mort de papa ; les autres réponses conviennent à un événement heureux.",
+                "de": "Sa disparition greift la mort de papa auf; die anderen Antworten passen zu freudigen Ereignissen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "condoleances",
+              "context": {
+                "roleId": "antoine",
+                "text": "Claire, voici ma grand-mère. Elle vient de perdre son fils."
+              },
+              "roleId": "claire",
+              "options": [
+                { "optionId": "o1", "text": "Bonjour, Madame. Tous mes vœux de bonheur." },
+                {
+                  "optionId": "o2",
+                  "text": "Bonjour, Madame. Je vous souhaite un prompt rétablissement."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Bonjour, Madame. Je vous présente mes félicitations."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Bonjour, Madame. Je vous présente mes sincères condoléances."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Claire meets a bereaved woman she does not know: the formal formula is right.",
+                "fr": "Claire rencontre une femme en deuil qu’elle ne connaît pas : la formule formelle convient.",
+                "de": "Claire begegnet einer trauernden Frau, die sie nicht kennt: Die förmliche Formel passt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "tout-coeur",
+              "context": {
+                "roleId": "antoine",
+                "text": "Nous enterrons papa demain. Ma mère est effondrée."
+              },
+              "roleId": "claire",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Je suis de tout cœur avec vous, tu peux le lui dire."
+                },
+                { "optionId": "o2", "text": "Tant mieux, elle doit être soulagée." },
+                { "optionId": "o3", "text": "Au moins, vous aurez un jour de congé." },
+                { "optionId": "o4", "text": "Ça arrive à tout le monde, il faut tourner la page." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Claire offers support; the other replies ignore or belittle the family’s grief.",
+                "fr": "Claire apporte son soutien ; les autres réponses ignorent ou minimisent la douleur de la famille.",
+                "de": "Claire spendet Beistand; die anderen Antworten übergehen oder verharmlosen den Schmerz der Familie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "souvenir",
+              "context": { "roleId": "antoine", "text": "Quelle image garderas-tu de papa ?" },
+              "roleId": "claire",
+              "options": [
+                { "optionId": "o1", "text": "Je garde ses clés jusqu’à demain." },
+                { "optionId": "o2", "text": "Je ne me souviens plus de l’adresse." },
+                { "optionId": "o3", "text": "Je garde de lui le souvenir d’un artisan passionné." },
+                { "optionId": "o4", "text": "Je lui ai rapporté un souvenir de vacances." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Antoine asks how she will remember his father: she describes the man.",
+                "fr": "Antoine demande quelle image elle gardera de son père : elle décrit l’homme.",
+                "de": "Antoine fragt, wie sie seinen Vater in Erinnerung behält: Sie beschreibt den Menschen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "associe",
+              "context": {
+                "roleId": "antoine",
+                "text": "Que dit la carte de condoléances que tu as écrite à ma mère ?"
+              },
+              "roleId": "claire",
+              "options": [
+                { "optionId": "o1", "text": "« Chère Madame, je m’associe à votre joie. »" },
+                { "optionId": "o2", "text": "« Chère Madame, je m’associe à votre peine. »" },
+                { "optionId": "o3", "text": "« Salut, j’espère que ça roule. »" },
+                { "optionId": "o4", "text": "« Chère Madame, je vous félicite de tout cœur. »" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Peine names the sorrow; the formal tone suits a card to someone she hardly knows.",
+                "fr": "Peine nomme le chagrin ; le ton soutenu convient à une carte destinée à une personne qu’elle connaît à peine.",
+                "de": "Peine benennt den Kummer; der gehobene Ton passt zu einer Karte an jemanden, den sie kaum kennt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "mots-manquent",
+              "context": {
+                "roleId": "antoine",
+                "text": "Papa est parti si vite… Je n’arrive toujours pas à y croire."
+              },
+              "roleId": "claire",
+              "options": [
+                { "optionId": "o1", "text": "Moi non plus. C’est une excellente surprise." },
+                { "optionId": "o2", "text": "Moi non plus. Il faudra fêter ça." },
+                { "optionId": "o3", "text": "Moi aussi. J’ai hâte d’y être." },
+                { "optionId": "o4", "text": "Moi non plus. Les mots me manquent." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Partir here means to die: Claire shares his shock and cannot find the words.",
+                "fr": "Partir signifie ici mourir : Claire partage son choc et ne trouve pas ses mots.",
+                "de": "Partir bedeutet hier sterben: Claire teilt seine Erschütterung und findet keine Worte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "besoin",
+              "context": {
+                "roleId": "antoine",
+                "text": "Je vais rester seul quelques jours pour trier les affaires de papa."
+              },
+              "roleId": "claire",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "D’accord. Si tu as besoin de quoi que ce soit, téléphone-moi."
+                },
+                { "optionId": "o2", "text": "D’accord. Amuse-toi bien et profites-en." },
+                { "optionId": "o3", "text": "D’accord. Surtout, ne me dérange pas." },
+                { "optionId": "o4", "text": "D’accord. Tu aurais pu t’y prendre plus tôt." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Claire respects his choice and offers her help; the other replies are tactless.",
+                "fr": "Claire respecte son choix et propose son aide ; les autres réponses manquent de tact.",
+                "de": "Claire respektiert seine Entscheidung und bietet Hilfe an; die anderen Antworten sind taktlos."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-8",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-8",
+              "expressionId": "presence",
+              "context": {
+                "roleId": "claire",
+                "text": "Je tenais à être là aujourd’hui, pour ton père et pour toi."
+              },
+              "roleId": "antoine",
+              "options": [
+                { "optionId": "o1", "text": "De rien, Claire. C’était la moindre des choses." },
+                { "optionId": "o2", "text": "Désolé, Claire. Je ne pourrai pas venir." },
+                { "optionId": "o3", "text": "Je sais, Claire. Ta présence me touche beaucoup." },
+                { "optionId": "o4", "text": "Bravo, Claire. Toutes mes félicitations." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Claire has come for him: Antoine tells her he is moved.",
+                "fr": "Claire est venue pour lui : Antoine lui dit qu’il est ému.",
+                "de": "Claire ist seinetwegen gekommen: Antoine sagt ihr, dass ihn das bewegt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-deuil",
+              "wordId": "deuil",
+              "prompt": { "en": "bereavement, mourning (deu…)", "de": "Trauerfall, Trauer (deu…)" },
+              "accepted": { "answers": ["un deuil", "le deuil"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un deuil.",
+                "fr": "Nom masculin : un deuil.",
+                "de": "Maskulines Nomen: un deuil."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-disparition",
+              "wordId": "disparition",
+              "prompt": {
+                "en": "passing, tactful word for a death (dis…)",
+                "de": "Ableben, taktvolles Wort für einen Todesfall (dis…)"
+              },
+              "accepted": { "answers": ["une disparition", "la disparition"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une disparition.",
+                "fr": "Nom féminin : une disparition.",
+                "de": "Feminines Nomen: une disparition."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-faire-part",
+              "wordId": "faire-part",
+              "prompt": { "en": "death announcement (fai…)", "de": "Todesanzeige (fai…)" },
+              "accepted": { "answers": ["un faire-part", "le faire-part"] },
+              "answerExplanation": {
+                "en": "Masculine noun, with a hyphen: un faire-part.",
+                "fr": "Nom masculin, avec un trait d’union : un faire-part.",
+                "de": "Maskulines Nomen, mit Bindestrich: un faire-part."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-reconfort",
+              "wordId": "reconfort",
+              "prompt": { "en": "comfort, solace (réc…)", "de": "Trost (réc…)" },
+              "accepted": { "answers": ["un réconfort", "le réconfort", "du réconfort"] },
+              "answerExplanation": {
+                "en": "Masculine noun, with an accent aigu on the first e: un réconfort.",
+                "fr": "Nom masculin, avec un accent aigu sur le premier e : un réconfort.",
+                "de": "Maskulines Nomen, mit Accent aigu auf dem ersten e: un réconfort."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "condoleances",
+              "context": {
+                "roleId": "antoine",
+                "text": "Claire, voici ma mère. La mort de papa l’a anéantie."
+              },
+              "roleId": "claire",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je vous" },
+                { "tokenId": "t2", "text": "présente" },
+                { "tokenId": "t3", "text": "mes sincères" },
+                { "tokenId": "t4", "text": "condoléances, Madame." },
+                { "tokenId": "t5", "text": "représente" },
+                { "tokenId": "t6", "text": "félicitations, Madame." }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "One says présenter ses condoléances; félicitations are for happy events.",
+                "fr": "On dit présenter ses condoléances ; les félicitations sont pour les événements heureux.",
+                "de": "Man sagt présenter ses condoléances; félicitations gehören zu freudigen Anlässen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "bouleversee",
+              "context": { "roleId": "antoine", "text": "Tu as l’air secouée, toi aussi." },
+              "roleId": "claire",
+              "tokens": [
+                { "tokenId": "t1", "text": "J’ai été" },
+                { "tokenId": "t2", "text": "bouleversée" },
+                { "tokenId": "t3", "text": "d’apprendre" },
+                { "tokenId": "t4", "text": "la mort de Paul." },
+                { "tokenId": "t5", "text": "bouleversé" },
+                { "tokenId": "t6", "text": "apprendre" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Claire is a woman: bouleversée. The infinitive is introduced by de: d’apprendre.",
+                "fr": "Claire est une femme : bouleversée. L’infinitif est introduit par de : d’apprendre.",
+                "de": "Claire ist eine Frau: bouleversée. Der Infinitiv wird mit de eingeleitet: d’apprendre."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "tout-coeur",
+              "context": {
+                "roleId": "antoine",
+                "text": "Ma sœur et moi, nous partons pour le cimetière."
+              },
+              "roleId": "claire",
+              "tokens": [
+                { "tokenId": "t1", "text": "Je suis de tout" },
+                { "tokenId": "t2", "text": "cœur" },
+                { "tokenId": "t3", "text": "avec" },
+                { "tokenId": "t4", "text": "vous deux." },
+                { "tokenId": "t5", "text": "chœur" },
+                { "tokenId": "t6", "text": "pour" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The fixed phrase is être de tout cœur avec quelqu’un; un chœur is a choir.",
+                "fr": "L’expression figée est être de tout cœur avec quelqu’un ; un chœur est un groupe de chanteurs.",
+                "de": "Die feste Wendung ist être de tout cœur avec quelqu’un; un chœur ist ein Chor."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "associe",
+              "context": {
+                "roleId": "antoine",
+                "text": "Qu’as-tu écrit à la veuve de ton voisin ?"
+              },
+              "roleId": "claire",
+              "tokens": [
+                { "tokenId": "t1", "text": "« Je" },
+                { "tokenId": "t2", "text": "m’associe" },
+                { "tokenId": "t3", "text": "à" },
+                { "tokenId": "t4", "text": "votre peine, chère Madame. »" },
+                { "tokenId": "t5", "text": "associe" },
+                { "tokenId": "t6", "text": "de" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "The verb is reflexive and takes à: s’associer à la peine de quelqu’un.",
+                "fr": "Le verbe est pronominal et se construit avec à : s’associer à la peine de quelqu’un.",
+                "de": "Das Verb ist reflexiv und steht mit à: s’associer à la peine de quelqu’un."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson, in the present tense. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon, au présent. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion, im Präsens. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "claire",
+                  "before": "Bonsoir, Antoine. Je ne te dérange pas ?",
+                  "translation": {
+                    "en": "Good evening, Antoine. I’m not disturbing you, am I?",
+                    "de": "Guten Abend, Antoine. Störe ich dich nicht?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "antoine",
+                  "before": "Non, entre, Claire.",
+                  "translation": {
+                    "en": "No, come in, Claire. Your being here means a lot to me.",
+                    "de": "Nein, komm rein, Claire. Dass du da bist, berührt mich sehr."
+                  },
+                  "gap": {
+                    "gapId": "gap-2",
+                    "expressionId": "presence",
+                    "accepted": {
+                      "answers": [
+                        "Ta présence me touche beaucoup",
+                        "Ta présence me touche beaucoup."
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Antoine says tu to Claire: Ta présence me touche beaucoup.",
+                      "fr": "Antoine tutoie Claire : Ta présence me touche beaucoup.",
+                      "de": "Antoine duzt Claire: Ta présence me touche beaucoup."
+                    }
+                  },
+                  "after": ". (présence, toucher, beaucoup)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "claire",
+                  "before": "",
+                  "translation": {
+                    "en": "Words fail me to express my sorrow to you.",
+                    "de": "Mir fehlen die Worte, um dir meinen Kummer auszudrücken."
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "mots-manquent",
+                    "accepted": { "answers": ["Les mots me manquent"] },
+                    "answerExplanation": {
+                      "en": "Les mots is the subject and me the person who lacks them: Les mots me manquent.",
+                      "fr": "Les mots est le sujet, et me la personne à qui ils manquent : Les mots me manquent.",
+                      "de": "Les mots ist das Subjekt, me die Person, der sie fehlen: Les mots me manquent."
+                    }
+                  },
+                  "after": "pour te dire ma peine. (les mots, manquer)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "antoine",
+                  "before": "Ne t’inquiète pas, ton silence en dit long.",
+                  "translation": {
+                    "en": "Don’t worry, your silence says a great deal.",
+                    "de": "Mach dir keine Sorgen, dein Schweigen sagt viel."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "claire",
+                  "before": "J’ai beaucoup pensé à ton père.",
+                  "translation": {
+                    "en": "I’ve thought about your father a lot. I remember him as a fair man.",
+                    "de": "Ich habe viel an deinen Vater gedacht. Ich behalte ihn als gerechten Mann in Erinnerung."
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "souvenir",
+                    "accepted": { "answers": ["Je garde de lui le souvenir"] },
+                    "answerExplanation": {
+                      "en": "Garder de quelqu’un le souvenir de…: Je garde de lui le souvenir d’un homme juste.",
+                      "fr": "Garder de quelqu’un le souvenir de… : Je garde de lui le souvenir d’un homme juste.",
+                      "de": "Garder de quelqu’un le souvenir de…: Je garde de lui le souvenir d’un homme juste."
+                    }
+                  },
+                  "after": "d’un homme juste. (garder, de lui, le souvenir)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "antoine",
+                  "before": "Il t’appréciait beaucoup, lui aussi.",
+                  "translation": {
+                    "en": "He thought very highly of you too.",
+                    "de": "Er hat dich auch sehr geschätzt."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "claire",
+                  "before": "Et toi, comment te sens-tu ?",
+                  "translation": {
+                    "en": "And you, how are you feeling?",
+                    "de": "Und du, wie fühlst du dich?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "antoine",
+                  "before": "Fatigué. La maison est bien vide, maintenant.",
+                  "translation": {
+                    "en": "Tired. The house is very empty now.",
+                    "de": "Müde. Das Haus ist jetzt sehr leer."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "claire",
+                  "before": "",
+                  "translation": {
+                    "en": "If you need anything at all, call me, even at night.",
+                    "de": "Wenn du irgendetwas brauchst, ruf mich an, auch nachts."
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "besoin",
+                    "accepted": {
+                      "answers": [
+                        "Si tu as besoin de quoi que ce soit",
+                        "Si jamais tu as besoin de quoi que ce soit"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Si + present, then the imperative: Si tu as besoin de quoi que ce soit, appelle-moi.",
+                      "fr": "Si + présent, puis l’impératif : Si tu as besoin de quoi que ce soit, appelle-moi.",
+                      "de": "Si + Präsens, dann der Imperativ: Si tu as besoin de quoi que ce soit, appelle-moi."
+                    }
+                  },
+                  "after": ", appelle-moi, même la nuit. (si, avoir besoin, quoi que ce soit)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "antoine",
+                  "before": "Je te le promets. Merci pour tout, Claire.",
+                  "translation": {
+                    "en": "I promise. Thank you for everything, Claire.",
+                    "de": "Ich verspreche es dir. Danke für alles, Claire."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

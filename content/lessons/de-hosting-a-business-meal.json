@@ -1,0 +1,1649 @@
+{
+  "schemaVersion": 2,
+  "id": "de-hosting-a-business-meal",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ein Geschäftsessen als Gastgeber gestalten",
+  "objective": {
+    "en": "Host a business meal: recommend a dish, propose a toast, steer the conversation between small talk and business, and pick up the bill gracefully.",
+    "fr": "Recevoir lors d’un repas d’affaires : recommander un plat, porter un toast, mener la conversation et régler l’addition avec élégance.",
+    "de": "Bei einem Geschäftsessen etwas empfehlen, einen Toast ausbringen, das Gespräch lenken und die Rechnung stilvoll übernehmen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:26:52.782Z",
+    "inputHashes": {
+      "outline": "c290d21785266272a5755620446aeec32f11e91163310f08d2f7d525d7e9f367",
+      "brief": "11d453d2185eede08f09a80fd29cb52587ebf825947815fd55a3f8c94574c181"
+    }
+  },
+  "kind": "functions",
+  "theme": "food_and_drink",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["geschaeftsessen", "tischgespraech", "bewirtungsbeleg", "bewirten"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "empfehlen",
+                "anschliessen",
+                "zugreifen",
+                "zusammenarbeit",
+                "geschaeftliches",
+                "zurueckkommen",
+                "rechnung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "gastgeberin",
+                  "text": "Herr Moreau, schön, dass Sie es einrichten konnten. Darf ich Ihnen etwas empfehlen?",
+                  "translation": {
+                    "en": "Mr Moreau, how nice that you could make it. May I recommend something to you?",
+                    "fr": "Monsieur Moreau, je suis ravie que vous ayez pu vous libérer. Puis-je vous recommander quelque chose ?"
+                  },
+                  "note": {
+                    "en": "es einrichten können means to manage to find the time.",
+                    "fr": "es einrichten können signifie réussir à se libérer.",
+                    "de": "es einrichten können heißt, die Zeit dafür zu finden."
+                  },
+                  "expressionIds": ["empfehlen"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "gast",
+                  "text": "Sehr gern, Sie kennen das Haus ja besser als ich.",
+                  "translation": {
+                    "en": "With pleasure, you know this restaurant better than I do, after all.",
+                    "fr": "Très volontiers, vous connaissez la maison mieux que moi."
+                  },
+                  "note": {
+                    "en": "das Haus is an elegant way to refer to the restaurant.",
+                    "fr": "das Haus désigne ici le restaurant, de façon élégante.",
+                    "de": "das Haus ist hier eine gehobene Bezeichnung für das Restaurant."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "gastgeberin",
+                  "text": "Der Zander ist hier ausgezeichnet. Ich nehme ihn selbst.",
+                  "translation": {
+                    "en": "The zander is excellent here. I’m having it myself.",
+                    "fr": "Le sandre est excellent ici. J’en prends moi-même."
+                  },
+                  "note": {
+                    "en": "By naming her own choice, the host also gives the guest an idea of the price range.",
+                    "fr": "En annonçant son choix, l’hôtesse donne aussi à l’invité une idée de la gamme de prix.",
+                    "de": "Mit ihrer eigenen Wahl gibt die Gastgeberin dem Gast auch eine Orientierung beim Preis."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "gast",
+                  "text": "Da schließe ich mich gern an.",
+                  "translation": {
+                    "en": "I’ll gladly do the same.",
+                    "fr": "Je me joins volontiers à vous."
+                  },
+                  "note": {
+                    "en": "The guest orders the same dish.",
+                    "fr": "L’invité commande le même plat.",
+                    "de": "Der Gast bestellt dasselbe Gericht."
+                  },
+                  "expressionIds": ["anschliessen"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "gastgeberin",
+                  "text": "Dann erheben wir das Glas: Auf eine gute Zusammenarbeit!",
+                  "translation": {
+                    "en": "Then let us raise our glasses: here’s to a good working relationship!",
+                    "fr": "Alors levons notre verre : à une bonne collaboration !"
+                  },
+                  "note": {
+                    "en": "das Glas erheben is a formal way to announce a toast. Here the host takes the initiative.",
+                    "fr": "das Glas erheben annonce un toast de façon soutenue. Ici, l’hôtesse prend l’initiative.",
+                    "de": "das Glas erheben kündigt einen Toast feierlich an. Hier ergreift die Gastgeberin die Initiative."
+                  },
+                  "expressionIds": ["zusammenarbeit"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "gast",
+                  "text": "Zum Wohl! Wollen wir gleich über den Vertrag sprechen?",
+                  "translation": {
+                    "en": "Cheers! Shall we talk about the contract straight away?",
+                    "fr": "Santé ! Voulez-vous que nous parlions tout de suite du contrat ?"
+                  },
+                  "note": {
+                    "en": "Zum Wohl! suits a formal occasion.",
+                    "fr": "Zum Wohl! convient à une occasion formelle.",
+                    "de": "Zum Wohl! passt zu einem formellen Anlass."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "gastgeberin",
+                  "text": "Das Geschäftliche hat Zeit bis zum Dessert. Das Brot ist noch warm, greifen Sie bitte zu!",
+                  "translation": {
+                    "en": "Business can wait until dessert. The bread is still warm, please help yourself!",
+                    "fr": "Les affaires peuvent attendre le dessert. Le pain est encore chaud, servez-vous, je vous en prie !"
+                  },
+                  "note": {
+                    "en": "She postpones the topic and softens this with a friendly gesture.",
+                    "fr": "Elle remet le sujet à plus tard et adoucit cela par un geste aimable.",
+                    "de": "Sie verschiebt das Thema und mildert das mit einer freundlichen Geste ab."
+                  },
+                  "expressionIds": ["geschaeftliches", "zugreifen"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "gast",
+                  "text": "Danke, das duftet ja herrlich. Stammen Sie eigentlich aus der Gegend?",
+                  "translation": {
+                    "en": "Thank you, that smells wonderful. Are you from around here, by the way?",
+                    "fr": "Merci, cela sent divinement bon. Vous êtes de la région, au fait ?"
+                  },
+                  "note": {
+                    "en": "The guest takes the hint and moves to small talk.",
+                    "fr": "L’invité comprend l’allusion et passe à un sujet plus léger.",
+                    "de": "Der Gast versteht den Wink und wechselt zum Small Talk."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "gastgeberin",
+                  "text": "Ja, ich bin hier aufgewachsen. Ah, da kommt das Dessert. Um auf Ihr Angebot zurückzukommen: Wann könnten Sie liefern?",
+                  "translation": {
+                    "en": "Yes, I grew up here. Ah, here comes dessert. To come back to your offer: when could you deliver?",
+                    "fr": "Oui, j’ai grandi ici. Ah, voilà le dessert. Pour en revenir à votre offre : quand pourriez-vous livrer ?"
+                  },
+                  "note": {
+                    "en": "With dessert, the host returns to business, as announced.",
+                    "fr": "Au dessert, l’hôtesse revient aux affaires, comme annoncé.",
+                    "de": "Beim Dessert kommt die Gastgeberin wie angekündigt auf das Geschäftliche zurück."
+                  },
+                  "expressionIds": ["zurueckkommen"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "gast",
+                  "text": "Ab März. Die Einzelheiten schicke ich Ihnen morgen. Darf ich mich an der Rechnung beteiligen?",
+                  "translation": {
+                    "en": "From March. I’ll send you the details tomorrow. May I contribute to the bill?",
+                    "fr": "À partir de mars. Je vous envoie les détails demain. Puis-je participer à l’addition ?"
+                  },
+                  "note": {
+                    "en": "sich an etwas beteiligen takes the dative: an der Rechnung.",
+                    "fr": "sich an etwas beteiligen se construit avec le datif : an der Rechnung.",
+                    "de": "sich an etwas beteiligen steht mit Dativ: an der Rechnung."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "gastgeberin",
+                  "text": "Das kommt nicht infrage. Die Rechnung übernehmen selbstverständlich wir.",
+                  "translation": {
+                    "en": "That’s out of the question. We will of course take care of the bill.",
+                    "fr": "Il n’en est pas question. C’est bien entendu nous qui réglons l’addition."
+                  },
+                  "note": {
+                    "en": "Coming from a host, this firm refusal sounds generous, not rude.",
+                    "fr": "De la part d’une hôtesse, ce refus ferme paraît généreux et non impoli.",
+                    "de": "Von einer Gastgeberin klingt diese klare Ablehnung großzügig, nicht unhöflich."
+                  },
+                  "expressionIds": ["rechnung"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "gast",
+                  "text": "Herzlichen Dank für die Einladung. Das nächste Mal sind Sie bei uns in Lyon zu Gast.",
+                  "translation": {
+                    "en": "Thank you very much for the invitation. Next time you will be our guest in Lyon.",
+                    "fr": "Merci beaucoup pour l’invitation. La prochaine fois, vous serez notre invitée à Lyon."
+                  },
+                  "note": {
+                    "en": "The guest accepts and offers to return the invitation.",
+                    "fr": "L’invité accepte et propose de rendre l’invitation.",
+                    "de": "Der Gast nimmt an und stellt eine Gegeneinladung in Aussicht."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "empfehlen",
+                  "answerExplanation": {
+                    "en": "empfehlen means to recommend; the person is in the dative: Ihnen.",
+                    "fr": "empfehlen signifie recommander ; la personne est au datif : Ihnen.",
+                    "de": "Bei empfehlen steht die Person im Dativ: Ihnen."
+                  }
+                },
+                {
+                  "id": "anschliessen",
+                  "answerExplanation": {
+                    "en": "sich anschließen means to follow someone’s choice or opinion.",
+                    "fr": "sich anschließen signifie se rallier au choix ou à l’avis de quelqu’un.",
+                    "de": "sich anschließen heißt, der Wahl oder Meinung eines anderen zu folgen."
+                  }
+                },
+                {
+                  "id": "zugreifen",
+                  "answerExplanation": {
+                    "en": "At table, zugreifen means to help yourself.",
+                    "fr": "À table, zugreifen signifie se servir.",
+                    "de": "Bei Tisch bedeutet zugreifen, sich etwas zu nehmen."
+                  }
+                },
+                {
+                  "id": "zusammenarbeit",
+                  "answerExplanation": {
+                    "en": "A toast with auf + accusative.",
+                    "fr": "Un toast avec auf + accusatif.",
+                    "de": "Ein Toast mit auf + Akkusativ."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "geschaeftliches",
+                  "answerExplanation": {
+                    "en": "etwas hat Zeit means that something can wait.",
+                    "fr": "etwas hat Zeit signifie que quelque chose peut attendre.",
+                    "de": "etwas hat Zeit bedeutet, dass etwas warten kann."
+                  }
+                },
+                {
+                  "id": "zurueckkommen",
+                  "answerExplanation": {
+                    "en": "auf etwas zurückkommen means to return to a topic.",
+                    "fr": "auf etwas zurückkommen signifie revenir à un sujet.",
+                    "de": "auf etwas zurückkommen heißt, ein Thema wieder aufzugreifen."
+                  }
+                },
+                {
+                  "id": "rechnung",
+                  "answerExplanation": {
+                    "en": "die Rechnung übernehmen means to pay the bill for others too.",
+                    "fr": "die Rechnung übernehmen signifie prendre l’addition à sa charge.",
+                    "de": "die Rechnung übernehmen heißt, für andere mitzubezahlen."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "geschaeftsessen",
+                  "answerExplanation": {
+                    "en": "das Geschäft (business) + das Essen (meal).",
+                    "fr": "das Geschäft (les affaires) + das Essen (le repas).",
+                    "de": "das Geschäft + das Essen: ein Essen mit geschäftlichem Anlass."
+                  }
+                },
+                {
+                  "id": "tischgespraech",
+                  "answerExplanation": {
+                    "en": "der Tisch (table) + das Gespräch (conversation).",
+                    "fr": "der Tisch (la table) + das Gespräch (la conversation).",
+                    "de": "der Tisch + das Gespräch: die Unterhaltung beim Essen."
+                  }
+                },
+                {
+                  "id": "bewirtungsbeleg",
+                  "answerExplanation": {
+                    "en": "die Bewirtung (hospitality) + der Beleg (receipt).",
+                    "fr": "die Bewirtung (le fait de régaler) + der Beleg (le justificatif).",
+                    "de": "die Bewirtung + der Beleg: der Nachweis über die Kosten."
+                  }
+                },
+                {
+                  "id": "bewirten",
+                  "answerExplanation": {
+                    "en": "Gäste bewirten: to offer guests food and drink.",
+                    "fr": "Gäste bewirten : offrir à manger et à boire à des invités.",
+                    "de": "Gäste bewirten: Gästen Essen und Getränke anbieten."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 35,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["geschaeftsessen", "tischgespraech", "bewirtungsbeleg"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "empfehlen",
+              "context": {
+                "roleId": "gast",
+                "text": "Die Karte ist ja umfangreich. Ich kann mich gar nicht entscheiden."
+              },
+              "roleId": "gastgeberin",
+              "before": "",
+              "after": "Das Reh ist hier hervorragend.",
+              "choiceExpressionIds": ["zusammenarbeit", "empfehlen", "rechnung", "zurueckkommen"],
+              "answerExplanation": {
+                "en": "The guest cannot decide, so the host offers a recommendation and names a dish.",
+                "fr": "L’invité hésite : l’hôtesse propose un conseil et nomme un plat.",
+                "de": "Der Gast ist unentschlossen, also bietet die Gastgeberin eine Empfehlung an und nennt ein Gericht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "anschliessen",
+              "context": {
+                "roleId": "gastgeberin",
+                "text": "Ich nehme das Menü mit der Weinbegleitung."
+              },
+              "roleId": "gast",
+              "before": "Das klingt verlockend.",
+              "after": "Dann also zweimal das Menü.",
+              "choiceExpressionIds": ["anschliessen", "empfehlen", "rechnung", "geschaeftliches"],
+              "answerExplanation": {
+                "en": "Zweimal das Menü shows that the guest follows the host’s choice.",
+                "fr": "Zweimal das Menü montre que l’invité suit le choix de l’hôtesse.",
+                "de": "Zweimal das Menü zeigt, dass der Gast der Wahl der Gastgeberin folgt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "zugreifen",
+              "context": { "roleId": "gast", "text": "Sind die Häppchen hier für uns?" },
+              "roleId": "gastgeberin",
+              "before": "Natürlich.",
+              "after": "Sie schmecken am besten, solange sie warm sind.",
+              "choiceExpressionIds": [
+                "anschliessen",
+                "zurueckkommen",
+                "zugreifen",
+                "zusammenarbeit"
+              ],
+              "answerExplanation": {
+                "en": "The host invites the guest to take some of the food.",
+                "fr": "L’hôtesse invite son hôte à se servir.",
+                "de": "Die Gastgeberin lädt den Gast ein, sich etwas zu nehmen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "zusammenarbeit",
+              "context": {
+                "roleId": "gast",
+                "text": "Der Vertrag ist unterschrieben, und die Gläser sind gefüllt."
+              },
+              "roleId": "gastgeberin",
+              "before": "Dann stoßen wir an:",
+              "after": "",
+              "choiceExpressionIds": ["empfehlen", "zugreifen", "zurueckkommen", "zusammenarbeit"],
+              "answerExplanation": {
+                "en": "Anstoßen (to clink glasses) calls for a toast with auf.",
+                "fr": "Anstoßen (trinquer) appelle un toast avec auf.",
+                "de": "Zum Anstoßen gehört ein Toast mit auf."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "geschaeftliches",
+              "context": {
+                "roleId": "gast",
+                "text": "Soll ich Ihnen vor der Suppe schon die Zahlen zeigen?"
+              },
+              "roleId": "gastgeberin",
+              "before": "Lassen Sie uns erst in Ruhe essen.",
+              "after": "Dann sehen wir uns die Zahlen gemeinsam an.",
+              "choiceExpressionIds": [
+                "geschaeftliches",
+                "anschliessen",
+                "zurueckkommen",
+                "rechnung"
+              ],
+              "answerExplanation": {
+                "en": "The host postpones the figures until dessert.",
+                "fr": "L’hôtesse remet les chiffres au moment du dessert.",
+                "de": "Die Gastgeberin verschiebt die Zahlen auf das Dessert."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "zurueckkommen",
+              "context": { "roleId": "gast", "text": "Das war wirklich ein köstliches Essen." },
+              "roleId": "gastgeberin",
+              "before": "Das freut mich.",
+              "after": ": Bis wann brauchen Sie unsere Antwort?",
+              "choiceExpressionIds": ["rechnung", "anschliessen", "zurueckkommen", "empfehlen"],
+              "answerExplanation": {
+                "en": "The colon and the business question show that she is returning to the offer.",
+                "fr": "Le deux-points et la question d’affaires montrent qu’elle revient à l’offre.",
+                "de": "Der Doppelpunkt und die geschäftliche Frage zeigen, dass sie das Angebot wieder aufgreift."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "rechnung",
+              "context": {
+                "roleId": "gast",
+                "text": "Lassen Sie mich wenigstens meinen Anteil bezahlen."
+              },
+              "roleId": "gastgeberin",
+              "before": "Auf keinen Fall.",
+              "after": "Sie sind heute unser Gast.",
+              "choiceExpressionIds": [
+                "zusammenarbeit",
+                "rechnung",
+                "anschliessen",
+                "zurueckkommen"
+              ],
+              "answerExplanation": {
+                "en": "The host declines his offer to pay: the company takes care of the bill.",
+                "fr": "L’hôtesse refuse qu’il paie : l’entreprise règle l’addition.",
+                "de": "Die Gastgeberin lehnt sein Angebot ab: Die Firma bezahlt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "empfehlen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Herr Moreau," },
+                { "tokenId": "t2", "text": "darf" },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "Ihnen" },
+                { "tokenId": "t5", "text": "etwas" },
+                { "tokenId": "t6", "text": "empfehlen?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The modal verb opens the question, the infinitive closes it; Ihnen comes before etwas.",
+                "fr": "Le verbe de modalité ouvre la question, l’infinitif la ferme ; Ihnen précède etwas.",
+                "de": "Das Modalverb eröffnet die Frage, der Infinitiv schließt sie; Ihnen steht vor etwas."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "anschliessen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das klingt gut," },
+                { "tokenId": "t2", "text": "da schließe" },
+                { "tokenId": "t4", "text": "ich" },
+                { "tokenId": "t5", "text": "mich" },
+                { "tokenId": "t6", "text": "gern" },
+                { "tokenId": "t7", "text": "an." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Here da means “in that case”, so the verb follows it directly; the prefix an goes to the end.",
+                "fr": "Ici, da signifie « dans ce cas » : le verbe le suit directement et la particule an va à la fin.",
+                "de": "Hier ist da ein Adverb, deshalb folgt direkt das Verb; die Vorsilbe an steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "zugreifen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Das Brot" },
+                { "tokenId": "t2", "text": "ist" },
+                { "tokenId": "t3", "text": "ganz frisch," },
+                { "tokenId": "t4", "text": "greifen" },
+                { "tokenId": "t5", "text": "Sie bitte" },
+                { "tokenId": "t6", "text": "zu!" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "In the Sie imperative the pronoun follows the verb; the prefix zu closes the sentence.",
+                "fr": "À l’impératif avec Sie, le pronom suit le verbe ; la particule zu ferme la phrase.",
+                "de": "Im Imperativ mit Sie folgt das Pronomen dem Verb; die Vorsilbe zu schließt den Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "zusammenarbeit",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Erheben" },
+                { "tokenId": "t2", "text": "wir" },
+                { "tokenId": "t3", "text": "das Glas" },
+                { "tokenId": "t4", "text": "auf" },
+                { "tokenId": "t5", "text": "eine gute" },
+                { "tokenId": "t6", "text": "Zusammenarbeit!" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The verb comes first in this invitation; das Glas auf etwas erheben takes the accusative.",
+                "fr": "Le verbe vient en tête dans cette invitation ; das Glas auf etwas erheben demande l’accusatif.",
+                "de": "In dieser Aufforderung steht das Verb am Anfang; das Glas auf etwas erheben steht mit Akkusativ."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "geschaeftliches",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Keine Eile," },
+                { "tokenId": "t2", "text": "das Geschäftliche" },
+                { "tokenId": "t3", "text": "hat" },
+                { "tokenId": "t4", "text": "Zeit" },
+                { "tokenId": "t5", "text": "bis zum" },
+                { "tokenId": "t6", "text": "Dessert." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Subject, then hat Zeit, then the time limit bis zum Dessert.",
+                "fr": "Le sujet, puis hat Zeit, puis la limite bis zum Dessert.",
+                "de": "Erst das Subjekt, dann hat Zeit, dann die Grenze bis zum Dessert."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "zurueckkommen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Um" },
+                { "tokenId": "t2", "text": "auf" },
+                { "tokenId": "t3", "text": "Ihr Angebot" },
+                { "tokenId": "t4", "text": "zurückzukommen:" },
+                { "tokenId": "t5", "text": "Der Preis" },
+                { "tokenId": "t6", "text": "überzeugt" },
+                { "tokenId": "t7", "text": "uns." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "The infinitive closes the um group; after the colon a new main clause begins.",
+                "fr": "L’infinitif ferme le groupe en um ; après le deux-points commence une nouvelle phrase.",
+                "de": "Der Infinitiv schließt die Gruppe mit um; nach dem Doppelpunkt beginnt ein neuer Hauptsatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "rechnung",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Die Rechnung" },
+                { "tokenId": "t2", "text": "übernehmen" },
+                { "tokenId": "t3", "text": "selbstverständlich" },
+                { "tokenId": "t4", "text": "wir," },
+                { "tokenId": "t5", "text": "Herr Moreau." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The object opens the sentence, and the stressed subject wir comes late.",
+                "fr": "Le complément ouvre la phrase et le sujet accentué wir arrive tard.",
+                "de": "Das Objekt eröffnet den Satz, das betonte Subjekt wir kommt spät."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "empfehlen",
+              "context": { "roleId": "gast", "text": "Was isst man denn hier am besten?" },
+              "roleId": "gastgeberin",
+              "options": [
+                { "optionId": "o1", "text": "Da schließe ich mich gern an." },
+                {
+                  "optionId": "o2",
+                  "text": "Darf ich Ihnen etwas empfehlen? Die Forelle ist ein Gedicht."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Um auf Ihr Angebot zurückzukommen: Wann beginnen wir?"
+                },
+                { "optionId": "o4", "text": "Auf eine gute Zusammenarbeit!" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks for advice on the food, and she recommends the trout. Ein Gedicht means “absolutely delicious” here.",
+                "fr": "Il demande conseil pour le plat et elle recommande la truite. Ein Gedicht signifie ici « un délice ».",
+                "de": "Er fragt nach einem guten Gericht, und sie empfiehlt die Forelle. Ein Gedicht heißt hier: besonders köstlich."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "anschliessen",
+              "context": {
+                "roleId": "gastgeberin",
+                "text": "Ich nehme die Forelle, die ist hier besonders fein."
+              },
+              "roleId": "gast",
+              "options": [
+                { "optionId": "o1", "text": "Greifen Sie bitte zu!" },
+                { "optionId": "o2", "text": "Die Rechnung übernehmen selbstverständlich wir." },
+                {
+                  "optionId": "o3",
+                  "text": "Vielen Dank für den schönen Abend und gute Heimreise!"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Da schließe ich mich gern an. Fisch esse ich viel zu selten."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The guest follows her choice and has the fish too.",
+                "fr": "L’invité suit son choix et prend aussi le poisson.",
+                "de": "Der Gast folgt ihrer Wahl und nimmt auch den Fisch."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "zugreifen",
+              "context": { "roleId": "gast", "text": "Der Käse sieht köstlich aus. Darf ich?" },
+              "roleId": "gastgeberin",
+              "options": [
+                { "optionId": "o1", "text": "Aber natürlich, greifen Sie bitte zu!" },
+                { "optionId": "o2", "text": "Nein danke, ich bin schon satt." },
+                {
+                  "optionId": "o3",
+                  "text": "Um auf Ihr Angebot zurückzukommen: Es ist uns leider zu teuer."
+                },
+                { "optionId": "o4", "text": "Auf eine gute Zusammenarbeit!" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He asks if he may have some cheese, and she invites him to help himself.",
+                "fr": "Il demande s’il peut prendre du fromage et elle l’invite à se servir.",
+                "de": "Er fragt, ob er vom Käse nehmen darf, und sie lädt ihn dazu ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "zusammenarbeit",
+              "context": { "roleId": "gast", "text": "Worauf trinken wir?" },
+              "roleId": "gastgeberin",
+              "options": [
+                { "optionId": "o1", "text": "Auf Wiedersehen, Herr Moreau!" },
+                { "optionId": "o2", "text": "Aus der Region, Herr Moreau!" },
+                { "optionId": "o3", "text": "Auf eine gute Zusammenarbeit, Herr Moreau!" },
+                { "optionId": "o4", "text": "Auf keinen Fall, Herr Moreau!" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Worauf asks what you are drinking to; the answer is a toast with auf.",
+                "fr": "Worauf demande à quoi l’on trinque ; la réponse est un toast avec auf.",
+                "de": "Worauf fragt nach dem Anlass; die Antwort ist ein Toast mit auf."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "geschaeftliches",
+              "context": {
+                "roleId": "gast",
+                "text": "Wollen wir vor der Vorspeise noch den Zeitplan durchgehen?"
+              },
+              "roleId": "gastgeberin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Da schließe ich mich gern an. Ich nehme auch den Fisch."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Das Geschäftliche hat Zeit bis zum Dessert. Genießen wir erst den Abend."
+                },
+                { "optionId": "o3", "text": "Die Rechnung übernehmen selbstverständlich wir." },
+                { "optionId": "o4", "text": "Danke, ich habe schon bestellt." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The schedule is a business topic, and she puts it off until dessert.",
+                "fr": "Le calendrier est un sujet d’affaires et elle le remet au dessert.",
+                "de": "Der Zeitplan ist ein geschäftliches Thema, und sie verschiebt es auf das Dessert."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "zurueckkommen",
+              "context": {
+                "roleId": "gast",
+                "text": "Der Kaffee tut gut. Jetzt wäre ich bereit für das Geschäftliche."
+              },
+              "roleId": "gastgeberin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Darf ich Ihnen etwas empfehlen? Die Suppe ist vorzüglich."
+                },
+                { "optionId": "o2", "text": "Greifen Sie bitte zu! Die Vorspeise wird kalt." },
+                {
+                  "optionId": "o3",
+                  "text": "Da schließe ich mich gern an. Ich nehme auch das Reh."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Sehr schön. Um auf Ihr Angebot zurückzukommen: Die Lieferzeit ist uns noch zu lang."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He is ready to talk business, so she returns to his offer.",
+                "fr": "Il est prêt à parler affaires : elle revient donc à son offre.",
+                "de": "Er ist bereit für das Geschäftliche, also greift sie sein Angebot wieder auf."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "rechnung",
+              "context": { "roleId": "gast", "text": "Dann lassen Sie uns bitte getrennt zahlen." },
+              "roleId": "gastgeberin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Aber nein! Die Rechnung übernehmen selbstverständlich wir."
+                },
+                { "optionId": "o2", "text": "Auf eine gute Zusammenarbeit!" },
+                { "optionId": "o3", "text": "Greifen Sie bitte zu!" },
+                { "optionId": "o4", "text": "Das Geschäftliche hat Zeit bis zum Dessert." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He suggests paying separately; as the host, she declines and pays.",
+                "fr": "Il propose de payer séparément ; en tant qu’hôtesse, elle refuse et paie.",
+                "de": "Er schlägt getrennte Rechnungen vor; als Gastgeberin lehnt sie ab und zahlt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns. The first letters are given.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-geschaeftsessen",
+              "wordId": "geschaeftsessen",
+              "prompt": { "en": "business meal (Gesch…)", "fr": "repas d’affaires (Gesch…)" },
+              "accepted": { "answers": ["das Geschäftsessen"] },
+              "answerExplanation": {
+                "en": "Neuter noun, like das Essen: das Geschäftsessen.",
+                "fr": "Nom neutre, comme das Essen : das Geschäftsessen.",
+                "de": "Neutrales Nomen wie das Essen: das Geschäftsessen."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-tischgespraech",
+              "wordId": "tischgespraech",
+              "prompt": {
+                "en": "table conversation (Tischg…)",
+                "fr": "conversation à table (Tischg…)"
+              },
+              "accepted": { "answers": ["das Tischgespräch"] },
+              "answerExplanation": {
+                "en": "Neuter noun, like das Gespräch: das Tischgespräch.",
+                "fr": "Nom neutre, comme das Gespräch : das Tischgespräch.",
+                "de": "Neutrales Nomen wie das Gespräch: das Tischgespräch."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-bewirtungsbeleg",
+              "wordId": "bewirtungsbeleg",
+              "prompt": {
+                "en": "business entertainment receipt (Bew…)",
+                "fr": "justificatif de repas d’affaires (Bew…)"
+              },
+              "accepted": {
+                "answers": [
+                  "der Bewirtungsbeleg",
+                  "der Bewirtungsnachweis",
+                  "die Bewirtungsquittung",
+                  "die Bewirtungsrechnung"
+                ]
+              },
+              "answerExplanation": {
+                "en": "Masculine noun, like der Beleg: der Bewirtungsbeleg.",
+                "fr": "Nom masculin, comme der Beleg : der Bewirtungsbeleg.",
+                "de": "Maskulines Nomen wie der Beleg: der Bewirtungsbeleg."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-bewirten",
+              "wordId": "bewirten",
+              "prompt": {
+                "en": "to entertain guests with food and drink (verb: bew…)",
+                "fr": "régaler des invités (verbe : bew…)"
+              },
+              "accepted": { "answers": ["bewirten"] },
+              "answerExplanation": {
+                "en": "Verb with the accusative: Gäste bewirten.",
+                "fr": "Verbe avec l’accusatif : Gäste bewirten.",
+                "de": "Verb mit Akkusativ: Gäste bewirten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "geschaeftliches",
+              "context": {
+                "roleId": "gast",
+                "text": "Wollen wir gleich über die Konditionen verhandeln?"
+              },
+              "roleId": "gastgeberin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Das Geschäftliche" },
+                { "tokenId": "t2", "text": "hat" },
+                { "tokenId": "t3", "text": "Zeit" },
+                { "tokenId": "t4", "text": "bis zum" },
+                { "tokenId": "t5", "text": "Dessert, Herr Brandt." },
+                { "tokenId": "t6", "text": "ist" },
+                { "tokenId": "t7", "text": "bis zur" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The phrase is etwas hat Zeit, with haben; Dessert is neuter, so bis zum.",
+                "fr": "On dit etwas hat Zeit, avec haben ; Dessert est neutre, donc bis zum.",
+                "de": "Die Wendung heißt etwas hat Zeit, mit haben; Dessert ist neutral, also bis zum."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "zurueckkommen",
+              "context": {
+                "roleId": "gast",
+                "text": "So, jetzt sind wir schon beim Kaffee angelangt."
+              },
+              "roleId": "gastgeberin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Um" },
+                { "tokenId": "t2", "text": "auf" },
+                { "tokenId": "t3", "text": "Ihr Angebot" },
+                { "tokenId": "t4", "text": "zurückzukommen:" },
+                { "tokenId": "t5", "text": "Wir nehmen" },
+                { "tokenId": "t6", "text": "es an." },
+                { "tokenId": "t7", "text": "zurückkommen:" },
+                { "tokenId": "t8", "text": "zu" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The preposition is auf, and after um the infinitive needs zu inside it: zurückzukommen.",
+                "fr": "La préposition est auf et, après um, l’infinitif contient zu : zurückzukommen.",
+                "de": "Die Präposition ist auf, und nach um steht der Infinitiv mit zu in der Mitte: zurückzukommen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "rechnung",
+              "context": { "roleId": "gast", "text": "Darf ich mich an den Kosten beteiligen?" },
+              "roleId": "gastgeberin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sie sind" },
+                { "tokenId": "t2", "text": "unser Gast," },
+                { "tokenId": "t3", "text": "die Rechnung" },
+                { "tokenId": "t4", "text": "übernehmen" },
+                { "tokenId": "t5", "text": "selbstverständlich wir." },
+                { "tokenId": "t6", "text": "übernimmt" },
+                { "tokenId": "t7", "text": "unseren Gast," }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The subject is wir, so the verb is übernehmen; after sein the noun is in the nominative: unser Gast.",
+                "fr": "Le sujet est wir, donc le verbe est übernehmen ; après sein, le nom est au nominatif : unser Gast.",
+                "de": "Das Subjekt ist wir, also übernehmen; nach sein steht der Nominativ: unser Gast."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "zusammenarbeit",
+              "context": {
+                "roleId": "gast",
+                "text": "Die Gläser sind voll. Worauf warten wir noch?"
+              },
+              "roleId": "gastgeberin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Stoßen" },
+                { "tokenId": "t2", "text": "wir" },
+                { "tokenId": "t3", "text": "auf" },
+                { "tokenId": "t4", "text": "eine gute" },
+                { "tokenId": "t5", "text": "Zusammenarbeit" },
+                { "tokenId": "t6", "text": "an!" },
+                { "tokenId": "t7", "text": "einer guten" },
+                { "tokenId": "t8", "text": "für" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "auf etwas anstoßen takes the accusative: auf eine gute Zusammenarbeit.",
+                "fr": "auf etwas anstoßen demande l’accusatif : auf eine gute Zusammenarbeit.",
+                "de": "auf etwas anstoßen steht mit Akkusativ: auf eine gute Zusammenarbeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 196,
+          "timeLimitS": 294,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Benutze die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "gastgeberin",
+                  "before": "Guten Abend, Herr Brandt. Schön, dass Sie da sind.",
+                  "translation": {
+                    "en": "Good evening, Mr Brandt. How nice that you’re here.",
+                    "fr": "Bonsoir, Monsieur Brandt. Je suis ravie que vous soyez là."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "gast",
+                  "before": "Guten Abend, Frau Lindner. Die Speisekarte ist ja beeindruckend.",
+                  "translation": {
+                    "en": "Good evening, Ms Lindner. The menu is impressive.",
+                    "fr": "Bonsoir, Madame Lindner. La carte est impressionnante."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "gastgeberin",
+                  "before": "Ich bin oft hier.",
+                  "translation": {
+                    "en": "I’m often here. May I recommend something to you?",
+                    "fr": "Je viens souvent ici. Puis-je vous recommander quelque chose ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "empfehlen",
+                    "accepted": {
+                      "answers": [
+                        "Darf ich Ihnen etwas empfehlen",
+                        "Darf ich Ihnen etwas empfehlen?",
+                        "Dürfte ich Ihnen etwas empfehlen",
+                        "Dürfte ich Ihnen etwas empfehlen?",
+                        "Darf ich Ihnen vielleicht etwas empfehlen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The polite offer: Darf ich Ihnen etwas empfehlen? Dürfte ich … is even more cautious.",
+                      "fr": "L’offre polie : Darf ich Ihnen etwas empfehlen? Dürfte ich … est encore plus prudent.",
+                      "de": "Das höfliche Angebot: Darf ich Ihnen etwas empfehlen? Dürfte ich … klingt noch vorsichtiger."
+                    }
+                  },
+                  "after": "? (dürfen, Ihnen, etwas)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "gast",
+                  "before": "Ich bitte darum. Was nehmen Sie selbst?",
+                  "translation": {
+                    "en": "Please do. What are you having yourself?",
+                    "fr": "Je vous en prie. Que prenez-vous vous-même ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "gastgeberin",
+                  "before": "Ich nehme den Rehrücken. Der ist ausgesprochen zart.",
+                  "translation": {
+                    "en": "I’m having the saddle of venison. It’s exceptionally tender.",
+                    "fr": "Je prends la selle de chevreuil. Elle est particulièrement tendre."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "gast",
+                  "before": "Das klingt wunderbar.",
+                  "translation": {
+                    "en": "That sounds wonderful. I’ll gladly do the same.",
+                    "fr": "Cela a l’air délicieux. Je me joins volontiers à vous."
+                  },
+                  "gap": {
+                    "gapId": "gap-6",
+                    "expressionId": "anschliessen",
+                    "accepted": {
+                      "answers": [
+                        "Da schließe ich mich gern an",
+                        "Da schließe ich mich gerne an",
+                        "Da schließe ich mich gern an.",
+                        "Da schließe ich mich gerne an.",
+                        "Da schliesse ich mich gern an",
+                        "Da schliesse ich mich gerne an",
+                        "Ich schließe mich da gern an",
+                        "Ich schließe mich da gerne an"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The guest follows her choice: Da schließe ich mich gern an.",
+                      "fr": "L’invité suit son choix : Da schließe ich mich gern an.",
+                      "de": "Der Gast folgt ihrer Wahl: Da schließe ich mich gern an."
+                    }
+                  },
+                  "after": ". (da, sich anschließen, gern)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "gastgeberin",
+                  "before": "Und hier kommt schon der Wein. Dann hebe ich mein Glas:",
+                  "translation": {
+                    "en": "And here comes the wine already. Then I raise my glass: here’s to a good working relationship!",
+                    "fr": "Et voilà déjà le vin. Alors je lève mon verre : à une bonne collaboration !"
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "zusammenarbeit",
+                    "accepted": {
+                      "answers": [
+                        "Auf eine gute Zusammenarbeit",
+                        "Auf eine gute Zusammenarbeit!",
+                        "auf eine gute Zusammenarbeit",
+                        "auf eine gute Zusammenarbeit!",
+                        "Auf gute Zusammenarbeit",
+                        "Auf gute Zusammenarbeit!",
+                        "auf gute Zusammenarbeit",
+                        "auf gute Zusammenarbeit!"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The toast uses auf + accusative: Auf eine gute Zusammenarbeit!",
+                      "fr": "Le toast se forme avec auf + accusatif : Auf eine gute Zusammenarbeit!",
+                      "de": "Der Toast steht mit auf + Akkusativ: Auf eine gute Zusammenarbeit!"
+                    }
+                  },
+                  "after": "! (gut, Zusammenarbeit)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "gast",
+                  "before": "Zum Wohl! Diese Oliven sehen übrigens auch verlockend aus.",
+                  "translation": {
+                    "en": "Cheers! These olives look tempting too, by the way.",
+                    "fr": "Santé ! Ces olives ont l’air bien tentantes aussi, d’ailleurs."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "gastgeberin",
+                  "before": "Die sind für uns beide.",
+                  "translation": {
+                    "en": "They’re for both of us. Please help yourself!",
+                    "fr": "Elles sont pour nous deux. Servez-vous, je vous en prie !"
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "zugreifen",
+                    "accepted": {
+                      "answers": [
+                        "Greifen Sie bitte zu",
+                        "Greifen Sie bitte zu!",
+                        "Bitte greifen Sie zu",
+                        "Bitte greifen Sie zu!",
+                        "Bitte, greifen Sie zu",
+                        "Greifen Sie doch bitte zu",
+                        "Bitte greifen Sie doch zu"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She invites him to help himself: Greifen Sie bitte zu!",
+                      "fr": "Elle l’invite à se servir : Greifen Sie bitte zu!",
+                      "de": "Sie lädt ihn ein, sich zu nehmen: Greifen Sie bitte zu!"
+                    }
+                  },
+                  "after": "! (zugreifen, bitte)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "gast",
+                  "before": "Vielen Dank. Nachher würde ich aber gern meinen Teil bezahlen.",
+                  "translation": {
+                    "en": "Thank you very much. But I’d like to pay my share afterwards.",
+                    "fr": "Merci beaucoup. Mais tout à l’heure, j’aimerais payer ma part."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "gastgeberin",
+                  "before": "Das kommt gar nicht infrage.",
+                  "translation": {
+                    "en": "That’s quite out of the question. We will of course take care of the bill.",
+                    "fr": "Il n’en est absolument pas question. C’est bien entendu nous qui réglons l’addition."
+                  },
+                  "gap": {
+                    "gapId": "gap-11",
+                    "expressionId": "rechnung",
+                    "accepted": {
+                      "answers": [
+                        "Die Rechnung übernehmen selbstverständlich wir",
+                        "Die Rechnung übernehmen selbstverständlich wir.",
+                        "Die Rechnung übernehmen wir selbstverständlich",
+                        "Die Rechnung übernehmen wir selbstverständlich.",
+                        "Selbstverständlich übernehmen wir die Rechnung",
+                        "Selbstverständlich übernehmen wir die Rechnung.",
+                        "Wir übernehmen selbstverständlich die Rechnung",
+                        "Wir übernehmen die Rechnung selbstverständlich"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "With wir at the end, the stress falls on who pays: Die Rechnung übernehmen selbstverständlich wir.",
+                      "fr": "Avec wir à la fin, l’accent porte sur la personne qui paie : Die Rechnung übernehmen selbstverständlich wir.",
+                      "de": "Mit wir am Ende liegt die Betonung darauf, wer zahlt: Die Rechnung übernehmen selbstverständlich wir."
+                    }
+                  },
+                  "after": ". (Rechnung, übernehmen, selbstverständlich, wir)"
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "gast",
+                  "before": "Das ist sehr großzügig. Haben Sie vielen Dank!",
+                  "translation": {
+                    "en": "That’s very generous. Thank you very much!",
+                    "fr": "C’est très généreux. Merci infiniment !"
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

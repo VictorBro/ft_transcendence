@@ -1,0 +1,1446 @@
+{
+  "schemaVersion": 2,
+  "id": "en-pinning-down-an-abstract-idea",
+  "lang": "en",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "How would you define fairness? Pinning down an abstract idea",
+  "objective": {
+    "en": "Ask precise questions that pin down an abstract idea: its definition, its limits, a concrete example and the cases where it no longer works.",
+    "fr": "Poser des questions précises pour cerner une idée abstraite : sa définition, ses limites, un exemple concret et les cas où elle ne tient plus.",
+    "de": "Mit genauen Fragen eine abstrakte Idee eingrenzen: ihre Definition, ihre Grenzen, ein konkretes Beispiel und die Fälle, in denen sie nicht mehr gilt."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:10:33.391Z",
+    "inputHashes": {
+      "outline": "cbd76a39374d30a4ab46a559a8b64a89287e189318064748ebe61cbaf8ce89b3",
+      "brief": "c64d65b98966b711019e3f8e09789fd1f5cec6fee0afbd55ce9cf5a6801168bf"
+    }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["criterion", "counterexample", "borderline-case", "grey-area"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "how-define",
+                "same-as",
+                "draw-line",
+                "concrete-example",
+                "count-as",
+                "still-hold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "tutor",
+                  "text": "So, Maya, your essay argues that schools should be fairer. How would you define fairness?",
+                  "translation": {
+                    "fr": "Alors, Maya, votre dissertation soutient que l’école devrait être plus juste. Comment définiriez-vous la justice ?",
+                    "de": "Also, Maya, in Ihrem Essay vertreten Sie die These, dass Schulen gerechter sein sollten. Wie würden Sie Gerechtigkeit definieren?"
+                  },
+                  "note": {
+                    "en": "He starts with the key word of the essay and asks for her own definition.",
+                    "fr": "Il part du mot clé de la dissertation et lui demande sa propre définition.",
+                    "de": "Er beginnt mit dem Schlüsselwort des Essays und fragt nach ihrer eigenen Definition."
+                  },
+                  "expressionIds": ["how-define"]
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "student",
+                  "text": "I’d say it means giving every pupil the same chance to do well.",
+                  "translation": {
+                    "fr": "Je dirais que cela signifie donner à chaque élève la même chance de réussir.",
+                    "de": "Ich würde sagen, es bedeutet, jedem Schüler die gleiche Chance auf Erfolg zu geben."
+                  },
+                  "note": {
+                    "en": "I’d say introduces a careful first definition.",
+                    "fr": "I’d say introduit une première définition prudente.",
+                    "de": "I’d say leitet eine vorsichtige erste Definition ein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "tutor",
+                  "text": "Is that the same as treating everyone equally?",
+                  "translation": {
+                    "fr": "Est-ce la même chose que de traiter tout le monde de manière égale ?",
+                    "de": "Ist das dasselbe wie alle gleich zu behandeln?"
+                  },
+                  "note": {
+                    "en": "He compares her idea with a similar one. After as, the verb takes -ing.",
+                    "fr": "Il compare son idée à une idée voisine. Après as, le verbe prend -ing.",
+                    "de": "Er vergleicht ihre Idee mit einer ähnlichen. Nach as steht das Verb mit -ing."
+                  },
+                  "expressionIds": ["same-as"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "student",
+                  "text": "Not quite. Some pupils need more support than others to have the same chance.",
+                  "translation": {
+                    "fr": "Pas tout à fait. Certains élèves ont besoin de plus de soutien que d’autres pour avoir la même chance.",
+                    "de": "Nicht ganz. Manche Schüler brauchen mehr Unterstützung als andere, um die gleiche Chance zu haben."
+                  },
+                  "note": {
+                    "en": "Not quite says that the two ideas are close but different.",
+                    "fr": "Not quite indique que les deux idées sont proches mais différentes.",
+                    "de": "Not quite sagt, dass die beiden Ideen ähnlich, aber verschieden sind."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "tutor",
+                  "text": "Could you give a concrete example?",
+                  "translation": {
+                    "fr": "Pourriez-vous donner un exemple concret ?",
+                    "de": "Könnten Sie ein konkretes Beispiel geben?"
+                  },
+                  "note": {
+                    "en": "Her answer is still general, so he asks for a real case.",
+                    "fr": "Sa réponse reste générale, alors il demande un cas réel.",
+                    "de": "Ihre Antwort ist noch allgemein, deshalb bittet er um einen echten Fall."
+                  },
+                  "expressionIds": ["concrete-example"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "student",
+                  "text": "Yes. A pupil with dyslexia might get extra time in an exam.",
+                  "translation": {
+                    "fr": "Oui. Un élève dyslexique pourrait avoir du temps supplémentaire à un examen.",
+                    "de": "Ja. Ein Schüler mit Legasthenie könnte in einer Prüfung mehr Zeit bekommen."
+                  },
+                  "note": {
+                    "en": "One precise case makes the abstract idea clear.",
+                    "fr": "Un cas précis rend l’idée abstraite claire.",
+                    "de": "Ein genauer Fall macht die abstrakte Idee klar."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "tutor",
+                  "text": "That’s helpful. And where would you draw the line between support and an unfair advantage?",
+                  "translation": {
+                    "fr": "Voilà qui est utile. Et où traceriez-vous la limite entre un soutien et un avantage injuste ?",
+                    "de": "Das hilft weiter. Und wo würden Sie die Grenze ziehen zwischen Unterstützung und einem unfairen Vorteil?"
+                  },
+                  "note": {
+                    "en": "He asks at what point help stops being fair.",
+                    "fr": "Il demande à partir de quand l’aide cesse d’être juste.",
+                    "de": "Er fragt, ab wann Hilfe nicht mehr gerecht ist."
+                  },
+                  "expressionIds": ["draw-line"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "student",
+                  "text": "That’s a grey area. I suppose support should remove an obstacle, not do the work for the pupil.",
+                  "translation": {
+                    "fr": "C’est une zone grise. Je suppose que le soutien devrait lever un obstacle, pas faire le travail à la place de l’élève.",
+                    "de": "Das ist eine Grauzone. Ich denke, Unterstützung sollte ein Hindernis beseitigen, nicht dem Schüler die Arbeit abnehmen."
+                  },
+                  "note": {
+                    "en": "She admits that the limit is unclear, then suggests one.",
+                    "fr": "Elle reconnaît que la limite n’est pas claire, puis en propose une.",
+                    "de": "Sie räumt ein, dass die Grenze unklar ist, und schlägt dann eine vor."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "tutor",
+                  "text": "That’s a useful criterion. What would count as an obstacle, though?",
+                  "translation": {
+                    "fr": "C’est un critère utile. Mais qu’est-ce qui compterait comme obstacle ?",
+                    "de": "Das ist ein nützliches Kriterium. Aber was würde als Hindernis gelten?"
+                  },
+                  "note": {
+                    "en": "Her definition contains a new vague word, obstacle, so he pins that down too.",
+                    "fr": "Sa définition contient un nouveau mot vague, obstacle, qu’il cherche donc aussi à préciser.",
+                    "de": "Ihre Definition enthält ein neues vages Wort, obstacle, also will er auch das genauer wissen."
+                  },
+                  "expressionIds": ["count-as"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "student",
+                  "text": "Anything the pupil can’t control, such as a disability or a noisy home.",
+                  "translation": {
+                    "fr": "Tout ce que l’élève ne peut pas maîtriser, comme un handicap ou un logement bruyant.",
+                    "de": "Alles, worauf der Schüler keinen Einfluss hat, etwa eine Behinderung oder ein lautes Zuhause."
+                  },
+                  "note": {
+                    "en": "She gives a general test, then two cases.",
+                    "fr": "Elle donne un critère général, puis deux cas.",
+                    "de": "Sie nennt einen allgemeinen Maßstab und dann zwei Fälle."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "tutor",
+                  "text": "Does that still hold if the obstacle is a lack of motivation?",
+                  "translation": {
+                    "fr": "Est-ce que cela reste vrai si l’obstacle est un manque de motivation ?",
+                    "de": "Gilt das auch noch, wenn das Hindernis fehlende Motivation ist?"
+                  },
+                  "note": {
+                    "en": "He tests her idea with a difficult case.",
+                    "fr": "Il met son idée à l’épreuve d’un cas difficile.",
+                    "de": "Er prüft ihre Idee an einem schwierigen Fall."
+                  },
+                  "expressionIds": ["still-hold"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "student",
+                  "text": "Hmm, that’s a borderline case. I’ll have to think about it.",
+                  "translation": {
+                    "fr": "Hum, c’est un cas limite. Il va falloir que j’y réfléchisse.",
+                    "de": "Hm, das ist ein Grenzfall. Darüber muss ich nachdenken."
+                  },
+                  "note": {
+                    "en": "It is fine to admit that a case is hard to decide.",
+                    "fr": "On peut très bien reconnaître qu’un cas est difficile à trancher.",
+                    "de": "Man darf ruhig zugeben, dass ein Fall schwer zu entscheiden ist."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "how-define",
+                  "answerExplanation": {
+                    "en": "Define asks for the meaning a person gives to a word.",
+                    "fr": "Define demande le sens que quelqu’un donne à un mot.",
+                    "de": "Define fragt nach der Bedeutung, die jemand einem Wort gibt."
+                  }
+                },
+                {
+                  "id": "same-as",
+                  "answerExplanation": {
+                    "en": "The same as checks whether two ideas are identical.",
+                    "fr": "The same as vérifie si deux idées sont identiques.",
+                    "de": "The same as prüft, ob zwei Ideen identisch sind."
+                  }
+                },
+                {
+                  "id": "draw-line",
+                  "answerExplanation": {
+                    "en": "To draw the line between two things is to say where one ends and the other begins.",
+                    "fr": "Draw the line between two things, c’est dire où l’une finit et où l’autre commence.",
+                    "de": "Draw the line between two things heißt sagen, wo das eine endet und das andere beginnt."
+                  }
+                },
+                {
+                  "id": "concrete-example",
+                  "answerExplanation": {
+                    "en": "A concrete example is a real, specific case.",
+                    "fr": "A concrete example est un cas réel et précis.",
+                    "de": "A concrete example ist ein echter, bestimmter Fall."
+                  }
+                },
+                {
+                  "id": "count-as",
+                  "answerExplanation": {
+                    "en": "To count as something is to be accepted as belonging to that category.",
+                    "fr": "Count as something, c’est être accepté dans cette catégorie.",
+                    "de": "Count as something heißt, als Teil dieser Kategorie anerkannt zu werden."
+                  }
+                },
+                {
+                  "id": "still-hold",
+                  "answerExplanation": {
+                    "en": "If an idea still holds, it remains true.",
+                    "fr": "Si une idée still holds, elle reste vraie.",
+                    "de": "Wenn eine Idee still holds, bleibt sie gültig."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "criterion",
+                  "answerExplanation": {
+                    "en": "A criterion is a standard for judging something; the plural is criteria.",
+                    "fr": "Un criterion est une règle pour juger quelque chose ; le pluriel est criteria.",
+                    "de": "Ein criterion ist ein Maßstab für ein Urteil; der Plural ist criteria."
+                  }
+                },
+                {
+                  "id": "counterexample",
+                  "answerExplanation": {
+                    "en": "A counterexample goes against a general claim.",
+                    "fr": "Un counterexample contredit une affirmation générale.",
+                    "de": "Ein counterexample widerspricht einer allgemeinen Behauptung."
+                  }
+                },
+                {
+                  "id": "borderline-case",
+                  "answerExplanation": {
+                    "en": "A borderline case is one case close to the limit between two categories.",
+                    "fr": "Un borderline case est un cas proche de la limite entre deux catégories.",
+                    "de": "Ein borderline case ist ein Fall nahe an der Grenze zwischen zwei Kategorien."
+                  }
+                },
+                {
+                  "id": "grey-area",
+                  "answerExplanation": {
+                    "en": "A grey area is neither black nor white: the rules there are unclear.",
+                    "fr": "Une grey area n’est ni noire ni blanche : les règles y sont floues.",
+                    "de": "Eine grey area ist weder schwarz noch weiß: Die Regeln sind dort unklar."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "how-define",
+              "context": { "roleId": "student", "text": "My whole essay is about happiness." },
+              "roleId": "tutor",
+              "before": "",
+              "after": "happiness in a single sentence?",
+              "choiceExpressionIds": ["how-define", "same-as", "draw-line", "still-hold"],
+              "answerExplanation": {
+                "en": "“In a single sentence” shows that he wants a definition.",
+                "fr": "« In a single sentence » montre qu’il veut une définition.",
+                "de": "„In a single sentence“ zeigt, dass er eine Definition möchte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "same-as",
+              "context": { "roleId": "student", "text": "A good leader is someone people admire." },
+              "roleId": "tutor",
+              "before": "",
+              "after": "being popular?",
+              "choiceExpressionIds": ["draw-line", "same-as", "still-hold", "concrete-example"],
+              "answerExplanation": {
+                "en": "He compares being admired with being popular. Between would need two ideas, and if a full clause.",
+                "fr": "Il compare le fait d’être admiré et celui d’être populaire. Between demanderait deux idées, et if une proposition complète.",
+                "de": "Er vergleicht Bewundertwerden mit Beliebtsein. Between bräuchte zwei Ideen und if einen ganzen Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "draw-line",
+              "context": {
+                "roleId": "student",
+                "text": "Parents should protect their children, but not control them."
+              },
+              "roleId": "tutor",
+              "before": "",
+              "after": "protection and control, then?",
+              "choiceExpressionIds": ["same-as", "still-hold", "draw-line", "concrete-example"],
+              "answerExplanation": {
+                "en": "She separates two ideas, so he asks where the limit lies: between A and B.",
+                "fr": "Elle sépare deux idées, donc il demande où se trouve la limite : between A and B.",
+                "de": "Sie trennt zwei Ideen, also fragt er, wo die Grenze liegt: between A and B."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "concrete-example",
+              "context": { "roleId": "student", "text": "Small habits can shape a whole society." },
+              "roleId": "tutor",
+              "before": "That’s rather abstract.",
+              "after": "",
+              "choiceExpressionIds": ["how-define", "count-as", "same-as", "concrete-example"],
+              "answerExplanation": {
+                "en": "The idea is too abstract, so he asks for a real case. The other questions are incomplete here.",
+                "fr": "L’idée est trop abstraite, alors il demande un cas réel. Les autres questions sont incomplètes ici.",
+                "de": "Die Idee ist zu abstrakt, also bittet er um einen echten Fall. Die anderen Fragen sind hier unvollständig."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "count-as",
+              "context": {
+                "roleId": "student",
+                "text": "The project will only continue if it’s a success."
+              },
+              "roleId": "tutor",
+              "before": "",
+              "after": "a success in your eyes?",
+              "choiceExpressionIds": ["still-hold", "count-as", "concrete-example", "draw-line"],
+              "answerExplanation": {
+                "en": "He asks what result she would accept as a success.",
+                "fr": "Il demande quel résultat elle accepterait comme une réussite.",
+                "de": "Er fragt, welches Ergebnis sie als Erfolg gelten lassen würde."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "still-hold",
+              "context": {
+                "roleId": "student",
+                "text": "People work harder when they are well paid."
+              },
+              "roleId": "tutor",
+              "before": "",
+              "after": "they hate the job?",
+              "choiceExpressionIds": ["how-define", "draw-line", "still-hold", "same-as"],
+              "answerExplanation": {
+                "en": "“They hate the job” is a full clause, so it follows if. He tests her claim with a difficult case.",
+                "fr": "« They hate the job » est une proposition complète, elle suit donc if. Il teste son affirmation avec un cas difficile.",
+                "de": "„They hate the job“ ist ein ganzer Satz und steht deshalb nach if. Er prüft ihre Behauptung an einem schwierigen Fall."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "how-define",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "How" },
+                { "tokenId": "t2", "text": "would" },
+                { "tokenId": "t3", "text": "you" },
+                { "tokenId": "t4", "text": "define" },
+                { "tokenId": "t5", "text": "a good" },
+                { "tokenId": "t6", "text": "education?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Question word, would, subject, verb, then the idea to define.",
+                "fr": "Mot interrogatif, would, sujet, verbe, puis l’idée à définir.",
+                "de": "Fragewort, would, Subjekt, Verb, dann die Idee, die definiert werden soll."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "same-as",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Is" },
+                { "tokenId": "t2", "text": "that" },
+                { "tokenId": "t3", "text": "the same" },
+                { "tokenId": "t4", "text": "as" },
+                { "tokenId": "t5", "text": "telling" },
+                { "tokenId": "t6", "text": "a lie?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The same is followed by as, then by the -ing form.",
+                "fr": "The same est suivi de as, puis de la forme en -ing.",
+                "de": "Auf the same folgt as und dann die -ing-Form."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "draw-line",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Where" },
+                { "tokenId": "t2", "text": "would you" },
+                { "tokenId": "t3", "text": "draw" },
+                { "tokenId": "t4", "text": "the line" },
+                { "tokenId": "t5", "text": "between" },
+                { "tokenId": "t6", "text": "art" },
+                { "tokenId": "t7", "text": "and craft?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Draw the line stays together, and between introduces the two ideas.",
+                "fr": "Draw the line reste groupé, et between introduit les deux idées.",
+                "de": "Draw the line bleibt zusammen, und between leitet die beiden Ideen ein."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "concrete-example",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Could" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "give" },
+                { "tokenId": "t4", "text": "a concrete" },
+                { "tokenId": "t5", "text": "example" },
+                { "tokenId": "t6", "text": "of that?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Could comes before the subject; of that says what the example should show.",
+                "fr": "Could se place avant le sujet ; of that dit ce que l’exemple doit illustrer.",
+                "de": "Could steht vor dem Subjekt; of that sagt, wofür das Beispiel stehen soll."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "count-as",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "What" },
+                { "tokenId": "t2", "text": "would" },
+                { "tokenId": "t3", "text": "count" },
+                { "tokenId": "t5", "text": "as cheating" },
+                { "tokenId": "t6", "text": "in this game?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "What is the subject here, so would count follows it directly.",
+                "fr": "What est ici le sujet, donc would count le suit directement.",
+                "de": "What ist hier das Subjekt, deshalb folgt would count direkt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "still-hold",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Does" },
+                { "tokenId": "t2", "text": "that" },
+                { "tokenId": "t3", "text": "still" },
+                { "tokenId": "t4", "text": "hold" },
+                { "tokenId": "t5", "text": "if" },
+                { "tokenId": "t6", "text": "the rules change?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Still stands before the main verb hold, and the new case follows if.",
+                "fr": "Still se place devant le verbe principal hold, et le nouveau cas suit if.",
+                "de": "Still steht vor dem Hauptverb hold, und der neue Fall folgt nach if."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "how-define",
+              "context": {
+                "roleId": "student",
+                "text": "I think wisdom matters more than knowledge."
+              },
+              "roleId": "tutor",
+              "options": [
+                { "optionId": "o1", "text": "Is that the same as being on time?" },
+                { "optionId": "o2", "text": "Interesting. How would you define wisdom?" },
+                {
+                  "optionId": "o3",
+                  "text": "Where would you draw the line between town and country?"
+                },
+                { "optionId": "o4", "text": "What would count as a late entry?" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Wisdom is the abstract word in her claim, so he asks her to define it.",
+                "fr": "Wisdom est le mot abstrait de son affirmation, il lui demande donc de le définir.",
+                "de": "Wisdom ist das abstrakte Wort in ihrer Behauptung, also bittet er sie um eine Definition."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "same-as",
+              "context": {
+                "roleId": "student",
+                "text": "For me, respect means doing what you’re told."
+              },
+              "roleId": "tutor",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Where would you draw the line between red and orange?"
+                },
+                { "optionId": "o2", "text": "What would count as a healthy meal?" },
+                { "optionId": "o3", "text": "How would you define a heatwave?" },
+                { "optionId": "o4", "text": "Is that the same as obedience?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Doing what you’re told is close to obedience, so he checks whether she sees a difference.",
+                "fr": "Faire ce qu’on te dit ressemble à l’obéissance : il vérifie donc si elle voit une différence.",
+                "de": "Zu tun, was einem gesagt wird, ähnelt Gehorsam. Er prüft also, ob sie einen Unterschied sieht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "draw-line",
+              "context": {
+                "roleId": "student",
+                "text": "Jokes are fine at work, but bullying isn’t."
+              },
+              "roleId": "tutor",
+              "options": [
+                { "optionId": "o1", "text": "Where would you draw the line between the two?" },
+                { "optionId": "o2", "text": "Is that the same as working from home?" },
+                { "optionId": "o3", "text": "What would count as a fair price?" },
+                { "optionId": "o4", "text": "How would you define a long journey?" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The two are jokes and bullying: he asks where one becomes the other.",
+                "fr": "The two désigne les blagues et le harcèlement : il demande où l’un devient l’autre.",
+                "de": "The two meint Witze und Mobbing: Er fragt, wo das eine in das andere übergeht."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "concrete-example",
+              "context": {
+                "roleId": "student",
+                "text": "Our culture affects us in ways we never notice."
+              },
+              "roleId": "tutor",
+              "options": [
+                { "optionId": "o1", "text": "Does that still hold if the shop is closed?" },
+                {
+                  "optionId": "o2",
+                  "text": "Where would you draw the line between tea and coffee?"
+                },
+                { "optionId": "o3", "text": "Really? Could you give a concrete example?" },
+                { "optionId": "o4", "text": "Is that the same as the first address?" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Her claim is very general, so he asks for a specific case.",
+                "fr": "Son affirmation est très générale, il demande donc un cas précis.",
+                "de": "Ihre Behauptung ist sehr allgemein, also bittet er um einen bestimmten Fall."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "count-as",
+              "context": {
+                "roleId": "student",
+                "text": "I’d change my mind if I saw strong evidence."
+              },
+              "roleId": "tutor",
+              "options": [
+                { "optionId": "o1", "text": "How would you define a short break?" },
+                { "optionId": "o2", "text": "What would count as strong evidence for you?" },
+                { "optionId": "o3", "text": "Is that the same as changing trains?" },
+                {
+                  "optionId": "o4",
+                  "text": "Where would you draw the line between summer and autumn?"
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Strong evidence is vague, so he asks what she would accept.",
+                "fr": "Strong evidence est vague, il demande donc ce qu’elle accepterait.",
+                "de": "Strong evidence ist vage, also fragt er, was sie gelten lassen würde."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "still-hold",
+              "context": {
+                "roleId": "student",
+                "text": "Telling the truth is always the right thing to do."
+              },
+              "roleId": "tutor",
+              "options": [
+                { "optionId": "o1", "text": "What would count as a right turn?" },
+                { "optionId": "o2", "text": "How would you define a main road?" },
+                { "optionId": "o3", "text": "Could you give me the right change?" },
+                {
+                  "optionId": "o4",
+                  "text": "Does that still hold if the truth puts someone in danger?"
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She says always, so he looks for a case where the rule might fail.",
+                "fr": "Elle dit always, il cherche donc un cas où la règle pourrait ne plus tenir.",
+                "de": "Sie sagt always, also sucht er einen Fall, in dem die Regel vielleicht nicht gilt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into English.",
+            "fr": "Traduis chaque mot en anglais.",
+            "de": "Übersetze jedes Wort ins Englische."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-criterion",
+              "wordId": "criterion",
+              "prompt": { "fr": "critère", "de": "Kriterium" },
+              "accepted": { "answers": ["criterion"] },
+              "answerExplanation": {
+                "en": "The singular is criterion; criteria is the plural.",
+                "fr": "Le singulier est criterion ; criteria est le pluriel.",
+                "de": "Der Singular ist criterion; criteria ist der Plural."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-counterexample",
+              "wordId": "counterexample",
+              "prompt": { "fr": "contre-exemple", "de": "Gegenbeispiel" },
+              "accepted": { "answers": ["counterexample", "counter-example"] },
+              "answerExplanation": {
+                "en": "Counter- means “against”: a case against a general claim.",
+                "fr": "Counter- signifie « contre » : un cas qui va contre une affirmation générale.",
+                "de": "Counter- bedeutet „gegen“: ein Fall, der gegen eine allgemeine Behauptung spricht."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-borderline-case",
+              "wordId": "borderline-case",
+              "prompt": { "fr": "cas limite (bord… c…)", "de": "Grenzfall (bord… c…)" },
+              "accepted": { "answers": ["borderline case"] },
+              "answerExplanation": {
+                "en": "A borderline case lies close to the limit between two categories.",
+                "fr": "Un borderline case se situe près de la limite entre deux catégories.",
+                "de": "Ein borderline case liegt nahe an der Grenze zwischen zwei Kategorien."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-grey-area",
+              "wordId": "grey-area",
+              "prompt": { "fr": "zone grise (g… a…)", "de": "Grauzone (g… a…)" },
+              "accepted": { "answers": ["grey area", "gray area"] },
+              "answerExplanation": {
+                "en": "Grey is the British spelling, gray the American one.",
+                "fr": "Grey est l’orthographe britannique, gray l’orthographe américaine.",
+                "de": "Grey ist die britische Schreibweise, gray die amerikanische."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "how-define",
+              "context": {
+                "roleId": "student",
+                "text": "My research is about creativity in very young children."
+              },
+              "roleId": "tutor",
+              "tokens": [
+                { "tokenId": "t1", "text": "How would" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "define" },
+                { "tokenId": "t4", "text": "creativity at that age?" },
+                { "tokenId": "t5", "text": "What would" },
+                { "tokenId": "t6", "text": "definition" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Define goes with How, not What, and the sentence needs the verb, not the noun definition.",
+                "fr": "Define s’emploie avec How, pas avec What, et la phrase demande le verbe, pas le nom definition.",
+                "de": "Define steht hier mit How, nicht mit What, und der Satz braucht das Verb, nicht das Nomen definition."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "same-as",
+              "context": {
+                "roleId": "student",
+                "text": "Being loyal means never criticising your friends."
+              },
+              "roleId": "tutor",
+              "tokens": [
+                { "tokenId": "t1", "text": "Is that" },
+                { "tokenId": "t2", "text": "the same" },
+                { "tokenId": "t3", "text": "as" },
+                { "tokenId": "t4", "text": "agreeing" },
+                { "tokenId": "t5", "text": "with everything they do?" },
+                { "tokenId": "t6", "text": "than" },
+                { "tokenId": "t7", "text": "agree" }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "The same takes as, not than, and as is followed here by the -ing form.",
+                "fr": "The same se construit avec as, pas than, et as est suivi ici de la forme en -ing.",
+                "de": "Nach the same steht as, nicht than, und auf as folgt hier die -ing-Form."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "draw-line",
+              "context": {
+                "roleId": "student",
+                "text": "Healthy competition is good for pupils, but pressure isn’t."
+              },
+              "roleId": "tutor",
+              "tokens": [
+                { "tokenId": "t1", "text": "Where would" },
+                { "tokenId": "t2", "text": "you" },
+                { "tokenId": "t3", "text": "draw" },
+                { "tokenId": "t4", "text": "the line" },
+                { "tokenId": "t5", "text": "between" },
+                { "tokenId": "t6", "text": "competition and pressure?" },
+                { "tokenId": "t7", "text": "pull" },
+                { "tokenId": "t8", "text": "among" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "In English you draw a line, you don’t pull it, and between separates two ideas.",
+                "fr": "En anglais, on dit draw the line, pas pull, et between sépare deux idées.",
+                "de": "Im Englischen heißt es draw the line, nicht pull, und between trennt zwei Ideen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "still-hold",
+              "context": {
+                "roleId": "student",
+                "text": "People are happier when they have more choice."
+              },
+              "roleId": "tutor",
+              "tokens": [
+                { "tokenId": "t1", "text": "Does that" },
+                { "tokenId": "t2", "text": "still hold" },
+                { "tokenId": "t3", "text": "if" },
+                { "tokenId": "t4", "text": "there are hundreds of options?" },
+                { "tokenId": "t5", "text": "Is that" },
+                { "tokenId": "t6", "text": "still holds" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Hold is a main verb, so the question needs does, and after does the verb has no -s.",
+                "fr": "Hold est un verbe principal : la question demande does, et après does le verbe ne prend pas de -s.",
+                "de": "Hold ist ein Vollverb: Die Frage braucht does, und nach does hat das Verb kein -s."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. Use the words in brackets.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Utilise les mots entre parenthèses.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Verwende die Wörter in Klammern."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "tutor",
+                  "before": "So your essay is about progress.",
+                  "translation": {
+                    "fr": "Votre dissertation porte donc sur le progrès. Comment définiriez-vous le progrès ?",
+                    "de": "In Ihrem Essay geht es also um Fortschritt. Wie würden Sie Fortschritt definieren?"
+                  },
+                  "gap": {
+                    "gapId": "gap-1",
+                    "expressionId": "how-define",
+                    "accepted": { "answers": ["How would you define", "How’d you define"] },
+                    "answerExplanation": {
+                      "en": "He asks for her own definition of the key word: How would you define.",
+                      "fr": "Il lui demande sa propre définition du mot clé : How would you define.",
+                      "de": "Er fragt nach ihrer eigenen Definition des Schlüsselworts: How would you define."
+                    }
+                  },
+                  "after": "progress? (would, define)"
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "student",
+                  "before": "I’d call it any change that makes people’s lives better.",
+                  "translation": {
+                    "fr": "J’appellerais ainsi tout changement qui améliore la vie des gens.",
+                    "de": "Ich würde jede Veränderung so nennen, die das Leben der Menschen verbessert."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "tutor",
+                  "before": "",
+                  "translation": {
+                    "fr": "Est-ce la même chose que la croissance économique ?",
+                    "de": "Ist das dasselbe wie Wirtschaftswachstum?"
+                  },
+                  "gap": {
+                    "gapId": "gap-3",
+                    "expressionId": "same-as",
+                    "accepted": {
+                      "answers": [
+                        "Is that the same as",
+                        "Is that the same thing as",
+                        "Is it the same as",
+                        "Is it the same thing as",
+                        "Is this the same as",
+                        "Is this the same thing as"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He checks whether progress and growth are one idea: Is that the same as.",
+                      "fr": "Il vérifie si le progrès et la croissance ne font qu’une idée : Is that the same as.",
+                      "de": "Er prüft, ob Fortschritt und Wachstum ein und dieselbe Idee sind: Is that the same as."
+                    }
+                  },
+                  "after": "economic growth? (same)"
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "student",
+                  "before": "No. An economy can grow while most people stay poor.",
+                  "translation": {
+                    "fr": "Non. Une économie peut croître alors que la plupart des gens restent pauvres.",
+                    "de": "Nein. Eine Wirtschaft kann wachsen, während die meisten Menschen arm bleiben."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "tutor",
+                  "before": "I see.",
+                  "translation": {
+                    "fr": "Je vois. Pourriez-vous donner un exemple concret ?",
+                    "de": "Ich verstehe. Könnten Sie ein konkretes Beispiel geben?"
+                  },
+                  "gap": {
+                    "gapId": "gap-5",
+                    "expressionId": "concrete-example",
+                    "accepted": {
+                      "answers": [
+                        "Could you give a concrete example",
+                        "Could you give me a concrete example",
+                        "Could you give us a concrete example"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He wants a real case: Could you give a concrete example?",
+                      "fr": "Il veut un cas réel : Could you give a concrete example?",
+                      "de": "Er möchte einen echten Fall: Could you give a concrete example?"
+                    }
+                  },
+                  "after": "? (could, give, concrete)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "student",
+                  "before": "Take a city where profits rise but rents rise even faster.",
+                  "translation": {
+                    "fr": "Prenez une ville où les bénéfices augmentent, mais où les loyers augmentent encore plus vite.",
+                    "de": "Nehmen Sie eine Stadt, in der die Gewinne steigen, die Mieten aber noch schneller."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "tutor",
+                  "before": "Good.",
+                  "translation": {
+                    "fr": "Bien. Où traceriez-vous la limite entre le progrès et le simple changement ?",
+                    "de": "Gut. Wo würden Sie die Grenze ziehen zwischen Fortschritt und bloßer Veränderung?"
+                  },
+                  "gap": {
+                    "gapId": "gap-7",
+                    "expressionId": "draw-line",
+                    "accepted": {
+                      "answers": [
+                        "Where would you draw the line between",
+                        "Where’d you draw the line between",
+                        "Where would you draw a line between"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He asks where change becomes progress: Where would you draw the line between.",
+                      "fr": "Il demande où le changement devient progrès : Where would you draw the line between.",
+                      "de": "Er fragt, wo Veränderung zu Fortschritt wird: Where would you draw the line between."
+                    }
+                  },
+                  "after": "progress and mere change? (would, draw)"
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "student",
+                  "before": "Progress has to last. A passing fashion is just change.",
+                  "translation": {
+                    "fr": "Le progrès doit durer. Une mode passagère n’est qu’un changement.",
+                    "de": "Fortschritt muss von Dauer sein. Eine vorübergehende Mode ist nur Veränderung."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "tutor",
+                  "before": "Fine.",
+                  "translation": {
+                    "fr": "D’accord. Qu’est-ce qui compterait comme preuve que cela dure ?",
+                    "de": "Gut. Was würde als Beweis dafür gelten, dass es von Dauer ist?"
+                  },
+                  "gap": {
+                    "gapId": "gap-9",
+                    "expressionId": "count-as",
+                    "accepted": { "answers": ["What would count as", "What’d count as"] },
+                    "answerExplanation": {
+                      "en": "He asks what she would accept as proof: What would count as.",
+                      "fr": "Il demande ce qu’elle accepterait comme preuve : What would count as.",
+                      "de": "Er fragt, was sie als Beweis gelten lassen würde: What would count as."
+                    }
+                  },
+                  "after": "proof that it lasts? (would, count)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "student",
+                  "before": "Benefits that the next generation can still feel, I suppose.",
+                  "translation": {
+                    "fr": "Des bienfaits que la génération suivante ressent encore, je suppose.",
+                    "de": "Vorteile, die auch die nächste Generation noch spürt, nehme ich an."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "tutor",
+                  "before": "",
+                  "translation": {
+                    "fr": "Est-ce que cela reste vrai si ces bienfaits nuisent à la planète ?",
+                    "de": "Gilt das auch noch, falls diese Vorteile dem Planeten schaden?"
+                  },
+                  "gap": {
+                    "gapId": "gap-11",
+                    "expressionId": "still-hold",
+                    "accepted": {
+                      "answers": [
+                        "Does that still hold if",
+                        "Does that still hold true if",
+                        "Does it still hold if",
+                        "Does it still hold true if",
+                        "Does this still hold if",
+                        "Does this still hold true if"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "He tests her idea with a difficult case: Does that still hold if.",
+                      "fr": "Il teste son idée avec un cas difficile : Does that still hold if.",
+                      "de": "Er prüft ihre Idee an einem schwierigen Fall: Does that still hold if."
+                    }
+                  },
+                  "after": "those benefits harm the planet? (still, hold)"
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "student",
+                  "before": "That’s a good counterexample. I’ll have to refine my definition.",
+                  "translation": {
+                    "fr": "C’est un bon contre-exemple. Il va falloir que j’affine ma définition.",
+                    "de": "Das ist ein gutes Gegenbeispiel. Ich muss meine Definition noch verfeinern."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

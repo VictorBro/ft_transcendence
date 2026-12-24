@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 2,
+  "id": "de-disagreeing-diplomatically",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Diplomatisch widersprechen",
+  "objective": {
+    "en": "Disagree politely and factually in a work discussion without showing the other person up.",
+    "fr": "Exprimer un désaccord de façon polie et factuelle dans une discussion professionnelle, sans humilier l’autre.",
+    "de": "In einer beruflichen Diskussion sachlich und höflich widersprechen, ohne das Gegenüber bloßzustellen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:34:08.777Z",
+    "inputHashes": { "outline": "f310817abd67e2673ab65823ee8e80651401c4fdc8e0c3edab291f6bb1308321" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "A head of department and a project manager discuss plans at work and disagree without hurting each other.",
+    "fr": "Une cheffe de service et un chef de projet discutent de projets au travail et se contredisent sans se blesser.",
+    "de": "Eine Abteilungsleiterin und ein Projektleiter besprechen Pläne im Betrieb und widersprechen einander, ohne sich zu verletzen."
+  },
+  "coverageNotes": {
+    "en": "Acknowledging before objecting (Ich verstehe Ihren Standpunkt, gebe aber zu bedenken, dass; Bei allem Verständnis für), limiting agreement (Dem kann ich nur bedingt zustimmen), calling a claim too simple without attacking the person (Das halte ich für etwas verkürzt, Das sehe ich etwas differenzierter), and voicing doubt as a question (Ich frage mich allerdings, ob). The words name what is at stake: staying factual and not showing anyone up.",
+    "fr": "Reconnaître avant d’objecter (Ich verstehe Ihren Standpunkt, gebe aber zu bedenken, dass ; Bei allem Verständnis für), limiter son accord (Dem kann ich nur bedingt zustimmen), juger une affirmation trop simple sans attaquer la personne (Das halte ich für etwas verkürzt, Das sehe ich etwas differenzierter) et formuler un doute comme une question (Ich frage mich allerdings, ob). Les mots nomment l’enjeu : rester factuel et n’humilier personne.",
+    "de": "Erst anerkennen, dann einwenden (Ich verstehe Ihren Standpunkt, gebe aber zu bedenken, dass; Bei allem Verständnis für), Zustimmung einschränken (Dem kann ich nur bedingt zustimmen), eine Aussage als zu einfach bezeichnen, ohne die Person anzugreifen (Das halte ich für etwas verkürzt, Das sehe ich etwas differenzierter), und Zweifel als Frage formulieren (Ich frage mich allerdings, ob). Die Wörter benennen, worum es geht: sachlich bleiben und niemanden bloßstellen."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "leiterin",
+      "label": "die Abteilungsleiterin",
+      "translation": { "en": "the head of department", "fr": "la cheffe de service" }
+    },
+    {
+      "id": "projektleiter",
+      "label": "der Projektleiter",
+      "translation": { "en": "the project manager", "fr": "le chef de projet" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "standpunkt-verstehen",
+      "text": "Ich verstehe Ihren Standpunkt, gebe aber zu bedenken, dass",
+      "openEnd": true,
+      "translations": {
+        "en": ["I understand your position, but I would point out that"],
+        "fr": ["Je comprends votre point de vue, mais je vous ferais remarquer que"]
+      },
+      "explanation": {
+        "en": "First you acknowledge the other view, then you raise your objection. Formal (Ihren); the verb goes to the end after dass.",
+        "fr": "Tu reconnais d’abord l’avis de l’autre, puis tu formules ton objection. Formel (Ihren) ; après dass, le verbe va à la fin.",
+        "de": "Du erkennst zuerst die andere Sicht an und bringst dann deinen Einwand vor. Formell (Ihren); nach dass steht das Verb am Ende."
+      },
+      "example": {
+        "text": "Ich verstehe Ihren Standpunkt, gebe aber zu bedenken, dass die Kosten steigen.",
+        "translation": {
+          "en": "I understand your position, but I would point out that costs are rising.",
+          "fr": "Je comprends votre point de vue, mais je vous ferais remarquer que les coûts augmentent."
+        }
+      }
+    },
+    {
+      "id": "verkuerzt",
+      "text": "Das halte ich für etwas verkürzt.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I think that’s a bit of an oversimplification."],
+        "fr": ["Je trouve cela un peu réducteur."]
+      },
+      "explanation": {
+        "en": "Says that a claim leaves out something important. You criticise the statement, not the person; etwas softens it.",
+        "fr": "Dit qu’une affirmation oublie quelque chose d’important. Tu critiques le propos, pas la personne ; etwas adoucit.",
+        "de": "Sagt, dass in einer Aussage etwas Wichtiges fehlt. Du kritisierst die Aussage, nicht die Person; etwas mildert ab."
+      },
+      "example": {
+        "text": "Das halte ich für etwas verkürzt. Es gibt noch andere Gründe.",
+        "translation": {
+          "en": "I think that’s a bit of an oversimplification. There are other reasons too.",
+          "fr": "Je trouve cela un peu réducteur. Il y a encore d’autres raisons."
+        }
+      }
+    },
+    {
+      "id": "differenzierter",
+      "text": "Das sehe ich etwas differenzierter.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I take a slightly more nuanced view of that."],
+        "fr": ["J’ai un avis un peu plus nuancé là-dessus."]
+      },
+      "explanation": {
+        "en": "Answers a sweeping claim: you announce distinctions, so give them in the next sentence.",
+        "fr": "Répond à une affirmation trop générale : tu annonces des nuances, donne-les dans la phrase suivante.",
+        "de": "Antwortet auf eine pauschale Aussage: Du kündigst Unterschiede an, also nenne sie im nächsten Satz."
+      },
+      "example": {
+        "text": "Das sehe ich etwas differenzierter. Für kleine Betriebe gilt das nicht.",
+        "translation": {
+          "en": "I take a slightly more nuanced view of that. It doesn’t apply to small businesses.",
+          "fr": "J’ai un avis un peu plus nuancé là-dessus. Cela ne vaut pas pour les petites entreprises."
+        }
+      }
+    },
+    {
+      "id": "bedingt",
+      "text": "Dem kann ich nur bedingt zustimmen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I can only agree with that up to a point."],
+        "fr": ["Je ne peux approuver cela que dans une certaine mesure."]
+      },
+      "explanation": {
+        "en": "A formal partial agreement: nur bedingt means only with reservations. Zustimmen takes the dative, hence dem.",
+        "fr": "Un accord partiel, de style formel : nur bedingt signifie avec des réserves. Zustimmen demande le datif, d’où dem.",
+        "de": "Eine formelle Teilzustimmung: nur bedingt heißt mit Einschränkungen. Zustimmen verlangt den Dativ, daher dem."
+      },
+      "example": {
+        "text": "Dem kann ich nur bedingt zustimmen. In der Praxis ist es komplizierter.",
+        "translation": {
+          "en": "I can only agree with that up to a point. In practice it’s more complicated.",
+          "fr": "Je ne peux approuver cela que dans une certaine mesure. En pratique, c’est plus compliqué."
+        }
+      }
+    },
+    {
+      "id": "frage-mich",
+      "text": "Ich frage mich allerdings, ob",
+      "openEnd": true,
+      "translations": {
+        "en": ["I do wonder, though, whether"],
+        "fr": ["Je me demande toutefois si"]
+      },
+      "explanation": {
+        "en": "Turns an objection into a doubt of your own, so the other person can reconsider without losing face. The verb goes to the end after ob.",
+        "fr": "Transforme une objection en doute personnel : l’autre peut changer d’avis sans perdre la face. Après ob, le verbe va à la fin.",
+        "de": "Macht aus einem Einwand einen eigenen Zweifel, sodass das Gegenüber ohne Gesichtsverlust umdenken kann. Nach ob steht das Verb am Ende."
+      },
+      "example": {
+        "text": "Der Plan ist gut. Ich frage mich allerdings, ob wir genug Personal haben.",
+        "translation": {
+          "en": "The plan is good. I do wonder, though, whether we have enough staff.",
+          "fr": "Le plan est bon. Je me demande toutefois si nous avons assez de personnel."
+        }
+      }
+    },
+    {
+      "id": "verstaendnis",
+      "text": "Bei allem Verständnis für",
+      "openEnd": true,
+      "translations": {
+        "en": ["While I fully understand"],
+        "fr": ["Même si je comprends tout à fait"]
+      },
+      "explanation": {
+        "en": "Shows understanding before a firm objection. It is followed by a noun in the accusative, then the objection.",
+        "fr": "Montre de la compréhension avant une objection ferme. Suivi d’un nom à l’accusatif, puis de l’objection.",
+        "de": "Zeigt Verständnis vor einem klaren Einwand. Es folgt ein Nomen im Akkusativ, dann der Einwand."
+      },
+      "example": {
+        "text": "Bei allem Verständnis für Ihre Lage: Diese Frist können wir nicht verlängern.",
+        "translation": {
+          "en": "While I fully understand your situation, we cannot extend this deadline.",
+          "fr": "Même si je comprends tout à fait votre situation, nous ne pouvons pas prolonger ce délai."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "standpunkt",
+      "term": "Standpunkt",
+      "teachingForm": "der Standpunkt",
+      "translations": { "en": ["position", "point of view"], "fr": ["point de vue", "position"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: the opinion somebody holds on an issue. Often with vertreten.",
+        "fr": "Nom masculin : l’opinion que quelqu’un défend sur une question. Souvent avec vertreten.",
+        "de": "Maskulines Nomen: die Meinung, die jemand zu einer Frage hat. Oft mit vertreten."
+      },
+      "example": {
+        "text": "Sie vertritt ihren Standpunkt ruhig und klar.",
+        "translation": {
+          "en": "She argues her position calmly and clearly.",
+          "fr": "Elle défend son point de vue avec calme et clarté."
+        }
+      }
+    },
+    {
+      "id": "gegenueber",
+      "term": "Gegenüber",
+      "teachingForm": "das Gegenüber",
+      "translations": {
+        "en": ["the person you are talking to"],
+        "fr": ["la personne en face de soi", "interlocuteur"]
+      },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: the person facing you in a conversation, whether a man or a woman.",
+        "fr": "Nom neutre : la personne en face de toi dans une conversation, homme ou femme.",
+        "de": "Neutrales Nomen: die Person, mit der du sprichst, ob Mann oder Frau."
+      },
+      "example": {
+        "text": "Wer gut diskutiert, lässt sein Gegenüber ausreden.",
+        "translation": {
+          "en": "A good debater lets the person they are talking to finish.",
+          "fr": "Qui sait débattre laisse la personne en face de soi finir de parler."
+        }
+      }
+    },
+    {
+      "id": "unterstellung",
+      "term": "Unterstellung",
+      "teachingForm": "die Unterstellung",
+      "translations": {
+        "en": ["unfounded allegation", "insinuation"],
+        "fr": ["procès d’intention", "insinuation"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a claim, made without proof, that somebody has bad intentions or did something wrong.",
+        "fr": "Nom féminin : le fait de prêter à quelqu’un, sans preuve, de mauvaises intentions ou une faute.",
+        "de": "Feminines Nomen: die Behauptung ohne Beweis, jemand habe schlechte Absichten oder etwas Falsches getan."
+      },
+      "example": {
+        "text": "Diese Unterstellung weise ich zurück.",
+        "translation": {
+          "en": "I reject this unfounded allegation.",
+          "fr": "Je rejette ce procès d’intention."
+        }
+      }
+    },
+    {
+      "id": "sachlich",
+      "term": "sachlich",
+      "teachingForm": "sachlich",
+      "translations": { "en": ["objective", "matter-of-fact"], "fr": ["objectif", "factuel"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: guided by facts, not by feelings or personal attacks.",
+        "fr": "Adjectif : guidé par les faits, pas par les émotions ni les attaques personnelles.",
+        "de": "Adjektiv: an Fakten orientiert, nicht an Gefühlen oder persönlichen Angriffen."
+      },
+      "example": {
+        "text": "Trotz der scharfen Kritik blieb er sachlich.",
+        "translation": {
+          "en": "Despite the harsh criticism, he remained objective.",
+          "fr": "Malgré les vives critiques, il est resté objectif."
+        }
+      }
+    },
+    {
+      "id": "blossstellen",
+      "term": "bloßstellen",
+      "teachingForm": "bloßstellen",
+      "translations": { "en": ["to show somebody up"], "fr": ["humilier quelqu’un en public"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Separable verb with the accusative: to embarrass somebody in front of others by revealing a weakness or a mistake.",
+        "fr": "Verbe séparable avec l’accusatif : mettre quelqu’un dans l’embarras devant d’autres en révélant une faiblesse ou une erreur.",
+        "de": "Trennbares Verb mit Akkusativ: jemanden vor anderen blamieren, indem man eine Schwäche oder einen Fehler offenlegt."
+      },
+      "example": {
+        "text": "Sie wollte ihren Kollegen nicht vor allen bloßstellen.",
+        "translation": {
+          "en": "She didn’t want to show her colleague up in front of everyone.",
+          "fr": "Elle ne voulait pas humilier son collègue devant tout le monde."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 2,
+  "id": "de-summarising-a-discussion",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine Diskussion zusammenfassen",
+  "objective": {
+    "en": "Sum up the interpretations of a novel discussed in a seminar, report an objection and name the questions that remain open.",
+    "fr": "Résumer les interprétations d’un roman discutées en séminaire, rapporter une objection et nommer les questions encore ouvertes.",
+    "de": "Im Seminar die Deutungen eines Romans knapp zusammenfassen, einen Einwand wiedergeben und offene Fragen benennen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:40:31.945Z",
+    "inputHashes": { "outline": "6e4cc5623c9316f6b57f2eb804a42843d89376e5103d7d3e72ce319844f5cf9b" }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "situation": {
+    "en": "At the end of a literature seminar, a lecturer and a student sum up the discussion of a novel.",
+    "fr": "À la fin d’un séminaire de littérature, une enseignante et un étudiant résument la discussion sur un roman.",
+    "de": "Am Ende eines Literaturseminars fassen eine Dozentin und ein Student die Diskussion über einen Roman zusammen."
+  },
+  "coverageNotes": {
+    "en": "Opening the summary (Fassen wir kurz zusammen), naming the consensus (Einig sind wir uns), reporting an interpretation (Dieser Lesart zufolge) and an objection (Dagegen wurde eingewandt), naming open questions (Offen bleibt die Frage) and checking that the summary is complete (Habe ich etwas Wesentliches vergessen?).",
+    "fr": "Ouvrir le résumé (Fassen wir kurz zusammen), nommer le consensus (Einig sind wir uns), rapporter une interprétation (Dieser Lesart zufolge) et une objection (Dagegen wurde eingewandt), nommer les questions ouvertes (Offen bleibt die Frage) et vérifier que le résumé est complet (Habe ich etwas Wesentliches vergessen?).",
+    "de": "Die Zusammenfassung eröffnen (Fassen wir kurz zusammen), den Konsens nennen (Einig sind wir uns), eine Deutung (Dieser Lesart zufolge) und einen Einwand (Dagegen wurde eingewandt) wiedergeben, offene Fragen benennen (Offen bleibt die Frage) und die Vollständigkeit prüfen (Habe ich etwas Wesentliches vergessen?)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "dozentin",
+      "label": "die Dozentin",
+      "translation": { "en": "the lecturer", "fr": "l’enseignante" }
+    },
+    {
+      "id": "student",
+      "label": "der Student",
+      "translation": { "en": "the student", "fr": "l’étudiant" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "fassen-wir",
+      "text": "Fassen wir kurz zusammen.",
+      "openEnd": false,
+      "translations": { "en": ["Let’s sum up briefly."], "fr": ["Résumons brièvement."] },
+      "explanation": {
+        "en": "Opens a summary and includes the whole group (wir). It suits a seminar or a meeting.",
+        "fr": "Ouvre un résumé et inclut tout le groupe (wir). Convient à un séminaire ou à une réunion.",
+        "de": "Eröffnet eine Zusammenfassung und bezieht die ganze Gruppe ein (wir). Passt ins Seminar und in Besprechungen."
+      },
+      "example": {
+        "text": "Fassen wir kurz zusammen: Zwei Deutungen stehen im Raum.",
+        "translation": {
+          "en": "Let’s sum up briefly: two interpretations have been put forward.",
+          "fr": "Résumons brièvement : deux interprétations sont en présence."
+        }
+      }
+    },
+    {
+      "id": "einig-sind",
+      "text": "Einig sind wir uns",
+      "openEnd": true,
+      "translations": { "en": ["We agree"], "fr": ["Nous sommes d’accord"] },
+      "explanation": {
+        "en": "Names the consensus, usually with a dass clause. Einig in first position stresses the agreement; you can add darin: Einig sind wir uns darin, dass …",
+        "fr": "Nomme le consensus, le plus souvent avec dass. Einig en tête souligne l’accord ; tu peux ajouter darin : Einig sind wir uns darin, dass …",
+        "de": "Nennt den Konsens, meist mit einem dass-Satz. Einig am Satzanfang betont die Übereinstimmung; du kannst darin ergänzen: Einig sind wir uns darin, dass …"
+      },
+      "example": {
+        "text": "Einig sind wir uns, dass der Erzähler unzuverlässig ist.",
+        "translation": {
+          "en": "We agree that the narrator is unreliable.",
+          "fr": "Nous sommes d’accord que le narrateur n’est pas fiable."
+        }
+      }
+    },
+    {
+      "id": "dieser-lesart",
+      "text": "Dieser Lesart zufolge",
+      "openEnd": true,
+      "translations": { "en": ["According to this reading"], "fr": ["Selon cette lecture"] },
+      "explanation": {
+        "en": "Reports an interpretation without adopting it. Zufolge stands after a noun in the dative; the verb follows directly. Formal.",
+        "fr": "Rapporte une interprétation sans la reprendre à ton compte. Zufolge se place après un nom au datif ; le verbe suit directement. Soutenu.",
+        "de": "Gibt eine Deutung wieder, ohne sie zu übernehmen. Zufolge steht hinter einem Nomen im Dativ; direkt danach folgt das Verb. Formell."
+      },
+      "example": {
+        "text": "Dieser Lesart zufolge ist das Haus ein Symbol für die Familie.",
+        "translation": {
+          "en": "According to this reading, the house is a symbol of the family.",
+          "fr": "Selon cette lecture, la maison est un symbole de la famille."
+        }
+      }
+    },
+    {
+      "id": "dagegen-wurde",
+      "text": "Dagegen wurde eingewandt",
+      "openEnd": true,
+      "translations": { "en": ["It was objected"], "fr": ["On a objecté à cela"] },
+      "explanation": {
+        "en": "Reports an objection in the passive, without saying who raised it. A dass clause follows. Eingewendet is also correct.",
+        "fr": "Rapporte une objection au passif, sans dire qui l’a faite. Une proposition avec dass suit. Eingewendet est aussi correct.",
+        "de": "Gibt einen Einwand im Passiv wieder, ohne zu sagen, von wem er stammt. Es folgt ein dass-Satz. Eingewendet ist auch richtig."
+      },
+      "example": {
+        "text": "Dagegen wurde eingewandt, dass der Text dafür keinen Beleg liefert.",
+        "translation": {
+          "en": "It was objected that the text provides no evidence for this.",
+          "fr": "On a objecté à cela que le texte n’en fournit aucune preuve."
+        }
+      }
+    },
+    {
+      "id": "offen-bleibt",
+      "text": "Offen bleibt die Frage",
+      "openEnd": true,
+      "translations": { "en": ["The question remains open"], "fr": ["Reste ouverte la question"] },
+      "explanation": {
+        "en": "Names what has not been settled. An indirect question follows, with warum, wer or ob, for example, and the verb at the end.",
+        "fr": "Nomme ce qui n’est pas réglé. Une question indirecte suit, par exemple avec warum, wer ou ob, et le verbe est à la fin.",
+        "de": "Benennt, was nicht geklärt ist. Es folgt eine indirekte Frage, zum Beispiel mit warum, wer oder ob, mit dem Verb am Ende."
+      },
+      "example": {
+        "text": "Offen bleibt die Frage, wem der Brief gilt.",
+        "translation": {
+          "en": "The question remains open as to who the letter is meant for.",
+          "fr": "Reste ouverte la question de savoir à qui la lettre est destinée."
+        }
+      }
+    },
+    {
+      "id": "etwas-vergessen",
+      "text": "Habe ich etwas Wesentliches vergessen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Have I forgotten anything essential?"],
+        "fr": ["Ai-je oublié quelque chose d’essentiel ?"]
+      },
+      "explanation": {
+        "en": "Closes your summary and invites the others to add to it. After etwas, the adjective is written with a capital: etwas Wesentliches.",
+        "fr": "Conclut ton résumé et invite les autres à le compléter. Après etwas, l’adjectif prend une majuscule : etwas Wesentliches.",
+        "de": "Schließt deine Zusammenfassung ab und lädt die anderen zu Ergänzungen ein. Nach etwas schreibt man das Adjektiv groß: etwas Wesentliches."
+      },
+      "example": {
+        "text": "Das waren die wichtigsten Punkte. Habe ich etwas Wesentliches vergessen?",
+        "translation": {
+          "en": "Those were the main points. Have I forgotten anything essential?",
+          "fr": "C’étaient les points principaux. Ai-je oublié quelque chose d’essentiel ?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "deutung",
+      "term": "Deutung",
+      "teachingForm": "die Deutung",
+      "translations": { "en": ["interpretation"], "fr": ["interprétation"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine, like other nouns formed with -ung. It comes from deuten, to interpret.",
+        "fr": "Féminin, comme les autres noms formés avec -ung. Vient de deuten, interpréter.",
+        "de": "Feminin wie andere mit -ung gebildete Nomen. Es kommt von deuten."
+      },
+      "example": {
+        "text": "Diese Deutung überzeugt mich nicht.",
+        "translation": {
+          "en": "This interpretation does not convince me.",
+          "fr": "Cette interprétation ne me convainc pas."
+        }
+      }
+    },
+    {
+      "id": "beleg",
+      "term": "Beleg",
+      "teachingForm": "der Beleg",
+      "translations": { "en": ["piece of evidence"], "fr": ["preuve tirée du texte"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, plural die Belege. In literary studies: a passage that supports a claim.",
+        "fr": "Nom masculin, pluriel die Belege. En études littéraires : un passage qui appuie une affirmation.",
+        "de": "Maskulines Nomen, Plural die Belege. In der Literaturwissenschaft: eine Stelle, die eine Behauptung stützt."
+      },
+      "example": {
+        "text": "Für diese These fehlt ein Beleg.",
+        "translation": {
+          "en": "There is no piece of evidence for this thesis.",
+          "fr": "Il manque une preuve tirée du texte pour cette thèse."
+        }
+      }
+    },
+    {
+      "id": "indiz",
+      "term": "Indiz",
+      "teachingForm": "das Indiz",
+      "translations": { "en": ["clue"], "fr": ["indice"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun, plural die Indizien. It points to something but does not prove it.",
+        "fr": "Nom neutre, pluriel die Indizien. Il suggère quelque chose sans le prouver.",
+        "de": "Neutrales Nomen, Plural die Indizien. Es deutet auf etwas hin, beweist es aber nicht."
+      },
+      "example": {
+        "text": "Das fehlende Datum ist ein Indiz für eine Fälschung.",
+        "translation": {
+          "en": "The missing date is a clue that points to a forgery.",
+          "fr": "L’absence de date est un indice de falsification."
+        }
+      }
+    },
+    {
+      "id": "mehrdeutig",
+      "term": "mehrdeutig",
+      "teachingForm": "mehrdeutig",
+      "translations": { "en": ["ambiguous"], "fr": ["ambigu"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Adjective: open to more than one interpretation. The opposite is eindeutig.",
+        "fr": "Adjectif : qui permet plusieurs interprétations. Le contraire est eindeutig.",
+        "de": "Adjektiv: lässt mehr als eine Deutung zu. Das Gegenteil ist eindeutig."
+      },
+      "example": {
+        "text": "Der letzte Satz ist bewusst mehrdeutig.",
+        "translation": {
+          "en": "The last sentence is deliberately ambiguous.",
+          "fr": "La dernière phrase est volontairement ambiguë."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

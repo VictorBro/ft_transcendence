@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 2,
+  "id": "en-pinning-down-an-abstract-idea",
+  "lang": "en",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "How would you define fairness? Pinning down an abstract idea",
+  "objective": {
+    "en": "Ask precise questions that pin down an abstract idea: its definition, its limits, a concrete example and the cases where it no longer works.",
+    "fr": "Poser des questions précises pour cerner une idée abstraite : sa définition, ses limites, un exemple concret et les cas où elle ne tient plus.",
+    "de": "Mit genauen Fragen eine abstrakte Idee eingrenzen: ihre Definition, ihre Grenzen, ein konkretes Beispiel und die Fälle, in denen sie nicht mehr gilt."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:10:33.391Z",
+    "inputHashes": { "outline": "cbd76a39374d30a4ab46a559a8b64a89287e189318064748ebe61cbaf8ce89b3" }
+  },
+  "kind": "functions",
+  "theme": "education",
+  "situation": {
+    "en": "In a tutorial, a tutor questions a student about the abstract idea at the heart of her essay.",
+    "fr": "Lors d’un entretien à l’université, un professeur interroge une étudiante sur l’idée abstraite au cœur de sa dissertation.",
+    "de": "In einer Besprechung an der Universität befragt ein Dozent eine Studentin zu der abstrakten Idee, um die es in ihrem Essay geht."
+  },
+  "coverageNotes": {
+    "en": "The four questions of the outline (How would you define, Is that the same as, Where would you draw the line between, Could you give a concrete example?), plus two that test the limits of an idea: What would count as and Does that still hold if. Four nouns help to talk about the answers: criterion, counterexample, borderline case, grey area.",
+    "fr": "Les quatre questions du plan (How would you define, Is that the same as, Where would you draw the line between, Could you give a concrete example?), plus deux qui testent les limites d’une idée : What would count as et Does that still hold if. Quatre noms aident à parler des réponses : criterion, counterexample, borderline case, grey area.",
+    "de": "Die vier Fragen aus dem Plan (How would you define, Is that the same as, Where would you draw the line between, Could you give a concrete example?) und zwei weitere, die die Grenzen einer Idee prüfen: What would count as und Does that still hold if. Vier Nomen helfen, über die Antworten zu sprechen: criterion, counterexample, borderline case, grey area."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "tutor",
+      "label": "the tutor",
+      "translation": { "fr": "le professeur", "de": "der Dozent" }
+    },
+    {
+      "id": "student",
+      "label": "the student",
+      "translation": { "fr": "l’étudiante", "de": "die Studentin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "how-define",
+      "text": "How would you define",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Comment définiriez-vous", "Comment définirais-tu"],
+        "de": ["Wie würden Sie … definieren?", "Wie würdest du … definieren?"]
+      },
+      "explanation": {
+        "en": "Asks for a person’s own definition. Would makes the question less abrupt than How do you define.",
+        "fr": "Demande à quelqu’un sa propre définition. Would rend la question moins abrupte que How do you define.",
+        "de": "Fragt nach der eigenen Definition einer Person. Would macht die Frage weniger direkt als How do you define."
+      },
+      "example": {
+        "text": "How would you define intelligence?",
+        "translation": {
+          "fr": "Comment définiriez-vous l’intelligence ?",
+          "de": "Wie würden Sie Intelligenz definieren?"
+        }
+      }
+    },
+    {
+      "id": "same-as",
+      "text": "Is that the same as",
+      "openEnd": true,
+      "translations": { "fr": ["Est-ce la même chose que"], "de": ["Ist das dasselbe wie"] },
+      "explanation": {
+        "en": "Checks whether two similar ideas are really one. It is followed by a noun or an -ing form.",
+        "fr": "Vérifie si deux idées proches n’en font vraiment qu’une. On met ensuite un nom ou une forme en -ing.",
+        "de": "Prüft, ob zwei ähnliche Ideen wirklich ein und dieselbe sind. Danach steht ein Nomen oder eine -ing-Form."
+      },
+      "example": {
+        "text": "You call it freedom. Is that the same as having no rules?",
+        "translation": {
+          "fr": "Vous appelez cela la liberté. Est-ce la même chose que de n’avoir aucune règle ?",
+          "de": "Sie nennen es Freiheit. Ist das dasselbe wie keine Regeln zu haben?"
+        }
+      }
+    },
+    {
+      "id": "draw-line",
+      "text": "Where would you draw the line between",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Où traceriez-vous la limite entre", "Où tracerais-tu la limite entre"],
+        "de": [
+          "Wo würden Sie die Grenze ziehen zwischen",
+          "Wo würdest du die Grenze ziehen zwischen"
+        ]
+      },
+      "explanation": {
+        "en": "Asks at what point one idea becomes another. Name both ideas: between A and B.",
+        "fr": "Demande à partir de quel point une idée en devient une autre. Nomme les deux idées : between A and B.",
+        "de": "Fragt, ab wann eine Idee in eine andere übergeht. Nenne beide Ideen: between A and B."
+      },
+      "example": {
+        "text": "Where would you draw the line between confidence and arrogance?",
+        "translation": {
+          "fr": "Où traceriez-vous la limite entre l’assurance et l’arrogance ?",
+          "de": "Wo würden Sie die Grenze ziehen zwischen Selbstbewusstsein und Arroganz?"
+        }
+      }
+    },
+    {
+      "id": "concrete-example",
+      "text": "Could you give a concrete example?",
+      "openEnd": false,
+      "translations": {
+        "fr": [
+          "Pourriez-vous donner un exemple concret ?",
+          "Pourrais-tu donner un exemple concret ?"
+        ],
+        "de": [
+          "Könnten Sie ein konkretes Beispiel geben?",
+          "Könntest du ein konkretes Beispiel geben?"
+        ]
+      },
+      "explanation": {
+        "en": "Politely asks for a real case when an idea stays too general.",
+        "fr": "Demande poliment un cas réel quand une idée reste trop générale.",
+        "de": "Bittet höflich um einen echten Fall, wenn eine Idee zu allgemein bleibt."
+      },
+      "example": {
+        "text": "I’m not sure I follow. Could you give a concrete example?",
+        "translation": {
+          "fr": "Je ne suis pas sûr de vous suivre. Pourriez-vous donner un exemple concret ?",
+          "de": "Ich bin nicht sicher, ob ich Ihnen folgen kann. Könnten Sie ein konkretes Beispiel geben?"
+        }
+      }
+    },
+    {
+      "id": "count-as",
+      "text": "What would count as",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Qu’est-ce qui compterait comme"],
+        "de": ["Was würde als … gelten?"]
+      },
+      "explanation": {
+        "en": "Asks what belongs in a category, so that a vague word gets a clear test.",
+        "fr": "Demande ce qui entre dans une catégorie, pour donner à un mot vague un critère clair.",
+        "de": "Fragt, was zu einer Kategorie gehört, damit ein vages Wort einen klaren Maßstab bekommt."
+      },
+      "example": {
+        "text": "What would count as proof in this case?",
+        "translation": {
+          "fr": "Qu’est-ce qui compterait comme preuve dans ce cas ?",
+          "de": "Was würde in diesem Fall als Beweis gelten?"
+        }
+      }
+    },
+    {
+      "id": "still-hold",
+      "text": "Does that still hold if",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Est-ce que cela reste vrai si"],
+        "de": ["Gilt das auch noch, wenn", "Gilt das auch noch, falls"]
+      },
+      "explanation": {
+        "en": "Tests an idea against a difficult case. Here hold means “remain true”; a full clause follows if.",
+        "fr": "Met une idée à l’épreuve d’un cas difficile. Ici, hold signifie « rester vrai » ; if est suivi d’une proposition complète.",
+        "de": "Prüft eine Idee an einem schwierigen Fall. Hold bedeutet hier „gültig bleiben“; nach if folgt ein ganzer Satz."
+      },
+      "example": {
+        "text": "Does that still hold if nobody is watching?",
+        "translation": {
+          "fr": "Est-ce que cela reste vrai si personne ne regarde ?",
+          "de": "Gilt das auch noch, wenn niemand zusieht?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "criterion",
+      "term": "criterion",
+      "teachingForm": "criterion",
+      "translations": { "fr": ["critère"], "de": ["Kriterium"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A standard used to judge or classify something. The plural is criteria.",
+        "fr": "Une règle qui sert à juger ou à classer quelque chose. Le pluriel est criteria.",
+        "de": "Ein Maßstab, nach dem man etwas beurteilt oder einordnet. Der Plural ist criteria."
+      },
+      "example": {
+        "text": "Originality is only one criterion for judging a work of art.",
+        "translation": {
+          "fr": "L’originalité n’est qu’un critère parmi d’autres pour juger une œuvre d’art.",
+          "de": "Originalität ist nur ein Kriterium unter mehreren, um ein Kunstwerk zu beurteilen."
+        }
+      }
+    },
+    {
+      "id": "counterexample",
+      "term": "counterexample",
+      "teachingForm": "counterexample",
+      "translations": { "fr": ["contre-exemple"], "de": ["Gegenbeispiel"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A case that shows a general claim is not always true. Also written counter-example.",
+        "fr": "Un cas qui montre qu’une affirmation générale n’est pas toujours vraie. On écrit aussi counter-example.",
+        "de": "Ein Fall, der zeigt, dass eine allgemeine Behauptung nicht immer stimmt. Auch counter-example geschrieben."
+      },
+      "example": {
+        "text": "A single counterexample is enough to disprove a general rule.",
+        "translation": {
+          "fr": "Un seul contre-exemple suffit à réfuter une règle générale.",
+          "de": "Ein einziges Gegenbeispiel genügt, um eine allgemeine Regel zu widerlegen."
+        }
+      }
+    },
+    {
+      "id": "borderline-case",
+      "term": "borderline case",
+      "teachingForm": "borderline case",
+      "translations": { "fr": ["cas limite"], "de": ["Grenzfall"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "One particular case that is hard to place in either of two categories.",
+        "fr": "Un cas précis qu’il est difficile de ranger dans l’une ou l’autre de deux catégories.",
+        "de": "Ein einzelner Fall, der sich nur schwer einer von zwei Kategorien zuordnen lässt."
+      },
+      "example": {
+        "text": "Is chess a sport? It’s a borderline case.",
+        "translation": {
+          "fr": "Les échecs sont-ils un sport ? C’est un cas limite.",
+          "de": "Ist Schach ein Sport? Das ist ein Grenzfall."
+        }
+      }
+    },
+    {
+      "id": "grey-area",
+      "term": "grey area",
+      "teachingForm": "grey area",
+      "translations": { "fr": ["zone grise"], "de": ["Grauzone"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "A whole area where the rules or limits are unclear. The American spelling is gray area.",
+        "fr": "Tout un domaine où les règles ou les limites ne sont pas claires. L’orthographe américaine est gray area.",
+        "de": "Ein ganzer Bereich, in dem Regeln oder Grenzen unklar sind. Die amerikanische Schreibweise ist gray area."
+      },
+      "example": {
+        "text": "Using AI to check an essay is still a grey area.",
+        "translation": {
+          "fr": "Utiliser l’IA pour vérifier une dissertation reste une zone grise.",
+          "de": "Einen Essay mit KI zu überprüfen, ist noch immer eine Grauzone."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 2,
+  "id": "de-explaining-an-official-letter-in-plain-words",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Einen Amtsbrief in einfachen Worten erklären",
+  "objective": {
+    "en": "Explain a difficult official letter to a neighbour in plain words: sum it up, clarify terms, say what to do and stress the deadline.",
+    "fr": "Expliquer simplement à une voisine une lettre administrative difficile : résumer, clarifier les termes, dire quoi faire et insister sur le délai.",
+    "de": "Einer Nachbarin einen schwierigen Behördenbrief einfach erklären: zusammenfassen, Begriffe klären, sagen, was zu tun ist, und die Frist betonen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:15:20.959Z",
+    "inputHashes": { "outline": "16be5783b0f4e561946780019f4e6d5f25597c82b55381d3c126c8a61d4f4d24" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "A woman has received a letter from the housing benefit office and does not understand it; her neighbour explains it to her in plain words.",
+    "fr": "Une femme a reçu une lettre du service des aides au logement et ne la comprend pas ; son voisin la lui explique avec des mots simples.",
+    "de": "Eine Frau hat einen Brief von der Wohngeldstelle bekommen und versteht ihn nicht; ihr Nachbar erklärt ihn ihr in einfachen Worten."
+  },
+  "coverageNotes": {
+    "en": "Summing up (Kurz gesagt), turning the letter into actions (Für Sie heißt das konkret) and stressing the deadline (Das Wichtigste ist) come straight from the outline. Added: asking for plain words, explaining a term, reassuring, and saying what can be skipped.",
+    "fr": "Résumer (Kurz gesagt), traduire la lettre en actions (Für Sie heißt das konkret) et insister sur le délai (Das Wichtigste ist) viennent directement du plan. S’y ajoutent : demander une explication simple, expliquer un terme, rassurer et dire ce qu’on peut sauter.",
+    "de": "Zusammenfassen (Kurz gesagt), den Brief in Handlungen übersetzen (Für Sie heißt das konkret) und die Frist betonen (Das Wichtigste ist) stammen direkt aus der Vorgabe. Dazu kommen: um einfache Worte bitten, einen Begriff erklären, beruhigen und sagen, was man überspringen kann."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "nachbarin",
+      "label": "die Nachbarin",
+      "translation": { "en": "the neighbour (woman)", "fr": "la voisine" }
+    },
+    {
+      "id": "nachbar",
+      "label": "der Nachbar",
+      "translation": { "en": "the neighbour (man)", "fr": "le voisin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "auf-gut-deutsch",
+      "text": "Was heißt das auf gut Deutsch?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What does that mean in plain language?", "What does that mean in plain words?"],
+        "fr": ["Qu’est-ce que ça veut dire en clair ?", "Ça veut dire quoi, en clair ?"]
+      },
+      "explanation": {
+        "en": "Asks for a plain version of something complicated. Conversational; gut has no ending in this fixed phrase.",
+        "fr": "Pour demander une version simple de quelque chose de compliqué. Registre de la conversation ; gut reste sans terminaison dans cette tournure figée.",
+        "de": "So bittest du um eine einfache Version von etwas Kompliziertem. Gesprochene Sprache; gut hat in dieser festen Wendung keine Endung."
+      },
+      "example": {
+        "text": "„Der Bescheid ergeht vorläufig.“ Was heißt das auf gut Deutsch?",
+        "translation": {
+          "en": "“The decision is issued provisionally.” What does that mean in plain language?",
+          "fr": "« La décision est rendue à titre provisoire. » Qu’est-ce que ça veut dire en clair ?"
+        }
+      }
+    },
+    {
+      "id": "kurz-gesagt",
+      "text": "Kurz gesagt",
+      "openEnd": true,
+      "translations": { "en": ["In short", "Put briefly"], "fr": ["En bref", "Pour faire court"] },
+      "explanation": {
+        "en": "Sums up a long text in one sentence. The verb can follow directly: Kurz gesagt will das Amt … Neutral in tone.",
+        "fr": "Résume un long texte en une phrase. Le verbe peut suivre directement : Kurz gesagt will das Amt … Registre neutre.",
+        "de": "Fasst einen langen Text in einem Satz zusammen. Das Verb kann direkt folgen: Kurz gesagt will das Amt … Neutral im Ton."
+      },
+      "example": {
+        "text": "Kurz gesagt will das Amt noch Unterlagen.",
+        "translation": {
+          "en": "In short, the office wants more documents.",
+          "fr": "En bref, l’administration veut encore des documents."
+        }
+      }
+    },
+    {
+      "id": "heisst-konkret",
+      "text": "Für Sie heißt das konkret",
+      "openEnd": true,
+      "translations": {
+        "en": ["For you, in practical terms, that means"],
+        "fr": ["Pour vous, concrètement, ça veut dire"]
+      },
+      "explanation": {
+        "en": "Moves from the content of the letter to what the person has to do. A colon or a dass clause often follows. Formal address (Sie).",
+        "fr": "Fait passer du contenu de la lettre à ce que la personne doit faire. Souvent suivi de deux-points ou d’une subordonnée avec dass. Vouvoiement (Sie).",
+        "de": "Führt vom Inhalt des Briefs zu dem, was die Person tun muss. Oft folgt ein Doppelpunkt oder ein dass-Satz. Anrede mit Sie."
+      },
+      "example": {
+        "text": "Für Sie heißt das konkret: Gehaltsabrechnungen schicken.",
+        "translation": {
+          "en": "For you, in practical terms, that means: send your payslips.",
+          "fr": "Pour vous, concrètement, ça veut dire : envoyer vos fiches de paie."
+        }
+      }
+    },
+    {
+      "id": "damit-gemeint",
+      "text": "Damit ist gemeint",
+      "openEnd": true,
+      "translations": { "en": ["What is meant by that is"], "fr": ["On entend par là"] },
+      "explanation": {
+        "en": "Explains a technical term that has just been mentioned, often with a dass clause. Neutral in tone.",
+        "fr": "Explique un terme technique qu’on vient de citer, souvent avec une subordonnée en dass. Registre neutre.",
+        "de": "Erklärt einen Fachbegriff, der gerade gefallen ist, oft mit einem dass-Satz. Neutral im Ton."
+      },
+      "example": {
+        "text": "Damit ist gemeint, dass Sie Änderungen melden müssen.",
+        "translation": {
+          "en": "What is meant by that is that you have to report changes.",
+          "fr": "On entend par là que vous devez signaler les changements."
+        }
+      }
+    },
+    {
+      "id": "klingt-schlimmer",
+      "text": "Das klingt schlimmer, als es ist.",
+      "openEnd": false,
+      "translations": {
+        "en": ["It sounds worse than it is."],
+        "fr": ["Ça a l’air pire que ça ne l’est."]
+      },
+      "explanation": {
+        "en": "Reassures someone who is frightened by the harsh wording of a letter.",
+        "fr": "Rassure quelqu’un que le ton sévère d’une lettre inquiète.",
+        "de": "Beruhigt jemanden, dem der strenge Ton eines Briefs Angst macht."
+      },
+      "example": {
+        "text": "„Sanktion“? Das klingt schlimmer, als es ist.",
+        "translation": {
+          "en": "“Sanction”? It sounds worse than it is.",
+          "fr": "« Sanction » ? Ça a l’air pire que ça ne l’est."
+        }
+      }
+    },
+    {
+      "id": "getrost-ueberlesen",
+      "text": "Das können Sie getrost überlesen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["You can safely skip that."],
+        "fr": ["Vous pouvez sauter ça sans crainte."]
+      },
+      "explanation": {
+        "en": "Tells someone that a passage does not matter to them. getrost means “without worrying”. Formal address (Sie).",
+        "fr": "Indique à quelqu’un qu’un passage ne le concerne pas. getrost signifie « sans crainte ». Vouvoiement (Sie).",
+        "de": "Sagt jemandem, dass eine Stelle für ihn nicht wichtig ist. getrost bedeutet „ohne Sorge“. Anrede mit Sie."
+      },
+      "example": {
+        "text": "Der Absatz gilt nur für Studierende. Das können Sie getrost überlesen.",
+        "translation": {
+          "en": "The paragraph applies to students only. You can safely skip that.",
+          "fr": "Le paragraphe ne concerne que les étudiants. Vous pouvez sauter ça sans crainte."
+        }
+      }
+    },
+    {
+      "id": "das-wichtigste",
+      "text": "Das Wichtigste ist",
+      "openEnd": true,
+      "translations": { "en": ["The most important thing is"], "fr": ["Le plus important, c’est"] },
+      "explanation": {
+        "en": "Highlights the one point the person must not forget. A noun or a dass clause follows. Wichtigste is a noun here, so it has a capital.",
+        "fr": "Met en avant le point à ne pas oublier. Suivi d’un nom ou d’une subordonnée avec dass. Wichtigste est ici un nom, d’où la majuscule.",
+        "de": "Hebt den Punkt hervor, den die Person nicht vergessen darf. Es folgt ein Nomen oder ein dass-Satz. Wichtigste ist hier ein Nomen, deshalb großgeschrieben."
+      },
+      "example": {
+        "text": "Das Wichtigste ist die Frist.",
+        "translation": {
+          "en": "The most important thing is the deadline.",
+          "fr": "Le plus important, c’est le délai."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "gehaltsabrechnung",
+      "term": "Gehaltsabrechnung",
+      "teachingForm": "die Gehaltsabrechnung",
+      "translations": { "en": ["payslip"], "fr": ["fiche de paie", "bulletin de salaire"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine, like other nouns in -ung. It shows how much you earn and what is deducted.",
+        "fr": "Féminin, comme les autres noms en -ung. Elle indique ce que tu gagnes et ce qui est retenu.",
+        "de": "Feminin wie andere Nomen auf -ung. Sie zeigt, was du verdienst und was abgezogen wird."
+      },
+      "example": {
+        "text": "Die Gehaltsabrechnung vom Januar fehlt noch.",
+        "translation": {
+          "en": "The payslip for January is still missing.",
+          "fr": "Il manque encore la fiche de paie de janvier."
+        }
+      }
+    },
+    {
+      "id": "mitwirkungspflicht",
+      "term": "Mitwirkungspflicht",
+      "teachingForm": "die Mitwirkungspflicht",
+      "translations": { "en": ["duty to cooperate"], "fr": ["obligation de coopérer"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine, like die Pflicht. If you apply for a benefit, you have to provide the information the office needs.",
+        "fr": "Féminin, comme die Pflicht. Si tu demandes une aide, tu dois fournir les informations nécessaires à l’administration.",
+        "de": "Feminin wie die Pflicht. Wenn du eine Leistung beantragst, musst du dem Amt die nötigen Angaben liefern."
+      },
+      "example": {
+        "text": "Die Mitwirkungspflicht gilt für alle, die Wohngeld beantragen.",
+        "translation": {
+          "en": "The duty to cooperate applies to everyone who claims housing benefit.",
+          "fr": "L’obligation de coopérer vaut pour tous ceux qui demandent l’aide au logement."
+        }
+      }
+    },
+    {
+      "id": "aktenzeichen",
+      "term": "Aktenzeichen",
+      "teachingForm": "das Aktenzeichen",
+      "translations": { "en": ["reference number"], "fr": ["numéro de dossier"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter, like das Zeichen. The office uses it to find your file, so quote it when you reply.",
+        "fr": "Neutre, comme das Zeichen. Il permet à l’administration de retrouver ton dossier : indique-le dans ta réponse.",
+        "de": "Neutral wie das Zeichen. Damit findet das Amt deine Akte; gib es in deiner Antwort an."
+      },
+      "example": {
+        "text": "Das Aktenzeichen steht oben rechts.",
+        "translation": {
+          "en": "The reference number is at the top right.",
+          "fr": "Le numéro de dossier se trouve en haut à droite."
+        }
+      }
+    },
+    {
+      "id": "nachweis",
+      "term": "Nachweis",
+      "teachingForm": "der Nachweis",
+      "translations": { "en": ["proof", "supporting document"], "fr": ["justificatif"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine; plural die Nachweise. A document that proves what you state in an application.",
+        "fr": "Masculin ; pluriel die Nachweise. Un document qui prouve ce que tu déclares dans une demande.",
+        "de": "Maskulin; Plural die Nachweise. Ein Dokument, das deine Angaben in einem Antrag belegt."
+      },
+      "example": {
+        "text": "Als Nachweis reicht eine Kopie.",
+        "translation": {
+          "en": "A copy is sufficient as proof.",
+          "fr": "Une copie suffit comme justificatif."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

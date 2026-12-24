@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 2,
+  "id": "de-interpreting-informally",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Informell dolmetschen",
+  "objective": {
+    "en": "Help two people without a common language: offer to translate, give the gist, quote literally and check back.",
+    "fr": "Aider deux personnes sans langue commune : proposer de traduire, rendre l’essentiel, citer mot à mot et vérifier.",
+    "de": "Zwischen zwei Menschen ohne gemeinsame Sprache vermitteln: Übersetzung anbieten, sinngemäß wiedergeben, wörtlich zitieren, nachfragen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T09:12:09.143Z",
+    "inputHashes": { "outline": "e2dad12eaf21ff411eb03dbc35f3ba8a06d63dd3cd547e7dc394322bc7e9bed6" }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "situation": {
+    "en": "A customer has ordered furniture from a Portuguese carpenter who speaks no German; his niece interprets between them.",
+    "fr": "Une cliente a commandé un meuble à un menuisier portugais qui ne parle pas allemand ; sa nièce fait l’interprète.",
+    "de": "Eine Kundin hat bei einem portugiesischen Tischler, der kein Deutsch spricht, ein Möbelstück bestellt; seine Nichte dolmetscht."
+  },
+  "coverageNotes": {
+    "en": "Offering to translate (Darf ich kurz übersetzen?), giving the gist (Er meint im Grunde, Sinngemäß hat er gesagt + reported speech), rendering word for word (Wörtlich heißt das), checking back and agreeing on the tone (Da muss ich kurz nachfragen, Soll ich ihm das so weitergeben?).",
+    "fr": "Proposer de traduire (Darf ich kurz übersetzen?), rendre l’essentiel (Er meint im Grunde, Sinngemäß hat er gesagt + discours indirect), traduire mot à mot (Wörtlich heißt das), vérifier et convenir du ton (Da muss ich kurz nachfragen, Soll ich ihm das so weitergeben?).",
+    "de": "Übersetzung anbieten (Darf ich kurz übersetzen?), sinngemäß wiedergeben (Er meint im Grunde, Sinngemäß hat er gesagt + indirekte Rede), wörtlich übertragen (Wörtlich heißt das), nachfragen und den Ton abstimmen (Da muss ich kurz nachfragen, Soll ich ihm das so weitergeben?)."
+  },
+  "prerequisites": [
+    {
+      "en": "Reported speech with the Konjunktiv I (er sei, er habe).",
+      "fr": "Le discours indirect au Konjunktiv I (er sei, er habe).",
+      "de": "Indirekte Rede mit Konjunktiv I (er sei, er habe)."
+    }
+  ],
+  "roles": [
+    {
+      "id": "nichte",
+      "label": "die Nichte",
+      "translation": { "en": "the niece", "fr": "la nièce" }
+    },
+    {
+      "id": "kundin",
+      "label": "die Kundin",
+      "translation": { "en": "the customer", "fr": "la cliente" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "darf-ich",
+      "text": "Darf ich kurz übersetzen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["May I quickly translate?"],
+        "fr": ["Je peux traduire rapidement ?"]
+      },
+      "explanation": {
+        "en": "Politely interrupts the conversation so that you can translate. It works with both du and Sie.",
+        "fr": "Interrompt poliment la conversation pour que tu puisses traduire. Convient avec du comme avec Sie.",
+        "de": "Unterbricht das Gespräch höflich, damit du übersetzen kannst. Passt zu du und zu Sie."
+      },
+      "example": {
+        "text": "Moment, bitte. Darf ich kurz übersetzen?",
+        "translation": {
+          "en": "One moment, please. May I quickly translate?",
+          "fr": "Un instant, s’il vous plaît. Je peux traduire rapidement ?"
+        }
+      }
+    },
+    {
+      "id": "er-meint",
+      "text": "Er meint im Grunde",
+      "openEnd": true,
+      "translations": { "en": ["Basically, he means"], "fr": ["Au fond, il veut dire"] },
+      "explanation": {
+        "en": "Sums up the point of a long or indirect statement, often with a dass clause. Neutral in tone.",
+        "fr": "Résume l’idée d’un propos long ou indirect, souvent avec une subordonnée en dass. Registre neutre.",
+        "de": "Fasst den Kern einer langen oder indirekten Aussage zusammen, oft mit dass-Satz. Neutral im Ton."
+      },
+      "example": {
+        "text": "Er meint im Grunde, dass ihm der Preis zu hoch ist.",
+        "translation": {
+          "en": "Basically, he means that the price is too high for him.",
+          "fr": "Au fond, il veut dire que le prix est trop élevé pour lui."
+        }
+      }
+    },
+    {
+      "id": "sinngemaess",
+      "text": "Sinngemäß hat er gesagt",
+      "openEnd": true,
+      "translations": { "en": ["In essence, he said"], "fr": ["En substance, il a dit"] },
+      "explanation": {
+        "en": "Signals that you are giving the sense, not the exact words. Reported speech often follows: er sei, er habe.",
+        "fr": "Signale que tu rends le sens et non les mots exacts. Le discours indirect suit souvent : er sei, er habe.",
+        "de": "Zeigt, dass du den Sinn und nicht den genauen Wortlaut wiedergibst. Oft folgt indirekte Rede: er sei, er habe."
+      },
+      "example": {
+        "text": "Sinngemäß hat er gesagt, er komme lieber morgen.",
+        "translation": {
+          "en": "In essence, he said he would rather come tomorrow.",
+          "fr": "En substance, il a dit qu’il préférait venir demain."
+        }
+      }
+    },
+    {
+      "id": "woertlich",
+      "text": "Wörtlich heißt das",
+      "openEnd": true,
+      "translations": { "en": ["Literally, that means"], "fr": ["Littéralement, ça veut dire"] },
+      "explanation": {
+        "en": "Introduces a word-for-word translation, for example of a saying. You can then add what is really meant.",
+        "fr": "Introduit une traduction mot à mot, par exemple d’un proverbe. Tu peux ensuite ajouter le sens réel.",
+        "de": "Leitet eine Übersetzung Wort für Wort ein, zum Beispiel bei einem Sprichwort. Danach kannst du ergänzen, was gemeint ist."
+      },
+      "example": {
+        "text": "Wörtlich heißt das „gute Straße“, gemeint ist „gute Fahrt“.",
+        "translation": {
+          "en": "Literally, that means ‘good road’; what is meant is ‘have a good journey’.",
+          "fr": "Littéralement, ça veut dire « bonne route » ; le sens est « bon voyage »."
+        }
+      }
+    },
+    {
+      "id": "nachfragen",
+      "text": "Da muss ich kurz nachfragen",
+      "openEnd": true,
+      "translations": {
+        "en": ["I need to check that briefly"],
+        "fr": ["Là, je dois vérifier rapidement"]
+      },
+      "explanation": {
+        "en": "Gains time when you do not know or did not understand something. It can continue with an indirect question: ob, was, wann.",
+        "fr": "Te fait gagner du temps quand tu ne sais pas ou n’as pas compris. Une question indirecte peut suivre : ob, was, wann.",
+        "de": "Verschafft dir Zeit, wenn du etwas nicht weißt oder nicht verstanden hast. Eine indirekte Frage kann folgen: ob, was, wann."
+      },
+      "example": {
+        "text": "Da muss ich kurz nachfragen, was er damit meint.",
+        "translation": {
+          "en": "I need to check briefly what he means by that.",
+          "fr": "Là, je dois vérifier rapidement ce qu’il veut dire par là."
+        }
+      }
+    },
+    {
+      "id": "weitergeben",
+      "text": "Soll ich ihm das so weitergeben?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Shall I pass that on to him like that?"],
+        "fr": ["Je lui transmets ça tel quel ?"]
+      },
+      "explanation": {
+        "en": "Checks whether a blunt or delicate statement should really be translated as it is.",
+        "fr": "Vérifie si un propos brusque ou délicat doit vraiment être traduit tel quel.",
+        "de": "Klärt, ob eine schroffe oder heikle Aussage wirklich unverändert übersetzt werden soll."
+      },
+      "example": {
+        "text": "Das klingt ziemlich direkt. Soll ich ihm das so weitergeben?",
+        "translation": {
+          "en": "That sounds rather direct. Shall I pass that on to him like that?",
+          "fr": "C’est assez direct. Je lui transmets ça tel quel ?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "wortlaut",
+      "term": "Wortlaut",
+      "teachingForm": "der Wortlaut",
+      "translations": { "en": ["exact wording", "wording"], "fr": ["termes exacts"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: the exact words of a statement or text.",
+        "fr": "Nom masculin : les mots exacts d’un propos ou d’un texte.",
+        "de": "Maskulines Nomen: die genauen Worte einer Aussage oder eines Textes."
+      },
+      "example": {
+        "text": "Den genauen Wortlaut habe ich leider vergessen.",
+        "translation": {
+          "en": "Unfortunately, I have forgotten the exact wording.",
+          "fr": "J’ai malheureusement oublié les termes exacts."
+        }
+      }
+    },
+    {
+      "id": "tonfall",
+      "term": "Tonfall",
+      "teachingForm": "der Tonfall",
+      "translations": { "en": ["tone of voice"], "fr": ["ton de la voix"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: the way something is said, for example friendly or sharp.",
+        "fr": "Nom masculin : la manière de dire quelque chose, par exemple aimable ou sèche.",
+        "de": "Maskulines Nomen: die Art, wie etwas gesagt wird, zum Beispiel freundlich oder scharf."
+      },
+      "example": {
+        "text": "Sein Tonfall war freundlich, seine Worte waren es nicht.",
+        "translation": {
+          "en": "His tone of voice was friendly; his words were not.",
+          "fr": "Le ton de sa voix était aimable, ses mots ne l’étaient pas."
+        }
+      }
+    },
+    {
+      "id": "nuance",
+      "term": "Nuance",
+      "teachingForm": "die Nuance",
+      "translations": { "en": ["nuance"], "fr": ["nuance"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a fine difference in meaning.",
+        "fr": "Nom féminin : une fine différence de sens.",
+        "de": "Feminines Nomen: ein feiner Unterschied in der Bedeutung."
+      },
+      "example": {
+        "text": "Beim Übersetzen geht oft eine Nuance verloren.",
+        "translation": {
+          "en": "A nuance is often lost in translation.",
+          "fr": "Une nuance se perd souvent dans la traduction."
+        }
+      }
+    },
+    {
+      "id": "vermitteln",
+      "term": "vermitteln",
+      "teachingForm": "vermitteln",
+      "translations": { "en": ["to mediate"], "fr": ["servir d’intermédiaire"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Verb, here with zwischen + dative: to help two sides understand each other.",
+        "fr": "Verbe, ici avec zwischen + datif : aider deux parties à se comprendre.",
+        "de": "Verb, hier mit zwischen + Dativ: zwei Seiten helfen, einander zu verstehen."
+      },
+      "example": {
+        "text": "Ich versuche, zwischen den beiden zu vermitteln.",
+        "translation": {
+          "en": "I am trying to mediate between the two of them.",
+          "fr": "J’essaie de servir d’intermédiaire entre les deux."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
