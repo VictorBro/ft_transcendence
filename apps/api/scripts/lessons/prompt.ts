@@ -23,7 +23,7 @@ import type {
 } from '@ft/shared';
 
 /** Raise it when the prompt changes: every file records the version it was written with. */
-export const PROMPT_VERSION = 'author-5';
+export const PROMPT_VERSION = 'author-6';
 
 const SHARED = join(__dirname, '../../../../packages/shared');
 const LESSONS = join(SHARED, 'src/lessons');
@@ -148,6 +148,16 @@ The program checks the shape of the lesson, not whether a learner who answers co
 - The German help addresses the learner with du, like the French help with tu, and the English help is British (lift, flat).
 - Facts are true: places, dates, science and what a word means in the other locales. Never invent a word or a compound in a translation.
 - A frame never bends the language to force the answer: if the natural sentence takes another form, change the sentence, not the language.
+- In a build-the-reply item with extra tiles, the learner is told that not every word fits, so every tile that is not extra must be needed: the sentence is wrong or incomplete without it. An opening And or Yes, a linking but or so, an adverb, please, a possessive before a plural, a closing time phrase or object can all be left out: put them in the same tile as their neighbour ("gern bewerben.", "the twins tonight?"), and give the extra tiles the same shape. The last verb needs what follows it (talking to / her sister, never cooking / for them), and the final ? or . stays on the last word.
+- When a verb gap also takes another tense, the page instructions or the cue name the tense: "in Bristol. (work, present simple)". The same for a determiner or a pronoun: the instructions list the candidates (this, that, these or those), or the sentence rules out the, my, it and here.
+- A verb with two constructions takes both: We hope ___ in a small hotel is to stay, and also we'll stay. A time word can stand in two places: What time shall we meet tomorrow, What time tomorrow shall we meet. An accepted family is complete: That's a good idea, It's a good idea.
+- The accepted answers of an open gap start with the full form and the variants people really say; no place goes to an unlikely mix. A contraction accepted in one item is accepted in every item like it ('ll not, 've got). Punctuation counts, so a comma never falls inside the gap: ", please?" stands in "after".
+- What an explanation says about the distractors is true of each one of them.
+- When a whole request or promise is to be typed, more than 8 answers fit: put the deciding words in brackets in "after" ("? (could, pick … up)", ". (stop, there)"), and accept every form that uses them.
+- An exam prompt with a second correct word, a synonym, a phrasal form (chop, chop up) or another noun (a three-course meal or dinner), accepts it or rules it out: enough first letters to exclude it (coe… for coerce, since c… is also compel), in French and in German alike.
+- Two near-synonyms on one matching page (penniless, hard up, skint) each get a matchingLabel that tells them apart, by register or by use.
+- The opening phrase of a sentence describes its subject, in the course language and in the translations.
+- What practice accepts for a target, the exam accepts too: put the same variants in its examForms, or rule them out with context.
 - Distractors are plausible at the level, of the same kind as the answer, so the item tests the point and not common sense.`;
 }
 
