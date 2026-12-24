@@ -417,8 +417,8 @@ seed and every authored file under `content/`:
 |---|---|
 | `content/items/` | The question bank: one `QuestionBank` row per authored question, matched on `sourceId` |
 | `content/outlines/` | One `Lesson` row per entry, 3,990 in all, with its position |
-| `content/briefs/` | The brief of each written lesson, 216 today |
-| `content/lessons/` | The content file of each written lesson that is not vocabulary, 108 today |
+| `content/briefs/` | The brief of each written lesson, 660 today |
+| `content/lessons/` | The content file of each written lesson that is not vocabulary, 334 today |
 
 The image only **carries** them. Nothing in it writes or generates content: the
 `migrate` service of `compose.deploy.yml` (locally, `make migrate` then `make seed`) runs

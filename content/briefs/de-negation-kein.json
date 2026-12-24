@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 2,
+  "id": "de-negation-kein",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Verneinung mit kein",
+  "objective": {
+    "en": "Negate nouns with ein or without an article using kein and keine, and tell kein apart from nicht.",
+    "fr": "Nier des noms avec ein ou sans article à l’aide de kein et keine, et distinguer kein de nicht.",
+    "de": "Nomen mit ein oder ohne Artikel mit kein und keine verneinen und kein von nicht unterscheiden."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T22:51:31.637Z",
+    "inputHashes": { "outline": "bc80bd073bc0522d189e90e2ccdd0e18f07d75a89476db281678888fcb4b64a2" }
+  },
+  "kind": "grammar",
+  "topic": "negation",
+  "scopeBoundaries": {
+    "en": "Covers kein and keine in the nominative and after haben with neuter, feminine and plural nouns, and kein versus nicht with adjectives and verbs. Excludes keinen (masculine accusative), noch nicht, nicht mehr, kein … mehr and emphasised negation.",
+    "fr": "Couvre kein et keine au nominatif et après haben avec des noms neutres, féminins et pluriels, et kein face à nicht avec adjectifs et verbes. Exclut keinen (accusatif masculin), noch nicht, nicht mehr, kein … mehr et la négation renforcée.",
+    "de": "Behandelt kein und keine im Nominativ und nach haben bei Neutra, Feminina und Plural sowie kein und nicht bei Adjektiven und Verben. Ausgeschlossen: keinen (Akkusativ maskulin), noch nicht, nicht mehr, kein … mehr, verstärkte Verneinung."
+  },
+  "prerequisites": [
+    {
+      "en": "The indefinite articles ein and eine",
+      "fr": "Les articles indéfinis ein et eine",
+      "de": "Der unbestimmte Artikel ein und eine"
+    },
+    {
+      "en": "The verbs sein and haben in the present",
+      "fr": "Les verbes sein et haben au présent",
+      "de": "Die Verben sein und haben im Präsens"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-kein-ein",
+      "summary": {
+        "en": "kein replaces ein for masculine and neuter nouns, keine replaces eine for feminine nouns: kein Kuli, kein Buch, keine Tasche.",
+        "fr": "kein remplace ein pour les noms masculins et neutres, keine remplace eine pour les noms féminins : kein Kuli, kein Buch, keine Tasche.",
+        "de": "kein ersetzt ein bei maskulinen und neutralen Nomen, keine ersetzt eine bei femininen Nomen: kein Kuli, kein Buch, keine Tasche."
+      }
+    },
+    {
+      "id": "rule-kein-zero",
+      "summary": {
+        "en": "Nouns without an article are negated with keine in the plural and with kein or keine by gender in the singular: keine Kinder, kein Geld, keine Zeit.",
+        "fr": "Les noms sans article se nient avec keine au pluriel et avec kein ou keine selon le genre au singulier : keine Kinder, kein Geld, keine Zeit.",
+        "de": "Nomen ohne Artikel verneint man im Plural mit keine und im Singular mit kein oder keine je nach Genus: keine Kinder, kein Geld, keine Zeit."
+      }
+    },
+    {
+      "id": "rule-kein-nicht",
+      "summary": {
+        "en": "Adjectives and verbs are negated with nicht, not with kein: Der Kuli ist nicht neu. Ich komme nicht.",
+        "fr": "Les adjectifs et les verbes se nient avec nicht et non avec kein : Der Kuli ist nicht neu. Ich komme nicht.",
+        "de": "Adjektive und Verben verneint man mit nicht, nicht mit kein: Der Kuli ist nicht neu. Ich komme nicht."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-kein-ein",
+      "title": {
+        "en": "kein and keine instead of ein and eine",
+        "fr": "kein et keine à la place de ein et eine",
+        "de": "kein und keine statt ein und eine"
+      },
+      "ruleIds": ["rule-kein-ein"],
+      "explanationPlan": {
+        "en": "Show that kein and keine replace ein and eine. Give one example per gender: kein Kuli (masculine), kein Buch (neuter), keine Tasche (feminine). Use sentences with sein, and with haben only for neuter and feminine nouns.",
+        "fr": "Montrer que kein et keine remplacent ein et eine. Donner un exemple par genre : kein Kuli (masculin), kein Buch (neutre), keine Tasche (féminin). Utiliser des phrases avec sein, et avec haben seulement pour des noms neutres et féminins.",
+        "de": "Zeigen, dass kein und keine ein und eine ersetzen. Je ein Beispiel pro Genus: kein Kuli (maskulin), kein Buch (Neutrum), keine Tasche (feminin). Sätze mit sein, mit haben nur bei Neutra und Feminina."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Das ist kein Kuli.",
+          "translation": { "en": "That is not a pen.", "fr": "Ce n’est pas un stylo." }
+        },
+        {
+          "text": "Das ist keine Tasche.",
+          "translation": { "en": "That is not a bag.", "fr": "Ce n’est pas un sac." }
+        },
+        {
+          "text": "Ich habe kein Buch.",
+          "translation": { "en": "I do not have a book.", "fr": "Je n’ai pas de livre." }
+        },
+        {
+          "text": "Ich habe keine Katze.",
+          "translation": { "en": "I do not have a cat.", "fr": "Je n’ai pas de chat." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A feminine noun needs the -e: keine Tasche, not kein Tasche.",
+          "fr": "Un nom féminin demande le -e : keine Tasche, et non kein Tasche.",
+          "de": "Ein feminines Nomen braucht das -e: keine Tasche, nicht kein Tasche."
+        },
+        {
+          "en": "At this level, negate a noun with ein using kein: Das ist kein Kuli, not Das ist nicht ein Kuli.",
+          "fr": "À ce niveau, nie un nom avec ein au moyen de kein : Das ist kein Kuli, et non Das ist nicht ein Kuli.",
+          "de": "Auf dieser Stufe verneinst du ein Nomen mit ein durch kein: Das ist kein Kuli, nicht Das ist nicht ein Kuli."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex1-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-kein-ein"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex1-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-kein-ein"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex1-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-kein-ein"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-kein-zero",
+      "title": {
+        "en": "Without an article: keine Kinder, kein Geld",
+        "fr": "Sans article : keine Kinder, kein Geld",
+        "de": "Ohne Artikel: keine Kinder, kein Geld"
+      },
+      "ruleIds": ["rule-kein-zero"],
+      "explanationPlan": {
+        "en": "Explain that plural nouns and nouns like Geld, Zeit, Milch and Wasser have no article, but are still negated with kein or keine. Plural: always keine. Singular: kein for neuter, keine for feminine.",
+        "fr": "Expliquer que les noms au pluriel et des noms comme Geld, Zeit, Milch et Wasser n’ont pas d’article, mais se nient quand même avec kein ou keine. Pluriel : toujours keine. Singulier : kein pour le neutre, keine pour le féminin.",
+        "de": "Erklären, dass Plural-Nomen und Nomen wie Geld, Zeit, Milch und Wasser ohne Artikel stehen, aber trotzdem mit kein oder keine verneint werden. Plural: immer keine. Singular: kein bei Neutra, keine bei Feminina."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Wir haben keine Kinder.",
+          "translation": {
+            "en": "We do not have any children.",
+            "fr": "Nous n’avons pas d’enfants."
+          }
+        },
+        {
+          "text": "Ich habe keine Zeit.",
+          "translation": { "en": "I have no time.", "fr": "Je n’ai pas le temps." }
+        },
+        {
+          "text": "Ich habe kein Geld.",
+          "translation": { "en": "I have no money.", "fr": "Je n’ai pas d’argent." }
+        },
+        {
+          "text": "Wir haben kein Wasser.",
+          "translation": { "en": "We have no water.", "fr": "Nous n’avons pas d’eau." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "In the plural it is always keine: keine Kinder, not kein Kinder.",
+          "fr": "Au pluriel, c’est toujours keine : keine Kinder, et non kein Kinder.",
+          "de": "Im Plural heißt es immer keine: keine Kinder, nicht kein Kinder."
+        },
+        {
+          "en": "In the singular a noun without an article follows its gender: kein Geld, keine Zeit.",
+          "fr": "Au singulier, un nom sans article suit son genre : kein Geld, keine Zeit.",
+          "de": "Im Singular richtet sich ein Nomen ohne Artikel nach seinem Genus: kein Geld, keine Zeit."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex2-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-kein-zero"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex2-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-kein-zero"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex2-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-kein-zero"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-kein-nicht",
+      "title": { "en": "kein or nicht?", "fr": "kein ou nicht ?", "de": "kein oder nicht?" },
+      "ruleIds": ["rule-kein-nicht", "rule-kein-ein", "rule-kein-zero"],
+      "explanationPlan": {
+        "en": "Contrast kein and nicht: kein before a noun with ein or without an article, nicht with adjectives after sein and with verbs. Give the learner a simple question to ask: noun, or adjective and verb?",
+        "fr": "Opposer kein et nicht : kein devant un nom avec ein ou sans article, nicht avec les adjectifs après sein et avec les verbes. Donner une question simple à se poser : nom, ou adjectif et verbe ?",
+        "de": "kein und nicht gegenüberstellen: kein vor einem Nomen mit ein oder ohne Artikel, nicht bei Adjektiven nach sein und bei Verben. Eine einfache Frage mitgeben: Nomen oder Adjektiv und Verb?"
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Das ist kein Kuli.",
+          "translation": { "en": "That is not a pen.", "fr": "Ce n’est pas un stylo." }
+        },
+        {
+          "text": "Wir haben keine Kinder.",
+          "translation": {
+            "en": "We do not have any children.",
+            "fr": "Nous n’avons pas d’enfants."
+          }
+        },
+        {
+          "text": "Der Kuli ist nicht neu.",
+          "translation": { "en": "The pen is not new.", "fr": "Le stylo n’est pas neuf." }
+        },
+        {
+          "text": "Ich komme nicht.",
+          "translation": { "en": "I am not coming.", "fr": "Je ne viens pas." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not use kein with an adjective: Der Kuli ist nicht neu, not Der Kuli ist kein neu.",
+          "fr": "N’utilise pas kein avec un adjectif : Der Kuli ist nicht neu, et non Der Kuli ist kein neu.",
+          "de": "Benutze kein nicht bei einem Adjektiv: Der Kuli ist nicht neu, nicht Der Kuli ist kein neu."
+        },
+        {
+          "en": "After haben, do not use nicht before a noun without an article: Ich habe keine Zeit, not Ich habe nicht Zeit.",
+          "fr": "Après haben, n’utilise pas nicht devant un nom sans article : Ich habe keine Zeit, et non Ich habe nicht Zeit.",
+          "de": "Benutze nach haben nicht nicht vor einem Nomen ohne Artikel: Ich habe keine Zeit, nicht Ich habe nicht Zeit."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex3-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-kein-nicht", "rule-kein-ein", "rule-kein-zero"],
+          "estimatedDurationS": 40
+        },
+        {
+          "id": "ex3-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-kein-nicht", "rule-kein-ein", "rule-kein-zero"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex3-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-kein-nicht", "rule-kein-ein", "rule-kein-zero"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex3-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-kein-nicht", "rule-kein-ein"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-kein",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-kein-ein", "rule-kein-zero"],
+        "estimatedDurationS": 100,
+        "timeLimitS": 150
+      },
+      {
+        "pageId": "exam-nicht",
+        "type": "grammar_gap_typing",
+        "itemCount": 3,
+        "ruleIds": ["rule-kein-nicht", "rule-kein-ein"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 110
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-kein-ein", "rule-kein-zero", "rule-kein-nicht"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 110
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

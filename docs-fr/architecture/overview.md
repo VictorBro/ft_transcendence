@@ -417,8 +417,8 @@ seed et chaque fichier écrit à la main sous `content/` :
 | ------------------- | --------------------------------------------------------------------------------------------------------- |
 | `content/items/`    | La banque de questions : une ligne `QuestionBank` par question écrite, avec correspondance sur `sourceId` |
 | `content/outlines/` | Une ligne `Lesson` par entrée, 3 990 au total, avec sa position                                           |
-| `content/briefs/`   | Le brief de chaque leçon écrite, 216 aujourd'hui                                                          |
-| `content/lessons/`  | Le fichier de contenu de chaque leçon écrite qui n'est pas du vocabulaire, 108 aujourd'hui                |
+| `content/briefs/`   | Le brief de chaque leçon écrite, 660 aujourd'hui                                                          |
+| `content/lessons/`  | Le fichier de contenu de chaque leçon écrite qui n'est pas du vocabulaire, 334 aujourd'hui                |
 
 L'image ne fait que les **transporter**. Rien dedans n'écrit ni ne génère de contenu : le
 service `migrate` de `compose.deploy.yml` (en local, `make migrate` puis `make seed`) exécute

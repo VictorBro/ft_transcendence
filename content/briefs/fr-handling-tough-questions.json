@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-handling-tough-questions",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Répondre aux questions d’un jury",
+  "objective": {
+    "en": "Answer a jury’s questions, even hostile ones: rephrase, concede a point, postpone an answer, disagree politely and admit your limits.",
+    "fr": "Répondre aux questions d’un jury, même hostiles : reformuler, concéder un point, différer une réponse, nuancer et reconnaître ses limites.",
+    "de": "Die Fragen einer Jury beantworten, auch feindselige: umformulieren, einen Punkt einräumen, eine Antwort aufschieben, höflich widersprechen und Grenzen eingestehen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T08:17:54.348Z",
+    "inputHashes": { "outline": "5fddeeb6852a27c82ea3703702e685a8a00fcc12e1820fb1ac7e4afb642eb2a5" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "After her presentation, a candidate answers the sceptical questions of the jury chair.",
+    "fr": "Après son exposé, une candidate répond aux questions sceptiques du président du jury.",
+    "de": "Nach ihrem Vortrag beantwortet eine Kandidatin die skeptischen Fragen des Jury-Vorsitzenden."
+  },
+  "coverageNotes": {
+    "en": "Reformulating a question (Si je comprends bien votre question), answering head-on (Pour répondre directement à votre question), conceding a point before holding one’s position (Vous avez raison sur ce point, mais), disagreeing politely (Je ne partage pas tout à fait votre analyse), welcoming an objection (C’est une objection légitime), postponing part of an answer (J’y reviens dans un instant), correcting a misreading (Permettez-moi de préciser) and admitting a limit (Je ne suis pas en mesure de vous répondre précisément). Formal concession markers and impersonal phrases are taught in earlier lessons; the pitch itself in the previous functions lesson.",
+    "fr": "Reformuler une question (Si je comprends bien votre question), répondre sans détour (Pour répondre directement à votre question), concéder un point avant de maintenir sa position (Vous avez raison sur ce point, mais), marquer un désaccord poli (Je ne partage pas tout à fait votre analyse), accueillir une objection (C’est une objection légitime), différer une partie de la réponse (J’y reviens dans un instant), rectifier un malentendu (Permettez-moi de préciser) et reconnaître une limite (Je ne suis pas en mesure de vous répondre précisément). Les marqueurs de concession et les tournures impersonnelles soutenues viennent de leçons précédentes ; l’exposé lui-même, de la leçon fonctionnelle précédente.",
+    "de": "Eine Frage umformulieren (Si je comprends bien votre question), direkt antworten (Pour répondre directement à votre question), einen Punkt einräumen, bevor man seine Position hält (Vous avez raison sur ce point, mais), höflich widersprechen (Je ne partage pas tout à fait votre analyse), einen Einwand annehmen (C’est une objection légitime), einen Teil der Antwort aufschieben (J’y reviens dans un instant), ein Missverständnis richtigstellen (Permettez-moi de préciser) und eine Grenze eingestehen (Je ne suis pas en mesure de vous répondre précisément). Konzessionsmarker und unpersönliche Wendungen stammen aus früheren Lektionen; der Vortrag selbst aus der vorherigen Funktionslektion."
+  },
+  "prerequisites": [
+    {
+      "en": "Have followed the lesson on pitching a project before a jury.",
+      "fr": "Avoir suivi la leçon sur la défense d’un projet devant un jury.",
+      "de": "Die Lektion über die Präsentation eines Projekts vor einer Jury absolviert haben."
+    }
+  ],
+  "roles": [
+    {
+      "id": "president",
+      "label": "le président du jury",
+      "translation": { "en": "the jury chair", "de": "der Jury-Vorsitzende" }
+    },
+    {
+      "id": "candidate",
+      "label": "la candidate",
+      "translation": { "en": "the candidate", "de": "die Kandidatin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "si-je-comprends",
+      "text": "Si je comprends bien votre question",
+      "openEnd": true,
+      "translations": {
+        "en": ["If I understand your question correctly"],
+        "de": ["Wenn ich Ihre Frage richtig verstehe"]
+      },
+      "explanation": {
+        "en": "Rephrases the question before you answer: you check that you understood it and gain a few seconds.",
+        "fr": "Pour reformuler la question avant d’y répondre : tu vérifies que tu l’as bien comprise et tu gagnes quelques secondes.",
+        "de": "Damit formulierst du die Frage um, bevor du antwortest: Du prüfst, ob du sie richtig verstanden hast, und gewinnst ein paar Sekunden."
+      },
+      "example": {
+        "text": "Si je comprends bien votre question, vous craignez que le calendrier ne soit pas tenu.",
+        "translation": {
+          "en": "If I understand your question correctly, you fear that the schedule will not be kept.",
+          "de": "Wenn ich Ihre Frage richtig verstehe, befürchten Sie, dass der Zeitplan nicht eingehalten wird."
+        }
+      }
+    },
+    {
+      "id": "vous-avez-raison",
+      "text": "Vous avez raison sur ce point, mais",
+      "openEnd": true,
+      "translations": {
+        "en": ["You are right on this point, but"],
+        "de": ["In diesem Punkt haben Sie recht, aber"]
+      },
+      "explanation": {
+        "en": "Concedes one point to the questioner, then keeps your position: the concession defuses the attack.",
+        "fr": "Pour concéder un point à celui qui t’interroge, puis maintenir ta position : la concession désamorce l’attaque.",
+        "de": "Du räumst dem Fragenden einen Punkt ein und hältst dann an deiner Position fest: Das Zugeständnis entschärft den Angriff."
+      },
+      "example": {
+        "text": "Vous avez raison sur ce point, mais le coût baissera dès la deuxième année.",
+        "translation": {
+          "en": "You are right on this point, but the cost will fall from the second year.",
+          "de": "In diesem Punkt haben Sie recht, aber die Kosten sinken ab dem zweiten Jahr."
+        }
+      }
+    },
+    {
+      "id": "jy-reviens",
+      "text": "J’y reviens dans un instant",
+      "openEnd": false,
+      "translations": {
+        "en": ["I will come back to that in a moment"],
+        "de": ["Darauf komme ich gleich zurück"]
+      },
+      "explanation": {
+        "en": "Postpones part of a question without dodging it: you promise to come back, and you must keep that promise.",
+        "fr": "Pour différer une partie de la question sans l’esquiver : tu promets d’y revenir, et tu dois tenir cette promesse.",
+        "de": "Du verschiebst einen Teil der Frage, ohne auszuweichen: Du versprichst, darauf zurückzukommen, und musst dieses Versprechen halten."
+      },
+      "example": {
+        "text": "Votre question sur le financement est légitime ; j’y reviens dans un instant.",
+        "translation": {
+          "en": "Your question about funding is legitimate; I will come back to it in a moment.",
+          "de": "Ihre Frage zur Finanzierung ist berechtigt; ich komme gleich darauf zurück."
+        }
+      }
+    },
+    {
+      "id": "pas-tout-a-fait",
+      "text": "Je ne partage pas tout à fait votre analyse",
+      "openEnd": false,
+      "translations": {
+        "en": ["I do not quite share your analysis"],
+        "de": ["Ihre Analyse teile ich nicht ganz"]
+      },
+      "explanation": {
+        "en": "A polite but firm disagreement: pas tout à fait softens the refusal without giving way.",
+        "fr": "Un désaccord poli mais ferme : pas tout à fait adoucit le refus sans céder.",
+        "de": "Ein höflicher, aber fester Widerspruch: pas tout à fait mildert die Ablehnung, ohne nachzugeben."
+      },
+      "example": {
+        "text": "Je ne partage pas tout à fait votre analyse : les usagers sont plus nombreux que prévu.",
+        "translation": {
+          "en": "I do not quite share your analysis: there are more users than expected.",
+          "de": "Ihre Analyse teile ich nicht ganz: Es gibt mehr Nutzer als erwartet."
+        }
+      }
+    },
+    {
+      "id": "permettez-moi",
+      "text": "Permettez-moi de préciser",
+      "openEnd": true,
+      "translations": {
+        "en": ["Allow me to clarify"],
+        "de": ["Erlauben Sie mir, das zu präzisieren"]
+      },
+      "explanation": {
+        "en": "Introduces a correction or a clarification, for instance when a figure or a sentence has been misunderstood.",
+        "fr": "Pour introduire une rectification ou une précision, par exemple quand un chiffre ou une phrase a été mal compris.",
+        "de": "Leitet eine Berichtigung oder Präzisierung ein, zum Beispiel wenn eine Zahl oder ein Satz falsch verstanden wurde."
+      },
+      "example": {
+        "text": "Permettez-moi de préciser que ce chiffre porte sur 2025, non sur 2026.",
+        "translation": {
+          "en": "Allow me to clarify that this figure relates to 2025, not 2026.",
+          "de": "Erlauben Sie mir zu präzisieren, dass diese Zahl 2025 betrifft, nicht 2026."
+        }
+      }
+    },
+    {
+      "id": "pas-en-mesure",
+      "text": "Je ne suis pas en mesure de vous répondre précisément",
+      "openEnd": false,
+      "translations": {
+        "en": ["I am not in a position to give you a precise answer"],
+        "de": ["Ich kann Ihnen dazu keine genaue Antwort geben"]
+      },
+      "explanation": {
+        "en": "Admits a limit honestly, which is better than inventing a figure; add what you will do to find the answer.",
+        "fr": "Pour reconnaître honnêtement une limite, ce qui vaut mieux qu’inventer un chiffre ; ajoute ce que tu feras pour trouver la réponse.",
+        "de": "Du gestehst eine Grenze ehrlich ein, was besser ist, als eine Zahl zu erfinden; füge hinzu, was du tun wirst, um die Antwort zu finden."
+      },
+      "example": {
+        "text": "Je ne suis pas en mesure de vous répondre précisément ce soir, mais je vous enverrai l’étude.",
+        "translation": {
+          "en": "I am not in a position to give you a precise answer this evening, but I will send you the study.",
+          "de": "Heute Abend kann ich Ihnen keine genaue Antwort geben, aber ich schicke Ihnen die Studie."
+        }
+      }
+    },
+    {
+      "id": "objection-legitime",
+      "text": "C’est une objection légitime",
+      "openEnd": false,
+      "translations": {
+        "en": ["That is a legitimate objection"],
+        "de": ["Das ist ein berechtigter Einwand"]
+      },
+      "explanation": {
+        "en": "Welcomes an objection instead of fighting it: you show respect, then you answer it.",
+        "fr": "Pour accueillir une objection au lieu de la combattre : tu montres du respect, puis tu y réponds.",
+        "de": "Du nimmst einen Einwand an, statt ihn zu bekämpfen: Du zeigst Respekt und antwortest dann darauf."
+      },
+      "example": {
+        "text": "C’est une objection légitime, et je vais y répondre franchement.",
+        "translation": {
+          "en": "That is a legitimate objection, and I will answer it frankly.",
+          "de": "Das ist ein berechtigter Einwand, und ich werde ihn offen beantworten."
+        }
+      }
+    },
+    {
+      "id": "pour-repondre",
+      "text": "Pour répondre directement à votre question",
+      "openEnd": true,
+      "translations": {
+        "en": ["To answer your question directly"],
+        "de": ["Um Ihre Frage direkt zu beantworten"]
+      },
+      "explanation": {
+        "en": "Announces a clear answer to a closed question; use it when the jury expects a yes or a no.",
+        "fr": "Pour annoncer une réponse nette à une question fermée ; utilise-le quand le jury attend un oui ou un non.",
+        "de": "Kündigt eine klare Antwort auf eine geschlossene Frage an; nutze es, wenn die Jury ein Ja oder Nein erwartet."
+      },
+      "example": {
+        "text": "Pour répondre directement à votre question, oui, nous avons un plan de repli.",
+        "translation": {
+          "en": "To answer your question directly: yes, we have a fallback plan.",
+          "de": "Um Ihre Frage direkt zu beantworten: Ja, wir haben einen Notfallplan."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

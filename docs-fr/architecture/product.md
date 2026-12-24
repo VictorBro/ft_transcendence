@@ -231,7 +231,7 @@ ne régénère rien et ne déplace aucune progression : la même liste de leçon
 plus lentement. Un programme par objectif voudrait dire trois copies de chaque niveau à générer et à relire, et un
 apprenant qui passe de 60 à 10 aurait besoin que ses leçons finies soient reportées sur une autre liste.
 Chaque langue a le même nombre d'entrées de plan par niveau, de 120 en A1 à 320 en C2 :
-3 990 lignes `Lesson` au total, dont **504 sont prêtes, les 36 premières de chaque niveau d'anglais et les 24 premières de chaque niveau de français et d'allemand**.
+3 990 lignes `Lesson` au total, dont **660 sont prêtes, le début du plan de chaque langue et de chaque niveau** ([content/lessons.md](../content/lessons.md) §2).
 Combien il y en a et comment elles sont réparties par type est dans [content/lessons.md](../content/lessons.md) §0 à §3, comment le
 seed fixe `ready` au §4, et comment elles sont écrites au §7.
 

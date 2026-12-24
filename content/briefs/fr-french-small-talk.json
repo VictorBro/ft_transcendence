@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-french-small-talk",
+  "lang": "fr",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Briller dans une conversation mondaine",
+  "objective": {
+    "en": "Keep a society conversation going: pick up a remark, slip in a witticism, disagree gracefully and quote an author at the right moment.",
+    "fr": "Entretenir une conversation mondaine, rebondir, placer un trait d’esprit et contredire avec grâce, citations à l’appui.",
+    "de": "Eine mondäne Unterhaltung am Laufen halten: anknüpfen, einen Geistesblitz anbringen, charmant widersprechen und treffend zitieren."
+  },
+  "estimatedMinutes": 16,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T08:27:41.787Z",
+    "inputHashes": { "outline": "3b23d2e4f08fbe45ba88d195658d459b0356f60aa52d03dcab2e77bae81a8a44" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "At a dinner party, a hostess and a guest chat with wit and poise.",
+    "fr": "Lors d’un dîner en ville, une hôtesse et un invité devisent avec esprit.",
+    "de": "Bei einem Abendessen plaudern eine Gastgeberin und ein Gast mit Witz und Haltung."
+  },
+  "coverageNotes": {
+    "en": "Disagreeing gracefully (Vous me permettrez de ne pas être tout à fait de cet avis), quoting an author (Comme disait), picking up a remark (Puisque vous en parlez), inviting complicity before a witticism (Avouez que), cutting short one’s own digression (Mais je m’égare) and praising a good phrase (Voilà qui est joliment dit).",
+    "fr": "Contredire avec grâce (Vous me permettrez de ne pas être tout à fait de cet avis), citer un auteur (Comme disait), rebondir sur un propos (Puisque vous en parlez), chercher la complicité avant un trait d’esprit (Avouez que), couper court à sa propre digression (Mais je m’égare) et saluer une belle formule (Voilà qui est joliment dit).",
+    "de": "Charmant widersprechen (Vous me permettrez de ne pas être tout à fait de cet avis), einen Autor zitieren (Comme disait), an eine Bemerkung anknüpfen (Puisque vous en parlez), vor einem Witz Komplizenschaft suchen (Avouez que), die eigene Abschweifung beenden (Mais je m’égare) und eine schöne Formulierung loben (Voilà qui est joliment dit)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "hotesse",
+      "label": "l’hôtesse",
+      "translation": { "en": "the hostess", "de": "die Gastgeberin" }
+    },
+    { "id": "invite", "label": "l’invité", "translation": { "en": "the guest", "de": "der Gast" } }
+  ],
+  "expressions": [
+    {
+      "id": "vous-me-permettrez",
+      "text": "Vous me permettrez de ne pas être tout à fait de cet avis",
+      "openEnd": false,
+      "translations": {
+        "en": ["You will allow me to disagree somewhat"],
+        "de": ["Sie erlauben mir, nicht ganz dieser Meinung zu sein"]
+      },
+      "explanation": {
+        "en": "A very courteous way to disagree: you ask permission to differ, so the other person is not contradicted head-on. Formal register (vous).",
+        "fr": "Une façon très courtoise de contredire : on demande la permission de différer, sans heurter l’interlocuteur. Registre soutenu (vous).",
+        "de": "Eine sehr höfliche Art zu widersprechen: Man bittet um Erlaubnis, anderer Meinung zu sein, ohne den anderen zu brüskieren. Gehobenes Register (vous)."
+      },
+      "example": {
+        "text": "Vous me permettrez de ne pas être tout à fait de cet avis, cher monsieur.",
+        "translation": {
+          "en": "You will allow me to disagree somewhat, my dear sir.",
+          "de": "Sie erlauben mir, nicht ganz Ihrer Meinung zu sein, mein lieber Herr."
+        }
+      }
+    },
+    {
+      "id": "comme-disait",
+      "text": "Comme disait",
+      "openEnd": true,
+      "translations": { "en": ["As … used to say"], "de": ["Wie … zu sagen pflegte"] },
+      "explanation": {
+        "en": "Introduces a quotation or a maxim and names its author. The imperfect disait is the usual form, even for a famous saying.",
+        "fr": "Introduit une citation ou une maxime en nommant son auteur. L’imparfait disait est la forme habituelle, même pour une maxime célèbre.",
+        "de": "Leitet ein Zitat oder eine Maxime ein und nennt den Urheber. Das Imparfait disait ist die übliche Form, auch bei einem berühmten Spruch."
+      },
+      "example": {
+        "text": "Comme disait Pascal, tout le malheur des hommes vient de ne savoir pas demeurer en repos dans une chambre.",
+        "translation": {
+          "en": "As Pascal used to say, all of man’s unhappiness comes from not knowing how to stay quietly in a room.",
+          "de": "Wie Pascal sagte, rührt das ganze Unglück der Menschen daher, dass sie nicht ruhig in einem Zimmer bleiben können."
+        }
+      }
+    },
+    {
+      "id": "puisque-vous-en-parlez",
+      "text": "Puisque vous en parlez",
+      "openEnd": true,
+      "translations": { "en": ["Since you mention it"], "de": ["Da Sie es ansprechen"] },
+      "explanation": {
+        "en": "Picks up what the other person has just said to steer the conversation your way: the classic way to pick up on a remark. It is followed by a comma.",
+        "fr": "Reprend ce que l’autre vient de dire pour orienter la conversation : la façon classique de rebondir. Il est suivi d’une virgule.",
+        "de": "Greift auf, was der andere gerade gesagt hat, um das Gespräch weiterzulenken: die klassische Art, anzuknüpfen. Es folgt ein Komma."
+      },
+      "example": {
+        "text": "Puisque vous en parlez, j’ai justement lu ce livre cet été.",
+        "translation": {
+          "en": "Since you mention it, I happened to read that book this summer.",
+          "de": "Da Sie es ansprechen: Ich habe dieses Buch gerade diesen Sommer gelesen."
+        }
+      }
+    },
+    {
+      "id": "avouez-que",
+      "text": "Avouez que",
+      "openEnd": true,
+      "translations": { "en": ["Admit that"], "de": ["Geben Sie zu, dass"] },
+      "explanation": {
+        "en": "Invites the other person to smile with you before a witty or mildly provocative remark. Polite form (vous); between friends you say Avoue que.",
+        "fr": "Invite l’autre à sourire avec toi avant une remarque spirituelle ou un peu provocante. Forme de politesse (vous) ; entre amis, on dit Avoue que.",
+        "de": "Lädt den anderen ein, vor einer witzigen oder leicht provokanten Bemerkung mit dir zu schmunzeln. Höfliche Form (vous); unter Freunden sagt man Avoue que."
+      },
+      "example": {
+        "text": "Avouez que la vie serait bien terne sans les dîners en ville.",
+        "translation": {
+          "en": "Admit that life would be rather dull without dinner parties.",
+          "de": "Geben Sie zu, dass das Leben ohne Abendeinladungen ziemlich trist wäre."
+        }
+      }
+    },
+    {
+      "id": "mais-je-megare",
+      "text": "Mais je m’égare",
+      "openEnd": false,
+      "translations": { "en": ["But I digress"], "de": ["Aber ich schweife ab"] },
+      "explanation": {
+        "en": "Cuts short your own digression and brings you back to the subject, with a touch of self-mockery.",
+        "fr": "Coupe court à ta propre digression et te ramène au sujet, avec un brin d’autodérision.",
+        "de": "Beendet die eigene Abschweifung und führt zum Thema zurück, mit einer Spur Selbstironie."
+      },
+      "example": {
+        "text": "Mais je m’égare : vous me parliez de votre voyage.",
+        "translation": {
+          "en": "But I digress: you were telling me about your trip.",
+          "de": "Aber ich schweife ab: Sie erzählten mir von Ihrer Reise."
+        }
+      }
+    },
+    {
+      "id": "joliment-dit",
+      "text": "Voilà qui est joliment dit",
+      "openEnd": false,
+      "translations": { "en": ["That is nicely put"], "de": ["Das ist schön gesagt"] },
+      "explanation": {
+        "en": "Compliments a witty remark or a well-turned phrase: you praise the form, which does not mean you agree with the content.",
+        "fr": "Complimente un bon mot ou une formule bien tournée : tu salues la forme, ce qui ne veut pas dire que tu es d’accord sur le fond.",
+        "de": "Lobt einen Witz oder eine gelungene Formulierung: Man würdigt die Form, was nicht heißt, dass man inhaltlich zustimmt."
+      },
+      "example": {
+        "text": "Voilà qui est joliment dit : vous devriez écrire des maximes.",
+        "translation": {
+          "en": "That is nicely put: you should write maxims.",
+          "de": "Das ist schön gesagt: Sie sollten Maximen schreiben."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

@@ -1,0 +1,1552 @@
+{
+  "schemaVersion": 2,
+  "id": "de-calming-a-heated-online-discussion",
+  "lang": "de",
+  "level": "C2",
+  "locales": ["en", "fr", "de"],
+  "title": "Eine hitzige Onlinediskussion beruhigen",
+  "objective": {
+    "en": "Calm a heated online discussion: stay factual, stress common ground, reject personal attacks and defuse misunderstandings.",
+    "fr": "Apaiser une discussion en ligne qui s’échauffe : rester factuel, souligner ce qui rapproche, refuser les attaques personnelles et désamorcer les malentendus.",
+    "de": "Eine hitzige Onlinediskussion beruhigen: sachlich bleiben, Gemeinsamkeiten betonen, persönliche Angriffe zurückweisen und Missverständnisse entschärfen."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-18T04:04:07.980Z",
+    "inputHashes": {
+      "outline": "94955176e0aa1f679609a46ff22d3a331021dd3db20d93aec57135b769fd2f01",
+      "brief": "87e69ce5f5d38c9600317008af0c4e55aa32e29c889147daffcc5ac635f0d631"
+    }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["eskalation", "kompromiss", "polemik", "missverstaendnis"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "sachlich-bleiben",
+                "im-kern",
+                "persoenliche-angriffe",
+                "nachvollziehen",
+                "gang-zurueck",
+                "vorbeigeredet"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "teilnehmer",
+                  "text": "Das ist doch alles nur Hetze, und ihr macht fleißig mit! Wer so etwas schreibt, hat keine Ahnung.",
+                  "translation": {
+                    "en": "This is nothing but a hate campaign, and you’re all happily joining in! Anyone who writes something like that has no clue.",
+                    "fr": "Ce n’est qu’une campagne de haine, et vous y participez tous avec zèle ! Quiconque écrit ça n’y connaît rien."
+                  },
+                  "note": {
+                    "en": "The thread is already heated: accusations instead of arguments.",
+                    "fr": "Le fil est déjà échauffé : des accusations au lieu d’arguments.",
+                    "de": "Der Thread ist schon aufgeheizt: Vorwürfe statt Argumente."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "vermittlerin",
+                  "text": "Lasst uns bitte sachlich bleiben. Der Artikel nennt Zahlen, und über die können wir reden.",
+                  "translation": {
+                    "en": "Let’s please keep it factual. The article gives figures, and we can talk about those.",
+                    "fr": "Restons-en aux faits, s’il vous plaît. L’article donne des chiffres, et nous pouvons en discuter."
+                  },
+                  "note": {
+                    "en": "A friendly appeal to everyone: bitte softens the imperative lasst.",
+                    "fr": "Un appel aimable à tous : bitte adoucit l’impératif lasst.",
+                    "de": "Ein freundlicher Appell an alle: bitte mildert den Imperativ lasst."
+                  },
+                  "expressionIds": ["sachlich-bleiben"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "teilnehmer",
+                  "text": "Zahlen! Du bist ja genauso naiv wie der Autor. Von dir lasse ich mir nichts erklären.",
+                  "translation": {
+                    "en": "Figures! You’re just as naive as the author. I won’t be lectured by you.",
+                    "fr": "Des chiffres ! Tu es aussi naïve que l’auteur. Je ne me laisserai pas faire la leçon par toi."
+                  },
+                  "note": {
+                    "en": "The participant answers with an insult instead of an argument.",
+                    "fr": "Le participant répond par une insulte plutôt que par un argument.",
+                    "de": "Der Teilnehmer antwortet mit einer Beleidigung statt mit einem Argument."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "vermittlerin",
+                  "text": "Persönliche Angriffe bringen uns nicht weiter. Sag mir lieber, welche Zahl du für falsch hältst.",
+                  "translation": {
+                    "en": "Personal attacks get us nowhere. Rather tell me which figure you think is wrong.",
+                    "fr": "Les attaques personnelles ne nous mènent à rien. Dis-moi plutôt quel chiffre tu juges faux."
+                  },
+                  "note": {
+                    "en": "She rejects the insult calmly and steers back to the facts with a question.",
+                    "fr": "Elle rejette l’insulte calmement et ramène aux faits par une question.",
+                    "de": "Sie weist die Beleidigung ruhig zurück und lenkt mit einer Frage zu den Fakten zurück."
+                  },
+                  "expressionIds": ["persoenliche-angriffe"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "teilnehmer",
+                  "text": "Die Zahl zu den Mieten, natürlich. Und außerdem hat man vorhin meinen ersten Beitrag gelöscht, ich bin einfach sauer.",
+                  "translation": {
+                    "en": "The rent figure, of course. And besides, my first post was deleted earlier, and I’m simply angry.",
+                    "fr": "Le chiffre des loyers, bien sûr. Et en plus, on a supprimé mon premier message tout à l’heure, je suis tout simplement furieux."
+                  },
+                  "note": {
+                    "en": "Behind the anger is a real reason: a deleted post.",
+                    "fr": "Derrière la colère se cache une vraie raison : un message supprimé.",
+                    "de": "Hinter dem Ärger steckt ein echter Grund: ein gelöschter Beitrag."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "vermittlerin",
+                  "text": "Ich kann nachvollziehen, dass dich das ärgert. Frag am besten bei der Moderation nach, die Regeln stehen oben im Forum.",
+                  "translation": {
+                    "en": "I can understand that this annoys you. Best to ask the moderators; the rules are at the top of the forum.",
+                    "fr": "Je peux comprendre que cela t’énerve. Le mieux est de demander à la modération ; les règles sont en haut du forum."
+                  },
+                  "note": {
+                    "en": "She names his feeling first; only then does she offer a way forward.",
+                    "fr": "Elle nomme d’abord son sentiment ; ensuite seulement, elle propose une piste.",
+                    "de": "Sie benennt zuerst sein Gefühl und zeigt erst dann einen Weg."
+                  },
+                  "expressionIds": ["nachvollziehen"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "teilnehmer",
+                  "text": "Meinetwegen. Aber ich bleibe dabei: Die Mieten sind außer Kontrolle, und keiner will das hören.",
+                  "translation": {
+                    "en": "Whatever. But I stand by it: rents are out of control, and nobody wants to hear it.",
+                    "fr": "Si tu veux. Mais je maintiens : les loyers sont hors de contrôle, et personne ne veut l’entendre."
+                  },
+                  "note": {
+                    "en": "He is calmer, but still insists on his point.",
+                    "fr": "Il est plus calme, mais reste sur sa position.",
+                    "de": "Er ist ruhiger, beharrt aber auf seinem Punkt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "vermittlerin",
+                  "text": "Ich glaube, im Kern meinen wir dasselbe: Wir wollen beide, dass Wohnen bezahlbar bleibt.",
+                  "translation": {
+                    "en": "I think that at heart we mean the same thing: we both want housing to stay affordable.",
+                    "fr": "Je crois qu’au fond, nous voulons dire la même chose : nous voulons tous deux que le logement reste abordable."
+                  },
+                  "note": {
+                    "en": "Common ground: both want affordable housing. Im Kern means at the core.",
+                    "fr": "Terrain d’entente : tous deux veulent des logements abordables. Im Kern signifie au fond.",
+                    "de": "Gemeinsamkeit: Beide wollen bezahlbaren Wohnraum. Im Kern heißt im Wesentlichen."
+                  },
+                  "expressionIds": ["im-kern"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "teilnehmer",
+                  "text": "Dann hast du vorhin also gar nicht gemeint, dass meine Zahlen erfunden sind?",
+                  "translation": {
+                    "en": "So you didn’t say earlier that my figures were made up?",
+                    "fr": "Donc tu n’as pas dit tout à l’heure que mes chiffres étaient inventés ?"
+                  },
+                  "note": {
+                    "en": "He thought she had called his figures invented.",
+                    "fr": "Il croyait qu’elle avait traité ses chiffres d’inventés.",
+                    "de": "Er dachte, sie habe seine Zahlen für erfunden erklärt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "vermittlerin",
+                  "text": "Das habe ich nirgends geschrieben. Da haben wir wohl aneinander vorbeigeredet.",
+                  "translation": {
+                    "en": "I never wrote that. We seem to have been talking at cross purposes.",
+                    "fr": "Je n’ai écrit ça nulle part. On dirait que nous ne parlions pas de la même chose."
+                  },
+                  "note": {
+                    "en": "She clears it up without blaming anyone: the messages simply missed each other.",
+                    "fr": "Elle clarifie sans accuser personne : les messages se sont simplement ratés.",
+                    "de": "Sie klärt es, ohne jemandem die Schuld zu geben: Die Beiträge haben sich nur verfehlt."
+                  },
+                  "expressionIds": ["vorbeigeredet"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "teilnehmer",
+                  "text": "Gut möglich. Bei dem Tempo hier verliere ich ohnehin den Überblick.",
+                  "translation": {
+                    "en": "Possibly. At this speed I’m losing track anyway.",
+                    "fr": "C’est possible. À ce rythme, je perds de toute façon le fil."
+                  },
+                  "note": {
+                    "en": "He admits he has lost track of the thread.",
+                    "fr": "Il admet qu’il ne suit plus le fil.",
+                    "de": "Er gibt zu, den Überblick verloren zu haben."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "vermittlerin",
+                  "text": "Vielleicht sollten wir alle einen Gang zurückschalten. Ich fasse die Punkte zusammen, dann sehen wir weiter.",
+                  "translation": {
+                    "en": "Perhaps we should all slow down a bit. I’ll summarise the points, then we’ll see.",
+                    "fr": "Peut-être devrions-nous tous ralentir un peu. Je résume les points, ensuite nous verrons."
+                  },
+                  "note": {
+                    "en": "She suggests a break in pace and offers a summary.",
+                    "fr": "Elle propose de ralentir et offre un résumé.",
+                    "de": "Sie schlägt vor, das Tempo zu drosseln, und bietet eine Zusammenfassung an."
+                  },
+                  "expressionIds": ["gang-zurueck"]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 72,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "sachlich-bleiben",
+                  "answerExplanation": {
+                    "en": "An appeal to the whole group to return to facts and arguments.",
+                    "fr": "Un appel à tout le groupe pour revenir aux faits et aux arguments.",
+                    "de": "Ein Appell an die ganze Gruppe, zu Fakten und Argumenten zurückzukehren."
+                  }
+                },
+                {
+                  "id": "im-kern",
+                  "answerExplanation": {
+                    "en": "Stresses common ground: at the core, we mean the same.",
+                    "fr": "Souligne le terrain d’entente : au fond, nous voulons dire la même chose.",
+                    "de": "Betont die Gemeinsamkeit: Im Kern meinen wir dasselbe."
+                  }
+                },
+                {
+                  "id": "persoenliche-angriffe",
+                  "answerExplanation": {
+                    "en": "Rejects insults and criticises the behaviour, not the person.",
+                    "fr": "Rejette les insultes et critique le comportement, pas la personne.",
+                    "de": "Weist Beleidigungen zurück und kritisiert das Verhalten, nicht die Person."
+                  }
+                },
+                {
+                  "id": "nachvollziehen",
+                  "answerExplanation": {
+                    "en": "Shows understanding for feelings; a dass-clause follows.",
+                    "fr": "Montre de la compréhension pour les sentiments ; une subordonnée en dass suit.",
+                    "de": "Zeigt Verständnis für Gefühle; ein dass-Satz folgt."
+                  }
+                },
+                {
+                  "id": "gang-zurueck",
+                  "answerExplanation": {
+                    "en": "A mild suggestion to calm the pace and the tone.",
+                    "fr": "Une suggestion douce pour calmer le rythme et le ton.",
+                    "de": "Ein milder Vorschlag, Tempo und Ton zu beruhigen."
+                  }
+                },
+                {
+                  "id": "vorbeigeredet",
+                  "answerExplanation": {
+                    "en": "Nobody is to blame: the messages simply missed each other.",
+                    "fr": "Personne n’est fautif : les messages se sont simplement ratés.",
+                    "de": "Niemand ist schuld: Die Beiträge haben sich nur verfehlt."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "eskalation",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Eskalation.",
+                    "fr": "Nom féminin : die Eskalation.",
+                    "de": "Feminines Nomen: die Eskalation."
+                  }
+                },
+                {
+                  "id": "kompromiss",
+                  "answerExplanation": {
+                    "en": "Masculine noun: der Kompromiss.",
+                    "fr": "Nom masculin : der Kompromiss.",
+                    "de": "Maskulines Nomen: der Kompromiss."
+                  }
+                },
+                {
+                  "id": "polemik",
+                  "answerExplanation": {
+                    "en": "Feminine noun: die Polemik.",
+                    "fr": "Nom féminin : die Polemik.",
+                    "de": "Feminines Nomen: die Polemik."
+                  }
+                },
+                {
+                  "id": "missverstaendnis",
+                  "answerExplanation": {
+                    "en": "Neuter noun: das Missverständnis.",
+                    "fr": "Nom neutre : das Missverständnis.",
+                    "de": "Neutrales Nomen: das Missverständnis."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["eskalation", "kompromiss", "polemik", "missverstaendnis"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "sachlich-bleiben",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Hier schreit jeder jeden nieder, das ist doch kein Austausch mehr!"
+              },
+              "roleId": "vermittlerin",
+              "before": "",
+              "after": "und uns an den Artikel halten, den wir alle gelesen haben.",
+              "choiceExpressionIds": [
+                "im-kern",
+                "sachlich-bleiben",
+                "vorbeigeredet",
+                "nachvollziehen"
+              ],
+              "answerExplanation": {
+                "en": "The appeal to the whole group fits: the sentence goes on with a second infinitive (uns … halten).",
+                "fr": "L’appel à tout le groupe convient : la phrase continue avec un second infinitif (uns … halten).",
+                "de": "Der Appell an die ganze Gruppe passt: Der Satz geht mit einem zweiten Infinitiv weiter (uns … halten)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "im-kern",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Du redest ständig von Reform, ich will aber einen echten Umbau!"
+              },
+              "roleId": "vermittlerin",
+              "before": "",
+              "after": "– wir nennen es nur verschieden.",
+              "choiceExpressionIds": [
+                "sachlich-bleiben",
+                "im-kern",
+                "gang-zurueck",
+                "persoenliche-angriffe"
+              ],
+              "answerExplanation": {
+                "en": "Common ground: we mean the same thing, we only name it differently.",
+                "fr": "Terrain d’entente : nous voulons dire la même chose, nous le nommons seulement autrement.",
+                "de": "Die Gemeinsamkeit passt: Wir meinen dasselbe und nennen es nur verschieden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "persoenliche-angriffe",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Du hast doch von nichts Ahnung, du Besserwisser!"
+              },
+              "roleId": "vermittlerin",
+              "before": "",
+              "after": "– auch dann nicht, wenn du dich im Recht fühlst.",
+              "choiceExpressionIds": [
+                "sachlich-bleiben",
+                "nachvollziehen",
+                "persoenliche-angriffe",
+                "vorbeigeredet"
+              ],
+              "answerExplanation": {
+                "en": "He has insulted her, so she rejects personal attacks; the negative continuation (auch dann nicht) fits only this sentence.",
+                "fr": "Il l’a insultée, donc elle rejette les attaques personnelles ; la suite négative (auch dann nicht) ne convient qu’à cette phrase.",
+                "de": "Er hat sie beleidigt, also weist sie persönliche Angriffe zurück; die verneinte Fortsetzung (auch dann nicht) passt nur zu diesem Satz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "nachvollziehen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Mein erster Beitrag wurde gelöscht, ich bin einfach nur noch sauer."
+              },
+              "roleId": "vermittlerin",
+              "before": "",
+              "after": "dich das ärgert, aber die Moderation hat sich an die Regeln gehalten.",
+              "choiceExpressionIds": ["im-kern", "gang-zurueck", "vorbeigeredet", "nachvollziehen"],
+              "answerExplanation": {
+                "en": "Understanding for his anger, then a dass-clause with the verb at the end (dich das ärgert).",
+                "fr": "De la compréhension pour sa colère, puis une subordonnée en dass avec le verbe à la fin (dich das ärgert).",
+                "de": "Verständnis für seinen Ärger, dann ein dass-Satz mit dem Verb am Ende (dich das ärgert)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "gang-zurueck",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Zweihundert Kommentare in einer Stunde, ich komme gar nicht mehr hinterher!"
+              },
+              "roleId": "vermittlerin",
+              "before": "",
+              "after": "und erst einmal die offenen Fragen sammeln.",
+              "choiceExpressionIds": [
+                "persoenliche-angriffe",
+                "im-kern",
+                "vorbeigeredet",
+                "gang-zurueck"
+              ],
+              "answerExplanation": {
+                "en": "The thread is too fast: she suggests slowing down and then continues with und + a second infinitive (sammeln).",
+                "fr": "Le fil va trop vite : elle propose de ralentir, puis continue avec und + un second infinitif (sammeln).",
+                "de": "Der Thread ist zu schnell: Sie schlägt vor, das Tempo zu drosseln, und setzt mit und + zweitem Infinitiv fort (sammeln)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "vorbeigeredet",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Das habe ich nie behauptet! Du drehst mir die Worte im Mund um!"
+              },
+              "roleId": "vermittlerin",
+              "before": "",
+              "after": "– du meintest offenbar die Zahlen von 2024, ich die von 2020.",
+              "choiceExpressionIds": ["im-kern", "nachvollziehen", "vorbeigeredet", "gang-zurueck"],
+              "answerExplanation": {
+                "en": "The dash explains how they talked past each other: they meant figures from different years.",
+                "fr": "Le tiret explique comment ils se sont ratés : ils parlaient de chiffres d’années différentes.",
+                "de": "Der Gedankenstrich erklärt, wie sie aneinander vorbeigeredet haben: Sie meinten Zahlen aus verschiedenen Jahren."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "sachlich-bleiben",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Leute," },
+                { "tokenId": "t2", "text": "lasst" },
+                { "tokenId": "t3", "text": "uns" },
+                { "tokenId": "t4", "text": "bitte" },
+                { "tokenId": "t5", "text": "sachlich" },
+                { "tokenId": "t6", "text": "bleiben" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t4", "t2", "t3", "t5", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "After lasst the infinitive bleiben comes last; bitte can also stand before lasst.",
+                "fr": "Après lasst, l’infinitif bleiben est à la fin ; bitte peut aussi se placer avant lasst.",
+                "de": "Nach lasst steht der Infinitiv bleiben am Ende; bitte kann auch vor lasst stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "im-kern",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Moment," },
+                { "tokenId": "t2", "text": "ich" },
+                { "tokenId": "t3", "text": "glaube," },
+                { "tokenId": "t4", "text": "im" },
+                { "tokenId": "t5", "text": "Kern" },
+                { "tokenId": "t6", "text": "meinen" },
+                { "tokenId": "t7", "text": "wir" },
+                { "tokenId": "t8", "text": "dasselbe" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"],
+                ["t1", "t2", "t3", "t7", "t6", "t4", "t5", "t8"],
+                ["t1", "t2", "t3", "t8", "t6", "t7", "t4", "t5"]
+              ],
+              "answerExplanation": {
+                "en": "After ich glaube, a main clause follows, so the verb meinen stays in second position.",
+                "fr": "Après ich glaube, une proposition principale suit : le verbe meinen reste en deuxième position.",
+                "de": "Nach ich glaube, folgt ein Hauptsatz, deshalb bleibt das Verb meinen an zweiter Stelle."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "persoenliche-angriffe",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Persönliche Angriffe" },
+                { "tokenId": "t2", "text": "bringen" },
+                { "tokenId": "t3", "text": "uns" },
+                { "tokenId": "t4", "text": "nicht" },
+                { "tokenId": "t5", "text": "weiter" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5"],
+                ["t3", "t2", "t1", "t4", "t5"],
+                ["t5", "t2", "t3", "t1", "t4"]
+              ],
+              "answerExplanation": {
+                "en": "The verb bringen stands in second position; the subject can also follow it when another element opens the sentence.",
+                "fr": "Le verbe bringen est en deuxième position ; le sujet peut aussi le suivre quand un autre élément ouvre la phrase.",
+                "de": "Das Verb bringen steht an zweiter Stelle; das Subjekt kann ihm auch folgen, wenn ein anderes Satzglied den Satz eröffnet."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "nachvollziehen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "kann" },
+                { "tokenId": "t3", "text": "nachvollziehen," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "dich" },
+                { "tokenId": "t6", "text": "das" },
+                { "tokenId": "t7", "text": "ärgert" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t1", "t2", "t3", "t4", "t6", "t5", "t7"]
+              ],
+              "answerExplanation": {
+                "en": "Dass opens a subordinate clause: the verb ärgert stands last, and dich and das can swap places.",
+                "fr": "Dass ouvre une subordonnée : le verbe ärgert est en dernière position, et dich et das peuvent s’échanger.",
+                "de": "Dass leitet einen Nebensatz ein: Das Verb ärgert steht am Ende, und dich und das können die Plätze tauschen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "gang-zurueck",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Vielleicht" },
+                { "tokenId": "t2", "text": "sollten" },
+                { "tokenId": "t3", "text": "wir" },
+                { "tokenId": "t4", "text": "alle" },
+                { "tokenId": "t5", "text": "einen" },
+                { "tokenId": "t6", "text": "Gang" },
+                { "tokenId": "t7", "text": "zurückschalten" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t3", "t2", "t1", "t4", "t5", "t6", "t7"],
+                ["t3", "t4", "t2", "t1", "t5", "t6", "t7"],
+                ["t3", "t2", "t4", "t1", "t5", "t6", "t7"]
+              ],
+              "answerExplanation": {
+                "en": "Sollten stays second and the infinitive zurückschalten goes last; vielleicht and the subject can swap in front.",
+                "fr": "Sollten reste en deuxième position et l’infinitif zurückschalten à la fin ; vielleicht et le sujet peuvent s’échanger devant.",
+                "de": "Sollten bleibt an zweiter Stelle, der Infinitiv zurückschalten steht am Ende; vielleicht und das Subjekt können vorn die Plätze tauschen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "vorbeigeredet",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Da" },
+                { "tokenId": "t2", "text": "haben" },
+                { "tokenId": "t3", "text": "wir" },
+                { "tokenId": "t4", "text": "wohl" },
+                { "tokenId": "t5", "text": "aneinander" },
+                { "tokenId": "t6", "text": "vorbeigeredet" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6"],
+                ["t1", "t2", "t3", "t5", "t4", "t6"],
+                ["t3", "t2", "t1", "t4", "t5", "t6"]
+              ],
+              "answerExplanation": {
+                "en": "Haben is the second element and the participle vorbeigeredet comes last; wohl and aneinander can swap.",
+                "fr": "Haben est en deuxième position et le participe vorbeigeredet à la fin ; wohl et aneinander peuvent s’échanger.",
+                "de": "Haben steht an zweiter Stelle und das Partizip vorbeigeredet am Ende; wohl und aneinander können die Plätze tauschen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "sachlich-bleiben",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Diese Kommentarspalte ist nur noch Lärm, niemand argumentiert mehr!"
+              },
+              "roleId": "vermittlerin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Lasst uns bitte sachlich bleiben und wieder auf die Argumente schauen."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Dann seid doch alle still, wenn ihr nichts Besseres zu sagen habt!"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Vielen Dank für den Hinweis, ich habe die Seite sofort aktualisiert."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Ich schreibe jetzt einen Gegenbeitrag, der alle anderen widerlegt."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The thread is noisy and nobody argues: the mediator asks the group to stay factual.",
+                "fr": "Le fil est bruyant et personne n’argumente : la médiatrice demande au groupe de rester factuel.",
+                "de": "Der Thread ist laut und niemand argumentiert: Die Vermittlerin bittet die Gruppe, sachlich zu bleiben."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "im-kern",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Du willst die Reform, ich will den Umbau, und ich verstehe nicht, warum wir uns hier so streiten!"
+              },
+              "roleId": "vermittlerin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Persönliche Angriffe bringen uns nicht weiter, das gilt auch für dich."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Ich glaube, im Kern meinen wir dasselbe, wir benutzen nur andere Wörter."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Dann bleib doch bei deinem Umbau und lass mich in Ruhe!"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Die Reform tritt laut Gesetz erst im Herbst in Kraft."
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "They want the same thing under different names: she points to the common ground.",
+                "fr": "Ils veulent la même chose sous des noms différents : elle souligne le terrain d’entente.",
+                "de": "Sie wollen dasselbe unter verschiedenen Namen: Sie weist auf die Gemeinsamkeit hin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "persoenliche-angriffe",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Dass du so einen Unsinn glaubst, zeigt nur, wie ahnungslos du bist!"
+              },
+              "roleId": "vermittlerin",
+              "options": [
+                { "optionId": "o1", "text": "Du Idiot, lies erst mal das Grundgesetz!" },
+                {
+                  "optionId": "o2",
+                  "text": "Das Wetter am Wochenende soll übrigens sehr schön werden."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Persönliche Angriffe bringen uns nicht weiter. Welches Argument hältst du für falsch?"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Da haben wir wohl aneinander vorbeigeredet, ich meinte Montag."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He insults her personally: she rejects the attack and asks for an argument.",
+                "fr": "Il l’insulte personnellement : elle rejette l’attaque et demande un argument.",
+                "de": "Er beleidigt sie persönlich: Sie weist den Angriff zurück und fragt nach einem Argument."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "nachvollziehen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Mein Beitrag wurde einfach gelöscht, ohne ein Wort der Erklärung!"
+              },
+              "roleId": "vermittlerin",
+              "options": [
+                { "optionId": "o1", "text": "Selber schuld, wer sich nicht an die Regeln hält!" },
+                {
+                  "optionId": "o2",
+                  "text": "Das freut mich sehr, vielen Dank für die Glückwünsche."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Da haben wir wohl aneinander vorbeigeredet, ich meinte eigentlich Montag."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Ich kann nachvollziehen, dass dich das ärgert. Ich schaue nach, was passiert ist."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "His post was deleted: she first shows understanding for his anger, then offers help.",
+                "fr": "Son message a été supprimé : elle montre d’abord de la compréhension pour sa colère, puis propose son aide.",
+                "de": "Sein Beitrag wurde gelöscht: Sie zeigt zuerst Verständnis für seinen Ärger und bietet dann Hilfe an."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "gang-zurueck",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Hundert Nachrichten in zehn Minuten, und jede ist schärfer als die davor!"
+              },
+              "roleId": "vermittlerin",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Dann schreib doch noch schneller, damit alle hinterherkommen!"
+                },
+                { "optionId": "o2", "text": "Ich kann nachvollziehen, dass du dich so freust." },
+                { "optionId": "o3", "text": "Der Server steht übrigens in Frankfurt." },
+                {
+                  "optionId": "o4",
+                  "text": "Vielleicht sollten wir alle einen Gang zurückschalten und eine Pause einlegen."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Everything is escalating in speed and tone: she suggests slowing down.",
+                "fr": "Tout s’accélère et se durcit : elle propose de ralentir.",
+                "de": "Alles beschleunigt und verschärft sich: Sie schlägt vor, das Tempo zu drosseln."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "vorbeigeredet",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Moment, ich habe von Mai gesprochen, du redest die ganze Zeit von Juni!"
+              },
+              "roleId": "vermittlerin",
+              "options": [
+                { "optionId": "o1", "text": "Dein Datum ist falsch, und du weißt es genau!" },
+                {
+                  "optionId": "o2",
+                  "text": "Persönliche Angriffe bringen uns nicht weiter, auch nicht beim Datum."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Ich komme am Samstag mit dem Zug und bringe Kuchen mit."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Da haben wir wohl aneinander vorbeigeredet. Fangen wir beim Datum noch einmal an."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The dates differ, so they have talked at cross purposes: she suggests starting again.",
+                "fr": "Les dates diffèrent, donc ils se sont ratés : elle propose de recommencer.",
+                "de": "Die Daten unterscheiden sich, also haben sie aneinander vorbeigeredet: Sie schlägt vor, noch einmal anzufangen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-eskalation",
+              "wordId": "eskalation",
+              "prompt": { "en": "escalation", "fr": "l’escalade" },
+              "accepted": { "answers": ["die Eskalation"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Eskalation.",
+                "fr": "Nom féminin : die Eskalation.",
+                "de": "Feminines Nomen: die Eskalation."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-kompromiss",
+              "wordId": "kompromiss",
+              "prompt": { "en": "compromise", "fr": "le compromis" },
+              "accepted": { "answers": ["der Kompromiss"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Kompromiss.",
+                "fr": "Nom masculin : der Kompromiss.",
+                "de": "Maskulines Nomen: der Kompromiss."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-polemik",
+              "wordId": "polemik",
+              "prompt": { "en": "polemic", "fr": "la polémique" },
+              "accepted": { "answers": ["die Polemik"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Polemik.",
+                "fr": "Nom féminin : die Polemik.",
+                "de": "Feminines Nomen: die Polemik."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-missverstaendnis",
+              "wordId": "missverstaendnis",
+              "prompt": { "en": "misunderstanding", "fr": "le malentendu" },
+              "accepted": { "answers": ["das Missverständnis"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Missverständnis.",
+                "fr": "Nom neutre : das Missverständnis.",
+                "de": "Neutrales Nomen: das Missverständnis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "sachlich-bleiben",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Mir reicht es, hier pöbelt jeder nur noch herum!"
+              },
+              "roleId": "vermittlerin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "verstehe" },
+                { "tokenId": "t3", "text": "dich," },
+                { "tokenId": "t4", "text": "aber" },
+                { "tokenId": "t5", "text": "lasst" },
+                { "tokenId": "t6", "text": "uns" },
+                { "tokenId": "t7", "text": "bitte sachlich" },
+                { "tokenId": "t8", "text": "bleiben" },
+                { "tokenId": "t9", "text": "ihr" },
+                { "tokenId": "t10", "text": "zu" }
+              ],
+              "distractorTokenIds": ["t9", "t10"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Lasst takes a bare infinitive: bleiben, without zu.",
+                "fr": "Lasst se construit avec un infinitif sans zu : bleiben.",
+                "de": "Lasst steht mit dem Infinitiv ohne zu: bleiben."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "persoenliche-angriffe",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Dass du das glaubst, sagt alles über dich!"
+              },
+              "roleId": "vermittlerin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Lass" },
+                { "tokenId": "t2", "text": "das" },
+                { "tokenId": "t3", "text": "bitte," },
+                { "tokenId": "t4", "text": "persönliche" },
+                { "tokenId": "t5", "text": "Angriffe" },
+                { "tokenId": "t6", "text": "bringen" },
+                { "tokenId": "t7", "text": "uns" },
+                { "tokenId": "t8", "text": "nicht" },
+                { "tokenId": "t9", "text": "weiter" },
+                { "tokenId": "t10", "text": "bringt" },
+                { "tokenId": "t11", "text": "wird" }
+              ],
+              "distractorTokenIds": ["t10", "t11"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8", "t9"],
+                ["t1", "t2", "t3", "t7", "t6", "t4", "t5", "t8", "t9"]
+              ],
+              "answerExplanation": {
+                "en": "The plural subject Angriffe needs bringen, not bringt.",
+                "fr": "Le sujet pluriel Angriffe demande bringen, pas bringt.",
+                "de": "Das Subjekt im Plural Angriffe verlangt bringen, nicht bringt."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "nachvollziehen",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Mein Beitrag ist einfach weg, und keiner sagt mir, warum!"
+              },
+              "roleId": "vermittlerin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "kann" },
+                { "tokenId": "t3", "text": "nachvollziehen," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "dich" },
+                { "tokenId": "t6", "text": "das" },
+                { "tokenId": "t7", "text": "frustriert" },
+                { "tokenId": "t8", "text": "dir" },
+                { "tokenId": "t9", "text": "frustrierst" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t1", "t2", "t3", "t4", "t6", "t5", "t7"]
+              ],
+              "answerExplanation": {
+                "en": "Frustrieren takes the accusative (dich), and the verb agrees with das: frustriert, at the end of the dass-clause.",
+                "fr": "Frustrieren se construit avec l’accusatif (dich), et le verbe s’accorde avec das : frustriert, à la fin de la subordonnée en dass.",
+                "de": "Frustrieren steht mit dem Akkusativ (dich), und das Verb passt zu das: frustriert, am Ende des dass-Satzes."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "gang-zurueck",
+              "context": {
+                "roleId": "teilnehmer",
+                "text": "Ich antworte jetzt allen sofort, einem nach dem anderen, auch nachts!"
+              },
+              "roleId": "vermittlerin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Vielleicht" },
+                { "tokenId": "t2", "text": "sollten" },
+                { "tokenId": "t3", "text": "wir alle" },
+                { "tokenId": "t4", "text": "einen" },
+                { "tokenId": "t5", "text": "Gang" },
+                { "tokenId": "t6", "text": "zurückschalten und" },
+                { "tokenId": "t7", "text": "morgen weiterreden" },
+                { "tokenId": "t8", "text": "zurückzuschalten und" },
+                { "tokenId": "t9", "text": "einem" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t3", "t2", "t1", "t4", "t5", "t6", "t7"]
+              ],
+              "answerExplanation": {
+                "en": "After the modal verb sollten the infinitive has no zu; Gang is masculine accusative: einen Gang.",
+                "fr": "Après le verbe modal sollten, l’infinitif n’a pas de zu ; Gang est un masculin à l’accusatif : einen Gang.",
+                "de": "Nach dem Modalverb sollten steht der Infinitiv ohne zu; Gang ist maskulin im Akkusativ: einen Gang."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson.",
+            "fr": "Complète chaque trou avec une expression de la leçon.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "teilnehmer",
+                  "before": "Typisch, dass du dich auf die Seite der Moderation schlägst!",
+                  "translation": {
+                    "en": "Typical that you side with the moderators!",
+                    "fr": "Typique : tu te ranges du côté de la modération !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "vermittlerin",
+                  "before": "",
+                  "translation": {
+                    "en": "Personal attacks don’t get us anywhere – no matter who they are aimed at.",
+                    "fr": "Les attaques personnelles ne nous mènent à rien – peu importe qui elles visent."
+                  },
+                  "gap": {
+                    "gapId": "xgap-1",
+                    "expressionId": "persoenliche-angriffe",
+                    "accepted": {
+                      "answers": [
+                        "Persönliche Angriffe bringen uns nicht weiter",
+                        "Persönliche Angriffe helfen uns nicht weiter",
+                        "Persönliche Angriffe bringen uns nicht voran"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She rejects the attack: Persönliche Angriffe bringen uns nicht weiter.",
+                      "fr": "Elle rejette l’attaque : Persönliche Angriffe bringen uns nicht weiter.",
+                      "de": "Sie weist den Angriff zurück: Persönliche Angriffe bringen uns nicht weiter."
+                    }
+                  },
+                  "after": "– egal, gegen wen sie sich richten."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "teilnehmer",
+                  "before": "Du sitzt doch im Moderationsteam, also erklär mir, warum meine Beiträge verschwunden sind!",
+                  "translation": {
+                    "en": "You’re on the moderation team, so explain to me why my posts have disappeared!",
+                    "fr": "Tu fais partie de l’équipe de modération, alors explique-moi pourquoi mes messages ont disparu !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "vermittlerin",
+                  "before": "",
+                  "translation": {
+                    "en": "We seem to have been talking at cross purposes – I only read along here and am not part of the team.",
+                    "fr": "On dirait que nous ne parlions pas de la même chose – je ne fais que lire ici et je ne fais pas partie de l’équipe."
+                  },
+                  "gap": {
+                    "gapId": "xgap-2",
+                    "expressionId": "vorbeigeredet",
+                    "accepted": {
+                      "answers": [
+                        "Da haben wir wohl aneinander vorbeigeredet",
+                        "Wir haben wohl aneinander vorbeigeredet",
+                        "Wir haben da wohl aneinander vorbeigeredet",
+                        "Da haben wir aneinander wohl vorbeigeredet"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She clears up the confusion without blame: Da haben wir wohl aneinander vorbeigeredet.",
+                      "fr": "Elle dissipe la confusion sans reproche : Da haben wir wohl aneinander vorbeigeredet.",
+                      "de": "Sie klärt die Verwechslung ohne Vorwurf: Da haben wir wohl aneinander vorbeigeredet."
+                    }
+                  },
+                  "after": "– ich lese hier nur mit und gehöre nicht zum Team."
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "teilnehmer",
+                  "before": "Ach so. Trotzdem sind diese Forenregeln reine Willkür, und keiner sagt etwas dagegen!",
+                  "translation": {
+                    "en": "I see. Still, these forum rules are pure arbitrariness, and nobody says anything against them!",
+                    "fr": "Ah bon. Pourtant, ces règles du forum sont purement arbitraires, et personne ne dit rien !"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "vermittlerin",
+                  "before": "",
+                  "translation": {
+                    "en": "I think that at heart we mean the same thing – I also want clearer rules.",
+                    "fr": "Je crois qu’au fond, nous voulons dire la même chose – moi aussi, je voudrais des règles plus claires."
+                  },
+                  "gap": {
+                    "gapId": "xgap-3",
+                    "expressionId": "im-kern",
+                    "accepted": {
+                      "answers": [
+                        "Ich glaube, im Kern meinen wir dasselbe",
+                        "Ich denke, im Kern meinen wir dasselbe",
+                        "Ich glaube, im Kern meinen wir das Gleiche",
+                        "Ich denke, im Kern meinen wir das Gleiche",
+                        "Ich glaube, wir meinen im Kern dasselbe",
+                        "Ich glaube, wir meinen im Kern das Gleiche",
+                        "Ich denke, wir meinen im Kern dasselbe",
+                        "Ich denke, wir meinen im Kern das Gleiche"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She stresses the common ground: Ich glaube, im Kern meinen wir dasselbe.",
+                      "fr": "Elle souligne le terrain d’entente : Ich glaube, im Kern meinen wir dasselbe.",
+                      "de": "Sie betont die Gemeinsamkeit: Ich glaube, im Kern meinen wir dasselbe."
+                    }
+                  },
+                  "after": "– auch ich wünsche mir klarere Regeln."
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "teilnehmer",
+                  "before": "Dann schreibt sie endlich um! Ich schreibe hier seit zwei Stunden, und es wird nur lauter.",
+                  "translation": {
+                    "en": "Then finally rewrite them! I’ve been writing here for two hours, and it only gets louder.",
+                    "fr": "Alors réécrivez-les enfin ! Cela fait deux heures que j’écris ici, et le ton ne fait que monter."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "vermittlerin",
+                  "before": "",
+                  "translation": {
+                    "en": "Perhaps we should all slow down a bit – I’ll make a proposal for new rules.",
+                    "fr": "Peut-être devrions-nous tous ralentir un peu – je ferai une proposition de nouvelles règles."
+                  },
+                  "gap": {
+                    "gapId": "xgap-4",
+                    "expressionId": "gang-zurueck",
+                    "accepted": {
+                      "answers": [
+                        "Vielleicht sollten wir alle einen Gang zurückschalten",
+                        "Wir sollten vielleicht alle einen Gang zurückschalten",
+                        "Wir alle sollten vielleicht einen Gang zurückschalten",
+                        "Wir sollten alle vielleicht einen Gang zurückschalten",
+                        "Vielleicht sollten wir alle einen Gang herunterschalten",
+                        "Vielleicht sollten wir alle einen Gang runterschalten"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She suggests calming the pace: Vielleicht sollten wir alle einen Gang zurückschalten.",
+                      "fr": "Elle propose de calmer le rythme : Vielleicht sollten wir alle einen Gang zurückschalten.",
+                      "de": "Sie schlägt vor, das Tempo zu beruhigen: Vielleicht sollten wir alle einen Gang zurückschalten."
+                    }
+                  },
+                  "after": "– ich mache einen Vorschlag für neue Regeln."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "teilnehmer",
+                  "before": "Meinetwegen. Aber ich will, dass jemand meine Frage beantwortet.",
+                  "translation": {
+                    "en": "Fine. But I want somebody to answer my question.",
+                    "fr": "Soit. Mais je veux que quelqu’un réponde à ma question."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "vermittlerin",
+                  "before": "Das klären wir morgen in Ruhe. Schick mir bitte eine Direktnachricht.",
+                  "translation": {
+                    "en": "We’ll sort that out calmly tomorrow. Please send me a direct message.",
+                    "fr": "Nous réglerons cela demain, au calme. Envoie-moi un message privé, s’il te plaît."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

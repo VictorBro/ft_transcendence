@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 2,
+  "id": "de-mediating-between-neighbours",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Zwischen Nachbarn vermitteln",
+  "objective": {
+    "en": "Mediate in a dispute between neighbours: name what they share, show understanding, ask what it would take to agree, and suggest a solution.",
+    "fr": "Faire la médiation dans un conflit de voisinage : nommer ce qui rapproche, montrer de la compréhension, demander ce qu’il faudrait pour un accord et proposer une solution.",
+    "de": "Bei einem Nachbarschaftsstreit vermitteln: Gemeinsames benennen, Verständnis zeigen, nach Bedingungen für eine Zustimmung fragen und eine Lösung anstoßen."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-18T04:03:07.685Z",
+    "inputHashes": { "outline": "7e85e5c4696bdbf7ca0f82f74028b42aadb293a263224e563248f5a76907d063" }
+  },
+  "kind": "functions",
+  "theme": "house_and_home",
+  "situation": {
+    "en": "A mediator talks to a neighbour who is in a dispute with another resident and steers the conversation towards a solution.",
+    "fr": "Une médiatrice s’entretient avec un voisin en conflit avec un autre habitant et oriente la conversation vers une solution.",
+    "de": "Eine Vermittlerin spricht mit einem Nachbarn, der mit einem anderen Hausbewohner im Streit liegt, und lenkt das Gespräch auf eine Lösung."
+  },
+  "coverageNotes": {
+    "en": "Six formal expressions (Sie) for a neutral mediator: naming common ground (Im Grunde wollen Sie beide dasselbe; Halten wir fest, worin Sie sich einig sind), checking understanding (Wenn ich Sie richtig verstehe, …), showing empathy (Ich kann nachvollziehen, dass …), asking for the condition of an agreement (Was müsste passieren, damit Sie zustimmen?) and proposing a way forward (Wie wäre es, wenn …).",
+    "fr": "Six expressions formelles (Sie) pour une médiatrice neutre : nommer ce qui est commun (Im Grunde wollen Sie beide dasselbe ; Halten wir fest, worin Sie sich einig sind), vérifier la compréhension (Wenn ich Sie richtig verstehe, …), montrer de l’empathie (Ich kann nachvollziehen, dass …), demander la condition d’un accord (Was müsste passieren, damit Sie zustimmen ?) et proposer une piste (Wie wäre es, wenn …).",
+    "de": "Sechs formelle Ausdrücke (Sie) für eine neutrale Vermittlerin: Gemeinsames benennen (Im Grunde wollen Sie beide dasselbe; Halten wir fest, worin Sie sich einig sind), Verständnis prüfen (Wenn ich Sie richtig verstehe, …), Einfühlung zeigen (Ich kann nachvollziehen, dass …), nach der Bedingung für eine Zustimmung fragen (Was müsste passieren, damit Sie zustimmen?) und einen Weg vorschlagen (Wie wäre es, wenn …)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "vermittlerin",
+      "label": "die Vermittlerin",
+      "translation": { "en": "the mediator", "fr": "la médiatrice" }
+    },
+    {
+      "id": "nachbar",
+      "label": "der Nachbar",
+      "translation": { "en": "the neighbour", "fr": "le voisin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "im-grunde",
+      "text": "Im Grunde wollen Sie beide dasselbe",
+      "openEnd": false,
+      "translations": {
+        "en": ["Basically, you both want the same thing"],
+        "fr": ["Au fond, vous voulez tous les deux la même chose"]
+      },
+      "explanation": {
+        "en": "Reframes the conflict: it names the shared goal before the details. Neutral and formal (Sie).",
+        "fr": "Recadre le conflit : nomme le but commun avant les détails. Neutre et formel (Sie).",
+        "de": "Rahmt den Konflikt neu: Es nennt das gemeinsame Ziel vor den Details. Neutral und formell (Sie)."
+      },
+      "example": {
+        "text": "Im Grunde wollen Sie beide dasselbe: einen ruhigen Alltag im Haus.",
+        "translation": {
+          "en": "Basically, you both want the same thing: a quiet everyday life in the building.",
+          "fr": "Au fond, vous voulez tous les deux la même chose : un quotidien calme dans l’immeuble."
+        }
+      }
+    },
+    {
+      "id": "halten-wir-fest",
+      "text": "Halten wir fest, worin Sie sich einig sind",
+      "openEnd": false,
+      "translations": {
+        "en": ["Let’s establish what you agree on"],
+        "fr": ["Établissons sur quoi vous êtes d’accord"]
+      },
+      "explanation": {
+        "en": "Sums up the common ground before the next step; wir includes the mediator and makes it a joint task.",
+        "fr": "Résume les points d’accord avant l’étape suivante ; wir inclut la médiatrice et en fait une tâche commune.",
+        "de": "Fasst das Gemeinsame zusammen, bevor es weitergeht; wir schließt die Vermittlerin ein und macht es zur gemeinsamen Aufgabe."
+      },
+      "example": {
+        "text": "Halten wir fest, worin Sie sich einig sind: Sie brauchen beide Planungssicherheit.",
+        "translation": {
+          "en": "Let’s establish what you agree on: you both need to be able to plan ahead.",
+          "fr": "Établissons sur quoi vous êtes d’accord : vous avez tous les deux besoin de pouvoir prévoir."
+        }
+      }
+    },
+    {
+      "id": "was-muesste",
+      "text": "Was müsste passieren, damit Sie zustimmen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What would have to happen for you to agree?"],
+        "fr": ["Que faudrait-il pour que vous donniez votre accord ?"]
+      },
+      "explanation": {
+        "en": "Asks for the condition of an agreement. The Konjunktiv II (müsste) keeps the question open and polite.",
+        "fr": "Demande la condition d’un accord. Le Konjunktiv II (müsste) garde la question ouverte et polie.",
+        "de": "Fragt nach der Bedingung für eine Zustimmung. Der Konjunktiv II (müsste) hält die Frage offen und höflich."
+      },
+      "example": {
+        "text": "Ich höre Ihre Bedenken. Was müsste passieren, damit Sie zustimmen?",
+        "translation": {
+          "en": "I hear your concerns. What would have to happen for you to agree?",
+          "fr": "J’entends vos réserves. Que faudrait-il pour que vous donniez votre accord ?"
+        }
+      }
+    },
+    {
+      "id": "wenn-ich-sie-richtig-verstehe",
+      "text": "Wenn ich Sie richtig verstehe,",
+      "openEnd": true,
+      "translations": {
+        "en": ["If I understand you correctly,"],
+        "fr": ["Si je vous comprends bien,"]
+      },
+      "explanation": {
+        "en": "Paraphrases what the other person said so that they can confirm or correct it. The main clause starts with the verb.",
+        "fr": "Reformule ce que l’autre a dit pour qu’il puisse confirmer ou corriger. La principale commence par le verbe.",
+        "de": "Gibt wieder, was der andere gesagt hat, damit er es bestätigen oder berichtigen kann. Der Hauptsatz beginnt mit dem Verb."
+      },
+      "example": {
+        "text": "Wenn ich Sie richtig verstehe, stört Sie weniger der Lärm als das Gefühl, nicht gefragt zu werden.",
+        "translation": {
+          "en": "If I understand you correctly, the noise bothers you less than the feeling of not being asked.",
+          "fr": "Si je vous comprends bien, ce n’est pas tant le bruit qui vous dérange que le sentiment de ne pas être consulté."
+        }
+      }
+    },
+    {
+      "id": "wie-waere-es-wenn",
+      "text": "Wie wäre es, wenn",
+      "openEnd": true,
+      "translations": { "en": ["What if"], "fr": ["Et si"] },
+      "explanation": {
+        "en": "Proposes a solution as a question, so it sounds less like an order. After wenn the verb goes last.",
+        "fr": "Propose une solution sous forme de question, donc moins comme un ordre. Après wenn, le verbe va en fin de phrase.",
+        "de": "Schlägt eine Lösung als Frage vor, sodass es weniger wie ein Befehl klingt. Nach wenn steht das Verb am Ende."
+      },
+      "example": {
+        "text": "Wie wäre es, wenn Sie beide sich einmal pro Woche kurz abstimmen?",
+        "translation": {
+          "en": "What if the two of you briefly coordinated once a week?",
+          "fr": "Et si vous vous concertiez brièvement tous les deux une fois par semaine ?"
+        }
+      }
+    },
+    {
+      "id": "ich-kann-nachvollziehen",
+      "text": "Ich kann nachvollziehen, dass",
+      "openEnd": true,
+      "translations": { "en": ["I can understand that"], "fr": ["Je comprends que"] },
+      "explanation": {
+        "en": "Shows understanding of a feeling without taking sides. After dass the verb goes last.",
+        "fr": "Montre de la compréhension pour un sentiment sans prendre parti. Après dass, le verbe va en fin de phrase.",
+        "de": "Zeigt Verständnis für ein Gefühl, ohne Partei zu ergreifen. Nach dass steht das Verb am Ende."
+      },
+      "example": {
+        "text": "Ich kann nachvollziehen, dass Sie wütend waren.",
+        "translation": {
+          "en": "I can understand that you were angry.",
+          "fr": "Je comprends que vous ayez été en colère."
+        }
+      }
+    }
+  ],
+  "words": [],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

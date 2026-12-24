@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 2,
+  "id": "de-pronouns-for-things",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Er, sie, es für Dinge",
+  "objective": {
+    "en": "Replace nouns with er, sie or es according to their gender, even for things, and with sie in the plural: Ist der Schlüssel neu? Ja, er ist neu.",
+    "fr": "Remplacer des noms par er, sie ou es selon leur genre, même pour les choses, et par sie au pluriel : Ist der Schlüssel neu ? Ja, er ist neu.",
+    "de": "Nomen durch er, sie oder es nach dem Genus ersetzen, auch bei Dingen, und im Plural durch sie: Ist der Schlüssel neu? Ja, er ist neu."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T22:49:14.331Z",
+    "inputHashes": { "outline": "09d40577cbf9f217734db10ed24e12bfc31f489a729daefb3bd892b56b0194c0" }
+  },
+  "kind": "grammar",
+  "topic": "agreement",
+  "scopeBoundaries": {
+    "en": "Covers er, sie and es for singular nouns, things included, and sie for plural nouns, with ist and sind. Leaves out the formal Sie, pronouns in the accusative and dative, and the plural patterns of nouns.",
+    "fr": "Couvre er, sie et es pour les noms au singulier, y compris les choses, et sie pour les noms au pluriel, avec ist et sind. Exclut le Sie de politesse, les pronoms à l’accusatif et au datif et la formation du pluriel des noms.",
+    "de": "Behandelt er, sie und es für Nomen im Singular, auch für Dinge, und sie für Nomen im Plural, mit ist und sind. Nicht behandelt: das höfliche Sie, Pronomen im Akkusativ und Dativ und die Pluralbildung der Nomen."
+  },
+  "prerequisites": [
+    {
+      "en": "The articles der, die, das and the personal pronouns in the nominative",
+      "fr": "Les articles der, die, das et les pronoms personnels au nominatif",
+      "de": "Die Artikel der, die, das und die Personalpronomen im Nominativ"
+    },
+    {
+      "en": "The verb sein in the present: ist, sind",
+      "fr": "Le verbe sein au présent : ist, sind",
+      "de": "Das Verb sein im Präsens: ist, sind"
+    },
+    {
+      "en": "Simple adjectives after sein: neu, alt, groß, klein",
+      "fr": "Des adjectifs simples après sein : neu, alt, groß, klein",
+      "de": "Einfache Adjektive nach sein: neu, alt, groß, klein"
+    }
+  ],
+  "rules": [
+    {
+      "id": "r-gender",
+      "summary": {
+        "en": "A singular noun is replaced by er (der), sie (die) or es (das), things included.",
+        "fr": "Un nom au singulier est remplacé par er (der), sie (die) ou es (das), choses comprises.",
+        "de": "Ein Nomen im Singular wird durch er (der), sie (die) oder es (das) ersetzt, auch bei Dingen."
+      }
+    },
+    {
+      "id": "r-plural",
+      "summary": {
+        "en": "Every plural noun is replaced by sie, whatever its gender in the singular.",
+        "fr": "Tout nom au pluriel est remplacé par sie, quel que soit son genre au singulier.",
+        "de": "Jedes Nomen im Plural wird durch sie ersetzt, egal welches Genus es im Singular hat."
+      }
+    },
+    {
+      "id": "r-verb",
+      "summary": {
+        "en": "The verb follows the pronoun: er, sie, es ist; sie (plural) sind.",
+        "fr": "Le verbe suit le pronom : er, sie, es ist ; sie (pluriel) sind.",
+        "de": "Das Verb richtet sich nach dem Pronomen: er, sie, es ist; sie (Plural) sind."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-singular",
+      "title": {
+        "en": "er, sie, es for singular nouns",
+        "fr": "er, sie, es pour les noms au singulier",
+        "de": "er, sie, es für Nomen im Singular"
+      },
+      "ruleIds": ["r-gender"],
+      "explanationPlan": {
+        "en": "Show that a thing is replaced by a pronoun that follows its article: der → er, die → sie, das → es. Contrast this with English it. Model a question and its answer: Ist der Schlüssel neu? Ja, er ist neu.",
+        "fr": "Montrer qu’une chose est remplacée par un pronom qui suit son article : der → er, die → sie, das → es. Comparer avec l’anglais it. Modéliser une question et sa réponse : Ist der Schlüssel neu ? Ja, er ist neu.",
+        "de": "Zeigen, dass ein Ding durch ein Pronomen ersetzt wird, das seinem Artikel folgt: der → er, die → sie, das → es. Mit dem englischen it vergleichen. Frage und Antwort vormachen: Ist der Schlüssel neu? Ja, er ist neu."
+      },
+      "explanationDurationS": 100,
+      "examples": [
+        {
+          "text": "Ist der Schlüssel neu? Ja, er ist neu.",
+          "translation": {
+            "en": "Is the key new? Yes, it is new.",
+            "fr": "La clé est-elle neuve ? Oui, elle est neuve."
+          }
+        },
+        {
+          "text": "Die Tasche ist groß. Sie ist leicht.",
+          "translation": {
+            "en": "The bag is big. It is light.",
+            "fr": "Le sac est grand. Il est léger."
+          }
+        },
+        {
+          "text": "Das Buch ist alt. Es ist schwer.",
+          "translation": {
+            "en": "The book is old. It is heavy.",
+            "fr": "Le livre est vieux. Il est lourd."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Choose the pronoun by the article of the noun, not by the meaning: a bag has no sex, but die Tasche → sie.",
+          "fr": "Choisis le pronom d’après l’article du nom, pas d’après le sens : un sac n’a pas de sexe, mais die Tasche → sie.",
+          "de": "Wähle das Pronomen nach dem Artikel des Nomens, nicht nach der Bedeutung: Eine Tasche hat kein Geschlecht, aber die Tasche → sie."
+        },
+        {
+          "en": "Do not use es for every thing like the English it: der Schlüssel → er.",
+          "fr": "N’utilise pas es pour toutes les choses comme l’anglais it : der Schlüssel → er.",
+          "de": "Verwende nicht für jedes Ding es wie das englische it: der Schlüssel → er."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-s-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["r-gender"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-s-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["r-gender"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-s-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["r-gender"],
+          "estimatedDurationS": 90
+        }
+      ]
+    },
+    {
+      "id": "block-plural",
+      "title": {
+        "en": "sie for several things",
+        "fr": "sie pour plusieurs choses",
+        "de": "sie für mehrere Dinge"
+      },
+      "ruleIds": ["r-plural", "r-verb"],
+      "explanationPlan": {
+        "en": "Show that every plural noun is replaced by sie and that the verb is then sind. Contrast sie ist (one thing) with sie sind (several things).",
+        "fr": "Montrer que tout nom au pluriel est remplacé par sie et que le verbe est alors sind. Opposer sie ist (une chose) à sie sind (plusieurs choses).",
+        "de": "Zeigen, dass jedes Nomen im Plural durch sie ersetzt wird und das Verb dann sind heißt. sie ist (eine Sache) und sie sind (mehrere Sachen) gegenüberstellen."
+      },
+      "explanationDurationS": 110,
+      "examples": [
+        {
+          "text": "Die Kopfhörer sind neu. Sie sind klein.",
+          "translation": {
+            "en": "The headphones are new. They are small.",
+            "fr": "Les écouteurs sont neufs. Ils sont petits."
+          }
+        },
+        {
+          "text": "Wo sind die Schlüssel? Sie sind hier.",
+          "translation": {
+            "en": "Where are the keys? They are here.",
+            "fr": "Où sont les clés ? Elles sont ici."
+          }
+        },
+        {
+          "text": "Die Ausweise sind alt. Sie sind klein.",
+          "translation": {
+            "en": "The ID cards are old. They are small.",
+            "fr": "Les cartes d’identité sont vieilles. Elles sont petites."
+          }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "sie can mean one thing (die Tasche) or several (die Taschen): check the verb, ist or sind.",
+          "fr": "sie peut désigner une chose (die Tasche) ou plusieurs (die Taschen) : regarde le verbe, ist ou sind.",
+          "de": "sie kann eine Sache (die Tasche) oder mehrere (die Taschen) meinen: Achte auf das Verb, ist oder sind."
+        },
+        {
+          "en": "In the plural all nouns take sie, also those with der or das in the singular: der Schlüssel, die Schlüssel → sie.",
+          "fr": "Au pluriel, tous les noms prennent sie, même ceux avec der ou das au singulier : der Schlüssel, die Schlüssel → sie.",
+          "de": "Im Plural nehmen alle Nomen sie, auch die mit der oder das im Singular: der Schlüssel, die Schlüssel → sie."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-p-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["r-plural", "r-verb"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-p-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["r-plural", "r-verb"],
+          "estimatedDurationS": 100
+        },
+        {
+          "id": "ex-p-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["r-plural", "r-verb"],
+          "estimatedDurationS": 90
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-gaps",
+        "type": "grammar_gap_typing",
+        "itemCount": 6,
+        "ruleIds": ["r-gender", "r-plural", "r-verb"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["r-gender", "r-plural", "r-verb"],
+        "estimatedDurationS": 120,
+        "timeLimitS": 180
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

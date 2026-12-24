@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-a-friends-email-with-news",
+  "lang": "fr",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire un mail plein de nouvelles",
+  "objective": {
+    "en": "Read an email from a friend about her last months and say what has changed in her life: her job, her home and a new person.",
+    "fr": "Lire le mail d’une amie qui raconte ses derniers mois et dire ce qui a changé dans sa vie : travail, logement, rencontre.",
+    "de": "Eine E-Mail einer Freundin über ihre letzten Monate lesen und sagen, was sich in ihrem Leben geändert hat: Arbeit, Wohnung, neue Bekanntschaft."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T22:48:17.665Z",
+    "inputHashes": {
+      "outline": "d9a7a47657fb5f15e07649e2c8fcb91b23a905421880459c2bbe5275971375dc",
+      "brief": "371667dd645afe8b742539b0036e6e6454c7a1dcb572392708e1b8318ec0f833"
+    }
+  },
+  "kind": "reading",
+  "theme": "relations",
+  "genre": "email",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Plein de nouvelles !",
+      "meta": ["De : Camille", "À : Sarah"],
+      "paragraphs": [
+        "Salut Sarah, comment vas-tu ? Je t’écris parce que j’ai plein de nouvelles. Depuis septembre, ma vie a beaucoup changé !",
+        "D’abord, j’ai un nouveau travail ! J’ai trouvé un poste dans une petite entreprise à Nantes. Mes collègues sont très sympas et je finis à 17 h, c’est génial.",
+        "Ensuite, j’ai déménagé en octobre. J’habite maintenant dans un quartier calme, près de la Loire, avec un petit balcon. Tu dois venir me voir !",
+        "Et surtout, j’ai rencontré quelqu’un ! Il s’appelle Hugo et il travaille dans une librairie. On s’est connus à un concert et on sort ensemble depuis un mois. Je suis très heureuse !",
+        "Et toi, quoi de neuf ? Écris-moi vite ! Gros bisous, Camille"
+      ],
+      "highlights": [
+        { "keywordId": "changer", "text": "changé" },
+        { "keywordId": "poste", "text": "un poste" },
+        { "keywordId": "demenager", "text": "déménagé" },
+        { "keywordId": "quartier", "text": "quartier" },
+        { "keywordId": "rencontrer", "text": "rencontré" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": null,
+      "meta": ["De : Karim", "À : Julie"],
+      "paragraphs": [
+        "Coucou Julie ! Quelques nouvelles : en janvier, j’ai quitté Paris et je vis maintenant à Lille, chez ma sœur. J’ai commencé un travail dans un restaurant, mais je n’aime pas beaucoup les horaires.",
+        "Le week-end, je joue au tennis avec un voisin, Paul. Il est très gentil et il m’a présenté ses amis. Viens me voir en février ! Karim"
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["demenager", "poste", "quartier", "rencontrer", "changer"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["demenager", "poste", "quartier", "rencontrer", "changer"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 100,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 80
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "Pourquoi Camille écrit-elle à Sarah ?",
+              "options": [
+                { "optionId": "o1", "text": "Pour l’inviter à un mariage" },
+                { "optionId": "o2", "text": "Pour chercher un appartement" },
+                { "optionId": "o3", "text": "Pour raconter ce qui a changé dans sa vie" },
+                { "optionId": "o4", "text": "Pour demander de l’aide au travail" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Camille says j’ai plein de nouvelles and tells three things: a new job, a move and a new person. She writes to share her news.",
+                "fr": "Camille dit j’ai plein de nouvelles et raconte trois choses : un nouveau travail, un déménagement et une rencontre. Elle écrit pour donner ses nouvelles.",
+                "de": "Camille sagt j’ai plein de nouvelles und erzählt drei Dinge: eine neue Arbeit, einen Umzug und eine neue Bekanntschaft. Sie schreibt, um ihre Neuigkeiten zu teilen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-work",
+              "question": "Où Camille travaille-t-elle maintenant ?",
+              "options": [
+                { "optionId": "o1", "text": "Dans une librairie" },
+                { "optionId": "o2", "text": "Dans un restaurant" },
+                { "optionId": "o3", "text": "Dans une petite entreprise à Nantes" },
+                { "optionId": "o4", "text": "Dans un café à Paris" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Camille writes: j’ai trouvé un poste dans une petite entreprise à Nantes. It is Hugo who works in a bookshop.",
+                "fr": "Camille écrit : j’ai trouvé un poste dans une petite entreprise à Nantes. C’est Hugo qui travaille dans une librairie.",
+                "de": "Camille schreibt: j’ai trouvé un poste dans une petite entreprise à Nantes. Hugo ist es, der in einer Buchhandlung arbeitet."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-move",
+              "question": "Quand Camille a-t-elle déménagé ?",
+              "options": [
+                { "optionId": "o1", "text": "En septembre" },
+                { "optionId": "o2", "text": "En octobre" },
+                { "optionId": "o3", "text": "En novembre" },
+                { "optionId": "o4", "text": "En décembre" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The text says: j’ai déménagé en octobre.",
+                "fr": "Le texte dit : j’ai déménagé en octobre.",
+                "de": "Im Text steht: j’ai déménagé en octobre."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-quartier",
+              "question": "Comment est le nouveau quartier de Camille ?",
+              "options": [
+                { "optionId": "o1", "text": "Il est bruyant." },
+                { "optionId": "o2", "text": "Il est calme." },
+                { "optionId": "o3", "text": "Il est loin de la Loire." },
+                { "optionId": "o4", "text": "Il est très cher." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Camille lives dans un quartier calme, près de la Loire: it is quiet and close to the river.",
+                "fr": "Camille habite dans un quartier calme, près de la Loire : il est tranquille et proche du fleuve.",
+                "de": "Camille wohnt dans un quartier calme, près de la Loire: Es ist ruhig und nah am Fluss."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-hugo",
+              "statement": "Camille a rencontré Hugo à son travail.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: on s’est connus à un concert, so they met at a concert. Hugo works in a bookshop, not with Camille.",
+                "fr": "Faux : on s’est connus à un concert, donc ils se sont rencontrés à un concert. Hugo travaille dans une librairie, pas avec Camille.",
+                "de": "Falsch: on s’est connus à un concert, sie haben sich also auf einem Konzert kennengelernt. Hugo arbeitet in einer Buchhandlung, nicht mit Camille."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 45,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "In what order does Camille tell her news? Put it in the order of the email.",
+            "fr": "Dans quel ordre Camille raconte-t-elle ses nouvelles ? Remets-les dans l’ordre du mail.",
+            "de": "In welcher Reihenfolge erzählt Camille ihre Neuigkeiten? Bring sie in die Reihenfolge der E-Mail."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p2", "text": "Camille a déménagé dans un quartier calme." },
+                { "pieceId": "p3", "text": "Camille a rencontré Hugo." },
+                { "pieceId": "p1", "text": "Camille a trouvé un nouveau poste." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3"]],
+              "answerExplanation": {
+                "en": "Camille tells her news in this order: D’abord (the new job), Ensuite (the move), Et surtout (Hugo).",
+                "fr": "Camille raconte ses nouvelles dans cet ordre : D’abord (le nouveau travail), Ensuite (le déménagement), Et surtout (Hugo).",
+                "de": "Camille erzählt ihre Neuigkeiten in dieser Reihenfolge: D’abord (die neue Arbeit), Ensuite (der Umzug), Et surtout (Hugo)."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 141,
+          "timeLimitS": 215,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-home",
+              "question": "Où Karim habite-t-il maintenant ?",
+              "options": [
+                { "optionId": "o1", "text": "Chez sa sœur, à Lille" },
+                { "optionId": "o2", "text": "Chez Paul, à Lille" },
+                { "optionId": "o3", "text": "Chez sa sœur, à Paris" },
+                { "optionId": "o4", "text": "Dans un hôtel, à Lille" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Karim writes: je vis maintenant à Lille, chez ma sœur. He left Paris in January.",
+                "fr": "Karim écrit : je vis maintenant à Lille, chez ma sœur. Il a quitté Paris en janvier.",
+                "de": "Karim schreibt: je vis maintenant à Lille, chez ma sœur. Paris hat er im Januar verlassen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-job",
+              "question": "Où Karim travaille-t-il ?",
+              "options": [
+                { "optionId": "o1", "text": "Dans une librairie" },
+                { "optionId": "o2", "text": "Dans une école" },
+                { "optionId": "o3", "text": "Dans un restaurant" },
+                { "optionId": "o4", "text": "Dans un magasin" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Karim says: j’ai commencé un travail dans un restaurant.",
+                "fr": "Karim dit : j’ai commencé un travail dans un restaurant.",
+                "de": "Karim sagt: j’ai commencé un travail dans un restaurant."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-hours",
+              "statement": "Karim aime beaucoup ses horaires de travail.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: he says je n’aime pas beaucoup les horaires, so he does not like his working hours much.",
+                "fr": "Faux : il dit je n’aime pas beaucoup les horaires, donc il n’aime pas trop ses horaires de travail.",
+                "de": "Falsch: Er sagt je n’aime pas beaucoup les horaires, er mag seine Arbeitszeiten also nicht besonders."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-paul",
+              "question": "Qui est Paul ?",
+              "options": [
+                { "optionId": "o1", "text": "Un collègue" },
+                { "optionId": "o2", "text": "Le frère de Karim" },
+                { "optionId": "o3", "text": "Un voisin" },
+                { "optionId": "o4", "text": "Un professeur de tennis" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Karim plays tennis avec un voisin, Paul: Paul is a neighbour.",
+                "fr": "Karim joue au tennis avec un voisin, Paul : Paul est un voisin.",
+                "de": "Karim spielt Tennis avec un voisin, Paul: Paul ist ein Nachbar."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-visit",
+              "statement": "Karim invite Julie à venir le voir en février.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Viens me voir en février ! is an invitation.",
+                "fr": "Vrai : Viens me voir en février ! est une invitation.",
+                "de": "Richtig: Viens me voir en février ! ist eine Einladung."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

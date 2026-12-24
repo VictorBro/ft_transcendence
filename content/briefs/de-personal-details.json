@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 2,
+  "id": "de-personal-details",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Angaben zur Person",
+  "objective": {
+    "en": "Name the personal details on a form with their article: name, address, birth and marital status.",
+    "fr": "Nommer avec leur article les données personnelles d’un formulaire : nom, adresse, naissance et état civil.",
+    "de": "Angaben zur Person mit Artikel nennen: Name, Adresse, Geburt und Familienstand."
+  },
+  "estimatedMinutes": 20,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T22:45:28.436Z",
+    "inputHashes": { "outline": "a55049a3f8f5068afa72b4aa1ba15b12d7eb0f867cb874e815806250f84bbfdd" }
+  },
+  "kind": "vocabulary",
+  "theme": "personal_identification",
+  "coverageNotes": {
+    "en": "Twelve words for filling in a form: name, address, birth and marital status. Nine come from the outline list. Die Straße, die Hausnummer and die Telefonnummer complete the address and contact details.",
+    "fr": "Douze mots pour remplir un formulaire : nom, adresse, naissance et état civil. Neuf viennent de la liste du plan. Die Straße, die Hausnummer et die Telefonnummer complètent l’adresse et les coordonnées.",
+    "de": "Zwölf Wörter zum Ausfüllen eines Formulars: Name, Adresse, Geburt und Familienstand. Neun stehen in der Liste der Gliederung. Die Straße, die Hausnummer und die Telefonnummer ergänzen Adresse und Kontaktdaten."
+  },
+  "targetCount": 12,
+  "countRationale": {
+    "en": "Twelve words are enough for one typical form and still easy to remember in two groups.",
+    "fr": "Douze mots suffisent pour un formulaire courant et se retiennent bien en deux groupes.",
+    "de": "Zwölf Wörter reichen für ein typisches Formular und lassen sich in zwei Gruppen gut merken."
+  },
+  "difficultyBalance": {
+    "en": "Most words are core. Familienname, Postleitzahl, Geburtsdatum and verheiratet are longer or harder to spell.",
+    "fr": "La plupart des mots sont de base. Familienname, Postleitzahl, Geburtsdatum et verheiratet sont plus longs ou plus difficiles à écrire.",
+    "de": "Die meisten Wörter sind Grundwörter. Familienname, Postleitzahl, Geburtsdatum und verheiratet sind länger oder schwerer zu schreiben."
+  },
+  "prerequisites": [],
+  "groups": [
+    {
+      "id": "name-adresse",
+      "label": { "en": "Name and address", "fr": "Nom et adresse", "de": "Name und Adresse" },
+      "targetIds": [
+        "vorname",
+        "familienname",
+        "adresse",
+        "strasse",
+        "hausnummer",
+        "postleitzahl",
+        "wohnort",
+        "telefonnummer"
+      ],
+      "introduction": {
+        "en": "A form asks for your **personal details**. These words help you give your name and address:\n\n- `der Vorname` – your first name\n- `der Familienname` – your surname\n- `die Adresse` – where you live\n- `die Straße` – the street\n- `die Hausnummer` – the number of the house\n- `die Postleitzahl` – the postcode\n- `der Wohnort` – the town or village where you live\n- `die Telefonnummer` – your phone number",
+        "fr": "Un formulaire demande tes **données personnelles**. Ces mots t’aident à donner ton nom et ton adresse :\n\n- `der Vorname` – ton prénom\n- `der Familienname` – ton nom de famille\n- `die Adresse` – l’endroit où tu habites\n- `die Straße` – la rue\n- `die Hausnummer` – le numéro de la maison\n- `die Postleitzahl` – le code postal\n- `der Wohnort` – la ville ou le village où tu habites\n- `die Telefonnummer` – ton numéro de téléphone",
+        "de": "Ein Formular fragt nach deinen **Angaben zur Person**. Diese Wörter helfen dir bei Name und Adresse:\n\n- `der Vorname` – zum Beispiel Mara\n- `der Familienname` – zum Beispiel Keller\n- `die Adresse` – dort wohnst du\n- `die Straße` – zum Beispiel Lindenweg\n- `die Hausnummer` – die Nummer deines Hauses\n- `die Postleitzahl` – in Deutschland fünf Ziffern\n- `der Wohnort` – die Stadt oder das Dorf, wo du wohnst\n- `die Telefonnummer` – die Nummer für Anrufe"
+      }
+    },
+    {
+      "id": "geburt-familienstand",
+      "label": {
+        "en": "Birth and marital status",
+        "fr": "Naissance et état civil",
+        "de": "Geburt und Familienstand"
+      },
+      "targetIds": ["geburtsdatum", "geburtsort", "ledig", "verheiratet"],
+      "introduction": {
+        "en": "A form also asks when and where you were born, and whether you are married:\n\n- `das Geburtsdatum` – the day, month and year of your birth\n- `der Geburtsort` – the town where you were born\n- `ledig` – never married\n- `verheiratet` – married",
+        "fr": "Un formulaire demande aussi quand et où tu es né(e) et si tu es marié(e) :\n\n- `das Geburtsdatum` – le jour, le mois et l’année de ta naissance\n- `der Geburtsort` – la ville où tu es né(e)\n- `ledig` – jamais marié(e)\n- `verheiratet` – marié(e)",
+        "de": "Ein Formular fragt auch, wann und wo du geboren bist und ob du verheiratet bist:\n\n- `das Geburtsdatum` – Tag, Monat und Jahr deiner Geburt\n- `der Geburtsort` – die Stadt, in der du geboren bist\n- `ledig` – noch nie verheiratet\n- `verheiratet` – mit einem Ehepartner"
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "vorname",
+      "term": "Vorname",
+      "translations": { "en": ["first name"], "fr": ["prénom"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Vorname",
+      "examForms": ["der Vorname"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈfoːɐ̯ˌnaːmə/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Mein Vorname ist Mara.",
+        "translation": { "en": "My first name is Mara.", "fr": "Mon prénom est Mara." }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Der Vorname is the personal name you say first, such as Mara.",
+        "fr": "Der Vorname est le nom personnel que tu dis en premier, par exemple Mara.",
+        "de": "Der Vorname ist der persönliche Name, den du zuerst sagst, zum Beispiel Mara."
+      },
+      "genderExplanation": {
+        "en": "Vorname is masculine: der Vorname. The last part of the word decides: der Name.",
+        "fr": "Vorname est masculin : der Vorname. La dernière partie du mot décide : der Name.",
+        "de": "Vorname ist maskulin: der Vorname. Der letzte Wortteil entscheidet: der Name."
+      },
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "Ich heiße Mara Keller. Mara ist mein ",
+        "after": ", Keller ist mein Familienname.",
+        "accepted": { "answers": ["Vorname"] },
+        "referenceTargetIds": ["vorname", "postleitzahl", "hausnummer", "verheiratet"],
+        "explanation": {
+          "en": "Mara is the first name, so the word is Vorname.",
+          "fr": "Mara est le prénom, donc le mot est Vorname.",
+          "de": "Mara ist der Vorname, also passt Vorname."
+        }
+      },
+      "listeningOptionTargetIds": ["vorname", "familienname", "wohnort", "geburtsort"]
+    },
+    {
+      "id": "familienname",
+      "term": "Familienname",
+      "translations": { "en": ["surname", "family name"], "fr": ["nom de famille"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Familienname",
+      "examForms": ["der Familienname", "der Nachname"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/faˈmiːliənˌnaːmə/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Mein Familienname ist Keller.",
+        "translation": { "en": "My surname is Keller.", "fr": "Mon nom de famille est Keller." }
+      },
+      "ambiguityNote": {
+        "en": "Der Nachname is also very common and means the same as der Familienname.",
+        "fr": "Der Nachname est aussi très courant et veut dire la même chose que der Familienname.",
+        "de": "Auch der Nachname ist sehr häufig und bedeutet dasselbe wie der Familienname."
+      },
+      "explanation": {
+        "en": "Der Familienname is the name of the family, such as Keller. Der Nachname means the same.",
+        "fr": "Der Familienname est le nom de la famille, par exemple Keller. Der Nachname veut dire la même chose.",
+        "de": "Der Familienname ist der Name der Familie, zum Beispiel Keller. Der Nachname bedeutet dasselbe."
+      },
+      "genderExplanation": {
+        "en": "Familienname is masculine: der Familienname. The last part of the word decides: der Name.",
+        "fr": "Familienname est masculin : der Familienname. La dernière partie du mot décide : der Name.",
+        "de": "Familienname ist maskulin: der Familienname. Der letzte Wortteil entscheidet: der Name."
+      },
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "Ich heiße Mara Keller. Keller ist mein ",
+        "after": ", Mara ist mein Vorname.",
+        "accepted": { "answers": ["Familienname", "Nachname"] },
+        "referenceTargetIds": ["familienname", "adresse", "geburtsort", "ledig"],
+        "explanation": {
+          "en": "Keller is the surname, so the word is Familienname (or Nachname).",
+          "fr": "Keller est le nom de famille, donc le mot est Familienname (ou Nachname).",
+          "de": "Keller ist der Familienname (oder Nachname)."
+        }
+      },
+      "listeningOptionTargetIds": ["familienname", "vorname", "geburtsort", "wohnort"]
+    },
+    {
+      "id": "adresse",
+      "term": "Adresse",
+      "translations": { "en": ["address"], "fr": ["adresse"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Adresse",
+      "examForms": ["die Adresse", "die Anschrift"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/aˈdʁɛsə/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Wie ist deine Adresse?",
+        "translation": { "en": "What is your address?", "fr": "Quelle est ton adresse ?" }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Die Adresse tells where someone lives: street, house number, postcode and town.",
+        "fr": "Die Adresse dit où quelqu’un habite : rue, numéro, code postal et ville.",
+        "de": "Die Adresse sagt, wo jemand wohnt: Straße, Hausnummer, Postleitzahl und Ort."
+      },
+      "genderExplanation": {
+        "en": "Adresse is feminine: die Adresse.",
+        "fr": "Adresse est féminin : die Adresse.",
+        "de": "Adresse ist feminin: die Adresse."
+      },
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "Meine ",
+        "after": " ist Lindenweg 4, 80331 München.",
+        "accepted": { "answers": ["Adresse", "Anschrift"] },
+        "referenceTargetIds": ["adresse", "vorname", "geburtsdatum", "verheiratet"],
+        "explanation": {
+          "en": "Street, number, postcode and town together make the address.",
+          "fr": "La rue, le numéro, le code postal et la ville forment ensemble l’adresse.",
+          "de": "Straße, Nummer, Postleitzahl und Ort zusammen sind die Adresse."
+        }
+      },
+      "listeningOptionTargetIds": ["adresse", "strasse", "hausnummer", "postleitzahl"]
+    },
+    {
+      "id": "strasse",
+      "term": "Straße",
+      "translations": { "en": ["street"], "fr": ["rue"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Straße",
+      "examForms": ["die Straße", "die Strasse"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈʃtʁaːsə/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Die Straße ist ruhig.",
+        "translation": { "en": "The street is quiet.", "fr": "La rue est calme." }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Die Straße is the road in a town with houses along it.",
+        "fr": "Die Straße est la route d’une ville, avec des maisons le long de celle-ci.",
+        "de": "Die Straße ist der Weg in einer Stadt, an dem Häuser stehen."
+      },
+      "genderExplanation": {
+        "en": "Straße is feminine: die Straße.",
+        "fr": "Straße est féminin : die Straße.",
+        "de": "Straße ist feminin: die Straße."
+      },
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "Die ",
+        "after": " heißt Lindenweg.",
+        "accepted": { "answers": ["Straße", "Strasse"] },
+        "referenceTargetIds": ["strasse", "postleitzahl", "telefonnummer", "geburtsdatum"],
+        "explanation": {
+          "en": "Lindenweg is the name of a street.",
+          "fr": "Lindenweg est le nom d’une rue.",
+          "de": "Lindenweg ist der Name einer Straße."
+        }
+      },
+      "listeningOptionTargetIds": ["strasse", "adresse", "hausnummer", "postleitzahl"]
+    },
+    {
+      "id": "hausnummer",
+      "term": "Hausnummer",
+      "translations": { "en": ["house number"], "fr": ["numéro de rue", "numéro de maison"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Hausnummer",
+      "examForms": ["die Hausnummer"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈhaʊsˌnʊmɐ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Meine Hausnummer ist 12.",
+        "translation": { "en": "My house number is 12.", "fr": "Mon numéro de rue est le 12." }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Die Hausnummer is the number of a house in its street.",
+        "fr": "Die Hausnummer est le numéro d’une maison dans sa rue.",
+        "de": "Die Hausnummer ist die Nummer eines Hauses in seiner Straße."
+      },
+      "genderExplanation": {
+        "en": "Hausnummer is feminine: die Hausnummer. The last part of the word decides: die Nummer.",
+        "fr": "Hausnummer est féminin : die Hausnummer. La dernière partie du mot décide : die Nummer.",
+        "de": "Hausnummer ist feminin: die Hausnummer. Der letzte Wortteil entscheidet: die Nummer."
+      },
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "Im Lindenweg 4 ist „Lindenweg“ die Straße und „4“ die ",
+        "after": ".",
+        "accepted": { "answers": ["Hausnummer"] },
+        "referenceTargetIds": ["hausnummer", "postleitzahl", "geburtsdatum", "verheiratet"],
+        "explanation": {
+          "en": "The 4 is the house number: it comes after the street name.",
+          "fr": "Le 4 est le numéro de rue : il vient après le nom de la rue.",
+          "de": "Die 4 ist die Hausnummer: Sie steht nach dem Straßennamen."
+        }
+      },
+      "listeningOptionTargetIds": ["hausnummer", "telefonnummer", "postleitzahl", "strasse"]
+    },
+    {
+      "id": "postleitzahl",
+      "term": "Postleitzahl",
+      "translations": { "en": ["postcode"], "fr": ["code postal"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Postleitzahl",
+      "examForms": ["die Postleitzahl", "die PLZ"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈpɔstlaɪ̯tˌtsaːl/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Wie ist die Postleitzahl?",
+        "translation": { "en": "What is the postcode?", "fr": "Quel est le code postal ?" }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Die Postleitzahl is the number for an area on letters and forms. The short form is PLZ.",
+        "fr": "Die Postleitzahl est le numéro d’une zone sur les lettres et les formulaires. L’abréviation est PLZ.",
+        "de": "Die Postleitzahl ist die Nummer eines Gebiets auf Briefen und Formularen. Die Abkürzung ist PLZ."
+      },
+      "genderExplanation": {
+        "en": "Postleitzahl is feminine: die Postleitzahl. The last part of the word decides: die Zahl.",
+        "fr": "Postleitzahl est féminin : die Postleitzahl. La dernière partie du mot décide : die Zahl.",
+        "de": "Postleitzahl ist feminin: die Postleitzahl. Der letzte Wortteil entscheidet: die Zahl."
+      },
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "In Deutschland hat die ",
+        "after": " fünf Ziffern, zum Beispiel 80331.",
+        "accepted": { "answers": ["Postleitzahl", "PLZ"] },
+        "referenceTargetIds": ["postleitzahl", "vorname", "geburtsort", "ledig"],
+        "explanation": {
+          "en": "A German postcode has five digits, for example 80331.",
+          "fr": "Un code postal allemand a cinq chiffres, par exemple 80331.",
+          "de": "In Deutschland hat die Postleitzahl fünf Ziffern, zum Beispiel 80331."
+        }
+      },
+      "listeningOptionTargetIds": ["postleitzahl", "hausnummer", "telefonnummer", "adresse"]
+    },
+    {
+      "id": "wohnort",
+      "term": "Wohnort",
+      "translations": { "en": ["place of residence"], "fr": ["lieu de résidence"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Wohnort",
+      "examForms": ["der Wohnort", "der Wohnsitz"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈvoːnˌʔɔʁt/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Mein Wohnort ist Graz.",
+        "translation": {
+          "en": "My place of residence is Graz.",
+          "fr": "Mon lieu de résidence est Graz."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Der Wohnort is the town or village where you live.",
+        "fr": "Der Wohnort est la ville ou le village où tu habites.",
+        "de": "Der Wohnort ist die Stadt oder das Dorf, wo du wohnst."
+      },
+      "genderExplanation": {
+        "en": "Wohnort is masculine: der Wohnort. The last part of the word decides: der Ort.",
+        "fr": "Wohnort est masculin : der Wohnort. La dernière partie du mot décide : der Ort.",
+        "de": "Wohnort ist maskulin: der Wohnort. Der letzte Wortteil entscheidet: der Ort."
+      },
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "Ich wohne in Graz, also ist Graz mein ",
+        "after": ".",
+        "accepted": { "answers": ["Wohnort", "Wohnsitz"] },
+        "referenceTargetIds": ["wohnort", "familienname", "telefonnummer", "verheiratet"],
+        "explanation": {
+          "en": "You live in Graz, so Graz is your place of residence.",
+          "fr": "Tu habites à Graz, donc Graz est ton lieu de résidence.",
+          "de": "Du wohnst in Graz, also ist Graz dein Wohnort."
+        }
+      },
+      "listeningOptionTargetIds": ["wohnort", "geburtsort", "vorname", "familienname"]
+    },
+    {
+      "id": "telefonnummer",
+      "term": "Telefonnummer",
+      "translations": { "en": ["phone number"], "fr": ["numéro de téléphone"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "number": "singular",
+      "teachingForm": "die Telefonnummer",
+      "examForms": ["die Telefonnummer"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/teleˈfoːnˌnʊmɐ/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Wie ist deine Telefonnummer?",
+        "translation": {
+          "en": "What is your phone number?",
+          "fr": "Quel est ton numéro de téléphone ?"
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Die Telefonnummer is the number you use to call someone.",
+        "fr": "Die Telefonnummer est le numéro avec lequel on appelle quelqu’un.",
+        "de": "Die Telefonnummer ist die Nummer, unter der man jemanden anruft."
+      },
+      "genderExplanation": {
+        "en": "Telefonnummer is feminine: die Telefonnummer. The last part of the word decides: die Nummer.",
+        "fr": "Telefonnummer est féminin : die Telefonnummer. La dernière partie du mot décide : die Nummer.",
+        "de": "Telefonnummer ist feminin: die Telefonnummer. Der letzte Wortteil entscheidet: die Nummer."
+      },
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "Ruf mich an! Meine ",
+        "after": " ist 0151 234567.",
+        "accepted": { "answers": ["Telefonnummer", "Handynummer", "Nummer"] },
+        "referenceTargetIds": ["telefonnummer", "hausnummer", "adresse", "geburtsdatum"],
+        "explanation": {
+          "en": "You call someone on a phone number.",
+          "fr": "On appelle quelqu’un avec un numéro de téléphone.",
+          "de": "Man ruft jemanden unter einer Telefonnummer an."
+        }
+      },
+      "listeningOptionTargetIds": ["telefonnummer", "hausnummer", "postleitzahl", "adresse"]
+    },
+    {
+      "id": "geburtsdatum",
+      "term": "Geburtsdatum",
+      "translations": { "en": ["date of birth"], "fr": ["date de naissance"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "number": "singular",
+      "teachingForm": "das Geburtsdatum",
+      "examForms": ["das Geburtsdatum"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ɡəˈbʊʁt͡sˌdaːtʊm/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Mein Geburtsdatum ist der 5. Mai 1998.",
+        "translation": {
+          "en": "My date of birth is 5 May 1998.",
+          "fr": "Ma date de naissance est le 5 mai 1998."
+        }
+      },
+      "ambiguityNote": {
+        "en": "Das Geburtsdatum includes the year (5 May 1998). Der Geburtstag is the day you celebrate every year.",
+        "fr": "Das Geburtsdatum comprend l’année (5 mai 1998). Der Geburtstag est le jour que tu fêtes chaque année.",
+        "de": "Das Geburtsdatum enthält das Jahr (5. Mai 1998). Der Geburtstag ist der Tag, den du jedes Jahr feierst."
+      },
+      "explanation": {
+        "en": "Das Geburtsdatum is the day, month and year you were born.",
+        "fr": "Das Geburtsdatum est le jour, le mois et l’année de ta naissance.",
+        "de": "Das Geburtsdatum ist Tag, Monat und Jahr deiner Geburt."
+      },
+      "genderExplanation": {
+        "en": "Geburtsdatum is neuter: das Geburtsdatum. The last part of the word decides: das Datum.",
+        "fr": "Geburtsdatum est neutre : das Geburtsdatum. La dernière partie du mot décide : das Datum.",
+        "de": "Geburtsdatum ist neutral: das Geburtsdatum. Der letzte Wortteil entscheidet: das Datum."
+      },
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "Mein ",
+        "after": " ist der 5. Mai 1998.",
+        "accepted": { "answers": ["Geburtsdatum", "Geburtstag"] },
+        "referenceTargetIds": ["geburtsdatum", "postleitzahl", "strasse", "ledig"],
+        "explanation": {
+          "en": "5 May 1998 is the day, month and year of birth: the date of birth.",
+          "fr": "Le 5 mai 1998 est le jour, le mois et l’année de naissance : la date de naissance.",
+          "de": "Der 5. Mai 1998 ist Tag, Monat und Jahr der Geburt: das Geburtsdatum."
+        }
+      },
+      "listeningOptionTargetIds": ["geburtsdatum", "geburtsort", "wohnort", "adresse"]
+    },
+    {
+      "id": "geburtsort",
+      "term": "Geburtsort",
+      "translations": { "en": ["place of birth"], "fr": ["lieu de naissance"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "number": "singular",
+      "teachingForm": "der Geburtsort",
+      "examForms": ["der Geburtsort"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ɡəˈbʊʁt͡sˌʔɔʁt/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Mein Geburtsort ist Wien.",
+        "translation": {
+          "en": "My place of birth is Vienna.",
+          "fr": "Mon lieu de naissance est Vienne."
+        }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Der Geburtsort is the town where you were born.",
+        "fr": "Der Geburtsort est la ville où tu es né(e).",
+        "de": "Der Geburtsort ist die Stadt, in der du geboren bist."
+      },
+      "genderExplanation": {
+        "en": "Geburtsort is masculine: der Geburtsort. The last part of the word decides: der Ort.",
+        "fr": "Geburtsort est masculin : der Geburtsort. La dernière partie du mot décide : der Ort.",
+        "de": "Geburtsort ist maskulin: der Geburtsort. Der letzte Wortteil entscheidet: der Ort."
+      },
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "Ich bin in Wien geboren, also ist Wien mein ",
+        "after": ".",
+        "accepted": { "answers": ["Geburtsort"] },
+        "referenceTargetIds": ["geburtsort", "telefonnummer", "hausnummer", "verheiratet"],
+        "explanation": {
+          "en": "You were born in Vienna, so Vienna is your place of birth.",
+          "fr": "Tu es né(e) à Vienne, donc Vienne est ton lieu de naissance.",
+          "de": "Du bist in Wien geboren, also ist Wien dein Geburtsort."
+        }
+      },
+      "listeningOptionTargetIds": ["geburtsort", "wohnort", "geburtsdatum", "familienname"]
+    },
+    {
+      "id": "ledig",
+      "term": "ledig",
+      "translations": { "en": ["single"], "fr": ["célibataire"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "number": null,
+      "teachingForm": "ledig",
+      "examForms": ["ledig", "unverheiratet", "single"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/ˈleːdɪç/",
+      "difficulty": "core",
+      "context": {
+        "sentence": "Ich bin ledig.",
+        "translation": { "en": "I am single.", "fr": "Je suis célibataire." }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Ledig is the word on forms for someone who has never been married.",
+        "fr": "Ledig est le mot des formulaires pour une personne qui n’a jamais été mariée.",
+        "de": "Ledig ist das Wort auf Formularen für jemanden, der noch nie verheiratet war."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "Mara war noch nie verheiratet. Auf dem Formular steht bei Familienstand: ",
+        "after": ".",
+        "accepted": { "answers": ["ledig", "Ledig", "unverheiratet", "Unverheiratet"] },
+        "referenceTargetIds": ["ledig", "vorname", "strasse", "postleitzahl"],
+        "explanation": {
+          "en": "Someone who has never been married is ledig.",
+          "fr": "Une personne qui n’a jamais été mariée est ledig.",
+          "de": "Wer noch nie verheiratet war, ist ledig."
+        }
+      },
+      "listeningOptionTargetIds": ["ledig", "verheiratet", "adresse", "vorname"]
+    },
+    {
+      "id": "verheiratet",
+      "term": "verheiratet",
+      "translations": { "en": ["married"], "fr": ["marié", "mariée"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "number": null,
+      "teachingForm": "verheiratet",
+      "examForms": ["verheiratet"],
+      "articleException": null,
+      "genderVariants": [],
+      "pronunciation": "/fɛɐ̯ˈhaɪ̯ʁaːtət/",
+      "difficulty": "demanding",
+      "context": {
+        "sentence": "Sie ist verheiratet.",
+        "translation": { "en": "She is married.", "fr": "Elle est mariée." }
+      },
+      "ambiguityNote": null,
+      "explanation": {
+        "en": "Verheiratet describes a person who has a husband or a wife.",
+        "fr": "Verheiratet décrit une personne qui a un mari ou une femme.",
+        "de": "Verheiratet beschreibt eine Person, die einen Mann oder eine Frau hat."
+      },
+      "genderExplanation": null,
+      "matchingLabel": null,
+      "examPrompt": null,
+      "gap": {
+        "before": "Tom und Lisa haben im Mai geheiratet. Jetzt sind sie ",
+        "after": ".",
+        "accepted": { "answers": ["verheiratet"] },
+        "referenceTargetIds": ["verheiratet", "ledig", "adresse", "hausnummer"],
+        "explanation": {
+          "en": "After the wedding Tom and Lisa are married.",
+          "fr": "Après le mariage, Tom et Lisa sont mariés.",
+          "de": "Nach der Hochzeit sind Tom und Lisa verheiratet."
+        }
+      },
+      "listeningOptionTargetIds": ["verheiratet", "ledig", "adresse", "hausnummer"]
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

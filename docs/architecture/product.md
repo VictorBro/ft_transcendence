@@ -229,7 +229,7 @@ regenerates nothing and moves no progress: the same list of lessons is simply wa
 slower. A syllabus per goal would mean three copies of every level to generate and review, and a
 learner dropping from 60 to 10 would need their finished lessons mapped onto a different list.
 Every language has the same number of outline entries per level, from 120 at A1 to 320 at C2:
-3,990 `Lesson` rows in all, of which **504 are ready, the first 36 of each English level and the first 24 of each French and German level**.
+3,990 `Lesson` rows in all, of which **660 are ready, the head of each language and level outline** ([content/lessons.md](../content/lessons.md) §2).
 How many there are and how they are split by kind is in [content/lessons.md](../content/lessons.md) §0 to §3, how the
 seed sets `ready` in §4, and how they are written in §7.
 

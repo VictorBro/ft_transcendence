@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 2,
+  "id": "de-ordering-and-complaining-in-a-restaurant",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Im Restaurant bestellen und reklamieren",
+  "objective": {
+    "en": "Ask for recommendations, order a meal and politely complain in a restaurant.",
+    "fr": "Demander des recommandations, commander un repas et faire une réclamation poliment au restaurant.",
+    "de": "Im Restaurant nach Empfehlungen fragen, bestellen und höflich reklamieren."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T10:22:50.384Z",
+    "inputHashes": { "outline": "a7e8729a4a0937cbc47cf333687601bc7369d9273a2122abb726dc2d6beeef87" }
+  },
+  "kind": "functions",
+  "theme": "food_and_drink",
+  "situation": {
+    "en": "A guest orders a meal in a restaurant, asks the waiter for advice and politely complains about a cold soup.",
+    "fr": "Un client commande un repas au restaurant, demande conseil au serveur et se plaint poliment d’une soupe froide.",
+    "de": "Ein Gast bestellt im Restaurant, fragt den Kellner um Rat und beschwert sich höflich über eine kalte Suppe."
+  },
+  "coverageNotes": {
+    "en": "Asking for advice (Was können Sie empfehlen?), the waiter’s question (Haben Sie schon gewählt?), ordering (Ich nehme), complaining politely (Das ist leider kalt. Könnten Sie das bitte noch einmal warm machen?) and asking to pay (Ich möchte zahlen.). Sie is used throughout, as in a restaurant.",
+    "fr": "Demander conseil (Was können Sie empfehlen?), la question du serveur (Haben Sie schon gewählt?), commander (Ich nehme), se plaindre poliment (Das ist leider kalt. Könnten Sie das bitte noch einmal warm machen?) et demander à payer (Ich möchte zahlen.). On emploie Sie partout, comme au restaurant.",
+    "de": "Um Rat bitten (Was können Sie empfehlen?), die Frage des Kellners (Haben Sie schon gewählt?), bestellen (Ich nehme), sich höflich beschweren (Das ist leider kalt. Könnten Sie das bitte noch einmal warm machen?) und um die Zahlung bitten (Ich möchte zahlen.). Im ganzen Dialog wird gesiezt, wie im Restaurant."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "kellner",
+      "label": "der Kellner",
+      "translation": { "en": "the waiter", "fr": "le serveur" }
+    },
+    { "id": "gast", "label": "der Gast", "translation": { "en": "the guest", "fr": "le client" } }
+  ],
+  "expressions": [
+    {
+      "id": "gewaehlt",
+      "text": "Haben Sie schon gewählt?",
+      "openEnd": false,
+      "translations": { "en": ["Have you chosen yet?"], "fr": ["Avez-vous déjà choisi ?"] },
+      "explanation": {
+        "en": "The waiter’s question when he comes to take your order. Polite form with Sie.",
+        "fr": "La question du serveur quand il vient prendre la commande. Forme polie avec Sie.",
+        "de": "Die Frage des Kellners, wenn er die Bestellung aufnimmt. Höfliche Form mit Sie."
+      },
+      "example": {
+        "text": "Hier ist die Speisekarte. Haben Sie schon gewählt?",
+        "translation": {
+          "en": "Here is the menu. Have you chosen yet?",
+          "fr": "Voici la carte. Avez-vous déjà choisi ?"
+        }
+      }
+    },
+    {
+      "id": "empfehlen",
+      "text": "Was können Sie empfehlen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What can you recommend?"],
+        "fr": ["Que pouvez-vous recommander ?"]
+      },
+      "explanation": {
+        "en": "Ask the waiter for advice when you cannot decide. In a restaurant you say Sie.",
+        "fr": "Demande conseil au serveur quand tu n’arrives pas à choisir. Au restaurant, on dit Sie.",
+        "de": "Frag den Kellner um Rat, wenn du dich nicht entscheiden kannst. Im Restaurant sagst du Sie."
+      },
+      "example": {
+        "text": "Ich habe Hunger. Was können Sie empfehlen?",
+        "translation": {
+          "en": "I’m hungry. What can you recommend?",
+          "fr": "J’ai faim. Que pouvez-vous recommander ?"
+        }
+      }
+    },
+    {
+      "id": "nehme",
+      "text": "Ich nehme",
+      "openEnd": true,
+      "translations": { "en": ["I’ll have"], "fr": ["Je prends"] },
+      "explanation": {
+        "en": "This is how you say what you choose: Ich nehme + the dish.",
+        "fr": "C’est ainsi que tu dis ce que tu choisis : Ich nehme + le plat.",
+        "de": "So sagst du, was du wählst: Ich nehme + das Gericht."
+      },
+      "example": {
+        "text": "Ich nehme die Suppe, bitte.",
+        "translation": {
+          "en": "I’ll have the soup, please.",
+          "fr": "Je prends la soupe, s’il vous plaît."
+        }
+      }
+    },
+    {
+      "id": "kalt",
+      "text": "Das ist leider kalt.",
+      "openEnd": false,
+      "translations": {
+        "en": ["This is unfortunately cold."],
+        "fr": ["C’est malheureusement froid."]
+      },
+      "explanation": {
+        "en": "A polite complaint: leider (unfortunately) makes it softer. Start with Entschuldigung.",
+        "fr": "Une réclamation polie : leider (malheureusement) l’adoucit. Commence par Entschuldigung.",
+        "de": "Eine höfliche Beschwerde: leider macht sie weicher. Fang mit Entschuldigung an."
+      },
+      "example": {
+        "text": "Die Suppe ist nicht heiß. Das ist leider kalt.",
+        "translation": {
+          "en": "The soup is not hot. This is unfortunately cold.",
+          "fr": "La soupe n’est pas chaude. C’est malheureusement froid."
+        }
+      }
+    },
+    {
+      "id": "warm-machen",
+      "text": "Könnten Sie das bitte noch einmal warm machen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Could you please warm this up again?"],
+        "fr": ["Pourriez-vous le réchauffer, s’il vous plaît ?"]
+      },
+      "explanation": {
+        "en": "A polite request after a complaint. Könnten is more polite than Können.",
+        "fr": "Une demande polie après une réclamation. Könnten est plus poli que Können.",
+        "de": "Eine höfliche Bitte nach einer Beschwerde. Könnten ist höflicher als Können."
+      },
+      "example": {
+        "text": "Die Suppe ist kalt. Könnten Sie das bitte noch einmal warm machen?",
+        "translation": {
+          "en": "The soup is cold. Could you please warm it up again?",
+          "fr": "La soupe est froide. Pourriez-vous la réchauffer, s’il vous plaît ?"
+        }
+      }
+    },
+    {
+      "id": "zahlen",
+      "text": "Ich möchte zahlen.",
+      "openEnd": false,
+      "translations": { "en": ["I’d like to pay."], "fr": ["Je voudrais payer."] },
+      "explanation": {
+        "en": "This is how you say at the end of the meal that you want to pay.",
+        "fr": "C’est ainsi que tu dis, à la fin du repas, que tu veux payer.",
+        "de": "So sagst du am Ende des Essens, dass du bezahlen möchtest."
+      },
+      "example": {
+        "text": "Das Essen war sehr gut. Ich möchte zahlen.",
+        "translation": {
+          "en": "The meal was very good. I’d like to pay.",
+          "fr": "Le repas était très bon. Je voudrais payer."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "speisekarte",
+      "term": "Speisekarte",
+      "teachingForm": "die Speisekarte",
+      "translations": { "en": ["menu"], "fr": ["carte"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Speisekarte.",
+        "fr": "Nom féminin : die Speisekarte.",
+        "de": "Feminines Nomen: die Speisekarte."
+      },
+      "example": {
+        "text": "Können wir bitte die Speisekarte haben?",
+        "translation": {
+          "en": "Can we have the menu, please?",
+          "fr": "Pouvons-nous avoir la carte, s’il vous plaît ?"
+        }
+      }
+    },
+    {
+      "id": "suppe",
+      "term": "Suppe",
+      "teachingForm": "die Suppe",
+      "translations": { "en": ["soup"], "fr": ["soupe"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Suppe.",
+        "fr": "Nom féminin : die Suppe.",
+        "de": "Feminines Nomen: die Suppe."
+      },
+      "example": {
+        "text": "Die Suppe schmeckt gut.",
+        "translation": { "en": "The soup tastes good.", "fr": "La soupe est bonne." }
+      }
+    },
+    {
+      "id": "schnitzel",
+      "term": "Schnitzel",
+      "teachingForm": "das Schnitzel",
+      "translations": { "en": ["schnitzel"], "fr": ["escalope"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Schnitzel.",
+        "fr": "Nom neutre : das Schnitzel.",
+        "de": "Neutrales Nomen: das Schnitzel."
+      },
+      "example": {
+        "text": "Das Schnitzel ist sehr groß.",
+        "translation": { "en": "The schnitzel is very big.", "fr": "L’escalope est très grande." }
+      }
+    },
+    {
+      "id": "salat",
+      "term": "Salat",
+      "teachingForm": "der Salat",
+      "translations": { "en": ["salad"], "fr": ["salade"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: der Salat.",
+        "fr": "Nom masculin : der Salat.",
+        "de": "Maskulines Nomen: der Salat."
+      },
+      "example": {
+        "text": "Ich esse gern Salat.",
+        "translation": { "en": "I like eating salad.", "fr": "J’aime manger de la salade." }
+      }
+    },
+    {
+      "id": "wasser",
+      "term": "Wasser",
+      "teachingForm": "das Wasser",
+      "translations": { "en": ["water"], "fr": ["eau"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Wasser.",
+        "fr": "Nom neutre : das Wasser.",
+        "de": "Neutrales Nomen: das Wasser."
+      },
+      "example": {
+        "text": "Ein Glas Wasser, bitte.",
+        "translation": {
+          "en": "A glass of water, please.",
+          "fr": "Un verre d’eau, s’il vous plaît."
+        }
+      }
+    },
+    {
+      "id": "rechnung",
+      "term": "Rechnung",
+      "teachingForm": "die Rechnung",
+      "translations": { "en": ["bill"], "fr": ["addition"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Rechnung.",
+        "fr": "Nom féminin : die Rechnung.",
+        "de": "Feminines Nomen: die Rechnung."
+      },
+      "example": {
+        "text": "Die Rechnung kommt gleich.",
+        "translation": {
+          "en": "The bill is coming right away.",
+          "fr": "L’addition arrive tout de suite."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

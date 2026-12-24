@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-introducing-someone",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Présenter quelqu’un",
+  "objective": {
+    "en": "Introduce a friend or a family member and react when someone is introduced to you: Je te présente Marc, Voici ma sœur, Enchanté !",
+    "fr": "Présenter un ami ou un membre de sa famille et réagir à une présentation : Je te présente Marc, Voici ma sœur, Enchanté !",
+    "de": "Einen Freund oder ein Familienmitglied vorstellen und auf eine Vorstellung reagieren: Je te présente Marc, Voici ma sœur, Enchanté !"
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-16T22:42:45.925Z",
+    "inputHashes": { "outline": "e632537857696ed9ad2750da1cde34d7d561c14164a0dfae60ad36ad452150a8" }
+  },
+  "kind": "functions",
+  "theme": "relations",
+  "situation": {
+    "en": "Clara arrives at a party at Hugo’s with a friend; Hugo introduces his family.",
+    "fr": "Clara arrive à une fête chez Hugo avec un ami ; Hugo lui présente sa famille.",
+    "de": "Clara kommt mit einem Freund zu einer Party bei Hugo; Hugo stellt seine Familie vor."
+  },
+  "coverageNotes": {
+    "en": "Introducing a person to a friend (Je te présente, Voici), reacting to an introduction (Enchanté !), giving your own name (Moi, c’est) and welcoming a guest (Bienvenue !), with family nouns (frère, sœur, cousin, cousine).",
+    "fr": "Présenter quelqu’un à un ami (Je te présente, Voici), réagir à une présentation (Enchanté !), dire son prénom (Moi, c’est) et accueillir un invité (Bienvenue !), avec les noms de la famille (frère, sœur, cousin, cousine).",
+    "de": "Jemanden einem Freund vorstellen (Je te présente, Voici), auf eine Vorstellung reagieren (Enchanté !), den eigenen Namen nennen (Moi, c’est) und einen Gast willkommen heißen (Bienvenue !), mit Familienwörtern (frère, sœur, cousin, cousine)."
+  },
+  "prerequisites": [],
+  "roles": [
+    { "id": "clara", "label": "Clara", "translation": { "en": "Clara", "de": "Clara" } },
+    { "id": "hugo", "label": "Hugo", "translation": { "en": "Hugo", "de": "Hugo" } }
+  ],
+  "expressions": [
+    {
+      "id": "je-te-presente",
+      "text": "Je te présente",
+      "openEnd": true,
+      "translations": { "en": ["I’d like you to meet"], "de": ["Ich stelle dir … vor"] },
+      "explanation": {
+        "en": "To introduce a person to a friend (tu): Je te présente + a name or a relation (mon ami, ma sœur).",
+        "fr": "Pour présenter quelqu’un à un ami (tu) : Je te présente + un prénom ou un lien (mon ami, ma sœur).",
+        "de": "Damit stellst du Freunden jemanden vor (tu): Je te présente + Name oder Verwandtschaft (mon ami, ma sœur)."
+      },
+      "example": {
+        "text": "Je te présente mon ami Marc.",
+        "translation": {
+          "en": "I’d like you to meet my friend Marc.",
+          "de": "Ich stelle dir meinen Freund Marc vor."
+        }
+      }
+    },
+    {
+      "id": "voici",
+      "text": "Voici",
+      "openEnd": true,
+      "translations": { "en": ["This is"], "de": ["Das ist"] },
+      "explanation": {
+        "en": "To show a person who is there with you: Voici + mon, ma or mes + noun.",
+        "fr": "Pour montrer une personne qui est là avec toi : Voici + mon, ma ou mes + nom.",
+        "de": "Damit zeigst du eine Person, die bei dir ist: Voici + mon, ma oder mes + Nomen."
+      },
+      "example": {
+        "text": "Voici ma mère.",
+        "translation": { "en": "This is my mother.", "de": "Das ist meine Mutter." }
+      }
+    },
+    {
+      "id": "enchante",
+      "text": "Enchanté !",
+      "openEnd": false,
+      "translations": { "en": ["Nice to meet you!"], "de": ["Freut mich!"] },
+      "explanation": {
+        "en": "A man says Enchanté, a woman says Enchantée. You hear the same sound.",
+        "fr": "Un homme dit Enchanté, une femme dit Enchantée. À l’oral, on entend la même chose.",
+        "de": "Ein Mann sagt Enchanté, eine Frau sagt Enchantée. Man hört denselben Laut."
+      },
+      "example": {
+        "text": "Enchanté, Marc !",
+        "translation": { "en": "Nice to meet you, Marc!", "de": "Freut mich, Marc!" }
+      }
+    },
+    {
+      "id": "moi-cest",
+      "text": "Moi, c’est",
+      "openEnd": true,
+      "translations": { "en": ["I’m"], "de": ["Ich bin"] },
+      "explanation": {
+        "en": "A friendly way to give your own name when you meet someone: Moi, c’est + name.",
+        "fr": "Une façon amicale de dire ton prénom quand tu rencontres quelqu’un : Moi, c’est + prénom.",
+        "de": "Eine freundliche Art, den eigenen Namen zu nennen, wenn du jemanden triffst: Moi, c’est + Name."
+      },
+      "example": {
+        "text": "Moi, c’est Hugo.",
+        "translation": { "en": "I’m Hugo.", "de": "Ich bin Hugo." }
+      }
+    },
+    {
+      "id": "bienvenue",
+      "text": "Bienvenue !",
+      "openEnd": false,
+      "translations": { "en": ["Welcome!"], "de": ["Willkommen!"] },
+      "explanation": {
+        "en": "To welcome someone to your home: Bienvenue chez moi !",
+        "fr": "Pour accueillir quelqu’un chez toi : Bienvenue chez moi !",
+        "de": "Damit heißt du jemanden bei dir zu Hause willkommen: Bienvenue chez moi !"
+      },
+      "example": {
+        "text": "Bienvenue chez moi, Léa !",
+        "translation": { "en": "Welcome to my home, Léa!", "de": "Willkommen bei mir, Léa!" }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "frere",
+      "term": "frère",
+      "teachingForm": "un frère",
+      "translations": { "en": ["brother"], "de": ["Bruder"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un frère.",
+        "fr": "Nom masculin : un frère.",
+        "de": "Maskulines Nomen: un frère."
+      },
+      "example": {
+        "text": "Mon frère habite à Lyon.",
+        "translation": { "en": "My brother lives in Lyon.", "de": "Mein Bruder wohnt in Lyon." }
+      }
+    },
+    {
+      "id": "soeur",
+      "term": "sœur",
+      "teachingForm": "une sœur",
+      "translations": { "en": ["sister"], "de": ["Schwester"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une sœur.",
+        "fr": "Nom féminin : une sœur.",
+        "de": "Feminines Nomen: une sœur."
+      },
+      "example": {
+        "text": "Ma sœur a douze ans.",
+        "translation": {
+          "en": "My sister is twelve.",
+          "de": "Meine Schwester ist zwölf Jahre alt."
+        }
+      }
+    },
+    {
+      "id": "cousin",
+      "term": "cousin",
+      "teachingForm": "un cousin",
+      "translations": { "en": ["cousin (male)"], "de": ["Cousin"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: un cousin.",
+        "fr": "Nom masculin : un cousin.",
+        "de": "Maskulines Nomen: un cousin."
+      },
+      "example": {
+        "text": "Mon cousin habite à Paris.",
+        "translation": { "en": "My cousin lives in Paris.", "de": "Mein Cousin wohnt in Paris." }
+      }
+    },
+    {
+      "id": "cousine",
+      "term": "cousine",
+      "teachingForm": "une cousine",
+      "translations": { "en": ["cousin (female)"], "de": ["Cousine"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: une cousine.",
+        "fr": "Nom féminin : une cousine.",
+        "de": "Feminines Nomen: une cousine."
+      },
+      "example": {
+        "text": "Ma cousine a quinze ans.",
+        "translation": {
+          "en": "My cousin is fifteen.",
+          "de": "Meine Cousine ist fünfzehn Jahre alt."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

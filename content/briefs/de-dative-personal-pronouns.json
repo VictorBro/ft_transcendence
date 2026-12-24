@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 2,
+  "id": "de-dative-personal-pronouns",
+  "lang": "de",
+  "level": "A2",
+  "locales": ["en", "fr", "de"],
+  "title": "Personalpronomen im Dativ",
+  "objective": {
+    "en": "Use all dative personal pronouns and tell ihm from ihn and ihr from euch: Ich helfe ihm. Wie geht es ihr? Das gehört uns.",
+    "fr": "Utiliser tous les pronoms personnels au datif et distinguer ihm de ihn et ihr de euch : Ich helfe ihm. Wie geht es ihr ? Das gehört uns.",
+    "de": "Alle Dativpronomen verwenden und ihm von ihn sowie ihr von euch unterscheiden: Ich helfe ihm. Wie geht es ihr? Das gehört uns."
+  },
+  "estimatedMinutes": 14,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "claude-sonnet-5-5",
+    "promptVersion": "author-5",
+    "generatedAt": "2026-12-17T10:20:34.688Z",
+    "inputHashes": { "outline": "f7bb088385379cc635056f81d01ecdf4439d2d423021f52e6a525d4fc765f5dd" }
+  },
+  "kind": "grammar",
+  "topic": "pronouns",
+  "scopeBoundaries": {
+    "en": "Covers the dative forms of the personal pronouns and the difference from ihn, sie and the nominative ihr. Excludes the order of dative and accusative pronouns (Ich gebe es ihm), gefallen, schmecken, passen and reflexive pronouns.",
+    "fr": "Couvre les formes du datif des pronoms personnels et la différence avec ihn, sie et le ihr au nominatif. Exclut l'ordre des pronoms au datif et à l'accusatif (Ich gebe es ihm), gefallen, schmecken, passen et les pronoms réfléchis.",
+    "de": "Behandelt die Dativformen der Personalpronomen und den Unterschied zu ihn, sie und dem Nominativ ihr. Nicht behandelt: die Reihenfolge von Dativ- und Akkusativpronomen (Ich gebe es ihm), gefallen, schmecken, passen und Reflexivpronomen."
+  },
+  "prerequisites": [
+    {
+      "en": "Personal pronouns in the nominative: ich, du, er, es, sie, wir, ihr, sie, Sie",
+      "fr": "Les pronoms personnels au nominatif : ich, du, er, es, sie, wir, ihr, sie, Sie",
+      "de": "Personalpronomen im Nominativ: ich, du, er, es, sie, wir, ihr, sie, Sie"
+    },
+    {
+      "en": "A few verbs with the dative: helfen, danken, antworten, gehören",
+      "fr": "Quelques verbes avec le datif : helfen, danken, antworten, gehören",
+      "de": "Einige Verben mit Dativ: helfen, danken, antworten, gehören"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-forms-sg",
+      "summary": {
+        "en": "Dative forms in the singular: ich → mir, du → dir, er/es → ihm, sie → ihr.",
+        "fr": "Formes du datif au singulier : ich → mir, du → dir, er/es → ihm, sie → ihr.",
+        "de": "Die Dativformen im Singular: ich → mir, du → dir, er/es → ihm, sie → ihr."
+      }
+    },
+    {
+      "id": "rule-forms-pl",
+      "summary": {
+        "en": "Dative forms in the plural and the polite form: wir → uns, ihr → euch, sie → ihnen, Sie → Ihnen.",
+        "fr": "Formes du datif au pluriel et de politesse : wir → uns, ihr → euch, sie → ihnen, Sie → Ihnen.",
+        "de": "Die Dativformen im Plural und in der Höflichkeitsform: wir → uns, ihr → euch, sie → ihnen, Sie → Ihnen."
+      }
+    },
+    {
+      "id": "rule-ihm-ihn",
+      "summary": {
+        "en": "Tell ihm and ihr (dative) from ihn and sie (accusative): Ich helfe ihm, but Ich sehe ihn.",
+        "fr": "Distinguer ihm et ihr (datif) de ihn et sie (accusatif) : Ich helfe ihm, mais Ich sehe ihn.",
+        "de": "ihm und ihr (Dativ) von ihn und sie (Akkusativ) unterscheiden: Ich helfe ihm, aber Ich sehe ihn."
+      }
+    },
+    {
+      "id": "rule-ihr-euch",
+      "summary": {
+        "en": "Tell ihr (dative of sie, or nominative) from euch (dative of ihr, the plural of du).",
+        "fr": "Distinguer ihr (datif de sie, ou nominatif) de euch (datif de ihr, le pluriel de du).",
+        "de": "ihr (Dativ von sie oder Nominativ) von euch (Dativ von ihr, Plural von du) unterscheiden."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-forms",
+      "title": {
+        "en": "Dative pronouns: mir, dir, ihm, ihr, uns, euch, ihnen",
+        "fr": "Les pronoms au datif : mir, dir, ihm, ihr, uns, euch, ihnen",
+        "de": "Die Dativpronomen: mir, dir, ihm, ihr, uns, euch, ihnen"
+      },
+      "ruleIds": ["rule-forms-sg", "rule-forms-pl"],
+      "explanationPlan": {
+        "en": "Present all dative pronouns in one table, singular and plural, with the polite Ihnen. Show them after helfen, schenken, danken and gehören. Point out that er and es share ihm.",
+        "fr": "Présenter tous les pronoms au datif dans un tableau, singulier et pluriel, avec le Ihnen de politesse. Les montrer après helfen, schenken, danken et gehören. Souligner que er et es ont la même forme ihm.",
+        "de": "Alle Dativpronomen in einer Tabelle zeigen, Singular und Plural, mit dem höflichen Ihnen. Sie nach helfen, schenken, danken und gehören zeigen. Darauf hinweisen, dass er und es dieselbe Form ihm haben."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        { "text": "Ich helfe ihm.", "translation": { "en": "I help him.", "fr": "Je l'aide." } },
+        {
+          "text": "Wie geht es ihr?",
+          "translation": { "en": "How is she?", "fr": "Comment va-t-elle ?" }
+        },
+        {
+          "text": "Das gehört uns.",
+          "translation": { "en": "That belongs to us.", "fr": "Ça nous appartient." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not mix up ihm (for er and es) and ihr (for sie).",
+          "fr": "Ne confonds pas ihm (pour er et es) et ihr (pour sie).",
+          "de": "Verwechsle nicht ihm (für er und es) und ihr (für sie)."
+        },
+        {
+          "en": "The polite Ihnen is written with a capital letter.",
+          "fr": "Le Ihnen de politesse s'écrit avec une majuscule.",
+          "de": "Das höfliche Ihnen schreibst du groß."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-forms-match",
+          "type": "grammar_person_matching",
+          "itemCount": 1,
+          "ruleIds": ["rule-forms-sg", "rule-forms-pl"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-forms-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["rule-forms-sg", "rule-forms-pl"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-forms-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-forms-sg", "rule-forms-pl"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-contrast",
+      "title": {
+        "en": "ihm or ihn? ihr or euch?",
+        "fr": "ihm ou ihn ? ihr ou euch ?",
+        "de": "ihm oder ihn? ihr oder euch?"
+      },
+      "ruleIds": ["rule-ihm-ihn", "rule-ihr-euch"],
+      "explanationPlan": {
+        "en": "Contrast ihm (dative) with ihn (accusative) using helfen and sehen. Explain ihr as the dative of sie and euch as the dative of ihr. Warn that ihr can also be the nominative subject, with a verb ending in -t.",
+        "fr": "Opposer ihm (datif) à ihn (accusatif) avec helfen et sehen. Expliquer ihr comme datif de sie et euch comme datif de ihr. Prévenir que ihr peut aussi être le sujet au nominatif, avec un verbe en -t.",
+        "de": "ihm (Dativ) und ihn (Akkusativ) an helfen und sehen gegenüberstellen. ihr als Dativ von sie und euch als Dativ von ihr erklären. Warnen, dass ihr auch das Subjekt im Nominativ sein kann, mit einem Verb auf -t."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        { "text": "Ich helfe ihr.", "translation": { "en": "I help her.", "fr": "Je l'aide." } },
+        { "text": "Ich sehe ihn.", "translation": { "en": "I see him.", "fr": "Je le vois." } },
+        {
+          "text": "Ihr helft mir.",
+          "translation": { "en": "You (all) help me.", "fr": "Vous m'aidez." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "ihr can be the subject (Ihr helft mir) or the dative (Ich helfe ihr).",
+          "fr": "ihr peut être le sujet (Ihr helft mir) ou le datif (Ich helfe ihr).",
+          "de": "ihr kann Subjekt sein (Ihr helft mir) oder Dativ (Ich helfe ihr)."
+        },
+        {
+          "en": "Verbs like besuchen, sehen and grüßen take the accusative, not the dative.",
+          "fr": "Des verbes comme besuchen, sehen et grüßen se construisent avec l'accusatif, pas avec le datif.",
+          "de": "Verben wie besuchen, sehen und grüßen stehen mit dem Akkusativ, nicht mit dem Dativ."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-contrast-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-ihm-ihn", "rule-ihr-euch"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-contrast-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-ihm-ihn", "rule-ihr-euch"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-contrast-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-ihm-ihn", "rule-ihr-euch"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    {
+      "infinitive": "schenken",
+      "translations": { "en": "to give (as a present)", "fr": "offrir" }
+    },
+    { "infinitive": "schicken", "translations": { "en": "to send", "fr": "envoyer" } },
+    { "infinitive": "grüßen", "translations": { "en": "to greet", "fr": "saluer" } },
+    { "infinitive": "besuchen", "translations": { "en": "to visit", "fr": "rendre visite à" } },
+    {
+      "infinitive": "vorlesen",
+      "translations": { "en": "to read aloud", "fr": "lire à voix haute" }
+    }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-forms",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-forms-sg", "rule-forms-pl"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      },
+      {
+        "pageId": "exam-contrast",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-ihm-ihn", "rule-ihr-euch"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-ihm-ihn", "rule-ihr-euch", "rule-forms-pl"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 110
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
