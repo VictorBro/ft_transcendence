@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 2,
+  "id": "de-perfect-with-sein",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Das Perfekt mit sein",
+  "objective": {
+    "en": "Form the perfect with sein for verbs of movement and for bleiben and passieren, to say where you went and what happened.",
+    "fr": "Former le parfait avec sein pour les verbes de mouvement ainsi que pour bleiben et passieren, afin de dire où tu es allé et ce qui s’est passé.",
+    "de": "Das Perfekt mit sein bei Verben der Bewegung und bei bleiben und passieren bilden und so sagen, wohin man gegangen ist und was passiert ist."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T01:21:33.801Z",
+    "inputHashes": { "outline": "581bc447fc8adb8ec8718db155f4454f84663233d3fcda506c7eb5d4a5ded685" }
+  },
+  "kind": "grammar",
+  "topic": "verbs_morphology",
+  "scopeBoundaries": {
+    "en": "Covers the perfect with sein for gehen, kommen, fahren, fliegen, bleiben and passieren. Leaves out separable verbs, a full comparison of haben and sein, and the past perfect.",
+    "fr": "Couvre le parfait avec sein pour gehen, kommen, fahren, fliegen, bleiben et passieren. Laisse de côté les verbes séparables, la comparaison complète de haben et sein et le plus-que-parfait.",
+    "de": "Behandelt das Perfekt mit sein bei gehen, kommen, fahren, fliegen, bleiben und passieren. Nicht behandelt werden trennbare Verben, der vollständige Vergleich von haben und sein und das Plusquamperfekt."
+  },
+  "prerequisites": [
+    {
+      "en": "The present tense of sein: ich bin, du bist, er ist, wir sind, ihr seid, sie sind",
+      "fr": "Le présent de sein : ich bin, du bist, er ist, wir sind, ihr seid, sie sind",
+      "de": "Das Präsens von sein: ich bin, du bist, er ist, wir sind, ihr seid, sie sind"
+    },
+    {
+      "en": "The perfect with haben, with the participle at the end of the sentence",
+      "fr": "Le parfait avec haben, avec le participe à la fin de la phrase",
+      "de": "Das Perfekt mit haben und dem Partizip am Satzende"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-movement-sein",
+      "summary": {
+        "en": "Verbs of movement such as gehen, kommen, fahren and fliegen form the perfect with sein: ich bin gegangen.",
+        "fr": "Les verbes de mouvement comme gehen, kommen, fahren et fliegen forment le parfait avec sein : ich bin gegangen.",
+        "de": "Verben der Bewegung wie gehen, kommen, fahren und fliegen bilden das Perfekt mit sein: ich bin gegangen."
+      }
+    },
+    {
+      "id": "rule-movement-participles",
+      "summary": {
+        "en": "The participles gegangen, gekommen, gefahren and geflogen stand at the end of the sentence.",
+        "fr": "Les participes gegangen, gekommen, gefahren et geflogen se placent à la fin de la phrase.",
+        "de": "Die Partizipien gegangen, gekommen, gefahren und geflogen stehen am Satzende."
+      }
+    },
+    {
+      "id": "rule-bleiben-passieren",
+      "summary": {
+        "en": "bleiben and passieren also take sein: ich bin geblieben, es ist passiert.",
+        "fr": "bleiben et passieren prennent aussi sein : ich bin geblieben, es ist passiert.",
+        "de": "Auch bleiben und passieren stehen mit sein: ich bin geblieben, es ist passiert."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-movement",
+      "title": {
+        "en": "Verbs of movement with sein",
+        "fr": "Les verbes de mouvement avec sein",
+        "de": "Verben der Bewegung mit sein"
+      },
+      "ruleIds": ["rule-movement-sein", "rule-movement-participles"],
+      "explanationPlan": {
+        "en": "Start from the perfect with haben. Show that verbs of movement from one place to another use sein. Give all the persons and the four participles, and show the word order in statements and questions.",
+        "fr": "Partir du parfait avec haben. Montrer que les verbes de mouvement d’un lieu à un autre prennent sein. Donner toutes les personnes et les quatre participes, puis l’ordre des mots dans la phrase et la question.",
+        "de": "Vom Perfekt mit haben ausgehen. Zeigen, dass Verben der Bewegung von einem Ort zum anderen sein verwenden. Alle Personen und die vier Partizipien nennen und die Wortstellung in Aussage und Frage zeigen."
+      },
+      "explanationDurationS": 150,
+      "examples": [
+        {
+          "text": "Ich bin nach Hause gegangen.",
+          "translation": { "en": "I went home.", "fr": "Je suis rentré à la maison." }
+        },
+        {
+          "text": "Sie ist gestern gekommen.",
+          "translation": { "en": "She came yesterday.", "fr": "Elle est venue hier." }
+        },
+        {
+          "text": "Wir sind nach Berlin gefahren.",
+          "translation": { "en": "We travelled to Berlin.", "fr": "Nous sommes allés à Berlin." }
+        },
+        {
+          "text": "Bist du nach Spanien geflogen?",
+          "translation": { "en": "Did you fly to Spain?", "fr": "Tu es allé en Espagne en avion ?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not use haben with gehen: ich bin gegangen, not ich habe gegangen.",
+          "fr": "N’emploie pas haben avec gehen : ich bin gegangen, et non ich habe gegangen.",
+          "de": "Verwende bei gehen nicht haben: ich bin gegangen, nicht ich habe gegangen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-mv-persons",
+          "type": "grammar_person_matching",
+          "itemCount": 1,
+          "ruleIds": ["rule-movement-sein"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-mv-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-movement-sein"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-mv-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-movement-participles"],
+          "estimatedDurationS": 72
+        },
+        {
+          "id": "ex-mv-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-movement-sein", "rule-movement-participles"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-bleiben-passieren",
+      "title": {
+        "en": "bleiben and passieren",
+        "fr": "bleiben et passieren",
+        "de": "bleiben und passieren"
+      },
+      "ruleIds": ["rule-bleiben-passieren"],
+      "explanationPlan": {
+        "en": "Show that bleiben and passieren take sein although they express no movement. Give the participles geblieben and passiert, and point out that passiert has no ge-. Teach the question Was ist passiert?",
+        "fr": "Montrer que bleiben et passieren prennent sein sans exprimer de mouvement. Donner les participes geblieben et passiert, et signaler que passiert n’a pas de ge-. Enseigner la question Was ist passiert?",
+        "de": "Zeigen, dass bleiben und passieren mit sein stehen, obwohl sie keine Bewegung ausdrücken. Die Partizipien geblieben und passiert nennen und darauf hinweisen, dass passiert kein ge- hat. Die Frage Was ist passiert? vermitteln."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ich bin zu Hause geblieben.",
+          "translation": { "en": "I stayed at home.", "fr": "Je suis resté à la maison." }
+        },
+        {
+          "text": "Was ist passiert?",
+          "translation": { "en": "What happened?", "fr": "Qu’est-ce qui s’est passé ?" }
+        },
+        {
+          "text": "Es ist nichts passiert.",
+          "translation": { "en": "Nothing happened.", "fr": "Il ne s’est rien passé." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "passiert has no ge-: es ist passiert.",
+          "fr": "passiert n’a pas de ge- : es ist passiert.",
+          "de": "passiert hat kein ge-: es ist passiert."
+        },
+        {
+          "en": "The participle of bleiben is geblieben, with ie.",
+          "fr": "Le participe de bleiben est geblieben, avec ie.",
+          "de": "Das Partizip von bleiben ist geblieben, mit ie."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-bp-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 3,
+          "ruleIds": ["rule-bleiben-passieren"],
+          "estimatedDurationS": 36
+        },
+        {
+          "id": "ex-bp-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-bleiben-passieren"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-bp-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 3,
+          "ruleIds": ["rule-bleiben-passieren"],
+          "estimatedDurationS": 54
+        },
+        {
+          "id": "ex-bp-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-bleiben-passieren"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "fliegen", "translations": { "en": "to fly", "fr": "voler, aller en avion" } },
+    { "infinitive": "bleiben", "translations": { "en": "to stay", "fr": "rester" } },
+    { "infinitive": "passieren", "translations": { "en": "to happen", "fr": "se passer, arriver" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-auxiliary",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-movement-sein", "rule-bleiben-passieren"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      },
+      {
+        "pageId": "exam-participles",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-movement-participles", "rule-bleiben-passieren"],
+        "estimatedDurationS": 72,
+        "timeLimitS": 110
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-movement-sein", "rule-movement-participles", "rule-bleiben-passieren"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
