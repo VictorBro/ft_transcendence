@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-reading-public-signs",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Lire les panneaux",
+  "objective": {
+    "en": "Read short signs in a public place to know where to go, what to do with the door, when it is closed and what is forbidden.",
+    "fr": "Lire des panneaux courts dans un lieu public pour savoir où aller, comment ouvrir la porte, quand c’est fermé et ce qui est interdit.",
+    "de": "Kurze Schilder an einem öffentlichen Ort lesen und verstehen, wohin man geht, wie die Tür aufgeht, wann geschlossen ist und was verboten ist."
+  },
+  "estimatedMinutes": 8,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:41:48.820Z",
+    "inputHashes": {
+      "outline": "c06b1abb08df70887303fcc41f414089016c6634030d3bd38d03802aa5b68a8c",
+      "brief": "0e9e23c7a7851731f43b9d65cc70c16ddc5e914c1b2443312eea8ba007532aca"
+    }
+  },
+  "kind": "reading",
+  "theme": "places",
+  "genre": "sign",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Musée de la Ville",
+      "meta": [],
+      "paragraphs": [
+        "Entrée\nPoussez la porte.",
+        "Ouvert du mercredi au dimanche, de 10 h à 18 h\nFermé le lundi et le mardi",
+        "Billets : à droite\nToilettes : à gauche",
+        "Défense de fumer\nInterdit de manger et de boire dans les salles",
+        "Café : au premier étage",
+        "Sortie\nTirez la porte.\nMerci de votre visite !"
+      ],
+      "highlights": [
+        { "keywordId": "entree", "text": "Entrée" },
+        { "keywordId": "poussez", "text": "Poussez" },
+        { "keywordId": "ferme", "text": "Fermé" },
+        { "keywordId": "defense-de-fumer", "text": "Défense de fumer" },
+        { "keywordId": "sortie", "text": "Sortie" },
+        { "keywordId": "tirez", "text": "Tirez" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Piscine du Parc",
+      "meta": [],
+      "paragraphs": [
+        "Entrée : rue Victor-Hugo\nTirez la porte.",
+        "Fermé le dimanche",
+        "Douches : à droite",
+        "Défense de fumer et de manger",
+        "Sortie : à gauche, après les toilettes\nPoussez la porte."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["entree", "sortie", "ferme", "defense-de-fumer", "poussez", "tirez"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["entree", "sortie", "ferme", "defense-de-fumer", "poussez", "tirez"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 65,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 45
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "genre",
+              "question": "Qu’est-ce que c’est ?",
+              "options": [
+                { "optionId": "o1", "text": "Le menu d’un café" },
+                { "optionId": "o2", "text": "Les panneaux d’un musée" },
+                { "optionId": "o3", "text": "Les panneaux d’une gare" },
+                { "optionId": "o4", "text": "Le programme d’un cinéma" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The title is Musée de la Ville, and Entrée, Sortie and Défense de fumer are short texts found on signs.",
+                "fr": "Le titre est Musée de la Ville, et Entrée, Sortie et Défense de fumer sont des textes courts de panneaux.",
+                "de": "Der Titel ist Musée de la Ville, und Entrée, Sortie und Défense de fumer sind kurze Texte auf Schildern."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-closed",
+              "question": "Quel jour le musée est-il fermé ?",
+              "options": [
+                { "optionId": "o1", "text": "Le mercredi" },
+                { "optionId": "o2", "text": "Le samedi" },
+                { "optionId": "o3", "text": "Le lundi" },
+                { "optionId": "o4", "text": "Le dimanche" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The sign says: Fermé le lundi et le mardi. From Wednesday to Sunday, the museum is open (ouvert).",
+                "fr": "Le panneau dit : Fermé le lundi et le mardi. Du mercredi au dimanche, le musée est ouvert.",
+                "de": "Auf dem Schild steht: Fermé le lundi et le mardi. Von Mittwoch bis Sonntag ist das Museum geöffnet (ouvert)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-door",
+              "question": "Que fait-on pour ouvrir la porte à l’entrée ?",
+              "options": [
+                { "optionId": "o1", "text": "On pousse la porte." },
+                { "optionId": "o2", "text": "On tire la porte." },
+                { "optionId": "o3", "text": "On ferme la porte." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "At the entrance: Poussez la porte (push). Tirez (pull) is on the exit door.",
+                "fr": "À l’entrée : Poussez la porte. Tirez, c’est à la sortie.",
+                "de": "Am Eingang: Poussez la porte (drücken). Tirez (ziehen) steht am Ausgang."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-toilets",
+              "statement": "Les toilettes sont à droite.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Toilettes : à gauche (on the left). The tickets are on the right (à droite).",
+                "fr": "Faux : Toilettes : à gauche. À droite, il y a les billets.",
+                "de": "Falsch: Toilettes : à gauche (links). Rechts (à droite) gibt es die Tickets."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-forbidden",
+              "question": "Qu’est-ce qui est interdit dans le musée ?",
+              "options": [
+                { "optionId": "o1", "text": "Aller au café" },
+                { "optionId": "o2", "text": "Acheter un billet" },
+                { "optionId": "o3", "text": "Entrer le dimanche" },
+                { "optionId": "o4", "text": "Fumer" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Défense de fumer means no smoking. The museum has a café and tickets, and it is open on Sundays.",
+                "fr": "Défense de fumer veut dire : il est interdit de fumer. Le musée a un café et des billets, et il est ouvert le dimanche.",
+                "de": "Défense de fumer heißt Rauchen verboten. Das Museum hat ein Café und Tickets, und es ist sonntags geöffnet."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p4", "text": "Ce qui est interdit" },
+                { "pieceId": "p2", "text": "Les jours et les heures" },
+                { "pieceId": "p5", "text": "La porte pour sortir" },
+                { "pieceId": "p1", "text": "La porte pour entrer" },
+                { "pieceId": "p3", "text": "Où trouver les billets et les toilettes" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "The signs go from Entrée to Sortie: the door, then Ouvert / Fermé, then Billets and Toilettes, then Défense de fumer, and the exit at the end.",
+                "fr": "Les panneaux vont de Entrée à Sortie : la porte, puis Ouvert / Fermé, puis Billets et Toilettes, puis Défense de fumer, et la sortie à la fin.",
+                "de": "Die Schilder gehen von Entrée bis Sortie: die Tür, dann Ouvert / Fermé, dann Billets und Toilettes, dann Défense de fumer und am Ende der Ausgang."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 124,
+          "timeLimitS": 190,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-door",
+              "statement": "Pour entrer, on pousse la porte.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: at the entrance, the sign says Tirez la porte (pull). You push the door at the exit.",
+                "fr": "Faux : à l’entrée, le panneau dit Tirez la porte. On pousse la porte à la sortie.",
+                "de": "Falsch: Am Eingang steht Tirez la porte (ziehen). Am Ausgang drückt man die Tür."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-day",
+              "question": "Quel jour la piscine est-elle fermée ?",
+              "options": [
+                { "optionId": "o1", "text": "Le lundi" },
+                { "optionId": "o2", "text": "Le dimanche" },
+                { "optionId": "o3", "text": "Le mercredi" },
+                { "optionId": "o4", "text": "Le samedi" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The sign says: Fermé le dimanche (closed on Sundays).",
+                "fr": "Le panneau dit : Fermé le dimanche.",
+                "de": "Auf dem Schild steht: Fermé le dimanche (sonntags geschlossen)."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-showers",
+              "statement": "Les douches sont à droite.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: Douches : à droite (showers on the right).",
+                "fr": "Vrai : Douches : à droite.",
+                "de": "Richtig: Douches : à droite (Duschen rechts)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-forbidden",
+              "question": "Qu’est-ce qu’on ne peut pas faire à la piscine ?",
+              "options": [
+                { "optionId": "o1", "text": "Fumer" },
+                { "optionId": "o2", "text": "Nager" },
+                { "optionId": "o3", "text": "Prendre une douche" },
+                { "optionId": "o4", "text": "Aller aux toilettes" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Défense de fumer et de manger: smoking and eating are forbidden.",
+                "fr": "Défense de fumer et de manger : il est interdit de fumer et de manger.",
+                "de": "Défense de fumer et de manger: Rauchen und Essen sind verboten."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-exit",
+              "question": "Où est la sortie ?",
+              "options": [
+                { "optionId": "o1", "text": "À droite, avec les douches" },
+                { "optionId": "o2", "text": "Rue Victor-Hugo" },
+                { "optionId": "o3", "text": "À gauche, après les toilettes" },
+                { "optionId": "o4", "text": "Au premier étage" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Sortie : à gauche, après les toilettes. Rue Victor-Hugo is where the entrance is.",
+                "fr": "Sortie : à gauche, après les toilettes. Rue Victor-Hugo, c’est l’entrée.",
+                "de": "Sortie : à gauche, après les toilettes. In der Rue Victor-Hugo ist der Eingang."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-feminine-of-nouns-for-people",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Un étudiant, une étudiante ; un acteur, une actrice",
+  "objective": {
+    "en": "Form the feminine of nouns for people and jobs: une étudiante, une actrice, une serveuse, une journaliste.",
+    "fr": "Former le féminin des noms de personnes et de métiers : une étudiante, une actrice, une serveuse, une journaliste.",
+    "de": "Die weibliche Form von Personen- und Berufsbezeichnungen bilden: une étudiante, une actrice, une serveuse, une journaliste."
+  },
+  "estimatedMinutes": 15,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:42:30.554Z",
+    "inputHashes": { "outline": "af52101fec250f7716128e474af2b0b07418e885b430c78a05ada148a927c894" }
+  },
+  "kind": "grammar",
+  "topic": "nouns_and_determiners",
+  "scopeBoundaries": {
+    "en": "Covers the feminine in -e, -euse and -trice, and nouns with one form for both genders, in the singular. Leaves out -er/-ère, -ien/-ienne and irregular pairs.",
+    "fr": "Couvre le féminin en -e, -euse et -trice, et les noms à forme unique, au singulier. Laisse de côté -er/-ère, -ien/-ienne et les paires irrégulières.",
+    "de": "Behandelt die weiblichen Formen auf -e, -euse und -trice sowie Nomen mit nur einer Form, im Singular. Nicht behandelt: -er/-ère, -ien/-ienne und unregelmäßige Paare."
+  },
+  "prerequisites": [
+    {
+      "en": "The articles un and une",
+      "fr": "Les articles un et une",
+      "de": "Die Artikel un und une"
+    },
+    {
+      "en": "The verb être in the present",
+      "fr": "Le verbe être au présent",
+      "de": "Das Verb être im Präsens"
+    },
+    {
+      "en": "Common jobs and family words",
+      "fr": "Les métiers courants et les mots de la famille",
+      "de": "Häufige Berufe und Wörter für die Familie"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-add-e",
+      "summary": {
+        "en": "Many nouns add -e in the feminine: un étudiant, une étudiante.",
+        "fr": "Beaucoup de noms prennent un -e au féminin : un étudiant, une étudiante.",
+        "de": "Viele Nomen bekommen in der weiblichen Form ein -e: un étudiant, une étudiante."
+      }
+    },
+    {
+      "id": "rule-same-form",
+      "summary": {
+        "en": "Many nouns that already end in -e keep the same form; the article changes: un journaliste, une journaliste.",
+        "fr": "Beaucoup de noms déjà terminés par -e gardent la même forme ; l'article change : un journaliste, une journaliste.",
+        "de": "Viele Nomen, die schon auf -e enden, bleiben gleich; der Artikel ändert sich: un journaliste, une journaliste."
+      }
+    },
+    {
+      "id": "rule-eur-euse",
+      "summary": {
+        "en": "Many nouns in -eur become -euse: un serveur, une serveuse.",
+        "fr": "Beaucoup de noms en -eur font -euse : un serveur, une serveuse.",
+        "de": "Viele Nomen auf -eur enden weiblich auf -euse: un serveur, une serveuse."
+      }
+    },
+    {
+      "id": "rule-teur-trice",
+      "summary": {
+        "en": "Many nouns in -teur become -trice: un acteur, une actrice.",
+        "fr": "Beaucoup de noms en -teur font -trice : un acteur, une actrice.",
+        "de": "Viele Nomen auf -teur enden weiblich auf -trice: un acteur, une actrice."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-e",
+      "title": {
+        "en": "With -e, or with no change",
+        "fr": "Avec -e, ou sans changement",
+        "de": "Mit -e oder ohne Änderung"
+      },
+      "ruleIds": ["rule-add-e", "rule-same-form"],
+      "explanationPlan": {
+        "en": "Show that many nouns add -e in the feminine, sometimes with a change in sound (étudiant, étudiante), sometimes not (ami, amie). Then show nouns in -e with one form: the article tells you the gender.",
+        "fr": "Montrer que beaucoup de noms prennent un -e au féminin, parfois avec un changement de son (étudiant, étudiante), parfois sans (ami, amie). Montrer ensuite les noms en -e à forme unique : l'article indique le genre.",
+        "de": "Zeigen, dass viele Nomen weiblich ein -e bekommen, manchmal mit anderem Klang (étudiant, étudiante), manchmal ohne (ami, amie). Dann Nomen auf -e mit nur einer Form zeigen: Der Artikel zeigt das Genus."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Paul est étudiant et Léa est étudiante.",
+          "translation": {
+            "en": "Paul is a student and Léa is a student.",
+            "de": "Paul ist Student und Léa ist Studentin."
+          }
+        },
+        {
+          "text": "Marie est une amie.",
+          "translation": { "en": "Marie is a friend.", "de": "Marie ist eine Freundin." }
+        },
+        {
+          "text": "Elle est journaliste.",
+          "translation": { "en": "She is a journalist.", "de": "Sie ist Journalistin." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The article changes too: une étudiante, not un étudiante.",
+          "fr": "L'article change aussi : une étudiante, et non un étudiante.",
+          "de": "Auch der Artikel ändert sich: une étudiante, nicht un étudiante."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-e-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-add-e", "rule-same-form"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-e-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-add-e", "rule-same-form"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-e-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-add-e", "rule-same-form"],
+          "estimatedDurationS": 75
+        }
+      ]
+    },
+    {
+      "id": "block-eur",
+      "title": { "en": "-euse or -trice", "fr": "-euse ou -trice", "de": "-euse oder -trice" },
+      "ruleIds": ["rule-eur-euse", "rule-teur-trice"],
+      "explanationPlan": {
+        "en": "Present -eur to -euse (serveur, vendeur, coiffeur) and -teur to -trice (acteur, directeur). Warn about chanteur, chanteuse.",
+        "fr": "Présenter -eur qui devient -euse (serveur, vendeur, coiffeur) et -teur qui devient -trice (acteur, directeur). Signaler chanteur, chanteuse.",
+        "de": "-eur zu -euse (serveur, vendeur, coiffeur) und -teur zu -trice (acteur, directeur) vorstellen. Auf chanteur, chanteuse hinweisen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Karim est serveur et Lina est serveuse.",
+          "translation": {
+            "en": "Karim is a waiter and Lina is a waitress.",
+            "de": "Karim ist Kellner und Lina ist Kellnerin."
+          }
+        },
+        {
+          "text": "Elle est actrice.",
+          "translation": { "en": "She is an actress.", "de": "Sie ist Schauspielerin." }
+        },
+        {
+          "text": "Ma sœur est chanteuse.",
+          "translation": { "en": "My sister is a singer.", "de": "Meine Schwester ist Sängerin." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Chanteur ends in -teur, but its feminine is chanteuse.",
+          "fr": "Chanteur finit par -teur, mais son féminin est chanteuse.",
+          "de": "Chanteur endet auf -teur, aber die weibliche Form ist chanteuse."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-eur-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-eur-euse", "rule-teur-trice"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-eur-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-eur-euse", "rule-teur-trice"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-eur-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-eur-euse", "rule-teur-trice"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-eur-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-eur-euse", "rule-teur-trice"],
+          "estimatedDurationS": 75
+        }
+      ]
+    }
+  ],
+  "newVerbs": [],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-e",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-add-e", "rule-same-form"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-eur",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-eur-euse", "rule-teur-trice"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 90
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 3,
+        "ruleIds": ["rule-add-e", "rule-same-form", "rule-eur-euse", "rule-teur-trice"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

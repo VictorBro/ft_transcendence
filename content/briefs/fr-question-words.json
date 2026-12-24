@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-question-words",
+  "lang": "fr",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Où, quand, comment, combien, pourquoi ?",
+  "objective": {
+    "en": "Ask an open question with où, quand, comment, combien and pourquoi, at the end of the sentence in speech or with est-ce que.",
+    "fr": "Poser une question ouverte avec où, quand, comment, combien et pourquoi, en fin de phrase à l'oral ou avec est-ce que.",
+    "de": "Eine offene Frage mit où, quand, comment, combien und pourquoi stellen, mündlich am Satzende oder mit est-ce que."
+  },
+  "estimatedMinutes": 15,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:33:59.968Z",
+    "inputHashes": { "outline": "7481068401a2dfc072ace4f666e64adbde578cef3cd10ecabf9fbd1b4f3a8c89" }
+  },
+  "kind": "grammar",
+  "topic": "syntax_and_sentence_structure",
+  "scopeBoundaries": {
+    "en": "Covers five question words, at the end of the sentence in speech and before est-ce que. Leaves out inversion (Où habites-tu ?), quel and answers with parce que.",
+    "fr": "Couvre cinq mots interrogatifs, en fin de phrase à l'oral et devant est-ce que. Exclut l'inversion (Où habites-tu ?), quel et la réponse avec parce que.",
+    "de": "Behandelt fünf Fragewörter, mündlich am Satzende und vor est-ce que. Nicht behandelt werden die Inversion (Où habites-tu ?), quel und Antworten mit parce que."
+  },
+  "prerequisites": [
+    {
+      "en": "Yes/no questions with est-ce que",
+      "fr": "Les questions avec oui ou non et est-ce que",
+      "de": "Ja/Nein-Fragen mit est-ce que"
+    },
+    {
+      "en": "The present tense of être, avoir and -er verbs",
+      "fr": "Le présent d'être, d'avoir et des verbes en -er",
+      "de": "Das Präsens von être, avoir und den Verben auf -er"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-words",
+      "summary": {
+        "en": "Où asks about a place, quand about time, comment about the way or a name, combien (de + noun) about a number or a price.",
+        "fr": "Où interroge sur le lieu, quand sur le temps, comment sur la manière ou le nom, combien (de + nom) sur le nombre ou le prix.",
+        "de": "Où fragt nach dem Ort, quand nach der Zeit, comment nach der Art und Weise oder dem Namen, combien (de + Nomen) nach Anzahl oder Preis."
+      }
+    },
+    {
+      "id": "rule-end",
+      "summary": {
+        "en": "In everyday speech, the question word can go at the end: Tu habites où ?",
+        "fr": "À l'oral, le mot interrogatif peut se placer à la fin : Tu habites où ?",
+        "de": "In der gesprochenen Sprache kann das Fragewort am Ende stehen: Tu habites où ?"
+      }
+    },
+    {
+      "id": "rule-est-ce-que",
+      "summary": {
+        "en": "Question word + est-ce que + subject + verb: Où est-ce que tu habites ? Que becomes qu' before a vowel sound.",
+        "fr": "Mot interrogatif + est-ce que + sujet + verbe : Où est-ce que tu habites ? Que devient qu' devant une voyelle.",
+        "de": "Fragewort + est-ce que + Subjekt + Verb: Où est-ce que tu habites ? Vor einem Vokal wird que zu qu'."
+      }
+    },
+    {
+      "id": "rule-pourquoi",
+      "summary": {
+        "en": "Pourquoi asks for a reason and usually goes at the start of the question.",
+        "fr": "Pourquoi interroge sur la raison et se place en général au début de la question.",
+        "de": "Pourquoi fragt nach dem Grund und steht meistens am Anfang der Frage."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-end",
+      "title": {
+        "en": "Tu habites où ? The question word at the end",
+        "fr": "Tu habites où ? Le mot interrogatif à la fin",
+        "de": "Tu habites où ? Das Fragewort am Ende"
+      },
+      "ruleIds": ["rule-words", "rule-end"],
+      "explanationPlan": {
+        "en": "Give the meaning of each question word. Show that in speech the sentence keeps its normal order and the question word goes at the end. Introduce combien de before a noun.",
+        "fr": "Donner le sens de chaque mot interrogatif. Montrer qu'à l'oral la phrase garde son ordre normal et que le mot interrogatif va à la fin. Présenter combien de devant un nom.",
+        "de": "Die Bedeutung jedes Fragewortes angeben. Zeigen, dass der Satz mündlich seine normale Wortstellung behält und das Fragewort am Ende steht. Combien de vor einem Nomen einführen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Tu habites où ?",
+          "translation": { "en": "Where do you live?", "de": "Wo wohnst du?" }
+        },
+        {
+          "text": "Vous arrivez quand ?",
+          "translation": { "en": "When are you arriving?", "de": "Wann kommt ihr an?" }
+        },
+        {
+          "text": "Ça coûte combien ?",
+          "translation": { "en": "How much does it cost?", "de": "Wie viel kostet das?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Où (where) has an accent grave; ou without an accent means 'or'.",
+          "fr": "Où (le lieu) prend un accent grave ; ou sans accent exprime un choix.",
+          "de": "Où (wo) hat einen Accent grave; ou ohne Akzent bedeutet 'oder'."
+        },
+        {
+          "en": "Before a noun, do not forget de: combien de frères.",
+          "fr": "Devant un nom, n'oublie pas de : combien de frères.",
+          "de": "Vergiss vor einem Nomen das de nicht: combien de frères."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-end-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 5,
+          "ruleIds": ["rule-words"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-end-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 5,
+          "ruleIds": ["rule-words"],
+          "estimatedDurationS": 75
+        },
+        {
+          "id": "ex-end-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-end"],
+          "estimatedDurationS": 80
+        }
+      ]
+    },
+    {
+      "id": "block-est-ce-que",
+      "title": {
+        "en": "Où est-ce que tu habites ? With est-ce que",
+        "fr": "Où est-ce que tu habites ? Avec est-ce que",
+        "de": "Où est-ce que tu habites ? Mit est-ce que"
+      },
+      "ruleIds": ["rule-est-ce-que", "rule-pourquoi"],
+      "explanationPlan": {
+        "en": "Show the order question word + est-ce que + subject + verb, and qu' before a vowel sound. Introduce pourquoi and its usual place at the start.",
+        "fr": "Montrer l'ordre mot interrogatif + est-ce que + sujet + verbe, et qu' devant une voyelle. Présenter pourquoi et sa place habituelle au début.",
+        "de": "Die Reihenfolge Fragewort + est-ce que + Subjekt + Verb und qu' vor einem Vokal zeigen. Pourquoi und seine übliche Stellung am Anfang einführen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Où est-ce que tu habites ?",
+          "translation": { "en": "Where do you live?", "de": "Wo wohnst du?" }
+        },
+        {
+          "text": "Quand est-ce qu'il arrive ?",
+          "translation": { "en": "When is he arriving?", "de": "Wann kommt er an?" }
+        },
+        {
+          "text": "Pourquoi est-ce que tu es triste ?",
+          "translation": { "en": "Why are you sad?", "de": "Warum bist du traurig?" }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Write est-ce qu'il and est-ce qu'elle, not 'est-ce que il' or 'est-ce que elle'.",
+          "fr": "Écris est-ce qu'il et est-ce qu'elle, et non « est-ce que il » ou « est-ce que elle ».",
+          "de": "Schreib est-ce qu'il und est-ce qu'elle, nicht 'est-ce que il' oder 'est-ce que elle'."
+        },
+        {
+          "en": "After est-ce que, the subject comes before the verb: est-ce que tu habites.",
+          "fr": "Après est-ce que, le sujet reste devant le verbe : est-ce que tu habites.",
+          "de": "Nach est-ce que steht das Subjekt vor dem Verb: est-ce que tu habites."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-ecq-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-est-ce-que", "rule-pourquoi"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-ecq-order",
+          "type": "grammar_word_order",
+          "itemCount": 4,
+          "ruleIds": ["rule-est-ce-que", "rule-pourquoi"],
+          "estimatedDurationS": 80
+        },
+        {
+          "id": "ex-ecq-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 4,
+          "ruleIds": ["rule-est-ce-que", "rule-pourquoi"],
+          "estimatedDurationS": 100
+        }
+      ]
+    }
+  ],
+  "newVerbs": [
+    { "infinitive": "coûter", "translations": { "en": "to cost", "de": "kosten" } },
+    { "infinitive": "arriver", "translations": { "en": "to arrive", "de": "ankommen" } },
+    { "infinitive": "rentrer", "translations": { "en": "to go home", "de": "nach Hause gehen" } },
+    {
+      "infinitive": "déjeuner",
+      "translations": { "en": "to have lunch", "de": "zu Mittag essen" }
+    },
+    { "infinitive": "voyager", "translations": { "en": "to travel", "de": "reisen" } },
+    { "infinitive": "commencer", "translations": { "en": "to begin", "de": "anfangen" } }
+  ],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-words",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-words", "rule-end"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-end", "rule-est-ce-que", "rule-pourquoi"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 130
+      },
+      {
+        "pageId": "exam-est-ce-que",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-est-ce-que", "rule-pourquoi"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

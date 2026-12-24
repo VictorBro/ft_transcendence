@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 2,
+  "id": "de-ordering-at-a-cafe",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Im Café bestellen und bezahlen",
+  "objective": {
+    "en": "Order a drink and a piece of cake in a café, ask to pay, say whether you pay together or separately, and leave a tip.",
+    "fr": "Commander une boisson et une part de gâteau au café, demander à payer, dire si on paie ensemble ou séparément et laisser un pourboire.",
+    "de": "Im Café ein Getränk und ein Stück Kuchen bestellen, zahlen, zusammen oder getrennt, und Trinkgeld geben."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:45:02.486Z",
+    "inputHashes": { "outline": "8dc1e4d44fa6a5bf611008b8bdcb849e6a597d99b6a977677e6d13e1ca85691a" }
+  },
+  "kind": "functions",
+  "theme": "food_and_drink",
+  "situation": {
+    "en": "A customer is in a café with his friend Anna; he orders from the waitress and pays.",
+    "fr": "Un client est au café avec son amie Anna ; il commande auprès de la serveuse et paie.",
+    "de": "Ein Gast ist mit seiner Freundin Anna im Café; er bestellt bei der Kellnerin und bezahlt."
+  },
+  "coverageNotes": {
+    "en": "Ordering a drink and cake (Einen Tee, bitte. Ein Stück Apfelkuchen, bitte.), the waitress’s questions (Was darf es sein? Zusammen oder getrennt?), asking to pay (Zahlen, bitte!) and leaving a tip (Stimmt so.). The verb möchten is left for its own lesson.",
+    "fr": "Commander une boisson et un gâteau (Einen Tee, bitte. Ein Stück Apfelkuchen, bitte.), les questions de la serveuse (Was darf es sein? Zusammen oder getrennt?), demander à payer (Zahlen, bitte!) et laisser un pourboire (Stimmt so.). Le verbe möchten est réservé à sa propre leçon.",
+    "de": "Getränk und Kuchen bestellen (Einen Tee, bitte. Ein Stück Apfelkuchen, bitte.), die Fragen der Kellnerin (Was darf es sein? Zusammen oder getrennt?), zahlen (Zahlen, bitte!) und Trinkgeld geben (Stimmt so.). Das Verb möchten bleibt seiner eigenen Lektion vorbehalten."
+  },
+  "prerequisites": [
+    {
+      "en": "The accusative article einen.",
+      "fr": "L’article einen à l’accusatif.",
+      "de": "Der Artikel einen im Akkusativ."
+    },
+    {
+      "en": "Numbers and prices in euros.",
+      "fr": "Les nombres et les prix en euros.",
+      "de": "Zahlen und Preise in Euro."
+    }
+  ],
+  "roles": [
+    {
+      "id": "kellnerin",
+      "label": "die Kellnerin",
+      "translation": { "en": "the waitress", "fr": "la serveuse" }
+    },
+    {
+      "id": "gast",
+      "label": "der Gast",
+      "translation": { "en": "the customer", "fr": "le client" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "was-darf-es-sein",
+      "text": "Was darf es sein?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What can I get you?", "What would you like?"],
+        "fr": ["Qu’est-ce que je vous sers ?", "Vous désirez ?"]
+      },
+      "explanation": {
+        "en": "The waitress’s polite question to take your order.",
+        "fr": "La question polie de la serveuse pour prendre ta commande.",
+        "de": "Die höfliche Frage der Kellnerin nach deiner Bestellung."
+      },
+      "example": {
+        "text": "Guten Tag, was darf es sein?",
+        "translation": {
+          "en": "Hello, what can I get you?",
+          "fr": "Bonjour, qu’est-ce que je vous sers ?"
+        }
+      }
+    },
+    {
+      "id": "einen-tee-bitte",
+      "text": "Einen Tee, bitte.",
+      "openEnd": false,
+      "translations": { "en": ["A tea, please."], "fr": ["Un thé, s’il vous plaît."] },
+      "explanation": {
+        "en": "A short, polite order: the drink in the accusative + bitte. Tee is masculine, so you say einen.",
+        "fr": "Une commande courte et polie : la boisson à l’accusatif + bitte. Tee est masculin, donc tu dis einen.",
+        "de": "Eine kurze, höfliche Bestellung: das Getränk im Akkusativ + bitte. Tee ist maskulin, also sagst du einen."
+      },
+      "example": {
+        "text": "Hallo! Einen Tee, bitte.",
+        "translation": { "en": "Hello! A tea, please.", "fr": "Bonjour ! Un thé, s’il vous plaît." }
+      }
+    },
+    {
+      "id": "stueck-apfelkuchen",
+      "text": "Ein Stück Apfelkuchen, bitte.",
+      "openEnd": false,
+      "translations": {
+        "en": ["A piece of apple cake, please."],
+        "fr": ["Une part de gâteau aux pommes, s’il vous plaît."]
+      },
+      "explanation": {
+        "en": "Orders one piece of cake: ein Stück + the cake, with no word for “of”.",
+        "fr": "Pour commander une part de gâteau : ein Stück + le gâteau, sans mot pour « de ».",
+        "de": "So bestellst du ein Stück Kuchen: ein Stück + der Kuchen, ohne Wort dazwischen."
+      },
+      "example": {
+        "text": "Einen Kaffee und ein Stück Apfelkuchen, bitte.",
+        "translation": {
+          "en": "A coffee and a piece of apple cake, please.",
+          "fr": "Un café et une part de gâteau aux pommes, s’il vous plaît."
+        }
+      }
+    },
+    {
+      "id": "zahlen-bitte",
+      "text": "Zahlen, bitte!",
+      "openEnd": false,
+      "translations": {
+        "en": ["The bill, please!", "I’d like to pay, please!"],
+        "fr": ["L’addition, s’il vous plaît !", "Je voudrais payer, s’il vous plaît !"]
+      },
+      "explanation": {
+        "en": "Tells the waitress that you want to pay.",
+        "fr": "Pour dire à la serveuse que tu veux payer.",
+        "de": "So sagst du der Kellnerin, dass du zahlen willst."
+      },
+      "example": {
+        "text": "Hallo! Zahlen, bitte!",
+        "translation": {
+          "en": "Hello! The bill, please!",
+          "fr": "S’il vous plaît ! L’addition, s’il vous plaît !"
+        }
+      }
+    },
+    {
+      "id": "zusammen-oder-getrennt",
+      "text": "Zusammen oder getrennt?",
+      "openEnd": false,
+      "translations": { "en": ["Together or separately?"], "fr": ["Ensemble ou séparément ?"] },
+      "explanation": {
+        "en": "The waitress asks a group: one bill for everyone, or one for each person?",
+        "fr": "La serveuse demande à un groupe : une addition pour tous ou une par personne ?",
+        "de": "Die Kellnerin fragt eine Gruppe: eine Rechnung für alle oder eine pro Person?"
+      },
+      "example": {
+        "text": "Sie zahlen? Zusammen oder getrennt?",
+        "translation": {
+          "en": "You’re paying? Together or separately?",
+          "fr": "Vous payez ? Ensemble ou séparément ?"
+        }
+      }
+    },
+    {
+      "id": "stimmt-so",
+      "text": "Stimmt so.",
+      "openEnd": false,
+      "translations": { "en": ["Keep the change."], "fr": ["Gardez la monnaie."] },
+      "explanation": {
+        "en": "You give more than the price and want no change back: the rest is the tip.",
+        "fr": "Tu donnes plus que le prix et tu ne veux pas de monnaie : le reste est le pourboire.",
+        "de": "Du gibst mehr als den Preis und willst kein Geld zurück: Der Rest ist Trinkgeld."
+      },
+      "example": {
+        "text": "Hier, fünf Euro. Stimmt so.",
+        "translation": {
+          "en": "Here, five euros. Keep the change.",
+          "fr": "Tenez, cinq euros. Gardez la monnaie."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "karte",
+      "term": "Karte",
+      "teachingForm": "die Karte",
+      "translations": { "en": ["menu"], "fr": ["carte"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Karte. In a café it lists the drinks and cakes; the long form is die Speisekarte.",
+        "fr": "Nom féminin : die Karte. Au café, elle présente les boissons et les gâteaux ; la forme longue est die Speisekarte.",
+        "de": "Feminines Nomen: die Karte. Im Café stehen dort Getränke und Kuchen; die lange Form ist die Speisekarte."
+      },
+      "example": {
+        "text": "Wo ist die Karte?",
+        "translation": { "en": "Where is the menu?", "fr": "Où est la carte ?" }
+      }
+    },
+    {
+      "id": "stueck",
+      "term": "Stück",
+      "teachingForm": "das Stück",
+      "translations": { "en": ["piece"], "fr": ["part", "morceau"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun: das Stück, ein Stück Kuchen.",
+        "fr": "Nom neutre : das Stück, ein Stück Kuchen.",
+        "de": "Neutrales Nomen: das Stück, ein Stück Kuchen."
+      },
+      "example": {
+        "text": "Das Stück kostet drei Euro.",
+        "translation": { "en": "The piece costs three euros.", "fr": "La part coûte trois euros." }
+      }
+    },
+    {
+      "id": "rechnung",
+      "term": "Rechnung",
+      "teachingForm": "die Rechnung",
+      "translations": { "en": ["bill"], "fr": ["addition"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: die Rechnung. It shows what you have to pay.",
+        "fr": "Nom féminin : die Rechnung. Elle indique ce que tu dois payer.",
+        "de": "Feminines Nomen: die Rechnung. Sie zeigt, was du zahlen musst."
+      },
+      "example": {
+        "text": "Hier ist die Rechnung.",
+        "translation": { "en": "Here is the bill.", "fr": "Voici l’addition." }
+      }
+    },
+    {
+      "id": "trinkgeld",
+      "term": "Trinkgeld",
+      "teachingForm": "das Trinkgeld",
+      "translations": { "en": ["tip"], "fr": ["pourboire"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun, like das Geld: das Trinkgeld.",
+        "fr": "Nom neutre, comme das Geld : das Trinkgeld.",
+        "de": "Neutrales Nomen, wie das Geld: das Trinkgeld."
+      },
+      "example": {
+        "text": "Das Trinkgeld ist für die Kellnerin.",
+        "translation": {
+          "en": "The tip is for the waitress.",
+          "fr": "Le pourboire est pour la serveuse."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

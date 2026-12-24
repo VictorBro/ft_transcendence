@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 2,
+  "id": "de-zero-article",
+  "lang": "de",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Der Nullartikel: Nomen ohne Artikel",
+  "objective": {
+    "en": "Use nouns without an article for jobs and nationalities after sein, for uncountable nouns and for the indefinite plural.",
+    "fr": "Employer les noms sans article pour le métier et la nationalité après sein, pour les noms non comptables et au pluriel indéfini.",
+    "de": "Nomen ohne Artikel verwenden: bei Beruf und Nationalität nach sein, bei nicht zählbaren Nomen und im unbestimmten Plural."
+  },
+  "estimatedMinutes": 17,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:41:07.049Z",
+    "inputHashes": { "outline": "b46d549c3995e6a4cca78aa2a08c68753d8bff3cf6acbf41504d0f62ae2a0b97" }
+  },
+  "kind": "grammar",
+  "topic": "nouns_and_determiners",
+  "scopeBoundaries": {
+    "en": "Covers the zero article with jobs, nationalities, uncountable nouns and indefinite plurals. Leaves out the accusative forms den and einen, adjective endings and fixed phrases without an article.",
+    "fr": "Couvre l'absence d'article avec les métiers, les nationalités, les noms non comptables et le pluriel indéfini. Exclut les formes d'accusatif den et einen, les terminaisons d'adjectifs et les expressions figées.",
+    "de": "Behandelt den Nullartikel bei Berufen, Nationalitäten, nicht zählbaren Nomen und im unbestimmten Plural. Nicht behandelt werden die Akkusativformen den und einen, Adjektivendungen und feste Wendungen."
+  },
+  "prerequisites": [
+    {
+      "en": "The articles der, die, das and ein, eine",
+      "fr": "Les articles der, die, das et ein, eine",
+      "de": "Die Artikel der, die, das und ein, eine"
+    },
+    {
+      "en": "Plurals in -e, -(e)n and -s",
+      "fr": "Les pluriels en -e, -(e)n et -s",
+      "de": "Der Plural mit -e, -(e)n und -s"
+    },
+    {
+      "en": "The verbs sein and haben in the present tense",
+      "fr": "Les verbes sein et haben au présent",
+      "de": "Die Verben sein und haben im Präsens"
+    }
+  ],
+  "rules": [
+    {
+      "id": "rule-job-nationality",
+      "summary": {
+        "en": "After sein, a job or nationality is normally used without an article: Sie ist Ärztin.",
+        "fr": "Après sein, le métier ou la nationalité s'emploie normalement sans article : Sie ist Ärztin.",
+        "de": "Nach sein stehen Beruf und Nationalität normalerweise ohne Artikel: Sie ist Ärztin."
+      }
+    },
+    {
+      "id": "rule-uncountable",
+      "summary": {
+        "en": "Uncountable nouns have no article when you mean an indefinite amount: Ich trinke Wasser.",
+        "fr": "Les noms non comptables n'ont pas d'article pour une quantité indéfinie : Ich trinke Wasser.",
+        "de": "Nicht zählbare Nomen stehen bei einer unbestimmten Menge ohne Artikel: Ich trinke Wasser."
+      }
+    },
+    {
+      "id": "rule-indefinite-plural",
+      "summary": {
+        "en": "Ein and eine have no plural form: ein Stift, but Stifte.",
+        "fr": "Ein et eine n'ont pas de pluriel : ein Stift, mais Stifte.",
+        "de": "Ein und eine haben keine Pluralform: ein Stift, aber Stifte."
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-jobs",
+      "title": {
+        "en": "Jobs and nationalities",
+        "fr": "Métiers et nationalités",
+        "de": "Berufe und Nationalitäten"
+      },
+      "ruleIds": ["rule-job-nationality"],
+      "explanationPlan": {
+        "en": "Show that jobs and nationalities follow sein directly, without ein or eine. Recall the feminine ending -in and introduce von Beruf.",
+        "fr": "Montrer que le métier et la nationalité suivent directement sein, sans ein ni eine. Rappeler la terminaison féminine -in et présenter von Beruf.",
+        "de": "Zeigen, dass Beruf und Nationalität direkt nach sein stehen, ohne ein oder eine. An die feminine Endung -in erinnern und von Beruf einführen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Sie ist Ärztin.",
+          "translation": { "en": "She is a doctor.", "fr": "Elle est médecin." }
+        },
+        {
+          "text": "Ich bin Student.",
+          "translation": { "en": "I am a student.", "fr": "Je suis étudiant." }
+        },
+        {
+          "text": "Er ist Spanier.",
+          "translation": { "en": "He is Spanish.", "fr": "Il est espagnol." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "English uses a before a job (a doctor); German does not: Sie ist Ärztin.",
+          "fr": "Comme en français, pas d'article devant le métier : Sie ist Ärztin.",
+          "de": "Kein ein oder eine vor dem Beruf: Sie ist Ärztin."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-job-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-job-nationality"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-job-order",
+          "type": "grammar_word_order",
+          "itemCount": 3,
+          "ruleIds": ["rule-job-nationality"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-job-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-job-nationality"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-uncountable",
+      "title": {
+        "en": "Water, milk, time: nouns you do not count",
+        "fr": "L'eau, le lait, le temps : les noms non comptables",
+        "de": "Wasser, Milch, Zeit: nicht zählbare Nomen"
+      },
+      "ruleIds": ["rule-uncountable"],
+      "explanationPlan": {
+        "en": "Explain that uncountable nouns have no article for an indefinite amount, but take der, die, das for something known. Mention ein Wasser for a glass or bottle in a café.",
+        "fr": "Expliquer que les noms non comptables n'ont pas d'article pour une quantité indéfinie, mais prennent der, die, das pour une chose connue. Signaler ein Wasser pour un verre ou une bouteille au café.",
+        "de": "Erklären, dass nicht zählbare Nomen bei unbestimmter Menge ohne Artikel stehen, bei Bekanntem aber mit der, die, das. Ein Wasser für ein Glas oder eine Flasche im Café erwähnen."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Ich trinke Wasser.",
+          "translation": { "en": "I drink water.", "fr": "Je bois de l'eau." }
+        },
+        {
+          "text": "Trinkst du Milch?",
+          "translation": { "en": "Do you drink milk?", "fr": "Tu bois du lait ?" }
+        },
+        {
+          "text": "Wir haben Zeit.",
+          "translation": { "en": "We have time.", "fr": "Nous avons du temps." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "For something already known, use the definite article: Das Wasser ist kalt.",
+          "fr": "Pour une chose déjà connue, emploie l'article défini : Das Wasser ist kalt.",
+          "de": "Bei etwas Bekanntem steht der bestimmte Artikel: Das Wasser ist kalt."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-mass-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-uncountable"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-mass-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-uncountable"],
+          "estimatedDurationS": 60
+        }
+      ]
+    },
+    {
+      "id": "block-plural",
+      "title": {
+        "en": "The indefinite plural",
+        "fr": "Le pluriel indéfini",
+        "de": "Der unbestimmte Plural"
+      },
+      "ruleIds": ["rule-indefinite-plural"],
+      "explanationPlan": {
+        "en": "Contrast ein Stift and Stifte: ein and eine disappear in the plural. Recall that the negative plural is keine.",
+        "fr": "Opposer ein Stift et Stifte : ein et eine disparaissent au pluriel. Rappeler que la négation au pluriel est keine.",
+        "de": "Ein Stift und Stifte gegenüberstellen: ein und eine fallen im Plural weg. An keine als Verneinung im Plural erinnern."
+      },
+      "explanationDurationS": 120,
+      "examples": [
+        {
+          "text": "Hast du Geschwister?",
+          "translation": {
+            "en": "Do you have any brothers or sisters?",
+            "fr": "Tu as des frères et sœurs ?"
+          }
+        },
+        {
+          "text": "Das sind Stifte.",
+          "translation": { "en": "These are pens.", "fr": "Ce sont des stylos." }
+        },
+        {
+          "text": "Tom hat Hobbys.",
+          "translation": { "en": "Tom has hobbies.", "fr": "Tom a des loisirs." }
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not put ein or eine before a plural: Das sind Lampen.",
+          "fr": "Ne mets pas ein ou eine devant un pluriel : Das sind Lampen. Le mot « des » ne se traduit pas.",
+          "de": "Setz kein ein oder eine vor einen Plural: Das sind Lampen."
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex-plural-choice",
+          "type": "grammar_gap_choice",
+          "itemCount": 4,
+          "ruleIds": ["rule-indefinite-plural"],
+          "estimatedDurationS": 48
+        },
+        {
+          "id": "ex-plural-typing",
+          "type": "grammar_gap_typing",
+          "itemCount": 4,
+          "ruleIds": ["rule-indefinite-plural"],
+          "estimatedDurationS": 60
+        },
+        {
+          "id": "ex-plural-spot",
+          "type": "grammar_error_spotter",
+          "itemCount": 3,
+          "ruleIds": ["rule-indefinite-plural"],
+          "estimatedDurationS": 60
+        }
+      ]
+    }
+  ],
+  "newVerbs": [{ "infinitive": "trinken", "translations": { "en": "to drink", "fr": "boire" } }],
+  "feedbackPlaceholder": { "estimatedDurationS": 30 },
+  "exam": {
+    "pages": [
+      {
+        "pageId": "exam-order",
+        "type": "grammar_word_order",
+        "itemCount": 4,
+        "ruleIds": ["rule-job-nationality", "rule-uncountable", "rule-indefinite-plural"],
+        "estimatedDurationS": 80,
+        "timeLimitS": 130
+      },
+      {
+        "pageId": "exam-nouns",
+        "type": "grammar_gap_typing",
+        "itemCount": 5,
+        "ruleIds": ["rule-job-nationality", "rule-uncountable"],
+        "estimatedDurationS": 75,
+        "timeLimitS": 120
+      },
+      {
+        "pageId": "exam-plural",
+        "type": "grammar_gap_typing",
+        "itemCount": 4,
+        "ruleIds": ["rule-indefinite-plural"],
+        "estimatedDurationS": 60,
+        "timeLimitS": 100
+      }
+    ]
+  },
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

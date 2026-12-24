@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 2,
+  "id": "en-ordering-at-a-cafe",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Ordering at a café",
+  "objective": {
+    "en": "Order a drink and a snack at a café, say if it is to eat in or take away, ask the price and pay.",
+    "fr": "Commander une boisson et un en-cas au café, dire si c’est sur place ou à emporter, demander le prix et payer.",
+    "de": "Im Café ein Getränk und einen Snack bestellen, sagen, ob du hier isst oder etwas mitnimmst, nach dem Preis fragen und bezahlen."
+  },
+  "estimatedMinutes": 19,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:43:19.839Z",
+    "inputHashes": { "outline": "75509f5b95fb88a8e5d2cb2a8c690dcd19bd0dc82e392fa374a7512ee9c82025" }
+  },
+  "kind": "functions",
+  "theme": "food_and_drink",
+  "situation": {
+    "en": "A customer orders at the counter of a café; the barista serves her.",
+    "fr": "Une cliente commande au comptoir d’un café ; le barista la sert.",
+    "de": "Eine Kundin bestellt an der Theke eines Cafés; der Barista bedient sie."
+  },
+  "coverageNotes": {
+    "en": "Ordering (Can I have), the barista’s questions (Anything else?, Eat in or take away?), the answer (To take away, please.), the price (How much is that?) and paying (Can I pay by card?). The words are things you need at the counter; drinks and snacks come from the lesson before.",
+    "fr": "Commander (Can I have), les questions du barista (Anything else?, Eat in or take away?), la réponse (To take away, please.), le prix (How much is that?) et le paiement (Can I pay by card?). Les mots sont des choses utiles au comptoir ; les boissons et les en-cas viennent d’une leçon précédente.",
+    "de": "Bestellen (Can I have), die Fragen des Baristas (Anything else?, Eat in or take away?), die Antwort (To take away, please.), der Preis (How much is that?) und das Bezahlen (Can I pay by card?). Die Wörter sind Dinge, die man an der Theke braucht; Getränke und Snacks kommen aus einer früheren Lektion."
+  },
+  "prerequisites": [
+    {
+      "en": "Drinks and snacks at the café",
+      "fr": "Les boissons et les en-cas au café",
+      "de": "Getränke und Snacks im Café"
+    },
+    { "en": "Numbers and prices", "fr": "Les nombres et les prix", "de": "Zahlen und Preise" }
+  ],
+  "roles": [
+    {
+      "id": "barista",
+      "label": "the barista",
+      "translation": { "fr": "le barista", "de": "der Barista" }
+    },
+    {
+      "id": "customer",
+      "label": "the customer",
+      "translation": { "fr": "la cliente", "de": "die Kundin" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "can-i-have",
+      "text": "Can I have",
+      "openEnd": true,
+      "translations": {
+        "fr": ["Je peux avoir", "Est-ce que je peux avoir", "Puis-je avoir"],
+        "de": ["Kann ich … haben", "Kann ich … bekommen", "Ich hätte gern"]
+      },
+      "explanation": {
+        "en": "The everyday way to order: Can I have + what you want. Add please to be polite.",
+        "fr": "La façon courante de commander : Can I have + ce que tu veux. Ajoute please pour être poli.",
+        "de": "So bestellt man im Alltag: Can I have + was du möchtest. Mit please ist es höflich."
+      },
+      "example": {
+        "text": "Can I have a hot chocolate, please?",
+        "translation": {
+          "fr": "Je peux avoir un chocolat chaud, s’il vous plaît ?",
+          "de": "Kann ich bitte eine heiße Schokolade haben?"
+        }
+      }
+    },
+    {
+      "id": "anything-else",
+      "text": "Anything else?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Autre chose ?", "Et avec ceci ?"],
+        "de": ["Sonst noch etwas?", "Noch etwas?"]
+      },
+      "explanation": {
+        "en": "The barista asks if you want more. You can answer: No, thanks.",
+        "fr": "Le barista demande si tu veux autre chose. Tu peux répondre : No, thanks.",
+        "de": "Der Barista fragt, ob du noch etwas möchtest. Du kannst antworten: No, thanks."
+      },
+      "example": {
+        "text": "One orange juice. Anything else?",
+        "translation": {
+          "fr": "Un jus d’orange. Autre chose ?",
+          "de": "Ein Orangensaft. Sonst noch etwas?"
+        }
+      }
+    },
+    {
+      "id": "eat-in-or-take-away",
+      "text": "Eat in or take away?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Sur place ou à emporter ?"],
+        "de": ["Zum Hieressen oder zum Mitnehmen?", "Hier oder zum Mitnehmen?"]
+      },
+      "explanation": {
+        "en": "The barista’s question: eat in means here in the café, take away means you leave with it.",
+        "fr": "La question du barista : eat in, c’est ici, au café ; take away, c’est quand tu pars avec.",
+        "de": "Die Frage des Baristas: eat in heißt hier im Café, take away heißt, du nimmst es mit."
+      },
+      "example": {
+        "text": "Hello! Eat in or take away?",
+        "translation": {
+          "fr": "Bonjour ! Sur place ou à emporter ?",
+          "de": "Hallo! Zum Hieressen oder zum Mitnehmen?"
+        }
+      }
+    },
+    {
+      "id": "to-take-away",
+      "text": "To take away, please.",
+      "openEnd": false,
+      "translations": { "fr": ["À emporter, s’il vous plaît."], "de": ["Zum Mitnehmen, bitte."] },
+      "explanation": {
+        "en": "Say this when you want to leave with your order. To stay in the café, say: Eat in, please.",
+        "fr": "Dis cela quand tu veux partir avec ta commande. Pour rester au café, dis : Eat in, please.",
+        "de": "Das sagst du, wenn du deine Bestellung mitnehmen möchtest. Wenn du im Café bleibst, sag: Eat in, please."
+      },
+      "example": {
+        "text": "A white coffee to take away, please.",
+        "translation": {
+          "fr": "Un café au lait à emporter, s’il vous plaît.",
+          "de": "Einen Kaffee mit Milch zum Mitnehmen, bitte."
+        }
+      }
+    },
+    {
+      "id": "how-much-is-that",
+      "text": "How much is that?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Ça fait combien ?", "C’est combien ?"],
+        "de": ["Was macht das?", "Wie viel kostet das?"]
+      },
+      "explanation": {
+        "en": "Asks for the price of your order.",
+        "fr": "Pour demander le prix de ta commande.",
+        "de": "Damit fragst du nach dem Preis deiner Bestellung."
+      },
+      "example": {
+        "text": "Two teas and a cake. How much is that?",
+        "translation": {
+          "fr": "Deux thés et un gâteau. Ça fait combien ?",
+          "de": "Zwei Tees und ein Kuchen. Was macht das?"
+        }
+      }
+    },
+    {
+      "id": "can-i-pay-by-card",
+      "text": "Can I pay by card?",
+      "openEnd": false,
+      "translations": {
+        "fr": ["Je peux payer par carte ?", "Est-ce que je peux payer par carte ?"],
+        "de": ["Kann ich mit Karte zahlen?", "Kann ich mit Karte bezahlen?"]
+      },
+      "explanation": {
+        "en": "Asks if the café takes cards. Say by card, without a or my.",
+        "fr": "Pour demander si le café accepte les cartes. On dit by card, sans a ni my.",
+        "de": "Damit fragst du, ob das Café Karten nimmt. Man sagt by card, ohne a oder my."
+      },
+      "example": {
+        "text": "Can I pay by card, please?",
+        "translation": {
+          "fr": "Je peux payer par carte, s’il vous plaît ?",
+          "de": "Kann ich bitte mit Karte zahlen?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "sugar",
+      "term": "sugar",
+      "teachingForm": "sugar",
+      "translations": { "fr": ["sucre"], "de": ["Zucker"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "You put it in tea or coffee to make it sweet.",
+        "fr": "On le met dans le thé ou le café pour le rendre sucré.",
+        "de": "Man gibt ihn in Tee oder Kaffee, damit er süß wird."
+      },
+      "example": {
+        "text": "I have sugar in my tea.",
+        "translation": {
+          "fr": "Je prends du sucre dans mon thé.",
+          "de": "Ich nehme Zucker in meinen Tee."
+        }
+      }
+    },
+    {
+      "id": "napkin",
+      "term": "napkin",
+      "teachingForm": "napkin",
+      "translations": { "fr": ["serviette en papier", "serviette"], "de": ["Serviette"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "You clean your hands and mouth with it when you eat.",
+        "fr": "On s’essuie les mains et la bouche avec quand on mange.",
+        "de": "Damit wischt man sich beim Essen Hände und Mund ab."
+      },
+      "example": {
+        "text": "Can I have a napkin, please?",
+        "translation": {
+          "fr": "Je peux avoir une serviette, s’il vous plaît ?",
+          "de": "Kann ich bitte eine Serviette haben?"
+        }
+      }
+    },
+    {
+      "id": "cash",
+      "term": "cash",
+      "teachingForm": "cash",
+      "translations": { "fr": ["argent liquide", "espèces", "liquide"], "de": ["Bargeld"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "Money in coins and notes, not a card.",
+        "fr": "L’argent en pièces et en billets, pas une carte.",
+        "de": "Geld in Münzen und Scheinen, keine Karte."
+      },
+      "example": {
+        "text": "The café takes cash.",
+        "translation": {
+          "fr": "Le café accepte l’argent liquide.",
+          "de": "Das Café nimmt Bargeld."
+        }
+      }
+    },
+    {
+      "id": "receipt",
+      "term": "receipt",
+      "teachingForm": "receipt",
+      "translations": { "fr": ["ticket de caisse", "reçu"], "de": ["Kassenbon", "Quittung"] },
+      "wordClass": "noun",
+      "genders": [],
+      "explanation": {
+        "en": "The paper that shows what you paid. The p is silent.",
+        "fr": "Le papier qui montre ce que tu as payé. Le p ne se prononce pas.",
+        "de": "Der Zettel, der zeigt, was du bezahlt hast. Das p spricht man nicht."
+      },
+      "example": {
+        "text": "Here is your receipt.",
+        "translation": { "fr": "Voici votre ticket de caisse.", "de": "Hier ist Ihr Kassenbon." }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

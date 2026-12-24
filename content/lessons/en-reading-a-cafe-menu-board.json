@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-a-cafe-menu-board",
+  "lang": "en",
+  "level": "A1",
+  "locales": ["en", "fr", "de"],
+  "title": "Reading a café menu board",
+  "objective": {
+    "en": "Read the menu board in a café and find the drinks, snacks, sizes and prices to choose what you want.",
+    "fr": "Lire le tableau du menu d’un café et trouver les boissons, les en-cas, les tailles et les prix pour choisir ce que tu veux.",
+    "de": "Die Menütafel in einem Café lesen und Getränke, Snacks, Größen und Preise finden, um etwas auszuwählen."
+  },
+  "estimatedMinutes": 9,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T00:41:14.115Z",
+    "inputHashes": {
+      "outline": "565599b429b26d1fd3e5457ff7f3c28f29b275b6d3a6137b2f385a774d10c426",
+      "brief": "7d796a01cd220ab7947a93c08100c71bb6b9330cbec2248fff8c7264826c597a"
+    }
+  },
+  "kind": "reading",
+  "theme": "food_and_drink",
+  "genre": "menu",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "The Green Door Café",
+      "meta": ["Open every day, 8 am – 5 pm"],
+      "paragraphs": [
+        "Hot drinks\nTea: small £1.90, large £2.40\nWhite coffee: small £2.60, large £3.20\nHot chocolate: £3.00",
+        "Cold drinks\nOrange juice: £2.20\nWater: £1.50",
+        "Snacks\nCheese sandwich: £3.50\nChocolate cake: £2.80\nCrisps: £1.20",
+        "Today’s special\nCheese sandwich and small tea: £4.90",
+        "Eat in or take away. Please order and pay at the counter."
+      ],
+      "highlights": [
+        { "keywordId": "hot-drinks", "text": "Hot drinks" },
+        { "keywordId": "small", "text": "small" },
+        { "keywordId": "large", "text": "large" },
+        { "keywordId": "snacks", "text": "Snacks" },
+        { "keywordId": "todays-special", "text": "Today’s special" },
+        { "keywordId": "counter", "text": "the counter" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "Riverside Café",
+      "meta": ["Open Monday to Saturday"],
+      "paragraphs": [
+        "Drinks\nCoffee: small £2.30, large £2.90\nApple juice: £2.10",
+        "Snacks\nHam sandwich: £3.80\nCarrot cake: £2.70\nCrisps: £1.10",
+        "Today’s special\nCarrot cake and a small coffee: £4.50",
+        "Take away only."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": ["small", "large", "hot-drinks", "snacks", "todays-special", "counter"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": ["small", "large", "hot-drinks", "snacks", "todays-special", "counter"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 55
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "What does this board help you do?",
+              "options": [
+                { "optionId": "o1", "text": "Cook a meal at home" },
+                { "optionId": "o2", "text": "Choose food and drinks in a café" },
+                { "optionId": "o3", "text": "Find a job in a café" },
+                { "optionId": "o4", "text": "Buy food in a supermarket" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The board gives the name of a café, its drinks and snacks, and the prices: it helps you choose.",
+                "fr": "Le tableau donne le nom d’un café, ses boissons, ses en-cas et les prix : il t’aide à choisir.",
+                "de": "Die Tafel nennt den Namen eines Cafés, seine Getränke und Snacks und die Preise: Sie hilft dir beim Auswählen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-large-tea",
+              "question": "How much is a large tea?",
+              "options": [
+                { "optionId": "o1", "text": "£1.90" },
+                { "optionId": "o2", "text": "£3.20" },
+                { "optionId": "o3", "text": "£2.40" },
+                { "optionId": "o4", "text": "£2.60" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Tea: small £1.90, large £2.40. The price of the large size comes after the word large.",
+                "fr": "Tea: small £1.90, large £2.40. Le prix de la grande taille est après le mot large.",
+                "de": "Tea: small £1.90, large £2.40. Der Preis für die große Größe steht nach dem Wort large."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-sizes",
+              "question": "Which drink has a small and a large size on the board?",
+              "options": [
+                { "optionId": "o1", "text": "White coffee" },
+                { "optionId": "o2", "text": "Hot chocolate" },
+                { "optionId": "o3", "text": "Orange juice" },
+                { "optionId": "o4", "text": "Water" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "White coffee: small £2.60, large £3.20. The other three drinks have one price and no size.",
+                "fr": "White coffee: small £2.60, large £3.20. Les trois autres boissons ont un seul prix, sans taille.",
+                "de": "White coffee: small £2.60, large £3.20. Die anderen drei Getränke haben nur einen Preis und keine Größe."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-budget",
+              "question": "You have £2.00 and you want a snack. What can you buy?",
+              "options": [
+                { "optionId": "o1", "text": "A cheese sandwich" },
+                { "optionId": "o2", "text": "Chocolate cake" },
+                { "optionId": "o3", "text": "Crisps" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Crisps are £1.20. The cake (£2.80) and the sandwich (£3.50) are more than £2.00.",
+                "fr": "Les chips (crisps) coûtent £1.20. Le gâteau (£2.80) et le sandwich (£3.50) coûtent plus de £2.00.",
+                "de": "Die Chips (crisps) kosten £1.20. Der Kuchen (£2.80) und das Sandwich (£3.50) kosten mehr als £2.00."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-special",
+              "statement": "Today’s special is a cheese sandwich and a large tea.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: the special is a cheese sandwich and a small tea, for £4.90.",
+                "fr": "Faux : l’offre du jour est un sandwich au fromage et un petit thé (small tea), à £4.90.",
+                "de": "Falsch: Das Tagesangebot ist ein Käsesandwich und ein kleiner Tee (small tea) für £4.90."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the board from top to bottom. Put the information in the order the board gives it.",
+            "fr": "Lis le tableau de haut en bas. Remets les informations dans l’ordre du tableau.",
+            "de": "Lies die Tafel von oben nach unten. Bring die Informationen in die Reihenfolge der Tafel."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                { "pieceId": "p3", "text": "The price of crisps" },
+                { "pieceId": "p5", "text": "Where you pay" },
+                { "pieceId": "p1", "text": "The price of a hot chocolate" },
+                { "pieceId": "p4", "text": "The price of a sandwich with a tea" },
+                { "pieceId": "p2", "text": "The price of an orange juice" }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "The board starts with Hot drinks, then Cold drinks, Snacks and Today’s special. The last line says where to pay: at the counter.",
+                "fr": "Le tableau commence par Hot drinks, puis Cold drinks, Snacks et Today’s special. La dernière ligne dit où payer : at the counter.",
+                "de": "Die Tafel beginnt mit Hot drinks, dann kommen Cold drinks, Snacks und Today’s special. Die letzte Zeile sagt, wo man bezahlt: at the counter."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 129,
+          "timeLimitS": 195,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-small-coffee",
+              "question": "How much is a small coffee?",
+              "options": [
+                { "optionId": "o1", "text": "£2.90" },
+                { "optionId": "o2", "text": "£2.30" },
+                { "optionId": "o3", "text": "£2.10" },
+                { "optionId": "o4", "text": "£4.50" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "Coffee: small £2.30, large £2.90. £4.50 is the price of the special, with a cake.",
+                "fr": "Coffee: small £2.30, large £2.90. £4.50 est le prix de l’offre du jour, avec un gâteau.",
+                "de": "Coffee: small £2.30, large £2.90. £4.50 ist der Preis des Tagesangebots mit Kuchen."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-snack-price",
+              "question": "Which snack is £3.80?",
+              "options": [
+                { "optionId": "o1", "text": "The carrot cake" },
+                { "optionId": "o2", "text": "The crisps" },
+                { "optionId": "o3", "text": "The ham sandwich" }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Ham sandwich: £3.80. The carrot cake is £2.70 and the crisps are £1.10.",
+                "fr": "Ham sandwich: £3.80. Le carrot cake coûte £2.70 et les chips £1.10.",
+                "de": "Ham sandwich: £3.80. Der Karottenkuchen kostet £2.70 und die Chips kosten £1.10."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-budget",
+              "question": "You have only £2.00. What can you buy?",
+              "options": [
+                { "optionId": "o1", "text": "Crisps" },
+                { "optionId": "o2", "text": "An apple juice" },
+                { "optionId": "o3", "text": "A small coffee" },
+                { "optionId": "o4", "text": "Carrot cake" }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Crisps are £1.10. The juice (£2.10), the small coffee (£2.30) and the cake (£2.70) are more than £2.00.",
+                "fr": "Les chips coûtent £1.10. Le jus (£2.10), le petit café (£2.30) et le gâteau (£2.70) coûtent plus de £2.00.",
+                "de": "Die Chips kosten £1.10. Der Saft (£2.10), der kleine Kaffee (£2.30) und der Kuchen (£2.70) kosten mehr als £2.00."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-special",
+              "question": "What comes with the carrot cake in today’s special?",
+              "options": [
+                { "optionId": "o1", "text": "A large coffee" },
+                { "optionId": "o2", "text": "An apple juice" },
+                { "optionId": "o3", "text": "A ham sandwich" },
+                { "optionId": "o4", "text": "A small coffee" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Today’s special: Carrot cake and a small coffee, for £4.50.",
+                "fr": "Today’s special : Carrot cake and a small coffee, un petit café avec le gâteau, à £4.50.",
+                "de": "Today’s special: Carrot cake and a small coffee, ein kleiner Kaffee zum Kuchen, für £4.50."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-eat-in",
+              "statement": "You can eat in at the Riverside Café.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: Take away only means you cannot eat in.",
+                "fr": "Faux : Take away only veut dire uniquement à emporter. On ne peut pas manger sur place.",
+                "de": "Falsch: Take away only heißt nur zum Mitnehmen. Man kann dort nicht essen."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
