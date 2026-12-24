@@ -143,7 +143,6 @@ test.describe('the all lessons page', () => {
     onboarded,
   }) => {
     const soon = await readPage(onboarded, '?status=soon');
-    expect(soon.total).toBeGreaterThan(0);
     const expected = await readPage(onboarded, open());
 
     // status=soon is no filter of the page any more: it shows the open lessons.
@@ -152,6 +151,11 @@ test.describe('the all lessons page', () => {
     expect(await rowIds(onboarded)).toEqual(inPathOrder(expected.items).map((card) => card.id));
     await expect(rows(onboarded).filter({ hasText: 'Coming soon' })).toHaveCount(0);
     const panel = onboarded.locator('details').filter({ hasText: 'coming soon' });
+    // Once every lesson of the level is written, there is nothing to announce.
+    if (soon.total === 0) {
+      await expect(panel).toHaveCount(0);
+      return;
+    }
     await expect(panel).toContainText(`${soon.total} lesson`);
     await panel.getByText('See breakdown').click();
     for (const [kind, label] of Object.entries(KIND_LABELS)) {
