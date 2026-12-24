@@ -468,7 +468,7 @@ flowchart TB
 
 Each engine gets two e2e jobs, each with its own stack: the specs that play
 lessons, and every other spec. Chromium has a third, `content`, which plays
-every French A1 lesson, and WebKit's `rest` is cut in two. The monitoring check and the API restart run once, in the Chromium
+up to 12 French A1 lessons of each kind, and WebKit's `rest` is cut in two. The monitoring check and the API restart run once, in the Chromium
 `rest` job, after its suite. The gate job carries the required check.
 
 Two of those checks are **subject rejection criteria**, which is why they run

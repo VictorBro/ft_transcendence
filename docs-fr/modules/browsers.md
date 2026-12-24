@@ -52,7 +52,7 @@ d'eux le dit avec un test.skip, jamais en retirant le project.)
 **Dans la CI.** [.github/workflows/e2e.yml](../../.github/workflows/e2e.yml) tourne à chaque pull request
 et à chaque push sur `main`. Sa matrice est `browser: [chromium, firefox, webkit]` × `part:
 [lesson, rest]` : les specs qui jouent des leçons, et toutes les autres (`E2E_PART` dans la config). Une
-troisième partie, `content`, joue toutes les leçons de français A1, sur Chromium seulement. WebKit est
+troisième partie, `content`, joue jusqu'à 12 leçons de français A1 de chaque type, sur Chromium seulement. WebKit est
 le moteur le plus lent, donc son `rest` tourne en deux jobs (`--shard`). Les limites de
 requêtes de l'API sont relevées dans ces jobs, donc aucun test n'attend la minute suivante ; les limites ont
 leurs propres tests dans [apps/api/src/throttler](../../apps/api/src/throttler). Chaque job :
@@ -183,17 +183,18 @@ Celles-ci comptent le plus pour ce module :
 - **WebKit, pas Safari.** Le WebKit de Playwright est le moteur derrière Safari, pas l'app Safari. Ses
   Firefox et Chromium sont aussi des builds de Playwright, pas les navigateurs officiels.
 - **Certains tests tournent seulement sur Chromium.** Sept appels `test.skip` le disent, chacun avec sa raison.
-  Trois d'entre eux sautent tout un groupe (« every French A1 ... lesson »), qui contient un test par
-  leçon française A1 écrite de ce type (les groupes grammaire et functions laissent de côté la leçon
-  que leur test d'une seule leçon joue déjà sur chaque moteur), donc ce groupe grandit avec le contenu :
+  Trois d'entre eux sautent tout un groupe (« French A1 ... lessons »), qui contient un test par leçon
+  pour 12 leçons françaises A1 écrites de ce type au plus (les groupes grammaire et functions laissent
+  de côté la leçon que leur test d'une seule leçon joue déjà sur chaque moteur).
+  `level-complete.spec.ts` joue tout le niveau via l'API :
 
   | Test                                                                                                              | Raison donnée dans le code                                                                                                                                                                                            |
   | ----------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
   | `restart.spec.ts:28` : « an open page reconnects after an API restart, silently »                                 | Deux démarrages de l'API en 15 minutes déclenchent l'alerte `ApiRestarting`, donc un seul moteur la redémarre : « one restart a run, on Chromium ». Le commentaire dit que Firefox et WebKit sont vérifiés à la main. |
   | `lesson.spec.ts:257` : « says when the time ran out while the learner was away »                                  | L'attente est celle du serveur : « Chromium covers the wait ».                                                                                                                                                        |
-  | `lesson.spec.ts:289`, `:409` et `:469` : les groupes « every French A1 grammar / vocabulary / functions lesson » | Les renderers sont déjà testés sur chaque moteur par les tests d'une seule leçon : « Chromium covers the content ».                                                                                                   |
-  | `lesson.spec.ts:371` : « shows the Listen buttons once a French voice is there »                                  | La voix est une fausse voix ajoutée dans la page : « The voice is a stub ».                                                                                                                                           |
-  | `level-complete.spec.ts:40` : « the level complete card starts the next level »                                   | Il joue via l'API, pas via le navigateur : « API play: the engine adds nothing, the rate limit minutes ».                                                                                                             |
+  | `lesson.spec.ts:296`, `:416` et `:476` : les groupes « French A1 grammar / vocabulary / functions lessons » | Les renderers sont déjà testés sur chaque moteur par les tests d'une seule leçon : « Chromium covers the content ».                                                                                                   |
+  | `lesson.spec.ts:378` : « shows the Listen buttons once a French voice is there »                                  | La voix est une fausse voix ajoutée dans la page : « The voice is a stub ».                                                                                                                                           |
+  | `level-complete.spec.ts:40` : « the level complete card starts the next level »                                   | Il joue via l'API, pas via le navigateur : « API play: the engine adds nothing ». Il lui faut aussi la limite de requêtes relevée de ces jobs : un niveau entier, c'est environ 3 000 requêtes.                                                                                                             |
 
 - **Pas de comparaison de captures d'écran.** Les tests vérifient ce qui est à l'écran sur chaque moteur, mais aucun test
   ne compare des captures d'écran entre moteurs.

@@ -27,12 +27,19 @@ const LANG = 'fr';
 const LESSON = 'fr-subject-pronouns';
 const page = (suffix = '', lesson = LESSON) => `/en/learn/${LANG}/lessons/${lesson}${suffix}`;
 
-/** The other French A1 grammar lessons in content/: each plays to its results in the browser too. */
-const OTHER_GRAMMAR = contentLessons(LANG, 'A1', 'grammar').filter((id) => id !== LESSON);
+/**
+ * How many French A1 lessons of a kind play to their results in the browser:
+ * the level has 110. level-complete.spec.ts plays them all through the API.
+ */
+const PLAYED = 12;
+/** Other French A1 grammar lessons in content/, played in the browser too. */
+const OTHER_GRAMMAR = contentLessons(LANG, 'A1', 'grammar')
+  .filter((id) => id !== LESSON)
+  .slice(0, PLAYED);
 /** The French A1 vocabulary lessons (#147), built from their briefs. */
-const VOCABULARY = contentLessons(LANG, 'A1', 'vocabulary');
+const VOCABULARY = contentLessons(LANG, 'A1', 'vocabulary').slice(0, PLAYED);
 /** The French A1 functions lessons (#149). */
-const FUNCTIONS = contentLessons(LANG, 'A1', 'functions');
+const FUNCTIONS = contentLessons(LANG, 'A1', 'functions').slice(0, PLAYED);
 
 /** Opens a lesson page and starts the lesson. */
 async function start(p: Page, lesson = LESSON): Promise<void> {
@@ -283,7 +290,7 @@ test.describe('a grammar lesson', () => {
   });
 });
 
-test.describe('every French A1 grammar lesson', { tag: '@content' }, () => {
+test.describe('French A1 grammar lessons', { tag: '@content' }, () => {
   // The renderers are the same in every engine: lesson.spec's first test
   // covers those, and here each lesson's items and matchers.
   test.skip(({ browserName }) => browserName !== 'chromium', 'Chromium covers the content');
@@ -405,7 +412,7 @@ test.describe('a vocabulary lesson with a voice', () => {
   });
 });
 
-test.describe('every French A1 vocabulary lesson', { tag: '@content' }, () => {
+test.describe('French A1 vocabulary lessons', { tag: '@content' }, () => {
   test.skip(({ browserName }) => browserName !== 'chromium', 'Chromium covers the content');
   test.describe.configure({ timeout: 240_000 });
 
@@ -465,7 +472,7 @@ test.describe('a functions lesson', () => {
   });
 });
 
-test.describe('every French A1 functions lesson', { tag: '@content' }, () => {
+test.describe('French A1 functions lessons', { tag: '@content' }, () => {
   test.skip(({ browserName }) => browserName !== 'chromium', 'Chromium covers the content');
   test.describe.configure({ timeout: 240_000 });
 

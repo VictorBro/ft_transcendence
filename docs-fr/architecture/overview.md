@@ -467,7 +467,7 @@ flowchart TB
 ```
 
 Chaque moteur a deux jobs e2e, chacun avec sa propre stack : les specs qui jouent des leçons, et
-toutes les autres. Chromium en a un troisième, `content`, qui joue toutes les leçons de français A1, et le `rest` de WebKit est coupé en deux. La vérif du monitoring et le passage avec redémarrage de l'API tournent une seule fois, dans le job Chromium
+toutes les autres. Chromium en a un troisième, `content`, qui joue jusqu'à 12 leçons de français A1 de chaque type, et le `rest` de WebKit est coupé en deux. La vérif du monitoring et le passage avec redémarrage de l'API tournent une seule fois, dans le job Chromium
 `rest`, après sa suite. Le job gate porte le check obligatoire.
 
 Deux de ces checks sont des **critères de rejet du sujet**, c'est pourquoi ils tournent

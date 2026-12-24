@@ -51,7 +51,7 @@ dropping the project."
 **In CI.** [.github/workflows/e2e.yml](../../.github/workflows/e2e.yml) runs on every pull request
 and on every push to `main`. Its matrix is `browser: [chromium, firefox, webkit]` × `part:
 [lesson, rest]`: the specs that play lessons, and every other spec (`E2E_PART` in the config). A third
-part, `content`, plays every French A1 lesson, on Chromium only. WebKit is the slowest engine, so its `rest`
+part, `content`, plays up to 12 French A1 lessons of each kind, on Chromium only. WebKit is the slowest engine, so its `rest`
 runs as two jobs (`--shard`). The API's rate limits are raised in
 these jobs, so no test waits for the next minute; the limits have their own tests in
 [apps/api/src/throttler](../../apps/api/src/throttler). Each job:
@@ -180,17 +180,18 @@ These ones matter most for this module:
 - **WebKit, not Safari.** Playwright's WebKit is the engine behind Safari, not the Safari app. Its
   Firefox and Chromium are Playwright builds too, not the branded browsers.
 - **Some tests run on Chromium only.** Seven `test.skip` calls say so, each with its reason.
-  Three of them skip a whole group ("every French A1 ... lesson"), which holds one test per
-  written French A1 lesson of that kind (the grammar and functions groups leave out the lesson
-  their single-lesson test already plays on every engine), so that group grows with the content:
+  Three of them skip a whole group ("French A1 ... lessons"), which holds one test per lesson for
+  up to 12 written French A1 lessons of that kind (the grammar and functions groups leave out the
+  lesson their single-lesson test already plays on every engine). `level-complete.spec.ts` plays
+  the whole level through the API:
 
   | Test | Reason given in the code |
   | --- | --- |
   | `restart.spec.ts:28`: "an open page reconnects after an API restart, silently" | Two API starts in 15 minutes fire the `ApiRestarting` alert, so one engine restarts it: "one restart a run, on Chromium". The comment says Firefox and WebKit are checked by hand. |
   | `lesson.spec.ts:257`: "says when the time ran out while the learner was away" | The wait is the server's: "Chromium covers the wait". |
-  | `lesson.spec.ts:289`, `:409` and `:469`: the groups "every French A1 grammar / vocabulary / functions lesson" | The renderers are already tested on every engine by the single-lesson tests: "Chromium covers the content". |
-  | `lesson.spec.ts:371`: "shows the Listen buttons once a French voice is there" | The voice is a fake one put into the page: "The voice is a stub". |
-  | `level-complete.spec.ts:40`: "the level complete card starts the next level" | It plays through the API, not the browser: "API play: the engine adds nothing, the rate limit minutes". |
+  | `lesson.spec.ts:296`, `:416` and `:476`: the groups "French A1 grammar / vocabulary / functions lessons" | The renderers are already tested on every engine by the single-lesson tests: "Chromium covers the content". |
+  | `lesson.spec.ts:378`: "shows the Listen buttons once a French voice is there" | The voice is a fake one put into the page: "The voice is a stub". |
+  | `level-complete.spec.ts:40`: "the level complete card starts the next level" | It plays through the API, not the browser: "API play: the engine adds nothing". It also needs the raised rate limit of these jobs: a whole level is some 3,000 requests. |
 
 - **No screenshot comparison.** The tests check what is on screen on each engine, but no test
   compares screenshots between engines.

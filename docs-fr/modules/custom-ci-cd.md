@@ -345,7 +345,7 @@ l'explique.
 5. **Une suite navigateur qui tient dans le temps.** Trois navigateurs, chacun contre sa propre
    stack de production. Le `--shard` de Playwright coupe selon le nombre de tests, ce qui mettait presque
    tous les tests lents dans une moitié, donc seul le `rest` de WebKit, où il coupe bien, l'utilise. On coupe plutôt selon ce que font les specs (`E2E_PART` : celles
-   qui jouent des leçons, le reste, et sur Chromium toutes les leçons de français A1 ; voir
+   qui jouent des leçons, le reste, et sur Chromium jusqu'à 12 leçons de français A1 de chaque type ; voir
    [`e2e/playwright.config.ts`](../../e2e/playwright.config.ts)). Les jobs relèvent les limites de requêtes
    de l'API, sinon la suite passe l'essentiel de son temps à attendre la minute suivante. Avec les limites par défaut :
    `POST /auth/signup` et `POST /auth/login` ont une limite de requêtes par adresse, et chaque

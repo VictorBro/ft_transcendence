@@ -40,7 +40,7 @@ const list = (params = '') => `${course}/lessons${params}`;
 
 /** The playable kinds of French A1: grammar (#146), vocabulary (#147), functions (#149). */
 const KINDS = ['grammar', 'vocabulary', 'functions'] as const;
-/** Reading (#148) plays on French A2: A1 has no reading lesson ready. */
+/** Reading (#148) plays on French A2, on a level of its own. */
 const READING_LEVEL = 'A2';
 
 /**
