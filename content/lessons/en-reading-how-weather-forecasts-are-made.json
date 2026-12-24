@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 2,
+  "id": "en-reading-how-weather-forecasts-are-made",
+  "lang": "en",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Seven times out of ten: reading an article on how forecasts are made",
+  "objective": {
+    "en": "Read a science article on weather forecasting and explain how computer models work, what a 70 per cent chance of rain means and why reliability falls further ahead.",
+    "fr": "Lire un article scientifique sur les prévisions météo et expliquer comment fonctionnent les modèles, ce que signifie 70 % de risque de pluie et pourquoi la fiabilité baisse avec le temps.",
+    "de": "Einen Wissenschaftsartikel über Wettervorhersagen lesen und erklären, wie Computermodelle arbeiten, was 70 Prozent Regenwahrscheinlichkeit heißt und warum die Verlässlichkeit mit der Zeit abnimmt."
+  },
+  "estimatedMinutes": 12,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:41:27.919Z",
+    "inputHashes": {
+      "outline": "e4f145c81ed01ebb0831c5b9a4078c1e7e4d5932269772dd3eba3af5f6a8fcce",
+      "brief": "346dd4466cdb98582fd1132100302f709f68caaf020b4aa870a7c913e7fe0f69"
+    }
+  },
+  "kind": "reading",
+  "theme": "weather",
+  "genre": "article",
+  "documents": [
+    {
+      "documentId": "main",
+      "title": "Why tomorrow is easier than next Tuesday",
+      "meta": ["By Helen Marsh"],
+      "paragraphs": [
+        "Few scientific predictions are tested as publicly as the weather forecast. When it is right, nobody notices; when it is wrong, everybody has a story about a ruined barbecue. Yet most complaints rest on a misunderstanding of what a forecast is and how it is produced.",
+        "The process begins with measurement. Satellites, aircraft, ships, balloons and ground stations supply millions of observations a day, which are blended with the computer’s own most recent forecast to give the best available picture of the atmosphere at a single moment. Forecasters call this picture the initial conditions. It is never perfect: direct measurements are scarce over the oceans, and every instrument has its margin of error.",
+        "A conventional model does not look for similar days in the archives, as many people suppose. It divides the atmosphere into a three-dimensional grid of boxes, each perhaps ten kilometres across, and applies the laws of physics to every one, calculating how heat, moisture and air will move over the next few minutes. The result becomes the starting point for the next calculation, and so on, step by step, until the computer has reached next week. Anything smaller than a box, such as a single shower cloud, cannot be represented directly; its effects have to be estimated. Newer systems based on artificial intelligence do learn from past weather, but they too need an accurate starting picture.",
+        "Here lies the difficulty. The atmosphere is chaotic: tiny differences at the start grow until they dominate the outcome. The meteorologist Edward Lorenz discovered this in 1961, when he re-entered a number in a simple weather simulation, rounded from six decimal places to three. The new run followed the old one for a while, then began to diverge. Better computers and better data have extended the useful range of forecasts by roughly a day per decade, but they cannot abolish the problem. Beyond about two weeks, detailed day-by-day forecasting is thought to be impossible, however powerful the machine.",
+        "Forecasters’ answer is to run the model not once but dozens of times, altering the initial conditions slightly each time. This set of forecasts is known as an ensemble. If nearly all its members agree, confidence is high; if they scatter, the forecaster knows that the situation is unpredictable. The spread usually widens with lead time, the gap between issuing a forecast and the weather it describes, which is why tomorrow’s forecast deserves more trust than next Tuesday’s.",
+        "The ensemble also explains the percentages on your phone. A 70 per cent chance of rain does not mean that it will rain for 70 per cent of the day, or over 70 per cent of the region. It means that in seven out of ten situations like this one, rain would fall at your location during the period in question. A dry afternoon does not therefore prove the forecast wrong; three times in ten, that is exactly what should happen. The fair test is to collect all the days given 70 per cent and count. If it rained on about seven in ten of them, the forecasts were well calibrated."
+      ],
+      "highlights": [
+        { "keywordId": "initial-conditions", "text": "initial conditions" },
+        { "keywordId": "grid", "text": "grid" },
+        { "keywordId": "diverge", "text": "diverge" },
+        { "keywordId": "ensemble", "text": "ensemble" },
+        { "keywordId": "lead-time", "text": "lead time" },
+        { "keywordId": "well-calibrated", "text": "well calibrated" }
+      ]
+    },
+    {
+      "documentId": "exam",
+      "title": "The forecast that only looks two hours ahead",
+      "meta": ["By Daniel Okoro"],
+      "paragraphs": [
+        "Your rain app claims that a shower will reach your street in twenty minutes, and it is often right. The technique behind it is called nowcasting, and in its simplest form it involves surprisingly little physics.",
+        "Radar stations scan the sky every few minutes and record where rain is falling. Software compares the latest images, works out how fast and in which direction the rain is travelling, and assumes that it will carry on in the same way. A full computer model, by contrast, needs hours to gather its data and complete its calculations, so its picture of the present is already slightly out of date when it is published.",
+        "The weakness lies in that assumption. Showers are born, grow and die, often within an hour, and a radar image cannot show a cloud that has not yet formed. After about two hours, the simple method has usually lost its advantage, and the physics-based model takes the lead.",
+        "Many weather services therefore blend the two, relying on radar at first and gradually giving the model more weight. Some also attach a probability to their predictions. If your app gives a 30 per cent chance of rain at four o’clock and you get soaked, resist the temptation to delete it: on three such occasions in ten, you should expect to get wet. Delete it only if, over many months, its thirties turn out to behave like sixties."
+      ],
+      "highlights": []
+    }
+  ],
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "exercise",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "flashcards",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Turn each card to learn the key words of the text.",
+            "fr": "Retourne chaque carte pour découvrir les mots clés du texte.",
+            "de": "Dreh jede Karte um und lerne die Schlüsselwörter des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_flashcards",
+              "itemId": "cards",
+              "keywordIds": [
+                "initial-conditions",
+                "grid",
+                "diverge",
+                "ensemble",
+                "lead-time",
+                "well-calibrated"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "matching",
+          "estimatedDurationS": 60,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each key word with its meaning.",
+            "fr": "Associe chaque mot clé à son sens.",
+            "de": "Ordne jedem Schlüsselwort seine Bedeutung zu."
+          },
+          "items": [
+            {
+              "type": "reading_keyword_matching",
+              "itemId": "matching",
+              "keywordIds": [
+                "initial-conditions",
+                "grid",
+                "diverge",
+                "ensemble",
+                "lead-time",
+                "well-calibrated"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skim",
+      "stage": "skim",
+      "role": "exercise",
+      "label": { "en": "Skim", "fr": "Survol", "de": "Überfliegen" },
+      "pages": [
+        {
+          "pageId": "skim",
+          "estimatedDurationS": 235,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Look over the document quickly. When the time is up it is put away; then answer the question.",
+            "fr": "Parcours rapidement le document. À la fin du temps, il disparaît ; réponds ensuite à la question.",
+            "de": "Überfliege das Dokument. Wenn die Zeit um ist, verschwindet es; beantworte dann die Frage."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "skim-document",
+              "documentId": "main",
+              "view": "skim",
+              "skimSeconds": 215
+            },
+            {
+              "type": "reading_skim_choice",
+              "itemId": "skim-question",
+              "focus": "purpose",
+              "question": "What is the writer’s main purpose in this article?",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "To argue that forecasters should stop publishing percentages"
+                },
+                {
+                  "optionId": "o2",
+                  "text": "To show how forecasts are produced and how to interpret them"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "To tell the life story of a scientist who changed meteorology"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "To warn readers that modern forecasts are mostly guesswork"
+                }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The first paragraph blames a misunderstanding of what a forecast is and how it is produced; the rest clears it up. Lorenz is only one example, and the percentages are defended.",
+                "fr": "Le premier paragraphe parle d’un malentendu (a misunderstanding) sur ce qu’est une prévision ; la suite le dissipe. Lorenz n’est qu’un exemple, et les pourcentages sont défendus.",
+                "de": "Der erste Absatz nennt ein Missverständnis (a misunderstanding) darüber, was eine Vorhersage ist; der Rest klärt es auf. Lorenz ist nur ein Beispiel, und die Prozentwerte werden verteidigt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "stage": "detail",
+      "role": "exercise",
+      "label": { "en": "Detail", "fr": "Détails", "de": "Details" },
+      "pages": [
+        {
+          "pageId": "detail",
+          "estimatedDurationS": 120,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read the document carefully and answer the questions.",
+            "fr": "Lis le document attentivement et réponds aux questions.",
+            "de": "Lies das Dokument genau und beantworte die Fragen."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "detail-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-model",
+              "question": "How does a conventional model arrive at next week’s weather?",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "By finding past days that resemble today and seeing what followed"
+                },
+                {
+                  "optionId": "o2",
+                  "text": "By calculating next week’s conditions directly in a single operation"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "By moving forward in short steps, each based on the previous result"
+                },
+                {
+                  "optionId": "o4",
+                  "text": "By averaging the observations sent in by satellites and ground stations"
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "The model calculates the next few minutes, and the result becomes the starting point for the next calculation, step by step. The article says it does not look for similar days in the archives.",
+                "fr": "Le modèle calcule les minutes qui suivent, puis the result becomes the starting point for the next calculation, pas à pas. Selon l’article, il ne cherche pas de jours semblables dans les archives.",
+                "de": "Das Modell berechnet die nächsten Minuten, dann gilt: the result becomes the starting point for the next calculation, Schritt für Schritt. Laut Artikel sucht es nicht nach ähnlichen Tagen im Archiv."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-further",
+              "question": "Why do forecasts become less reliable further ahead?",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Small errors in the starting picture grow as time goes on."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "The boxes in the model become larger with each calculation."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Computers are too slow to calculate more than a few days."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Observations from the oceans arrive too late to be used."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "The starting picture is never perfect, and in a chaotic atmosphere tiny differences at the start grow until they dominate the outcome. More powerful computers cannot abolish the problem.",
+                "fr": "L’image de départ n’est jamais parfaite et, dans une atmosphère chaotique, tiny differences at the start grow until they dominate the outcome. Des ordinateurs plus puissants ne suppriment pas le problème.",
+                "de": "Das Anfangsbild ist nie perfekt, und in einer chaotischen Atmosphäre gilt: tiny differences at the start grow until they dominate the outcome. Auch stärkere Computer beseitigen das Problem nicht."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "q-percent",
+              "question": "What does a 70 per cent chance of rain mean, according to the article?",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Rain is expected over about 70 per cent of the region."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Seven out of ten forecasters believe that it will rain."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Rain is expected to last for about 70 per cent of the day."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "In seven out of ten such situations, it would rain where you are."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The figure is about how often rain would fall at your location in situations like this one. The article expressly rejects the readings about the day and the region, and never mentions a vote among forecasters.",
+                "fr": "Le chiffre dit à quelle fréquence il pleuvrait at your location dans des situations semblables. L’article rejette les lectures sur la durée et la région, et ne parle jamais d’un vote des prévisionnistes.",
+                "de": "Die Zahl sagt, wie oft es in ähnlichen Situationen at your location regnen würde. Der Artikel weist die Deutungen zu Dauer und Region zurück und erwähnt keine Abstimmung unter Meteorologen."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "q-dry",
+              "statement": "One dry afternoon is enough to prove that a forecast of a 70 per cent chance of rain was wrong.",
+              "answer": "false",
+              "answerExplanation": {
+                "en": "False: three times in ten, a dry afternoon is exactly what should happen. Only a count over many such days is a fair test.",
+                "fr": "Faux : three times in ten, un après-midi sec est exactement ce qui doit arriver. Seul un décompte sur beaucoup de jours semblables est un test équitable.",
+                "de": "Falsch: three times in ten ist ein trockener Nachmittag genau das, was passieren sollte. Fair prüfen lässt sich das nur, indem man viele solche Tage auszählt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "stage": "structure",
+      "role": "exercise",
+      "label": { "en": "Structure", "fr": "Structure", "de": "Aufbau" },
+      "pages": [
+        {
+          "pageId": "structure",
+          "estimatedDurationS": 75,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the information in the order the text gives it.",
+            "fr": "Remets les informations dans l’ordre du texte.",
+            "de": "Bring die Informationen in die Reihenfolge des Textes."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "structure-document",
+              "documentId": "main",
+              "view": "open",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_order",
+              "itemId": "order",
+              "pieces": [
+                {
+                  "pieceId": "p4",
+                  "text": "Running the model many times shows how confident forecasters can be."
+                },
+                { "pieceId": "p2", "text": "The laws of physics are applied to each box of air." },
+                {
+                  "pieceId": "p5",
+                  "text": "Counting rainy days reveals whether the percentages can be trusted."
+                },
+                {
+                  "pieceId": "p1",
+                  "text": "Observations are combined into a picture of the atmosphere."
+                },
+                { "pieceId": "p3", "text": "A rounded number reveals how small differences grow." }
+              ],
+              "acceptedOrders": [["p1", "p2", "p3", "p4", "p5"]],
+              "answerExplanation": {
+                "en": "The article follows the making of a forecast: measurement, then the model. It then turns to the problem (Lorenz and chaos), the response (the ensemble) and finally the meaning of the percentages.",
+                "fr": "L’article suit la fabrication d’une prévision : les mesures, puis le modèle. Il passe ensuite au problème (Lorenz et le chaos), à la réponse (the ensemble) et enfin au sens des pourcentages.",
+                "de": "Der Artikel folgt der Entstehung einer Vorhersage: erst die Messungen, dann das Modell. Danach kommen das Problem (Lorenz und das Chaos), die Antwort (the ensemble) und zuletzt die Bedeutung der Prozentwerte."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam",
+          "estimatedDurationS": 199,
+          "timeLimitS": 300,
+          "instructions": {
+            "en": "Read the new document and answer the questions. No help this time.",
+            "fr": "Lis le nouveau document et réponds aux questions. Cette fois, sans aide.",
+            "de": "Lies das neue Dokument und beantworte die Fragen. Diesmal ohne Hilfe."
+          },
+          "items": [
+            {
+              "type": "reading_document",
+              "itemId": "exam-document",
+              "documentId": "exam",
+              "view": "exam",
+              "skimSeconds": null
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-method",
+              "question": "How does the simplest form of nowcasting predict rain?",
+              "options": [
+                { "optionId": "o1", "text": "By applying the laws of physics to each cloud" },
+                {
+                  "optionId": "o2",
+                  "text": "By projecting the recent movement of rain into the near future"
+                },
+                {
+                  "optionId": "o3",
+                  "text": "By comparing today’s radar images with those of past years"
+                },
+                { "optionId": "o4", "text": "By averaging the results of several computer models" }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The software works out the speed and direction of the rain and assumes that it will carry on in the same way. The images compared are the latest ones, not old ones.",
+                "fr": "Le logiciel calcule la vitesse et la direction de la pluie et assumes that it will carry on in the same way. Il compare les images les plus récentes, pas des images anciennes.",
+                "de": "Die Software berechnet Tempo und Richtung des Regens und assumes that it will carry on in the same way. Verglichen werden die neuesten Bilder, keine alten."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-model",
+              "question": "According to the article, what puts a full computer model at a disadvantage in the very short term?",
+              "options": [
+                { "optionId": "o1", "text": "It assumes that showers never change." },
+                { "optionId": "o2", "text": "It ignores the direction in which rain is moving." },
+                { "optionId": "o3", "text": "It can only be used for forecasts of several weeks." },
+                { "optionId": "o4", "text": "Its information is no longer fresh when it appears." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "Gathering data and calculating take hours, so its picture of the present is already slightly out of date when it is published. It is the radar method that assumes nothing will change.",
+                "fr": "La collecte des données et les calculs prennent des heures : l’image du présent est déjà slightly out of date à la publication. C’est la méthode radar qui suppose que rien ne change.",
+                "de": "Datensammlung und Berechnung dauern Stunden, daher ist das Bild der Gegenwart bei der Veröffentlichung schon slightly out of date. Es ist die Radarmethode, die annimmt, dass sich nichts ändert."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-weakness",
+              "question": "Why does the simple radar method lose its advantage after about two hours?",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "It takes no account of showers forming or dying out."
+                },
+                { "optionId": "o2", "text": "Radar stations scan the sky only once an hour." },
+                {
+                  "optionId": "o3",
+                  "text": "The software cannot work out how fast rain is travelling."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Weather services stop recording where rain is falling."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Showers are born, grow and die, often within an hour, but the method assumes that the rain it sees will simply carry on. Radar scans every few minutes, and the software does work out the speed.",
+                "fr": "Showers are born, grow and die, souvent en moins d’une heure, mais la méthode suppose que la pluie visible va continuer. Le radar balaie le ciel à quelques minutes d’intervalle et le logiciel calcule bien la vitesse.",
+                "de": "Showers are born, grow and die, oft binnen einer Stunde, doch die Methode nimmt an, dass der sichtbare Regen einfach weiterzieht. Das Radar misst alle paar Minuten, und die Software berechnet das Tempo durchaus."
+              }
+            },
+            {
+              "type": "reading_true_false",
+              "itemId": "x-blend",
+              "statement": "Services that combine the two methods rely more on the model the further ahead they look.",
+              "answer": "true",
+              "answerExplanation": {
+                "en": "True: they rely on radar at first and gradually give the model more weight.",
+                "fr": "Vrai : ils s’appuient d’abord sur le radar, puis donnent peu à peu plus de poids au modèle (gradually giving the model more weight).",
+                "de": "Richtig: Sie stützen sich zuerst auf das Radar und geben dem Modell nach und nach mehr Gewicht (gradually giving the model more weight)."
+              }
+            },
+            {
+              "type": "reading_choice",
+              "itemId": "x-delete",
+              "question": "What would be a good reason to delete the app, in the writer’s view?",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "You get soaked once after it gives a 30 per cent chance of rain."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "It rains on about three in ten of the occasions given 30 per cent."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "It rains on about six in ten of the occasions given 30 per cent."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "It gives a probability instead of a definite yes or no."
+                }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Its thirties would then behave like sixties: the percentages would not match reality over many months. Three in ten is exactly what 30 per cent promises, and one soaking proves nothing.",
+                "fr": "Its thirties behave like sixties : les pourcentages ne correspondraient pas à la réalité sur plusieurs mois. Trois fois sur dix, c’est ce que promet 30 %, et une seule averse ne prouve rien.",
+                "de": "Its thirties behave like sixties: Die Prozentwerte würden über viele Monate nicht zur Wirklichkeit passen. Drei von zehn ist genau das, was 30 Prozent verspricht, und einmal nass werden beweist nichts."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

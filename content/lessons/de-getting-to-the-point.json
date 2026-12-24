@@ -1,0 +1,1631 @@
+{
+  "schemaVersion": 2,
+  "id": "de-getting-to-the-point",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Auf den Punkt kommen",
+  "objective": {
+    "en": "Sum up a long train of thought in a few words, stress what matters most, and politely ask someone to get to the point.",
+    "fr": "Résumer un long raisonnement en peu de mots, souligner l’essentiel et demander poliment à quelqu’un d’en venir au fait.",
+    "de": "Lange Gedankengänge knapp bündeln, das Wesentliche betonen und höflich nachfragen, worauf jemand hinauswill."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:16:10.252Z",
+    "inputHashes": {
+      "outline": "219a79f9cd97edf4302170a54b2a87949df6a9e7d2ef3f9d70b203e059f0ef50",
+      "brief": "545fc1506a41eb9c50a63c01d0c39b681a8b274942c4655612b67a1af5032678"
+    }
+  },
+  "kind": "functions",
+  "theme": "language",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["kernaussage", "wesentliche", "abschweifen", "praegnant"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "fasse-mich-kurz",
+                "worauf-hinaus",
+                "um-es-kurz",
+                "springender-punkt",
+                "worauf-ankommt",
+                "unterm-strich",
+                "im-kern"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "chefin",
+                  "text": "Herr Demir, Sie wollten mit mir über die neue Website sprechen?",
+                  "translation": {
+                    "en": "Mr Demir, you wanted to talk to me about the new website?",
+                    "fr": "Monsieur Demir, vous vouliez me parler du nouveau site web ?"
+                  },
+                  "note": {
+                    "en": "A statement with rising intonation works as a question here.",
+                    "fr": "Une affirmation à l’intonation montante sert ici de question.",
+                    "de": "Ein Aussagesatz mit steigender Intonation dient hier als Frage."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "projektleiter",
+                  "text": "Ja. Ich weiß, Sie haben gleich den nächsten Termin. Ich fasse mich kurz.",
+                  "translation": {
+                    "en": "Yes. I know you have your next appointment in a moment. I’ll keep it brief.",
+                    "fr": "Oui. Je sais que vous avez un autre rendez-vous tout de suite. Je serai bref."
+                  },
+                  "note": {
+                    "en": "He shows consideration for her time before he starts.",
+                    "fr": "Il montre qu’il tient compte de son temps avant de commencer.",
+                    "de": "Er nimmt Rücksicht auf ihre Zeit, bevor er anfängt."
+                  },
+                  "expressionIds": ["fasse-mich-kurz"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "chefin",
+                  "text": "Gern. Wie ist denn der Stand?",
+                  "translation": {
+                    "en": "Please do. So where do things stand?",
+                    "fr": "Volontiers. Alors, où en est-on ?"
+                  },
+                  "note": {
+                    "en": "der Stand is the current state of a project.",
+                    "fr": "der Stand désigne l’état d’avancement d’un projet.",
+                    "de": "Der Stand ist die aktuelle Lage eines Projekts."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "projektleiter",
+                  "text": "Also, erst war der Designer krank, dann fehlten die Fotos, und letzte Woche kamen auch noch neue Wünsche aus dem Vertrieb …",
+                  "translation": {
+                    "en": "Well, first the designer was ill, then the photos were missing, and last week there were new requests from the sales department too …",
+                    "fr": "Eh bien, d’abord le graphiste était malade, ensuite il manquait les photos, et la semaine dernière le service commercial a encore eu de nouvelles demandes …"
+                  },
+                  "note": {
+                    "en": "He lists details instead of naming the result: that is abschweifen.",
+                    "fr": "Il énumère des détails au lieu de donner le résultat : c’est cela, abschweifen.",
+                    "de": "Er zählt Details auf, statt das Ergebnis zu nennen: Er schweift ab."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "chefin",
+                  "text": "Moment, Sie schweifen ab. Worauf wollen Sie hinaus?",
+                  "translation": {
+                    "en": "Just a moment, you’re digressing. What are you getting at?",
+                    "fr": "Un instant, vous vous écartez du sujet. Où voulez-vous en venir ?"
+                  },
+                  "note": {
+                    "en": "She interrupts and asks for the point. Sie schweifen ab is quite direct; a boss can say it more easily than an employee.",
+                    "fr": "Elle l’interrompt et demande l’essentiel. Sie schweifen ab est assez direct ; une supérieure peut le dire plus facilement qu’un employé.",
+                    "de": "Sie unterbricht und fragt nach dem Kern. Sie schweifen ab ist recht direkt; eine Chefin kann es leichter sagen als ein Mitarbeiter."
+                  },
+                  "expressionIds": ["worauf-hinaus"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "projektleiter",
+                  "text": "Sie haben recht. Um es kurz zu machen: Wir sind zu spät dran.",
+                  "translation": {
+                    "en": "You’re right. To cut a long story short: we’re running late.",
+                    "fr": "Vous avez raison. Pour faire court : nous sommes en retard."
+                  },
+                  "note": {
+                    "en": "After the colon comes a complete main clause, which starts with a capital letter.",
+                    "fr": "Après les deux-points vient une phrase principale complète, qui commence par une majuscule.",
+                    "de": "Nach dem Doppelpunkt folgt ein vollständiger Hauptsatz, der großgeschrieben beginnt."
+                  },
+                  "expressionIds": ["um-es-kurz"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "chefin",
+                  "text": "Und woran liegt das? Fehlt uns das Personal?",
+                  "translation": {
+                    "en": "And what is the reason? Are we short of staff?",
+                    "fr": "Et à quoi est-ce dû ? Manquons-nous de personnel ?"
+                  },
+                  "note": {
+                    "en": "Woran liegt das? asks for the cause.",
+                    "fr": "Woran liegt das? demande la cause.",
+                    "de": "Woran liegt das? fragt nach der Ursache."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "projektleiter",
+                  "text": "Nein. Der springende Punkt ist das Geld. Für die neuen Wünsche gibt es kein Budget.",
+                  "translation": {
+                    "en": "No. The crucial point is the money. There is no budget for the new requests.",
+                    "fr": "Non. Le point crucial, c’est l’argent. Il n’y a pas de budget pour les nouvelles demandes."
+                  },
+                  "note": {
+                    "en": "He names the deciding factor first and explains it afterwards.",
+                    "fr": "Il nomme d’abord le facteur décisif, puis il l’explique.",
+                    "de": "Er nennt zuerst den entscheidenden Faktor und erklärt ihn danach."
+                  },
+                  "expressionIds": ["springender-punkt"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "chefin",
+                  "text": "Ich verstehe. Im Kern geht es um die Frage, wer die Änderungen bezahlt.",
+                  "translation": {
+                    "en": "I see. Essentially, it’s about the question of who pays for the changes.",
+                    "fr": "Je comprends. Au fond, il s’agit de savoir qui paie les modifications."
+                  },
+                  "note": {
+                    "en": "She sums up what she has heard in one sentence.",
+                    "fr": "Elle résume en une phrase ce qu’elle a entendu.",
+                    "de": "Sie fasst das Gehörte in einem Satz zusammen."
+                  },
+                  "expressionIds": ["im-kern"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "projektleiter",
+                  "text": "Genau. Eine Agentur wäre schneller. Sie kostet zwar mehr, aber unterm Strich lohnt es sich.",
+                  "translation": {
+                    "en": "Exactly. An agency would be quicker. It does cost more, but all things considered it’s worth it.",
+                    "fr": "Exactement. Une agence serait plus rapide. Elle coûte certes plus cher, mais au bout du compte, cela en vaut la peine."
+                  },
+                  "note": {
+                    "en": "zwar … aber weighs both sides; unterm Strich gives the balance.",
+                    "fr": "zwar … aber pèse les deux côtés ; unterm Strich donne le bilan.",
+                    "de": "zwar … aber wägt beide Seiten ab; unterm Strich zieht die Bilanz."
+                  },
+                  "expressionIds": ["unterm-strich"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "chefin",
+                  "text": "Einverstanden. Worauf es mir ankommt, ist Verlässlichkeit: Der neue Termin muss halten.",
+                  "translation": {
+                    "en": "Agreed. What matters to me is reliability: the new date must hold.",
+                    "fr": "D’accord. Ce qui compte pour moi, c’est la fiabilité : la nouvelle date doit être tenue."
+                  },
+                  "note": {
+                    "en": "The most important word, Verlässlichkeit, stands after ist and carries the stress.",
+                    "fr": "Le mot le plus important, Verlässlichkeit, vient après ist et porte l’accent.",
+                    "de": "Das wichtigste Wort, Verlässlichkeit, steht nach ist und wird betont."
+                  },
+                  "expressionIds": ["worauf-ankommt"]
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "projektleiter",
+                  "text": "Das kann ich Ihnen zusagen. Den genauen Zeitplan bekommen Sie morgen.",
+                  "translation": {
+                    "en": "I can promise you that. You’ll get the exact schedule tomorrow.",
+                    "fr": "Je peux vous le garantir. Vous aurez le calendrier précis demain."
+                  },
+                  "note": {
+                    "en": "etwas zusagen means to make a firm promise.",
+                    "fr": "etwas zusagen signifie s’engager fermement.",
+                    "de": "Etwas zusagen heißt, etwas fest zu versprechen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "fasse-mich-kurz",
+                  "answerExplanation": {
+                    "en": "sich kurz fassen means to speak or write briefly.",
+                    "fr": "sich kurz fassen signifie parler ou écrire brièvement.",
+                    "de": "Sich kurz fassen heißt, mit wenigen Worten zu sprechen oder zu schreiben."
+                  }
+                },
+                {
+                  "id": "worauf-hinaus",
+                  "answerExplanation": {
+                    "en": "auf etwas hinauswollen means to be aiming at a particular point.",
+                    "fr": "auf etwas hinauswollen signifie vouloir en venir à quelque chose.",
+                    "de": "Auf etwas hinauswollen heißt, ein bestimmtes Ziel mit seinen Worten zu verfolgen."
+                  }
+                },
+                {
+                  "id": "um-es-kurz",
+                  "answerExplanation": {
+                    "en": "Skips the details and leads straight to the result.",
+                    "fr": "Passe sur les détails et mène droit au résultat.",
+                    "de": "Überspringt die Details und führt direkt zum Ergebnis."
+                  }
+                },
+                {
+                  "id": "springender-punkt",
+                  "answerExplanation": {
+                    "en": "The springende Punkt is the thing on which everything depends.",
+                    "fr": "Le springende Punkt est l’élément dont tout dépend.",
+                    "de": "Der springende Punkt ist das, wovon alles abhängt."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "worauf-ankommt",
+                  "answerExplanation": {
+                    "en": "mir shows that it is the speaker’s own priority.",
+                    "fr": "mir montre qu’il s’agit de la priorité de la personne qui parle.",
+                    "de": "Mir zeigt, dass es um die Priorität der sprechenden Person geht."
+                  }
+                },
+                {
+                  "id": "unterm-strich",
+                  "answerExplanation": {
+                    "en": "The image is a sum: the result stands below the line.",
+                    "fr": "L’image est celle d’une addition : le résultat figure sous le trait.",
+                    "de": "Das Bild ist eine Rechnung: Das Ergebnis steht unter dem Strich."
+                  }
+                },
+                {
+                  "id": "im-kern",
+                  "answerExplanation": {
+                    "en": "der Kern is the core: the expression names the central topic.",
+                    "fr": "der Kern est le noyau : l’expression nomme le sujet central.",
+                    "de": "Der Kern ist das Innerste: Der Ausdruck nennt das zentrale Thema."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "kernaussage",
+                  "answerExplanation": {
+                    "en": "der Kern (core) + die Aussage (statement).",
+                    "fr": "der Kern (le noyau) + die Aussage (l’affirmation).",
+                    "de": "Der Kern + die Aussage: die zentrale Aussage."
+                  }
+                },
+                {
+                  "id": "wesentliche",
+                  "answerExplanation": {
+                    "en": "From the adjective wesentlich, essential.",
+                    "fr": "De l’adjectif wesentlich, essentiel.",
+                    "de": "Vom Adjektiv wesentlich, also sehr wichtig."
+                  }
+                },
+                {
+                  "id": "abschweifen",
+                  "answerExplanation": {
+                    "en": "Whoever digresses moves away (ab) from the topic.",
+                    "fr": "Celui qui digresse s’éloigne (ab) du sujet.",
+                    "de": "Wer abschweift, entfernt sich vom Thema."
+                  }
+                },
+                {
+                  "id": "praegnant",
+                  "answerExplanation": {
+                    "en": "Says a lot in few, precise words.",
+                    "fr": "Dit beaucoup en peu de mots précis.",
+                    "de": "Sagt viel mit wenigen, genauen Worten."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["kernaussage", "wesentliche"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "fasse-mich-kurz",
+              "context": { "roleId": "chefin", "text": "Ich habe leider nur fünf Minuten." },
+              "roleId": "projektleiter",
+              "before": "Kein Problem.",
+              "after": "Es gibt nur zwei Neuigkeiten.",
+              "choiceExpressionIds": [
+                "worauf-hinaus",
+                "fasse-mich-kurz",
+                "springender-punkt",
+                "im-kern"
+              ],
+              "answerExplanation": {
+                "en": "She has little time, so he promises to be brief.",
+                "fr": "Elle a peu de temps, il promet donc d’être bref.",
+                "de": "Sie hat wenig Zeit, also verspricht er, nicht lange zu reden."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "worauf-hinaus",
+              "context": {
+                "roleId": "projektleiter",
+                "text": "Erst kam die eine Mail, dann die andere, und dann war da noch die Sache mit dem Drucker …"
+              },
+              "roleId": "chefin",
+              "before": "Entschuldigung, ich kann Ihnen nicht folgen.",
+              "after": "",
+              "choiceExpressionIds": [
+                "um-es-kurz",
+                "unterm-strich",
+                "worauf-hinaus",
+                "fasse-mich-kurz"
+              ],
+              "answerExplanation": {
+                "en": "She does not see the point of his story, so she asks for it.",
+                "fr": "Elle ne voit pas le but de son récit, elle le lui demande donc.",
+                "de": "Sie erkennt das Ziel seiner Erzählung nicht und fragt deshalb danach."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "um-es-kurz",
+              "context": { "roleId": "chefin", "text": "Wie war das Gespräch mit dem Kunden?" },
+              "roleId": "projektleiter",
+              "before": "Es hat drei Stunden gedauert, und er hatte viele Fragen.",
+              "after": ": Er hat leider abgesagt.",
+              "choiceExpressionIds": ["um-es-kurz", "im-kern", "worauf-hinaus", "worauf-ankommt"],
+              "answerExplanation": {
+                "en": "He skips the three hours of talk and gives the result after the colon.",
+                "fr": "Il passe sur les trois heures de discussion et donne le résultat après les deux-points.",
+                "de": "Er überspringt die drei Stunden Gespräch und nennt nach dem Doppelpunkt das Ergebnis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "springender-punkt",
+              "context": {
+                "roleId": "chefin",
+                "text": "Warum zögern Sie noch? Das Angebot klingt doch gut."
+              },
+              "roleId": "projektleiter",
+              "before": "Das stimmt.",
+              "after": "der Preis: Er liegt weit über unserem Budget.",
+              "choiceExpressionIds": [
+                "im-kern",
+                "unterm-strich",
+                "um-es-kurz",
+                "springender-punkt"
+              ],
+              "answerExplanation": {
+                "en": "der Preis is nominative and needs the verb ist. After Im Kern geht es um it would be den Preis.",
+                "fr": "der Preis est au nominatif et demande le verbe ist. Après Im Kern geht es um, on aurait den Preis.",
+                "de": "Der Preis steht im Nominativ und braucht das Verb ist. Nach Im Kern geht es um stünde den Preis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "worauf-ankommt",
+              "context": {
+                "roleId": "projektleiter",
+                "text": "Agentur Nord ist günstiger, Agentur Süd hält ihre Termine ein."
+              },
+              "roleId": "chefin",
+              "before": "Dann nehmen wir Agentur Süd.",
+              "after": "Pünktlichkeit.",
+              "choiceExpressionIds": [
+                "unterm-strich",
+                "worauf-ankommt",
+                "worauf-hinaus",
+                "um-es-kurz"
+              ],
+              "answerExplanation": {
+                "en": "She explains her choice by naming her priority.",
+                "fr": "Elle justifie son choix en nommant sa priorité.",
+                "de": "Sie begründet ihre Wahl und nennt, was ihr wichtig ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "unterm-strich",
+              "context": {
+                "roleId": "chefin",
+                "text": "Lohnt sich der Umzug ins neue Büro überhaupt?"
+              },
+              "roleId": "projektleiter",
+              "before": "Ja. Die Miete pro Quadratmeter ist zwar höher, aber wir brauchen weniger Fläche.",
+              "after": "sparen wir Geld.",
+              "choiceExpressionIds": [
+                "springender-punkt",
+                "im-kern",
+                "unterm-strich",
+                "worauf-ankommt"
+              ],
+              "answerExplanation": {
+                "en": "He weighs both sides and draws the balance; the verb sparen follows directly.",
+                "fr": "Il pèse les deux côtés et dresse le bilan ; le verbe sparen suit directement.",
+                "de": "Er wägt beide Seiten ab und zieht Bilanz; das Verb sparen folgt direkt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "im-kern",
+              "context": {
+                "roleId": "projektleiter",
+                "text": "Der Kunde beschwert sich über das Logo, die Farben und die Schrift."
+              },
+              "roleId": "chefin",
+              "before": "Das sind doch nur Vorwände.",
+              "after": "den Preis.",
+              "choiceExpressionIds": [
+                "im-kern",
+                "springender-punkt",
+                "worauf-ankommt",
+                "unterm-strich"
+              ],
+              "answerExplanation": {
+                "en": "den Preis is accusative, so it needs the preposition um. After ist it would be der Preis.",
+                "fr": "den Preis est à l’accusatif, il faut donc la préposition um. Après ist, on aurait der Preis.",
+                "de": "Den Preis steht im Akkusativ und braucht deshalb die Präposition um. Nach ist stünde der Preis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "fasse-mich-kurz",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Keine" },
+                { "tokenId": "t2", "text": "Sorge," },
+                { "tokenId": "t3", "text": "ich" },
+                { "tokenId": "t4", "text": "fasse" },
+                { "tokenId": "t5", "text": "mich" },
+                { "tokenId": "t6", "text": "kurz." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The reflexive pronoun mich follows the verb; kurz closes the sentence.",
+                "fr": "Le pronom réfléchi mich suit le verbe ; kurz termine la phrase.",
+                "de": "Das Reflexivpronomen mich folgt auf das Verb; kurz schließt den Satz ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "worauf-hinaus",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Verzeihung," },
+                { "tokenId": "t2", "text": "worauf" },
+                { "tokenId": "t3", "text": "wollen" },
+                { "tokenId": "t4", "text": "Sie" },
+                { "tokenId": "t5", "text": "hinaus?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "hinauswollen is separable: hinaus goes to the end.",
+                "fr": "hinauswollen est séparable : hinaus va à la fin.",
+                "de": "Hinauswollen ist trennbar: hinaus steht am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "um-es-kurz",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Um" },
+                { "tokenId": "t2", "text": "es" },
+                { "tokenId": "t3", "text": "kurz" },
+                { "tokenId": "t4", "text": "zu" },
+                { "tokenId": "t5", "text": "machen:" },
+                { "tokenId": "t6", "text": "Das Projekt" },
+                { "tokenId": "t7", "text": "ist" },
+                { "tokenId": "t8", "text": "gescheitert." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "First the infinitive group with um … zu, then the colon and a main clause.",
+                "fr": "D’abord le groupe infinitif avec um … zu, puis les deux-points et une phrase principale.",
+                "de": "Zuerst die Infinitivgruppe mit um … zu, dann der Doppelpunkt und ein Hauptsatz."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "springender-punkt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Der" },
+                { "tokenId": "t2", "text": "springende" },
+                { "tokenId": "t3", "text": "Punkt" },
+                { "tokenId": "t4", "text": "ist," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "niemand" },
+                { "tokenId": "t7", "text": "zuständig" },
+                { "tokenId": "t8", "text": "ist." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The dass clause has its verb at the end; a comma stands before dass.",
+                "fr": "Dans la subordonnée avec dass, le verbe est à la fin ; une virgule précède dass.",
+                "de": "Im dass-Satz steht das Verb am Ende; vor dass steht ein Komma."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "worauf-ankommt",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Worauf" },
+                { "tokenId": "t2", "text": "es" },
+                { "tokenId": "t3", "text": "mir" },
+                { "tokenId": "t4", "text": "ankommt," },
+                { "tokenId": "t5", "text": "ist" },
+                { "tokenId": "t6", "text": "ein" },
+                { "tokenId": "t7", "text": "klarer" },
+                { "tokenId": "t8", "text": "Zeitplan." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The clause with worauf ends with its verb ankommt; then ist opens the way to the key point.",
+                "fr": "La proposition avec worauf se termine par le verbe ankommt ; ensuite, ist introduit l’essentiel.",
+                "de": "Der Nebensatz mit worauf endet mit dem Verb ankommt; danach leitet ist zum Wichtigen über."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "unterm-strich",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Unterm" },
+                { "tokenId": "t2", "text": "Strich" },
+                { "tokenId": "t3", "text": "hat sich" },
+                { "tokenId": "t4", "text": "der Aufwand" },
+                { "tokenId": "t5", "text": "gelohnt." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Unterm Strich fills the first position, so the verb hat comes before the subject.",
+                "fr": "Unterm Strich occupe la première place, le verbe hat précède donc le sujet.",
+                "de": "Unterm Strich besetzt Position 1, deshalb steht das Verb hat vor dem Subjekt."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "im-kern",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Im" },
+                { "tokenId": "t2", "text": "Kern" },
+                { "tokenId": "t3", "text": "geht" },
+                { "tokenId": "t4", "text": "es" },
+                { "tokenId": "t5", "text": "um" },
+                { "tokenId": "t6", "text": "unsere" },
+                { "tokenId": "t7", "text": "Glaubwürdigkeit." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Im Kern comes first, then the verb geht and the subject es.",
+                "fr": "Im Kern vient en premier, puis le verbe geht et le sujet es.",
+                "de": "Im Kern steht am Anfang, dann folgen das Verb geht und das Subjekt es."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "fasse-mich-kurz",
+              "context": {
+                "roleId": "chefin",
+                "text": "Ich muss in zwei Minuten los. Was gibt es?"
+              },
+              "roleId": "projektleiter",
+              "options": [
+                { "optionId": "o1", "text": "Worauf wollen Sie hinaus?" },
+                { "optionId": "o2", "text": "Ich fasse mich kurz: Der Vertrag ist da." },
+                { "optionId": "o3", "text": "Dann erzähle ich Ihnen alles ganz ausführlich." },
+                { "optionId": "o4", "text": "Unterm Strich waren es zwei Minuten." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "She is about to leave, so he is brief and gives the news at once.",
+                "fr": "Elle est sur le départ, il est donc bref et donne tout de suite la nouvelle.",
+                "de": "Sie muss gleich gehen, also fasst er sich kurz und nennt sofort die Neuigkeit."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "worauf-hinaus",
+              "context": {
+                "roleId": "projektleiter",
+                "text": "Das Hotel war laut, der Zug hatte Verspätung, und dann habe ich auch noch meine Tasche vergessen …"
+              },
+              "roleId": "chefin",
+              "options": [
+                { "optionId": "o1", "text": "Im Kern geht es um das neue Logo." },
+                { "optionId": "o2", "text": "Einverstanden, dann machen wir es so." },
+                { "optionId": "o3", "text": "Unterm Strich war das Logo zu teuer." },
+                { "optionId": "o4", "text": "Das klingt anstrengend. Worauf wollen Sie hinaus?" }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He lists mishaps without saying why, so she asks what he is getting at.",
+                "fr": "Il énumère des mésaventures sans dire pourquoi, elle demande donc où il veut en venir.",
+                "de": "Er zählt Pannen auf, ohne zu sagen, warum; deshalb fragt sie, worauf er hinauswill."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "um-es-kurz",
+              "context": {
+                "roleId": "chefin",
+                "text": "Die Vorgeschichte kenne ich schon. Wie ist die Sache ausgegangen?"
+              },
+              "roleId": "projektleiter",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Um es kurz zu machen: Wir haben den Auftrag bekommen."
+                },
+                { "optionId": "o2", "text": "Angefangen hat alles vor zwei Jahren." },
+                { "optionId": "o3", "text": "Worauf es mir ankommt, ist die Vorgeschichte." },
+                { "optionId": "o4", "text": "Im Kern geht es um eine lange Vorgeschichte." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She only wants the outcome; the other replies go back to the background or do not give a result.",
+                "fr": "Elle veut seulement connaître l’issue ; les autres réponses reviennent sur les antécédents ou ne donnent pas de résultat.",
+                "de": "Sie will nur das Ergebnis wissen; die anderen Antworten gehen auf die Vorgeschichte ein oder nennen kein Ergebnis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "springender-punkt",
+              "context": {
+                "roleId": "chefin",
+                "text": "Die Qualität stimmt, das Team ist gut. Woran hakt es denn?"
+              },
+              "roleId": "projektleiter",
+              "options": [
+                { "optionId": "o1", "text": "Unterm Strich stimmt die Qualität." },
+                { "optionId": "o2", "text": "Ich fasse mich kurz: Das Team ist gut." },
+                {
+                  "optionId": "o3",
+                  "text": "Der springende Punkt ist der Liefertermin: Er ist nicht zu halten."
+                },
+                { "optionId": "o4", "text": "Worauf es mir ankommt, ist ein gutes Team." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Woran hakt es? asks for the obstacle; this is the reply that names a problem.",
+                "fr": "Woran hakt es? demande ce qui bloque ; c’est la réponse qui nomme un problème.",
+                "de": "Woran hakt es? fragt nach dem Hindernis; diese Antwort nennt ein Problem."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "worauf-ankommt",
+              "context": {
+                "roleId": "projektleiter",
+                "text": "Soll ich lieber schnell oder lieber gründlich arbeiten?"
+              },
+              "roleId": "chefin",
+              "options": [
+                { "optionId": "o1", "text": "Unterm Strich haben Sie schnell gearbeitet." },
+                { "optionId": "o2", "text": "Worauf es mir ankommt, ist Gründlichkeit." },
+                { "optionId": "o3", "text": "Im Kern geht es um die Urlaubsplanung." },
+                { "optionId": "o4", "text": "Ich fasse mich kurz: Sie arbeiten hier." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks for her priority, and she names it.",
+                "fr": "Il lui demande sa priorité, et elle la nomme.",
+                "de": "Er fragt nach ihrer Priorität, und sie nennt sie."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "unterm-strich",
+              "context": {
+                "roleId": "chefin",
+                "text": "Die Messe war teuer, hat aber neue Kunden gebracht. Wie lautet Ihr Fazit?"
+              },
+              "roleId": "projektleiter",
+              "options": [
+                { "optionId": "o1", "text": "Ich fasse mich kurz: Die Messe beginnt morgen." },
+                { "optionId": "o2", "text": "Im Kern geht es um Ihr Fazit." },
+                {
+                  "optionId": "o3",
+                  "text": "Der springende Punkt ist, dass die Messe erst noch kommt."
+                },
+                { "optionId": "o4", "text": "Unterm Strich war die Messe ein Erfolg." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks for a conclusion; unterm Strich weighs costs against benefits.",
+                "fr": "Elle demande une conclusion ; unterm Strich met en balance les coûts et les bénéfices.",
+                "de": "Sie fragt nach einem Fazit; unterm Strich wägt Kosten und Nutzen ab."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "im-kern",
+              "context": {
+                "roleId": "chefin",
+                "text": "Der Bericht hat achtzig Seiten. Worum geht es darin?"
+              },
+              "roleId": "projektleiter",
+              "options": [
+                { "optionId": "o1", "text": "Im Kern geht es um neue Absatzmärkte." },
+                { "optionId": "o2", "text": "Unterm Strich sind es achtzig Seiten." },
+                { "optionId": "o3", "text": "Worauf es mir ankommt, ist eine schöne Schrift." },
+                { "optionId": "o4", "text": "Der springende Punkt ist die Seitenzahl." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "She asks for the topic of the report; this reply sums it up.",
+                "fr": "Elle demande le sujet du rapport ; cette réponse le résume.",
+                "de": "Sie fragt nach dem Thema des Berichts; diese Antwort fasst es zusammen."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-kernaussage",
+              "wordId": "kernaussage",
+              "prompt": { "en": "the key message (Kerna…)", "fr": "le message clé (Kerna…)" },
+              "accepted": { "answers": ["die Kernaussage"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Kernaussage.",
+                "fr": "Nom féminin : die Kernaussage.",
+                "de": "Feminines Nomen: die Kernaussage."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-wesentliche",
+              "wordId": "wesentliche",
+              "prompt": { "en": "the essentials (Wes…)", "fr": "l’essentiel (Wes…)" },
+              "accepted": { "answers": ["das Wesentliche"] },
+              "answerExplanation": {
+                "en": "Neuter noun, written with a capital: das Wesentliche.",
+                "fr": "Nom neutre, avec une majuscule : das Wesentliche.",
+                "de": "Neutrales Nomen, großgeschrieben: das Wesentliche."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-abschweifen",
+              "wordId": "abschweifen",
+              "prompt": { "en": "to digress (absch…)", "fr": "s’écarter du sujet (absch…)" },
+              "accepted": { "answers": ["abschweifen"] },
+              "answerExplanation": {
+                "en": "Separable verb: abschweifen, er schweift ab.",
+                "fr": "Verbe séparable : abschweifen, er schweift ab.",
+                "de": "Trennbares Verb: abschweifen, er schweift ab."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-praegnant",
+              "wordId": "praegnant",
+              "prompt": { "en": "concise (präg…)", "fr": "concis (präg…)" },
+              "accepted": { "answers": ["prägnant"] },
+              "answerExplanation": {
+                "en": "Adjective: prägnant, with an umlaut on the first a.",
+                "fr": "Adjectif : prägnant, avec un umlaut sur le premier a.",
+                "de": "Adjektiv: prägnant, mit Umlaut in der ersten Silbe."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "im-kern",
+              "context": { "roleId": "chefin", "text": "Worum geht es in der Beschwerde?" },
+              "roleId": "projektleiter",
+              "tokens": [
+                { "tokenId": "t1", "text": "Im Kern" },
+                { "tokenId": "t2", "text": "geht" },
+                { "tokenId": "t3", "text": "es" },
+                { "tokenId": "t4", "text": "um" },
+                { "tokenId": "t5", "text": "den Kundendienst." },
+                { "tokenId": "t6", "text": "über" },
+                { "tokenId": "t7", "text": "der Kundendienst." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "es geht um takes the accusative: um den Kundendienst.",
+                "fr": "es geht um est suivi de l’accusatif : um den Kundendienst.",
+                "de": "Nach es geht um steht der Akkusativ: um den Kundendienst."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "springender-punkt",
+              "context": {
+                "roleId": "chefin",
+                "text": "Das Konzept ist doch gut. Was stört Sie daran?"
+              },
+              "roleId": "projektleiter",
+              "tokens": [
+                { "tokenId": "t1", "text": "Der" },
+                { "tokenId": "t2", "text": "springende Punkt" },
+                { "tokenId": "t3", "text": "ist," },
+                { "tokenId": "t4", "text": "dass" },
+                { "tokenId": "t5", "text": "wir es" },
+                { "tokenId": "t6", "text": "nicht bezahlen" },
+                { "tokenId": "t7", "text": "können." },
+                { "tokenId": "t8", "text": "springender Punkt" },
+                { "tokenId": "t9", "text": "das" }
+              ],
+              "distractorTokenIds": ["t8", "t9"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "After der the adjective ends in -e: der springende Punkt. The conjunction is dass with double s.",
+                "fr": "Après der, l’adjectif se termine par -e : der springende Punkt. La conjonction est dass avec deux s.",
+                "de": "Nach der endet das Adjektiv auf -e: der springende Punkt. Die Konjunktion ist dass mit Doppel-s."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "worauf-ankommt",
+              "context": {
+                "roleId": "projektleiter",
+                "text": "Was ist Ihnen bei dem Bericht wichtig?"
+              },
+              "roleId": "chefin",
+              "tokens": [
+                { "tokenId": "t1", "text": "Worauf" },
+                { "tokenId": "t2", "text": "es mir" },
+                { "tokenId": "t3", "text": "ankommt," },
+                { "tokenId": "t4", "text": "ist" },
+                { "tokenId": "t5", "text": "eine klare Struktur." },
+                { "tokenId": "t6", "text": "Was" },
+                { "tokenId": "t7", "text": "einer klaren Struktur." }
+              ],
+              "distractorTokenIds": ["t6", "t7"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "ankommen auf gives worauf, not was; after ist comes the nominative.",
+                "fr": "ankommen auf donne worauf, et non was ; après ist vient le nominatif.",
+                "de": "Aus ankommen auf wird worauf, nicht was; nach ist steht der Nominativ."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "unterm-strich",
+              "context": { "roleId": "chefin", "text": "Hat sich die Werbekampagne gelohnt?" },
+              "roleId": "projektleiter",
+              "tokens": [
+                { "tokenId": "t1", "text": "Unterm Strich" },
+                { "tokenId": "t2", "text": "hat sie uns" },
+                { "tokenId": "t3", "text": "mehr" },
+                { "tokenId": "t4", "text": "gekostet" },
+                { "tokenId": "t5", "text": "als" },
+                { "tokenId": "t6", "text": "gebracht." },
+                { "tokenId": "t7", "text": "wie" },
+                { "tokenId": "t8", "text": "Unter Strich" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The fixed form is unterm Strich (unter dem); after the comparative mehr comes als.",
+                "fr": "La forme figée est unterm Strich (unter dem) ; après le comparatif mehr vient als.",
+                "de": "Die feste Form ist unterm Strich (unter dem); nach dem Komparativ mehr steht als."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 216,
+          "timeLimitS": 324,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. The words in brackets help you.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Les mots entre parenthèses t’aident.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Die Wörter in Klammern helfen dir."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "chefin",
+                  "before": "Herr Demir, wie laufen die Vorbereitungen für das Jubiläum?",
+                  "translation": {
+                    "en": "Mr Demir, how are the preparations for the anniversary going?",
+                    "fr": "Monsieur Demir, où en sont les préparatifs de l’anniversaire de l’entreprise ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "projektleiter",
+                  "before": "Ich weiß, Sie sind in Eile.",
+                  "translation": {
+                    "en": "I know you’re in a hurry. I’ll keep it brief.",
+                    "fr": "Je sais que vous êtes pressée. Je serai bref."
+                  },
+                  "gap": {
+                    "gapId": "gap-fasse",
+                    "expressionId": "fasse-mich-kurz",
+                    "accepted": {
+                      "answers": [
+                        "Ich fasse mich kurz",
+                        "Ich werde mich kurz fassen",
+                        "Ich fasse mich also kurz",
+                        "Ich fasse mich daher kurz",
+                        "Ich fasse mich deshalb kurz",
+                        "Deshalb fasse ich mich kurz",
+                        "Also fasse ich mich kurz",
+                        "Daher fasse ich mich kurz"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "sich kurz fassen: Ich fasse mich kurz.",
+                      "fr": "sich kurz fassen : Ich fasse mich kurz.",
+                      "de": "Sich kurz fassen: Ich fasse mich kurz."
+                    }
+                  },
+                  "after": ". (sich fassen)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "chefin",
+                  "before": "Danke. Was gibt es Neues?",
+                  "translation": { "en": "Thank you. What’s new?", "fr": "Merci. Quoi de neuf ?" },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "projektleiter",
+                  "before": "Also, gestern habe ich mit der Köchin telefoniert, dann mit ihrem Bruder, und der kennt wiederum einen Vermieter …",
+                  "translation": {
+                    "en": "Well, yesterday I spoke to the cook on the phone, then to her brother, and he in turn knows a landlord …",
+                    "fr": "Eh bien, hier j’ai téléphoné à la cuisinière, puis à son frère, qui connaît à son tour un propriétaire …"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "chefin",
+                  "before": "Herr Demir, ich verliere den Faden.",
+                  "translation": {
+                    "en": "Mr Demir, I’m losing the thread. What are you getting at?",
+                    "fr": "Monsieur Demir, je perds le fil. Où voulez-vous en venir ?"
+                  },
+                  "gap": {
+                    "gapId": "gap-hinaus",
+                    "expressionId": "worauf-hinaus",
+                    "accepted": {
+                      "answers": [
+                        "Worauf wollen Sie hinaus",
+                        "Worauf wollen Sie denn hinaus",
+                        "Worauf wollen Sie eigentlich hinaus",
+                        "Worauf wollen Sie damit hinaus"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "hinauswollen auf: Worauf wollen Sie hinaus?",
+                      "fr": "hinauswollen auf : Worauf wollen Sie hinaus?",
+                      "de": "Hinauswollen auf: Worauf wollen Sie hinaus?"
+                    }
+                  },
+                  "after": "? (hinauswollen)"
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "projektleiter",
+                  "before": "Entschuldigung.",
+                  "translation": {
+                    "en": "Sorry. To cut a long story short: we still don’t have a venue.",
+                    "fr": "Excusez-moi. Pour faire court : il nous manque encore une salle."
+                  },
+                  "gap": {
+                    "gapId": "gap-kurz",
+                    "expressionId": "um-es-kurz",
+                    "accepted": {
+                      "answers": [
+                        "Um es kurz zu machen",
+                        "Um’s kurz zu machen",
+                        "Um's kurz zu machen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Infinitive group with um … zu: Um es kurz zu machen.",
+                      "fr": "Groupe infinitif avec um … zu : Um es kurz zu machen.",
+                      "de": "Infinitivgruppe mit um … zu: Um es kurz zu machen."
+                    }
+                  },
+                  "after": ": Uns fehlt noch ein Raum. (um, kurz, machen)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "chefin",
+                  "before": "Aber es gibt doch genug Säle in der Stadt. Woran scheitert es?",
+                  "translation": {
+                    "en": "But there are plenty of halls in town. What’s the obstacle?",
+                    "fr": "Mais il y a bien assez de salles en ville. Qu’est-ce qui bloque ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "projektleiter",
+                  "before": "",
+                  "translation": {
+                    "en": "The crucial point is the size: we’re expecting three hundred guests.",
+                    "fr": "Le point crucial, c’est la taille : nous attendons trois cents invités."
+                  },
+                  "gap": {
+                    "gapId": "gap-punkt",
+                    "expressionId": "springender-punkt",
+                    "accepted": {
+                      "answers": [
+                        "Der springende Punkt ist",
+                        "Der springende Punkt dabei ist",
+                        "Der springende Punkt ist dabei",
+                        "Der springende Punkt ist hier"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The deciding factor is introduced with Der springende Punkt ist.",
+                      "fr": "Le facteur décisif est introduit par Der springende Punkt ist.",
+                      "de": "Den entscheidenden Faktor leitet man mit Der springende Punkt ist ein."
+                    }
+                  },
+                  "after": "die Größe: Wir erwarten dreihundert Gäste. (springend)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "chefin",
+                  "before": "Und was ist mit der Stadthalle?",
+                  "translation": {
+                    "en": "And what about the civic hall?",
+                    "fr": "Et la salle municipale ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "projektleiter",
+                  "before": "Die Miete ist hoch, aber Technik und Reinigung sind inbegriffen.",
+                  "translation": {
+                    "en": "The rent is high, but equipment and cleaning are included. All things considered, the hall is cheaper.",
+                    "fr": "Le loyer est élevé, mais la technique et le nettoyage sont compris. Au bout du compte, la salle revient moins cher."
+                  },
+                  "gap": {
+                    "gapId": "gap-strich",
+                    "expressionId": "unterm-strich",
+                    "accepted": { "answers": ["Unterm Strich", "Unter dem Strich"] },
+                    "answerExplanation": {
+                      "en": "He draws the balance: Unterm Strich, with the verb directly after it.",
+                      "fr": "Il dresse le bilan : Unterm Strich, suivi directement du verbe.",
+                      "de": "Er zieht Bilanz: Unterm Strich, direkt danach steht das Verb."
+                    }
+                  },
+                  "after": "ist die Halle günstiger. (Strich)"
+                },
+                {
+                  "lineId": "exam-line-11",
+                  "roleId": "chefin",
+                  "before": "Dann buchen Sie die Halle.",
+                  "translation": {
+                    "en": "Then book the hall. What matters to me is that everything runs smoothly.",
+                    "fr": "Alors réservez la salle. Ce qui compte pour moi, c’est que tout se déroule sans accroc."
+                  },
+                  "gap": {
+                    "gapId": "gap-ankommt",
+                    "expressionId": "worauf-ankommt",
+                    "accepted": {
+                      "answers": [
+                        "Worauf es mir ankommt, ist",
+                        "Das, worauf es mir ankommt, ist",
+                        "Worauf es mir ankommt, das ist"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "ankommen auf: Worauf es mir ankommt, ist … The comma closes the subordinate clause.",
+                      "fr": "ankommen auf : Worauf es mir ankommt, ist … La virgule ferme la subordonnée.",
+                      "de": "Ankommen auf: Worauf es mir ankommt, ist … Das Komma schließt den Nebensatz ab."
+                    }
+                  },
+                  "after": "ein reibungsloser Ablauf. (worauf, ankommen)"
+                },
+                {
+                  "lineId": "exam-line-12",
+                  "roleId": "projektleiter",
+                  "before": "Dafür sorge ich. Die Bestätigung schicke ich Ihnen heute noch.",
+                  "translation": {
+                    "en": "I’ll see to that. I’ll send you the confirmation today.",
+                    "fr": "Je m’en charge. Je vous envoie la confirmation aujourd’hui même."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

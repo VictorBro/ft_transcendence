@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-moderating-a-debate",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Animer un débat public",
+  "objective": {
+    "en": "Chair a public debate: give people the floor fairly, protect a speaker who is interrupted, bring the discussion back on track and close it.",
+    "fr": "Animer un débat public : distribuer la parole équitablement, protéger celui qu’on interrompt, recentrer la discussion et la clore.",
+    "de": "Eine öffentliche Debatte leiten: das Wort gerecht erteilen, Unterbrochene schützen, zum Thema zurückführen und die Diskussion abschließen."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:28:05.762Z",
+    "inputHashes": { "outline": "8a93c1237fcd76f901657cc48bf12b70c7ca6e919799f8ace10a098de6bb497d" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "At a public meeting on local services, the moderator shares out speaking time and keeps an outspoken speaker in check.",
+    "fr": "Lors d’une réunion publique sur les services municipaux, l’animatrice distribue la parole et canalise un intervenant fougueux.",
+    "de": "Bei einer Bürgerversammlung über städtische Dienste erteilt die Moderatorin das Wort und bremst einen hitzigen Teilnehmer."
+  },
+  "coverageNotes": {
+    "en": "Giving the floor (La parole est à, Je vous laisse répondre, Qui souhaite réagir ?), protecting and limiting speaking time (Laissez-le terminer, Votre temps de parole est écoulé), refocusing (Revenons au sujet) and closing (Pour conclure, que retenir de ces échanges ?).",
+    "fr": "Donner la parole (La parole est à, Je vous laisse répondre, Qui souhaite réagir ?), protéger et limiter le temps de parole (Laissez-le terminer, Votre temps de parole est écoulé), recentrer (Revenons au sujet) et clore (Pour conclure, que retenir de ces échanges ?).",
+    "de": "Das Wort erteilen (La parole est à, Je vous laisse répondre, Qui souhaite réagir ?), Redezeit schützen und begrenzen (Laissez-le terminer, Votre temps de parole est écoulé), zum Thema zurückführen (Revenons au sujet) und abschließen (Pour conclure, que retenir de ces échanges ?)."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "animatrice",
+      "label": "l’animatrice",
+      "translation": { "en": "the moderator", "de": "die Moderatorin" }
+    },
+    {
+      "id": "role-intervenant",
+      "label": "l’intervenant",
+      "translation": { "en": "the speaker", "de": "der Diskussionsteilnehmer" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "parole-est-a",
+      "text": "La parole est à",
+      "openEnd": true,
+      "translations": { "en": ["The floor goes to"], "de": ["Das Wort hat"] },
+      "explanation": {
+        "en": "Formal way to give someone the floor: La parole est à + the person’s name.",
+        "fr": "Formule soutenue pour donner la parole : La parole est à + le nom de la personne.",
+        "de": "Förmliche Art, jemandem das Wort zu erteilen: La parole est à + Name der Person."
+      },
+      "example": {
+        "text": "La parole est à Madame Roussel, qui représente les parents d’élèves.",
+        "translation": {
+          "en": "The floor goes to Mrs Roussel, who represents the pupils’ parents.",
+          "de": "Das Wort hat Frau Roussel, die die Eltern der Schüler vertritt."
+        }
+      }
+    },
+    {
+      "id": "laisse-repondre",
+      "text": "Je vous laisse répondre.",
+      "openEnd": false,
+      "translations": { "en": ["I’ll let you answer."], "de": ["Ich lasse Sie darauf antworten."] },
+      "explanation": {
+        "en": "Invites someone who has been questioned or criticised to reply (vous).",
+        "fr": "Invite une personne interrogée ou critiquée à répondre (vous).",
+        "de": "Lädt jemanden, der gefragt oder kritisiert wurde, zur Antwort ein (vous)."
+      },
+      "example": {
+        "text": "La question s’adresse à vous, docteur. Je vous laisse répondre.",
+        "translation": {
+          "en": "The question is for you, doctor. I’ll let you answer.",
+          "de": "Die Frage richtet sich an Sie, Herr Doktor. Ich lasse Sie darauf antworten."
+        }
+      }
+    },
+    {
+      "id": "laissez-terminer",
+      "text": "Laissez-le terminer.",
+      "openEnd": false,
+      "translations": { "en": ["Let him finish."], "de": ["Lassen Sie ihn ausreden."] },
+      "explanation": {
+        "en": "Protects a man who is being interrupted; for a woman, say Laissez-la terminer.",
+        "fr": "Protège un homme qu’on interrompt ; pour une femme, on dit Laissez-la terminer.",
+        "de": "Schützt einen Mann, der unterbrochen wird; bei einer Frau sagt man Laissez-la terminer."
+      },
+      "example": {
+        "text": "Vous répliquerez dans un instant. Laissez-le terminer.",
+        "translation": {
+          "en": "You can reply in a moment. Let him finish.",
+          "de": "Sie können gleich erwidern. Lassen Sie ihn ausreden."
+        }
+      }
+    },
+    {
+      "id": "revenons-sujet",
+      "text": "Revenons au sujet.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Let’s get back to the subject."],
+        "de": ["Kommen wir zum Thema zurück."]
+      },
+      "explanation": {
+        "en": "Refocuses the debate after a digression. The nous form includes everyone, so it sounds less like a reproach.",
+        "fr": "Recentre le débat après une digression. La forme en nous inclut tout le monde et atténue le reproche.",
+        "de": "Führt nach einer Abschweifung zum Thema zurück. Die nous-Form schließt alle ein und mildert den Vorwurf."
+      },
+      "example": {
+        "text": "Cette anecdote est amusante, mais revenons au sujet.",
+        "translation": {
+          "en": "That anecdote is amusing, but let’s get back to the subject.",
+          "de": "Diese Anekdote ist amüsant, aber kommen wir zum Thema zurück."
+        }
+      }
+    },
+    {
+      "id": "temps-ecoule",
+      "text": "Votre temps de parole est écoulé.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Your speaking time is up."],
+        "de": ["Ihre Redezeit ist abgelaufen."]
+      },
+      "explanation": {
+        "en": "Stops a speaker by appealing to a neutral rule, the clock, rather than to what was said.",
+        "fr": "Arrête un orateur en invoquant une règle neutre, le temps, et non ses propos.",
+        "de": "Stoppt einen Redner mit einer neutralen Regel, der Zeit, und nicht wegen des Gesagten."
+      },
+      "example": {
+        "text": "Je dois vous interrompre, madame : votre temps de parole est écoulé.",
+        "translation": {
+          "en": "I have to interrupt you, madam: your speaking time is up.",
+          "de": "Ich muss Sie unterbrechen: Ihre Redezeit ist abgelaufen."
+        }
+      }
+    },
+    {
+      "id": "qui-reagir",
+      "text": "Qui souhaite réagir ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Who would like to respond?"],
+        "de": ["Wer möchte darauf reagieren?"]
+      },
+      "explanation": {
+        "en": "Opens the floor to everyone after a statement. Souhaiter is more formal than vouloir.",
+        "fr": "Ouvre la discussion à tous après une prise de position. Souhaiter est plus soutenu que vouloir.",
+        "de": "Öffnet die Diskussion nach einer Stellungnahme für alle. Souhaiter klingt förmlicher als vouloir."
+      },
+      "example": {
+        "text": "Voilà une position tranchée. Qui souhaite réagir ?",
+        "translation": {
+          "en": "That is a clear-cut position. Who would like to respond?",
+          "de": "Das ist eine klare Position. Wer möchte darauf reagieren?"
+        }
+      }
+    },
+    {
+      "id": "pour-conclure",
+      "text": "Pour conclure, que retenir de ces échanges ?",
+      "openEnd": false,
+      "translations": {
+        "en": ["To conclude, what should we take away from this discussion?"],
+        "de": ["Was nehmen wir zum Abschluss aus dieser Diskussion mit?"]
+      },
+      "explanation": {
+        "en": "Announces the end and invites a summary. Que + infinitive is a concise, formal question.",
+        "fr": "Annonce la fin et invite à faire la synthèse. Que + infinitif donne une question concise et soutenue.",
+        "de": "Kündigt das Ende an und lädt zum Fazit ein. Que + Infinitiv ergibt eine knappe, förmliche Frage."
+      },
+      "example": {
+        "text": "L’heure tourne. Pour conclure, que retenir de ces échanges ?",
+        "translation": {
+          "en": "Time is getting on. To conclude, what should we take away from this discussion?",
+          "de": "Die Zeit drängt. Was nehmen wir zum Abschluss aus dieser Diskussion mit?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "mot-intervenant",
+      "term": "intervenant",
+      "teachingForm": "un intervenant",
+      "translations": { "en": ["speaker (in a debate)"], "de": ["Diskussionsteilnehmer"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "A person who speaks in a debate or at a conference; for a woman, une intervenante.",
+        "fr": "Personne qui prend la parole dans un débat ou un colloque ; pour une femme, une intervenante.",
+        "de": "Jemand, der in einer Debatte oder auf einer Tagung spricht; bei einer Frau une intervenante."
+      },
+      "example": {
+        "text": "Chaque intervenant dispose de trois minutes.",
+        "translation": {
+          "en": "Each speaker has three minutes.",
+          "de": "Jeder Diskussionsteilnehmer hat drei Minuten."
+        }
+      }
+    },
+    {
+      "id": "mot-auditoire",
+      "term": "auditoire",
+      "teachingForm": "un auditoire",
+      "translations": { "en": ["audience"], "de": ["Zuhörerschaft"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: all the people listening to a speaker. Une audience is something else, such as a court hearing.",
+        "fr": "Nom masculin : l’ensemble des personnes qui écoutent un orateur. Une audience est autre chose, par exemple une séance de tribunal.",
+        "de": "Maskulines Nomen: alle, die einem Redner zuhören. Une audience ist etwas anderes, zum Beispiel eine Gerichtsverhandlung."
+      },
+      "example": {
+        "text": "Son auditoire l’écoutait en silence.",
+        "translation": {
+          "en": "His audience was listening to him in silence.",
+          "de": "Seine Zuhörerschaft hörte ihm schweigend zu."
+        }
+      }
+    },
+    {
+      "id": "mot-digression",
+      "term": "digression",
+      "teachingForm": "une digression",
+      "translations": { "en": ["digression"], "de": ["Abschweifung"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a passage in which the speaker moves away from the subject.",
+        "fr": "Nom féminin : un passage où l’orateur s’éloigne du sujet.",
+        "de": "Feminines Nomen: eine Stelle, an der sich der Redner vom Thema entfernt."
+      },
+      "example": {
+        "text": "Après une longue digression, il a enfin répondu.",
+        "translation": {
+          "en": "After a long digression, he finally answered.",
+          "de": "Nach einer langen Abschweifung hat er endlich geantwortet."
+        }
+      }
+    },
+    {
+      "id": "mot-chronometre",
+      "term": "chronomètre",
+      "teachingForm": "un chronomètre",
+      "translations": { "en": ["stopwatch"], "de": ["Stoppuhr"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun: it measures each person’s speaking time. In everyday speech: un chrono.",
+        "fr": "Nom masculin : il mesure le temps de parole de chacun. Dans la langue courante : un chrono.",
+        "de": "Maskulines Nomen: Damit misst man die Redezeit. Umgangssprachlich: un chrono."
+      },
+      "example": {
+        "text": "L’animatrice garde un œil sur le chronomètre.",
+        "translation": {
+          "en": "The moderator keeps an eye on the stopwatch.",
+          "de": "Die Moderatorin behält die Stoppuhr im Auge."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

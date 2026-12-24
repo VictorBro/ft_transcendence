@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 2,
+  "id": "de-asking-for-goodwill",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Um Kulanz bitten",
+  "objective": {
+    "en": "Ask a shop for a goodwill gesture when the warranty or the rules no longer help you, and understand the reply.",
+    "fr": "Demander un geste commercial quand la garantie ou les règles ne jouent plus, et comprendre la réponse.",
+    "de": "Um Entgegenkommen bitten, wenn Garantie oder Regeln nicht mehr greifen, und die Antwort verstehen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:28:42.031Z",
+    "inputHashes": { "outline": "fdd98757dc6a0d0e610159881866fbadf24c578b7f94f368050070aa9b22826a" }
+  },
+  "kind": "functions",
+  "theme": "shopping",
+  "situation": {
+    "en": "A customer’s coffee machine has broken down shortly after the warranty ran out; she talks to the branch manager of the electronics shop.",
+    "fr": "La machine à café d’une cliente est tombée en panne peu après la fin de la garantie ; elle parle au directeur du magasin d’électroménager.",
+    "de": "Der Kaffeevollautomat einer Kundin ist kurz nach Ablauf der Garantie kaputtgegangen; sie spricht mit dem Filialleiter des Elektromarkts."
+  },
+  "coverageNotes": {
+    "en": "Admitting that the rules are against you (Mir ist klar, dass; Ich habe zwar keinen Anspruch darauf, aber), mentioning your loyalty (Ich bin seit Jahren Kundin bei Ihnen), making the request (Könnten Sie mir aus Kulanz entgegenkommen?; Ich wäre Ihnen sehr dankbar, wenn), and understanding a refusal or an offer (Da sind mir leider die Hände gebunden; Ausnahmsweise kann ich Ihnen anbieten).",
+    "fr": "Reconnaître que les règles sont contre soi (Mir ist klar, dass ; Ich habe zwar keinen Anspruch darauf, aber), rappeler sa fidélité (Ich bin seit Jahren Kundin bei Ihnen), formuler la demande (Könnten Sie mir aus Kulanz entgegenkommen? ; Ich wäre Ihnen sehr dankbar, wenn), comprendre un refus ou une offre (Da sind mir leider die Hände gebunden ; Ausnahmsweise kann ich Ihnen anbieten).",
+    "de": "Einräumen, dass die Regeln gegen einen sprechen (Mir ist klar, dass; Ich habe zwar keinen Anspruch darauf, aber), auf die eigene Treue hinweisen (Ich bin seit Jahren Kundin bei Ihnen), die Bitte äußern (Könnten Sie mir aus Kulanz entgegenkommen?; Ich wäre Ihnen sehr dankbar, wenn), eine Absage oder ein Angebot verstehen (Da sind mir leider die Hände gebunden; Ausnahmsweise kann ich Ihnen anbieten)."
+  },
+  "prerequisites": [
+    {
+      "en": "Polite requests with the Konjunktiv II (könnten, wäre).",
+      "fr": "Les demandes polies au Konjunktiv II (könnten, wäre).",
+      "de": "Höfliche Bitten mit dem Konjunktiv II (könnten, wäre)."
+    },
+    {
+      "en": "Basic vocabulary of complaints and consumer rights.",
+      "fr": "Le vocabulaire de base des réclamations et des droits des consommateurs.",
+      "de": "Grundwortschatz zu Reklamation und Verbraucherrechten."
+    }
+  ],
+  "roles": [
+    {
+      "id": "filialleiter",
+      "label": "der Filialleiter",
+      "translation": { "en": "the branch manager", "fr": "le directeur du magasin" }
+    },
+    {
+      "id": "kundin",
+      "label": "die Kundin",
+      "translation": { "en": "the customer", "fr": "la cliente" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "mir-ist-klar",
+      "text": "Mir ist klar, dass",
+      "openEnd": true,
+      "translations": {
+        "en": ["I realise that", "I am aware that"],
+        "fr": ["J’ai bien conscience que", "Je sais bien que"]
+      },
+      "explanation": {
+        "en": "You admit the weak point of your case before you ask. The verb goes to the end after dass.",
+        "fr": "Tu reconnais le point faible de ton dossier avant de demander. Après dass, le verbe va à la fin.",
+        "de": "Du räumst den Schwachpunkt deines Anliegens ein, bevor du bittest. Nach dass steht das Verb am Ende."
+      },
+      "example": {
+        "text": "Mir ist klar, dass die Garantie seit zwei Wochen abgelaufen ist.",
+        "translation": {
+          "en": "I realise that the warranty ran out two weeks ago.",
+          "fr": "J’ai bien conscience que la garantie a expiré il y a deux semaines."
+        }
+      }
+    },
+    {
+      "id": "keinen-anspruch",
+      "text": "Ich habe zwar keinen Anspruch darauf, aber",
+      "openEnd": true,
+      "translations": {
+        "en": ["I’m not entitled to it, but"],
+        "fr": ["Je n’y ai pas droit, certes, mais"]
+      },
+      "explanation": {
+        "en": "Zwar concedes the legal point, aber introduces your argument. Anspruch takes auf + accusative.",
+        "fr": "Zwar concède le point juridique, aber introduit ton argument. Anspruch se construit avec auf + accusatif.",
+        "de": "Mit zwar räumst du die Rechtslage ein, mit aber folgt dein Argument. Anspruch steht mit auf + Akkusativ."
+      },
+      "example": {
+        "text": "Ich habe zwar keinen Anspruch darauf, aber vielleicht finden wir trotzdem eine Lösung.",
+        "translation": {
+          "en": "I’m not entitled to it, but perhaps we can find a solution all the same.",
+          "fr": "Je n’y ai pas droit, certes, mais nous trouverons peut-être quand même une solution."
+        }
+      }
+    },
+    {
+      "id": "seit-jahren-kundin",
+      "text": "Ich bin seit Jahren Kundin bei Ihnen",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’ve been a customer of yours for years"],
+        "fr": ["Je suis cliente chez vous depuis des années"]
+      },
+      "explanation": {
+        "en": "You mention your loyalty as an argument. German uses the present tense with seit. A man says Kunde.",
+        "fr": "Tu rappelles ta fidélité comme argument. Avec seit, l’allemand emploie ici le présent. Un homme dit Kunde.",
+        "de": "Du führst deine Treue als Argument an. Mit seit steht hier das Präsens. Ein Mann sagt Kunde."
+      },
+      "example": {
+        "text": "Ich bin seit Jahren Kundin bei Ihnen und war immer zufrieden.",
+        "translation": {
+          "en": "I’ve been a customer of yours for years and have always been satisfied.",
+          "fr": "Je suis cliente chez vous depuis des années et j’ai toujours été satisfaite."
+        }
+      }
+    },
+    {
+      "id": "aus-kulanz",
+      "text": "Könnten Sie mir aus Kulanz entgegenkommen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Could you help me out as a gesture of goodwill?"],
+        "fr": ["Pourriez-vous faire un geste commercial ?"]
+      },
+      "explanation": {
+        "en": "The central, polite request (Sie): the shop does something it is not obliged to do. Entgegenkommen takes the dative: mir.",
+        "fr": "La demande centrale, polie (Sie) : le magasin fait quelque chose sans y être obligé. Entgegenkommen demande le datif : mir.",
+        "de": "Die zentrale, höfliche Bitte (Sie): Das Geschäft tut etwas, wozu es nicht verpflichtet ist. Entgegenkommen steht mit Dativ: mir."
+      },
+      "example": {
+        "text": "Das Gerät ist kaum benutzt. Könnten Sie mir aus Kulanz entgegenkommen?",
+        "translation": {
+          "en": "The appliance has hardly been used. Could you help me out as a gesture of goodwill?",
+          "fr": "L’appareil a à peine servi. Pourriez-vous faire un geste commercial ?"
+        }
+      }
+    },
+    {
+      "id": "dankbar-wenn",
+      "text": "Ich wäre Ihnen sehr dankbar, wenn",
+      "openEnd": true,
+      "translations": {
+        "en": ["I would be very grateful if"],
+        "fr": ["Je vous serais très reconnaissante si"]
+      },
+      "explanation": {
+        "en": "A formal way to ask for something specific. The wenn clause usually has a Konjunktiv II: könnten, würden.",
+        "fr": "Une façon soutenue de demander quelque chose de précis. La proposition en wenn est en général au Konjunktiv II : könnten, würden.",
+        "de": "Eine förmliche Art, um etwas Konkretes zu bitten. Im wenn-Satz steht meist der Konjunktiv II: könnten, würden."
+      },
+      "example": {
+        "text": "Ich wäre Ihnen sehr dankbar, wenn Sie den Fall noch einmal prüfen könnten.",
+        "translation": {
+          "en": "I would be very grateful if you could look at the case again.",
+          "fr": "Je vous serais très reconnaissante si vous pouviez réexaminer le dossier."
+        }
+      }
+    },
+    {
+      "id": "haende-gebunden",
+      "text": "Da sind mir leider die Hände gebunden",
+      "openEnd": false,
+      "translations": {
+        "en": ["I’m afraid my hands are tied"],
+        "fr": ["Malheureusement, j’ai les mains liées"]
+      },
+      "explanation": {
+        "en": "A polite refusal: the speaker says that the rules leave no choice.",
+        "fr": "Un refus poli : la personne dit que les règles ne lui laissent pas le choix.",
+        "de": "Eine höfliche Absage: Die Person sagt, dass ihr die Regeln keine Wahl lassen."
+      },
+      "example": {
+        "text": "Die Frist ist vorbei. Da sind mir leider die Hände gebunden.",
+        "translation": {
+          "en": "The deadline has passed. I’m afraid my hands are tied.",
+          "fr": "Le délai est dépassé. Malheureusement, j’ai les mains liées."
+        }
+      }
+    },
+    {
+      "id": "ausnahmsweise-anbieten",
+      "text": "Ausnahmsweise kann ich Ihnen anbieten,",
+      "openEnd": true,
+      "translations": {
+        "en": ["As an exception, I can offer to"],
+        "fr": ["À titre exceptionnel, je peux vous proposer de"]
+      },
+      "explanation": {
+        "en": "The shop makes an offer that goes beyond the rules. An infinitive with zu follows.",
+        "fr": "Le magasin fait une offre qui va au-delà des règles. Un infinitif avec zu suit.",
+        "de": "Das Geschäft macht ein Angebot, das über die Regeln hinausgeht. Es folgt ein Infinitiv mit zu."
+      },
+      "example": {
+        "text": "Ausnahmsweise kann ich Ihnen anbieten, das Gerät zurückzunehmen.",
+        "translation": {
+          "en": "As an exception, I can offer to take the appliance back.",
+          "fr": "À titre exceptionnel, je peux vous proposer de reprendre l’appareil."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "kulanz",
+      "term": "Kulanz",
+      "teachingForm": "die Kulanz",
+      "translations": { "en": ["goodwill"], "fr": ["geste commercial"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "What a company does for a customer without being obliged to. Often used in aus Kulanz.",
+        "fr": "Ce qu’une entreprise fait pour un client sans y être obligée. Souvent dans aus Kulanz.",
+        "de": "Was eine Firma freiwillig für Kunden tut, ohne dazu verpflichtet zu sein. Oft in der Wendung aus Kulanz."
+      },
+      "example": {
+        "text": "Die Firma hat die Kosten aus Kulanz übernommen.",
+        "translation": {
+          "en": "The company covered the costs as a gesture of goodwill.",
+          "fr": "L’entreprise a pris les frais en charge à titre de geste commercial."
+        }
+      }
+    },
+    {
+      "id": "gutschrift",
+      "term": "Gutschrift",
+      "teachingForm": "die Gutschrift",
+      "translations": { "en": ["credit note"], "fr": ["avoir"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "An amount the shop credits to you instead of paying it out.",
+        "fr": "Une somme que le magasin porte à ton crédit au lieu de te la verser.",
+        "de": "Ein Betrag, den dir das Geschäft gutschreibt, statt ihn auszuzahlen."
+      },
+      "example": {
+        "text": "Statt des Geldes bekam sie eine Gutschrift.",
+        "translation": {
+          "en": "She got a credit note instead of the money.",
+          "fr": "Au lieu de l’argent, elle a reçu un avoir."
+        }
+      }
+    },
+    {
+      "id": "kostenvoranschlag",
+      "term": "Kostenvoranschlag",
+      "teachingForm": "der Kostenvoranschlag",
+      "translations": { "en": ["cost estimate"], "fr": ["devis"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "It states in advance roughly how much a repair will cost.",
+        "fr": "Il indique à l’avance le coût approximatif d’une réparation.",
+        "de": "Er gibt vorab an, wie viel eine Reparatur ungefähr kosten wird."
+      },
+      "example": {
+        "text": "Die Werkstatt hat mir einen Kostenvoranschlag geschickt.",
+        "translation": {
+          "en": "The workshop sent me a cost estimate.",
+          "fr": "L’atelier m’a envoyé un devis."
+        }
+      }
+    },
+    {
+      "id": "stammkundin",
+      "term": "Stammkundin",
+      "teachingForm": "die Stammkundin",
+      "translations": { "en": ["regular customer (woman)"], "fr": ["cliente fidèle"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "A woman who regularly buys from the same shop. The masculine form is der Stammkunde.",
+        "fr": "Une femme qui achète régulièrement dans le même magasin. Le masculin est der Stammkunde.",
+        "de": "Eine Frau, die regelmäßig im selben Geschäft kauft. Die maskuline Form ist der Stammkunde."
+      },
+      "example": {
+        "text": "Als Stammkundin bekommt sie manchmal einen Rabatt.",
+        "translation": {
+          "en": "As a regular customer, she sometimes gets a discount.",
+          "fr": "En tant que cliente fidèle, elle a parfois une remise."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

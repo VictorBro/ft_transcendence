@@ -1,0 +1,1544 @@
+{
+  "schemaVersion": 2,
+  "id": "fr-negotiating-a-contract",
+  "lang": "fr",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Négocier les termes d’un contrat",
+  "objective": {
+    "en": "Negotiate the terms of a contract: defend your priorities, signal your limits and trade concessions.",
+    "fr": "Négocier les termes d’un contrat : défendre tes priorités, signaler tes limites et échanger des concessions.",
+    "de": "Vertragsbedingungen aushandeln: deine Prioritäten vertreten, Grenzen aufzeigen und Zugeständnisse austauschen."
+  },
+  "estimatedMinutes": 21,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:58:46.602Z",
+    "inputHashes": {
+      "outline": "a1140e07fc40a6dcc948cbae18422b4e72299bddcc73eec85bb1284818add0fb",
+      "brief": "2850bd6bac8601c23889148505034e193c442dd41297c06270d1217ce0d98c58"
+    }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["avenant", "acompte", "echeance", "penalite"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "marge",
+                "priorite",
+                "transiger",
+                "acceptez",
+                "envisager",
+                "contrepartie",
+                "geste"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 164,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "prestataire",
+                  "text": "Monsieur Lambert, avez-vous pu relire notre projet de contrat ?",
+                  "translation": {
+                    "en": "Mr Lambert, have you been able to read through our draft contract?",
+                    "de": "Herr Lambert, konnten Sie unseren Vertragsentwurf durchlesen?"
+                  },
+                  "note": {
+                    "en": "Un projet de contrat is a draft: nothing is signed yet.",
+                    "fr": "Un projet de contrat est une version provisoire : rien n’est encore signé.",
+                    "de": "Un projet de contrat ist ein Entwurf: Noch ist nichts unterschrieben."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "client",
+                  "text": "Oui, et le tarif mensuel nous semble élevé. Pourriez-vous le baisser de 10 % ?",
+                  "translation": {
+                    "en": "Yes, and the monthly rate seems high to us. Could you lower it by 10%?",
+                    "de": "Ja, und der Monatspreis erscheint uns hoch. Könnten Sie ihn um 10 % senken?"
+                  },
+                  "note": {
+                    "en": "He opens with a precise figure, politely, in the conditional.",
+                    "fr": "Il commence par un chiffre précis, poliment, au conditionnel.",
+                    "de": "Er beginnt mit einer genauen Zahl, höflich im Conditionnel."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "prestataire",
+                  "text": "Sur ce point, nous avons peu de marge : le prix comprend déjà l’assistance le week-end.",
+                  "translation": {
+                    "en": "We have little leeway on this point: the price already includes weekend support.",
+                    "de": "In diesem Punkt haben wir wenig Spielraum: Der Preis enthält bereits den Support am Wochenende."
+                  },
+                  "note": {
+                    "en": "She signals her limit and gives a reason at once.",
+                    "fr": "Elle signale sa limite et donne aussitôt une raison.",
+                    "de": "Sie zeigt ihre Grenze auf und nennt sofort einen Grund."
+                  },
+                  "expressionIds": ["marge"]
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "client",
+                  "text": "Je comprends. Notre priorité reste la rapidité des interventions.",
+                  "translation": {
+                    "en": "I understand. Our priority remains fast call-outs.",
+                    "de": "Ich verstehe. Unsere Priorität bleibt, dass die Einsätze schnell erfolgen."
+                  },
+                  "note": {
+                    "en": "He moves the discussion from the price to what matters most to him.",
+                    "fr": "Il déplace la discussion du prix vers ce qui compte le plus pour lui.",
+                    "de": "Er lenkt das Gespräch vom Preis auf das, was ihm am wichtigsten ist."
+                  },
+                  "expressionIds": ["priorite"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "prestataire",
+                  "text": "Nous pouvons faire un geste sur les délais : un technicien chez vous en quatre heures au lieu de huit.",
+                  "translation": {
+                    "en": "We can make a concession on response times: a technician at your premises within four hours instead of eight.",
+                    "de": "Wir können Ihnen bei den Fristen entgegenkommen: ein Techniker bei Ihnen in vier statt in acht Stunden."
+                  },
+                  "note": {
+                    "en": "Faire un geste sur + the point on which you give way.",
+                    "fr": "Faire un geste sur + le point sur lequel on cède.",
+                    "de": "Faire un geste sur + der Punkt, in dem man nachgibt."
+                  },
+                  "expressionIds": ["geste"]
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "client",
+                  "text": "C’est un bon début. Et la durée ? Trois ans, c’est long pour nous.",
+                  "translation": {
+                    "en": "That’s a good start. And the length? Three years is long for us.",
+                    "de": "Das ist ein guter Anfang. Und die Laufzeit? Drei Jahre sind lang für uns."
+                  },
+                  "note": {
+                    "en": "He welcomes the concession, then opens a new point.",
+                    "fr": "Il salue la concession, puis ouvre un nouveau point.",
+                    "de": "Er begrüßt das Zugeständnis und spricht dann einen neuen Punkt an."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "prestataire",
+                  "text": "Si vous acceptez une durée de deux ans, nous pourrions envisager une remise de 4 %.",
+                  "translation": {
+                    "en": "If you accept a two-year term, we could consider a 4% discount.",
+                    "de": "Wenn Sie eine Laufzeit von zwei Jahren akzeptieren, könnten wir einen Rabatt von 4 % in Betracht ziehen."
+                  },
+                  "note": {
+                    "en": "Si + present sets the condition; the conditional nous pourrions keeps the offer cautious.",
+                    "fr": "Si + présent pose la condition ; le conditionnel nous pourrions garde l’offre prudente.",
+                    "de": "Si + Präsens stellt die Bedingung; der Conditionnel nous pourrions hält das Angebot vorsichtig."
+                  },
+                  "expressionIds": ["acceptez", "envisager"]
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "client",
+                  "text": "Deux ans, c’est possible. En contrepartie, nous voulons une pénalité de retard en cas d’intervention tardive.",
+                  "translation": {
+                    "en": "Two years is possible. In return, we want a late penalty if a call-out is delayed.",
+                    "de": "Zwei Jahre sind möglich. Im Gegenzug wollen wir eine Verzugsstrafe bei verspäteten Einsätzen."
+                  },
+                  "note": {
+                    "en": "He gives way on the length and asks for something in exchange.",
+                    "fr": "Il cède sur la durée et demande quelque chose en échange.",
+                    "de": "Er gibt bei der Laufzeit nach und verlangt etwas dafür."
+                  },
+                  "expressionIds": ["contrepartie"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "prestataire",
+                  "text": "D’accord sur le principe, mais son montant doit être plafonné.",
+                  "translation": {
+                    "en": "Agreed in principle, but the amount must be capped.",
+                    "de": "Im Prinzip einverstanden, aber die Höhe muss begrenzt sein."
+                  },
+                  "note": {
+                    "en": "D’accord sur le principe accepts the idea but not yet the details.",
+                    "fr": "D’accord sur le principe accepte l’idée, mais pas encore les détails.",
+                    "de": "D’accord sur le principe stimmt der Idee zu, aber noch nicht den Einzelheiten."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "client",
+                  "text": "Entendu. En revanche, nous ne pouvons pas transiger sur la confidentialité de nos données.",
+                  "translation": {
+                    "en": "Understood. However, we cannot compromise on the confidentiality of our data.",
+                    "de": "Einverstanden. Bei der Vertraulichkeit unserer Daten können wir dagegen keine Abstriche machen."
+                  },
+                  "note": {
+                    "en": "After a concession, he sets a firm limit.",
+                    "fr": "Après une concession, il pose une limite ferme.",
+                    "de": "Nach einem Zugeständnis setzt er eine klare Grenze."
+                  },
+                  "expressionIds": ["transiger"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "prestataire",
+                  "text": "C’est bien normal. Je vous envoie une version corrigée dès demain.",
+                  "translation": {
+                    "en": "That’s only natural. I’ll send you a corrected version tomorrow.",
+                    "de": "Das ist ganz normal. Ich schicke Ihnen gleich morgen eine korrigierte Fassung."
+                  },
+                  "note": {
+                    "en": "She confirms the agreement with a concrete next step.",
+                    "fr": "Elle confirme l’accord par une prochaine étape concrète.",
+                    "de": "Sie bestätigt die Einigung mit einem konkreten nächsten Schritt."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "client",
+                  "text": "Parfait. Si tout est conforme, nous signerons avant la fin du mois.",
+                  "translation": {
+                    "en": "Perfect. If everything is in order, we will sign before the end of the month.",
+                    "de": "Perfekt. Wenn alles stimmt, unterschreiben wir vor Monatsende."
+                  },
+                  "note": {
+                    "en": "Si + present, then the future: a firm commitment.",
+                    "fr": "Si + présent, puis le futur : un engagement ferme.",
+                    "de": "Si + Präsens, dann Futur: eine feste Zusage."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "marge",
+                  "answerExplanation": {
+                    "en": "Peu de marge: little room for manoeuvre.",
+                    "fr": "Peu de marge : peu de liberté pour négocier.",
+                    "de": "Peu de marge: wenig Verhandlungsspielraum."
+                  }
+                },
+                {
+                  "id": "priorite",
+                  "answerExplanation": {
+                    "en": "Reminds the other side what matters most to you.",
+                    "fr": "Rappelle à l’autre partie ce qui compte le plus pour toi.",
+                    "de": "Erinnert die andere Seite daran, was dir am wichtigsten ist."
+                  }
+                },
+                {
+                  "id": "transiger",
+                  "answerExplanation": {
+                    "en": "Transiger means to make concessions: here, a firm refusal to do so.",
+                    "fr": "Transiger veut dire faire des concessions : ici, on le refuse fermement.",
+                    "de": "Transiger heißt Zugeständnisse machen: Hier wird das klar abgelehnt."
+                  }
+                },
+                {
+                  "id": "acceptez",
+                  "answerExplanation": {
+                    "en": "Si + present sets the condition of your offer.",
+                    "fr": "Si + présent pose la condition de ton offre.",
+                    "de": "Si + Präsens stellt die Bedingung für dein Angebot."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "envisager",
+                  "answerExplanation": {
+                    "en": "The conditional pourrions floats an idea without promising it.",
+                    "fr": "Le conditionnel pourrions avance une idée sans la promettre.",
+                    "de": "Der Conditionnel pourrions bringt eine Idee ins Gespräch, ohne sie zu versprechen."
+                  }
+                },
+                {
+                  "id": "contrepartie",
+                  "answerExplanation": {
+                    "en": "Introduces what is asked for or given in exchange.",
+                    "fr": "Introduit ce qu’on demande ou donne en échange.",
+                    "de": "Leitet ein, was man dafür verlangt oder gibt."
+                  }
+                },
+                {
+                  "id": "geste",
+                  "answerExplanation": {
+                    "en": "Faire un geste: to show goodwill by giving way on a point.",
+                    "fr": "Faire un geste : montrer sa bonne volonté en cédant sur un point.",
+                    "de": "Faire un geste: guten Willen zeigen und in einem Punkt nachgeben."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "avenant",
+                  "answerExplanation": {
+                    "en": "Un avenant changes a contract already signed.",
+                    "fr": "Un avenant modifie un contrat déjà signé.",
+                    "de": "Un avenant ändert einen bereits unterschriebenen Vertrag."
+                  }
+                },
+                {
+                  "id": "acompte",
+                  "answerExplanation": {
+                    "en": "Un acompte is a part of the price paid in advance.",
+                    "fr": "Un acompte est une partie du prix payée à l’avance.",
+                    "de": "Un acompte ist ein im Voraus gezahlter Teil des Preises."
+                  }
+                },
+                {
+                  "id": "echeance",
+                  "answerExplanation": {
+                    "en": "Une échéance is the date by which something must be paid or done.",
+                    "fr": "Une échéance est la date à laquelle il faut payer ou faire quelque chose.",
+                    "de": "Une échéance ist der Termin, zu dem etwas bezahlt oder erledigt sein muss."
+                  }
+                },
+                {
+                  "id": "penalite",
+                  "answerExplanation": {
+                    "en": "Une pénalité de retard is owed when a deadline is missed.",
+                    "fr": "Une pénalité de retard est due quand un délai n’est pas respecté.",
+                    "de": "Une pénalité de retard wird bei Überschreitung einer Frist fällig."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 40,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["avenant", "acompte", "echeance", "penalite"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "marge",
+              "context": { "roleId": "client", "text": "Pourriez-vous baisser le tarif de 15 % ?" },
+              "roleId": "prestataire",
+              "before": "C’est difficile.",
+              "after": "",
+              "choiceExpressionIds": ["priorite", "marge", "acceptez", "geste"],
+              "answerExplanation": {
+                "en": "She signals a limit with a complete sentence; the other three expressions need a continuation.",
+                "fr": "Elle signale une limite avec une phrase complète ; les trois autres expressions demandent une suite.",
+                "de": "Sie zeigt mit einem vollständigen Satz eine Grenze auf; die drei anderen Ausdrücke brauchen eine Fortsetzung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "priorite",
+              "context": {
+                "roleId": "prestataire",
+                "text": "Qu’est-ce qui compte le plus pour votre entreprise ?"
+              },
+              "roleId": "client",
+              "before": "",
+              "after": "la continuité du service.",
+              "choiceExpressionIds": ["contrepartie", "acceptez", "priorite", "envisager"],
+              "answerExplanation": {
+                "en": "The question is about what matters most: he names his priority.",
+                "fr": "La question porte sur ce qui compte le plus : il nomme sa priorité.",
+                "de": "Gefragt ist, was am wichtigsten ist: Er nennt seine Priorität."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "transiger",
+              "context": {
+                "roleId": "prestataire",
+                "text": "Accepteriez-vous un hébergement moins sécurisé, mais moins cher ?"
+              },
+              "roleId": "client",
+              "before": "Non, c’est exclu.",
+              "after": "la sécurité.",
+              "choiceExpressionIds": ["transiger", "geste", "contrepartie", "envisager"],
+              "answerExplanation": {
+                "en": "C’est exclu announces a firm refusal, so he will not compromise.",
+                "fr": "C’est exclu annonce un refus ferme : il ne fera donc pas de concession.",
+                "de": "C’est exclu kündigt eine klare Ablehnung an: Er macht also keine Abstriche."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "acceptez",
+              "context": {
+                "roleId": "client",
+                "text": "Que faudrait-il faire pour obtenir un meilleur prix ?"
+              },
+              "roleId": "prestataire",
+              "before": "",
+              "after": "de payer à la commande, nous vous accorderons une remise.",
+              "choiceExpressionIds": ["geste", "transiger", "contrepartie", "acceptez"],
+              "answerExplanation": {
+                "en": "She sets a condition: Si vous acceptez de + infinitive, then the future.",
+                "fr": "Elle pose une condition : Si vous acceptez de + infinitif, puis le futur.",
+                "de": "Sie stellt eine Bedingung: Si vous acceptez de + Infinitiv, dann das Futur."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "envisager",
+              "context": {
+                "roleId": "client",
+                "text": "Un contrat de trois ans nous conviendrait, mais que gagnerions-nous ?"
+              },
+              "roleId": "prestataire",
+              "before": "",
+              "after": "de baisser le tarif de 6 %.",
+              "choiceExpressionIds": ["transiger", "envisager", "geste", "acceptez"],
+              "answerExplanation": {
+                "en": "Envisager de + infinitive floats a concession; expressions ending in sur cannot be followed by de + infinitive.",
+                "fr": "Envisager de + infinitif avance une concession ; les expressions en sur ne peuvent pas être suivies de de + infinitif.",
+                "de": "Envisager de + Infinitiv bringt ein Zugeständnis ins Gespräch; auf Ausdrücke mit sur kann kein de + Infinitiv folgen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "contrepartie",
+              "context": {
+                "roleId": "client",
+                "text": "Nous aimerions régler la facture à soixante jours."
+              },
+              "roleId": "prestataire",
+              "before": "C’est possible.",
+              "after": ", nous vous demandons un acompte de 20 %.",
+              "choiceExpressionIds": ["priorite", "marge", "contrepartie", "geste"],
+              "answerExplanation": {
+                "en": "She accepts, then says what she wants in exchange.",
+                "fr": "Elle accepte, puis dit ce qu’elle veut en échange.",
+                "de": "Sie stimmt zu und sagt dann, was sie dafür möchte."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "geste",
+              "context": {
+                "roleId": "client",
+                "text": "Le tarif horaire nous convient, mais les frais annexes sont trop élevés."
+              },
+              "roleId": "prestataire",
+              "before": "Je vous comprends.",
+              "after": "ces frais : ils passeront de 80 à 50 euros.",
+              "choiceExpressionIds": ["geste", "transiger", "contrepartie", "acceptez"],
+              "answerExplanation": {
+                "en": "The costs go down: she is making a concession.",
+                "fr": "Les frais baissent : elle fait une concession.",
+                "de": "Die Kosten sinken: Sie macht ein Zugeständnis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "marge",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Je regrette," },
+                { "tokenId": "t2", "text": "mais" },
+                { "tokenId": "t3", "text": "sur ce point," },
+                { "tokenId": "t4", "text": "nous avons" },
+                { "tokenId": "t5", "text": "peu de" },
+                { "tokenId": "t6", "text": "marge." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The regret comes first, then the point concerned, then the limit.",
+                "fr": "D’abord le regret, puis le point concerné, puis la limite.",
+                "de": "Erst das Bedauern, dann der betreffende Punkt, dann die Grenze."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "priorite",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Notre priorité" },
+                { "tokenId": "t2", "text": "reste" },
+                { "tokenId": "t3", "text": "le respect" },
+                { "tokenId": "t4", "text": "des échéances" },
+                { "tokenId": "t5", "text": "de livraison." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Notre priorité reste + the thing you defend.",
+                "fr": "Notre priorité reste + ce que tu défends.",
+                "de": "Notre priorité reste + das, was du vertrittst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "transiger",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "ne pouvons" },
+                { "tokenId": "t3", "text": "pas" },
+                { "tokenId": "t4", "text": "transiger" },
+                { "tokenId": "t5", "text": "sur" },
+                { "tokenId": "t6", "text": "la protection" },
+                { "tokenId": "t7", "text": "des données." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Ne … pas surrounds pouvons; then transiger sur + noun.",
+                "fr": "Ne … pas encadre pouvons ; ensuite, transiger sur + nom.",
+                "de": "Ne … pas umschließt pouvons; dann folgt transiger sur + Nomen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "acceptez",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Si vous" },
+                { "tokenId": "t2", "text": "acceptez" },
+                { "tokenId": "t3", "text": "cet avenant," },
+                { "tokenId": "t4", "text": "nous" },
+                { "tokenId": "t5", "text": "signerons" },
+                { "tokenId": "t6", "text": "demain." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The condition in the present, then the commitment in the future.",
+                "fr": "La condition au présent, puis l’engagement au futur.",
+                "de": "Die Bedingung im Präsens, dann die Zusage im Futur."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "envisager",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "pourrions" },
+                { "tokenId": "t3", "text": "envisager" },
+                { "tokenId": "t4", "text": "un paiement" },
+                { "tokenId": "t5", "text": "en trois fois." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Pourrions + infinitive envisager, then the concession.",
+                "fr": "Pourrions + infinitif envisager, puis la concession.",
+                "de": "Pourrions + Infinitiv envisager, dann das Zugeständnis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "contrepartie",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "En contrepartie," },
+                { "tokenId": "t2", "text": "vous" },
+                { "tokenId": "t3", "text": "recevrez" },
+                { "tokenId": "t4", "text": "un acompte" },
+                { "tokenId": "t5", "text": "dès lundi." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "En contrepartie opens the sentence, followed by what is given in exchange.",
+                "fr": "En contrepartie ouvre la phrase, suivi de ce qu’on donne en échange.",
+                "de": "En contrepartie eröffnet den Satz, danach folgt die Gegenleistung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "geste",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous" },
+                { "tokenId": "t2", "text": "pouvons" },
+                { "tokenId": "t3", "text": "faire" },
+                { "tokenId": "t4", "text": "un geste" },
+                { "tokenId": "t5", "text": "sur" },
+                { "tokenId": "t6", "text": "les pénalités" },
+                { "tokenId": "t7", "text": "de retard." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Faire un geste sur + the point on which you give way.",
+                "fr": "Faire un geste sur + le point sur lequel on cède.",
+                "de": "Faire un geste sur + der Punkt, in dem man nachgibt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "marge",
+              "context": {
+                "roleId": "client",
+                "text": "Pourriez-vous nous accorder 20 % de remise ?"
+              },
+              "roleId": "prestataire",
+              "options": [
+                { "optionId": "o1", "text": "Merci, cette remise nous convient parfaitement." },
+                {
+                  "optionId": "o2",
+                  "text": "Malheureusement non. Sur ce point, nous avons peu de marge."
+                },
+                { "optionId": "o3", "text": "L’échéance est fixée au 15 juin." },
+                { "optionId": "o4", "text": "Non, vous n’avez pas encore signé l’avenant." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He asks for a discount: she declines and signals her limit.",
+                "fr": "Il demande une remise : elle refuse et signale sa limite.",
+                "de": "Er bittet um einen Rabatt: Sie lehnt ab und zeigt ihre Grenze auf."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "priorite",
+              "context": {
+                "roleId": "prestataire",
+                "text": "Quel est l’élément le plus important pour vous dans ce contrat ?"
+              },
+              "roleId": "client",
+              "options": [
+                { "optionId": "o1", "text": "Oui, nous avons versé l’acompte hier." },
+                { "optionId": "o2", "text": "Si vous acceptez, nous signerons demain." },
+                { "optionId": "o3", "text": "Nous pouvons faire un geste sur le calendrier." },
+                { "optionId": "o4", "text": "Notre priorité reste la réactivité de vos équipes." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "She asks what matters most: he states his priority.",
+                "fr": "Elle demande ce qui compte le plus : il énonce sa priorité.",
+                "de": "Sie fragt, was am wichtigsten ist: Er nennt seine Priorität."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "transiger",
+              "context": {
+                "roleId": "prestataire",
+                "text": "Pourrions-nous supprimer la clause de confidentialité ?"
+              },
+              "roleId": "client",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Non, nous ne pouvons pas transiger sur la confidentialité."
+                },
+                { "optionId": "o2", "text": "Oui, nous tenons absolument à garder cette clause." },
+                { "optionId": "o3", "text": "Non, vous pouvez la supprimer." },
+                { "optionId": "o4", "text": "Non, l’acompte a déjà été versé." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He refuses and gives a coherent reason: confidentiality is not negotiable.",
+                "fr": "Il refuse et donne une raison cohérente : la confidentialité n’est pas négociable.",
+                "de": "Er lehnt ab und nennt einen stimmigen Grund: Vertraulichkeit ist nicht verhandelbar."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "acceptez",
+              "context": {
+                "roleId": "client",
+                "text": "À quelles conditions baisseriez-vous le tarif ?"
+              },
+              "roleId": "prestataire",
+              "options": [
+                { "optionId": "o1", "text": "Le tarif a été fixé le mois dernier." },
+                { "optionId": "o2", "text": "Non, nous n’avons pas reçu vos conditions." },
+                {
+                  "optionId": "o3",
+                  "text": "Si vous acceptez un engagement de trois ans, nous le baisserons de 5 %."
+                },
+                { "optionId": "o4", "text": "Vous recevrez la facture à l’échéance du 30 avril." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "He asks for the conditions: she states one with Si vous acceptez.",
+                "fr": "Il demande les conditions : elle en pose une avec Si vous acceptez.",
+                "de": "Er fragt nach den Bedingungen: Sie nennt eine mit Si vous acceptez."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "envisager",
+              "context": {
+                "roleId": "client",
+                "text": "Régler la totalité en une seule fois serait difficile pour nous."
+              },
+              "roleId": "prestataire",
+              "options": [
+                { "optionId": "o1", "text": "Tant mieux, nous attendons donc la totalité demain." },
+                {
+                  "optionId": "o2",
+                  "text": "Nous pourrions envisager un règlement en quatre échéances."
+                },
+                { "optionId": "o3", "text": "L’avenant porte sur la durée du contrat." },
+                { "optionId": "o4", "text": "Merci, votre règlement est bien arrivé." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "He cannot pay all at once: she suggests spreading the payment.",
+                "fr": "Il ne peut pas tout payer d’un coup : elle propose d’étaler le paiement.",
+                "de": "Er kann nicht alles auf einmal zahlen: Sie schlägt Ratenzahlung vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "contrepartie",
+              "context": {
+                "roleId": "client",
+                "text": "Nous acceptons de prolonger le contrat d’un an. Qu’y gagnons-nous ?"
+              },
+              "roleId": "prestataire",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Nous regrettons que vous refusiez cette prolongation."
+                },
+                { "optionId": "o2", "text": "Le contrat a commencé le 1er mars." },
+                { "optionId": "o3", "text": "Vous le prolongez d’un an." },
+                {
+                  "optionId": "o4",
+                  "text": "En contrepartie, nous bloquons le tarif pendant deux ans."
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "He asks what he gains: she names what she gives in exchange.",
+                "fr": "Il demande ce qu’il y gagne : elle dit ce qu’elle donne en échange.",
+                "de": "Er fragt, was er davon hat: Sie nennt ihre Gegenleistung."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "geste",
+              "context": {
+                "roleId": "client",
+                "text": "Les frais d’installation nous paraissent excessifs."
+              },
+              "roleId": "prestataire",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Nous pouvons faire un geste sur l’installation : elle sera à moitié prix."
+                },
+                { "optionId": "o2", "text": "Nous sommes ravis que ce montant vous convienne." },
+                { "optionId": "o3", "text": "L’installation a duré trois jours." },
+                { "optionId": "o4", "text": "Vous avez raison, nous allons donc les augmenter." }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "He finds the costs too high: she offers a concession on them.",
+                "fr": "Il trouve les frais trop élevés : elle propose une concession sur ce point.",
+                "de": "Er findet die Kosten zu hoch: Sie bietet dabei ein Zugeständnis an."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 60,
+          "timeLimitS": 90,
+          "instructions": {
+            "en": "Translate each word into French, with its article for nouns.",
+            "fr": "Traduis chaque mot en français, avec l’article pour les noms.",
+            "de": "Übersetze jedes Wort ins Französische, bei Nomen mit Artikel."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-avenant",
+              "wordId": "avenant",
+              "prompt": {
+                "en": "contract amendment (a/an, av…)",
+                "de": "Vertragsnachtrag (ein, av…)"
+              },
+              "accepted": { "answers": ["un avenant", "un avenant au contrat"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un avenant.",
+                "fr": "Nom masculin : un avenant.",
+                "de": "Maskulines Nomen: un avenant."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-acompte",
+              "wordId": "acompte",
+              "prompt": { "en": "down payment (a/an, ac…)", "de": "Anzahlung (eine, ac…)" },
+              "accepted": { "answers": ["un acompte"] },
+              "answerExplanation": {
+                "en": "Masculine noun: un acompte.",
+                "fr": "Nom masculin : un acompte.",
+                "de": "Maskulines Nomen: un acompte."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-echeance",
+              "wordId": "echeance",
+              "prompt": { "en": "due date (a/an, éc…)", "de": "Fälligkeitstermin (ein, éc…)" },
+              "accepted": { "answers": ["une échéance"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une échéance.",
+                "fr": "Nom féminin : une échéance.",
+                "de": "Feminines Nomen: une échéance."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-penalite",
+              "wordId": "penalite",
+              "prompt": { "en": "late penalty (a/an, pé…)", "de": "Verzugsstrafe (eine, pé…)" },
+              "accepted": { "answers": ["une pénalité de retard", "une pénalité pour retard"] },
+              "answerExplanation": {
+                "en": "Feminine noun: une pénalité de retard.",
+                "fr": "Nom féminin : une pénalité de retard.",
+                "de": "Feminines Nomen: une pénalité de retard."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "marge",
+              "context": {
+                "roleId": "client",
+                "text": "Une remise de 12 % serait-elle possible ?"
+              },
+              "roleId": "prestataire",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sur ce point," },
+                { "tokenId": "t2", "text": "nous avons" },
+                { "tokenId": "t3", "text": "peu de" },
+                { "tokenId": "t4", "text": "marge de manœuvre." },
+                { "tokenId": "t5", "text": "petite" },
+                { "tokenId": "t6", "text": "nous ayons" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Peu de + noun without article; the statement takes the indicative nous avons.",
+                "fr": "Peu de + nom sans article ; l’affirmation demande l’indicatif nous avons.",
+                "de": "Peu de + Nomen ohne Artikel; die Aussage verlangt den Indikativ nous avons."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "priorite",
+              "context": {
+                "roleId": "prestataire",
+                "text": "Qu’attendez-vous avant tout de notre collaboration ?"
+              },
+              "roleId": "client",
+              "tokens": [
+                { "tokenId": "t1", "text": "Notre" },
+                { "tokenId": "t2", "text": "priorité" },
+                { "tokenId": "t3", "text": "reste" },
+                { "tokenId": "t4", "text": "la stabilité de l’équipe." },
+                { "tokenId": "t5", "text": "Nos" },
+                { "tokenId": "t6", "text": "restent" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "Priorité is singular here: notre and reste, not nos and restent.",
+                "fr": "Priorité est au singulier ici : notre et reste, pas nos ni restent.",
+                "de": "Priorité steht hier im Singular: notre und reste, nicht nos und restent."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "transiger",
+              "context": {
+                "roleId": "prestataire",
+                "text": "Et si nous renoncions à l’audit de sécurité ?"
+              },
+              "roleId": "client",
+              "tokens": [
+                { "tokenId": "t1", "text": "Nous ne pouvons pas" },
+                { "tokenId": "t2", "text": "transiger" },
+                { "tokenId": "t3", "text": "sur" },
+                { "tokenId": "t4", "text": "la sécurité." },
+                { "tokenId": "t5", "text": "transigeons" },
+                { "tokenId": "t6", "text": "de" }
+              ],
+              "distractorTokenIds": ["t5", "t6"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4"]],
+              "answerExplanation": {
+                "en": "After pouvons comes the infinitive transiger, followed by sur.",
+                "fr": "Après pouvons vient l’infinitif transiger, suivi de sur.",
+                "de": "Nach pouvons steht der Infinitiv transiger, gefolgt von sur."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "acceptez",
+              "context": {
+                "roleId": "client",
+                "text": "Quand pourriez-vous commencer la mission ?"
+              },
+              "roleId": "prestataire",
+              "tokens": [
+                { "tokenId": "t1", "text": "Si vous" },
+                { "tokenId": "t2", "text": "acceptez" },
+                { "tokenId": "t3", "text": "ce calendrier," },
+                { "tokenId": "t4", "text": "nous" },
+                { "tokenId": "t5", "text": "commencerons lundi." },
+                { "tokenId": "t7", "text": "accepterez" },
+                { "tokenId": "t8", "text": "accepteriez" }
+              ],
+              "distractorTokenIds": ["t7", "t8"],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "After si for a condition, use the present acceptez, not the future or the conditional.",
+                "fr": "Après si de condition, on met le présent acceptez, pas le futur ni le conditionnel.",
+                "de": "Nach dem si der Bedingung steht das Präsens acceptez, nicht Futur oder Conditionnel."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 160,
+          "timeLimitS": 240,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. If there are words in brackets, use them.",
+            "fr": "Complète chaque trou avec une expression de la leçon. S’il y a des mots entre parenthèses, utilise-les.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Wenn Wörter in Klammern stehen, verwende sie."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "client",
+                  "before": "Votre offre nous intéresse, mais les délais de livraison nous inquiètent.",
+                  "translation": {
+                    "en": "Your offer interests us, but the delivery times worry us.",
+                    "de": "Ihr Angebot interessiert uns, aber die Lieferzeiten machen uns Sorgen."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "prestataire",
+                  "before": "Je comprends.",
+                  "translation": {
+                    "en": "I understand. We can make a concession on delivery times: ten days instead of fifteen.",
+                    "de": "Ich verstehe. Wir können Ihnen bei den Lieferzeiten entgegenkommen: zehn Tage statt fünfzehn."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-2",
+                    "expressionId": "geste",
+                    "accepted": {
+                      "answers": [
+                        "Nous pouvons faire un geste sur",
+                        "Nous pouvons faire un geste concernant",
+                        "Nous pouvons faire un geste pour"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "She gives way on one point: Nous pouvons faire un geste sur les délais.",
+                      "fr": "Elle cède sur un point : Nous pouvons faire un geste sur les délais.",
+                      "de": "Sie gibt in einem Punkt nach: Nous pouvons faire un geste sur les délais."
+                    }
+                  },
+                  "after": "les délais : dix jours au lieu de quinze. (nous, pouvoir au présent, faire un geste)"
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "client",
+                  "before": "Dix jours, c’est mieux. Et le prix ?",
+                  "translation": {
+                    "en": "Ten days is better. And the price?",
+                    "de": "Zehn Tage sind besser. Und der Preis?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "prestataire",
+                  "before": "",
+                  "translation": {
+                    "en": "If you accept a minimum order of 500 units, we will lower the price by 4%.",
+                    "de": "Wenn Sie eine Mindestbestellung von 500 Stück akzeptieren, senken wir den Preis um 4 %."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-4",
+                    "expressionId": "acceptez",
+                    "accepted": { "answers": ["Si vous acceptez"] },
+                    "answerExplanation": {
+                      "en": "Condition in the present, result in the future: Si vous acceptez …, nous baisserons …",
+                      "fr": "Condition au présent, résultat au futur : Si vous acceptez …, nous baisserons …",
+                      "de": "Bedingung im Präsens, Folge im Futur: Si vous acceptez …, nous baisserons …"
+                    }
+                  },
+                  "after": "une commande minimale de 500 pièces, nous baisserons le prix de 4 %. (accepter)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "client",
+                  "before": "C’est beaucoup pour une première commande.",
+                  "translation": {
+                    "en": "That’s a lot for a first order.",
+                    "de": "Das ist viel für eine erste Bestellung."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "prestataire",
+                  "before": "",
+                  "translation": {
+                    "en": "We could consider delivering in two batches.",
+                    "de": "Wir könnten eine Lieferung in zwei Teilen in Betracht ziehen."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-6",
+                    "expressionId": "envisager",
+                    "accepted": { "answers": ["Nous pourrions envisager"] },
+                    "answerExplanation": {
+                      "en": "The conditional floats the idea without promising it: Nous pourrions envisager.",
+                      "fr": "Le conditionnel avance l’idée sans la promettre : Nous pourrions envisager.",
+                      "de": "Der Conditionnel bringt die Idee ins Gespräch, ohne sie zu versprechen: Nous pourrions envisager."
+                    }
+                  },
+                  "after": "une livraison en deux fois. (nous, pouvoir au conditionnel présent, envisager)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "client",
+                  "before": "Cela nous conviendrait.",
+                  "translation": { "en": "That would suit us.", "de": "Das würde uns passen." },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "prestataire",
+                  "before": "",
+                  "translation": {
+                    "en": "In return, you will pay the invoice within thirty days.",
+                    "de": "Im Gegenzug bezahlen Sie die Rechnung innerhalb von dreißig Tagen."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-8",
+                    "expressionId": "contrepartie",
+                    "accepted": {
+                      "answers": ["En contrepartie", "En échange", "En retour", "En compensation"]
+                    },
+                    "answerExplanation": {
+                      "en": "She asks for something in exchange: En contrepartie (or En échange, En retour).",
+                      "fr": "Elle demande quelque chose en échange : En contrepartie (ou En échange, En retour).",
+                      "de": "Sie verlangt eine Gegenleistung: En contrepartie (oder En échange, En retour)."
+                    }
+                  },
+                  "after": ", vous réglerez la facture à trente jours."
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "client",
+                  "before": "Trente jours, c’est d’accord. Pouvez-vous modifier le contrat en conséquence ?",
+                  "translation": {
+                    "en": "Thirty days is fine. Can you change the contract accordingly?",
+                    "de": "Dreißig Tage sind in Ordnung. Können Sie den Vertrag entsprechend ändern?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "prestataire",
+                  "before": "Bien sûr. Vous le recevrez demain matin.",
+                  "translation": {
+                    "en": "Of course. You will receive it tomorrow morning.",
+                    "de": "Natürlich. Sie erhalten ihn morgen früh."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

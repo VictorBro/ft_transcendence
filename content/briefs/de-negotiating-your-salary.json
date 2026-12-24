@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 2,
+  "id": "de-negotiating-your-salary",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Das Gehalt verhandeln",
+  "objective": {
+    "en": "Justify a pay rise with concrete achievements, name a figure, respond to a refusal and negotiate a compromise.",
+    "fr": "Justifier une augmentation par des résultats concrets, annoncer un chiffre, réagir à un refus et négocier un compromis.",
+    "de": "Eine Gehaltserhöhung mit konkreten Leistungen begründen, eine Zahl nennen, auf ein Nein reagieren und einen Kompromiss aushandeln."
+  },
+  "estimatedMinutes": 24,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:00:45.319Z",
+    "inputHashes": { "outline": "3ed0bc49f922161433adb8ff50332a4aa7a952ce21f003175907b96e4072a5f4" }
+  },
+  "kind": "functions",
+  "theme": "daily_life",
+  "situation": {
+    "en": "An employee, Mr Aydin, asks his boss, Ms Keller, for a pay rise in her office.",
+    "fr": "Un employé, M. Aydin, demande une augmentation à sa cheffe, Mme Keller, dans le bureau de celle-ci.",
+    "de": "Ein Mitarbeiter, Herr Aydin, bittet seine Chefin, Frau Keller, in ihrem Büro um eine Gehaltserhöhung."
+  },
+  "coverageNotes": {
+    "en": "Opening the topic, justifying the request (Ich habe dieses Jahr …), naming a figure (Angemessen fände ich …), negotiating (Wäre eine Erhöhung in zwei Schritten denkbar?, Was können Sie mir anbieten?), the boss’s refusal and concession, and securing the result in writing.",
+    "fr": "Aborder le sujet, justifier la demande (Ich habe dieses Jahr …), annoncer un chiffre (Angemessen fände ich …), négocier (Wäre eine Erhöhung in zwei Schritten denkbar?, Was können Sie mir anbieten?), le refus et la concession de la cheffe, et la confirmation écrite du résultat.",
+    "de": "Das Thema ansprechen, den Wunsch begründen (Ich habe dieses Jahr …), eine Zahl nennen (Angemessen fände ich …), verhandeln (Wäre eine Erhöhung in zwei Schritten denkbar?, Was können Sie mir anbieten?), Ablehnung und Zugeständnis der Chefin sowie die schriftliche Absicherung des Ergebnisses."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "mitarbeiter",
+      "label": "der Mitarbeiter",
+      "translation": { "en": "the employee", "fr": "l’employé" }
+    },
+    {
+      "id": "chefin",
+      "label": "die Chefin",
+      "translation": { "en": "the boss", "fr": "la cheffe" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "gehalt-sprechen",
+      "text": "Ich würde gern über mein Gehalt sprechen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I would like to talk about my salary."],
+        "fr": ["J’aimerais parler de mon salaire."]
+      },
+      "explanation": {
+        "en": "Opens the topic directly but politely. Sprechen über takes the accusative.",
+        "fr": "Aborde le sujet directement mais poliment. Sprechen über se construit avec l’accusatif.",
+        "de": "Damit sprichst du das Thema direkt, aber höflich an. Sprechen über steht mit Akkusativ."
+      },
+      "example": {
+        "text": "Ich würde gern über mein Gehalt sprechen. Haben Sie nächste Woche Zeit?",
+        "translation": {
+          "en": "I would like to talk about my salary. Do you have time next week?",
+          "fr": "J’aimerais parler de mon salaire. Avez-vous le temps la semaine prochaine ?"
+        }
+      }
+    },
+    {
+      "id": "dieses-jahr",
+      "text": "Ich habe dieses Jahr",
+      "openEnd": true,
+      "translations": { "en": ["This year I have"], "fr": ["Cette année, j’ai"] },
+      "explanation": {
+        "en": "Justifies your request: name a concrete, recent achievement, with the participle at the end.",
+        "fr": "Justifie ta demande : cite un résultat concret et récent, avec le participe à la fin.",
+        "de": "Damit begründest du deinen Wunsch: Nenne eine konkrete, aktuelle Leistung, mit dem Partizip am Ende."
+      },
+      "example": {
+        "text": "Ich habe dieses Jahr zwei große Projekte geleitet.",
+        "translation": {
+          "en": "This year I have led two big projects.",
+          "fr": "Cette année, j’ai dirigé deux grands projets."
+        }
+      }
+    },
+    {
+      "id": "angemessen",
+      "text": "Angemessen fände ich",
+      "openEnd": true,
+      "translations": {
+        "en": ["I would consider appropriate"],
+        "fr": ["Ce qui me semblerait approprié, c’est"]
+      },
+      "explanation": {
+        "en": "Names your figure. The Konjunktiv II fände makes the demand sound polite and open to discussion.",
+        "fr": "Annonce ton chiffre. Le Konjunktiv II fände rend la demande polie et ouverte à la discussion.",
+        "de": "Damit nennst du deine Zahl. Der Konjunktiv II fände macht die Forderung höflich und verhandelbar."
+      },
+      "example": {
+        "text": "Angemessen fände ich ein Plus von sechs Prozent.",
+        "translation": {
+          "en": "I would consider an increase of six per cent appropriate.",
+          "fr": "Ce qui me semblerait approprié, c’est une hausse de six pour cent."
+        }
+      }
+    },
+    {
+      "id": "budget",
+      "text": "Das gibt unser Budget derzeit nicht her.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Our budget doesn’t allow for that at the moment."],
+        "fr": ["Notre budget ne le permet pas pour le moment."]
+      },
+      "explanation": {
+        "en": "A typical refusal from the employer. Derzeit leaves the door open for later.",
+        "fr": "Un refus typique de l’employeur. Derzeit laisse la porte ouverte pour plus tard.",
+        "de": "Eine typische Ablehnung von Arbeitgeberseite. Derzeit lässt die Tür für später offen."
+      },
+      "example": {
+        "text": "Zehn Prozent mehr? Das gibt unser Budget derzeit nicht her.",
+        "translation": {
+          "en": "Ten per cent more? Our budget doesn’t allow for that at the moment.",
+          "fr": "Dix pour cent de plus ? Notre budget ne le permet pas pour le moment."
+        }
+      }
+    },
+    {
+      "id": "zwei-schritte",
+      "text": "Wäre eine Erhöhung in zwei Schritten denkbar?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Would an increase in two stages be conceivable?"],
+        "fr": ["Une augmentation en deux étapes serait-elle envisageable ?"]
+      },
+      "explanation": {
+        "en": "Proposes a compromise after a refusal: part now, part later. Wäre … denkbar? is tactful.",
+        "fr": "Propose un compromis après un refus : une partie maintenant, l’autre plus tard. Wäre … denkbar? est diplomatique.",
+        "de": "Damit schlägst du nach einem Nein einen Kompromiss vor: ein Teil jetzt, ein Teil später. Wäre … denkbar? klingt diplomatisch."
+      },
+      "example": {
+        "text": "Wäre eine Erhöhung in zwei Schritten denkbar, zum Beispiel im Januar und im Juli?",
+        "translation": {
+          "en": "Would an increase in two stages be conceivable, for example in January and in July?",
+          "fr": "Une augmentation en deux étapes serait-elle envisageable, par exemple en janvier et en juillet ?"
+        }
+      }
+    },
+    {
+      "id": "anbieten",
+      "text": "Was können Sie mir anbieten?",
+      "openEnd": false,
+      "translations": { "en": ["What can you offer me?"], "fr": ["Que pouvez-vous me proposer ?"] },
+      "explanation": {
+        "en": "Hands the next move to the other side. Formal (Sie).",
+        "fr": "Laisse l’autre partie faire le prochain pas. Formel (Sie).",
+        "de": "Damit überlässt du der anderen Seite den nächsten Schritt. Formell (Sie)."
+      },
+      "example": {
+        "text": "Wenn mehr Gehalt nicht möglich ist: Was können Sie mir anbieten?",
+        "translation": {
+          "en": "If a higher salary isn’t possible, what can you offer me?",
+          "fr": "Si un salaire plus élevé n’est pas possible, que pouvez-vous me proposer ?"
+        }
+      }
+    },
+    {
+      "id": "entgegenkommen",
+      "text": "Ich kann Ihnen ein Stück entgegenkommen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I can meet you part of the way."],
+        "fr": ["Je peux faire un pas vers vous."]
+      },
+      "explanation": {
+        "en": "Announces a partial concession. Entgegenkommen takes the dative: Ihnen.",
+        "fr": "Annonce une concession partielle. Entgegenkommen se construit avec le datif : Ihnen.",
+        "de": "Kündigt ein teilweises Zugeständnis an. Entgegenkommen steht mit Dativ: Ihnen."
+      },
+      "example": {
+        "text": "Zehn Prozent sind zu viel, aber ich kann Ihnen ein Stück entgegenkommen.",
+        "translation": {
+          "en": "Ten per cent is too much, but I can meet you part of the way.",
+          "fr": "Dix pour cent, c’est trop, mais je peux faire un pas vers vous."
+        }
+      }
+    },
+    {
+      "id": "festhalten",
+      "text": "Könnten wir das schriftlich festhalten?",
+      "openEnd": false,
+      "translations": {
+        "en": ["Could we put that in writing?"],
+        "fr": ["Pourrions-nous mettre cela par écrit ?"]
+      },
+      "explanation": {
+        "en": "Secures the result at the end of the negotiation, politely with könnten.",
+        "fr": "Garantit le résultat à la fin de la négociation, poliment avec könnten.",
+        "de": "Damit sicherst du am Ende das Ergebnis der Verhandlung ab, höflich mit könnten."
+      },
+      "example": {
+        "text": "Könnten wir das schriftlich festhalten? Dann wissen beide Seiten Bescheid.",
+        "translation": {
+          "en": "Could we put that in writing? Then both sides know where they stand.",
+          "fr": "Pourrions-nous mettre cela par écrit ? Ainsi, les deux parties savent à quoi s’en tenir."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "spielraum",
+      "term": "Verhandlungsspielraum",
+      "teachingForm": "der Verhandlungsspielraum",
+      "translations": { "en": ["room for negotiation"], "fr": ["marge de négociation"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine, like der Raum: how far a side can still move.",
+        "fr": "Masculin, comme der Raum : jusqu’où une partie peut encore bouger.",
+        "de": "Maskulin wie der Raum: wie weit sich eine Seite noch bewegen kann."
+      },
+      "example": {
+        "text": "Beim Urlaub gibt es noch Verhandlungsspielraum.",
+        "translation": {
+          "en": "There is still room for negotiation on holiday entitlement.",
+          "fr": "Il y a encore une marge de négociation sur les congés."
+        }
+      }
+    },
+    {
+      "id": "einmalzahlung",
+      "term": "Einmalzahlung",
+      "teachingForm": "die Einmalzahlung",
+      "translations": { "en": ["one-off payment"], "fr": ["versement unique"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine, like die Zahlung: money paid once, without raising the monthly salary.",
+        "fr": "Féminin, comme die Zahlung : une somme versée une seule fois, sans hausse du salaire mensuel.",
+        "de": "Feminin wie die Zahlung: Geld, das einmal gezahlt wird, ohne dass das Monatsgehalt steigt."
+      },
+      "example": {
+        "text": "Statt einer Erhöhung bekam sie eine Einmalzahlung.",
+        "translation": {
+          "en": "Instead of a rise, she received a one-off payment.",
+          "fr": "Au lieu d’une augmentation, elle a reçu un versement unique."
+        }
+      }
+    },
+    {
+      "id": "gehaltsvorstellung",
+      "term": "Gehaltsvorstellung",
+      "teachingForm": "die Gehaltsvorstellung",
+      "translations": { "en": ["salary expectation"], "fr": ["prétentions salariales"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine, like die Vorstellung: the salary you have in mind. The plural is common too.",
+        "fr": "Féminin, comme die Vorstellung : le salaire que tu as en tête. Le pluriel est courant aussi.",
+        "de": "Feminin wie die Vorstellung: das Gehalt, an das du denkst. Auch der Plural ist üblich."
+      },
+      "example": {
+        "text": "Seine Gehaltsvorstellung war durchaus realistisch.",
+        "translation": {
+          "en": "His salary expectation was perfectly realistic.",
+          "fr": "Ses prétentions salariales étaient tout à fait réalistes."
+        }
+      }
+    },
+    {
+      "id": "grundgehalt",
+      "term": "Grundgehalt",
+      "teachingForm": "das Grundgehalt",
+      "translations": { "en": ["basic salary", "base salary"], "fr": ["salaire de base"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter, like das Gehalt: the fixed salary without bonuses or supplements.",
+        "fr": "Neutre, comme das Gehalt : le salaire fixe, sans primes ni suppléments.",
+        "de": "Neutrum wie das Gehalt: das feste Gehalt ohne Boni und Zulagen."
+      },
+      "example": {
+        "text": "Der Bonus kommt zum Grundgehalt hinzu.",
+        "translation": {
+          "en": "The bonus comes on top of the basic salary.",
+          "fr": "La prime s’ajoute au salaire de base."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

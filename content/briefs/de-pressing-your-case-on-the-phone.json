@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 2,
+  "id": "de-pressing-your-case-on-the-phone",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Am Telefon hartnäckig bleiben",
+  "objective": {
+    "en": "Hold your ground on the phone when you only get stock answers: repeat your point, ask for a superior, a deadline and written confirmation.",
+    "fr": "Rester ferme au téléphone face à des réponses toutes faites : répéter ton argument, demander un supérieur, un délai et une confirmation écrite.",
+    "de": "Am Telefon trotz Standardantworten hartnäckig bleiben: den eigenen Punkt bekräftigen, Vorgesetzte, eine Frist und eine schriftliche Bestätigung verlangen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:40:06.146Z",
+    "inputHashes": { "outline": "fd27d7d4d82340f863134d1cae41bf83052d38608349d260db572568f15e66d0" }
+  },
+  "kind": "functions",
+  "theme": "services",
+  "situation": {
+    "en": "A customer calls customer service about a mistake; the employee keeps giving her stock answers.",
+    "fr": "Une cliente appelle le service client à cause d’une erreur ; l’employé ne lui donne que des réponses toutes faites.",
+    "de": "Eine Kundin ruft wegen eines Fehlers beim Kundenservice an; der Mitarbeiter speist sie mit Standardantworten ab."
+  },
+  "coverageNotes": {
+    "en": "Rejecting stock answers (Das beantwortet meine Frage nicht, Mit dieser Auskunft kann ich mich nicht zufriedengeben), restating the point (Ich möchte noch einmal betonen), demanding action (Ich bestehe darauf), reaching a superior (Könnten Sie mich bitte mit … verbinden?), and securing the result with a deadline and written confirmation.",
+    "fr": "Refuser les réponses toutes faites (Das beantwortet meine Frage nicht, Mit dieser Auskunft kann ich mich nicht zufriedengeben), répéter son argument (Ich möchte noch einmal betonen), exiger une action (Ich bestehe darauf), joindre un supérieur (Könnten Sie mich bitte mit … verbinden?) et garantir le résultat par un délai et une confirmation écrite.",
+    "de": "Standardantworten zurückweisen (Das beantwortet meine Frage nicht, Mit dieser Auskunft kann ich mich nicht zufriedengeben), den eigenen Punkt bekräftigen (Ich möchte noch einmal betonen), Handeln verlangen (Ich bestehe darauf), Vorgesetzte erreichen (Könnten Sie mich bitte mit … verbinden?) und das Ergebnis mit Frist und schriftlicher Bestätigung absichern."
+  },
+  "prerequisites": [],
+  "roles": [
+    {
+      "id": "mitarbeiter",
+      "label": "der Mitarbeiter",
+      "translation": { "en": "the employee", "fr": "l’employé" }
+    },
+    {
+      "id": "kundin",
+      "label": "die Kundin",
+      "translation": { "en": "the customer", "fr": "la cliente" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "frage",
+      "text": "Das beantwortet meine Frage nicht.",
+      "openEnd": false,
+      "translations": {
+        "en": ["That doesn’t answer my question."],
+        "fr": ["Cela ne répond pas à ma question."]
+      },
+      "explanation": {
+        "en": "Politely but firmly rejects an evasive answer; then repeat your question.",
+        "fr": "Rejette poliment mais fermement une réponse évasive ; répète ensuite ta question.",
+        "de": "Weist eine ausweichende Antwort höflich, aber bestimmt zurück; danach wiederholst du deine Frage."
+      },
+      "example": {
+        "text": "Entschuldigung, aber das beantwortet meine Frage nicht.",
+        "translation": {
+          "en": "Excuse me, but that doesn’t answer my question.",
+          "fr": "Excusez-moi, mais cela ne répond pas à ma question."
+        }
+      }
+    },
+    {
+      "id": "auskunft",
+      "text": "Mit dieser Auskunft kann ich mich nicht zufriedengeben.",
+      "openEnd": false,
+      "translations": {
+        "en": ["I can’t settle for that answer."],
+        "fr": ["Je ne peux pas me contenter de cette réponse."]
+      },
+      "explanation": {
+        "en": "Formal: the information is not enough for you. Sich zufriedengeben takes mit + dative.",
+        "fr": "Formel : l’information ne te suffit pas. Sich zufriedengeben se construit avec mit + datif.",
+        "de": "Formell: Die Information reicht dir nicht. Sich zufriedengeben steht mit mit + Dativ."
+      },
+      "example": {
+        "text": "Es tut mir leid, aber mit dieser Auskunft kann ich mich nicht zufriedengeben.",
+        "translation": {
+          "en": "I’m sorry, but I can’t settle for that answer.",
+          "fr": "Je suis désolée, mais je ne peux pas me contenter de cette réponse."
+        }
+      }
+    },
+    {
+      "id": "betonen",
+      "text": "Ich möchte noch einmal betonen",
+      "openEnd": true,
+      "translations": {
+        "en": ["I’d like to stress once again"],
+        "fr": ["Je tiens à souligner une fois de plus"]
+      },
+      "explanation": {
+        "en": "Repeats your main point calmly, usually with a dass clause: …, dass der Fehler bei Ihnen liegt.",
+        "fr": "Répète calmement ton argument principal, en général avec une proposition en dass : …, dass der Fehler bei Ihnen liegt.",
+        "de": "Wiederholt ruhig deinen wichtigsten Punkt, meist mit einem dass-Satz: …, dass der Fehler bei Ihnen liegt."
+      },
+      "example": {
+        "text": "Ich möchte noch einmal betonen, dass ich fristgerecht gekündigt habe.",
+        "translation": {
+          "en": "I’d like to stress once again that I gave notice in time.",
+          "fr": "Je tiens à souligner une fois de plus que j’ai résilié dans les délais."
+        }
+      }
+    },
+    {
+      "id": "verbinden",
+      "text": "Könnten Sie mich bitte mit",
+      "openEnd": true,
+      "translations": {
+        "en": ["Could you please put me through to"],
+        "fr": ["Pourriez-vous me passer"]
+      },
+      "explanation": {
+        "en": "Asks to speak to somebody else: mit + dative, with verbinden at the end (formal, Sie).",
+        "fr": "Pour demander à parler à quelqu’un d’autre : mit + datif, avec verbinden à la fin (formel, Sie).",
+        "de": "Damit verlangst du eine andere Person: mit + Dativ, am Ende steht verbinden (formell, Sie)."
+      },
+      "example": {
+        "text": "Könnten Sie mich bitte mit der Beschwerdestelle verbinden?",
+        "translation": {
+          "en": "Could you please put me through to the complaints department?",
+          "fr": "Pourriez-vous me passer le service des réclamations ?"
+        }
+      }
+    },
+    {
+      "id": "bestehe",
+      "text": "Ich bestehe darauf",
+      "openEnd": true,
+      "translations": { "en": ["I insist"], "fr": ["J’insiste pour que"] },
+      "explanation": {
+        "en": "A firm demand, followed here by a dass clause. Stronger than a request, but still factual.",
+        "fr": "Une exigence ferme, suivie ici d’une proposition en dass. Plus fort qu’une demande, mais toujours factuel.",
+        "de": "Eine klare Forderung, hier mit einem dass-Satz. Stärker als eine Bitte, aber weiterhin sachlich."
+      },
+      "example": {
+        "text": "Ich bestehe darauf, dass Sie meinen Fall noch heute prüfen.",
+        "translation": {
+          "en": "I insist that you look into my case today.",
+          "fr": "J’insiste pour que vous examiniez mon dossier aujourd’hui même."
+        }
+      }
+    },
+    {
+      "id": "rechnen",
+      "text": "Bis wann kann ich mit",
+      "openEnd": true,
+      "translations": { "en": ["By when can I expect"], "fr": ["D’ici quand puis-je espérer"] },
+      "explanation": {
+        "en": "Pins the other person down to a deadline: mit + dative, with rechnen at the end.",
+        "fr": "Oblige l’autre à donner un délai : mit + datif, avec rechnen à la fin.",
+        "de": "Legt dein Gegenüber auf eine Frist fest: mit + Dativ, am Ende steht rechnen."
+      },
+      "example": {
+        "text": "Bis wann kann ich mit Ihrem Rückruf rechnen?",
+        "translation": {
+          "en": "By when can I expect your call back?",
+          "fr": "D’ici quand puis-je espérer votre rappel ?"
+        }
+      }
+    },
+    {
+      "id": "schriftlich",
+      "text": "Bitte bestätigen Sie mir schriftlich",
+      "openEnd": true,
+      "translations": {
+        "en": ["Please confirm to me in writing"],
+        "fr": ["Veuillez me confirmer par écrit"]
+      },
+      "explanation": {
+        "en": "Secures a promise made on the phone, so that you can prove it later (formal, Sie).",
+        "fr": "Garantit une promesse faite au téléphone, pour que tu puisses la prouver plus tard (formel, Sie).",
+        "de": "Sichert eine Zusage am Telefon ab, damit du sie später belegen kannst (formell, Sie)."
+      },
+      "example": {
+        "text": "Bitte bestätigen Sie mir schriftlich, dass mein Vertrag beendet ist.",
+        "translation": {
+          "en": "Please confirm to me in writing that my contract has ended.",
+          "fr": "Veuillez me confirmer par écrit que mon contrat a pris fin."
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "vorgesetzte",
+      "term": "Vorgesetzte",
+      "teachingForm": "die Vorgesetzte",
+      "translations": {
+        "en": ["superior (woman)", "line manager"],
+        "fr": ["supérieure hiérarchique", "supérieure"]
+      },
+      "wordClass": "noun",
+      "genders": ["feminine", "masculine"],
+      "explanation": {
+        "en": "Declined like an adjective: die Vorgesetzte for a woman, der Vorgesetzte for a man; mit Ihrer Vorgesetzten.",
+        "fr": "Se décline comme un adjectif : die Vorgesetzte pour une femme, der Vorgesetzte pour un homme ; mit Ihrer Vorgesetzten.",
+        "de": "Wird wie ein Adjektiv dekliniert: die Vorgesetzte für eine Frau, der Vorgesetzte für einen Mann; mit Ihrer Vorgesetzten."
+      },
+      "example": {
+        "text": "Ist Ihre Vorgesetzte heute im Haus?",
+        "translation": {
+          "en": "Is your line manager in today?",
+          "fr": "Votre supérieure est-elle là aujourd’hui ?"
+        }
+      }
+    },
+    {
+      "id": "vorgangsnummer",
+      "term": "Vorgangsnummer",
+      "teachingForm": "die Vorgangsnummer",
+      "translations": { "en": ["case number", "reference number"], "fr": ["numéro de dossier"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine, like die Nummer. Note it down: it saves you explaining everything again.",
+        "fr": "Féminin, comme die Nummer. Note-le : cela t’évite de tout réexpliquer.",
+        "de": "Feminin wie die Nummer. Schreib sie auf, dann musst du nicht alles neu erklären."
+      },
+      "example": {
+        "text": "Nennen Sie mir bitte die Vorgangsnummer.",
+        "translation": {
+          "en": "Please give me the case number.",
+          "fr": "Donnez-moi le numéro de dossier, s’il vous plaît."
+        }
+      }
+    },
+    {
+      "id": "versaeumnis",
+      "term": "Versäumnis",
+      "teachingForm": "das Versäumnis",
+      "translations": { "en": ["omission", "failure to act"], "fr": ["manquement"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter: something that should have been done but was not. A factual word for the other side’s mistake.",
+        "fr": "Neutre : ce qui aurait dû être fait et ne l’a pas été. Un mot factuel pour l’erreur de l’autre partie.",
+        "de": "Neutrum: etwas, was hätte getan werden müssen, aber nicht getan wurde. Ein sachliches Wort für den Fehler der Gegenseite."
+      },
+      "example": {
+        "text": "Für dieses Versäumnis bin ich nicht verantwortlich.",
+        "translation": {
+          "en": "I am not responsible for this omission.",
+          "fr": "Je ne suis pas responsable de ce manquement."
+        }
+      }
+    },
+    {
+      "id": "abwimmeln",
+      "term": "abwimmeln",
+      "teachingForm": "abwimmeln",
+      "translations": { "en": ["to fob somebody off"], "fr": ["se débarrasser de quelqu’un"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Colloquial, separable: to get rid of somebody with excuses.",
+        "fr": "Familier, séparable : se débarrasser de quelqu’un avec des excuses.",
+        "de": "Umgangssprachlich, trennbar: jemanden mit Ausreden loswerden."
+      },
+      "example": {
+        "text": "Ich lasse mich nicht länger abwimmeln.",
+        "translation": {
+          "en": "I won’t be fobbed off any longer.",
+          "fr": "Je ne vous laisserai plus vous débarrasser de moi."
+        }
+      }
+    },
+    {
+      "id": "hartnaeckig",
+      "term": "hartnäckig",
+      "teachingForm": "hartnäckig",
+      "translations": { "en": ["persistent"], "fr": ["tenace"] },
+      "wordClass": "adjective",
+      "genders": [],
+      "explanation": {
+        "en": "Describes somebody who does not give up; also used of a cough or a rumour.",
+        "fr": "Décrit quelqu’un qui n’abandonne pas ; se dit aussi d’une toux ou d’une rumeur.",
+        "de": "Beschreibt jemanden, der nicht aufgibt; auch für einen Husten oder ein Gerücht."
+      },
+      "example": {
+        "text": "Wer am Telefon hartnäckig bleibt, erreicht oft mehr.",
+        "translation": {
+          "en": "Those who stay persistent on the phone often achieve more.",
+          "fr": "Celui qui reste tenace au téléphone obtient souvent davantage."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}

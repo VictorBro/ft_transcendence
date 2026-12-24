@@ -1,0 +1,1683 @@
+{
+  "schemaVersion": 2,
+  "id": "de-speaking-for-a-relative-at-the-doctor",
+  "lang": "de",
+  "level": "C1",
+  "locales": ["en", "fr", "de"],
+  "title": "Beim Arzt für einen Angehörigen sprechen",
+  "objective": {
+    "en": "Speak to a doctor on behalf of a family member: say who you are, pass on concerns and wishes, and ask about alternatives or a later date.",
+    "fr": "Parler à un médecin au nom d’un proche : dire qui tu es, transmettre des inquiétudes et des souhaits, demander une alternative ou un report.",
+    "de": "Beim Arzt für ein Familienmitglied sprechen: sagen, wer du bist, Bedenken und Wünsche weitergeben, nach Alternativen oder einem Aufschub fragen."
+  },
+  "estimatedMinutes": 23,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T08:44:45.707Z",
+    "inputHashes": {
+      "outline": "ba3f6c74ebf2c5eb9e8228e7036806d7aa19550a15aa74efcae4f8a2caaafd3d",
+      "brief": "49195f848521db8f6e61b7f45accfb7dfe5b2b88e1e05be00e88c051cd8f312c"
+    }
+  },
+  "kind": "functions",
+  "theme": "health",
+  "steps": [
+    {
+      "id": "flashcards",
+      "stage": "flashcards",
+      "role": "presentation",
+      "label": { "en": "Flashcards", "fr": "Cartes mémoire", "de": "Karteikarten" },
+      "pages": [
+        {
+          "pageId": "cards-words",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each word, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque mot, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jedes Wort und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-words",
+              "side": "words",
+              "ids": ["eingriff", "narkose", "schweigepflicht", "vollmacht", "einverstaendnis"]
+            }
+          ]
+        },
+        {
+          "pageId": "cards-expressions",
+          "estimatedDurationS": 84,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Recall each expression, then turn the card to check it.",
+            "fr": "Rappelle-toi chaque expression, puis retourne la carte pour vérifier.",
+            "de": "Erinnere dich an jeden Ausdruck und dreh dann die Karte um."
+          },
+          "items": [
+            {
+              "type": "function_flashcards",
+              "itemId": "cards-expressions",
+              "side": "expressions",
+              "ids": [
+                "ich-bin-die-tochter",
+                "sie-hat-mich-gebeten",
+                "hat-bedenken",
+                "ihr-liegt-viel-daran",
+                "was-spraeche-dagegen",
+                "liesse-sich-aufschieben",
+                "aus-aerztlicher-sicht"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "stage": "dialogue",
+      "role": "presentation",
+      "label": { "en": "Dialogue", "fr": "Dialogue", "de": "Dialog" },
+      "pages": [
+        {
+          "pageId": "dialogue",
+          "estimatedDurationS": 188,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Read and listen. Turn a line to see its translation and a note.",
+            "fr": "Lis et écoute. Retourne une réplique pour voir sa traduction et une remarque.",
+            "de": "Lies und hör zu. Dreh eine Zeile um, um Übersetzung und Hinweis zu sehen."
+          },
+          "items": [
+            {
+              "type": "function_dialogue",
+              "itemId": "dialogue",
+              "lines": [
+                {
+                  "lineId": "line-1",
+                  "roleId": "aerztin",
+                  "text": "Guten Tag, Brandt mein Name, ich bin die Oberärztin. Sie kommen wegen Frau Yilmaz?",
+                  "translation": {
+                    "en": "Hello, my name is Brandt, I’m the senior doctor. You’re here about Mrs Yilmaz?",
+                    "fr": "Bonjour, je m’appelle Brandt, je suis la médecin-cheffe adjointe. Vous venez au sujet de Mme Yilmaz ?"
+                  },
+                  "note": {
+                    "en": "… mein Name is a brisk, professional way to introduce yourself.",
+                    "fr": "… mein Name est une façon brève et professionnelle de se présenter.",
+                    "de": "… mein Name ist eine knappe, berufliche Art, sich vorzustellen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-2",
+                  "roleId": "tochter",
+                  "text": "Guten Tag. Ja, ich bin die Tochter von Frau Yilmaz. Meine Mutter wartet noch draußen.",
+                  "translation": {
+                    "en": "Hello. Yes, I’m the daughter of Mrs Yilmaz. My mother is still waiting outside.",
+                    "fr": "Bonjour. Oui, je suis la fille de Mme Yilmaz. Ma mère attend encore dehors."
+                  },
+                  "note": {
+                    "en": "She says at once how she is related to the patient.",
+                    "fr": "Elle précise tout de suite son lien avec la patiente.",
+                    "de": "Sie nennt sofort ihr Verhältnis zur Patientin."
+                  },
+                  "expressionIds": ["ich-bin-die-tochter"]
+                },
+                {
+                  "lineId": "line-3",
+                  "roleId": "aerztin",
+                  "text": "Dann muss ich kurz nachfragen: Haben wir ihr Einverständnis, dass ich mit Ihnen sprechen darf? Sie wissen ja, die Schweigepflicht.",
+                  "translation": {
+                    "en": "Then I just have to check: do we have her consent for me to speak to you? You know, the duty of confidentiality.",
+                    "fr": "Alors je dois vérifier : avons-nous son consentement pour que je puisse vous parler ? Vous savez, le secret médical."
+                  },
+                  "note": {
+                    "en": "Without the patient’s permission, the doctor may not share details even with relatives.",
+                    "fr": "Sans l’autorisation de la patiente, la médecin ne peut pas donner de détails, même aux proches.",
+                    "de": "Ohne Erlaubnis der Patientin darf die Ärztin auch Angehörigen keine Einzelheiten nennen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-4",
+                  "roleId": "tochter",
+                  "text": "Selbstverständlich, hier ist die Vollmacht. Sie hat mich gebeten, heute für sie zu sprechen, weil ihr das auf Deutsch schwerfällt.",
+                  "translation": {
+                    "en": "Of course, here is the power of attorney. She has asked me to speak for her today because she finds it difficult in German.",
+                    "fr": "Bien sûr, voici la procuration. Elle m’a demandé de parler pour elle aujourd’hui, parce que c’est difficile pour elle en allemand."
+                  },
+                  "note": {
+                    "en": "Sie hat mich gebeten makes clear that this is the mother’s own wish.",
+                    "fr": "Sie hat mich gebeten montre clairement que c’est le souhait de la mère.",
+                    "de": "Sie hat mich gebeten macht klar, dass es der Wunsch der Mutter ist."
+                  },
+                  "expressionIds": ["sie-hat-mich-gebeten"]
+                },
+                {
+                  "lineId": "line-5",
+                  "roleId": "aerztin",
+                  "text": "Vielen Dank, das genügt mir. Was beschäftigt sie denn?",
+                  "translation": {
+                    "en": "Thank you, that’s all I need. So what is on her mind?",
+                    "fr": "Merci beaucoup, cela me suffit. Qu’est-ce qui la préoccupe ?"
+                  },
+                  "note": {
+                    "en": "The particle denn makes the question sound interested and friendly.",
+                    "fr": "La particule denn rend la question bienveillante et intéressée.",
+                    "de": "Die Partikel denn lässt die Frage interessiert und freundlich klingen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-6",
+                  "roleId": "tochter",
+                  "text": "Meine Mutter hat Bedenken wegen der Narkose. Nach der letzten Operation war sie tagelang verwirrt.",
+                  "translation": {
+                    "en": "My mother has concerns about the general anaesthetic. After her last operation she was confused for days.",
+                    "fr": "Ma mère a des réticences au sujet de l’anesthésie générale. Après la dernière opération, elle a été confuse pendant des jours."
+                  },
+                  "note": {
+                    "en": "First the concern, then the concrete reason: this helps the doctor respond.",
+                    "fr": "D’abord l’inquiétude, puis la raison concrète : cela aide la médecin à répondre.",
+                    "de": "Erst die Sorge, dann der konkrete Grund: So kann die Ärztin gezielt antworten."
+                  },
+                  "expressionIds": ["hat-bedenken"]
+                },
+                {
+                  "lineId": "line-7",
+                  "roleId": "aerztin",
+                  "text": "Das nehme ich ernst. Gerade bei älteren Menschen kommt das vor, und wir können einiges tun, um das Risiko zu senken.",
+                  "translation": {
+                    "en": "I take that seriously. It does happen, especially with older people, and there is quite a lot we can do to reduce the risk.",
+                    "fr": "Je prends cela au sérieux. Cela arrive, surtout chez les personnes âgées, et nous pouvons faire pas mal de choses pour réduire le risque."
+                  },
+                  "note": {
+                    "en": "Einiges here means quite a lot; it is a cautious promise.",
+                    "fr": "Einiges signifie ici pas mal de choses ; c’est une promesse prudente.",
+                    "de": "Einiges heißt hier: ziemlich viel. Es ist ein vorsichtiges Versprechen."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-8",
+                  "roleId": "tochter",
+                  "text": "Was spräche dagegen, stattdessen eine Teilnarkose zu machen?",
+                  "translation": {
+                    "en": "What would be the argument against using a regional anaesthetic instead?",
+                    "fr": "Qu’est-ce qui s’opposerait à faire plutôt une anesthésie régionale ?"
+                  },
+                  "note": {
+                    "en": "She suggests an alternative as a question, so the decision stays with the doctor.",
+                    "fr": "Elle propose une alternative sous forme de question : la décision reste à la médecin.",
+                    "de": "Sie schlägt die Alternative als Frage vor und überlässt der Ärztin die Einschätzung."
+                  },
+                  "expressionIds": ["was-spraeche-dagegen"]
+                },
+                {
+                  "lineId": "line-9",
+                  "roleId": "aerztin",
+                  "text": "Aus ärztlicher Sicht spricht beim Knie wenig dagegen. Das letzte Wort hat aber der Anästhesist.",
+                  "translation": {
+                    "en": "From a medical point of view, there is little against it for a knee. But the anaesthetist has the final say.",
+                    "fr": "D’un point de vue médical, pour un genou, peu de choses s’y opposent. Mais c’est l’anesthésiste qui a le dernier mot."
+                  },
+                  "note": {
+                    "en": "After Aus ärztlicher Sicht the verb comes next: spricht.",
+                    "fr": "Après Aus ärztlicher Sicht, le verbe vient tout de suite : spricht.",
+                    "de": "Nach Aus ärztlicher Sicht folgt direkt das Verb: spricht."
+                  },
+                  "expressionIds": ["aus-aerztlicher-sicht"]
+                },
+                {
+                  "lineId": "line-10",
+                  "roleId": "tochter",
+                  "text": "Und noch etwas: Ließe sich der Eingriff aufschieben? Im Juni heiratet meine Schwester.",
+                  "translation": {
+                    "en": "And one more thing: could the procedure be postponed? My sister is getting married in June.",
+                    "fr": "Et encore une chose : l’intervention pourrait-elle être reportée ? Ma sœur se marie en juin."
+                  },
+                  "note": {
+                    "en": "Ließe sich is more tentative than lässt sich or kann man.",
+                    "fr": "Ließe sich est plus prudent que lässt sich ou kann man.",
+                    "de": "Ließe sich klingt vorsichtiger als lässt sich oder kann man."
+                  },
+                  "expressionIds": ["liesse-sich-aufschieben"]
+                },
+                {
+                  "lineId": "line-11",
+                  "roleId": "aerztin",
+                  "text": "Um einige Wochen schon, denn es ist kein Notfall. Länger als drei Monate würde ich allerdings nicht warten.",
+                  "translation": {
+                    "en": "By a few weeks, yes, because it isn’t an emergency. I wouldn’t wait longer than three months, though.",
+                    "fr": "De quelques semaines, oui, car ce n’est pas une urgence. Je n’attendrais toutefois pas plus de trois mois."
+                  },
+                  "note": {
+                    "en": "Um + a period of time says by how much something is postponed.",
+                    "fr": "Um + une durée indique de combien de temps on reporte quelque chose.",
+                    "de": "Um + Zeitraum nennt, wie weit etwas verschoben wird."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-12",
+                  "roleId": "tochter",
+                  "text": "Das beruhigt mich. Ihr liegt viel daran, dass sie bei der Hochzeit dabei sein kann.",
+                  "translation": {
+                    "en": "That’s a relief. It matters a lot to her that she can be at the wedding.",
+                    "fr": "Cela me rassure. Elle tient beaucoup à pouvoir être présente au mariage."
+                  },
+                  "note": {
+                    "en": "Ihr is the dative of sie: the wish is the mother’s, not the daughter’s.",
+                    "fr": "Ihr est le datif de sie : c’est le souhait de la mère, pas de la fille.",
+                    "de": "Ihr ist der Dativ von sie: Es ist der Wunsch der Mutter, nicht der Tochter."
+                  },
+                  "expressionIds": ["ihr-liegt-viel-daran"]
+                },
+                {
+                  "lineId": "line-13",
+                  "roleId": "aerztin",
+                  "text": "Das verstehe ich gut. Holen wir Ihre Mutter doch herein, dann besprechen wir alles gemeinsam.",
+                  "translation": {
+                    "en": "I quite understand. Let’s bring your mother in, then we can discuss everything together.",
+                    "fr": "Je comprends bien. Faisons donc entrer votre mère, nous discuterons de tout ensemble."
+                  },
+                  "note": {
+                    "en": "The doctor brings the patient herself into the conversation.",
+                    "fr": "La médecin fait participer la patiente elle-même à la conversation.",
+                    "de": "Die Ärztin bezieht die Patientin selbst in das Gespräch ein."
+                  },
+                  "expressionIds": []
+                },
+                {
+                  "lineId": "line-14",
+                  "roleId": "tochter",
+                  "text": "Sehr gern. Ich übersetze, falls etwas unklar bleibt.",
+                  "translation": {
+                    "en": "Gladly. I’ll translate if anything is still unclear.",
+                    "fr": "Très volontiers. Je traduirai si quelque chose reste flou."
+                  },
+                  "note": {
+                    "en": "She offers her help but lets her mother speak.",
+                    "fr": "Elle propose son aide, mais laisse parler sa mère.",
+                    "de": "Sie bietet ihre Hilfe an, lässt aber ihre Mutter zu Wort kommen."
+                  },
+                  "expressionIds": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "stage": "matching",
+      "role": "exercise",
+      "label": { "en": "Matching", "fr": "Association", "de": "Zuordnen" },
+      "pages": [
+        {
+          "pageId": "match-expressions-1",
+          "estimatedDurationS": 48,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-1",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "ich-bin-die-tochter",
+                  "answerExplanation": {
+                    "en": "Says how you are related to the patient.",
+                    "fr": "Indique ton lien avec la patiente.",
+                    "de": "Nennt dein Verhältnis zur Patientin."
+                  }
+                },
+                {
+                  "id": "sie-hat-mich-gebeten",
+                  "answerExplanation": {
+                    "en": "Gebeten is the participle of bitten: you speak at her request.",
+                    "fr": "Gebeten est le participe de bitten : tu parles à sa demande.",
+                    "de": "Gebeten ist das Partizip von bitten: Du sprichst auf ihren Wunsch."
+                  }
+                },
+                {
+                  "id": "hat-bedenken",
+                  "answerExplanation": {
+                    "en": "Bedenken haben means to have doubts or concerns.",
+                    "fr": "Bedenken haben signifie avoir des doutes ou des réticences.",
+                    "de": "Bedenken haben heißt: Zweifel oder Sorgen haben."
+                  }
+                },
+                {
+                  "id": "ihr-liegt-viel-daran",
+                  "answerExplanation": {
+                    "en": "Jemandem liegt viel an etwas: it is important to that person.",
+                    "fr": "Jemandem liegt viel an etwas : c’est important pour cette personne.",
+                    "de": "Jemandem liegt viel an etwas: Es ist der Person wichtig."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-expressions-2",
+          "estimatedDurationS": 36,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each expression with its translation.",
+            "fr": "Associe chaque expression à sa traduction.",
+            "de": "Ordne jedem Ausdruck seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-expressions-2",
+              "side": "expressions",
+              "pairs": [
+                {
+                  "id": "was-spraeche-dagegen",
+                  "answerExplanation": {
+                    "en": "Etwas spricht dagegen: there is a reason against it.",
+                    "fr": "Etwas spricht dagegen : il y a une raison de ne pas le faire.",
+                    "de": "Etwas spricht dagegen: Es gibt einen Grund, es nicht zu tun."
+                  }
+                },
+                {
+                  "id": "liesse-sich-aufschieben",
+                  "answerExplanation": {
+                    "en": "Aufschieben means to put off until later.",
+                    "fr": "Aufschieben signifie remettre à plus tard.",
+                    "de": "Aufschieben heißt: auf später verlegen."
+                  }
+                },
+                {
+                  "id": "aus-aerztlicher-sicht",
+                  "answerExplanation": {
+                    "en": "Aus … Sicht names the point of view.",
+                    "fr": "Aus … Sicht indique le point de vue.",
+                    "de": "Aus … Sicht nennt den Standpunkt."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pageId": "match-words-1",
+          "estimatedDurationS": 50,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Match each word with its translation.",
+            "fr": "Associe chaque mot à sa traduction.",
+            "de": "Ordne jedem Wort seine Übersetzung zu."
+          },
+          "items": [
+            {
+              "type": "function_matching",
+              "itemId": "match-words-1",
+              "side": "words",
+              "pairs": [
+                {
+                  "id": "eingriff",
+                  "answerExplanation": {
+                    "en": "In medicine, der Eingriff is an operation.",
+                    "fr": "En médecine, der Eingriff est une opération.",
+                    "de": "In der Medizin ist der Eingriff eine Operation."
+                  }
+                },
+                {
+                  "id": "narkose",
+                  "answerExplanation": {
+                    "en": "Under die Narkose, the patient is asleep during the operation.",
+                    "fr": "Sous die Narkose, le patient dort pendant l’opération.",
+                    "de": "Durch die Narkose schläft man während der Operation."
+                  }
+                },
+                {
+                  "id": "schweigepflicht",
+                  "answerExplanation": {
+                    "en": "Schweigen (to stay silent) + Pflicht (duty).",
+                    "fr": "Schweigen (se taire) + Pflicht (devoir).",
+                    "de": "Schweigen + Pflicht: Man muss Vertrauliches für sich behalten."
+                  }
+                },
+                {
+                  "id": "vollmacht",
+                  "answerExplanation": {
+                    "en": "With die Vollmacht you may act for someone else.",
+                    "fr": "Avec die Vollmacht, tu peux agir pour quelqu’un d’autre.",
+                    "de": "Mit der Vollmacht darfst du für jemand anderen handeln."
+                  }
+                },
+                {
+                  "id": "einverstaendnis",
+                  "answerExplanation": {
+                    "en": "Someone who gives their Einverständnis agrees to something.",
+                    "fr": "Qui donne son Einverständnis accepte quelque chose.",
+                    "de": "Wer sein Einverständnis gibt, stimmt etwas zu."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender",
+      "stage": "gender",
+      "role": "exercise",
+      "label": { "en": "Gender", "fr": "Genre", "de": "Genus" },
+      "pages": [
+        {
+          "pageId": "gender",
+          "estimatedDurationS": 45,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the gender of each noun.",
+            "fr": "Choisis le genre de chaque nom.",
+            "de": "Wähle das Genus jedes Nomens."
+          },
+          "items": [
+            {
+              "type": "function_gender_select",
+              "itemId": "gender",
+              "ids": ["eingriff", "narkose", "schweigepflicht", "vollmacht", "einverstaendnis"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue-gaps",
+      "stage": "dialogue_gaps",
+      "role": "exercise",
+      "label": { "en": "Dialogue gaps", "fr": "Dialogue à trous", "de": "Dialoglücken" },
+      "pages": [
+        {
+          "pageId": "gap-1",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-1",
+              "expressionId": "ich-bin-die-tochter",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Guten Morgen. Und wer sind Sie, wenn ich fragen darf?"
+              },
+              "roleId": "tochter",
+              "before": "Guten Morgen.",
+              "after": "Frau Kaya aus Zimmer zwölf.",
+              "choiceExpressionIds": [
+                "sie-hat-mich-gebeten",
+                "ich-bin-die-tochter",
+                "ihr-liegt-viel-daran",
+                "was-spraeche-dagegen"
+              ],
+              "answerExplanation": {
+                "en": "The doctor asks who she is: she names her relationship to the patient.",
+                "fr": "La médecin demande qui elle est : elle indique son lien avec la patiente.",
+                "de": "Die Ärztin fragt, wer sie ist: Sie nennt ihr Verhältnis zur Patientin."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-2",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-2",
+              "expressionId": "hat-bedenken",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Gibt es etwas, was Ihre Mutter beunruhigt?"
+              },
+              "roleId": "tochter",
+              "before": "Ja.",
+              "after": "der langen Narkose.",
+              "choiceExpressionIds": [
+                "hat-bedenken",
+                "ich-bin-die-tochter",
+                "sie-hat-mich-gebeten",
+                "was-spraeche-dagegen"
+              ],
+              "answerExplanation": {
+                "en": "The question is about a worry: Bedenken wegen + genitive (der langen Narkose).",
+                "fr": "La question porte sur une inquiétude : Bedenken wegen + génitif (der langen Narkose).",
+                "de": "Gefragt ist nach einer Sorge: Bedenken wegen + Genitiv (der langen Narkose)."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-3",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-3",
+              "expressionId": "sie-hat-mich-gebeten",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Warum ist Ihre Mutter heute nicht mitgekommen?"
+              },
+              "roleId": "tochter",
+              "before": "Es geht ihr nicht gut.",
+              "after": ", die Befunde für sie abzuholen.",
+              "choiceExpressionIds": [
+                "ich-bin-die-tochter",
+                "aus-aerztlicher-sicht",
+                "sie-hat-mich-gebeten",
+                "hat-bedenken"
+              ],
+              "answerExplanation": {
+                "en": "The infinitive abzuholen depends on gebeten: she is here at her mother’s request.",
+                "fr": "L’infinitif abzuholen dépend de gebeten : elle est là à la demande de sa mère.",
+                "de": "Der Infinitiv abzuholen hängt von gebeten ab: Sie kommt auf Wunsch der Mutter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-4",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-4",
+              "expressionId": "ihr-liegt-viel-daran",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Worauf sollen wir bei Ihrer Mutter besonders achten?"
+              },
+              "roleId": "tochter",
+              "before": "",
+              "after": ", dass man ihr jeden Schritt erklärt.",
+              "choiceExpressionIds": [
+                "hat-bedenken",
+                "aus-aerztlicher-sicht",
+                "ich-bin-die-tochter",
+                "ihr-liegt-viel-daran"
+              ],
+              "answerExplanation": {
+                "en": "Daran points ahead to the dass clause, which names what matters to the mother.",
+                "fr": "Daran annonce la proposition avec dass, qui dit ce qui compte pour la mère.",
+                "de": "Daran weist auf den dass-Satz voraus, der nennt, was der Mutter wichtig ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-5",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-5",
+              "expressionId": "was-spraeche-dagegen",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Ich würde Ihre Mutter gern noch zwei Tage hierbehalten."
+              },
+              "roleId": "tochter",
+              "before": "Sie möchte so gern nach Hause.",
+              "after": ", sie schon morgen zu entlassen?",
+              "choiceExpressionIds": [
+                "was-spraeche-dagegen",
+                "hat-bedenken",
+                "aus-aerztlicher-sicht",
+                "ich-bin-die-tochter"
+              ],
+              "answerExplanation": {
+                "en": "She suggests an alternative as a tactful question; the zu infinitive follows dagegen.",
+                "fr": "Elle propose une alternative par une question pleine de tact ; l’infinitif avec zu suit dagegen.",
+                "de": "Sie schlägt taktvoll fragend eine Alternative vor; auf dagegen folgt der Infinitiv mit zu."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-6",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-6",
+              "expressionId": "liesse-sich-aufschieben",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Die Operation ist für nächsten Montag geplant."
+              },
+              "roleId": "tochter",
+              "before": "Das ist leider sehr kurzfristig.",
+              "after": "",
+              "choiceExpressionIds": [
+                "sie-hat-mich-gebeten",
+                "hat-bedenken",
+                "liesse-sich-aufschieben",
+                "ich-bin-die-tochter"
+              ],
+              "answerExplanation": {
+                "en": "The date is too soon, so she asks for a later one. The other expressions are incomplete sentences here.",
+                "fr": "La date est trop proche, elle demande donc un report. Les autres expressions sont ici des phrases incomplètes.",
+                "de": "Der Termin ist zu früh, also fragt sie nach einem Aufschub. Die anderen Ausdrücke sind hier unvollständige Sätze."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "gap-7",
+          "estimatedDurationS": 15,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Choose the expression that fits the gap.",
+            "fr": "Choisis l’expression qui complète la réplique.",
+            "de": "Wähle den Ausdruck, der in die Lücke passt."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_choice",
+              "itemId": "gap-7",
+              "expressionId": "aus-aerztlicher-sicht",
+              "context": {
+                "roleId": "tochter",
+                "text": "Darf meine Mutter nächste Woche schon wieder fliegen?"
+              },
+              "roleId": "aerztin",
+              "before": "Ja.",
+              "after": "ist das unbedenklich.",
+              "choiceExpressionIds": [
+                "hat-bedenken",
+                "aus-aerztlicher-sicht",
+                "sie-hat-mich-gebeten",
+                "ich-bin-die-tochter"
+              ],
+              "answerExplanation": {
+                "en": "The doctor gives her professional assessment; the verb ist follows directly.",
+                "fr": "La médecin donne son avis professionnel ; le verbe ist suit directement.",
+                "de": "Die Ärztin gibt ihre fachliche Einschätzung; direkt danach steht das Verb ist."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order",
+      "stage": "word_order",
+      "role": "exercise",
+      "label": { "en": "Word order", "fr": "Ordre des mots", "de": "Wortstellung" },
+      "pages": [
+        {
+          "pageId": "order-1",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-1",
+              "expressionId": "ich-bin-die-tochter",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ich" },
+                { "tokenId": "t2", "text": "bin" },
+                { "tokenId": "t3", "text": "die Tochter" },
+                { "tokenId": "t4", "text": "von" },
+                { "tokenId": "t5", "text": "Herrn Schulte" },
+                { "tokenId": "t6", "text": "aus Zimmer acht." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Von + dative: von Herrn Schulte. The room number follows the name.",
+                "fr": "Von + datif : von Herrn Schulte. Le numéro de chambre suit le nom.",
+                "de": "Von + Dativ: von Herrn Schulte. Die Zimmernummer folgt auf den Namen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-2",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-2",
+              "expressionId": "sie-hat-mich-gebeten",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Sie" },
+                { "tokenId": "t2", "text": "hat" },
+                { "tokenId": "t3", "text": "mich" },
+                { "tokenId": "t4", "text": "gebeten," },
+                { "tokenId": "t5", "text": "Ihnen diese Unterlagen" },
+                { "tokenId": "t6", "text": "zu geben." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Main clause first, then the infinitive group with zu geben at the end.",
+                "fr": "D’abord la proposition principale, puis le groupe infinitif avec zu geben à la fin.",
+                "de": "Erst der Hauptsatz, dann die Infinitivgruppe mit zu geben am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-3",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-3",
+              "expressionId": "hat-bedenken",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Meine Mutter" },
+                { "tokenId": "t2", "text": "hat" },
+                { "tokenId": "t3", "text": "Bedenken" },
+                { "tokenId": "t4", "text": "wegen" },
+                { "tokenId": "t5", "text": "der geplanten Bestrahlung." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5"]],
+              "answerExplanation": {
+                "en": "Wegen stands directly before what causes the concern.",
+                "fr": "Wegen se place juste avant ce qui cause l’inquiétude.",
+                "de": "Wegen steht direkt vor dem, was die Bedenken auslöst."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-4",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-4",
+              "expressionId": "ihr-liegt-viel-daran",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ihr" },
+                { "tokenId": "t2", "text": "liegt" },
+                { "tokenId": "t3", "text": "viel" },
+                { "tokenId": "t4", "text": "daran," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "sie" },
+                { "tokenId": "t7", "text": "alles" },
+                { "tokenId": "t8", "text": "versteht." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "Daran closes the main clause; in the dass clause the verb comes last.",
+                "fr": "Daran termine la principale ; dans la proposition avec dass, le verbe est à la fin.",
+                "de": "Daran schließt den Hauptsatz ab; im dass-Satz steht das Verb am Ende."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-5",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-5",
+              "expressionId": "was-spraeche-dagegen",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "spräche" },
+                { "tokenId": "t3", "text": "dagegen," },
+                { "tokenId": "t4", "text": "die Dosis" },
+                { "tokenId": "t5", "text": "zu" },
+                { "tokenId": "t6", "text": "senken?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "The suggestion follows as an infinitive group: die Dosis zu senken.",
+                "fr": "La proposition suit sous forme de groupe infinitif : die Dosis zu senken.",
+                "de": "Der Vorschlag folgt als Infinitivgruppe: die Dosis zu senken."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-6",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-6",
+              "expressionId": "liesse-sich-aufschieben",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Ließe" },
+                { "tokenId": "t2", "text": "sich" },
+                { "tokenId": "t3", "text": "der Eingriff" },
+                { "tokenId": "t4", "text": "aufschieben," },
+                { "tokenId": "t5", "text": "bis" },
+                { "tokenId": "t6", "text": "sie" },
+                { "tokenId": "t7", "text": "wieder gesund ist?" }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [
+                ["t1", "t2", "t3", "t4", "t5", "t6", "t7"],
+                ["t1", "t3", "t2", "t4", "t5", "t6", "t7"]
+              ],
+              "answerExplanation": {
+                "en": "The verb opens the question. Sich usually comes before the noun, but it can also follow it.",
+                "fr": "Le verbe ouvre la question. Sich précède en général le nom, mais peut aussi le suivre.",
+                "de": "Das Verb eröffnet die Frage. Sich steht meist vor dem Nomen, kann aber auch danach stehen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "order-7",
+          "estimatedDurationS": 25,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Put the words in order.",
+            "fr": "Mets les mots dans l’ordre.",
+            "de": "Bring die Wörter in die richtige Reihenfolge."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "order-7",
+              "expressionId": "aus-aerztlicher-sicht",
+              "context": null,
+              "roleId": null,
+              "tokens": [
+                { "tokenId": "t1", "text": "Aus" },
+                { "tokenId": "t2", "text": "ärztlicher" },
+                { "tokenId": "t3", "text": "Sicht" },
+                { "tokenId": "t4", "text": "ist" },
+                { "tokenId": "t5", "text": "eine Operation" },
+                { "tokenId": "t6", "text": "nicht nötig." }
+              ],
+              "distractorTokenIds": [],
+              "acceptedOrders": [["t1", "t2", "t3", "t4", "t5", "t6"]],
+              "answerExplanation": {
+                "en": "Aus ärztlicher Sicht fills the first position, so the verb ist comes before the subject.",
+                "fr": "Aus ärztlicher Sicht occupe la première position ; le verbe ist précède donc le sujet.",
+                "de": "Aus ärztlicher Sicht besetzt das Vorfeld, deshalb steht ist vor dem Subjekt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "stage": "listening",
+      "role": "exercise",
+      "label": { "en": "Listening", "fr": "Écoute", "de": "Hören" },
+      "pages": [
+        {
+          "pageId": "listening-1",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-1",
+              "expressionId": "ich-bin-die-tochter",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Entschuldigung, sind Sie mit der Patientin verwandt?"
+              },
+              "roleId": "tochter",
+              "options": [
+                { "optionId": "o1", "text": "Ja, sie hat mich gebeten, später anzurufen." },
+                { "optionId": "o2", "text": "Ja, ich bin die Tochter von Frau Öztürk." },
+                { "optionId": "o3", "text": "Ja, was spräche dagegen, noch zu warten?" },
+                { "optionId": "o4", "text": "Ja, ihr liegt viel daran, dass es schnell geht." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The doctor asks about the family relationship: she is the daughter.",
+                "fr": "La médecin demande le lien de parenté : elle est la fille.",
+                "de": "Die Ärztin fragt nach der Verwandtschaft: Sie ist die Tochter."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-2",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-2",
+              "expressionId": "sie-hat-mich-gebeten",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Weiß Ihre Mutter, dass Sie heute mit mir sprechen?"
+              },
+              "roleId": "tochter",
+              "options": [
+                { "optionId": "o1", "text": "Nein, meine Mutter spricht leider kein Englisch." },
+                { "optionId": "o2", "text": "Morgen wäre mir ehrlich gesagt lieber." },
+                { "optionId": "o3", "text": "Doch, sie hat heute schon gefrühstückt." },
+                { "optionId": "o4", "text": "Natürlich. Sie hat mich gebeten, mit Ihnen zu reden." }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The mother knows about it, because she herself asked for it.",
+                "fr": "La mère est au courant, puisqu’elle l’a demandé elle-même.",
+                "de": "Die Mutter weiß Bescheid, denn sie hat selbst darum gebeten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-3",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-3",
+              "expressionId": "hat-bedenken",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Warum zögert Ihre Mutter noch mit der Unterschrift?"
+              },
+              "roleId": "tochter",
+              "options": [
+                {
+                  "optionId": "o1",
+                  "text": "Meine Mutter hat Bedenken wegen der möglichen Risiken."
+                },
+                {
+                  "optionId": "o2",
+                  "text": "Ihr liegt viel daran, dass sie sofort unterschreiben kann."
+                },
+                {
+                  "optionId": "o3",
+                  "text": "Ich bin die Tochter von Frau Öztürk, nicht die Nichte."
+                },
+                {
+                  "optionId": "o4",
+                  "text": "Sie hat mich gebeten, Ihnen das unterschriebene Formular zu geben."
+                }
+              ],
+              "answerOptionId": "o1",
+              "answerExplanation": {
+                "en": "Someone who hesitates has a reason: here, concerns about the risks.",
+                "fr": "Qui hésite a une raison : ici, des réticences à cause des risques.",
+                "de": "Wer zögert, hat einen Grund: hier die Bedenken wegen der Risiken."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-4",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-4",
+              "expressionId": "ihr-liegt-viel-daran",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Was ist Ihrer Mutter bei der Behandlung am wichtigsten?"
+              },
+              "roleId": "tochter",
+              "options": [
+                { "optionId": "o1", "text": "Sie hat mich gebeten, draußen zu warten." },
+                { "optionId": "o2", "text": "Ich bin die Tochter von Frau Öztürk." },
+                {
+                  "optionId": "o3",
+                  "text": "Ihr liegt viel daran, dass sie selbst mitentscheiden kann."
+                },
+                { "optionId": "o4", "text": "Sie ist seit gestern im Krankenhaus." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Ihr liegt viel daran answers the question about what is important to her.",
+                "fr": "Ihr liegt viel daran répond à la question de ce qui est important pour elle.",
+                "de": "Ihr liegt viel daran beantwortet die Frage, was ihr wichtig ist."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-5",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-5",
+              "expressionId": "was-spraeche-dagegen",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Ich würde die Tabletten vorerst nicht absetzen."
+              },
+              "roleId": "tochter",
+              "options": [
+                { "optionId": "o1", "text": "Gut, dann nimmt sie ab heute keine mehr." },
+                { "optionId": "o2", "text": "Was spräche dagegen, sie wenigstens zu reduzieren?" },
+                { "optionId": "o3", "text": "Schade, dass sie noch nie welche genommen hat." },
+                { "optionId": "o4", "text": "Dann bin ich froh, dass sie keine mehr braucht." }
+              ],
+              "answerOptionId": "o2",
+              "answerExplanation": {
+                "en": "The mother is to keep taking the tablets; the daughter tactfully suggests a lower dose.",
+                "fr": "La mère doit continuer les comprimés ; la fille propose avec tact d’en réduire la dose.",
+                "de": "Die Mutter soll die Tabletten weiter nehmen; die Tochter schlägt taktvoll eine geringere Dosis vor."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-6",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-6",
+              "expressionId": "liesse-sich-aufschieben",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Wir würden Ihre Mutter gern schon diesen Freitag operieren."
+              },
+              "roleId": "tochter",
+              "options": [
+                { "optionId": "o1", "text": "Das freut mich. Wie ist die Operation verlaufen?" },
+                { "optionId": "o2", "text": "Dann ist sie ja längst operiert." },
+                { "optionId": "o3", "text": "Stimmt, am Freitag wurde sie entlassen." },
+                {
+                  "optionId": "o4",
+                  "text": "Das kommt sehr plötzlich. Ließe sich der Eingriff aufschieben?"
+                }
+              ],
+              "answerOptionId": "o4",
+              "answerExplanation": {
+                "en": "The operation is still to come, so she can ask for a later date.",
+                "fr": "L’opération n’a pas encore eu lieu, elle peut donc demander un report.",
+                "de": "Die Operation steht noch bevor, also kann sie nach einem späteren Termin fragen."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "listening-7",
+          "estimatedDurationS": 30,
+          "timeLimitS": null,
+          "instructions": {
+            "en": "Listen, then choose the reply that fits.",
+            "fr": "Écoute, puis choisis la réponse qui convient.",
+            "de": "Hör zu und wähle dann die passende Antwort."
+          },
+          "items": [
+            {
+              "type": "function_listening_choice",
+              "itemId": "listening-7",
+              "expressionId": "aus-aerztlicher-sicht",
+              "context": {
+                "roleId": "tochter",
+                "text": "Muss meine Mutter wirklich noch länger im Krankenhaus bleiben?"
+              },
+              "roleId": "aerztin",
+              "options": [
+                { "optionId": "o1", "text": "Ja, sie kann sofort nach Hause." },
+                { "optionId": "o2", "text": "Nein, sie muss noch eine Woche hierbleiben." },
+                {
+                  "optionId": "o3",
+                  "text": "Ja, aus ärztlicher Sicht wäre eine Entlassung zu früh."
+                },
+                { "optionId": "o4", "text": "Ja, sie ist gestern entlassen worden." }
+              ],
+              "answerOptionId": "o3",
+              "answerExplanation": {
+                "en": "Ja fits with a discharge that would be too early; the other replies contradict themselves or the question.",
+                "fr": "Ja va avec une sortie qui serait trop précoce ; les autres réponses se contredisent ou contredisent la question.",
+                "de": "Ja passt zu einer Entlassung, die zu früh wäre; die anderen Antworten widersprechen sich oder der Frage."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exam",
+      "stage": "exam",
+      "role": "exam",
+      "label": { "en": "Final exam", "fr": "Examen final", "de": "Abschlussprüfung" },
+      "pages": [
+        {
+          "pageId": "exam-words",
+          "estimatedDurationS": 75,
+          "timeLimitS": 113,
+          "instructions": {
+            "en": "Translate each word into German, with its article for nouns. The first letters are given.",
+            "fr": "Traduis chaque mot en allemand, avec l’article pour les noms. Les premières lettres sont données.",
+            "de": "Übersetze jedes Wort ins Deutsche, bei Nomen mit Artikel. Die ersten Buchstaben sind angegeben."
+          },
+          "items": [
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-eingriff",
+              "wordId": "eingriff",
+              "prompt": {
+                "en": "(surgical) procedure (Eing…)",
+                "fr": "intervention (chirurgicale) (Eing…)"
+              },
+              "accepted": { "answers": ["der Eingriff"] },
+              "answerExplanation": {
+                "en": "Masculine noun: der Eingriff.",
+                "fr": "Nom masculin : der Eingriff.",
+                "de": "Maskulines Nomen: der Eingriff."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-narkose",
+              "wordId": "narkose",
+              "prompt": { "en": "general anaesthetic (Nar…)", "fr": "anesthésie générale (Nar…)" },
+              "accepted": { "answers": ["die Narkose"] },
+              "answerExplanation": {
+                "en": "Feminine noun: die Narkose.",
+                "fr": "Nom féminin : die Narkose.",
+                "de": "Feminines Nomen: die Narkose."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-schweigepflicht",
+              "wordId": "schweigepflicht",
+              "prompt": {
+                "en": "(doctor’s) duty of confidentiality (Schw…)",
+                "fr": "secret médical (Schw…)"
+              },
+              "accepted": { "answers": ["die Schweigepflicht"] },
+              "answerExplanation": {
+                "en": "Feminine noun, like die Pflicht: die Schweigepflicht.",
+                "fr": "Nom féminin, comme die Pflicht : die Schweigepflicht.",
+                "de": "Feminines Nomen wie die Pflicht: die Schweigepflicht."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-vollmacht",
+              "wordId": "vollmacht",
+              "prompt": { "en": "power of attorney (Vol…)", "fr": "procuration (Vol…)" },
+              "accepted": { "answers": ["die Vollmacht"] },
+              "answerExplanation": {
+                "en": "Feminine noun, like die Macht: die Vollmacht.",
+                "fr": "Nom féminin, comme die Macht : die Vollmacht.",
+                "de": "Feminines Nomen wie die Macht: die Vollmacht."
+              }
+            },
+            {
+              "type": "function_translation_exam",
+              "itemId": "word-einverstaendnis",
+              "wordId": "einverstaendnis",
+              "prompt": { "en": "consent (Einv…)", "fr": "consentement (Einv…)" },
+              "accepted": { "answers": ["das Einverständnis"] },
+              "answerExplanation": {
+                "en": "Neuter noun: das Einverständnis.",
+                "fr": "Nom neutre : das Einverständnis.",
+                "de": "Neutrales Nomen: das Einverständnis."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-replies-1",
+          "estimatedDurationS": 120,
+          "timeLimitS": 180,
+          "instructions": {
+            "en": "Build the answer. Not every word fits.",
+            "fr": "Construis la réponse. Tous les mots ne servent pas.",
+            "de": "Bilde die Antwort. Nicht jedes Wort passt."
+          },
+          "items": [
+            {
+              "type": "function_word_order",
+              "itemId": "reply-1",
+              "expressionId": "ihr-liegt-viel-daran",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Hat Ihre Mutter noch einen besonderen Wunsch?"
+              },
+              "roleId": "tochter",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ihr" },
+                { "tokenId": "t2", "text": "legt" },
+                { "tokenId": "t3", "text": "liegt" },
+                { "tokenId": "t4", "text": "viel daran," },
+                { "tokenId": "t5", "text": "dass" },
+                { "tokenId": "t6", "text": "Sie" },
+                { "tokenId": "t7", "text": "ich" },
+                { "tokenId": "t8", "text": "bei ihr bleibe." }
+              ],
+              "distractorTokenIds": ["t2", "t6"],
+              "acceptedOrders": [["t1", "t3", "t4", "t5", "t7", "t8"]],
+              "answerExplanation": {
+                "en": "The person is in the dative (Ihr, not Sie), and the verb is liegen, not legen.",
+                "fr": "La personne est au datif (Ihr, pas Sie) et le verbe est liegen, pas legen.",
+                "de": "Die Person steht im Dativ (Ihr, nicht Sie), und das Verb ist liegen, nicht legen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-2",
+              "expressionId": "liesse-sich-aufschieben",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Ihre Mutter hat zwar Fieber, doch die Operation ist schon für morgen geplant."
+              },
+              "roleId": "tochter",
+              "tokens": [
+                { "tokenId": "t1", "text": "Ließe" },
+                { "tokenId": "t2", "text": "sich" },
+                { "tokenId": "t3", "text": "den Eingriff" },
+                { "tokenId": "t4", "text": "der Eingriff" },
+                { "tokenId": "t5", "text": "aufgeschoben," },
+                { "tokenId": "t6", "text": "aufschieben," },
+                { "tokenId": "t7", "text": "bis" },
+                { "tokenId": "t8", "text": "das Fieber weg ist?" }
+              ],
+              "distractorTokenIds": ["t3", "t5"],
+              "acceptedOrders": [
+                ["t1", "t2", "t4", "t6", "t7", "t8"],
+                ["t1", "t4", "t2", "t6", "t7", "t8"]
+              ],
+              "answerExplanation": {
+                "en": "Der Eingriff is the subject (nominative), and sich lassen takes the infinitive aufschieben.",
+                "fr": "Der Eingriff est le sujet (nominatif) et sich lassen demande l’infinitif aufschieben.",
+                "de": "Der Eingriff ist das Subjekt (Nominativ), und sich lassen verlangt den Infinitiv aufschieben."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-3",
+              "expressionId": "was-spraeche-dagegen",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Ihre Mutter sollte das Mittel weiterhin abends nehmen."
+              },
+              "roleId": "tochter",
+              "tokens": [
+                { "tokenId": "t1", "text": "Was" },
+                { "tokenId": "t2", "text": "sprächen" },
+                { "tokenId": "t3", "text": "spräche" },
+                { "tokenId": "t4", "text": "daran," },
+                { "tokenId": "t5", "text": "dagegen," },
+                { "tokenId": "t6", "text": "es morgens" },
+                { "tokenId": "t7", "text": "zu nehmen?" }
+              ],
+              "distractorTokenIds": ["t2", "t4"],
+              "acceptedOrders": [["t1", "t3", "t5", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Was takes a singular verb (spräche), and the fixed combination is dagegensprechen.",
+                "fr": "Was demande un verbe au singulier (spräche) et la combinaison figée est dagegensprechen.",
+                "de": "Nach was steht das Verb im Singular (spräche), und die feste Verbindung heißt dagegensprechen."
+              }
+            },
+            {
+              "type": "function_word_order",
+              "itemId": "reply-4",
+              "expressionId": "sie-hat-mich-gebeten",
+              "context": {
+                "roleId": "aerztin",
+                "text": "Könnte Ihre Mutter mir das nicht selbst sagen?"
+              },
+              "roleId": "tochter",
+              "tokens": [
+                { "tokenId": "t1", "text": "Sie" },
+                { "tokenId": "t2", "text": "hat" },
+                { "tokenId": "t3", "text": "mir" },
+                { "tokenId": "t4", "text": "mich" },
+                { "tokenId": "t5", "text": "gebetet," },
+                { "tokenId": "t6", "text": "gebeten," },
+                { "tokenId": "t7", "text": "für sie zu sprechen." }
+              ],
+              "distractorTokenIds": ["t3", "t5"],
+              "acceptedOrders": [["t1", "t2", "t4", "t6", "t7"]],
+              "answerExplanation": {
+                "en": "Bitten takes the accusative (mich); its participle is gebeten. Gebetet comes from beten (to pray).",
+                "fr": "Bitten demande l’accusatif (mich) ; son participe est gebeten. Gebetet vient de beten (prier).",
+                "de": "Bitten steht mit Akkusativ (mich), das Partizip ist gebeten. Gebetet kommt von beten."
+              }
+            }
+          ]
+        },
+        {
+          "pageId": "exam-dialogue",
+          "estimatedDurationS": 180,
+          "timeLimitS": 270,
+          "instructions": {
+            "en": "Fill each gap with an expression from this lesson. The words in brackets help you.",
+            "fr": "Complète chaque trou avec une expression de la leçon. Les mots entre parenthèses t’aident.",
+            "de": "Fülle jede Lücke mit einem Ausdruck aus dieser Lektion. Die Wörter in Klammern helfen dir."
+          },
+          "items": [
+            {
+              "type": "function_dialogue_gap_typing",
+              "itemId": "exam-dialogue",
+              "lines": [
+                {
+                  "lineId": "exam-line-1",
+                  "roleId": "aerztin",
+                  "before": "Guten Tag. Mit wem spreche ich, bitte?",
+                  "translation": {
+                    "en": "Hello. Who am I speaking to, please?",
+                    "fr": "Bonjour. À qui ai-je l’honneur, s’il vous plaît ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-2",
+                  "roleId": "tochter",
+                  "before": "Guten Tag.",
+                  "translation": {
+                    "en": "Hello. I’m the daughter of Mrs Demir. She is on your ward.",
+                    "fr": "Bonjour. Je suis la fille de Mme Demir. Elle est hospitalisée dans votre service."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-1",
+                    "expressionId": "ich-bin-die-tochter",
+                    "accepted": { "answers": ["Ich bin die Tochter von"] },
+                    "answerExplanation": {
+                      "en": "She names her relationship to the patient: Ich bin die Tochter von.",
+                      "fr": "Elle indique son lien avec la patiente : Ich bin die Tochter von.",
+                      "de": "Sie nennt ihr Verhältnis zur Patientin: Ich bin die Tochter von."
+                    }
+                  },
+                  "after": "Frau Demir. Sie liegt auf Ihrer Station."
+                },
+                {
+                  "lineId": "exam-line-3",
+                  "roleId": "aerztin",
+                  "before": "Gut, die Vollmacht liegt mir vor. Worum geht es?",
+                  "translation": {
+                    "en": "Good, I have the power of attorney here. What is it about?",
+                    "fr": "Bien, j’ai la procuration sous les yeux. De quoi s’agit-il ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-4",
+                  "roleId": "tochter",
+                  "before": "",
+                  "translation": {
+                    "en": "My mother has concerns about the blood transfusion.",
+                    "fr": "Ma mère a des réticences au sujet de la transfusion sanguine."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-2",
+                    "expressionId": "hat-bedenken",
+                    "accepted": {
+                      "answers": [
+                        "Meine Mutter hat Bedenken wegen",
+                        "Meine Mutter hat Bedenken bezüglich",
+                        "Meine Mutter hat Bedenken hinsichtlich",
+                        "Meine Mutter hat Bedenken aufgrund",
+                        "Meine Mutter hat Bedenken bei",
+                        "Meine Mutter hat Bedenken gegenüber"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Bedenken haben wegen + genitive passes on the mother’s concern.",
+                      "fr": "Bedenken haben wegen + génitif transmet l’inquiétude de la mère.",
+                      "de": "Bedenken haben wegen + Genitiv gibt die Sorge der Mutter weiter."
+                    }
+                  },
+                  "after": "der Bluttransfusion. (Bedenken)"
+                },
+                {
+                  "lineId": "exam-line-5",
+                  "roleId": "aerztin",
+                  "before": "Das kann ich nachvollziehen. Hat sie Ihnen konkrete Fragen mitgegeben?",
+                  "translation": {
+                    "en": "I can understand that. Did she give you any specific questions?",
+                    "fr": "Je peux le comprendre. Vous a-t-elle confié des questions précises ?"
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-6",
+                  "roleId": "tochter",
+                  "before": "Ja.",
+                  "translation": {
+                    "en": "Yes. She has asked me to enquire about alternatives.",
+                    "fr": "Oui. Elle m’a demandé de me renseigner sur les alternatives."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-3",
+                    "expressionId": "sie-hat-mich-gebeten",
+                    "accepted": {
+                      "answers": [
+                        "Sie hat mich gebeten",
+                        "Sie hat mich darum gebeten",
+                        "Sie bat mich",
+                        "Sie bat mich darum"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "Bitten + accusative (mich), then the infinitive with zu.",
+                      "fr": "Bitten + accusatif (mich), puis l’infinitif avec zu.",
+                      "de": "Bitten + Akkusativ (mich), danach der Infinitiv mit zu."
+                    }
+                  },
+                  "after": ", mich nach Alternativen zu erkundigen. (bitten)"
+                },
+                {
+                  "lineId": "exam-line-7",
+                  "roleId": "aerztin",
+                  "before": "Denkbar wäre eine Eiseninfusion. Die wirkt allerdings langsamer.",
+                  "translation": {
+                    "en": "An iron infusion would be conceivable. It works more slowly, though.",
+                    "fr": "Une perfusion de fer serait envisageable. Elle agit toutefois plus lentement."
+                  },
+                  "gap": null,
+                  "after": ""
+                },
+                {
+                  "lineId": "exam-line-8",
+                  "roleId": "tochter",
+                  "before": "",
+                  "translation": {
+                    "en": "What would be the argument against trying that first?",
+                    "fr": "Qu’est-ce qui s’opposerait à essayer d’abord cela ?"
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-4",
+                    "expressionId": "was-spraeche-dagegen",
+                    "accepted": {
+                      "answers": [
+                        "Was spräche dagegen",
+                        "Was würde dagegen sprechen",
+                        "Was würde dagegensprechen"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The Konjunktiv II spräche (or würde … sprechen) makes the suggestion tactful.",
+                      "fr": "Le Konjunktiv II spräche (ou würde … sprechen) donne du tact à la proposition.",
+                      "de": "Der Konjunktiv II spräche (oder würde … sprechen) macht den Vorschlag taktvoll."
+                    }
+                  },
+                  "after": ", es zunächst damit zu versuchen? (sprechen, Konjunktiv II)"
+                },
+                {
+                  "lineId": "exam-line-9",
+                  "roleId": "aerztin",
+                  "before": "",
+                  "translation": {
+                    "en": "From a medical point of view, that is justifiable, because her condition is stable.",
+                    "fr": "D’un point de vue médical, c’est défendable, car son état est stable."
+                  },
+                  "gap": {
+                    "gapId": "exam-gap-5",
+                    "expressionId": "aus-aerztlicher-sicht",
+                    "accepted": {
+                      "answers": [
+                        "Aus ärztlicher Sicht",
+                        "Aus medizinischer Sicht",
+                        "Aus meiner ärztlichen Sicht",
+                        "Aus rein ärztlicher Sicht",
+                        "Aus rein medizinischer Sicht"
+                      ]
+                    },
+                    "answerExplanation": {
+                      "en": "The doctor introduces her professional assessment: Aus ärztlicher Sicht.",
+                      "fr": "La médecin introduit son avis professionnel : Aus ärztlicher Sicht.",
+                      "de": "Die Ärztin leitet ihre fachliche Einschätzung ein: Aus ärztlicher Sicht."
+                    }
+                  },
+                  "after": "ist das vertretbar, denn ihr Zustand ist stabil. (Sicht)"
+                },
+                {
+                  "lineId": "exam-line-10",
+                  "roleId": "tochter",
+                  "before": "Vielen Dank, das wird sie sehr erleichtern.",
+                  "translation": {
+                    "en": "Thank you very much, that will be a great relief to her.",
+                    "fr": "Merci beaucoup, cela va beaucoup la soulager."
+                  },
+                  "gap": null,
+                  "after": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

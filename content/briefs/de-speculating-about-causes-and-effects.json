@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 2,
+  "id": "de-speculating-about-causes-and-effects",
+  "lang": "de",
+  "level": "B2",
+  "locales": ["en", "fr", "de"],
+  "title": "Über Ursachen und Folgen spekulieren",
+  "objective": {
+    "en": "Speculate about the causes and effects of a drought or a storm, and say what would have happened if things had been different.",
+    "fr": "Faire des hypothèses sur les causes et les conséquences d’une sécheresse ou d’une tempête, et dire ce qui se serait passé dans d’autres conditions.",
+    "de": "Über Ursachen und Folgen einer Dürre oder eines Unwetters spekulieren und sagen, was unter anderen Umständen passiert wäre."
+  },
+  "estimatedMinutes": 22,
+  "provenance": {
+    "generator": "ft lessons:author",
+    "model": "opus",
+    "promptVersion": "author-6",
+    "generatedAt": "2026-12-24T07:55:31.288Z",
+    "inputHashes": { "outline": "8c53f0206c96cee404ca64f43453af5cff1d0144e9399d84f570729f8922b789" }
+  },
+  "kind": "functions",
+  "theme": "weather",
+  "situation": {
+    "en": "A radio reporter visits a farmer after a dry spring and asks him about causes and effects.",
+    "fr": "Une journaliste de radio rend visite à un agriculteur après un printemps sec et l’interroge sur les causes et les conséquences.",
+    "de": "Eine Radioreporterin besucht nach einem trockenen Frühjahr einen Landwirt und fragt ihn nach Ursachen und Folgen."
+  },
+  "coverageNotes": {
+    "en": "Asking about causes and effects (Woran könnte das liegen?, Welche Folgen könnte das haben?), suggesting a cause (Das liegt vermutlich an, Das hat wahrscheinlich damit zu tun, dass), suggesting an effect (Das könnte dazu führen, dass) and imagining a different past (Wenn es früher geregnet hätte, Dann wäre die Ernte besser gewesen).",
+    "fr": "Interroger sur les causes et les conséquences (Woran könnte das liegen?, Welche Folgen könnte das haben?), supposer une cause (Das liegt vermutlich an, Das hat wahrscheinlich damit zu tun, dass), supposer une conséquence (Das könnte dazu führen, dass) et imaginer un autre passé (Wenn es früher geregnet hätte, Dann wäre die Ernte besser gewesen).",
+    "de": "Nach Ursachen und Folgen fragen (Woran könnte das liegen?, Welche Folgen könnte das haben?), eine Ursache vermuten (Das liegt vermutlich an, Das hat wahrscheinlich damit zu tun, dass), eine Folge vermuten (Das könnte dazu führen, dass) und sich eine andere Vergangenheit vorstellen (Wenn es früher geregnet hätte, Dann wäre die Ernte besser gewesen)."
+  },
+  "prerequisites": [
+    {
+      "en": "Konjunktiv II of the past: hätte geholfen, wäre gekommen.",
+      "fr": "Le Konjunktiv II du passé : hätte geholfen, wäre gekommen.",
+      "de": "Konjunktiv II der Vergangenheit: hätte geholfen, wäre gekommen."
+    }
+  ],
+  "roles": [
+    {
+      "id": "reporterin",
+      "label": "die Reporterin",
+      "translation": { "en": "the reporter", "fr": "la journaliste" }
+    },
+    {
+      "id": "landwirt",
+      "label": "der Landwirt",
+      "translation": { "en": "the farmer", "fr": "l’agriculteur" }
+    }
+  ],
+  "expressions": [
+    {
+      "id": "woran-liegen",
+      "text": "Woran könnte das liegen?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What could be the reason for that?", "What could that be due to?"],
+        "fr": ["À quoi cela pourrait-il être dû ?"]
+      },
+      "explanation": {
+        "en": "Asks for a possible cause. It suits formal and informal talk.",
+        "fr": "Pour demander une cause possible. Convient dans un contexte formel ou informel.",
+        "de": "Fragt nach einer möglichen Ursache. Passt in formellen und informellen Gesprächen."
+      },
+      "example": {
+        "text": "Die Blätter fallen schon im August. Woran könnte das liegen?",
+        "translation": {
+          "en": "The leaves are already falling in August. What could be the reason for that?",
+          "fr": "Les feuilles tombent déjà en août. À quoi cela pourrait-il être dû ?"
+        }
+      }
+    },
+    {
+      "id": "liegt-an",
+      "text": "Das liegt vermutlich an",
+      "openEnd": true,
+      "translations": { "en": ["That’s presumably due to"], "fr": ["C’est sans doute dû à"] },
+      "explanation": {
+        "en": "Suggests a cause: an + dative noun. An dem is usually shortened to am: am warmen Winter.",
+        "fr": "Pour supposer une cause : an + nom au datif. An dem se contracte en général en am : am warmen Winter.",
+        "de": "Nennt eine vermutete Ursache: an + Nomen im Dativ. An dem wird meist zu am: am warmen Winter."
+      },
+      "example": {
+        "text": "Es gibt schon viele Mücken. Das liegt vermutlich an den hohen Temperaturen.",
+        "translation": {
+          "en": "There are already a lot of mosquitoes. That’s presumably due to the high temperatures.",
+          "fr": "Il y a déjà beaucoup de moustiques. C’est sans doute dû aux températures élevées."
+        }
+      }
+    },
+    {
+      "id": "damit-zu-tun",
+      "text": "Das hat wahrscheinlich damit zu tun, dass",
+      "openEnd": true,
+      "translations": {
+        "en": ["That probably has to do with the fact that"],
+        "fr": ["Cela a probablement à voir avec le fait que"]
+      },
+      "explanation": {
+        "en": "Suggests a cause in a whole clause: after dass, the conjugated verb goes to the end.",
+        "fr": "Pour supposer une cause avec une proposition entière : après dass, le verbe conjugué va à la fin.",
+        "de": "Nennt eine vermutete Ursache in einem ganzen Satz: Nach dass steht das konjugierte Verb am Ende."
+      },
+      "example": {
+        "text": "Das hat wahrscheinlich damit zu tun, dass es im Winter kaum geschneit hat.",
+        "translation": {
+          "en": "That probably has to do with the fact that it hardly snowed in winter.",
+          "fr": "Cela a probablement à voir avec le fait qu’il a à peine neigé en hiver."
+        }
+      }
+    },
+    {
+      "id": "wenn-geregnet",
+      "text": "Wenn es früher geregnet hätte",
+      "openEnd": true,
+      "translations": { "en": ["If it had rained earlier"], "fr": ["S’il avait plu plus tôt"] },
+      "explanation": {
+        "en": "Imagines a past that did not happen: Partizip II + hätte. The main clause follows with hätte or wäre.",
+        "fr": "Pour imaginer un passé qui n’a pas eu lieu : Partizip II + hätte. La principale suit avec hätte ou wäre.",
+        "de": "Stellt sich eine Vergangenheit vor, die nicht eingetreten ist: Partizip II + hätte. Der Hauptsatz folgt mit hätte oder wäre."
+      },
+      "example": {
+        "text": "Wenn es früher geregnet hätte, wäre die Ernte besser gewesen.",
+        "translation": {
+          "en": "If it had rained earlier, the harvest would have been better.",
+          "fr": "S’il avait plu plus tôt, la récolte aurait été meilleure."
+        }
+      }
+    },
+    {
+      "id": "dann-ernte",
+      "text": "Dann wäre die Ernte besser gewesen.",
+      "openEnd": false,
+      "translations": {
+        "en": ["Then the harvest would have been better."],
+        "fr": ["Alors, la récolte aurait été meilleure."]
+      },
+      "explanation": {
+        "en": "States the imagined result of a different past: wäre + gewesen, because sein forms its perfect with sein.",
+        "fr": "Pour dire le résultat imaginé d’un autre passé : wäre + gewesen, car sein forme son parfait avec sein.",
+        "de": "Nennt das vorgestellte Ergebnis einer anderen Vergangenheit: wäre + gewesen, denn sein bildet das Perfekt mit sein."
+      },
+      "example": {
+        "text": "Zwei Wochen Regen im Mai hätten gereicht. Dann wäre die Ernte besser gewesen.",
+        "translation": {
+          "en": "Two weeks of rain in May would have been enough. Then the harvest would have been better.",
+          "fr": "Deux semaines de pluie en mai auraient suffi. Alors, la récolte aurait été meilleure."
+        }
+      }
+    },
+    {
+      "id": "dazu-fuehren",
+      "text": "Das könnte dazu führen, dass",
+      "openEnd": true,
+      "translations": {
+        "en": ["That could lead to a situation where", "That could mean that"],
+        "fr": ["Cela pourrait avoir pour conséquence que"]
+      },
+      "explanation": {
+        "en": "Suggests a possible effect. Könnte shows that you are not certain.",
+        "fr": "Pour supposer une conséquence possible. Könnte montre que tu n’es pas certain.",
+        "de": "Nennt eine mögliche Folge. Könnte zeigt, dass du nicht sicher bist."
+      },
+      "example": {
+        "text": "Das könnte dazu führen, dass die Lebensmittelpreise steigen.",
+        "translation": {
+          "en": "That could lead to a situation where food prices rise.",
+          "fr": "Cela pourrait avoir pour conséquence que les prix des aliments augmentent."
+        }
+      }
+    },
+    {
+      "id": "welche-folgen",
+      "text": "Welche Folgen könnte das haben?",
+      "openEnd": false,
+      "translations": {
+        "en": ["What consequences could that have?"],
+        "fr": ["Quelles conséquences cela pourrait-il avoir ?"]
+      },
+      "explanation": {
+        "en": "Asks about possible effects. It suits interviews and discussions.",
+        "fr": "Pour demander les conséquences possibles. Convient aux interviews et aux discussions.",
+        "de": "Fragt nach möglichen Folgen. Passt gut in Interviews und Diskussionen."
+      },
+      "example": {
+        "text": "Der Meeresspiegel steigt weiter. Welche Folgen könnte das haben?",
+        "translation": {
+          "en": "The sea level is still rising. What consequences could that have?",
+          "fr": "Le niveau de la mer continue de monter. Quelles conséquences cela pourrait-il avoir ?"
+        }
+      }
+    }
+  ],
+  "words": [
+    {
+      "id": "duerre",
+      "term": "Dürre",
+      "teachingForm": "die Dürre",
+      "translations": { "en": ["drought"], "fr": ["sécheresse"] },
+      "wordClass": "noun",
+      "genders": ["feminine"],
+      "explanation": {
+        "en": "Feminine noun: a long period with far too little rain.",
+        "fr": "Nom féminin : une longue période avec beaucoup trop peu de pluie.",
+        "de": "Feminines Nomen: eine lange Zeit mit viel zu wenig Regen."
+      },
+      "example": {
+        "text": "Die Dürre dauert schon drei Monate.",
+        "translation": {
+          "en": "The drought has already lasted three months.",
+          "fr": "La sécheresse dure déjà depuis trois mois."
+        }
+      }
+    },
+    {
+      "id": "ernteausfall",
+      "term": "Ernteausfall",
+      "teachingForm": "der Ernteausfall",
+      "translations": { "en": ["crop failure"], "fr": ["perte de récolte"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, from die Ernte and der Ausfall. Plural: die Ernteausfälle.",
+        "fr": "Nom masculin, formé de die Ernte et der Ausfall. Pluriel : die Ernteausfälle.",
+        "de": "Maskulines Nomen aus die Ernte und der Ausfall. Plural: die Ernteausfälle."
+      },
+      "example": {
+        "text": "Ein Ernteausfall kostet den Betrieb viel Geld.",
+        "translation": {
+          "en": "A crop failure costs the farm a lot of money.",
+          "fr": "Une perte de récolte coûte beaucoup d’argent à l’exploitation."
+        }
+      }
+    },
+    {
+      "id": "grundwasser",
+      "term": "Grundwasser",
+      "teachingForm": "das Grundwasser",
+      "translations": { "en": ["groundwater"], "fr": ["eau souterraine"] },
+      "wordClass": "noun",
+      "genders": ["neuter"],
+      "explanation": {
+        "en": "Neuter noun, like das Wasser: the water stored below the ground.",
+        "fr": "Nom neutre, comme das Wasser : l’eau stockée sous la terre.",
+        "de": "Neutrales Nomen wie das Wasser: das Wasser unter der Erde."
+      },
+      "example": {
+        "text": "Das Grundwasser sinkt seit Jahren.",
+        "translation": {
+          "en": "The groundwater has been dropping for years.",
+          "fr": "Le niveau de l’eau souterraine baisse depuis des années."
+        }
+      }
+    },
+    {
+      "id": "starkregen",
+      "term": "Starkregen",
+      "teachingForm": "der Starkregen",
+      "translations": { "en": ["very heavy rain"], "fr": ["pluie torrentielle"] },
+      "wordClass": "noun",
+      "genders": ["masculine"],
+      "explanation": {
+        "en": "Masculine noun, like der Regen: a lot of rain in a short time.",
+        "fr": "Nom masculin, comme der Regen : beaucoup de pluie en peu de temps.",
+        "de": "Maskulines Nomen wie der Regen: sehr viel Regen in kurzer Zeit."
+      },
+      "example": {
+        "text": "Der Starkregen hat mehrere Straßen überflutet.",
+        "translation": {
+          "en": "The very heavy rain flooded several roads.",
+          "fr": "La pluie torrentielle a inondé plusieurs routes."
+        }
+      }
+    },
+    {
+      "id": "versickern",
+      "term": "versickern",
+      "teachingForm": "versickern",
+      "translations": { "en": ["to seep away"], "fr": ["s’infiltrer dans le sol"] },
+      "wordClass": "verb",
+      "genders": [],
+      "explanation": {
+        "en": "Verb: water slowly disappears into the ground. Perfect: ist versickert.",
+        "fr": "Verbe : l’eau disparaît lentement dans la terre. Parfait : ist versickert.",
+        "de": "Verb: Wasser verschwindet langsam in der Erde. Perfekt: ist versickert."
+      },
+      "example": {
+        "text": "Auf Asphalt kann der Regen nicht versickern.",
+        "translation": {
+          "en": "Rain cannot seep away on asphalt.",
+          "fr": "Sur l’asphalte, la pluie ne peut pas s’infiltrer dans le sol."
+        }
+      }
+    }
+  ],
+  "scoring": { "practiceWeight": 35, "examWeight": 65, "orthographyCredit": 0.5 }
+}
